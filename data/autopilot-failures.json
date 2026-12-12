@@ -1,69 +1,15 @@
 {
  "note": "Autopilot jobs failing on the computer that runs npm start, written by scripts/autopilot.mjs. Empty when every job is working.",
  "jobs": {
-  "get-it-done": {
-   "what": "Effectiveness: bills advanced",
-   "failures": 1,
-   "since": "2026-12-12T05:49:04.577Z",
-   "lastFailedAt": "2026-12-12T05:49:04.577Z",
-   "error": "DOMException [TimeoutError]: The operation was aborted due to timeout",
-   "step": "scripts/build-get-it-done.mjs",
-   "log": "  S115: 106 members\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\nDOMException [TimeoutError]: The operation was aborted due to timeout\n    at new DOMException (node:internal/per_context/domexception:79:18)\n    at Timeout._onTimeout (node:internal/abort_controller:210:9)\n    at listOnTimeout (node:internal/timers:685:17)\n    at process.processTimers (node:internal/timers:618:7)\nNode.js v26.7.0"
-  },
-  "across": {
-   "what": "Effectiveness: working across the aisle",
-   "failures": 1,
-   "since": "2026-12-12T06:17:56.947Z",
-   "lastFailedAt": "2026-12-12T06:17:56.947Z",
-   "error": "terminated",
-   "step": "scripts/build-bill-index.mjs --from 119 --to 119",
-   "log": "119 hr: 11366 bills, 1638 amendments (149 with roll calls)\nterminated"
-  },
-  "pulse-congress": {
-   "what": "Trustworthy: press releases and newsletters for the top 3 issues (America's Political Pulse)",
-   "failures": 1,
-   "since": "2026-12-12T10:11:04.009Z",
-   "lastFailedAt": "2026-12-12T10:11:04.009Z",
-   "error": "baumgartner         142 with a main issue (bioguide)",
-   "step": "scripts/pulse-congress.mjs",
-   "log": "593 people with a Top 3 card; Pulse lists 539 federal officials with a bioguide ID.\nabiggs              151 with a main issue (bioguide)\nadams               167 with a main issue (bioguide)\naderholt            138 with a main issue (bioguide)\nager               not in Pulse (none)\naguilar             149 with a main issue (bioguide)\naharris             146 with a main issue (bioguide)\nalfonso            not in Pulse (none)\nalford              189 with a main issue (bioguide)\nallen               168 with a main issue (bioguide)\nallred             not in Pulse (none)\nalme               not in Pulse (none)\nalsobrooks          123 with a main issue (bioguide)\namo                 144 with a main issue (bioguide)\namodei               55 with a main issue (bioguide)\nandrews            not in Pulse (none)\nansari              107 with a main issue (bioguide)\narmstrong          not in Pulse (none)\narrington           265 with a main issue (bioguide)\n  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again\nascott               72 with a main issue (bioguide)\n  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again\nasmith              139 with a main issue (bioguide)\nauchincloss          72 with a main issue (bioguide)\navilachevalier     not in Pulse (none)\nbabin               114 with a main issue (bioguide)\nbacon               170 with a main issue (bioguide)\nbaird               106 with a main issue (bioguide)\nbalderson            56 with a main issue (bioguide)\nbaldwin             526 with a main issue (bioguide)\nbalint              196 with a main issue (bioguide)\nbanks               270 with a main issue (bioguide)\nbarr                122 with a main issue (bioguide)\nbarragan            270 with a main issue (bioguide)\nbarrasso            367 with a main issue (bioguide)\nbarringer          not in Pulse (none)\n  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again\n  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again\nbaumgartner         142 with a main issue (bioguide)"
-  },
-  "bills": {
-   "what": "Ideology and Working Families First: new bills on the questions, reintroduced ones coded automatically",
-   "failures": 1,
-   "since": "2026-12-12T11:44:28.552Z",
-   "lastFailedAt": "2026-12-12T11:44:28.552Z",
-   "error": "The operation was aborted due to timeout",
-   "step": "scripts/build-question-record.mjs",
-   "log": "The operation was aborted due to timeout"
-  },
-  "members-elect": {
-   "what": "House members-elect and who won each seat",
-   "failures": 1,
-   "since": "2026-12-12T14:30:21.280Z",
-   "lastFailedAt": "2026-12-12T14:30:21.280Z",
-   "error": "Downloading https://www.fec.gov/files/bulk-downloads/2026/independent_expenditure_2026.csv…",
-   "step": "scripts/build-members-elect.mjs",
-   "log": "terminated\nDownloading https://www.fec.gov/files/bulk-downloads/2026/weball26.zip…\nDownloading https://www.fec.gov/files/bulk-downloads/2026/ccl26.zip…\nDownloading https://www.fec.gov/files/bulk-downloads/2026/cm26.zip…\nDownloading https://www.fec.gov/files/bulk-downloads/2026/committee_summary_2026.csv…\nDownloading https://www.fec.gov/files/bulk-downloads/2026/independent_expenditure_2026.csv…"
-  },
-  "president-legal": {
-   "what": "President: new court dockets and OGE reports, saved for review",
-   "failures": 1,
-   "since": "2026-12-12T14:38:45.577Z",
-   "lastFailedAt": "2026-12-12T14:38:45.577Z",
-   "error": "TypeError: fetch failed (HTTP/2: \"headers timeout after 300000\")",
-   "step": "scripts/president-legal.mjs",
-   "log": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n[TypeError: fetch failed] {\n  [cause]: HeadersTimeoutError: HTTP/2: \"headers timeout after 300000\"\n      at ClientHttp2Stream.onTimeout (node:internal/deps/undici/undici:9367:122)\n      at ClientHttp2Stream.emit (node:events:514:20)\n      at callTimeout (node:internal/http2/core:2620:8)\n      at ClientHttp2Stream._onTimeout (node:internal/http2/core:2266:5)\n      at Timeout.onStreamTimeout (node:internal/stream_base_commons:237:10)\n      at listOnTimeout (node:internal/timers:687:11)\n      at process.processTimers (node:internal/timers:618:7) {\n    code: 'UND_ERR_HEADERS_TIMEOUT'\n  }\n}\nNode.js v26.7.0"
-  },
   "senate-reports": {
    "what": "Senate annual and trade reports",
-   "failures": 1,
+   "failures": 2,
    "since": "2026-12-12T14:38:45.710Z",
-   "lastFailedAt": "2026-12-12T14:38:45.710Z",
+   "lastFailedAt": "2026-12-12T21:14:20.100Z",
    "error": "then run this again.",
    "step": "scripts/efd-browser.mjs --batch 30 --import",
    "log": "Playwright isn't installed here. Run once:\n  npm install --no-save playwright\n  npx playwright install chromium\nthen run this again."
   }
  },
- "updated": "2026-12-12T14:38:45.710Z"
+ "updated": "2026-12-12T21:14:20.104Z"
 }
