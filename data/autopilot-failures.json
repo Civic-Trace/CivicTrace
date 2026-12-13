@@ -3,13 +3,13 @@
  "jobs": {
   "senate-reports": {
    "what": "Senate annual and trade reports",
-   "failures": 2,
+   "failures": 3,
    "since": "2026-12-12T14:38:45.710Z",
-   "lastFailedAt": "2026-12-12T21:14:20.100Z",
+   "lastFailedAt": "2026-12-13T04:00:46.759Z",
    "error": "then run this again.",
    "step": "scripts/efd-browser.mjs --batch 30 --import",
    "log": "Playwright isn't installed here. Run once:\n  npm install --no-save playwright\n  npx playwright install chromium\nthen run this again."
   }
  },
- "updated": "2026-12-12T21:14:20.104Z"
+ "updated": "2026-12-13T04:00:46.763Z"
 }
