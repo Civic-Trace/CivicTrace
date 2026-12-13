@@ -2,12 +2,23 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "rosen",
  "name": "Jacky Rosen",
- "built": "2026-12-10",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 43,
-  "sentences": 429
+  "speeches": 44,
+  "sentences": 431
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: IRAN",
+   "title": "IRAN",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgS6352.htm",
+   "sentences": [
+    "While I don't have any policy objections to the particular House bill my colleague is trying to pass through the Senate today, I have made it clear to the House of Representatives that I will object to the passage of their bills in this Chamber until they take up the Northern Nevada lands package.",
+    "So until the House of Representatives actually takes up my Northern Nevada lands package, I will continue to object to House bills on the floor that are headed for the President's desk after passage."
+   ]
+  },
   {
    "date": "2026-12-03",
    "source": "floor",

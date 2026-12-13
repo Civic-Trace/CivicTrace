@@ -1,10 +1,10 @@
 {
  "about": "Records that name someone whose legal record is checked automatically (scripts/legal-check.mjs): each waits to be read and decided individually (data/legal-reviews.json), as for a full profile. A name match can be someone else with the same name.",
- "built": "2026-12-12",
+ "built": "2026-12-13",
  "people": {
   "gooden": {
    "name": "Lance Gooden",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "found": [
     {
      "source": "house-ethics",
@@ -31,7 +31,7 @@
   },
   "meeks": {
    "name": "Gregory W. Meeks",
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "found": [
     {
      "source": "conduct",

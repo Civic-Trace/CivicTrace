@@ -2,12 +2,25 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "salinas",
  "name": "Andrea Salinas",
- "built": "2026-11-25",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 22,
-  "sentences": 74
+  "speeches": 23,
+  "sentences": 78
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026",
+   "title": "FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgH6875-4.htm",
+   "sentences": [
+    "Passing this bipartisan package will give farmers, specialty crop growers, and working families the support they need to thrive.",
+    "Mr. Speaker, I rise today in support of the Farm, Food, and National Security Act.",
+    "As a member of the House Agriculture Committee and a Representative serving the State of Oregon, I will make clear that Oregonians cannot wait any longer for this farm bill.",
+    "This farm bill reauthorization is 3 years overdue, and I urge my colleagues to vote ``yes.''"
+   ]
+  },
   {
    "date": "2026-09-03",
    "source": "floor",

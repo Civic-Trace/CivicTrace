@@ -2,12 +2,31 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "welch",
  "name": "Peter Welch",
- "built": "2026-12-12",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 118,
-  "sentences": 1168
+  "speeches": 119,
+  "sentences": 1178
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: IRAN",
+   "title": "IRAN",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgS6352.htm",
+   "sentences": [
+    "Then they delivered an unmistakable message to all of us, to President Trump, and to Congress: The President's work in Iran is a reckless--reckless--blunder.",
+    "This war has resulted in the price of gas and diesel and fertilizer and home heating oil skyrocketing, hurting American families and farmers.",
+    "Meanwhile, with all the bluster and talk of the President, the Iranian regime retains thousands of missiles and drones and controls the Strait of Hormuz.",
+    "More than that, it has been a moral failure, without making any serious diplomatic effort to contain Iran's nuclear program and, in fact, tearing up the diplomatic progress that had been made by President Trump's predecessor.",
+    "They are proud of causing misery in Iran, for innocent citizens of Iran.",
+    "It is more than just about ending this Iran war.",
+    "It is about standing up for Congress and asserting our authority over President Trump and the Vice President and Secretary Rubio and Secretary Hegseth and their reckless and lawless conduct in embarking on this unnecessary war that has caused so much hardship for our troops, for the American people, and for the infliction of collected punishment on the Iranian people.",
+    "On behalf of all the Americans who did their duty and voted in November, we in the Senate should fulfill our own duty and hold a vote today to cut off funding for the war in Iran.",
+    "I support Congress' taking action to cut off funding for the prosecution of this illegal war.",
+    "I am ready to do that, and I am a cosponsor of their amendment."
+   ]
+  },
   {
    "date": "2026-12-10",
    "source": "floor",

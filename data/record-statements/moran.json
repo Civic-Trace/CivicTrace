@@ -2,12 +2,31 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "moran",
  "name": "Jerry Moran",
- "built": "2026-12-12",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 47,
-  "sentences": 250
+  "speeches": 48,
+  "sentences": 260
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: TAKE CARE OF AMERICA'S VETERANS ACT",
+   "title": "TAKE CARE OF AMERICA'S VETERANS ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgS6394-8.htm",
+   "sentences": [
+    "It also protects access to care for veterans across the country, especially those struggling with addiction and mental health issues and makes it easier for the VA to recruit and retain high-quality physicians, nurses, and support staff to care for those veterans.",
+    "Those additional pieces of legislation, among many things, does these: provides support to spouses who care for their veterans' loved ones who have ALS; reauthorizes and improving a lifesaving suicide prevention and grant program; requires research on the health effects of military toxic exposure on veterans' descendants, and many other things.",
+    "And what that could make you feel is well, we haven't come very far, but there certainly is a lot of support for this; we will get it done.",
+    "And I don't hold myself out in any special way about how we should look at that, but the way I looked at it that day was: I am tired of saying I am making the effort; I am going to commit myself to having the result.",
+    "And I suppose it is easy for some to say: I am not getting my way; we will just wait until next year.",
+    "Why don't we wait until we are in the majority, and then we will do this our way?",
+    "And I am going to ask him then, when he has completed his remarks, to yield back to me.",
+    "We want the homes that are in circumstances--your State and mine--to receive funding so the construction--and we are committed to instructing the Department of Veterans Affairs to do an analysis different than what they do today in the decisions of how homes--we want more homes and more homes that are available and ready for construction.",
+    "So the answer to your question, if I remember it, is that we will work together to get this accomplished, to make sure that more homes, and the homes that have been waiting the longest and that those are ready to proceed, get the dollars that are available.",
+    "So I never expected to be a Member of Congress, and I just thought I had to say ``thank you'' and ``I respect you.'' And it has given me the opportunity, serving in the realm of veterans affairs, to make sure that I do more than just say ``thank you.'' Having said that, when I get discouraged about this place, I will put my running shoes on and I will walk up to the--really, to the Lincoln Memorial in hopes of some inspiration."
+   ]
+  },
   {
    "date": "2026-12-10",
    "source": "floor",

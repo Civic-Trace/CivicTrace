@@ -1872,10 +1872,14 @@ function claimRow(c){
 const TW_SHOW=3;
 const twList=html=>`${html.map((h,i)=>i<TW_SHOW?h:`<div class="tw-extra" hidden>${h}</div>`).join('')}${html.length>TW_SHOW?`<button type="button" class="qt-more tw-more" data-n="${html.length}">Show all ${html.length} →</button>`:''}`;
 function truthSection(s){
-  const claims=window.TRUTH?.people?.[s.id]?.claims||[],fc=claims.filter(c=>c.kind!=='record').length,min=TRUSTWORTHY.minClaims,allowed=window.TRUTH?.publishers||[];
+  const entry=window.TRUTH?.people?.[s.id]||{},claims=entry.claims||[],references=entry.references||[],fc=claims.filter(c=>c.kind!=='record').length,min=TRUSTWORTHY.minClaims,allowed=window.TRUTH?.publishers||[];
+  const referenceList=references.length?`<details class="tw-ref"><summary>${references.length} more published fact-check link${references.length===1?'':'s'} · not scored</summary>
+    <p class="small muted">Links only: CivicTrace shows the publisher and date. The claim text and rating stay out of the score when a publisher's terms are pending or its rating is outside the scoring scale. These links do not change the score.</p>
+    ${twList(references.map(r=>`<div class="tw-claim" data-k="unscored-factcheck"><span class="kw-pill kw-t">Not scored</span><div><p class="tw-cq">Published fact-check</p><p class="kw-meta">${esc(r.publisher||'Fact-check publisher')}${r.date?` · ${esc(fmtDate(r.date))}`:''} · <a href="${esc(r.url)}" target="_blank" rel="noopener">open report ↗</a></p></div></div>`))}</details>`
+    :'<p class="small muted tw-ref-none">No additional fact-check links are indexed in CivicTrace’s current archive. Coverage varies; this does not mean none exist.</p>';
   return `<section class="tw-truth" id="w-truth"><h4 class="st-sub">How statements are checked</h4>
     <p class="small tw-lede">Every checked claim is listed in the Score breakdown above, under Truthful Statements and its rating.</p>
-    <p class="small muted">Fact-checks come from Google's Fact Check Tools, and count only from fact-checkers whose terms allow showing their ratings${allowed.length?` (${allowed.map(esc).join(', ')})`:' (none cleared yet)'}, each linked. What they say about how they voted on a bill they name is checked by a reviewer against the roll calls. This part counts once there are ${TRUTH_RULE}, so what they say about their own votes can't grade them alone${claims.length<min||fc<TRUSTWORTHY.minFactChecks?`; with ${claims.length} so far (${fc} fact-checked), it isn\'t counted yet`:''}.</p></section>`;
+    <p class="small muted">Fact-checks come from Google's Fact Check Tools, and count only from fact-checkers whose terms allow showing their ratings${allowed.length?` (${allowed.map(esc).join(', ')})`:' (none cleared yet)'}, each linked. What they say about how they voted on a bill they name is checked by a reviewer against the roll calls. This part counts once there are ${TRUTH_RULE}, so what they say about their own votes can't grade them alone${claims.length<min||fc<TRUSTWORTHY.minFactChecks?`; with ${claims.length} so far (${fc} fact-checked), it isn\'t counted yet`:''}.</p>${referenceList}</section>`;
 }
 function paneWord(s,pane){
   const loading=fullPromises(s);if(loading){pane.innerHTML='<p class="small muted">Loading their promises…</p>';loading.then(()=>{if(pane.isConnected)paneWord(s,pane);});return;}

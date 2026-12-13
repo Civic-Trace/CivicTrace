@@ -2,12 +2,35 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "latimer",
  "name": "George Latimer",
- "built": "2026-12-11",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 98,
-  "sentences": 302
+  "speeches": 100,
+  "sentences": 307
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: AZERBAIJAN BLOCKADE",
+   "title": "AZERBAIJAN BLOCKADE",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgH6874.htm",
+   "sentences": [
+    "Mr. Speaker, I am hopeful that the age of performative diplomacy is soon coming to an end, and I urge the Trump administration to reverse the section 907 waiver to restore a semblance of peace for the Armenian people. ____________________"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Nydia, thank you for your courage, your service, and your friendship for all these years. We will miss you in this Chamber, but the legacy you leave here will last ",
+   "title": "Nydia, thank you for your courage, your service, and your friendship for all these years. We will miss you in this Chamber, but the legacy you leave here will last for generations. Congratulations...",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgH7028.htm",
+   "sentences": [
+    "She also spoke articulately about the corrosive effect of tariff.",
+    "A tariff affects a big business and a small business.",
+    "But the small business, the bodega, can't survive when the tariffs are crippling, and Nydia Velazquez put an articulate argument to that.",
+    "She has been a role model for those was us who are straight and those of us in the LGBTQ community."
+   ]
+  },
   {
    "date": "2026-12-09",
    "source": "floor",

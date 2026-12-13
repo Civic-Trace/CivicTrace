@@ -2,12 +2,31 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "grassley",
  "name": "Chuck Grassley",
- "built": "2026-12-12",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 220,
-  "sentences": 1320
+  "speeches": 221,
+  "sentences": 1330
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PRESCRIPTION DRUG COSTS",
+   "title": "PRESCRIPTION DRUG COSTS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgS6347-6.htm",
+   "sentences": [
+    "Mr. President, about 5 years ago, as then-chairman of the Finance Committee, I released a bipartisan report on insulin price gouging.",
+    "While my report was issued in 2021, the same report continues to be cited as evidence for drug-pricing reform at the State and Federal level, including by the Federal Trade Commission in its ongoing study of PBMs and the U.S. Department of Labor in its PBM regulations.",
+    "As a member of the Finance Committee and also the Judiciary Committee, I have been working hard to pass reforms to hold PBMs and Big Pharma accountable, and I want to emphasize that those are bipartisan efforts.",
+    "I am glad that the Department of Labor finalized its regulations this fall and that the Centers for Medicare & Medicaid Services is completing its regulatory work next year.",
+    "In November, I chaired a Senate Judiciary Committee hearing on the need for more competition and transparency in the prescription drug supply chain.",
+    "Each of the witnesses at that hearing testified on the need for more action on PBM accountability and stopping anti- competitive tactics in the prescription drug supply chain.",
+    "When companies are allowed to engage in anti-competitive and abusive tactics, drug prices remain too high for patients.",
+    "The Judiciary Committee has advanced six bipartisan bills--I want to emphasize, six bipartisan bills--that address the high cost of prescription drugs and the abusive practices that keep prices too high for too many American families.",
+    "My bipartisan insulin investigation proved that point 5 years ago.",
+    "Since there is no other Senator on the floor, will staff, if somebody else comes in--because I will relinquish the floor immediately. ____________________"
+   ]
+  },
   {
    "date": "2026-12-10",
    "source": "floor",

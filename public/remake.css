@@ -2263,6 +2263,10 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .tw-claim[hidden] { display: none; }
 .tw-claim .kw-meta { margin: 4px 0 0; }
 .tw-cq { margin: 0; font-family: var(--font-display); font-size: 1.02rem; overflow-wrap: anywhere; }
+.tw-ref { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 9px; }
+.tw-ref > summary { cursor: pointer; color: var(--ink-2); font-size: .86rem; }
+.tw-ref > p { margin: 8px 0 10px; }
+.tw-ref-none { margin-top: 12px; }
 @media (max-width: 720px) { .tw-three { grid-template-columns: 1fr; } .tw-claim { flex-direction: column; } }
 /* Trustworthy's breakdown rows list their own promises and claims (since Dec. 2, 2026): the cards keep their own spacing
    and size inside the row's smaller text. */

@@ -2,12 +2,23 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "schumer",
  "name": "Charles E. Schumer",
- "built": "2026-12-12",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 443,
-  "sentences": 3648
+  "speeches": 444,
+  "sentences": 3650
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: IRAN",
+   "title": "IRAN",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgS6350-3.htm",
+   "sentences": [
+    "Now, Mr. President, we also have been pushing for a vote to answer the call of the American people to end Trump's disastrous war in Iran, but Republicans refuse to allow the vote to be in order.",
+    "And as we have promised Americans for weeks, if Republicans refuse to allow us to take this vote, our new majority will move quickly after January 3 and use every tool at our disposal to stop Trump's blunder in Iran."
+   ]
+  },
   {
    "date": "2026-12-10",
    "source": "floor",

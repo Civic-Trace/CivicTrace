@@ -2,12 +2,26 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "davidson",
  "name": "Warren Davidson",
- "built": "2026-12-12",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 22,
-  "sentences": 108
+  "speeches": 23,
+  "sentences": 113
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: APPORTIONMENT OF CONGRESSIONAL SEATS",
+   "title": "APPORTIONMENT OF CONGRESSIONAL SEATS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgH7022-4.htm",
+   "sentences": [
+    "However, when we apportion congressional seats, we count noncitizens and even illegal immigrants.",
+    "The current process gives States that facilitate illegal immigration more seats in Congress and dilutes the voice of American citizens in districts like mine and States like Ohio.",
+    "The congressional map should reflect the will of the American people, not foreign nationals, and certainly not lawbreaking illegal immigrants.",
+    "Mr. Speaker, I rise today in support of the MAGA Act, the Make Apportionment Great Again Act.",
+    "Their voices in Congress should carry as much weight as American citizens in any other State, and that is why I urge my colleagues to vote ``yes'' on the MAGA Act. ____________________"
+   ]
+  },
   {
    "date": "2026-12-10",
    "source": "floor",

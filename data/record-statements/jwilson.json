@@ -2,12 +2,25 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "jwilson",
  "name": "Joe Wilson",
- "built": "2026-12-11",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 160,
-  "sentences": 522
+  "speeches": 161,
+  "sentences": 526
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: REPUBLICANS STOP SHUTDOWN",
+   "title": "REPUBLICANS STOP SHUTDOWN",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgH7023-5.htm",
+   "sentences": [
+    "Among many benefits, this resolution ensures military readiness by preserving national defense capabilities to have peace through strength so that through weakness there is no war; extends critical veterans' programs addressing homelessness, suicide prevention, and disability assistance; provides certainty by maintaining our agricultural programs; and extends the Federal highway programs.",
+    "Trump is reinstituting peace through strength, revealing war criminal Putin lies, insulting Trump and mocking Trump with multiple attacks and intrusions by war criminal Putin threatening our treasured NATO partner Poland and valued allies from Bulgaria to Estonia.",
+    "War criminal Putin is intentionally and irresponsibly targeting Poland with Article 5 of NATO.",
+    "Ukraine is being victorious, and war criminal Putin is a loser. ____________________"
+   ]
+  },
   {
    "date": "2026-12-09",
    "source": "floor",

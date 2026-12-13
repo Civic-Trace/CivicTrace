@@ -2,12 +2,54 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "durbin",
  "name": "Richard J. Durbin",
- "built": "2026-12-12",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 381,
-  "sentences": 3767
+  "speeches": 384,
+  "sentences": 3782
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: IRAN",
+   "title": "IRAN",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgS6348-4.htm",
+   "sentences": [
+    "Mr. President, this morning, my colleague in the U.S. Senate, Senator Tammy Duckworth of Illinois, is going to seek unanimous consent to hold a vote on her amendment to cut off funding for offensive operations against Iran.",
+    "She has not only earned our respect; she has earned the right for a vote on the war in Iran.",
+    "She came into my office, and I met her for the first time the night of the State of the Union.",
+    "What she is asking for today is to take her life experience as a combat soldier fighting in Iraq, paying a heavy price to do so, and turn it into a policy statement as to whether or not we should continue the war in Iran.",
+    "If you support the war in Iran, you can vote one way.",
+    "Any Senator can stop this request by Senator Duckworth to having a vote on ending or continuing the war in Iran.",
+    "We can go into a long debate on the merits of the war in Iran; I am sure that will follow."
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: STATEMENTS ON INTRODUCED BILLS AND JOINT RESOLUTIONS",
+   "title": "STATEMENTS ON INTRODUCED BILLS AND JOINT RESOLUTIONS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgS6414-3.htm",
+   "sentences": [
+    "This Act may be cited as the ``Solitary Confinement Reform Act''.",
+    "SOLITARY CONFINEMENT REFORMS. (a) Amendment.--Chapter 303 of title 18, United States Code, is amended by adding at the end the following: ``Sec. 4052.",
+    "REASSESSMENT OF INMATE MENTAL HEALTH.",
+    "DATA TRACKING OF USE OF SOLITARY CONFINEMENT."
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Introductory Statement on S. 5939",
+   "title": "Introductory Statement on S. 5939",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgS6414-4.htm",
+   "sentences": [
+    "This Act may be cited as the ``Solitary Confinement Reform Act''.",
+    "SOLITARY CONFINEMENT REFORMS. (a) Amendment.--Chapter 303 of title 18, United States Code, is amended by adding at the end the following: ``Sec. 4052.",
+    "REASSESSMENT OF INMATE MENTAL HEALTH.",
+    "DATA TRACKING OF USE OF SOLITARY CONFINEMENT."
+   ]
+  },
   {
    "date": "2026-12-10",
    "source": "floor",

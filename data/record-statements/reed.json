@@ -2,12 +2,43 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "reed",
  "name": "Jack Reed",
- "built": "2026-12-12",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 121,
-  "sentences": 1287
+  "speeches": 123,
+  "sentences": 1300
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: IRAN",
+   "title": "IRAN",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgS6352.htm",
+   "sentences": [
+    "Against the will of the American people, President Trump took our Nation to war with Iran.",
+    "He promised to destroy Iran's nuclear program, eliminate its missile and drone arsenal and its navy and all proxy networks, and topple the regime within weeks.",
+    "The New York Times reported this week that Admiral Cooper, the commander of Central Command, privately warned administration officials prior to the war that more ``rigorous planning''--his words--was needed ahead of Operation Epic Fury. ``Otherwise,'' he wrote, ``we risk being left in a position that could be ugly.'' One of the ``ugly'' scenarios that Admiral Cooper described was that the ``regime endures without the supreme leader and becomes more extreme--a new really bad Iran.'' And that is the outcome that has come to pass.",
+    "I have seen no indication that Iran will back down or reopen the strait without concessions from the United States.",
+    "The war has given Iran a powerful weapon: The ability to shut down global commerce.",
+    "According to press reports, from mid- November to the end of the month, Iranian drones and missiles struck at least 15 commercial ships trying to leave the strait under American protection.",
+    "Our American military is apparently intercepting about a dozen Iranian drones over the strait every day, but the Department of Defense refuses to inform Congress or the American people of this, which is consistent with their failure to follow the law to inform us so that we can perform our constitutional duties.",
+    "On March 1, a day after the war began, our forces in Kuwait suffered a catastrophic Iranian drone strike at Port Shuaiba.",
+    "Every Member of this Chamber shares the goal of preventing Iran from having a nuclear weapon.",
+    "Indeed, it is more than ironic that we face this choice a year after President Trump, in his words, ``obliterated'' Iran's nuclear capabilities.",
+    "I rise in support of Senator Duckworth's efforts.",
+    "We will not secure a peaceful conclusion as long as Congress allows President Trump to wage war whenever and however he sees fit."
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: STEM CELL THERAPEUTIC AND RESEARCH REAUTHORIZATION ACT OF 2026",
+   "title": "STEM CELL THERAPEUTIC AND RESEARCH REAUTHORIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgS6386.htm",
+   "sentences": [
+    "Mr. President, notwithstanding rule XXII, I ask unanimous consent that the Senate proceed to the immediate consideration of Calendar No. 443, S. 4109."
+   ]
+  },
   {
    "date": "2026-12-10",
    "source": "floor",

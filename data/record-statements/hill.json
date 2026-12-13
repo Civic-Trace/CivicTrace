@@ -2,12 +2,27 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "hill",
  "name": "J. French Hill",
- "built": "2026-12-11",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 76,
-  "sentences": 376
+  "speeches": 77,
+  "sentences": 382
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026",
+   "title": "FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgH6875-4.htm",
+   "sentences": [
+    "This amendment addresses mental health challenges facing our American farmers and ranchers, who face unique pressure and elevated risks of suicide.",
+    "This directs USDA's Farm and Ranch Stress Assistance Network to study the availability of our mental health services.",
+    "Mr. Speaker, I rise in strong support of this bill.",
+    "I will add, as chairman of the Banking Committee here in the House, that this certainty also helps our community banks across this country that finance those row crop and ranching producers in America.",
+    "I am also grateful to leadership for including my FARMERS amendment, which I introduced with Chairman Crawford.",
+    "Mr. Speaker, I support the bill."
+   ]
+  },
   {
    "date": "2026-12-09",
    "source": "floor",

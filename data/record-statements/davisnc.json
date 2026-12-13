@@ -2,12 +2,39 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "davisnc",
  "name": "Donald G. Davis",
- "built": "2026-12-10",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 36,
-  "sentences": 75
+  "speeches": 38,
+  "sentences": 84
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026",
+   "title": "FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgH6875-4.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of the Farm, Food, and National Security Act of 2026.",
+    "To be clear, I support this farm bill.",
+    "I support this important legislation.",
+    "I also will go on record and say that I believe we need a Prop 12 fix.",
+    "Mr. Speaker, I urge my colleagues to support this incredibly important legislation."
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: MEDICAID CUTS",
+   "title": "MEDICAID CUTS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgH7022.htm",
+   "sentences": [
+    "Medicaid cuts in H.R. 1 pull the rug out from under hundreds of thousands of North Carolinians and millions across the country.",
+    "When Medicaid is cut, hospitals must absorb uncompensated care.",
+    "Closures and service cuts negatively impact everyone in rural communities, not just Medicaid beneficiaries.",
+    "We will likely see the closure of more rural hospitals, emergency rooms, and labor and delivery units."
+   ]
+  },
   {
    "date": "2026-12-03",
    "source": "floor",

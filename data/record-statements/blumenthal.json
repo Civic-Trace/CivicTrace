@@ -2,12 +2,43 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "blumenthal",
  "name": "Richard Blumenthal",
- "built": "2026-12-10",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 69,
-  "sentences": 785
+  "speeches": 71,
+  "sentences": 798
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: STEM CELL THERAPEUTIC AND RESEARCH REAUTHORIZATION ACT OF 2026",
+   "title": "STEM CELL THERAPEUTIC AND RESEARCH REAUTHORIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgS6386.htm",
+   "sentences": [
+    "The Iranian regime remains; stronger perhaps than ever.",
+    "Merchant vessels in the strait require a military escort to safely transit and conduct their business, and they are under constant threat from Iranian drones and rockets, which our servicemen are as well.",
+    "And the best way to end it is to use our constitutional powers through the War Powers Act and the power of the purse.",
+    "And that is why I have said I cannot vote for this continuing resolution, I cannot support it, I will oppose it, unless it includes a ban on funding for the aggressive and offensive military operation that has been so carefully crafted by my colleagues Senator Kaine, Senator Duckworth, and Senator Merkley.",
+    "If the President refuses to end it himself, this body must act and deny the Department of Defense additional funds to prosecute a war that has never been properly declared or voted to support by this body, and so I urge my colleagues to oppose this bill, to join me in opposing it, without this critical language."
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: TAKE CARE OF AMERICA'S VETERANS ACT",
+   "title": "TAKE CARE OF AMERICA'S VETERANS ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgS6394-8.htm",
+   "sentences": [
+    "It reauthorizes local veteran suicide prevention programs.",
+    "Veterans have waited too long with no reason, and tonight, on the ninth attempt to do this bill by unanimous consent, we are going to accomplish it.",
+    "And now, on this evening, even at this late hour, I hope we will be remembered for keeping those promises.",
+    "And I pledge, as the incoming chairman of the Veterans' Affairs Committee, we will improve on this legislation.",
+    "We will fill gaps in this bill and elsewhere.",
+    "We will make the capital investment to assure that facilities that care for our veterans are second to none.",
+    "We will fill the 30,000 positions that are vacant now in the healthcare system.",
+    "We will correct for many of the injustices elsewhere in dealing with our veterans."
+   ]
+  },
   {
    "date": "2026-12-01",
    "source": "floor",

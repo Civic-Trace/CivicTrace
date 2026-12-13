@@ -1,7 +1,7 @@
 {
  "note": "FEC candidate totals for President, 2028 (api.open.fec.gov /candidates/totals/?office=P&election_year=2028, active candidates). The totals only count committees the candidate authorized. Written by npm run race:2028. This first copy was read Dec. 9, 2026 with the public DEMO_KEY and keeps only those who reported money, plus Royce White.",
- "read": "2026-12-12",
- "filedTotal": 552,
+ "read": "2026-12-13",
+ "filedTotal": 553,
  "candidates": [
   {
    "id": "P80009285",

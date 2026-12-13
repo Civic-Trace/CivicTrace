@@ -2,12 +2,23 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "meng",
  "name": "Grace Meng",
- "built": "2026-12-11",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 10,
-  "sentences": 29
+  "speeches": 11,
+  "sentences": 31
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: (English translation of the statement made in Spanish is as follows:)",
+   "title": "(English translation of the statement made in Spanish is as follows:)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgH7027.htm",
+   "sentences": [
+    "In this Chamber, she fought for immigrants, women, working families, and small businesses.",
+    "As CHC chair, she helped secure the confirmation of the first Latina Justice to the United States Supreme Court."
+   ]
+  },
   {
    "date": "2026-12-09",
    "source": "floor",

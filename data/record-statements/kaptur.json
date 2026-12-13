@@ -2,12 +2,25 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "kaptur",
  "name": "Marcy Kaptur",
- "built": "2026-12-12",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 107,
-  "sentences": 769
+  "speeches": 108,
+  "sentences": 773
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: OPPOSITION TO VLADIMIR PUTIN",
+   "title": "OPPOSITION TO VLADIMIR PUTIN",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgH7024-6.htm",
+   "sentences": [
+    "The second reason I rise today is because President Trump has affectionately called Vladimir Putin his friend.",
+    "Putin is a tyrant, responsible for over a million casualties in the invasion of Ukraine, kidnapping tens of thousands of Ukrainian children, and taking them across the border of Russia to reprogram.",
+    "Mr. Speaker, let us be clear: American patriots will never side with Vladimir Putin.",
+    "We will always fight on the side of liberty, and every Member of this House understands that. ____________________"
+   ]
+  },
   {
    "date": "2026-12-10",
    "source": "floor",

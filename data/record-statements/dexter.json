@@ -2,12 +2,22 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "dexter",
  "name": "Maxine Dexter",
- "built": "2026-12-10",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 61,
-  "sentences": 212
+  "speeches": 62,
+  "sentences": 213
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FIGHTING FOR CHILDREN'S EDUCATION",
+   "title": "FIGHTING FOR CHILDREN'S EDUCATION",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgH7023.htm",
+   "sentences": [
+    "First: We must fully fund the Federal programs our students depend on: Title I, Title II, and IDEA to support our students and the families who are most vulnerable; second, universal free breakfast and lunch for every student, because no student can learn on an empty stomach, and all students benefit when school lunch is free; third, restoring the Department of Education's role as a civil rights agency because no student should live in fear."
+   ]
+  },
   {
    "date": "2026-12-01",
    "source": "floor",

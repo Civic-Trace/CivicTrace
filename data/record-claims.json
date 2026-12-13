@@ -540,6 +540,32 @@
     "note": "Checked automatically: Their final votes match what they said.",
     "reviewed": "2026-12-09",
     "auto": true
+   },
+   {
+    "type": "vote",
+    "claim": "That’s why Bill voted for the Securing America’s Federal Elections (SAFE) Act, as well as H.R. 1, which would require verified paper ballots to be used in election systems to prevent hacking by a foreign government.",
+    "date": "2022-10-07",
+    "url": "https://web.archive.org/web/20221007131939/https://www.billfoster.com/issue/election-security-and-ethics-reform/",
+    "where": "Campaign website, 2022: Election Security & Ethics Reform - Bill Foster for Congress",
+    "bill": null,
+    "record": {
+     "text": "Voted yes on passage of H.R. 1 (116th Congress; House, March 8, 2019).",
+     "url": "https://voteview.com/rollcall/RH1160117",
+     "votes": [
+      {
+       "bill": "116-hr-1",
+       "chamber": "H",
+       "roll": 117,
+       "date": "2019-03-08",
+       "cast": "Yea",
+       "url": "https://voteview.com/rollcall/RH1160117"
+      }
+     ]
+    },
+    "matches": true,
+    "note": "Checked automatically: Their final votes match what they said.",
+    "reviewed": "2026-12-13",
+    "auto": true
    }
   ],
   "green": [
