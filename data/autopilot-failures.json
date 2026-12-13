@@ -1,60 +1,15 @@
 {
  "note": "Autopilot jobs failing on the computer that runs npm start, written by scripts/autopilot.mjs. Empty when every job is working.",
  "jobs": {
-  "get-it-done": {
-   "what": "Effectiveness: bills advanced",
-   "failures": 1,
-   "since": "2026-12-13T05:55:57.428Z",
-   "lastFailedAt": "2026-12-13T05:55:57.428Z",
-   "error": "TypeError: fetch failed (read ECONNRESET)",
-   "step": "scripts/build-get-it-done.mjs",
-   "log": "  S115: 106 members\n  H115: 451 members\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n[TypeError: fetch failed] {\n  [cause]: Error: read ECONNRESET\n      at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20) {\n    errno: -54,\n    code: 'ECONNRESET',\n    syscall: 'read'\n  }\n}\nNode.js v26.7.0"
-  },
-  "pulse-congress": {
-   "what": "Trustworthy: press releases and newsletters for the top 3 issues (America's Political Pulse)",
-   "failures": 1,
-   "since": "2026-12-13T09:07:24.746Z",
-   "lastFailedAt": "2026-12-13T09:07:24.746Z",
-   "error": "alsobrooks          123 with a main issue (bioguide)",
-   "step": "scripts/pulse-congress.mjs",
-   "log": "  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again\n  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again\n593 people with a Top 3 card; Pulse lists 539 federal officials with a bioguide ID.\nabiggs              151 with a main issue (bioguide)\n  Pulse didn't answer (The operation was aborted due to timeout); trying again\nadams               167 with a main issue (bioguide)\naderholt            138 with a main issue (bioguide)\nager               not in Pulse (none)\naguilar             149 with a main issue (bioguide)\naharris             146 with a main issue (bioguide)\nalfonso            not in Pulse (none)\nalford              189 with a main issue (bioguide)\nallen               168 with a main issue (bioguide)\nallred             not in Pulse (none)\nalme               not in Pulse (none)\n  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again\n  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again\nalsobrooks          123 with a main issue (bioguide)"
-  },
-  "bills": {
-   "what": "Ideology and Working Families First: new bills on the questions, reintroduced ones coded automatically",
-   "failures": 1,
-   "since": "2026-12-13T12:14:28.022Z",
-   "lastFailedAt": "2026-12-13T12:14:28.022Z",
-   "error": "fetch failed",
-   "step": "scripts/build-bill-index.mjs --from 119 --to 119",
-   "log": "119 hr: up to date\n119 s: 5942 bills, 2955 amendments (44 with roll calls)\nfetch failed"
-  },
-  "members-elect": {
-   "what": "House members-elect and who won each seat",
-   "failures": 1,
-   "since": "2026-12-13T15:05:10.909Z",
-   "lastFailedAt": "2026-12-13T15:05:10.909Z",
-   "error": "Downloading https://www.fec.gov/files/bulk-downloads/2026/independent_expenditure_2026.csv…",
-   "step": "scripts/build-members-elect.mjs",
-   "log": "Downloading https://www.fec.gov/files/bulk-downloads/2026/weball26.zip…\nDownloading https://www.fec.gov/files/bulk-downloads/2026/ccl26.zip…\nDownloading https://www.fec.gov/files/bulk-downloads/2026/cm26.zip…\nDownloading https://www.fec.gov/files/bulk-downloads/2026/committee_summary_2026.csv…\nDownloading https://www.fec.gov/files/bulk-downloads/2026/independent_expenditure_2026.csv…"
-  },
-  "new-legislation": {
-   "what": "Legislation: new laws and roll calls not on the Legislation tab, queued for review",
-   "failures": 1,
-   "since": "2026-12-13T15:12:15.122Z",
-   "lastFailedAt": "2026-12-13T15:12:15.122Z",
-   "error": "fetch failed",
-   "step": "scripts/build-bill-index.mjs --from 119 --to 119",
-   "log": "119 hr: up to date\n119 s: up to date\n119 hjres: 231 bills, 0 amendments (0 with roll calls)\nfetch failed"
-  },
   "senate-reports": {
    "what": "Senate annual and trade reports",
-   "failures": 3,
+   "failures": 4,
    "since": "2026-12-12T14:38:45.710Z",
-   "lastFailedAt": "2026-12-13T04:00:46.759Z",
+   "lastFailedAt": "2026-12-13T22:16:03.816Z",
    "error": "then run this again.",
    "step": "scripts/efd-browser.mjs --batch 30 --import",
    "log": "Playwright isn't installed here. Run once:\n  npm install --no-save playwright\n  npx playwright install chromium\nthen run this again."
   }
  },
- "updated": "2026-12-13T15:12:15.123Z"
+ "updated": "2026-12-13T22:16:03.820Z"
 }

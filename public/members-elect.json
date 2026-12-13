@@ -1,6 +1,6 @@
 {
  "about": "The House members-elect of the November 3, 2026 election with no profile on the site yet, each with a basic profile and the race they won, and the races of winners profiled after the election. From scripts/build-members-elect.mjs (npm run house:elect): who won from Wikipedia's list of new members of the 120th Congress and the news report of each win it cites, the count from Wikipedia's state pages, and the money from the FEC's bulk files. Unofficial until each state certifies.",
- "built": "2026-12-12",
+ "built": "2026-12-13",
  "source": {
   "list": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress",
   "fec": "https://www.fec.gov/data/browse-data/?tab=bulk-data"
@@ -2595,7 +2595,7 @@
     "pinned": 0
    },
    "call": {
-    "t": "Jim Kingston avoids upset in Coastal Georgia U.S. House raceJim Kingston avoids upset in Coastal Georgia U.S. House race, The Atlanta Journal-Constitution, November 3, 2026",
+    "t": "Jim Kingston avoids upset in Coastal Georgia U.S. House race, The Atlanta Journal-Constitution, November 3, 2026",
     "u": "https://www.ajc.com/news/2026/11/georgia-1st-congressional-district-jim-kingston-wins/"
    },
    "list": {
@@ -11760,7 +11760,7 @@
     "date": "2026-11-03",
     "how": "Open seat; replacing Buddy Carter (R)",
     "src": {
-     "t": "Jim Kingston avoids upset in Coastal Georgia U.S. House raceJim Kingston avoids upset in Coastal Georgia U.S. House race, The Atlanta Journal-Constitution, November 3, 2026",
+     "t": "Jim Kingston avoids upset in Coastal Georgia U.S. House race, The Atlanta Journal-Constitution, November 3, 2026",
      "u": "https://www.ajc.com/news/2026/11/georgia-1st-congressional-district-jim-kingston-wins/"
     },
     "tally": {
@@ -11816,7 +11816,7 @@
     },
     "tally": {
      "shares": {
-      "gaines": 53.64,
+      "gaines": 53.63,
       "H6GA10183": 46.36
      },
      "votes": {
@@ -11867,8 +11867,8 @@
     },
     "tally": {
      "shares": {
-      "cowan": 55.36,
-      "H6GA11116": 44.64
+      "cowan": 55.32,
+      "H6GA11116": 44.62
      },
      "votes": {
       "cowan": 182230,
@@ -11913,7 +11913,7 @@
     },
     "tally": {
      "shares": {
-      "clarkga": 79.83
+      "clarkga": 79.81
      },
      "votes": {
       "clarkga": 248094
