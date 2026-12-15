@@ -2804,7 +2804,7 @@ function fillProfileTiles(s){
 function fillSixTile(tile,x){
   const g=x?.pct==null?null:gradeKey(x.pct);
   tile.querySelector('.hc-gv').innerHTML=g?`<b class="gr-${g}">${gradeMark(x.pct)}</b><span>${pct1(x.pct)}</span>`:'<span class="hc-ng">Not graded yet</span>';
-  if(flapOn&&document.body.dataset.page==='profile'&&g)splitFlap(tile,'tile');
+  if(flapOn&&document.body.dataset.page==='profile')splitFlap(tile,'tile');
   tile.querySelector('.hc-gd').textContent=g?(x.atMost?`At most ${pct1(x.pct)}, at least ${pct1(x.range.low)}: a stock's value is open-ended`:''):(x?.why||'');
 }
 // only: which tiles, in order (the home cards split them into the money scores and the others); all six when not given.
@@ -2882,6 +2882,7 @@ function renderProfile(s,requested='overview',focus){
   mountPacKinds(content);
   flapOn=overview&&flapSeen!==s.id;if(overview)flapSeen=s.id;
   if(flapOn)splitFlap(document.querySelector('.hc-six'),'tile');
+  if(flapOn)splitFlap(document.querySelector('.profile-facts:not(.profile-wealth)'),'money');
   if(overview)fillProfileTiles(s);
   if(overview&&!s.office)fillWealthHeader(s);
   if(!overview)content.insertAdjacentHTML('beforeend',evidenceStrip(s));

@@ -6,6 +6,8 @@
 //   - Only a figure flips: a grade letter, a +/− sign, digits. "Not graded yet", "Provisional", "Not read yet", "None" and
 //     the like stay plain text, so an unread record never looks like it has a number.
 //   - A device that asks for reduced motion gets no animation. A row below the screen waits until it is on screen.
+//   - Everything starts blank, as on a board that has just been switched on: a digit at 0, a grade letter or sign at "-", and
+//     a label that isn't a figure ("Not graded yet", "Not read yet") at "--", which then flips to the real text.
 //   - It runs once per opening of a profile (app.js): switching tabs and coming back to Overview doesn't replay it.
 export const FLAP={step:62,delay:250,tileGap:90,charGap:2,base:7,tileGrow:2};
 // What a character may flip through on its way to the real one. null: it never flips (a "$", a "~", an "M", a ".").
@@ -13,8 +15,10 @@ export const flipSet=(ch,letters)=>/\d/.test(ch)?'0123456789':/[+−-]/.test(ch)
 // Whether a piece of text is a figure worth flipping: a grade (A+, D−), a signed lean (−97), a percent (34.7%), or any
 // text with a digit (a dollar range, a count).
 export const isFigure=(text,kind)=>kind==='tile'?/^(?:[A-F][+−]?|[+−-]?\d+|\d+(?:\.\d+)?%)$/.test(text.trim()):/\d/.test(text);
-// The run of characters one cell flips through, ending on `ch`: n flips drawn from its set.
-export function runFor(ch,set,n){const at=set.indexOf(ch);return Array.from({length:n},(_,k)=>set[(((at-(n-1-k))%set.length)+set.length*50)%set.length]);}
+// What a cell shows before it flips: a digit starts at 0, anything else (a grade letter, a sign) at "-".
+export const blankFor=set=>set[0]==='0'?'0':'-';
+// The run of characters one cell flips through, ending on `ch`: it starts blank, then n flips drawn from its set.
+export function runFor(ch,set,n){const at=set.indexOf(ch);return ['-'===blankFor(set)?'-':'0',...Array.from({length:n},(_,k)=>set[(((at-(n-1-k))%set.length)+set.length*50)%set.length])];}
 
 const reduced=()=>typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -36,7 +40,11 @@ function build(el,tileIdx,kind,o){
       frag.append(cell);
       if(set){
         const n=o.base+tileIdx*o.tileGrow+idx*o.charGap+Math.floor(Math.random()*3);
-        runs.push({cell,seq:runFor(ch,set,n)});idx++;
+        const seq=runFor(ch,set,n);
+        // Blank until it plays: the real character is only in the hidden copy.
+        for(const h of cell.querySelectorAll('.sf-half'))h.textContent=seq[0];
+        cell.querySelector('.sf-sizer').textContent=ch;
+        runs.push({cell,seq});idx++;
       }
     }
     node.replaceWith(frag);
@@ -72,14 +80,31 @@ function play({cell,seq,settle},delay,step){
 export function splitFlap(root,kind='tile',opts={}){
   if(!root||reduced()||typeof IntersectionObserver==='undefined')return;
   const o={...FLAP,...opts};
-  const sel=kind==='tile'?'.hc-gv > b:not(.hc-prov), .hc-gv > span:not(.hc-ng)':'.pw-v';
-  const items=[...root.querySelectorAll(sel)].filter(el=>!el.classList.contains('sf-on')&&isFigure(el.textContent,kind));
+  const sel=kind==='tile'?'.hc-gv > b:not(.hc-prov), .hc-gv > span, .hc-gv > .hc-ng':kind==='money'?'.profile-fact > b':'.pw-v';
+  const all=[...root.querySelectorAll(sel)].filter(el=>!el.classList.contains('sf-on')&&!el.dataset.sfHold&&el.textContent.trim());
+  // A tile's "Very liberal" caption and the like are not figures and not blanks: only a label that stands where a figure
+  // would (.hc-ng, a wealth or money box) is held at "--".
+  const isLabel=el=>!isFigure(el.textContent,kind)&&(el.matches('.hc-ng')||kind!=='tile');
+  const items=all.filter(el=>isFigure(el.textContent,kind)||isLabel(el));
   if(!items.length)return;
   const group=el=>el.closest(kind==='tile'?'.hc-gt':'.profile-fact');
   const groups=[...new Set(items.map(group))];
   const plans=items.map(el=>({el,tile:groups.indexOf(group(el))}));
-  const start=()=>{for(const {el,tile} of plans){const runs=build(el,tile,kind,o);for(const r of runs)play(r,o.delay+tile*o.tileGap,o.step);}};
-  // Wait until the row is on screen (a phone shows the tiles below the header), then flip.
-  const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();start();}},{threshold:.4});
-  io.observe(root);
+  // Build now, so nothing shows its real value before the flaps run; play when the row is on screen.
+  const queued=[];
+  for(const {el,tile} of plans){
+    if(isFigure(el.textContent,kind)){queued.push({runs:build(el,tile,kind,o),tile});continue;}
+    const real=el.innerHTML;el.dataset.sfHold='1';
+    const sr=document.createElement('span');sr.className='sf-sr';sr.textContent=el.textContent;
+    el.innerHTML='';el.append(sr,Object.assign(document.createElement('span'),{textContent:'--',ariaHidden:'true'}));
+    queued.push({hold:{el,real},tile});
+  }
+  // Each tile or box plays when it is itself on screen (a phone shows the tiles one screen down), in its place in the row.
+  const startOne=q=>{
+    if(q.hold){setTimeout(()=>{if(q.hold.el.isConnected){q.hold.el.innerHTML=q.hold.real;delete q.hold.el.dataset.sfHold;}},o.delay+q.tile*o.tileGap+o.step*(o.base+q.tile*o.tileGrow+4));return;}
+    for(const r of q.runs)play(r,o.delay+q.tile*o.tileGap,o.step);};
+  const byGroup=new Map(groups.map(g=>[g,[]]));
+  queued.forEach((q,i)=>byGroup.get(group(plans[i].el))?.push(q));
+  const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){io.unobserve(e.target);byGroup.get(e.target)?.forEach(startOne);}},{threshold:.3});
+  for(const g of groups)io.observe(g);
 }
