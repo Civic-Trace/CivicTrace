@@ -1,0 +1,1693 @@
+{
+ "about": "Cross-check against trackaipac.com career totals (scripts/check-trackaipac.mjs). Never used in a score. Their total adds independent expenditures and a wider PAC list, so a gap is a lead, not an error.",
+ "checked": "2026-12-15",
+ "pages": 533,
+ "read": 527,
+ "matched": 484,
+ "counts": {
+  "close": 321,
+  "theyShowMore": 115,
+  "weShowMore": 48
+ },
+ "theirTotal": 259295469,
+ "ourTotal": 104849668,
+ "theyShowMore": [
+  {
+   "id": "stevens",
+   "name": "Haley M. Stevens",
+   "theirs": 36298931,
+   "ours": 1296996,
+   "ourPac": 63380,
+   "ourPassedOn": 1214116,
+   "ourDonors": 19500,
+   "status": "they-show-more"
+  },
+  {
+   "id": "latimer",
+   "name": "George Latimer",
+   "theirs": 19195523,
+   "ours": 2970266,
+   "ourPac": 64044,
+   "ourPassedOn": 2893022,
+   "ourDonors": 13200,
+   "status": "they-show-more"
+  },
+  {
+   "id": "bell",
+   "name": "Wesley Bell",
+   "theirs": 18996686,
+   "ours": 5545359,
+   "ourPac": 53726,
+   "ourPassedOn": 5471033,
+   "ourDonors": 20600,
+   "status": "they-show-more"
+  },
+  {
+   "id": "davisnc",
+   "name": "Donald G. Davis",
+   "theirs": 9667166,
+   "ours": 1652701,
+   "ourPac": 42394,
+   "ourPassedOn": 1604007,
+   "ourDonors": 6300,
+   "status": "they-show-more"
+  },
+  {
+   "id": "ivey",
+   "name": "Glenn Ivey",
+   "theirs": 7311424,
+   "ours": 46900,
+   "ourPac": 4994,
+   "ourPassedOn": 35606,
+   "ourDonors": 6300,
+   "status": "they-show-more"
+  },
+  {
+   "id": "schiff",
+   "name": "Adam B. Schiff",
+   "theirs": 5611163,
+   "ours": 398630,
+   "ourPac": 35160,
+   "ourPassedOn": 334170,
+   "ourDonors": 29300,
+   "status": "they-show-more"
+  },
+  {
+   "id": "sbrown",
+   "name": "Shontel M. Brown",
+   "theirs": 5091567,
+   "ours": 565973,
+   "ourPac": 44770,
+   "ourPassedOn": 514403,
+   "ourDonors": 6800,
+   "status": "they-show-more"
+  },
+  {
+   "id": "elfreth",
+   "name": "Sarah Elfreth",
+   "theirs": 4207758,
+   "ours": 11220,
+   "ourPac": 6000,
+   "ourPassedOn": 1920,
+   "ourDonors": 3300,
+   "status": "they-show-more"
+  },
+  {
+   "id": "espaillat",
+   "name": "Adriano Espaillat",
+   "theirs": 4006459,
+   "ours": 367910,
+   "ourPac": 24694,
+   "ourPassedOn": 329616,
+   "ourDonors": 13600,
+   "status": "they-show-more"
+  },
+  {
+   "id": "foushee",
+   "name": "Valerie P. Foushee",
+   "theirs": 3480495,
+   "ours": 472498,
+   "ourPac": 9900,
+   "ourPassedOn": 461598,
+   "ourDonors": 1000,
+   "status": "they-show-more"
+  },
+  {
+   "id": "cuellar",
+   "name": "Henry Cuellar",
+   "theirs": 3281472,
+   "ours": 573279,
+   "ourPac": 43027,
+   "ourPassedOn": 528502,
+   "ourDonors": 1750,
+   "status": "they-show-more"
+  },
+  {
+   "id": "messmer",
+   "name": "Mark B. Messmer",
+   "theirs": 2860875,
+   "ours": 335945,
+   "ourPac": 14994,
+   "ourPassedOn": 317651,
+   "ourDonors": 3300,
+   "status": "they-show-more"
+  },
+  {
+   "id": "thanedar",
+   "name": "Shri Thanedar",
+   "theirs": 2965462,
+   "ours": 699025,
+   "ourPac": 16994,
+   "ourPassedOn": 674731,
+   "ourDonors": 7300,
+   "status": "they-show-more"
+  },
+  {
+   "id": "dexter",
+   "name": "Maxine Dexter",
+   "theirs": 2212990,
+   "ours": 3300,
+   "ourPac": 0,
+   "ourPassedOn": 0,
+   "ourDonors": 3300,
+   "status": "they-show-more"
+  },
+  {
+   "id": "suozzi",
+   "name": "Thomas R. Suozzi",
+   "theirs": 2612135,
+   "ours": 581942,
+   "ourPac": 41544,
+   "ourPassedOn": 507698,
+   "ourDonors": 32700,
+   "status": "they-show-more"
+  },
+  {
+   "id": "figures",
+   "name": "Shomari Figures",
+   "theirs": 2058380,
+   "ours": 49835,
+   "ourPac": 8000,
+   "ourPassedOn": 41835,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "degette",
+   "name": "Diana DeGette",
+   "theirs": 1666166,
+   "ours": 11238,
+   "ourPac": 8400,
+   "ourPassedOn": 2838,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "bynum",
+   "name": "Janelle S. Bynum",
+   "theirs": 1454765,
+   "ours": 10500,
+   "ourPac": 10500,
+   "ourPassedOn": 0,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "ansari",
+   "name": "Yassamin Ansari",
+   "theirs": 1161274,
+   "ours": 5000,
+   "ourPac": 5000,
+   "ourPassedOn": 0,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "ossoff",
+   "name": "Jon Ossoff",
+   "theirs": 1116569,
+   "ours": 21826,
+   "ourPac": 16250,
+   "ourPassedOn": 5576,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "warnock",
+   "name": "Raphael G. Warnock",
+   "theirs": 859202,
+   "ours": 25000,
+   "ourPac": 24500,
+   "ourPassedOn": 500,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "mcconnell",
+   "name": "Mitch McConnell",
+   "theirs": 981646,
+   "ours": 172332,
+   "ourPac": 102832,
+   "ourPassedOn": 0,
+   "ourDonors": 69500,
+   "status": "they-show-more"
+  },
+  {
+   "id": "baldwin",
+   "name": "Tammy Baldwin",
+   "theirs": 792205,
+   "ours": 29750,
+   "ourPac": 28500,
+   "ourPassedOn": 0,
+   "ourDonors": 1250,
+   "status": "they-show-more"
+  },
+  {
+   "id": "cruz",
+   "name": "Ted Cruz",
+   "theirs": 1611495,
+   "ours": 873484,
+   "ourPac": 121537,
+   "ourPassedOn": 716147,
+   "ourDonors": 35800,
+   "status": "they-show-more"
+  },
+  {
+   "id": "cortezmasto",
+   "name": "Catherine Cortez Masto",
+   "theirs": 835382,
+   "ours": 128096,
+   "ourPac": 33540,
+   "ourPassedOn": 86556,
+   "ourDonors": 8000,
+   "status": "they-show-more"
+  },
+  {
+   "id": "mullin",
+   "name": "Kevin Mullin",
+   "theirs": 736866,
+   "ours": 111335,
+   "ourPac": 14900,
+   "ourPassedOn": 96435,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "hassan",
+   "name": "Margaret Wood Hassan",
+   "theirs": 755451,
+   "ours": 170887,
+   "ourPac": 30250,
+   "ourPassedOn": 134837,
+   "ourDonors": 5800,
+   "status": "they-show-more"
+  },
+  {
+   "id": "dgoldman",
+   "name": "Daniel S. Goldman",
+   "theirs": 1024383,
+   "ours": 456971,
+   "ourPac": 24494,
+   "ourPassedOn": 406777,
+   "ourDonors": 25700,
+   "status": "they-show-more"
+  },
+  {
+   "id": "durbin",
+   "name": "Richard J. Durbin",
+   "theirs": 637579,
+   "ours": 89065,
+   "ourPac": 72515,
+   "ourPassedOn": 0,
+   "ourDonors": 16550,
+   "status": "they-show-more"
+  },
+  {
+   "id": "kim",
+   "name": "Andy Kim",
+   "theirs": 532909,
+   "ours": 37099,
+   "ourPac": 22000,
+   "ourPassedOn": 15099,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "kelly",
+   "name": "Mark Kelly",
+   "theirs": 559265,
+   "ours": 72486,
+   "ourPac": 29500,
+   "ourPassedOn": 37186,
+   "ourDonors": 5800,
+   "status": "they-show-more"
+  },
+  {
+   "id": "shaheen",
+   "name": "Jeanne Shaheen",
+   "theirs": 548539,
+   "ours": 67322,
+   "ourPac": 49622,
+   "ourPassedOn": 0,
+   "ourDonors": 17700,
+   "status": "they-show-more"
+  },
+  {
+   "id": "slotkin",
+   "name": "Elissa Slotkin",
+   "theirs": 517272,
+   "ours": 40756,
+   "ourPac": 24850,
+   "ourPassedOn": 14906,
+   "ourDonors": 1000,
+   "status": "they-show-more"
+  },
+  {
+   "id": "fetterman",
+   "name": "John Fetterman",
+   "theirs": 487491,
+   "ours": 32050,
+   "ourPac": 21250,
+   "ourPassedOn": 0,
+   "ourDonors": 10800,
+   "status": "they-show-more"
+  },
+  {
+   "id": "gonzalez",
+   "name": "Vicente Gonzalez",
+   "theirs": 893568,
+   "ours": 440601,
+   "ourPac": 30953,
+   "ourPassedOn": 383655,
+   "ourDonors": 25993,
+   "status": "they-show-more"
+  },
+  {
+   "id": "peters",
+   "name": "Gary C. Peters",
+   "theirs": 499735,
+   "ours": 48300,
+   "ourPac": 39000,
+   "ourPassedOn": 0,
+   "ourDonors": 9300,
+   "status": "they-show-more"
+  },
+  {
+   "id": "duckworth",
+   "name": "Tammy Duckworth",
+   "theirs": 562709,
+   "ours": 135160,
+   "ourPac": 40350,
+   "ourPassedOn": 94810,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "mcdonaldrivet",
+   "name": "Kristen McDonald Rivet",
+   "theirs": 439942,
+   "ours": 27370,
+   "ourPac": 14500,
+   "ourPassedOn": 5870,
+   "ourDonors": 7000,
+   "status": "they-show-more"
+  },
+  {
+   "id": "kaine",
+   "name": "Tim Kaine",
+   "theirs": 443870,
+   "ours": 31300,
+   "ourPac": 20500,
+   "ourPassedOn": 0,
+   "ourDonors": 10800,
+   "status": "they-show-more"
+  },
+  {
+   "id": "foster",
+   "name": "Bill Foster",
+   "theirs": 424724,
+   "ours": 23600,
+   "ourPac": 17000,
+   "ourPassedOn": 0,
+   "ourDonors": 6600,
+   "status": "they-show-more"
+  },
+  {
+   "id": "frankel",
+   "name": "Lois Frankel",
+   "theirs": 912413,
+   "ours": 515777,
+   "ourPac": 55309,
+   "ourPassedOn": 414668,
+   "ourDonors": 45800,
+   "status": "they-show-more"
+  },
+  {
+   "id": "jeffries",
+   "name": "Hakeem S. Jeffries",
+   "theirs": 1497947,
+   "ours": 1109245,
+   "ourPac": 30794,
+   "ourPassedOn": 1007851,
+   "ourDonors": 70600,
+   "status": "they-show-more"
+  },
+  {
+   "id": "wyden",
+   "name": "Ron Wyden",
+   "theirs": 479393,
+   "ours": 117469,
+   "ourPac": 60351,
+   "ourPassedOn": 43218,
+   "ourDonors": 13900,
+   "status": "they-show-more"
+  },
+  {
+   "id": "schakowsky",
+   "name": "Janice D. Schakowsky",
+   "theirs": 375327,
+   "ours": 18503,
+   "ourPac": 18503,
+   "ourPassedOn": 0,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "hoyer",
+   "name": "Steny H. Hoyer",
+   "theirs": 949516,
+   "ours": 596208,
+   "ourPac": 111744,
+   "ourPassedOn": 411164,
+   "ourDonors": 73300,
+   "status": "they-show-more"
+  },
+  {
+   "id": "deluzio",
+   "name": "Christopher R. Deluzio",
+   "theirs": 359569,
+   "ours": 47748,
+   "ourPac": 13500,
+   "ourPassedOn": 34248,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "casten",
+   "name": "Sean Casten",
+   "theirs": 321969,
+   "ours": 21200,
+   "ourPac": 16500,
+   "ourPassedOn": 2000,
+   "ourDonors": 2700,
+   "status": "they-show-more"
+  },
+  {
+   "id": "matsui",
+   "name": "Doris O. Matsui",
+   "theirs": 321305,
+   "ours": 22305,
+   "ourPac": 17900,
+   "ourPassedOn": 3405,
+   "ourDonors": 1000,
+   "status": "they-show-more"
+  },
+  {
+   "id": "harder",
+   "name": "Josh Harder",
+   "theirs": 423244,
+   "ours": 125333,
+   "ourPac": 20894,
+   "ourPassedOn": 101739,
+   "ourDonors": 2700,
+   "status": "they-show-more"
+  },
+  {
+   "id": "nadler",
+   "name": "Jerrold Nadler",
+   "theirs": 311889,
+   "ours": 24150,
+   "ourPac": 22400,
+   "ourPassedOn": 250,
+   "ourDonors": 1500,
+   "status": "they-show-more"
+  },
+  {
+   "id": "schweikert",
+   "name": "David Schweikert",
+   "theirs": 481022,
+   "ours": 195244,
+   "ourPac": 41880,
+   "ourPassedOn": 111464,
+   "ourDonors": 41900,
+   "status": "they-show-more"
+  },
+  {
+   "id": "vasquez",
+   "name": "Gabe Vasquez",
+   "theirs": 276819,
+   "ours": 5500,
+   "ourPac": 5500,
+   "ourPassedOn": 0,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "mccaul",
+   "name": "Michael T. McCaul",
+   "theirs": 890607,
+   "ours": 620139,
+   "ourPac": 52843,
+   "ourPassedOn": 530096,
+   "ourDonors": 37200,
+   "status": "they-show-more"
+  },
+  {
+   "id": "heinrich",
+   "name": "Martin Heinrich",
+   "theirs": 289268,
+   "ours": 20900,
+   "ourPac": 15500,
+   "ourPassedOn": 0,
+   "ourDonors": 5400,
+   "status": "they-show-more"
+  },
+  {
+   "id": "kaptur",
+   "name": "Marcy Kaptur",
+   "theirs": 274394,
+   "ours": 7864,
+   "ourPac": 6250,
+   "ourPassedOn": 1614,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "meeks",
+   "name": "Gregory W. Meeks",
+   "theirs": 1188861,
+   "ours": 933521,
+   "ourPac": 44496,
+   "ourPassedOn": 872825,
+   "ourDonors": 16200,
+   "status": "they-show-more"
+  },
+  {
+   "id": "hickenlooper",
+   "name": "John W. Hickenlooper",
+   "theirs": 626366,
+   "ours": 375238,
+   "ourPac": 15494,
+   "ourPassedOn": 359744,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "tran",
+   "name": "Derek Tran",
+   "theirs": 241559,
+   "ours": 1500,
+   "ourPac": 1000,
+   "ourPassedOn": 500,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "murray",
+   "name": "Patty Murray",
+   "theirs": 498336,
+   "ours": 258854,
+   "ourPac": 64419,
+   "ourPassedOn": 170785,
+   "ourDonors": 23650,
+   "status": "they-show-more"
+  },
+  {
+   "id": "ernst",
+   "name": "Joni Ernst",
+   "theirs": 593660,
+   "ours": 355714,
+   "ourPac": 66970,
+   "ourPassedOn": 234644,
+   "ourDonors": 54100,
+   "status": "they-show-more"
+  },
+  {
+   "id": "merkley",
+   "name": "Jeff Merkley",
+   "theirs": 255124,
+   "ours": 19100,
+   "ourPac": 12600,
+   "ourPassedOn": 0,
+   "ourDonors": 6500,
+   "status": "they-show-more"
+  },
+  {
+   "id": "alsobrooks",
+   "name": "Angela D. Alsobrooks",
+   "theirs": 246649,
+   "ours": 12500,
+   "ourPac": 12000,
+   "ourPassedOn": 500,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "levin",
+   "name": "Mike Levin",
+   "theirs": 539777,
+   "ours": 317386,
+   "ourPac": 51927,
+   "ourPassedOn": 252459,
+   "ourDonors": 13000,
+   "status": "they-show-more"
+  },
+  {
+   "id": "whitehouse",
+   "name": "Sheldon Whitehouse",
+   "theirs": 407094,
+   "ours": 185996,
+   "ourPac": 44200,
+   "ourPassedOn": 130696,
+   "ourDonors": 11100,
+   "status": "they-show-more"
+  },
+  {
+   "id": "crow",
+   "name": "Jason Crow",
+   "theirs": 261159,
+   "ours": 40121,
+   "ourPac": 21500,
+   "ourPassedOn": 15921,
+   "ourDonors": 2700,
+   "status": "they-show-more"
+  },
+  {
+   "id": "vanhollen",
+   "name": "Chris Van Hollen",
+   "theirs": 230366,
+   "ours": 13100,
+   "ourPac": 5000,
+   "ourPassedOn": 0,
+   "ourDonors": 8100,
+   "status": "they-show-more"
+  },
+  {
+   "id": "salinas",
+   "name": "Andrea Salinas",
+   "theirs": 303342,
+   "ours": 89663,
+   "ourPac": 10500,
+   "ourPassedOn": 77163,
+   "ourDonors": 2000,
+   "status": "they-show-more"
+  },
+  {
+   "id": "sykes",
+   "name": "Emilia Strong Sykes",
+   "theirs": 439737,
+   "ours": 228587,
+   "ourPac": 38744,
+   "ourPassedOn": 181343,
+   "ourDonors": 8500,
+   "status": "they-show-more"
+  },
+  {
+   "id": "schatz",
+   "name": "Brian Schatz",
+   "theirs": 213132,
+   "ours": 15500,
+   "ourPac": 13000,
+   "ourPassedOn": 0,
+   "ourDonors": 2500,
+   "status": "they-show-more"
+  },
+  {
+   "id": "scholten",
+   "name": "Hillary J. Scholten",
+   "theirs": 521600,
+   "ours": 328293,
+   "ourPac": 46884,
+   "ourPassedOn": 281409,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "reed",
+   "name": "Jack Reed",
+   "theirs": 538863,
+   "ours": 349217,
+   "ourPac": 50194,
+   "ourPassedOn": 265773,
+   "ourDonors": 33250,
+   "status": "they-show-more"
+  },
+  {
+   "id": "raskin",
+   "name": "Jamie Raskin",
+   "theirs": 183188,
+   "ours": 7500,
+   "ourPac": 7500,
+   "ourPassedOn": 0,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "budzinski",
+   "name": "Nikki Budzinski",
+   "theirs": 330643,
+   "ours": 158869,
+   "ourPac": 32494,
+   "ourPassedOn": 126375,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "bera",
+   "name": "Ami Bera",
+   "theirs": 271482,
+   "ours": 100318,
+   "ourPac": 8700,
+   "ourPassedOn": 78918,
+   "ourDonors": 12700,
+   "status": "they-show-more"
+  },
+  {
+   "id": "sorensen",
+   "name": "Eric Sorensen",
+   "theirs": 318804,
+   "ours": 147940,
+   "ourPac": 34494,
+   "ourPassedOn": 113446,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "khanna",
+   "name": "Ro Khanna",
+   "theirs": 170813,
+   "ours": 0,
+   "ourPac": 0,
+   "ourPassedOn": 0,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "bennet",
+   "name": "Michael F. Bennet",
+   "theirs": 359179,
+   "ours": 192014,
+   "ourPac": 42354,
+   "ourPassedOn": 120260,
+   "ourDonors": 29400,
+   "status": "they-show-more"
+  },
+  {
+   "id": "grassley",
+   "name": "Chuck Grassley",
+   "theirs": 344497,
+   "ours": 179465,
+   "ourPac": 29400,
+   "ourPassedOn": 109565,
+   "ourDonors": 40500,
+   "status": "they-show-more"
+  },
+  {
+   "id": "daines",
+   "name": "Steve Daines",
+   "theirs": 717245,
+   "ours": 553003,
+   "ourPac": 32994,
+   "ourPassedOn": 481409,
+   "ourDonors": 38600,
+   "status": "they-show-more"
+  },
+  {
+   "id": "hoeven",
+   "name": "John Hoeven",
+   "theirs": 314304,
+   "ours": 157980,
+   "ourPac": 20400,
+   "ourPassedOn": 122680,
+   "ourDonors": 14900,
+   "status": "they-show-more"
+  },
+  {
+   "id": "castor",
+   "name": "Kathy Castor",
+   "theirs": 194128,
+   "ours": 38570,
+   "ourPac": 23494,
+   "ourPassedOn": 15076,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "doggett",
+   "name": "Lloyd Doggett",
+   "theirs": 154574,
+   "ours": 1500,
+   "ourPac": 1500,
+   "ourPassedOn": 0,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "kamlagerdove",
+   "name": "Sydney Kamlager-Dove",
+   "theirs": 154736,
+   "ours": 7500,
+   "ourPac": 7000,
+   "ourPassedOn": 500,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "delauro",
+   "name": "Rosa L. DeLauro",
+   "theirs": 201867,
+   "ours": 55402,
+   "ourPac": 15644,
+   "ourPassedOn": 39758,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "lankford",
+   "name": "James Lankford",
+   "theirs": 310155,
+   "ours": 164195,
+   "ourPac": 22200,
+   "ourPassedOn": 101095,
+   "ourDonors": 40900,
+   "status": "they-show-more"
+  },
+  {
+   "id": "cisneros",
+   "name": "Gilbert Ray Cisneros, Jr.",
+   "theirs": 170861,
+   "ours": 25594,
+   "ourPac": 10094,
+   "ourPassedOn": 0,
+   "ourDonors": 15500,
+   "status": "they-show-more"
+  },
+  {
+   "id": "gillen",
+   "name": "Laura Gillen",
+   "theirs": 638520,
+   "ours": 496315,
+   "ourPac": 15994,
+   "ourPassedOn": 468821,
+   "ourDonors": 11500,
+   "status": "they-show-more"
+  },
+  {
+   "id": "speters",
+   "name": "Scott H. Peters",
+   "theirs": 164083,
+   "ours": 22604,
+   "ourPac": 10044,
+   "ourPassedOn": 12560,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "ross",
+   "name": "Deborah K. Ross",
+   "theirs": 229584,
+   "ours": 88462,
+   "ourPac": 23900,
+   "ourPassedOn": 64562,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "boozman",
+   "name": "John Boozman",
+   "theirs": 188515,
+   "ours": 48125,
+   "ourPac": 34900,
+   "ourPassedOn": 125,
+   "ourDonors": 13100,
+   "status": "they-show-more"
+  },
+  {
+   "id": "davids",
+   "name": "Sharice Davids",
+   "theirs": 240345,
+   "ours": 101733,
+   "ourPac": 34400,
+   "ourPassedOn": 64633,
+   "ourDonors": 2700,
+   "status": "they-show-more"
+  },
+  {
+   "id": "welch",
+   "name": "Peter Welch",
+   "theirs": 137982,
+   "ours": 0,
+   "ourPac": 0,
+   "ourPassedOn": 0,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "schrier",
+   "name": "Kim Schrier",
+   "theirs": 339551,
+   "ours": 202962,
+   "ourPac": 50894,
+   "ourPassedOn": 149368,
+   "ourDonors": 2700,
+   "status": "they-show-more"
+  },
+  {
+   "id": "csmith",
+   "name": "Christopher H. Smith",
+   "theirs": 245380,
+   "ours": 108959,
+   "ourPac": 53945,
+   "ourPassedOn": 44814,
+   "ourDonors": 10200,
+   "status": "they-show-more"
+  },
+  {
+   "id": "jayapal",
+   "name": "Pramila Jayapal",
+   "theirs": 136276,
+   "ours": 0,
+   "ourPac": 0,
+   "ourPassedOn": 0,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "king",
+   "name": "Angus S. King, Jr.",
+   "theirs": 206554,
+   "ours": 71415,
+   "ourPac": 10000,
+   "ourPassedOn": 61415,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "wahab",
+   "name": "Aisha Wahab",
+   "theirs": 134923,
+   "ours": 0,
+   "ourPac": 0,
+   "ourPassedOn": 0,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "schumer",
+   "name": "Charles E. Schumer",
+   "theirs": 428480,
+   "ours": 296024,
+   "ourPac": 147204,
+   "ourPassedOn": 93170,
+   "ourDonors": 55650,
+   "status": "they-show-more"
+  },
+  {
+   "id": "ramirez",
+   "name": "Delia C. Ramirez",
+   "theirs": 132172,
+   "ours": 0,
+   "ourPac": 0,
+   "ourPassedOn": 0,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "mfume",
+   "name": "Kweisi Mfume",
+   "theirs": 202738,
+   "ours": 74173,
+   "ourPac": 42994,
+   "ourPassedOn": 30179,
+   "ourDonors": 1000,
+   "status": "they-show-more"
+  },
+  {
+   "id": "cohen",
+   "name": "Steve Cohen",
+   "theirs": 129248,
+   "ours": 4500,
+   "ourPac": 4500,
+   "ourPassedOn": 0,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "pelosi",
+   "name": "Nancy Pelosi",
+   "theirs": 187544,
+   "ours": 64301,
+   "ourPac": 33562,
+   "ourPassedOn": 2439,
+   "ourDonors": 28300,
+   "status": "they-show-more"
+  },
+  {
+   "id": "ruiz",
+   "name": "Raul Ruiz",
+   "theirs": 221243,
+   "ours": 99667,
+   "ourPac": 31944,
+   "ourPassedOn": 32273,
+   "ourDonors": 35450,
+   "status": "they-show-more"
+  },
+  {
+   "id": "cmurphy",
+   "name": "Christopher Murphy",
+   "theirs": 133604,
+   "ours": 12200,
+   "ourPac": 9500,
+   "ourPassedOn": 0,
+   "ourDonors": 2700,
+   "status": "they-show-more"
+  },
+  {
+   "id": "mannion",
+   "name": "John W. Mannion",
+   "theirs": 124981,
+   "ours": 5000,
+   "ourPac": 5000,
+   "ourPassedOn": 0,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "tscott",
+   "name": "Tim Scott",
+   "theirs": 248458,
+   "ours": 129346,
+   "ourPac": 56400,
+   "ourPassedOn": 20746,
+   "ourDonors": 52200,
+   "status": "they-show-more"
+  },
+  {
+   "id": "klobuchar",
+   "name": "Amy Klobuchar",
+   "theirs": 472268,
+   "ours": 353720,
+   "ourPac": 40000,
+   "ourPassedOn": 255620,
+   "ourDonors": 58100,
+   "status": "they-show-more"
+  },
+  {
+   "id": "hayes",
+   "name": "Jahana Hayes",
+   "theirs": 134665,
+   "ours": 19475,
+   "ourPac": 6400,
+   "ourPassedOn": 12075,
+   "ourDonors": 1000,
+   "status": "they-show-more"
+  },
+  {
+   "id": "beatty",
+   "name": "Joyce Beatty",
+   "theirs": 198049,
+   "ours": 83400,
+   "ourPac": 12594,
+   "ourPassedOn": 70806,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "lee",
+   "name": "Mike Lee",
+   "theirs": 289624,
+   "ours": 175060,
+   "ourPac": 39000,
+   "ourPassedOn": 121860,
+   "ourDonors": 14200,
+   "status": "they-show-more"
+  },
+  {
+   "id": "crapo",
+   "name": "Mike Crapo",
+   "theirs": 222976,
+   "ours": 114437,
+   "ourPac": 26137,
+   "ourPassedOn": 46700,
+   "ourDonors": 41600,
+   "status": "they-show-more"
+  },
+  {
+   "id": "blumenthal",
+   "name": "Richard Blumenthal",
+   "theirs": 326732,
+   "ours": 219264,
+   "ourPac": 43301,
+   "ourPassedOn": 152163,
+   "ourDonors": 23800,
+   "status": "they-show-more"
+  },
+  {
+   "id": "brownley",
+   "name": "Julia Brownley",
+   "theirs": 192080,
+   "ours": 84711,
+   "ourPac": 31044,
+   "ourPassedOn": 44867,
+   "ourDonors": 8800,
+   "status": "they-show-more"
+  },
+  {
+   "id": "titus",
+   "name": "Dina Titus",
+   "theirs": 323393,
+   "ours": 219248,
+   "ourPac": 54174,
+   "ourPassedOn": 157174,
+   "ourDonors": 7900,
+   "status": "they-show-more"
+  },
+  {
+   "id": "watsoncoleman",
+   "name": "Bonnie Watson Coleman",
+   "theirs": 103884,
+   "ours": 0,
+   "ourPac": 0,
+   "ourPassedOn": 0,
+   "ourDonors": 0,
+   "status": "they-show-more"
+  }
+ ],
+ "weShowMore": [
+  {
+   "id": "britt",
+   "name": "Katie Boyd Britt",
+   "theirs": 106961,
+   "ours": 116850,
+   "ourPac": 12000,
+   "ourPassedOn": 89550,
+   "ourDonors": 15300,
+   "status": "we-show-more"
+  },
+  {
+   "id": "crane",
+   "name": "Elijah Crane",
+   "theirs": 500,
+   "ours": 3400,
+   "ourPac": 500,
+   "ourPassedOn": 0,
+   "ourDonors": 2900,
+   "status": "we-show-more"
+  },
+  {
+   "id": "hamadeh",
+   "name": "Abraham J. Hamadeh",
+   "theirs": 64914,
+   "ours": 72408,
+   "ourPac": 11994,
+   "ourPassedOn": 53414,
+   "ourDonors": 7000,
+   "status": "we-show-more"
+  },
+  {
+   "id": "hill",
+   "name": "J. French Hill",
+   "theirs": 89854,
+   "ours": 106708,
+   "ourPac": 31394,
+   "ourPassedOn": 56914,
+   "ourDonors": 18400,
+   "status": "we-show-more"
+  },
+  {
+   "id": "padilla",
+   "name": "Alex Padilla",
+   "theirs": 104055,
+   "ours": 116030,
+   "ourPac": 9500,
+   "ourPassedOn": 91230,
+   "ourDonors": 15300,
+   "status": "we-show-more"
+  },
+  {
+   "id": "issa",
+   "name": "Darrell Issa",
+   "theirs": 91526,
+   "ours": 105458,
+   "ourPac": 23504,
+   "ourPassedOn": 65154,
+   "ourDonors": 16800,
+   "status": "we-show-more"
+  },
+  {
+   "id": "hurd",
+   "name": "Jeff Hurd",
+   "theirs": 75734,
+   "ours": 94612,
+   "ourPac": 14638,
+   "ourPassedOn": 62849,
+   "ourDonors": 17125,
+   "status": "we-show-more"
+  },
+  {
+   "id": "moody",
+   "name": "Ashley Moody",
+   "theirs": 621548,
+   "ours": 656617,
+   "ourPac": 20069,
+   "ourPassedOn": 601548,
+   "ourDonors": 35000,
+   "status": "we-show-more"
+  },
+  {
+   "id": "bean",
+   "name": "Aaron Bean",
+   "theirs": 81110,
+   "ours": 85704,
+   "ourPac": 36494,
+   "ourPassedOn": 42610,
+   "ourDonors": 6600,
+   "status": "we-show-more"
+  },
+  {
+   "id": "haridopolos",
+   "name": "Mike Haridopolos",
+   "theirs": 62608,
+   "ours": 70702,
+   "ourPac": 15994,
+   "ourPassedOn": 41108,
+   "ourDonors": 13600,
+   "status": "we-show-more"
+  },
+  {
+   "id": "webster",
+   "name": "Daniel Webster",
+   "theirs": 95623,
+   "ours": 101217,
+   "ourPac": 29994,
+   "ourPassedOn": 64623,
+   "ourDonors": 6600,
+   "status": "we-show-more"
+  },
+  {
+   "id": "luna",
+   "name": "Anna Paulina Luna",
+   "theirs": 41709,
+   "ours": 46803,
+   "ourPac": 11994,
+   "ourPassedOn": 28209,
+   "ourDonors": 6600,
+   "status": "we-show-more"
+  },
+  {
+   "id": "jack",
+   "name": "Brian Jack",
+   "theirs": 346453,
+   "ours": 365947,
+   "ourPac": 39994,
+   "ourPassedOn": 308453,
+   "ourDonors": 17500,
+   "status": "we-show-more"
+  },
+  {
+   "id": "fuller",
+   "name": "Clay Fuller",
+   "theirs": 18557,
+   "ours": 25557,
+   "ourPac": 15000,
+   "ourPassedOn": 3557,
+   "ourDonors": 7000,
+   "status": "we-show-more"
+  },
+  {
+   "id": "underwood",
+   "name": "Lauren Underwood",
+   "theirs": 10950,
+   "ours": 14700,
+   "ourPac": 12000,
+   "ourPassedOn": 0,
+   "ourDonors": 2700,
+   "status": "we-show-more"
+  },
+  {
+   "id": "banks",
+   "name": "Jim Banks",
+   "theirs": 352652,
+   "ours": 401704,
+   "ourPac": 69847,
+   "ourPassedOn": 293057,
+   "ourDonors": 38800,
+   "status": "we-show-more"
+  },
+  {
+   "id": "walberg",
+   "name": "Tim Walberg",
+   "theirs": 210319,
+   "ours": 247763,
+   "ourPac": 69944,
+   "ourPassedOn": 152819,
+   "ourDonors": 25000,
+   "status": "we-show-more"
+  },
+  {
+   "id": "fischbach",
+   "name": "Michelle Fischbach",
+   "theirs": 88692,
+   "ours": 107813,
+   "ourPac": 40999,
+   "ourPassedOn": 41414,
+   "ourDonors": 25400,
+   "status": "we-show-more"
+  },
+  {
+   "id": "jsmith",
+   "name": "Jason Smith",
+   "theirs": 125137,
+   "ours": 137231,
+   "ourPac": 34994,
+   "ourPassedOn": 88637,
+   "ourDonors": 13600,
+   "status": "we-show-more"
+  },
+  {
+   "id": "downing",
+   "name": "Troy Downing",
+   "theirs": 35446,
+   "ours": 42440,
+   "ourPac": 19994,
+   "ourPassedOn": 15446,
+   "ourDonors": 7000,
+   "status": "we-show-more"
+  },
+  {
+   "id": "ricketts",
+   "name": "Pete Ricketts",
+   "theirs": 471062,
+   "ours": 503312,
+   "ourPac": 9000,
+   "ourPassedOn": 440312,
+   "ourDonors": 54000,
+   "status": "we-show-more"
+  },
+  {
+   "id": "flood",
+   "name": "Mike Flood",
+   "theirs": 74029,
+   "ours": 80000,
+   "ourPac": 29994,
+   "ourPassedOn": 44029,
+   "ourDonors": 5977,
+   "status": "we-show-more"
+  },
+  {
+   "id": "amodei",
+   "name": "Mark E. Amodei",
+   "theirs": 36208,
+   "ours": 45054,
+   "ourPac": 4394,
+   "ourPassedOn": 17610,
+   "ourDonors": 23050,
+   "status": "we-show-more"
+  },
+  {
+   "id": "horsford",
+   "name": "Steven Horsford",
+   "theirs": 213188,
+   "ours": 232232,
+   "ourPac": 33894,
+   "ourPassedOn": 163038,
+   "ourDonors": 35300,
+   "status": "we-show-more"
+  },
+  {
+   "id": "garbarino",
+   "name": "Andrew R. Garbarino",
+   "theirs": 295280,
+   "ours": 324864,
+   "ourPac": 43027,
+   "ourPassedOn": 248037,
+   "ourDonors": 33800,
+   "status": "we-show-more"
+  },
+  {
+   "id": "riley",
+   "name": "Josh Riley",
+   "theirs": 234987,
+   "ours": 266507,
+   "ourPac": 54675,
+   "ourPassedOn": 207832,
+   "ourDonors": 4000,
+   "status": "we-show-more"
+  },
+  {
+   "id": "tenney",
+   "name": "Claudia Tenney",
+   "theirs": 153491,
+   "ours": 176422,
+   "ourPac": 35622,
+   "ourPassedOn": 99100,
+   "ourDonors": 41700,
+   "status": "we-show-more"
+  },
+  {
+   "id": "tkennedy",
+   "name": "Timothy M. Kennedy",
+   "theirs": 180048,
+   "ours": 198842,
+   "ourPac": 20994,
+   "ourPassedOn": 157448,
+   "ourDonors": 20400,
+   "status": "we-show-more"
+  },
+  {
+   "id": "harrigan",
+   "name": "Pat Harrigan",
+   "theirs": 56351,
+   "ours": 64345,
+   "ourPac": 19994,
+   "ourPassedOn": 34851,
+   "ourDonors": 9500,
+   "status": "we-show-more"
+  },
+  {
+   "id": "edwards",
+   "name": "Chuck Edwards",
+   "theirs": 87169,
+   "ours": 96663,
+   "ourPac": 29994,
+   "ourPassedOn": 57169,
+   "ourDonors": 9500,
+   "status": "we-show-more"
+  },
+  {
+   "id": "hern",
+   "name": "Kevin Hern",
+   "theirs": 236643,
+   "ours": 252437,
+   "ourPac": 29994,
+   "ourPassedOn": 201643,
+   "ourDonors": 20800,
+   "status": "we-show-more"
+  },
+  {
+   "id": "bice",
+   "name": "Stephanie I. Bice",
+   "theirs": 93264,
+   "ours": 103428,
+   "ourPac": 31094,
+   "ourPassedOn": 55134,
+   "ourDonors": 17200,
+   "status": "we-show-more"
+  },
+  {
+   "id": "smucker",
+   "name": "Lloyd Smucker",
+   "theirs": 93567,
+   "ours": 100561,
+   "ourPac": 27894,
+   "ourPassedOn": 65667,
+   "ourDonors": 7000,
+   "status": "we-show-more"
+  },
+  {
+   "id": "mace",
+   "name": "Nancy Mace",
+   "theirs": 107935,
+   "ours": 123863,
+   "ourPac": 29500,
+   "ourPassedOn": 49263,
+   "ourDonors": 45100,
+   "status": "we-show-more"
+  },
+  {
+   "id": "vanepps",
+   "name": "Matt Van Epps",
+   "theirs": 26810,
+   "ours": 30304,
+   "ourPac": 18494,
+   "ourPassedOn": 11810,
+   "ourDonors": 0,
+   "status": "we-show-more"
+  },
+  {
+   "id": "ellzey",
+   "name": "Jake Ellzey",
+   "theirs": 217709,
+   "ours": 228793,
+   "ourPac": 25019,
+   "ourPassedOn": 187274,
+   "ourDonors": 16500,
+   "status": "we-show-more"
+  },
+  {
+   "id": "luttrell",
+   "name": "Morgan Luttrell",
+   "theirs": 31164,
+   "ours": 43409,
+   "ourPac": 15168,
+   "ourPassedOn": 15841,
+   "ourDonors": 12400,
+   "status": "we-show-more"
+  },
+  {
+   "id": "pfluger",
+   "name": "August Pfluger",
+   "theirs": 223251,
+   "ours": 236868,
+   "ourPac": 30736,
+   "ourPassedOn": 188132,
+   "ourDonors": 18000,
+   "status": "we-show-more"
+  },
+  {
+   "id": "roy",
+   "name": "Chip Roy",
+   "theirs": 17000,
+   "ours": 20400,
+   "ourPac": 9000,
+   "ourPassedOn": 0,
+   "ourDonors": 11400,
+   "status": "we-show-more"
+  },
+  {
+   "id": "nehls",
+   "name": "Troy E. Nehls",
+   "theirs": 17280,
+   "ours": 18811,
+   "ourPac": 10600,
+   "ourPassedOn": 2611,
+   "ourDonors": 5600,
+   "status": "we-show-more"
+  },
+  {
+   "id": "vanduyne",
+   "name": "Beth Van Duyne",
+   "theirs": 114566,
+   "ours": 141060,
+   "ourPac": 28494,
+   "ourPassedOn": 79866,
+   "ourDonors": 32700,
+   "status": "we-show-more"
+  },
+  {
+   "id": "rwilliams",
+   "name": "Roger Williams",
+   "theirs": 44564,
+   "ours": 60958,
+   "ourPac": 27094,
+   "ourPassedOn": 12964,
+   "ourDonors": 20900,
+   "status": "we-show-more"
+  },
+  {
+   "id": "curtis",
+   "name": "John R. Curtis",
+   "theirs": 67900,
+   "ours": 74759,
+   "ourPac": 14949,
+   "ourPassedOn": 49910,
+   "ourDonors": 9900,
+   "status": "we-show-more"
+  },
+  {
+   "id": "owens",
+   "name": "Burgess Owens",
+   "theirs": 76197,
+   "ours": 89191,
+   "ourPac": 20494,
+   "ourPassedOn": 51397,
+   "ourDonors": 17300,
+   "status": "we-show-more"
+  },
+  {
+   "id": "justice",
+   "name": "James C. Justice",
+   "theirs": 9986,
+   "ours": 18808,
+   "ourPac": 8908,
+   "ourPassedOn": 0,
+   "ourDonors": 9900,
+   "status": "we-show-more"
+  },
+  {
+   "id": "cmiller",
+   "name": "Carol D. Miller",
+   "theirs": 62166,
+   "ours": 72685,
+   "ourPac": 30691,
+   "ourPassedOn": 28294,
+   "ourDonors": 13700,
+   "status": "we-show-more"
+  },
+  {
+   "id": "fitzgerald",
+   "name": "Scott Fitzgerald",
+   "theirs": 53460,
+   "ours": 59954,
+   "ourPac": 30994,
+   "ourPassedOn": 21960,
+   "ourDonors": 7000,
+   "status": "we-show-more"
+  },
+  {
+   "id": "lummis",
+   "name": "Cynthia M. Lummis",
+   "theirs": 14795,
+   "ours": 22389,
+   "ourPac": 5744,
+   "ourPassedOn": 4045,
+   "ourDonors": 12600,
+   "status": "we-show-more"
+  }
+ ],
+ "unmatched": [
+  "addison-mcdowell-nc-06-r",
+  "ann-wagner-mo-02-r",
+  "ashley-hinson-ia-02-r",
+  "bill-huizenga-mi-04-r",
+  "brad-knott-nc-13-r",
+  "brian-fitzpatrick-pa-01-r",
+  "bryan-steil-wi-01-r",
+  "cindy-hyde-smith-ms-sen-r",
+  "dan-sullivan-ak-sen-r",
+  "darline-graham-sc-sen-r",
+  "david-valadao-ca-22-r",
+  "derrick-van-orden-wi-03-r",
+  "gabe-evans-co-08-r",
+  "greg-murphy-nc-03-r",
+  "jeff-crank-co-05-r",
+  "jeff-van-drew-nj-02-r",
+  "jen-kiggans-va-02-r",
+  "jimmy-gomez-ca-34-d",
+  "jon-husted-oh-sen-r",
+  "juan-ciscomani-az-06-r",
+  "kevin-kiley-ca-03-i",
+  "lauren-boebert-co-04-r",
+  "marianette-miller-meeks-ia-01-r",
+  "max-miller-oh-07-r",
+  "mike-carey-oh-15-r",
+  "mike-collins-ga-10-r",
+  "mike-lawler-ny-17-r",
+  "mike-thompson-ca-04-d",
+  "mike-turner-oh-10-r",
+  "monica-de-la-cruz-tx-15-r",
+  "richard-hudson-nc-09-r",
+  "rob-bresnahan-pa-08-r",
+  "rob-wittman-va-01-r",
+  "roger-marshall-ks-sen-r",
+  "ryan-mackenzie-pa-07-r",
+  "scott-desjarlais-tn-04-r",
+  "scott-perry-pa-10-r",
+  "susan-collins-me-sen-r",
+  "tim-moore-nc-14-r",
+  "tom-barrett-mi-07-r",
+  "tom-kean-nj-07-r",
+  "victoria-spartz-in-05-r",
+  "zach-nunn-ia-03-r"
+ ]
+}
