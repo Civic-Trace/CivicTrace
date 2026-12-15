@@ -888,7 +888,17 @@ const SEAT_BY=[['corporate','Corporate PACs'],...LOBBIES.map(t=>[t.key,t.name])]
 // state and district shapes, fetched the first time someone picks Map (553 KB, so not on every home page load).
 let seatBy='corporate',seatView='chart',seatZoom='',SEAT_GEO=null,seatShade='took';
 // How much a member took (dollars), from the FEC bulk files (public/corporate-pacs.json); null when not on file there.
+// A lobby's maps show the CAREER total (Dec. 15, 2026, the owner's call), counted the way TrackAIPAC counts it: the group's PAC
+// checks to the member's campaigns in every cycle, the gifts it passed on, and the ads and mail its committees paid for
+// them (independent expenditures), from public/tracker-history.json. null when that file hasn't worked the lobby out, and
+// then the map falls back to this cycle's checks, said so on the hover card.
+function careerMap(m,by){
+  const h=window.TRACKER_HISTORY;if(by==='corporate'||!TRACKER[by]||!h?.people?.[m.id]||!careerDone(by))return null;
+  const c=careerAmount(h,by,m.id);if(!c)return null;
+  return {...c,total:c.pac+c.routed+c.ie+c.against};
+}
 function seatAmount(m,by){
+  const cm=careerMap(m,by);if(cm)return cm.total;
   const cp=window.CORP_PACS;if(!cp?.people?.[m.id]||noChecksAtAll(cp,m.id))return null;
   if(by==='corporate')return Number(cp.people[m.id][0])||0;
   if(bulkUnread(cp,by))return null;
@@ -903,16 +913,23 @@ function corporateOf(m){
   const s=byId[m.id];if(!s?.pac?.rows)return 'waiting';
   return s.pac.rows.some(([i,amt])=>amt>0&&pacTypeOf(DATA,i)?.kind==='corporate')?'took':'none';
 }
-// "Career: $838K, 2018–2024" from the career file, for a lobby it has worked out; '' otherwise (not read is not none).
+// The hover card's second line under the career total: what it is made of, and this cycle's own figure.
 function seatCareer(m,by){
-  const h=window.TRACKER_HISTORY;if(!h?.trackers||!careerDone(by))return '';
-  const c=careerAmount(h,by,m.id);if(!c||!(c.total>0))return '';
-  const amt=c.total>=1e6?`$${(c.total/1e6).toFixed(2)}M`:c.total>=1e4?`$${Math.round(c.total/1e3)}K`:`$${Math.round(c.total).toLocaleString('en-US')}`;
-  return `Career: ${amt}${c.first?`, ${c.first-1}–${c.last}`:''}`;
+  const cm=careerMap(m,by);if(!cm)return '';
+  const m$=n=>n>=1e6?`$${(n/1e6).toFixed(2)}M`:n>=1e4?`$${Math.round(n/1e3)}K`:`$${Math.round(n).toLocaleString('en-US')}`;
+  const parts=[cm.pac>0&&`checks ${m$(cm.pac)}`,cm.routed>0&&`passed-on gifts ${m$(cm.routed)}`,cm.ie>0&&`ads for them ${m$(cm.ie)}`,cm.against>0&&`ads against their opponents ${m$(cm.against)}`].filter(Boolean);
+  const cyc=window.CORP_PACS?.cycle;
+  return parts.join(' · ')+(cm.total>0&&cyc?`${parts.length?' · ':''}${cyc}: ${m$(seatThisCycle(m,by))}`:'');
+}
+// This cycle's checks, for the hover card (from the corporate-PAC file), 0 when none.
+function seatThisCycle(m,by){
+  const cp=window.CORP_PACS,e=cp?.trackers?.[by]?.[m.id];if(!e)return 0;
+  return Number(e[0]||0)+(routedFromPayments(cp)?Number(e[2]||0):0)+Number(e[3]||0);
 }
 const seatLookouts=new Map();
 function seatStatus(m,by){
   if(by==='corporate')return corporateOf(m);
+  const cm=careerMap(m,by);if(cm)return cm.total>0?'took':'none';
   const cp=window.CORP_PACS;
   // (a tracker the bulk file can't answer for yet, bulkUnread, goes by the profiles until the next run)
   if(noChecksAtAll(cp,m.id))return 'waiting';
@@ -947,7 +964,7 @@ function seatCharts(by){
   // The hover card always shows the amount, in either view.
   // The amounts are this cycle's only: the hover card says so, and for a lobby adds the member's career total from it
   // (public/tracker-history.json), so a member not up this cycle doesn't read as "never took any" (Dec. 15, 2026).
-  const shadeOpts={amountFor:m=>seatAmount(m,by),tipOpts:{cycle:cp?.cycle||'',careerFor:t?m=>seatCareer(m,by):null},...(amountOf?{fillOf,amountOf}:{})};
+  const shadeOpts={amountFor:m=>seatAmount(m,by),tipOpts:{cycle:cp?.cycle||'',careerFor:t?m=>seatCareer(m,by):null,whenFor:t?m=>careerMap(m,by)?' (career)':` in ${cp?.cycle||''}`:null},...(amountOf?{fillOf,amountOf}:{})};
   const scale=amountOf&&range?amountGradientBar(range):'';
   const charts=[house.length&&seatChart(house,{total:435,rows:12,r0:66,r1:168,dot:4.3,label:'House',statusOf,says,lost:houseLost,pending,...shadeOpts}),
     senate.length&&seatChart(senate,{total:100,rows:5,r0:44,r1:100,dot:5.6,label:'Senate',statusOf,says,lost:senateLost,...shadeOpts})].filter(Boolean);
@@ -958,7 +975,10 @@ function seatCharts(by){
   const counted=!t?'PAC checks from groups a corporation sponsors'
     :t.routed.length?`Checks from ${pacsOf(t)}${cp&&!(routedFromPayments(cp)&&cp.routed?.[by])?'':`, the gifts ${routedBy(t)} collected from donors and passed on to the campaign`}${t.donors?.length?`, and the ${t.donors.length} named donors' own checks`:''}`
     :`Checks from the PACs of ${ofTracker(t)} (its Tracker's list)`;
-  const said=cp&&t&&bulkUnread(cp,by)?`${counted}, this cycle. The FEC's files on hand were read before Big Pharma and Health Insurers + PBMs became two trackers (Nov. 18, 2026), so only the full profiles are colored until the next npm run corporate:pacs`
+  // A lobby's maps count the career (Dec. 15, 2026): say what the number is made of.
+  const hist=window.TRACKER_HISTORY,careerOn=!!t&&!!hist?.trackers&&careerDone(by);
+  const careerSaid=careerOn?`Career totals, counted the way TrackAIPAC counts them: checks from ${pacsOf(t)} to the member's campaigns in every cycle since ${hist.cycles[0]-1}${t.routed.length?`, the gifts ${routedBy(t)} collected from donors and passed on (since 2022)`:''}, the ads and mail its committees paid for in their favor, and the ads and mail they paid against the member's opponents in the same race (independent expenditures, which never go to the campaign), from the FEC${hist.through?` (through ${fmtDate(hist.through)})`:''}. ${t.donors?.length?`The ${t.donors.length} named donors' own checks aren't in the number.`:''} Hover a seat for this cycle's own figure`:'';
+  const said=careerOn?careerSaid:cp&&t&&bulkUnread(cp,by)?`${counted}, this cycle. The FEC's files on hand were read before Big Pharma and Health Insurers + PBMs became two trackers (Nov. 18, 2026), so only the full profiles are colored until the next npm run corporate:pacs`
     :cp?`${counted}, ${cyc}, from the FEC${thru}${t&&t.routed.length&&!cp.routed?.[by]?`. The gifts ${routedBy(t)} passed on aren't all counted yet (they need the FEC key in .dev.vars, and a run that reads every one of them)`:''}`
     :`${counted}, this cycle. The FEC's files haven't been read yet (npm run corporate:pacs), so only the full profiles are colored`;
   if(seatView==='map'){
