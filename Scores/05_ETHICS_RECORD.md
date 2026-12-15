@@ -70,3 +70,8 @@ A part waiting on its records (trades come from the update service) shows its no
   - Their Legal Trouble review needs a dated recheck.
   - Their trades need a spot-check against the OGE reports, and a decision on whether to score them.
 - **Lobbyists' honorary and event spending for them** (LD-203) is shown on the Big Money Independence tab. Whether it should count toward Gifts & Travel isn't decided.
+
+## A president's trades (approved Dec. 15, 2026)
+
+- Stock Disclosure Dodger is unchanged (0.70 × share of trade reports filed over 45 days late). His OGE lines: 4,654 of 6,491 late, 71.7%.
+- Trade Conflicts drops the committee part for a president; the near-an-action and donor parts wait on matching trades to industries. Minimum 5 trades; the grade still needs 2 of 4 parts.
