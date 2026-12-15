@@ -2654,3 +2654,20 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 .brand-tag { margin-top: 5px; font-family: var(--font-body); font-weight: 600; font-size: .5rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
 @media (max-width: 1240px) { .brand-tag { display: none; } .brand { font-size: 1.2rem; } }
 @media (max-width: 780px) { .brand { font-size: 1.15rem; gap: 9px; } .brand .mark { width: 34px; height: 33px; } }
+
+/* The split-flap reveal (public/split-flap.js): each flipping character sits on a dark card with a centre seam, like an old
+   airport board. The real value stays in .sf-sr for screen readers and find-in-page. */
+.sf-cell{position:relative;display:inline-block;vertical-align:baseline;perspective:300px;margin-right:.06em;background:linear-gradient(#1c1f24 0 49.4%,#0b0c0e 49.4% 50.6%,#16181c 50.6%);border-radius:.08em;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 1px 2px rgba(0,0,0,.5)}
+.sf-cell:last-child{margin-right:0}
+.sf-cell.sf-static{background:none;box-shadow:none;margin-right:0}
+.sf-sizer{visibility:hidden;display:inline-block;padding:0 .06em}
+.sf-half{position:absolute;inset:0;display:flex;justify-content:center;align-items:baseline;padding:0 .06em;color:inherit;backface-visibility:hidden}
+.sf-up,.sf-leaf-up{clip-path:inset(0 0 50% 0)}
+.sf-down,.sf-leaf-down{clip-path:inset(50% 0 0 0)}
+.sf-leaf-up{background:#1c1f24;border-radius:.08em .08em 0 0}
+.sf-leaf-down{background:#16181c;border-radius:0 0 .08em .08em}
+.sf-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sf-on .sf-cell,.sf-on .sf-cell>span{font-size:inherit !important;font-family:inherit !important;font-weight:inherit;letter-spacing:0}
+.sf-on .sf-cell{line-height:1.05}
+.sf-on{position:relative;white-space:nowrap}
+@media (prefers-reduced-motion: reduce){.sf-cell{background:none;box-shadow:none}}
