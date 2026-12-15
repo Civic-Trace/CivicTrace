@@ -64,7 +64,8 @@ export async function main(){
   for(const [s,v] of Object.entries(theirs)){
     const m=matchMember(slugParts(s),members);if(!m){unmatched.push(s.replace('/tracker/people/member-',''));continue;}
     const c=careerAmount(h,'aipac',m.id);if(!c){unmatched.push(m.id+' (our career not read)');continue;}
-    rows.push({id:m.id,name:m.name,theirs:v,ours:Math.round(c.total),ourPac:Math.round(c.pac),ourPassedOn:Math.round(c.routed),ourDonors:Math.round(c.donors),status:compare(v,c.total)});
+    c.total=c.pac+c.routed+c.ie+c.against;
+    rows.push({id:m.id,name:m.name,theirs:v,ours:Math.round(c.total),ourPac:Math.round(c.pac),ourPassedOn:Math.round(c.routed),ourAdsFor:Math.round(c.ie),ourAdsAgainstOpponents:Math.round(c.against),status:compare(v,c.total)});
   }
   const count=k=>rows.filter(r=>r.status===k).length;
   const out={about:'Cross-check against trackaipac.com career totals (scripts/check-trackaipac.mjs). Never used in a score. Their total adds independent expenditures and a wider PAC list, so a gap is a lead, not an error.',

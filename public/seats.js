@@ -110,8 +110,8 @@ const defs=`<defs>${HATCH}<pattern id="seat-pend" width="5" height="5" patternUn
 // when not on file). Unknown is not none: a member not read yet says so; $0 only for one read as taking none.
 // cycle: the cycle the amount is for (say "2026"), so a $0 reads "$0 in 2026", not "$0 ever". careerFor(m): a line for the
 // member's whole career from that group ("Career: $838K, 2018–2024"), or '' when not worked out.
-export function tipAttrs(m,st,amountFor,{cycle='',careerFor=null}={}){
-  const when=cycle?` in ${cycle}`:'';
+export function tipAttrs(m,st,amountFor,{cycle='',careerFor=null,whenFor=null}={}){
+  const when=whenFor?whenFor(m):cycle?` in ${cycle}`:'';
   const a=amountFor?.(m),amt=st==='waiting'?'Not read yet':st==='none'?`$0${when}`:a>0?`$${Math.round(a).toLocaleString('en-US')}${when}`:st==='took'?'Took some; amount not read yet':'';
   const career=st==='waiting'?'':careerFor?.(m)||'';
   return ` data-tip-name="${esc(m.name)}" data-tip-party="${esc(m.party||'')}" data-tip-amt="${esc(amt)}"${career?` data-tip-career="${esc(career)}"`:''}`;
