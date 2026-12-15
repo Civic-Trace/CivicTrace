@@ -6,6 +6,9 @@
 // date the first time it sees someone graded (it runs in the morning update and monthly). Dates on or before the file's
 // "since" (Dec. 3, 2026, the first Who's graded snapshot) mean "already graded when tracking began", never new.
 // Big Money Independence isn't tracked yet: it's worked out in the browser from the refresh, not by the script.
+// Ethics Record is tracked, but the script doesn't record it (Dec. 15, 2026): without the disclosures the page reads, the script
+// called 410 people graded that the page doesn't, and the tile showed "410 new" on 33 graded. The page also only counts new
+// grades for people it grades right now (public/coverage.js).
 export const NEW_DAYS=14;
 export const TRACKED=['ideology','word','showsup','aboveboard','peoplefirst'];
 export const FIRST_FILE='public/first-graded.json';

@@ -46,7 +46,8 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const totals=Object.fromEntries(SCORES.map(([k])=>[k,{graded:rows.filter(r=>r.scores[k].graded===true).length,not:rows.filter(r=>r.scores[k].graded===false).length}]));
   fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify({about:'Who has each grade and who doesn\'t yet, with the evidence behind each, worked out as the page does (scripts/score-coverage.mjs). Big Money Independence: npm run bmi:why on the computer running npm start.',built:today,totals,people:rows})+'\n');
   console.log(`${rows.length} people.`);
-  const first=recordFirstGraded(readIf(FIRST_FILE),rows,today);
+  // Ethics Record needs the disclosures the page reads and this script can't, so it never records a first Ethics Record grade here.
+  const first=recordFirstGraded(readIf(FIRST_FILE),rows.map(r=>({...r,scores:{...r.scores,aboveboard:{graded:false}}})),today);
   if(first.added.length){fs.writeFileSync(path.join(ROOT,FIRST_FILE),JSON.stringify(first.file)+'\n');
     const name=Object.fromEntries(rows.map(r=>[r.id,r.name])),label=Object.fromEntries(SCORES);
     console.log(`Graded for the first time today (${FIRST_FILE}):`);for(const {id,key} of first.added)console.log(`  ${name[id]}: ${label[key]}`);}
