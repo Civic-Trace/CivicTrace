@@ -1,87 +1,24 @@
 {
  "note": "Autopilot jobs failing on the computer that runs npm start, written by scripts/autopilot.mjs. Empty when every job is working.",
  "jobs": {
-  "get-it-done": {
-   "what": "Effectiveness: bills advanced",
+  "state-export": {
+   "what": "who served in a state legislature, and their records, for tagging and the profiles",
    "failures": 1,
-   "since": "2026-12-14T05:52:02.879Z",
-   "lastFailedAt": "2026-12-14T05:52:02.879Z",
-   "error": "DOMException [TimeoutError]: The operation was aborted due to timeout",
-   "step": "scripts/build-get-it-done.mjs",
-   "log": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\nDOMException [TimeoutError]: The operation was aborted due to timeout\n    at new DOMException (node:internal/per_context/domexception:79:18)\n    at Timeout._onTimeout (node:internal/abort_controller:210:9)\n    at listOnTimeout (node:internal/timers:685:17)\n    at process.processTimers (node:internal/timers:618:7)\nNode.js v26.7.0"
-  },
-  "pulse-congress": {
-   "what": "Trustworthy: press releases and newsletters for the top 3 issues (America's Political Pulse)",
-   "failures": 1,
-   "since": "2026-12-14T08:55:53.350Z",
-   "lastFailedAt": "2026-12-14T08:55:53.350Z",
-   "error": "barragan            270 with a main issue (bioguide)",
-   "step": "scripts/pulse-congress.mjs",
-   "log": "593 people with a Top 3 card; Pulse lists 539 federal officials with a bioguide ID.\nabiggs              151 with a main issue (bioguide)\nadams               167 with a main issue (bioguide)\naderholt            138 with a main issue (bioguide)\nager               not in Pulse (none)\naguilar             149 with a main issue (bioguide)\naharris             146 with a main issue (bioguide)\nalfonso            not in Pulse (none)\nalford              191 with a main issue (bioguide)\nallen               168 with a main issue (bioguide)\nallred             not in Pulse (none)\nalme               not in Pulse (none)\n  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again\nalsobrooks          123 with a main issue (bioguide)\namo                 146 with a main issue (bioguide)\namodei               55 with a main issue (bioguide)\nandrews            not in Pulse (none)\nansari              108 with a main issue (bioguide)\narmstrong          not in Pulse (none)\narrington           265 with a main issue (bioguide)\nascott               72 with a main issue (bioguide)\nasmith              141 with a main issue (bioguide)\nauchincloss          72 with a main issue (bioguide)\navilachevalier     not in Pulse (none)\n  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again\nbabin               114 with a main issue (bioguide)\n  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again\nbacon               171 with a main issue (bioguide)\nbaird               107 with a main issue (bioguide)\nbalderson            56 with a main issue (bioguide)\nbaldwin             528 with a main issue (bioguide)\nbalint              198 with a main issue (bioguide)\nbanks               271 with a main issue (bioguide)\nbarr                123 with a main issue (bioguide)\n  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again\nbarragan            270 with a main issue (bioguide)"
-  },
-  "bills": {
-   "what": "Ideology and Working Families First: new bills on the questions, reintroduced ones coded automatically",
-   "failures": 1,
-   "since": "2026-12-14T10:53:02.265Z",
-   "lastFailedAt": "2026-12-14T10:53:02.265Z",
-   "error": "terminated",
-   "step": "scripts/build-bill-index.mjs --from 119 --to 119",
-   "log": "terminated"
-  },
-  "members-elect": {
-   "what": "House members-elect and who won each seat",
-   "failures": 1,
-   "since": "2026-12-14T13:19:56.534Z",
-   "lastFailedAt": "2026-12-14T13:19:56.534Z",
-   "error": "terminated",
-   "step": "scripts/build-members-elect.mjs",
-   "log": "Downloading https://www.fec.gov/files/bulk-downloads/2026/weball26.zip…\nDownloading https://www.fec.gov/files/bulk-downloads/2026/ccl26.zip…\nDownloading https://www.fec.gov/files/bulk-downloads/2026/cm26.zip…\nDownloading https://www.fec.gov/files/bulk-downloads/2026/committee_summary_2026.csv…\nterminated"
-  },
-  "new-legislation": {
-   "what": "Legislation: new laws and roll calls not on the Legislation tab, queued for review",
-   "failures": 1,
-   "since": "2026-12-14T13:36:33.420Z",
-   "lastFailedAt": "2026-12-14T13:36:33.420Z",
-   "error": "terminated",
-   "step": "scripts/build-bill-index.mjs --from 119 --to 119",
-   "log": "119 hr: 11388 bills, 1643 amendments (149 with roll calls)\nterminated"
-  },
-  "senate-reports": {
-   "what": "Senate annual and trade reports",
-   "failures": 5,
-   "since": "2026-12-12T14:38:45.710Z",
-   "lastFailedAt": "2026-12-14T13:36:33.635Z",
-   "error": "then run this again.",
-   "step": "scripts/efd-browser.mjs --batch 30 --import",
-   "log": "Playwright isn't installed here. Run once:\n  npm install --no-save playwright\n  npx playwright install chromium\nthen run this again."
-  },
-  "outside": {
-   "what": "outside spending on the profiles",
-   "failures": 1,
-   "since": "2026-12-14T13:42:06.641Z",
-   "lastFailedAt": "2026-12-14T13:42:06.641Z",
-   "error": "TypeError: terminated (read ECONNRESET)",
-   "step": "scripts/build-outside-spending.mjs",
-   "log": "Downloading https://www.fec.gov/files/bulk-downloads/2026/independent_expenditure_2026.csv…\nnode:internal/deps/undici/undici:14538\n            fetchParams.controller.controller.error(new TypeError(\"terminated\", {\n                                                    ^\nTypeError: terminated\n    at Fetch.onAborted (node:internal/deps/undici/undici:14538:53)\n    at Fetch.emit (node:events:514:20)\n    at Fetch.terminate (node:internal/deps/undici/undici:13654:14)\n    at Object.onResponseError (node:internal/deps/undici/undici:14674:40)\n    at Request.onResponseError (node:internal/deps/undici/undici:3070:48)\n    at Object.errorRequest (node:internal/deps/undici/undici:2356:17)\n    at TLSSocket.onHttpSocketClose (node:internal/deps/undici/undici:7832:14)\n    at TLSSocket.emit (node:events:526:24)\n    at node:net:362:12\n    at TCP.done (node:internal/tls/wrap:769:7) {\n  [cause]: Error: read ECONNRESET\n      at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20) {\n    errno: -54,\n    code: 'ECONNRESET',\n    syscall: 'read'\n  }\n}\nNode.js v26.7.0"
+   "since": "2026-12-15T14:50:27.825Z",
+   "lastFailedAt": "2026-12-15T14:50:27.825Z",
+   "error": "TypeError: fetch failed (read ECONNRESET)",
+   "step": "scripts/export-state-records.mjs --legiscan",
+   "log": "  MO 2022 1st Extraordinary Session: 12 roll calls, they voted in 6; 0 bills on the issue questions\n  MO 2022 Regular Session: 616 roll calls, they voted in 107; 10 bills on the issue questions\n  MO 2021 1st Extraordinary Session: 4 roll calls, they voted in 1; 1 bills on the issue questions\n  MO 2021 Regular Session: 701 roll calls, they voted in 110; 1 bills on the issue questions\n    they voted on 5 bills on the questions; votes left out, by wording: \"Senate: Adoption\" 2, \"Senate: Adopt Substitute\" 1\n  MO 2020 2nd Extraordinary Session: 0 roll calls, they voted in 0; 0 bills on the issue questions\n  MO 2020 1st Extraordinary Session: 30 roll calls, they voted in 4; 0 bills on the issue questions\n  MO 2020 Regular Session: 399 roll calls, they voted in 94; 2 bills on the issue questions\n  MO 2019 1st Extraordinary Session: 4 roll calls, they voted in 1; 0 bills on the issue questions\n  MO 2019 Regular Session: 829 roll calls, they voted in 186; 11 bills on the issue questions\n  MO 2018 2nd Extraordinary Session: 8 roll calls, they voted in 0; 0 bills on the issue questions (none: check their LegiScan ID for this session)\n  MO 2018 1st Extraordinary Session: 0 roll calls, they voted in 0; 0 bills on the issue questions\n  MO 2018 Regular Session: 968 roll calls, they voted in 0; 0 bills on the issue questions (none: check their LegiScan ID for this session)\n  MO 2017 2nd Extraordinary Session: 23 roll calls, they voted in 0; 0 bills on the issue questions (none: check their LegiScan ID for this session)\n  MO 2017 1st Extraordinary Session: 0 roll calls, they voted in 0; 0 bills on the issue questions\n  MO 2017 Regular Session: 751 roll calls, they voted in 0; 0 bills on the issue questions (none: check their LegiScan ID for this session)\n  MO 2016 Regular Session: 1074 roll calls, they voted in 842; 44 bills on the issue questions\n  MO 2015 Regular Session: 561 roll calls, they voted in 561; 29 bills on the issue questions\n  MO 2014 Regular Session: 0 roll calls, they voted in 0; 0 bills on the issue questions\n  MO 2013 1st Extraordinary Session: 0 roll calls, they voted in 0; 0 bills on the issue questions\n  MO 2013 Regular Session: 0 roll calls, they voted in 0; 0 bills on the issue questions\n  MO 2012 Regular Session: 0 roll calls, they voted in 0; 0 bills on the issue questions\n  MO 2011 1st Extraordinary Session: 0 roll calls, they voted in 0; 0 bills on the issue questions\n  MO 2011 Regular Session: 0 roll calls, they voted in 0; 0 bills on the issue questions\n  MO 2010 1st Extraordinary Session: 0 roll calls, they voted in 0; 0 bills on the issue questions\n  MO 2010 Regular Session: 0 roll calls, they voted in 0; 0 bills on the issue questions\n  added 93 bills on the issue questions they voted on\n  bynum: filling in 481 bills from LegiScan's datasets…\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n[TypeError: fetch failed] {\n  [cause]: Error: read ECONNRESET\n      at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20) {\n    errno: -54,\n    code: 'ECONNRESET',\n    syscall: 'read'\n  }\n}\nNode.js v26.7.0"
   },
   "money": {
    "what": "campaign totals and money routed through groups (FEC)",
-   "failures": 1,
+   "failures": 2,
    "since": "2026-12-15T03:44:50.947Z",
-   "lastFailedAt": "2026-12-15T03:44:50.947Z",
-   "error": "peltola: emily $163,166 this cycle (1 cycle), jstreet $245,666 this cycle (1 cycle), ADVANCING DEMOCRACY AND MOBILIZATION PAC $17,500 this cycle (1 cycle)",
-   "step": "scripts/build-bundled.mjs",
-   "log": "  (the FEC key's hourly limit: waiting a minute at a time)\ncastor: aipac $108,952 this cycle (3 cycles), SWING LEFT $11,000 this cycle (1 cycle)\ntalarico: ADVANCING DEMOCRACY AND MOBILIZATION PAC $10,500 this cycle (1 cycle)\nelsayed: A NEW POLICY PAC $23,678 this cycle (1 cycle)\n  (the FEC key's hourly limit: waiting a minute at a time)\ncooper: jstreet $187,934 this cycle (1 cycle)\nturek: jstreet $184,787 this cycle (1 cycle), ADVANCING DEMOCRACY AND MOBILIZATION PAC $10,500 this cycle (1 cycle)\n  (the FEC key's hourly limit: waiting a minute at a time)\n  (the FEC key's hourly limit: waiting a minute at a time)\npappas: aipac $221,279 this cycle (3 cycles), jstreet $13,241 this cycle (2 cycles), DCCC $0 this cycle (4 cycles), LEAGUE OF CONSERVATION VOTERS ACTION FUND $8,808 this cycle (1 cycle), AMERIPAC: THE FUND FOR A GREATER AMERICA $0 this cycle (3 cycles), BEND THE ARC JEWISH ACTION INC. PAC $0 this cycle (2 cycles), NEW DEMOCRAT COALITION ACTION FUND $0 this cycle (4 cycles), NORPAC $23,000 this cycle (2 cycles)\n  (the FEC key's hourly limit: waiting a minute at a time)\nflanagan: jstreet $42,573 this cycle (1 cycle), VOTE MAMA $8,100 this cycle (1 cycle)\nstratton: emily $7,507 this cycle (1 cycle), JOINT ACTION COMMITTEE FOR POLITICAL AFFAIRS $9,425 this cycle (1 cycle)\n  (the FEC key's hourly limit: waiting a minute at a time)\n  (the FEC key's hourly limit: waiting a minute at a time)\n  (the FEC key's hourly limit: waiting a minute at a time)\n  (the FEC key's hourly limit: waiting a minute at a time)\n  (the FEC key's hourly limit: waiting a minute at a time)\n  (the FEC key's hourly limit: waiting a minute at a time)\nbarr: aipac $47,359 this cycle (3 cycles)\n  (the FEC key's hourly limit: waiting a minute at a time)\n  (the FEC key's hourly limit: waiting a minute at a time)\nmoore: cfg $29,677 this cycle (3 cycles), scf $154,013 this cycle (1 cycle), aipac $513 this cycle (3 cycles), FREEDOM CAUCUS FUND $3,730 this cycle (4 cycles)\n  (the FEC key's hourly limit: waiting a minute at a time)\n  (the FEC key's hourly limit: waiting a minute at a time)\n  (the FEC key's hourly limit: waiting a minute at a time)\nalme: cfg $4,832 this cycle (1 cycle), aipac $21,000 this cycle (1 cycle)\n  (the FEC key's hourly limit: waiting a minute at a time)\n  (the FEC key's hourly limit: waiting a minute at a time)\n  (the FEC key's hourly limit: waiting a minute at a time)\n  (the FEC key's hourly limit: waiting a minute at a time)\n  (the FEC key's hourly limit: waiting a minute at a time)\n  (the FEC key's hourly limit: waiting a minute at a time)\n  (the FEC key's hourly limit: waiting a minute at a time)\n  (the FEC key's hourly limit: waiting a minute at a time)\nhageman: cfg $13,657 this cycle (1 cycle), scf $110,630 this cycle (1 cycle), aipac $49 this cycle (2 cycles), FREEDOM CAUCUS FUND $0 this cycle (1 cycle)\nhern: cfg $8,835 this cycle (1 cycle), scf $56,591 this cycle (1 cycle), aipac $65,083 this cycle (1 cycle)\nricketts: cfg $31,319 this cycle (1 cycle), aipac $195,037 this cycle (1 cycle)\njackson: jstreet $149,631 this cycle (1 cycle)\npeltola: emily $163,166 this cycle (1 cycle), jstreet $245,666 this cycle (1 cycle), ADVANCING DEMOCRACY AND MOBILIZATION PAC $17,500 this cycle (1 cycle)"
-  },
-  "legal": {
-   "what": "Ethics: legal records checked automatically (ethics committees, FEC enforcement)",
-   "failures": 1,
-   "since": "2026-12-15T07:09:04.952Z",
-   "lastFailedAt": "2026-12-15T07:09:04.952Z",
-   "error": "Reading the House Ethics Committee, the Office of Congressional Conduct and the Senate Ethics Committee…",
-   "step": "scripts/legal-check.mjs",
-   "log": "Reading the House Ethics Committee, the Office of Congressional Conduct and the Senate Ethics Committee…"
+   "lastFailedAt": "2026-12-15T14:51:38.170Z",
+   "error": "DOMException [TimeoutError]: The operation was aborted due to timeout",
+   "step": "scripts/update-campaign-money.mjs",
+   "log": "Asking the FEC for the latest totals. This takes a minute or two; leave it running until the list appears.\nAsked the FEC about 20 of 77\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n[DOMException [TimeoutError]: The operation was aborted due to timeout]\nNode.js v26.7.0"
   }
  },
- "updated": "2026-12-15T07:09:04.952Z"
+ "updated": "2026-12-15T16:18:14.663Z"
 }

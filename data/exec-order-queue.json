@@ -1,6 +1,6 @@
 {
  "about": "Executive orders, proclamations and memoranda not coded yet, oldest first, for the executive-order coding skill. A code is saved in data/exec-order-codes.json only after a reviewer approves it.",
- "built": "2026-12-13",
+ "built": "2026-12-15",
  "people": {
   "trump": [
    {
@@ -10208,6 +10208,13 @@
     "title": "Providing an Order of Succession Within the Department of Justice",
     "signed": "2026-12-09",
     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice"
+   },
+   {
+    "id": "eo-14442",
+    "type": "executive_order",
+    "title": "Protecting Americans From Foreign Extremism",
+    "signed": "2026-12-09",
+    "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism"
    }
   ]
  }

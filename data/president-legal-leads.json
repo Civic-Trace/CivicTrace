@@ -2,8 +2,17 @@
  "about": "Court dockets naming a president, from CourtListener, for review. Nothing here counts until a reviewer adds a case to the legal record (scripts/president-legal.mjs).",
  "people": {
   "trump": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-15",
    "leads": [
+    {
+     "docket": "1:26-cv-04382",
+     "caseName": "DOE v. TRUMP",
+     "court": "District Court, District of Columbia",
+     "filed": "2026-12-14",
+     "nature": "899 Administrative Procedure Act/Review or Appeal of Agency Decision",
+     "url": "https://www.courtlistener.com/docket/75508928/doe-v-trump/",
+     "named": "other"
+    },
     {
      "docket": "5:26-cv-03485",
      "caseName": "Seoane v. Trump",
