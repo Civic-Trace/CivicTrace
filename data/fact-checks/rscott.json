@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "rscott",
  "name": "Rick Scott",
- "built": "2026-12-13",
+ "built": "2026-12-14",
  "claims": [
   {
    "claim": "“Well, first off, Donald Trump walked in with a crappy economy. The number of full-time jobs has been dropping almost the entire Biden administration.\"",
@@ -29,6 +29,14 @@
    "url": "https://politifact.com/factchecks/2024/aug/29/rick-scott/sen-rick-scott-said-3-states-removed-thousands-of/"
   },
   {
+   "claim": "Vice President Kamala Harris “supports Hamas.\"",
+   "claimant": "Rick Scott",
+   "date": "2024-07-25",
+   "publisher": "FactCheck.org",
+   "rating": "False",
+   "url": "https://www.factcheck.org/2024/07/republican-rhetoric-on-harris-position-on-israel-goes-too-far/"
+  },
+  {
    "claim": "Under Donald Trump, we weren’t at war",
    "claimant": "Rick Scott",
    "date": "2024-07-16",
@@ -43,6 +51,14 @@
    "publisher": "PolitiFact",
    "rating": "False",
    "url": "https://politifact.com/factchecks/2023/oct/31/rick-scott/rick-scott-warns-about-fentanyl-in-halloween-candy/"
+  },
+  {
+   "claim": "President Joe Biden \"cheated on his taxes. ... Biden improperly used a loophole to dodge half a million dollars in taxes that should have gone to Medicare.\"",
+   "claimant": "Sen. Rick Scott",
+   "date": "2023-02-08",
+   "publisher": "FactCheck.org",
+   "rating": "Not the Whole Story",
+   "url": "https://www.factcheck.org/2023/02/the-facts-on-sen-scotts-claim-that-biden-is-a-tax-cheat/"
   },
   {
    "claim": "President Joe Biden “cheated on his taxes and got away with it.”",
@@ -75,14 +91,6 @@
    "publisher": "PolitiFact",
    "rating": "False",
    "url": "https://politifact.com/factchecks/2022/oct/31/rick-scott/rick-scott-repeats-false-claim-democrats-cut-280-b/"
-  },
-  {
-   "claim": "“Joe Biden and the Democrats have and will continue to spread lies about where Republicans stand on abortion and women’s health care …. Republicans DO NOT want to throw doctors and women in jail.”",
-   "claimant": "Rick Scott",
-   "date": "2022-05-06",
-   "publisher": "The Washington Post",
-   "rating": "Four Pinocchios",
-   "url": "https://www.washingtonpost.com/politics/2022/05/06/pair-four-pinocchio-abortion-claims/"
   },
   {
    "claim": "\"Medicare goes bankrupt in four years. Social Security goes bankrupt in 12 years.\"",
@@ -171,14 +179,6 @@
    "publisher": "PolitiFact",
    "rating": "Mostly False",
    "url": "https://politifact.com/factchecks/2021/feb/05/rick-scott/sen-rick-scott-misrepresents-covid-19s-toll-state/"
-  },
-  {
-   "claim": "“You have to remember what I went through in my 2018 election, where they completely violated the law. They found 95,000 votes after election night.”",
-   "claimant": "Rick Scott",
-   "date": "2021-01-21",
-   "publisher": "The Washington Post",
-   "rating": "Four Pinocchios",
-   "url": "https://www.washingtonpost.com/politics/2021/02/02/rick-scotts-zombie-claim-about-voter-fraud-2018/"
   },
   {
    "claim": "The Paris Climate Agreement is “bad for America,” because it \"does nothing to hold real polluters, like Communist China and India, accountable.\"",
@@ -331,6 +331,14 @@
    "publisher": "PolitiFact",
    "rating": "False",
    "url": "https://politifact.com/article/2016/jul/20/fact-checking-pence-cruz-third-night-republican-na/"
+  },
+  {
+   "claim": "\"If you care about the environment, we've got record funding.\"",
+   "claimant": "Rick Scott",
+   "date": "2016-05-11",
+   "publisher": "PolitiFact",
+   "rating": "Pants on Fire",
+   "url": "https://politifact.com/factchecks/2015/jun/08/rick-scott/rick-scott-says-we-have-record-funding-environment/"
   },
   {
    "claim": "Says Rick Scott \"stripped women of access to public health care.\"",

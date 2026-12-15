@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "paul",
  "name": "Rand Paul",
- "built": "2026-12-13",
+ "built": "2026-12-14",
  "claims": [
   {
    "claim": "\"Natural infection ... is giving profound immunity and then giving an immunity better than the vaccine.\"",
@@ -37,14 +37,6 @@
    "url": "https://politifact.com/factchecks/2022/jan/07/rand-paul/sen-rand-pauls-ad-was-wrong-claiming-there-are-no/"
   },
   {
-   "claim": "\"When you talk about the peer-reviewed studies of masks, there was one done in Denmark, showed that it didn’t work. When you look at all of Sweden — 1.8 million children have not been wearing masks for the last two years, they’ve had zero covid deaths.\"",
-   "claimant": "Rand Paul",
-   "date": "2021-11-29",
-   "publisher": "The Washington Post",
-   "rating": "Four Pinocchios",
-   "url": "https://www.washingtonpost.com/politics/2021/12/02/rand-pauls-false-claim-that-masks-dont-work/"
-  },
-  {
    "claim": "there’s no need for previously infected people to get vaccinated; vaccination offers no additional benefit",
    "claimant": "Rand Paul",
    "date": "2021-11-03",
@@ -67,14 +59,6 @@
    "publisher": "FactCheck.org",
    "rating": "No Evidence from Lab",
    "url": "https://www.factcheck.org/2021/07/scicheck-fauci-and-paul-round-2/"
-  },
-  {
-   "claim": "\"For years, Dr. Ralph Baric, a virologist in the U.S., has been collaborating with Dr. Shi Zhengli of the Wuhan Virology Institute, sharing his discoveries about how to create super viruses. This gain-of-function research has been funded by the NIH.\"",
-   "claimant": "Rand Paul",
-   "date": "2021-05-11",
-   "publisher": "The Washington Post",
-   "rating": "Two Pinocchios",
-   "url": "https://www.washingtonpost.com/politics/2021/05/18/fact-checking-senator-paul-dr-fauci-flap-over-wuhan-lab-funding/"
   },
   {
    "claim": "\"In Wisconsin, tens of thousands of absentee votes had only the name on them and no address. Historically those were thrown out, this time they weren't.\"",
@@ -155,14 +139,6 @@
    "publisher": "PolitiFact",
    "rating": "False",
    "url": "https://politifact.com/factchecks/2019/nov/11/rand-paul/rand-paul-said-trumps-actions-related-ukraine-were/"
-  },
-  {
-   "claim": "“They’re accusing President Trump of the same thing Joe Biden did, threatening the aid.”",
-   "claimant": "Rand Paul",
-   "date": "2019-11-10",
-   "publisher": "The Washington Post",
-   "rating": "False",
-   "url": "https://www.washingtonpost.com/politics/2019/11/12/fact-checkers-guide-impeachment-hearing-spin/"
   },
   {
    "claim": "\"Most people below $50,000 don’t pay any income tax. The top 1 percent in our country pay 40%.\"",

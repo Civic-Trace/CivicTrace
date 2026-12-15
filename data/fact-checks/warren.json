@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "warren",
  "name": "Elizabeth Warren",
- "built": "2026-12-13",
+ "built": "2026-12-14",
  "claims": [
   {
    "claim": "“If every one of the 340 million people in America paid a new $35 copay to visit the doctor, that still wouldn’t be enough to cover how much Meta would get from just one tax break in Donald Trump's ‘Big Beautiful Bill.’\"",
@@ -11,14 +11,6 @@
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2025/jun/27/elizabeth-warren/elizabeth-warren-one-big-beautiful-bill-meta-taxes/"
-  },
-  {
-   "claim": "“HHS should consider using march-in rights when drugs face limited competition or market practices have failed to ensure an affordable price, ensuring that prescription drugs invented with taxpayer dollars are reasonably priced and affordable.”",
-   "claimant": "Elizabeth Warren",
-   "date": "2021-07-28",
-   "publisher": "The Washington Post",
-   "rating": "Lacks context",
-   "url": "https://www.washingtonpost.com/politics/2021/09/08/claim-that-us-government-already-has-power-lower-drug-prices/"
   },
   {
    "claim": "A Democratic plan for “canceling student loan debt would help close the Black-white wealth gap by 28 points for African Americans and by a similar number for Latinos.”",
@@ -45,11 +37,11 @@
    "url": "https://politifact.com/factchecks/2020/feb/21/elizabeth-warren/elizabeth-warren-wrong-say-amy-klobuchars-health-p/"
   },
   {
-   "claim": "\"Amy, I looked online at your (health care) plan. It’s two paragraphs.\" — Sen. Elizabeth Warren, D-Mass.",
+   "claim": "\"A billionaire who calls women ‘fat broads’ and ‘horse-faced lesbians’ — and no, I’m not talking about Donald Trump. I’m talking about Mayor Bloomberg.\"",
    "claimant": "Elizabeth Warren",
    "date": "2020-02-20",
    "publisher": "PolitiFact",
-   "rating": "Lots more than that",
+   "rating": "Words are in booklet",
    "url": "https://politifact.com/article/2020/feb/20/fact-checking-las-vegas-democratic-debate-bloomber/"
   },
   {
@@ -85,11 +77,11 @@
    "url": "https://politifact.com/factchecks/2020/jan/29/elizabeth-warren/warren-right-presidents-have-power-address-drug-pr/"
   },
   {
-   "claim": "The Warren wealth tax would fall on \"the top 1/10 of 1%.\"",
+   "claim": "In the 2000s, mortgages had become so complex, \"they had a one in five chance of costing a family their home.\"",
    "claimant": "Elizabeth Warren",
    "date": "2020-01-23",
    "publisher": "PolitiFact",
-   "rating": "Largely correct",
+   "rating": "Correct",
    "url": "https://politifact.com/article/2020/jan/23/stump-speech-analyzer-elizabeth-warren/"
   },
   {
@@ -98,7 +90,7 @@
    "date": "2020-01-15",
    "publisher": "PolitiFact",
    "rating": "True",
-   "url": "https://politifact.com/factchecks/2020/jan/15/elizabeth-warren/democratic-debates-biggest-electoral-losers-number/"
+   "url": "https://www.politifact.com/factchecks/2020/jan/15/elizabeth-warren/democratic-debates-biggest-electoral-losers-number/"
   },
   {
    "claim": "Says Pete Buttigieg \"just recently had a fundraiser that was held in a wine cave full of crystals and served $900-a-bottle wine. Think about who comes to that. He had promised that every fundraiser he would do would be open door, but this one was closed door.\"",
@@ -115,14 +107,6 @@
    "publisher": "FactCheck.org",
    "rating": "Press Partly Allowed",
    "url": "https://www.factcheck.org/2019/12/factchecking-the-december-democratic-debate/"
-  },
-  {
-   "claim": "\"He had promised that every fundraiser he would do would be open-door, but this one was closed-door.”",
-   "claimant": "Elizabeth Warren",
-   "date": "2019-12-20",
-   "publisher": "The Washington Post",
-   "rating": "False",
-   "url": "https://www.washingtonpost.com/politics/2019/12/19/fact-checking-sixth-democratic-debate/"
   },
   {
    "claim": "\"Roughly one in four fish eaten in the United States was caught here and sent to Asia for processing before being re-imported for American consumers.\"",
@@ -149,28 +133,12 @@
    "url": "https://politifact.com/factchecks/2019/nov/21/elizabeth-warren/elizabeth-warren-misstates-findings-racial-dispari/"
   },
   {
-   "claim": "“It’s time for a wealth tax in America. I have heard there are some billionaires who don’t support this plan… All we are saying is when you make it big, pitch in two cents so everyone else gets a chance to make it.”",
-   "claimant": "Elizabeth Warren",
-   "date": "2019-11-13",
-   "publisher": "The Washington Post",
-   "rating": "Three Pinocchios",
-   "url": "https://www.washingtonpost.com/politics/2019/11/15/warrens-misleading-pitch-her-tax-billionaires/"
-  },
-  {
    "claim": "\"We are the only Democratic primary campaign that has laid out the true, full costs of any health care plan, Medicare for All or otherwise.\"",
    "claimant": "Elizabeth Warren",
    "date": "2019-11-01",
    "publisher": "PolitiFact",
    "rating": "More like true estimates",
    "url": "https://politifact.com/article/2019/nov/08/5-ways-warrens-medicare-all-math-could-fall-short/"
-  },
-  {
-   "claim": "“I’m proud that it’s the first health-care plan by anyone in this presidential primary that lays out the full cost and how to pay for it.”",
-   "claimant": "Elizabeth Warren",
-   "date": "2019-11-01",
-   "publisher": "The Washington Post",
-   "rating": "Not the Whole Story",
-   "url": "https://www.washingtonpost.com/politics/2019/11/05/warrens-plan-pay-medicare-for-all-does-it-add-up/"
   },
   {
    "claim": "\"The principal reason (for the loss of manufacturing jobs) is bad trade policy.\"",
@@ -189,28 +157,12 @@
    "url": "https://politifact.com/factchecks/2019/oct/16/elizabeth-warren/warren-wades-debate-health-care-costs-and-bankrupt/"
   },
   {
-   "claim": "“So the data show that we have had a lot of problems with losing jobs, but the principal reason has been bad trade policy.”",
-   "claimant": "Elizabeth Warren",
-   "date": "2019-10-15",
-   "publisher": "The Washington Post",
-   "rating": "Two Pinocchios",
-   "url": "https://www.washingtonpost.com/politics/2019/10/17/are-jobs-lost-due-bad-trade-policy-or-automation/"
-  },
-  {
    "claim": "\"If Trump tries to lie in a TV ad, most networks will refuse to air it. But Facebook just cashes Trump’s checks.\"",
    "claimant": "Elizabeth Warren",
    "date": "2019-10-10",
    "publisher": "PolitiFact",
    "rating": "Mostly False",
    "url": "https://politifact.com/factchecks/2019/oct/15/elizabeth-warren/phony-facebook-ad-warren-said-most-tv-networks-wil/"
-  },
-  {
-   "claim": "“We’re 100% grassroots-funded.”",
-   "claimant": "Elizabeth Warren",
-   "date": "2019-09-30",
-   "publisher": "The Washington Post",
-   "rating": "Two Pinocchios",
-   "url": "https://www.washingtonpost.com/politics/2019/09/30/are-sanders-warren-grassroots-funded/"
   },
   {
    "claim": "\"I was in the United States Senate when 54 senators said let’s do background checks, let’s get rid of assault weapons, and with 54 senators, it failed because of the filibuster.\"",
@@ -221,20 +173,20 @@
    "url": "https://www.factcheck.org/2019/09/factchecking-the-september-democratic-debate/"
   },
   {
-   "claim": "\"I was in the United States Senate when 54 senators said let’s do background checks, let’s get rid of assault weapons, and with 54 senators, it failed because of the filibuster.\"",
-   "claimant": "Elizabeth Warren",
-   "date": "2019-09-13",
-   "publisher": "The Washington Post",
-   "rating": "False",
-   "url": "https://www.washingtonpost.com/politics/2019/09/13/fact-checking-third-democratic-presidential-debate/"
-  },
-  {
    "claim": "\"54 senators said, let's do background checks, let's get rid of assault weapons, and with 54 senators it failed because of the filibuster.\"",
    "claimant": "Elizabeth Warren",
    "date": "2019-09-12",
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2019/sep/13/elizabeth-warren/sen-elizabeth-warren-conflated-votes-assault-weapo/"
+  },
+  {
+   "claim": "\"70% of the pollution of the carbon that we're throwing into the air comes from three industries.\"",
+   "claimant": "Elizabeth Warren",
+   "date": "2019-09-04",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2019/sep/06/elizabeth-warren/elizabeth-warren-blamed-3-industries-70-greenhouse/"
   },
   {
    "claim": "\"We lag behind many other developed nations in connectivity and speed, while also paying more for that service.\"",
@@ -247,25 +199,17 @@
   {
    "claim": "\"5 years ago Michael Brown was murdered by a white police officer in Ferguson, Missouri.\"",
    "claimant": "Elizabeth Warren",
-   "date": "2019-08-13",
-   "publisher": "The Washington Post",
-   "rating": "Four Pinocchios",
-   "url": "https://www.washingtonpost.com/politics/2019/08/13/harris-warren-ignore-doj-report-claim-that-michael-brown-was-murdered/"
-  },
-  {
-   "claim": "\"5 years ago Michael Brown was murdered by a white police officer in Ferguson, Missouri.\"",
-   "claimant": "Elizabeth Warren",
    "date": "2019-08-12",
    "publisher": "FactCheck.org",
    "rating": "DOJ: Killed, Not Murdered",
    "url": "https://www.factcheck.org/2019/08/harris-warren-wrong-about-brown-shooting/"
   },
   {
-   "claim": "Says her wealth tax will provide “universal child care,” “universal pre-K,” “raise the wages of every child care worker and preschool teacher in the country,” “universal tuition free college,” support historically black colleges and universities, and “cancel student loan debt for 95% of the people who have it.”",
+   "claim": "“So, the problem is that right now the criminalization statute is what gives Donald Trump the ability to take children away from their parents.\"",
    "claimant": "Elizabeth Warren",
    "date": "2019-07-31",
    "publisher": "PolitiFact",
-   "rating": "Wealth taxes are tricky",
+   "rating": "Can have that outcome",
    "url": "https://politifact.com/article/2019/jul/31/fact-checking-night-one-2020-democratic-debates-de/"
   },
   {
@@ -285,12 +229,12 @@
    "url": "https://politifact.com/factchecks/2019/aug/20/elizabeth-warren/warren-makes-point-disparities-insurance-coverage/"
   },
   {
-   "claim": "“I spent a big chunk of my life studying why families go broke. And one of the number-one reasons is the cost of health care, medical bills. And that’s not just for people who don’t have insurance. It’s for people who have insurance.”",
+   "claim": "\"I spent a big chunk of my life studying why families go broke, and one of the No. 1 reasons is the cost of health care, medical bills. And that’s not just for people who don't have insurance. It's for people who have insurance.\"",
    "claimant": "Elizabeth Warren",
    "date": "2019-06-27",
-   "publisher": "The Washington Post",
-   "rating": "Disputed",
-   "url": "https://www.washingtonpost.com/politics/2019/06/27/fact-checking-first-democratic-debate/"
+   "publisher": "PolitiFact",
+   "rating": "Needs context",
+   "url": "https://politifact.com/article/2019/jun/27/fact-checking-democratic-debate-miami-night-1/"
   },
   {
    "claim": "\"The insurance companies last year alone sucked $23 billion in profits out of the health care system. $23 billion. And that doesn't count the money that was paid to executives, the money that was spent lobbying Washington.\"",
@@ -299,14 +243,6 @@
    "publisher": "PolitiFact",
    "rating": "Accurate",
    "url": "https://politifact.com/article/2019/jun/27/medicare-all-emerges-early-dividing-first-democrat/"
-  },
-  {
-   "claim": "Sen. Elizabeth Warren's Ultra Millionaire Tax \"will bring in $2.75 trillion in revenue over a ten-year period.\"",
-   "claimant": "Sen. Elizabeth Warren",
-   "date": "2019-06-25",
-   "publisher": "FactCheck.org",
-   "rating": "Some Experts Doubt It",
-   "url": "https://www.factcheck.org/2019/06/facts-on-warrens-wealth-tax-plan/"
   },
   {
    "claim": "\"Prison phone companies charge as much as $25 for a 15-minute call.\"",
@@ -331,14 +267,6 @@
    "publisher": "PolitiFact",
    "rating": "True",
    "url": "https://politifact.com/factchecks/2019/apr/30/elizabeth-warren/elizabeth-warren-says-she-warned-about-financial-c/"
-  },
-  {
-   "claim": "\"A generation ago, 37 cents out of every food dollar went into a farmer’s pocket. Today, it’s 15 cents.”",
-   "claimant": "Elizabeth Warren",
-   "date": "2019-04-15",
-   "publisher": "The Washington Post",
-   "rating": "Depends on math",
-   "url": "https://www.washingtonpost.com/politics/2019/04/15/guide-democratic-talking-points-not-far-off-mark/"
   },
   {
    "claim": "Mergers and integration in agribusiness \"squeeze\" family farms, and \"the result is that farmers are getting a record-low amount of every dollar Americans spend on food.\"",
@@ -373,20 +301,12 @@
    "url": "https://politifact.com/factchecks/2019/feb/14/elizabeth-warren/warren-bayer-monsanto-controls-25-seed-pesticide-m/"
   },
   {
-   "claim": "\"The top 0.1 percent ... own about the same wealth as 90 percent of America.\"",
+   "claim": "“The top 0.1 percent … own about the same wealth as 90 percent of America.”",
    "claimant": "Elizabeth Warren",
    "date": "2019-01-31",
    "publisher": "PolitiFact",
    "rating": "Mostly True",
    "url": "https://politifact.com/factchecks/2019/jan/31/elizabeth-warren/warren-top-01-own-about-much-bottom-90/"
-  },
-  {
-   "claim": "“Because when I was a kid, a minimum wage job in America would\nsupport a family of three. It would pay a mortgage, keep the\nutilities on and put food on the table. Today, a minimum-wage\njob in America will not keep a mama and a baby out of poverty.”",
-   "claimant": "Elizabeth Warren",
-   "date": "2019-01-11",
-   "publisher": "The Washington Post",
-   "rating": "Depends on stats used",
-   "url": "https://www.washingtonpost.com/politics/2019/01/11/elizabeth-warrens-claim-minimum-wage-supported-her-family-s/"
   },
   {
    "claim": "With the Republican tax law, \"the rich folks got $1.5 trillion.\"",
@@ -403,14 +323,6 @@
    "publisher": "PolitiFact",
    "rating": "Experts say it's credible",
    "url": "https://politifact.com/article/2018/oct/15/elizabeth-warrens-dna-test-what-it-can-and-cant-te/"
-  },
-  {
-   "claim": "“We need criminal justice reform in this country, but we need to understand it’s not a little slice. We need reform of the whole system. And it starts on the front end with the activities we criminalize, for example, low-level drug offenses — more people locked up for low-level offenses on marijuana than for all violent crimes in this country.”",
-   "claimant": "Elizabeth Warren",
-   "date": "2018-06-29",
-   "publisher": "The Washington Post",
-   "rating": "Wrong",
-   "url": "https://www.washingtonpost.com/news/fact-checker/wp/2018/06/29/elizabeth-warrens-faulty-claim-about-marijuana-arrests/"
   },
   {
    "claim": "The facts behind Elizabeth Warren, her claimed Native American ties and Trump's 'Pocahontas' insult",
