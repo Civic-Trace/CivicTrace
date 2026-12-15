@@ -65,3 +65,7 @@ Corporation Compromised = 0.65 × Business-Funder Voting + 0.35 × Lobbied Bills
 - **Not found:** the Senate number of the BLAST Act.
 
 **How often new bills are read (since Dec. 6, 2026):** the upkeep re-reads the current Congress's bills, codes reintroduced ones and rebuilds the question record every 7 days (it was once a quarter). No rule or minimum changed.
+
+## A president (approved Dec. 15, 2026)
+
+- White House formal positions count as his statements: half the weight of a signature or veto, one credit per bill.

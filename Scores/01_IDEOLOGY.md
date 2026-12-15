@@ -67,3 +67,10 @@ A tab under "Evidence: positions and outside ratings" marks 27 issues the owner 
 ## Ratings read through a browser
 
 Groups that `npm run ratings:collect` can't read (no reader yet, or the site turns scripts away) can be read by the ratings-finder plugin (`plugins/ratings-finder`) in the browser on the owner's Mac and added with `npm run ratings:import`. The rules: the group's own public page only; the newest year it names; ratings kept as the group gives them, with year and link; a member the page lists without a score is left out, never counted as 0; a group on the permission list or behind a bot check is never read; a picture is read only once the owner has checked the names and scores; a file with fewer than 20 usable rows is refused. Ratings never enter a grade.
+
+## A president (approved Dec. 15, 2026)
+
+- A signature on a bill with an alignment code counts like a Yea; a veto counts like a Nay (1 point each, one per bill).
+- A White House formal position (statement of administration policy) counts at half weight, one credit per question, side and Congress (the latest), so repeated statements do not stack.
+- Executive orders count once their codes are approved (code-executive-orders skill).
+- The usual minimum applies: 3 points to place a question, 15 questions across 5 categories to grade.
