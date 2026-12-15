@@ -84,6 +84,7 @@
     "statements:find": "node scripts/question-statements.mjs --find",
     "statements:record": "node scripts/question-statements.mjs && node scripts/build-promises.mjs",
     "statements:auto": "node scripts/auto-statements.mjs",
+    "trackaipac:check": "node scripts/check-trackaipac.mjs",
     "legal:check": "node --env-file-if-exists=.dev.vars scripts/legal-check.mjs",
     "pulse:congress": "node --env-file-if-exists=.dev.vars scripts/pulse-congress.mjs",
     "promises:ai": "node --env-file-if-exists=.dev.vars --no-warnings=ExperimentalWarning scripts/find-promises-ai.mjs",

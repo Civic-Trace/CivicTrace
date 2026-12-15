@@ -56,7 +56,7 @@ const serves=s=>s.until?`serves until ${day(s.until)}`:'serves until the winner 
 // One chamber's chart: the SVG, the counts by status (and vacant seats), and the counts by party. says: what each
 // status means on hover.
 const SAYS={took:'took corporate PAC money this cycle',none:'took no corporate PAC money this cycle',waiting:'not read yet'};
-export function seatChart(list,{total,rows,r0,r1,dot,label,statusOf,says=SAYS,lost=[],pending=[],fillOf=null,amountOf=null,amountFor=null}){
+export function seatChart(list,{total,rows,r0,r1,dot,label,statusOf,says=SAYS,lost=[],pending=[],fillOf=null,amountOf=null,amountFor=null,tipOpts={}}){
   const status=statusIn(statusOf),order=seatOrder(list,total,statusOf,lost,pending,amountOf),pos=seatLayout(total,rows,r0,r1),W=Math.ceil(r1*2+dot*2+4),H=Math.ceil(r1+dot+4),cx=W/2,cy=r1+dot+2;
   const say={...SAYS,...says};
   const dots=pos.map((p,i)=>{const m=order[i],x=(cx+p.x).toFixed(1),y=(cy+p.y).toFixed(1);
@@ -64,7 +64,7 @@ export function seatChart(list,{total,rows,r0,r1,dot,label,statusOf,says=SAYS,lo
     if(m.pending)return `<circle cx="${x}" cy="${y}" r="${(dot-0.8).toFixed(1)}" fill="none" stroke="#c9d1dc" stroke-width="1.2" stroke-dasharray="2 1.6"><title>${esc(m.seat)}: not called yet (${esc(m.why)})</title></circle>`;
     if(m.lost)return `<circle cx="${x}" cy="${y}" r="${(dot*0.55).toFixed(1)}" fill="${SEAT_COLORS.lost}"><title>${esc(PARTY_NAME[m.party]||'A')} seat (${esc(placeOf(m))}): its member lost in 2026 and ${serves(m)}</title></circle>`;
     const st=statusOf(m);
-    return `<a href="#${esc(m.id)}" tabindex="-1"${tipAttrs(m,st,amountFor)}><circle cx="${x}" cy="${y}" r="${dot}" fill="${fillOf?.(m,st)||SEAT_COLORS[st]}"><title>${esc(m.name)} (${esc(m.party)}-${esc(m.state)})${m.newly?', newly elected':''}: ${say[st]}${dollars(amountOf,m,st)}</title></circle></a>`;}).join('');
+    return `<a href="#${esc(m.id)}" tabindex="-1"${tipAttrs(m,st,amountFor,tipOpts)}><circle cx="${x}" cy="${y}" r="${dot}" fill="${fillOf?.(m,st)||SEAT_COLORS[st]}"><title>${esc(m.name)} (${esc(m.party)}-${esc(m.state)})${m.newly?', newly elected':''}: ${say[st]}${dollars(amountOf,m,st)}</title></circle></a>`;}).join('');
   // A dashed line where the Democrats' side ends and the Republicans' begins.
   const k=order.findIndex(m=>m&&m.party==='R'),mid=k>0?(pos[k-1].a+pos[k].a)/2:null;
   const split=mid==null?'':`<path d="M${(cx+(r0-10)*Math.cos(mid)).toFixed(1)} ${(cy-(r0-10)*Math.sin(mid)).toFixed(1)}L${(cx+(r1+dot+1)*Math.cos(mid)).toFixed(1)} ${(cy-(r1+dot+1)*Math.sin(mid)).toFixed(1)}" stroke="#c9d1dc" stroke-width="1.4" stroke-dasharray="3 3"/>`;
@@ -108,18 +108,22 @@ const PEND_FILL='url(#seat-pend)';
 const defs=`<defs>${HATCH}<pattern id="seat-pend" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#2a303a"/><line x1="0" y1="0" x2="0" y2="5" stroke="#c9d1dc" stroke-width="1.6"/></pattern></defs>`;
 // The hover card's facts on a seat (app.js shows them): name, party letter, and the amount (amountFor: dollars, or null
 // when not on file). Unknown is not none: a member not read yet says so; $0 only for one read as taking none.
-export function tipAttrs(m,st,amountFor){
-  const a=amountFor?.(m),amt=st==='waiting'?'Not read yet':st==='none'?'$0':a>0?`$${Math.round(a).toLocaleString('en-US')}`:st==='took'?'Took some; amount not read yet':'';
-  return ` data-tip-name="${esc(m.name)}" data-tip-party="${esc(m.party||'')}" data-tip-amt="${esc(amt)}"`;
+// cycle: the cycle the amount is for (say "2026"), so a $0 reads "$0 in 2026", not "$0 ever". careerFor(m): a line for the
+// member's whole career from that group ("Career: $838K, 2018–2024"), or '' when not worked out.
+export function tipAttrs(m,st,amountFor,{cycle='',careerFor=null}={}){
+  const when=cycle?` in ${cycle}`:'';
+  const a=amountFor?.(m),amt=st==='waiting'?'Not read yet':st==='none'?`$0${when}`:a>0?`$${Math.round(a).toLocaleString('en-US')}${when}`:st==='took'?'Took some; amount not read yet':'';
+  const career=st==='waiting'?'':careerFor?.(m)||'';
+  return ` data-tip-name="${esc(m.name)}" data-tip-party="${esc(m.party||'')}" data-tip-amt="${esc(amt)}"${career?` data-tip-career="${esc(career)}"`:''}`;
 }
-function seatShape(m,statusOf,say,shape,where,fillOf=null,amountOf=null,amountFor=null){
+function seatShape(m,statusOf,say,shape,where,fillOf=null,amountOf=null,amountFor=null,tipOpts={}){
   if(!m)return `<g class="seat-vacant">${shape('none','#8b95a5')}<title>${esc(where)}: vacant seat</title></g>`;
   if(m.pending)return `<g data-tip-name="${esc(where)}" data-tip-party="" data-tip-amt="Not called yet">${shape(PEND_FILL)}<title>${esc(where)}: not called yet (${esc(String(m.why||'').replace(/^Not called yet:?\s*/i,''))})</title></g>`;
   const st=statusOf(m);
-  return `<a href="#${esc(m.id)}"${tipAttrs(m,st,amountFor)}>${shape(fillOf?.(m,st)||SEAT_COLORS[st])}<title>${esc(m.name)} (${esc(m.party)}-${esc(where)})${m.newly?', newly elected':''}: ${say[st]}${dollars(amountOf,m,st)}</title></a>`;
+  return `<a href="#${esc(m.id)}"${tipAttrs(m,st,amountFor,tipOpts)}>${shape(fillOf?.(m,st)||SEAT_COLORS[st])}<title>${esc(m.name)} (${esc(m.party)}-${esc(where)})${m.newly?', newly elected':''}: ${say[st]}${dollars(amountOf,m,st)}</title></a>`;
 }
 // The Senate map. list: the senators; each state's two seats, Democrats on the left half as in the seating chart.
-export function senateMap(geo,list,{statusOf,says=SAYS,fillOf=null,amountOf=null,amountFor=null}){
+export function senateMap(geo,list,{statusOf,says=SAYS,fillOf=null,amountOf=null,amountFor=null,tipOpts={}}){
   const say={...SAYS,...says},by={};
   for(const m of list)(by[m.state]=by[m.state]||[]).push(m);
   const order=st=>(by[st]||[]).slice().sort((a,b)=>(SIDE[a.party]??1)-(SIDE[b.party]??1)||String(a.name).localeCompare(b.name));
@@ -128,12 +132,12 @@ export function senateMap(geo,list,{statusOf,says=SAYS,fillOf=null,amountOf=null
     if(st==='DC'){body+=`<path d="${g.d}" fill="#262b33"><title>District of Columbia: no senators</title></path>`;continue;}
     const s=shapeStats(g.d),two=order(st);
     clips+=`<clipPath id="sl-${st}"><rect x="${s.x0-1}" y="${s.y0-1}" width="${(s.cx-s.x0+1).toFixed(1)}" height="${(s.y1-s.y0+2).toFixed(1)}"/></clipPath><clipPath id="sr-${st}"><rect x="${s.cx.toFixed(1)}" y="${s.y0-1}" width="${(s.x1-s.cx+1).toFixed(1)}" height="${(s.y1-s.y0+2).toFixed(1)}"/></clipPath><clipPath id="sa-${st}"><path d="${g.d}"/></clipPath>`;
-    [0,1].forEach(i=>{body+=seatShape(two[i],statusOf,say,(fill,stroke)=>`<path d="${g.d}" clip-path="url(#s${i?'r':'l'}-${st})" fill="${fill}"${stroke?` stroke="${stroke}" stroke-width="1"`:''}/>`,st,fillOf,amountOf,amountFor);});
+    [0,1].forEach(i=>{body+=seatShape(two[i],statusOf,say,(fill,stroke)=>`<path d="${g.d}" clip-path="url(#s${i?'r':'l'}-${st})" fill="${fill}"${stroke?` stroke="${stroke}" stroke-width="1"`:''}/>`,st,fillOf,amountOf,amountFor,tipOpts);});
     lines+=`<line x1="${s.cx.toFixed(1)}" y1="${s.y0}" x2="${s.cx.toFixed(1)}" y2="${s.y1}" clip-path="url(#sa-${st})"/>`;
   }
   // Boxes for the small states, two seats side by side.
   SMALL_STATES.forEach((st,i)=>{const y=292+i*29,two=order(st);
-    boxes+=`<text x="903" y="${y+16}" class="seat-box-lab">${st}</text>`+[0,1].map(k=>seatShape(two[k],statusOf,say,(fill,stroke)=>`<rect x="${928+k*24}" y="${y}" width="22" height="22" rx="3" fill="${fill}"${stroke?` stroke="${stroke}"`:''}/>`,st,fillOf,amountOf,amountFor)).join('');});
+    boxes+=`<text x="903" y="${y+16}" class="seat-box-lab">${st}</text>`+[0,1].map(k=>seatShape(two[k],statusOf,say,(fill,stroke)=>`<rect x="${928+k*24}" y="${y}" width="22" height="22" rx="3" fill="${fill}"${stroke?` stroke="${stroke}"`:''}/>`,st,fillOf,amountOf,amountFor,tipOpts)).join('');});
   const outlines=Object.values(geo.states).map(g=>g.d).join('');
   return `<svg class="seats-map" viewBox="0 0 975 610" role="group" aria-label="Senate map">${defs}<defs>${clips}</defs>${body}<g class="seat-mid">${lines}</g><path class="seat-borders" d="${outlines}"/>${boxes}</svg>`;
 }
@@ -141,13 +145,13 @@ export function senateMap(geo,list,{statusOf,says=SAYS,fillOf=null,amountOf=null
 export const METROS={'nyc':['New York City area',['NY-3','NY-4','NY-5','NY-6','NY-7','NY-8','NY-9','NY-10','NY-11','NY-12','NY-13','NY-14','NY-15','NY-16','NJ-8','NJ-9','NJ-10','NJ-11']],
   'la':['Los Angeles area',['CA-23','CA-26','CA-27','CA-28','CA-29','CA-30','CA-31','CA-32','CA-34','CA-35','CA-36','CA-37','CA-38','CA-39','CA-40','CA-41','CA-42','CA-43','CA-44','CA-45','CA-46','CA-47']],
   'chi':['Chicago area',['IL-1','IL-2','IL-3','IL-4','IL-5','IL-6','IL-7','IL-8','IL-9','IL-10','IL-11','IL-14']]};
-export function houseMap(dist,geo,list,seats,{statusOf,says=SAYS,zoom=null,fillOf=null,amountOf=null,amountFor=null}){
+export function houseMap(dist,geo,list,seats,{statusOf,says=SAYS,zoom=null,fillOf=null,amountOf=null,amountFor=null,tipOpts={}}){
   const say={...SAYS,...says},byId=new Map(list.map(m=>[m.id,m]));
   const box=ds=>ds.map(d=>shapeStats(d)).reduce((a,b)=>({x0:Math.min(a.x0,b.x0),y0:Math.min(a.y0,b.y0),x1:Math.max(a.x1,b.x1),y1:Math.max(a.y1,b.y1)}));
   const inZoom=k=>!zoom||(METROS[zoom]?METROS[zoom][1].includes(k):k.startsWith(zoom+'-'));
   const body=Object.entries(dist.districts).map(([k,g])=>{const x=seats[k]||{},where=k.replace(/-0$/,' at large');
     const m=x.pending?{pending:true,why:x.pending}:byId.get(x.id)||(x.id?{id:x.id,name:x.name,party:x.party,state:k}:null);
-    return seatShape(m,statusOf,say,(fill,stroke)=>`<path d="${g.d}" fill="${fill}"${stroke?` stroke="${stroke}"`:''} vector-effect="non-scaling-stroke"/>`,where,fillOf,amountOf,amountFor).replace(/^<(a|g)/,`<$1${inZoom(k)?'':' class="seat-dim"'}`);}).join('');
+    return seatShape(m,statusOf,say,(fill,stroke)=>`<path d="${g.d}" fill="${fill}"${stroke?` stroke="${stroke}"`:''} vector-effect="non-scaling-stroke"/>`,where,fillOf,amountOf,amountFor,tipOpts).replace(/^<(a|g)/,`<$1${inZoom(k)?'':' class="seat-dim"'}`);}).join('');
   const outlines=Object.values(geo.states).map(g=>g.d).join('');
   let vb='0 0 975 610';
   if(zoom&&(geo.states[zoom]||METROS[zoom])){const s=METROS[zoom]?box(METROS[zoom][1].map(k=>dist.districts[k].d)):shapeStats(geo.states[zoom].d),p=Math.max(s.x1-s.x0,s.y1-s.y0)*.08;vb=`${(s.x0-p).toFixed(1)} ${(s.y0-p).toFixed(1)} ${(s.x1-s.x0+2*p).toFixed(1)} ${(s.y1-s.y0+2*p).toFixed(1)}`;}

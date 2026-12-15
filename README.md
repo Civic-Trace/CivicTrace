@@ -536,6 +536,7 @@ Deployment remains a later manual step because this version was requested to sta
 - `src/refresh.mjs` — persistent jobs, staging and publication
 - `src/worker.mjs` — Cloudflare API and scheduled handler
 - `scripts/local.mjs` — localhost server using the same backend
+- `scripts/check-trackaipac.mjs` — a monthly cross-check of the Pro-Israel Lobby career totals against trackaipac.com (`npm run trackaipac:check`, writes `data/trackaipac-check.json`; never feeds a score)
 - `scripts/scores-monthly.mjs` — the monthly recalculation and change log (`npm run scores:monthly`)
 - `scripts/build-pac-types.mjs` — each PAC's FEC committee ID and type (`npm run pacs:types`)
 - `scripts/build-bundled.mjs` — donors' gifts each funder group bundled to each campaign through its PAC (`npm run funders:bundled`)

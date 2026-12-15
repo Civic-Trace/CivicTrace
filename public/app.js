@@ -28,7 +28,7 @@ import {periodCycles,periodLabel,periodOptions,combinePeriod,statePie} from './f
 import {COMPANIES,EXECUTIVES,SUPER_PACS} from './industries.js';
 import {winShare,versus,electionYears,prevElection,orderTrackers,SORTS,hadMoney,SUPER_PAC_NAMES,FUNDED_CUTOFF,MIN_CANDIDATES,trendColor,trendPoints} from './midterm-trackers.js';
 import {ISSUE_ICON,PLEDGE_CATEGORY,topicCategory} from './issue-icons.js';
-import {CLUB_KEYS,CLUB_LABEL,CLUB_RANGE,chamberCareer,routedStatus} from './career.js';
+import {CLUB_KEYS,CLUB_LABEL,CLUB_RANGE,chamberCareer,routedStatus,careerAmount} from './career.js';
 import {trackerAboutHTML,trackerPanel as aboutPanel} from './tracker-about.js';
 import {TRACKERS,TRACKER,LOBBIES,CAUSES,CAUSE_COUNT,researchPacLines,mergePacLines,trackerMoney,lookouts,trackerSuperPacs,ownSuperPacSpending,helpToWin,fecName,ELECTION_LABEL,pacsOf,routedBy,donorAmounts,bulkUnread,LOBBY_COUNT,ofTracker} from './trackers.js';
 import {rangeText} from './net-worth.js';
@@ -903,6 +903,13 @@ function corporateOf(m){
   const s=byId[m.id];if(!s?.pac?.rows)return 'waiting';
   return s.pac.rows.some(([i,amt])=>amt>0&&pacTypeOf(DATA,i)?.kind==='corporate')?'took':'none';
 }
+// "Career: $838K, 2018–2024" from the career file, for a lobby it has worked out; '' otherwise (not read is not none).
+function seatCareer(m,by){
+  const h=window.TRACKER_HISTORY;if(!h?.trackers||!careerDone(by))return '';
+  const c=careerAmount(h,by,m.id);if(!c||!(c.total>0))return '';
+  const amt=c.total>=1e6?`$${(c.total/1e6).toFixed(2)}M`:c.total>=1e4?`$${Math.round(c.total/1e3)}K`:`$${Math.round(c.total).toLocaleString('en-US')}`;
+  return `Career: ${amt}${c.first?`, ${c.first-1}–${c.last}`:''}`;
+}
 const seatLookouts=new Map();
 function seatStatus(m,by){
   if(by==='corporate')return corporateOf(m);
@@ -938,7 +945,9 @@ function seatCharts(by){
   const range=amountRange(amts);
   const fillOf=amountOf?(m,st)=>{if(st!=='took')return null;const x=amountOf(m);return x>0?amountColor(x,range):'url(#seat-unk)';}:null;
   // The hover card always shows the amount, in either view.
-  const shadeOpts={amountFor:m=>seatAmount(m,by),...(amountOf?{fillOf,amountOf}:{})};
+  // The amounts are this cycle's only: the hover card says so, and for a lobby adds the member's career total from it
+  // (public/tracker-history.json), so a member not up this cycle doesn't read as "never took any" (Dec. 15, 2026).
+  const shadeOpts={amountFor:m=>seatAmount(m,by),tipOpts:{cycle:cp?.cycle||'',careerFor:t?m=>seatCareer(m,by):null},...(amountOf?{fillOf,amountOf}:{})};
   const scale=amountOf&&range?amountGradientBar(range):'';
   const charts=[house.length&&seatChart(house,{total:435,rows:12,r0:66,r1:168,dot:4.3,label:'House',statusOf,says,lost:houseLost,pending,...shadeOpts}),
     senate.length&&seatChart(senate,{total:100,rows:5,r0:44,r1:100,dot:5.6,label:'Senate',statusOf,says,lost:senateLost,...shadeOpts})].filter(Boolean);
@@ -983,7 +992,7 @@ function seatsBlock(){
     const el=e.target.closest?.('.seats [data-tip-name]');if(!el){if(on)hide();return;}if(el===on)return;hide();
     if(!tip){tip=document.createElement('div');tip.className='seats-tip';tip.setAttribute('role','tooltip');document.body.append(tip);}
     const t=el.querySelector('title');if(t){held=t;t.parentNode.removeChild(t);}on=el;
-    const p=el.dataset.tipParty;tip.innerHTML=`<b>${esc(el.dataset.tipName)}${p?` (${esc(p)})`:''}</b>${el.dataset.tipAmt?`<span>${esc(el.dataset.tipAmt)}</span>`:''}`;tip.hidden=false;
+    const p=el.dataset.tipParty;tip.innerHTML=`<b>${esc(el.dataset.tipName)}${p?` (${esc(p)})`:''}</b>${el.dataset.tipAmt?`<span>${esc(el.dataset.tipAmt)}</span>`:''}${el.dataset.tipCareer?`<span>${esc(el.dataset.tipCareer)}</span>`:''}`;tip.hidden=false;
   });
   document.addEventListener('mousemove',e=>{if(!on||!tip)return;const w=tip.offsetWidth,h=tip.offsetHeight;
     tip.style.left=Math.min(e.clientX+14,window.innerWidth-w-8)+'px';tip.style.top=(e.clientY-h-12<4?e.clientY+18:e.clientY-h-12)+'px';});

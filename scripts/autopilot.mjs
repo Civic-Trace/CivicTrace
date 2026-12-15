@@ -108,6 +108,7 @@ export const JOBS=[
   {key:'pac-types',when:'month',what:'each PAC\'s FEC committee ID and type',wait:60,hours:2,steps:[['scripts/build-pac-types.mjs']]},
   // What each member's Big Money Independence grade waits on, from npm start's own records, saved to data/bmi-coverage.json
   // (since Dec. 10, 2026); before the monthly coverage count, which reads it.
+  {key:'trackaipac-check',when:'month',what:'cross-check of pro-Israel lobby career totals against TrackAIPAC',steps:[['scripts/check-trackaipac.mjs']]},
   {key:'bmi-why',when:'month',what:'Big Money Independence: what each member\'s grade waits on',steps:[['scripts/bmi-coverage.mjs','--save']]},
   {key:'scores-monthly',when:'month',what:'the monthly grade log, and who has each grade yet',steps:[['scripts/scores-monthly.mjs'],['scripts/integrity-preview-monthly.mjs'],['scripts/score-coverage.mjs']]},
   // Quarterly, after the lobbying deadlines; 990s monthly, as the IRS posts them.
