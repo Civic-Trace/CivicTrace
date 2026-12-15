@@ -35,6 +35,7 @@ import {rangeText} from './net-worth.js';
 import {wealthTimeline,headerWealth} from './wealth-timeline.js';
 import {pledgeCheck} from './pledges.js';
 import {holdingsLead,reviewedHoldingsSummary,assetKind} from './holdings.js';
+import {splitFlap} from './split-flap.js';
 import {SIX,UNBOUGHT,UNBOUGHT_MEANING,PART_MEANING,TRUSTWORTHY,TRUTH_RULE,TRUTH_POINTS,TRUTH_LABEL,UNBOUGHT_PAC_LABEL,unbought,unboughtPledges,lobbySummary,bonusBadges,aboveBoard,leanLabel,PEOPLE_FIRST,tradeCoverage,PROMISE_RULE,provisionalDetail,provisionalExplain,provisionalPartExplain} from './six-scores.js';
 import {METHOD_TREE,BUILT_SECTIONS,topicOf,blurbOf} from './method-tree.js';
 import {keyQuestions,QPOINTS,IMPORTANCE,MIN_POINTS,IDEOLOGY_MIN_CATEGORIES,QFORMULA,LEGACY_ISSUES,personStances,matchFrom,stanceWord,recordRows,stanceNet,questionLean,billLink,rollUrl} from './question-scores.js';
@@ -546,6 +547,9 @@ function topSpenders(s,role,n){
 let homeCh='', cmpCh='S';
 // Older profile links (#id-record, #id-funding, ...) still work: each opens the tab that now holds that content, and the spot on it.
 const TAB_ALIAS={effectiveness:['showsup'],record:['ideology','m-record'],legislation:['showsup','legislation-lists'],match:['ideology','i-match'],align:['ideology','i-match'],statements:['word'],promises:['word'],ethics:['aboveboard'],integrity:['overview'],accountability:['overview'],finance:['unbought'],funding:['unbought'],superpacs:['unbought','f-out'],latest:['unbought','live-records'],connections:['unbought','u-connections'],history:['unbought','u-finance'],bills:['showsup','leg-sponsored'],funders:['unbought','rec-funders'],money:['unbought','rec-money'],timeline:['unbought','u-timeline'],pvp:['peoplefirst']};
+// The split-flap reveal plays once each time a profile is opened from somewhere else; the id of the profile whose Overview
+// has already flipped is kept until the visitor leaves profiles, so tab switches don't replay it.
+let flapSeen=null,flapOn=false;
 function route(){
   resizers=[];tip.classList.remove('show');
   const h=(location.hash||'#home').slice(1);
@@ -555,6 +559,7 @@ function route(){
   // (#race-2028-congress; public/race-2028-congress.js): their addresses have digits after the dash.
   const m=lgm?['',  'legislation',lgm[1]]:h==='race-2028'?['','race2028']:h==='race-2028-congress'?['','race2028congress']:h.match(/^([a-zA-Z0-9]+)(?:-([a-z]+))?$/)||[];
   const current=byId[m[1]]||BASIC[m[1]];
+  if(!current)flapSeen=null;
   document.body.dataset.party=current?(['D','R'].includes(current.party)?current.party:'I'):'';
   document.body.dataset.page=current?'profile':(m[1]||'home');
   document.body.dataset.tab=current?profileLocation(TAB_ALIAS[m[2]]?.[0]||m[2]||'overview').primary:'';
@@ -1193,6 +1198,7 @@ async function fillWealthHeader(s){
   const d=await window.RecordLive.disclosure(s.id,s.chamber);
   const el=document.getElementById('profile-wealth');if(!el||!location.hash.startsWith('#'+s.id))return;
   el.outerHTML=wealthRowHTML(s,d?wealthOf(s,d):'offline');
+  if(flapOn)splitFlap(document.getElementById('profile-wealth'),'wealth');
 }
 // Net worth, stocks held and trades from their disclosures (d: RecordLive.disclosure), for the profile's top and the
 // share card. The trades carry the trade reports' gap, as the timeline's own note does, unless the reviewed trades
@@ -2798,6 +2804,7 @@ function fillProfileTiles(s){
 function fillSixTile(tile,x){
   const g=x?.pct==null?null:gradeKey(x.pct);
   tile.querySelector('.hc-gv').innerHTML=g?`<b class="gr-${g}">${gradeMark(x.pct)}</b><span>${pct1(x.pct)}</span>`:'<span class="hc-ng">Not graded yet</span>';
+  if(flapOn&&document.body.dataset.page==='profile'&&g)splitFlap(tile,'tile');
   tile.querySelector('.hc-gd').textContent=g?(x.atMost?`At most ${pct1(x.pct)}, at least ${pct1(x.range.low)}: a stock's value is open-ended`:''):(x?.why||'');
 }
 // only: which tiles, in order (the home cards split them into the money scores and the others); all six when not given.
@@ -2873,6 +2880,8 @@ function renderProfile(s,requested='overview',focus){
   simplifyDetailSections(content,view);
   paintLean(content);
   mountPacKinds(content);
+  flapOn=overview&&flapSeen!==s.id;if(overview)flapSeen=s.id;
+  if(flapOn)splitFlap(document.querySelector('.hc-six'),'tile');
   if(overview)fillProfileTiles(s);
   if(overview&&!s.office)fillWealthHeader(s);
   if(!overview)content.insertAdjacentHTML('beforeend',evidenceStrip(s));
