@@ -83,6 +83,9 @@ export const COVER_PAGE=50;
 
 // rows: Rankings rows, each with cover (coverageRow). state: {key, show, state, who, q, reason, all}. Returns the page.
 export function coverageHTML(rows,state={},{states=[],loading=false,fresh=null}={}){
+  // "New" only counts people the page grades right now, so a tag can never outnumber the tile's graded count.
+  const gradedOn=key=>new Set((rows||[]).filter(r=>r.cover?.[key]?.graded===true).map(r=>r.id));
+  if(fresh?.byKey)fresh={...fresh,byKey:Object.fromEntries(Object.entries(fresh.byKey).map(([key,m])=>{const ok=gradedOn(key);return [key,new Map([...m].filter(([id])=>ok.has(id)))];}))};
   const score=COVER_SCORES.find(s=>s.key===state.key)||COVER_SCORES[1],k=score.key,show=state.show??'not',isNew=fresh?.byKey?.[k]||new Map();
   const newChip=key=>{const c=fresh?.byKey?.[key]?.size;return c?`<span class="cv-newchip">${c.toLocaleString('en-US')} new</span>`:'';};
   const scope=(rows||[]).filter(r=>(!state.state||r.state===state.state)&&inWho(r,state.who));

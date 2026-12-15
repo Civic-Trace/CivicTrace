@@ -60,14 +60,23 @@ test('Who\'s graded tags the new people, counts them on the tile and filters to 
   assert.match(freshNote(rows,{...fresh,seen:null}),/New in the last 14 days:/);
 });
 
-test('the saved history: 410 first Ethics Record grades on Dec. 4, Everton Blair Jr. on Effectiveness, no Trustworthy regrades', ()=>{
+test('the saved history: no first Ethics Record grades (the 410 were the script grading people the page doesn\'t), Everton Blair Jr. on Effectiveness, no Trustworthy regrades', ()=>{
   const f=JSON.parse(fs.readFileSync(new URL('../public/first-graded.json',import.meta.url)));
   assert.equal(f.since,'2026-12-03');
   const {byKey}=newlyGraded(f,'2026-12-10');
-  assert.equal(byKey.aboveboard.size,410);
+  assert.equal(byKey.aboveboard.size,0,'the script can\'t see disclosures, so it dated 410 people graded that the page does not grade');
   assert.equal(byKey.showsup.get('blair'),'2026-12-10');
   assert.equal(byKey.word.size,0);
   assert.equal(f.people.kaine.word,'2026-12-03','Tim Kaine had Trustworthy on Dec. 3, lost it Dec. 4 and got it back Dec. 6');
-  assert.equal(f.people.murkowski.aboveboard,'2026-12-04');
   assert.ok(f.people.murkowski.ideology<='2026-12-03','she already had Ideology');
+});
+
+test('the Who\'s graded tile never shows more new than graded: new counts only people graded right now', ()=>{
+  const cover=g=>({graded:g,value:g?80:null,what:'x'});
+  const mk=(id,g)=>({id,name:id,party:'R',state:'AK',chamber:'S',cover:{ideology:cover(true),word:cover(false),showsup:cover(true),unbought:cover(false),aboveboard:cover(g),peoplefirst:cover(true)}});
+  const rows=[mk('a',true),mk('b',false),mk('c',false)];
+  const fresh={byKey:{ideology:new Map(),word:new Map(),showsup:new Map(),aboveboard:new Map([['a','2026-12-10'],['b','2026-12-04'],['c','2026-12-04']]),peoplefirst:new Map()},seen:null};
+  const html=coverageHTML(rows,{key:'aboveboard'},{fresh});
+  assert.match(html,/<span class="cv-newchip">1 new<\/span>/);
+  assert.doesNotMatch(html,/3 new/);
 });
