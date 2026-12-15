@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "trump",
  "name": "Donald J. Trump",
- "built": "2026-12-14",
+ "built": "2026-12-15",
  "claims": [
   {
    "claim": "The U.S. Bureau of Economic Analysis' late October estimate of 3.4% GDP growth in the third quarter of 2026 was “fake” and a “massive, and purposeful, error.”",

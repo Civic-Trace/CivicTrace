@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "schiff",
  "name": "Adam B. Schiff",
- "built": "2026-12-14",
+ "built": "2026-12-15",
  "claims": [
   {
    "claim": "“As a Californian, we have given more to the recovery of other states than any other state in the union.”",
@@ -37,14 +37,6 @@
    "url": "https://www.factcheck.org/2019/10/schiff-wrong-on-whistleblower-contact/"
   },
   {
-   "claim": "“We have not spoken directly with the whistleblower, we would like to.”",
-   "claimant": "Adam Schiff",
-   "date": "2019-09-17",
-   "publisher": "The Washington Post",
-   "rating": "Four Pinocchios",
-   "url": "https://www.washingtonpost.com/politics/2019/10/04/schiffs-false-claim-his-committee-had-not-spoken-whistleblower/"
-  },
-  {
    "claim": "Special counsel Mueller \"outlined\" how Russia \"made multiple approaches to the Trump campaign, and far from shunning that foreign involvement in our election, the Trump campaign welcomed it.\"",
    "claimant": "Adam Schiff",
    "date": "2019-07-25",
@@ -75,6 +67,14 @@
    "publisher": "PolitiFact",
    "rating": "Correct about grand juries",
    "url": "https://politifact.com/article/2017/aug/10/does-muellers-grand-jury-mean-indictment-imminent/"
+  },
+  {
+   "claim": "\"I don't think the president can pardon himself even from prosecution. I know there's a debate about that.\"",
+   "claimant": "Adam Schiff",
+   "date": "2017-07-21",
+   "publisher": "PolitiFact",
+   "rating": "Open legal question",
+   "url": "https://politifact.com/article/2017/jul/21/4-questions-about-presidential-pardon-power/"
   },
   {
    "claim": "Says former Secretary of State Colin Powell “did not respond … to the IG” when asked “to provide whatever emails he retained or to work with the private provider of those emails to provide them.”",
