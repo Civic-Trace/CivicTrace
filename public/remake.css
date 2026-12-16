@@ -2707,3 +2707,10 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 .td-wait { margin: 12px 0 0; }
 .td-card .note { margin-top: 10px; }
 .td-card .org{cursor:default}
+
+/* Overview > Summary: the donors card beside the issues and ratings cards; one column on a phone. */
+.overview-summary { margin-top: 34px; }
+.sum-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; align-items: start; margin-top: 14px; }
+.sum-grid > .st2-card, .sum-col > .st2-card { margin: 0; }
+.sum-col { display: grid; gap: 16px; min-width: 0; }
+.overview-summary #mi-host { margin-top: 16px; }
