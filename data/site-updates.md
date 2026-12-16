@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 16: The Cloudflare copy of the site gets a workers.dev address, to be locked with Cloudflare Access.** Needed to look at the deployed site before any domain is added. <!-- not news -->
 - **Dec. 16: The site can now be deployed to Cloudflare from saved answers.** `npm run deploy:saved` tests, saves every /api answer as a file and uploads the site with a small read-only Worker; no database needed, and nothing is public until a domain is added. <!-- not news -->
 - **Dec. 16: Money and state-record jobs try again when the connection drops.** The FEC campaign-totals job now waits up to 60 seconds per answer (was 20) and the LegiScan download retries up to four times when the connection resets. <!-- not news -->
 - **Dec. 16: A way to save the site's data answers as files, for hosting without a database.** `npm run api:export` (with `npm start` running) saves every profile, the cards, ticker, super PACs, bills and consistency answers to `.local/api-saved/` and prints their sizes. It changes nothing on the site; it is the first step of hosting CivicTrace from saved files. <!-- not news -->
