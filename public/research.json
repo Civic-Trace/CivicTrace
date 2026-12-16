@@ -61999,9 +61999,8 @@
               "u": "https://washingtonsun.com/money/james-talarico-campaign-money-excessive-contributions?redirected=notus_org"
             }
           ],
-          "sev": "warn",
-          "status": "investigation",
-          "stage": "open",
+          "sev": "neutral",
+          "status": "context",
           "kind": "technical"
         }
       ],
@@ -64723,10 +64722,8 @@
             }
           ],
           "sev": "neutral",
-          "status": "investigation",
-          "stage": "closed",
-          "kind": "ethics",
-          "decided": 2018
+          "status": "context",
+          "kind": "ethics"
         },
         {
           "title": "Timing of 2026 personal financial disclosure",

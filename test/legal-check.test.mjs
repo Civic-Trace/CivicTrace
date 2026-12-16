@@ -142,7 +142,7 @@ test('legal check: the reviewed records (data/legal-reviews.json) are complete c
   // as decided: Schweikert's reprimand and fine a finding (20), an upheld mask fine a technical finding (10), an
   // unresolved referral open (15), a granted appeal closed (2.5), an old closed matter halved (1.25)
   const pts=id=>legalTrouble(r.people[id].cases,{asOfYear:2026}).index;
-  assert.deepEqual(['schweikert','massie','hunt','crenshaw','aderholt'].map(pts),[20,10,15,2.5,1.25]);
+  assert.deepEqual(['schweikert','massie','ogles','crenshaw','aderholt'].map(pts),[20,10,15,2.5,1.25]);
 });
 
 test('legal check: the right chamber, after they took office, not a namesake\'s record, not staff or a panel (Dec. 4, 2026)',()=>{

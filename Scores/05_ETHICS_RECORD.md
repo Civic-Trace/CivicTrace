@@ -64,7 +64,7 @@ A part waiting on its records (trades come from the update service) shows its no
 - **Committee sectors** (which industries each committee oversees, for Trade Conflicts) are a draft that needs review.
 - **Senate annual reports' due and filed dates** for the last 3 years, for Stock Disclosure Dodger's annual part.
 - **Legal cases:**
-  - Every case's tags (kind, year decided, open or closed) still need review.
+  - Every case's tags (kind, year decided, open or closed) were checked Dec. 16, 2026: no contradictions in 654 cases. Decided then: Talarico's FEC notice of excess contributions (no penalty) and El-Sayed's dismissed 2018 eligibility challenge are context, not scored; Barr's 1990 misdemeanor plea, Lawrence's expunged 2013 plea, Cooper's settled libel suit and the protest-arrest cases keep their tags; Bishop's, Hunt's and both of Ronny Jackson's campaign-spending matters are closed without a finding (the committee closed them Dec. 30, 2024). Open cases with no new statement for a year (Ogles, Cuellar, Mace) stay open and are rechecked monthly.
   - The placeholder weights (criminal × 1.5, technical × 0.5, half after 10 years) need confirming.
   - Who confirms legal leads before they count is still to be decided.
 - **The president:**
