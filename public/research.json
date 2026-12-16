@@ -165,6 +165,35 @@
           },
           "assessment": "consistent",
           "note": "Votes match the stated position."
+        },
+        {
+          "topic": "Women’s Health Protection Act (H.R. 3755)",
+          "said": {
+            "text": "\"I support the privacy of women's healthcare, codification of Roe v. Wade, and proceeding to consideration of this measure.\"",
+            "date": "2022-02-28",
+            "src": {
+              "t": "Congressional Record, February 28, 2022: Women'S Health Protection Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-02-28/CREC-2022-02-28-pt1-PgS832-3"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on cloture on the motion to proceed of H.R. 3755, Women’s Health Protection Act (Feb 28, 2022).",
+            "date": "2022-02-28",
+            "src": {
+              "t": "Senate roll call 117-2-65",
+              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00065.htm"
+            }
+          },
+          "assessment": "partial",
+          "note": "Only a procedural vote so far, and it matches: Yea (cloture on the motion to proceed, Feb 28, 2022).",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
         }
       ],
       "ethics": [
@@ -5034,6 +5063,148 @@
           "note": "He took substantial money routed through AIPAC's PAC in 2025, then announced a policy against single-issue PAC money in March 2026; his 2026 PAC receipts fit that change, though earmarked flows after September 2025 are not tallied here.",
           "pledge": {
             "kind": "single-issue-pac"
+          }
+        },
+        {
+          "topic": "Consolidated Appropriations Act, 2026 (H.R. 7148)",
+          "said": {
+            "text": "\"I do not support any new detention centers in NJ and I will not vote to fund DHS or ICE\"",
+            "date": "2026-01-21",
+            "src": {
+              "t": "YouTube video: I do not support any new detention centers in NJ and I will not vote to fund DHS or ICE",
+              "u": "https://www.youtube.com/watch?v=sX97Ol5Cv4w"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of the bill of H.R. 7148, Consolidated Appropriations Act, 2026 (Jan 30, 2026). Also voted Yea on motion to table (Jan 30, 2026); voted Yea on amendment (Jan 30, 2026); voted Yea on motion (Jan 30, 2026).",
+            "date": "2026-01-30",
+            "src": {
+              "t": "Senate roll call 119-2-20",
+              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00020.htm"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage of the bill, Jan 30, 2026), as the statement said they would.",
+          "promise": true,
+          "found": {
+            "by": "promise finder",
+            "source": "youtube",
+            "link": "subject",
+            "reviewed": "2026-12-16"
+          }
+        },
+        {
+          "topic": "A joint resolution to direct the removal of United States Armed Forces from hostilities in the Republic of Yemen that have not been authorized by Congress. (S.J.Res. 54)",
+          "said": {
+            "text": "\"After carefully examining the proposed changes to the legislation, I support the amended version of this bill put forward by my colleagues, Senator Cardin and Senator Portman.\"",
+            "date": "2018-11-29",
+            "src": {
+              "t": "Congressional Record, November 29, 2018: The Israel Anti-Boycott Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-11-29/CREC-2018-11-29-pt1-PgS7233-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on joint resolution of S.J.Res. 54, A joint resolution to direct the removal of United States Armed Forces from hostilities in the Republic of Yemen that have not been authorized by Congress. (Dec 13, 2018). Also voted Yea on amendment (Dec 13, 2018); voted Yea on amendment (Dec 13, 2018); voted Nay on amendment (Dec 13, 2018).",
+            "date": "2018-12-13",
+            "src": {
+              "t": "Senate roll call 115-2-266",
+              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00266.htm"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (joint resolution, Dec 13, 2018), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16"
+          }
+        },
+        {
+          "topic": "HALT Fentanyl Act (S. 331)",
+          "said": {
+            "text": "\"So, God, I am sorry that my friend who is truly a great American leader and one of the smarter people in here--I am sorry that he objected to my bill, but I will stand up in our committee meeting on Thursday and make this same plea; that we don't just pass the HALT Fentanyl Act but that we actually put things in it that aren't partisan ideas.\"",
+            "date": "2025-02-25",
+            "src": {
+              "t": "Congressional Record, February 25, 2025: Providing for Congressional Disapproval Under Chapter 8 of Title 5, United States Code, of the Rule ",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-02-25/CREC-2025-02-25-pt1-PgS1322-4"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of the bill of S. 331, HALT Fentanyl Act (Mar 14, 2025). Also voted Nay on cloture on the motion to proceed (Mar 6, 2025); voted Nay on cloture motion (Mar 13, 2025).",
+            "date": "2025-03-14",
+            "src": {
+              "t": "Senate roll call 119-1-127",
+              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00127.htm"
+            }
+          },
+          "assessment": "unclear",
+          "note": "Voted Nay (passage of the bill, Mar 14, 2025); the statement doesn't say which way they'd vote.",
+          "promise": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16"
+          }
+        },
+        {
+          "topic": "A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. (S.J.Res. 118)",
+          "said": {
+            "text": "\"This is why I urge my colleagues soon to support the motion to discharge S.J. Res. 118.\"",
+            "date": "2026-03-18",
+            "src": {
+              "t": "Congressional Record, March 18, 2026: Safeguard American Voter Eligibility Act--Continued",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-03-18/CREC-2026-03-18-pt1-PgS1162"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to discharge of S.J.Res. 118, A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress. (Mar 18, 2026).",
+            "date": "2026-03-18",
+            "src": {
+              "t": "Senate roll call 119-2-58",
+              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00058.htm"
+            }
+          },
+          "assessment": "partial",
+          "note": "Only a procedural vote so far, and it matches: Yea (motion to discharge, Mar 18, 2026).",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Centers for Medicare & Medicaid Services relating to \"Medicare and Medicaid Programs; Omnibus COVID-19 Health Care Staff Vaccination\". (S.J.Res. 32)",
+          "said": {
+            "text": "\"But with this goal in mind, I cannot support the bill as it is offered today because extending the temporary scheduling of fentanyl analogs alone is a failed experiment.\"",
+            "date": "2022-03-02",
+            "src": {
+              "t": "Congressional Record, March 2, 2022: Providing for Congressional Disapproval Under Chapter 8 of Title 5, United States Code, of the Rule ",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-03-02/CREC-2022-03-02-pt1-PgS924"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on joint resolution of S.J.Res. 32, A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Centers for Medicare & Medicaid Services relating to \"Medicare and Medicaid Programs; Omnibus COVID-19 Health Care Staff Vaccination\". (Mar 2, 2022).",
+            "date": "2022-03-02",
+            "src": {
+              "t": "Senate roll call 117-2-67",
+              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00067.htm"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (joint resolution, Mar 2, 2022), as the statement said they would.",
+          "promise": true,
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
           }
         }
       ],
@@ -11975,6 +12146,436 @@
             "source": "floor",
             "link": "named",
             "reviewed": "2026-12-05",
+            "auto": true
+          }
+        },
+        {
+          "topic": "E-BRIDGE Act (H.R. 1752)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of this bill.\"",
+            "date": "2024-03-06",
+            "src": {
+              "t": "Congressional Record, March 6, 2024: Consolidated Appropriations Act, 2024",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-03-06/CREC-2024-03-06-pt1-PgH842-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 1752, E-BRIDGE Act (Mar 11, 2024).",
+            "date": "2024-03-11",
+            "src": {
+              "t": "House roll call 79, 2024",
+              "u": "https://clerk.house.gov/Votes/202479"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Mar 11, 2024), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16"
+          }
+        },
+        {
+          "topic": "Extending Government Funding and Delivering Emergency Assistance Act (H.R. 5305)",
+          "said": {
+            "text": "\"I urge all of my colleagues to support this continuing resolution.\"",
+            "date": "2021-09-21",
+            "src": {
+              "t": "Congressional Record, September 21, 2021: Extending Government Funding and Delivering Emergency Assistance Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-09-21/CREC-2021-09-21-pt1-PgH4577"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to concur in the senate amendment of H.R. 5305, Extending Government Funding and Delivering Emergency Assistance Act (Sep 30, 2021). Also voted Nay on motion to recommit (Sep 21, 2021); voted Yea on passage (Sep 21, 2021).",
+            "date": "2021-09-30",
+            "src": {
+              "t": "House roll call 311, 2021",
+              "u": "https://clerk.house.gov/Votes/2021311"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to concur in the senate amendment, Sep 30, 2021), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16"
+          }
+        },
+        {
+          "topic": "HIRE Vets Act (H.R. 244)",
+          "said": {
+            "text": "\"I urge my colleagues to support this bill and its goal of putting young people to work across our country that will prosper our Nation and steward its resources forward.\"",
+            "date": "2017-04-28",
+            "src": {
+              "t": "Congressional Record, April 28, 2017: 21st Century Civilian Conservation Corps",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-04-28/CREC-2017-04-28-pt1-PgH2960"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to concur in senate amendments nos. 2 and 3, and in no. 1 with amendment of H.R. 244, HIRE Vets Act (May 3, 2017).",
+            "date": "2017-05-03",
+            "src": {
+              "t": "House roll call 249, 2017",
+              "u": "https://clerk.house.gov/Votes/2017249"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to concur in senate amendments nos. 2 and 3, and in no. 1 with amendment, May 3, 2017), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16"
+          }
+        },
+        {
+          "topic": "Haiti Development, Accountability, and Institutional Transparency Initiative Act (H.R. 2471)",
+          "said": {
+            "text": "\"Mr. Speaker, I urge my colleagues to support this measure unanimously.\"",
+            "date": "2022-03-09",
+            "src": {
+              "t": "Congressional Record, March 9, 2022: Haiti Development, Accountability, and Institutional Transparency Initiative Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-03-09/CREC-2022-03-09-pt1-PgH1405-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on concurring in senate amdt with amdt (remaining divisions) of H.R. 2471, Haiti Development, Accountability, and Institutional Transparency Initiative Act (Mar 9, 2022). Also voted Yea on concurring in senate amdt with amdt (divisions b,c,f,x,z, titles 2&3 of division n) (Mar 9, 2022); voted Yea on table motion to reconsider first divided question (Mar 9, 2022); voted Yea on table motion to reconsider second divided question (Mar 9, 2022).",
+            "date": "2022-03-09",
+            "src": {
+              "t": "House roll call 66, 2022",
+              "u": "https://clerk.house.gov/Votes/202266"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (concurring in senate amdt with amdt (remaining divisions), Mar 9, 2022), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Guard and Reserve GI Bill Parity Act (H.R. 1836)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of H.R. 1836, the Guard and Reserve GI Bill Parity Act.\"",
+            "date": "2022-01-12",
+            "src": {
+              "t": "Congressional Record, January 12, 2022: Guard and Reserve Gi Bill Parity Act of 2021",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-01-12/CREC-2022-01-12-pt1-PgH50"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 1836, Guard and Reserve GI Bill Parity Act (Jan 12, 2022). Also voted Nay on agreeing to the amendment (Jan 12, 2022); voted Nay on motion to recommit (Jan 12, 2022).",
+            "date": "2022-01-12",
+            "src": {
+              "t": "House roll call 6, 2022",
+              "u": "https://clerk.house.gov/Votes/20226"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jan 12, 2022), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "National Apprenticeship Act (H.R. 447)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in strong support for H.R. 447, the National Apprenticeship Act of 2021.\"",
+            "date": "2021-02-05",
+            "src": {
+              "t": "Congressional Record, February 5, 2021: National Apprenticeship Act of 2021",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-02-05/CREC-2021-02-05-pt1-PgH393-4"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 447, National Apprenticeship Act (Feb 5, 2021). Also voted Yea on agreeing to the amendment (Feb 5, 2021); voted Nay on agreeing to the amendment (Feb 5, 2021); voted Nay on agreeing to the amendment (Feb 5, 2021).",
+            "date": "2021-02-05",
+            "src": {
+              "t": "House roll call 31, 2021",
+              "u": "https://clerk.house.gov/Votes/202131"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Feb 5, 2021), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Raise the Wage Act (H.R. 582)",
+          "said": {
+            "text": "\"That is why I rise today in support of the Raise the Wage Act, a bill that will gradually raise the minimum wage to $15 by 2025, lift 27 million American workers out of poverty, give roughly 40 million Americans a raise--nearly a third of our workforce--and stimulate local economies as Americans have more money to spend.\"",
+            "date": "2019-07-17",
+            "src": {
+              "t": "Congressional Record, July 17, 2019: Providing for Consideration of H.R. 582, Raise the Wage Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-07-17/CREC-2019-07-17-pt1-PgH5926-5"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 582, Raise the Wage Act (Jul 18, 2019).",
+            "date": "2019-07-18",
+            "src": {
+              "t": "House roll call 496, 2019",
+              "u": "https://clerk.house.gov/Votes/2019496"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jul 18, 2019), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "(H.R. 5895)",
+          "said": {
+            "text": "\"Mr. Speaker, I urge my colleagues to vote in favor of this package.\"",
+            "date": "2018-09-13",
+            "src": {
+              "t": "Congressional Record, September 13, 2018: Conference Report on H.R. 5895, Energy and Water, Legislative Branch, and Military Construction and ",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-09-13/CREC-2018-09-13-pt1-PgH8239"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on agreeing to the conference report of H.R. 5895 (Sep 13, 2018).",
+            "date": "2018-09-13",
+            "src": {
+              "t": "House roll call 399, 2018",
+              "u": "https://clerk.house.gov/Votes/2018399"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (agreeing to the conference report, Sep 13, 2018), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Save Local Business Act (H.R. 3441)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in opposition to this bill, which basically says companies should be protected, not workers.\"",
+            "date": "2017-11-07",
+            "src": {
+              "t": "Congressional Record, November 7, 2017: Save Local Business Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-11-07/CREC-2017-11-07-pt1-PgH8566"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 3441, Save Local Business Act (Nov 7, 2017). Also voted Yea on motion to recommit with instructions (Nov 7, 2017).",
+            "date": "2017-11-07",
+            "src": {
+              "t": "House roll call 614, 2017",
+              "u": "https://clerk.house.gov/Votes/2017614"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Nov 7, 2017), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "TARGET Act (H.R. 1625)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of this bipartisan agreement before us and want to thank, again, Chairman Frelinghuysen and Ranking Member Lowey and our able committee staff on both sides for their tireless effort to slog this across the finish line after five false starts.\"",
+            "date": "2018-03-22",
+            "src": {
+              "t": "Congressional Record, March 22, 2018: Targeted Rewards for the Global Eradication of Human Trafficking",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-03-22/CREC-2018-03-22-pt1-PgH1769-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to concur in the senate amendment with an amendment of H.R. 1625, TARGET Act (Mar 22, 2018).",
+            "date": "2018-03-22",
+            "src": {
+              "t": "House roll call 127, 2018",
+              "u": "https://clerk.house.gov/Votes/2018127"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to concur in the senate amendment with an amendment, Mar 22, 2018), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Full-Year Continuing Appropriations and Extensions Act, 2025 (H.R. 1968)",
+          "said": {
+            "text": "\"That is what is going wrong, and I rise in strong opposition to this bill.\"",
+            "date": "2025-03-11",
+            "src": {
+              "t": "Congressional Record, March 11, 2025: Full-Year Continuing Appropriations and Extensions Act, 2025",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-03-11/CREC-2025-03-11-pt1-PgH1102"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 1968, Full-Year Continuing Appropriations and Extensions Act, 2025 (Mar 11, 2025).",
+            "date": "2025-03-11",
+            "src": {
+              "t": "House roll call 70, 2025",
+              "u": "https://clerk.house.gov/Votes/202570"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Mar 11, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "(H.R. 4394)",
+          "said": {
+            "text": "\"Mr. Chair, I urge my colleagues to oppose this bill.\"",
+            "date": "2023-10-25",
+            "src": {
+              "t": "Congressional Record, October 25, 2023: Energy and Water Development and Related Agencies Appropriations Act, 2024",
+              "u": "https://www.govinfo.gov/app/details/CREC-2023-10-25/CREC-2023-10-25-pt1-PgH5066"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 4394 (Oct 26, 2023). Also voted Nay on agreeing to the amendment (Oct 26, 2023); voted Nay on agreeing to the amendment (Oct 26, 2023); voted Yea on motion to recommit (Oct 26, 2023).",
+            "date": "2023-10-26",
+            "src": {
+              "t": "House roll call 558, 2023",
+              "u": "https://clerk.house.gov/Votes/2023558"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Oct 26, 2023), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Restoring Hope for Mental Health and Well-Being Act of 2022 (H.R. 7666)",
+          "said": {
+            "text": "\"Now, thanks to this legislation, we will ensure more people have access to quality, affordable behavioral healthcare.\"",
+            "date": "2022-06-22",
+            "src": {
+              "t": "Congressional Record, June 22, 2022: Passage of the Restoring Hope for Mental Health and Well-Being Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-06-22/CREC-2022-06-22-pt1-PgH5810-3"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 7666, Restoring Hope for Mental Health and Well-Being Act of 2022 (Jun 22, 2022). Also voted Yea on agreeing to the amendment (Jun 22, 2022); voted Yea on agreeing to the amendment (Jun 22, 2022); voted Nay on agreeing to the amendment (Jun 22, 2022).",
+            "date": "2022-06-22",
+            "src": {
+              "t": "House roll call 286, 2022",
+              "u": "https://clerk.house.gov/Votes/2022286"
+            }
+          },
+          "assessment": "unclear",
+          "note": "Voted Yea (passage, Jun 22, 2022); the statement doesn't say which way they'd vote.",
+          "promise": true,
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Transatlantic Telecommunications Security Act (H.R. 3344)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today to urge passage of the bipartisan Transatlantic Telecommunications Security Act that Congressman Kinzinger and I have introduced.\"",
+            "date": "2022-04-26",
+            "src": {
+              "t": "Congressional Record, April 26, 2022: Transatlantic Telecommunications Security Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-04-26/CREC-2022-04-26-pt1-PgH4461-6"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 3344, Transatlantic Telecommunications Security Act (Apr 27, 2022).",
+            "date": "2022-04-27",
+            "src": {
+              "t": "House roll call 133, 2022",
+              "u": "https://clerk.house.gov/Votes/2022133"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Apr 27, 2022), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Department of Homeland Security Blue Campaign Authorization Act of 2017 (H.R. 1370)",
+          "said": {
+            "text": "\"Mr. Speaker, I thank Ranking Member Lowey for yielding, and I rise in opposition to this continuing resolution that some might consider ridiculous.\"",
+            "date": "2017-12-21",
+            "src": {
+              "t": "Congressional Record, December 21, 2017: Department of Homeland Security Blue Campaign Authorization Act of 2017",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-12-21/CREC-2017-12-21-pt1-PgH10394"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on motion to concur in the senate amendment with an amendment of H.R. 1370, Department of Homeland Security Blue Campaign Authorization Act of 2017 (Dec 21, 2017).",
+            "date": "2017-12-21",
+            "src": {
+              "t": "House roll call 708, 2017",
+              "u": "https://clerk.house.gov/Votes/2017708"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (motion to concur in the senate amendment with an amendment, Dec 21, 2017), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
             "auto": true
           }
         }
@@ -18939,6 +19540,33 @@
           },
           "assessment": "consistent",
           "note": "Her public advocacy for right-to-repair is matched by legislation she sponsored and co-led in the 119th Congress."
+        },
+        {
+          "topic": "Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025 (H.R. 8070)",
+          "said": {
+            "text": "\"Madam Speaker, I am proud to co-lead this bill with Representative Stauber, and I urge my colleagues to support it.\"",
+            "date": "2024-06-11",
+            "src": {
+              "t": "Congressional Record, June 11, 2024: Small Business Procurement and Utilization Reform Act of 2024",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-06-11/CREC-2024-06-11-pt1-PgH3689-5"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 8070, Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025 (Jun 14, 2024). Also voted Nay on agreeing to the amendment (Jun 14, 2024); voted Yea on agreeing to the amendment (Jun 14, 2024); voted Yea on motion to recommit (Jun 14, 2024).",
+            "date": "2024-06-14",
+            "src": {
+              "t": "House roll call 279, 2024",
+              "u": "https://clerk.house.gov/Votes/2024279"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jun 14, 2024), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16"
+          }
         }
       ],
       "ethics": [
@@ -23914,6 +24542,152 @@
           },
           "assessment": "unclear",
           "note": "He voted to expand mandatory detention of immigrants charged with certain crimes while sponsoring bills to limit how immigration enforcement is carried out, so his record combines support for some enforcement measures with limits on others."
+        },
+        {
+          "topic": "Promoting Cross-Border Energy Infrastructure Act (H.R. 2883)",
+          "said": {
+            "text": "\"Mr. Chairman, I rise in support of H.R. 2883, the Promoting Cross-Border Energy Infrastructure Act.\"",
+            "date": "2017-07-19",
+            "src": {
+              "t": "Congressional Record, July 19, 2017: Promoting Cross-Border Energy Infrastructure Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-07-19/CREC-2017-07-19-pt1-PgH6010"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 2883, Promoting Cross-Border Energy Infrastructure Act (Jul 19, 2017). Also voted Nay on agreeing to the amendment (Jul 19, 2017); voted Nay on agreeing to the amendment (Jul 19, 2017); voted Yea on motion to recommit with instructions (Jul 19, 2017).",
+            "date": "2017-07-19",
+            "src": {
+              "t": "House roll call 398, 2017",
+              "u": "https://clerk.house.gov/Votes/2017398"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jul 19, 2017), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Financial CHOICE Act of 2017 (H.R. 10)",
+          "said": {
+            "text": "\"Mr. Chairman, today I rise in opposition to H.R. 10.\"",
+            "date": "2017-06-08",
+            "src": {
+              "t": "Congressional Record, June 8, 2017: Financial Choice Act of 2017",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-06-08/CREC-2017-06-08-pt1-PgH4716-3"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 10, Financial CHOICE Act of 2017 (Jun 8, 2017). Also voted Nay on agreeing to the amendment (Jun 8, 2017); voted Yea on agreeing to the amendment (Jun 8, 2017); voted Nay on agreeing to the amendment (Jun 8, 2017).",
+            "date": "2017-06-08",
+            "src": {
+              "t": "House roll call 299, 2017",
+              "u": "https://clerk.house.gov/Votes/2017299"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Jun 8, 2017), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Anti-Border Corruption Reauthorization Act (H.R. 2213)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of H.R. 2213, the Anti-Border Corruption Reauthorization Act of 2017.\"",
+            "date": "2017-06-07",
+            "src": {
+              "t": "Congressional Record, June 7, 2017: Anti-Border Corruption Reauthorization Act of 2017",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-06-07/CREC-2017-06-07-pt1-PgH4676"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 2213, Anti-Border Corruption Reauthorization Act (Jun 7, 2017). Also voted Nay on agreeing to the amendment (Jun 7, 2017).",
+            "date": "2017-06-07",
+            "src": {
+              "t": "House roll call 294, 2017",
+              "u": "https://clerk.house.gov/Votes/2017294"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jun 7, 2017), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "SEC Regulatory Accountability Act (H.R. 78)",
+          "said": {
+            "text": "\"I oppose this bill.\"",
+            "date": "2017-01-12",
+            "src": {
+              "t": "Congressional Record, January 12, 2017: Sec Regulatory Accountability Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-01-12/CREC-2017-01-12-pt1-PgH428"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 78, SEC Regulatory Accountability Act (Jan 12, 2017). Also voted Yea on agreeing to the amendment (Jan 12, 2017); voted Yea on agreeing to the amendment (Jan 12, 2017); voted Yea on motion to recommit with instructions (Jan 12, 2017).",
+            "date": "2017-01-12",
+            "src": {
+              "t": "House roll call 51, 2017",
+              "u": "https://clerk.house.gov/Votes/201751"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Jan 12, 2017), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Veteran Service Recognition Act (H.R. 7946)",
+          "said": {
+            "text": "\"I urge my colleagues on both sides of the aisle to vote in favor of the underlying bill, the Veteran Service Recognition Act, to ensure these servicemembers can come home, and that we will never, ever deport a single veteran again.\"",
+            "date": "2022-12-06",
+            "src": {
+              "t": "Congressional Record, December 6, 2022: Veteran Service Recognition Act of 2022",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-12-06/CREC-2022-12-06-pt1-PgH8763-3"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 7946, Veteran Service Recognition Act (Dec 6, 2022). Also voted Yea on agreeing to the amendment (Dec 6, 2022).",
+            "date": "2022-12-06",
+            "src": {
+              "t": "House roll call 503, 2022",
+              "u": "https://clerk.house.gov/Votes/2022503"
+            }
+          },
+          "assessment": "unclear",
+          "note": "Voted Yea (passage, Dec 6, 2022); the statement doesn't say which way they'd vote.",
+          "promise": true,
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
         }
       ],
       "ethics": [
@@ -31330,6 +32104,786 @@
             "source": "floor",
             "link": "named",
             "reviewed": "2026-12-05",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Infrastructure Investment and Jobs Act (H.R. 3684)",
+          "said": {
+            "text": "\"But now we are going to build on that progress through the INVEST in America Act.\"",
+            "date": "2021-06-30",
+            "src": {
+              "t": "Congressional Record, June 30, 2021: Amendments 87 and 89 to the Invest in America Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-06-30/CREC-2021-06-30-pt1-PgH3315-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to concur in the senate amendment of H.R. 3684, Infrastructure Investment and Jobs Act (Nov 5, 2021). Also voted Nay on motion to recommit (Jul 1, 2021); voted Yea on passage (Jul 1, 2021); voted Yea on table motion to reconsider (Nov 5, 2021).",
+            "date": "2021-11-05",
+            "src": {
+              "t": "House roll call 369, 2021",
+              "u": "https://clerk.house.gov/Votes/2021369"
+            }
+          },
+          "assessment": "unclear",
+          "note": "Voted Yea (motion to concur in the senate amendment, Nov 5, 2021); the statement doesn't say which way they'd vote.",
+          "promise": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16"
+          }
+        },
+        {
+          "topic": "(S.Con.Res. 3)",
+          "said": {
+            "text": "\"When it comes to the final bill itself, if you believe in checks and balances as a foundation of our constitutionally-based government, I urge my colleagues to oppose the bill.\"",
+            "date": "2017-01-11",
+            "src": {
+              "t": "Congressional Record, January 11, 2017: Regulatory Accountability Act of 2017",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-01-11/CREC-2017-01-11-pt1-PgH323-2"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on agreeing to the resolution of S.Con.Res. 3 (Jan 13, 2017). Also voted Yea on agreeing to the amendment (Jan 13, 2017).",
+            "date": "2017-01-13",
+            "src": {
+              "t": "House roll call 58, 2017",
+              "u": "https://clerk.house.gov/Votes/201758"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (agreeing to the resolution, Jan 13, 2017), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16"
+          }
+        },
+        {
+          "topic": "Liberty in Laundry Act (H.R. 7673)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in opposition to H.R. 7673.\"",
+            "date": "2024-12-10",
+            "src": {
+              "t": "Congressional Record, December 10, 2024: Liberty in Laundry Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-12-10/CREC-2024-12-10-pt1-PgH6558-2"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 7673, Liberty in Laundry Act (Dec 10, 2024).",
+            "date": "2024-12-10",
+            "src": {
+              "t": "House roll call 497, 2024",
+              "u": "https://clerk.house.gov/Votes/2024497"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Dec 10, 2024), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Stop Unaffordable Dishwasher Standards Act (H.R. 7700)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in opposition to H.R. 7700.\"",
+            "date": "2024-07-09",
+            "src": {
+              "t": "Congressional Record, July 9, 2024: Stop Unaffordable Dishwasher Standards Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-07-09/CREC-2024-07-09-pt1-PgH4497"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 7700, Stop Unaffordable Dishwasher Standards Act (Jul 9, 2024). Also voted Yea on motion to recommit (Jul 9, 2024).",
+            "date": "2024-07-09",
+            "src": {
+              "t": "House roll call 343, 2024",
+              "u": "https://clerk.house.gov/Votes/2024343"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Jul 9, 2024), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Refrigerator Freedom Act (H.R. 7637)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in opposition to H.R. 7637.\"",
+            "date": "2024-07-09",
+            "src": {
+              "t": "Congressional Record, July 9, 2024: Refrigerator Freedom Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-07-09/CREC-2024-07-09-pt1-PgH4503"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 7637, Refrigerator Freedom Act (Jul 9, 2024). Also voted Yea on motion to recommit (Jul 9, 2024).",
+            "date": "2024-07-09",
+            "src": {
+              "t": "House roll call 341, 2024",
+              "u": "https://clerk.house.gov/Votes/2024341"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Jul 9, 2024), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "No Hidden FEES Act (H.R. 6543)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in strong support of the No Hidden FEES Act, H.R. 6543, and I thank my partner, the gentlewoman of California (Mrs. Kim), for leading the effort here.\"",
+            "date": "2024-06-11",
+            "src": {
+              "t": "Congressional Record, June 11, 2024: No Hidden Fees on Extra Expenses for Stays Act of 2023",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-06-11/CREC-2024-06-11-pt1-PgH3704"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of H.R. 6543, No Hidden FEES Act (Jun 11, 2024).",
+            "date": "2024-06-11",
+            "src": {
+              "t": "House roll call 248, 2024",
+              "u": "https://clerk.house.gov/Votes/2024248"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Jun 11, 2024), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Emergency Medical Services for Children Reauthorization Act (H.R. 6960)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of H.R. 6960, the Emergency Medical Services for Children Reauthorization Act.\"",
+            "date": "2024-05-14",
+            "src": {
+              "t": "Congressional Record, May 14, 2024: Emergency Medical Services for Children Reauthorization Act of 2024",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-05-14/CREC-2024-05-14-pt1-PgH3029"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of H.R. 6960, Emergency Medical Services for Children Reauthorization Act (May 15, 2024).",
+            "date": "2024-05-15",
+            "src": {
+              "t": "House roll call 208, 2024",
+              "u": "https://clerk.house.gov/Votes/2024208"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, May 15, 2024), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Hands Off Our Home Appliances Act (H.R. 6192)",
+          "said": {
+            "text": "\"Mr. Chair, I rise in opposition to H.R. 6192, a Republican bill that will burden American families with higher costs.\"",
+            "date": "2024-05-07",
+            "src": {
+              "t": "Congressional Record, May 7, 2024: Hands Off Our Home Appliances Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-05-07/CREC-2024-05-07-pt1-PgH2896"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 6192, Hands Off Our Home Appliances Act (May 7, 2024). Also voted Nay on agreeing to the amendment (May 7, 2024); voted Yea on motion to recommit (May 7, 2024).",
+            "date": "2024-05-07",
+            "src": {
+              "t": "House roll call 184, 2024",
+              "u": "https://clerk.house.gov/Votes/2024184"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, May 7, 2024), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Alaska’s Right to Produce Act (H.R. 6285)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in opposition to H.R. 6285.\"",
+            "date": "2024-05-01",
+            "src": {
+              "t": "Congressional Record, May 1, 2024: Alaska'S Right to Produce Act of 2023",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-05-01/CREC-2024-05-01-pt1-PgH2804"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 6285, Alaska’s Right to Produce Act (May 1, 2024). Also voted Yea on motion to recommit (May 1, 2024).",
+            "date": "2024-05-01",
+            "src": {
+              "t": "House roll call 174, 2024",
+              "u": "https://clerk.house.gov/Votes/2024174"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, May 1, 2024), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Preventing Maternal Deaths Reauthorization Act (H.R. 3838)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in strong support of the Preventing Maternal Deaths Reauthorization Act.\"",
+            "date": "2024-03-05",
+            "src": {
+              "t": "Congressional Record, March 5, 2024: Preventing Maternal Deaths Reauthorization Act of 2023",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-03-05/CREC-2024-03-05-pt1-PgH793"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 3838, Preventing Maternal Deaths Reauthorization Act (Mar 5, 2024).",
+            "date": "2024-03-05",
+            "src": {
+              "t": "House roll call 61, 2024",
+              "u": "https://clerk.house.gov/Votes/202461"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Mar 5, 2024), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "(H.R. 4394)",
+          "said": {
+            "text": "\"Mr. Chair, I rise in opposition to H.R. 4394.\"",
+            "date": "2023-10-26",
+            "src": {
+              "t": "Congressional Record, October 26, 2023: Energy and Water Development and Related Agencies Appropriations Act, 2024",
+              "u": "https://www.govinfo.gov/app/details/CREC-2023-10-26/CREC-2023-10-26-pt1-PgH5110-5"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 4394 (Oct 26, 2023). Also voted Nay on agreeing to the amendment (Oct 26, 2023); voted Nay on agreeing to the amendment (Oct 26, 2023); voted Yea on motion to recommit (Oct 26, 2023).",
+            "date": "2023-10-26",
+            "src": {
+              "t": "House roll call 558, 2023",
+              "u": "https://clerk.house.gov/Votes/2023558"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Oct 26, 2023), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Control of Air Pollution From New Motor Vehicles: Heavy-Duty Engine and Vehicle Standards\". (S.J.Res. 11)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in opposition to the Republican's bill, S.J. Res. 11.\"",
+            "date": "2023-05-23",
+            "src": {
+              "t": "Congressional Record, May 23, 2023: Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency",
+              "u": "https://www.govinfo.gov/app/details/CREC-2023-05-23/CREC-2023-05-23-pt1-PgH2523"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of S.J.Res. 11, A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Control of Air Pollution From New Motor Vehicles: Heavy-Duty Engine and Vehicle Standards\". (May 23, 2023).",
+            "date": "2023-05-23",
+            "src": {
+              "t": "House roll call 232, 2023",
+              "u": "https://clerk.house.gov/Votes/2023232"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, May 23, 2023), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Freedom for Health Care Workers Act (H.R. 497)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in strong opposition to H.R. 497, which would actually endanger the lives of frontline healthcare workers, patients, and their families.\"",
+            "date": "2023-01-31",
+            "src": {
+              "t": "Congressional Record, January 31, 2023: Freedom for Health Care Workers Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2023-01-31/CREC-2023-01-31-pt1-PgH539"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 497, Freedom for Health Care Workers Act (Jan 31, 2023). Also voted Yea on motion to recommit (Jan 31, 2023).",
+            "date": "2023-01-31",
+            "src": {
+              "t": "House roll call 98, 2023",
+              "u": "https://clerk.house.gov/Votes/202398"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Jan 31, 2023), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Puerto Rico Status Act (H.R. 8393)",
+          "said": {
+            "text": "\"That is why I rise in support of the Puerto Rico Status Act.\"",
+            "date": "2022-12-15",
+            "src": {
+              "t": "Congressional Record, December 15, 2022: Puerto Rico Status Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-12-15/CREC-2022-12-15-pt1-PgH9867"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 8393, Puerto Rico Status Act (Dec 15, 2022). Also voted Nay on motion to recommit (Dec 15, 2022).",
+            "date": "2022-12-15",
+            "src": {
+              "t": "House roll call 529, 2022",
+              "u": "https://clerk.house.gov/Votes/2022529"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Dec 15, 2022), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Big Cat Public Safety Act (H.R. 263)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in strong support of H.R. 263, the Big Cat Public Safety Act, as a proud cosponsor of this legislation for many years.\"",
+            "date": "2022-07-28",
+            "src": {
+              "t": "Congressional Record, July 28, 2022: Big Cat Public Safety Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-07-28/CREC-2022-07-28-pt1-PgH7388"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 263, Big Cat Public Safety Act (Jul 29, 2022).",
+            "date": "2022-07-29",
+            "src": {
+              "t": "House roll call 415, 2022",
+              "u": "https://clerk.house.gov/Votes/2022415"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jul 29, 2022), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Women’s Health Protection Act (H.R. 3755)",
+          "said": {
+            "text": "\"Madam Speaker, I rise in strong support of H.R. 3755, the Women's Health Protection Act.\"",
+            "date": "2021-09-24",
+            "src": {
+              "t": "Congressional Record, September 24, 2021: Women'S Health Protection Act of 2021",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-09-24/CREC-2021-09-24-pt1-PgH5139-4"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 3755, Women’s Health Protection Act (Sep 24, 2021). Also voted Nay on motion to recommit (Sep 24, 2021).",
+            "date": "2021-09-24",
+            "src": {
+              "t": "House roll call 295, 2021",
+              "u": "https://clerk.house.gov/Votes/2021295"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Sep 24, 2021), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "PFAS Action Act (H.R. 2467)",
+          "said": {
+            "text": "\"Madam Speaker, I rise today in strong support of H.R. 2467, the PFAS Action Act.\"",
+            "date": "2021-07-21",
+            "src": {
+              "t": "Congressional Record, July 21, 2021: Pfas Action Act of 2021",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-07-21/CREC-2021-07-21-pt1-PgH3770"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 2467, PFAS Action Act (Jul 21, 2021). Also voted Yea on agreeing to the amendment (Jul 21, 2021); voted Nay on motion to recommit (Jul 21, 2021).",
+            "date": "2021-07-21",
+            "src": {
+              "t": "House roll call 217, 2021",
+              "u": "https://clerk.house.gov/Votes/2021217"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jul 21, 2021), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Consumer Protection and Recovery Act (H.R. 2668)",
+          "said": {
+            "text": "\"Mr. Speaker, our neighbors back home are tired of the scam artists ripping them off, so I rise in strong support of H.R. 2668, the Consumer Protection and Recovery Act.\"",
+            "date": "2021-07-20",
+            "src": {
+              "t": "Congressional Record, July 20, 2021: Consumer Protection and Recovery Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-07-20/CREC-2021-07-20-pt1-PgH3730-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 2668, Consumer Protection and Recovery Act (Jul 20, 2021). Also voted Nay on motion to recommit (Jul 20, 2021).",
+            "date": "2021-07-20",
+            "src": {
+              "t": "House roll call 214, 2021",
+              "u": "https://clerk.house.gov/Votes/2021214"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jul 20, 2021), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Improving Medicaid Programs and Opportunities for Eligible Beneficiaries Act (H.R. 7217)",
+          "said": {
+            "text": "\"Passage of this bill will be a gift to so many families during this holiday season and beyond, so I urge my colleagues here in the House and then over in the Senate to pass the ACE Kids Act contained within the IMPROVE Act.\"",
+            "date": "2018-12-11",
+            "src": {
+              "t": "Congressional Record, December 11, 2018: Improving Medicaid Programs and Opportunities for Eligible Beneficiaries Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-12-11/CREC-2018-12-11-pt1-PgH10043"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of H.R. 7217, Improving Medicaid Programs and Opportunities for Eligible Beneficiaries Act (Dec 11, 2018).",
+            "date": "2018-12-11",
+            "src": {
+              "t": "House roll call 428, 2018",
+              "u": "https://clerk.house.gov/Votes/2018428"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Dec 11, 2018), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "To amend title V of the Social Security Act to extend the Maternal, Infant, and Early Childhood Home Visiting Program, and to amend the Social Security Act to make certain revisions to provisions limiting payment of benefits to fugitive felons under titles II, VIII, and XVI of the Social Security Act. (H.R. 2824)",
+          "said": {
+            "text": "\"Madam Chair, I rise in opposition to H.R. 2824 because this Republican bill throws up unnecessary bureaucratic hoops and roadblocks to the progress we have made under the Maternal, Infant, and Early Childhood Home Visiting initiative.\"",
+            "date": "2017-09-26",
+            "src": {
+              "t": "Congressional Record, September 26, 2017: Increasing Opportunity and Success for Children and Parents Through Evidence-Based Home Visiting Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-09-26/CREC-2017-09-26-pt1-PgH7506-2"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 2824, To amend title V of the Social Security Act to extend the Maternal, Infant, and Early Childhood Home Visiting Program, and to amend the Social Security Act to make certain revisions to provisions limiting payment of benefits to fugitive felons under titles II, VIII, and XVI of the Social Security Act. (Sep 26, 2017). Also voted Yea on agreeing to the amendment (Sep 26, 2017); voted Yea on motion to recommit with instructions (Sep 26, 2017).",
+            "date": "2017-09-26",
+            "src": {
+              "t": "House roll call 537, 2017",
+              "u": "https://clerk.house.gov/Votes/2017537"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Sep 26, 2017), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Promoting Interagency Coordination for Review of Natural Gas Pipelines Act (H.R. 2910)",
+          "said": {
+            "text": "\"Mr. Chair, I rise in opposition to H.R. 2910.\"",
+            "date": "2017-07-19",
+            "src": {
+              "t": "Congressional Record, July 19, 2017: Promoting Interagency Coordination for Review of Natural Gas Pipelines Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-07-19/CREC-2017-07-19-pt1-PgH6001-3"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 2910, Promoting Interagency Coordination for Review of Natural Gas Pipelines Act (Jul 19, 2017). Also voted Yea on agreeing to the amendment (Jul 19, 2017); voted Yea on agreeing to the amendment (Jul 19, 2017); voted Yea on motion to recommit with instructions (Jul 19, 2017).",
+            "date": "2017-07-19",
+            "src": {
+              "t": "House roll call 402, 2017",
+              "u": "https://clerk.house.gov/Votes/2017402"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Jul 19, 2017), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Promoting Cross-Border Energy Infrastructure Act (H.R. 2883)",
+          "said": {
+            "text": "\"I rise in opposition to H.R. 2883, the Promoting Cross-Border Energy Infrastructure Act.\"",
+            "date": "2017-07-19",
+            "src": {
+              "t": "Congressional Record, July 19, 2017: Promoting Cross-Border Energy Infrastructure Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-07-19/CREC-2017-07-19-pt1-PgH6010"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 2883, Promoting Cross-Border Energy Infrastructure Act (Jul 19, 2017). Also voted Yea on agreeing to the amendment (Jul 19, 2017); voted Yea on agreeing to the amendment (Jul 19, 2017); voted Yea on motion to recommit with instructions (Jul 19, 2017).",
+            "date": "2017-07-19",
+            "src": {
+              "t": "House roll call 398, 2017",
+              "u": "https://clerk.house.gov/Votes/2017398"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Jul 19, 2017), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2017 (H.R. 7)",
+          "said": {
+            "text": "\"Madam Speaker, I rise in strong opposition to H.R. 7 and urge the Republican-led Congress to hear the voices of the millions who marched on Saturday who proclaimed that women's rights must be respected, including a woman's right to choose her own health care.\"",
+            "date": "2017-01-24",
+            "src": {
+              "t": "Congressional Record, January 24, 2017: No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2017",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-01-24/CREC-2017-01-24-pt1-PgH633-3"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 7, No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2017 (Jan 24, 2017). Also voted Yea on motion to recommit with instructions (Jan 24, 2017).",
+            "date": "2017-01-24",
+            "src": {
+              "t": "House roll call 65, 2017",
+              "u": "https://clerk.house.gov/Votes/201765"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Jan 24, 2017), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Midnight Rules Relief Act of 2017 (H.R. 21)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in strong opposition to the Republicans' Midnight Rules Relief Act.\"",
+            "date": "2017-01-04",
+            "src": {
+              "t": "Congressional Record, January 4, 2017: Midnight Rules Relief Act of 2017",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-01-04/CREC-2017-01-04-pt1-PgH74"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 21, Midnight Rules Relief Act of 2017 (Jan 4, 2017). Also voted Yea on motion to recommit with instructions (Jan 4, 2017).",
+            "date": "2017-01-04",
+            "src": {
+              "t": "House roll call 8, 2017",
+              "u": "https://clerk.house.gov/Votes/20178"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Jan 4, 2017), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Recognizing and supporting the efforts of the United Bid Committee to bring the 2026 Fédération Internationale de Football Association (FIFA) World Cup competition to Canada, Mexico, and the United States. (H.Con.Res. 111)",
+          "said": {
+            "text": "\"Again, I thank my colleague, Mr. LaHood, Chairman Royce, Ranking Member Engel; and I urge the House to kick this resolution towards passage so that we can meet our goals.\"",
+            "date": "2018-04-24",
+            "src": {
+              "t": "Congressional Record, April 24, 2018: Supporting Efforts to Bring the 2026 Fifa World Cup Competition to Canada, Mexico, and the United St",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-04-24/CREC-2018-04-24-pt1-PgH3474"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and agree, as amended of H.Con.Res. 111, Recognizing and supporting the efforts of the United Bid Committee to bring the 2026 Fédération Internationale de Football Association (FIFA) World Cup competition to Canada, Mexico, and the United States. (Apr 24, 2018).",
+            "date": "2018-04-24",
+            "src": {
+              "t": "House roll call 148, 2018",
+              "u": "https://clerk.house.gov/Votes/2018148"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and agree, as amended, Apr 24, 2018), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Lower Energy Costs Act (H.R. 1)",
+          "said": {
+            "text": "\"Madam Chair, I rise in strong opposition to the polluters over people act, and I rushed here to the floor with some good news: This bill is not going anywhere.\"",
+            "date": "2023-03-29",
+            "src": {
+              "t": "Congressional Record, March 29, 2023: Lower Energy Costs Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2023-03-29/CREC-2023-03-29-pt1-PgH1542"
+            }
+          },
+          "did": {
+            "text": "Voted Not Voting on passage of H.R. 1, Lower Energy Costs Act (Mar 30, 2023). Also voted Not Voting on agreeing to the amendment (Mar 30, 2023); voted Not Voting on agreeing to the amendment (Mar 30, 2023); voted Not Voting on motion to recommit (Mar 30, 2023).",
+            "date": "2023-03-30",
+            "src": {
+              "t": "House roll call 182, 2023",
+              "u": "https://clerk.house.gov/Votes/2023182"
+            }
+          },
+          "assessment": "unclear",
+          "note": "They didn't vote: Not Voting (passage, Mar 30, 2023).",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Supporting the officers and personnel who carry out the important mission of the United States Immigration and Customs Enforcement. (H.Res. 990)",
+          "said": {
+            "text": "\"As to the resolution's language that states ``supports the efforts of all Federal agencies, State law enforcement, and military personnel who bring law and order . . .'', I strongly support that and the important agency missions including of money laundering, narcotics investigations, cyber crimes, terrorism prevention, and customs enforcement.\"",
+            "date": "2018-07-18",
+            "src": {
+              "t": "Congressional Record, July 18, 2018: Supporting United States Immigration and Customs Enforcement",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-07-18/CREC-2018-07-18-pt1-PgH6486-2"
+            }
+          },
+          "did": {
+            "text": "Voted Not Voting on motion to suspend the rules and agree, as amended of H.Res. 990, Supporting the officers and personnel who carry out the important mission of the United States Immigration and Customs Enforcement. (Jul 18, 2018).",
+            "date": "2018-07-18",
+            "src": {
+              "t": "House roll call 337, 2018",
+              "u": "https://clerk.house.gov/Votes/2018337"
+            }
+          },
+          "assessment": "unclear",
+          "note": "They didn't vote: Not Voting (motion to suspend the rules and agree, as amended, Jul 18, 2018).",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
             "auto": true
           }
         }
@@ -72455,6 +74009,292 @@
             "reviewed": "2026-12-05",
             "auto": true
           }
+        },
+        {
+          "topic": "Fiscal Responsibility Act of 2023 (H.R. 3746)",
+          "said": {
+            "text": "\"Mr. Speaker, I urge swift passage of this bipartisan bill so we can send it to the President's desk for his signature.\"",
+            "date": "2023-05-22",
+            "src": {
+              "t": "Congressional Record, May 22, 2023: Veterans' Compensation Cost-of-Living Adjustment Act of 2023",
+              "u": "https://www.govinfo.gov/app/details/CREC-2023-05-22/CREC-2023-05-22-pt1-PgH2479"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 3746, Fiscal Responsibility Act of 2023 (May 31, 2023).",
+            "date": "2023-05-31",
+            "src": {
+              "t": "House roll call 243, 2023",
+              "u": "https://clerk.house.gov/Votes/2023243"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, May 31, 2023), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16"
+          }
+        },
+        {
+          "topic": "Inflation Reduction Act of 2022 (H.R. 5376)",
+          "said": {
+            "text": "\"I support this bill and urge my colleagues to do the same.\"",
+            "date": "2021-11-03",
+            "src": {
+              "t": "Congressional Record, November 3, 2021: Hazard Eligibility and Local Projects Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-11-03/CREC-2021-11-03-pt1-PgH6136"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 5376, Inflation Reduction Act of 2022 (Nov 19, 2021). Also voted Nay on motion to recommit (Nov 19, 2021); voted Yea on table motion to reconsider (Nov 19, 2021).",
+            "date": "2021-11-19",
+            "src": {
+              "t": "House roll call 385, 2021",
+              "u": "https://clerk.house.gov/Votes/2021385"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Nov 19, 2021), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16"
+          }
+        },
+        {
+          "topic": "Respect for Marriage Act (H.R. 8404)",
+          "said": {
+            "text": "\"Madam Speaker, I rise today in support of the Respect for Marriage Act.\"",
+            "date": "2022-12-08",
+            "src": {
+              "t": "Congressional Record, December 8, 2022: Respect for Marriage Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-12-08/CREC-2022-12-08-pt1-PgH8827-3"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to concur in the senate amendment of H.R. 8404, Respect for Marriage Act (Dec 8, 2022). Also voted Yea on table motion to reconsider (Dec 8, 2022).",
+            "date": "2022-12-08",
+            "src": {
+              "t": "House roll call 513, 2022",
+              "u": "https://clerk.house.gov/Votes/2022513"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to concur in the senate amendment, Dec 8, 2022), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "E-BRIDGE Act (H.R. 3193)",
+          "said": {
+            "text": "\"Madam Speaker, I rise today in support of H.R. 3193, the Eliminating Barriers to Rural Internet Development Grant Eligibility, or E-BRIDGE, Act.\"",
+            "date": "2021-11-03",
+            "src": {
+              "t": "Congressional Record, November 3, 2021: Eliminating Barriers to Rural Internet Development Grant Eligibility Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-11-03/CREC-2021-11-03-pt1-PgH6141"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 3193, E-BRIDGE Act (Nov 4, 2021).",
+            "date": "2021-11-04",
+            "src": {
+              "t": "House roll call 361, 2021",
+              "u": "https://clerk.house.gov/Votes/2021361"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Nov 4, 2021), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Preliminary Damage Assessment Improvement Act (H.R. 3709)",
+          "said": {
+            "text": "\"Madam Speaker, I rise in support of H.R. 3709, introduced and championed by Representatives Katko and Delgado, two colleagues of ours on the Transportation and Infrastructure Committee.\"",
+            "date": "2021-11-03",
+            "src": {
+              "t": "Congressional Record, November 3, 2021: Preliminary Damage Assessment Improvement Act of 2021",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-11-03/CREC-2021-11-03-pt1-PgH6143"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of H.R. 3709, Preliminary Damage Assessment Improvement Act (Nov 4, 2021).",
+            "date": "2021-11-04",
+            "src": {
+              "t": "House roll call 362, 2021",
+              "u": "https://clerk.house.gov/Votes/2021362"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Nov 4, 2021), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "PFAS Action Act (H.R. 2467)",
+          "said": {
+            "text": "\"I rise in support of the PFAS Action Act, a landmark bill that will protect millions of Americans from these toxic forever chemicals.\"",
+            "date": "2021-07-21",
+            "src": {
+              "t": "Congressional Record, July 21, 2021: Pfas Action Act of 2021",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-07-21/CREC-2021-07-21-pt1-PgH3770"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 2467, PFAS Action Act (Jul 21, 2021). Also voted Yea on agreeing to the amendment (Jul 21, 2021); voted Nay on motion to recommit (Jul 21, 2021).",
+            "date": "2021-07-21",
+            "src": {
+              "t": "House roll call 217, 2021",
+              "u": "https://clerk.house.gov/Votes/2021217"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jul 21, 2021), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "VA Transparency & Trust Act (H.R. 2911)",
+          "said": {
+            "text": "\"Mr. Speaker, I urge swift passage of this legislation.\"",
+            "date": "2021-05-17",
+            "src": {
+              "t": "Congressional Record, May 17, 2021: Va Transparency & Trust Act of 2021",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-05-17/CREC-2021-05-17-pt1-PgH2363"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of H.R. 2911, VA Transparency & Trust Act (May 17, 2021).",
+            "date": "2021-05-17",
+            "src": {
+              "t": "House roll call 144, 2021",
+              "u": "https://clerk.house.gov/Votes/2021144"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, May 17, 2021), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "National Apprenticeship Act (H.R. 447)",
+          "said": {
+            "text": "\"Madam Speaker, I rise in support of the National Apprenticeship Act and I urge swift passage of this legislation, which will help open the doors of economic opportunity to more Americans.\"",
+            "date": "2021-02-05",
+            "src": {
+              "t": "Congressional Record, February 5, 2021: National Apprenticeship Act of 2021",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-02-05/CREC-2021-02-05-pt1-PgH393-4"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 447, National Apprenticeship Act (Feb 5, 2021). Also voted Yea on agreeing to the amendment (Feb 5, 2021); voted Nay on agreeing to the amendment (Feb 5, 2021); voted Nay on agreeing to the amendment (Feb 5, 2021).",
+            "date": "2021-02-05",
+            "src": {
+              "t": "House roll call 31, 2021",
+              "u": "https://clerk.house.gov/Votes/202131"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Feb 5, 2021), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "To redesignate the Federal building located at 167 North Main Street in Memphis, Tennessee as the \"Odell Horton Federal Building\". (H.R. 390)",
+          "said": {
+            "text": "\"I support this legislation and urge my colleagues to do the same.\"",
+            "date": "2021-11-03",
+            "src": {
+              "t": "Congressional Record, November 3, 2021: Odell Horton Federal Building",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-11-03/CREC-2021-11-03-pt1-PgH6145"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of H.R. 390, To redesignate the Federal building located at 167 North Main Street in Memphis, Tennessee as the \"Odell Horton Federal Building\". (Nov 4, 2021).",
+            "date": "2021-11-04",
+            "src": {
+              "t": "House roll call 364, 2021",
+              "u": "https://clerk.house.gov/Votes/2021364"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Nov 4, 2021), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "To designate the facility of the United States Postal Service located at 119 Main Street in Plains, Georgia, as the \"Jimmy and Rosalynn Carter Post Office\". (H.R. 9600)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of this legislation to designate the United States Postal Service facility located at 609 Portsmouth Avenue in Greenland, New Hampshire, as the Chief Michael Maloney Post Office Building.\"",
+            "date": "2024-12-04",
+            "src": {
+              "t": "Congressional Record, December 4, 2024: Chief Michael Maloney Post Office Building",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-12-04/CREC-2024-12-04-pt1-PgH6329"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of H.R. 9600, To designate the facility of the United States Postal Service located at 119 Main Street in Plains, Georgia, as the \"Jimmy and Rosalynn Carter Post Office\". (Dec 5, 2024).",
+            "date": "2024-12-05",
+            "src": {
+              "t": "House roll call 486, 2024",
+              "u": "https://clerk.house.gov/Votes/2024486"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Dec 5, 2024), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
         }
       ],
       "ethicsSearched": "Searched for House Ethics Committee and Office of Congressional Ethics matters, STOCK Act or financial-disclosure issues, FEC or campaign-finance complaints, and criminal or civil cases involving Chris Pappas, and checked his Wikipedia profile. No documented ethics findings, complaints or cases turned up. A separate search for bar discipline or Executive Council-era matters was not run. Rechecked Nov. 14, 2026 against the House Ethics Committee's press releases and the Office of Congressional Conduct's investigations.",
@@ -81171,6 +83011,932 @@
             "reviewed": "2026-12-05",
             "auto": true
           }
+        },
+        {
+          "topic": "One Big Beautiful Bill Act (H.R. 1)",
+          "said": {
+            "text": "\"Rep. Barr Slams CBO on Big Beautiful Bill Scoring\"",
+            "date": "2025-05-21",
+            "src": {
+              "t": "YouTube video: Rep. Barr Slams CBO on Big Beautiful Bill Scoring",
+              "u": "https://www.youtube.com/watch?v=VoCyx865Jnw"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to concur in the senate amendment of H.R. 1, One Big Beautiful Bill Act (Jul 3, 2025). Also voted Yea on passage (May 22, 2025).",
+            "date": "2025-07-03",
+            "src": {
+              "t": "House roll call 190, 2025",
+              "u": "https://clerk.house.gov/Votes/2025190"
+            }
+          },
+          "assessment": "unclear",
+          "note": "Voted Yea (motion to concur in the senate amendment, Jul 3, 2025); the statement doesn't say which way they'd vote.",
+          "found": {
+            "by": "promise finder",
+            "source": "youtube",
+            "link": "named",
+            "reviewed": "2026-12-16"
+          }
+        },
+        {
+          "topic": "GENIUS Act (Guiding and Establishing National Innovation for U.S. Stablecoins Act) (S. 1582)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in strong support of the passage of the GENIUS Act, and I thank Chairman Hill for his extraordinary leadership, not just in this Congress, but for a long time advocating for this moment.\"",
+            "date": "2025-07-17",
+            "src": {
+              "t": "Congressional Record, July 17, 2025: Guiding and Establishing National Innovation for U.S. Stablecoins Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-07-17/CREC-2025-07-17-pt1-PgH3405"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of S. 1582, GENIUS Act (Guiding and Establishing National Innovation for U.S. Stablecoins Act) (Jul 17, 2025).",
+            "date": "2025-07-17",
+            "src": {
+              "t": "House roll call 200, 2025",
+              "u": "https://clerk.house.gov/Votes/2025200"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jul 17, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "One Big Beautiful Bill Act (H.R. 1)",
+          "said": {
+            "text": "\"Rep. Barr Champions Big Beautiful Bill on House Floor, Slams Democrats for Opposing\"",
+            "date": "2025-07-02",
+            "src": {
+              "t": "YouTube video: Rep. Barr Champions Big Beautiful Bill on House Floor, Slams Democrats for Opposing",
+              "u": "https://www.youtube.com/watch?v=Cc3SE75diRs"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to concur in the senate amendment of H.R. 1, One Big Beautiful Bill Act (Jul 3, 2025).",
+            "date": "2025-07-03",
+            "src": {
+              "t": "House roll call 190, 2025",
+              "u": "https://clerk.house.gov/Votes/2025190"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to concur in the senate amendment, Jul 3, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "youtube",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Fix Our Forests Act (H.R. 8790)",
+          "said": {
+            "text": "\"Mr. Chair, I urge my colleagues to support this legislation.\"",
+            "date": "2024-09-24",
+            "src": {
+              "t": "Congressional Record, September 24, 2024: Fix Our Forests Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-09-24/CREC-2024-09-24-pt1-PgH5673"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 8790, Fix Our Forests Act (Sep 24, 2024).",
+            "date": "2024-09-24",
+            "src": {
+              "t": "House roll call 448, 2024",
+              "u": "https://clerk.house.gov/Votes/2024448"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Sep 24, 2024), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Countering the PRC Malign Influence Fund Authorization Act (H.R. 1157)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in strong support of my legislation, H.R. 1157, Countering the PRC Malign Influence Fund Authorization Act.\"",
+            "date": "2024-09-09",
+            "src": {
+              "t": "Congressional Record, September 9, 2024: Countering the Prc Malign Influence Fund Authorization Act of 2023",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-09-09/CREC-2024-09-09-pt1-PgH5066"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of H.R. 1157, Countering the PRC Malign Influence Fund Authorization Act (Sep 9, 2024).",
+            "date": "2024-09-09",
+            "src": {
+              "t": "House roll call 401, 2024",
+              "u": "https://clerk.house.gov/Votes/2024401"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Sep 9, 2024), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Hong Kong Economic and Trade Office (HKETO) Certification Act (H.R. 1103)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in strong support of H.R. 1103, the Hong Kong Economic and Trade Office Certification Act introduced by the gentleman from New Jersey (Mr. Smith).\"",
+            "date": "2024-09-09",
+            "src": {
+              "t": "Congressional Record, September 9, 2024: Hong Kong Economic and Trade Office (Hketo) Certification Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-09-09/CREC-2024-09-09-pt1-PgH5068"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 1103, Hong Kong Economic and Trade Office (HKETO) Certification Act (Sep 10, 2024).",
+            "date": "2024-09-10",
+            "src": {
+              "t": "House roll call 405, 2024",
+              "u": "https://clerk.house.gov/Votes/2024405"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Sep 10, 2024), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Strategic Production Response Act (H.R. 21)",
+          "said": {
+            "text": "\"Mr. Chairman, I support the underlying legislation to increase domestic energy production to replenish the Strategic Petroleum Reserve that has been recklessly and dangerously drawn down by the Biden administration in a cynically political move to try to lower energy prices before an election.\"",
+            "date": "2023-01-26",
+            "src": {
+              "t": "Congressional Record, January 26, 2023: Strategic Production Response Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2023-01-26/CREC-2023-01-26-pt1-PgH351-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 21, Strategic Production Response Act (Jan 27, 2023). Also voted Nay on agreeing to the amendment (Jan 27, 2023); voted Nay on agreeing to the amendment (Jan 27, 2023); voted Nay on agreeing to the amendment (Jan 27, 2023).",
+            "date": "2023-01-27",
+            "src": {
+              "t": "House roll call 93, 2023",
+              "u": "https://clerk.house.gov/Votes/202393"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jan 27, 2023), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "ESG Disclosure Simplification Act (H.R. 1187)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in opposition to H.R. 1187, with all due respect to my good friends from California and Illinois.\"",
+            "date": "2021-06-16",
+            "src": {
+              "t": "Congressional Record, June 16, 2021: Esg Disclosure Simplification Act of 2021",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-06-16/CREC-2021-06-16-pt1-PgH2830-4"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 1187, ESG Disclosure Simplification Act (Jun 16, 2021). Also voted Yea on agreeing to the amendment (Jun 16, 2021); voted Yea on agreeing to the amendment (Jun 16, 2021); voted Yea on motion to recommit (Jun 16, 2021).",
+            "date": "2021-06-16",
+            "src": {
+              "t": "House roll call 169, 2021",
+              "u": "https://clerk.house.gov/Votes/2021169"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Jun 16, 2021), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "SAFE Banking Act (H.R. 1996)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of the SAFE Banking Act.\"",
+            "date": "2021-04-19",
+            "src": {
+              "t": "Congressional Record, April 19, 2021: Secure and Fair Enforcement Banking Act of 2021",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-04-19/CREC-2021-04-19-pt1-PgH1915"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 1996, SAFE Banking Act (Apr 19, 2021).",
+            "date": "2021-04-19",
+            "src": {
+              "t": "House roll call 120, 2021",
+              "u": "https://clerk.house.gov/Votes/2021120"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Apr 19, 2021), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "To award three congressional gold medals to the United States Capitol Police and those who protected the U.S. Capitol on January 6, 2021. (H.R. 1085)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of H.R. 1085, a bill to award Congressional Gold Medals to the United States Capitol Police and those who protected the Capitol on January 6, 2021.\"",
+            "date": "2021-03-16",
+            "src": {
+              "t": "Congressional Record, March 16, 2021: Awarding Three Congressional Medals to United States Capitol Police and Those Who Protected the U.S.",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-03-16/CREC-2021-03-16-pt1-PgH1371-5"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 1085, To award three congressional gold medals to the United States Capitol Police and those who protected the U.S. Capitol on January 6, 2021. (Mar 17, 2021).",
+            "date": "2021-03-17",
+            "src": {
+              "t": "House roll call 87, 2021",
+              "u": "https://clerk.house.gov/Votes/202187"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Mar 17, 2021), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Forever GI Bill Housing Payment Fulfillment Act (S. 3777)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of my legislation, the Forever GI Bill Housing Payment Fulfillment Act, which will hold the Department of Veterans Affairs accountable for properly and retroactively paying student veterans the educational housing benefits they have earned.\"",
+            "date": "2018-12-19",
+            "src": {
+              "t": "Congressional Record, December 19, 2018: Forever Gi Bill Housing Payment Fulfillment Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-12-19/CREC-2018-12-19-pt1-PgH10323-3"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of S. 3777, Forever GI Bill Housing Payment Fulfillment Act (Dec 20, 2018).",
+            "date": "2018-12-20",
+            "src": {
+              "t": "House roll call 466, 2018",
+              "u": "https://clerk.house.gov/Votes/2018466"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Dec 20, 2018), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Expressing the sense of Congress that a carbon tax would be detrimental to the United States economy. (H.Con.Res. 119)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of H. Con. Res. 119, expressing the sense of Congress that a carbon tax would be detrimental to American families and businesses and is not in the best interest of the United States.\"",
+            "date": "2018-07-18",
+            "src": {
+              "t": "Congressional Record, July 18, 2018: Providing for Consideration of H. Con. Res. 119, Expressing the Sense of Congress That a Carbon Tax ",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-07-18/CREC-2018-07-18-pt1-PgH6478"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on agreeing to the resolution of H.Con.Res. 119, Expressing the sense of Congress that a carbon tax would be detrimental to the United States economy. (Jul 19, 2018).",
+            "date": "2018-07-19",
+            "src": {
+              "t": "House roll call 363, 2018",
+              "u": "https://clerk.house.gov/Votes/2018363"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (agreeing to the resolution, Jul 19, 2018), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "JOBS and Investor Confidence Act of 2018 (S. 488)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of the JOBS and Investor Confidence Act of 2018, and I thank the chairman for his leadership.\"",
+            "date": "2018-07-17",
+            "src": {
+              "t": "Congressional Record, July 17, 2018: Jobs and Investor Confidence Act of 2018",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-07-17/CREC-2018-07-17-pt1-PgH6295"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of S. 488, JOBS and Investor Confidence Act of 2018 (Jul 17, 2018).",
+            "date": "2018-07-17",
+            "src": {
+              "t": "House roll call 333, 2018",
+              "u": "https://clerk.house.gov/Votes/2018333"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Jul 17, 2018), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Foreign Investment Risk Review Modernization Act (H.R. 5841)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of the Foreign Investment Risk Review Modernization Act.\"",
+            "date": "2018-06-26",
+            "src": {
+              "t": "Congressional Record, June 26, 2018: Foreign Investment Risk Review Modernization Act of 2018",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-06-26/CREC-2018-06-26-pt1-PgH5674-4"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 5841, Foreign Investment Risk Review Modernization Act (Jun 26, 2018).",
+            "date": "2018-06-26",
+            "src": {
+              "t": "House roll call 295, 2018",
+              "u": "https://clerk.house.gov/Votes/2018295"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Jun 26, 2018), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "THRIVE Act (H.R. 5735)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of House Resolution 934, the combined rule for my legislation, H.R. 5735, the Transitional Housing for Recovery in Viable Environments, or THRIVE, Act.\"",
+            "date": "2018-06-13",
+            "src": {
+              "t": "Congressional Record, June 13, 2018: Providing for Consideration of H.R. 2851, Stop the Importation and Trafficking of Synthetic Analogue",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-06-13/CREC-2018-06-13-pt1-PgH5107"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 5735, THRIVE Act (Jun 14, 2018).",
+            "date": "2018-06-14",
+            "src": {
+              "t": "House roll call 266, 2018",
+              "u": "https://clerk.house.gov/Votes/2018266"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jun 14, 2018), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Camp Nelson Heritage National Monument Act (H.R. 5655)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of H.R. 5655, the Camp Nelson Heritage National Monument Act, which would establish the Camp Nelson Heritage National Monument in Jessamine County, Kentucky, as a unit of the National Park Service system.\"",
+            "date": "2018-06-05",
+            "src": {
+              "t": "Congressional Record, June 5, 2018: Camp Nelson Heritage National Monument Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-06-05/CREC-2018-06-05-pt1-PgH4753"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of H.R. 5655, Camp Nelson Heritage National Monument Act (Jun 5, 2018).",
+            "date": "2018-06-05",
+            "src": {
+              "t": "House roll call 233, 2018",
+              "u": "https://clerk.house.gov/Votes/2018233"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Jun 5, 2018), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Economic Growth, Regulatory Relief, and Consumer Protection Act (S. 2155)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of this bipartisan legislation incorporating 29 bills originated and passed in this House to ease the regulatory burden on community financial institutions and their customers.\"",
+            "date": "2018-05-22",
+            "src": {
+              "t": "Congressional Record, May 22, 2018: Economic Growth, Regulatory Relief, and Consumer Protection Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-05-22/CREC-2018-05-22-pt1-PgH4320"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of S. 2155, Economic Growth, Regulatory Relief, and Consumer Protection Act (May 22, 2018).",
+            "date": "2018-05-22",
+            "src": {
+              "t": "House roll call 216, 2018",
+              "u": "https://clerk.house.gov/Votes/2018216"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, May 22, 2018), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "TAILOR Act of 2017 (H.R. 1116)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of H.R. 1116, the Taking Account of Institutions with Low Operation Risk Act of 2017, which directs the Federal financial regulatory agencies to tailor their rulemakings in consideration of the risk profiles and business models of the financial institutions that are subject to such rules.\"",
+            "date": "2018-03-14",
+            "src": {
+              "t": "Congressional Record, March 14, 2018: Taking Account of Institutions with Low Operation Risk Act of 2017",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-03-14/CREC-2018-03-14-pt1-PgH1576"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 1116, TAILOR Act of 2017 (Mar 14, 2018). Also voted Nay on motion to recommit with instructions (Mar 14, 2018).",
+            "date": "2018-03-14",
+            "src": {
+              "t": "House roll call 108, 2018",
+              "u": "https://clerk.house.gov/Votes/2018108"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Mar 14, 2018), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "To designate the health care system of the Department of Veterans Affairs in Lexington, Kentucky, as the \"Lexington VA Health Care System\" and to make certain other designations. (H.R. 4533)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of H.R. 4533, to designate the healthcare system of the Department of Veterans Affairs in Lexington, Kentucky, my hometown, as the Lexington VA Health Care System and to individually designate medical facilitates located at 1101 Veterans Drive in Lexington, Kentucky, as the Troy Bowling Campus, a campus where my own grandfather, a World War II veteran, spent his final days; and to designate the Department of Veterans Affairs Healthcare Center located at 2250 Leestown Road in Lexington, Kentucky, as the Franklin R. Sousley Campus.\"",
+            "date": "2018-02-13",
+            "src": {
+              "t": "Congressional Record, February 13, 2018: Lexington Va Health Care System",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-02-13/CREC-2018-02-13-pt1-PgH1081-4"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 4533, To designate the health care system of the Department of Veterans Affairs in Lexington, Kentucky, as the \"Lexington VA Health Care System\" and to make certain other designations. (Feb 13, 2018).",
+            "date": "2018-02-13",
+            "src": {
+              "t": "House roll call 70, 2018",
+              "u": "https://clerk.house.gov/Votes/201870"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Feb 13, 2018), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "World Bank Accountability Act of 2017 (H.R. 3326)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of this combined rule that will enable the people's House to consider both the World Bank Accountability Act and the Home Mortgage Disclosure Adjustment Act.\"",
+            "date": "2018-01-17",
+            "src": {
+              "t": "Congressional Record, January 17, 2018: Providing for Consideration of H.R. 3326, World Bank Accountability Act of 2017, and Providing for C",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-01-17/CREC-2018-01-17-pt1-PgH423-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 3326, World Bank Accountability Act of 2017 (Jan 17, 2018). Also voted Yea on agreeing to the amendment (Jan 17, 2018).",
+            "date": "2018-01-17",
+            "src": {
+              "t": "House roll call 24, 2018",
+              "u": "https://clerk.house.gov/Votes/201824"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jan 17, 2018), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Systemic Risk Designation Improvement Act of 2017 (H.R. 3312)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of a bipartisan bill, the Systemic Risk Designation Improvement Act of 2017, introduced by my good friend and colleague, Congressman Blaine Luetkemeyer from Missouri.\"",
+            "date": "2017-12-19",
+            "src": {
+              "t": "Congressional Record, December 19, 2017: Systemic Risk Designation Improvement Act of 2017",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-12-19/CREC-2017-12-19-pt1-PgH10220"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 3312, Systemic Risk Designation Improvement Act of 2017 (Dec 19, 2017).",
+            "date": "2017-12-19",
+            "src": {
+              "t": "House roll call 694, 2017",
+              "u": "https://clerk.house.gov/Votes/2017694"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Dec 19, 2017), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Strengthening Oversight of Iran’s Access to Finance Act (H.R. 4324)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of the Strengthening Oversight of Iran's Access to Finance Act introduced by my good friend, the gentleman from Texas (Mr. Williams).\"",
+            "date": "2017-12-13",
+            "src": {
+              "t": "Congressional Record, December 13, 2017: Strengthening Oversight of Iran'S Access to Finance Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-12-13/CREC-2017-12-13-pt1-PgH9880"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 4324, Strengthening Oversight of Iran’s Access to Finance Act (Dec 14, 2017). Also voted Nay on motion to recommit with instructions (Dec 14, 2017).",
+            "date": "2017-12-14",
+            "src": {
+              "t": "House roll call 684, 2017",
+              "u": "https://clerk.house.gov/Votes/2017684"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Dec 14, 2017), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Community Institution Mortgage Relief Act of 2017 (H.R. 3971)",
+          "said": {
+            "text": "\"Mr. Speaker, I thank Chairman Hensarling for his leadership, and especially a thank-you to the gentlewoman from New York (Ms. Tenney), my friend, for her outstanding leadership on this issue; and I rise in support of her legislation, the Community Institution Mortgage Relief Act.\"",
+            "date": "2017-12-12",
+            "src": {
+              "t": "Congressional Record, December 12, 2017: Community Institution Mortgage Relief Act of 2017",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-12-12/CREC-2017-12-12-pt1-PgH9799-4"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 3971, Community Institution Mortgage Relief Act of 2017 (Dec 12, 2017). Also voted Nay on motion to recommit with instructions (Dec 12, 2017).",
+            "date": "2017-12-12",
+            "src": {
+              "t": "House roll call 675, 2017",
+              "u": "https://clerk.house.gov/Votes/2017675"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Dec 12, 2017), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Preserving Access to Manufactured Housing Act (H.R. 1699)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in favor of this rule that would allow the House of Representatives to debate legislation I introduced, H.R. 1699, the Preserving Access to Manufactured Housing Act.\"",
+            "date": "2017-11-30",
+            "src": {
+              "t": "Congressional Record, November 30, 2017: Providing for Consideration of H.R. 4182, Ensuring a Qualified Civil Service Act of 2017, and Provid",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-11-30/CREC-2017-11-30-pt1-PgH9529-6"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 1699, Preserving Access to Manufactured Housing Act (Dec 1, 2017). Also voted Nay on motion to recommit with instructions (Dec 1, 2017).",
+            "date": "2017-12-01",
+            "src": {
+              "t": "House roll call 651, 2017",
+              "u": "https://clerk.house.gov/Votes/2017651"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Dec 1, 2017), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Protecting Access to Care Act (H.R. 1215)",
+          "said": {
+            "text": "\"We need to enact sensible medical malpractice reform, and given the clear Federal interest in reducing taxpayer costs wherever Federal policy affects the distribution of healthcare, I support H.R. 1215.\"",
+            "date": "2017-06-28",
+            "src": {
+              "t": "Congressional Record, June 28, 2017: Protecting Access to Care Act of 2017",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-06-28/CREC-2017-06-28-pt1-PgH5263"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 1215, Protecting Access to Care Act (Jun 28, 2017). Also voted Yea on agreeing to the amendment (Jun 28, 2017); voted Yea on agreeing to the amendment (Jun 28, 2017); voted Nay on motion to recommit with instructions (Jun 28, 2017).",
+            "date": "2017-06-28",
+            "src": {
+              "t": "House roll call 337, 2017",
+              "u": "https://clerk.house.gov/Votes/2017337"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jun 28, 2017), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Regulations from the Executive in Need of Scrutiny Act of 2017 (H.R. 26)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in strong support of the rule governing these pieces of legislation and, in particular, the underlying legislation, the Regulations from the Executive in Need of Scrutiny, or REINS Act, H.R. 26.\"",
+            "date": "2017-01-05",
+            "src": {
+              "t": "Congressional Record, January 5, 2017: Providing for Consideration of H.R. 26, Regulations From the Executive in Need of Scrutiny Act of 20",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-01-05/CREC-2017-01-05-pt1-PgH113-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 26, Regulations from the Executive in Need of Scrutiny Act of 2017 (Jan 5, 2017). Also voted Nay on agreeing to the amendment (Jan 5, 2017); voted Yea on agreeing to the amendment (Jan 5, 2017); voted Nay on motion to recommit with instructions (Jan 5, 2017).",
+            "date": "2017-01-05",
+            "src": {
+              "t": "House roll call 23, 2017",
+              "u": "https://clerk.house.gov/Votes/201723"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jan 5, 2017), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Securities and Exchange Commission relating to \"Staff Accounting Bulletin No. 121\". (H.J.Res. 109)",
+          "said": {
+            "text": "\"This is why I support Mr. Flood's measure, I support the bipartisan work, and I encourage my colleagues to support it as well.\"",
+            "date": "2024-05-08",
+            "src": {
+              "t": "Congressional Record, May 8, 2024: Providing for Congressional Disapproval of the Rule Submitted by the Securities and Exchange Commiss",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-05-08/CREC-2024-05-08-pt1-PgH2950"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.J.Res. 109, Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Securities and Exchange Commission relating to \"Staff Accounting Bulletin No. 121\". (May 8, 2024).",
+            "date": "2024-05-08",
+            "src": {
+              "t": "House roll call 189, 2024",
+              "u": "https://clerk.house.gov/Votes/2024189"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, May 8, 2024), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Standing with Israel as it defends itself against the barbaric war launched by Hamas and other terrorists. (H.Res. 771)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of this important resolution affirming Israel's right to self-defense against this savage war perpetrated by Hamas and other Iranian-backed terrorists.\"",
+            "date": "2023-10-25",
+            "src": {
+              "t": "Congressional Record, October 25, 2023: Standing with Israel As It Defends Itself Against the Barbaric War Launched by Hamas and Other Terro",
+              "u": "https://www.govinfo.gov/app/details/CREC-2023-10-25/CREC-2023-10-25-pt1-PgH5053-10"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and agree of H.Res. 771, Standing with Israel as it defends itself against the barbaric war launched by Hamas and other terrorists. (Oct 25, 2023).",
+            "date": "2023-10-25",
+            "src": {
+              "t": "House roll call 528, 2023",
+              "u": "https://clerk.house.gov/Votes/2023528"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and agree, Oct 25, 2023), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Suspending Energy Imports from Russia Act (H.R. 6968)",
+          "said": {
+            "text": "\"Rep. Barr Pushes For Bill to Close Russian Energy Loophole in U.S. Sanctions\"",
+            "date": "2022-04-06",
+            "src": {
+              "t": "YouTube video: Rep. Barr Pushes For Bill to Close Russian Energy Loophole in U.S. Sanctions",
+              "u": "https://www.youtube.com/watch?v=KGSzvZ8MGF4"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and concur in the senate amendment of H.R. 6968, Suspending Energy Imports from Russia Act (Apr 7, 2022).",
+            "date": "2022-04-07",
+            "src": {
+              "t": "House roll call 125, 2022",
+              "u": "https://clerk.house.gov/Votes/2022125"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and concur in the senate amendment, Apr 7, 2022), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "youtube",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Willie O’Ree Congressional Gold Medal Act (S. 452)",
+          "said": {
+            "text": "\"I urge my colleagues to support this bill.\"",
+            "date": "2022-01-19",
+            "src": {
+              "t": "Congressional Record, January 19, 2022: Ghost Army Congressional Gold Medal Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-01-19/CREC-2022-01-19-pt1-PgH232"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of S. 452, Willie O’Ree Congressional Gold Medal Act (Jan 19, 2022).",
+            "date": "2022-01-19",
+            "src": {
+              "t": "House roll call 11, 2022",
+              "u": "https://clerk.house.gov/Votes/202211"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Jan 19, 2022), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Combating International Islamophobia Act (H.R. 5665)",
+          "said": {
+            "text": "\"I rise in opposition to this legislation.\"",
+            "date": "2021-12-14",
+            "src": {
+              "t": "Congressional Record, December 14, 2021: Combating International Islamophobia Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-12-14/CREC-2021-12-14-pt1-PgH7794-2"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 5665, Combating International Islamophobia Act (Dec 14, 2021).",
+            "date": "2021-12-14",
+            "src": {
+              "t": "House roll call 448, 2021",
+              "u": "https://clerk.house.gov/Votes/2021448"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Dec 14, 2021), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Stress Test Improvement Act (H.R. 4293)",
+          "said": {
+            "text": "\"Mr. Speaker, I thank the chairman for the recognition and the author of this legislation, Mr. Zeldin, for his leadership on the Stress Test Improvement Act, which I strongly support.\"",
+            "date": "2018-04-11",
+            "src": {
+              "t": "Congressional Record, April 11, 2018: Stress Test Improvement Act of 2017",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-04-11/CREC-2018-04-11-pt1-PgH3112-3"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 4293, Stress Test Improvement Act (Apr 11, 2018). Also voted Nay on motion to recommit with instructions (Apr 11, 2018).",
+            "date": "2018-04-11",
+            "src": {
+              "t": "House roll call 137, 2018",
+              "u": "https://clerk.house.gov/Votes/2018137"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Apr 11, 2018), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
         }
       ],
       "ethicsSearched": "Searched for House Ethics Committee and Office of Congressional Ethics matters, STOCK Act late-disclosure reports and complaints, criminal and civil cases, and campaign-finance complaints involving Andy Barr. No congressional ethics findings or STOCK Act violations turned up in the sources reviewed; FEC enforcement records list one matter, MUR 8060 (a 2022 disclaimer complaint dismissed in 2024), shown above. Rechecked Nov. 14, 2026 against the House Ethics Committee's press releases and the Office of Congressional Conduct's investigations.",
@@ -86969,6 +89735,120 @@
           },
           "assessment": "consistent",
           "note": "His vote matched his stated opposition to additional Ukraine funding."
+        },
+        {
+          "topic": "One Big Beautiful Bill Act (H.R. 1)",
+          "said": {
+            "text": "\"Rep. Barry Moore supports President Trump's One, Big, Beautiful Reconciliation Bill.\"",
+            "date": "2025-06-05",
+            "src": {
+              "t": "Press release: Rep. Barry Moore supports President Trump's One, Big, Beautiful Reconciliation Bill",
+              "u": "https://barrymoore.house.gov/node/2103"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to concur in the senate amendment of H.R. 1, One Big Beautiful Bill Act (Jul 3, 2025).",
+            "date": "2025-07-03",
+            "src": {
+              "t": "House roll call 190, 2025",
+              "u": "https://clerk.house.gov/Votes/2025190"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to concur in the senate amendment, Jul 3, 2025), as the statement said they would.",
+          "found": {
+            "by": "promise finder",
+            "source": "press",
+            "link": "subject",
+            "reviewed": "2026-12-16"
+          }
+        },
+        {
+          "topic": "Colonel John M. McHugh Tuition Fairness for Survivors Act (S. 1095)",
+          "said": {
+            "text": "\"Mr. Speaker, today, I rise in support of the Senate version of my bill, the Colonel John M. McHugh Tuition Fairness for Survivors Act.\"",
+            "date": "2021-11-15",
+            "src": {
+              "t": "Congressional Record, November 15, 2021: Colonel John M. Mchugh Tuition Fairness for Survivors Act of 2021",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-11-15/CREC-2021-11-15-pt1-PgH6255"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of S. 1095, Colonel John M. McHugh Tuition Fairness for Survivors Act (Nov 15, 2021).",
+            "date": "2021-11-15",
+            "src": {
+              "t": "House roll call 373, 2021",
+              "u": "https://clerk.house.gov/Votes/2021373"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Nov 15, 2021), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Secure the Border Act (H.R. 2)",
+          "said": {
+            "text": "\"I urge all my colleagues to vote in favor of this bill.\"",
+            "date": "2023-05-11",
+            "src": {
+              "t": "Congressional Record, May 11, 2023: Secure the Border Act of 2023",
+              "u": "https://www.govinfo.gov/app/details/CREC-2023-05-11/CREC-2023-05-11-pt1-PgH2258"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 2, Secure the Border Act (May 11, 2023). Also voted Nay on motion to recommit (May 11, 2023).",
+            "date": "2023-05-11",
+            "src": {
+              "t": "House roll call 209, 2023",
+              "u": "https://clerk.house.gov/Votes/2023209"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, May 11, 2023), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "POLICE Act (H.R. 2494)",
+          "said": {
+            "text": "\"Mr. Chair, I urge our colleagues to pass this bill into law and support our policemen and -women in uniform.\"",
+            "date": "2023-05-17",
+            "src": {
+              "t": "Congressional Record, May 17, 2023: Protect Our Law Enforcement with Immigration Control and Enforcement Act of 2023",
+              "u": "https://www.govinfo.gov/app/details/CREC-2023-05-17/CREC-2023-05-17-pt1-PgH2394"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 2494, POLICE Act (May 17, 2023). Also voted Yea on agreeing to the amendment (May 17, 2023); voted Nay on agreeing to the amendment (May 17, 2023).",
+            "date": "2023-05-17",
+            "src": {
+              "t": "House roll call 225, 2023",
+              "u": "https://clerk.house.gov/Votes/2023225"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, May 17, 2023), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
         }
       ],
       "ethicsSearched": "Searched news and watchdog reporting for House Ethics/Office of Congressional Conduct matters, STOCK Act disclosure complaints (a 2021 Campaign Legal Center STOCK Act complaint concerned Rep. Blake Moore of Utah, not Barry Moore), criminal and civil cases, and campaign-finance issues; FEC enforcement (MUR) records and the Alabama Ethics Commission were not checked directly. Rechecked Nov. 14, 2026 against the House Ethics Committee's press releases and the Office of Congressional Conduct's investigations.",
@@ -92641,6 +95521,209 @@
             "link": "named",
             "reviewed": "2026-12-09"
           }
+        },
+        {
+          "topic": "Prove It Act (H.R. 7198)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of H.R. 7198, the Prove It Act of 2024.\"",
+            "date": "2024-12-05",
+            "src": {
+              "t": "Congressional Record, December 5, 2024: Prove It Act of 2024",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-12-05/CREC-2024-12-05-pt1-PgH6379-4"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 7198, Prove It Act (Dec 5, 2024). Also voted Nay on agreeing to the amendment (Dec 5, 2024); voted Nay on motion to recommit (Dec 5, 2024).",
+            "date": "2024-12-05",
+            "src": {
+              "t": "House roll call 489, 2024",
+              "u": "https://clerk.house.gov/Votes/2024489"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Dec 5, 2024), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Superior National Forest Restoration Act (H.R. 3195)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of the Superior National Forest Restoration Act presented by my good friend and colleague, Mr. Stauber.\"",
+            "date": "2024-04-30",
+            "src": {
+              "t": "Congressional Record, April 30, 2024: Superior National Forest Restoration Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-04-30/CREC-2024-04-30-pt1-PgH2718"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 3195, Superior National Forest Restoration Act (Apr 30, 2024). Also voted Nay on motion to recommit (Apr 30, 2024).",
+            "date": "2024-04-30",
+            "src": {
+              "t": "House roll call 171, 2024",
+              "u": "https://clerk.house.gov/Votes/2024171"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Apr 30, 2024), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "(H.Res. 957)",
+          "said": {
+            "text": "\"Mr. Speaker, I urge my colleagues to vote in favor of H. Res. 957 and call on the Biden administration to end their dangerous open-border policies that place Americans at risk.\"",
+            "date": "2024-01-17",
+            "src": {
+              "t": "Congressional Record, January 17, 2024: Denouncing the Biden Administration'S Open-Borders Policies, Condemning the National Security and Pu",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-01-17/CREC-2024-01-17-pt1-PgH165-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on agreeing to the resolution of H.Res. 957 (Jan 17, 2024).",
+            "date": "2024-01-17",
+            "src": {
+              "t": "House roll call 13, 2024",
+              "u": "https://clerk.house.gov/Votes/202413"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (agreeing to the resolution, Jan 17, 2024), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Protecting our Communities from Failure to Secure the Border Act (H.R. 5283)",
+          "said": {
+            "text": "\"Mr. Chair, I urge my colleagues to protect our national parks by voting in favor of the bill.\"",
+            "date": "2023-11-29",
+            "src": {
+              "t": "Congressional Record, November 29, 2023: Protecting Our Communities From Failure to Secure the Border Act of 2023",
+              "u": "https://www.govinfo.gov/app/details/CREC-2023-11-29/CREC-2023-11-29-pt1-PgH5957"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 5283, Protecting our Communities from Failure to Secure the Border Act (Nov 30, 2023). Also voted Nay on agreeing to the amendment (Nov 30, 2023).",
+            "date": "2023-11-30",
+            "src": {
+              "t": "House roll call 689, 2023",
+              "u": "https://clerk.house.gov/Votes/2023689"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Nov 30, 2023), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Victims’ VOICES Act (S. 3706)",
+          "said": {
+            "text": "\"It is for that reason that I have supported and am sponsoring S. 3706, and I urge my colleagues to do the same.\"",
+            "date": "2024-07-22",
+            "src": {
+              "t": "Congressional Record, July 22, 2024: Victims' Voices Outside and Inside the Courtroom Effectiveness Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-07-22/CREC-2024-07-22-pt1-PgH4654"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of S. 3706, Victims’ VOICES Act (Jul 23, 2024).",
+            "date": "2024-07-23",
+            "src": {
+              "t": "House roll call 361, 2024",
+              "u": "https://clerk.house.gov/Votes/2024361"
+            }
+          },
+          "assessment": "unclear",
+          "note": "Voted Yea (motion to suspend the rules and pass, Jul 23, 2024); the statement doesn't say which way they'd vote.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Highway Administration relating to \"Waiver of Buy America Requirements for Electric Vehicle Chargers\". (S.J.Res. 38)",
+          "said": {
+            "text": "\"I urge my colleagues to support this resolution.\"",
+            "date": "2024-01-11",
+            "src": {
+              "t": "Congressional Record, January 11, 2024: Providing for Congressional Disapproval Under the Rule Submitted by the Federal Highway Administrati",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-01-11/CREC-2024-01-11-pt1-PgH77"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of S.J.Res. 38, A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Highway Administration relating to \"Waiver of Buy America Requirements for Electric Vehicle Chargers\". (Jan 11, 2024).",
+            "date": "2024-01-11",
+            "src": {
+              "t": "House roll call 8, 2024",
+              "u": "https://clerk.house.gov/Votes/20248"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jan 11, 2024), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Separation of Powers Restoration Act (H.R. 288)",
+          "said": {
+            "text": "\"Madam Speaker, the Separation of Powers Restoration Act, or SOPRA, is great legislation that I fully support.\"",
+            "date": "2023-06-15",
+            "src": {
+              "t": "Congressional Record, June 15, 2023: Separation of Powers Restoration Act of 2023",
+              "u": "https://www.govinfo.gov/app/details/CREC-2023-06-15/CREC-2023-06-15-pt1-PgH2938-6"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 288, Separation of Powers Restoration Act (Jun 15, 2023). Also voted Nay on motion to recommit (Jun 15, 2023).",
+            "date": "2023-06-15",
+            "src": {
+              "t": "House roll call 271, 2023",
+              "u": "https://clerk.house.gov/Votes/2023271"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jun 15, 2023), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
         }
       ],
       "ethicsSearched": "Searched for House Ethics Committee/Office of Congressional Conduct matters, STOCK Act or financial-disclosure issues, FEC enforcement or complaints, criminal or civil cases and bar discipline; found only the 2022 Wyoming State Bar complaint above (dismissed without investigation) and no other documented matters. Rechecked Nov. 14, 2026 against the House Ethics Committee's press releases and the Office of Congressional Conduct's investigations.",
@@ -95410,6 +98493,180 @@
             "source": "floor",
             "link": "named",
             "reviewed": "2026-11-28",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Supporting America’s Children and Families Act (H.R. 9076)",
+          "said": {
+            "text": "\"Mr. Speaker, I urge all of my colleagues to support this piece of legislation to help the children that are growing up to be this country's next generation because it truly is about the children.\"",
+            "date": "2024-09-17",
+            "src": {
+              "t": "Congressional Record, September 17, 2024: Supporting America'S Children and Families Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-09-17/CREC-2024-09-17-pt1-PgH5259"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 9076, Supporting America’s Children and Families Act (Sep 18, 2024).",
+            "date": "2024-09-18",
+            "src": {
+              "t": "House roll call 423, 2024",
+              "u": "https://clerk.house.gov/Votes/2024423"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Sep 18, 2024), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Tax Relief for American Families and Workers Act (H.R. 7024)",
+          "said": {
+            "text": "\"I urge all of my colleagues to support this bill, which extends President Trump's progrowth policy agenda and increases U.S. competitiveness and resilience against China's economic influence.\"",
+            "date": "2024-01-31",
+            "src": {
+              "t": "Congressional Record, January 31, 2024: Tax Relief for American Families and Workers Act of 2024",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-01-31/CREC-2024-01-31-pt1-PgH343-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 7024, Tax Relief for American Families and Workers Act (Jan 31, 2024).",
+            "date": "2024-01-31",
+            "src": {
+              "t": "House roll call 30, 2024",
+              "u": "https://clerk.house.gov/Votes/202430"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Jan 31, 2024), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Inflation Reduction Act of 2022 (H.R. 5376)",
+          "said": {
+            "text": "\"I rise today in strong opposition to the bill before us today.\"",
+            "date": "2022-08-12",
+            "src": {
+              "t": "Congressional Record, August 12, 2022: Build Back Better Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-08-12/CREC-2022-08-12-pt1-PgH7577-2"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on motion to concur in the senate amendment of H.R. 5376, Inflation Reduction Act of 2022 (Aug 12, 2022).",
+            "date": "2022-08-12",
+            "src": {
+              "t": "House roll call 420, 2022",
+              "u": "https://clerk.house.gov/Votes/2022420"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (motion to concur in the senate amendment, Aug 12, 2022), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Advancing Telehealth Beyond COVID-19 Act (H.R. 4040)",
+          "said": {
+            "text": "\"Madam Speaker, I rise in support of H.R. 4040, which will maintain seniors' access to telehealth, or what should be more appropriately called virtual health.\"",
+            "date": "2022-07-27",
+            "src": {
+              "t": "Congressional Record, July 27, 2022: Advancing Telehealth Beyond Covid-19 Act of 2021",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-07-27/CREC-2022-07-27-pt1-PgH7189"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 4040, Advancing Telehealth Beyond COVID-19 Act (Jul 27, 2022). Also voted Yea on motion to recommit (Jul 27, 2022).",
+            "date": "2022-07-27",
+            "src": {
+              "t": "House roll call 400, 2022",
+              "u": "https://clerk.house.gov/Votes/2022400"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jul 27, 2022), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "PRO Act (H.R. 2474)",
+          "said": {
+            "text": "\"Well, I am standing here today to let Mr. Trumka know that I proudly oppose this legislation.\"",
+            "date": "2020-02-06",
+            "src": {
+              "t": "Congressional Record, February 6, 2020: Protecting the Right to Organize Act of 2019",
+              "u": "https://www.govinfo.gov/app/details/CREC-2020-02-06/CREC-2020-02-06-pt1-PgH879"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 2474, PRO Act (Feb 6, 2020).",
+            "date": "2020-02-06",
+            "src": {
+              "t": "House roll call 50, 2020",
+              "u": "https://clerk.house.gov/Votes/202050"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Feb 6, 2020), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Women’s Health Protection Act (H.R. 8296)",
+          "said": {
+            "text": "\"Madam Speaker, I urge every Member of this Chamber to vote ``no'' on H.R. 8296 and protect the right of our future generations to be born.\"",
+            "date": "2022-07-15",
+            "src": {
+              "t": "Congressional Record, July 15, 2022: Women'S Health Protection Act of 2022",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-07-15/CREC-2022-07-15-pt1-PgH6631"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 8296, Women’s Health Protection Act (Jul 15, 2022). Also voted Yea on motion to recommit (Jul 15, 2022).",
+            "date": "2022-07-15",
+            "src": {
+              "t": "House roll call 360, 2022",
+              "u": "https://clerk.house.gov/Votes/2022360"
+            }
+          },
+          "assessment": "unclear",
+          "note": "Voted Nay (passage, Jul 15, 2022); the statement doesn't say which way they'd vote.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
             "auto": true
           }
         }
@@ -99211,6 +102468,94 @@
           },
           "assessment": "partial",
           "note": "The trades were disclosed well past the legal deadline, but she self-reported the lapse and filed the missing reports, in line with the stated commitment."
+        },
+        {
+          "topic": "Condemning threats of violence against historically Black colleges and universities (\"HBCUs\") and reaffirming support for HBCUs and their students. (H.Con.Res. 70)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of H. Con. Res. 70.\"",
+            "date": "2022-03-08",
+            "src": {
+              "t": "Congressional Record, March 8, 2022: Condemning Threats of Violence Against Historically Black Colleges and Universities",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-03-08/CREC-2022-03-08-pt1-PgH1346-5"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and agree, as amended of H.Con.Res. 70, Condemning threats of violence against historically Black colleges and universities (\"HBCUs\") and reaffirming support for HBCUs and their students. (Mar 8, 2022). Also cosponsored it (Mar 8, 2022).",
+            "date": "2022-03-08",
+            "src": {
+              "t": "House roll call 61, 2022",
+              "u": "https://clerk.house.gov/Votes/202261"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and agree, as amended, Mar 8, 2022), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Pregnant Workers Fairness Act (H.R. 1065)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in opposition to H.R. 1065.\"",
+            "date": "2021-05-14",
+            "src": {
+              "t": "Congressional Record, May 14, 2021: Pregnant Workers Fairness Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-05-14/CREC-2021-05-14-pt1-PgH2321-3"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 1065, Pregnant Workers Fairness Act (May 14, 2021).",
+            "date": "2021-05-14",
+            "src": {
+              "t": "House roll call 143, 2021",
+              "u": "https://clerk.house.gov/Votes/2021143"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, May 14, 2021), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Condemning the horrific shootings in Atlanta, Georgia, on March 16, 2021, and reaffirming the House of Representative's commitment to combating hate, bigotry, and violence against the Asian-American and Pacific Islander community. (H.Res. 275)",
+          "said": {
+            "text": "\"I am disappointed that I cannot support this resolution as written. ____________________\"",
+            "date": "2021-05-19",
+            "src": {
+              "t": "Congressional Record, May 19, 2021: Condemning the Horrific Shootings in Atlanta",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-05-19/CREC-2021-05-19-pt1-PgH2560-2"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on agreeing to the resolution of H.Res. 275, Condemning the horrific shootings in Atlanta, Georgia, on March 16, 2021, and reaffirming the House of Representative's commitment to combating hate, bigotry, and violence against the Asian-American and Pacific Islander community. (May 19, 2021).",
+            "date": "2021-05-19",
+            "src": {
+              "t": "House roll call 149, 2021",
+              "u": "https://clerk.house.gov/Votes/2021149"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (agreeing to the resolution, May 19, 2021), as the statement said they would.",
+          "promise": true,
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
         }
       ],
       "ethicsSearched": "Searched news coverage and House Ethics/Office of Congressional Conduct references for ethics complaints, STOCK Act and financial-disclosure issues, FEC complaints, and criminal or civil cases involving Julia Letlow. Rechecked Nov. 14, 2026 against the House Ethics Committee's press releases and the Office of Congressional Conduct's investigations.",
@@ -102548,6 +105893,208 @@
             "source": "floor",
             "link": "named",
             "reviewed": "2026-11-28",
+            "auto": true
+          }
+        },
+        {
+          "topic": "(H.R. 5430)",
+          "said": {
+            "text": "\"I will vote yes for the first time ever on a trade agreement because, by including Brown-Wyden, Democrats have made this agreement much more pro-worker.\"",
+            "date": "2020-01-06",
+            "src": {
+              "t": "Congressional Record, January 6, 2020: United States-Mexico-Canada Trade Agreement",
+              "u": "https://www.govinfo.gov/app/details/CREC-2020-01-06/CREC-2020-01-06-pt1-PgS22"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of the bill of H.R. 5430 (Jan 16, 2020). Also voted Yea on motion (Jan 16, 2020).",
+            "date": "2020-01-16",
+            "src": {
+              "t": "Senate roll call 116-2-14",
+              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00014.htm"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage of the bill, Jan 16, 2020), as the statement said they would.",
+          "promise": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16"
+          }
+        },
+        {
+          "topic": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Office of the Comptroller of Currency relating to \"National Banks and Federal Savings Associations as Lenders\". (S.J.Res. 15)",
+          "said": {
+            "text": "\"I urge my colleagues to support S.J. Res. 15 to overturn this rule.\"",
+            "date": "2021-05-11",
+            "src": {
+              "t": "Congressional Record, May 11, 2021: Providing for Congressional Disapproval Under Chapter 8 of Title 5, United States Code, of the Rule ",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-05-11/CREC-2021-05-11-pt1-PgS2430-3"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on joint resolution of S.J.Res. 15, A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Office of the Comptroller of Currency relating to \"National Banks and Federal Savings Associations as Lenders\". (May 11, 2021).",
+            "date": "2021-05-11",
+            "src": {
+              "t": "Senate roll call 117-1-183",
+              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00183.htm"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (joint resolution, May 11, 2021), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "117-pn-1528",
+          "said": {
+            "text": "\"I urge my colleagues--as we voted overwhelmingly on cloture--I urge my colleagues to support the nomination of Reta Jo Lewis for the Ex-Im Bank.\"",
+            "date": "2022-02-08",
+            "src": {
+              "t": "Congressional Record, February 8, 2022: Nomination of Reta Jo Lewis (Executive Session)",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-02-08/CREC-2022-02-08-pt1-PgS554"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on nomination of the bill (Feb 9, 2022).",
+            "date": "2022-02-09",
+            "src": {
+              "t": "Senate roll call 117-2-48",
+              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00048.htm"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (nomination, Feb 9, 2022), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "A joint resolution providing for congressional disapproval of the proposed foreign military sale to the United Arab Emirates of certain defense articles and services. (S.J.Res. 77)",
+          "said": {
+            "text": "\"I urge my colleagues to support it.\"",
+            "date": "2020-12-09",
+            "src": {
+              "t": "Congressional Record, December 9, 2020: Motion to Discharge--S.J. Res. 77",
+              "u": "https://www.govinfo.gov/app/details/CREC-2020-12-09/CREC-2020-12-09-pt1-PgS7296"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to discharge of S.J.Res. 77, A joint resolution providing for congressional disapproval of the proposed foreign military sale to the United Arab Emirates of certain defense articles and services. (Dec 9, 2020).",
+            "date": "2020-12-09",
+            "src": {
+              "t": "Senate roll call 116-2-261",
+              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00261.htm"
+            }
+          },
+          "assessment": "partial",
+          "note": "Only a procedural vote so far, and it matches: Yea (motion to discharge, Dec 9, 2020).",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of a rule submitted by the Securities and Exchange Commission relating to \"Disclosure of Payments by Resource Extraction Issuers\". (H.J.Res. 41)",
+          "said": {
+            "text": "\"I rise in opposition to the bill, as a number of colleagues on my side of the aisle have very strong feelings on it.\"",
+            "date": "2017-02-02",
+            "src": {
+              "t": "Congressional Record, February 2, 2017: Providing for Congressional Disapproval of a Rule Submitted by the Securities and Exchange Commissio",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-02-02/CREC-2017-02-02-pt1-PgS634-6"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on joint resolution of H.J.Res. 41, Providing for congressional disapproval under chapter 8 of title 5, United States Code, of a rule submitted by the Securities and Exchange Commission relating to \"Disclosure of Payments by Resource Extraction Issuers\". (Feb 3, 2017). Also voted Nay on motion to proceed (Feb 2, 2017).",
+            "date": "2017-02-03",
+            "src": {
+              "t": "Senate roll call 115-1-51",
+              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00051.htm"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (joint resolution, Feb 3, 2017), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "117-pn-80",
+          "said": {
+            "text": "\"Mr. President, I urge my colleagues to vote yes on Mr. Gensler's nomination.\"",
+            "date": "2021-04-13",
+            "src": {
+              "t": "Congressional Record, April 13, 2021: Nomination of Gary Gensler (Executive Calendar)",
+              "u": "https://www.govinfo.gov/app/details/CREC-2021-04-13/CREC-2021-04-13-pt1-PgS1886"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on nomination of the bill (Apr 14, 2021). Also voted Yea on cloture motion (Apr 13, 2021).",
+            "date": "2021-04-14",
+            "src": {
+              "t": "Senate roll call 117-1-148",
+              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00148.htm"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (nomination, Apr 14, 2021), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Office of the Comptroller of the Currency relating to \"Community Reinvestment Act Regulations\". (H.J.Res. 90)",
+          "said": {
+            "text": "\"H.J. Res. 90 Mr. President, I rise to speak in support of H.J. Res. 90, the joint resolution of disapproval of the Office of the Comptroller of the Currency's Community Reinvestment Act rule.\"",
+            "date": "2020-10-19",
+            "src": {
+              "t": "Congressional Record, October 19, 2020: Providing for Congressional Disapproval Under Chapter 8 of Title 5, United States Code, of the Rule ",
+              "u": "https://www.govinfo.gov/app/details/CREC-2020-10-19/CREC-2020-10-19-pt1-PgS6052"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to proceed of H.J.Res. 90, Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Office of the Comptroller of the Currency relating to \"Community Reinvestment Act Regulations\". (Oct 19, 2020).",
+            "date": "2020-10-19",
+            "src": {
+              "t": "Senate roll call 116-2-201",
+              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00201.htm"
+            }
+          },
+          "assessment": "partial",
+          "note": "Only a procedural vote so far, and it matches: Yea (motion to proceed, Oct 19, 2020).",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
             "auto": true
           }
         }
@@ -106835,6 +110382,120 @@
           },
           "assessment": "consistent",
           "note": "His veto and later funding of the referendum match his stated support for capital punishment."
+        },
+        {
+          "topic": "(H.R. 4366)",
+          "said": {
+            "text": "\"I urge all my Senate colleagues to support this commonsense act.\"",
+            "date": "2023-09-06",
+            "src": {
+              "t": "Congressional Record, September 6, 2023: August State Work Period (Executive Calendar)",
+              "u": "https://www.govinfo.gov/app/details/CREC-2023-09-06/CREC-2023-09-06-pt1-PgS4219-2"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on cloture motion of H.R. 4366 (Sep 20, 2023). Also voted Nay on cloture motion (Sep 12, 2023); voted Nay on motion to proceed (Sep 14, 2023).",
+            "date": "2023-09-20",
+            "src": {
+              "t": "Senate roll call 118-1-233",
+              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00233.htm"
+            }
+          },
+          "assessment": "unclear",
+          "note": "A procedural vote went the other way: Nay (cloture motion, Sep 20, 2023).",
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16"
+          }
+        },
+        {
+          "topic": "Stop Insider Trading Act (H.R. 7008)",
+          "said": {
+            "text": "\"I urge my colleagues to support this commonsense legislation, and especially my colleagues on the other side of the aisle who have blocked this in the past.\"",
+            "date": "2026-09-30",
+            "src": {
+              "t": "Congressional Record, September 30, 2026: Stop Insider Trading Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-09-30/CREC-2026-09-30-pt1-PgS5194"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on cloture on the motion to proceed (motion to invoke cloture on the motion to proceed: h.r. 7008) of H.R. 7008, Stop Insider Trading Act (Sep 30, 2026).",
+            "date": "2026-09-30",
+            "src": {
+              "t": "Senate roll call 119-2-253",
+              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00253.htm"
+            }
+          },
+          "assessment": "partial",
+          "note": "Only a procedural vote so far, and it matches: Yea (cloture on the motion to proceed (motion to invoke cloture on the motion to proceed: h.r. 7008), Sep 30, 2026).",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Disapproving the action of the District of Columbia Council in approving the Revised Criminal Code Act of 2022. (H.J.Res. 26)",
+          "said": {
+            "text": "\"I urge all of my colleagues to vote in favor of this as well.\"",
+            "date": "2023-03-08",
+            "src": {
+              "t": "Congressional Record, March 8, 2023: Disapproving the Action of the District of Columbia Council in Approving the Revised Criminal Code A",
+              "u": "https://www.govinfo.gov/app/details/CREC-2023-03-08/CREC-2023-03-08-pt1-PgS680-5"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on joint resolution of H.J.Res. 26, Disapproving the action of the District of Columbia Council in approving the Revised Criminal Code Act of 2022. (Mar 8, 2023).",
+            "date": "2023-03-08",
+            "src": {
+              "t": "Senate roll call 118-1-49",
+              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00049.htm"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (joint resolution, Mar 8, 2023), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Repeal of the CFPB's oversight of payment apps (S.J.Res. 28)",
+          "said": {
+            "text": "\"I urge my colleagues in the Senate to vote yes to overturn and stop this unnecessary rule that is expanding the authority of the Consumer Financial Protection Bureau unnecessarily and despite the intent of Congress.\"",
+            "date": "2025-03-04",
+            "src": {
+              "t": "Congressional Record, March 4, 2025: Providing for Congressional Disapproval Under Chapter 8 of Title 5, United States Code, of the Rule ",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-03-04/CREC-2025-03-04-pt1-PgS1477-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on joint resolution of S.J.Res. 28, Repeal of the CFPB's oversight of payment apps (Mar 5, 2025). Also voted Yea on motion to proceed (Mar 4, 2025).",
+            "date": "2025-03-05",
+            "src": {
+              "t": "Senate roll call 119-1-106",
+              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00106.htm"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (joint resolution, Mar 5, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
         }
       ],
       "ethicsSearched": "Searched Senate Ethics Committee matters, STOCK Act and financial-disclosure issues, FEC enforcement, and civil or criminal cases; found no ethics-body finding or enforcement action. Not listed because they involve no formal complaint or finding: criticism of his January 2023 appointment by Gov. Jim Pillen, whom the Ricketts family spent over $1.3 million helping elect (Nebraska Examiner, Jan. 12, 2023), and 2026 allegations by Osborn's campaign and the Nebraska Democratic Party that Ricketts was behind Democratic candidate William Forbes's primary run and later lawsuit, which his campaign denied. Senate roll-call votes were not researched, per instructions; note that rickettsforsenate.com is an opposition parody site, not his campaign site. Rechecked Nov. 14, 2026 against the Senate Ethics Committee's letters and press releases.",
@@ -114902,6 +118563,180 @@
             "source": "floor",
             "link": "named",
             "reviewed": "2026-11-28",
+            "auto": true
+          }
+        },
+        {
+          "topic": "(S. 3168)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of S. 3168 to amend the White Mountain Apache Tribe water rights settlement introduced by Senator Kelly of Arizona.\"",
+            "date": "2022-12-21",
+            "src": {
+              "t": "Congressional Record, December 21, 2022: White Mountain Apache Tribe Rural Water System",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-12-21/CREC-2022-12-21-pt1-PgH9937"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of S. 3168 (Dec 21, 2022).",
+            "date": "2022-12-21",
+            "src": {
+              "t": "House roll call 537, 2022",
+              "u": "https://clerk.house.gov/Votes/2022537"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Dec 21, 2022), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Colorado River Indian Tribes Water Resiliency Act (S. 3308)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of S. 3308, the Colorado River Indian Tribes Water Resiliency Act introduced by Senator Mark Kelly of Arizona.\"",
+            "date": "2022-12-21",
+            "src": {
+              "t": "Congressional Record, December 21, 2022: Colorado River Indian Tribes Water Resiliency Act of 2022",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-12-21/CREC-2022-12-21-pt1-PgH9939"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of S. 3308, Colorado River Indian Tribes Water Resiliency Act (Dec 21, 2022).",
+            "date": "2022-12-21",
+            "src": {
+              "t": "House roll call 538, 2022",
+              "u": "https://clerk.house.gov/Votes/2022538"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Dec 21, 2022), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Hualapai Tribe Water Rights Settlement Act (S. 4104)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of S. 4104, the Hualapai Tribe Water Rights Settlement Act introduced by Senator Sinema of Arizona.\"",
+            "date": "2022-12-21",
+            "src": {
+              "t": "Congressional Record, December 21, 2022: Hualapai Tribe Water Rights Settlement Act of 2022",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-12-21/CREC-2022-12-21-pt1-PgH9942"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of S. 4104, Hualapai Tribe Water Rights Settlement Act (Dec 22, 2022).",
+            "date": "2022-12-22",
+            "src": {
+              "t": "House roll call 542, 2022",
+              "u": "https://clerk.house.gov/Votes/2022542"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Dec 22, 2022), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Native American Langauge Resource Center Act of 2022 (S. 989)",
+          "said": {
+            "text": "\"Madam Speaker, I rise in strong support of S. 989, the Native American Languages Resource Center Act of 2022.\"",
+            "date": "2022-12-21",
+            "src": {
+              "t": "Congressional Record, December 21, 2022: Native American Language Resource Center Act of 2022",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-12-21/CREC-2022-12-21-pt1-PgH9955"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of S. 989, Native American Langauge Resource Center Act of 2022 (Dec 22, 2022).",
+            "date": "2022-12-22",
+            "src": {
+              "t": "House roll call 544, 2022",
+              "u": "https://clerk.house.gov/Votes/2022544"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Dec 22, 2022), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Durbin Feeling Native American Languages Act of 2021 (S. 1402)",
+          "said": {
+            "text": "\"Madam Speaker, I rise in strong support of S. 1402, the Durbin Feeling Native American Languages Act of 2021.\"",
+            "date": "2022-12-21",
+            "src": {
+              "t": "Congressional Record, December 21, 2022: Durbin Feeling Native American Languages Act of 2021",
+              "u": "https://www.govinfo.gov/app/details/CREC-2022-12-21/CREC-2022-12-21-pt1-PgH9956"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of S. 1402, Durbin Feeling Native American Languages Act of 2021 (Dec 22, 2022).",
+            "date": "2022-12-22",
+            "src": {
+              "t": "House roll call 545, 2022",
+              "u": "https://clerk.house.gov/Votes/2022545"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Dec 22, 2022), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Alaska’s Right to Produce Act (H.R. 6285)",
+          "said": {
+            "text": "\"I was the only Democrat to support this legislation at markup, and I still support the bill's intent.\"",
+            "date": "2024-05-01",
+            "src": {
+              "t": "Congressional Record, May 1, 2024: Alaska'S Right to Produce Act of 2023",
+              "u": "https://www.govinfo.gov/app/details/CREC-2024-05-01/CREC-2024-05-01-pt1-PgH2804"
+            }
+          },
+          "did": {
+            "text": "Voted Present on passage of H.R. 6285, Alaska’s Right to Produce Act (May 1, 2024). Also voted Yea on motion to recommit (May 1, 2024).",
+            "date": "2024-05-01",
+            "src": {
+              "t": "House roll call 174, 2024",
+              "u": "https://clerk.house.gov/Votes/2024174"
+            }
+          },
+          "assessment": "unclear",
+          "note": "They didn't vote: Present (passage, May 1, 2024).",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-16",
             "auto": true
           }
         }
