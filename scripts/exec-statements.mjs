@@ -64,7 +64,21 @@ export function listRows(html){
 // One statement page: its text, as plain words.
 export const bodyOf=html=>{const m=/<div class="field-docs-content">([\s\S]*?)<\/div>/.exec(String(html));return text(m?m[1]:html);};
 
-export async function run({since=null,fetchImpl=fetch,log=console.log,today=new Date().toISOString().slice(0,10),maxPages=200,delay=150,save=true}={}){
+// A page that times out or errors is tried again (4 tries, 2s, 4s, 8s apart, each given 60 seconds to answer).
+export async function fetchRetry(fetchImpl,url,{tries=4,wait=2000,timeout=60000}={}){
+  let last;
+  for(let i=0;i<tries;i++){
+    try{
+      const r=await fetchImpl(url,{signal:AbortSignal.timeout(timeout)});
+      if(r.status<500&&r.status!==429)return r;
+      last=new Error(`answered ${r.status}`);
+    }catch(e){last=e;}
+    if(i<tries-1)await new Promise(z=>setTimeout(z,wait*2**i));
+  }
+  throw last;
+}
+
+export async function run({since=null,fetchImpl:rawFetch=fetch,wait=2000,log=console.log,today=new Date().toISOString().slice(0,10),maxPages=200,delay=150,save=true}={}){
   const old=readIf(OUT)||{statements:[]},seen=new Set(old.statements.map(s=>s.url)),found=[];
   // How far back: a date given; else, until it has read back to the start of Obama's second term, to there; after that only
   // what's newer than the newest statement saved.
@@ -78,6 +92,8 @@ export async function run({since=null,fetchImpl=fetch,log=console.log,today=new 
     return out;
   };
   let finished=false;
+  const fetchImpl=url=>fetchRetry(rawFetch,url,{wait});
+  try{
   for(let p=0;p<maxPages;p++){
     const r=await fetchImpl(`${LIST}${p?`?page=${p}`:''}`);if(!r.ok)throw new Error(`American Presidency Project answered ${r.status} for page ${p}`);
     const rows=listRows(await r.text());if(!rows.length){if(p===0)throw new Error('No statements found on the collection page: its layout may have changed');finished=true;break;}
@@ -92,6 +108,11 @@ export async function run({since=null,fetchImpl=fetch,log=console.log,today=new 
       if(found.length%100===0)write();
     }
     if(rows.every(r=>r.date<stop)){finished=true;break;}
+  }
+  }catch(e){
+    // Whatever was read stays saved, so the next run picks up from there (statements already saved are skipped).
+    write();log(`Stopped early (${e.message}); ${found.length} statements saved so far. Run it again to continue.`);
+    throw e;
   }
   const out=write();
   log(`Statements of Administration Policy: ${found.length} new (${found.filter(s=>s.pos).length} with a position from their words), ${out.statements.length} saved, read back to ${out.readFrom||'(not all the way back yet; it picks up next run)'}`);
