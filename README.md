@@ -553,6 +553,7 @@ Deployment remains a later manual step because this version was requested to sta
 - `scripts/build-funders.mjs` — rebuilds each person's funders (`funderPos`) from the saved FEC rows and the groups' positions
 - `scripts/build-ids.mjs`, `scripts/build-senate.mjs`, `scripts/build-funder-history.mjs`, `scripts/build-portraits.py`, `scripts/build-holdings.py`, `scripts/build-exec-trades.mjs` — rebuilt by hand; `public/senate.json` — every sitting senator (written by `build-senate.mjs`); `public/exec-trades.json` — the president's trades (written by `build-exec-trades.mjs`); `scripts/build-vote-party.mjs` and `public/vote-party.json` — party totals for the saved roll calls
 - `scripts/export-seed.mjs` — writes `data/seed.json` (`npm run seed:export`)
+- `scripts/export-api.mjs` — saves each `/api` answer (every profile, cards, ticker, super PACs, bills, consistency) as a file in `.local/api-saved/` and prints the sizes (`npm run api:export`, with `npm start` running); the first step of hosting from saved files
 - `data/config.json` — who and which election and Congress are tracked, with each person's IDs; `data/site-updates.md` — the site's changes, one dated line each, which become the Site update cards on the home page and the Latest updates page; `data/holdings-review.json` — disclosures imported for review (written by `build-holdings.py`); `data/portraits/` and `scripts/portrait-extra.json` — supplied photos and their credits
 - `migrations/` — portable SQLite/D1 schema
 - `test/` — regression tests
