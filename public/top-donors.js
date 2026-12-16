@@ -43,7 +43,7 @@ export function topDonors(s,opts={}){
 }
 
 // A name that shows a short description of the organization on hover (the same .org tips used elsewhere). No description: plain text.
-const tip=(about,name,kind)=>{const a=about?.(name,kind);return a?`<span class="org" data-tip="${esc(`${name}: ${a}`)}" tabindex="0">${esc(name)}</span>`:esc(name);};
+const tip=(about,name,kind)=>{const a=about?.(name,kind);return a?`<span class="org" data-tip-name="${esc(name)}" data-tip="${esc(`${name}: ${a}`)}">${esc(name)}</span>`:esc(name);};
 const row=(t,i,about)=>{
   const one=t.list.length===1,d=t.list[0];
   const name=one?tip(about,d.name,d.group?'group':'pac'):`${t.list.length} PACs tied`;

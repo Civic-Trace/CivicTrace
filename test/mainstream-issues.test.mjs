@@ -17,52 +17,6 @@ test('unknown is not none: no record is "No evidence yet", an untracked issue is
   assert.equal(issueMark(byLabel('Cancel Student Debt'),{}).mark,'untracked');
 });
 
-test('3 points or more is a full mark; under 3 leans; the support side follows the issue', ()=>{
-  const wall=byLabel('Finish the southern border wall'),ukr=byLabel('Stop U.S. aid to Ukraine');
-  assert.equal(issueMark(wall,{st:{a:4,b:0}}).mark,'yes');
-  assert.equal(issueMark(wall,{st:{a:0,b:4}}).mark,'no');
-  assert.equal(issueMark(wall,{st:{a:1.5,b:0}}).mark,'lean-yes');
-  assert.equal(issueMark(wall,{st:{a:0,b:1}}).mark,'lean-no');
-  assert.equal(issueMark(wall,{st:{a:3,b:3}}).mark,'mixed');
-  // Ukraine: "Stop aid" is the question's No side, so a record for aid (sides[0]) opposes it.
-  assert.equal(issueMark(ukr,{st:{a:5,b:0}}).mark,'no');
-  assert.equal(issueMark(ukr,{st:{a:0,b:3}}).mark,'yes');
-});
-
-test('a narrowed issue counts only its own bills (Arms Embargo on Israel: only the Israel arms bills)', ()=>{
-  const meta={'arms-human-rights':{'118-sjres-111':[0,'x','A joint resolution providing for congressional disapproval of the proposed foreign military sale to the Government of Israel'],'116-sjres-36':[0,'x','A joint resolution providing for congressional disapproval of the proposed transfer to the Kingdom of Saudi Arabia'],'118-hr-8369':[1,'x','Israel Security Assistance Support Act']}};
-  const bills=issueBills(meta)['Arms Embargo on Israel'];
-  assert.deepEqual(Object.keys(bills),['118-hr-8369','118-sjres-111']);
-  const it=byLabel('Arms Embargo on Israel');
-  // Saudi votes alone: nothing on Israel.
-  assert.equal(issueMark(it,{ev:[['116-sjres-36','s','2019-05-01',0],['116-sjres-36#S116-1','y','2019-06-20',0],['116-sjres-36#S116-2','y','2019-06-21',0]],bills}).mark,'none');
-  assert.equal(issueMark(it,{ev:[['118-hr-8369','c','2024-05-01',1]],bills}).mark,'lean-no');
-  assert.equal(issueMark(it,{ev:[['118-sjres-111','s','2024-09-25',0],['118-sjres-111#S118-1','y','2024-11-20',0]],bills}).mark,'lean-yes');
-});
-
-test('sources list the leading side first, with links', ()=>{
-  const it=byLabel('Finish the southern border wall'),metaQ={'119-hr-1':[0,'The 2025 tax and spending law: about $46.5 billion to build the border wall.','FEHB Protection Act of 2025'],'116-hjres-46':[1,'Ends the 2019 national emergency used to pay for the border wall.','Relating to a national emergency']};
-  const ev=[['119-hr-1#H119-190','n','2025-07-03',1],['116-hjres-46#H116-94','y','2019-02-26',1]];
-  const src=issueSources(it,{st:{a:0,b:2,statements:[]},ev,metaQ});
-  assert.equal(src.length,2);assert.ok(src.every(x=>!x.forIssue));
-  assert.match(src[0].text,/^Voted (yes|no) on: /);assert.match(src[0].url,/voteview\.com/);
-});
-
-test('real record: Sanders and Hawley on the wall, voter ID and Ukraine', ()=>{
-  const ev=bg=>JSON.parse(fs.readFileSync(new URL(`../public/question-evidence/${bg}.json`,import.meta.url)));
-  const bills=JSON.parse(fs.readFileSync(new URL('../public/mainstream-issues.json',import.meta.url))).bills;
-  const QS=JSON.parse(fs.readFileSync(new URL('../public/question-stances.json',import.meta.url))).people;
-  const st=bg=>Object.fromEntries(Object.entries(QS[bg]).map(([q,r])=>[q,{a:r[0],b:r[1]}]));
-  const m=bg=>Object.fromEntries([...Object.values(issueMarks({stances:st(bg),evidence:ev(bg),bills}))].flat().map(x=>[x.label,x.mark]));
-  const s=m('S000033'),h=m('H001089');
-  assert.equal(s['Finish the southern border wall'],'no');assert.equal(h['Finish the southern border wall'],'yes');
-  assert.equal(s['Federalize Voter ID law'],'no');assert.equal(h['Federalize Voter ID law'],'yes');
-  assert.equal(h['Stop U.S. aid to Ukraine'],'yes');
-  assert.equal(s['Arms Embargo on Israel'],'yes');
-  const t=issueTally(issueMarks({stances:st('S000033'),evidence:ev('S000033'),bills}));
-  assert.equal(t.supports+t.opposes+t.mixed+t.none,27);
-});
-
 test('Expand the Court counts the Court-size bills, not the term-limit ones', ()=>{
   const meta={'court-reform':{'117-hr-2584':[0,'Judiciary Act: raises the number of Supreme Court justices from 9 to 13.','Judiciary Act of 2021'],'119-hr-1074':[0,'Sets 18-year term limits for Supreme Court justices, with regular appointments.','Supreme Court Term Limits and Regular Appointments Act of 2025'],'118-hjres-8':[1,'Constitutional amendment to keep the Supreme Court at nine justices.','Proposing an amendment']}};
   const bills=issueBills(meta)['Expand the Court'];
@@ -71,8 +25,46 @@ test('Expand the Court counts the Court-size bills, not the term-limit ones', ()
   assert.equal(issueMark(byLabel('Eliminate Tax on Tips and Overtime'),{}).mark,'untracked');
 });
 
-test('a narrowed issue counts a reintroduced bill once, as the questions do', ()=>{
-  const bills={'117-s-1522':'Constitutional Concealed Carry Reciprocity Act of 2021','118-s-214':'Constitutional Concealed Carry Reciprocity Act of 2023','119-s-65':'Constitutional Concealed Carry Reciprocity Act of 2025'};
-  const x=issueMark(byLabel('National concealed carry'),{ev:[['117-s-1522','c','2021-05-04',1],['118-s-214','c','2023-02-01',1],['119-s-65','c','2025-01-09',1]],bills});
-  assert.equal(x.pts,1);assert.equal(x.mark,'lean-yes');
+
+const said=(...sides)=>({statements:sides.map((side,i)=>({side,date:`2026-0${i+1}-01`,why:'"I said it"',src:{u:'https://example.com/'+i,t:'Source'},title:'Press release'}))});
+
+test('only what they said counts: a statement on the issue\'s side is a check, on the other side an X, both is said both, none is none', ()=>{
+  const m4a=byLabel('M4A'),ukr=byLabel('Stop U.S. aid to Ukraine');
+  assert.equal(issueMark(m4a,{st:said(0)}).mark,'yes');
+  assert.equal(issueMark(m4a,{st:said(1)}).mark,'no');
+  assert.equal(issueMark(m4a,{st:said(0,1)}).mark,'mixed');
+  assert.equal(issueMark(m4a,{st:said()}).mark,'none');
+  assert.equal(issueMark(m4a,{st:null}).mark,'none');
+  // Ukraine: "Stop aid" is the question's side 1, so a statement for the question's side 0 opposes the issue.
+  assert.equal(issueMark(ukr,{st:said(0)}).mark,'no');
+  assert.equal(issueMark(ukr,{st:said(1)}).mark,'yes');
+});
+
+test('no leans, and votes, bills and ratings do not count (only statements)', ()=>{
+  const wall=byLabel('Finish the southern border wall');
+  const votesOnly={a:9,b:0,statements:[],ratings:[{side:0,score:100}]};
+  assert.equal(issueMark(wall,{st:votesOnly,ev:[['119-hr-1#H1','y','2025-07-03',0]]}).mark,'none');
+  const marks=Object.values(issueMarks({stances:{'border-wall':said(0)}})).flat().map(x=>x.mark);
+  assert.ok(marks.every(k=>['yes','no','mixed','none','untracked'].includes(k)),'no lean marks');
+});
+
+test('an issue narrower than its question is not read from a statement on the whole question', ()=>{
+  const it=byLabel('Arms Embargo on Israel');
+  const x=issueMark(it,{st:said(0)});
+  assert.equal(x.mark,'none');assert.ok(x.narrow);
+  assert.deepEqual(issueSources(it,{st:said(0)}),[]);
+});
+
+test('sources are their statements, the leading side first, newest first, with links', ()=>{
+  const it=byLabel('M4A');
+  const src=issueSources(it,{st:said(1,0,0)});
+  assert.equal(src.length,3);assert.ok(src.every(x=>x.said));
+  assert.ok(src[0].forIssue&&src[1].forIssue&&!src[2].forIssue,'the 2 for it come first');
+  assert.ok(src[0].date>src[1].date);assert.match(src[0].url,/^https:\/\/example\.com/);
+});
+
+test('tally: supports, opposes, said both and none add up to all 27 issues', ()=>{
+  const t=issueTally(issueMarks({stances:{'single-payer':said(0),'abolish-ice':said(1),'border-wall':said(0,1)}}));
+  assert.deepEqual([t.supports,t.opposes,t.mixed],[1,1,1]);
+  assert.equal(t.supports+t.opposes+t.mixed+t.none,27);
 });

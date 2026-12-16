@@ -29,18 +29,18 @@
    - The ratings lean: a conservative group's score counts as 2 × score − 100, a liberal group's as the reverse.
    - DW-NOMINATE × 100.
 
-## Summary: Stance on Mainstream Issues (since Dec. 10, 2026)
+## Stance on Mainstream Issues (since Dec. 10, 2026; statements only since Dec. 16, 2026)
 
-A tab under "Evidence: positions and outside ratings" marks 27 issues the owner picked (15 liberal, 12 conservative; 6 added later on Dec. 10, 2026). Shown, never scored. Each reads one existing question's record with the same points (`public/mainstream-issues.js`):
+Shown in the Summary section of the Overview tab (it was on this tab until Dec. 16, 2026). It marks 27 issues the owner picked (15 liberal, 12 conservative). Shown, never scored. Since Dec. 16, 2026 a mark comes only from what the person said (`public/mainstream-issues.js`), not from votes, bills or group ratings, and there are no leans:
 
-- **Supports / Opposes:** at least 3 points (the question minimum) and a stance of at least 0.2 toward one side. Shown dark green / dark red.
-- **Leans supports / Leans opposes** (approved Dec. 10, 2026): under 3 points, more on one side. Shown light green / light red.
-- **Mixed record:** a stance between −0.2 and +0.2.
-- **No evidence yet:** nothing on record. Never shown as opposes.
+- **Supports (a check):** they said they support the issue. A statement tagged to the issue's question on the issue's side.
+- **Opposes (an X):** they said they oppose it, a statement on the other side of the question. Example: "I support Medicare for All" is a check on M4A; "I want a public option" is an X.
+- **Said both:** statements on both sides.
+- **No statement yet:** nothing they said on it in the records read. Never shown as opposes.
 - **Not tracked yet:** no question covers the issue (Cancel Student Debt, Recognize Gaza Genocide, Ban Transgenderism in Sports, Deport All Undocumented Immigrants, Require Ten Commandments displays in schools, Eliminate Tax on Tips and Overtime).
-- **Narrowed issues:** Arms Embargo on Israel counts only the bills on arms for Israel in "arms sales to countries accused of human rights abuses"; End Citizens United counts only the constitutional amendments on campaign money in "a limit on how much one donor can give". Expand the Court counts only the bills on the number of Supreme Court seats in "more seats and term limits for justices" (not the term-limit bills); Ban on Semi-Automatic Weapons counts only the bans on semiautomatic or assault weapons in "ban assault weapons or buy them back" (not magazine limits, buybacks or taxes); National concealed carry counts only the concealed-carry reciprocity bills in "Should buying a gun come with more restrictions?". Their bill lists are written to `public/mainstream-issues.json` by `scripts/build-question-record.mjs`.
-- **Closest-question issues:** Wealth Tax for Billionaires reads "taxes on the wealthy go up"; Raise Minimum Wage $15+ reads "minimum wage go up" (the $15 level isn't checked); Federalize Voter ID law reads "voters have to show a photo ID"; Federally legalize Marijuana reads "Should marijuana be legal?" (medical-marijuana and decriminalization bills count too); More Drilling and "Energy Dominance" reads "expand offshore oil drilling".
-- **Known limit:** a vote on a package bill counts on each question it's coded to. Example: Sanders voted no on the 2024 Ukraine-Israel-Taiwan package over the Israel aid, which counts 1 point toward "Stop U.S. aid to Ukraine" (he still shows Opposes, 1 point to 3).
+- **Narrower than its question:** Arms Embargo on Israel, End Citizens United, Expand the Court, Ban on Semi-Automatic Weapons and National concealed carry can't be told apart from a statement on the whole question, so they read No statement yet.
+- **Closest-question issues:** Wealth Tax for Billionaires, Raise Minimum Wage $15+, Federalize Voter ID law, Federally legalize Marijuana and More Drilling read the nearest question, so a statement on that question counts.
+- The earlier rule (votes, bills and ratings with a 3-point minimum, and Leans marks) is gone from this summary; those records are still in the question record on this tab and in the Ideology lean.
 
 ## THINGS STILL NOT ADDED, UPDATED, OR CALCULATED YET
 

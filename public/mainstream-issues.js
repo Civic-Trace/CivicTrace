@@ -1,4 +1,4 @@
-// "Summary: Stance on Mainstream Issues" on the Ideology tab (Dec. 10, 2026, the owner's list and labels). Each issue
+// "Summary: Stance on Mainstream Issues" in the Overview tab's Summary section (Dec. 10, 2026, the owner's list and labels). Each issue
 // reads one of the alignment questions (public/questions.json) the site already keeps a record on, with the same points
 // (public/question-scores.js). Shown, never scored.
 //   support      the question's side (index into its sides) that supports the issue
@@ -6,10 +6,9 @@
 //                bill ids are listed in public/mainstream-issues.json (scripts/build-question-record.mjs), so the page
 //                doesn't need the whole question-meta.json for the counts
 //   none         no question on the site covers it yet: "Not tracked yet"
-// Marks: 3 points or more (MIN_POINTS, as a question's stance) and a stance of ±0.2 toward one side is Supports or Opposes;
-// under 3 points it's Leans supports / Leans opposes (approved Dec. 10, 2026); between ±0.2 it's Mixed record; nothing on
-// record is "No evidence yet", never an X.
-import {creditItems,recordPoints,stanceOf,familyOf,billOf,billLink,rollUrl,MIN_POINTS} from './question-scores.js';
+// Marks (Dec. 16, 2026): only what they said. A check if they said they support it, an X if they said they oppose it, nothing
+// otherwise ("No statement yet", never an X). No leans, votes or bills.
+import {MIN_POINTS} from './question-scores.js';
 
 export const MAINSTREAM_ISSUES={
   liberal:[
@@ -54,51 +53,37 @@ export function issueBills(meta){
   return out;
 }
 
-// One issue's mark. st: the person's stance on the question (personStances), ev: their record items on it
-// ([[ref, kind, date, side]]), bills: the ids that count for a narrowed issue, metaQ: the question's meta, when loaded
-// (only for the sources' titles and families).
-export function issueMark(it,{st=null,ev=[],bills=null,metaQ=null}={}){
+// One issue's mark, from what they SAID only (Dec. 16, 2026, the owner's rule): a check when they said they support it, an X
+// when they said they oppose it or backed the other side of the question, both when they said both ("mixed"), and "No
+// statement yet" when they said nothing on it. No leans, and no votes, bills or ratings: those are on the question record
+// below. st: their stance on the question (personStances), whose statements are [{side, date, why, src}] tagged to the
+// question; side is the question's side, so an issue counts the statements on its support side as for it. An issue narrower
+// than its question (bills or why) can't be told from a statement on the whole question, so it reads "No statement yet".
+const said=(it,st)=>(st?.statements||[]).filter(x=>x?.side===0||x?.side===1);
+export function issueMark(it,{st=null}={}){
   if(it.none)return {mark:'untracked',pts:0,against:0,n:0};
-  let a,b,n;
-  if(it.bills||it.why){
-    const B=bills||{},raw=(ev||[]).filter(([ref])=>billOf(ref) in B).map(([ref,kind,date,side])=>({ref,kind,date,side}));
-    const family=id=>familyOf(id,B[id]??metaQ?.[id]?.[2]),r=recordPoints(raw,{family});a=r.a;b=r.b;n=creditItems(raw,{family}).length;
-  }else{a=st?.a||0;b=st?.b||0;n=null;}
-  const pts=Math.round((it.support===0?a:b)*10)/10,against=Math.round((it.support===0?b:a)*10)/10,x=stanceOf(a,b);
-  let mark;
-  if(a+b<=0)mark='none';
-  else if(x.s==null)mark=pts>against?'lean-yes':pts<against?'lean-no':'mixed';
-  else{const t=it.support===0?x.s:-x.s;mark=t>=0.2?'yes':t<=-0.2?'no':'mixed';}
-  return {mark,pts,against,n};
+  if(it.bills||it.why)return {mark:'none',pts:0,against:0,n:0,narrow:true};
+  const all=said(it,st),f=all.filter(x=>x.side===it.support).length,g=all.length-f;
+  return {mark:f&&!g?'yes':g&&!f?'no':f&&g?'mixed':'none',pts:f,against:g,n:all.length};
 }
-export function issueMarks({stances={},evidence={},bills={}}={}){
-  const one=it=>({...it,...issueMark(it,{st:stances[it.q],ev:evidence?.[it.q],bills:bills[issueKey(it)]})});
+export function issueMarks({stances={}}={}){
+  const one=it=>({...it,...issueMark(it,{st:stances[it.q]})});
   return {liberal:MAINSTREAM_ISSUES.liberal.map(one),conservative:MAINSTREAM_ISSUES.conservative.map(one)};
 }
 
-// The record behind one issue, for its open row: statements, group ratings, then sponsored bills, votes and
-// cosponsorships, newest first, the issue's leading side first. Each: {forIssue, text, date, url, link}.
-const KIND={s:'Sponsored',c:'Cosponsored',y:'Voted yes on',n:'Voted no on',vote:'Voted on',state:'State vote on',act:'Official act'};
-export function issueSources(it,{st=null,ev=[],bills=null,metaQ={}}={}){
-  if(it.none)return [];
-  const keep=it.bills||it.why?(bills||{}):null,family=id=>familyOf(id,metaQ?.[id]?.[2]);
-  const raw=(ev||[]).filter(([ref])=>!keep||billOf(ref) in keep).map(([ref,kind,date,side])=>({ref,kind,date,side}));
-  const rank={s:0,y:1,n:1,vote:1,c:2};
-  const items=creditItems(raw,{family}).sort((x,y)=>(rank[x.kind]??3)-(rank[y.kind]??3)||String(y.date).localeCompare(String(x.date))).map(c=>{
-    const bill=billOf(c.ref),m=metaQ?.[bill]||[],L=billLink(bill),roll=String(c.ref).split('#')[1];
-    const what=m[1]&&!/^Coded automatically/.test(m[1])?String(m[1]):(m[2]||L.label);
-    return {forIssue:c.side===it.support,text:`${KIND[c.kind]||c.kind}: ${what}`,date:c.date,url:roll?rollUrl(roll):L.url,link:L.label.replace(/ \(\d+th Congress\)/,'')};});
-  const said=keep?[]:(st?.statements||[]).filter(x=>x.status!=='cancelled').map(x=>({forIssue:x.side===it.support,said:true,text:String(x.why||'').replace(/\s+/g,' ').trim(),date:x.date,url:x.src?.u||null,link:'Source'}));
-  const rated=keep?[]:(st?.ratings||[]).map(r=>({forIssue:r.side===it.support,text:`Rated ${r.grade||`${r.score}%`} by ${r.org}${r.year?`, ${r.year}`:''}`,date:'',url:r.url||null,link:'Scorecard'}));
-  const all=[...said,...rated,...items],lead=/no$/.test(issueMark(it,{st,ev,bills,metaQ}).mark)?false:true;
-  return all.sort((x,y)=>(x.forIssue===lead?0:1)-(y.forIssue===lead?0:1));
+// The statements behind one issue, for its open row, the leading side first. Each: {forIssue, said, text, date, url, link}.
+export function issueSources(it,{st=null}={}){
+  if(it.none||it.bills||it.why)return [];
+  const lead=issueMark(it,{st}).mark!=='no';
+  return said(it,st).map(x=>({forIssue:x.side===it.support,said:true,text:String(x.why||'').replace(/^[\s"“”]+|[\s"“”]+$/g,'').replace(/\s+/g,' '),date:x.date,url:x.src?.u||null,link:x.title||'Source'}))
+    .sort((x,y)=>(x.forIssue===lead?0:1)-(y.forIssue===lead?0:1)||String(y.date||'').localeCompare(String(x.date||'')));
 }
 
-export const MARK_ICON={yes:'✓','lean-yes':'✓',no:'✕','lean-no':'✕',mixed:'◐',none:'–',untracked:'○'};
-export const MARK_WORD={yes:'Supports','lean-yes':'Leans supports',no:'Opposes','lean-no':'Leans opposes',mixed:'Mixed record',none:'No evidence yet',untracked:'Not tracked yet'};
+export const MARK_ICON={yes:'✓',no:'✕',mixed:'◐',none:'–',untracked:'○'};
+export const MARK_WORD={yes:'Supports',no:'Opposes',mixed:'Said both',none:'No statement yet',untracked:'Not tracked yet'};
 export function issueTally(marks){
   const all=[...marks.liberal,...marks.conservative],c=k=>all.filter(x=>k.includes(x.mark)).length;
-  return {supports:c(['yes','lean-yes']),opposes:c(['no','lean-no']),mixed:c(['mixed']),none:c(['none','untracked'])};
+  return {supports:c(['yes']),opposes:c(['no']),mixed:c(['mixed']),none:c(['none','untracked'])};
 }
 export const hasEvidence=x=>!['none','untracked'].includes(x.mark);
 export {MIN_POINTS};
