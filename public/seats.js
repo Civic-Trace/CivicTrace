@@ -159,10 +159,12 @@ export function houseMap(dist,geo,list,seats,{statusOf,says=SAYS,zoom=null,fillO
 }
 
 // ---------- How much ----------
-// Amount views rise from light pink to dark reddish brown. None stays blank and not read stays gray, so a small amount never
+// Amount views rise from light pink to red (the home page seat views; the Career Totals page keeps its mahogany). None stays blank and not read stays gray, so a small amount never
 // looks like none. Took, with no amount on file (read from a full profile, not the FEC's bulk files): striped.
 export const AMOUNT_SHADES=['#f1a8c2','#dc829d','#bd6178','#983554','#713040','#4b1d1d'];
 export const AMOUNT_LOW=AMOUNT_SHADES[0],AMOUNT_HIGH=AMOUNT_SHADES.at(-1);
+// The home page's seat charts and maps (Dec. 16, 2026, the owner's call): light pink for the least, red for the most.
+export const SEAT_HIGH='#7a2917';
 export function amountRange(values){
   const v=(values||[]).map(Number).filter(x=>Number.isFinite(x)&&x>0);
   return v.length?{min:Math.min(...v),max:Math.max(...v)}:null;
@@ -175,9 +177,9 @@ export function amountPosition(amount,range){
   // Log spacing keeps smaller contributions legible when one unusually large total sets the maximum.
   return Math.max(0,Math.min(1,Math.log(value/min)/Math.log(max/min)));
 }
-export function amountColor(amount,range){
+export function amountColor(amount,range,high=AMOUNT_HIGH){
   const brown=Math.round(amountPosition(amount,range)*100);
-  return `color-mix(in oklab, ${AMOUNT_LOW} ${100-brown}%, ${AMOUNT_HIGH})`;
+  return `color-mix(in oklab, ${AMOUNT_LOW} ${100-brown}%, ${high})`;
 }
 export const amountInk=(amount,range)=>amountPosition(amount,range)>=.5?'#fff8fa':'#1a0710';
 const nice=x=>{if(x<=0)return 0;const p=10**Math.floor(Math.log10(x)),f=x/p;return (f<1.5?1:f<3.5?2:f<7.5?5:10)*p;};
@@ -203,5 +205,5 @@ export function amountBar(breaks,max){
 export function amountGradientBar(range){
   if(!range)return '';
   const least=money(range.min),most=money(range.max);
-  return `<div class="seats-scale seats-scale-gradient" role="img" aria-label="Continuous amount scale from ${least} in pink to ${most} in dark reddish brown"><span class="seats-scale-label">More · ${most}</span><i aria-hidden="true"></i><span class="seats-scale-label">Less · ${least}</span></div>`;
+  return `<div class="seats-scale seats-scale-gradient" role="img" aria-label="Continuous amount scale from ${least} in pink to ${most} in red"><span class="seats-scale-label">More · ${most}</span><i aria-hidden="true"></i><span class="seats-scale-label">Less · ${least}</span></div>`;
 }
