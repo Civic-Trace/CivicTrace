@@ -104,8 +104,9 @@ export function independentSupport(line,cmteCand=null){
   return {cand,cmte:c[0],amount,date:c[13]};
 }
 // One itpas2.txt line -> {opposed, cmte, amount, date} for an independent expenditure AGAINST a candidate (24A), or null.
-// TrackAIPAC credits it to the candidate's opponents in the same race (primary and general; presidential races left out),
-// which is how its totals for Haley Stevens ($36.3M) and Wesley Bell ($19.0M) come out: kept as its own line here
+// TrackAIPAC credits it to the candidate's PRIMARY opponents (the same race, the same party; not the other party's nominee, and
+// presidential races left out), which is how its totals for Haley Stevens ($36.3M) and Wesley Bell ($19.0M) come out, while a
+// general-election opponent's ads (Kevin Cramer, David McCormick) stay out of theirs; checked against all 422 members: kept as its own line here
 // (Dec. 15, 2026), apart from spending for a candidate and from checks.
 export function independentOppose(line){
   const c=String(line).split('|');
@@ -401,7 +402,7 @@ export async function careerHistory({cycle,dir,refresh=false,byCand,through='',l
   const today=new Date().toISOString().slice(0,10);
   for(const cy of cycles){
     const yy=String(cy).slice(2),age=recent.has(cy)?WEEK:Infinity;
-    const cm=await download(`cm${yy}.zip`,cy,dir,refresh,age),pas2=await download(`pas2${yy}.zip`,cy,dir,refresh,age),names=new Map(),kinds=new Map(),cmteCand=new Map(),keysOf=new Map(),checks=[],ies=[],opps=[],raceOf=new Map(),inRace=new Map();
+    const cm=await download(`cm${yy}.zip`,cy,dir,refresh,age),pas2=await download(`pas2${yy}.zip`,cy,dir,refresh,age),names=new Map(),kinds=new Map(),cmteCand=new Map(),keysOf=new Map(),checks=[],ies=[],opps=[],raceOf=new Map(),inRace=new Map(),partyOf=new Map();
     for await(const line of lines(cm.file,'cm.txt')){const k=committeeKind(line);if(!k)continue;names.set(k[0],k[2]);kinds.set(k[0],k[1]);if(k[3])cmteCand.set(k[0],k[3]);}
     // The races of the cycle: only candidates who ran in this election (the cn file's election year is this cycle's) and
     // raised at least $25,000 from individuals (the weball file), which a retired incumbent still on file doesn't, so a senator not up this cycle, or one who retired but is
@@ -412,7 +413,7 @@ export async function careerHistory({cycle,dir,refresh=false,byCand,through='',l
       const wb=await download(`weball${yy}.zip`,cy,dir,refresh,age);
       for await(const line of lines(wb.file,`weball${yy}.txt`)){const a=line.split('|');if(a[0]&&Number(a[17])>=25000)live.add(a[0]);}
       const cn=await download(`cn${yy}.zip`,cy,dir,refresh,age);
-      for await(const line of lines(cn.file,'cn.txt')){const a=line.split('|');if(!/^[HS]\d/.test(a[0]||'')||a[5]==='P'||Number(a[3])!==cy||!live.has(a[0]))continue;const k=`${a[4]}|${a[5]}|${a[6]}`;raceOf.set(a[0],k);(inRace.get(k)||inRace.set(k,[]).get(k)).push(a[0]);}
+      for await(const line of lines(cn.file,'cn.txt')){const a=line.split('|');if(!/^[HS]\d/.test(a[0]||'')||a[5]==='P'||Number(a[3])!==cy||!live.has(a[0]))continue;const k=`${a[4]}|${a[5]}|${a[6]}`;raceOf.set(a[0],k);partyOf.set(a[0],a[2]);(inRace.get(k)||inRace.set(k,[]).get(k)).push(a[0]);}
       racesOk=true;
     }catch(e){log(`  ${cy}: the candidate files couldn't be read (${e.message}); spending against opponents isn't counted for that cycle.`);}
     for await(const line of lines(pas2.file,'itpas2.txt')){
@@ -420,7 +421,7 @@ export async function careerHistory({cycle,dir,refresh=false,byCand,through='',l
       if(op){
         if(!keysOf.has(op.cmte))keysOf.set(op.cmte,trackersOf(op.cmte,names.get(op.cmte),kinds.get(op.cmte)));
         const keys=keysOf.get(op.cmte);
-        if(racesOk&&keys.length)for(const rival of rivalsOf(op.opposed,raceOf,inRace))if(both.has(rival))opps.push({cand:rival,cmte:op.cmte,amount:op.amount,date:op.date,keys});
+        if(racesOk&&keys.length)for(const rival of rivalsOf(op.opposed,raceOf,inRace))if(both.has(rival)&&partyOf.get(rival)&&partyOf.get(rival)===partyOf.get(op.opposed))opps.push({cand:rival,cmte:op.cmte,amount:op.amount,date:op.date,keys});
         continue;
       }
       const x=committeeCheck(line,cmteCand),ie=x?null:independentSupport(line);const y=x||ie;if(!y||!both.has(y.cand))continue;

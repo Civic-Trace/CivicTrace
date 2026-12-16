@@ -5,12 +5,12 @@
  "read": 527,
  "matched": 484,
  "counts": {
-  "close": 376,
-  "theyShowMore": 92,
-  "weShowMore": 16
+  "close": 375,
+  "theyShowMore": 95,
+  "weShowMore": 14
  },
  "theirTotal": 259295469,
- "ourTotal": 203438047,
+ "ourTotal": 198769889,
  "theyShowMore": [
   {
    "id": "ivey",
@@ -20,7 +20,7 @@
    "ourPac": 6994,
    "ourPassedOn": 35606,
    "ourAdsFor": 2157723,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -31,18 +31,18 @@
    "ourPac": 150576,
    "ourPassedOn": 334170,
    "ourAdsFor": 17910,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
    "id": "davisnc",
    "name": "Donald G. Davis",
    "theirs": 9667166,
-   "ours": 4721613,
+   "ours": 4570404,
    "ourPac": 61644,
    "ourPassedOn": 1604007,
    "ourAdsFor": 2192876,
-   "ourAdsAgainstOpponents": 863086,
+   "ourAdsAgainstPrimaryOpponents": 711877,
    "status": "they-show-more"
   },
   {
@@ -53,7 +53,7 @@
    "ourPac": 27194,
    "ourPassedOn": 329616,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -64,7 +64,7 @@
    "ourPac": 16994,
    "ourPassedOn": 674731,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -75,7 +75,7 @@
    "ourPac": 0,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -86,7 +86,7 @@
    "ourPac": 10000,
    "ourPassedOn": 41835,
    "ourAdsFor": 1400,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -97,7 +97,7 @@
    "ourPac": 46544,
    "ourPassedOn": 507698,
    "ourAdsFor": 71612,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -108,7 +108,7 @@
    "ourPac": 10900,
    "ourPassedOn": 2838,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -119,18 +119,18 @@
    "ourPac": 15994,
    "ourPassedOn": 317651,
    "ourAdsFor": 954925,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
    "id": "ossoff",
    "name": "Jon Ossoff",
    "theirs": 1116569,
-   "ours": 216774,
+   "ours": 215274,
    "ourPac": 25500,
    "ourPassedOn": 5576,
    "ourAdsFor": 179156,
-   "ourAdsAgainstOpponents": 6542,
+   "ourAdsAgainstPrimaryOpponents": 5042,
    "status": "they-show-more"
   },
   {
@@ -141,7 +141,7 @@
    "ourPac": 33100,
    "ourPassedOn": 0,
    "ourAdsFor": 9710,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -152,7 +152,29 @@
    "ourPac": 184737,
    "ourPassedOn": 716147,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "bynum",
+   "name": "Janelle S. Bynum",
+   "theirs": 1454765,
+   "ours": 765584,
+   "ourPac": 10800,
+   "ourPassedOn": 0,
+   "ourAdsFor": 377392,
+   "ourAdsAgainstPrimaryOpponents": 377392,
+   "status": "they-show-more"
+  },
+  {
+   "id": "cortezmasto",
+   "name": "Catherine Cortez Masto",
+   "theirs": 835382,
+   "ours": 177408,
+   "ourPac": 37740,
+   "ourPassedOn": 86556,
+   "ourAdsFor": 53112,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -163,7 +185,7 @@
    "ourPac": 47750,
    "ourPassedOn": 134837,
    "ourAdsFor": 4412,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -174,18 +196,7 @@
    "ourPac": 5000,
    "ourPassedOn": 0,
    "ourAdsFor": 591007,
-   "ourAdsAgainstOpponents": 0,
-   "status": "they-show-more"
-  },
-  {
-   "id": "bynum",
-   "name": "Janelle S. Bynum",
-   "theirs": 1454765,
-   "ours": 901485,
-   "ourPac": 10800,
-   "ourPassedOn": 0,
-   "ourAdsFor": 377392,
-   "ourAdsAgainstOpponents": 513293,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -196,7 +207,7 @@
    "ourPac": 22250,
    "ourPassedOn": 15099,
    "ourAdsFor": 5138,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -207,7 +218,7 @@
    "ourPac": 33453,
    "ourPassedOn": 383655,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -218,18 +229,7 @@
    "ourPac": 29494,
    "ourPassedOn": 406777,
    "ourAdsFor": 111694,
-   "ourAdsAgainstOpponents": 0,
-   "status": "they-show-more"
-  },
-  {
-   "id": "cortezmasto",
-   "name": "Catherine Cortez Masto",
-   "theirs": 835382,
-   "ours": 388893,
-   "ourPac": 37740,
-   "ourPassedOn": 86556,
-   "ourAdsFor": 53112,
-   "ourAdsAgainstOpponents": 211485,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -240,7 +240,7 @@
    "ourPac": 55794,
    "ourPassedOn": 1007851,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -251,7 +251,7 @@
    "ourPac": 49500,
    "ourPassedOn": 37186,
    "ourAdsFor": 49899,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -262,7 +262,7 @@
    "ourPac": 47050,
    "ourPassedOn": 94810,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -273,7 +273,7 @@
    "ourPac": 14700,
    "ourPassedOn": 5870,
    "ourAdsFor": 56,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -284,7 +284,7 @@
    "ourPac": 27250,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -295,7 +295,7 @@
    "ourPac": 93809,
    "ourPassedOn": 414668,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -306,18 +306,18 @@
    "ourPac": 164022,
    "ourPassedOn": 0,
    "ourAdsFor": 500,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
    "id": "warnock",
    "name": "Raphael G. Warnock",
    "theirs": 859202,
-   "ours": 478183,
+   "ours": 476683,
    "ourPac": 31500,
    "ourPassedOn": 500,
    "ourAdsFor": 439641,
-   "ourAdsAgainstOpponents": 6542,
+   "ourAdsAgainstPrimaryOpponents": 5042,
    "status": "they-show-more"
   },
   {
@@ -328,7 +328,7 @@
    "ourPac": 31150,
    "ourPassedOn": 14906,
    "ourAdsFor": 94731,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -339,7 +339,7 @@
    "ourPac": 606492,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -350,7 +350,18 @@
    "ourPac": 24350,
    "ourPassedOn": 0,
    "ourAdsFor": 40851,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "schweikert",
+   "name": "David Schweikert",
+   "theirs": 481022,
+   "ours": 162344,
+   "ourPac": 50880,
+   "ourPassedOn": 111464,
+   "ourAdsFor": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -361,7 +372,7 @@
    "ourPac": 21439,
    "ourPassedOn": 101739,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -372,7 +383,7 @@
    "ourPac": 17900,
    "ourPassedOn": 3405,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -383,7 +394,7 @@
    "ourPac": 19750,
    "ourPassedOn": 34248,
    "ourAdsFor": 6744,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -394,7 +405,7 @@
    "ourPac": 346206,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -405,7 +416,7 @@
    "ourPac": 29900,
    "ourPassedOn": 250,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -416,7 +427,7 @@
    "ourPac": 5500,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -427,7 +438,7 @@
    "ourPac": 48996,
    "ourPassedOn": 872825,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -438,7 +449,7 @@
    "ourPac": 92870,
    "ourPassedOn": 234644,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -449,7 +460,7 @@
    "ourPac": 6950,
    "ourPassedOn": 1614,
    "ourAdsFor": 107,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -460,7 +471,7 @@
    "ourPac": 26000,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -471,7 +482,7 @@
    "ourPac": 97093,
    "ourPassedOn": 530096,
    "ourAdsFor": 7258,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -482,7 +493,7 @@
    "ourPac": 15994,
    "ourPassedOn": 359744,
    "ourAdsFor": 7922,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -493,7 +504,7 @@
    "ourPac": 3000,
    "ourPassedOn": 500,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -504,7 +515,7 @@
    "ourPac": 52427,
    "ourPassedOn": 252459,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -515,7 +526,7 @@
    "ourPac": 22494,
    "ourPassedOn": 681820,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -526,7 +537,7 @@
    "ourPac": 17000,
    "ourPassedOn": 500,
    "ourAdsFor": 4250,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -537,7 +548,7 @@
    "ourPac": 30600,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -548,7 +559,18 @@
    "ourPac": 21500,
    "ourPassedOn": 15921,
    "ourAdsFor": 140,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "sykes",
+   "name": "Emilia Strong Sykes",
+   "theirs": 439737,
+   "ours": 226998,
+   "ourPac": 43944,
+   "ourPassedOn": 181343,
+   "ourAdsFor": 1711,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -559,7 +581,7 @@
    "ourPac": 15500,
    "ourPassedOn": 77163,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -570,7 +592,7 @@
    "ourPac": 20000,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -581,7 +603,7 @@
    "ourPac": 51884,
    "ourPassedOn": 281409,
    "ourAdsFor": 2133,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -592,7 +614,7 @@
    "ourPac": 54354,
    "ourPassedOn": 120260,
    "ourAdsFor": 378,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -603,7 +625,7 @@
    "ourPac": 8700,
    "ourPassedOn": 78918,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -614,7 +636,18 @@
    "ourPac": 33700,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
+   "status": "they-show-more"
+  },
+  {
+   "id": "sorensen",
+   "name": "Eric Sorensen",
+   "theirs": 318804,
+   "ours": 147940,
+   "ourPac": 34494,
+   "ourPassedOn": 113446,
+   "ourAdsFor": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -625,7 +658,7 @@
    "ourPac": 0,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -636,7 +669,7 @@
    "ourPac": 65694,
    "ourPassedOn": 481409,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -647,7 +680,7 @@
    "ourPac": 32494,
    "ourPassedOn": 126375,
    "ourAdsFor": 2800,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -658,7 +691,7 @@
    "ourPac": 17650,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -669,7 +702,7 @@
    "ourPac": 104400,
    "ourPassedOn": 0,
    "ourAdsFor": 234762,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -680,7 +713,7 @@
    "ourPac": 10094,
    "ourPassedOn": 0,
    "ourAdsFor": 375,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -691,7 +724,7 @@
    "ourPac": 48900,
    "ourPassedOn": 101095,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -702,7 +735,7 @@
    "ourPac": 4000,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -713,7 +746,7 @@
    "ourPac": 40444,
    "ourPassedOn": 32273,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -724,7 +757,7 @@
    "ourPac": 48125,
    "ourPassedOn": 122680,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -735,7 +768,7 @@
    "ourPac": 34400,
    "ourPassedOn": 64633,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -746,7 +779,7 @@
    "ourPac": 24000,
    "ourPassedOn": 64562,
    "ourAdsFor": 250,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -757,7 +790,7 @@
    "ourPac": 11044,
    "ourPassedOn": 12560,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -768,7 +801,7 @@
    "ourPac": 16094,
    "ourPassedOn": 468821,
    "ourAdsFor": 14700,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -779,7 +812,7 @@
    "ourPac": 0,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -790,7 +823,7 @@
    "ourPac": 89900,
    "ourPassedOn": 20746,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -801,7 +834,7 @@
    "ourPac": 0,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -812,7 +845,7 @@
    "ourPac": 0,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -823,7 +856,7 @@
    "ourPac": 55694,
    "ourPassedOn": 149368,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -834,7 +867,7 @@
    "ourPac": 54100,
    "ourPassedOn": 125,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -845,7 +878,7 @@
    "ourPac": 0,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -856,7 +889,7 @@
    "ourPac": 31700,
    "ourPassedOn": 242268,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -867,7 +900,7 @@
    "ourPac": 146900,
    "ourPassedOn": 130696,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -878,7 +911,7 @@
    "ourPac": 93200,
    "ourPassedOn": 255620,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -889,7 +922,7 @@
    "ourPac": 50313,
    "ourPassedOn": 91546,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -900,7 +933,7 @@
    "ourPac": 58594,
    "ourPassedOn": 15076,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -911,7 +944,7 @@
    "ourPac": 5000,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -922,7 +955,7 @@
    "ourPac": 25500,
    "ourPassedOn": 61415,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -933,7 +966,7 @@
    "ourPac": 14000,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -944,7 +977,7 @@
    "ourPac": 6400,
    "ourPassedOn": 12075,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -955,7 +988,7 @@
    "ourPac": 16250,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -966,7 +999,7 @@
    "ourPac": 64501,
    "ourPassedOn": 152163,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -977,7 +1010,7 @@
    "ourPac": 17094,
    "ourPassedOn": 70806,
    "ourAdsFor": 1320,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -988,7 +1021,7 @@
    "ourPac": 41044,
    "ourPassedOn": 44867,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -999,7 +1032,7 @@
    "ourPac": 55944,
    "ourPassedOn": 39758,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -1010,7 +1043,7 @@
    "ourPac": 223219,
    "ourPassedOn": 170785,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
   {
@@ -1021,7 +1054,7 @@
    "ourPac": 94048,
    "ourPassedOn": 142289,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   }
  ],
@@ -1034,7 +1067,7 @@
    "ourPac": 7000,
    "ourPassedOn": 500,
    "ourAdsFor": 88349,
-   "ourAdsAgainstOpponents": 142934,
+   "ourAdsAgainstPrimaryOpponents": 142934,
    "status": "we-show-more"
   },
   {
@@ -1045,7 +1078,7 @@
    "ourPac": 14900,
    "ourPassedOn": 71106,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 580767,
+   "ourAdsAgainstPrimaryOpponents": 580767,
    "status": "we-show-more"
   },
   {
@@ -1056,7 +1089,7 @@
    "ourPac": 18200,
    "ourPassedOn": 2000,
    "ourAdsFor": 40776,
-   "ourAdsAgainstOpponents": 502885,
+   "ourAdsAgainstPrimaryOpponents": 502885,
    "status": "we-show-more"
   },
   {
@@ -1067,7 +1100,7 @@
    "ourPac": 8500,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 547077,
+   "ourAdsAgainstPrimaryOpponents": 547077,
    "status": "we-show-more"
   },
   {
@@ -1078,7 +1111,7 @@
    "ourPac": 44128,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 1426376,
+   "ourAdsAgainstPrimaryOpponents": 1426376,
    "status": "we-show-more"
   },
   {
@@ -1089,7 +1122,7 @@
    "ourPac": 12000,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "we-show-more"
   },
   {
@@ -1100,7 +1133,7 @@
    "ourPac": 54744,
    "ourPassedOn": 96459,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "we-show-more"
   },
   {
@@ -1111,7 +1144,7 @@
    "ourPac": 30244,
    "ourPassedOn": 66304,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 179000,
+   "ourAdsAgainstPrimaryOpponents": 179000,
    "status": "we-show-more"
   },
   {
@@ -1122,7 +1155,7 @@
    "ourPac": 71944,
    "ourPassedOn": 152819,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "we-show-more"
   },
   {
@@ -1133,7 +1166,7 @@
    "ourPac": 0,
    "ourPassedOn": 0,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 2326917,
+   "ourAdsAgainstPrimaryOpponents": 2326917,
    "status": "we-show-more"
   },
   {
@@ -1144,51 +1177,29 @@
    "ourPac": 54675,
    "ourPassedOn": 207832,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
-   "status": "we-show-more"
-  },
-  {
-   "id": "cramer",
-   "name": "Kevin Cramer",
-   "theirs": 364123,
-   "ours": 1198038,
-   "ourPac": 26383,
-   "ourPassedOn": 305271,
-   "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 866384,
-   "status": "we-show-more"
-  },
-  {
-   "id": "sykes",
-   "name": "Emilia Strong Sykes",
-   "theirs": 439737,
-   "ours": 508722,
-   "ourPac": 43944,
-   "ourPassedOn": 181343,
-   "ourAdsFor": 1711,
-   "ourAdsAgainstOpponents": 281724,
-   "status": "we-show-more"
-  },
-  {
-   "id": "fetterman",
-   "name": "John Fetterman",
-   "theirs": 487491,
-   "ours": 994489,
-   "ourPac": 27250,
-   "ourPassedOn": 0,
-   "ourAdsFor": 216838,
-   "ourAdsAgainstOpponents": 750401,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "we-show-more"
   },
   {
    "id": "mccormick",
    "name": "David McCormick",
    "theirs": 173074,
-   "ours": 2280598,
+   "ours": 357482,
    "ourPac": 55296,
    "ourPassedOn": 11,
    "ourAdsFor": 38094,
-   "ourAdsAgainstOpponents": 2187197,
+   "ourAdsAgainstPrimaryOpponents": 264081,
+   "status": "we-show-more"
+  },
+  {
+   "id": "fetterman",
+   "name": "John Fetterman",
+   "theirs": 487491,
+   "ours": 730408,
+   "ourPac": 27250,
+   "ourPassedOn": 0,
+   "ourAdsFor": 216838,
+   "ourAdsAgainstPrimaryOpponents": 486320,
    "status": "we-show-more"
   },
   {
@@ -1199,7 +1210,7 @@
    "ourPac": 18494,
    "ourPassedOn": 11810,
    "ourAdsFor": 0,
-   "ourAdsAgainstOpponents": 0,
+   "ourAdsAgainstPrimaryOpponents": 0,
    "status": "we-show-more"
   }
  ],
