@@ -68,3 +68,10 @@ test('tally: supports, opposes, said both and none add up to all 27 issues', ()=
   assert.deepEqual([t.supports,t.opposes,t.mixed],[1,1,1]);
   assert.equal(t.supports+t.opposes+t.mixed+t.none,27);
 });
+
+test('an issue that only approximates its question (a $15 level, a wealth tax) stays blank until a statement names it', ()=>{
+  for(const l of ['Raise Minimum Wage $15+','Wealth Tax for Billionaires','Federalize Voter ID law']){
+    const it=byLabel(l),x=issueMark(it,{st:said(0)});
+    assert.equal(x.mark,'none',l);assert.deepEqual(issueSources(it,{st:said(0)}),[]);
+  }
+});
