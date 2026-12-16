@@ -71,9 +71,17 @@ test('no action: allegedly broken after 6 months in office while others acted; w
   const none=judge(promise,[],office,{today,activity:()=>12});
   assert.deepEqual([none.status,none.rule],['alleged','no-action']);assert.match(none.why,/other members of the Senate acted on it 12 times\. Nothing they said on it since is on file\./);
   assert.match(judge(promise,[],office,{today,activity:()=>3,spoke:'2024-05-01'}).why,/They last spoke on it on May 1, 2024\./);
-  // Nobody else in their chamber acted on it either: the records may have no bill on it then, so a reviewer decides.
+  // Rule A: nobody else in their chamber acted on it either, so it is not tested yet (it used to wait for a reviewer).
   const quiet=judge(promise,[],office,{today,activity:()=>0});
-  assert.deepEqual([quiet.status,quiet.rule],['unclear','no-record']);
+  assert.deepEqual([quiet.status,quiet.rule],['not-tested','no-record']);
+  // Rule B: no action after the promise, but 2+ bills joined this Congress on its side and none against: kept. Votes don't count.
+  const joined=[act('2025-06-10',0,'119-hr-18','c'),act('2025-06-10',0,'119-hr-3868','c')];
+  const p2={...promise,date:'2026-03-22'},o2={...office,from:'2025-01-03'};
+  assert.deepEqual([judge(p2,joined,o2,{today}).status,judge(p2,joined,o2,{today}).rule],['kept','joined-this-congress']);
+  assert.equal(judge(p2,[joined[0]],o2,{today,activity:()=>3}).status,'no-action'.replace('no-action','alleged'),'one bill is not enough');
+  assert.notEqual(judge(p2,[...joined,act('2025-07-01',1,'119-hr-9','c')],o2,{today,activity:()=>3}).rule,'joined-this-congress','a bill the other way blocks it');
+  assert.notEqual(judge(p2,[act('2025-06-10',0,'119-hr-18#H1','y'),act('2025-06-11',0,'119-hr-3868#H2','y')],o2,{today,activity:()=>3}).rule,'joined-this-congress','votes alone do not count');
+  assert.notEqual(judge(p2,[act('2023-06-10',0,'118-hr-18','c'),act('2023-06-11',0,'118-hr-3868','c')],o2,{today,activity:()=>3}).rule,'joined-this-congress','an earlier Congress does not count');
   const fresh=judge({date:'2026-08-01',qs:promise.qs},[],office,{today});
   assert.deepEqual([fresh.status,fresh.deadline],['no-action','2027-02-01']);
   assert.equal(judge({...promise,date:'2026-10-01'},[],{from:null,to:null,current:false,takes:true},{today}).status,'not-tested','a member-elect');

@@ -1,6 +1,6 @@
 {
  "about": "Pledges Claude read out of saved campaign text, checked word for word, waiting for a person to approve them (npm run promises:extract -- --approve, or one at a time in npm run review:desk). Nothing here counts on the site yet. From scripts/promise-extractions.mjs.",
- "built": "2026-12-11",
+ "built": "2026-12-16",
  "items": [
   {
    "person": "larson",
@@ -64,6 +64,15 @@
    "date": "2018-07-11",
    "url": "https://www.govinfo.gov/app/details/CREC-2018-07-11/CREC-2018-07-11-pt1-PgS4890",
    "where": "Floor speech, Congressional Record: Legislative Session"
+  },
+  {
+   "person": "poindexter",
+   "question": "congress-stock-trading",
+   "side": 1,
+   "quote": "I will never trade individual stocks.",
+   "date": "2026-10-20",
+   "url": "https://bsky.app/profile/poindexterforcongress.com/post/3mydfs6lahc27",
+   "where": "Bluesky post, 2026 campaign"
   }
  ]
 }
