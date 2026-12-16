@@ -505,7 +505,20 @@ Each source's adapter is covered by representative response tests built from tha
 
 The Worker bundle builds locally (`node scripts/build.mjs`). Cloudflare runtime/deployment verification remains a later step; no cloud deployment has been performed.
 
-## Deploy later to Cloudflare
+## Hosting on Cloudflare from saved answers (the way in use since Dec. 16, 2026)
+
+The site is the files in `public/` plus read-only `/api/*` answers. Instead of running the refresh and a database on Cloudflare, the computer that runs `npm start` saves every `/api` answer as a file and uploads the site and those files together. A small Worker (`src/saved-worker.mjs`) answers `/api/profile?id=…` and the rest from the saved files, so it needs no database, no keys and no cron. Anything not saved answers 404, as the local site does for a person with no profile.
+
+- `npm run api:export` saves the answers to `.local/api-saved/` (about 1,200 files, 716 MB, 87 MB compressed; Cloudflare's limit is 25 MiB a file and the biggest, `finance-overview.json`, is 24.6 MiB). Needs `npm start` running.
+- `npm run deploy:saved` runs the tests, runs the export, builds `.build/saved-site/` (the `public/` folder plus the saved answers under `/_api/`) and deploys it with `wrangler.saved.jsonc` as the Worker `civictrace`. A failed test or a file over 25 MiB stops it before anything is uploaded. Flags: `-- --stage` only builds the upload; `-- --skip-export` re-uses the files already saved.
+- Autopilot runs `deploy-saved` once a day, after the other daily jobs, so the hosted copy follows the local data. It is only as fresh as its last upload.
+- One-time setup on the Mac: `npx wrangler login`, and in the Cloudflare dashboard, Workers & Pages → Settings, register the account's `workers.dev` subdomain.
+- Private until launch: the preview address (`civictrace.<account subdomain>.workers.dev`) sits behind Cloudflare Access with the policy "Cloudflare account members: Allow", applied to all traffic (production and previews). To make the site public later, add a custom domain and remove or relax the Access policy; `wrangler.saved.jsonc` has no route yet.
+- Try the exact upload on the Mac without Cloudflare: `npm run deploy:saved -- --stage`, then `npx wrangler dev -c wrangler.saved.jsonc`.
+
+The older plan below (a D1 database, about 1,000 hosted refresh jobs and a dozen secrets) is built but has never been deployed or tested.
+
+## Deploy later to Cloudflare (full Worker and D1, not used)
 
 The local and Cloudflare servers share the same refresh and API implementation. There is no separate frontend build.
 

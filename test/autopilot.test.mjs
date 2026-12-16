@@ -274,3 +274,10 @@ test('a restart lifts the 6-hour wait, so a job fixed by a pull runs at the firs
   assert.ok(!JSON.parse(fs.readFileSync(path.join(root,REMINDERS),'utf8'))['job:exec-statements'],'the reminder is gone once it works');
   assert.deepEqual(retryAfterRestart(root),[],'nothing failing, nothing to retry');
 });
+
+test('the hosted copy is uploaded each day, after every other daily job (Dec. 16, 2026)',()=>{
+  assert.equal(job('deploy-saved').when,'day');
+  assert.deepEqual(job('deploy-saved').steps,[['scripts/deploy-saved.mjs']]);
+  const order=JOBS.map(j=>j.key),at=order.indexOf('deploy-saved');
+  for(const j of JOBS)if(j.when==='day'&&j.key!=='deploy-saved'&&!j.until)assert.ok(order.indexOf(j.key)<at,`${j.key} runs before the upload`);
+});

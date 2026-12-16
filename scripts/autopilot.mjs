@@ -105,6 +105,10 @@ export const JOBS=[
   // The 2028 presidential race page's Filed column, from the FEC's candidate totals (since Dec. 9, 2026; needs FEC_API_KEY).
   {key:'race-2028',when:'day',what:'2028 race: who has filed to run for president (FEC)',steps:[['scripts/build-race-2028.mjs']]},
   {key:'holdings',when:'day',what:'Ethics: blind trusts and stock holdings set from the annual reports',steps:[['scripts/review-holdings.mjs','--auto']]},
+  // Since Dec. 16, 2026 (the owner's call): the hosted copy on Cloudflare is only as fresh as its last upload, so each day, after
+  // the daily jobs above, the tests run, every /api answer is saved again and the site is uploaded (npm run deploy:saved). Needs
+  // `npx wrangler login` done once on this computer. A failed test stops the upload, and the site keeps yesterday's copy.
+  {key:'deploy-saved',when:'day',what:'the hosted copy of the site on Cloudflare (tests, saved answers, upload)',hours:2,steps:[['scripts/deploy-saved.mjs']]},
   // Each PAC's FEC ID and type (shown only; since Dec. 10, 2026), an hour after another FEC job.
   {key:'pac-types',when:'month',what:'each PAC\'s FEC committee ID and type',wait:60,hours:2,steps:[['scripts/build-pac-types.mjs']]},
   // What each member's Big Money Independence grade waits on, from npm start's own records, saved to data/bmi-coverage.json
