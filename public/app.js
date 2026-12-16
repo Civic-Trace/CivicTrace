@@ -919,7 +919,7 @@ function corporateOf(m){
 function seatCareer(m,by){
   const cm=careerMap(m,by);if(!cm)return '';
   const m$=n=>n>=1e6?`$${(n/1e6).toFixed(2)}M`:n>=1e4?`$${Math.round(n/1e3)}K`:`$${Math.round(n).toLocaleString('en-US')}`;
-  const parts=[cm.pac>0&&`checks ${m$(cm.pac)}`,cm.routed>0&&`passed-on gifts ${m$(cm.routed)}`,cm.ie>0&&`ads for them ${m$(cm.ie)}`,cm.against>0&&`ads against their primary opponents ${m$(cm.against)}`].filter(Boolean);
+  const parts=[by!=='corporate'&&cm.pac>0&&`checks ${m$(cm.pac)}`,cm.routed>0&&`passed-on gifts ${m$(cm.routed)}`,cm.ie>0&&`ads for them ${m$(cm.ie)}`,cm.against>0&&`ads against their primary opponents ${m$(cm.against)}`].filter(Boolean);
   const cyc=window.CORP_PACS?.cycle;
   return parts.join(' · ')+(cm.total>0&&cyc?`${parts.length?' · ':''}${cyc}: ${m$(seatThisCycle(m,by))}`:'');
 }
