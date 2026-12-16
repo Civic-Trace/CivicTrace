@@ -371,7 +371,7 @@ export function careerIds(byCand,linked={},legIds={}){
 // totals() -> {key: {id: [PAC dollars, its PACs that gave, first cycle, last cycle]}}, only members who took some (refunds
 // subtracted; a cycle counts for first and last when it left them with money from the tracker).
 export function careerSums(byCand){
-  const acc=Object.fromEntries(TRACKERS.map(t=>[t.key,new Map()]));
+  const acc=Object.fromEntries([...TRACKERS.map(t=>t.key),'corporate'].map(k=>[k,new Map()]));
   return {
     add(checks,cycle){
       const by=new Map();
@@ -426,7 +426,8 @@ export async function careerHistory({cycle,dir,refresh=false,byCand,through='',l
       }
       const x=committeeCheck(line,cmteCand),ie=x?null:independentSupport(line);const y=x||ie;if(!y||!both.has(y.cand))continue;
       if(!keysOf.has(y.cmte))keysOf.set(y.cmte,trackersOf(y.cmte,names.get(y.cmte),kinds.get(y.cmte)));
-      const keys=keysOf.get(y.cmte);if(!keys.length)continue;(x?checks:ies).push({...y,keys});
+      // Corporate PACs' checks are a career total too (Dec. 16, 2026): the key 'corporate' beside any tracker keys.
+      const corp=!!x&&kinds.get(y.cmte)==='corporate',keys=corp?[...keysOf.get(y.cmte),'corporate']:keysOf.get(y.cmte);if(!keys.length)continue;(x?checks:ies).push({...y,keys:x?keys:keys.filter(k=>k!=='corporate')});
       if(cy===cycle){const d=iso(y.date);if(d>last&&d<=today)last=d;}
     }
     sums.add(checks,cy);ieSums.add(ies,cy);oppSums.add(opps,cy);
@@ -441,7 +442,7 @@ export async function careerHistory({cycle,dir,refresh=false,byCand,through='',l
     if(cy%10===0||cy===cycle)log(`  Career totals: read through ${cy-1}–${cy}.`);
   }
   const named=await namedDonors({cycles,byCand:both,prev:prevDonors,apiKey,dir:donorDir,refresh,get,log});
-  return {about:'Each sitting member\'s career totals from each tracker: PAC checks in every cycle since 1980 (the FEC\'s bulk files), under every candidate ID they\'ve had, and the gifts AIPAC passed on since its PAC began giving (2022), for the Career Totals page. See scripts/build-corporate-pacs.mjs.',
+  return {about:'Each sitting member\'s career totals from each tracker and from corporate PACs: PAC checks in every cycle since 1980 (the FEC\'s bulk files), under every candidate ID they\'ve had, and the gifts AIPAC passed on since its PAC began giving (2022), for the Career Totals page. See scripts/build-corporate-pacs.mjs.',
     built:today,cycles,from:`${cycles[0]-1}-01-01`,through:last||null,
     people:Object.fromEntries([...new Set(byCand.values())].map(id=>[id,1])),trackers:sums.totals(),ie:ieSums.totals(),ieAgainst:oppSums.totals(),...careerRouted(got,prev,cycles),linked,...named};
 }
