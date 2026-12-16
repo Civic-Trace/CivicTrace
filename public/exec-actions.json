@@ -2170,10 +2170,10 @@
     "id": "obama2",
     "label": "Obama 2013–2017",
     "benchmark": true,
-    "supported": 25,
+    "supported": 71,
     "enacted": 0,
     "unread": [],
-    "statementsUnread": true
+    "statementsUnread": false
    },
    {
     "id": "trump1",
@@ -2182,7 +2182,7 @@
     "supported": 84,
     "enacted": 0,
     "unread": [],
-    "statementsUnread": true
+    "statementsUnread": false
    },
    {
     "id": "biden",
@@ -2191,7 +2191,7 @@
     "supported": 129,
     "enacted": 0,
     "unread": [],
-    "statementsUnread": true
+    "statementsUnread": false
    },
    {
     "id": "trump2",
@@ -2200,7 +2200,7 @@
     "supported": 133,
     "enacted": 34,
     "unread": [],
-    "statementsUnread": true
+    "statementsUnread": false
    }
   ]
  }

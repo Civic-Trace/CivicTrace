@@ -2,8 +2,26 @@
  "about": "Court dockets naming a president, from CourtListener, for review. Nothing here counts until a reviewer adds a case to the legal record (scripts/president-legal.mjs).",
  "people": {
   "trump": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "leads": [
+    {
+     "docket": "2:26-cv-00566",
+     "caseName": "Seoane v. Trump",
+     "court": "District Court, E.D. Washington",
+     "filed": "2026-12-15",
+     "nature": null,
+     "url": "https://www.courtlistener.com/docket/75520049/seoane-v-trump/",
+     "named": "other"
+    },
+    {
+     "docket": "26-5432",
+     "caseName": "Alishea Kingdom v. Donald Trump",
+     "court": "Court of Appeals for the D.C. Circuit",
+     "filed": "2026-12-15",
+     "nature": "2440 Other Civil Rights",
+     "url": "https://www.courtlistener.com/docket/75517838/alishea-kingdom-v-donald-trump/",
+     "named": "named"
+    },
     {
      "docket": "1:26-cv-04382",
      "caseName": "DOE v. TRUMP",

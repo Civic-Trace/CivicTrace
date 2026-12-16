@@ -1,6 +1,6 @@
 {
  "about": "Every law signed, bill vetoed and order issued in each president's terms (scripts/exec-actions.mjs). \"coded\" lists the signed or vetoed bills coded to an Ideology question (they count, public/exec-actions.json \"ideology\").",
- "built": "2026-12-15",
+ "built": "2026-12-16",
  "people": {
   "trump": {
    "name": "Donald J. Trump",
@@ -19,7 +19,7 @@
     "signed": 162,
     "vetoed": 2,
     "unsigned": 0,
-    "orders": 1459
+    "orders": 1460
    },
    "laws": [
     {
@@ -15923,6 +15923,16 @@
      "published": "2026-12-15",
      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism",
      "doc": "2026-25588"
+    },
+    {
+     "id": "eo-14443",
+     "type": "executive_order",
+     "number": "14443",
+     "title": "Establishing the National Compact To Defeat Violent Crime",
+     "signed": "2026-12-10",
+     "published": "2026-12-16",
+     "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25680/establishing-the-national-compact-to-defeat-violent-crime",
+     "doc": "2026-25680"
     }
    ]
   }
