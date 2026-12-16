@@ -72,3 +72,10 @@ test('employers with the same total share one place, their names listed (not pic
   const html=topDonorsCard(s,{employers:e});
   assert.match(html,/3 employers tied/);assert.match(html,/\$14,000 each: A Co; B Co; C Co/);assert.match(html,/D Co/);assert.match(html,/E Co/);
 });
+
+test('top donors: names carry a hover description when one is known, plain text otherwise', async()=>{
+  const s={id:'x',camp:{receipts:1e6,pac:1e5,itemized:5e5},pac:{window:'2025–2026',retrieved:1,rows:[]}};
+  const opts={bundled:{emily:{routed:5000,n:3,direct:0}},groups:{emily:"EMILY's List"},about:(n)=>n==="EMILY's List"?'Group that funds Democratic women.':null};
+  const html=topDonorsCard(s,opts);
+  assert.match(html,/class="org" data-tip="EMILY(&#39;|')s List: Group that funds Democratic women\./);
+});

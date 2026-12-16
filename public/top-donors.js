@@ -28,7 +28,7 @@ export function topDonors(s,opts={}){
   for(const [k,v] of Object.entries(bundled||{})){
     const routed=num(v?.routed),direct=num(v?.direct),a=routed+direct;if(!(a>0))continue;
     const ids=k.startsWith('fec:')?[k.slice(4)]:(conduits[k]||[]);ids.forEach(i=>seen.add(i));
-    donors.push({name:groups[k]||k,a,kind:'Group that passes on gifts',n:num(v?.n),
+    donors.push({name:groups[k]||k,a,kind:'Group that passes on gifts',group:true,n:num(v?.n),
       parts:[routed>0&&`${full$(routed)} from ${num(v?.n).toLocaleString('en-US')} gifts it passed on`,direct>0&&`${full$(direct)} PAC check`].filter(Boolean).join(' + ')});
   }
   for(const kind of pk.kinds)for(const p of kind.pacs){
@@ -42,24 +42,26 @@ export function topDonors(s,opts={}){
     tiers:tiers.slice(0,PLACES),donors:donors.length,leadOut:pk.lead};
 }
 
-const row=(t,i)=>{
+// A name that shows a short description of the organization on hover (the same .org tips used elsewhere). No description: plain text.
+const tip=(about,name,kind)=>{const a=about?.(name,kind);return a?`<span class="org" data-tip="${esc(`${name}: ${a}`)}" tabindex="0">${esc(name)}</span>`:esc(name);};
+const row=(t,i,about)=>{
   const one=t.list.length===1,d=t.list[0];
-  const name=one?esc(d.name):`${t.list.length} PACs tied`;
-  const names=t.list.slice(0,3).map(x=>esc(x.name)).join('; ')+(t.list.length>3?`; and ${t.list.length-3} more`:'');
+  const name=one?tip(about,d.name,d.group?'group':'pac'):`${t.list.length} PACs tied`;
+  const names=t.list.slice(0,3).map(x=>tip(about,x.name,x.group?'group':'pac')).join('; ')+(t.list.length>3?`; and ${t.list.length-3} more`:'');
   const sub=one?`${esc(d.kind)} · ${esc(d.parts)}`:`${full$(t.a)} each: ${names}`;
   return `<li><span class="td-rank">${i+1}</span><span class="td-name"><span class="td-head">${name}</span><span class="td-sub">${sub}</span></span><span class="td-amt num">${full$(t.a)}${one?'':'<small> each</small>'}</span></li>`;
 };
 
 // Where individual donors work: their top 3 employers (people who list the company, not company money), from
 // public/employer-donors.json (npm run employers:build). A member not in the file hasn't been read: said so, never none.
-function employerList(e,asOf,itemized=0){
+function employerList(e,asOf,itemized=0,about=null){
   if(!e||!Array.isArray(e.top))return '<p class="ti-from td-wait">Where individual donors work (by employer): not read yet.</p>';
   if(!e.top.length)return '<p class="ti-from td-wait">Where individual donors work (by employer): no employer named on the itemized gifts read.</p>';
   // Places by amount, as for the PACs: employers with the same total share one place, their names listed.
   const tiers=[];for(const x of e.top){const t=tiers.at(-1);if(t&&Math.abs(t.a-x[1])<0.5)t.list.push(x);else tiers.push({a:x[1],list:[x]});}
   const rows=tiers.slice(0,3).map((t,i)=>{const one=t.list.length===1,x=t.list[0];
-    const names=t.list.slice(0,3).map(y=>esc(y[0])).join('; ')+(t.list.length>3?`; and ${t.list.length-3} more`:'');
-    return `<li><span class="td-rank">${i+1}</span><span class="td-name"><span class="td-head">${one?esc(x[0]):`${t.list.length} employers tied`}</span><span class="td-sub">${one?`People who list it as their employer · ${x[2].toLocaleString('en-US')} gift${x[2]===1?'':'s'}`:`${full$(t.a)} each: ${names}`}</span></span><span class="td-amt num">${full$(t.a)}${one?'':'<small> each</small>'}</span></li>`;}).join('');
+    const names=t.list.slice(0,3).map(y=>tip(about,y[0],'employer')).join('; ')+(t.list.length>3?`; and ${t.list.length-3} more`:'');
+    return `<li><span class="td-rank">${i+1}</span><span class="td-name"><span class="td-head">${one?tip(about,x[0],'employer'):`${t.list.length} employers tied`}</span><span class="td-sub">${one?`People who list it as their employer · ${x[2].toLocaleString('en-US')} gift${x[2]===1?'':'s'}`:`${full$(t.a)} each: ${names}`}</span></span><span class="td-amt num">${full$(t.a)}${one?'':'<small> each</small>'}</span></li>`;}).join('');
   const none=e.total>0&&e.none>0?` ${full$(e.none)} of the ${full$(e.total)} in itemized gifts named no employer (retired, self-employed and the like) and isn't ranked.`:'';
   const part=itemized>0&&e.total/itemized<0.7?`<div class="note"><b>Partly read.</b> Only ${Math.round(e.total/itemized*100)}% of the ${short$(itemized)} the FEC counts as itemized gifts to this campaign was found in the file, so an employer may be missing from this list.</div>`:'';
   return `<h4 class="td-h">Where individual donors work</h4><ol class="td-list">${rows}</ol>${part}<p class="ti-from">Itemized gifts over $200${asOf?` through ${esc(asOf)}`:''}.${none} Their gifts, not company money.</p>`;
@@ -67,13 +69,13 @@ function employerList(e,asOf,itemized=0){
 
 export function topDonorsCard(s,opts={}){
   const r=topDonors(s,opts);if(!r)return '';
-  const list=r.tiers.length?`<ol class="td-list">${r.tiers.map(row).join('')}</ol>`:'<p class="small muted">No gifts from groups or PACs read yet.</p>';
+  const list=r.tiers.length?`<ol class="td-list">${r.tiers.map((t,i)=>row(t,i,opts.about)).join('')}</ol>`:'<p class="small muted">No gifts from groups or PACs read yet.</p>';
   const pacNote=r.pacLines?'':'<div class="note"><b>PAC checks not read yet.</b> Only the groups that passed on gifts are ranked until this campaign\'s PAC lines are read. This is a gap in what\'s been read, not a sign there are none.</div>';
   const from=r.window?`From the campaign's FEC reports, ${esc(r.window)}. `:'';
   return `<section class="st2-card td-card" id="top-donors"><header class="st2-ch"><span class="st2-ico" aria-hidden="true">💵</span><div><h3>Top 3 donors</h3><p>Who gave the campaign the most · not part of the grade</p></div></header>
     <dl class="td-tot"><div><dt>Total raised</dt><dd class="num">${short$(r.receipts)}</dd></div><div><dt>From PACs</dt><dd class="num">${short$(r.pacTotal)}</dd></div></dl>
     ${list}${pacNote}
-    ${employerList(opts.employers,opts.employerAsOf,num(s.camp?.itemized))}
+    ${employerList(opts.employers,opts.employerAsOf,num(s.camp?.itemized),opts.about)}
     <p class="ti-from">${from}A group that passes on gifts shows the gifts it collected from individuals plus its own PAC check.${r.leadOut>0?` Leadership PACs and politicians' committees (${short$(r.leadOut)}) are left out.`:''}</p>
     <details class="st2-acc"><summary>How this is counted</summary><ul class="st-src">
       <li><b>One line a donor:</b> all its checks added up. A group that passes on gifts counts the gifts it collected from individuals (the same ones listed under Bundled through groups) plus its own PAC check.</li>
