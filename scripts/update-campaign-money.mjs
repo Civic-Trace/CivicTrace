@@ -14,7 +14,7 @@
 import fs from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
 import config from '../data/config.json' with {type:'json'};
-import {requestSource} from '../src/sources.mjs';
+import {requestSource,withRetry} from '../src/sources.mjs';
 
 const file=new URL('../public/research.json',import.meta.url);
 const n=v=>v==null||v===''?null:Number(v);
@@ -139,7 +139,7 @@ const URLS={committee:(id,c)=>`https://api.open.fec.gov/v1/committee/${id}/total
 async function fecTotals(kind,id,cycle){
   for(let k=0;;k++){
     try{
-      const d=await requestSource(URLS[kind](id,cycle),process.env);await sleep(300);
+      const d=await withRetry(()=>requestSource(URLS[kind](id,cycle),process.env,{timeout:60000}),{onRetry:(e,n)=>process.stderr.write(`\rThe FEC did not answer (${e.name==='TimeoutError'?'timed out':e.message}); trying again (${n})…\x1b[K`)});await sleep(300);
       if(kind==='principal')return (d.results||[]).map(c=>({id:c.committee_id,name:c.name}));
       return (d.results||[]).find(r=>Number(r.cycle)===Number(cycle)&&(kind!=='committee'||r.committee_id===id))||null;
     }catch(e){
