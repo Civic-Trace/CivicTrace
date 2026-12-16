@@ -11,15 +11,21 @@ const when=d=>{const m=/^(\d{4})-(\d{2})(?:-(\d{2}))?/.exec(d||'');return m?`${m
 export const ALIGN_COLOR={people:'var(--s1)',profit:'var(--s5)',other:'var(--cx-other)'};
 
 // The shared hover tip: a mark's data-tip shows on hover and on keyboard focus.
+// Sets the pop-up text; an element with data-tip-name gets that name in bold at the start of its tip.
+export function fillTip(tip,el){
+  const t=el.dataset.tip,n=el.dataset.tipName;
+  if(n&&t.startsWith(n)){const b=document.createElement('b');b.textContent=n;tip.replaceChildren(b,t.slice(n.length));}
+  else tip.textContent=t;
+}
 export function hoverTips(root){
   const tip=document.querySelector('#tip');if(!tip||!root)return;
   root.querySelectorAll('[data-tip]').forEach(el=>{
     if(el.dataset.tipBound)return;el.dataset.tipBound='1';
-    el.addEventListener('mouseenter',()=>{tip.textContent=el.dataset.tip;tip.classList.add('show');});
+    el.addEventListener('mouseenter',()=>{fillTip(tip,el);tip.classList.add('show');});
     el.addEventListener('mousemove',e=>{tip.style.left=Math.max(10,Math.min(e.clientX+12,window.innerWidth-310))+'px';tip.style.top=(e.clientY+14)+'px';});
     el.addEventListener('mouseleave',()=>tip.classList.remove('show'));
     el.setAttribute('tabindex','0');el.setAttribute('aria-label',el.dataset.tip);
-    el.addEventListener('focus',()=>{const r=el.getBoundingClientRect();tip.textContent=el.dataset.tip;tip.style.left=Math.max(10,Math.min(r.left,window.innerWidth-310))+'px';tip.style.top=(r.bottom+6)+'px';tip.classList.add('show');});
+    el.addEventListener('focus',()=>{const r=el.getBoundingClientRect();fillTip(tip,el);tip.style.left=Math.max(10,Math.min(r.left,window.innerWidth-310))+'px';tip.style.top=(r.bottom+6)+'px';tip.classList.add('show');});
     el.addEventListener('blur',()=>tip.classList.remove('show'));
   });
 }

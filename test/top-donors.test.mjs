@@ -77,5 +77,5 @@ test('top donors: names carry a hover description when one is known, plain text 
   const s={id:'x',camp:{receipts:1e6,pac:1e5,itemized:5e5},pac:{window:'2025–2026',retrieved:1,rows:[]}};
   const opts={bundled:{emily:{routed:5000,n:3,direct:0}},groups:{emily:"EMILY's List"},about:(n)=>n==="EMILY's List"?'Group that funds Democratic women.':null};
   const html=topDonorsCard(s,opts);
-  assert.match(html,/class="org" data-tip="EMILY(&#39;|')s List: Group that funds Democratic women\./);
+  assert.match(html,/class="org" data-tip-name="EMILY(&#39;|')s List" data-tip="EMILY(&#39;|')s List: Group that funds Democratic women\./);
 });

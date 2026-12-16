@@ -2706,3 +2706,4 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 .td-amt small { font-size: .7rem; color: var(--muted); font-family: inherit; }
 .td-wait { margin: 12px 0 0; }
 .td-card .note { margin-top: 10px; }
+.td-card .org{cursor:default}
