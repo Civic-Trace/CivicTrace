@@ -31,6 +31,7 @@ import {unzip} from './xlsx.mjs';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=f=>JSON.parse(fs.readFileSync(path.join(ROOT,f),'utf8')),readIf=f=>{try{return read(f);}catch{return null;}};
 export const OUT='public/legal-checks.json',QUEUE='data/legal-review-queue.json',CACHE='.local/legal',REVIEWS='data/legal-reviews.json';
+export const NOT_THEIRS='data/legal-not-theirs.json';
 const UA='public-ledger-research';
 export const SOURCES=[
   {key:'house-ethics',t:'House Ethics Committee statements and reports',u:'https://ethics.house.gov/press-releases/'},
@@ -108,6 +109,8 @@ export function names(text,p,ns=namesOf(p),{loose=false}={}){
     // James M." isn't Jim Jordan, James Daniel Jordan; since Dec. 4, 2026)
     const bare=w=>w.replace(/\.$/,'');
     const decide=ws=>{const full=ws.filter(w=>bare(w).length>1);
+      // initials only, "Smith, C C": a second initial that isn't their middle initial is someone else (Christopher H. Smith, not C. C. Smith; Dec. 16, 2026)
+      if(!full.length&&ns.mid&&ws.length>=2&&bare(ws[1]).length===1&&lc(bare(ws[1]))!==ns.mid)return false;
       if(ns.mid&&full.length){const i=ws.findIndex(w=>bare(w).length>1&&givenMatch(w,ns.given)),nx=i>=0?ws[i+1]:null;if(nx&&bare(nx).length===1&&lc(bare(nx))!==ns.mid)return false;}
       return (full.length?full:ws).some(w=>givenMatch(w,ns.given));};
     const comma=/^,\s*((?:["“]?[A-Z][A-Za-z.'-]*["”]?\s*){1,4})/.exec(t.slice(m.index+m[0].length));
@@ -194,7 +197,7 @@ export function fecPage(html){
   for(const r of rowsOf(h,'documents')){const t=r.find(c=>c.span);if(t)type=t.text;const link=r.find(c=>c.link)?.link;if(link&&/Settlement Agreement|Conciliation/i.test(type))agreements.push(link);}
   // people named as a committee's treasurer, in its official capacity ("and Julie Johnson in her official capacity as
   // treasurer", "and Vera G. Davis, Treasurer")
-  const treasurers=[...new Set([...text(h).matchAll(/((?:[A-Z][A-Za-z.'-]*\s+){1,3}[A-Z][A-Za-z'-]+),?\s+(?:in (?:his|her|their) official capacit(?:y|ies) as (?:assistant )?treasurer|,?\s*(?:as )?Treasurer\b)/g)].map(m=>m[1].trim()))];
+  const treasurers=[...new Set([...text(h).matchAll(/((?:[A-Z][A-Za-z.'-]*\s+){1,3}[A-Z][A-Za-z'-]+),?\s+(?:in (?:his|her|their) official capacit(?:y|ies) as (?:assistant )?treasurer|,?\s*(?:as )?(?:assistant )?Treasurer\b)/g)].map(m=>m[1].trim()))];
   const closed=archived||/CLOS(?:E|ING) DATE:\s*<\/strong>\s*\d|CLOS(?:E|ING) DATE:[\s\S]{0,80}?\d{1,2}\/\d{1,2}\/\d{4}|\b(?:c|)lose the file\b/i.test(h);
   return {archived,closed,outcome,respondents,dispositions:dispositions.filter(d=>d.disposition&&d.respondent),agreements,treasurers};
 }
@@ -412,7 +415,11 @@ const reElectOk=(r,year,served)=>{const m=/\bre-?\s?elect\s+(senator|sen\.|congr
 // from before that committee was theirs (Peter Schiff's 2010 "Schiff for Senate" isn't Adam Schiff's, whose committee by
 // that name began in 2023), and a match by their name alone in someone else's case is marked person, for the page to show
 // whether they're only named as that committee's treasurer.
-export function found(p,{items={},fecRes=null,cmtes=[],looseFec=false,since=null,served=null,born=null,cmIndex=null,ids=[]}={}){
+// "Last, First M" respondents: one with their first name and a middle initial that isn't theirs, and one that spells their middle initial.
+const midOf=x=>{const m=/^[^,]+,\s*([A-Za-z.'-]+)\s+([A-Za-z])\b/.exec(norm(x));return m?{first:m[1].replace(/\.$/,''),mid:lc(m[2])}:null;};
+export function rivalRespondent(respondents,r,ns){return respondents.some(x=>x!==r&&!/\btreasurer\b|;\s*Trs/i.test(x)&&(()=>{const m=midOf(x);return m&&m.mid!==ns.mid&&givenMatch(m.first,ns.given)&&new RegExp(`^${esc(ns.last)}\\b`,'i').test(norm(x));})());}
+export function confirmsMiddle(x,ns){const m=midOf(x);return !!m&&m.mid===ns.mid&&givenMatch(m.first,ns.given)&&new RegExp(`^${esc(ns.last)}\\b`,'i').test(norm(x));}
+export function found(p,{items={},fecRes=null,cmtes=[],looseFec=false,since=null,served=null,born=null,cmIndex=null,ids=[],shareLast=false}={}){
   const ns=namesOf(p),out=[],ownCmte=ownCommittee(cmtes,ns),cmteOf=committeeOf(cmtes,ns);
   // another candidate's committee by that name in the files around the case's year (one first listed in 2000, the files'
   // first cycle, may be older)
@@ -434,7 +441,9 @@ export function found(p,{items={},fecRes=null,cmtes=[],looseFec=false,since=null
     const named=()=>c.respondents.some(x=>!anotherNamed(x,ns)&&names(x,p,ns)),another=()=>c.respondents.some(x=>!TREASURER.test(x)&&anotherNamed(x,ns));
     const byCmte=r=>{if(early)return false;const m=cmteOf(r);if(!m||(m.first>CM_FROM&&year&&year<m.first-2))return false;
       return !shared(m.key,year)||(cmIndex?named():!another());};
-    const r=c.respondents.find(r=>reElectOk(r,year,served)&&!anotherNamed(r,ns)&&(names(r,p,ns,{loose:looseFec})||byCmte(r)));if(!r)continue;
+    const r=c.respondents.find(r=>reElectOk(r,year,served)&&!anotherNamed(r,ns)&&(names(r,p,ns,{loose:looseFec&&!shareLast})||byCmte(r)));if(!r)continue;
+    // another respondent with their first name and a different middle initial ("Davis, Donald S." beside "Davis, Don; Treasurer") is the person a shorter name means, unless a respondent confirms their own middle initial or committee (Dec. 16, 2026)
+    if(ns.mid&&rivalRespondent(c.respondents,r,ns)&&!c.respondents.some(x=>ownCmte(x)||confirmsMiddle(x,ns)))continue;
     const person=/^[^,]+,\s*[A-Z]/.test(r)&&!c.respondents.some(x=>ownCmte(x));
     out.push({source:'fec',title:c.title,url:c.url,date:c.date,kind:c.kind,no:c.no,respondent:r,status:c.status,closed:c.closed,...(person?{person:true}:{}),dispositions:c.dispositions.filter(d=>!d.respondent||d.respondent===r||names(d.respondent,p,ns)||ownCmte(d.respondent)).map(d=>[d.disposition,d.penalty]).slice(0,6)});
   }
@@ -464,6 +473,10 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
         const first=t=>(l.terms||[]).filter(x=>x.type===t).map(x=>x.start).sort()[0]||null;terms.set(l.id.bioguide,{H:first('rep'),S:first('sen')});}}catch{}}
   if(key&&!cm.complete)console.log('  Not every committee file could be read: FEC respondents with no first name count for everyone with the last name this run.');
   const prev=readIf(OUT)||{people:{}},queue=readIf(QUEUE)||{people:{}};
+  // cases read and found to be someone else's, by hand (data/legal-not-theirs.json): never attached again
+  const notTheirs=readIf(NOT_THEIRS)?.people||{};const urlKey0=u=>String(u||'').replace('://www.fec.gov/data/legal/','://www.fec.gov/legal/');
+  // how many of the people checked share each last name: a committee with no first name never counts for all of them
+  const lastCount=new Map();for(const x of people){const l=lc(namesOf(x).last);lastCount.set(l,(lastCount.get(l)||0)+1);}
   const reviews=readIf(REVIEWS)?.people||{};
   const out={...prev.people},q={...queue.people};let none=0,waits=0,fecFail=0,withCases=0;
   for(let [i,p] of people.entries()){
@@ -474,7 +487,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     // when they took office in each chamber (congress-legislators, else the site's own "since"); a member-elect, never
     const t=terms.get(p.bioguide)||{},served={H:t.H||(p.chamber==='H'&&p.since)||null,S:t.S||(p.chamber==='S'&&p.since)||null};
     const since=campaignSince(firsts.length?Math.min(...firsts):null,served);
-    const all=found(p,{items,fecRes,cmtes,looseFec:!cm.complete,since,served:terms.size||p.since?served:null,born:births.get(p.bioguide)||null,cmIndex:cm.complete?cm.byName:null,ids});
+    const all=found(p,{items,fecRes,cmtes,looseFec:!cm.complete,since,served:terms.size||p.since?served:null,born:births.get(p.bioguide)||null,cmIndex:cm.complete?cm.byName:null,ids,shareLast:(lastCount.get(lc(ns.last))||0)>1}).filter(h=>!(notTheirs[p.id]||[]).some(u=>urlKey0(u)===urlKey0(h.url)));
     // named by their name alone in someone else's case: not theirs when the page names them only as its treasurer
     const hits=[];for(const h of all){if(h.person){const pg=await fecPageOf(h).catch(()=>null);if(pg?.treasurers?.some(t=>names(t,p,ns)))continue;}hits.push(h);}
     // what's settled: the records a person reviewed, and the FEC cases decided by their outcome; the rest waits
