@@ -69,6 +69,13 @@ export function missingKey(host,env){
   if(h.keys&&!h.optional&&!h.keys.some(k=>env[k]))return h.name;
   return null;
 }
+// Runs fn again after a dropped connection or a timeout (not after an HTTP answer, which fn throws as a SourceError with
+// a status): up to tries attempts, waiting pause, then 2x, 4x... milliseconds between them. Added Dec. 16, 2026 after the
+// FEC totals job timed out and LegiScan's download was reset on a home connection.
+export const transient=e=>!e?.statusCode&&(e?.name==='TimeoutError'||e?.name==='AbortError'||e?.cause?.code==='ECONNRESET'||/fetch failed|ECONNRESET|ETIMEDOUT|ENOTFOUND|EAI_AGAIN|socket|terminated/i.test(String(e?.message||'')+String(e?.cause?.code||'')));
+export async function withRetry(fn,{tries=4,pause=2000,sleep=ms=>new Promise(r=>setTimeout(r,ms)),onRetry=()=>{}}={}){
+  for(let k=1;;k++){try{return await fn();}catch(e){if(k>=tries||!transient(e))throw e;onRetry(e,k);await sleep(pause*2**(k-1));}}
+}
 export class SourceError extends Error { constructor(message, retryAfter=0,statusCode=0){super(message);this.retryAfter=retryAfter;this.statusCode=statusCode;} }
 
 // The message saved for a failed check that isn't a SourceError: what kind of failure it was, and for an error inside our
