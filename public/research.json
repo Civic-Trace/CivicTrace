@@ -4072,8 +4072,8 @@
           "key": "seiu",
           "org": "SEIU (Service Employees International Union)",
           "status": "done",
-          "pac": 0,
-          "pacN": 0,
+          "pac": 10000,
+          "pacN": 3,
           "for": 24989,
           "against": 0,
           "spenders": [
@@ -4118,8 +4118,8 @@
           "key": "ppaf",
           "org": "Planned Parenthood Action Fund",
           "status": "done",
-          "pac": 0,
-          "pacN": 0,
+          "pac": 782.49,
+          "pacN": 1,
           "for": 21155.53,
           "against": 0,
           "spenders": [
@@ -4280,6 +4280,35 @@
           "n": 0
         },
         {
+          "key": "aha",
+          "org": "American Hospital Association",
+          "status": "done",
+          "pac": 10000,
+          "pacN": 6,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [
+            {
+              "voteId": "119-1-372",
+              "short": "One Big Beautiful Bill Act (taxes, Medicaid, border)",
+              "date": "2025-07-01",
+              "chamber": "Senate",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "statement",
+              "scoredAs": "Opposed the Senate package's Medicaid cuts",
+              "src": {
+                "t": "American Hospital Association: AHA Statement on Senate Reconciliation Package (June 28, 2025)",
+                "u": "https://www.aha.org/press-releases/2025-06-28-aha-statement-senate-reconciliation-package"
+              }
+            }
+          ],
+          "agree": 1,
+          "n": 1
+        },
+        {
           "key": "mba",
           "org": "Mortgage Bankers Association",
           "status": "done",
@@ -4302,6 +4331,35 @@
               "src": {
                 "t": "HousingWire: Big Beautiful Bill passes Senate (quotes MBA President and CEO Bob Broeksmit)",
                 "u": "https://www.housingwire.com/articles/big-beautiful-bill-passes-senate-real-estate-mortage-housing-tax-medicaid/"
+              }
+            }
+          ],
+          "agree": 0,
+          "n": 1
+        },
+        {
+          "key": "nar",
+          "org": "National Association of Realtors",
+          "status": "done",
+          "pac": 10000,
+          "pacN": 3,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [
+            {
+              "voteId": "119-1-372",
+              "short": "One Big Beautiful Bill Act (taxes, Medicaid, border)",
+              "date": "2025-07-01",
+              "chamber": "Senate",
+              "wanted": "Yea",
+              "cast": "Nay",
+              "match": false,
+              "basis": "statement",
+              "scoredAs": "Hailed Senate passage of the bill's \"major wins for real estate\"",
+              "src": {
+                "t": "Chicago Agent Magazine: NAR hails Senate passage of One Big Beautiful Bill Act (July 1, 2025)",
+                "u": "https://chicagoagentmagazine.com/2025/07/01/nar-one-big-beautiful-bill/"
               }
             }
           ],
@@ -4351,35 +4409,6 @@
           "n": 1
         },
         {
-          "key": "aha",
-          "org": "American Hospital Association",
-          "status": "done",
-          "pac": 6000,
-          "pacN": 4,
-          "for": 0,
-          "against": 0,
-          "spenders": [],
-          "compared": [
-            {
-              "voteId": "119-1-372",
-              "short": "One Big Beautiful Bill Act (taxes, Medicaid, border)",
-              "date": "2025-07-01",
-              "chamber": "Senate",
-              "wanted": "Nay",
-              "cast": "Nay",
-              "match": true,
-              "basis": "statement",
-              "scoredAs": "Opposed the Senate package's Medicaid cuts",
-              "src": {
-                "t": "American Hospital Association: AHA Statement on Senate Reconciliation Package (June 28, 2025)",
-                "u": "https://www.aha.org/press-releases/2025-06-28-aha-statement-senate-reconciliation-package"
-              }
-            }
-          ],
-          "agree": 1,
-          "n": 1
-        },
-        {
           "key": "acu",
           "org": "America's Credit Unions",
           "status": "done",
@@ -4406,35 +4435,6 @@
             }
           ],
           "agree": 1,
-          "n": 1
-        },
-        {
-          "key": "nar",
-          "org": "National Association of Realtors",
-          "status": "done",
-          "pac": 5000,
-          "pacN": 2,
-          "for": 0,
-          "against": 0,
-          "spenders": [],
-          "compared": [
-            {
-              "voteId": "119-1-372",
-              "short": "One Big Beautiful Bill Act (taxes, Medicaid, border)",
-              "date": "2025-07-01",
-              "chamber": "Senate",
-              "wanted": "Yea",
-              "cast": "Nay",
-              "match": false,
-              "basis": "statement",
-              "scoredAs": "Hailed Senate passage of the bill's \"major wins for real estate\"",
-              "src": {
-                "t": "Chicago Agent Magazine: NAR hails Senate passage of One Big Beautiful Bill Act (July 1, 2025)",
-                "u": "https://chicagoagentmagazine.com/2025/07/01/nar-one-big-beautiful-bill/"
-              }
-            }
-          ],
-          "agree": 0,
           "n": 1
         },
         {
@@ -4470,8 +4470,8 @@
           "key": "lcv",
           "org": "League of Conservation Voters",
           "status": "done",
-          "pac": 2500,
-          "pacN": 2,
+          "pac": 2615,
+          "pacN": 4,
           "for": 178.4,
           "against": 0,
           "spenders": [
@@ -4657,6 +4657,79 @@
           ],
           "agree": 1,
           "n": 1
+        },
+        {
+          "key": "everytown",
+          "org": "Everytown for Gun Safety",
+          "status": "done",
+          "pac": 2000,
+          "pacN": 1,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [
+            {
+              "voteId": "117-2-242",
+              "short": "Bipartisan Safer Communities Act (gun safety)",
+              "date": "2022-06-23",
+              "chamber": "Senate",
+              "wanted": "Yea",
+              "cast": "Yea",
+              "match": true,
+              "basis": "statement",
+              "scoredAs": "Celebrated Senate passage of the Bipartisan Safer Communities Act",
+              "src": {
+                "t": "Everytown: Massive Victory for Gun Safety: Everytown, Moms Demand Action Celebrate Senate Passage of Bipartisan Safer Communities Act",
+                "u": "https://www.everytown.org/press/massive-victory-for-gun-safety-everytown-moms-demand-action-celebrate-senate-passage-of-bipartisan-safer-communities-act/"
+              }
+            }
+          ],
+          "agree": 1,
+          "n": 1
+        },
+        {
+          "key": "hrc",
+          "org": "Human Rights Campaign",
+          "status": "done",
+          "pac": 1550.11,
+          "pacN": 5,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [
+            {
+              "voteId": "117-2-362",
+              "short": "Respect for Marriage Act",
+              "date": "2022-11-29",
+              "chamber": "Senate",
+              "wanted": "Yea",
+              "cast": "Yea",
+              "match": true,
+              "basis": "statement",
+              "scoredAs": "Celebrated Senate passage of the Respect for Marriage Act",
+              "src": {
+                "t": "HRC: A Landmark Step Toward Equality: Human Rights Campaign Celebrates Senate Passage of Bipartisan Respect for Marriage Act",
+                "u": "https://www.hrc.org/press-releases/a-landmark-step-toward-equality-human-rights-campaign-celebrates-senate-passage-of-bipartisan-respect-for-marriage-act"
+              }
+            },
+            {
+              "voteId": "117-2-134",
+              "short": "Confirm Ketanji Brown Jackson to the Supreme Court",
+              "date": "2022-04-07",
+              "chamber": "Senate",
+              "wanted": "Yea",
+              "cast": "Yea",
+              "match": true,
+              "basis": "statement",
+              "scoredAs": "Letter supporting Ketanji Brown Jackson's confirmation",
+              "src": {
+                "t": "Senate Judiciary Committee: Human Rights Campaign letter supporting Judge Jackson",
+                "u": "https://www.judiciary.senate.gov/human-rights-campaign-support-for-jackson?download=1"
+              }
+            }
+          ],
+          "agree": 2,
+          "n": 2
         },
         {
           "key": "nra",
@@ -10923,6 +10996,19 @@
           "n": 1
         },
         {
+          "key": "afscme",
+          "org": "AFSCME (American Federation of State, County and Municipal Employees)",
+          "status": "done",
+          "pac": 10000,
+          "pacN": 4,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [],
+          "agree": 0,
+          "n": 0
+        },
+        {
           "key": "mba",
           "org": "Mortgage Bankers Association",
           "status": "done",
@@ -10945,6 +11031,35 @@
               "src": {
                 "t": "HousingWire: Big Beautiful Bill passes Senate (quotes MBA President and CEO Bob Broeksmit)",
                 "u": "https://www.housingwire.com/articles/big-beautiful-bill-passes-senate-real-estate-mortage-housing-tax-medicaid/"
+              }
+            }
+          ],
+          "agree": 0,
+          "n": 1
+        },
+        {
+          "key": "nar",
+          "org": "National Association of Realtors",
+          "status": "done",
+          "pac": 10000,
+          "pacN": 3,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [
+            {
+              "voteId": "119-1-372",
+              "short": "One Big Beautiful Bill Act (taxes, Medicaid, border)",
+              "date": "2025-07-01",
+              "chamber": "Senate",
+              "wanted": "Yea",
+              "cast": "Nay",
+              "match": false,
+              "basis": "statement",
+              "scoredAs": "Hailed Senate passage of the bill's \"major wins for real estate\"",
+              "src": {
+                "t": "Chicago Agent Magazine: NAR hails Senate passage of One Big Beautiful Bill Act (July 1, 2025)",
+                "u": "https://chicagoagentmagazine.com/2025/07/01/nar-one-big-beautiful-bill/"
               }
             }
           ],
@@ -10978,17 +11093,77 @@
           "n": 0
         },
         {
-          "key": "afscme",
-          "org": "AFSCME (American Federation of State, County and Municipal Employees)",
+          "key": "nea",
+          "org": "National Education Association",
           "status": "done",
-          "pac": 7500,
+          "pac": 9000,
           "pacN": 3,
           "for": 0,
           "against": 0,
           "spenders": [],
-          "compared": [],
-          "agree": 0,
-          "n": 0
+          "compared": [
+            {
+              "voteId": "119-1-372",
+              "short": "One Big Beautiful Bill Act (taxes, Medicaid, border)",
+              "date": "2025-07-01",
+              "chamber": "Senate",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "statement",
+              "scoredAs": "Opposed Senate passage of the budget bill",
+              "src": {
+                "t": "NEA statement on Senate passage of the budget bill (July 2025), as posted by NEA Rhode Island",
+                "u": "https://www.neari.org/about-neari/media-center/press-releases/nea-reacts-senates-passage-trump-administrations-budget"
+              }
+            }
+          ],
+          "agree": 1,
+          "n": 1
+        },
+        {
+          "key": "seiu",
+          "org": "SEIU (Service Employees International Union)",
+          "status": "done",
+          "pac": 5000,
+          "pacN": 2,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [
+            {
+              "voteId": "119-1-372",
+              "short": "One Big Beautiful Bill Act (taxes, Medicaid, border)",
+              "date": "2025-07-01",
+              "chamber": "Senate",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "statement",
+              "scoredAs": "Condemned final passage of the budget bill",
+              "src": {
+                "t": "SEIU: Statement from SEIU President Verrett on Final Budget Bill Passage (July 2025)",
+                "u": "https://www.seiu.org/2025/07/statement-seiu-president-verrett-responds-to-final-budget-bill-passage"
+              }
+            },
+            {
+              "voteId": "117-2-325",
+              "short": "Inflation Reduction Act (climate, drug prices, taxes)",
+              "date": "2022-08-07",
+              "chamber": "Senate",
+              "wanted": "Yea",
+              "cast": "Yea",
+              "match": true,
+              "basis": "statement",
+              "scoredAs": "Praised Senate passage of the Inflation Reduction Act",
+              "src": {
+                "t": "SEIU: SEIU's Henry: Historic Inflation Reduction Act Passed by U.S. Senate Is a Game-Changer (Aug. 2022)",
+                "u": "https://seiu.org/2022/08/seius-henry-historic-inflation-reduction-act-passed-by-u-s-senate-is-a-game-changer-and-builds-momentum-for-the-broader-change-workers-demand"
+              }
+            }
+          ],
+          "agree": 2,
+          "n": 2
         },
         {
           "key": "acu",
@@ -11049,40 +11224,11 @@
           "n": 1
         },
         {
-          "key": "nar",
-          "org": "National Association of Realtors",
-          "status": "done",
-          "pac": 5000,
-          "pacN": 2,
-          "for": 0,
-          "against": 0,
-          "spenders": [],
-          "compared": [
-            {
-              "voteId": "119-1-372",
-              "short": "One Big Beautiful Bill Act (taxes, Medicaid, border)",
-              "date": "2025-07-01",
-              "chamber": "Senate",
-              "wanted": "Yea",
-              "cast": "Nay",
-              "match": false,
-              "basis": "statement",
-              "scoredAs": "Hailed Senate passage of the bill's \"major wins for real estate\"",
-              "src": {
-                "t": "Chicago Agent Magazine: NAR hails Senate passage of One Big Beautiful Bill Act (July 1, 2025)",
-                "u": "https://chicagoagentmagazine.com/2025/07/01/nar-one-big-beautiful-bill/"
-              }
-            }
-          ],
-          "agree": 0,
-          "n": 1
-        },
-        {
           "key": "lcv",
           "org": "League of Conservation Voters",
           "status": "done",
-          "pac": 4865,
-          "pacN": 4,
+          "pac": 4935,
+          "pacN": 6,
           "for": 0,
           "against": 0,
           "spenders": [],
@@ -11212,33 +11358,17 @@
           "n": 8
         },
         {
-          "key": "nea",
-          "org": "National Education Association",
+          "key": "icba",
+          "org": "Independent Community Bankers of America",
           "status": "done",
-          "pac": 4000,
-          "pacN": 2,
+          "pac": 4500,
+          "pacN": 3,
           "for": 0,
           "against": 0,
           "spenders": [],
-          "compared": [
-            {
-              "voteId": "119-1-372",
-              "short": "One Big Beautiful Bill Act (taxes, Medicaid, border)",
-              "date": "2025-07-01",
-              "chamber": "Senate",
-              "wanted": "Nay",
-              "cast": "Nay",
-              "match": true,
-              "basis": "statement",
-              "scoredAs": "Opposed Senate passage of the budget bill",
-              "src": {
-                "t": "NEA statement on Senate passage of the budget bill (July 2025), as posted by NEA Rhode Island",
-                "u": "https://www.neari.org/about-neari/media-center/press-releases/nea-reacts-senates-passage-trump-administrations-budget"
-              }
-            }
-          ],
-          "agree": 1,
-          "n": 1
+          "compared": [],
+          "agree": 0,
+          "n": 0
         },
         {
           "key": "ara",
@@ -11270,82 +11400,11 @@
           "n": 1
         },
         {
-          "key": "icba",
-          "org": "Independent Community Bankers of America",
-          "status": "done",
-          "pac": 3000,
-          "pacN": 2,
-          "for": 0,
-          "against": 0,
-          "spenders": [],
-          "compared": [],
-          "agree": 0,
-          "n": 0
-        },
-        {
-          "key": "giffords",
-          "org": "Giffords",
-          "status": "done",
-          "pac": 2500,
-          "pacN": 1,
-          "for": 0,
-          "against": 0,
-          "spenders": [],
-          "compared": [
-            {
-              "voteId": "117-2-242",
-              "short": "Bipartisan Safer Communities Act (gun safety)",
-              "date": "2022-06-23",
-              "chamber": "Senate",
-              "wanted": "Yea",
-              "cast": "Yea",
-              "match": true,
-              "basis": "statement",
-              "scoredAs": "Backed the Bipartisan Safer Communities Act",
-              "src": {
-                "t": "Giffords: Giffords Applauds House Passage of Bipartisan Gun Violence Prevention Package (June 2022)",
-                "u": "https://giffords.org/press-release/2022/06/giffords-applauds-house-passage-of-bipartisan-gun-violence-prevention-package/"
-              }
-            }
-          ],
-          "agree": 1,
-          "n": 1
-        },
-        {
-          "key": "rffa",
-          "org": "Reproductive Freedom for All (formerly NARAL Pro-Choice America)",
-          "status": "done",
-          "pac": 2500,
-          "pacN": 1,
-          "for": 0,
-          "against": 0,
-          "spenders": [],
-          "compared": [
-            {
-              "voteId": "117-2-170",
-              "short": "Women's Health Protection Act (codify abortion rights) - cloture",
-              "date": "2022-05-11",
-              "chamber": "Senate",
-              "wanted": "Yea",
-              "cast": "Yea",
-              "match": true,
-              "basis": "scorecard",
-              "scoredAs": "Congressional voting record: Women's Health Protection Act, motion to end debate on S. 4132",
-              "src": {
-                "t": "Reproductive Freedom for All: Congressional Voting Record for Women's Health Protection Act, Motion to End Debate S.4132",
-                "u": "https://reproductivefreedomforall.org/vote/womens-health-protection-act-motion-to-end-debate-s-4132/"
-              }
-            }
-          ],
-          "agree": 1,
-          "n": 1
-        },
-        {
           "key": "chamber",
           "org": "U.S. Chamber of Commerce",
           "status": "done",
-          "pac": 2000,
-          "pacN": 1,
+          "pac": 3000,
+          "pacN": 2,
           "for": 0,
           "against": 0,
           "spenders": [],
@@ -11445,6 +11504,93 @@
           "n": 6
         },
         {
+          "key": "giffords",
+          "org": "Giffords",
+          "status": "done",
+          "pac": 2500,
+          "pacN": 1,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [
+            {
+              "voteId": "117-2-242",
+              "short": "Bipartisan Safer Communities Act (gun safety)",
+              "date": "2022-06-23",
+              "chamber": "Senate",
+              "wanted": "Yea",
+              "cast": "Yea",
+              "match": true,
+              "basis": "statement",
+              "scoredAs": "Backed the Bipartisan Safer Communities Act",
+              "src": {
+                "t": "Giffords: Giffords Applauds House Passage of Bipartisan Gun Violence Prevention Package (June 2022)",
+                "u": "https://giffords.org/press-release/2022/06/giffords-applauds-house-passage-of-bipartisan-gun-violence-prevention-package/"
+              }
+            }
+          ],
+          "agree": 1,
+          "n": 1
+        },
+        {
+          "key": "rffa",
+          "org": "Reproductive Freedom for All (formerly NARAL Pro-Choice America)",
+          "status": "done",
+          "pac": 2500,
+          "pacN": 1,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [
+            {
+              "voteId": "117-2-170",
+              "short": "Women's Health Protection Act (codify abortion rights) - cloture",
+              "date": "2022-05-11",
+              "chamber": "Senate",
+              "wanted": "Yea",
+              "cast": "Yea",
+              "match": true,
+              "basis": "scorecard",
+              "scoredAs": "Congressional voting record: Women's Health Protection Act, motion to end debate on S. 4132",
+              "src": {
+                "t": "Reproductive Freedom for All: Congressional Voting Record for Women's Health Protection Act, Motion to End Debate S.4132",
+                "u": "https://reproductivefreedomforall.org/vote/womens-health-protection-act-motion-to-end-debate-s-4132/"
+              }
+            }
+          ],
+          "agree": 1,
+          "n": 1
+        },
+        {
+          "key": "everytown",
+          "org": "Everytown for Gun Safety",
+          "status": "done",
+          "pac": 2000,
+          "pacN": 1,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [
+            {
+              "voteId": "117-2-242",
+              "short": "Bipartisan Safer Communities Act (gun safety)",
+              "date": "2022-06-23",
+              "chamber": "Senate",
+              "wanted": "Yea",
+              "cast": "Yea",
+              "match": true,
+              "basis": "statement",
+              "scoredAs": "Celebrated Senate passage of the Bipartisan Safer Communities Act",
+              "src": {
+                "t": "Everytown: Massive Victory for Gun Safety: Everytown, Moms Demand Action Celebrate Senate Passage of Bipartisan Safer Communities Act",
+                "u": "https://www.everytown.org/press/massive-victory-for-gun-safety-everytown-moms-demand-action-celebrate-senate-passage-of-bipartisan-safer-communities-act/"
+              }
+            }
+          ],
+          "agree": 1,
+          "n": 1
+        },
+        {
           "key": "aha",
           "org": "American Hospital Association",
           "status": "done",
@@ -11467,6 +11613,35 @@
               "src": {
                 "t": "American Hospital Association: AHA Statement on Senate Reconciliation Package (June 28, 2025)",
                 "u": "https://www.aha.org/press-releases/2025-06-28-aha-statement-senate-reconciliation-package"
+              }
+            }
+          ],
+          "agree": 1,
+          "n": 1
+        },
+        {
+          "key": "edf",
+          "org": "Environmental Defense Fund",
+          "status": "done",
+          "pac": 1000,
+          "pacN": 1,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [
+            {
+              "voteId": "117-2-325",
+              "short": "Inflation Reduction Act (climate, drug prices, taxes)",
+              "date": "2022-08-07",
+              "chamber": "Senate",
+              "wanted": "Yea",
+              "cast": "Yea",
+              "match": true,
+              "basis": "statement",
+              "scoredAs": "Praised Senate passage of the Inflation Reduction Act",
+              "src": {
+                "t": "Environmental Defense Fund: Senate takes bold action to help the American people and confront climate change (Aug. 2022)",
+                "u": "https://edf.org/media/senate-takes-bold-action-help-american-people-and-confront-climate"
               }
             }
           ],
@@ -94865,6 +95040,19 @@
         {
           "key": "nra",
           "org": "National Rifle Association",
+          "status": "done",
+          "pac": 2500,
+          "pacN": 1,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [],
+          "agree": 0,
+          "n": 0
+        },
+        {
+          "key": "aba",
+          "org": "American Bankers Association",
           "status": "done",
           "pac": 2500,
           "pacN": 1,

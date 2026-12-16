@@ -1,6 +1,6 @@
 {
  "about": "The House members-elect of the November 3, 2026 election with no profile on the site yet, each with a basic profile and the race they won, and the races of winners profiled after the election. From scripts/build-members-elect.mjs (npm run house:elect): who won from Wikipedia's list of new members of the 120th Congress and the news report of each win it cites, the count from Wikipedia's state pages, and the money from the FEC's bulk files. Unofficial until each state certifies.",
- "built": "2026-12-13",
+ "built": "2026-12-15",
  "source": {
   "list": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress",
   "fec": "https://www.fec.gov/data/browse-data/?tab=bulk-data"
@@ -10894,7 +10894,7 @@
       "H8CA01109": 47.49
      },
      "votes": {
-      "jones": 136448,
+      "jones": 136450,
       "H8CA01109": 123386
      },
      "others": [],

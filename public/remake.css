@@ -2672,3 +2672,13 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 .sf-on .sf-cell{line-height:1.05}
 .sf-on{position:relative;white-space:nowrap}
 @media (prefers-reduced-motion: reduce){.sf-cell{background:none;box-shadow:none}}
+
+/* Trust pages (public/trust-pages.js) and the footer links to them */
+.tp-hero{padding-bottom:6px}
+.tp-nav,.trust-links{display:flex;flex-wrap:wrap;gap:6px 18px}
+.tp-nav{margin:14px 0 0;font-size:.95rem}.tp-nav a{color:var(--ink-2)}.tp-nav a.on{color:var(--ink);font-weight:700;border-bottom:2px solid currentColor}
+.trust-links{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.trust-links a{color:var(--ink-2)}
+.tp-box{border:1px solid var(--line);border-left:4px solid var(--warn,#d9a400);border-radius:8px;padding:12px 16px;margin:16px 0}
+.tp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:14px 0}.tp-grid .card{padding:14px 16px}
+.tp-ex{font-size:.92rem;border:1px dashed var(--line);border-radius:8px;padding:10px 14px;margin:12px 0}
+.tp-foot{margin-top:22px;padding-top:14px;border-top:1px solid var(--line);font-size:.85rem;display:flex;flex-wrap:wrap;gap:6px 18px}

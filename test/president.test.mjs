@@ -3,11 +3,13 @@
 // leads and OGE links (scripts/president-legal.mjs), and the daily schedule.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {billAction,lawActions,orderRows,waiting,inTerm,billUrl,TERMS,fetchOrders} from '../scripts/exec-actions.mjs';
+import {billAction,lawActions,orderRows,waiting,inTerm,billUrl,TERMS,fetchOrders,congressOf,congressesFor,unreadCongresses,ideologyItems,scoredPositions,agendaStats} from '../scripts/exec-actions.mjs';
 import {billsIn,positionOf,congressOn,listRows} from '../scripts/exec-statements.mjs';
 import {trackerCounts,checkCounts} from '../scripts/refresh-trackers.mjs';
 import {namesPresident,leadRows,ogeLinks} from '../scripts/president-legal.mjs';
 import {executiveActions,attachExecActions} from '../public/scoring.js';
+import {execItems,personStances,QPOINTS} from '../public/question-scores.js';
+import {agendaEnacted,showsUp} from '../public/six-scores.js';
 import {JOBS} from '../scripts/autopilot.mjs';
 
 const terms=TERMS.trump.terms;
@@ -94,7 +96,7 @@ test('court leads: the full name is "named", relatives and companies are "other"
 test('the president\'s jobs run daily (the owner\'s call, Dec. 10, 2026)',()=>{
   for(const k of ['exec-actions','exec-statements','exec-trades','trackers','president-legal'])assert.equal(JOBS.find(j=>j.key===k)?.when,'days:1',k);
   const steps=JOBS.find(j=>j.key==='exec-actions').steps(new Date('2026-12-10T12:00:00'));
-  assert.deepEqual(steps,[['scripts/build-bill-index.mjs','--from','119','--to','119'],['scripts/exec-actions.mjs']],'the bill files are read again first');
+  assert.deepEqual(steps,[['scripts/build-bill-index.mjs','--from','113','--to','119'],['scripts/exec-actions.mjs']],'every Congress of the terms is read (older ones once), then the laws are listed');
 });
 
 test('a reviewer-approved order code needs a side and a reason',async()=>{
@@ -125,4 +127,65 @@ test('the American Presidency Project\'s collection table: one row per statement
   const rows=listRows(html);
   assert.deepEqual(rows.map(r=>[r.date,r.url.split('/').at(-1)]),[['2026-06-03','statement-administration-policy-h-con-res-86-directing-the-removal-united-states-armed-1'],['2026-05-21','statement-administration-policy-hr-1041-veterans-2nd-amendment-protection-act']]);
   assert.deepEqual(billsIn(rows[0].title),['hconres-86']);assert.deepEqual(billsIn(rows[1].title),['hr-1041']);
+});
+
+test('a term whose Congress has no bill files is unknown, not zero laws (Dec. 15, 2026)',()=>{
+  assert.equal(congressOf('2017-01-20'),115);assert.equal(congressOf('2021-01-02'),116);assert.equal(congressOf('2025-01-20'),119);assert.equal(congressOf('2025-01-01'),118);
+  assert.deepEqual(congressesFor(terms,'2026-12-15'),[115,116,117,119],'the 117th sat Jan. 3 to 20, 2021 in his first term; the 118th was Biden\'s');
+  assert.deepEqual(unreadCongresses(terms,new Set([119]),'2026-12-15'),[115,116,117],'only the 119th was read: the first term\'s laws are unknown');
+  assert.deepEqual(unreadCongresses(terms,new Set([115,116,117,119]),'2026-12-15'),[]);
+});
+
+test('Ideology (approved Dec. 15, 2026): a signature counts like a Yea, a veto like a Nay, the White House position half, once a bill',()=>{
+  const coded={about:'x','tax-the-rich':{'119-hr-1':[1,'why']},'war-powers':{'119-hconres-126':[0,'why'],'119-hconres-93':[0,'why']}};
+  const acts=[{bill:'119-hr-1',kind:'signed',date:'2025-07-04',title:'OBBBA',law:'119-21'},{bill:'119-hr-9',kind:'vetoed',date:'2025-12-01',title:'x'}];
+  const st=[{date:'2026-12-10',title:'SAP: H. Con. Res. 126',bills:['119-hconres-126'],pos:'oppose',url:'https://s/1'},{date:'2026-06-01',title:'SAP: H. Con. Res. 93',bills:['119-hconres-93'],pos:'oppose',url:'https://s/2'},
+    {date:'2026-01-01',title:'both',bills:['119-hr-1'],pos:null,url:'u'}];
+  const items=ideologyItems(acts,st,{...coded,'x-q':{'119-hr-9':[0,'w']}});
+  assert.deepEqual(items.map(i=>[i.question,i.kind,i.side]),[['war-powers','wh',1],['war-powers','wh',1],['x-q','vetoed',1],['tax-the-rich','signed',1]],'a veto and a position against point to the other side; a position with no read position is left out');
+  const by=execItems(items);
+  assert.equal(by['war-powers'].length,1,'the same position on a question, side and Congress counts once (the latest)');
+  assert.equal(by['war-powers'][0].src.u,'https://s/1');
+  const q=personStances(null,{},{exec:items});
+  assert.equal(q['tax-the-rich'].b,1);assert.equal(QPOINTS.signed,1);assert.equal(QPOINTS.wh,0.5);
+  assert.equal(q['war-powers'].b,0.5,'half a point');
+  // the reviewed record's own act on the same bill isn't counted twice
+  const ev={taxes:[{type:'official_act',side:'B',ref:'trump:rec:1',title:'Signed H.R. 1',date:'2025-07-04',bill:'119-hr-1'}]};
+  const both=personStances(null,ev,{exec:items});
+  assert.equal(both['tax-the-rich'].b,1,'one credit for the bill');
+});
+
+test('the White House\'s position on a scored bill counts as a statement for Working Families First, and a signature outranks it',()=>{
+  const marks=new Map([['119-hr-1',{id:'119-hr-1'}]]);
+  assert.deepEqual(scoredPositions([{date:'2025-06-01',title:'t',bills:['119-hr-1','119-hr-2'],pos:'support',url:'u'}],marks).map(x=>x.bill),['119-hr-1']);
+  const p={id:'trump',record:[],evidence:{}};attachExecActions([p],{people:{trump:{scored:[],statements:[{bill:'119-hr-1',pos:'support'}],ideology:[]}}});
+  assert.deepEqual(p.execStatements,[{bill:'119-hr-1',pos:'support',ref:'trump:wh:119-hr-1'}]);
+});
+
+test('Agenda Enacted: the share of supported bills that became law against the median of the three terms before (Dec. 15, 2026)',()=>{
+  const lawDate=new Map([['113-hr-1','2014-01-01'],['113-hr-2','2014-01-01'],['115-hr-1','2018-01-01'],['117-hr-1','2022-01-01'],['119-hr-1','2025-07-04'],['119-hr-2','2025-07-04'],['119-hr-3','2025-07-04']]);
+  const mk=(person,date,n,pre)=>Array.from({length:n},(_,i)=>({person,date,pos:'support',bills:[`${pre}-hr-${i+1}`]}));
+  const statements=[...mk('obama','2014-01-01',10,113),...mk('trump','2018-01-01',10,115),...mk('biden','2022-01-01',10,117),...mk('trump','2025-07-01',10,119)];
+  const st=agendaStats(statements,lawDate,new Set([113,114,115,116,117,118,119]),{from:'2013-01-20',today:'2026-12-15'});
+  assert.deepEqual(st.terms.map(t=>[t.id,t.supported,t.enacted]),[['obama2',10,2],['trump1',10,1],['biden',10,1],['trump2',10,3]]);
+  const e=agendaEnacted(st);
+  assert.equal(e.median,0.1,'the median of 0.2, 0.1 and 0.1');assert.equal(e.share,0.3);assert.equal(e.pct,100,'capped at 100%');
+  const weak=agendaEnacted({...st,terms:st.terms.map(t=>t.id==='trump2'?{...t,enacted:1}:t)});assert.equal(weak.pct,100);
+  const half=agendaEnacted({...st,terms:st.terms.map(t=>t.id==='trump2'?{...t,supported:20,enacted:1}:t)});assert.equal(half.pct,50,'0.05 ÷ 0.1');
+  // unread is unknown, never zero
+  assert.match(agendaEnacted(agendaStats(statements,lawDate,new Set([119]),{from:'2013-01-20',today:'2026-12-15'})).why,/Waiting.*Congress bill files/);
+  assert.match(agendaEnacted(agendaStats(statements,lawDate,new Set([113,115,116,117,118,119]),{from:'2025-01-20',today:'2026-12-15'})).why,/statements back to its start/);
+  assert.equal(agendaEnacted(agendaStats(statements.slice(0,25),lawDate,new Set([113,115,116,117,118,119]),{from:'2013-01-20',today:'2026-12-15'})).pct,null,'fewer than 10 supported bills in a term');
+  // the president's Effectiveness on the profile
+  const pres={id:'trump',office:'president',execEffectiveness:st};
+  const r=showsUp(pres,{});assert.equal(r.pct,100);assert.equal(r.parts[0].key,'agenda');
+  assert.equal(showsUp({id:'trump',office:'president'},{}).pct,null);
+});
+
+test('exec-statements retries a timed-out page and saves progress when it gives up',async()=>{
+  const {fetchRetry}=await import('../scripts/exec-statements.mjs');
+  let n=0;
+  const r=await fetchRetry(async()=>{if(++n<3)throw new Error('timeout');return {ok:true,status:200};},'u',{wait:1});
+  assert.equal(r.ok,true);assert.equal(n,3);
+  await assert.rejects(fetchRetry(async()=>{throw new Error('down');},'u',{tries:2,wait:1}),/down/);
 });

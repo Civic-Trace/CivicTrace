@@ -311,3 +311,21 @@ test('legal check: FEC cases of namesakes: too young, not yet in office, another
   assert.ok(pg.treasurers.includes('Julie Johnson'));assert.ok(pg.treasurers.includes('Fred H. Page'));
   assert.ok(pg.treasurers.some(t=>names(t,P('Julie Johnson','Johnson'))));
 });
+
+test('legal check: a different middle initial, a rival Don Davis, a loose committee name and a treasurer are not them (Dec. 16, 2026)',()=>{
+  const smith={...P('Christopher H. Smith','Smith','csmith'),middle:'Henry'},ns=namesOf(smith);
+  assert.equal(names('Smith, C C',smith,ns),false,'C. C. Smith is not Christopher H. Smith');
+  assert.equal(names('Smith, C H',smith,ns),true);assert.equal(names('Smith, C.',smith,ns),true,'one initial and no middle initial still counts');
+  const mur=(no,respondents,date='1996-03-05T00:00:00')=>({murs:[{no,name:respondents[0],respondents,close_date:date,url:`/legal/matter-under-review/${no}/`}],adrs:[],admin_fines:[],total_murs:1,total_adrs:0,total_admin_fines:0});
+  const davis={...P('Donald G. Davis','Davis','davisnc'),middle:'Gray'};
+  assert.deepEqual(found(davis,{fecRes:mur('4069',['Davis, Donald S.','Davis, Don; Treasurer','Don Davis for Congress Committee'])}),[],'Donald S. Davis is the candidate; Don is the same man');
+  assert.equal(found(davis,{fecRes:mur('4069',['Davis, Donald G.','Davis, Don; Treasurer'])}).length,1,'his own middle initial in the case still counts');
+  const johnson=P('Ron Johnson','Johnson','johnson');
+  const loose=mur('7594',['Johnson for Congress'],'2020-07-02T00:00:00');
+  assert.equal(found(johnson,{fecRes:loose,looseFec:true}).length,1,'loose mode on a name nobody else shares');
+  assert.deepEqual(found(johnson,{fecRes:loose,looseFec:true,shareLast:true}),[],'loose mode never attaches a no-first-name committee to a last name five members share');
+  // every case written off as someone else's stays off
+  const off=JSON.parse(fs.readFileSync(new URL('../data/legal-not-theirs.json',import.meta.url),'utf8')).people,saved=JSON.parse(fs.readFileSync(new URL('../public/legal-checks.json',import.meta.url),'utf8')).people;
+  const key=u=>String(u).replace('://www.fec.gov/data/legal/','://www.fec.gov/legal/');
+  for(const [id,urls] of Object.entries(off))for(const c of (typeof saved[id]==='object'?saved[id].cases:[]))assert.ok(!(c.sources||[]).some(s=>urls.some(u=>key(u)===key(s.u))),`${id}: ${c.title}`);
+});

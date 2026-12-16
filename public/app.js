@@ -73,7 +73,7 @@ const QCODED=QSTANCES.coded&&!Array.isArray(QSTANCES.coded)?QSTANCES.coded:{};
 // A person's stance on every question (public/question-scores.js personStances), worked out once: their record, their
 // carried-over evidence, what they said (public/question-statements.json) and the topic groups' ratings of them
 // (public/group-ratings.json), the last two by profile id.
-const qstOf=p=>{if(!p)return {};if(!p.qst)p.qst=personStances(QSTANCES.people?.[p.bioguide]||null,p.evidence,{ratings:window.GROUP_RATINGS?.people?.[p.id]||null,questions:QUESTIONS.questions,said:window.QSTATEMENTS?.people?.[p.id]||null,state:window.QSTATE?.people?.[p.id]||null});return p.qst;};
+const qstOf=p=>{if(!p)return {};if(!p.qst)p.qst=personStances(QSTANCES.people?.[p.bioguide]||null,p.evidence,{ratings:window.GROUP_RATINGS?.people?.[p.id]||null,questions:QUESTIONS.questions,said:window.QSTATEMENTS?.people?.[p.id]||null,state:window.QSTATE?.people?.[p.id]||null,exec:p.execIdeology||null});return p.qst;};
 const withQ=p=>{qstOf(p);return p;};
 // Their items on each question and what each bill is, read when a tab shows them.
 const QEV={};let QMETA=null;
@@ -592,6 +592,8 @@ function route(){
   else if(m[1]==='tiers'){history.replaceState(null,'',`#career${m[2]?`-${m[2]}`:''}`);renderCareer(m[2]);}
   else if(m[1]==='compare'){if(m[2])cmpCh=m[2]==='house'?'H':'S';renderCompare();}
   else if(m[1]==='method'){renderMethod();if(m[2]){const t=document.getElementById('method-'+m[2]);if(t){openTo(t);setTimeout(()=>t.scrollIntoView({block:'start'}),0);}}}
+  // The trust pages (public/trust-pages.js, since Dec. 16, 2026).
+  else if(!m[2]&&['about','disclaimer','corrections','privacy','terms','contact'].includes(m[1])){import('./trust-pages.js').then(t=>t.renderTrust(app,m[1]));}
   else if(m[1]==='scores'){renderScores(m[2]||'match');}
   else if(m[1]==='align'){renderAlign();}
   else if(byId[m[1]]){const [tb,foc]=TAB_ALIAS[m[2]]||[m[2]||'overview'];renderProfile(byId[m[1]],tb,foc||null);}
@@ -1619,7 +1621,7 @@ function qRecordHTML(s,q,ev,meta,want){
   const li=r=>`<li class="evi"><span class="mk ${cls(r.side)}">${mark(r.side)}</span><div><div><span class="chip ghost">${esc(r.what)}</span> <b>${esc(r.title)}</b> <span class="mono muted">${esc(r.date||'date not given')}</span></div>
     <div class="small">Counts toward "${esc(q.sides[r.side])}"${r.credited?`: <b>${r.pts} point${r.pts===1?'':'s'}</b>`:`: ${QREPEAT[r.repeat]||QREPEAT.bill}`}</div>
     <div class="small muted">${r.why?`<b>What it does:</b> ${esc(r.why)} `:''}${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.label)} ↗</a>`:''}${r.rollUrl?` · <a href="${esc(r.rollUrl)}" target="_blank" rel="noopener">roll call ↗</a>`:''}</div></div></li>`;
-  const carried=(st?.carried?.items||[]).map(it=>`<li class="evi"><span class="mk ${cls(it.side)}">${mark(it.side)}</span><div><div><span class="chip ghost">${esc(TYPEL[{state:'state_vote',act:'official_act',vote:'vote',s:'sponsored',c:'cosponsored'}[it.kind]]||it.kind)}</span> <b>${esc(it.title||'')}</b> <span class="mono muted">${esc(it.date||'date not given')}</span></div><div class="small">Counts toward "${esc(q.sides[it.side])}": <b>${it.pts} point${it.pts===1?'':'s'}</b></div><div class="small muted">${esc(it.why||'')} ${it.src?.u?`<a href="${esc(it.src.u)}" target="_blank" rel="noopener">${esc(it.src.t||'source')} ↗</a>`:''}</div></div></li>`);
+  const carried=(st?.carried?.items||[]).map(it=>`<li class="evi"><span class="mk ${cls(it.side)}">${mark(it.side)}</span><div><div><span class="chip ghost">${esc(TYPEL[{state:'state_vote',act:'official_act',signed:'official_act',vetoed:'official_act',wh:'official_act',vote:'vote',s:'sponsored',c:'cosponsored'}[it.kind]]||it.kind)}</span> <b>${esc(it.title||'')}</b> <span class="mono muted">${esc(it.date||'date not given')}</span></div><div class="small">Counts toward "${esc(q.sides[it.side])}": <b>${it.pts} point${it.pts===1?'':'s'}</b></div><div class="small muted">${esc(it.why||'')} ${it.src?.u?`<a href="${esc(it.src.u)}" target="_blank" rel="noopener">${esc(it.src.t||'source')} ↗</a>`:''}</div></div></li>`);
   const stmts=(st?.statements||[]).map(x=>`<li class="evi"><span class="mk ${x.status==='cancelled'?'':cls(x.side)}">${x.status==='cancelled'?'–':mark(x.side)}</span><div><div><span class="chip ghost">Statement</span> <b>${esc(x.title||'')}</b> <span class="mono muted">${esc(x.date||'date not given')}</span></div><div class="small">${x.status==='cancelled'?`<b>Not counted:</b> said "${esc(q.sides[x.side])}", then a later vote on this question went the other way.`:x.status==='changed'?`<b>Changed position:</b> an earlier vote went the other way; this statement counts toward "${esc(q.sides[x.side])}": ${st.statementPoints} point${st.statementPoints===1?'':'s'}.`:`Counts toward "${esc(q.sides[x.side])}": ${st.statementPoints} point${st.statementPoints===1?'':'s'}`}</div><div class="small muted">${esc(x.why||'')} ${x.src?.u?`<a href="${esc(x.src.u)}" target="_blank" rel="noopener">${esc(x.src.t||'source')} ↗</a>`:''}</div></div></li>`);
   const rated=(st?.ratings||[]).map(r=>{const given=r.grade?`${r.grade}${r.score!=null?` (${r.score}%)`:''}`:`${r.score}%`;
     return `<li class="evi"><span class="mk ${cls(r.side)}">${mark(r.side)}</span><div><div><span class="chip ghost">Group rating</span> <b><span data-rating="${esc(r.group||'')}">${esc(r.org)}</span>: ${esc(given)}</b> <span class="mono muted">${esc(String(r.year||'year not given'))}</span></div>
@@ -1664,7 +1666,7 @@ function qItems(s,q,ev,meta){
   }
   for(const r of st.ratings||[])out.push(`<span class="qt-k">Rated</span> ${esc(r.grade||`${r.score}%`)} by ${link(r.url,`<span data-rating="${esc(r.group||'')}">${esc(r.org)}</span>`)}${r.year?`, ${esc(String(r.year))}`:''} ${qPill(q,r.side,r.pts)}`);
   for(const it of st.carried?.items||[]){
-    const label=TYPEL[{state:'state_vote',act:'official_act',vote:'vote',s:'sponsored',c:'cosponsored'}[it.kind]]||it.kind;
+    const label=TYPEL[{state:'state_vote',act:'official_act',signed:'official_act',vetoed:'official_act',wh:'official_act',vote:'vote',s:'sponsored',c:'cosponsored'}[it.kind]]||it.kind;
     out.push(`<span class="qt-k">${esc(label)}</span> ${link(it.src?.u,esc(it.title||''))}${it.date?`, ${qYear(it.date)}`:''} ${qPill(q,it.side,it.pts)}`);
   }
   const rows=recordRows(ev?.[q.id]||[],meta?.[q.id]||{}),rank=r=>r.kind==='s'||r.kind==='c'?1:0;
@@ -2450,12 +2452,12 @@ function lookoutsBox(s,inp){
       <span class="lk-amt">${x.status==='waiting'?'<span class="muted">not read yet</span>':`<b class="num">${fmtFull(x.total)}</b>`}${x.employees>0?`<small>+ ${fmtFull(x.employees)} from employees</small>`:''}</span>${spentCell(x)}${split}${rivalsLine(x)}${tierTag(x)}</li>`;};
   const cols='<div class="lk-cols" aria-hidden="true"><span></span><span>Gave the campaign</span><span>Super PACs spent</span></div>';
   // On wide screens (since Nov. 28, 2026) a table: the lobbies across the top (icon, short name, mark), and down the side
-  // what each gave the campaign, what its super PACs spent, and the career rank (a link to Career Totals; "Never took any"
+  // what each gave the campaign, what its super PACs spent, and the career rank (a link to Career Totals; "None"
   // when no cycle since 1979 shows any, "Not ranked yet" where that group's career totals aren't worked out). What went
   // against an opponent and what a group passed on show as notes under it. Phones keep the rows.
   const SHORT={aipac:'Pro-Israel',pharma:'Pharma',insurers:'Insurers + PBMs',oil:'Oil',tech:'Tech + AI',crypto:'Crypto',defense:'Defense',wallstreet:'Wall Street',union:'Union',environment:'Environment',peace:'Peace / Two-State'};
   const careerCell=x=>{const r=memberCareer(s,x.key);if(!r)return `<span class="lkx-wait" title="${esc(`Career totals from ${x.name} aren't worked out yet`)}">Not ranked yet</span>`;const c=r.row;
-    return c.club==='none'?`<a class="lkx-car none" href="#career-${x.key}" title="${esc(`No checks or passed-on gifts from ${x.name} in any cycle since 1979`)}">✓ Never took any</a>`:`<a class="lkx-car" href="#career-${x.key}" title="${esc(`Career total ${fmtFull(c.total)}, ranked among ${r.of} ${r.chamber==='S'?'senators':'House members'}`)}">#${c.rank}<small>of ${r.of}</small></a>`;};
+    return c.club==='none'?`<a class="lkx-car none" href="#career-${x.key}" title="${esc(`No checks or passed-on gifts from ${x.name} in any cycle since 1979`)}">✓ None</a>`:`<a class="lkx-car" href="#career-${x.key}" title="${esc(`Career total ${fmtFull(c.total)}, ranked among ${r.of} ${r.chamber==='S'?'senators':'House members'}`)}">#${c.rank}<small>of ${r.of}</small></a>`;};
   const grid=(list)=>{const notes=list.map(x=>{const t=TRACKER[x.key],r=rivalsLine(x),sp=t?.cause&&x.routed>0?`${x.pac>0?`${fmtFull(x.pac)} in PAC checks · `:''}${fmtFull(x.routed)} passed on by ${esc(routedBy(t))}`:'';
       return r||sp?`<li><b>${esc(SHORT[x.key]||x.name)}:</b> ${[sp,r.replace(/<[^>]+>/g,'')].filter(Boolean).join(' · ')}</li>`:'';}).join('');
     const head=x=>{const t=TRACKER[x.key],cause=!!t?.cause,mark=x.status==='took'?(cause?'●':'✕'):x.status==='none'?(cause?'○':'✓'):'…';
@@ -2475,7 +2477,7 @@ function lookoutsBox(s,inp){
         <li><b>Gave the campaign: <span class="lk-mark lk-took">✕</span> took some · <span class="lk-mark lk-none">✓</span> none · <span class="lk-mark lk-waiting">…</span> not read yet</b><br>PAC checks and gifts the group collected and passed on. For the Pro-Israel Lobby, its named donors' own checks too. Only this sets the mark.</li>
         <li><b>+ from employees</b><br>Gifts from people who work in that industry, shown apart as the smaller number. They don't change the mark.</li>
         <li><b>Super PACs spent: <span class="lk-for">+</span> to help them win · <span class="lk-against">−</span> against them · <span class="muted">—</span> none of its own</b> <span class="muted">(${esc(LOBBIES.filter(t=>t.superPacs.length).map(t=>t.name).join(', '))} and the cause groups run super PACs)</span><br>What the group's own super PACs spent this cycle: for them and against their opponents in a race they were in, or against them. It never changes the mark: the campaign doesn't take that money. With another period picked it shows — (these are this cycle's figures).</li>
-        <li><b>Career rank</b><br>Where their career total from that lobby ranks among senators or House members (#1 took the most). <b>Never took any</b>: no checks or passed-on gifts in any cycle since 1979. <b>Not ranked yet</b>: that group's career totals aren't worked out yet.</li>
+        <li><b>Career rank</b><br>Where their career total from that lobby ranks among senators or House members (#1 took the most). <b>None</b>: no checks or passed-on gifts in any cycle since 1979. <b>Not ranked yet</b>: that group's career totals aren't worked out yet.</li>
       </ul><p class="small muted">More in each tracker below.</p></details></div>`;
 }
 // The open/close sections that stay open when their box is drawn again (details[data-keep]).

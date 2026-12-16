@@ -49,3 +49,8 @@ Working Across the Aisle = ½ × 100% × min(1, their share of bills with an oth
 - **Attendance is as of its last build:** `public/attendance.json` was built Nov. 8, 2026, so later roll calls aren't counted until `npm run attendance:build` runs again.
 - **Older votes:** roll calls are read from 2018 on. Earlier years can be added with `npm run attendance:build -- --from 2016`.
 - **Committee hearing attendance** isn't counted: there's no complete public record of it. Neither is help for people back home.
+
+## A president: Agenda Enacted (approved Dec. 15, 2026)
+
+- 100% × min(1, the share of White House-supported bills that became law in the term ÷ the median share of the 3 completed terms: Obama 2013–2017, Trump 2017–2021, Biden 2021–2025). Minimum 10 supported bills.
+- Waits (never zero) until every Congress in each term and the statements are read. Days at personal properties are not scored.

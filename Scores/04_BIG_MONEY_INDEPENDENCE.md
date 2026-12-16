@@ -79,3 +79,8 @@ Each part adds or takes off percentage points, so the score is a percentage to o
   - The profile's Overview, the home card, the rankings and the share card don't do this yet.
   - So for someone whose joint fundraising has been read, the numbers can differ.
 - **A president** isn't graded.
+
+## A president (approved Dec. 15, 2026; not built yet)
+
+- Graded on his 2016, 2020 and 2024 campaigns with the Senate weights, combined by money raised. Stocks Owned and Stock Trading come from his OGE reports. Joint-fundraising transfers count by the donors behind them (FEC memo entries). Super PACs are shown, not counted.
+- Until the FEC gift-size and PAC-type figures for those campaigns are read, the score shows "Waiting".

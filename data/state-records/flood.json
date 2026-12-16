@@ -2,221 +2,221 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "flood",
  "name": "Mike Flood",
- "built": "2026-12-11",
+ "built": "2026-12-15",
  "counts": {
   "bills": 90,
-  "votes": 29
+  "votes": 25
  },
  "bills": [
   {
    "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LB1050",
+   "session": "107",
+   "year": "2022",
+   "identifier": "LB 1050",
    "title": "Prohibit public postsecondary institutions from discriminating against student organizations based on viewpoints, beliefs, and missions",
    "role": "sponsor",
-   "date": "2022-01-18",
-   "url": "https://legiscan.com/NE/bill/LB1050/2021",
-   "source": "LegiScan",
+   "date": "2022-04-20",
+   "url": "https://openstates.org/ne/bills/107/LB1050/",
+   "source": "Open States",
    "votes": [],
-   "key": "NE-LB1050-2021"
+   "key": "NE-LB1050-2022"
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LB1059",
+   "session": "107",
+   "year": "2022",
+   "identifier": "LB 1059",
    "title": "Exempt the Judicial Resources Commission from the Open Meetings Act",
    "role": "sponsor",
-   "date": "2022-01-18",
-   "url": "https://legiscan.com/NE/bill/LB1059/2021",
-   "source": "LegiScan",
+   "date": "2022-04-20",
+   "url": "https://openstates.org/ne/bills/107/LB1059/",
+   "source": "Open States",
    "votes": [],
-   "key": "NE-LB1059-2021"
+   "key": "NE-LB1059-2022"
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LB1092",
+   "session": "107",
+   "year": "2022",
+   "identifier": "LB 1092",
    "title": "Authorize risk-loss trusts for Nebraska state colleges",
    "role": "sponsor",
    "date": "2022-04-20",
-   "url": "https://legiscan.com/NE/bill/LB1092/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2022-03-14",
-     "motion": "Advanced to Enrollment and Review Initial",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2022-04-12",
-     "motion": "Passed on Final Reading 45-0-4",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "NE-LB1092-2021"
+   "url": "https://openstates.org/ne/bills/107/LB1092/",
+   "source": "Open States",
+   "votes": [],
+   "key": "NE-LB1092-2022"
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LB1093",
+   "session": "107",
+   "year": "2022",
+   "identifier": "LB 1093",
    "title": "Adopt the Enhancement Project Financing Assistance Act and provide for the use of certain sales tax revenue",
    "role": "sponsor",
-   "date": "2022-01-19",
-   "url": "https://legiscan.com/NE/bill/LB1093/2021",
-   "source": "LegiScan",
+   "date": "2022-04-20",
+   "url": "https://openstates.org/ne/bills/107/LB1093/",
+   "source": "Open States",
    "votes": [],
-   "key": "NE-LB1093-2021"
+   "key": "NE-LB1093-2022"
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LB1094",
+   "session": "107",
+   "year": "2022",
+   "identifier": "LB 1094",
    "title": "Change provisions for determining the number of new employees under the ImagiNE Nebraska Act",
    "role": "sponsor",
-   "date": "2022-01-19",
-   "url": "https://legiscan.com/NE/bill/LB1094/2021",
-   "source": "LegiScan",
+   "date": "2022-04-20",
+   "url": "https://openstates.org/ne/bills/107/LB1094/",
+   "source": "Open States",
    "votes": [],
-   "key": "NE-LB1094-2021"
+   "key": "NE-LB1094-2022"
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LB1167",
+   "session": "107",
+   "year": "2022",
+   "identifier": "LB 1167",
    "title": "Appropriate federal funds to the Department of Economic Development for internships and expanding and retaining Nebraska's workforce",
    "role": "sponsor",
-   "date": "2022-01-19",
-   "url": "https://legiscan.com/NE/bill/LB1167/2021",
-   "source": "LegiScan",
+   "date": "2022-04-20",
+   "url": "https://openstates.org/ne/bills/107/LB1167/",
+   "source": "Open States",
    "votes": [],
-   "key": "NE-LB1167-2021"
+   "key": "NE-LB1167-2022"
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LB1187",
+   "session": "107",
+   "year": "2022",
+   "identifier": "LB 1187",
    "title": "Change provisions relating to controllable electronic records in the Uniform Commercial Code",
    "role": "sponsor",
-   "date": "2022-01-20",
-   "url": "https://legiscan.com/NE/bill/LB1187/2021",
-   "source": "LegiScan",
+   "date": "2022-04-20",
+   "url": "https://openstates.org/ne/bills/107/LB1187/",
+   "source": "Open States",
    "votes": [],
-   "key": "NE-LB1187-2021"
+   "key": "NE-LB1187-2022"
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LB1188",
+   "session": "107",
+   "year": "2022",
+   "identifier": "LB 1188",
    "title": "Adopt the Uniform Personal Data Protection Act",
    "role": "sponsor",
-   "date": "2022-01-20",
-   "url": "https://legiscan.com/NE/bill/LB1188/2021",
-   "source": "LegiScan",
+   "date": "2022-04-20",
+   "url": "https://openstates.org/ne/bills/107/LB1188/",
+   "source": "Open States",
    "votes": [],
-   "key": "NE-LB1188-2021"
+   "key": "NE-LB1188-2022"
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LB1189",
+   "session": "107",
+   "year": "2022",
+   "identifier": "LB 1189",
    "title": "Change provisions relating to discontinuance of sanitary drainage districts",
    "role": "sponsor",
-   "date": "2022-01-20",
-   "url": "https://legiscan.com/NE/bill/LB1189/2021",
-   "source": "LegiScan",
+   "date": "2022-04-20",
+   "url": "https://openstates.org/ne/bills/107/LB1189/",
+   "source": "Open States",
    "votes": [],
-   "key": "NE-LB1189-2021"
+   "key": "NE-LB1189-2022"
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LB1274",
+   "session": "107",
+   "year": "2022",
+   "identifier": "LB 1274",
    "title": "Require the Department of Transportation to plan, design, and purchase rights-of-way for U.S. Highway 81 and Nebraska Highway 20",
    "role": "sponsor",
-   "date": "2022-01-20",
-   "url": "https://legiscan.com/NE/bill/LB1274/2021",
-   "source": "LegiScan",
+   "date": "2022-04-20",
+   "url": "https://openstates.org/ne/bills/107/LB1274/",
+   "source": "Open States",
    "votes": [],
-   "key": "NE-LB1274-2021"
+   "key": "NE-LB1274-2022"
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LB234",
-   "title": "Change corporate reporting and occupation tax provisions",
+   "session": "107",
+   "year": "2022",
+   "identifier": "LB 713",
+   "title": "Prohibit the use of tax-increment financing for certain purposes",
    "role": "sponsor",
-   "date": "2021-01-11",
-   "url": "https://legiscan.com/NE/bill/LB234/2021",
-   "source": "LegiScan",
+   "date": "2022-04-20",
+   "url": "https://openstates.org/ne/bills/107/LB713/",
+   "source": "Open States",
    "votes": [],
-   "key": "NE-LB234-2021"
+   "key": "NE-LB713-2022"
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LB293",
-   "title": "Change the number of and qualifications for members of the Public Service Commission",
+   "session": "107",
+   "year": "2022",
+   "identifier": "LB 795",
+   "title": "Change provisions relating to the release or modification of certain restrictions under the Nebraska Uniform Prudent Management of Institutional Funds Act",
    "role": "sponsor",
-   "date": "2021-01-12",
-   "url": "https://legiscan.com/NE/bill/LB293/2021",
-   "source": "LegiScan",
+   "date": "2022-04-20",
+   "url": "https://openstates.org/ne/bills/107/LB795/",
+   "source": "Open States",
    "votes": [],
-   "key": "NE-LB293-2021"
+   "key": "NE-LB795-2022"
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LB294",
-   "title": "Exempt certain agency deputy directors and legal counsel from the State Personnel System",
+   "session": "107",
+   "year": "2022",
+   "identifier": "LB 957",
+   "title": "Change provisions of the Insurers Investment Act",
    "role": "sponsor",
-   "date": "2021-01-12",
-   "url": "https://legiscan.com/NE/bill/LB294/2021",
-   "source": "LegiScan",
+   "date": "2022-04-20",
+   "url": "https://openstates.org/ne/bills/107/LB957/",
+   "source": "Open States",
    "votes": [],
-   "key": "NE-LB294-2021"
+   "key": "NE-LB957-2022"
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LB335",
-   "title": "Require announcement of the average cost of incarceration at sentencing for sentences served at the Department of Correctional Services",
+   "session": "107",
+   "year": "2022",
+   "identifier": "LR 437",
+   "title": "Recognize the military service of Trevor Dredla and congratulate the Battle Creek Volunteer Fire and Rescue on receiving the Seven Seals Award",
    "role": "sponsor",
-   "date": "2021-01-13",
-   "url": "https://legiscan.com/NE/bill/LB335/2021",
-   "source": "LegiScan",
+   "date": "2022-04-20",
+   "url": "https://openstates.org/ne/bills/107/LR437/",
+   "source": "Open States",
    "votes": [],
-   "key": "NE-LB335-2021"
+   "key": "NE-LR437-2022"
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LB501",
-   "title": "Adopt the Uniform Foreign-Country Money Judgments Recognition Act, the Uniform Registration of Canadian Money Judgments Act, the Uniform Powers of Appointment Act, and the Uniform Easement Relocation Act and change provisions relating to succession to real property and claims against the estate of a medical assistance recipient",
+   "session": "107",
+   "year": "2022",
+   "identifier": "LR 274",
+   "title": "Extend sympathy to the family of Darin Koepke and recognize his heroic actions to help save the lives of others",
    "role": "sponsor",
-   "date": "2021-05-05",
-   "url": "https://legiscan.com/NE/bill/LB501/2021",
-   "source": "LegiScan",
+   "date": "2022-01-24",
+   "url": "https://openstates.org/ne/bills/107/LR274/",
+   "source": "Open States",
+   "votes": [],
+   "key": "NE-LR274-2022"
+  },
+  {
+   "state": "NE",
+   "session": "107",
+   "year": "2021",
+   "identifier": "LB 501",
+   "title": "Adopt the Uniform Foreign-Country Money Judgments Recognition Act, the Uniform Registration of Canadian Money Judgments Act, the Uniform Powers of Appointment Act, and the Uniform Easement Relocation Act and change provisions relating to succession to real property and claims against the estate of …",
+   "role": "sponsor",
+   "date": "2021-05-27",
+   "url": "https://openstates.org/ne/bills/107/LB501/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-04-01",
-     "motion": "Flood AM671 adopted",
+     "motion": "Advanced to Enrollment and Review Initial",
      "option": "yes",
      "result": "pass"
     },
@@ -224,133 +224,75 @@
      "date": "2021-04-01",
      "motion": "Morfeld AM794 adopted",
      "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-04-01",
-     "motion": "Judiciary AM526 adopted",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-04-01",
-     "motion": "Advanced to Enrollment and Review Initial",
-     "option": "yes",
-     "result": "pass"
+     "result": "fail"
     },
     {
      "date": "2021-04-29",
      "motion": "Passed on Final Reading 47-0-2",
      "option": "yes",
      "result": "pass"
+    },
+    {
+     "date": "2021-04-01",
+     "motion": "Judiciary AM526 adopted",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2021-04-01",
+     "motion": "Flood AM671 adopted",
+     "option": "yes",
+     "result": "fail"
     }
    ],
    "key": "NE-LB501-2021"
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
+   "session": "107",
    "year": "2021",
-   "identifier": "LB502",
-   "title": "Change sales tax incentives under the Nebraska Advantage Act",
-   "role": "sponsor",
-   "date": "2021-01-19",
-   "url": "https://legiscan.com/NE/bill/LB502/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "NE-LB502-2021"
-  },
-  {
-   "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LB503",
-   "title": "Require payment of attorney's fees by an objecting party and change provisions relating to trustees' sales under the Nebraska Trust Deeds Act",
-   "role": "sponsor",
-   "date": "2021-04-21",
-   "url": "https://legiscan.com/NE/bill/LB503/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-02-16",
-     "motion": "Advanced to Enrollment and Review Initial",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-03-10",
-     "motion": "Flood FA5 adopted",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-04-01",
-     "motion": "Flood AM733 adopted",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "Passed on Final Reading 43-0-6",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "NE-LB503-2021"
-  },
-  {
-   "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LB646",
+   "identifier": "LB 646",
    "title": "Change the maximum amount of certain Nebraska Career Scholarships",
    "role": "sponsor",
-   "date": "2021-01-20",
-   "url": "https://legiscan.com/NE/bill/LB646/2021",
-   "source": "LegiScan",
+   "date": "2021-05-27",
+   "url": "https://openstates.org/ne/bills/107/LB646/",
+   "source": "Open States",
    "votes": [],
    "key": "NE-LB646-2021"
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
+   "session": "107",
    "year": "2021",
-   "identifier": "LB647",
+   "identifier": "LB 647",
    "title": "Change powers of cities of the first class",
    "role": "sponsor",
-   "date": "2021-01-20",
-   "url": "https://legiscan.com/NE/bill/LB647/2021",
-   "source": "LegiScan",
+   "date": "2021-05-27",
+   "url": "https://openstates.org/ne/bills/107/LB647/",
+   "source": "Open States",
    "votes": [],
    "key": "NE-LB647-2021"
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
+   "session": "107",
    "year": "2021",
-   "identifier": "LB648",
-   "title": "Adopt the Transactions in Digital Assets Act",
-   "role": "sponsor",
-   "date": "2021-01-20",
-   "url": "https://legiscan.com/NE/bill/LB648/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "NE-LB648-2021"
-  },
-  {
-   "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LB649",
+   "identifier": "LB 649",
    "title": "Adopt the Nebraska Financial Innovation Act and provisions for controllable electronic records under the Uniform Commercial Code",
    "role": "sponsor",
    "date": "2021-05-26",
-   "url": "https://legiscan.com/NE/bill/LB649/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ne/bills/107/LB649/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-05-10",
      "motion": "Flood AM1278 adopted",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2021-05-10",
+     "motion": "Advanced to Enrollment and Review Initial",
      "option": "yes",
      "result": "pass"
     },
@@ -358,13 +300,7 @@
      "date": "2021-05-10",
      "motion": "Banking, Commerce and Insurance AM1018 adopted",
      "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-05-10",
-     "motion": "Advanced to Enrollment and Review Initial",
-     "option": "yes",
-     "result": "pass"
+     "result": "fail"
     },
     {
      "date": "2021-05-20",
@@ -377,14 +313,14 @@
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
+   "session": "107",
    "year": "2021",
-   "identifier": "LB649A",
+   "identifier": "LB 649A",
    "title": "Appropriation Bill",
    "role": "sponsor",
    "date": "2021-05-26",
-   "url": "https://legiscan.com/NE/bill/LB649A/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ne/bills/107/LB649A/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-05-11",
@@ -403,21 +339,15 @@
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
+   "session": "107",
    "year": "2021",
-   "identifier": "LB650",
+   "identifier": "LB 650",
    "title": "Adopt the Nebraska Geologic Storage of Carbon Dioxide Act",
    "role": "sponsor",
    "date": "2021-05-26",
-   "url": "https://legiscan.com/NE/bill/LB650/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ne/bills/107/LB650/",
+   "source": "Open States",
    "votes": [
-    {
-     "date": "2021-03-30",
-     "motion": "Natural Resources AM548 adopted",
-     "option": "yes",
-     "result": "pass"
-    },
     {
      "date": "2021-03-30",
      "motion": "Advanced to Enrollment and Review Initial",
@@ -425,10 +355,16 @@
      "result": "pass"
     },
     {
+     "date": "2021-03-30",
+     "motion": "Natural Resources AM548 adopted",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
      "date": "2021-04-14",
      "motion": "Flood AM976 adopted",
      "option": "yes",
-     "result": "pass"
+     "result": "fail"
     },
     {
      "date": "2021-05-19",
@@ -441,14 +377,14 @@
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
+   "session": "107",
    "year": "2021",
-   "identifier": "LB650A",
+   "identifier": "LB 650A",
    "title": "Appropriation Bill",
    "role": "sponsor",
    "date": "2021-05-26",
-   "url": "https://legiscan.com/NE/bill/LB650A/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ne/bills/107/LB650A/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-03-30",
@@ -467,69 +403,108 @@
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
+   "session": "107",
    "year": "2021",
-   "identifier": "LB713",
-   "title": "Prohibit the use of tax-increment financing for certain purposes",
+   "identifier": "LR 203",
+   "title": "Interim study to examine medicaid expansion and behavioral health",
    "role": "sponsor",
-   "date": "2022-01-05",
-   "url": "https://legiscan.com/NE/bill/LB713/2021",
-   "source": "LegiScan",
+   "date": "2021-05-20",
+   "url": "https://openstates.org/ne/bills/107/LR203/",
+   "source": "Open States",
    "votes": [],
-   "key": "NE-LB713-2021"
+   "key": "NE-LR203-2021"
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
+   "session": "107",
    "year": "2021",
-   "identifier": "LB795",
-   "title": "Change provisions relating to the release or modification of certain restrictions under the Nebraska Uniform Prudent Management of Institutional Funds Act",
+   "identifier": "LR 204",
+   "title": "Interim study to examine a coding curriculum for students in Nebraska",
    "role": "sponsor",
-   "date": "2022-04-20",
-   "url": "https://legiscan.com/NE/bill/LB795/2021",
-   "source": "LegiScan",
+   "date": "2021-05-20",
+   "url": "https://openstates.org/ne/bills/107/LR204/",
+   "source": "Open States",
+   "votes": [],
+   "key": "NE-LR204-2021"
+  },
+  {
+   "state": "NE",
+   "session": "107",
+   "year": "2021",
+   "identifier": "LB 502",
+   "title": "Change sales tax incentives under the Nebraska Advantage Act",
+   "role": "sponsor",
+   "date": "2021-05-18",
+   "url": "https://openstates.org/ne/bills/107/LB502/",
+   "source": "Open States",
+   "votes": [],
+   "key": "NE-LB502-2021"
+  },
+  {
+   "state": "NE",
+   "session": "107",
+   "year": "2021",
+   "identifier": "LR 103",
+   "title": "Congratulate Carter Hattery on achieving the rank of Eagle Scout",
+   "role": "sponsor",
+   "date": "2021-04-28",
+   "url": "https://openstates.org/ne/bills/107/LR103/",
+   "source": "Open States",
+   "votes": [],
+   "key": "NE-LR103-2021"
+  },
+  {
+   "state": "NE",
+   "session": "107",
+   "year": "2021",
+   "identifier": "LB 503",
+   "title": "Require payment of attorney's fees by an objecting party and change provisions relating to trustees' sales under the Nebraska Trust Deeds Act",
+   "role": "sponsor",
+   "date": "2021-04-21",
+   "url": "https://openstates.org/ne/bills/107/LB503/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-03-08",
+     "date": "2021-03-10",
+     "motion": "Flood FA5 adopted",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2021-04-15",
+     "motion": "Passed on Final Reading 43-0-6",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-02-16",
      "motion": "Advanced to Enrollment and Review Initial",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2022-04-12",
-     "motion": "Passed on Final Reading 46-0-3",
+     "date": "2021-04-01",
+     "motion": "Flood AM733 adopted",
      "option": "yes",
-     "result": "pass"
+     "result": "fail"
     }
    ],
-   "key": "NE-LB795-2021"
+   "key": "NE-LB503-2021"
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
+   "session": "107",
    "year": "2021",
-   "identifier": "LB83",
+   "identifier": "LB 83",
    "title": "Change public meeting provisions and provide for virtual conferencing under the Open Meetings Act",
    "role": "sponsor",
    "date": "2021-04-21",
-   "url": "https://legiscan.com/NE/bill/LB83/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ne/bills/107/LB83/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-03-15",
-     "motion": "Government, Military and Veterans Affairs AM127 adopted",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-03-15",
      "motion": "Advanced to Enrollment and Review Initial",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-04-06",
-     "motion": "Flood AM750 adopted",
      "option": "yes",
      "result": "pass"
     },
@@ -538,100 +513,99 @@
      "motion": "Passed on Final Reading with Emergency Clause 43-0-6",
      "option": "yes",
      "result": "pass"
+    },
+    {
+     "date": "2021-03-15",
+     "motion": "Government, Military and Veterans Affairs AM127 adopted",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2021-04-06",
+     "motion": "Flood AM750 adopted",
+     "option": "yes",
+     "result": "fail"
     }
    ],
    "key": "NE-LB83-2021"
   },
   {
    "state": "NE",
-   "session": "107th Legislature",
+   "session": "107",
    "year": "2021",
-   "identifier": "LB957",
-   "title": "Change provisions of the Insurers Investment Act",
-   "role": "sponsor",
-   "date": "2022-01-11",
-   "url": "https://legiscan.com/NE/bill/LB957/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "NE-LB957-2021"
-  },
-  {
-   "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LR103",
-   "title": "Congratulate Carter Hattery on achieving the rank of Eagle Scout",
-   "role": "sponsor",
-   "date": "2021-04-28",
-   "url": "https://legiscan.com/NE/bill/LR103/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "NE-LR103-2021"
-  },
-  {
-   "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LR203",
-   "title": "Interim study to examine medicaid expansion and behavioral health",
-   "role": "sponsor",
-   "date": "2021-05-19",
-   "url": "https://legiscan.com/NE/bill/LR203/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "NE-LR203-2021"
-  },
-  {
-   "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LR204",
-   "title": "Interim study to examine a coding curriculum for students in Nebraska",
-   "role": "sponsor",
-   "date": "2021-05-19",
-   "url": "https://legiscan.com/NE/bill/LR204/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "NE-LR204-2021"
-  },
-  {
-   "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LR274",
-   "title": "Extend sympathy to the family of Darin Koepke and recognize his heroic actions to help save the lives of others",
-   "role": "sponsor",
-   "date": "2022-01-24",
-   "url": "https://legiscan.com/NE/bill/LR274/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "NE-LR274-2021"
-  },
-  {
-   "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LR437",
-   "title": "Recognize the military service of Trevor Dredla and congratulate the Battle Creek Volunteer Fire and Rescue on receiving the Seven Seals Award",
-   "role": "sponsor",
-   "date": "2022-04-20",
-   "url": "https://legiscan.com/NE/bill/LR437/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "NE-LR437-2021"
-  },
-  {
-   "state": "NE",
-   "session": "107th Legislature",
-   "year": "2021",
-   "identifier": "LR62",
+   "identifier": "LR 62",
    "title": "Congratulate Ryan Odell Yost on achieving the rank of Eagle Scout",
    "role": "sponsor",
    "date": "2021-03-22",
-   "url": "https://legiscan.com/NE/bill/LR62/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ne/bills/107/LR62/",
+   "source": "Open States",
    "votes": [],
    "key": "NE-LR62-2021"
+  },
+  {
+   "state": "NE",
+   "session": "107",
+   "year": "2021",
+   "identifier": "LB 294",
+   "title": "Exempt certain agency deputy directors and legal counsel from the State Personnel System",
+   "role": "sponsor",
+   "date": "2021-03-09",
+   "url": "https://openstates.org/ne/bills/107/LB294/",
+   "source": "Open States",
+   "votes": [],
+   "key": "NE-LB294-2021"
+  },
+  {
+   "state": "NE",
+   "session": "107",
+   "year": "2021",
+   "identifier": "LB 648",
+   "title": "Adopt the Transactions in Digital Assets Act",
+   "role": "sponsor",
+   "date": "2021-02-10",
+   "url": "https://openstates.org/ne/bills/107/LB648/",
+   "source": "Open States",
+   "votes": [],
+   "key": "NE-LB648-2021"
+  },
+  {
+   "state": "NE",
+   "session": "107",
+   "year": "2021",
+   "identifier": "LB 234",
+   "title": "Change corporate reporting and occupation tax provisions",
+   "role": "sponsor",
+   "date": "2021-02-04",
+   "url": "https://openstates.org/ne/bills/107/LB234/",
+   "source": "Open States",
+   "votes": [],
+   "key": "NE-LB234-2021"
+  },
+  {
+   "state": "NE",
+   "session": "107",
+   "year": "2021",
+   "identifier": "LB 335",
+   "title": "Require announcement of the average cost of incarceration at sentencing for sentences served at the Department of Correctional Services",
+   "role": "sponsor",
+   "date": "2021-02-02",
+   "url": "https://openstates.org/ne/bills/107/LB335/",
+   "source": "Open States",
+   "votes": [],
+   "key": "NE-LB335-2021"
+  },
+  {
+   "state": "NE",
+   "session": "107",
+   "year": "2021",
+   "identifier": "LB 293",
+   "title": "Change the number of and qualifications for members of the Public Service Commission",
+   "role": "sponsor",
+   "date": "2021-01-25",
+   "url": "https://openstates.org/ne/bills/107/LB293/",
+   "source": "Open States",
+   "votes": [],
+   "key": "NE-LB293-2021"
   },
   {
    "state": "NE",
