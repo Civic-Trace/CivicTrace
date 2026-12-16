@@ -912,7 +912,7 @@
   },
   "meeks": {
    "name": "Gregory W. Meeks",
-   "reviewed": "2026-12-04",
+   "reviewed": "2026-12-16",
    "cases": [
     {
      "title": "Undisclosed loan and an alleged improper loan",
@@ -930,13 +930,36 @@
        "u": "https://ethics.house.gov/committee-reports/matter-representative-gregory-w-meeks/"
       }
      ]
+    },
+    {
+     "title": "2013 trip to Azerbaijan paid for by prohibited sources",
+     "type": "House Ethics Committee",
+     "date": "2015-07-31",
+     "decided": 2015,
+     "status": "investigation",
+     "stage": "closed",
+     "kind": "ethics",
+     "summary": "The Office of Congressional Ethics referred allegations that a 2013 trip to Azerbaijan was secretly funded by an entity barred from paying for congressional travel.",
+     "outcome": "Closed without a finding: the committee found no evidence that any member knowingly accepted improper travel (July 31, 2015).",
+     "sources": [
+      {
+       "t": "Office of Congressional Ethics referral",
+       "u": "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-gregory-meeks"
+      },
+      {
+       "t": "House Ethics Committee report: officially-connected travel to Azerbaijan in 2013",
+       "u": "https://ethics.house.gov/committee-reports/matter-allegations-related-officially-connected-travel-azerbaijan-2013/"
+      }
+     ]
     }
    ],
    "records": [
     "https://ethics.house.gov/press-releases/statement-chairman-and-ranking-member/",
     "https://ethics.house.gov/press-releases/statement-chairman-and-ranking-member-regarding-representative-gregory-meeks/",
     "https://ethics.house.gov/press-releases/statement-chairman-and-ranking-member-committee-ethics-regarding-representative-3/",
-    "https://ethics.house.gov/committee-reports/matter-representative-gregory-w-meeks/"
+    "https://ethics.house.gov/committee-reports/matter-representative-gregory-w-meeks/",
+    "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-gregory-meeks-0",
+    "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-gregory-meeks"
    ]
   },
   "clarke": {
@@ -1304,33 +1327,41 @@
   },
   "gooden": {
    "name": "Lance Gooden",
-   "reviewed": "2026-12-04",
+   "reviewed": "2026-12-16",
    "cases": [
     {
      "title": "Travel reimbursements and campaign disbursements",
      "type": "House Ethics Committee",
-     "date": "2026-11-09",
+     "date": "2026-12-04",
      "status": "investigation",
-     "stage": "open",
+     "stage": "closed",
      "kind": "ethics",
-     "summary": "The Office of Congressional Conduct referred allegations that he sought House reimbursement for travel that was not official, and that his campaign misreported or falsified disbursements. The committee extended its review and took it up under Committee Rule 18(a).",
-     "outcome": "Open: no public resolution as of the committee's last statement (2026-11-09).",
+     "summary": "The Office of Congressional Conduct referred allegations that he sought House reimbursement for travel that was not official, and that his campaign misreported or falsified disbursements. The committee took it up under Committee Rule 18(a).",
+     "outcome": "Closed without a finding: the committee found no substantial evidence that official funds were misused for travel or that campaign funds were used for personal expenses, advised him to consult the Committee on House Administration on a few reimbursements, and took no further action (Dec. 4, 2026).",
      "sources": [
       {
-       "t": "House Ethics Committee statement (2026-11-09)",
-       "u": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-lance-gooden-2/"
+       "t": "House Ethics Committee report (2026-12-04)",
+       "u": "https://ethics.house.gov/committee-reports/in-the-matter-of-allegations-relating-to-representative-lance-gooden/"
+      },
+      {
+       "t": "House Ethics Committee statement (2026-12-04)",
+       "u": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-lance-gooden-3/"
       },
       {
        "t": "Office of Congressional Conduct referral",
        "u": "https://conduct.house.gov/reports/investigations/occ-referral-regarding-rep-lance-gooden"
       }
-     ]
+     ],
+     "decided": 2026
     }
    ],
    "records": [
     "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-lance-gooden/",
     "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-lance-gooden-2/",
-    "https://conduct.house.gov/reports/investigations/occ-referral-regarding-rep-lance-gooden"
+    "https://conduct.house.gov/reports/investigations/occ-referral-regarding-rep-lance-gooden",
+    "https://ethics.house.gov/committee-reports/in-the-matter-of-allegations-relating-to-representative-lance-gooden/",
+    "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-lance-gooden-3/",
+    "https://ethics.house.gov/wp-content/uploads/2026/12/Committee-Report-Rep.-Gooden-12.4.26.pdf"
    ]
   },
   "green": {
