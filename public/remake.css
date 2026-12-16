@@ -2682,3 +2682,10 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 .tp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:14px 0}.tp-grid .card{padding:14px 16px}
 .tp-ex{font-size:.92rem;border:1px dashed var(--line);border-radius:8px;padding:10px 14px;margin:12px 0}
 .tp-foot{margin-top:22px;padding-top:14px;border-top:1px solid var(--line);font-size:.85rem;display:flex;flex-wrap:wrap;gap:6px 18px}
+
+/* "Data last updated" stamp and the stale-data bar (public/data-stamp.js, Dec. 16, 2026) */
+.data-stamp { display: flex; justify-content: center; align-items: center; gap: 8px; padding: 6px 20px 8px; font-size: .74rem; color: var(--muted); background: #14181f; }
+.data-stamp .dot { width: 8px; height: 8px; border-radius: 50%; background: #3fb27f; flex: none; }
+.data-stamp.stale .dot { background: #e0a030; }
+.stale-bar { background: #2a2112; border-bottom: 1px solid #6b5420; color: #f0d9a0; padding: 10px 16px; font-size: .84rem; text-align: center; }
+@media print { .data-stamp, .stale-bar { display: none !important; } }
