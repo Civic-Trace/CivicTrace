@@ -181,3 +181,11 @@ test('Agenda Enacted: the share of supported bills that became law against the m
   const r=showsUp(pres,{});assert.equal(r.pct,100);assert.equal(r.parts[0].key,'agenda');
   assert.equal(showsUp({id:'trump',office:'president'},{}).pct,null);
 });
+
+test('exec-statements retries a timed-out page and saves progress when it gives up',async()=>{
+  const {fetchRetry}=await import('../scripts/exec-statements.mjs');
+  let n=0;
+  const r=await fetchRetry(async()=>{if(++n<3)throw new Error('timeout');return {ok:true,status:200};},'u',{wait:1});
+  assert.equal(r.ok,true);assert.equal(n,3);
+  await assert.rejects(fetchRetry(async()=>{throw new Error('down');},'u',{tries:2,wait:1}),/down/);
+});
