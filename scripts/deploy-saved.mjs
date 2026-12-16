@@ -18,6 +18,8 @@ fs.rmSync(site,{recursive:true,force:true});fs.mkdirSync(site,{recursive:true});
 fs.cpSync(path.join(root,'public'),site,{recursive:true});
 fs.cpSync(saved,path.join(site,'_api'),{recursive:true});
 fs.rmSync(path.join(site,'_api/missing.json'),{force:true});
+// The date the site shows as "Data last updated" (public/data-stamp.js); the local site has no such file.
+fs.writeFileSync(path.join(site,'data-updated.json'),JSON.stringify({updatedAt:new Date().toISOString()}));
 // Cloudflare takes up to 25 MiB per file.
 const big=[];(function walk(d){for(const e of fs.readdirSync(d,{withFileTypes:true})){const p=path.join(d,e.name);if(e.isDirectory())walk(p);else if(fs.statSync(p).size>25*1024*1024)big.push(p);}})(site);
 if(big.length){console.error('Too big for Cloudflare (over 25 MiB):\n'+big.join('\n'));process.exit(1);}
