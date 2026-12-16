@@ -1,0 +1,4 @@
+{
+ "about": "Interview and press Q&A answers where a member of Congress said yes or no to one of the Stance on Mainstream Issues items (public/mainstream-issues.js). Found each week by the scheduled interview finder (docs/INTERVIEW_FINDER.md). Nothing here shows on the site until the owner approves it. items: [{id, person, issue, side, kind, asked, quote, date, url, outlet, found, status}]. Check with: npm run interviews:check",
+ "items": []
+}

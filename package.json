@@ -85,6 +85,7 @@
     "bills:record": "node scripts/build-question-record.mjs && node scripts/build-promises.mjs",
     "bills:auto": "node scripts/auto-bill-coding.mjs",
     "statements:find": "node scripts/question-statements.mjs --find",
+    "interviews:check": "node scripts/interview-queue.mjs",
     "statements:record": "node scripts/question-statements.mjs && node scripts/build-promises.mjs",
     "statements:auto": "node scripts/auto-statements.mjs",
     "trackaipac:check": "node scripts/check-trackaipac.mjs",
