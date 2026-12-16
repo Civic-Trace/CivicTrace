@@ -58,11 +58,11 @@ export function issueBills(meta){
 // statement yet" when they said nothing on it. No leans, and no votes, bills or ratings: those are on the question record
 // below. st: their stance on the question (personStances), whose statements are [{side, date, why, src}] tagged to the
 // question; side is the question's side, so an issue counts the statements on its support side as for it. An issue narrower
-// than its question (bills or why) can't be told from a statement on the whole question, so it reads "No statement yet".
+// than, or only close to, its question (bills, why or approx: a $15 level, a wealth tax) can't be told from a statement on the question, so it reads "No statement yet".
 const said=(it,st)=>(st?.statements||[]).filter(x=>x?.side===0||x?.side===1);
 export function issueMark(it,{st=null}={}){
   if(it.none)return {mark:'untracked',pts:0,against:0,n:0};
-  if(it.bills||it.why)return {mark:'none',pts:0,against:0,n:0,narrow:true};
+  if(it.bills||it.why||it.approx)return {mark:'none',pts:0,against:0,n:0,narrow:true};
   const all=said(it,st),f=all.filter(x=>x.side===it.support).length,g=all.length-f;
   return {mark:f&&!g?'yes':g&&!f?'no':f&&g?'mixed':'none',pts:f,against:g,n:all.length};
 }
@@ -73,7 +73,7 @@ export function issueMarks({stances={}}={}){
 
 // The statements behind one issue, for its open row, the leading side first. Each: {forIssue, said, text, date, url, link}.
 export function issueSources(it,{st=null}={}){
-  if(it.none||it.bills||it.why)return [];
+  if(it.none||it.bills||it.why||it.approx)return [];
   const lead=issueMark(it,{st}).mark!=='no';
   return said(it,st).map(x=>({forIssue:x.side===it.support,said:true,text:String(x.why||'').replace(/^[\s"“”]+|[\s"“”]+$/g,'').replace(/\s+/g,' '),date:x.date,url:x.src?.u||null,link:x.title||'Source'}))
     .sort((x,y)=>(x.forIssue===lead?0:1)-(y.forIssue===lead?0:1)||String(y.date||'').localeCompare(String(x.date||'')));
