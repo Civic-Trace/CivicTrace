@@ -1,7 +1,102 @@
 {
+ "barr|115-hconres-119|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|115-hr-1116|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|115-hr-1215|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|115-hr-1699|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|115-hr-26|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|115-hr-3312|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|115-hr-3326|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|115-hr-3971|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|115-hr-4293|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|115-hr-4324|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|115-hr-4533|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|115-hr-5655|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|115-hr-5735|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|115-hr-5841|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|115-hr-6157|support": {
+  "decision": "left out",
+  "why": "wrong bill or not a commitment (Dec. 16, 2026 review)",
+  "at": "2026-12-16"
+ },
+ "barr|115-hres-468|oppose": {
+  "decision": "left out",
+  "why": "the draft matched the wrong vote or side (Dec. 16, 2026 review)",
+  "at": "2026-12-16"
+ },
  "barr|115-s-1182|support": {
   "decision": "consistent",
   "at": "2026-11-28",
+  "auto": true
+ },
+ "barr|115-s-2155|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|115-s-3777|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|115-s-488|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
   "auto": true
  },
  "barr|116-hr-1|oppose": {
@@ -9,9 +104,83 @@
   "at": "2026-12-05",
   "auto": true
  },
+ "barr|117-hr-1085|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|117-hr-1187|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|117-hr-1996|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|117-hr-5665|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|117-hr-6968|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|117-s-452|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|118-hjres-109|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|118-hr-1103|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|118-hr-1157|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|118-hr-21|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|118-hr-8790|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|118-hres-771|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|119-hr-1|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "barr|119-hr-1|unclear": {
+  "decision": "unclear",
+  "at": "2026-12-16"
+ },
  "barr|119-hr-6644|support": {
   "decision": "consistent",
   "at": "2026-11-28",
+  "auto": true
+ },
+ "barr|119-s-1582|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
   "auto": true
  },
  "barragan|119-hr-2347|oppose": {
@@ -82,6 +251,43 @@
    }
   }
  },
+ "booker|115-pn-39|oppose": {
+  "decision": "left out",
+  "why": "the draft matched the wrong vote or side (Dec. 16, 2026 review)",
+  "at": "2026-12-16"
+ },
+ "booker|115-sjres-54|support": {
+  "decision": "consistent",
+  "at": "2026-12-16"
+ },
+ "booker|117-sjres-32|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "booker|119-hr-7148|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16"
+ },
+ "booker|119-s-331|unclear": {
+  "decision": "unclear",
+  "at": "2026-12-16"
+ },
+ "booker|119-sjres-11|support": {
+  "decision": "left out",
+  "why": "the draft matched the wrong vote or side (Dec. 16, 2026 review)",
+  "at": "2026-12-16"
+ },
+ "booker|119-sjres-118|support": {
+  "decision": "partial",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "brown|115-hjres-41|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
  "brown|115-s-2155|oppose": {
   "decision": "consistent",
   "at": "2026-11-28",
@@ -90,6 +296,40 @@
  "brown|115-s-2155|support": {
   "decision": "contradiction",
   "at": "2026-11-28",
+  "auto": true
+ },
+ "brown|115-sconres-3|oppose": {
+  "decision": "left out",
+  "why": "wrong bill or not a commitment (Dec. 16, 2026 review)",
+  "at": "2026-12-16"
+ },
+ "brown|116-hjres-90|support": {
+  "decision": "partial",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "brown|116-hr-5430|support": {
+  "decision": "consistent",
+  "at": "2026-12-16"
+ },
+ "brown|116-sjres-77|support": {
+  "decision": "partial",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "brown|117-pn-1528|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "brown|117-pn-80|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "brown|117-sjres-15|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
   "auto": true
  },
  "cammack|119-hr-2347|support": {
@@ -126,15 +366,153 @@
    }
   }
  },
+ "castor|115-hconres-111|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|115-hr-21|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|115-hr-2824|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|115-hr-2883|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|115-hr-2910|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|115-hr-7|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|115-hr-7217|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|115-hres-990|support": {
+  "decision": "unclear",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|115-sconres-3|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16"
+ },
  "castor|116-hr-1|support": {
   "decision": "consistent",
   "at": "2026-12-05",
+  "auto": true
+ },
+ "castor|117-hr-2467|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|117-hr-263|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|117-hr-2668|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|117-hr-3684|unclear": {
+  "decision": "unclear",
+  "at": "2026-12-16"
+ },
+ "castor|117-hr-3755|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|117-hr-8393|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
   "auto": true
  },
  "castor|117-s-2938|support": {
   "decision": "consistent",
   "at": "2026-11-28",
   "auto": true
+ },
+ "castor|118-hr-1|oppose": {
+  "decision": "unclear",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|118-hr-3838|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|118-hr-4394|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|118-hr-497|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|118-hr-6192|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|118-hr-6285|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|118-hr-6543|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|118-hr-6960|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|118-hr-7637|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|118-hr-7673|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|118-hr-7700|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|118-sjres-11|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "castor|119-hconres-14|oppose": {
+  "decision": "left out",
+  "why": "wrong bill or not a commitment (Dec. 16, 2026 review)",
+  "at": "2026-12-16"
  },
  "castor|119-hr-9340|support": {
   "decision": "consistent",
@@ -174,6 +552,31 @@
     "reviewed": "2026-12-09"
    }
   }
+ },
+ "gonzalez|115-hr-10|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "gonzalez|115-hr-2213|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "gonzalez|115-hr-2883|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "gonzalez|115-hr-78|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "gonzalez|117-hr-7946|unclear": {
+  "decision": "unclear",
+  "at": "2026-12-16",
+  "auto": true
  },
  "graves|119-hr-2347|support": {
   "decision": "consistent",
@@ -282,13 +685,88 @@
   "at": "2026-11-28",
   "auto": true
  },
+ "hageman|118-hr-288|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "hageman|118-hr-3195|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "hageman|118-hr-3250|support": {
+  "decision": "left out",
+  "why": "the draft matched the wrong vote or side (Dec. 16, 2026 review)",
+  "at": "2026-12-16"
+ },
+ "hageman|118-hr-5283|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "hageman|118-hr-6363|support": {
+  "decision": "left out",
+  "why": "the draft matched the wrong vote or side (Dec. 16, 2026 review)",
+  "at": "2026-12-16"
+ },
+ "hageman|118-hr-7198|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "hageman|118-hres-957|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "hageman|118-s-3706|unclear": {
+  "decision": "unclear",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "hageman|118-sjres-38|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
  "hageman|119-hr-2347|support": {
   "decision": "consistent",
   "at": "2026-12-09"
  },
+ "hern|116-hr-2474|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "hern|117-hr-4040|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "hern|117-hr-5376|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "hern|117-hr-8296|unclear": {
+  "decision": "unclear",
+  "at": "2026-12-16",
+  "auto": true
+ },
  "hern|118-hjres-98|support": {
   "decision": "consistent",
   "at": "2026-11-28",
+  "auto": true
+ },
+ "hern|118-hr-7024|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "hern|118-hr-9076|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
   "auto": true
  },
  "houchin|119-hr-2347|support": {
@@ -359,9 +837,38 @@
    }
   }
  },
+ "kaptur|115-hr-1370|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "kaptur|115-hr-1625|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
  "kaptur|115-hr-1997|support": {
   "decision": "consistent",
   "at": "2026-11-28",
+  "auto": true
+ },
+ "kaptur|115-hr-244|support": {
+  "decision": "consistent",
+  "at": "2026-12-16"
+ },
+ "kaptur|115-hr-3219|support": {
+  "decision": "left out",
+  "why": "wrong bill or not a commitment (Dec. 16, 2026 review)",
+  "at": "2026-12-16"
+ },
+ "kaptur|115-hr-3441|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "kaptur|115-hr-5895|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
   "auto": true
  },
  "kaptur|116-hr-2157|support": {
@@ -369,14 +876,53 @@
   "at": "2026-12-05",
   "auto": true
  },
+ "kaptur|116-hr-582|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
  "kaptur|116-hr-925|oppose": {
   "decision": "contradiction",
   "at": "2026-12-05",
   "auto": true
  },
+ "kaptur|117-hr-1319|support": {
+  "decision": "left out",
+  "why": "wrong bill or not a commitment (Dec. 16, 2026 review)",
+  "at": "2026-12-16"
+ },
+ "kaptur|117-hr-1836|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "kaptur|117-hr-2471|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "kaptur|117-hr-3344|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "kaptur|117-hr-447|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "kaptur|117-hr-5305|support": {
+  "decision": "consistent",
+  "at": "2026-12-16"
+ },
  "kaptur|117-hr-5376|support": {
   "decision": "consistent",
   "at": "2026-11-28",
+  "auto": true
+ },
+ "kaptur|117-hr-7666|unclear": {
+  "decision": "unclear",
+  "at": "2026-12-16",
   "auto": true
  },
  "kaptur|117-s-3373|support": {
@@ -387,6 +933,25 @@
  "kaptur|118-hjres-27|oppose": {
   "decision": "consistent",
   "at": "2026-11-28",
+  "auto": true
+ },
+ "kaptur|118-hr-1752|support": {
+  "decision": "consistent",
+  "at": "2026-12-16"
+ },
+ "kaptur|118-hr-4368|oppose": {
+  "decision": "left out",
+  "why": "wrong bill or not a commitment (Dec. 16, 2026 review)",
+  "at": "2026-12-16"
+ },
+ "kaptur|118-hr-4394|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "kaptur|119-hr-1968|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
   "auto": true
  },
  "langworthy|119-hr-2347|support": {
@@ -455,6 +1020,21 @@
     "reviewed": "2026-12-09"
    }
   }
+ },
+ "letlow|117-hconres-70|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "letlow|117-hr-1065|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "letlow|117-hres-275|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
  },
  "levin|119-hr-2347|oppose": {
   "decision": "consistent",
@@ -525,6 +1105,29 @@
    }
   }
  },
+ "mgp|118-hr-8070|support": {
+  "decision": "consistent",
+  "at": "2026-12-16"
+ },
+ "moore|117-s-1095|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "moore|118-hr-2|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "moore|118-hr-2494|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "moore|119-hr-1|support": {
+  "decision": "consistent",
+  "at": "2026-12-16"
+ },
  "newhouse|119-hr-2347|support": {
   "decision": "consistent",
   "at": "2026-12-09",
@@ -558,6 +1161,11 @@
     "reviewed": "2026-12-09"
    }
   }
+ },
+ "ossoff|117-hr-3755|support": {
+  "decision": "partial",
+  "at": "2026-12-16",
+  "auto": true
  },
  "pallone|119-hr-2347|oppose": {
   "decision": "consistent",
@@ -603,14 +1211,92 @@
   "at": "2026-11-28",
   "auto": true
  },
+ "pappas|117-hr-2467|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "pappas|117-hr-2911|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "pappas|117-hr-3193|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "pappas|117-hr-3709|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "pappas|117-hr-390|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "pappas|117-hr-447|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "pappas|117-hr-5376|support": {
+  "decision": "consistent",
+  "at": "2026-12-16"
+ },
+ "pappas|117-hr-8404|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
  "pappas|118-hr-1530|support": {
   "decision": "consistent",
   "at": "2026-11-28",
   "auto": true
  },
+ "pappas|118-hr-3746|support": {
+  "decision": "consistent",
+  "at": "2026-12-16"
+ },
+ "pappas|118-hr-9600|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "peltola|117-s-1402|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
  "peltola|117-s-3115|support": {
   "decision": "consistent",
   "at": "2026-11-28",
+  "auto": true
+ },
+ "peltola|117-s-3168|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "peltola|117-s-3308|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "peltola|117-s-4104|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "peltola|117-s-989|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "peltola|118-hr-6285|support": {
+  "decision": "unclear",
+  "at": "2026-12-16",
   "auto": true
  },
  "pettersen|119-hr-2347|oppose": {
@@ -680,6 +1366,25 @@
     "reviewed": "2026-12-09"
    }
   }
+ },
+ "ricketts|118-hjres-26|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "ricketts|118-hr-4366|support": {
+  "decision": "unclear",
+  "at": "2026-12-16"
+ },
+ "ricketts|119-hr-7008|support": {
+  "decision": "partial",
+  "at": "2026-12-16",
+  "auto": true
+ },
+ "ricketts|119-sjres-28|support": {
+  "decision": "consistent",
+  "at": "2026-12-16",
+  "auto": true
  },
  "ruiz|119-hr-2347|oppose": {
   "decision": "consistent",
