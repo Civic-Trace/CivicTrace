@@ -7893,7 +7893,10 @@
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegFrom": "state-service"
+      "stateLegFrom": "state-service",
+      "nicknames": [
+        "Lou"
+      ]
     },
     {
       "id": "min",
@@ -9373,7 +9376,10 @@
         "feed": null
       },
       "stateLeg": "FL",
-      "stateLegYears": null,
+      "stateLegYears": [
+        2010,
+        2018
+      ],
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
@@ -9592,7 +9598,10 @@
         "feed": null
       },
       "stateLeg": "FL",
-      "stateLegYears": null,
+      "stateLegYears": [
+        2012,
+        2019
+      ],
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
@@ -13136,7 +13145,10 @@
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "stateLegFrom": "state-service"
+      "stateLegFrom": "state-service",
+      "nicknames": [
+        "Jamin"
+      ]
     },
     {
       "id": "pingree",
@@ -19188,7 +19200,10 @@
         "feed": null
       },
       "stateLeg": "TN",
-      "stateLegYears": null,
+      "stateLegYears": [
+        1995,
+        2010
+      ],
       "campaignSite": "https://burchettforcongress.com/",
       "openstates": null,
       "legiscan": null,

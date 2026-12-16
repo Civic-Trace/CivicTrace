@@ -2,7 +2,7 @@
 // queue instead. The API is faked; the namesake cases are the ones the guards exist for.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {middleOk,sameOpenStatesPerson,servedIn,toBill,client,readPerson,plan,people,NOT_IN_OPEN_STATES} from '../scripts/openstates-records.mjs';
+import {goesBy,middleOk,sameOpenStatesPerson,servedIn,toBill,client,readPerson,plan,people,NOT_IN_OPEN_STATES} from '../scripts/openstates-records.mjs';
 
 const json=x=>new Response(JSON.stringify(x));
 const bill=(id,sponsor,o={})=>({id:'ocd-bill/'+id,identifier:o.identifier||'HB 1',session:o.session||'2013',title:o.title||'A bill',openstates_url:'https://openstates.org/x/'+id,
@@ -61,7 +61,7 @@ test('namesakes never become the record: wrong first name, wrong middle initial,
   f=fake([[/people\?/,{results:[sm('now','Ann Lee')]}],...bills('now',2025)]);
   r=await readPerson(f.os,P('Ann Lee'));assert.ok(r.queue&&!r.record);assert.match(r.queue.reason,/probably a namesake/);assert.equal(r.queue.candidates[0].years,'2025–2025');
   // a different middle initial is rejected before any bill is read
-  f=fake([[/people\?/,{results:[sm('b','John B. Smith')]}],[/bills\?.*sponsor=(John|Smith)/,{results:[bill(9,{id:'ocd-person/b',name:'John B. Smith'})],pagination:{max_page:1}}]]);
+  f=fake([[/people\?/,{results:[sm('b','John B. Smith')]}],[/bills\?.*sponsor=Smith/,{results:[bill(9,{id:'ocd-person/b',name:'John B. Smith'})],pagination:{max_page:1}}]]);
   r=await readPerson(f.os,P('John A. Smith'));assert.ok(r.queue);assert.ok(!f.calls.some(u=>/bills\?.*sponsor=ocd-person/.test(decodeURIComponent(u))));
   // two people who fit the name and the years: never picked silently
   f=fake([[/people\?/,{results:[sm('a1','Ann Lee'),sm('a2','Ann Lee')]}],...bills('a1',2013),...bills('a2',2014)]);
@@ -73,7 +73,7 @@ test('namesakes never become the record: wrong first name, wrong middle initial,
 
 test('a former legislator is found through the sponsors on their bills, and "openstates" in the config settles one',async()=>{
   const me={id:'ocd-person/kp',name:'Ken Paxton'},other={id:'ocd-person/ap',name:'Angela Paxton'};
-  let f=fake([[/people\?/,{results:[]}],[/bills\?.*sponsor=Ken Paxton/,{results:[bill(1,me),bill(2,other)],pagination:{max_page:1}}],
+  let f=fake([[/people\?/,{results:[]}],[/bills\?.*sponsor=Paxton(?!.*ocd)/,{results:[bill(1,me),bill(2,other)],pagination:{max_page:1}}],
     [/bills\?.*sponsor=ocd-person\/kp/,{results:[bill(1,me)],pagination:{max_page:1}}]]);
   let r=await readPerson(f.os,P('Ken Paxton'));assert.equal(r.record.openstates,'ocd-person/kp');assert.equal(r.record.bills.length,1);
   f=fake([[/bills\?.*sponsor=ocd-person\/chosen/,{results:[bill(3,{id:'ocd-person/chosen',name:'C'})],pagination:{max_page:1}}]]);
@@ -104,4 +104,40 @@ test('who is read: no early careers, no territories, nobody the weekly export ow
 test('the people to read are everyone with a state legislature on file, members-elect too',()=>{
   const r=people({people:[{id:'a',name:'A One',stateLeg:'IA'},{id:'b',name:'B Two',stateLeg:null}]},{members:[{id:'c',name:'C Three',stateLeg:'TX'},{id:'a',name:'A One',stateLeg:'IA'}]});
   assert.deepEqual(r.map(p=>p.id),['a','c']);
+});
+
+test('a person whose first name is an initial goes by the next name, and nicknames in the config count',()=>{
+  assert.equal(goesBy({name:'H. Morgan Griffith'}).name,'Morgan Griffith');assert.equal(goesBy({name:'W. Gregory Steube'}).name,'Gregory Steube');
+  assert.equal(goesBy({name:'Russ Fulcher'}),null);assert.equal(goesBy({name:'J. Luis Correa'}).name,'Luis Correa');
+  assert.ok(sameOpenStatesPerson({name:'Morgan Griffith'},P('H. Morgan Griffith')));
+  assert.ok(sameOpenStatesPerson({name:'H. Morgan Griffith'},P('H. Morgan Griffith')));
+  assert.ok(sameOpenStatesPerson({name:'Greg Steube'},{...P('W. Gregory Steube')}),'Greg is Gregory');
+  assert.ok(sameOpenStatesPerson({name:'Lou Correa'},P('J. Luis Correa',{nicknames:['Lou']})));
+  assert.ok(!sameOpenStatesPerson({name:'Lou Correa'},P('J. Luis Correa')),'without the nickname on file it is not matched');
+  assert.ok(!sameOpenStatesPerson({name:'Tom Griffith'},P('H. Morgan Griffith')));
+});
+
+test('a former legislator is searched session by session in the years they served, and what was seen is reported when nobody passes',async()=>{
+  const me={id:'ocd-person/lc',name:'Lou Correa'};
+  const sessions=[{identifier:'20132014',start_date:'2013-12-02',end_date:'2014-11-30'},{identifier:'20112012',start_date:'2011-12-05',end_date:'2012-11-30'},{identifier:'2025',start_date:'2025-12-01',end_date:'2026-11-30'}];
+  const routes=[[/jurisdictions/,{results:[{id:'ocd-jurisdiction/country:us/state:ca/government',legislative_sessions:sessions}]}],[/people\?/,{results:[]}],
+    [/bills\?.*sponsor=Correa.*session=20132014/,{results:[bill(1,me,{session:'20132014'})],pagination:{max_page:1}}],
+    [/bills\?.*sponsor=ocd-person\/lc/,{results:[bill(1,me,{session:'20132014'})],pagination:{max_page:1}}]];
+  let f=fake(routes);
+  let r=await readPerson(f.os,P('J. Luis Correa',{stateLeg:'CA',stateLegYears:[2006,2014],nicknames:['Lou']}));
+  assert.equal(r.record.openstates,me.id);
+  assert.ok(!f.calls.some(u=>/session=2025/.test(u)),'a session after the years served is not searched');
+  // nobody passes: the queue says which names Open States did give
+  f=fake([[/jurisdictions/,{results:[]}],[/people\?/,{results:[]}],[/bills\?.*sponsor=Correa/,{results:[bill(2,{id:'ocd-person/x',name:'Maria Correa'})],pagination:{max_page:1}}]]);
+  r=await readPerson(f.os,P('J. Luis Correa',{stateLeg:'CA'}));
+  assert.ok(r.queue&&!r.record);assert.deepEqual(r.queue.sponsorsWithThatLastName,['Maria Correa']);
+});
+
+test('a timeout or a 502 is tried again before the person is given up on',async()=>{
+  let n=0;const slept=[];
+  const env={OPENSTATES_API_KEY:'k',fetch:async()=>{n++;if(n<3)return new Response('bad',{status:502});return json({results:[]});}};
+  const os=client(env,{pause:0,sleep:async ms=>{slept.push(ms);}});
+  assert.deepEqual(await os.get('/people'),{results:[]});assert.equal(n,3);assert.deepEqual(slept,[5000,10000]);
+  const bad=client({OPENSTATES_API_KEY:'k',fetch:async()=>new Response('x',{status:404})},{pause:0,sleep:async()=>{}});
+  await assert.rejects(bad.get('/people'),/404/);
 });
