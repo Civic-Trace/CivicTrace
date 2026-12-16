@@ -8,7 +8,7 @@
 - Annual financial disclosures: stock holdings and trades.
 - Pledges, and bills they've sponsored or cosponsored.
 
-**What the tab shows:** each part's points, a money map, and a timeline of net worth, stocks and trades.
+**What the tab shows:** each part's points, a money map, and a timeline of net worth, stocks and trades. Beside the score, under "Bundled through groups", is a **Top 3 donors** card (since Dec. 16, 2026; `public/top-donors.js`). It is shown only and is not part of the grade. A donor is one line with all its checks added up; a group that passes gifts on counts the gifts it collected plus its own PAC check. Many PACs tie at the legal limit ($5,000 per election), so a tie takes one place and the names are listed, never picked from. Left out: leadership PACs and politicians' committees, ActBlue and WinRed, joint fundraising committees and a candidate's own nominee fund. Employers aren't ranked yet (the FEC's employer lines haven't been read); the card says "not read yet". A future Industry Reliance part (points off when one industry's workers give a large share of the individual gifts) is only an idea and needs approval with real examples first.
 
 **Each part in plain words** (shown on the tab when the part's name is hovered, or on a phone at the top of its row once it's opened; `UNBOUGHT_MEANING` in `public/six-scores.js`):
 
