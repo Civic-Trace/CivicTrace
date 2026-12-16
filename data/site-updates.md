@@ -4,6 +4,8 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 16: The big grade card on every score page now counts up.** When it comes into view, the percentage counts up from zero while the bar fills, and the letter pops in as the number lands. Political position counts to its number while its dot slides out from the middle. A provisional number counts too but never gets a letter, and a device set to reduce motion sees the finished card.
+- **Dec. 16: The Open States job finds former legislators and retries slow answers.** It now searches the sessions a person served in, matches names that start with an initial (H. Morgan Griffith goes by Morgan), and tries again after a timeout or a 502. <!-- not news -->
 - **Dec. 16: The Open States job finds former legislators and retries slow answers.** It now looks former legislators up in Open States' public list of retired legislators (with the dates they served), searches the sessions a person served in, matches names that start with an initial (H. Morgan Griffith goes by Morgan), and tries again after a timeout or a 502. <!-- not news -->
 - **Dec. 16: Hover a group's name in Rated by groups to see what it is.** Each of the 58 rating groups now has a two-sentence description with its name in bold, saying who the group is and what its scorecard measures.
 - **Dec. 16: Years in a state legislature filled in for Burchett, Moskowitz and Steube.** Wikidata had no dates for them, so their state records couldn't be checked against a namesake. Burchett served 1995–2010, Moskowitz 2012–2019 and Steube 2010–2018. <!-- not news -->

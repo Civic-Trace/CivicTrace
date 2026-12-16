@@ -7,6 +7,7 @@
 // the campaign circle is. Since Dec. 6, 2026 (asked for the same day) the cards beside it too: PACs by kind's boxes grow
 // out, largest first, as their amounts count, and the itemized-gifts pie sweeps round from the top while its shares and
 // amounts count.
+// Since Dec. 16, 2026 (asked for the same day) the big grade card at the top of each score page plays the same way (armGrade).
 //   - Only a part that's below the screen when it's drawn is set back to its start, and only once this script
 //     runs: with no script, a script that fails or a browser without IntersectionObserver or element animations, the
 //     map shows as it always has. A part on screen when it's drawn is left alone.
@@ -30,6 +31,9 @@ export const MOTION={
   below:.9,         // a part starts hidden only when its top is below 90% of the screen
   threshold:.25,
   tile:550,tileStep:70,tileSteps:8,  // PACs by kind: each box's growth, the wait between boxes (largest first), the most waits
+  settle:350,       // a grade card waits this long, then plays if it's still on screen
+  grade:1100,       // a score page's grade card: its number's count and its bar's fill
+  letter:[900,450], // the grade letter's pop: when it starts (just before the number lands) and its length
   pie:1100,         // the itemized-gifts pie's sweep
   seen:160
 };
@@ -46,6 +50,13 @@ export function counterFor(text){
     const v=parseFloat(d.replace(/,/g,''))*MULT[u]*Math.max(0,p);
     return u||d.includes('.')?short$(v):full$(v);
   });
+}
+// How a plain score ("58.5", "100.0", "−97", "+68") reads a fraction p of the way up from zero, with its own decimals and
+// sign (a "−" or "+" shows once the number is above zero). At p = 1 it's the text exactly as it was. null for anything else.
+export function numberCounter(text){
+  const fin=String(text??'').trim(),m=fin.match(/^([+\u2212-]?)(\d+(?:\.\d+)?)$/);if(!m)return null;
+  const val=parseFloat(m[2]),dec=(m[2].split('.')[1]||'').length;
+  return p=>{if(p>=1)return fin;const t=(val*Math.max(0,p)).toFixed(dec);return (Number(t)>0?m[1]:'')+t;};
 }
 // A text in the map that counts: an amount line (the map writes them in the mono font), not a label or a note.
 export const isAmountText=style=>/font-mono/.test(String(style||''));
@@ -77,7 +88,13 @@ export function startMoneyMotion(root=globalThis.document?.getElementById('app')
     if(!e.isIntersecting)continue;
     // (or at once when its top is already above the screen: reached from below, or by a jump past it)
     if(e.target.tagName==='svg'&&e.boundingClientRect.top>=(e.rootBounds?.top??0)&&e.intersectionRect.height<Math.min(MOTION.seen,e.boundingClientRect.height*MOTION.threshold))continue;
-    for(const P of [...phases])if(P.trigger===e.target)play(P);}},{threshold:[0,.05,.1,.15,.2,.25,.3],rootMargin:'0px 0px -15% 0px'});
+    for(const P of [...phases])if(P.trigger===e.target){
+      // A grade card waits a moment, then plays only if it's still on screen (a page that settles, with its fonts and photos
+      // loading, can move the card down past the fold after it was first seen); if not, it plays when it's scrolled to.
+      if(P.settle){if(P.waiting)continue;P.waiting=true;
+        w.setTimeout(()=>{P.waiting=false;if(P.over)return;const r=P.trigger.getBoundingClientRect(),vh=w.innerHeight||0;
+          if(r.bottom>0&&r.top<vh*.85)play(P);else{io.unobserve(P.trigger);io.observe(P.trigger);}},MOTION.settle);continue;}
+      play(P);}}},{threshold:[0,.05,.1,.15,.2,.25,.3],rootMargin:'0px 0px -15% 0px'});
 
   // Setting a part up: its phases, made all at once; if anything goes wrong, whatever was set up is put back as it was.
   const arm=(build)=>{
@@ -183,7 +200,25 @@ export function startMoneyMotion(root=globalThis.document?.getElementById('app')
     const lead=pie.previousElementSibling;if(lead?.tagName==='P')count(P,lead,0,MOTION.count);
   });
 
-  const PARTS=[['section.mm',sec=>{armMap(sec);armBars(sec);}],['.pk-tm',armKinds],['.st-pie',armPie]];
+  // A score page's big grade card (Grade, or Political position): the number counts up from zero while the bar fills (or the
+  // position's dot slides out from the middle of the scale); a letter only pops in once the number has landed, so it never
+  // shows a grade the number hasn't reached. A provisional number counts too but gets no letter, and a card with nothing
+  // to count ("Not graded yet") stays still. It plays when the card is on screen, including when the page opens on it.
+  const armGrade=gc=>arm(phase=>{
+    const b=gc.querySelector('.st2-gc-pct b'),at=b&&numberCounter(b.textContent);if(!at)return;
+    const P=phase(gc),D=MOTION.grade,fin=b.textContent;P.settle=true;
+    const show=doc.createElement('span'),real=doc.createElement('span');show.setAttribute('aria-hidden','true');show.textContent=at(0);real.className='sr-only';real.textContent=fin;
+    b.textContent='';b.append(show,real);
+    const c={delay:0,dur:D,t0:null,write:p=>{show.textContent=at(p);},done:()=>{if(b.isConnected){b.textContent=fin;}}};counters.add(c);P.c.push(c);
+    const meter=gc.querySelector('.st2-meter i');
+    if(meter&&meter.style.width&&meter.style.width!=='0px'&&meter.style.width!=='0')anim(P,meter,[{width:'0%'},{width:meter.style.width}],{duration:D,easing:'cubic-bezier(.215,.61,.355,1)'});
+    const dot=gc.querySelector('.st2-lean i');if(dot&&dot.style.left)anim(P,dot,[{left:'50%'},{left:dot.style.left}],{duration:D,easing:'cubic-bezier(.215,.61,.355,1)'});
+    const label=gc.querySelector('.st2-gc-label');if(label)fade(P,label,Math.round(D*.6),400);
+    const letter=gc.querySelector('.st2-letter:not(.none)');
+    if(letter&&!gc.querySelector('.st2-prov'))anim(P,letter,[{transform:'scale(.6)',opacity:0,boxShadow:'0 0 0 currentColor'},{transform:'scale(1.12)',opacity:1,boxShadow:'0 0 18px currentColor',offset:.6},{transform:'scale(1)',opacity:1,boxShadow:'0 0 0 currentColor'}],{delay:MOTION.letter[0],duration:MOTION.letter[1],easing:'ease-out'});
+  });
+
+  const PARTS=[['section.mm',sec=>{armMap(sec);armBars(sec);}],['.pk-tm',armKinds],['.st-pie',armPie],['.st2-gc',armGrade]];
   const SEL=PARTS.map(([s])=>s).join(',');
   const scan=nodes=>{
     for(const P of [...phases])if(!P.trigger.isConnected)finish(P);
