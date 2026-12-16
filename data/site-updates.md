@@ -4,7 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
-- **Dec. 16: The Open States job finds former legislators and retries slow answers.** It now searches the sessions a person served in, matches names that start with an initial (H. Morgan Griffith goes by Morgan), and tries again after a timeout or a 502. <!-- not news -->
+- **Dec. 16: The Open States job finds former legislators and retries slow answers.** It now looks former legislators up in Open States' public list of retired legislators (with the dates they served), searches the sessions a person served in, matches names that start with an initial (H. Morgan Griffith goes by Morgan), and tries again after a timeout or a 502. <!-- not news -->
 - **Dec. 16: Hover a group's name in Rated by groups to see what it is.** Each of the 58 rating groups now has a two-sentence description with its name in bold, saying who the group is and what its scorecard measures.
 - **Dec. 16: Years in a state legislature filled in for Burchett, Moskowitz and Steube.** Wikidata had no dates for them, so their state records couldn't be checked against a namesake. Burchett served 1995–2010, Moskowitz 2012–2019 and Steube 2010–2018. <!-- not news -->
 - **Dec. 16: State legislature records are read straight from Open States.** A new daily job reads the state bills members and members-elect sponsored or cosponsored, and their yes or no votes that decide them, so the "Before Congress" record no longer depends on one outside connector. Anyone it can't tell from a namesake is held for a decision and shows Waiting. <!-- not news -->

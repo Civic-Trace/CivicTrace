@@ -28,6 +28,9 @@ export const HOSTS = {
   'api.govinfo.gov':{name:'GovInfo',keys:['GOVINFO_API_KEY','CONGRESS_API_KEY'],query:'api_key',perRun:15},
   'api.votesmart.org':{name:'Vote Smart',keys:['VOTESMART_API_KEY'],query:'key'},
   'v3.openstates.org':{name:'Open States',keys:['OPENSTATES_API_KEY'],header:'X-API-KEY'},
+  // Open States' public list of retired legislators (github.com/openstates/people), for the IDs of former legislators the API's people search no longer lists.
+  'api.github.com':{name:'GitHub (Open States people)',ua:'CivicTrace/1.0 (public-records research; non-commercial)'},
+  'raw.githubusercontent.com':{name:'GitHub (Open States people)',ua:'CivicTrace/1.0 (public-records research; non-commercial)'},
   'api.legiscan.com':{name:'LegiScan',keys:['LEGISCAN_API_KEY'],query:'key'},
   'lda.gov':{name:'LDA.gov',keys:['LDA_API_KEY'],header:'Authorization',prefix:'Token ',optional:true,perRun:10},
   'efile.fara.gov':{name:'FARA'},
