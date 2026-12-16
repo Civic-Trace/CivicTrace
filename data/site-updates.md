@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 16: Five more people have a Trustworthy grade.** Two new automatic rules decide promises with no one reviewing. A promise they already backed this Congress now counts as kept when they sponsored or cosponsored at least 2 bills on its side and none against it, and a promise nobody in their chamber could act on is listed as not tested yet. Elizabeth Warren, Delia Ramirez, Angie Craig, Alma Adams and Wesley Hunt now have a grade (24 to 29 people). Neither rule can add a broken promise.
 - **Dec. 15: New About, disclaimer, corrections, privacy, terms and contact pages.** The footer now links to six plain-English pages: what the site is, what the grades are not (money is not proof of a vote, "allegedly" is not a finding, not graded is not zero), how to report a mistake (a reply within 5 business days), and what the site collects (nothing beyond your own browser's storage). The pages are drafts, not legal advice.
 - **Dec. 15: Fonts now come from CivicTrace itself.** The pages no longer ask Google for fonts, so no outside company sees a visitor's address just for opening a page. <!-- not news -->
 - **Dec. 15: A member who took nothing from a lobby now shows "None".** On the Trackers page's career rank, the green check used to say "Never took any"; it now says "None". The hover text still explains it: no checks or passed-on gifts in any cycle since 1979.
