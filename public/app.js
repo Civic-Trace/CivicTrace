@@ -2450,12 +2450,12 @@ function lookoutsBox(s,inp){
       <span class="lk-amt">${x.status==='waiting'?'<span class="muted">not read yet</span>':`<b class="num">${fmtFull(x.total)}</b>`}${x.employees>0?`<small>+ ${fmtFull(x.employees)} from employees</small>`:''}</span>${spentCell(x)}${split}${rivalsLine(x)}${tierTag(x)}</li>`;};
   const cols='<div class="lk-cols" aria-hidden="true"><span></span><span>Gave the campaign</span><span>Super PACs spent</span></div>';
   // On wide screens (since Nov. 28, 2026) a table: the lobbies across the top (icon, short name, mark), and down the side
-  // what each gave the campaign, what its super PACs spent, and the career rank (a link to Career Totals; "Never took any"
+  // what each gave the campaign, what its super PACs spent, and the career rank (a link to Career Totals; "None"
   // when no cycle since 1979 shows any, "Not ranked yet" where that group's career totals aren't worked out). What went
   // against an opponent and what a group passed on show as notes under it. Phones keep the rows.
   const SHORT={aipac:'Pro-Israel',pharma:'Pharma',insurers:'Insurers + PBMs',oil:'Oil',tech:'Tech + AI',crypto:'Crypto',defense:'Defense',wallstreet:'Wall Street',union:'Union',environment:'Environment',peace:'Peace / Two-State'};
   const careerCell=x=>{const r=memberCareer(s,x.key);if(!r)return `<span class="lkx-wait" title="${esc(`Career totals from ${x.name} aren't worked out yet`)}">Not ranked yet</span>`;const c=r.row;
-    return c.club==='none'?`<a class="lkx-car none" href="#career-${x.key}" title="${esc(`No checks or passed-on gifts from ${x.name} in any cycle since 1979`)}">✓ Never took any</a>`:`<a class="lkx-car" href="#career-${x.key}" title="${esc(`Career total ${fmtFull(c.total)}, ranked among ${r.of} ${r.chamber==='S'?'senators':'House members'}`)}">#${c.rank}<small>of ${r.of}</small></a>`;};
+    return c.club==='none'?`<a class="lkx-car none" href="#career-${x.key}" title="${esc(`No checks or passed-on gifts from ${x.name} in any cycle since 1979`)}">✓ None</a>`:`<a class="lkx-car" href="#career-${x.key}" title="${esc(`Career total ${fmtFull(c.total)}, ranked among ${r.of} ${r.chamber==='S'?'senators':'House members'}`)}">#${c.rank}<small>of ${r.of}</small></a>`;};
   const grid=(list)=>{const notes=list.map(x=>{const t=TRACKER[x.key],r=rivalsLine(x),sp=t?.cause&&x.routed>0?`${x.pac>0?`${fmtFull(x.pac)} in PAC checks · `:''}${fmtFull(x.routed)} passed on by ${esc(routedBy(t))}`:'';
       return r||sp?`<li><b>${esc(SHORT[x.key]||x.name)}:</b> ${[sp,r.replace(/<[^>]+>/g,'')].filter(Boolean).join(' · ')}</li>`:'';}).join('');
     const head=x=>{const t=TRACKER[x.key],cause=!!t?.cause,mark=x.status==='took'?(cause?'●':'✕'):x.status==='none'?(cause?'○':'✓'):'…';
@@ -2475,7 +2475,7 @@ function lookoutsBox(s,inp){
         <li><b>Gave the campaign: <span class="lk-mark lk-took">✕</span> took some · <span class="lk-mark lk-none">✓</span> none · <span class="lk-mark lk-waiting">…</span> not read yet</b><br>PAC checks and gifts the group collected and passed on. For the Pro-Israel Lobby, its named donors' own checks too. Only this sets the mark.</li>
         <li><b>+ from employees</b><br>Gifts from people who work in that industry, shown apart as the smaller number. They don't change the mark.</li>
         <li><b>Super PACs spent: <span class="lk-for">+</span> to help them win · <span class="lk-against">−</span> against them · <span class="muted">—</span> none of its own</b> <span class="muted">(${esc(LOBBIES.filter(t=>t.superPacs.length).map(t=>t.name).join(', '))} and the cause groups run super PACs)</span><br>What the group's own super PACs spent this cycle: for them and against their opponents in a race they were in, or against them. It never changes the mark: the campaign doesn't take that money. With another period picked it shows — (these are this cycle's figures).</li>
-        <li><b>Career rank</b><br>Where their career total from that lobby ranks among senators or House members (#1 took the most). <b>Never took any</b>: no checks or passed-on gifts in any cycle since 1979. <b>Not ranked yet</b>: that group's career totals aren't worked out yet.</li>
+        <li><b>Career rank</b><br>Where their career total from that lobby ranks among senators or House members (#1 took the most). <b>None</b>: no checks or passed-on gifts in any cycle since 1979. <b>Not ranked yet</b>: that group's career totals aren't worked out yet.</li>
       </ul><p class="small muted">More in each tracker below.</p></details></div>`;
 }
 // The open/close sections that stay open when their box is drawn again (details[data-keep]).
