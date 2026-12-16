@@ -39,7 +39,7 @@ Shown in the Summary section of the Overview tab (it was on this tab until Dec. 
 - **No statement yet:** nothing they said on it in the records read. Never shown as opposes.
 - **Not tracked yet:** no question covers the issue (Cancel Student Debt, Recognize Gaza Genocide, Ban Transgenderism in Sports, Deport All Undocumented Immigrants, Require Ten Commandments displays in schools, Eliminate Tax on Tips and Overtime).
 - **Narrower than its question:** Arms Embargo on Israel, End Citizens United, Expand the Court, Ban on Semi-Automatic Weapons and National concealed carry can't be told apart from a statement on the whole question, so they read No statement yet.
-- **Closest-question issues:** Wealth Tax for Billionaires, Raise Minimum Wage $15+, Federalize Voter ID law, Federally legalize Marijuana and More Drilling read the nearest question, so a statement on that question counts.
+- **Closest-question issues (blank since Dec. 16, 2026):** Wealth Tax for Billionaires, Raise Minimum Wage $15+, Federalize Voter ID law, Federally legalize Marijuana and More Drilling read the nearest question, which doesn't confirm the specific level or version, so they read No statement yet like the narrowed ones, until a statement names the issue itself.
 - The earlier rule (votes, bills and ratings with a 3-point minimum, and Leans marks) is gone from this summary; those records are still in the question record on this tab and in the Ideology lean.
 
 ## THINGS STILL NOT ADDED, UPDATED, OR CALCULATED YET

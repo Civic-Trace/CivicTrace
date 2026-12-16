@@ -1712,7 +1712,7 @@ function mountQCats(s,host,x){
 // "Summary: Stance on Mainstream Issues" (Dec. 10, 2026): the owner's list of widely debated proposals, each read from
 // the question record below (public/mainstream-issues.js). Shown, not scored. A row opens to the record behind it.
 function miRowHTML(x,i,grp){
-  const open=hasEvidence(x),sub=x.mark==='untracked'?'No question on the site covers this yet':x.narrow?'Narrower than any question on the site, so what they said on the whole question isn\'t counted':x.mark==='none'?'Nothing they have said on it in the records read':x.mark==='mixed'?`Said both: ${x.pts} for, ${x.against} against`:`${x.n} statement${x.n===1?'':'s'} of theirs`;
+  const open=hasEvidence(x),sub=x.mark==='untracked'?'No question on the site covers this yet':x.narrow?'Only close to a question on the site (narrower or a specific level), so what they said on the question isn\'t counted':x.mark==='none'?'Nothing they have said on it in the records read':x.mark==='mixed'?`Said both: ${x.pts} for, ${x.against} against`:`${x.n} statement${x.n===1?'':'s'} of theirs`;
   const head=`<span class="mi-ic ${x.mark}" aria-hidden="true">${MARK_ICON[x.mark]}</span><span class="mi-l">${esc(x.label)}<small>${esc(sub)}</small></span><span class="mi-w ${x.mark}"><b>${MARK_WORD[x.mark]}</b></span>`;
   return open?`<details class="mi-row" data-mi="${grp}${i}"><summary>${head}</summary><div class="mi-src"></div></details>`:`<div class="mi-row mi-static"><div class="mi-h">${head}</div></div>`;
 }
@@ -1729,7 +1729,7 @@ function mountMainstream(s,host){
     <p class="small muted">Where ${esc(name)} says they stand on ${marks.liberal.length+marks.conservative.length} widely debated proposals. A check means they said they support it and an X that they said they oppose it, from statements tagged with a quote and link. Nothing said is never an X. Open a row for what they said. This isn't scored.</p>
     <div class="mi-legend">${['yes','no','mixed','none','untracked'].map(k=>`<span><i class="mi-ic ${k}" aria-hidden="true">${MARK_ICON[k]}</i>${MARK_WORD[k]}</span>`).join('')}</div>
     <div class="mi-cols">${miColHTML('Liberal mainstream issues',marks.liberal,'l')}${miColHTML('Conservative mainstream issues',marks.conservative,'c')}</div>
-    <p class="mi-foot">Only what they said counts: a statement on the question the issue comes from, on the issue's side (a check) or the other side (an X). Their votes, bills and group ratings are not used here; they are on the Ideology tab. An issue narrower than its question (such as an arms embargo on Israel) can't be told apart from a statement on the whole question, so it reads No statement yet.</p></div></details>`;
+    <p class="mi-foot">Only what they said counts: a statement on the question the issue comes from, on the issue's side (a check) or the other side (an X). Their votes, bills and group ratings are not used here; they are on the Ideology tab. An issue narrower than its question or only close to it (such as an arms embargo on Israel, or a $15 minimum wage) can't be told apart from a statement on the whole question, so it reads No statement yet.</p></div></details>`;
   host.querySelectorAll('details.mi-row').forEach(d=>d.addEventListener('toggle',()=>{
     if(!d.open||d.dataset.done)return;d.dataset.done='1';
     const grp=d.dataset.mi[0]==='l'?'liberal':'conservative',it=MAINSTREAM_ISSUES[grp][+d.dataset.mi.slice(1)];
