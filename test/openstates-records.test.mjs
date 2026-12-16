@@ -141,3 +141,21 @@ test('a timeout or a 502 is tried again before the person is given up on',async(
   const bad=client({OPENSTATES_API_KEY:'k',fetch:async()=>new Response('x',{status:404})},{pause:0,sleep:async()=>{}});
   await assert.rejects(bad.get('/people'),/404/);
 });
+
+test('a former legislator is found in Open States\' list of retired legislators, and dated by their roles there',async()=>{
+  const U1='3a3f0c7e-1111-4111-8111-000000000001',U2='3a3f0c7e-2222-4222-8222-000000000002',U3='3a3f0c7e-3333-4333-8333-000000000003';
+  const yml=(a,b)=>`name: Jamie Raskin\nroles:\n- type: lower\n  start_date: '${a}-01-10'\n  end_date: '${b}-12-31'\n`.replace(/\\n/g,'\n');
+  const me={id:'ocd-person/'+U1,name:'Jamie Raskin'};
+  const routes=n=>[[/contents\/data\/md/,[{name:'legislature',type:'dir',sha:'x'},{name:'retired',type:'dir',sha:'abc'}]],
+    [/git\/trees\/abc/,{tree:[{path:`jamie-raskin-${U1}.yml`},{path:`john-raskin-${U2}.yml`},{path:`jamie-smith-${U3}.yml`}]}],
+    [new RegExp(`retired/jamie-raskin-${U1}`),yml(2007,2016)],
+    [/bills\?.*sponsor=ocd-person%2F3a3f0c7e-1111|bills\?.*sponsor=ocd-person\/3a3f0c7e-1111/,{results:[bill(1,me,{session:'2013'})],pagination:{max_page:1}}],
+    [/people\?/,{results:[]}],[/jurisdictions/,{results:[]}],[/bills\?/,{results:[],pagination:{max_page:1}}]];
+  let f=fake(routes());
+  let r=await readPerson(f.os,P('Jamie Raskin',{stateLeg:'MD',stateLegYears:[2007,2016]}));
+  assert.equal(r.record.openstates,'ocd-person/'+U1,'John Raskin and Jamie Smith in the same list are not them');assert.equal(r.record.bills.length,1);
+  // the same name, but their roles there ended long before the years served: a namesake from another era
+  f=fake(routes().map(x=>String(x[0]).includes('retired\\/jamie')?[x[0],yml(1980,1990)]:x));
+  r=await readPerson(f.os,P('Jamie Raskin',{stateLeg:'MD',stateLegYears:[2007,2016]}));
+  assert.ok(r.queue&&!r.record);assert.match(r.queue.reason,/namesake/);
+});

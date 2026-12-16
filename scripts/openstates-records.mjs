@@ -83,7 +83,7 @@ export function toBill(b,id,state){
 // and a refusal for the day's allowance stops the run (what was read is kept; the rest goes next run).
 export function client(env,{pause=6500,budget=450,sleep=ms=>new Promise(r=>setTimeout(r,ms))}={}){
   let used=0,last=0;
-  const c={get used(){return used;},left:()=>budget-used,
+  const c={env,get used(){return used;},left:()=>budget-used,
     async get(pathAndQuery){
       if(used>=budget)throw Object.assign(new SourceError('request budget for this run used'),{budget:true});
       const wait=last+pause-Date.now();if(wait>0)await sleep(wait);
@@ -115,6 +115,37 @@ async function sessionsOf(os,state){
   }
   return all[state.toUpperCase()]||[];
 }
+// Open States' own list of retired legislators (github.com/openstates/people, data/<state>/retired/<name>-<uuid>.yml): a
+// former legislator's ID is that uuid, and the file's roles give the dates they served. Not the API, so it costs none of its
+// requests. {file, id, name, roles: [firstYear, lastYear] | null} for each file whose name passes the name guards.
+const UUID=/^(.*)-([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\.yml$/;
+const retiredCache=new WeakMap();
+export async function retiredFiles(os,state){
+  let by=retiredCache.get(os);if(!by)retiredCache.set(os,by={});
+  const st=state.toLowerCase();if(by[st])return by[st];
+  const get=u=>requestSource(u,os.env,{timeout:60000});
+  const dir=list(await get(`https://api.github.com/repos/openstates/people/contents/data/${st}`)).find(x=>x.name==='retired'&&x.type==='dir');
+  const tree=dir?list((await get(`https://api.github.com/repos/openstates/people/git/trees/${dir.sha}`)).tree):[];
+  return by[st]=tree.map(t=>String(t.path||'').match(UUID)).filter(Boolean).map(m=>({file:m[0],slug:m[1],uuid:m[2]}));
+}
+// The first and last year of the roles in a retired person's file (their start_date and end_date lines).
+export function rolesYears(yml){
+  const yrs=k=>[...String(yml).matchAll(new RegExp(`${k}:\\s*['"]?(\\d{4})`,'g'))].map(m=>Number(m[1]));
+  const s=yrs('start_date'),e=yrs('end_date');
+  return s.length||e.length?[Math.min(...s,...e),Math.max(...s,...e)]:null;
+}
+export async function retiredCandidates(os,p){
+  const state=p.stateLeg.toLowerCase(),last=fold(surname(p)).replace(/[^a-z]/g,'');
+  const out=[];
+  for(const f of await retiredFiles(os,state)){
+    const words=f.slug.split('-');if(!words.includes(last))continue;
+    const name=words.join(' ');if(!sameOpenStatesPerson({name},p))continue;
+    let roles=null;
+    try{roles=rolesYears(await requestSource(`https://raw.githubusercontent.com/openstates/people/main/data/${state}/retired/${encodeURIComponent(f.file)}`,os.env,{json:false,as:'text',timeout:60000}));}catch{}
+    out.push({id:'ocd-person/'+f.uuid,name,party:null,via:'retired',roles});
+  }
+  return out;
+}
 // The candidates for a person: the people search (sitting legislators only) by full name, then without a middle name.
 // A former legislator isn't in it, but the bills they sponsored name them: search by last name in each session they served
 // in (newest first), then without a session, and keep the sponsors who pass the name guards. {found, seen}: seen is the
@@ -126,6 +157,9 @@ export async function findCandidates(os,p){
     const d=await os.get(`/people?jurisdiction=${state}&name=${enc(name)}&per_page=10`);
     for(const r of list(d?.results)){if(/^ocd-person\//.test(r.id||'')&&sameOpenStatesPerson(r,p))found.set(r.id,{id:r.id,name:r.name,party:r.party||null,via:'people'});}
     if(found.size)break;
+  }
+  if(!found.size){
+    try{for(const c of await retiredCandidates(os,p))found.set(c.id,c);}catch(e){if(e.budget||e.limited)throw e;}
   }
   if(!found.size){
     const y=p.stateLegYears,all=await sessionsOf(os,state);
@@ -167,7 +201,7 @@ export async function readPerson(os,p,{today=new Date().toISOString().slice(0,10
   }
   const read=[];
   for(const c of candidates){const {raw,complete}=await readBills(os,c.id,state);
-    read.push({c,raw,complete,ok:p.openstates?raw.length>0:years?servedIn(raw,years):null,span:[...new Set(raw.map(billYear).filter(Boolean))].sort()});}
+    read.push({c,raw,complete,ok:p.openstates?raw.length>0:c.roles&&years?.[0]?(raw.length>0&&c.roles[0]<=years[1]+1&&c.roles[1]>=years[0]-1):years?servedIn(raw,years):null,span:[...new Set(raw.map(billYear).filter(Boolean))].sort()});}
   const brief=r=>({id:r.c.id,name:r.c.name,party:r.c.party,bills:r.raw.length,years:r.span.length?`${r.span[0]}–${r.span.at(-1)}`:null});
   const passed=read.filter(r=>r.ok===true);
   if(passed.length>1)return {queue:{reason:`Several Open States people match the name and sponsored bills in the years served (${years?.join('–')}); set "openstates" in data/config.json`,candidates:read.map(brief)}};
