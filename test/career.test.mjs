@@ -63,7 +63,7 @@ test('the real file: every cycle since 1980, every sitting member ranked once in
   const h=read('../public/tracker-history.json'),cp=read('../public/corporate-pacs.json');
   const S=read('../public/senate.json').senators,H=read('../public/house.json').members.filter(x=>!x.delegate);
   assert.deepEqual(h.cycles,careerCycles(cp.cycle));assert.equal(h.from,'1979-01-01');
-  assert.deepEqual(Object.keys(h.trackers).sort(),Object.keys(cp.trackers).sort());
+  assert.deepEqual(Object.keys(h.trackers).sort(),[...Object.keys(cp.trackers),'corporate'].sort());
   for(const list of Object.values(h.trackers))for(const v of Object.values(list)){assert.equal(v.length,4);assert.ok(v[0]>0&&v[2]>=CAREER_FROM&&v[3]>=v[2]&&v[3]<=cp.cycle);}
   for(const key of Object.keys(h.trackers))for(const list of [S,H]){
     const T=chamberCareer(h,key,list),placed=CLUB_KEYS.flatMap(k=>T.clubs[k]);
