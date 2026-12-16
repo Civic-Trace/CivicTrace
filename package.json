@@ -109,6 +109,7 @@
     "coverage:scores": "node scripts/score-coverage.mjs",
     "state:export": "node --env-file-if-exists=.dev.vars --no-warnings=ExperimentalWarning scripts/export-state-records.mjs",
     "state:acts": "node scripts/state-acts.mjs",
+    "state:openstates": "node --env-file-if-exists=.dev.vars --no-warnings=ExperimentalWarning scripts/openstates-records.mjs",
     "state:service": "node scripts/state-service.mjs",
     "state:positions": "node scripts/collect-state-positions.mjs",
     "state:pvp": "node scripts/build-state-pvp.mjs",
