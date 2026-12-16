@@ -48,6 +48,68 @@ export const GROUP_ABOUT={
   everytown:'Gun-safety advocacy group, the umbrella for Moms Demand Action and Students Demand Action.',
   jstreet:'Liberal pro-Israel advocacy group that backs a two-state solution. Its PAC, JStreetPAC, collects supporters\' donations and passes them to candidates.',
 };
+// What each rating group is and what its scorecard measures, two sentences each (Dec. 16, 2026), by group key (public/group-ratings.json).
+// Shown on hover in the Rated by groups card. Nothing here is used in a grade.
+export const RATING_ABOUT={
+  heritage:'Conservative advocacy group, the political arm of the Heritage Foundation. Its scorecard rates members of Congress on how often they vote with its positions on key bills.',
+  clubforgrowth:'Conservative group that backs free-market, low-tax Republican candidates, often in primaries. Its scorecard rates members on votes about taxes, spending and regulation.',
+  afp:'Conservative, libertarian-leaning advocacy network founded with support from Charles and David Koch. Its scorecard rates members on votes about taxes, spending and regulation.',
+  scf:'Conservative PAC founded by former Sen. Jim DeMint that backs hard-line conservatives in Senate races. Its scorecard rates members of Congress on votes it counts as conservative.',
+  nra:'Gun-rights advocacy group and lobby, one of the largest in the country. It grades members of Congress from A to F on their record on gun legislation.',
+  nrlc:'National anti-abortion advocacy group, founded in 1968. Its scorecard rates members of Congress on votes about abortion and related life issues.',
+  chamber:'The largest U.S. business lobbying group, representing companies and trade associations. Its scorecard rates members on how they vote on bills it has taken a position on.',
+  nfib:'Small-business advocacy group that generally favors lower taxes and less regulation. It rates members of Congress on votes it calls key to small business.',
+  edf:'Environmental advocacy group; EDF Action Votes is its super PAC. It scores members of Congress on votes about climate, clean air and clean water.',
+  nrdc:'Environmental advocacy group; NRDC Action Votes is its super PAC. It scores members of Congress on votes about climate, energy and wildlife protection.',
+  aflcio:'Federation of U.S. labor unions whose political program backs candidates it sees as pro-worker. Its scorecard rates members on votes about labor and working-family issues.',
+  seiu:"Labor union of service workers, including health-care, building-service and public-sector workers. It rates members of Congress on votes about workers' rights, health care and wages.",
+  afscme:'Labor union of state, county and city government workers and health-care workers. It rates members of Congress on votes about public-sector jobs, pay and worker rights.',
+  nea:'The largest U.S. labor union, of public-school teachers and education workers. It rates members of Congress on votes about education funding and policy.',
+  aft:"Labor union of teachers, school staff, college faculty and health-care and public workers. It rates members of Congress on votes about education and workers' rights.",
+  giffords:'Gun-safety advocacy group founded by former Rep. Gabby Giffords. It grades members of Congress on their record on gun-safety legislation.',
+  everytown:'Gun-safety advocacy group, the umbrella for Moms Demand Action and Students Demand Action. It rates members of Congress on votes about gun laws.',
+  ppaction:'Political advocacy arm of Planned Parenthood, the reproductive-health provider, which supports abortion rights. It scores members of Congress on votes about abortion and reproductive health.',
+  hrc:'The largest U.S. LGBTQ+ civil-rights advocacy group. Its Congressional Scorecard rates members on their votes and bills on LGBTQ+ equality.',
+  aclu:'Civil-liberties group that goes to court and lobbies on free speech, privacy and civil rights. It scores members of Congress on votes about those rights.',
+  sba:'National anti-abortion group, formerly the Susan B. Anthony List, that backs anti-abortion candidates. It grades members of Congress on their votes about abortion.',
+  lcv:'Environmental advocacy group that scores lawmakers on environmental votes. Its National Environmental Scorecard rates members each year on climate, energy and conservation votes.',
+  rfa:'Abortion-rights advocacy group, known until 2023 as NARAL Pro-Choice America. It scores members of Congress on votes about abortion rights.',
+  goa:'Gun-rights advocacy group that opposes new gun laws and backs the Second Amendment. It grades members of Congress from A to F on their votes about guns.',
+  numbersusa:'Advocacy group that lobbies for lower immigration levels. It grades members of Congress on their votes and bills on immigration.',
+  ara:'Advocacy group for retirees, founded by labor unions, focused on Social Security and Medicare. It scores members of Congress on votes that affect older Americans.',
+  nssf:'Trade association of the firearms, ammunition and hunting industry. It rates members of Congress on votes about gun laws and the industry.',
+  sfla:'Anti-abortion advocacy group aimed at students and young people, the political arm of Students for Life of America. It scores members of Congress on abortion votes.',
+  aea:'Free-market energy advocacy group that supports oil, gas and coal and opposes climate regulation. It scores members of Congress on votes about energy and climate.',
+  defenders:'Wildlife conservation group that lobbies to protect endangered species and their habitat. It scores members of Congress on votes about wildlife and public lands.',
+  climatehawks:'Group that backs candidates who put action on climate change first. It scores members of Congress on votes about climate and clean energy.',
+  cwa:"Labor union of communications, media, airline, health-care and public-sector workers. It rates members of Congress on votes about workers' rights, jobs and communications policy.",
+  teamsters:"Labor union of truck drivers, warehouse, delivery and many other workers, with about 1.3 million members. It rates members of Congress on votes about workers' rights and jobs.",
+  apwu:"Labor union of U.S. Postal Service clerks, maintenance and motor-vehicle workers. It rates members of Congress on votes about the Postal Service and workers' rights.",
+  ntu:'Taxpayer advocacy group that lobbies for lower taxes and less government spending. Its scorecard rates members of Congress on votes about taxes and spending.',
+  ccagw:'Watchdog group that lobbies against what it sees as government waste, known for its annual Pig Book. It rates members of Congress on votes about spending.',
+  network:'Catholic social-justice lobby, founded by Catholic sisters. It scores members of Congress on votes about poverty, health care and the federal budget.',
+  naacp:'The oldest U.S. civil-rights organization, founded in 1909. It grades members of Congress on votes about civil rights, voting rights and criminal justice.',
+  civilrights:'Coalition of civil and human rights groups that lobbies Congress on civil rights. It scores members on votes about voting rights, justice and equality.',
+  aauw:"Group that advocates for women's equality in education, pay and the workplace. It scores members of Congress on votes about those issues.",
+  cpac:'Conservative activist group run by the American Conservative Union, which holds the Conservative Political Action Conference. It rates members of Congress on how often they vote conservative.',
+  jbs:'Anti-communist, limited-government group founded in 1958. Its Freedom Index rates members of Congress on votes it says follow the Constitution.',
+  rlc:'Libertarian-leaning group of Republicans that backs limited government and individual liberty. Its Liberty Index rates members on votes about spending, civil liberties and regulation.',
+  progressivepunch:'Website that ranks members of Congress by how progressive their votes are. It scores their voting records, not their statements.',
+  ada:'Liberal advocacy group, founded in 1947. It rates members of Congress on votes it counts as liberal.',
+  frc:'Conservative Christian group that lobbies on family, marriage and religious-liberty issues. FRC Action is its political arm, and it scores members of Congress on those votes.',
+  ncpssm:'Advocacy group for older Americans, focused on protecting Social Security and Medicare. It scores members of Congress on votes about those programs.',
+  ecu:'Group that campaigns to limit money in politics; End Citizens United Action Fund is its super PAC. It scores members of Congress on votes about campaign finance and elections.',
+  commoncause:'Watchdog group that campaigns for open government, voting rights and ethics. It scores members of Congress on votes about democracy and campaign money.',
+  humane:'Animal-protection group, the lobbying arm of Humane World for Animals, formerly the Humane Society of the United States. It scores members of Congress on votes about animal welfare.',
+  standwithcrypto:'Advocacy group, started by the crypto exchange Coinbase, that backs crypto-friendly policy. It rates members of Congress on votes about cryptocurrency.',
+  c4ip:'Policy group focused on cryptocurrency and technology. It grades members of Congress on their votes on those issues.',
+  ajp:'Americans for Justice in Palestine Action, an advocacy group that lobbies for Palestinian rights. It grades members of Congress on votes about Israel and Palestine.',
+  imeu:'Institute for Middle East Understanding Policy Project, a group that provides research and advocacy on Palestinians and the Middle East. It scores members on votes about Israel and Palestine.',
+  niac:'NIAC Action, the lobbying arm of the National Iranian American Council, which advocates diplomacy with Iran. It scores members of Congress on votes about Iran and Middle East policy.',
+  napo:'Association of police unions and organizations. It rates members of Congress on votes about law enforcement.',
+  norml:'Group that campaigns to legalize marijuana. It grades members of Congress on their votes and positions on marijuana laws.',
+  lugar:'Nonpartisan group founded by former Sen. Richard Lugar that promotes bipartisan governance. Its Bipartisan Index scores members on how often they work across the aisle.',
+};
 // Well-known committees by name (compared without case or punctuation).
 const NAMED_ABOUT={
   'aipac':'Pro-Israel lobbying group that strongly backs U.S. military and financial aid to Israel and the U.S.-Israel alliance. Its PAC gives to candidates directly, and its super PAC, United Democracy Project, spends on its own.',
@@ -131,5 +193,5 @@ export function makeOrgs(data){
     if(kind!=='spender'&&pacByName.has(k))return pac(pacByName.get(k));
     return NAMED_ABOUT[k]||(g?GROUP_ABOUT[g]:null);
   }
-  return {about,pac,spender,group:key=>GROUP_ABOUT[key]||null};
+  return {about,pac,spender,group:key=>GROUP_ABOUT[key]||null,rating:key=>RATING_ABOUT[key]||GROUP_ABOUT[key]||null};
 }
