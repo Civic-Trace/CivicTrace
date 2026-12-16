@@ -55,6 +55,7 @@ try {
   const billInfluence=fetch('/bill-influence.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Whose legal record was checked automatically with no case found (scripts/legal-check.mjs, since Dec. 3, 2026).
   const topIssues=fetch('/top-issues.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const employerDonors=fetch('/employer-donors.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const legalChecks=fetch('/legal-checks.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const response=await fetch('/research.json',{cache:'no-cache'});
   if(!response.ok)throw new Error('Research file unavailable');
@@ -83,6 +84,7 @@ try {
   window.NONPROFITS=await nonprofits;
   window.LEGAL_CHECKS=await legalChecks;
   window.TOP_ISSUES=await topIssues;
+  window.EMPLOYER_DONORS=await employerDonors;
   window.LOBBIED=await lobbied;
   window.BUSINESS_DONORS=await businessDonors;
   window.BILL_INFLUENCE=await billInfluence;
