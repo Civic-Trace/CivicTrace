@@ -2621,6 +2621,7 @@ function paneUnbought(s,pane){
   };
   mountShown();
   if(s.office)return;
+  hoverTips(pane);
   bindTrackers(pane);fillTrackers();
   loadSuperPacs().then(d=>{sp=d;if(pane.isConnected&&location.hash.startsWith('#'+s.id)){fillTrackers();fillLookouts();}});
   window.RecordLive.disclosure(s.id,s.chamber).then(d=>{
@@ -2634,7 +2635,7 @@ function paneUnbought(s,pane){
     const show=y=>{
       // (the side column is drawn again with the card, so "Cause groups" and "How to read this" stay open if they were)
       const card=pane.querySelector('.st2-top');if(card){const open=openKept(card),tmp=document.createElement('div');tmp.innerHTML=draw(y,d);const nb=tmp.querySelector('.st2-top');reopenKept(nb,open);card.replaceWith(nb);}
-      mountTrend();
+      mountTrend();hoverTips(pane);
     };
     show(x);
     const bar=pane.querySelector('#u-period');if(bar){const tmp=document.createElement('div');tmp.innerHTML=unboughtPeriodBar(s,d);const nb=tmp.firstElementChild;bar.replaceWith(nb);
