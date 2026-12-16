@@ -4,6 +4,7 @@ import {coverageRow,coverageHTML} from './coverage.js';
 import {newlyGraded,showDot} from './first-graded.js';
 import {mountConsistency} from './consistency.js';
 import {moneyMapBlock,bundledBox} from './money-map.js';
+import {topDonorsCard} from './top-donors.js';
 import {mountLegislation} from './legislation.js';
 import {floorBills,keyVotes,recordCounts,billForItem,waitingNote} from './state-record.js';
 import {openScorecard,fundingParts} from './scorecard.js';
@@ -2592,7 +2593,7 @@ function paneUnbought(s,pane){
       if(sel&&[...sel.options].some(o=>o.value===v)&&sel.value!==v){sel.value=v;sel.dispatchEvent(new Event('change'));}};
       r.addEventListener('click',pick);r.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick();}});});};
   // Beside the score: the bundled gifts. Under the score over time, in the main column (since Nov. 28, 2026): Tracking Lobby Money.
-  const sideFor=d=>s.office?'':bundledBox(s,mm);
+  const sideFor=d=>s.office?'':bundledBox(s,mm)+topDonorsCard(s,{...mm,conduits:DATA.bundled?.conduits||{}});
   const lobbyFor=d=>s.office?'':lookoutsBox(s,lookoutInputs(s,d,period,sp));
   const fillLookouts=()=>{const el=pane.querySelector('#u-lookouts');if(!el)return;const open=openKept(el),tmp=document.createElement('div');tmp.innerHTML=lookoutsBox(s,lookoutInputs(s,live,period,sp));const nb=tmp.firstElementChild;reopenKept(nb,open);el.replaceWith(nb);};
   // Opened from the header's "Trades" link (#id-timeline): the sections above the timeline fill in as their records

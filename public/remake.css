@@ -2689,3 +2689,20 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 .data-stamp.stale .dot { background: #e0a030; }
 .stale-bar { background: #2a2112; border-bottom: 1px solid #6b5420; color: #f0d9a0; padding: 10px 16px; font-size: .84rem; text-align: center; }
 @media print { .data-stamp, .stale-bar { display: none !important; } }
+
+/* Top 3 donors, on the Big Money Independence tab (public/top-donors.js, since Dec. 16, 2026) */
+.td-card { margin: 0; }
+.td-tot { display: flex; gap: 28px; margin: 0 0 10px; }
+.td-tot div { display: grid; gap: 2px; }
+.td-tot dt { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.td-tot dd { margin: 0; font-size: 1.5rem; font-weight: 700; }
+.td-list { list-style: none; margin: 10px 0 6px; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.td-list li { display: grid; grid-template-columns: 1.2rem minmax(0, 1fr) auto; gap: 12px; align-items: start; }
+.td-rank { font: 600 .8rem/1.6rem var(--mono, ui-monospace, monospace); color: var(--muted); text-align: right; }
+.td-name { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
+.td-head { font-size: 1.1rem; font-weight: 650; }
+.td-sub { font-size: .85rem; color: var(--muted); margin-top: 2px; }
+.td-amt { font: 600 1.05rem/1.6rem var(--mono, ui-monospace, monospace); white-space: nowrap; }
+.td-amt small { font-size: .7rem; color: var(--muted); font-family: inherit; }
+.td-wait { margin: 12px 0 0; }
+.td-card .note { margin-top: 10px; }
