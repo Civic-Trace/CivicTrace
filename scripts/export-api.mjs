@@ -9,7 +9,7 @@ import path from 'node:path';
 import zlib from 'node:zlib';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-export const WHOLE=['cards','superpacs','ticker','finance-overview','bills'],PER_PERSON=['profile','consistency'];
+export const WHOLE=['status','cards','superpacs','ticker','finance-overview','bills'],PER_PERSON=['profile','consistency'];
 export async function peopleIds(read){
   const ids=new Set();
   const r=await read('public/research.json');for(const p of [...(r.members||[]),...(r.cands||[])])if(p.id)ids.add(p.id);

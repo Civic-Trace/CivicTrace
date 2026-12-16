@@ -12,6 +12,7 @@
     "check": "node scripts/check.mjs",
     "seed:export": "node --env-file-if-exists=.dev.vars scripts/export-seed.mjs",
     "api:export": "node scripts/export-api.mjs",
+    "deploy:saved": "node scripts/deploy-saved.mjs",
     "jobs:times": "node scripts/job-times.mjs",
     "scores:monthly": "node scripts/scores-monthly.mjs",
     "integrity:monthly": "node scripts/integrity-preview-monthly.mjs",
