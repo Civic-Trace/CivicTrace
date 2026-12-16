@@ -84,3 +84,5 @@ Each part adds or takes off percentage points, so the score is a percentage to o
 
 - Graded on his 2016, 2020 and 2024 campaigns with the Senate weights, combined by money raised. Stocks Owned and Stock Trading come from his OGE reports. Joint-fundraising transfers count by the donors behind them (FEC memo entries). Super PACs are shown, not counted.
 - Until the FEC gift-size and PAC-type figures for those campaigns are read, the score shows "Waiting".
+
+In the Top 3 donors card, hovering a donor's name shows a short description of the organization (hand-written for the most common donors, otherwise built from the PAC's type). Descriptions say what a group advocates and does, never how its members vote. Nothing here is used in the grade.
