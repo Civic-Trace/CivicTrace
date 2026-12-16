@@ -52,3 +52,23 @@ test('no campaign report: no card; no PAC lines read: says so and ranks only the
   const none=topDonorsCard({camp:{receipts:1000000,pac:0},pac:{rows:[]}},{});
   assert.match(none,/No gifts from groups or PACs read yet/);
 });
+
+test('where donors work: the top 3 employers as people who work there, no-employer money apart, a partly read campaign says so',()=>{
+  const s={camp:{receipts:1000000,pac:0,itemized:100000},pac:{rows:[]}};
+  const e={total:60000,gifts:300,none:30000,top:[['Google',9000,40],['Emory University',5000,12],['Apple',4000,9],['Delta Air Lines',1000,5]]};
+  const html=topDonorsCard(s,{employers:e,employerAsOf:'2026-12-03'});
+  assert.match(html,/Where individual donors work/);
+  assert.match(html,/Google[\s\S]*Emory University[\s\S]*Apple/);assert.doesNotMatch(html,/Delta Air Lines/,'only three');
+  assert.match(html,/People who list it as their employer/);assert.match(html,/\$30,000 of the \$60,000 in itemized gifts named no employer/);
+  assert.match(html,/Partly read.*60%/,'60% of the FEC\'s itemized total: partly read');
+  const full=topDonorsCard({...s,camp:{...s.camp,itemized:65000}},{employers:e});assert.doesNotMatch(full,/Partly read/);
+  assert.match(topDonorsCard(s,{}),/by employer\): not read yet/,'a campaign not in the file is not read yet, not none');
+  assert.match(topDonorsCard(s,{employers:{total:0,gifts:0,none:0,top:[]}}),/no employer named/);
+});
+
+test('employers with the same total share one place, their names listed (not picked from)',()=>{
+  const s={camp:{receipts:1000000,pac:0},pac:{rows:[]}};
+  const e={total:100000,gifts:50,none:0,top:[['A Co',14000,2],['B Co',14000,2],['C Co',14000,2],['D Co',9000,3],['E Co',5000,1]]};
+  const html=topDonorsCard(s,{employers:e});
+  assert.match(html,/3 employers tied/);assert.match(html,/\$14,000 each: A Co; B Co; C Co/);assert.match(html,/D Co/);assert.match(html,/E Co/);
+});

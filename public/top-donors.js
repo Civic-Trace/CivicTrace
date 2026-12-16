@@ -50,6 +50,21 @@ const row=(t,i)=>{
   return `<li><span class="td-rank">${i+1}</span><span class="td-name"><span class="td-head">${name}</span><span class="td-sub">${sub}</span></span><span class="td-amt num">${full$(t.a)}${one?'':'<small> each</small>'}</span></li>`;
 };
 
+// Where individual donors work: their top 3 employers (people who list the company, not company money), from
+// public/employer-donors.json (npm run employers:build). A member not in the file hasn't been read: said so, never none.
+function employerList(e,asOf,itemized=0){
+  if(!e||!Array.isArray(e.top))return '<p class="ti-from td-wait">Where individual donors work (by employer): not read yet.</p>';
+  if(!e.top.length)return '<p class="ti-from td-wait">Where individual donors work (by employer): no employer named on the itemized gifts read.</p>';
+  // Places by amount, as for the PACs: employers with the same total share one place, their names listed.
+  const tiers=[];for(const x of e.top){const t=tiers.at(-1);if(t&&Math.abs(t.a-x[1])<0.5)t.list.push(x);else tiers.push({a:x[1],list:[x]});}
+  const rows=tiers.slice(0,3).map((t,i)=>{const one=t.list.length===1,x=t.list[0];
+    const names=t.list.slice(0,3).map(y=>esc(y[0])).join('; ')+(t.list.length>3?`; and ${t.list.length-3} more`:'');
+    return `<li><span class="td-rank">${i+1}</span><span class="td-name"><span class="td-head">${one?esc(x[0]):`${t.list.length} employers tied`}</span><span class="td-sub">${one?`People who list it as their employer · ${x[2].toLocaleString('en-US')} gift${x[2]===1?'':'s'}`:`${full$(t.a)} each: ${names}`}</span></span><span class="td-amt num">${full$(t.a)}${one?'':'<small> each</small>'}</span></li>`;}).join('');
+  const none=e.total>0&&e.none>0?` ${full$(e.none)} of the ${full$(e.total)} in itemized gifts named no employer (retired, self-employed and the like) and isn't ranked.`:'';
+  const part=itemized>0&&e.total/itemized<0.7?`<div class="note"><b>Partly read.</b> Only ${Math.round(e.total/itemized*100)}% of the ${short$(itemized)} the FEC counts as itemized gifts to this campaign was found in the file, so an employer may be missing from this list.</div>`:'';
+  return `<h4 class="td-h">Where individual donors work</h4><ol class="td-list">${rows}</ol>${part}<p class="ti-from">Itemized gifts over $200${asOf?` through ${esc(asOf)}`:''}.${none} Their gifts, not company money.</p>`;
+}
+
 export function topDonorsCard(s,opts={}){
   const r=topDonors(s,opts);if(!r)return '';
   const list=r.tiers.length?`<ol class="td-list">${r.tiers.map(row).join('')}</ol>`:'<p class="small muted">No gifts from groups or PACs read yet.</p>';
@@ -58,11 +73,12 @@ export function topDonorsCard(s,opts={}){
   return `<section class="st2-card td-card" id="top-donors"><header class="st2-ch"><span class="st2-ico" aria-hidden="true">💵</span><div><h3>Top 3 donors</h3><p>Who gave the campaign the most · not part of the grade</p></div></header>
     <dl class="td-tot"><div><dt>Total raised</dt><dd class="num">${short$(r.receipts)}</dd></div><div><dt>From PACs</dt><dd class="num">${short$(r.pacTotal)}</dd></div></dl>
     ${list}${pacNote}
-    <p class="ti-from td-wait">Where individual donors work (by employer): not read yet.</p>
+    ${employerList(opts.employers,opts.employerAsOf,num(s.camp?.itemized))}
     <p class="ti-from">${from}A group that passes on gifts shows the gifts it collected from individuals plus its own PAC check.${r.leadOut>0?` Leadership PACs and politicians' committees (${short$(r.leadOut)}) are left out.`:''}</p>
     <details class="st2-acc"><summary>How this is counted</summary><ul class="st-src">
       <li><b>One line a donor:</b> all its checks added up. A group that passes on gifts counts the gifts it collected from individuals (the same ones listed under Bundled through groups) plus its own PAC check.</li>
       <li><b>Ties:</b> a PAC can give $5,000 for each election, so many PACs end at the same amount. A tie takes one place and the names are listed, never picked from.</li>
-      <li><b>Left out:</b> leadership PACs and politicians' committees, as in PACs by kind; ActBlue and WinRed, joint fundraising committees and a candidate's own nominee fund, which pass money on and aren't donors in their own right. Individual donors aren't ranked, and employers aren't read yet.</li>
+      <li><b>Left out:</b> leadership PACs and politicians' committees, as in PACs by kind; ActBlue and WinRed, joint fundraising committees and a candidate's own nominee fund, which pass money on and aren't donors in their own right. Individual donors aren't ranked.</li>
+      <li><b>Where donors work:</b> the employer each person typed on a gift over $200 (the FEC's itemized gifts), cleaned so the same company counts once ("Google LLC" and "Alphabet Inc" are Google). These are people who work there, not company money. "Retired", "self-employed" and blanks are never ranked. A campaign not read yet says so.</li>
       <li>Giving shows who funded the campaign. It doesn't show why, or that money changed a vote. It isn't part of the Big Money Independence grade.</li></ul></details></section>`;
 }
