@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 16: Hover a group's name in Rated by groups to see what it is.** Each of the 58 rating groups now has a two-sentence description with its name in bold, saying who the group is and what its scorecard measures.
 - **Dec. 16: Stance on Mainstream Issues stays blank when an issue is more specific than its question.** Raise Minimum Wage $15+, Wealth Tax for Billionaires, Federalize Voter ID law, Federally legalize Marijuana and More Drilling now read "No statement yet" until a statement names the issue itself, so a general "raise the minimum wage" no longer counts as a check for $15.
 - **Dec. 16: The Overview tab now has a Summary section.** Below "Three things to know" it gathers Top 3 donors, Top 3 issues they talk about, a new Rated by groups card (the groups that rate them highest and lowest) and Stance on Mainstream Issues, which moved off the Big Money, Trustworthy and Ideology tabs. Stance on Mainstream Issues now shows a check or an X only when they said they support or oppose an issue, with no leans.
 - **Dec. 16: Hover a donor's name in the Top 3 donors card to see what the group is.** Each name now shows a short two-sentence description, such as EMILY's List, J Street, AIPAC, Swing Left and NORPAC. Names without a written description show the generic PAC type.

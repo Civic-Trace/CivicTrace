@@ -2,6 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {RATING_ABOUT} from '../public/orgs.js';
 import {topRatedCard,ratedPlaces} from '../public/top-rated.js';
 
 const rows=[
@@ -17,6 +18,17 @@ test('Rated by groups: top and bottom 3 places, ties share a place, a letter gra
   const html=topRatedCard(rows);
   assert.match(html,/Top 3 highest rated by/);assert.match(html,/Bottom 3 lowest rated by/);assert.match(html,/2 groups tied/);
   assert.match(html,/8 groups rate them/);
+});
+
+test('Rated by groups: each group name carries a bold-name hover when a description is known', ()=>{
+  const html=topRatedCard(rows,{about:(k,o)=>k==='c'?'Group C does things.':null});
+  assert.match(html,/data-tip-name="C" data-tip="C: Group C does things\."/);
+  assert.doesNotMatch(html,/data-tip-name="D"/,'no description: plain text');
+});
+
+test('every rating group in group-ratings.json has a two-sentence description', ()=>{
+  const g=JSON.parse(fs.readFileSync(new URL('../public/group-ratings.json',import.meta.url))).groups;
+  for(const k of Object.keys(g)){const t=RATING_ABOUT[k];assert.ok(t,k);assert.equal((t.replace(/\b(Sen|Rep|U\.S|[A-Z])\. /g,'').match(/\. /g)||[]).length,1,k+' is two sentences');assert.ok(t.split(' ').length<=36,k+' is about the length of the donor lines');}
 });
 
 test('Rated by groups: nobody read yet says so, never an empty list', ()=>{
