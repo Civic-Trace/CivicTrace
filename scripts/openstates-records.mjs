@@ -18,7 +18,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
-import {requestSource,SourceError,list,day} from '../src/sources.mjs';
+import {requestSource,SourceError,transient,list,day} from '../src/sources.mjs';
 import {sameName,billYear,surname,firstName,STATE_COVERAGE_FROM} from '../src/feeds.mjs';
 import {publicRecord,decidesBill} from './state-acts.mjs';
 import {stateBillKey} from './export-state-records.mjs';
@@ -27,7 +27,7 @@ const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 export const QUEUE='data/state-record-queue.json',API='https://v3.openstates.org';
 // Open States covers the states, D.C. and Puerto Rico; Guam and the other territories are not there (they stay "Waiting").
 export const NOT_IN_OPEN_STATES=new Set(['GU','VI','AS','MP']);
-const DAY=864e5,FRESH_DAYS=30,PAGE_CAP=25,MAX_CANDIDATES=4;
+const DAY=864e5,FRESH_DAYS=30,PAGE_CAP=40,MAX_CANDIDATES=4;
 const fold=v=>String(v||'').normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const SUFFIX=/,?\s+(Jr\.?|Sr\.?|III|II|IV)$/i;
 const cut=(t,n)=>t&&t.length>n?t.slice(0,n-1)+'…':t||null;
@@ -51,7 +51,13 @@ export function sameOpenStatesPerson(r,p){
   const full=String(r.name||'').trim(),words=full.replace(SUFFIX,'').split(/\s+/);
   const given=r.given_name||words.slice(0,-1).join(' '),family=r.family_name||words.at(-1);
   if(!given||!family)return false;
-  return sameName(given,family,p)&&middleOk(p.name,full);
+  return [p,goesBy(p)].filter(Boolean).some(q=>sameName(given,family,q))&&middleOk(p.name,full);
+}
+// "H. Morgan Griffith" goes by Morgan, "W. Gregory Steube" by Gregory: when the first name is only an initial, the name
+// they go by is the next one (Open States writes "Morgan Griffith"). Null for anyone else.
+export function goesBy(p){
+  const w=p.name.replace(SUFFIX,'').split(/\s+/);
+  return w.length>=3&&/^[A-Za-z]\.?$/.test(w[0])?{...p,name:w.slice(1).join(' ')}:null;
 }
 // Years: do the bills show them serving in the years they served (a year of slack)? null when the years aren't known.
 export const servedIn=(bills,years)=>years?.[0]?bills.some(b=>{const y=billYear(b);return y&&y>=years[0]-1&&y<=(years[1]||years[0]+60)+1;}):null;
@@ -83,41 +89,65 @@ export function client(env,{pause=6500,budget=450,sleep=ms=>new Promise(r=>setTi
       const wait=last+pause-Date.now();if(wait>0)await sleep(wait);
       for(let tries=0;;tries++){
         last=Date.now();used++;
-        try{return await requestSource(API+pathAndQuery,env,{timeout:30000});}
+        try{return await requestSource(API+pathAndQuery,env,{timeout:60000});}
         catch(e){
           if(e.statusCode===429&&tries<2&&e.retryAfter&&e.retryAfter<=90_000){await sleep(e.retryAfter+500);continue;}
           if(e.statusCode===429)throw Object.assign(e,{limited:true});
+          // A timeout or a 5xx (Open States answers 502 under load) is tried again, 5, 10, then 20 seconds later.
+          if(tries<3&&(transient(e)||e.statusCode>=500)){await sleep(5000*2**tries);continue;}
           throw e;}
       }}};
   return c;
 }
 const enc=encodeURIComponent;
-// The candidates for a person: the people search (sitting legislators) by full name, then without a middle name; then,
-// for a former legislator, the sponsors named on the bills found by their last name. Only those who pass the name guards.
+// The legislative sessions of every state, read once: [{identifier, start, end}] newest first.
+const sessionsCache=new WeakMap();
+async function sessionsOf(os,state){
+  let all=sessionsCache.get(os);
+  if(!all){
+    all={};
+    try{const d=await os.get('/jurisdictions?classification=state&include=legislative_sessions&per_page=52');
+      for(const j of list(d?.results)){const m=String(j.id||'').match(/state:(\w\w)\//)||String(j.url||'').match(/state:(\w\w)\//);if(!m)continue;
+        all[m[1].toUpperCase()]=list(j.legislative_sessions).map(x=>({identifier:String(x.identifier),start:Number(String(x.start_date||'').slice(0,4))||null,end:Number(String(x.end_date||'').slice(0,4))||null}))
+          .sort((x,y)=>(y.start||0)-(x.start||0));}}
+    catch(e){if(e.budget||e.limited)throw e;}
+    sessionsCache.set(os,all);
+  }
+  return all[state.toUpperCase()]||[];
+}
+// The candidates for a person: the people search (sitting legislators only) by full name, then without a middle name.
+// A former legislator isn't in it, but the bills they sponsored name them: search by last name in each session they served
+// in (newest first), then without a session, and keep the sponsors who pass the name guards. {found, seen}: seen is the
+// names Open States did give with that last name, to say what was there when nobody passes.
 export async function findCandidates(os,p){
-  const state=p.stateLeg.toLowerCase(),found=new Map();
-  const names=[...new Set([p.name.replace(SUFFIX,''),`${firstName(p)} ${surname(p)}`])];
+  const state=p.stateLeg.toLowerCase(),found=new Map(),seen=new Set();
+  const names=[...new Set([p.name.replace(SUFFIX,''),`${firstName(p)} ${surname(p)}`,goesBy(p)?.name].filter(Boolean))];
   for(const name of names){
     const d=await os.get(`/people?jurisdiction=${state}&name=${enc(name)}&per_page=10`);
-    for(const r of list(d?.results))if(/^ocd-person\//.test(r.id||'')&&sameOpenStatesPerson(r,p))found.set(r.id,{id:r.id,name:r.name,party:r.party||null,via:'people'});
+    for(const r of list(d?.results)){if(/^ocd-person\//.test(r.id||'')&&sameOpenStatesPerson(r,p))found.set(r.id,{id:r.id,name:r.name,party:r.party||null,via:'people'});}
     if(found.size)break;
   }
   if(!found.size){
-    for(const q of [p.name.replace(SUFFIX,''),surname(p)]){
-      const d=await os.get(`/bills?jurisdiction=${state}&sponsor=${enc(q)}&per_page=20&include=sponsorships`);
+    const y=p.stateLegYears,all=await sessionsOf(os,state);
+    const sessions=(y?.[0]?all.filter(x=>(x.end||x.start||0)>=y[0]-1&&(x.start||0)<=y[1]+1):all).slice(0,5);
+    const queries=[...sessions.map(x=>`&session=${enc(x.identifier)}`),''];
+    const q=surname(p);
+    for(const sess of queries){
+      const d=await os.get(`/bills?jurisdiction=${state}&sponsor=${enc(q)}${sess}&per_page=20&include=sponsorships`);
       for(const b of list(d?.results))for(const s of list(b.sponsorships)){
         const r={id:s.person?.id,name:s.person?.name||s.name};
+        if(r.name&&fold(r.name).includes(fold(q)))seen.add(String(r.name));
         if(/^ocd-person\//.test(r.id||'')&&r.name&&sameOpenStatesPerson(r,p))found.set(r.id,{id:r.id,name:r.name,party:s.person?.party||null,via:'bills'});}
       if(found.size)break;
     }
   }
-  return [...found.values()];
+  return {found:[...found.values()],seen:[...seen].slice(0,8)};
 }
 // All the bills a person sponsored or cosponsored in a state, newest first, up to PAGE_CAP pages; {raw, complete}.
 export async function readBills(os,id,state){
   const raw=[];let complete=false;
   for(let page=1;page<=PAGE_CAP;page++){
-    const d=await os.get(`/bills?jurisdiction=${state.toLowerCase()}&sponsor=${enc(id)}&sort=updated_desc&per_page=20&page=${page}&include=sponsorships&include=votes`);
+    const d=await os.get(`/bills?jurisdiction=${state.toLowerCase()}&sponsor=${enc(id)}&sort=updated_desc&per_page=10&page=${page}&include=sponsorships&include=votes`);
     if(!Array.isArray(d?.results)||!d.pagination)throw new SourceError('Open States bill list incomplete');
     raw.push(...d.results);
     if(page>=(d.pagination.max_page||1)){complete=true;break;}
@@ -131,8 +161,8 @@ export async function readPerson(os,p,{today=new Date().toISOString().slice(0,10
   let candidates;
   if(p.openstates)candidates=[{id:p.openstates,name:p.name,party:null,via:'config'}];
   else{
-    candidates=await findCandidates(os,p);
-    if(!candidates.length)return {queue:{reason:'No Open States person with their name was found in the state, so nothing is written; set "openstates" in data/config.json if they are there under another name',candidates:[]}};
+    const f=await findCandidates(os,p);candidates=f.found;
+    if(!candidates.length)return {queue:{reason:'No Open States person with their name was found in the state, so nothing is written; set "openstates" in data/config.json if they are there under another name',candidates:[],sponsorsWithThatLastName:f.seen}};
     if(candidates.length>MAX_CANDIDATES)return {queue:{reason:`${candidates.length} Open States people match the name; set "openstates" in data/config.json`,candidates:candidates.map(c=>({id:c.id,name:c.name}))}};
   }
   const read=[];
@@ -196,7 +226,7 @@ async function main(){
         for(const b of r.record.bills)if(q.has(b.k))b.q=q.get(b.k);
         fs.mkdirSync(path.dirname(pubFile(p.id)),{recursive:true});fs.writeFileSync(pubFile(p.id),JSON.stringify(r.record));
         delete queue.people[p.id];wrote++;
-        console.log(`  ${p.id.padEnd(16)} ${r.record.bills.length} bills${r.record.partial?' (first '+PAGE_CAP*20+' only)':''}${r.dropped?`, ${r.dropped} left out (no sponsorship naming them)`:''}`);
+        console.log(`  ${p.id.padEnd(16)} ${r.record.bills.length} bills${r.record.partial?' (first '+PAGE_CAP*10+' only)':''}${r.dropped?`, ${r.dropped} left out (no sponsorship naming them)`:''}`);
       }else{queue.people[p.id]={name:p.name,state:p.stateLeg,years:p.stateLegYears||null,at:today,...r.queue};queued++;console.log(`  ${p.id.padEnd(16)} queued: ${r.queue.reason}`);}
     }catch(e){
       if(e.budget||e.limited){stopped=e.limited?'Open States refused: its allowance is used up':'this run\'s request budget is used up';break;}
