@@ -100,6 +100,9 @@ export const JOBS=[
   {key:'state-export',when:'week',day:1,hour:7,what:'who served in a state legislature, and their records, for tagging and the profiles',steps:[['scripts/state-service.mjs','--wikidata'],['scripts/export-state-records.mjs','--legiscan'],['scripts/auto-bill-coding.mjs'],['scripts/state-acts.mjs'],
     // Since Dec. 10, 2026: which groups were for and against each state bill (Iowa, Maryland), then those bills scored.
     ['scripts/collect-state-positions.mjs','--state','IA'],['scripts/collect-state-positions.mjs','--state','MD'],['scripts/build-state-pvp.mjs']]},
+  // Since Dec. 16, 2026: state legislature records read straight from Open States (needs its free key), for the people the weekly
+  // export doesn't cover: up to 40 a day, 450 requests at most, each person's record at most every 30 days.
+  {key:'state-openstates',when:'day',needs:'OPENSTATES_API_KEY',what:'Before Congress: state legislature bills read from Open States',hours:3,steps:[['scripts/openstates-records.mjs']]},
   {key:'money',when:'day',what:'campaign totals and money routed through groups (FEC)',wait:60,hours:12,steps:[['scripts/update-campaign-money.mjs'],['scripts/build-bundled.mjs']]},
   // The legal record checked automatically (since Dec. 3, 2026), an hour after the FEC money job: no case in the ethics committees' or the FEC's records.
   {key:'legal',when:'day',what:'Ethics: legal records checked automatically (ethics committees, FEC enforcement)',hours:2,wait:60,steps:[['scripts/legal-check.mjs']]},
