@@ -113,3 +113,9 @@ test('a member whose state record is shown on the profile only counts in no scor
   assert.ok(only.size>=200);
   for(const id of only){assert.ok(!(id in qs.people),`${id} not in Ideology's state items`);assert.ok(!(id in sp.people),`${id} not in Working Families First's`);}
 });
+
+test('years Wikidata lacks are filled from data/state-service-years.json, and a date Wikidata has wins',async()=>{
+  const {fillYears}=await import('../scripts/state-service.mjs');
+  const out=fillYears([{bioguide:'A',from:null,to:null},{bioguide:'B',from:2001,to:2004},{bioguide:'C',from:null,to:null}],{A:{from:1995,to:2010},B:{from:1990,to:2020}});
+  assert.deepEqual(out.map(r=>[r.from,r.to]),[[1995,2010],[2001,2004],[null,null]]);
+});

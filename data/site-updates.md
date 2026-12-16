@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 16: Years in a state legislature filled in for Burchett, Moskowitz and Steube.** Wikidata had no dates for them, so their state records couldn't be checked against a namesake. Burchett served 1995–2010, Moskowitz 2012–2019 and Steube 2010–2018. <!-- not news -->
 - **Dec. 16: State legislature records are read straight from Open States.** A new daily job reads the state bills members and members-elect sponsored or cosponsored, and their yes or no votes that decide them, so the "Before Congress" record no longer depends on one outside connector. Anyone it can't tell from a namesake is held for a decision and shows Waiting. <!-- not news -->
 - **Dec. 16: A weekly finder now looks for interview answers on the mainstream issues.** It searches news for members of Congress who said yes or no to an item on the Stance on Mainstream Issues list, and queues each one with the exact quote and link. Nothing shows on the site until it is approved. <!-- not news -->
 - **Dec. 16: Stance on Mainstream Issues stays blank when an issue is more specific than its question.** Raise Minimum Wage $15+, Wealth Tax for Billionaires, Federalize Voter ID law, Federally legalize Marijuana and More Drilling now read "No statement yet" until a statement names the issue itself, so a general "raise the minimum wage" no longer counts as a check for $15.
