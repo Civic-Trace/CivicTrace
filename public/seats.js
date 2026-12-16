@@ -164,7 +164,7 @@ export function houseMap(dist,geo,list,seats,{statusOf,says=SAYS,zoom=null,fillO
 export const AMOUNT_SHADES=['#f1a8c2','#dc829d','#bd6178','#983554','#713040','#4b1d1d'];
 export const AMOUNT_LOW=AMOUNT_SHADES[0],AMOUNT_HIGH=AMOUNT_SHADES.at(-1);
 // The home page's seat charts and maps (Dec. 16, 2026, the owner's call): light pink for the least, red for the most.
-export const SEAT_HIGH='#c8102e';
+export const SEAT_HIGH='#7a2917';
 export function amountRange(values){
   const v=(values||[]).map(Number).filter(x=>Number.isFinite(x)&&x>0);
   return v.length?{min:Math.min(...v),max:Math.max(...v)}:null;
