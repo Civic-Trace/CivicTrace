@@ -1,5 +1,19 @@
 {
  "about": "Records that name someone whose legal record is checked automatically (scripts/legal-check.mjs): each waits to be read and decided individually (data/legal-reviews.json), as for a full profile. A name match can be someone else with the same name.",
- "built": "2026-12-15",
- "people": {}
+ "built": "2026-12-17",
+ "people": {
+  "cuellar": {
+   "name": "Henry Cuellar",
+   "checked": "2026-12-17",
+   "found": [
+    {
+     "source": "house-ethics",
+     "title": "Statement of the Chairman and Ranking Member of the Committee on Ethics Regarding Representative Henry Cuellar",
+     "url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-henry-cuellar-3/",
+     "date": "2026-12-16"
+    }
+   ],
+   "decided": 6
+  }
+ }
 }
