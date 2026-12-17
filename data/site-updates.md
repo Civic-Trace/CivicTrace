@@ -4,6 +4,8 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 17: Photos no longer end in a gray band.** About 280 members' portraits had a flat, painted-on strip under the shoulders where the official photo was cropped short. They are now zoomed in slightly so only the real photo shows.
+
 - **Dec. 16: The big grade card on every score page now counts up.** When it comes into view, the percentage counts up from zero while the bar fills, and the letter pops in as the number lands. Political position counts to its number while its dot slides out from the middle. A provisional number counts too but never gets a letter, and a device set to reduce motion sees the finished card.
 - **Dec. 16: The Open States job finds former legislators and retries slow answers.** It now searches the sessions a person served in, matches names that start with an initial (H. Morgan Griffith goes by Morgan), and tries again after a timeout or a 502. <!-- not news -->
 - **Dec. 16: The Open States job finds former legislators and retries slow answers.** It now looks former legislators up in Open States' public list of retired legislators (with the dates they served), searches the sessions a person served in, matches names that start with an initial (H. Morgan Griffith goes by Morgan), and tries again after a timeout or a 502. <!-- not news -->
