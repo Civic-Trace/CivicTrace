@@ -62,11 +62,11 @@ export const SHORT_KIND={labor:'Labor unions',health:'Health care providers',pha
 const initials=n=>String(n||'').replace(/\b(PAC|POLITICAL|ACTION|COMMITTEE|FUND|INC|CORP(ORATION)?|THE|OF|AND|FOR|EMPLOYEES?|GOOD GOVERNMENT|CO)\b/gi,' ').trim().split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase()||'·';
 export function moneyMap(s,{bundled=null,groups={},categories={},pacNames=[],pacType=null}={}){
   const c=s?.camp;if(!c||c.missing||!(num(c.receipts)>0))return null;
-  const parts={small:num(c.unitemized),large:num(c.itemized),transfers:num(c.transfers),pac:num(c.pac),own:num(c.candidate)+num(c.loans),party:num(c.party),other:num(c.other)};
+  const lump=!!c.lumped,parts={small:lump?0:num(c.unitemized),large:lump?num(c.indiv):num(c.itemized),transfers:num(c.transfers),pac:num(c.pac),own:num(c.candidate)+num(c.loans),party:num(c.party),other:num(c.other)};
   const o=s.out||{};
   return {
-    cmte:c.cmte||'Campaign committee',cmteId:c.cmteId||'',start:c.start,end:c.end,src:c.src||null,receipts:num(c.receipts),
-    ins:SOURCES.map(x=>({...x,a:parts[x.k]})).filter(x=>x.a>0),
+    cmte:c.cmte||'Campaign committee',cmteId:c.cmteId||'',start:c.start,end:c.end,src:c.src||null,cycles:c.cycles||null,receipts:num(c.receipts),
+    ins:SOURCES.map(x=>({...x,...(lump&&x.k==='large'?{label:'Individual donors',sub:'not split by gift size yet'}:{}),a:parts[x.k]})).filter(x=>x.a>0),
     // (raised minus the parts named: what the FEC's totals leave unsorted, normally nothing)
     unsorted:Math.max(0,num(c.receipts)-Object.values(parts).reduce((a,b)=>a+b,0)),
     outs:[{k:'spent',label:'Spent so far',sub:`through ${day(c.end)}`,a:num(c.disbursements),color:'--s3'},{k:'cash',label:'Cash on hand',sub:`on ${day(c.end)}`,a:num(c.cash),color:'--ink-2'}].filter(x=>x.a>0),
@@ -212,9 +212,25 @@ export function niceName(n){
 // The "PACs by kind" box's inside (the switch, the tree map, the list under it, the key and the note). opts.periods
 // (public/donor-periods.json) adds the time switch; opts.period is 'cycle' (the campaign's own reports, the default), 'five' or 'career'.
 const KIND_PERIODS=[['cycle','This election cycle (2025–26)'],['five','The last 5 years'],['career','Career total']];
+// The one time switch under "Evidence: where the money comes from" (Dec. 18, 2026; opts.sharedSwitch): it drives the money map, Money in / out,
+// PACs by kind and Corporate PAC donors. public/money-periods.json (scripts/build-money-periods.mjs) has the campaign's money for
+// the last 5 years and the career; a member it can't add up is {unread} with why, never zeros.
+export function periodCamp(s,opts={}){
+  const period=opts.period||'cycle';if(!opts.sharedSwitch||period==='cycle'||!opts.moneyPeriods||!s?.camp)return null;
+  const e=opts.moneyPeriods.people?.[s.id]?.[period];
+  return e?{camp:{...s.camp,...e,missing:false,lumped:true,src:null}}:{unread:true,why:opts.moneyPeriods.why?.[s.id]?.[period]||'the FEC\'s totals for the earlier cycles haven\'t been read'};
+}
+const cyclesText=cs=>cs.length<=3?cs.map(c=>`${c-1}–${String(c).slice(2)}`).join(', '):`every cycle from ${cs[0]-1}–${String(cs[0]).slice(2)} on`;
+export function periodSwitch(s,opts,pc){
+  const period=opts.period||'cycle';
+  const note=period==='cycle'?`${day(s.camp?.start)} – ${day(s.camp?.end)} · the campaign's own FEC reports.`
+    :pc?.unread?'Not read yet for this period.'
+    :pc?`${day(pc.camp.start)} – ${day(pc.camp.end)} · ${period==='five'?'the 2022, 2024 and 2026 cycles':cyclesText(pc.camp.cycles||[])}, added up from the FEC's candidate totals.`:'';
+  return `<div class="mm-ps"><div class="cg-seg td-seg pk-seg" role="group" aria-label="Time period for every card below">${KIND_PERIODS.map(([k,l])=>`<button type="button" data-mm-period="${k}" aria-pressed="${k===period}">${l}</button>`).join('')}</div>
+    <p class="small muted">${note} Applies to every card below. The score above uses the Period menu at the top of the tab.</p></div>`;}
 export function pacKindsInner(m,s,opts={}){
   const period=opts.periods?(opts.period||'cycle'):'cycle',pm=period==='cycle'?m:periodKindsOf(m,s,opts,period);
-  const sw=opts.periods?`<div class="cg-seg td-seg pk-seg" role="group" aria-label="Time period">${KIND_PERIODS.map(([k,l])=>`<button type="button" data-pk-period="${k}" aria-pressed="${k===period}">${l}</button>`).join('')}</div>`:'';
+  const sw=opts.periods&&!opts.sharedSwitch?`<div class="cg-seg td-seg pk-seg" role="group" aria-label="Time period">${KIND_PERIODS.map(([k,l])=>`<button type="button" data-pk-period="${k}" aria-pressed="${k===period}">${l}</button>`).join('')}</div>`:'';
   const pkSum=pm.pacKinds.reduce((t,x)=>t+x.a,0),pkFed=m.ins.find(n=>n.k==='pac')?.a||0;
   const pkTile=x=>`<button type="button" class="pk-tile ${esc(x.align)}" data-k="${esc(x.k)}" data-a="${x.a}" title="${esc(`${x.label}: ${full$(x.a)}`)}" aria-label="${esc(`${x.label}: ${full$(x.a)}`)}"><span>${esc(SHORT_KIND[x.k]||x.label)}</span><b>${short$(x.a)}</b></button>`;
   const pkMeta=x=>{const n=x.n??x.pacs.length;return `${full$(x.a)} · ${n} PAC${n===1?'':'s'}`;};
@@ -255,7 +271,9 @@ function periodNotes(pm,period,opts,body){
 // The whole section: the diagram, its key, the numbers behind it, the PACs by kind and the bundled gifts. opts.under:
 // more under the numbers, in the same column; opts.withBundled: false leaves the bundled gifts' box out.
 export function moneyMapBlock(s,opts={}){
-  const m=moneyMap(s,opts);if(!m)return '';
+  const pc=periodCamp(s,opts),usable=pc&&!pc.unread;
+  const m=moneyMap(usable?{...s,camp:pc.camp,out:null}:s,opts);if(!m)return '';
+  const unreadNote=`<div class="note"><b>Not read yet.</b> ${esc(String(pc?.why||'').replace(/^./,c=>c.toUpperCase()))}. This is a gap in what's been read, not a sign there is no money.</div>`;
   const row=(sw,l,v,sh='')=>`<tr><td>${sw?`<i class="mm-swatch" style="background:var(${sw})"></i>`:''}${esc(l)}</td><td class="r num">${full$(v)}</td><td class="r num">${sh}</td></tr>`;
   const money=`<thead><tr><th>Money in</th><th class="r">Amount</th><th class="r">Share</th></tr></thead><tbody>${m.ins.map(n=>row(n.color,n.label,n.a,share(n.a,m.receipts))).join('')}${m.unsorted>=1?row('','Not sorted by the FEC',m.unsorted,share(m.unsorted,m.receipts)):''}<tr class="mm-sum"><td>Raised</td><td class="r num">${full$(m.receipts)}</td><td class="r num">100%</td></tr></tbody>`
     +`<thead><tr><th>Money out</th><th class="r">Amount</th><th></th></tr></thead><tbody>${m.outs.map(n=>row('',n.label,n.a)).join('')}${m.debts?row('','Debts owed',m.debts):''}</tbody>`
@@ -265,7 +283,7 @@ export function moneyMapBlock(s,opts={}){
   // the kind picked (the largest at first; tapping a box picks another).
   const kinds=pacKindsInner(m,s,opts);
   const corpTotal=m.corporate.reduce((t,p)=>t+p.a,0);
-  const corporate=`<div class="mm-panel mm-corp" id="f-corporate"><h3>Corporate PAC donors</h3>${m.corporate.length?`<p class="mm-corp-sum"><b class="num">${full$(corpTotal)}</b> from ${m.corporate.length} corporate PAC${m.corporate.length===1?'':'s'}</p>${showFirst(m.corporate.map(p=>`<li><span><i class="mm-badge" aria-hidden="true">${esc(initials(p.name))}</i>${tipSpan(opts.about,p.name,'pac')}</span><span class="num">${full$(p.a)}</span></li>`),h=>`<ul class="mm-pacs mm-corp-list">${h}</ul>`,'corporate PACs')}<p class="small muted">PACs the FEC records as sponsored by a corporation, from the lines read.</p>`:m.pacRead?'<p class="small">None of the PAC lines read are from corporate PACs.</p>':'<p class="small muted">No PAC lines read yet.</p>'}</div>`;
+  const corporate=pc?`<div class="mm-panel mm-corp" id="f-corporate"><h3>Corporate PAC donors</h3><div class="note"><b>Not read yet.</b> Which of these PAC checks came from corporate PACs hasn't been read for this period. This is a gap in what's been read, not a sign there are none.</div></div>`:`<div class="mm-panel mm-corp" id="f-corporate"><h3>Corporate PAC donors</h3>${m.corporate.length?`<p class="mm-corp-sum"><b class="num">${full$(corpTotal)}</b> from ${m.corporate.length} corporate PAC${m.corporate.length===1?'':'s'}</p>${showFirst(m.corporate.map(p=>`<li><span><i class="mm-badge" aria-hidden="true">${esc(initials(p.name))}</i>${tipSpan(opts.about,p.name,'pac')}</span><span class="num">${full$(p.a)}</span></li>`),h=>`<ul class="mm-pacs mm-corp-list">${h}</ul>`,'corporate PACs')}<p class="small muted">PACs the FEC records as sponsored by a corporation, from the lines read.</p>`:m.pacRead?'<p class="small">None of the PAC lines read are from corporate PACs.</p>':'<p class="small muted">No PAC lines read yet.</p>'}</div>`;
   const bundled=opts.withBundled===false?'':bundledPanel(m,opts.about);
   // The card design (since Nov. 28, 2026; opts.v2, the Big Money Independence tab): the map in a card with a Map /
   // Table switch, money in and out as bars on one dollar scale, and the PACs by kind and corporate donors as cards.
@@ -278,17 +296,18 @@ export function moneyMapBlock(s,opts={}){
       ${m.side.length?`<div class="mm2-bar-h"><b>Outside groups' own spending</b><span class="muted small">not money the campaign received</span></div><div class="mm2-bar">${m.side.map(n=>seg({...n,color:n.k==='against'?'--against-ink':'--for-ink'})).join('')}</div>${legend(m.side.map(n=>({...n,color:n.k==='against'?'--against-ink':'--for-ink'})))}`:''}`;
     const card=(ico,title,sub,body,extra='',cls='')=>`<div class="st2-card ${cls}"><header class="st2-ch"><span class="st2-ico" aria-hidden="true">${ico}</span><div><h3>${title}</h3>${sub?`<p>${sub}</p>`:''}</div>${extra}</header>${body}</div>`;
     const toggle=(a,b)=>`<div class="mm2-toggle" role="group" aria-label="Show as"><button type="button" data-mm2="${a.toLowerCase()}" aria-pressed="true">${a}</button><button type="button" data-mm2="${b.toLowerCase()}" aria-pressed="false">${b}</button></div>`;
-    const src=`${esc(m.cmte)}${m.cmteId?` (${esc(m.cmteId)})`:''} · FEC committee totals, ${day(m.start)} – ${day(m.end)}${m.src?` · <a href="${esc(m.src)}" target="_blank" rel="noopener">source ↗</a>`:''}`;
-    return `<section class="mm mm2" id="f-map">
+    const src=pc?.unread?'':usable?`${esc(m.cmte)}${m.cmteId?` (${esc(m.cmteId)})`:''} · FEC candidate totals added up, ${day(m.start)} – ${day(m.end)}. Outside groups' spending is shown for this cycle only.`:`${esc(m.cmte)}${m.cmteId?` (${esc(m.cmteId)})`:''} · FEC committee totals, ${day(m.start)} – ${day(m.end)}${m.src?` · <a href="${esc(m.src)}" target="_blank" rel="noopener">source ↗</a>`:''}`;
+    const sw=opts.sharedSwitch?periodSwitch(s,opts,pc):'';
+    return `<div class="mm-block" id="mm-block" data-mm-id="${esc(s.id)}">${sw}<section class="mm mm2" id="f-map">
       ${card('⇶','Money map',`From reported sources to the campaign and its spending. ${src}`,
-        `<div class="mm2-view" data-view="map"><div class="mm-diagram">${mapSVG(m)}${mapSVGTall(m)}</div>
+        pc?.unread?unreadNote:`<div class="mm2-view" data-view="map"><div class="mm-diagram">${mapSVG(m)}${mapSVGTall(m)}</div>
           <div class="mm-key small muted"><span><i class="mm-dot"></i>Circle area = dollars</span><span><i class="mm-line"></i>Line width = dollars, in the direction the money moved</span>${m.side.length?'<span><i class="mm-dash"></i>Outside groups\' own spending, never given to the campaign</span>':''}</div></div>
-        <div class="mm2-view" data-view="table" hidden><div class="tablewrap"><table class="mm2-table">${money}</table></div></div>`,toggle('Map','Table'),'mm2-card mm2-map')}
+        <div class="mm2-view" data-view="table" hidden><div class="tablewrap"><table class="mm2-table">${money}</table></div></div>`,pc?.unread?'':toggle('Map','Table'),'mm2-card mm2-map')}
       <div class="mm2-row">
-        <div class="mm2-col">${card('▤','Money in / out','What came in, what was spent and what\'s left, on the same dollar scale.',`<div class="mm2-bars">${bars}</div>`,'','mm2-card')}${opts.under||''}</div>
+        <div class="mm2-col">${card('▤','Money in / out','What came in, what was spent and what\'s left, on the same dollar scale.',pc?.unread?unreadNote:`<div class="mm2-bars">${bars}</div>${usable?'<p class="small muted">Spent plus cash on hand can be more than raised: it includes cash carried in from before.</p>':''}`,'','mm2-card')}${opts.under||''}</div>
         <div class="mm2-col">${card('▦','PACs by kind','',`<div class="mm-pk" id="f-kinds" data-pk-id="${esc(s.id)}">${kinds}</div>`,'','mm2-card')}${corporate}${bundled}</div>
       </div>
-    </section>`;
+    </section></div>`;
   }
   return `<section class="mm" id="f-map">
     <h2>Money map</h2>

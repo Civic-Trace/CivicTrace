@@ -100,8 +100,8 @@ export function startMoneyMotion(root=globalThis.document?.getElementById('app')
   const arm=(build)=>{
     const vh=w.innerHeight||0;if(!vh||reduce?.matches)return;
     const made=[];
-    const phase=trigger=>{const P={trigger,a:[],c:[]};made.push(P);return P;};
-    try{build(phase,vh);for(const P of made)if(P.a.length||P.c.length){phases.add(P);io.observe(P.trigger);}}
+    const phase=trigger=>{const P={trigger,a:[],c:[],now:replaying(trigger)};made.push(P);return P;};
+    try{build(phase,vh);for(const P of made)if(P.a.length||P.c.length){phases.add(P);io.observe(P.trigger);if(P.now)play(P);}}
     catch(e){for(const P of made)finish(P);console.error(e);}
   };
   const anim=(P,el,kf,o)=>{const a=el.animate(kf,{fill:'backwards',...o});a.pause();P.a.push(a);return a;};
@@ -124,7 +124,9 @@ export function startMoneyMotion(root=globalThis.document?.getElementById('app')
       const c={delay,dur,t0:null,write:p=>{show.textContent=at(p);},done:()=>{if(wrap.isConnected)wrap.replaceWith(t);}};counters.add(c);P.c.push(c);
     }
   };
-  const below=el=>startsBelow(el?.getBoundingClientRect(),w.innerHeight||0)&&el.checkVisibility?.()!==false;
+  // Drawn again by the page on purpose (the money block's time switch: it carries data-replay for a moment): plays at once, as if scrolled to.
+  const replaying=el=>!!el?.closest?.('[data-replay]');
+  const below=el=>replaying(el)||startsBelow(el?.getBoundingClientRect(),w.innerHeight||0)&&el.checkVisibility?.()!==false;
 
   // The money map's picture.
   const armMap=sec=>arm(phase=>{

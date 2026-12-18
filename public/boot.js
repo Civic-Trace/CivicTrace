@@ -62,6 +62,7 @@ try {
   const topIssues=fetch('/top-issues.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const groupLean=fetch('/group-lean.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const pacLean=fetch('/pac-lean.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const moneyPeriods=fetch('/money-periods.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const donorPeriods=fetch('/donor-periods.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const employerDonors=fetch('/employer-donors.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const legalChecks=fetch('/legal-checks.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
@@ -97,6 +98,7 @@ try {
   window.TOP_ISSUES=await topIssues;
   window.EMPLOYER_DONORS=await employerDonors;
   window.DONOR_PERIODS=await donorPeriods;
+  window.MONEY_PERIODS=await moneyPeriods;
   window.GROUP_LEAN=await groupLean;
   window.PAC_LEAN=await pacLean;
   window.LOBBIED=await lobbied;
