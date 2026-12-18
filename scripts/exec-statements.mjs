@@ -64,8 +64,8 @@ export function listRows(html){
 // One statement page: its text, as plain words.
 export const bodyOf=html=>{const m=/<div class="field-docs-content">([\s\S]*?)<\/div>/.exec(String(html));return text(m?m[1]:html);};
 
-// A page that times out or errors is tried again (4 tries, 2s, 4s, 8s apart, each given 60 seconds to answer).
-export async function fetchRetry(fetchImpl,url,{tries=4,wait=2000,timeout=60000}={}){
+// A page that times out or errors is tried again (6 tries, 2s, 4s, 8s, 16s, 32s apart, each given 60 seconds to answer; the site answered 504 four times in a row on Dec. 17, 2026).
+export async function fetchRetry(fetchImpl,url,{tries=6,wait=2000,timeout=60000}={}){
   let last;
   for(let i=0;i<tries;i++){
     try{

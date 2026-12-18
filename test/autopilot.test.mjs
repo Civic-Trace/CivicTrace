@@ -281,3 +281,28 @@ test('the hosted copy is uploaded each day, after every other daily job (Dec. 16
   const order=JOBS.map(j=>j.key),at=order.indexOf('deploy-saved');
   for(const j of JOBS)if(j.when==='day'&&j.key!=='deploy-saved'&&!j.until)assert.ok(order.indexOf(j.key)<at,`${j.key} runs before the upload`);
 });
+
+// Since Dec. 17, 2026: the weekly state export ran into its 2-hour limit on Dec. 16 (it was still reading sessions).
+test('the weekly state export has hours to finish, and a step stopped at its time limit says so',async()=>{
+  assert.equal(JOBS.find(j=>j.key==='state-export').hours,8);
+  const root=tmp();let clock=d('2026-12-07');
+  const opts={now:()=>clock,sleep:async()=>{},log:()=>{},notify:false,running:async()=>false,
+    run:async step=>step[0].includes('state-service')?{error:Object.assign(new Error('Command failed'),{killed:true,signal:'SIGTERM'}),out:'  NY 2019-2020: 15296 roll calls',err:''}:{out:'ok'}};
+  await runDue(root,opts);clock=d('2026-12-14');await runDue(root,{...opts,only:'state-export'});
+  const st=JSON.parse(fs.readFileSync(path.join(root,STATE),'utf8'));
+  assert.match(st['state-export'].error,/stopped after 8 hours, its time limit/);
+});
+
+// Dec. 15, 2026: the Senate reports failed on the Mac since Dec. 12 with "Playwright isn't installed here", but the
+// failure list showed only its last line ("then run this again.") and the one-time setup reminder never came.
+test('the Senate reports without Playwright: the setup reminder, and an error that says what is missing',async()=>{
+  const root=tmp();let clock=d('2026-12-12');
+  const out=(await import('../scripts/efd-browser.mjs')).NO_PLAYWRIGHT;
+  const opts={now:()=>clock,sleep:async()=>{},log:()=>{},notify:false,running:async()=>false,only:'senate-reports',
+    run:async()=>({error:new Error('exit 1'),out:out+'\n',err:''})};
+  await runDue(root,opts);clock=d('2026-12-13');await runDue(root,opts);
+  const st=JSON.parse(fs.readFileSync(path.join(root,STATE),'utf8'));
+  assert.match(st['senate-reports'].error,/Playwright isn't installed/);
+  const rem=JSON.parse(fs.readFileSync(path.join(root,REMINDERS),'utf8'));
+  assert.match(rem['setup:playwright']?.text||'',/npx playwright install chromium/);
+});

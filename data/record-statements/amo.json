@@ -2,12 +2,24 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "amo",
  "name": "Gabe Amo",
- "built": "2026-12-10",
+ "built": "2026-12-17",
  "counts": {
-  "speeches": 34,
-  "sentences": 119
+  "speeches": 35,
+  "sentences": 122
  },
  "statements": [
+  {
+   "date": "2026-12-14",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: LITERACY IN FUTURE TECHNOLOGIES ARTIFICIAL INTELLIGENCE ACT",
+   "title": "LITERACY IN FUTURE TECHNOLOGIES ARTIFICIAL INTELLIGENCE ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7118.htm",
+   "sentences": [
+    "Artificial intelligence is changing how we learn, work, and live.",
+    "That includes age-appropriate learning materials, hands-on tools, and professional development to help teachers and school leaders to bring AI literacy into the classroom.",
+    "That is why Congressman Kean and I introduced the bipartisan LIFT AI Act."
+   ]
+  },
   {
    "date": "2026-12-02",
    "source": "floor",

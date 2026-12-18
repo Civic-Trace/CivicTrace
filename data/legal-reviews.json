@@ -1,6 +1,6 @@
 {
  "about": "Ethics and enforcement records a person read and decided for someone whose legal record is checked automatically (scripts/legal-check.mjs): their cases, scored as a full profile's are, and the records reviewed (each a case here, or not about them). A reviewed record doesn't wait again; a new one does.",
- "reviewed": "2026-12-04",
+ "reviewed": "2026-12-17",
  "people": {
   "lujan": {
    "name": "Ben Ray Luján",
@@ -1642,18 +1642,26 @@
   },
   "cuellar": {
    "name": "Henry Cuellar",
-   "reviewed": "2026-12-04",
+   "reviewed": "2026-12-17",
    "cases": [
     {
-     "title": "Bribery allegations (investigative subcommittee)",
+     "title": "Foreign-gifts and bribery investigation (investigative subcommittee)",
      "type": "House Ethics Committee",
      "date": "2024-05-29",
      "status": "investigation",
      "stage": "open",
      "kind": "ethics",
-     "summary": "After his May 2024 federal indictment on bribery, conspiracy and money-laundering charges, the committee established an investigative subcommittee to determine whether he solicited or accepted bribes, gratuities or improper gifts, and re-authorized it in July 2025. President Trump pardoned him in December 2025, ending the criminal case before trial; the ethics investigation was not closed.",
-     "outcome": "Open: no public resolution as of the committee's last statement (July 25, 2025).",
+     "summary": "After his May 2024 federal indictment on bribery, conspiracy and money-laundering charges, the committee established an investigative subcommittee to determine whether he solicited or accepted bribes, gratuities or improper gifts, and re-authorized it in July 2025. President Trump pardoned him in December 2025, ending the criminal case before trial; the ethics investigation was not closed. On Dec. 16, 2026 the committee released the subcommittee's Statement of Alleged Violations (adopted Nov. 19, 2026): four counts, three on gifts or conflicts of interest tied to more than $600,000 paid to his wife by entities connected to Azerbaijan's state oil company and a Mexican bank, and one on incomplete or inaccurate financial disclosure. It did not find substantial evidence of a bribery exchange.",
+     "outcome": "Open: the subcommittee found substantial reason to believe the violations occurred and recommends censure and a fine of more than $600,000. These are alleged violations, not a final decision: there isn't time to finish in the 119th Congress, so the full committee decides in the 120th, and a censure needs a House vote (statement of Dec. 16, 2026).",
      "sources": [
+      {
+       "t": "House Ethics Committee statement: subcommittee's findings (2026-12-16)",
+       "u": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-henry-cuellar-3/"
+      },
+      {
+       "t": "House Ethics Committee: Statement of Alleged Violations (adopted 2026-11-19)",
+       "u": "https://ethics.house.gov/wp-content/uploads/2026/12/Statement-of-Alleged-Violations-Rep.-Cuellar.pdf"
+      },
       {
        "t": "House Ethics Committee statement: subcommittee re-authorized (2025-07-25)",
        "u": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-henry-cuellar-2/"
@@ -1671,7 +1679,9 @@
    ],
    "records": [
     "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-henry-cuellar/",
-    "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-henry-cuellar-2/"
+    "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-henry-cuellar-2/",
+    "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-henry-cuellar-3/",
+    "https://ethics.house.gov/wp-content/uploads/2026/12/Statement-of-Alleged-Violations-Rep.-Cuellar.pdf"
    ]
   },
   "hunt": {
