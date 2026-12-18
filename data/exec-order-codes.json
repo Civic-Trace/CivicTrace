@@ -1,461 +1,467 @@
 {
- "about": "Reviewer-approved codes for a president's orders: the alignment questions each takes a side on, and its Working Families First side. Saved only, not counted yet (scripts/exec-actions.mjs --code).",
- "codes": {
-  "eo-13765": {
-   "questions": [
-    {
-     "question": "affordable-care-act",
-     "side": 1,
-     "why": "Agencies waive, defer or delay Affordable Care Act provisions (Sec. 2)"
+  "about": "Reviewer-approved codes for a president's orders: the alignment questions each takes a side on, and its Working Families First side. Saved only, not counted yet (scripts/exec-actions.mjs --code).",
+  "codes": {
+    "eo-13765": {
+      "questions": [
+        {
+          "question": "affordable-care-act",
+          "side": 1,
+          "why": "Agencies waive, defer or delay Affordable Care Act provisions (Sec. 2)"
+        }
+      ],
+      "wff": null,
+      "none": null,
+      "coded": "2026-12-18"
+    },
+    "memo-2017-01843": {
+      "questions": [
+        {
+          "question": "abortion",
+          "side": 0,
+          "why": "Bars global health aid to groups supporting abortion (the Mexico City Policy)"
+        }
+      ],
+      "wff": null,
+      "none": null,
+      "coded": "2026-12-18"
+    },
+    "memo-2017-02032": {
+      "questions": [
+        {
+          "question": "dakota-access",
+          "side": 1,
+          "why": "Corps to approve the Dakota Access pipeline in an expedited manner"
+        }
+      ],
+      "wff": null,
+      "none": null,
+      "coded": "2026-12-18"
+    },
+    "memo-R1-2017-02032": {
+      "questions": [
+        {
+          "question": "dakota-access",
+          "side": 1,
+          "why": "Reissue of the Dakota Access memo: expedited approval of the pipeline"
+        }
+      ],
+      "wff": null,
+      "none": null,
+      "coded": "2026-12-18"
+    },
+    "eo-13767": {
+      "questions": [
+        {
+          "question": "border-wall",
+          "side": 0,
+          "why": "Immediate construction of a physical wall on the southern border (Sec. 2(a), 4(a))"
+        }
+      ],
+      "wff": null,
+      "none": null,
+      "coded": "2026-12-18"
+    },
+    "eo-13768": {
+      "questions": [
+        {
+          "question": "sanctuary-funding",
+          "side": 1,
+          "why": "Jurisdictions refusing to comply with 8 USC 1373 are not eligible for federal grants (Sec. 9(a))"
+        }
+      ],
+      "wff": null,
+      "none": null,
+      "coded": "2026-12-18"
+    },
+    "eo-13769": {
+      "questions": [
+        {
+          "question": "high-risk-entry-ban",
+          "side": 0,
+          "why": "Suspends entry of nationals of listed countries for 90 days (Sec. 3(c))"
+        }
+      ],
+      "wff": null,
+      "none": null,
+      "coded": "2026-12-18"
+    },
+    "proc-9570": {
+      "questions": [],
+      "wff": null,
+      "none": "Proclamation of a day, week or month of recognition (Rule 1)",
+      "coded": "2026-12-18"
+    },
+    "proc-9571": {
+      "questions": [],
+      "wff": null,
+      "none": "Proclamation of a day, week or month of recognition (Rule 1)",
+      "coded": "2026-12-18"
+    },
+    "proc-9572": {
+      "questions": [],
+      "wff": null,
+      "none": "Proclamation of a day, week or month of recognition (Rule 1)",
+      "coded": "2026-12-18"
+    },
+    "proc-9573": {
+      "questions": [],
+      "wff": null,
+      "none": "Proclamation of a day, week or month of recognition (Rule 1)",
+      "coded": "2026-12-18"
+    },
+    "eo-13775": {
+      "questions": [],
+      "wff": null,
+      "none": "Internal order of succession within the Justice Department",
+      "coded": "2026-12-18"
+    },
+    "memo-2017-01842": {
+      "questions": [],
+      "wff": null,
+      "none": "Hiring freeze: no matching question",
+      "coded": "2026-12-18"
+    },
+    "memo-2017-01845": {
+      "questions": [],
+      "wff": null,
+      "none": "Trade-agreement withdrawal: no matching question",
+      "coded": "2026-12-18"
+    },
+    "memo-2017-02031": {
+      "questions": [],
+      "wff": null,
+      "none": "Pipeline permitting memo: no matching question",
+      "coded": "2026-12-18"
+    },
+    "memo-2017-02035": {
+      "questions": [],
+      "wff": null,
+      "none": "Keystone XL permit invitation: no matching question",
+      "coded": "2026-12-18"
+    },
+    "memo-2017-02044": {
+      "questions": [],
+      "wff": null,
+      "none": "Manufacturing permitting memo: no matching question",
+      "coded": "2026-12-18"
+    },
+    "eo-13766": {
+      "questions": [],
+      "wff": null,
+      "none": "Infrastructure review streamlining: no matching question",
+      "coded": "2026-12-18"
+    },
+    "memo-2017-02282": {
+      "questions": [],
+      "wff": null,
+      "none": "Military readiness review: no matching question",
+      "coded": "2026-12-18"
+    },
+    "eo-13770": {
+      "questions": [],
+      "wff": null,
+      "none": "Ethics pledge for appointees: no matching question",
+      "coded": "2026-12-18"
+    },
+    "eo-13771": {
+      "questions": [],
+      "wff": null,
+      "none": "Two-for-one regulation rule: no matching question",
+      "coded": "2026-12-18"
+    },
+    "memo-2017-02656": {
+      "questions": [],
+      "wff": null,
+      "none": "Fiduciary Duty Rule review: no matching question",
+      "coded": "2026-12-18"
+    },
+    "eo-13772": {
+      "questions": [],
+      "wff": null,
+      "none": "Financial-regulation principles: no matching question",
+      "coded": "2026-12-18"
+    },
+    "eo-13773": {
+      "questions": [],
+      "wff": null,
+      "none": "Transnational criminal organizations: no matching question",
+      "coded": "2026-12-18"
+    },
+    "eo-13774": {
+      "questions": [],
+      "wff": null,
+      "none": "Violence against law enforcement officers: no matching question",
+      "coded": "2026-12-18"
+    },
+    "eo-13783": {
+      "questions": [
+        {
+          "question": "climate-regulations",
+          "side": 1,
+          "why": "Revokes climate actions and orders review of the Clean Power Plan (Sec. 3 and 4)"
+        }
+      ],
+      "wff": null,
+      "none": null,
+      "coded": "2026-12-18"
+    },
+    "eo-13780": {
+      "questions": [
+        {
+          "question": "high-risk-entry-ban",
+          "side": 0,
+          "why": "Suspends entry of nationals of six listed countries for 90 days (Sec. 2(c))"
+        }
+      ],
+      "wff": null,
+      "none": null,
+      "coded": "2026-12-18"
+    },
+    "eo-13809": {
+      "questions": [
+        {
+          "question": "military-equipment-police",
+          "side": 0,
+          "why": "Revokes the 2015 order limiting military-grade equipment for local police (Sec. 1 and 2)"
+        }
+      ],
+      "wff": null,
+      "none": null,
+      "coded": "2026-12-18"
+    },
+    "eo-13778": {
+      "questions": [],
+      "wff": null,
+      "none": "Orders review of the Waters of the United States rule: a water rule, not a climate rule (Sec. 2)",
+      "coded": "2026-12-18"
+    },
+    "memo-2017-06702": {
+      "questions": [],
+      "wff": null,
+      "none": "Heightened screening of visa applications; no entry is suspended (Sec. 2)",
+      "coded": "2026-12-18"
+    },
+    "eo-13785": {
+      "questions": [],
+      "wff": null,
+      "none": "Duty collection and enforcement plans; no new tariffs (Sec. 3 to 5)",
+      "coded": "2026-12-18"
+    },
+    "eo-13796": {
+      "questions": [],
+      "wff": null,
+      "none": "Reviews of trade agreements and reports; no tariffs imposed (Sec. 2 to 4)",
+      "coded": "2026-12-18"
+    },
+    "memo-2017-17528": {
+      "questions": [],
+      "wff": null,
+      "none": "Directs the Trade Representative to decide whether to investigate China; no tariffs (Sec. 2)",
+      "coded": "2026-12-18"
+    },
+    "eo-13798": {
+      "questions": [],
+      "wff": null,
+      "none": "Tax enforcement forbearance for churches and a review of conscience objections to a health mandate; not about refusing customers (Sec. 2 to 4)",
+      "coded": "2026-12-18"
+    },
+    "eo-13793": {
+      "questions": [],
+      "wff": null,
+      "none": "Creates a VA accountability office and discipline advice; no new legal whistleblower protection (Sec. 2)",
+      "coded": "2026-12-18"
+    },
+    "memo-2017-18544": {
+      "questions": [],
+      "wff": null,
+      "none": "Military service and surgery funding policy; not about anti-discrimination law (Sec. 1 and 2)",
+      "coded": "2026-12-18"
+    },
+    "memo-2018-06304": {
+      "questions": [
+        {
+          "question": "tariffs",
+          "side": 0,
+          "why": "Directs the Trade Representative to propose a list of Chinese goods and intended tariff increases within 15 days (Sec. 1(a),(b))"
+        }
+      ],
+      "wff": null,
+      "none": null,
+      "coded": "2026-12-18"
+    },
+    "memo-2018-07962": {
+      "questions": [
+        {
+          "question": "border-security",
+          "side": 0,
+          "why": "Orders reports on ending catch and release and on detention space at the borders (Sec. 2)"
+        }
+      ],
+      "wff": null,
+      "none": null,
+      "coded": "2026-12-18"
+    },
+    "eo-13839": {
+      "questions": [
+        {
+          "question": "fire-civil-servants",
+          "side": 0,
+          "why": "Removal of poor performers made straightforward, no progressive discipline required (Sec. 2)"
+        }
+      ],
+      "wff": null,
+      "none": null,
+      "coded": "2026-12-18"
+    },
+    "eo-13837": {
+      "questions": [
+        {
+          "question": "union-rights",
+          "side": 1,
+          "why": "Caps union official time at 1 hour per employee and requires advance authorization (Sec. 3, 4)"
+        }
+      ],
+      "wff": null,
+      "none": null,
+      "coded": "2026-12-18"
+    },
+    "eo-13836": {
+      "questions": [
+        {
+          "question": "union-rights",
+          "side": 1,
+          "why": "Directs agencies to bargain narrowly and limit union time, with 6 week and 4 to 6 month bargaining targets (Sec. 1(b), 5, 7)"
+        }
+      ],
+      "wff": null,
+      "none": null,
+      "coded": "2026-12-18"
+    },
+    "memo-2019-02461": {
+      "questions": [],
+      "wff": null,
+      "none": "Closes the consulate general in Jerusalem and merges it into the embassy; no recognition decision (memo text)",
+      "coded": "2026-12-18"
+    },
+    "eo-13812": {
+      "questions": [],
+      "wff": null,
+      "none": "Revokes labor-management forums, which are consultation bodies, not bargaining rights (Sec. 2(a))",
+      "coded": "2026-12-18"
+    },
+    "memo-2018-03868": {
+      "questions": [],
+      "wff": null,
+      "none": "Directs the Justice Department to propose a rule on bump stocks; not an assault weapons ban (memo text)",
+      "coded": "2026-12-18"
+    },
+    "eo-13823": {
+      "questions": [],
+      "wff": null,
+      "none": "Keeps Guantanamo open and revokes the closure order; says nothing on detainees' constitutional rights (Sec. 2)",
+      "coded": "2026-12-18"
+    },
+    "eo-13815": {
+      "questions": [],
+      "wff": null,
+      "none": "Resumes the refugee program with continued vetting; no ban in this order (Sec. 2, 3)",
+      "coded": "2026-12-18"
+    },
+    "eo-13859": {
+      "questions": [],
+      "wff": null,
+      "none": "Mostly promotes AI and reduces barriers; leaves the regulatory approach to later guidance (Sec. 1, 2, 6)",
+      "coded": "2026-12-18"
+    },
+    "eo-13847": {
+      "questions": [],
+      "wff": null,
+      "none": "Retirement plan rules (multiple employer plans, distribution tables); not retirement age (Sec. 2)",
+      "coded": "2026-12-18"
+    },
+    "eo-13957": {
+      "questions": [
+        {
+          "question": "fire-civil-servants",
+          "side": 0,
+          "why": "Moves policy-influencing positions to Schedule F and says Civil Service Rules do not apply to removals from it (Sec. 3, 4(a)(ii))"
+        }
+      ],
+      "wff": null,
+      "none": null,
+      "coded": "2026-12-18"
+    },
+    "eo-13969": {
+      "questions": [
+        {
+          "question": "school-vouchers",
+          "side": 0,
+          "why": "Directs HHS to allow block-grant funds for scholarships covering private or parochial school tuition (Sec. 2)"
+        }
+      ],
+      "wff": null,
+      "none": null,
+      "coded": "2026-12-18"
+    },
+    "eo-13950": {
+      "questions": [],
+      "wff": null,
+      "none": "Bans divisive-concept training for contractors, agencies and the military; never mentions K-12 or critical race theory by name (Sec. 3, 4, 6)",
+      "coded": "2026-12-18"
+    },
+    "eo-13947": {
+      "questions": [
+        {
+          "question": "drug-prices",
+          "side": 0,
+          "why": "Directs HHS to test a payment model so Medicare pays no more than the most-favored-nation price for costly Part B drugs (Sec. 2, 3)"
+        }
+      ],
+      "wff": null,
+      "none": null,
+      "coded": "2026-12-18"
+    },
+    "eo-13972": {
+      "questions": [
+        {
+          "question": "nuclear-energy",
+          "side": 0,
+          "why": "Policy to promote advanced and small modular reactors; orders military micro-reactor demonstration and $115M fuel demonstration (Sec. 2, 3, 6)"
+        }
+      ],
+      "wff": null,
+      "none": null,
+      "coded": "2026-12-18"
+    },
+    "eo-13929": {
+      "questions": [],
+      "wff": null,
+      "none": "Police credentialing, chokehold ban and data sharing; does not address body cameras, qualified immunity or funding shifts as the questions ask (Sec. 2, 3)",
+      "coded": "2026-12-18"
+    },
+    "eo-13925": {
+      "questions": [],
+      "wff": null,
+      "none": "Asks agencies to petition and study platform liability; does not regulate misinformation (Sec. 2 to 6)",
+      "coded": "2026-12-18"
+    },
+    "eo-13933": {
+      "questions": [],
+      "wff": null,
+      "none": "Prosecution and grant-funding priorities on monument vandalism; no listed question covers it (Sec. 2, 3, 4)",
+      "coded": "2026-12-18"
+    },
+    "eo-13939": {
+      "questions": [],
+      "wff": null,
+      "none": "Moves rebates to the point of sale; does not cap or regulate drug prices (Sec. 3)",
+      "coded": "2026-12-18"
+    },
+    "eo-13951": {
+      "questions": [],
+      "wff": null,
+      "none": "States a goal on pre-existing conditions but creates no rule; ACA remarks are only in the purpose section (Sec. 1, 2, 4)",
+      "coded": "2026-12-18"
     }
-   ],
-   "wff": null,
-   "none": null,
-   "coded": "2026-12-18"
-  },
-  "memo-2017-01843": {
-   "questions": [
-    {
-     "question": "abortion",
-     "side": 0,
-     "why": "Bars global health aid to groups supporting abortion (the Mexico City Policy)"
-    }
-   ],
-   "wff": null,
-   "none": null,
-   "coded": "2026-12-18"
-  },
-  "memo-2017-02032": {
-   "questions": [
-    {
-     "question": "dakota-access",
-     "side": 1,
-     "why": "Corps to approve the Dakota Access pipeline in an expedited manner"
-    }
-   ],
-   "wff": null,
-   "none": null,
-   "coded": "2026-12-18"
-  },
-  "memo-R1-2017-02032": {
-   "questions": [
-    {
-     "question": "dakota-access",
-     "side": 1,
-     "why": "Reissue of the Dakota Access memo: expedited approval of the pipeline"
-    }
-   ],
-   "wff": null,
-   "none": null,
-   "coded": "2026-12-18"
-  },
-  "eo-13767": {
-   "questions": [
-    {
-     "question": "border-wall",
-     "side": 0,
-     "why": "Immediate construction of a physical wall on the southern border (Sec. 2(a), 4(a))"
-    }
-   ],
-   "wff": null,
-   "none": null,
-   "coded": "2026-12-18"
-  },
-  "eo-13768": {
-   "questions": [
-    {
-     "question": "sanctuary-funding",
-     "side": 1,
-     "why": "Jurisdictions refusing to comply with 8 USC 1373 are not eligible for federal grants (Sec. 9(a))"
-    }
-   ],
-   "wff": null,
-   "none": null,
-   "coded": "2026-12-18"
-  },
-  "eo-13769": {
-   "questions": [
-    {
-     "question": "high-risk-entry-ban",
-     "side": 0,
-     "why": "Suspends entry of nationals of listed countries for 90 days (Sec. 3(c))"
-    }
-   ],
-   "wff": null,
-   "none": null,
-   "coded": "2026-12-18"
-  },
-  "proc-9570": {
-   "questions": [],
-   "wff": null,
-   "none": "Proclamation of a day, week or month of recognition (Rule 1)",
-   "coded": "2026-12-18"
-  },
-  "proc-9571": {
-   "questions": [],
-   "wff": null,
-   "none": "Proclamation of a day, week or month of recognition (Rule 1)",
-   "coded": "2026-12-18"
-  },
-  "proc-9572": {
-   "questions": [],
-   "wff": null,
-   "none": "Proclamation of a day, week or month of recognition (Rule 1)",
-   "coded": "2026-12-18"
-  },
-  "proc-9573": {
-   "questions": [],
-   "wff": null,
-   "none": "Proclamation of a day, week or month of recognition (Rule 1)",
-   "coded": "2026-12-18"
-  },
-  "eo-13775": {
-   "questions": [],
-   "wff": null,
-   "none": "Internal order of succession within the Justice Department",
-   "coded": "2026-12-18"
-  },
-  "memo-2017-01842": {
-   "questions": [],
-   "wff": null,
-   "none": "Hiring freeze: no matching question",
-   "coded": "2026-12-18"
-  },
-  "memo-2017-01845": {
-   "questions": [],
-   "wff": null,
-   "none": "Trade-agreement withdrawal: no matching question",
-   "coded": "2026-12-18"
-  },
-  "memo-2017-02031": {
-   "questions": [],
-   "wff": null,
-   "none": "Pipeline permitting memo: no matching question",
-   "coded": "2026-12-18"
-  },
-  "memo-2017-02035": {
-   "questions": [],
-   "wff": null,
-   "none": "Keystone XL permit invitation: no matching question",
-   "coded": "2026-12-18"
-  },
-  "memo-2017-02044": {
-   "questions": [],
-   "wff": null,
-   "none": "Manufacturing permitting memo: no matching question",
-   "coded": "2026-12-18"
-  },
-  "eo-13766": {
-   "questions": [],
-   "wff": null,
-   "none": "Infrastructure review streamlining: no matching question",
-   "coded": "2026-12-18"
-  },
-  "memo-2017-02282": {
-   "questions": [],
-   "wff": null,
-   "none": "Military readiness review: no matching question",
-   "coded": "2026-12-18"
-  },
-  "eo-13770": {
-   "questions": [],
-   "wff": null,
-   "none": "Ethics pledge for appointees: no matching question",
-   "coded": "2026-12-18"
-  },
-  "eo-13771": {
-   "questions": [],
-   "wff": null,
-   "none": "Two-for-one regulation rule: no matching question",
-   "coded": "2026-12-18"
-  },
-  "memo-2017-02656": {
-   "questions": [],
-   "wff": null,
-   "none": "Fiduciary Duty Rule review: no matching question",
-   "coded": "2026-12-18"
-  },
-  "eo-13772": {
-   "questions": [],
-   "wff": null,
-   "none": "Financial-regulation principles: no matching question",
-   "coded": "2026-12-18"
-  },
-  "eo-13773": {
-   "questions": [],
-   "wff": null,
-   "none": "Transnational criminal organizations: no matching question",
-   "coded": "2026-12-18"
-  },
-  "eo-13774": {
-   "questions": [],
-   "wff": null,
-   "none": "Violence against law enforcement officers: no matching question",
-   "coded": "2026-12-18"
-  },
-  "eo-13783": {
-   "questions": [
-    {
-     "question": "climate-regulations",
-     "side": 1,
-     "why": "Revokes climate actions and orders review of the Clean Power Plan (Sec. 3 and 4)"
-    }
-   ],
-   "wff": null,
-   "none": null,
-   "coded": "2026-12-18"
-  },
-  "eo-13780": {
-   "questions": [
-    {
-     "question": "high-risk-entry-ban",
-     "side": 0,
-     "why": "Suspends entry of nationals of six listed countries for 90 days (Sec. 2(c))"
-    }
-   ],
-   "wff": null,
-   "none": null,
-   "coded": "2026-12-18"
-  },
-  "eo-13809": {
-   "questions": [
-    {
-     "question": "military-equipment-police",
-     "side": 0,
-     "why": "Revokes the 2015 order limiting military-grade equipment for local police (Sec. 1 and 2)"
-    }
-   ],
-   "wff": null,
-   "none": null,
-   "coded": "2026-12-18"
-  },
-  "eo-13778": {
-   "questions": [],
-   "wff": null,
-   "none": "Orders review of the Waters of the United States rule: a water rule, not a climate rule (Sec. 2)",
-   "coded": "2026-12-18"
-  },
-  "memo-2017-06702": {
-   "questions": [],
-   "wff": null,
-   "none": "Heightened screening of visa applications; no entry is suspended (Sec. 2)",
-   "coded": "2026-12-18"
-  },
-  "eo-13785": {
-   "questions": [],
-   "wff": null,
-   "none": "Duty collection and enforcement plans; no new tariffs (Sec. 3 to 5)",
-   "coded": "2026-12-18"
-  },
-  "eo-13796": {
-   "questions": [],
-   "wff": null,
-   "none": "Reviews of trade agreements and reports; no tariffs imposed (Sec. 2 to 4)",
-   "coded": "2026-12-18"
-  },
-  "memo-2017-17528": {
-   "questions": [],
-   "wff": null,
-   "none": "Directs the Trade Representative to decide whether to investigate China; no tariffs (Sec. 2)",
-   "coded": "2026-12-18"
-  },
-  "eo-13798": {
-   "questions": [],
-   "wff": null,
-   "none": "Tax enforcement forbearance for churches and a review of conscience objections to a health mandate; not about refusing customers (Sec. 2 to 4)",
-   "coded": "2026-12-18"
-  },
-  "eo-13793": {
-   "questions": [],
-   "wff": null,
-   "none": "Creates a VA accountability office and discipline advice; no new legal whistleblower protection (Sec. 2)",
-   "coded": "2026-12-18"
-  },
-  "memo-2017-18544": {
-   "questions": [],
-   "wff": null,
-   "none": "Military service and surgery funding policy; not about anti-discrimination law (Sec. 1 and 2)",
-   "coded": "2026-12-18"
-  },
-  "memo-2018-06304": {
-   "questions": [
-    {
-     "question": "tariffs",
-     "side": 0,
-     "why": "Directs the Trade Representative to propose a list of Chinese goods and intended tariff increases within 15 days (Sec. 1(a),(b))"
-    }
-   ],
-   "wff": null,
-   "none": null,
-   "coded": "2026-12-18"
-  },
-  "memo-2018-07962": {
-   "questions": [
-    {
-     "question": "border-security",
-     "side": 0,
-     "why": "Orders reports on ending catch and release and on detention space at the borders (Sec. 2)"
-    }
-   ],
-   "wff": null,
-   "none": null,
-   "coded": "2026-12-18"
-  },
-  "eo-13839": {
-   "questions": [
-    {
-     "question": "fire-civil-servants",
-     "side": 0,
-     "why": "Removal of poor performers made straightforward, no progressive discipline required (Sec. 2)"
-    }
-   ],
-   "wff": null,
-   "none": null,
-   "coded": "2026-12-18"
-  },
-  "eo-13837": {
-   "questions": [
-    {
-     "question": "union-rights",
-     "side": 1,
-     "why": "Caps union official time at 1 hour per employee and requires advance authorization (Sec. 3, 4)"
-    }
-   ],
-   "wff": null,
-   "none": null,
-   "coded": "2026-12-18"
-  },
-  "eo-13836": {
-   "questions": [
-    {
-     "question": "union-rights",
-     "side": 1,
-     "why": "Directs agencies to bargain narrowly and limit union time, with 6 week and 4 to 6 month bargaining targets (Sec. 1(b), 5, 7)"
-    }
-   ],
-   "wff": null,
-   "none": null,
-   "coded": "2026-12-18"
-  },
-  "memo-2019-02461": {
-   "questions": [],
-   "wff": null,
-   "none": "Closes the consulate general in Jerusalem and merges it into the embassy; no recognition decision (memo text)",
-   "coded": "2026-12-18"
-  },
-  "eo-13812": {
-   "questions": [],
-   "wff": null,
-   "none": "Revokes labor-management forums, which are consultation bodies, not bargaining rights (Sec. 2(a))",
-   "coded": "2026-12-18"
-  },
-  "memo-2018-03868": {
-   "questions": [],
-   "wff": null,
-   "none": "Directs the Justice Department to propose a rule on bump stocks; not an assault weapons ban (memo text)",
-   "coded": "2026-12-18"
-  },
-  "eo-13813": {
-   "questions": [
-    {
-     "question": "affordable-care-act",
-     "side": 1,
-     "why": "States the ACA has severely limited choice; directs wider association health plans and short-term plans outside its mandates (Sec. 1 to 3)"
-    }
-   ],
-   "wff": null,
-   "none": null,
-   "coded": "2026-12-18"
-  },
-  "eo-13823": {
-   "questions": [],
-   "wff": null,
-   "none": "Keeps Guantanamo open and revokes the closure order; says nothing on detainees' constitutional rights (Sec. 2)",
-   "coded": "2026-12-18"
-  },
-  "eo-13815": {
-   "questions": [],
-   "wff": null,
-   "none": "Resumes the refugee program with continued vetting; no ban in this order (Sec. 2, 3)",
-   "coded": "2026-12-18"
-  },
-  "eo-13859": {
-   "questions": [],
-   "wff": null,
-   "none": "Mostly promotes AI and reduces barriers; leaves the regulatory approach to later guidance (Sec. 1, 2, 6)",
-   "coded": "2026-12-18"
-  },
-  "eo-13847": {
-   "questions": [],
-   "wff": null,
-   "none": "Retirement plan rules (multiple employer plans, distribution tables); not retirement age (Sec. 2)",
-   "coded": "2026-12-18"
-  },
-  "eo-13957": {
-   "questions": [
-    {
-     "question": "fire-civil-servants",
-     "side": 0,
-     "why": "Moves policy-influencing positions to Schedule F and says Civil Service Rules do not apply to removals from it (Sec. 3, 4(a)(ii))"
-    }
-   ],
-   "wff": null,
-   "none": null,
-   "coded": "2026-12-18"
-  },
-  "eo-13969": {
-   "questions": [
-    {
-     "question": "school-vouchers",
-     "side": 0,
-     "why": "Directs HHS to allow block-grant funds for scholarships covering private or parochial school tuition (Sec. 2)"
-    }
-   ],
-   "wff": null,
-   "none": null,
-   "coded": "2026-12-18"
-  },
-  "eo-13950": {
-   "questions": [],
-   "wff": null,
-   "none": "Bans divisive-concept training for contractors, agencies and the military; never mentions K-12 or critical race theory by name (Sec. 3, 4, 6)",
-   "coded": "2026-12-18"
-  },
-  "eo-13947": {
-   "questions": [
-    {
-     "question": "drug-prices",
-     "side": 0,
-     "why": "Directs HHS to test a payment model so Medicare pays no more than the most-favored-nation price for costly Part B drugs (Sec. 2, 3)"
-    }
-   ],
-   "wff": null,
-   "none": null,
-   "coded": "2026-12-18"
-  },
-  "eo-13972": {
-   "questions": [
-    {
-     "question": "nuclear-energy",
-     "side": 0,
-     "why": "Policy to promote advanced and small modular reactors; orders military micro-reactor demonstration and $115M fuel demonstration (Sec. 2, 3, 6)"
-    }
-   ],
-   "wff": null,
-   "none": null,
-   "coded": "2026-12-18"
-  },
-  "eo-13929": {
-   "questions": [],
-   "wff": null,
-   "none": "Police credentialing, chokehold ban and data sharing; does not address body cameras, qualified immunity or funding shifts as the questions ask (Sec. 2, 3)",
-   "coded": "2026-12-18"
-  },
-  "eo-13925": {
-   "questions": [],
-   "wff": null,
-   "none": "Asks agencies to petition and study platform liability; does not regulate misinformation (Sec. 2 to 6)",
-   "coded": "2026-12-18"
   }
- }
 }
