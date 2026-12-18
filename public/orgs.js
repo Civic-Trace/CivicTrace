@@ -174,12 +174,19 @@ export const RATING_CARD={
   heritage:{who:'Conservative advocacy group, the lobbying arm of the Heritage Foundation',rates:'Rates votes on spending, taxes, regulation, immigration and judges',also:'Spends in elections through the Sentinel Action Fund, a super PAC'},
 };
 // A union PAC's trade, only when the PAC's own name states it (never guessed).
-const TRADES=[[/firefighters?/i,'firefighters'],[/letter carriers/i,'rural letter carriers'],[/\bpilots?\b/i,'airline pilots'],[/teachers|\bAFT\b|education assoc/i,'teachers and school staff'],
-  [/electrical workers|\bIBEW\b/i,'electrical workers'],[/machinists/i,'machinists and aerospace workers'],[/steelworkers/i,'steelworkers'],[/teamsters/i,'truck drivers and warehouse workers'],
-  [/nurses/i,'nurses'],[/police|fraternal order/i,'police officers'],[/plumbers|pipefitters/i,'plumbers and pipefitters'],[/laborers/i,'construction laborers'],
-  [/postal|mail handlers/i,'postal workers'],[/operating engineers/i,'operating engineers'],[/boilermakers/i,'boilermakers'],[/iron ?workers/i,'ironworkers'],
-  [/carpenters/i,'carpenters'],[/communications workers/i,'communications workers'],[/service employees|seiu/i,'service workers'],[/\bafscme\b|state, county/i,'state, county and city government workers'],
-  [/flight attendants/i,'flight attendants'],[/air traffic/i,'air traffic controllers'],[/utility workers/i,'utility workers'],[/sheet metal/i,'sheet metal workers']];
+const TRADES=[[/rail labor attorneys/i,'attorneys who represent railroad workers'],[/afl-cio cope/i,'many unions (the AFL-CIO is their federation)'],[/fire ?fight/i,'firefighters'],[/letter carriers/i,'rural letter carriers'],[/\bpilots?\b|shared aircraft/i,'airline pilots'],
+  [/aviation safety|\bFAA\b/i,'FAA employees'],[/teachers|\bAFT\b|\bNEA\b|education assoc|school employees/i,'teachers and school staff'],
+  [/electrical workers|\bIBEW\b/i,'electrical workers'],[/machinists/i,'machinists and aerospace workers'],[/steelworkers/i,'steelworkers'],[/teamsters|d\.r\.i\.v\.e/i,'truck drivers and warehouse workers'],
+  [/nurses/i,'nurses'],[/healthcare workers/i,'healthcare workers'],[/police|fraternal order/i,'police officers'],[/plumbers|pipefitters|journeymen & apprentices/i,'plumbers and pipefitters'],[/laborers/i,'construction laborers'],
+  [/postal|mail handlers|amer post work/i,'postal workers'],[/operating engineers|^engineers political education/i,'operating engineers'],[/boilermakers/i,'boilermakers'],[/iron ?workers|bridge, structur/i,'ironworkers'],
+  [/carpenters/i,'carpenters'],[/communications workers/i,'communications workers'],[/service employees|seiu/i,'service workers'],[/\bafscme\b|state,? county/i,'state, county and city government workers'],
+  [/flight attendants/i,'flight attendants'],[/air traffic/i,'air traffic controllers'],[/utility workers/i,'utility workers'],[/sheet metal/i,'sheet metal workers'],
+  [/transportation trades/i,'transportation workers\' unions'],[/transit|transport workers/i,'transit and transport workers'],[/smart td|\bsmart\b/i,'rail and transportation workers'],
+  [/government employees|govt empl|treasury employees|federal emp/i,'federal government employees'],[/professional engineers in california government/i,'California state engineers'],
+  [/food and commercial|\bUFCW\b/i,'food and commercial workers'],[/bctgm/i,'bakery, confectionery, tobacco and grain mill workers'],[/elevator constructors/i,'elevator constructors'],
+  [/building trades/i,'building trades workers'],[/plasterers|cement masons/i,'plasterers and cement masons'],[/bricklayers/i,'bricklayers and allied craftworkers'],[/painters and all/i,'painters and allied trades workers'],
+  [/longshore/i,'longshore and dock workers'],[/mine workers/i,'coal miners'],[/railroad|rail labor|locomotive|train dispatchers/i,'railroad workers'],[/maritime|marine engineers|seafarers/i,'merchant mariners'],
+  [/\bUAW\b/i,'autoworkers'],[/international alliance of th/i,'stage and film workers'],[/actors' equity/i,'stage actors and stage managers']];
 const tradeOf=name=>(TRADES.find(([re])=>re.test(name))||[])[1]||null;
 const money$=n=>n>=1e6?`$${(n/1e6).toFixed(1)}M`:n>=1e3?`$${Math.round(n/1e3)}K`:`$${Math.round(n)}`;
 // The header line from a lean entry (group-lean.json or pac-lean.json); x undefined means not read.
@@ -241,7 +248,8 @@ export function makeOrgs(data,extra=null){
     const t=pacTypeOf(data,i),type=t?`${t.label}${t.lobbyist?' · registered lobbyist PAC':''}`:null;
     let who;
     if(named)who=whoLine(named);
-    else if(cat==='labor'){const trade=tradeOf(name);who=`PAC of a labor union or employee association${trade?` for ${trade}`:''}`;}
+    else if(cat==='labor'&&!(t&&(t.kind==='trade'||t.kind==='corporate'))){const trade=tradeOf(name);who=`PAC of a labor union or employee association${trade?` for ${trade}`:''}`;}
+    else if(cat==='labor')who='Political action committee; sponsor and sector not identified';
     else if(PAC_KIND[cat])who=PAC_KIND[cat].replace(/: /,', ');
     else if(cat)who=`${t?.kind==='corporate'?'Company PAC':t?.kind==='trade'?'Trade association PAC':'PAC of a company or a trade or professional group'} in ${label(cat).toLowerCase()} (sector assigned by this app from its name)`;
     else who='Political action committee; sponsor and sector not identified';
