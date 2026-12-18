@@ -92,6 +92,9 @@ export const JOBS=[
   {key:'race-2028-scan',when:'day',what:'2028 race: new launches, exploratory committees, retirements and challengers, queued for review',steps:[['scripts/scan-2028.mjs']]},
   // The Senate's disclosure site can't be read by the refresh: a batch of 30 pages a day, imported after.
   {key:'senate-reports',when:'day',what:'Senate annual and trade reports',hours:3,steps:[['scripts/efd-browser.mjs','--batch','30','--import']]},
+  // Who has no financial disclosure read, and why (scanned image, text the refresh hasn't read, backlog, not filed). The scanned
+  // ones are read by the disclosure-reader plugin; this only keeps the list and the reasons current.
+  {key:'disclosure-gaps',when:'days:7',what:'Ethics: which disclosures are unread and why',hours:1,steps:[['scripts/disclosure-gaps.mjs']]},
   {key:'corporate-pacs',when:'days:7',what:'PAC checks, trackers and seating charts (FEC bulk files)',hours:10,steps:[['scripts/build-corporate-pacs.mjs'],['scripts/build-business-donors.mjs'],['scripts/build-lobbied-bills.mjs','--offline']]},
   // Since Dec. 16, 2026: where each member's individual donors work, from the FEC's itemized gifts file (no key; streamed).
   {key:'employers',when:'days:7',what:'Top 3 donors: where each campaign\'s individual donors work (FEC bulk file)',hours:4,steps:[['scripts/build-employers.mjs']]},
