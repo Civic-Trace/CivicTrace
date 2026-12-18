@@ -2,12 +2,32 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "schmidt",
  "name": "Derek Schmidt",
- "built": "2026-11-25",
+ "built": "2026-12-12",
  "counts": {
-  "speeches": 19,
-  "sentences": 102
+  "speeches": 21,
+  "sentences": 104
  },
  "statements": [
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR CONSIDERATION OF H.R. 11244, MICHAEL D. ROGERS NATIONAL DEFENSE AUTHORIZATION ACT FOR FISCAL YEAR 2027; PROVIDING FOR CONSIDERATION OF H.R. 11245, FOR",
+   "title": "PROVIDING FOR CONSIDERATION OF H.R. 11244, MICHAEL D. ROGERS NATIONAL DEFENSE AUTHORIZATION ACT FOR FISCAL YEAR 2027; PROVIDING FOR CONSIDERATION OF H.R. 11245, FOREIGN INTELLIGENCE ACCOUNTABILITY...",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgH6826.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today in strong support of the rule on the underlying bill, the National Defense Authorization Act."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: QUINDARO TOWNSITE NATIONAL HISTORIC LANDMARK ACT",
+   "title": "QUINDARO TOWNSITE NATIONAL HISTORIC LANDMARK ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6719.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today in support of the bill, H.R. 8276, the Quindaro Townsite National Historic Landmark Act."
+   ]
+  },
   {
    "date": "2026-11-10",
    "source": "floor",

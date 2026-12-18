@@ -2,12 +2,26 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "larson",
  "name": "John B. Larson",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 28,
-  "sentences": 279
+  "speeches": 29,
+  "sentences": 284
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: THANK YOU SPEECH",
+   "title": "THANK YOU SPEECH",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6614.htm",
+   "sentences": [
+    "I also thank the people outside of the doors: The Capitol Police who are just remarkable.",
+    "They protect us--the Speaker mentioned the other day--especially after January 6, but I recall September 11 and when we were under threat as well and the people who remained in this building to make sure that all of us were safe, but the Capitol Police are exceptional.",
+    "For that, she invited him to sit at the State of the Union Address where she spoke, and he will never forget that.",
+    "The last sit-in that he ever participated in was here in this Chamber on this floor right here because he wanted to make sure that there was a vote taken on gun violence.",
+    "To serve with John Lewis and to know the courage of this man and what he sacrificed for the Nation is a memory that I will cherish all of my life. ____________________"
+   ]
+  },
   {
    "date": "2026-12-02",
    "source": "floor",

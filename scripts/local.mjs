@@ -30,7 +30,11 @@ const env={DB:db,LOCAL_MODE:true,SCRIPT_KEYS_SET,...keys,ASSETS:{async fetch(req
     // Dead citation links swapped for their archived copies (npm run links:check, monthly), without touching the files.
     if(path.extname(file)==='.json'){const fixes=await linkFixes();if(fixes)body=applyFixes(body.toString('utf8'),fixes);}
     return new Response(body,{headers:{'Content-Type':mime[path.extname(file)]||'application/octet-stream','Cache-Control':'no-cache','X-Content-Type-Options':'nosniff'}});
-  }catch{return new Response('Not found',{status:404});}
+  }catch{
+    // The same branded page the hosted site shows for an address that isn't there.
+    const page=await fs.readFile(path.join(root,'public','404.html')).catch(()=>null);
+    return page?new Response(page,{status:404,headers:{'Content-Type':mime['.html'],'Cache-Control':'no-cache','X-Content-Type-Options':'nosniff'}}):new Response('Not found',{status:404});
+  }
 }}};
 // The bundled seed is only read when this computer's database is new.
 const seed=await fs.readFile(path.join(root,'data','seed.json'),'utf8').then(JSON.parse,()=>null);

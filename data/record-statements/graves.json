@@ -2,12 +2,40 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "graves",
  "name": "Sam Graves",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 16,
-  "sentences": 48
+  "speeches": 18,
+  "sentences": 58
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: AIR TRAFFIC SITUATIONAL AWARENESS ENHANCEMENT ACT",
+   "title": "AIR TRAFFIC SITUATIONAL AWARENESS ENHANCEMENT ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6691.htm",
+   "sentences": [
+    "Air traffic control modernization and thoughtful adoption of these new technologies are critical components of constantly improving safety.",
+    "This is one more building block on top of the $12.5 billion downpayment that we made to modernize our Nation's air traffic control system.",
+    "Mr. Speaker, I rise in support of H.R. 8597, the Air Traffic Situational Awareness Enhancement Act."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: JOHN A. HAUSER MENTAL HEALTH IN AVIATION ACT",
+   "title": "JOHN A. HAUSER MENTAL HEALTH IN AVIATION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6693.htm",
+   "sentences": [
+    "Mr. Speaker, I move to suspend the rules and pass the bill (S. 3257) to require the Administrator of the Federal Aviation Administration to revise regulations for certain individuals carrying out aviation activities who disclose a mental health diagnosis or condition, and for other purposes.",
+    "Mr. Speaker, I rise in support of S. 3257, the John A. Hauser Mental Health in Aviation Act.",
+    "Mr. Speaker, one in four Americans will face a mental health challenge over the course of their lifetime, and pilots are not exempt from that statistic.",
+    "This legislation will reduce barriers that prevent pilots, air traffic controllers, and other aviation professionals from disclosing and seeking mental health treatment.",
+    "Mr. Speaker, there are longstanding reservations about reporting mental health issues.",
+    "S. 3257 encourages and enables those serving in aviation professions to report and access critical mental health care.",
+    "Mr. Speaker, I urge support of the bill so we can send it to the President's desk."
+   ]
+  },
   {
    "date": "2026-12-01",
    "source": "floor",

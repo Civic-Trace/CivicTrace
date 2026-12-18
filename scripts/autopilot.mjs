@@ -77,12 +77,14 @@ export const JOBS=[
   // source allows). Laws, vetoes and orders: GovInfo's bill files and the Federal Register both update every weekday;
   // signed or vetoed scored bills count for Working Families First, the rest is saved for review (scripts/exec-actions.mjs).
   {key:'exec-actions',when:'days:1',what:'President: laws signed, vetoes and executive orders',hours:2,
-    steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/exec-actions.mjs']];}},
+    // From the 113th (the comparison terms for Effectiveness, from Jan. 2013) on: older Congresses are read once and kept, only the current one again.
+    steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from','113','--to',c],['scripts/exec-actions.mjs']];}},
   // The White House's formal positions on bills (Statements of Administration Policy), saved only until their weight is approved.
-  {key:'exec-statements',when:'days:1',what:'President: the White House\'s formal positions on bills (saved, not scored yet)',steps:[['scripts/exec-statements.mjs']]},
+  {key:'exec-statements',when:'days:1',what:'President: the White House\'s formal positions on bills',hours:4,steps:[['scripts/exec-statements.mjs'],['scripts/exec-actions.mjs','--rebuild-public']]},
   // The president's trades: Disclosed Capitol's dataset of OGE reports is rebuilt nightly.
   {key:'exec-trades',when:'days:1',what:'President: stock trades from OGE reports',steps:[['scripts/build-exec-trades.mjs']]},
   // PolitiFact's promise trackers change whenever a promise is re-rated; two pages a day.
+  {key:'president-money',when:'days:7',what:'President: campaign money by cycle, for Big Money Independence',steps:[['scripts/president-money.mjs']]},
   {key:'trackers',when:'days:1',what:'Trustworthy: the president\'s PolitiFact promise-tracker counts',steps:[['scripts/refresh-trackers.mjs']]},
   // Court dockets naming the president (CourtListener, daily; needs COURTLISTENER_API_TOKEN) and the yearly OGE 278e
   // (looked for daily in May and June, monthly otherwise). Saved as leads for review.
@@ -91,12 +93,17 @@ export const JOBS=[
   // The Senate's disclosure site can't be read by the refresh: a batch of 30 pages a day, imported after.
   {key:'senate-reports',when:'day',what:'Senate annual and trade reports',hours:3,steps:[['scripts/efd-browser.mjs','--batch','30','--import']]},
   {key:'corporate-pacs',when:'days:7',what:'PAC checks, trackers and seating charts (FEC bulk files)',hours:10,steps:[['scripts/build-corporate-pacs.mjs'],['scripts/build-business-donors.mjs'],['scripts/build-lobbied-bills.mjs','--offline']]},
+  // Since Dec. 16, 2026: where each member's individual donors work, from the FEC's itemized gifts file (no key; streamed).
+  {key:'employers',when:'days:7',what:'Top 3 donors: where each campaign\'s individual donors work (FEC bulk file)',hours:4,steps:[['scripts/build-employers.mjs']]},
   {key:'groups-lean',when:'days:7',what:'which way each group leans',steps:[['scripts/build-group-lean.mjs']]},
   {key:'superpac-races',when:'day',what:'super PAC spending for and against each candidate',hours:4,steps:[['scripts/build-super-pac-races.mjs']]},
   {key:'outside',when:'day',what:'outside spending on the profiles',hours:4,steps:[['scripts/build-outside-spending.mjs']]},
-  {key:'state-export',when:'week',day:1,hour:7,what:'who served in a state legislature, and their records, for tagging and the profiles',steps:[['scripts/state-service.mjs','--wikidata'],['scripts/export-state-records.mjs','--legiscan'],['scripts/auto-bill-coding.mjs'],['scripts/state-acts.mjs'],
+  {key:'state-export',when:'week',day:1,hour:7,what:'who served in a state legislature, and their records, for tagging and the profiles',hours:8,steps:[['scripts/state-service.mjs','--wikidata'],['scripts/export-state-records.mjs','--legiscan'],['scripts/auto-bill-coding.mjs'],['scripts/state-acts.mjs'],
     // Since Dec. 10, 2026: which groups were for and against each state bill (Iowa, Maryland), then those bills scored.
     ['scripts/collect-state-positions.mjs','--state','IA'],['scripts/collect-state-positions.mjs','--state','MD'],['scripts/build-state-pvp.mjs']]},
+  // Since Dec. 16, 2026: state legislature records read straight from Open States (needs its free key), for the people the weekly
+  // export doesn't cover: up to 40 a day, 450 requests at most, each person's record at most every 30 days.
+  {key:'state-openstates',when:'day',needs:'OPENSTATES_API_KEY',what:'Before Congress: state legislature bills read from Open States',hours:3,steps:[['scripts/openstates-records.mjs']]},
   {key:'money',when:'day',what:'campaign totals and money routed through groups (FEC)',wait:60,hours:12,steps:[['scripts/update-campaign-money.mjs'],['scripts/build-bundled.mjs']]},
   // The legal record checked automatically (since Dec. 3, 2026), an hour after the FEC money job: no case in the ethics committees' or the FEC's records.
   {key:'legal',when:'day',what:'Ethics: legal records checked automatically (ethics committees, FEC enforcement)',hours:2,wait:60,steps:[['scripts/legal-check.mjs']]},
@@ -104,10 +111,15 @@ export const JOBS=[
   // The 2028 presidential race page's Filed column, from the FEC's candidate totals (since Dec. 9, 2026; needs FEC_API_KEY).
   {key:'race-2028',when:'day',what:'2028 race: who has filed to run for president (FEC)',steps:[['scripts/build-race-2028.mjs']]},
   {key:'holdings',when:'day',what:'Ethics: blind trusts and stock holdings set from the annual reports',steps:[['scripts/review-holdings.mjs','--auto']]},
+  // Since Dec. 16, 2026 (the owner's call): the hosted copy on Cloudflare is only as fresh as its last upload, so each day, after
+  // the daily jobs above, the tests run, every /api answer is saved again and the site is uploaded (npm run deploy:saved). Needs
+  // `npx wrangler login` done once on this computer. A failed test stops the upload, and the site keeps yesterday's copy.
+  {key:'deploy-saved',when:'day',what:'the hosted copy of the site on Cloudflare (tests, saved answers, upload)',hours:2,steps:[['scripts/deploy-saved.mjs']]},
   // Each PAC's FEC ID and type (shown only; since Dec. 10, 2026), an hour after another FEC job.
   {key:'pac-types',when:'month',what:'each PAC\'s FEC committee ID and type',wait:60,hours:2,steps:[['scripts/build-pac-types.mjs']]},
   // What each member's Big Money Independence grade waits on, from npm start's own records, saved to data/bmi-coverage.json
   // (since Dec. 10, 2026); before the monthly coverage count, which reads it.
+  {key:'trackaipac-check',when:'month',what:'cross-check of pro-Israel lobby career totals against TrackAIPAC',steps:[['scripts/check-trackaipac.mjs']]},
   {key:'bmi-why',when:'month',what:'Big Money Independence: what each member\'s grade waits on',steps:[['scripts/bmi-coverage.mjs','--save']]},
   {key:'scores-monthly',when:'month',what:'the monthly grade log, and who has each grade yet',steps:[['scripts/scores-monthly.mjs'],['scripts/integrity-preview-monthly.mjs'],['scripts/score-coverage.mjs']]},
   // Quarterly, after the lobbying deadlines; 990s monthly, as the IRS posts them.
@@ -258,7 +270,7 @@ export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(
     if(job.wait&&fecJustRan){log(`Autopilot: waiting ${job.wait} minutes for the FEC's hourly allowance before ${job.key}…`);await sleep(job.wait*60_000);}
     log(`Autopilot: ${job.key} (${job.what})…`);const t0=now();let failed=null;
     const stepMs=[];
-    for(const step of steps){const t1=now(),r=await run(step,job.hours||2);stepMs.push([step[0].replace(/^scripts\//,''),now()-t1,!r.error]);if(r.error){failed=errorLine(r.err)||lastLine(r.out)||String(r.error.message).split('\n')[0];logs[job.key]={step:step.join(' '),log:logTail(r)||String(r.error.message||'').slice(0,2000)};break;}}
+    for(const step of steps){const t1=now(),r=await run(step,job.hours||2);stepMs.push([step[0].replace(/^scripts\//,''),now()-t1,!r.error]);if(r.error){failed=r.error.killed?`stopped after ${job.hours||2} hours, its time limit (it was still working: ${lastLine(r.out)||'no output'})`:(errorLine(r.err)||lastLine(r.out)||String(r.error.message).split('\n')[0]);logs[job.key]={step:step.join(' '),log:logTail(r)||String(r.error.message||'').slice(0,2000)};break;}}
     const st=state[job.key]||{};
     // How long each step took, kept in .local/job-times.jsonl (npm run jobs:times prints them).
     try{fs.mkdirSync(path.join(root,'.local'),{recursive:true});fs.appendFileSync(path.join(root,TIMES),JSON.stringify({job:job.key,at:t0.toISOString(),ms:now()-t0,ok:!failed,steps:stepMs})+'\n');}catch{}
@@ -266,7 +278,7 @@ export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(
       state[job.key]={...st,since:st.since||(st.failures?st.failedAt:now().toISOString()),failedAt:now().toISOString(),failures:(st.failures||0)+1,error:failed.slice(0,300)};
       log(`Autopilot: ${job.key} failed (tried again in 6 hours): ${failed.slice(0,200)}`);
       if(state[job.key].failures>=2)remind(root,`job:${job.key}`,`${job.what} (${job.key}) failed ${state[job.key].failures} times in a row: ${failed.slice(0,160)}`,{notify});
-      if(job.key==='senate-reports'&&/Cannot find (package|module) 'playwright'|Executable doesn't exist|browserType\.launch/i.test(failed))
+      if(job.key==='senate-reports'&&/Playwright isn't installed|Cannot find (package|module) 'playwright'|Executable doesn't exist|browserType\.launch/i.test(`${failed}\n${logs[job.key]?.log||''}`))
         remind(root,'setup:playwright','The Senate reports need a browser once: in Terminal, npm install --no-save playwright && npx playwright install chromium',{notify});
     }else{
       state[job.key]={at:now().toISOString()};clearReminder(root,`job:${job.key}`);if(job.key==='senate-reports')clearReminder(root,'setup:playwright');

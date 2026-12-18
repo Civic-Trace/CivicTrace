@@ -2,12 +2,25 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "ddavis",
  "name": "Danny K. Davis",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 27,
-  "sentences": 155
+  "speeches": 28,
+  "sentences": 159
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SCIPIO JONES HOUSE ASSESSMENT ACT",
+   "title": "SCIPIO JONES HOUSE ASSESSMENT ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6716.htm",
+   "sentences": [
+    "Here is a man who was born at the end of slavery, taught public school, studied law, passed the bar in 1889, and was admitted to practice before the Supreme Court in 1905.",
+    "In Moore v. Dempsey, the Supreme Court ruled that a Federal court had to examine claims that mob intimidation had deprived them of their fair trial.",
+    "Mr. Speaker, I rise in strong support of the Scipio A. Jones House Assessment Act and commend Representative French Hill for its introduction.",
+    "Mr. Speaker, I strongly support this legislation, and I again commend Representative French Hill for introducing it."
+   ]
+  },
   {
    "date": "2026-12-02",
    "source": "floor",

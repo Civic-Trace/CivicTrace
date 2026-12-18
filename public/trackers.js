@@ -45,6 +45,13 @@ export const TRACKERS=[
     about:'AIPAC and the PACs that exist to back Israel (NORPAC, JACPAC, DMFI PAC, the RJC\'s and others), the gifts they bundle, checks from the Adelsons and AIPAC\'s 20 biggest super PAC donors, and five super PACs led by United Democracy Project. Not J Street.',
     // (by ID where the committee is on file; U.S. Israel PAC, CityPAC and the PACs named for Israel by their FEC names)
     pacIds:['C00797670','C00247403','C00139659','C00135541','C00710848','C00345132'],
+      // listedIds (Dec. 15, 2026, approved): the rest of TrackAIPAC's public list of 66 committees (docs.google.com/spreadsheets/d/1h3JASnY_LJ3sOOvBeXkDExfiL5a8Mx_5Oy2hZrCn6TU),
+      // so a member's total can be set beside theirs: regional pro-Israel PACs (many ended), RJC Victory Fund, the Adelsons'
+      // Preserve America PACs, Pro-Israel America, American Principles, JDCA and Zioness. Left out on purpose, as before:
+      // J Street's three committees, Chicago Progressive Partnership, the Maryland Association for Concerned Citizens PAC, Mid Manhattan PAC.
+      
+    listedIds:['C00687657','C00138701','C00113019','C00931774','C00155713','C00381624','C00204388','C00429571','C00110585','C00187526','C00152579','C00563254','C00863472','C00265470','C00141747','C00169136','C00473249','C00131557','C00158865','C00557926','C00684969','C00144170','C00804823','C00199950','C00189696','C00147983','C00150995','C00302414','C00232611','C00740936','C00699470','C00878801','C00756882','C00528554','C00889279','C00148155','C00378216','C00102368','C00152280','C00799031','C00935049','C00936724','C00127811','C00138560','C00203182','C00236596','C00305607','C00891259','C00548628','C00492579'],
+    notIds:['C90014028','C00815753','C00441949','C00935809','C00195024','C00165944'],
     patterns:['^AMERICAN ISRAEL PUBLIC AFFAIRS','^AIPAC\\b','^NORPAC\\b','^JOINT ACTION COMMITTEE FOR POLITICAL AFFAIRS','\\bJACPAC\\b','^TO PROTECT OUR HERITAGE','^U\\.? ?S\\.? ISRAEL PAC|\\bUSI PAC\\b','^CITYPAC\\b','^DMFI PAC|DEMOCRATIC MAJORITY FOR ISRAEL','REPUBLICAN JEWISH COALITION','FRIENDS OF ISRAEL','^AMERICAN PRO-ISRAEL PAC','^PRO-ISRAEL AMERICA','DEFENDERS OF ISRAEL','U\\.?S\\.? ISRAEL FRIENDSHIP','CHRISTIANS FOR ISRAEL','DEMOCRATS FOR ISRAEL'].map(P),
     routed:['aipac','fec:C00247403','fec:C00139659','fec:C00345132'],
     groupPacs:{aipac:{cid:'C00797670',name:'AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE'}},
@@ -192,7 +199,7 @@ export const CAUSE_COUNT=['no','one','two','three','four','five','six','seven','
 const cents=n=>Math.round(n*100)/100;
 const upper=s=>String(s||'').toUpperCase();
 // Is this PAC line (a committee ID and name, and its kind where known: pac-types.js) one of the tracker's PACs?
-export const isTrackerPac=(t,l)=>!(l?.cid&&(t.notIds||[]).includes(l.cid))&&((l?.cid&&t.pacIds.includes(l.cid))||t.patterns.some(r=>r.test(upper(l?.name)))||!!(l?.kind&&(t.kinds||[]).includes(l.kind)));
+export const isTrackerPac=(t,l)=>!(l?.cid&&(t.notIds||[]).includes(l.cid))&&((l?.cid&&(t.pacIds.includes(l.cid)||(t.listedIds||[]).includes(l.cid)))||t.patterns.some(r=>r.test(upper(l?.name)))||!!(l?.kind&&(t.kinds||[]).includes(l.kind)));
 // The PAC lines on file in research.json for a reviewed profile ("pac.rows": [name index, amount, …]), with each
 // committee's ID and full name.
 export function researchPacLines(data,s){

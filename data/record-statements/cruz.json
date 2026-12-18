@@ -2,12 +2,23 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "cruz",
  "name": "Ted Cruz",
- "built": "2026-11-25",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 31,
-  "sentences": 174
+  "speeches": 32,
+  "sentences": 176
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: HAITI ECONOMIC LIFT PROGRAM EXTENSION ACT",
+   "title": "HAITI ECONOMIC LIFT PROGRAM EXTENSION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgS6400.htm",
+   "sentences": [
+    "As part of the Working Families Tax Cut, I was proud to author legislation to provide relief to cattlemen in the Texas Panhandle.",
+    "We will now send it over to the House of Representatives, and I hope that the House will take it up and pass this legislation and put it on the President's desk so we can treat the men and women of the panhandle fairly and rectify this inequity."
+   ]
+  },
   {
    "date": "2026-11-09",
    "source": "floor",

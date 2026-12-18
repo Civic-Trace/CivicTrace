@@ -1,6 +1,6 @@
 {
  "about": "Who won each House seat on Nov. 3, 2026, matched to the site's people (id; via: member, elect or profile), for the home page's count of the House from Jan. 3, 2027. unconfirmed: a member counted as returning because their state's page had no result yet and no new member is listed for the seat. pending: a seat without a winner yet, and why. From scripts/build-house-seats.mjs (npm run house:seats), reading Wikipedia's 2026 House election pages and its list of new members.",
- "built": "2026-12-10",
+ "built": "2026-12-17",
  "source": {
   "pages": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections",
   "list": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
@@ -679,7 +679,7 @@
    "via": "member"
   },
   "FL-27": {
-   "name": "Maria Elvira Salazar",
+   "name": "María Elvira Salazar",
    "party": "R",
    "id": "salazar",
    "via": "member"

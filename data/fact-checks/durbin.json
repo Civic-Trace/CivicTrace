@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "durbin",
  "name": "Richard J. Durbin",
- "built": "2026-12-10",
+ "built": "2026-12-17",
  "claims": [
   {
    "claim": "“More than 200,000 DACA recipients are essential infrastructure workers” including “41,700 DACA recipients in the healthcare industry”",
@@ -11,14 +11,6 @@
    "publisher": "PolitiFact",
    "rating": "Mostly True",
    "url": "https://politifact.com/factchecks/2021/feb/09/richard-durbin/how-many-daca-recipients-are-essential-workers-ami/"
-  },
-  {
-   "claim": "\"What he [Brett Kavanaugh] told us under oath is not accurate.\"",
-   "claimant": "Richard J. Durbin",
-   "date": "2018-08-15",
-   "publisher": "The Washington Post",
-   "rating": "Needs context",
-   "url": "https://www.washingtonpost.com/politics/2018/08/15/fact-checking-bipartisan-spinfest-brett-kavanaughs-time-white-house/"
   },
   {
    "claim": "\"You can almost pinpoint half of the gun violence deaths to two or three specific sections in the city. They are just areas of devastation, economically and otherwise.\"",

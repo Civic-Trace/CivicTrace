@@ -1,6 +1,6 @@
 {
- "about": "Every law signed, bill vetoed and order issued in each president's terms (scripts/exec-actions.mjs). \"coded\" lists the signed or vetoed bills already coded to an Ideology question: saved, not counted, until the owner approves how a president's signature counts for Ideology.",
- "built": "2026-12-10",
+ "about": "Every law signed, bill vetoed and order issued in each president's terms (scripts/exec-actions.mjs). \"coded\" lists the signed or vetoed bills coded to an Ideology question (they count, public/exec-actions.json \"ideology\").",
+ "built": "2026-12-18",
  "people": {
   "trump": {
    "name": "Donald J. Trump",
@@ -14,13 +14,77 @@
      "2029-01-20"
     ]
    ],
+   "unreadCongresses": [],
    "counts": {
-    "signed": 155,
-    "vetoed": 2,
+    "signed": 163,
+    "vetoed": 3,
     "unsigned": 0,
-    "orders": 1457
+    "orders": 1461
    },
    "laws": [
+    {
+     "bill": "119-hr-185",
+     "kind": "vetoed",
+     "date": "2026-12-16",
+     "law": null,
+     "title": "Epstein Files Transparency Act II"
+    },
+    {
+     "bill": "119-hr-1520",
+     "kind": "signed",
+     "date": "2026-12-12",
+     "law": "119-163",
+     "title": "Further Continuing Appropriations Act, 2027"
+    },
+    {
+     "bill": "119-hr-4624",
+     "kind": "signed",
+     "date": "2026-12-10",
+     "law": "119-162",
+     "title": "Muhammad Ali American Boxing Revival Act of 2026"
+    },
+    {
+     "bill": "119-hr-1155",
+     "kind": "signed",
+     "date": "2026-12-09",
+     "law": "119-157",
+     "title": "Recovery of Stolen Checks Act"
+    },
+    {
+     "bill": "119-hr-1190",
+     "kind": "signed",
+     "date": "2026-12-09",
+     "law": "119-158",
+     "title": "Expanding Access to Capital for Rural Job Creators Act"
+    },
+    {
+     "bill": "119-hr-2478",
+     "kind": "signed",
+     "date": "2026-12-09",
+     "law": "119-159",
+     "title": "Financial Exploitation Prevention Act of 2025"
+    },
+    {
+     "bill": "119-hr-5235",
+     "kind": "signed",
+     "date": "2026-12-09",
+     "law": "119-160",
+     "title": "Skills-Based Federal Contracting Act of 2025"
+    },
+    {
+     "bill": "119-hr-9496",
+     "kind": "signed",
+     "date": "2026-12-09",
+     "law": "119-161",
+     "title": "End Tax Penalties on American Hostages Act"
+    },
+    {
+     "bill": "119-hr-973",
+     "kind": "signed",
+     "date": "2026-12-09",
+     "law": "119-156",
+     "title": "Setting Consumer Standards for Lithium-Ion Batteries Act"
+    },
     {
      "bill": "119-hr-2347",
      "kind": "signed",
@@ -15853,6 +15917,46 @@
      "published": "2026-12-09",
      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john",
      "doc": "2026-25042"
+    },
+    {
+     "id": "eo-14441",
+     "type": "executive_order",
+     "number": "14441",
+     "title": "Providing an Order of Succession Within the Department of Justice",
+     "signed": "2026-12-09",
+     "published": "2026-12-14",
+     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice",
+     "doc": "2026-25444"
+    },
+    {
+     "id": "eo-14442",
+     "type": "executive_order",
+     "number": "14442",
+     "title": "Protecting Americans From Foreign Extremism",
+     "signed": "2026-12-09",
+     "published": "2026-12-15",
+     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism",
+     "doc": "2026-25588"
+    },
+    {
+     "id": "eo-14443",
+     "type": "executive_order",
+     "number": "14443",
+     "title": "Establishing the National Compact To Defeat Violent Crime",
+     "signed": "2026-12-10",
+     "published": "2026-12-16",
+     "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25680/establishing-the-national-compact-to-defeat-violent-crime",
+     "doc": "2026-25680"
+    },
+    {
+     "id": "eo-14444",
+     "type": "executive_order",
+     "number": "14444",
+     "title": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
+     "signed": "2026-12-11",
+     "published": "2026-12-17",
+     "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on",
+     "doc": "2026-25792"
     }
    ]
   }

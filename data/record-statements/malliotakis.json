@@ -2,12 +2,48 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "malliotakis",
  "name": "Nicole Malliotakis",
- "built": "2026-11-25",
+ "built": "2026-12-17",
  "counts": {
-  "speeches": 13,
-  "sentences": 53
+  "speeches": 16,
+  "sentences": 62
  },
  "statements": [
+  {
+   "date": "2026-12-14",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR THE CONCURRENCE BY THE HOUSE IN THE SENATE AMENDMENTS TO H.R. 2290, WITH AMENDMENTS",
+   "title": "PROVIDING FOR THE CONCURRENCE BY THE HOUSE IN THE SENATE AMENDMENTS TO H.R. 2290, WITH AMENDMENTS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7072.htm",
+   "sentences": [
+    "Too often, seniors seeking mental health services face provider shortages, lengthy wait times, and difficulty accessing specialized care.",
+    "This package also includes legislation I cosponsored to prohibit spread pricing in Medicaid, a practice in which PBMs pocket the difference between what they charge the government for prescription drugs and what they pay the pharmacists who dispense them.",
+    "Mr. Speaker, I rise today in support of the bipartisan Health Care Extenders and Improvement Act, which includes several bipartisan legislative priorities I have championed as a member of the House Ways and Means Committee to improve access to care while reducing costs.",
+    "Among them is legislation I introduced alongside Congressman Jim McGovern that establishes a Medicare pilot program to provide medically tailored meals to patients after they leave the hospital, reducing the chances that they need to return."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: MOMENT OF SILENCE FOR JIE CAI \"JACKY\" LIANG",
+   "title": "MOMENT OF SILENCE FOR JIE CAI \"JACKY\" LIANG",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6611.htm",
+   "sentences": [
+    "His fatal assault at the Fort Hamilton subway station in Brooklyn on Thanksgiving eve has sent shock waves throughout our city and Nation.",
+    "Since the passage of the State's Raise the Age law in 2017, gun offenses and other serious violent felonies have soared among our youth.",
+    "I am, once again, urging Albany to revisit Raise the Age, bail reform, and fix the State's laws that stand in the way of accountability.",
+    "When young people feel emboldened to beat a man to death on a subway platform, we are failing as a society."
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: IMPROVING SENIORS' TIMELY ACCESS TO CARE ACT OF 2026",
+   "title": "IMPROVING SENIORS' TIMELY ACCESS TO CARE ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/html/CREC-2026-12-02-pt1-PgH6489-2.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today in support of H.R. 3514, the Improving Seniors' Timely Access to Care Act, bipartisan legislation I am proud to have cosponsored both this Congress and last."
+   ]
+  },
   {
    "date": "2026-09-15",
    "source": "floor",

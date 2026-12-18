@@ -2,12 +2,24 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "legerfernandez",
  "name": "Teresa Leger Fernandez",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 35,
-  "sentences": 373
+  "speeches": 36,
+  "sentences": 376
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: NEW MEXICO LAND GRANT-MERCEDES HISTORICAL OR TRADITIONAL USE COOPERATION AND COORDINATION ACT",
+   "title": "NEW MEXICO LAND GRANT-MERCEDES HISTORICAL OR TRADITIONAL USE COOPERATION AND COORDINATION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6722.htm",
+   "sentences": [
+    "It would also describe the processes for obtaining permits and land use authorizations as well as the fee requirements.",
+    "The bill also requires DOI and the USDA to evaluate impacts or traditional uses in Federal land use planning.",
+    "Mr. Speaker, I rise today in support of H.R. 2785, the New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act."
+   ]
+  },
   {
    "date": "2026-12-08",
    "source": "floor",

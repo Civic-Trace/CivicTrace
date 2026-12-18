@@ -1,6 +1,6 @@
 {
  "about": "State or territorial legislature service of the members in office, from Wikidata's \"position held\" matched by Bioguide ID (scripts/state-service.mjs). A member not listed is not known to have served, not known not to have.",
- "read": "2026-12-10",
+ "read": "2026-12-17",
  "people": {
   "abiggs": {
    "bioguide": "B001302",
@@ -355,8 +355,8 @@
     "Tennessee House of Representatives",
     "Tennessee Senate"
    ],
-   "from": null,
-   "to": null,
+   "from": 1995,
+   "to": 2010,
    "src": {
     "t": "Wikidata (position held)",
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DB001309"
@@ -1935,8 +1935,8 @@
    "chambers": [
     "Florida House of Representatives"
    ],
-   "from": null,
-   "to": null,
+   "from": 2012,
+   "to": 2019,
    "src": {
     "t": "Wikidata (position held)",
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DM001217"
@@ -2659,8 +2659,8 @@
     "Florida House of Representatives",
     "Florida Senate"
    ],
-   "from": null,
-   "to": null,
+   "from": 2010,
+   "to": 2018,
    "src": {
     "t": "Wikidata (position held)",
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DS001214"

@@ -89,6 +89,12 @@ export function applyToConfig(config,service){
 // member's state bills in Ideology or Working Families First would change those scores' rules, which needs the owner's
 // approval first, so npm run state:acts and npm run state:pvp leave them out.
 export const profileOnly=config=>new Set((config?.people||[]).filter(p=>p.stateLegFrom==='state-service').map(p=>p.id));
+// Years Wikidata gives no dates for, from the member's own Wikipedia infobox or Bioguide entry, kept in
+// data/state-service-years.json: {about, years: {bioguide: {from, to, source}}}. They fill only a row with no years, so a
+// date Wikidata later gives wins, and a re-read of Wikidata never loses them (since Dec. 16, 2026).
+export function fillYears(rows,years){
+  return rows.map(r=>{const y=years?.[r.bioguide];return y&&!r.from&&!r.to?{...r,from:y.from,to:y.to}:r;});
+}
 const QUERY=bgs=>`SELECT ?bg ?posLabel ?start ?end WHERE { VALUES ?bg { ${bgs.map(b=>`"${b}"`).join(' ')} } ?p wdt:P1157 ?bg. ?p p:P39 ?st. ?st ps:P39 ?pos. OPTIONAL{?st pq:P580 ?start} OPTIONAL{?st pq:P582 ?end} SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }`;
 async function readWikidata(bioguides){
   const bindings=[];
@@ -111,7 +117,7 @@ async function main(){
       saved={...saved,read:new Date().toISOString().slice(0,10),rows};write('data/state-service.json',saved);
     }catch(e){console.warn(`Wikidata not read (${e.message}); the saved rows are used.`);}
   }
-  const service=buildService(saved.rows,config.people,saved.read);
+  const service=buildService(fillYears(saved.rows,(()=>{try{return read('data/state-service-years.json').years;}catch{return {};}})()),config.people,saved.read);
   write('public/state-service.json',service);
   const changed=applyToConfig(config,service);fs.writeFileSync(path.join(root,'data/config.json'),JSON.stringify(config,null,2));
   const P=Object.values(service.people);

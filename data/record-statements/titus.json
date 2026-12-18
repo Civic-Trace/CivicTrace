@@ -2,12 +2,33 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "titus",
  "name": "Dina Titus",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 22,
-  "sentences": 58
+  "speeches": 24,
+  "sentences": 61
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: DISASTER ASSISTANCE SIMPLIFICATION ACT",
+   "title": "DISASTER ASSISTANCE SIMPLIFICATION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6700.htm",
+   "sentences": [
+    "Mr. Speaker, I urge my colleagues to support this legislation."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROMOTING RESILIENT BUILDINGS ACT",
+   "title": "PROMOTING RESILIENT BUILDINGS ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6702.htm",
+   "sentences": [
+    "The science is clear that natural disasters are becoming more frequent, more expensive, and more severe as we feel the impacts of climate change, and who knows what will come with the El Nino this year.",
+    "Mr. Speaker, I urge my colleagues to support this bill."
+   ]
+  },
   {
    "date": "2026-12-01",
    "source": "floor",

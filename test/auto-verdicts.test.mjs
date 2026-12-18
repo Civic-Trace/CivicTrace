@@ -11,7 +11,11 @@ test('a sure item takes the draft verdict; anything less sure waits, not counted
   assert.equal(autoVerdict(item()),'consistent');
   assert.equal(autoVerdict(item({draft:{assessment:'contradiction'}})),'contradiction');
   assert.equal(autoVerdict(item({confidence:'medium'})),null);
-  assert.equal(autoVerdict(item({debate:true})),null,'said in debate: shown, not scored');
+  // Rule 1 (Dec. 16, 2026): said in debate, shown and not scored, takes the draft, except a "broken" or "changed" one
+  assert.equal(autoVerdict(item({debate:true})),'consistent','said in debate: shown, not scored');
+  assert.equal(autoVerdict(item({debate:true,confidence:'low',draft:{assessment:'unclear'}})),'unclear','any confidence');
+  assert.equal(autoVerdict(item({debate:true,draft:{assessment:'contradiction'}})),null,'a person sees a broken one first');
+  assert.equal(autoVerdict(item({debate:true,draft:{assessment:'changed'}})),null);
   assert.equal(autoVerdict(item({draft:{assessment:'pending'}})),null,'no vote on it yet');
   assert.equal(autoVerdict(item({draft:{assessment:'unclear'}})),null);
   assert.equal(autoVerdict(null),null);

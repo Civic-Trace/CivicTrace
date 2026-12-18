@@ -1,0 +1,77 @@
+// The president's campaign money for Big Money Independence (approved Dec. 15, 2026: his 2016, 2020 and 2024 campaigns),
+// read from the FEC (FEC_API_KEY in .dev.vars) and saved raw in data/president-money.json, one block per cycle:
+//   totals    the principal committee's totals for the cycle (receipts, individuals, PACs, itemized, unitemized)
+//   sizes     the FEC's gift-size groups for that committee (donorSizes, the members' own reader)
+//   pacLines  every processed contribution from a political committee (pacLine, with its type), memo lines left out
+//   transfers the lines that moved money in from other committees (joint fundraising and party committees), memo lines kept
+//             and marked, so a later step can credit the donors behind a joint fundraising committee
+// An ended cycle (2016, 2020) is read once and kept. Nothing here is scored: the scoring is built from the real output.
+//   npm run president:money                 all three campaigns (2024 re-read each run)
+//   npm run president:money -- --cycle 2020 just that one, even if it was read before
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+import {requestSource,fecNext,withRetry} from '../src/sources.mjs';
+import {donorSizes} from '../public/donor-sizes.js';
+import {pacLine} from '../public/fec-money.js';
+
+const ROOT=path.join(path.dirname(fileURLToPath(import.meta.url)),'..'),OUT='data/president-money.json';
+export const CANDIDATE='P80001571',CYCLES=[2016,2020,2024];
+// His principal campaign committees (FEC): the 2016 and 2020 campaigns ran through one committee, 2024 through a new one. The
+// FEC's own list for the candidate is tried first; these are used when it names none for the cycle.
+export const KNOWN={2016:'C00580100',2020:'C00580100',2024:'C00828541'};
+const FEC='https://api.open.fec.gov/v1/';
+const num=v=>v==null||v===''||!Number.isFinite(Number(v))?null:Number(v);
+const readIf=f=>{try{return JSON.parse(fs.readFileSync(path.join(ROOT,f),'utf8'));}catch{return null;}};
+const isMemo=r=>String(r?.memo_code||'').toUpperCase()==='X'||r?.memoed_subtotal===true||r?.memoed_subtotal==='true';
+
+// One cycle's saved block from the FEC's answers (pure, so it can be tested without the network).
+export function cycleBlock({cycle,committee,totals,bySize,pacRows,transferRows,today}){
+  const t=totals||{};
+  return {cycle,committee,read:today,
+    totals:{receipts:num(t.receipts),individuals:num(t.individual_contributions),itemized:num(t.individual_itemized_contributions),unitemized:num(t.individual_unitemized_contributions),
+      pacs:num(t.other_political_committee_contributions),
+      start:t.coverage_start_date?String(t.coverage_start_date).slice(0,10):null,end:t.coverage_end_date?String(t.coverage_end_date).slice(0,10):null},
+    sizes:donorSizes(bySize,t),
+    pacLines:(pacRows||[]).filter(r=>!isMemo(r)).map(pacLine).filter(r=>r.id&&r.amount!=null),
+    transfers:(transferRows||[]).map(r=>({id:String(r.sub_id??''),from:r.contributor_id||null,name:String(r.contributor_name||'').trim(),
+      amount:num(r.contribution_receipt_amount),date:r.contribution_receipt_date?String(r.contribution_receipt_date).slice(0,10):null,memo:isMemo(r),line:r.line_number||null}))
+      .filter(r=>r.id&&r.amount!=null)};
+}
+
+async function get(url){return withRetry(()=>requestSource(url,process.env,{timeout:60000}));}
+async function all(url,keep=()=>true,cap=400){
+  const rows=[];
+  for(let u=url,n=0;u&&n<cap;n++){const d=await get(u);rows.push(...d.results.filter(keep));u=fecNext(u,d);}
+  return rows;
+}
+
+export async function readCycle(cycle,{log=console.log,today=new Date().toISOString().slice(0,10)}={}){
+  const cm=await get(`${FEC}candidate/${CANDIDATE}/committees/?cycle=${cycle}&designation=P&per_page=20`).catch(()=>({results:[]}));
+  const committee=cm.results?.[0]?.committee_id||KNOWN[cycle];if(!committee)throw new Error(`No principal committee for ${CANDIDATE} in ${cycle}`);
+  if(!cm.results?.length)log(`${cycle}: the FEC lists no principal committee for the cycle; using ${committee}`);
+  const tot=await get(`${FEC}committee/${committee}/totals/?cycle=${cycle}&per_page=20`);
+  const totals=(tot.results||[]).find(r=>Number(r.cycle)===cycle)||null;
+  if(!totals)throw new Error(`No FEC totals for ${committee} in ${cycle}`);
+  const bySize=(await get(`${FEC}schedules/schedule_a/by_size/?committee_id=${committee}&cycle=${cycle}&per_page=100`)).results||[];
+  const base=`${FEC}schedules/schedule_a/?committee_id=${committee}&two_year_transaction_period=${cycle}&per_page=100&sort=-contribution_receipt_date`;
+  log(`${cycle}: reading PAC lines…`);
+  const pacRows=await all(`${base}&contributor_type=committee`,r=>r.committee_id===committee);
+  log(`${cycle}: reading transfers…`);
+  const transferRows=await all(`${base}&line_number=F3P-18`,r=>r.committee_id===committee).catch(()=>[]);
+  return cycleBlock({cycle,committee,totals,bySize,pacRows,transferRows,today});
+}
+
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
+  if(!process.env.FEC_API_KEY){console.log('Set FEC_API_KEY in .dev.vars first.');process.exit(1);}
+  const at=process.argv.indexOf('--cycle'),only=at>0?Number(process.argv[at+1]):null;
+  const file=readIf(OUT)||{about:'The president\'s campaign money by cycle, read raw from the FEC for Big Money Independence (scripts/president-money.mjs). Not scored yet.',cycles:{}};
+  for(const cy of CYCLES){
+    if(only&&cy!==only)continue;
+    // 2016 and 2020 are over: read once and kept (the FEC's report for them is final).
+    if(!only&&cy<2024&&file.cycles[cy]){console.log(`${cy}: already read (${file.cycles[cy].read}); kept.`);continue;}
+    const b=await readCycle(cy);file.cycles[cy]=b;
+    console.log(`${cy}: ${b.committee}, raised $${Math.round(b.totals.receipts).toLocaleString('en-US')}, ${b.pacLines.length} PAC lines, ${b.transfers.length} transfer lines`);
+    fs.mkdirSync(path.join(ROOT,'data'),{recursive:true});fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify(file,null,1)+'\n');
+  }
+}

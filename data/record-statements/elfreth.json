@@ -2,12 +2,39 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "elfreth",
  "name": "Sarah Elfreth",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 48,
-  "sentences": 114
+  "speeches": 50,
+  "sentences": 123
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: BANNING CONGRESSIONAL, PRESIDENTIAL AND JUDICIAL STOCK TRADING ACT",
+   "title": "BANNING CONGRESSIONAL, PRESIDENTIAL AND JUDICIAL STOCK TRADING ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6650.htm",
+   "sentences": [
+    "The President himself has made $3.2 billion off stock trading, nearly three times more than all Members of Congress combined.",
+    "While it does ban the selling of stocks--I want to commend my colleagues across the aisle for getting this far--it does not actually ban elected officials from owning individual stocks.",
+    "That means that elected officials can continue to profit off the stocks they currently own.",
+    "He reportedly made up to $15 million.",
+    "We have to disentangle policy decisions from the health and risk of individual people's stocks that they own.",
+    "Unlike today's bill, that bill fully bans buying, owning, and selling individual stocks.",
+    "Mr. Speaker, we can and we will pass this full ban in January.",
+    "I urge my colleagues to support a full ban, not this bill."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: REPRESENTATIVE HOYER'S FAREWELL TO CONGRESS",
+   "title": "REPRESENTATIVE HOYER'S FAREWELL TO CONGRESS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6725.htm",
+   "sentences": [
+    "I have a whole speech that I will submit later for the record, Mr. Speaker."
+   ]
+  },
   {
    "date": "2026-12-08",
    "source": "floor",

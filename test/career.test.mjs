@@ -17,10 +17,10 @@ test('the five clubs and their lines',()=>{
 test('a member\'s career amount: PAC checks, plus for the Pro-Israel Lobby the gifts passed on in each cycle read and the named donors\' checks; first and last cycles',()=>{
   const h={people:{a:1,b:1,c:1},trackers:{aipac:{a:[10000,1,2024,2026]},oil:{b:[250000,12,1990,2024]}},routed:{aipac:{2022:{a:50000,c:7},2026:{a:3e6}}},
     donors:{aipac:{a:{2012:{sadelson:5000},2024:{madelson:3300,sadelson:0}},b:{2020:{sadelson:2800}}}}};
-  assert.deepEqual(careerAmount(h,'aipac','a'),{pac:10000,pacs:1,routed:3050000,donors:8300,total:3068300,first:2012,last:2026},'a donor\'s check from 2012 starts the career');
-  assert.deepEqual(careerAmount(h,'oil','b'),{pac:250000,pacs:12,routed:0,donors:0,total:250000,first:1990,last:2024});
-  assert.deepEqual(careerAmount(h,'aipac','b'),{pac:0,pacs:0,routed:0,donors:2800,total:2800,first:2020,last:2020},'the named donors\' checks alone count');
-  assert.deepEqual(careerAmount(h,'aipac','c'),{pac:0,pacs:0,routed:7,donors:0,total:7,first:2022,last:2022},'gifts passed on, no PAC check');
+  assert.deepEqual(careerAmount(h,'aipac','a'),{pac:10000,pacs:1,routed:3050000,donors:8300,ie:0,against:0,total:3068300,first:2012,last:2026},'a donor\'s check from 2012 starts the career');
+  assert.deepEqual(careerAmount(h,'oil','b'),{pac:250000,pacs:12,routed:0,donors:0,ie:0,against:0,total:250000,first:1990,last:2024});
+  assert.deepEqual(careerAmount(h,'aipac','b'),{pac:0,pacs:0,routed:0,donors:2800,ie:0,against:0,total:2800,first:2020,last:2020},'the named donors\' checks alone count');
+  assert.deepEqual(careerAmount(h,'aipac','c'),{pac:0,pacs:0,routed:7,donors:0,ie:0,against:0,total:7,first:2022,last:2022},'gifts passed on, no PAC check');
   assert.equal(careerAmount(h,'oil','a').total,0);assert.equal(careerAmount(h,'oil','zz'),null);
   assert.equal(careerAmount(h,'oil','c').routed,0,'passed-on gifts count for AIPAC only');
 });
@@ -63,7 +63,7 @@ test('the real file: every cycle since 1980, every sitting member ranked once in
   const h=read('../public/tracker-history.json'),cp=read('../public/corporate-pacs.json');
   const S=read('../public/senate.json').senators,H=read('../public/house.json').members.filter(x=>!x.delegate);
   assert.deepEqual(h.cycles,careerCycles(cp.cycle));assert.equal(h.from,'1979-01-01');
-  assert.deepEqual(Object.keys(h.trackers).sort(),Object.keys(cp.trackers).sort());
+  assert.deepEqual(Object.keys(h.trackers).sort(),[...Object.keys(cp.trackers),'corporate'].sort());
   for(const list of Object.values(h.trackers))for(const v of Object.values(list)){assert.equal(v.length,4);assert.ok(v[0]>0&&v[2]>=CAREER_FROM&&v[3]>=v[2]&&v[3]<=cp.cycle);}
   for(const key of Object.keys(h.trackers))for(const list of [S,H]){
     const T=chamberCareer(h,key,list),placed=CLUB_KEYS.flatMap(k=>T.clubs[k]);

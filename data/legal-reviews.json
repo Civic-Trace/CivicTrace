@@ -1,6 +1,6 @@
 {
  "about": "Ethics and enforcement records a person read and decided for someone whose legal record is checked automatically (scripts/legal-check.mjs): their cases, scored as a full profile's are, and the records reviewed (each a case here, or not about them). A reviewed record doesn't wait again; a new one does.",
- "reviewed": "2026-12-04",
+ "reviewed": "2026-12-17",
  "people": {
   "lujan": {
    "name": "Ben Ray Luján",
@@ -369,17 +369,17 @@
   },
   "bishop": {
    "name": "Sanford D. Bishop, Jr.",
-   "reviewed": "2026-12-04",
+   "reviewed": "2026-12-16",
    "cases": [
     {
      "title": "Office and campaign spending",
      "type": "House Ethics Committee",
-     "date": "2020-07-31",
+     "date": "2024-12-30",
      "status": "investigation",
-     "stage": "open",
+     "stage": "closed",
      "kind": "ethics",
      "summary": "The Office of Congressional Ethics referred allegations that he improperly spent office funds (his Members' Representational Allowance) on annual holiday gatherings in his district, among other spending. The committee extended its review and took it up under Committee Rule 18(a).",
-     "outcome": "Open: no public resolution as of the committee's last statement (2020-07-31).",
+     "outcome": "Closed without a finding: on Dec. 30, 2024 the committee closed the matter with no further action. It said that in several matters a campaign had not fully met the personal-use and recordkeeping standards, but there was no evidence any Member intentionally misused campaign funds.",
      "sources": [
       {
        "t": "House Ethics Committee statement (2020-07-31)",
@@ -388,14 +388,20 @@
       {
        "t": "Office of Congressional Ethics referral",
        "u": "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-sanford-bishop"
+      },
+      {
+       "t": "House Ethics Committee statement closing the personal-use matters (Dec. 30, 2024)",
+       "u": "https://ethics.house.gov/wp-content/uploads/2024/12/FINAL-Personal-Use-Public-Statement.pdf"
       }
-     ]
+     ],
+     "decided": 2024
     }
    ],
    "records": [
     "https://ethics.house.gov/press-releases/statement-chairman-and-ranking-member-committee-ethics-regarding-representative-11-2/",
     "https://ethics.house.gov/press-releases/statement-chairman-and-ranking-member-committee-ethics-regarding-representative-14-2/",
-    "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-sanford-bishop"
+    "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-sanford-bishop",
+    "https://ethics.house.gov/wp-content/uploads/2024/12/FINAL-Personal-Use-Public-Statement.pdf"
    ]
   },
   "hjohnson": {
@@ -912,7 +918,7 @@
   },
   "meeks": {
    "name": "Gregory W. Meeks",
-   "reviewed": "2026-12-04",
+   "reviewed": "2026-12-16",
    "cases": [
     {
      "title": "Undisclosed loan and an alleged improper loan",
@@ -930,13 +936,36 @@
        "u": "https://ethics.house.gov/committee-reports/matter-representative-gregory-w-meeks/"
       }
      ]
+    },
+    {
+     "title": "2013 trip to Azerbaijan paid for by prohibited sources",
+     "type": "House Ethics Committee",
+     "date": "2015-07-31",
+     "decided": 2015,
+     "status": "investigation",
+     "stage": "closed",
+     "kind": "ethics",
+     "summary": "The Office of Congressional Ethics referred allegations that a 2013 trip to Azerbaijan was secretly funded by an entity barred from paying for congressional travel.",
+     "outcome": "Closed without a finding: the committee found no evidence that any member knowingly accepted improper travel (July 31, 2015).",
+     "sources": [
+      {
+       "t": "Office of Congressional Ethics referral",
+       "u": "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-gregory-meeks"
+      },
+      {
+       "t": "House Ethics Committee report: officially-connected travel to Azerbaijan in 2013",
+       "u": "https://ethics.house.gov/committee-reports/matter-allegations-related-officially-connected-travel-azerbaijan-2013/"
+      }
+     ]
     }
    ],
    "records": [
     "https://ethics.house.gov/press-releases/statement-chairman-and-ranking-member/",
     "https://ethics.house.gov/press-releases/statement-chairman-and-ranking-member-regarding-representative-gregory-meeks/",
     "https://ethics.house.gov/press-releases/statement-chairman-and-ranking-member-committee-ethics-regarding-representative-3/",
-    "https://ethics.house.gov/committee-reports/matter-representative-gregory-w-meeks/"
+    "https://ethics.house.gov/committee-reports/matter-representative-gregory-w-meeks/",
+    "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-gregory-meeks-0",
+    "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-gregory-meeks"
    ]
   },
   "clarke": {
@@ -1304,33 +1333,41 @@
   },
   "gooden": {
    "name": "Lance Gooden",
-   "reviewed": "2026-12-04",
+   "reviewed": "2026-12-16",
    "cases": [
     {
      "title": "Travel reimbursements and campaign disbursements",
      "type": "House Ethics Committee",
-     "date": "2026-11-09",
+     "date": "2026-12-04",
      "status": "investigation",
-     "stage": "open",
+     "stage": "closed",
      "kind": "ethics",
-     "summary": "The Office of Congressional Conduct referred allegations that he sought House reimbursement for travel that was not official, and that his campaign misreported or falsified disbursements. The committee extended its review and took it up under Committee Rule 18(a).",
-     "outcome": "Open: no public resolution as of the committee's last statement (2026-11-09).",
+     "summary": "The Office of Congressional Conduct referred allegations that he sought House reimbursement for travel that was not official, and that his campaign misreported or falsified disbursements. The committee took it up under Committee Rule 18(a).",
+     "outcome": "Closed without a finding: the committee found no substantial evidence that official funds were misused for travel or that campaign funds were used for personal expenses, advised him to consult the Committee on House Administration on a few reimbursements, and took no further action (Dec. 4, 2026).",
      "sources": [
       {
-       "t": "House Ethics Committee statement (2026-11-09)",
-       "u": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-lance-gooden-2/"
+       "t": "House Ethics Committee report (2026-12-04)",
+       "u": "https://ethics.house.gov/committee-reports/in-the-matter-of-allegations-relating-to-representative-lance-gooden/"
+      },
+      {
+       "t": "House Ethics Committee statement (2026-12-04)",
+       "u": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-lance-gooden-3/"
       },
       {
        "t": "Office of Congressional Conduct referral",
        "u": "https://conduct.house.gov/reports/investigations/occ-referral-regarding-rep-lance-gooden"
       }
-     ]
+     ],
+     "decided": 2026
     }
    ],
    "records": [
     "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-lance-gooden/",
     "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-lance-gooden-2/",
-    "https://conduct.house.gov/reports/investigations/occ-referral-regarding-rep-lance-gooden"
+    "https://conduct.house.gov/reports/investigations/occ-referral-regarding-rep-lance-gooden",
+    "https://ethics.house.gov/committee-reports/in-the-matter-of-allegations-relating-to-representative-lance-gooden/",
+    "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-lance-gooden-3/",
+    "https://ethics.house.gov/wp-content/uploads/2026/12/Committee-Report-Rep.-Gooden-12.4.26.pdf"
    ]
   },
   "green": {
@@ -1389,17 +1426,17 @@
   },
   "rjackson": {
    "name": "Ronny Jackson",
-   "reviewed": "2026-12-04",
+   "reviewed": "2026-12-16",
    "cases": [
     {
      "title": "Campaign spending (2021 referral)",
      "type": "House Ethics Committee",
-     "date": "2022-05-23",
+     "date": "2024-12-30",
      "status": "investigation",
-     "stage": "open",
+     "stage": "closed",
      "kind": "ethics",
      "summary": "The Office of Congressional Ethics referred allegations that his campaign reported disbursements that may not have been legitimate campaign expenses. The committee extended its review and took it up under Committee Rule 18(a).",
-     "outcome": "Open: no public resolution as of the committee's last statement (2024-06-24).",
+     "outcome": "Closed without a finding: on Dec. 30, 2024 the committee closed the matter with no further action. It said that in several matters a campaign had not fully met the personal-use and recordkeeping standards, but there was no evidence any Member intentionally misused campaign funds.",
      "sources": [
       {
        "t": "House Ethics Committee statement: further review (2022-05-23)",
@@ -1408,18 +1445,23 @@
       {
        "t": "Office of Congressional Ethics referral (2021)",
        "u": "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-ronny-jackson"
+      },
+      {
+       "t": "House Ethics Committee statement closing the personal-use matters (Dec. 30, 2024)",
+       "u": "https://ethics.house.gov/wp-content/uploads/2024/12/FINAL-Personal-Use-Public-Statement.pdf"
       }
-     ]
+     ],
+     "decided": 2024
     },
     {
      "title": "Campaign spending (2024 referral)",
      "type": "House Ethics Committee",
-     "date": "2024-06-24",
+     "date": "2024-12-30",
      "status": "investigation",
-     "stage": "open",
+     "stage": "closed",
      "kind": "ethics",
      "summary": "A second Office of Congressional Ethics referral raised the same question about campaign disbursements. The committee extended its review and took it up under Committee Rule 18(a).",
-     "outcome": "Open: no public resolution as of the committee's last statement (2024-06-24).",
+     "outcome": "Closed without a finding: on Dec. 30, 2024 the committee closed the matter with no further action. It said that in several matters a campaign had not fully met the personal-use and recordkeeping standards, but there was no evidence any Member intentionally misused campaign funds.",
      "sources": [
       {
        "t": "House Ethics Committee statement: further review (2024-06-24)",
@@ -1428,8 +1470,13 @@
       {
        "t": "Office of Congressional Ethics referral (2024)",
        "u": "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-ronny-jackson-0"
+      },
+      {
+       "t": "House Ethics Committee statement closing the personal-use matters (Dec. 30, 2024)",
+       "u": "https://ethics.house.gov/wp-content/uploads/2024/12/FINAL-Personal-Use-Public-Statement.pdf"
       }
-     ]
+     ],
+     "decided": 2024
     }
    ],
    "records": [
@@ -1438,7 +1485,8 @@
     "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-ronny-jackson-2/",
     "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-ronny-jackson/",
     "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-ronny-jackson-0",
-    "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-ronny-jackson"
+    "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-ronny-jackson",
+    "https://ethics.house.gov/wp-content/uploads/2024/12/FINAL-Personal-Use-Public-Statement.pdf"
    ]
   },
   "weber": {
@@ -1594,18 +1642,26 @@
   },
   "cuellar": {
    "name": "Henry Cuellar",
-   "reviewed": "2026-12-04",
+   "reviewed": "2026-12-17",
    "cases": [
     {
-     "title": "Bribery allegations (investigative subcommittee)",
+     "title": "Foreign-gifts and bribery investigation (investigative subcommittee)",
      "type": "House Ethics Committee",
      "date": "2024-05-29",
      "status": "investigation",
      "stage": "open",
      "kind": "ethics",
-     "summary": "After his May 2024 federal indictment on bribery, conspiracy and money-laundering charges, the committee established an investigative subcommittee to determine whether he solicited or accepted bribes, gratuities or improper gifts, and re-authorized it in July 2025. President Trump pardoned him in December 2025, ending the criminal case before trial; the ethics investigation was not closed.",
-     "outcome": "Open: no public resolution as of the committee's last statement (July 25, 2025).",
+     "summary": "After his May 2024 federal indictment on bribery, conspiracy and money-laundering charges, the committee established an investigative subcommittee to determine whether he solicited or accepted bribes, gratuities or improper gifts, and re-authorized it in July 2025. President Trump pardoned him in December 2025, ending the criminal case before trial; the ethics investigation was not closed. On Dec. 16, 2026 the committee released the subcommittee's Statement of Alleged Violations (adopted Nov. 19, 2026): four counts, three on gifts or conflicts of interest tied to more than $600,000 paid to his wife by entities connected to Azerbaijan's state oil company and a Mexican bank, and one on incomplete or inaccurate financial disclosure. It did not find substantial evidence of a bribery exchange.",
+     "outcome": "Open: the subcommittee found substantial reason to believe the violations occurred and recommends censure and a fine of more than $600,000. These are alleged violations, not a final decision: there isn't time to finish in the 119th Congress, so the full committee decides in the 120th, and a censure needs a House vote (statement of Dec. 16, 2026).",
      "sources": [
+      {
+       "t": "House Ethics Committee statement: subcommittee's findings (2026-12-16)",
+       "u": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-henry-cuellar-3/"
+      },
+      {
+       "t": "House Ethics Committee: Statement of Alleged Violations (adopted 2026-11-19)",
+       "u": "https://ethics.house.gov/wp-content/uploads/2026/12/Statement-of-Alleged-Violations-Rep.-Cuellar.pdf"
+      },
       {
        "t": "House Ethics Committee statement: subcommittee re-authorized (2025-07-25)",
        "u": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-henry-cuellar-2/"
@@ -1623,22 +1679,24 @@
    ],
    "records": [
     "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-henry-cuellar/",
-    "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-henry-cuellar-2/"
+    "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-henry-cuellar-2/",
+    "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-henry-cuellar-3/",
+    "https://ethics.house.gov/wp-content/uploads/2026/12/Statement-of-Alleged-Violations-Rep.-Cuellar.pdf"
    ]
   },
   "hunt": {
    "name": "Wesley Hunt",
-   "reviewed": "2026-12-04",
+   "reviewed": "2026-12-16",
    "cases": [
     {
      "title": "Campaign spending",
      "type": "House Ethics Committee",
-     "date": "2024-06-24",
+     "date": "2024-12-30",
      "status": "investigation",
-     "stage": "open",
+     "stage": "closed",
      "kind": "ethics",
      "summary": "The Office of Congressional Ethics referred allegations that his campaign reported disbursements that may not have been legitimate campaign expenses. The committee extended its review and took it up under Committee Rule 18(a).",
-     "outcome": "Open: no public resolution as of the committee's last statement (2024-06-24).",
+     "outcome": "Closed without a finding: on Dec. 30, 2024 the committee closed the matter with no further action. It said that in several matters a campaign had not fully met the personal-use and recordkeeping standards, but there was no evidence any Member intentionally misused campaign funds.",
      "sources": [
       {
        "t": "House Ethics Committee statement (2024-06-24)",
@@ -1647,14 +1705,20 @@
       {
        "t": "Office of Congressional Ethics referral",
        "u": "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-wesley-hunt"
+      },
+      {
+       "t": "House Ethics Committee statement closing the personal-use matters (Dec. 30, 2024)",
+       "u": "https://ethics.house.gov/wp-content/uploads/2024/12/FINAL-Personal-Use-Public-Statement.pdf"
       }
-     ]
+     ],
+     "decided": 2024
     }
    ],
    "records": [
     "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-wesley-hunt-2/",
     "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-wesley-hunt/",
-    "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-wesley-hunt"
+    "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-wesley-hunt",
+    "https://ethics.house.gov/wp-content/uploads/2024/12/FINAL-Personal-Use-Public-Statement.pdf"
    ]
   },
   "jayapal": {

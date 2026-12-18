@@ -2,12 +2,23 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "conaway",
  "name": "Herbert C. Conaway, Jr.",
- "built": "2026-12-10",
+ "built": "2026-12-17",
  "counts": {
-  "speeches": 18,
-  "sentences": 38
+  "speeches": 19,
+  "sentences": 40
  },
  "statements": [
+  {
+   "date": "2026-12-14",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: LIEUTENANT GENERAL BERNIE MITTEMEYER VA CLINIC",
+   "title": "LIEUTENANT GENERAL BERNIE MITTEMEYER VA CLINIC",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7056-3.htm",
+   "sentences": [
+    "As we remember his legacy, I am also reminded of the over 800,000 foreign nationals who have also become citizens through military service since World War I. Today, nearly 50,000 foreign nationals are currently serving in Active and Reserve Armed Forces.",
+    "Mr. Speaker, I rise in support of H.R. 255, a bill to name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the General Bernie Mittemeyer VA Clinic."
+   ]
+  },
   {
    "date": "2026-12-08",
    "source": "floor",

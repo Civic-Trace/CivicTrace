@@ -2,12 +2,34 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "jsmith",
  "name": "Jason Smith",
- "built": "2026-12-10",
+ "built": "2026-12-17",
  "counts": {
-  "speeches": 53,
-  "sentences": 342
+  "speeches": 56,
+  "sentences": 350
  },
  "statements": [
+  {
+   "date": "2026-12-14",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR THE CONCURRENCE BY THE HOUSE IN THE SENATE AMENDMENTS TO H.R. 2290, WITH AMENDMENTS",
+   "title": "PROVIDING FOR THE CONCURRENCE BY THE HOUSE IN THE SENATE AMENDMENTS TO H.R. 2290, WITH AMENDMENTS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7072.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of this healthcare package.",
+    "Mr. Speaker, I urge my colleagues to support this resolution."
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SECURE 2.0 TECHNICAL CORRECTIONS ACT OF 2026",
+   "title": "SECURE 2.0 TECHNICAL CORRECTIONS ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7123.htm",
+   "sentences": [
+    "The technical explanation is available on the Joint Committee's website at www.jct.gov, and is document JCX-58-26, Technical Explanation of Title I of H.R. 11373, As Amended, the ``SECURE 2.0 Technical Corrections Act of 2026.'' Mr. Speaker, I rise in support of H.R. 11373.",
+    "Mr. Speaker, this bill has bipartisan support in the House and the Senate, and I urge all my colleagues to vote ``yes'' on H.R. 11373."
+   ]
+  },
   {
    "date": "2026-12-08",
    "source": "floor",
@@ -45,6 +67,19 @@
     "Madam Speaker, I move to suspend the rules and pass the bill (H.R. 9489) to amend the Internal Revenue Code of 1986 to extend the time period for the contribution of military death benefits to Roth IRAs and Coverdell education savings accounts, as amended.",
     "Current law lets them place those payments in a Roth retirement account or an education savings account even if those contributions exceed the normal annual limits.",
     "Madam Speaker, I rise in support of H.R. 9489, the GRACE for Military Survivors Act."
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: IMPROVING SENIORS' TIMELY ACCESS TO CARE ACT OF 2026",
+   "title": "IMPROVING SENIORS' TIMELY ACCESS TO CARE ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-02/html/CREC-2026-12-02-pt1-PgH6489-2.htm",
+   "sentences": [
+    "Mr. Speaker, I move to suspend the rules and pass the bill (H.R. 3514) to amend title XVIII of the Social Security Act to establish requirements with respect to the use of prior authorization under Medicare Advantage plans, as amended.",
+    "Mr. Speaker, I rise in support of H.R. 3514, the Improving Seniors' Timely Access to Care Act, bipartisan legislation to help seniors with Medicare Advantage get access to their healthcare without needless delays.",
+    "I urge my colleagues to vote ``yes'' on the Improving Seniors' Timely Access to Care Act, and I reserve the balance of my time.",
+    "The Improving Seniors' Timely Access to Care Act replaces a slow, outdated review process with a faster electronic one."
    ]
   },
   {

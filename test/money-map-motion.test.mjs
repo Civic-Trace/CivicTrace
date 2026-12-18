@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {MOTION,counterFor,isAmountText,startsBelow,startMoneyMotion} from '../public/money-map-motion.js';
+import {MOTION,counterFor,numberCounter,isAmountText,startsBelow,startMoneyMotion} from '../public/money-map-motion.js';
 
 test('money map motion: amounts count up from zero in their own style and end on the exact text', () => {
   const a=counterFor('$8.1M · 31%');
@@ -59,4 +59,16 @@ test('money map motion: reduced motion leaves the map as drawn', () => {
 test('money map motion: the page loads it, after the scroll-in effect', () => {
   const html=fs.readFileSync(new URL('../public/index.html',import.meta.url),'utf8');
   assert.match(html,/<script type="module" src="\/reveal\.js"><\/script>\n<script type="module" src="\/money-map-motion\.js"><\/script>/);
+});
+
+test('grade card motion: a score counts up with its own decimals and sign and ends on the exact text', () => {
+  const g=numberCounter('58.5');
+  assert.deepEqual([g(0),g(.5),g(1)],['0.0','29.3','58.5']);
+  assert.equal(numberCounter('100.0')(1),'100.0');
+  const l=numberCounter('\u221297');                    // a position keeps its sign once it is above zero
+  assert.deepEqual([l(0),l(.5),l(1)],['0','\u221249','\u221297']);
+  assert.equal(numberCounter('+68')(.5),'+34');
+  assert.equal(numberCounter('Not graded yet'),null);   // nothing to count
+  assert.equal(numberCounter(''),null);
+  assert.ok(MOTION.letter[0]+MOTION.letter[1]>MOTION.grade-300 && MOTION.letter[0]<MOTION.grade); // the letter pops as the number lands, not before
 });

@@ -2,12 +2,24 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "dean",
  "name": "Madeleine Dean",
- "built": "2026-12-10",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 38,
-  "sentences": 121
+  "speeches": 39,
+  "sentences": 124
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: ST. CHRISTOPHER'S HOSPITAL",
+   "title": "ST. CHRISTOPHER'S HOSPITAL",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgH6874-3.htm",
+   "sentences": [
+    "Yet, today I speak of St. Christopher's because they serve a high Medicaid population at approximately 84 percent.",
+    "The one, big, so- called beautiful bill's trillion dollar cuts to Medicaid threatens to shutter their doors.",
+    "I thank the devoted team at St. Christopher's, and I will do everything I can to stop what would be a cruel, catastrophic loss for the Philadelphia region and for us all. ____________________"
+   ]
+  },
   {
    "date": "2026-12-03",
    "source": "floor",

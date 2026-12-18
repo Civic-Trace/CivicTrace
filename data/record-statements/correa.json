@@ -2,12 +2,22 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "correa",
  "name": "J. Luis Correa",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 28,
-  "sentences": 101
+  "speeches": 29,
+  "sentences": 102
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: STOP INSIDER TRADING ACT",
+   "title": "STOP INSIDER TRADING ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6683-2.htm",
+   "sentences": [
+    "Had I been present, I would have voted accordingly: YEA on Roll Call No. 342, S. 675, Theodore Roosevelt Presidential Library Act; YEA on Roll Call No. 343, H. Res. 1689, Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027; NAY on Roll Call No. 344, Motion to Table H. Res. 1690, Impeaching President Donald J. Trump for high crimes and misdemeanors; YEA on Roll Call No. 345, H.R. 11236, Banning Congressional, Presidential and Judicial Stock Trading Act; and YEA on Roll Call No. 346, H.R. 11235, Stop Insider Trading Act."
+   ]
+  },
   {
    "date": "2026-12-02",
    "source": "floor",

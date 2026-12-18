@@ -2,12 +2,26 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "boozman",
  "name": "John Boozman",
- "built": "2026-12-02",
+ "built": "2026-12-17",
  "counts": {
-  "speeches": 11,
-  "sentences": 37
+  "speeches": 12,
+  "sentences": 42
  },
  "statements": [
+  {
+   "date": "2026-12-14",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026",
+   "title": "FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgS6490.htm",
+   "sentences": [
+    "He shared our commitment in advancing critical priorities for the farmers in the Working Families Tax Cuts that strengthened key farm programs and enhanced risk management tools, invested in research, and expanded access to more affordable crop insurance.",
+    "I urge my colleagues to vote in favor of advancing this legislation so we can continue the process and get it to the President's desk to be signed into law.",
+    "Passing this legislation would provide them with much needed certainty and hope for the future, while sending a clear message that we stand with the men and women who work tirelessly every day to feed and clothe our country and the world.",
+    "I am proud to support this farm bill, and now we must deliver for our farm families.",
+    "I urge my colleagues to vote yes on this procedural vote."
+   ]
+  },
   {
    "date": "2026-11-30",
    "source": "floor",

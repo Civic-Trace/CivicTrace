@@ -2,12 +2,49 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "tlaib",
  "name": "Rashida Tlaib",
- "built": "2026-12-10",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 64,
-  "sentences": 423
+  "speeches": 67,
+  "sentences": 433
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: NDAA",
+   "title": "NDAA",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgH7023-4.htm",
+   "sentences": [
+    "Mr. Speaker, I am voting hell no on $1.14 trillion in military spending.",
+    "I refuse to fund this administration's illegal and immoral war on Iran.",
+    "We are taking from our residents Medicaid and SNAP while spending so much more on wars."
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: DIRECTING THE PRESIDENT, PURSUANT TO SECTION 5(c) OF THE WAR POWERS RESOLUTION, TO REMOVE UNITED STATES ARMED FORCES FROM HOSTILITIES WITH IRAN",
+   "title": "DIRECTING THE PRESIDENT, PURSUANT TO SECTION 5(c) OF THE WAR POWERS RESOLUTION, TO REMOVE UNITED STATES ARMED FORCES FROM HOSTILITIES WITH IRAN",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgH6842-2.htm",
+   "sentences": [
+    "Our government, alongside the government of Israel, has killed thousands of innocent Iranian civilians, committed horrific war crimes, and expanded the war to kill thousands more in Lebanon.",
+    "I saw an image of an Iranian mother laying at the grave of her child, not wanting to leave.",
+    "Our residents are already suffering from Trump's cuts to Medicaid and SNAP and are struggling to survive as the war causes gas prices and inflation to skyrocket.",
+    "Iran already agreed to a deal in June, but Trump blew it all up, wanting to continue to kill and destroy.",
+    "Mr. Speaker, I am voting ``yes'' on this War Powers Resolution to end this horrific war in Iran."
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: COMMUNITIES SACRIFICED BY CORPORATE POLLUTERS",
+   "title": "COMMUNITIES SACRIFICED BY CORPORATE POLLUTERS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgH6850-6.htm",
+   "sentences": [
+    "The Environmental Justice For All Act gives the people the power to fight for healthy communities, clean air, and clean water that we all deserve.",
+    "Mr. Speaker, I am proud to introduce the landmark bicameral Raul Grijalva and A. Donald McEachin Environmental Justice for All Act."
+   ]
+  },
   {
    "date": "2026-12-02",
    "source": "floor",

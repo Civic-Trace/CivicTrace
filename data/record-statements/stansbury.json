@@ -2,12 +2,25 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "stansbury",
  "name": "Melanie A. Stansbury",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 113,
-  "sentences": 481
+  "speeches": 114,
+  "sentences": 485
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: MAKING TECHNICAL CHANGES TO THE BIPARTISAN AMERICAN AFFORDABILITY AND JOBS ACT OF 2026 AND THE AMENDMENTS MADE BY THAT ACT, AND FOR OTHER PURPOSES",
+   "title": "MAKING TECHNICAL CHANGES TO THE BIPARTISAN AMERICAN AFFORDABILITY AND JOBS ACT OF 2026 AND THE AMENDMENTS MADE BY THAT ACT, AND FOR OTHER PURPOSES",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6688.htm",
+   "sentences": [
+    "They are also asking us to restore NEPA, the Clean Water Act, and the Endangered Species Act, which this bill also gutted.",
+    "They are also asking us to protect the places that this bill actually could threaten: Chaco Canyon, Bears Ears, Grand Canyon, the Boundary Waters, and countless other places across the country that the people standing here today do not know the names of, but are a part of the culture, the language, the identities, the history, and the people themselves that are threatened by this bill, which will now possibly be scarred by unregulated mining, oil and gas projects, and data centers.",
+    "To Tribal leaders, civil rights advocates, environmental organizations, and thousands of New Mexicans and Americans from across the country, I stand with you, even as today we stand here on this floor and this Senate package of amendments is trying to make a few minor technical amendments to try to fix what they broke last week with this bill.",
+    "I support some of the technical amendments that are in this package, but let me also be clear that this amendment does not fix the fundamental flaws of the BAAJA bill."
+   ]
+  },
   {
    "date": "2026-12-08",
    "source": "floor",

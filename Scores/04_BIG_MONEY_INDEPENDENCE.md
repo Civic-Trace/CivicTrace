@@ -8,7 +8,7 @@
 - Annual financial disclosures: stock holdings and trades.
 - Pledges, and bills they've sponsored or cosponsored.
 
-**What the tab shows:** each part's points, a money map, and a timeline of net worth, stocks and trades.
+**What the tab shows:** each part's points, a money map, and a timeline of net worth, stocks and trades. Beside the score, under "Bundled through groups", is a **Top 3 donors** card (since Dec. 16, 2026; `public/top-donors.js`). It is shown only and is not part of the grade. A donor is one line with all its checks added up; a group that passes gifts on counts the gifts it collected plus its own PAC check. Many PACs tie at the legal limit ($5,000 per election), so a tie takes one place and the names are listed, never picked from. Left out: leadership PACs and politicians' committees, ActBlue and WinRed, joint fundraising committees and a candidate's own nominee fund. Under the PACs and groups it lists the top three employers of the people who gave (`public/employer-donors.json`, from the FEC's itemized gifts file by `npm run employers:build`, weekly in autopilot): the employer each person typed on a gift over $200, cleaned so the same company counts once, with retired, self-employed and blank answers set aside and never ranked. They are people who work there, not company money. A campaign not in the file says "not read yet"; one where under 70% of the FEC's itemized total was found says "partly read". **Industry Reliance** (points off when one employer's or industry's workers give a large share of the individual gifts) was tested on the Dec. 16, 2026 employer data and is not proposed: of 606 campaigns, the largest single employer supplies a median 3.9% of the gifts that name an employer, and for the 121 campaigns with $1M or more of such gifts never more than 10.2% (Kirkland & Ellis staff to Krishnamoorthi). Above 10% are mostly campaigns with one to four gifts, which is noise. Roughly half the itemized dollars name no employer. It would change almost no one's score, so it stays a shown-only card, not a part of the grade.
 
 **Each part in plain words** (shown on the tab when the part's name is hovered, or on a phone at the top of its row once it's opened; `UNBOUGHT_MEANING` in `public/six-scores.js`):
 
@@ -79,3 +79,12 @@ Each part adds or takes off percentage points, so the score is a percentage to o
   - The profile's Overview, the home card, the rankings and the share card don't do this yet.
   - So for someone whose joint fundraising has been read, the numbers can differ.
 - **A president** isn't graded.
+
+## A president (approved Dec. 15, 2026; not built yet)
+
+- Graded on his 2016, 2020 and 2024 campaigns with the Senate weights, combined by money raised. Stocks Owned and Stock Trading come from his OGE reports. Joint-fundraising transfers count by the donors behind them (FEC memo entries). Super PACs are shown, not counted.
+- Until the FEC gift-size and PAC-type figures for those campaigns are read, the score shows "Waiting".
+
+In the Top 3 donors card, hovering a donor's name shows a short description of the organization (hand-written for the most common donors, otherwise built from the PAC's type). Descriptions say what a group advocates and does, never how its members vote. Nothing here is used in the grade.
+
+- **Data job (Dec. 17):** `npm run president:money` saves his three campaigns' FEC totals, gift sizes, PAC lines and transfers in `data/president-money.json`. The scoring is built from that real output.

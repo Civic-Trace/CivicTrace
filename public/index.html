@@ -1,10 +1,22 @@
 <!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="theme-color" content="#14171c"><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#0f1216;color:#eef1f5}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><link rel="stylesheet" href="/live.css"><link rel="stylesheet" href="/consistency.css"></head><body>
 <title>CivicTrace</title>
 <meta name="description" content="CivicTrace grades every member of Congress on six scores worked out from public records. Follow the money. Follow the records.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CivicTrace">
+<meta property="og:title" content="CivicTrace: every member of Congress, graded on six scores">
+<meta property="og:description" content="Each score comes from public records, with the sources shown. Follow the money. Follow the records.">
+<meta property="og:image" content="/brand/share-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CivicTrace: every member of Congress, graded on six scores">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CivicTrace: every member of Congress, graded on six scores">
+<meta name="twitter:description" content="Each score comes from public records, with the sources shown. Follow the money. Follow the records.">
+<meta name="twitter:image" content="/brand/share-card.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="/brand/icon-512.png">
 <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;500;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/fonts.css">
 <style>
 /* Layout concept: a civic ledger. One narrow reading column for prose, full-width for the vote matrix; data set in mono, headings in a compact grotesque. */
 :root{
@@ -660,6 +672,7 @@ a.hc-gt{color:inherit;text-decoration:none;cursor:pointer;transition:border-colo
     <div><b>Sources.</b> Campaign funds: Federal Election Commission committee summaries and Schedule A (line 11C) itemizations. Outside spending: FEC independent-expenditure filings (Schedule E). Votes: Senate and House Clerk roll-call records. Ideology: Voteview DW-NOMINATE scores. Statements and ethics: linked official records and credible reporting, cited on each entry.</div>
     <div><b>Independence.</b> Built from public records with no affiliation to any campaign, party or PAC. Nothing here is a voting recommendation. Figures are as of the dates shown on each profile.</div>
   </div>
+  <nav class="trust-links" aria-label="About and legal"><a href="#about">About</a><a href="#disclaimer">What the grades are not</a><a href="#corrections">Corrections</a><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="#contact">Contact</a></nav>
 </div></footer>
 <div class="tooltip" id="tip" role="status"></div>
 
@@ -667,5 +680,6 @@ a.hc-gt{color:inherit;text-decoration:none;cursor:pointer;transition:border-colo
 <script type="module" src="/boot.js"></script>
 <script type="module" src="/reveal.js"></script>
 <script type="module" src="/money-map-motion.js"></script>
+<script type="module" src="/data-stamp.js"></script>
 
 </body></html>

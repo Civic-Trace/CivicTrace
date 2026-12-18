@@ -13,7 +13,7 @@ import config from '../data/config.json' with {type:'json'};
 import {sameName} from '../src/feeds.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
-export const QUEUE='data/trade-watch-queue.json',INPUT='.local/disclosed-trades.json',REPORT='.local/trade-watch-report.md';
+export const PUBLIC='public/new-trades.json',QUEUE='data/trade-watch-queue.json',INPUT='.local/disclosed-trades.json',REPORT='.local/trade-watch-report.md';
 export const OFFICIAL_HOSTS=['disclosures-clerk.house.gov','efdsearch.senate.gov','extapps2.oge.gov','www.oge.gov','oge.gov'];
 export const LATE_DAYS=45;
 const fold=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z]/g,'');
@@ -101,6 +101,17 @@ export function report(r,{days}={}){
   out.push('Not checked here: whether a trade is already in the official trade data. That data is in the local database that `npm start` builds, so a trade it already has may still show up in this queue.');
   return out.join('\n')+'\n';
 }
+// What a profile shows (public/new-trades.js): the queue's trades by person, newest first, without the ones a reviewer found
+// the filing doesn't show. Same rows and same filing links as the queue; nothing is scored from it.
+export function publicView(queue){
+  const people={};
+  for(const t of queue.trades||[]){
+    if(t.status==='wrong'||!t.person||!t.filing)continue;
+    (people[t.person]||(people[t.person]=[])).push({traded:t.traded||null,disclosed:t.disclosed||null,days:t.daysToDisclose??null,owner:t.owner||'unknown',asset:t.asset||'',ticker:t.ticker||null,kind:t.kind||'other',side:t.side||'',amount:t.amount||null,filing:t.filing,checked:t.status==='checked'});
+  }
+  for(const k of Object.keys(people))people[k].sort((a,b)=>(b.disclosed||'').localeCompare(a.disclosed||'')||(b.traded||'').localeCompare(a.traded||''));
+  return {about:'Stock trades members reported that are waiting for the official trade data. The filing is the record; nothing here is scored. Written by npm run trades:watch from data/trade-watch-queue.json.',built:queue.built||null,people};
+}
 export function main(argv=process.argv.slice(2)){
   const dry=argv.includes('--dry-run'),file=argv.find(a=>!a.startsWith('--'))||INPUT;
   const path=p=>new URL(p,'file://'+root).pathname;
@@ -109,7 +120,8 @@ export function main(argv=process.argv.slice(2)){
   try{queue=JSON.parse(fs.readFileSync(path(QUEUE),'utf8'));}catch{}
   const r=watch(input,queue),text=report(r,{days:input?.days});
   console.log(text);
-  if(!dry){fs.mkdirSync(path('.local'),{recursive:true});fs.writeFileSync(path(REPORT),text);if(r.checked&&r.added.length)fs.writeFileSync(path(QUEUE),JSON.stringify({...r.queue,built:new Date().toISOString().slice(0,10)},null,1)+'\n');}
+  if(!dry){fs.mkdirSync(path('.local'),{recursive:true});fs.writeFileSync(path(REPORT),text);if(r.checked&&r.added.length)fs.writeFileSync(path(QUEUE),JSON.stringify({...r.queue,built:new Date().toISOString().slice(0,10)},null,1)+'\n');
+    if(r.checked||!fs.existsSync(path(PUBLIC)))fs.writeFileSync(path(PUBLIC),JSON.stringify(publicView(JSON.parse(fs.readFileSync(path(QUEUE),'utf8'))))+'\n');}
   return r;
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)main();

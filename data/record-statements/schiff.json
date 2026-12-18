@@ -2,12 +2,55 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "schiff",
  "name": "Adam B. Schiff",
- "built": "2026-12-10",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 63,
-  "sentences": 821
+  "speeches": 66,
+  "sentences": 837
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: STEM CELL THERAPEUTIC AND RESEARCH REAUTHORIZATION ACT OF 2026",
+   "title": "STEM CELL THERAPEUTIC AND RESEARCH REAUTHORIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgS6386.htm",
+   "sentences": [
+    "Mr. President, I rise in support of this important effort to respond to what voters have demanded of Congress, and that is that this war with Iran--which has cost billions in American taxpayer dollars, shattered the lives of military families across the country, tragically claimed the lives of 23 servicemembers, and driven up costs for tens of millions of people--finally come to an end.",
+    "The War Powers Act has been ignored, and so we must turn to another power granted to Congress, our most potent instrument--the power of the purse--to force this conflict to its termination."
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: VENEZUELA",
+   "title": "VENEZUELA",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6137.htm",
+   "sentences": [
+    "Some political prisoners face cruel and inhumane conditions, including torture, unsafe and unsanitary living conditions, and restricted access to healthcare.",
+    "And in those 2 years, the United States has gotten more and more deeply involved in Venezuela, capturing and removing former Venezuelan President Nicolas Maduro from power--an illegitimate leader who oppressed its people for decades.",
+    "Reports by the United Nations have found that 64 cases of torture have occurred since the removal of President Maduro.",
+    "The United States and the State Department have a duty to call out Venezuela's human rights violations and hold those responsible accountable, especially if this White House plans to go into business with the very same leaders we spent years criticizing, sanctioning, and even indicting for their abuses.",
+    "This administration's unauthorized military operation, earlier this year, to remove Maduro emboldened the administration to use military force elsewhere and set us on a dangerous path to war in Iran.",
+    "And in the year since, we have seen the administration turn a blind eye to the ongoing conditions in Venezuela, if it means having a partnership that benefits the administration and the oil industry.",
+    "Venezuela's future lies with its people--through free and fair elections--not the regimes of old or new backroom deals that only benefit a few.",
+    "And Venezuela's democratic future also demands accountability for, and an end to, the practice of detaining and harassing political opposition, civil society, and journalists.",
+    "My resolution will force the Department of State to report on the full extent of Venezuela's human rights violations and investigate whether U.S. foreign assistance has been used to enable these human rights abuses.",
+    "Now, if my colleagues believe that the human rights situation has improved in Venezuela after we removed Maduro from power, then let the State Department report that.",
+    "So this resolution only forces the Department to report to Congress on the full extent of Venezuela's human rights.",
+    "I urge my colleagues to join me in voting yes on this resolution.",
+    "I thank my colleague Senator Tim Kaine for his leadership on this, and I urge an ``aye'' vote."
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: REQUESTING INFORMATION ON VENEZUELA'S HUMAN RIGHTS PRACTICES PURSUANT TO SECTION 502B(c) OF THE FOREIGN ASSISTANCE ACT OF 1961--Motion to Discharge",
+   "title": "REQUESTING INFORMATION ON VENEZUELA'S HUMAN RIGHTS PRACTICES PURSUANT TO SECTION 502B(c) OF THE FOREIGN ASSISTANCE ACT OF 1961--Motion to Discharge",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6138-2.htm",
+   "sentences": [
+    "Mr. President, pursuant to 22 U.S.C. 2304(c) and in accordance with section 502B(c) of the Foreign Assistance Act of 1961, I move to discharge the Committee on Foreign Relations from further consideration of S. Res. 932."
+   ]
+  },
   {
    "date": "2026-12-08",
    "source": "floor",

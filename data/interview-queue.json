@@ -1,0 +1,19 @@
+{
+ "about": "Interview and press Q&A answers where a member of Congress said yes or no to one of the Stance on Mainstream Issues items (public/mainstream-issues.js). Found each week by the scheduled interview finder (docs/INTERVIEW_FINDER.md). Nothing here shows on the site until the owner approves it. items: [{id, person, issue, side, kind, asked, quote, date, url, outlet, found, status}]. Check with: npm run interviews:check",
+ "items": [
+  {
+   "id": "khanna-ban-congressional-stock-trading-2026-12-09",
+   "person": "khanna",
+   "issue": "Ban Congressional Stock Trading",
+   "side": "support",
+   "kind": "direct",
+   "asked": "Fox News Digital asked whether he would commit to outlawing stock trading among government officials, their dependents and their spouses.",
+   "quote": "I’m for the full ban,",
+   "date": "2026-12-09",
+   "url": "https://www.foxnews.com/politics/watch-far-left-2028-hopeful-backs-congress-stock-ban-faces-questions-shady-trade-allegations",
+   "outlet": "Fox News",
+   "found": "2026-12-17",
+   "status": "approved"
+  }
+ ]
+}

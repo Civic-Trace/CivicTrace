@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "tscott",
  "name": "Tim Scott",
- "built": "2026-12-10",
+ "built": "2026-12-17",
  "claims": [
   {
    "claim": "“Secret Service remains unpaid” during the partial government shutdown.",
@@ -24,7 +24,7 @@
    "claim": "\"Biden is destroying law and order, and our economy is in a free fall.\"",
    "claimant": "Tim Scott",
    "date": "2024-04-06",
-   "publisher": "DW News",
+   "publisher": "DW.com",
    "rating": "Misleading",
    "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181"
   },
@@ -45,27 +45,11 @@
    "url": "https://politifact.com/article/2023/sep/28/second-gop-presidential-debate-fact-check/"
   },
   {
-   "claim": "“As the U.N. ambassador, you [Nikki Haley] literally put $50,000 on curtains.\"",
-   "claimant": "Tim Scott",
-   "date": "2023-09-28",
-   "publisher": "The Washington Post",
-   "rating": "False",
-   "url": "https://www.washingtonpost.com/politics/2023/09/28/fact-checking-second-republican-primary-debate/"
-  },
-  {
-   "claim": "“We all need to understand Joe Biden’s Bidenomics has led to the loss of $10,000 of spending power for the average family.”",
-   "claimant": "Tim Scott",
-   "date": "2023-08-25",
-   "publisher": "The Washington Post",
-   "rating": "False",
-   "url": "https://www.washingtonpost.com/politics/2023/08/24/fact-checking-first-republican-primary-debate/"
-  },
-  {
-   "claim": "\"Let’s fire the 87,000 IRS agents, and hire or double the number of border patrol agents.\"",
+   "claim": "\"Parents who show up at school board meetings, they’re called, under this DOJ, they’re called domestic terrorists.\"",
    "claimant": "Tim Scott",
    "date": "2023-08-24",
    "publisher": "PolitiFact",
-   "rating": "Misleading",
+   "rating": "False",
    "url": "https://politifact.com/article/2023/aug/24/fact-checks-first-republican-presidential-debate/"
   },
   {
@@ -99,14 +83,6 @@
    "publisher": "FactCheck.org",
    "rating": "False",
    "url": "https://www.factcheck.org/2023/05/factchecking-tim-scotts-presidential-campaign-announcement/"
-  },
-  {
-   "claim": "“Hundreds of people on our terrorist watch list are crossing our borders.”",
-   "claimant": "Tim Scott",
-   "date": "2023-05-22",
-   "publisher": "The Washington Post",
-   "rating": "Two Pinocchios",
-   "url": "https://www.washingtonpost.com/politics/2023/05/24/tim-scott-hypes-terrorist-watch-list-border-crossings/"
   },
   {
    "claim": "“For African American families in particular, the homeownership rate remains relatively unchanged since 1968, the year the Fair Housing Act was signed into law.”",
@@ -155,14 +131,6 @@
    "publisher": "PolitiFact",
    "rating": "This needs context",
    "url": "https://politifact.com/article/2020/aug/25/fact-checking-night-1-2020-rnc/"
-  },
-  {
-   "claim": "My grandfather “suffered the indignity of being forced out of school as a third-grader to pick cotton, and never learned to read or write. … Our family went from cotton to Congress in one lifetime.”",
-   "claimant": "Tim Scott",
-   "date": "2020-08-24",
-   "publisher": "The Washington Post",
-   "rating": "Not the whole story",
-   "url": "https://www.washingtonpost.com/politics/2021/04/23/tim-scott-often-talks-about-his-grandfather-cotton-theres-more-tale/"
   },
   {
    "claim": "“If you don’t pay income taxes … you’ll have more money” under the Republican tax plan.",

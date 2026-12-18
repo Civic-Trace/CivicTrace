@@ -2,12 +2,22 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "lujan",
  "name": "Ben Ray Luján",
- "built": "2026-12-10",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 17,
-  "sentences": 148
+  "speeches": 18,
+  "sentences": 149
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: IRAN",
+   "title": "IRAN",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgS6352.htm",
+   "sentences": [
+    "So, Mr. President, it is very--with a lot of disappointment and sadness that I am not going to be offering a unanimous consent here today because there is going to be an objection on it, but I certainly hope that in the coming hours, in the coming days, in the closing days of this Congress, and whether it is unanimous consent, it is a moving vehicle, or it is cleanup at the end of the year, where many pieces of legislation get included, that both of these be considered."
+   ]
+  },
   {
    "date": "2026-12-02",
    "source": "floor",

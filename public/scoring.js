@@ -19,9 +19,25 @@ export function executiveActions(s){
   for(const a of s.execActions||[])if(a?.bill&&(a.kind==='signed'||a.kind==='vetoed')&&!have.has(a.bill)){have.add(a.bill);out.push({bill:a.bill,kind:a.kind,ref:`${s.id}:exec:${a.bill}`});}
   return out;
 }
-// Puts each president's weekly-found actions (public/exec-actions.json) on their profile.
+// Puts each president's daily-found actions (public/exec-actions.json) on their profile: execActions (the scored bills
+// signed or vetoed), execStatements (the White House's positions on scored bills, for Working Families First, counted as
+// statements) and execIdeology (items on the bills coded to questions, for Ideology). The reviewed record's official acts
+// in their evidence are tied to their bill, so an act and the same bill's signature count once.
+// A president's dated trades and the late ones, from the OGE reports' summary (public/exec-trades.json), for Ethics Record.
+export function attachExecTrades(people,file){
+  for(const p of people||[]){const t=file?.people?.[p.id];if(t?.late?.of>0)p.execTradeCounts={n:t.late.of,late:t.late.n};}
+}
 export function attachExecActions(people,file){
-  for(const p of people||[])if(file?.people?.[p.id])p.execActions=file.people[p.id].scored||[];
+  for(const p of people||[]){
+    const x=file?.people?.[p.id];if(!x)continue;
+    p.execActions=x.scored||[];
+    p.execStatements=(x.statements||[]).map(r=>({bill:r.bill,pos:r.pos,ref:`${p.id}:wh:${r.bill}`}));
+    p.execIdeology=x.ideology||[];
+    p.execEffectiveness=file.effectiveness||null;
+    for(const list of Object.values(p.evidence||{}))for(const e of list||[]){
+      const m=e?.type==='official_act'&&/:rec:(\d+)$/.exec(e.ref||'');if(m&&p.record?.[Number(m[1])]?.bill)e.bill=p.record[Number(m[1])].bill;
+    }
+  }
 }
 // Business PACs for the Corporation Compromised Index: the FEC's sponsor type when matched, otherwise this app's sector.
 const BUSINESS_KINDS=new Set(['corporate','trade','cooperative']),NOT_BUSINESS_SECTOR=new Set(['lead','labor','ideo','tribal','other']);
@@ -99,7 +115,7 @@ export function makeScorer(data,committees={committees:{},people:{}},sectors={},
     const spons=(s.bills||[]).map((b,i)=>({bill:billKey(b.congress,b.num),kind:'sponsored',ref:`${s.id}:bill:${i}`}))
       .concat((s.cosponsored||[]).map(b=>({bill:b.bill||billKey(b.congress,b.num),kind:'cosponsored'})))
       .concat(executiveActions(s)).concat(billSpons.get(s.id)||[]);
-    return pvpActions(marks,v,spons,billStated.get(s.id)||[]);
+    return pvpActions(marks,v,spons,(billStated.get(s.id)||[]).concat(s.execStatements||[]));
   };
   // The reviewed trades in the research (with their sectors and near-vote flags), when someone reviewed them.
   const reviewedTrades=s=>{

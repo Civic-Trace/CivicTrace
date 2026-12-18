@@ -2,12 +2,32 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "jayapal",
  "name": "Pramila Jayapal",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 33,
-  "sentences": 219
+  "speeches": 34,
+  "sentences": 230
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: BANNING CONGRESSIONAL, PRESIDENTIAL AND JUDICIAL STOCK TRADING ACT",
+   "title": "BANNING CONGRESSIONAL, PRESIDENTIAL AND JUDICIAL STOCK TRADING ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6650.htm",
+   "sentences": [
+    "Mr. Speaker, November 16, 2018, that was the date that I introduced the Anti-Corruption and Public Integrity Act, which was a sweeping piece of legislation that included addressing a ban on Members of Congress trading stock, on the President and Vice President, on Federal judges, and a couple of years later, I introduced a stand-alone stock trading ban bill with then-Representative Ken Buck.",
+    "I have been working to pass a comprehensive stock trading ban for Members of Congress since that time in 2018.",
+    "And that bill is called Restore Trust in Congress.",
+    "I really believe that, unfortunately, this bill allows us to say that we banned stock trading, and then it doesn't actually do that.",
+    "Here we are with a bill that allows Members, the President, Vice President, Cabinet, and Supreme Court to keep all the stocks that they own and to act on legislative matters that directly increase the value of their stocks.",
+    "It also allows all of these people to sell stocks under specific life circumstances, most of which are good.",
+    "But there is one exceptionally broad and vague exemption of ``change in residence,'' even if they know that their stocks will decrease in value based on insider information they got while in government.",
+    "This bill removes all reference to trustees, and it continues to allow everyone who is covered to buy and sell stocks through trusts, which is exactly what some Members of Congress do that we want to stop.",
+    "Finally, the enforcement mechanisms for the President, Vice President, and Supreme Court are extremely weak, and they essentially put enforcement back into those same individuals' hands, making enforcement essentially meaningless.",
+    "It does not ban stock trading.",
+    "But in 3 weeks, we will have a Speaker of the House and a Democratic majority and, hopefully, Republicans still on the other side--I hope Representative Luna is going to work with us to pass a truly comprehensive stock trading ban for all three Chambers."
+   ]
+  },
   {
    "date": "2026-12-01",
    "source": "floor",

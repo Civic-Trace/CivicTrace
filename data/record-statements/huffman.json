@@ -2,12 +2,94 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "huffman",
  "name": "Jared Huffman",
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "counts": {
-  "speeches": 37,
-  "sentences": 303
+  "speeches": 45,
+  "sentences": 313
  },
  "statements": [
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: THEODORE ROOSEVELT NATIONAL PARK WILD HORSES PROTECTION ACT",
+   "title": "THEODORE ROOSEVELT NATIONAL PARK WILD HORSES PROTECTION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6715-2.htm",
+   "sentences": [
+    "Mr. Speaker, I support S. 1377, which would ensure the maintenance of the historic herd that calls this park home."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PECHANGA BAND OF INDIANS WATER RIGHTS SETTLEMENT TECHNICAL AMENDMENTS ACT",
+   "title": "PECHANGA BAND OF INDIANS WATER RIGHTS SETTLEMENT TECHNICAL AMENDMENTS ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6715.htm",
+   "sentences": [
+    "This will provide necessary technical amendments to the Indian water rights settlement for the Pechanga Band of Luiseno Mission Indians."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: ESTABLISHMENT OF WISCONSIN MEMORIALS AT ANTIETAM AND MANASSAS",
+   "title": "ESTABLISHMENT OF WISCONSIN MEMORIALS AT ANTIETAM AND MANASSAS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6718.htm",
+   "sentences": [
+    "Mr. Speaker, I support H.R. 7495, which would direct the Secretary of the Interior to establish memorials for the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run.",
+    "Mr. Speaker, I urge my colleagues to support the bill."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: QUINDARO TOWNSITE NATIONAL HISTORIC LANDMARK ACT",
+   "title": "QUINDARO TOWNSITE NATIONAL HISTORIC LANDMARK ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6719.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of H.R. 8276 which would direct the Secretary of the Interior to designate the Quindaro Townsite National Historic Landmark."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: AMERICAN SOVEREIGNTY AND MONTEREY HISTORIC MILITARY SITE STUDY ACT",
+   "title": "AMERICAN SOVEREIGNTY AND MONTEREY HISTORIC MILITARY SITE STUDY ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6720.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of H.R. 8735, which would direct the Secretary of the Interior to conduct a special resource study of Lower Presidio Historic Park in Monterey, California."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: NEW MEXICO LAND GRANT-MERCEDES HISTORICAL OR TRADITIONAL USE COOPERATION AND COORDINATION ACT",
+   "title": "NEW MEXICO LAND GRANT-MERCEDES HISTORICAL OR TRADITIONAL USE COOPERATION AND COORDINATION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6722.htm",
+   "sentences": [
+    "Mr. Speaker, I support H.R. 2785, the New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act, that would strengthen cooperation between the Federal Government and New Mexico land grants-mercedes to support their historical and traditional uses of our Federal public lands."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: ACQUISITION, INTEGRATION, AND ACCESSIBILITY OF DATA OF DIGITAL COAST PROGRAM",
+   "title": "ACQUISITION, INTEGRATION, AND ACCESSIBILITY OF DATA OF DIGITAL COAST PROGRAM",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6724-2.htm",
+   "sentences": [
+    "This is important to assure America's coastal communities continue to have access to critical data and tools needed to address climate change, manage development, and protect lives and livelihoods.",
+    "Mr. Speaker, I support S. 2245, which would authorize NOAA's Digital Coast program through fiscal year 2030."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: BAY AREA RIDGE NATIONAL SCENIC TRAIL FEASIBILITY STUDY",
+   "title": "BAY AREA RIDGE NATIONAL SCENIC TRAIL FEASIBILITY STUDY",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6724.htm",
+   "sentences": [
+    "It unlocks vital physical, economic, and mental health benefits, and a national scenic trail designation is a fitting recognition."
+   ]
+  },
   {
    "date": "2026-12-01",
    "source": "floor",
