@@ -279,7 +279,7 @@ export function makeOrgs(data,extra=null){
   // fallback: the caller knows the name is a PAC or spender, so a name we have nothing on still gets the same card, saying so.
   function about(name,kind,fallback=false){
     const r=about1(name,kind);
-    return r||(fallback&&(kind==='pac'||kind==='spender')?card('(Who they back: not read yet)',[['Who',null],['Type',null]],kind==='spender'?'Outside spender':'PAC'):null);
+    return r||(fallback&&(kind==='pac'||kind==='spender'||kind==='group')?card('(Who they back: not read yet)',[['Who',null],['Type',null]],kind==='spender'?'Outside spender':kind==='group'?'Group that passes on gifts':'PAC'):null);
   }
   function about1(name,kind){
     if(kind==='employer')return EMPLOYER_ABOUT;
