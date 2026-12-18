@@ -74,3 +74,8 @@ Groups that `npm run ratings:collect` can't read (no reader yet, or the site tur
 - A White House formal position (statement of administration policy) counts at half weight, one credit per question, side and Congress (the latest), so repeated statements do not stack.
 - Executive orders count once their codes are approved (code-executive-orders skill).
 - The usual minimum applies: 3 points to place a question, 15 questions across 5 categories to grade.
+
+
+## Where the Epstein files question sits (Dec. 18, 2026)
+
+"Should the federal government release all of its Jeffrey Epstein files, including the client list, without redactions?" (`epstein-files`) is in the Criminal Justice category (it was Governance until Dec. 18, 2026). It has no liberal or conservative side, so it is on record but placed on no scale: moving it changed no one's lean, grade or minimum (checked on all 585 members). On the Top 3 issues card, "Epstein" is a Criminal Justice keyword (`scripts/top-issues.mjs`).
