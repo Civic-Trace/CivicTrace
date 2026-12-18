@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 18: Trump's Ethics Record is graded: F, 0%.** His 11 reported gifts ($372,050, from a $250,000 sculpture to ticket gifts) count in full, joining his late stock-trade reports and the legal review.
 - **Dec. 18: Trump's Big Money Independence is graded: F, 44.8%.** His stocks come from the scanned Part 6 of his OGE financial report (at least $169 million in individual stocks, plus Trump Media) and his 6,491 trade reports. Each takes off its full 20 points.
 - **Dec. 18: The president's Big Money Independence money parts are scored.** His 2016, 2020 and 2024 campaigns each get the members' formula, with the joint fundraising committees' money credited to the people who gave it. Donor support is 9.6 of 14 points. The grade itself waits for his OGE stock holdings.
 - **Dec. 17: A weekly job reads the president's 2016, 2020 and 2024 campaign money from the FEC.** It saves the gift sizes, PAC lines and transfers raw; nothing is scored from them yet. <!-- not news -->

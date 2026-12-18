@@ -76,3 +76,5 @@ A part waiting on its records (trades come from the update service) shows its no
 
 - Stock Disclosure Dodger is unchanged (0.70 × share of trade reports filed over 45 days late). His OGE lines: 4,654 of 6,491 late, 71.7%.
 - Trade Conflicts drops the committee part for a president; the near-an-action and donor parts wait on matching trades to industries. Minimum 5 trades; the grade still needs 2 of 4 parts.
+
+- **The president's Gifts & Travel (approved Dec. 18, 2026):** every gift on his OGE report's Part 9 counts (a president has no committee to decide whose gifts matter), with the members' formula: 60 x Hill(total, $10,000) + 10 a gift, at most 40. 11 gifts worth $372,050 give 96.2. With the stock-report part (71.7) and Legal Trouble (100), his Ethics Record has 3 of 4 parts: 0%, F. Outside Income & Conflicts waits for a rule.

@@ -558,12 +558,16 @@ export function aboveBoard(person,{trades=null,conflicts=null,asOfYear=null}={})
   const dodger=pc?disclosureDodger([],person?.annualDisclosures||[],{counts:pc}):disclosureDodger(checked.rows,person?.annualDisclosures||[],{covered,why:trades?.why});
   if(!pc&&covered&&!checked.rows.length){dodger.index=null;dodger.why='No trades to report';}
   const coi=conflictsComponent(person,conflicts);
-  const idx={outside:coi.complete?coi.outside:null,gifts:coi.complete?coi.gifts:null,tradeConflicts:tc.index,dodger:dodger.index};
+  // A president's gifts are every gift on his OGE report's Part 9 (approved Dec. 18, 2026): he has no committee to decide whose
+  // gifts count, and the members' Gifts & Travel formula applies to all of them.
+  const eg=person?.office&&person.execGifts?.count>0?person.execGifts:null;
+  const egIndex=eg?Math.min(100,round1(60*hill(eg.total,10000)+Math.min(40,10*eg.count))):null;
+  const idx={outside:coi.complete?coi.outside:null,gifts:coi.complete?coi.gifts:egIndex,tradeConflicts:tc.index,dodger:dodger.index};
   const W=ABOVE_BOARD.weights,used=Object.keys(W).filter(k=>Number.isFinite(idx[k])),wsum=used.reduce((t,k)=>t+W[k],0);
   const deduction=used.length?used.reduce((t,k)=>t+W[k]*idx[k],0)/wsum:null;
   const parts=[
     {key:'outside',label:'Outside Income & Conflicts',index:idx.outside,points:idx.outside==null?null:-round1(W.outside/wsum*idx.outside),note:coi.complete?null:coi.why},
-    {key:'gifts',label:'Gifts & Travel',index:idx.gifts,points:idx.gifts==null?null:-round1(W.gifts/wsum*idx.gifts),note:coi.complete?null:coi.why},
+    {key:'gifts',label:'Gifts & Travel',index:idx.gifts,points:idx.gifts==null?null:-round1(W.gifts/wsum*idx.gifts),note:coi.complete?null:eg?`${eg.count} gifts worth $${Math.round(eg.total).toLocaleString('en-US')} on his OGE report, every one counted`:coi.why},
     {key:'tradeConflicts',label:'Trade Conflicts',index:tc.index,points:tc.index==null?null:-round1(W.tradeConflicts/wsum*tc.index),note:tc.why||(tc.none?'No trades in the reports read':`${tc.n} trades`)},
     {key:'dodger',label:'Stock Disclosure Dodger',index:dodger.index,points:dodger.index==null?null:-round1(W.dodger/wsum*dodger.index),note:dodger.why||`${dodger.late||0} late or missing of ${pc?pc.n:checked.rows.length} trade reports (due within ${LATE_DAYS} days)`},
     {key:'legal',label:'Legal Trouble',index:reviewed?legal.index:null,points:reviewed?-round1(legal.index):null,note:reviewed?`${legal.finding} confirmed, ${legal.open} open, ${legal.allegation} unresolved allegation${legal.allegation===1?'':'s'}, ${legal.closed} closed without a finding`:'Not reviewed yet'},
