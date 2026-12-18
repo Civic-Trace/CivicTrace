@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 18: The FEC job for gifts groups forward no longer loses a day's work.** It saves after each person, reads only the newest two election cycles each week and re-reads older ones monthly; before, 7 of its last 10 runs hit the 12-hour limit and lost everything. <!-- not news -->
 - **Dec. 18: The scanned-disclosure reader has a free OCR backup.** On a computer with Tesseract installed, each scanned page's printed words are read automatically. A page it can't read stays unknown, never an empty record. <!-- not news -->
 - **Dec. 18: The Epstein files counter can read scanned pages.** Files that are images with no text are now read with Tesseract on the owner's Mac, so mentions on scanned pages are counted too. <!-- not news -->
 - **Dec. 18: The president's yearly financial report is now read on its own.** When a new annual report appears, a job downloads the scan, reads it with free OCR and updates his holdings and gifts. <!-- not news -->

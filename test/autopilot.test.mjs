@@ -157,8 +157,11 @@ test('a crash is reported by its error and its cause, not by the lines Node prin
   assert.equal(errorLine('    at main (file:///x.mjs:1:1)\nError: the Pulse check stopped: fetch failed (getaddrinfo ENOTFOUND api.americaspoliticalpulse.com)\n'),'Error: the Pulse check stopped: fetch failed (getaddrinfo ENOTFOUND api.americaspoliticalpulse.com)');
 });
 
-test('the FEC money job has time to wait out the key\'s hourly limit',()=>{
-  assert.equal(JOBS.find(j=>j.key==='money').hours,12);
+test('the FEC money jobs have time to wait out the key\'s hourly limit, and the slow one is weekly (Dec. 18, 2026)',()=>{
+  const money=JOBS.find(j=>j.key==='money'),bundled=JOBS.find(j=>j.key==='bundled');
+  assert.deepEqual(money.steps,[['scripts/update-campaign-money.mjs']],'the daily campaign totals no longer wait behind the 7-hour search');
+  assert.equal(bundled.hours,12);assert.equal(bundled.when,'week');assert.deepEqual(bundled.steps,[['scripts/build-bundled.mjs']]);
+  assert.ok(bundled.wait>0,'it waits for the FEC key\'s hourly allowance after another FEC job');
 });
 
 test('score-critical jobs run daily and ahead of the long FEC jobs (Dec. 10, 2026)',()=>{

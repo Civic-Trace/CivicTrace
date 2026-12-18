@@ -25,7 +25,7 @@ export const STATE='.local/autopilot.json',REMINDERS='.local/reminders.json',TIM
 // The jobs failing right now, with the end of each one's output (since Dec. 9, 2026): in data/ so AUTO_PUSH takes it to
 // GitHub, where the daily auto-fix task reads it. Only jobs that are failing are listed; a job that succeeds is taken off.
 export const FAILURES='data/autopilot-failures.json';
-const FEC=new Set(['corporate-pacs','superpac-races','outside','money','campaign-sites','legal','pac-types']);
+const FEC=new Set(['corporate-pacs','superpac-races','outside','money','bundled','campaign-sites','legal','pac-types']);
 export const JOBS=[
   // How often (since Dec. 10, 2026, the owner's call): daily wherever the source can change daily, otherwise as soon as
   // the source publishes. Daily: Voteview's roll calls, Congress.gov and GovInfo's bill files, press releases and posts,
@@ -110,9 +110,13 @@ export const JOBS=[
   // Since Dec. 16, 2026: state legislature records read straight from Open States (needs its free key), for the people the weekly
   // export doesn't cover: up to 40 a day, 450 requests at most, each person's record at most every 30 days.
   {key:'state-openstates',when:'day',needs:'OPENSTATES_API_KEY',what:'Before Congress: state legislature bills read from Open States',hours:3,steps:[['scripts/openstates-records.mjs']]},
-  {key:'money',when:'day',what:'campaign totals and money routed through groups (FEC)',wait:60,hours:12,steps:[['scripts/update-campaign-money.mjs'],['scripts/build-bundled.mjs']]},
+  {key:'money',when:'day',what:'campaign totals (FEC)',wait:60,hours:4,steps:[['scripts/update-campaign-money.mjs']]},
   // The legal record checked automatically (since Dec. 3, 2026), an hour after the FEC money job: no case in the ethics committees' or the FEC's records.
   {key:'legal',when:'day',what:'Ethics: legal records checked automatically (ethics committees, FEC enforcement)',hours:2,wait:60,steps:[['scripts/legal-check.mjs']]},
+  // Split off Dec. 18, 2026 (the owner's call): the gifts groups forward took 7 hours on average and 7 of 10 runs hit the
+  // 12-hour limit and lost everything. It now saves after each person, reads only this cycle and the one before it (closed
+  // cycles once a month), and runs weekly: forwarded gifts only change when new FEC reports come in.
+  {key:'bundled',when:'week',day:2,hour:7,what:'money routed through groups (FEC)',wait:60,hours:12,steps:[['scripts/build-bundled.mjs']]},
   // Blind trusts and stock holdings the annual reports make sure (since Dec. 3, 2026), from the reports the refresh read.
   // The 2028 presidential race page's Filed column, from the FEC's candidate totals (since Dec. 9, 2026; needs FEC_API_KEY).
   {key:'race-2028',when:'day',what:'2028 race: who has filed to run for president (FEC)',steps:[['scripts/build-race-2028.mjs']]},
