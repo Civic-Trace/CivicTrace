@@ -2,12 +2,23 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "landsman",
  "name": "Greg Landsman",
- "built": "2026-12-13",
+ "built": "2026-12-17",
  "counts": {
-  "speeches": 31,
-  "sentences": 111
+  "speeches": 32,
+  "sentences": 113
  },
  "statements": [
+  {
+   "date": "2026-12-14",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: CHIP EQUIPMENT QUALITY, USEFULNESS, AND INTEGRITY PROTECTION ACT OF 2026",
+   "title": "CHIP EQUIPMENT QUALITY, USEFULNESS, AND INTEGRITY PROTECTION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7070.htm",
+   "sentences": [
+    "This is very important bipartisan legislation that will prevent companies that received CHIPS Act funding from purchasing tools and equipment made by entities owned or controlled by the Chinese Government or other foreign entities of concern.",
+    "Mr. Speaker, I rise today in support of the Chip EQUIP Act."
+   ]
+  },
   {
    "date": "2026-12-11",
    "source": "floor",

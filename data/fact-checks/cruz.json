@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "cruz",
  "name": "Ted Cruz",
- "built": "2026-12-15",
+ "built": "2026-12-17",
  "claims": [
   {
    "claim": "Democrats are “dishonestly sending around a video from 2017” claiming it was an Oct. 18 ‘No Kings’ rally in Boston.",
@@ -85,20 +85,20 @@
    "url": "https://politifact.com/factchecks/2021/apr/27/ted-cruz/ted-cruzs-dubious-claim-gop-didnt-rig-scotus-confi/"
   },
   {
+   "claim": "91% of the $1.9 trillion America Rescue Plan \"is a partisan wish list, paying off the Democratic special interests that got them elected.”",
+   "claimant": "Ted Cruz",
+   "date": "2021-03-04",
+   "publisher": "FactCheck.org",
+   "rating": "Spins the Facts",
+   "url": "https://www.factcheck.org/2021/03/factchecking-cruzs-partisan-spin-on-covid-19-bill/"
+  },
+  {
    "claim": "Said Rep. Alexandria Ocasio-Cortez and her allies “blocked a resolution condemning anti-Semitism — which I passed unanimously in the Senate.”",
    "claimant": "Ted Cruz",
    "date": "2021-01-09",
    "publisher": "PolitiFact",
    "rating": "Mostly False",
    "url": "https://politifact.com/factchecks/2021/feb/18/ted-cruz/ted-cruzs-misleading-attack-alexandria-ocasio-cort/"
-  },
-  {
-   "claim": "“39% of Americans … 31% of independents ... 17% of Democrats believe the election was rigged.\"",
-   "claimant": "Ted Cruz",
-   "date": "2021-01-07",
-   "publisher": "PolitiFact",
-   "rating": "Mostly False",
-   "url": "https://politifact.com/factchecks/2021/jan/06/ted-cruz/ted-cruzs-misleading-statement-people-who-believe/"
   },
   {
    "claim": "Philadelphia is “clouding the vote counting in a shroud of darkness.”",
@@ -331,14 +331,6 @@
    "publisher": "PolitiFact",
    "rating": "False",
    "url": "https://politifact.com/factchecks/2016/oct/09/ted-cruz/false-ted-cruz-claim-hillary-clinton-backs-unlimit/"
-  },
-  {
-   "claim": "\"Here, we have Thanksgiving, we have Christmas, we have the 4th of July. Every year in Iran, they celebrate Death to America day.\"",
-   "claimant": "Ted Cruz",
-   "date": "2016-07-21",
-   "publisher": "PolitiFact",
-   "rating": "Mostly False",
-   "url": "https://politifact.com/article/2016/jul/20/fact-checking-pence-cruz-third-night-republican-na/"
   },
   {
    "claim": "\"Here, we have Thanksgiving, we have Christmas, we have the 4th of July. Every year in Iran, they celebrate Death to America day.\"",

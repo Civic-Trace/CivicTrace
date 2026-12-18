@@ -2,12 +2,26 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "dingell",
  "name": "Debbie Dingell",
- "built": "2026-12-11",
+ "built": "2026-12-17",
  "counts": {
-  "speeches": 31,
-  "sentences": 95
+  "speeches": 32,
+  "sentences": 100
  },
  "statements": [
+  {
+   "date": "2026-12-14",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR THE CONCURRENCE BY THE HOUSE IN THE SENATE AMENDMENTS TO H.R. 2290, WITH AMENDMENTS",
+   "title": "PROVIDING FOR THE CONCURRENCE BY THE HOUSE IN THE SENATE AMENDMENTS TO H.R. 2290, WITH AMENDMENTS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7072.htm",
+   "sentences": [
+    "This bill takes an important step in that direction by banning spread pricing in Medicaid, a practice where PBMs charge payers like Medicaid more than they pay the pharmacy and keep the difference as profit.",
+    "I rise in support of H. Res. 1697, Providing for the Concurrence by the House in the Senate Amendments to H.R. 2290, with Amendments.",
+    "H.R. 2290, included in H. Res. 1697, is the World War II Women's Memorial Location Act, which I introduced alongside Representative Russ Fulcher.",
+    "I urge my colleagues to support this package to both do healthcare but to honor the legacy of our Rosies and ensure that their memorial may be located at a site within walking distance to the World War II Memorial.",
+    "This is why I urge my colleagues to support this health package."
+   ]
+  },
   {
    "date": "2026-12-09",
    "source": "floor",

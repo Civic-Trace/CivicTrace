@@ -188,4 +188,8 @@ test('exec-statements retries a timed-out page and saves progress when it gives 
   const r=await fetchRetry(async()=>{if(++n<3)throw new Error('timeout');return {ok:true,status:200};},'u',{wait:1});
   assert.equal(r.ok,true);assert.equal(n,3);
   await assert.rejects(fetchRetry(async()=>{throw new Error('down');},'u',{tries:2,wait:1}),/down/);
+  // The site answered 504 four times in a row on Dec. 17, 2026 and the job stopped: five bad answers in a row are now ridden out.
+  let m=0;
+  const r5=await fetchRetry(async()=>++m<=5?{ok:false,status:504}:{ok:true,status:200},'u',{wait:1});
+  assert.equal(r5.status,200);assert.equal(m,6);
 });
