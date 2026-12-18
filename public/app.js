@@ -296,7 +296,7 @@ const cmOf=i=>IE.cm[i];
 // plain name, for a name that is also a link.
 const orgTip=(name,kind,inner)=>tipSpan((n,k)=>ORGS.about(n,k,true),name,kind,inner);
 const ORGS=window.ORGS=makeOrgs(DATA,()=>({groupLean:window.GROUP_LEAN,pacLean:window.PAC_LEAN,ratings:window.GROUP_RATINGS}));
-const mmFor=s=>({bundled:DATA.bundled?.people?.[s.id],groups:{...Object.fromEntries((DATA.groupPos||[]).map(g=>[g.key,g.org])),...(DATA.bundled?.names||{})},categories:DATA.categories||{},pacNames:DATA.pacNames||[],pacType:i=>pacTypeOf(DATA,i),about:(n,k)=>ORGS.about(n,k)});
+const mmFor=s=>({bundled:DATA.bundled?.people?.[s.id],groups:{...Object.fromEntries((DATA.groupPos||[]).map(g=>[g.key,g.org])),...(DATA.bundled?.names||{})},categories:DATA.categories||{},pacNames:DATA.pacNames||[],pacType:i=>pacTypeOf(DATA,i),about:(n,k)=>ORGS.about(n,k,true)});
 const orgName=(name,about,inner,group)=>{const g=group?` data-group="${esc(group)}"`:'';return about?`<span class="org"${g} data-tip="${esc(`${name}: ${about}`)}">${inner??esc(name)}</span>`:g?`<span${g}>${inner??esc(name)}</span>`:(inner??esc(name));};
 const candName=id=>IE.cands[id]||id;
 // A "Provisional" label that explains itself (Dec. 9, 2026): the reason shows on hover, keyboard focus and tap (see provTips).
@@ -3672,8 +3672,8 @@ function ovOffice(s){
 let pkPeriod='cycle';
 const pkPeriodOpts=()=>{const idn=new Map((DATA.pacIds||[]).map((id,i)=>[id,DATA.pacNames?.[i]]));return {periods:window.DONOR_PERIODS?.kinds?window.DONOR_PERIODS:null,moneyPeriods:window.MONEY_PERIODS||null,period:pkPeriod,idName:id=>idn.get(id)||null};};
 document.addEventListener('click',e=>{const b=e.target.closest?.('[data-pk-period]');if(!b)return;const host=b.closest('[data-pk-id]'),s=host&&byId[host.dataset.pkId];if(!s)return;
-  pkPeriod=b.dataset.pkPeriod;const o={...mmFor(s),about:(n,k)=>ORGS.about(n,k),...pkPeriodOpts()},m=moneyMap(s,o);if(!m)return;
-  host.innerHTML=pacKindsInner(m,s,o);mountPacKinds(host);});
+  pkPeriod=b.dataset.pkPeriod;const o={...mmFor(s),about:(n,k)=>ORGS.about(n,k,true),...pkPeriodOpts()},m=moneyMap(s,o);if(!m)return;
+  host.innerHTML=pacKindsInner(m,s,o);mountPacKinds(host);hoverTips(host);});
 // The shared switch under "Evidence: where the money comes from" (Dec. 18, 2026): draws the whole money block again for the period, which
 // the page's motion (public/money-map-motion.js) plays like a scroll to it. The states pie's slot (filled by the refresh) is carried over.
 document.addEventListener('click',e=>{const b=e.target.closest?.('[data-mm-period]');if(!b)return;const block=b.closest('#mm-block'),s=block&&byId[block.dataset.mmId];if(!s||b.getAttribute('aria-pressed')==='true')return;
@@ -3683,7 +3683,7 @@ document.addEventListener('click',e=>{const b=e.target.closest?.('[data-mm-perio
 // The Top 3 donors card's options. tdPeriod: the card's own time switch ('cycle', 'five' or 'career'), one choice for every profile.
 let tdPeriod='cycle';
 const tdOpts=s=>{const idn=new Map((DATA.pacIds||[]).map((id,i)=>[id,DATA.pacNames?.[i]]));
-  return {...mmFor(s),conduits:DATA.bundled?.conduits||{},employers:window.EMPLOYER_DONORS?.people?.[s.id],employerAsOf:window.EMPLOYER_DONORS?.through||'',about:(n,k)=>ORGS.about(n,k),
+  return {...mmFor(s),conduits:DATA.bundled?.conduits||{},employers:window.EMPLOYER_DONORS?.people?.[s.id],employerAsOf:window.EMPLOYER_DONORS?.through||'',about:(n,k)=>ORGS.about(n,k,true),
     period:tdPeriod,periods:window.DONOR_PERIODS||null,bundledFrom:Math.min(...(DATA.bundled?.cycles||[2026])),idName:id=>idn.get(id)||null};};
 document.addEventListener('click',e=>{const b=e.target.closest?.('[data-td-period]');if(!b)return;const card=b.closest('#top-donors'),s=card&&byId[card.dataset.tdId];if(!s)return;
   tdPeriod=b.dataset.tdPeriod;card.outerHTML=topDonorsCard(s,tdOpts(s));});
@@ -3859,7 +3859,7 @@ function paneFinance(s,pane){
   <h2>Money &amp; Influence</h2>
   <p class="intro">Where campaign receipts come from and what outside groups spend. Each keeps its own reporting period.</p>${points([['Campaign funds',`What ${esc(s.short)}'s own committee raised and reported to the FEC.`],['Outside spending','Money other groups spent on the race on their own. The campaign never receives it.']])}
   <nav class="jump small">${c.missing?'':'<a href="#f-map">Money map</a>'}<a href="#f-glance">Funding mix</a><a href="#f-pac">PAC contributions</a><a href="#f-out">Outside spending</a><a href="#f-items">Every filing</a></nav>
-  ${moneyMapBlock(s,{bundled:DATA.bundled?.people?.[s.id],groups:{...Object.fromEntries((DATA.groupPos||[]).map(g=>[g.key,g.org])),...(DATA.bundled?.names||{})},categories:DATA.categories||{},pacNames:DATA.pacNames||[],pacType:i=>pacTypeOf(DATA,i),about:(n,k)=>ORGS.about(n,k),...pkPeriodOpts()})}
+  ${moneyMapBlock(s,{bundled:DATA.bundled?.people?.[s.id],groups:{...Object.fromEntries((DATA.groupPos||[]).map(g=>[g.key,g.org])),...(DATA.bundled?.names||{})},categories:DATA.categories||{},pacNames:DATA.pacNames||[],pacType:i=>pacTypeOf(DATA,i),about:(n,k)=>ORGS.about(n,k,true),...pkPeriodOpts()})}
   <div id="f-glance">${ovMoney(s,true)}</div>
   <details class="data-disclosure"><summary>Selected researched funders</summary>${researchedFunders(s)}</details>
   <details class="data-disclosure"><summary>Campaign and outside-money comparison charts</summary><div id="f-sum">${fundingPanels(s)}</div>${scaleChart(s,false)}</details>
