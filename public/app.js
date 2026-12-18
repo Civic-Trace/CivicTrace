@@ -18,7 +18,7 @@ import {applyLegalCheck} from './legal-checks.js';
 import {epsteinCardHTML} from './epstein-mentions.js';
 import {newTradesHTML,bindNewTrades,loadNewTrades} from './new-trades.js';
 import {money,hoverTips,fillTip,tableView,legend,rankBars,stackRows,divergingRows,leanRows,categoryBars,drawScatter,drawDelay,drawTradeTimeline,drawCaseTimeline,drawTreemap,sectorSpendBars,drawNetWorthYears,drawStocksTrades,drawTradeStrip,drawScoreCycles,pieSVG,squarify} from './charts.js';
-import {makeOrgs,whoOf,SMALL_DOLLAR_ABOUT,EMPLOYER_ABOUT} from './orgs.js';
+import {makeOrgs,whoOf,tipSpan,SMALL_DOLLAR_ABOUT,EMPLOYER_ABOUT} from './orgs.js';
 import {billFamilies,groupInfo,issueEvidence} from './bills.js';
 import {npOf,npLine,npDetails,npChip} from './nonprofits.js';
 import BILL_QUESTIONS from './bill-questions.js';
@@ -294,8 +294,9 @@ const shortPer=(b)=>'through '+fmtDate(b);
 const cmOf=i=>IE.cm[i];
 // An organization's name with its one-line description (public/orgs.js) shown on hover, tap or focus; inner replaces the
 // plain name, for a name that is also a link.
-const ORGS=makeOrgs(DATA,()=>({groupLean:window.GROUP_LEAN,pacLean:window.PAC_LEAN,ratings:window.GROUP_RATINGS}));
-const mmFor=s=>({bundled:DATA.bundled?.people?.[s.id],groups:{...Object.fromEntries((DATA.groupPos||[]).map(g=>[g.key,g.org])),...(DATA.bundled?.names||{})},categories:DATA.categories||{},pacNames:DATA.pacNames||[],pacType:i=>pacTypeOf(DATA,i)});
+const orgTip=(name,kind,inner)=>tipSpan((n,k)=>ORGS.about(n,k,true),name,kind,inner);
+const ORGS=window.ORGS=makeOrgs(DATA,()=>({groupLean:window.GROUP_LEAN,pacLean:window.PAC_LEAN,ratings:window.GROUP_RATINGS}));
+const mmFor=s=>({bundled:DATA.bundled?.people?.[s.id],groups:{...Object.fromEntries((DATA.groupPos||[]).map(g=>[g.key,g.org])),...(DATA.bundled?.names||{})},categories:DATA.categories||{},pacNames:DATA.pacNames||[],pacType:i=>pacTypeOf(DATA,i),about:(n,k)=>ORGS.about(n,k)});
 const orgName=(name,about,inner,group)=>{const g=group?` data-group="${esc(group)}"`:'';return about?`<span class="org"${g} data-tip="${esc(`${name}: ${about}`)}">${inner??esc(name)}</span>`:g?`<span${g}>${inner??esc(name)}</span>`:(inner??esc(name));};
 const candName=id=>IE.cands[id]||id;
 // A "Provisional" label that explains itself (Dec. 9, 2026): the reason shows on hover, keyboard focus and tap (see provTips).
@@ -2509,7 +2510,7 @@ const titleCase=n=>String(n||'').toLowerCase().replace(/(^|[\s(/&-])([a-z])/g,(x
 function trackerPanel(s,d,inp,x,t,sp){
   const who=esc(s.short||s.name),cy=curCycle(s);
   const pacs=x.status==='waiting'&&inp.pacLines==null?`<p class="small muted">The PAC lines for ${esc(inp.label)} haven't been read yet.</p>`
-    :`${x.pacs.length?`${stTable(['PAC','Gave'],x.pacs.map(p=>[(p.bulk?esc(p.name)+'<div class="small muted">Added up from the FEC\'s bulk files</div>':fecCmteLink(p.cid,titleCase(p.name)))+(p.own?'<div class="small muted">From its own reports, this cycle</div>':'')+(p.cid||p.bulk?'':`<div class="small muted">Listed under this name on the campaign's report, with no FEC committee ID${t.routed.length?`; it may be gifts ${esc(routedBy(t))} passed on`:''}</div>`),`${fmtFull(p.amount)}${p.n>1?` <span class="muted small">· ${p.n}</span>`:''}`]),'',[1])}<p class="small"><b class="num">${fmtFull(x.pac)}</b> in PAC checks, ${esc(inp.label)}.</p>`
+    :`${x.pacs.length?`${stTable(['PAC','Gave'],x.pacs.map(p=>[(p.bulk?orgTip(p.name,'pac')+'<div class="small muted">Added up from the FEC\'s bulk files</div>':orgTip(titleCase(p.name),'pac',fecCmteLink(p.cid,titleCase(p.name))))+(p.own?'<div class="small muted">From its own reports, this cycle</div>':'')+(p.cid||p.bulk?'':`<div class="small muted">Listed under this name on the campaign's report, with no FEC committee ID${t.routed.length?`; it may be gifts ${esc(routedBy(t))} passed on`:''}</div>`),`${fmtFull(p.amount)}${p.n>1?` <span class="muted small">· ${p.n}</span>`:''}`]),'',[1])}<p class="small"><b class="num">${fmtFull(x.pac)}</b> in PAC checks, ${esc(inp.label)}.</p>`
       :`<p class="small">No checks from ${esc(pacsOf(t))}, ${esc(inp.label)}.</p>`}${inp.coverage?`<p class="small muted">Read: ${esc(inp.coverage)}.</p>`:''}`;
   const routed=t.routed.length?(()=>{const b=DATA.bundled?.people?.[s.id]||{},rows=t.routed.map(g=>b[g]).filter(Boolean),n=rows.reduce((a,r)=>a+(Number(r.n)||0),0);
     if(x.routed>0)return `<p class="small"><b class="num">${fmtFull(x.routed)}</b> in gifts ${esc(routedBy(t))} collected from donors and passed on to the campaign, ${esc(inp.label)}${n&&inp.cycles.length===1?` (${n.toLocaleString('en-US')} gifts)`:''}.${rows.length===1&&rows[0].src?` <a href="${esc(rows[0].src)}" target="_blank" rel="noopener">FEC ↗</a>`:''} They also show under "Bundled through groups".</p>`;
@@ -2535,7 +2536,7 @@ function trackerPanel(s,d,inp,x,t,sp){
   // above when the file has their races).
   const now=inp.cycles.length===1&&Number(inp.cycles[0])===Number(cy),h=now&&helpOf(s,t),R=window.SUPER_PAC_RACES;
   const eleOf=e=>ELECTION_LABEL[e]||e,group=(list,f)=>{const m=new Map();for(const l of list){const k=f(l),o=m.get(k)||{...l,amount:0};o.amount+=l.amount;m.set(k,o);}return [...m.values()].sort((a,b)=>b.amount-a.amount);};
-  const spCell=l=>fecCmteLink(l.sp,spName(l.sp,l.spName));
+  const spCell=l=>orgTip(spName(l.sp,l.spName),'spender',fecCmteLink(l.sp,spName(l.sp,l.spName)));
   const helpHTML=!h?null:(()=>{
     const help=[...group(h.rows.forThem,l=>`${l.sp}|${l.ele}`).map(l=>[spCell(l),eleOf(l.ele),'For them',fmtFull(l.amount)]),
       ...group(h.rows.rivals,l=>`${l.sp}|${l.ele}|${l.person}`).map(l=>[spCell(l),eleOf(l.ele),`Against ${esc(raceName(l))}${l.party?` <span class="muted small">(${esc(l.party)})</span>`:''}`,fmtFull(l.amount)])];
@@ -3184,11 +3185,11 @@ function midtermCardsHTML(d,year,list=TRACKERS){
       :w.few?`<div class="mt-pct none">—</div><div class="mt-cap">Too few candidates to say: ${backers} backed ${w.n}</div>`
       :`<div class="mt-pct">${w.pct}%${arrow}</div><div class="mt-cap">of the ${w.n} candidate${w.n===1?'':'s'} ${backers} backed won${w.open?` (${w.open} not called yet)`:''}</div>`;
     const who=funded?`<p class="mt-gave">Gave <b>${shortMoney(x.gave)}</b> to super PACs; ${x.funded} got ${cut} or more</p><p class="mt-sharecap">Its share of their spending</p>`
-      :`<p class="mt-who">${esc(x.pacs.length===1?pacName(x.pacs[0]):`${x.pacs.length} super PACs`)}</p>`;
-    const list=funded?`<h4>Super PACs it funded</h4><ol class="mt-funded">${x.pacs.map((p,i)=>`<li><span class="mt-rk">${i+1}</span><span class="mt-nm">${esc(pacName(p))}<small>${p.share}% of its money</small></span>
+      :`<p class="mt-who">${x.pacs.length===1?orgTip(pacName(x.pacs[0]),'spender'):esc(`${x.pacs.length} super PACs`)}</p>`;
+    const list=funded?`<h4>Super PACs it funded</h4><ol class="mt-funded">${x.pacs.map((p,i)=>`<li><span class="mt-rk">${i+1}</span><span class="mt-nm">${orgTip(pacName(p),'spender')}<small>${p.share}% of its money</small></span>
         <span class="mt-c">${shortMoney(p.gave)}<small>it gave</small></span><span class="mt-c mt-for">${p.for?'+'+shortMoney(p.for):'—'}<small>its share for</small></span><span class="mt-c mt-against">${p.against?'−'+shortMoney(p.against):'—'}<small>its share against</small></span>
         <span class="mt-c">${p.supported.n?`${p.supported.won} of ${p.supported.n-p.supported.open}`:'—'}<small>backed won</small></span></li>`).join('')}</ol>`
-      :`<h4>Biggest spenders</h4><ol>${x.pacs.map((p,i)=>`<li><span class="mt-rk">${i+1}</span><span class="mt-nm">${esc(pacName(p))}</span>
+      :`<h4>Biggest spenders</h4><ol>${x.pacs.map((p,i)=>`<li><span class="mt-rk">${i+1}</span><span class="mt-nm">${orgTip(pacName(p),'spender')}</span>
         <span class="mt-c mt-for">${p.for?'+'+shortMoney(p.for):'—'}<small>supporting</small></span><span class="mt-c mt-against">${p.against?'−'+shortMoney(p.against):'—'}<small>opposing</small></span>
         <span class="mt-c">${p.supported.n?`${p.supported.won} of ${p.supported.n-p.supported.open}`:'—'}<small>backed won</small></span></li>`).join('')}</ol>`;
     return `<article class="mt-card"><div class="mt-top"><div class="mt-l">${head}${who}
@@ -3839,7 +3840,7 @@ function paneFinance(s,pane){
   <h2>Money &amp; Influence</h2>
   <p class="intro">Where campaign receipts come from and what outside groups spend. Each keeps its own reporting period.</p>${points([['Campaign funds',`What ${esc(s.short)}'s own committee raised and reported to the FEC.`],['Outside spending','Money other groups spent on the race on their own. The campaign never receives it.']])}
   <nav class="jump small">${c.missing?'':'<a href="#f-map">Money map</a>'}<a href="#f-glance">Funding mix</a><a href="#f-pac">PAC contributions</a><a href="#f-out">Outside spending</a><a href="#f-items">Every filing</a></nav>
-  ${moneyMapBlock(s,{bundled:DATA.bundled?.people?.[s.id],groups:{...Object.fromEntries((DATA.groupPos||[]).map(g=>[g.key,g.org])),...(DATA.bundled?.names||{})},categories:DATA.categories||{},pacNames:DATA.pacNames||[],pacType:i=>pacTypeOf(DATA,i)})}
+  ${moneyMapBlock(s,{bundled:DATA.bundled?.people?.[s.id],groups:{...Object.fromEntries((DATA.groupPos||[]).map(g=>[g.key,g.org])),...(DATA.bundled?.names||{})},categories:DATA.categories||{},pacNames:DATA.pacNames||[],pacType:i=>pacTypeOf(DATA,i),about:(n,k)=>ORGS.about(n,k)})}
   <div id="f-glance">${ovMoney(s,true)}</div>
   <details class="data-disclosure"><summary>Selected researched funders</summary>${researchedFunders(s)}</details>
   <details class="data-disclosure"><summary>Campaign and outside-money comparison charts</summary><div id="f-sum">${fundingPanels(s)}</div>${scaleChart(s,false)}</details>
@@ -4868,10 +4869,15 @@ const groupLean=()=>LEAN_DATA??=fetch('/group-lean.json',{cache:'no-cache'}).the
 async function paintLean(root){
   const d=await groupLean();if(!d||!root.isConnected)return;
   const years=(d.cycles||[]).map(String);
-  for(const el of root.querySelectorAll('[data-group],[data-rating]')){
-    const t=groupLeanTag(el.dataset.group?d.groups?.[el.dataset.group]:d.ratings?.[el.dataset.rating],years);if(!t)continue;
-    el.classList.add('lean',t.cls);
-    const tip=el.getAttribute('data-tip'),card=tip&&tip.includes('\n•'),text=card?tip:tip?`${tip} ${t.text}`:`${el.textContent}: ${t.text}`;
+  for(const el of root.querySelectorAll('[data-group]:not([data-person]):not(button),[data-rating]')){
+    const t=groupLeanTag(el.dataset.group?d.groups?.[el.dataset.group]:d.ratings?.[el.dataset.rating],years);
+    if(t)el.classList.add('lean',t.cls);
+    // The same hover card as everywhere else (public/orgs.js) on a group name that has none yet.
+    const nm=el.textContent.trim(),key=el.dataset.rating||el.dataset.group,tip=el.getAttribute('data-tip');
+    const full=!tip&&(el.dataset.rating?ORGS.rating(key):ORGS.group(key));
+    if(full){el.dataset.tipName=nm;el.setAttribute('data-tip',`${nm}: ${full}`);el.setAttribute('aria-label',`${nm}: ${full}`);el.classList.add('org');bindTips({querySelectorAll:()=>[el]});continue;}
+    if(!t)continue;
+    const card=tip&&tip.includes('\n•'),text=card?tip:tip?`${tip} ${t.text}`:`${el.textContent}: ${t.text}`;
     if(!card){el.setAttribute('data-tip',text);el.setAttribute('aria-label',text);}
     if(!tip){el.classList.add('org');bindTips({querySelectorAll:()=>[el]});}
   }

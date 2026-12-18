@@ -205,6 +205,9 @@ function card(lean,rows){
 const rowsOf=text=>{const [first,...rest]=sentences(text);const by={};
   for(const x of rest){const t=titleOf(x),v=t==='What it rates'?ratesWhat(x):x;by[t]=by[t]?`${by[t]}. ${cut(v)}`:cut(v);}
   return [['Who',first],...['What it rates','How it spends','Also'].map(t=>[t,by[t]])];};
+// A name that shows its hover card (the same .org spans everywhere on the site). about: (name,kind)=>card text or null.
+const escH=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+export const tipSpan=(about,name,kind,inner)=>{const a=about?.(name,kind);return a?`<span class="org" data-tip-name="${escH(name)}" data-tip="${escH(`${name}: ${a}`)}">${inner??escH(name)}</span>`:(inner??escH(name));};
 // The Who sentence of a card, for places that have room for one line only (the treemap tiles).
 export const whoOf=t=>{const m=/\n• Who: ([^\n]*)/.exec(t||'');return m?m[1]:String(t||'').trim();};
 
@@ -265,7 +268,12 @@ export function makeOrgs(data,extra=null){
     return card(leanLine(x,l.groupLean?.cycles),[['Who',x?.why?`${cut(ov?.who||by.Who)}. ${x.why}`:ov?.who||by.Who],['What it does',does],['Type',sc]]);
   }
   // kind narrows the lookup when the caller knows what the name is: 'pac', 'spender', 'employer' or 'group'.
-  function about(name,kind){
+  // fallback: the caller knows the name is a PAC or spender, so a name we have nothing on still gets the same card, saying so.
+  function about(name,kind,fallback=false){
+    const r=about1(name,kind);
+    return r||(fallback&&(kind==='pac'||kind==='spender')?card('(Who they back: not read yet)',[['Who',null],['Type',null]]):null);
+  }
+  function about1(name,kind){
     if(kind==='employer')return EMPLOYER_ABOUT;
     if(kind==='small')return SMALL_DOLLAR_ABOUT;
     const k=norm(name),g=groupByName.get(k);

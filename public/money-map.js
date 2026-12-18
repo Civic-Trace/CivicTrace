@@ -5,6 +5,7 @@
 // spending ("out"). Where the campaign's spending went (staff, ads, transfers to party committees) isn't collected yet,
 // so the map shows the total spent and the cash left.
 import {categoryAlign} from './influence.js';
+import {tipSpan} from './orgs.js';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const short$=n=>{const a=Math.abs(n);if(a>=1e9)return '$'+(n/1e9).toFixed(1)+'B';if(a>=1e6)return '$'+(n/1e6).toFixed(1)+'M';if(a>=1e4)return '$'+Math.round(n/1e3)+'K';if(a>=1e3)return '$'+(n/1e3).toFixed(1)+'K';return '$'+Math.round(n).toLocaleString('en-US');};
 const full$=n=>'$'+Math.round(n).toLocaleString('en-US');
@@ -190,10 +191,10 @@ export function mapSVG(m){
 }
 
 // Gifts from individuals a group collected and passed on to the campaign (research.json "bundled"), as a box.
-const bundledPanel=m=>m.bundled.length?`<div class="mm-panel"><h3>Bundled through groups</h3><p class="small muted">Gifts from individuals that a group collected and passed on. They are part of the donor money above, not extra money.</p><ul class="list small">${m.bundled.map(b=>`<li><b>${esc(b.who)}</b> passed on ${full$(b.routed)}${b.n?` from ${b.n.toLocaleString('en-US')} gifts`:''}${b.src?` · <a href="${esc(b.src)}" target="_blank" rel="noopener">FEC ↗</a>`:''}</li>`).join('')}</ul></div>`:'';
+const bundledPanel=(m,about)=>m.bundled.length?`<div class="mm-panel"><h3>Bundled through groups</h3><p class="small muted">Gifts from individuals that a group collected and passed on. They are part of the donor money above, not extra money.</p><ul class="list small">${m.bundled.map(b=>`<li><b>${tipSpan(about,b.who,'group')}</b> passed on ${full$(b.routed)}${b.n?` from ${b.n.toLocaleString('en-US')} gifts`:''}${b.src?` · <a href="${esc(b.src)}" target="_blank" rel="noopener">FEC ↗</a>`:''}</li>`).join('')}</ul></div>`:'';
 // The same box for another place on the page: the Big Money Independence tab shows it under its Sources (moneyMapBlock with
 // withBundled: false leaves it out of the map there).
-export function bundledBox(s,opts={}){const m=moneyMap(s,opts);return m?bundledPanel(m):'';}
+export function bundledBox(s,opts={}){const m=moneyMap(s,opts);return m?bundledPanel(m,opts.about):'';}
 // A long list shows its first SHOW_FIRST items (they come largest first), with the rest behind "Show all" under them.
 // items: each item's HTML; wrap: the list's container for a run of them; noun: what the items are, for the toggle.
 export const SHOW_FIRST=10;
@@ -215,7 +216,7 @@ export function moneyMapBlock(s,opts={}){
   const pkSum=m.pacKinds.reduce((t,x)=>t+x.a,0),pkFed=m.ins.find(n=>n.k==='pac')?.a||0;
   const pkTile=x=>`<button type="button" class="pk-tile ${esc(x.align)}" data-k="${esc(x.k)}" data-a="${x.a}" title="${esc(`${x.label}: ${full$(x.a)}`)}" aria-label="${esc(`${x.label}: ${full$(x.a)}`)}"><span>${esc(SHORT_KIND[x.k]||x.label)}</span><b>${short$(x.a)}</b></button>`;
   const pkMeta=x=>`${full$(x.a)} · ${x.pacs.length} PAC${x.pacs.length===1?'':'s'}`;
-  const pkKind=(x,i)=>`<div class="pk-kind" data-k="${esc(x.k)}" data-label="${esc(x.label)}" data-meta="${esc(pkMeta(x))}"${i?' hidden':''}>${x.pacs.length?showFirst(x.pacs.map(p=>`<li><span>${esc(p.name)}</span><span class="num">${full$(p.a)}${p.n>1?` <span class="muted">· ${p.n} gifts</span>`:''}</span></li>`),h=>`<ul class="mm-pacs">${h}</ul>`,'PACs'):'<p class="small muted">The PACs aren\'t listed for this kind.</p>'}</div>`;
+  const pkKind=(x,i)=>`<div class="pk-kind" data-k="${esc(x.k)}" data-label="${esc(x.label)}" data-meta="${esc(pkMeta(x))}"${i?' hidden':''}>${x.pacs.length?showFirst(x.pacs.map(p=>`<li><span>${tipSpan(opts.about,p.name,'pac')}</span><span class="num">${full$(p.a)}${p.n>1?` <span class="muted">· ${p.n} gifts</span>`:''}</span></li>`),h=>`<ul class="mm-pacs">${h}</ul>`,'PACs'):'<p class="small muted">The PACs aren\'t listed for this kind.</p>'}</div>`;
   const pkKey=['people','profit','other'].map(a=>[a,m.pacKinds.filter(x=>x.align===a).reduce((t,x)=>t+x.a,0)]).filter(([,v])=>v>0)
     .map(([a,v])=>`<span><i class="pk-sw ${a}"></i>${({people:'People-aligned',profit:'Profit-aligned',other:'Other'})[a]} ${short$(v)}</span>`).join('');
   const pkNote=`From the PAC lines in the campaign's reports for ${esc(m.pacWindow||'the period on file')}: ${full$(m.pacTotal)} read, of the ${short$(pkFed)} the FEC counts for the whole period.${m.pacLead>0?` Left out: ${full$(m.pacLead)} from leadership PACs and politicians' committees (the ones the research files there, and every committee the FEC lists as a leadership PAC or a candidate's campaign).`:''}`;
@@ -227,8 +228,8 @@ export function moneyMapBlock(s,opts={}){
     :m.pacLead>0?`<p class="small">All ${full$(m.pacLead)} of the PAC money read came from leadership PACs and politicians' committees, which this box leaves out.</p><p class="small muted">${pkNote}</p>`
     :'<p class="small muted">No PAC lines read from this campaign\'s reports yet.</p>';
   const corpTotal=m.corporate.reduce((t,p)=>t+p.a,0);
-  const corporate=`<div class="mm-panel mm-corp" id="f-corporate"><h3>Corporate PAC donors</h3>${m.corporate.length?`<p class="mm-corp-sum"><b class="num">${full$(corpTotal)}</b> from ${m.corporate.length} corporate PAC${m.corporate.length===1?'':'s'}</p>${showFirst(m.corporate.map(p=>`<li><span><i class="mm-badge" aria-hidden="true">${esc(initials(p.name))}</i>${esc(p.name)}</span><span class="num">${full$(p.a)}</span></li>`),h=>`<ul class="mm-pacs mm-corp-list">${h}</ul>`,'corporate PACs')}<p class="small muted">PACs the FEC records as sponsored by a corporation, from the lines read.</p>`:m.pacRead?'<p class="small">None of the PAC lines read are from corporate PACs.</p>':'<p class="small muted">No PAC lines read yet.</p>'}</div>`;
-  const bundled=opts.withBundled===false?'':bundledPanel(m);
+  const corporate=`<div class="mm-panel mm-corp" id="f-corporate"><h3>Corporate PAC donors</h3>${m.corporate.length?`<p class="mm-corp-sum"><b class="num">${full$(corpTotal)}</b> from ${m.corporate.length} corporate PAC${m.corporate.length===1?'':'s'}</p>${showFirst(m.corporate.map(p=>`<li><span><i class="mm-badge" aria-hidden="true">${esc(initials(p.name))}</i>${tipSpan(opts.about,p.name,'pac')}</span><span class="num">${full$(p.a)}</span></li>`),h=>`<ul class="mm-pacs mm-corp-list">${h}</ul>`,'corporate PACs')}<p class="small muted">PACs the FEC records as sponsored by a corporation, from the lines read.</p>`:m.pacRead?'<p class="small">None of the PAC lines read are from corporate PACs.</p>':'<p class="small muted">No PAC lines read yet.</p>'}</div>`;
+  const bundled=opts.withBundled===false?'':bundledPanel(m,opts.about);
   // The card design (since Nov. 28, 2026; opts.v2, the Big Money Independence tab): the map in a card with a Map /
   // Table switch, money in and out as bars on one dollar scale, and the PACs by kind and corporate donors as cards.
   if(opts.v2){

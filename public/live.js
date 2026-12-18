@@ -100,7 +100,7 @@ function transactions(section,kind){
 // An organization's name with its one-line description on hover (public/orgs.js). Refreshed FEC names are matched to the
 // reviewed research where they can be; otherwise a general description of what the committee is.
 let orgs;
-const orgAbout=(name,kind)=>(orgs||=window.DATA?makeOrgs(window.DATA):null)?.about(name,kind)||null;
+const orgAbout=(name,kind)=>(window.ORGS||(orgs||=window.DATA?makeOrgs(window.DATA):null))?.about(name,kind)||null;
 const LIVE_ABOUT={pac:'Political action committee that gave to the campaign. Its FEC page lists who sponsors it.',outside:'Outside group that reported spending on this race to the FEC. It may not coordinate with the campaign.'};
 // The groups behind electioneering ads or communication costs, largest first. sides: show for and against.
 const spendTable=(x,sides)=>x?.count?`<p class="live-meta"><b>${cash(x.total)}</b> in ${x.count} item${x.count===1?'':'s'} from ${x.groups.length} group${x.groups.length===1?'':'s'}${sides?` · ${cash(x.for)} for them, ${cash(x.against)} against`:''}</p>

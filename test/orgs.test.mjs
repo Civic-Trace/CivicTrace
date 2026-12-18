@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
-import {makeOrgs,GROUP_ABOUT,EMPLOYER_ABOUT} from '../public/orgs.js';
+import {makeOrgs,GROUP_ABOUT,EMPLOYER_ABOUT,tipSpan} from '../public/orgs.js';
 const data=JSON.parse(await fs.readFile(new URL('../public/research.json',import.meta.url),'utf8'));
 const orgs=makeOrgs(data);
 
@@ -46,4 +46,14 @@ test('hover cards: a header line, then titled bullets; a trade is named only whe
 });
 test('Heritage Action\'s card uses the owner\'s wording',()=>{
   assert.match(orgs.rating('heritage'),/• Who: Conservative advocacy group, the lobbying arm of the Heritage Foundation\n• What it does: Rates votes on spending, taxes, regulation, immigration and judges; spends in elections through the Sentinel Action Fund, a super PAC\n• Type: Not read yet$/);
+});
+
+test('a name the caller knows is a PAC or spender always gets the same card; an unknown plain name still gets none',()=>{
+  const c=orgs.about('Nowhere Votes Fund','pac',true);
+  assert.match(c,/^\n\(Who they back: not read yet\)\n• Who: Not read yet\n• Type: Not read yet$/);
+  assert.equal(orgs.about('Nowhere Votes Fund','pac'),null);
+  assert.equal(orgs.about('Nowhere Votes Fund',undefined,true),null);
+  const h=tipSpan((n,k)=>orgs.about(n,k,true),'A & B <PAC>','pac');
+  assert.match(h,/^<span class="org" data-tip-name="A &amp; B &lt;PAC&gt;" data-tip="A &amp; B &lt;PAC&gt;: \n/);
+  assert.equal(tipSpan(()=>null,'A <b>'),'A &lt;b&gt;');
 });
