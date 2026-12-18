@@ -3,23 +3,26 @@
 //   club    the Million Dollar Club: $1,000,000 or more
 //   half    the Half-Million Club: $500,000 to $999,999
 //   six     the Six-Figure Club: $100,000 to $499,999
-//   under   under $100,000
+//   mid     $25,000 to $99,999
+//   low     $5,000 to $24,999
+//   under   under $5,000 (Dec. 18, 2026, the owner's call: the old "under $100,000" split in three, so the bands match the six dollar
+//           steps on the home page's How much maps; the top three keep their names and lines)
 //   none    none in their career
 // A member's career total is every check the tracker's PACs gave their campaigns in every cycle since 1980 (the first in
 // the FEC's bulk files), under every candidate ID they've had, plus, for AIPAC, the gifts it collected from donors and
 // passed on since its PAC began giving (2022), and, for the Pro-Israel Lobby, the named donors' own checks to their
 // campaigns ("donors"), from public/tracker-history.json (scripts/build-corporate-pacs.mjs). Super
 // PAC spending isn't in it: the campaign never takes it. Shown only; no grade uses it.
-export const CLUB_KEYS=['club','half','six','under','none'];
-export const CLUB_LABEL={club:'Million Dollar Club',half:'Half-Million Club',six:'Six-Figure Club',under:'Under $100,000',none:'None, ever'};
-export const CLUB_RANGE={club:'$1,000,000 or more',half:'$500,000 – $999,999',six:'$100,000 – $499,999',under:'$1 – $99,999',none:'$0 in their career'};
-export const CLUB_MIN={club:1e6,half:5e5,six:1e5};
+export const CLUB_KEYS=['club','half','six','mid','low','under','none'];
+export const CLUB_LABEL={club:'Million Dollar Club',half:'Half-Million Club',six:'Six-Figure Club',mid:'$25K to $100K',low:'$5K to $25K',under:'Under $5K',none:'None, ever'};
+export const CLUB_RANGE={club:'$1,000,000 or more',half:'$500,000 – $999,999',six:'$100,000 – $499,999',mid:'$25,000 – $99,999',low:'$5,000 – $24,999',under:'$1 – $4,999',none:'$0 in their career'};
+export const CLUB_MIN={club:1e6,half:5e5,six:1e5,mid:25e3,low:5e3};
 const cents=n=>Math.round(n*100)/100;
 
 // The club for a career total (null: not read).
 export function clubOf(total){
   if(total==null)return null;
-  return total>=CLUB_MIN.club?'club':total>=CLUB_MIN.half?'half':total>=CLUB_MIN.six?'six':total>0?'under':'none';
+  return total>=CLUB_MIN.club?'club':total>=CLUB_MIN.half?'half':total>=CLUB_MIN.six?'six':total>=CLUB_MIN.mid?'mid':total>=CLUB_MIN.low?'low':total>0?'under':'none';
 }
 // A member's career money from a tracker: {pac, pacs (how many of its PACs gave), routed, donors (the named donors' own
 // checks), ie (independent expenditures FOR them by the group's committees: ads and mail, not money to the campaign,

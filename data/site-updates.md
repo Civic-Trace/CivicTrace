@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 18: Career Totals now has seven bands, matching the home page maps.** The Million Dollar, Half-Million and Six-Figure clubs are unchanged; the old "Under $100,000" band is now $25K to $100K, $5K to $25K and Under $5K. For the Pro-Israel Lobby's House members that splits 220 people into 146, 48 and 26.
 - **Dec. 18: The "How much" maps now use six color steps, the same on every tracker.** Under $5K, $5K–$25K, $25K–$100K, $100K–$500K, $500K–$1M and $1M and up, so one color means the same amount on every lobby's map. A few very large totals, like the Pro-Israel Lobby's $18.7M, no longer turn nearly every district the same color. The pink is a touch lighter and the red a touch deeper, so each step reads darker than the one below it.
 - **Dec. 18: The FEC job for gifts groups forward no longer loses a day's work.** It saves after each person, reads only the newest two election cycles each week and re-reads older ones monthly; before, 7 of its last 10 runs hit the 12-hour limit and lost everything. <!-- not news -->
 - **Dec. 18: Three more chores run on their own.** Autopilot now checks the interview answers queue daily, lists candidate bills for each alignment question weekly, and looks for free-licensed photos for people still on initials monthly. <!-- not news -->

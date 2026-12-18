@@ -8,9 +8,9 @@ import {careerCycles,CAREER_FROM,AIPAC_FROM,legislatorIds,careerIds,careerSums,c
 
 const read=f=>JSON.parse(fs.readFileSync(new URL(f,import.meta.url),'utf8'));
 
-test('the five clubs and their lines',()=>{
-  assert.deepEqual(CLUB_KEYS.map(k=>CLUB_LABEL[k]),['Million Dollar Club','Half-Million Club','Six-Figure Club','Under $100,000','None, ever']);
-  assert.deepEqual([2.5e6,1e6,999999.99,5e5,499999,1e5,99999,1,0].map(clubOf),['club','club','half','half','six','six','under','under','none']);
+test('the seven bands and their lines',()=>{
+  assert.deepEqual(CLUB_KEYS.map(k=>CLUB_LABEL[k]),['Million Dollar Club','Half-Million Club','Six-Figure Club','$25K to $100K','$5K to $25K','Under $5K','None, ever']);
+  assert.deepEqual([2.5e6,1e6,999999.99,5e5,499999,1e5,99999,25000,24999,5000,4999,1,0].map(clubOf),['club','club','half','half','six','six','mid','mid','low','low','under','under','none']);
   assert.equal(clubOf(null),null,'not read: not placed');
 });
 
@@ -31,7 +31,7 @@ test('one chamber: ranked largest first, ties share a rank, clubs in order, not 
   const T=chamberCareer(h,'oil',m);
   assert.equal(T.read,6);assert.equal(T.took,5);assert.deepEqual(T.notRead.map(x=>x.id),['f']);
   assert.deepEqual(T.rows.map(r=>[r.m.id,r.rank]),[['a',1],['b',1],['c',3],['g',4],['d',5],['e',6]]);
-  assert.deepEqual(Object.fromEntries(CLUB_KEYS.map(k=>[k,T.clubs[k].map(r=>r.m.id)])),{club:['a','b'],half:['c'],six:['g'],under:['d'],none:['e']});
+  assert.deepEqual(Object.fromEntries(CLUB_KEYS.map(k=>[k,T.clubs[k].map(r=>r.m.id)])),{club:['a','b'],half:['c'],six:['g'],mid:[],low:[],under:['d'],none:['e']});
   assert.equal(T.byId.g.club,'six');assert.equal(T.byId.f,undefined);
   assert.deepEqual(routedStatus({routedCycles:[2026],routedMissing:[2022,2024]}),{read:[2026],missing:[2022,2024]});
 });

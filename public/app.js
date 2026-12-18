@@ -3019,7 +3019,7 @@ function memberCareer(s,key){
   const T=careerOf(key,c),row=T.byId[s.id];return row?{row,chamber:c,of:T.read}:null;
 }
 const tierWho=m=>byId[m.id]||BASIC[m.id]||m;
-const CLUB_SHOWN={club:24,half:24,six:24,under:12,none:9};
+const CLUB_SHOWN={club:24,half:24,six:24,mid:12,low:12,under:12,none:9};
 const cycleSpan=c=>`${c-1}–${String(c).slice(2)}`;
 function renderCareer(key){
   const h=window.TRACKER_HISTORY,head=`<section class="section" id="career"><div class="kicker">Trackers</div>${trackerViews('career')}`;
@@ -5646,7 +5646,7 @@ function methodTrackers(){
       <li><b>What counts toward the mark</b> (<span class="lk-mark lk-took">✕</span> took some, <span class="lk-mark lk-none">✓</span> none, <span class="lk-mark lk-waiting">…</span> not read yet): checks from the tracker's PACs to the campaign, found by FEC committee ID or by name, refunds taken off; the gifts a group collected from donors and passed on (the Pro-Israel Lobby's AIPAC, NORPAC, JACPAC and the RJC); and, for the Pro-Israel Lobby, its named donors' own checks.</li>
       <li><b>Shown beside it, never counted:</b> gifts from people who work for the companies on the crypto and AI list (Big Tech + AI and Crypto), and super PAC spending, which no campaign takes.</li>
       <li><b>Tracking Lobby Money:</b> on each profile's Big Money Independence tab, one line a tracker with its mark and amount for the period picked. A ✓ on all eight this cycle earns Big Money Independence's No lobby money bonus (+5, since Nov. 26, 2026). Under the Pro-Israel Lobby, Crypto and Big Tech + AI, "Spent to help them win" adds what their own super PACs spent for the person and against their opponents in a race they were in, and "Spent against them".</li>
-      <li><b>Career Totals:</b> every sitting member ranked by what their campaigns have taken from a tracker over their whole career (every FEC cycle since 1979–80), in five clubs, from the Million Dollar Club to None, ever.</li>
+      <li><b>Career Totals:</b> every sitting member ranked by what their campaigns have taken from a tracker over their whole career (every FEC cycle since 1979–80), in seven bands, from the Million Dollar Club down to $5K to $25K, Under $5K and None, ever.</li>
       <li><b>The Trackers view (on the Super PACs page) and the seating charts:</b> every reviewed profile ranked by this cycle's money from each tracker, and every seat in the House and Senate colored by whether its member took any.</li>
       <li><b>Sources:</b> the FEC's bulk files of PAC checks (pas2) and committees (cm) for every cycle and its independent-expenditure file, and, with the FEC key, the payments that show gifts passed on and the named donors' gifts. <span class="mono">npm run corporate:pacs</span> builds them.</li>
       <li><b>Who's in and who's out:</b> each tracker's companies, groups and PACs are under "Who is followed" on every profile's tracker tabs. Big Pharma and Health Insurers + PBMs were one tracker until November 18, 2026: they're two because insurers and drugmakers often lobby against each other on drug prices.</li>
