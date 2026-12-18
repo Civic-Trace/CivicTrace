@@ -220,6 +220,12 @@ test('president-money picks the joint fundraising committees that passed on $100
   assert.equal(out.length,2);assert.equal(out[0].amount,13e6);assert.equal(out[1].amount,12e6);
 });
 
+test('a joint fundraiser keeps the paying committee\'s own FEC ID so a name the search misses can still be read',async()=>{
+  const {jfcSources}=await import('../scripts/president-money.mjs');
+  const out=jfcSources([{name:'TRUMP 47 COMMITTEE JFC, INC.',amount:5e6,cid:'C00867937'},{name:'TRUMP 47 COMMITTEE JFC, INC.',amount:3e6,cid:null},{name:'TRUMP VICTORY',amount:2e5}]);
+  assert.equal(out[0].cid,'C00867937');assert.equal(out[0].amount,8e6);assert.equal(out[1].cid,undefined);
+});
+
 test('a president\'s Big Money Independence: money parts from three campaigns, grade waits on the OGE holdings',async()=>{
   const {unbought}=await import('../public/six-scores.js');
   const fs=await import('node:fs');
