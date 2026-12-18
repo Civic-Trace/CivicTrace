@@ -65,3 +65,11 @@ test('the lean line draws as a bar only when it has a split',async()=>{
   assert.deepEqual(leanBar('(Both parties: 54.1% Republican, 45.9% Democratic, of $2.3M, 2022–2026)'),{r:54.1,d:45.9,total:'$2.3M',span:'2022–2026'});
   for(const t of ['(Who they back: not read yet)','(No gifts to candidates found, 2022–2026)','(Too few gifts to say: $500, 2022–2026)','(Bipartisan: see the note below)'])assert.equal(leanBar(t),null,t);
 });
+
+test('a union PAC names who it represents when its name says so; a credit union filed as labor does not become a union',()=>{
+  const who=n=>{const i=data.pacNames.findIndex(x=>x.startsWith(n));assert.ok(i>=0,n);return orgs.pac(i);};
+  assert.match(who('Amalgamated Transit Union'),/Who: PAC of a labor union or employee association for transit and transport workers/);
+  assert.match(who('American Federation of Government Employees PAC'),/for federal government employees/);
+  assert.match(who('Brotherhood of Locomotive Engineers'),/for railroad workers/);
+  assert.match(who('America\'s Credit Unions PAC'),/Who: Political action committee; sponsor and sector not identified/);
+});
