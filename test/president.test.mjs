@@ -249,3 +249,15 @@ test('a president\'s Big Money Independence is graded once the money, holdings a
   assert.ok(r.pct>30&&r.pct<60);
   assert.ok(r.parts.find(p=>p.key==='stocks').points<-19);
 });
+
+test('president gifts: every Part 9 line is read with its value, and Gifts & Travel counts them all',async()=>{
+  const {giftsFrom}=await import('../scripts/build-exec-gifts.mjs');
+  const page='Part 9: Gifts and Travel Reimbursements\n\n1. | Anthony C/Sticker Mule LLC Amsterdam, New York "The Sculpture" $250,000.00\ni, Josh Harris Landover, Maryland Fifteen (15) NFL Tickets $2,250.00\n12]\n';
+  const g=giftsFrom(page+'\fPart 6: Other Assets\n9 | ACME $1,000.00');
+  assert.deepEqual(g.map(x=>x.value),[250000,2250]);
+  const {aboveBoard}=await import('../public/six-scores.js');
+  const fs=await import('node:fs');
+  const P=JSON.parse(fs.readFileSync(new URL('../public/research.json',import.meta.url))).featured[0];
+  const r=aboveBoard({...P,execTradeCounts:{n:6491,late:4654},execGifts:JSON.parse(fs.readFileSync(new URL('../public/exec-gifts.json',import.meta.url)))});
+  assert.equal(r.pct,0);assert.ok(r.parts.find(p=>p.key==='gifts').index>90);
+});
