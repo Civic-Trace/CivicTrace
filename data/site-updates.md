@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 17: 25 of the president's first orders coded.** Seven count toward Ideology (their signatures) and 17 are marked as having no matching question. <!-- not news -->
 - **Dec. 17: Weekly state records job gets 8 hours; FEC timeouts no longer stop the money update.** The state legislature export was being stopped at its 2-hour limit while still reading sessions, and one slow FEC answer ended the whole campaign money run. A committee the FEC will not answer for is now listed as waiting and left as it was. <!-- not news -->
 - **Dec. 18: The White House statements job rides out a slow site.** The American Presidency Project answered 504 four times in a row and the job stopped; it now tries six times, up to 32 seconds apart. <!-- not news -->
 - **Dec. 17: Photos no longer end in a gray band.** About 280 members' portraits had a flat, painted-on strip under the shoulders where the official photo was cropped short. They are now zoomed in slightly so only the real photo shows.

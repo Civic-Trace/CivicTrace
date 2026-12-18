@@ -193,3 +193,11 @@ test('exec-statements retries a timed-out page and saves progress when it gives 
   const r5=await fetchRetry(async()=>++m<=5?{ok:false,status:504}:{ok:true,status:200},'u',{wait:1});
   assert.equal(r5.status,200);assert.equal(m,6);
 });
+
+test('a coded executive order counts as a signature on its question; a none code adds nothing',async()=>{
+  const {ideologyItems}=await import('../scripts/exec-actions.mjs');
+  const orders=[{id:'eo-1',title:'A wall',signed:'2017-01-25',url:'u'},{id:'eo-2',title:'A holiday',signed:'2017-02-01',url:'u'}];
+  const codes={'eo-1':{questions:[{question:'border-wall',side:0}]},'eo-2':{questions:[],none:'recognition'}};
+  const it=ideologyItems([],[],{},orders,codes);
+  assert.equal(it.length,1);assert.equal(it[0].question,'border-wall');assert.equal(it[0].side,0);assert.equal(it[0].kind,'signed');
+});
