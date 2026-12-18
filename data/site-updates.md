@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 18: Ethics Record tabs have a square "Epstein files" card.** It will show how many documents in the Justice Department's Epstein Library name the person, under the score breakdown. Until the files are read it says "Not counted yet", which is not zero. It is a count of mentions, not a finding of wrongdoing, and it changes no score.
 - **Dec. 18: A joint fundraiser the president's money job missed can now be found.** When the FEC name search finds nothing, the job uses the committee ID on the transfer line itself; this covers $7,950,631 of 2024 money sent through "Trump 47 Committee JFC, Inc." once the job is rerun. <!-- not news -->
 - **Dec. 18: The monthly score log now counts the president's files.** The scripts that log scores each month and report who is graded left out his bill signings, money, stocks and gifts; they now use the same files his page does. <!-- not news -->
 - **Dec. 18: Two more cases added to Trump's legal record.** The Mueller Russia investigation (closed without charges) and the judge's ruling that the Alien Enemies Act deportations denied due process (appeal expected). His Legal Trouble was already at its 100-point cap, so his grade does not change.

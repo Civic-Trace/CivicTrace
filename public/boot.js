@@ -62,6 +62,8 @@ try {
   const topIssues=fetch('/top-issues.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const employerDonors=fetch('/employer-donors.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const legalChecks=fetch('/legal-checks.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  // How many documents in the Justice Department's Epstein files name each person (scripts/epstein-count.mjs, since Dec. 18, 2026).
+  const epstein=fetch('/epstein-mentions.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const response=await fetch('/research.json',{cache:'no-cache'});
   if(!response.ok)throw new Error('Research file unavailable');
   window.DATA=await response.json();
@@ -88,6 +90,7 @@ try {
   window.NEWS=await news;
   window.NONPROFITS=await nonprofits;
   window.LEGAL_CHECKS=await legalChecks;
+  window.EPSTEIN=await epstein;
   window.TOP_ISSUES=await topIssues;
   window.EMPLOYER_DONORS=await employerDonors;
   window.LOBBIED=await lobbied;
