@@ -14,7 +14,6 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import {searchTests} from './question-statements.mjs';
-import {profileOnly} from './state-service.mjs';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=f=>JSON.parse(fs.readFileSync(path.join(ROOT,f),'utf8'));
@@ -117,10 +116,9 @@ function main(){
   }
   const file=readIf(TAGS)||{},own=file.people||{},shared=file.bills||{},tags={};
   const ids=new Set([...Object.keys(own),...(Object.keys(shared).length&&fs.existsSync(path.join(ROOT,RECORDS))?fs.readdirSync(path.join(ROOT,RECORDS)).filter(f=>f.endsWith('.json')).map(f=>f.slice(0,-5)):[])]);
-  // Members whose state record is shown on the profile only (scripts/state-service.mjs, Dec. 6, 2026) get no tags, so their
-  // state bills count in no score and aren't labeled "Counts in Ideology".
-  const shownOnly=profileOnly(readIf('data/config.json'));
-  for(const id of ids){if(shownOnly.has(id))continue;const t=personTags(own[id],shared,readIf(`${RECORDS}/${id}.json`));if(Object.keys(t).length)tags[id]=t;}
+  // Since Dec. 18, 2026 the state record of a sitting member from before Congress (scripts/state-service.mjs) counts in
+  // Ideology like anyone's once tagged. It still counts in no other score (scripts/build-state-pvp.mjs).
+  for(const id of ids){const t=personTags(own[id],shared,readIf(`${RECORDS}/${id}.json`));if(Object.keys(t).length)tags[id]=t;}
   const {problems,out}=buildStateActs(tags,{questions:read('public/questions.json').questions,records:id=>readIf(`${RECORDS}/${id}.json`)});
   if(problems.length){console.error(problems.join('\n'));process.exit(1);}
   fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify({about:'What members-elect, and profiles who served in a state legislature, did there on the alignment questions: {person: {question: [[side, kind (s sponsored, c cosponsored, state a vote), date, bill, link, what they did]]}}. Each bill tagged by hand in data/question-state-acts.json with the side it takes; written by npm run state:acts (scripts/state-acts.mjs). Counted in public/question-scores.js like a member of Congress\'s bills and votes.',

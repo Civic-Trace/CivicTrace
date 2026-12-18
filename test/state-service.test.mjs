@@ -103,15 +103,15 @@ test('the profile: one section, "Before Congress" for members, Wikidata\'s servi
   assert.ok(!app.includes('function stateServiceBlock('),'the members-elect block is part of the one section now');
 });
 
-test('a member whose state record is shown on the profile only counts in no score (changing that needs approval)',async()=>{
+test('a sitting member\'s pre-Congress state record counts in Ideology (approved Dec. 18, 2026) but not in Working Families First',async()=>{
   const {profileOnly}=await import('../scripts/state-service.mjs');
   assert.deepEqual([...profileOnly({people:[{id:'a',stateLegFrom:'state-service'},{id:'b',stateLeg:'TX'}]})],['a']);
   const acts=fs.readFileSync(new URL('../scripts/state-acts.mjs',import.meta.url),'utf8'),pvp=fs.readFileSync(new URL('../scripts/build-state-pvp.mjs',import.meta.url),'utf8');
-  assert.ok(acts.includes("for(const id of ids){if(shownOnly.has(id))continue;"),'no Ideology tags');
+  assert.ok(!acts.includes('shownOnly'),'Ideology tags them');
   assert.ok(pvp.includes("for(const r of recs){if(shownOnly.has(r.person))continue;"),'no Working Families First actions');
-  const qs=read('../public/question-state.json'),sp=read('../public/state-pvp.json'),only=profileOnly(read('../data/config.json'));
+  const sp=read('../public/state-pvp.json'),only=profileOnly(read('../data/config.json'));
   assert.ok(only.size>=200);
-  for(const id of only){assert.ok(!(id in qs.people),`${id} not in Ideology's state items`);assert.ok(!(id in sp.people),`${id} not in Working Families First's`);}
+  for(const id of only){assert.ok(!(id in sp.people),`${id} not in Working Families First's`);}
 });
 
 test('years Wikidata lacks are filled from data/state-service-years.json, and a date Wikidata has wins',async()=>{

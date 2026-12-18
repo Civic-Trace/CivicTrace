@@ -39,7 +39,7 @@ test('Rated by groups: nobody read yet says so, never an empty list', ()=>{
 test('the Summary is on the Overview, and the cards are no longer on their old tabs', ()=>{
   const app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
   assert.match(app,/\$\{summaryHTML\(s\)\}<div class="overview-links">/,'Summary sits below "Three things to know"');
-  assert.match(app,/topDonorsCard\(s,\{\.\.\.mmFor\(s\)/);assert.match(app,/topIssuesCard\(s\.id,window\.TOP_ISSUES/);assert.match(app,/topRatedCard\(window\.GROUP_RATINGS/);
+  assert.match(app,/topDonorsCard\(s,tdOpts\(s\)\)/);assert.match(app,/topIssuesCard\(s\.id,window\.TOP_ISSUES/);assert.match(app,/topRatedCard\(window\.GROUP_RATINGS/);
   assert.match(app,/mountMainstream\(s,pane\.querySelector\('#mi-host'\)\);hoverTips\(pane\)/);
   assert.doesNotMatch(app,/under:topIssuesCard/,'Top 3 issues left the Trustworthy tab');
   assert.doesNotMatch(app,/evidence:`<div id="mi-host">/,'Stance on Mainstream Issues left the Ideology tab');

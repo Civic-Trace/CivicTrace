@@ -270,6 +270,43 @@ export const PART_MEANING={
     action:['How often their votes and bills favor working people over the wealthy and corporations.','It shows whose side they take when the two want different things.'],
     cci:['How closely their votes follow their business funders\' positions and the bills those funders lobbied on.','Siding with your funders over your voters is the warning sign this looks for.']},
 };
+// One plain example of what each part is (Dec. 18, 2026), the third row of its hover card: no calculation, just what the
+// thing looks like, with made-up cases. Added to the [what, why] pairs above, so each entry is [what, why, example].
+const MEANING_EXAMPLE={
+  big:{
+    donor:'A campaign funded mostly by thousands of $25 and $50 online gifts scores high here. One funded mostly by $2,900 checks from a few hundred wealthy donors scores low.',
+    pac:'A campaign that takes checks from a big company\'s PAC and a lobbyist\'s PAC loses more than one that takes a check from a union\'s PAC.',
+    reliance:'If most of a campaign\'s money arrives in PAC checks, it loses far more than one where PACs gave a small slice.',
+    earmarks:'A group collects $2,900 checks from its members, bundles them and hands the pile to the campaign. The group gets the credit for all of it.',
+    stocks:'Owning shares of an oil company and a bank counts. A mutual fund or a blind trust the member doesn\'t control does not.',
+    trades:'A member who buys and sells shares of companies several times a year while in office. A member who owns stock but never trades it has no trading penalty.',
+    bonuses:'A campaign that took no corporate PAC money and none from a tracked lobby earns the bonus. One that took a single check from a drug company\'s PAC does not.',
+    pledges:'A member who signed the pledge to take no corporate PAC money, or who cosponsored a bill to ban stock trading in Congress, earns a point for it.'},
+  trust:{
+    promises:'They promised voters to cap insulin prices, and later voted for a bill that does it. That promise is checked against the vote.',
+    truth:'They say a bill "cut taxes for everyone" and a fact-checker rates that False. Or they say "I voted against the bill" and the roll call shows they did.'},
+  word:{
+    kept:'They promised to back a cap on insulin prices and then voted for it.',
+    partly:'They promised to lower prescription drug costs, and backed a bill that lowers the price of only one kind of drug.',
+    broken:'They promised to back a cap on insulin prices and then voted against it.',
+    alleged:'They promised to act on childcare costs, then for a year introduced and voted on nothing about it while others in their chamber did.',
+    waiting:'A promise about a bill that hasn\'t come to a vote yet, or one too vague to test, like "I will fight for families".'},
+  showsup:{
+    attendance:'A senator who skips the vote on a bill because of a campaign trip has a missed vote. One who votes on nearly every bill has none.',
+    lawmaking:'A member whose bills often get out of committee and pass does well here. One whose bills never leave the committee does not.',
+    across:'A Republican whose bill draws a Democratic cosponsor, or who cosponsors a Democrat\'s bill, is working across the aisle.'},
+  aboveboard:{
+    outside:'A member who sits on a banking committee and takes a board seat at a bank, or a consulting fee from one, loses points here.',
+    gifts:'A paid trip to a resort conference from a trade group that lobbies their committee counts. Coffee with a constituent does not.',
+    tradeConflicts:'A member on the energy committee who buys oil company shares just before a vote on drilling rules.',
+    dodger:'A stock trade reported eight months after the 45-day deadline, or an annual report never filed.',
+    legal:'An FEC fine for filing campaign paperwork late is a confirmed finding. A complaint no one has decided yet is an allegation, which counts less.'},
+  peoplefirst:{
+    action:'A vote to raise the minimum wage favors working people. A vote for a tax break aimed at big corporations favors the other side.',
+    cci:'A member whose biggest funders are pharma companies, and who votes their way on drug pricing more than others in their party do.'},
+};
+for(const [k,v] of Object.entries(MEANING_EXAMPLE.big))UNBOUGHT_MEANING[k].push(v);
+for(const [score,m] of Object.entries(MEANING_EXAMPLE))if(score!=='big')for(const [k,v] of Object.entries(m))PART_MEANING[score][k].push(v);
 // The FEC's PAC types (public/pac-types.js) in their formula's groups.
 export const UNBOUGHT_PAC_GROUP={corporate:'corporate',lobbyist:'lobbyist',trade:'trade',membership:'trade',cooperative:'trade',
   leadership:'political',party:'political',candidate:'political',unconnected:'ideological',labor:'union',joint:'other',other:'other'};

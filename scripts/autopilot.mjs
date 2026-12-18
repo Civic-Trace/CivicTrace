@@ -48,8 +48,8 @@ export const JOBS=[
   // saved as issue counts for the Top 3 just below. Its own job, so the Top 3 is still rebuilt when this one can't run.
   {key:'pulse-congress',when:'day',what:'Trustworthy: press releases and newsletters for the top 3 issues (America\'s Political Pulse)',hours:2,steps:[['scripts/pulse-congress.mjs']]},
   {key:'top-issues',when:'day',what:'Trustworthy: the top 3 issues each person talks about',steps:[['scripts/top-issues.mjs']]},
-  // Claude reads the new speeches, releases and posts for pledges (since Dec. 6, 2026): they wait in data/promise-extractions-queue.json for a person's approval (npm run promises:extract -- --approve). Needs ANTHROPIC_API_KEY in .dev.vars.
-  {key:'promise-finder',when:'day',what:'Trustworthy: pledges Claude finds in new speeches and press releases, queued for review',steps:[['scripts/find-promises-ai.mjs']]},
+  // Claude reads the new speeches, releases and posts for pledges (since Dec. 6, 2026): they pass the same checks and, since Dec. 18, 2026 (the owner's call), are approved with no one reviewing (the --approve step just after it). Needs ANTHROPIC_API_KEY in .dev.vars.
+  {key:'promise-finder',when:'day',what:'Trustworthy: pledges Claude finds in new speeches and press releases, queued for review',steps:[['scripts/find-promises-ai.mjs'],['scripts/promise-extractions.mjs','--approve'],['scripts/question-statements.mjs'],['scripts/build-promises.mjs']]},
   // Fact-checks of what they said, for Trustworthy's Truthful Statements (since Dec. 2, 2026).
   {key:'truth',when:'day',what:'Trustworthy: fact-checked claims, and vote claims decided automatically',steps:[['scripts/export-truth.mjs'],['scripts/find-record-claims.mjs'],['scripts/check-vote-claims.mjs'],['scripts/auto-vote-claims.mjs'],['scripts/build-truth.mjs']]},
   // Since Dec. 3, 2026 a bill introduced again under the name of one already coded gets its side with no one reviewing.
@@ -104,7 +104,13 @@ export const JOBS=[
   {key:'corporate-pacs',when:'days:7',what:'PAC checks, trackers and seating charts (FEC bulk files)',hours:10,steps:[['scripts/build-corporate-pacs.mjs'],['scripts/build-business-donors.mjs'],['scripts/build-lobbied-bills.mjs','--offline']]},
   // Since Dec. 16, 2026: where each member's individual donors work, from the FEC's itemized gifts file (no key; streamed).
   {key:'employers',when:'days:7',what:'Top 3 donors: where each campaign\'s individual donors work (FEC bulk file)',hours:4,steps:[['scripts/build-employers.mjs']]},
+  // Since Dec. 18, 2026: every PAC's checks over the last 5 years and the career, for Top 3 donors' time switch (FEC bulk files, no key).
+  {key:'donor-periods',when:'days:7',what:'Top 3 donors: the last 5 years and career totals (FEC bulk files)',hours:1,steps:[['scripts/build-donor-periods.mjs']]},
+  // Since Dec. 18, 2026: the money map's time switch (the last 5 years and the career), from the FEC's candidate summary files (small, no key).
+  {key:'money-periods',when:'days:7',what:'Money map: the last 5 years and career totals (FEC candidate summary files)',hours:1,steps:[['scripts/build-money-periods.mjs']]},
   {key:'groups-lean',when:'days:7',what:'which way each group leans',steps:[['scripts/build-group-lean.mjs']]},
+  // Since Dec. 18, 2026: which party each PAC mainly gives to, for the line under its name on the hover card. Monthly: gifts change slowly.
+  {key:'pacs-lean',when:'days:30',what:'which party each PAC mainly gives to (FEC bulk files)',hours:2,steps:[['scripts/build-pac-lean.mjs']]},
   {key:'superpac-races',when:'day',what:'super PAC spending for and against each candidate',hours:4,steps:[['scripts/build-super-pac-races.mjs']]},
   {key:'outside',when:'day',what:'outside spending on the profiles',hours:4,steps:[['scripts/build-outside-spending.mjs']]},
   {key:'state-export',when:'week',day:1,hour:7,what:'who served in a state legislature, and their records, for tagging and the profiles',hours:8,steps:[['scripts/state-service.mjs','--wikidata'],['scripts/export-state-records.mjs','--legiscan'],['scripts/auto-bill-coding.mjs'],['scripts/state-acts.mjs'],

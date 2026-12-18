@@ -20,7 +20,7 @@
    - **A group rating:** up to 3.
    - **A statement:** 3 when they have no record on the question, 1 when they do.
    - **Limits:** each bill counts once. A statement is cancelled by a later vote the other way.
-   - **State legislators** (since Dec. 2, 2026): bills from their state legislature count the same way once tagged by hand to the question they decide. Only votes that decide a bill count (passage, third reading, enactment, concurring, a veto override); a "no" on a motion to table or postpone, amendments and committee votes don't. Their state record is listed on the profile, with each bill that counts marked. A sitting member's state legislature record from before Congress (the 229 members added by `npm run state:service`, Dec. 6, 2026) is shown on the profile only and counts in no score: counting it would change this rule and needs approval first.
+   - **State legislators** (since Dec. 2, 2026): bills from their state legislature count the same way once tagged by hand to the question they decide. Only votes that decide a bill count (passage, third reading, enactment, concurring, a veto override); a "no" on a motion to table or postpone, amendments and committee votes don't. Their state record is listed on the profile, with each bill that counts marked. A sitting member's state legislature record from before Congress (the 229 members added by `npm run state:service`, Dec. 6, 2026) counts in Ideology the same way since Dec. 18, 2026 (approved), once its bills are tagged. It still counts in no other score; Working Families First doesn't use it.
    - **Reintroduced bills (since Dec. 3, 2026):** a bill introduced again under the name of one already coded for a question gets the same side with no one reviewing (`npm run bills:auto`), in Congress and within a state. The name must be an act's own name, coded one way only, and in Congress every bill with that name must have sponsors of one party and one policy area.
    - **Stance** = (points for one side − points for the other) ÷ all points. It needs at least 3 points.
 2. **Category lean** = the average of its questions' leans.
@@ -74,3 +74,8 @@ Groups that `npm run ratings:collect` can't read (no reader yet, or the site tur
 - A White House formal position (statement of administration policy) counts at half weight, one credit per question, side and Congress (the latest), so repeated statements do not stack.
 - Executive orders count once their codes are approved (code-executive-orders skill).
 - The usual minimum applies: 3 points to place a question, 15 questions across 5 categories to grade.
+
+
+## Where the Epstein files question sits (Dec. 18, 2026)
+
+"Should the federal government release all of its Jeffrey Epstein files, including the client list, without redactions?" (`epstein-files`) is in the Criminal Justice category (it was Governance until Dec. 18, 2026). It has no liberal or conservative side, so it is on record but placed on no scale: moving it changed no one's lean, grade or minimum (checked on all 585 members). On the Top 3 issues card, "Epstein" is a Criminal Justice keyword (`scripts/top-issues.mjs`).

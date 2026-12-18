@@ -243,8 +243,17 @@ footer{border-top:1px solid var(--line);margin-top:30px;padding-block:22px 40px;
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
 .list{margin:0;padding-left:1.2rem}
 .list li{margin:4px 0}
-.tooltip{position:fixed;z-index:50;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 9px;border-radius:4px;font-size:.82rem;max-width:min(300px,calc(100vw - 20px));opacity:0;transition:opacity .1s}
+.tooltip{white-space:pre-line;position:fixed;z-index:50;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 9px;border-radius:4px;font-size:.82rem;max-width:min(300px,calc(100vw - 20px));opacity:0;transition:opacity .1s}
 .tooltip.show{opacity:1}
+.tooltip.tip-card{white-space:normal;width:340px;max-width:min(340px,calc(100vw - 20px));padding:0;background:var(--surface,#1c2128);color:var(--ink,#eef1f5);border:2px solid var(--line-2,#3a414d);border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.45);font-size:.9rem;line-height:1.4;overflow:hidden}
+.tip-card .tc-hd{padding:13px 15px 12px}.tip-card .tc-nm{font-weight:700;font-size:1.06rem;line-height:1.2}.tip-card .tc-kind{margin-top:3px;font-size:.8rem;color:var(--muted,#8e97a7)}
+.tip-card .tc-lean{margin-top:11px}.tip-card .tc-bar{display:flex;height:10px;border-radius:5px;overflow:hidden;background:var(--line,#2a303a)}.tip-card .tc-bar i{display:block}.tip-card .tc-bar .r{background:var(--rep,#ff9292)}.tip-card .tc-bar .d{background:var(--dem,#7db5ff)}
+.tip-card .tc-bar.none{background:repeating-linear-gradient(45deg,var(--line,#2a303a),var(--line,#2a303a) 6px,var(--surface-2,#242a33) 6px,var(--surface-2,#242a33) 12px)}
+.tip-card .tc-lt{display:block;margin-top:6px;font-size:.82rem}.tip-card .tc-lt .m,.tip-card .tc-lt.m2{color:var(--muted,#8e97a7)}.tip-card .tc-lt.m2{margin-top:1px}.tip-card .tc-lt b.r{color:var(--rep,#ff9292)}.tip-card .tc-lt b.d{color:var(--dem,#7db5ff)}
+.tip-card .tc-rows{border-top:2px solid var(--line,#2a303a)}.tip-card .tc-row{padding:9px 15px 10px;border-bottom:2px solid var(--line,#2a303a)}.tip-card .tc-row:last-child{border-bottom:0}
+.tip-card .tc-k{font-weight:700;font-size:.68rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted,#8e97a7);margin-bottom:2px}.tip-card .tc-v{font-size:.92rem}
+.tip-card .tc-pill{display:inline-block;padding:1px 9px;border-radius:999px;background:var(--line,#2a303a);font-size:.8rem;margin:0 5px 3px 0}
+
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 .cta{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--accent-ink);padding:9px 14px;border-radius:var(--radius);font-weight:700;border:0;cursor:pointer}
 .cta:hover{text-decoration:none;filter:brightness(1.08)}

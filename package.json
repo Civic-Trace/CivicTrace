@@ -7,6 +7,8 @@
     "node": ">=22.13"
   },
   "scripts": {
+    "donors:periods": "node scripts/build-donor-periods.mjs",
+    "money:periods": "node scripts/build-money-periods.mjs",
     "start": "node --env-file-if-exists=.dev.vars scripts/local.mjs",
     "test": "node --test test/*.test.mjs",
     "check": "node scripts/check.mjs",
@@ -51,6 +53,7 @@
     "links:check": "node scripts/check-links.mjs",
     "news:build": "node scripts/build-news.mjs",
     "groups:lean": "node scripts/build-group-lean.mjs",
+    "pacs:lean": "node scripts/build-pac-lean.mjs",
     "nonprofits:990": "node scripts/build-990.mjs",
     "lobbying:bills": "node --env-file-if-exists=.dev.vars scripts/build-lobbied-bills.mjs",
     "business:donors": "node scripts/build-business-donors.mjs",
