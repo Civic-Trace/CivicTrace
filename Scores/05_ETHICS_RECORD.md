@@ -81,3 +81,13 @@ A part waiting on its records (trades come from the update service) shows its no
 
 ## Why a disclosure is "not read yet" (Dec. 18, 2026)
 `scripts/disclosure-gaps.mjs` (weekly, `data/disclosure-gaps.json`) gives each unread sitting member one reason: **scanned** (filed as an image with no text), **readable** (has text; the refresh hasn't read it), **senate** (Senate eFD backlog, 30 pages a day), **not-filed**, or **not-checked** (the Clerk couldn't be reached). Scanned reports are read from their page images by the `disclosure-reader` plugin into `data/scanned-disclosures.json`: every item cites its page and quotes the line, an unread schedule is unknown (null), and "none" needs the page that shows it empty. Nothing from that file is scored yet; feeding it into the four parts needs approval first. No formula or minimum changed. Members the House Clerk lists under a legal first name need a `nicknames` entry in `data/config.json` to be matched.
+
+
+## Epstein files mentions (Dec. 18, 2026): shown, never scored
+
+Each Ethics Record tab has a square card, "Epstein files", under the score breakdown. It says how many documents in the Justice Department's Epstein Library (https://www.justice.gov/epstein) name that person. It is a count of mentions only: being named is not a finding of wrongdoing (people appear for being mentioned, emailed or listed), and **the count is not part of Ethics Record or any other score**. Putting it in a score would need the owner's approval.
+
+- **Unknown is not none.** The card shows "Not counted yet" for everyone until `npm run epstein:count -- <folder> --write --complete` has read the whole library. A run on part of the library, a person the run didn't cover, or a missing file all read "Not counted yet", never 0. Scanned files with no text layer aren't searched; the card says how many.
+- **What counts as naming someone** (`scripts/epstein-count.mjs`, using the legal check's name matcher): their last name with a title in front (Rep., Senator, Congresswoman ...), or with their first name right in front and a sign of Congress within 200 characters. A different first name, a bare last name, a citation or a byline is someone else. A name with their own first name and nothing else ("Patrick Ryan", a reporter; "Steven Cohen", a financier) is only a possible match: it is listed for the spot-check and not counted. Two roster members with the same first and last name are never counted.
+- **Spot-check before `--write`.** Every match, with its text, is in `.local/epstein/hits.json` (not committed).
+- Source: the Justice Department's Epstein Library (Data Sets 1-12 and the court, FBI and FOIA releases). House Oversight Committee releases are not read yet.
