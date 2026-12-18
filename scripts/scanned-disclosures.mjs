@@ -2,6 +2,7 @@
 // plugins/disclosure-reader), and this script checks what it wrote before anything is saved. Nothing here changes a score.
 //   node scripts/scanned-disclosures.mjs --list                 who is waiting (from data/disclosure-gaps.json, why "scanned")
 //   node scripts/scanned-disclosures.mjs --render <id>          download the report and save its pages as PNGs in .local/scans/<id>/ (needs pdftoppm)
+//   node scripts/scanned-disclosures.mjs --ocr <id>             read each rendered page with Tesseract (free, on your Mac: brew install tesseract poppler) into .local/scans/<id>/ocr-N.txt
 //   node scripts/scanned-disclosures.mjs --import <file>        check a reading (.local/scanned-reads.json) and merge it into data/scanned-disclosures.json
 // Rules: the report must be the one the gap file names, on the House Clerk's site; every item names its page and quotes
 // the line it was read from; a schedule that was not read is null (unknown), and "none" needs an explicit {none:true} that
@@ -13,6 +14,15 @@ import {fileURLToPath,pathToFileURL} from 'node:url';
 
 const ROOT=fileURLToPath(new URL('../',import.meta.url));
 export const OUT='data/scanned-disclosures.json',GAPS='data/disclosure-gaps.json';
+// Tesseract is a backup that reads the printed words on a page (names, dollar figures, dates). It can't tell which
+// box is ticked, so the value range of an asset, a Yes/No answer and "none" are never taken from it alone: those come from
+// looking at the page. A page it can't read (blank or too few characters) is "unread", never an empty schedule.
+export const OCR_MIN_CHARS=40;
+export function ocrPage(png,run=(cmd,args)=>execFileSync(cmd,args,{encoding:'utf8',maxBuffer:1<<26})){
+  try{const text=String(run('tesseract',[png,'stdout','--psm','6'])||'');
+    return text.replace(/\s+/g,'').length>=OCR_MIN_CHARS?{status:'read',text}:{status:'unread',text,why:'too little text on the page'};}
+  catch(e){return {status:e?.code==='ENOENT'?'not-installed':'unread',text:'',why:e?.code==='ENOENT'?'Tesseract is not installed (brew install tesseract)':String(e?.message||e).slice(0,120)};}
+}
 export const SCHEDULES=['assets','income','positions','agreements','gifts','travel','liabilities','transactions'];
 const CLERK=/^https:\/\/disclosures-clerk\.house\.gov\/public_disc\/financial-pdfs\/(\d{4})\/(\d+)\.pdf$/;
 const readIf=f=>{try{return JSON.parse(fs.readFileSync(path.join(ROOT,f),'utf8'));}catch{return null;}};
@@ -61,11 +71,20 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     const pdf=path.join(dir,`${g.doc}.pdf`);fs.writeFileSync(pdf,Buffer.from(await (await fetch(g.url)).arrayBuffer()));
     execFileSync('pdftoppm',['-r','130','-png',pdf,path.join(dir,'p')]);
     console.log(`${g.name}: ${fs.readdirSync(dir).filter(f=>f.endsWith('.png')).length} pages in ${dir}`);
+  }else if(a[0]==='--ocr'){
+    const dir=path.join(ROOT,'.local/scans',String(a[1]||'').replace(/[^a-z0-9_-]/gi,''));
+    const pngs=fs.existsSync(dir)?fs.readdirSync(dir).filter(f=>/^p-\d+\.png$/.test(f)).sort((x,y)=>parseInt(x.slice(2))-parseInt(y.slice(2))):[];
+    if(!pngs.length){console.error(`No pages in ${dir}; run --render ${a[1]} first.`);process.exit(1);}
+    const tally={read:0,unread:0};
+    for(const f of pngs){const n=parseInt(f.slice(2)),r=ocrPage(path.join(dir,f));
+      if(r.status==='not-installed'){console.error(r.why);process.exit(1);}
+      fs.writeFileSync(path.join(dir,`ocr-${n}.txt`),r.text);tally[r.status]++;console.log(`page ${n}: ${r.status}${r.why?` (${r.why})`:''}`);}
+    console.log(`${tally.read} page(s) read, ${tally.unread} unread (unknown, not empty).`);
   }else if(a[0]==='--import'){
     const reads=readIf(a[1]||'.local/scanned-reads.json');if(!reads){console.error('No reading file found.');process.exit(1);}
     const r=merge(readIf(OUT)?.people||{},reads,gaps,new Date().toISOString().slice(0,10));
     r.problems.forEach(p=>console.error('Not saved: '+p));
     if(r.added.length)fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify({about:'Scanned financial disclosures read from the page images (scripts/scanned-disclosures.mjs). Each item cites its page and quotes the line. Not yet spot-checked by a person; nothing is scored from this file.',people:r.people},null,1)+'\n');
     console.log(`Saved ${r.added.length} report(s): ${r.added.join(', ')||'none'}. ${r.problems.length} problem(s).`);
-  }else console.log('Use --list, --render <id> or --import <file>.');
+  }else console.log('Use --list, --render <id>, --ocr <id> or --import <file>.');
 }
