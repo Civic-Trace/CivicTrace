@@ -2621,7 +2621,11 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
   .seats-scale { position: static; margin-top: 10px; display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: center; gap: 6px; }
   .seats-scale ol { display: flex; flex-direction: row-reverse; }
   .seats-scale li { flex-direction: column; gap: 3px; font-size: 10px; }
-  .seats-scale li i { width: 50px; height: 12px; border-radius: 0 !important; }
+  .seats-scale li i { width: 100%; height: 12px; border-radius: 0 !important; }
+  .seats-scale ol { flex: 1; min-width: 0; }
+  .seats-scale { width: 100%; box-sizing: border-box; }
+  .seats-scale li { flex: 1; min-width: 0; }
+  .seats-scale li span { font-size: 9px; }
   .seats-scale-gradient { flex-direction: row-reverse; align-items: center; gap: 8px; }
   .seats-scale-gradient > i { width: min(36vw, 180px); height: 12px; border-radius: 6px; background: linear-gradient(90deg in oklab, var(--pac-pink), #7a2917); }
 }
