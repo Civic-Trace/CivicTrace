@@ -59,3 +59,11 @@ test('the report is neutral, separates accounts and links the filing',()=>{
   assert.match(text,/does not imply wrongdoing/);assert.match(text,/Spouse's account/);assert.match(text,/Their own account/);assert.match(text,/\[Filing\]\(https:\/\/disclosures-clerk/);
   assert.match(text,/nothing here changes any score/);
 });
+test('a trade first sent without a ticker is not queued again when a ticker is added later',()=>{
+  const before=watch({trades:[T({ticker:null,asset:'AIRBNB INC CLASS CLASS A'}),T({ticker:null,asset:'AIRBNB INC CLASS CLASS A'})]},empty);
+  assert.equal(before.added.length,2);
+  const after=watch({trades:[T({ticker:'$ABNB',asset:'AIRBNB INC CLASS CLASS A'}),T({ticker:'$ABNB',asset:'AIRBNB INC CLASS CLASS A'}),T({ticker:'$ABNB',asset:'AIRBNB INC CLASS CLASS A'})]},before.queue);
+  assert.equal(after.already,2);assert.equal(after.added.length,1);
+  const other=watch({trades:[T({ticker:'$ABNB',asset:'AIRBNB INC CLASS CLASS A',amount:'$15K–$50K'})]},before.queue);
+  assert.equal(other.added.length,1);
+});

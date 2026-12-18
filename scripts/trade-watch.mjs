@@ -71,7 +71,9 @@ export function watch(input,queue,{people=config.people,today=new Date().toISOSt
     const w=whoIs(t.politician,people);
     if(!w.person){left.push({trade:t,why:w.why,name:t.politician?.name});continue;}
     const base=tradeId(t,link);seen[base]=(seen[base]||0)+1;const id=`${base}#${seen[base]}`;
-    if(have.has(id)){already++;continue;}
+    // Disclosed sometimes adds a ticker to a trade it first sent without one; the older, name-based id is the same trade.
+    const alt=t.ticker&&t.asset?tradeId({...t,ticker:null},link):null;if(alt){seen['~'+alt]=(seen['~'+alt]||0)+1;}
+    if(have.has(id)||(alt&&have.has(`${alt}#${seen['~'+alt]}`))){already++;continue;}
     const row={id,status:'new',found:today,person:w.person.id,name:w.person.name,chamber:w.person.chamber,
       owner:ownerOf(t.owner),ownerAsFiled:t.owner||null,asset:t.asset||null,ticker:t.ticker?String(t.ticker).replace(/^\$/,''):null,kind:assetKind(t),
       side:sideOf(t.side),traded:t.traded||null,disclosed:t.disclosed||null,daysToDisclose:daysBetween(t.traded,t.disclosed),
