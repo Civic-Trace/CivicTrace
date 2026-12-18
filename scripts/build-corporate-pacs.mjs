@@ -208,7 +208,7 @@ export function corporateTotals(checks,byCand){
 // MMDDYYYY -> YYYY-MM-DD ('' if not a date)
 const iso=dt=>/^\d{8}$/.test(dt||'')?`${dt.slice(4)}-${dt.slice(0,2)}-${dt.slice(2,4)}`:'';
 
-async function download(name,cycle,dir,refresh,maxAge=WEEK){
+export async function download(name,cycle,dir,refresh,maxAge=WEEK){
   const file=path.join(dir,name);
   if(maxAge===Infinity)refresh=false;
   const old=fs.existsSync(file)&&Date.now()-fs.statSync(file).mtimeMs>maxAge;

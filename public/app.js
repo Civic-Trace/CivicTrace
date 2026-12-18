@@ -3667,12 +3667,19 @@ async function fillNetWorth(root){
 function ovOffice(s){
   return ovCard('Not on the ballot','No 2026 race to show',esc(s.term),`<div class="big">${esc(s.seat)}</div>${points([['Nothing to compare','No 2026 campaign totals, outside spending or opponents.'],['Left out of','The filters, races, comparisons and score pages.'],['Grades','From the official acts and the ethics record.'],['Campaign committee',`${esc(s.cmteName||'The 2024 committee')} (${esc(s.fecCmte)}) still files with the FEC. Its latest totals are on the Money &amp; Influence tab.`]],'small')}`,`<a href="${fecCmteUrl(s.fecCmte)}" target="_blank" rel="noopener">FEC committee page ↗</a> · <a href="#${s.id}-finance">Money &amp; Influence →</a>`);
 }
+// The Top 3 donors card's options. tdPeriod: the card's own time switch ('cycle', 'five' or 'career'), one choice for every profile.
+let tdPeriod='cycle';
+const tdOpts=s=>{const idn=new Map((DATA.pacIds||[]).map((id,i)=>[id,DATA.pacNames?.[i]]));
+  return {...mmFor(s),conduits:DATA.bundled?.conduits||{},employers:window.EMPLOYER_DONORS?.people?.[s.id],employerAsOf:window.EMPLOYER_DONORS?.through||'',about:(n,k)=>ORGS.about(n,k),
+    period:tdPeriod,periods:window.DONOR_PERIODS||null,bundledFrom:Math.min(...(DATA.bundled?.cycles||[2026])),idName:id=>idn.get(id)||null};};
+document.addEventListener('click',e=>{const b=e.target.closest?.('[data-td-period]');if(!b)return;const card=b.closest('#top-donors'),s=card&&byId[card.dataset.tdId];if(!s)return;
+  tdPeriod=b.dataset.tdPeriod;card.outerHTML=topDonorsCard(s,tdOpts(s));});
 // The Overview's Summary (Dec. 16, 2026): the three cards that show what the record says without grading it, then the
 // stance on mainstream issues. Offices (not people running) have none of this.
 function summaryHTML(s){
   if(s.office)return '';
   const cats=Object.fromEntries((QUESTIONS.categories||[]).map(c=>[c.id,c.name]));
-  const left=topDonorsCard(s,{...mmFor(s),conduits:DATA.bundled?.conduits||{},employers:window.EMPLOYER_DONORS?.people?.[s.id],employerAsOf:window.EMPLOYER_DONORS?.through||'',about:(n,k)=>ORGS.about(n,k)});
+  const left=topDonorsCard(s,tdOpts(s));
   const right=topIssuesCard(s.id,window.TOP_ISSUES,cats)+topRatedCard(window.GROUP_RATINGS?.people?.[s.id],{about:key=>ORGS.rating(key)});
   return `<section class="overview-summary" id="summary"><div class="overview-summary-head"><h2>Summary</h2><p class="intro">Who funds ${esc(s.short||s.name)}, what they talk about, who rates them, and where they say they stand. Shown, not graded.</p></div><div class="sum-grid">${left}<div class="sum-col">${right}</div></div><div id="mi-host"></div></section>`;
 }

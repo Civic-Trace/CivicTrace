@@ -79,3 +79,47 @@ test('top donors: names carry a hover description when one is known, plain text 
   const html=topDonorsCard(s,opts);
   assert.match(html,/class="org" data-tip-name="EMILY(&#39;|')s List" data-tip="EMILY(&#39;|')s List: Group that funds Democratic women\./);
 });
+
+// The time switch (Dec. 18, 2026): The last 5 years and Career total, from public/donor-periods.json.
+const periods=JSON.parse(fs.readFileSync(new URL('../public/donor-periods.json',import.meta.url),'utf8'));
+const pOpts=(s,period)=>({...opts(s),periods,period,bundledFrom:2016});
+
+test('Booker, last 5 years: AIPAC (gifts it passed on + its check) still ranks first, NORPAC second with its passed-on gifts counted',()=>{
+  const s=by('booker'),r=topDonors(s,pOpts(s,'five'));
+  assert.match(r.tiers[0].list[0].name,/AIPAC/);
+  assert.ok(r.tiers[0].a>697000);
+  assert.equal(r.tiers[0].list.length,1);
+  assert.ok(r.tiers.every((t,i,a)=>!i||a[i-1].a>t.a));
+});
+
+test('Kaptur, career: a group counts its passed-on gifts from every cycle read, not just this one',()=>{
+  const s=by('kaptur'),five=topDonors(s,pOpts(s,'five')),career=topDonors(s,pOpts(s,'career'));
+  const j=r=>r.tiers.flatMap(t=>t.list).find(d=>/J Street/i.test(d.name));
+  // 2022 + 2024 + 2026 passed-on gifts: $45,755.87 + $73,508 + $116,118.33 (plus checks)
+  assert.ok(j(five).a>235000,String(j(five)?.a));
+  assert.ok(j(career).a>=j(five).a);
+  assert.equal(five.tiers.flatMap(t=>t.list).filter(d=>/J Street|JSTREET/i.test(d.name)).length,1,'its own PAC line is not listed again');
+});
+
+test('a member not in the period file is unread, never an empty list',()=>{
+  const s=by('booker'),r=topDonors(s,{...pOpts(s,'career'),periods:{people:{}}});
+  assert.equal(r.unread,true);
+  const html=topDonorsCard(s,{...pOpts(s,'career'),periods:{people:{}}});
+  assert.match(html,/Not read yet/);
+});
+
+test('the card shows the switch with the periods file, and the notes are collapsed',()=>{
+  const s=by('ossoff');
+  const cyc=topDonorsCard(s,pOpts(s,'cycle')),five=topDonorsCard(s,pOpts(s,'five'));
+  assert.match(cyc,/data-td-period="five"/);assert.match(five,/aria-pressed="true">The last 5 years/);
+  assert.match(five,/<details class="st2-acc td-acc"><summary>What's counted/);
+  assert.match(five,/Not read yet for the last 5 years/);
+  assert.doesNotMatch(topDonorsCard(s,opts(s)),/data-td-period/,'no switch without the file');
+});
+
+test('Booker: NORPAC\'s check that was also read as a forwarded gift in the same cycle counts once',()=>{
+  const s=by('booker'),five=topDonors(s,pOpts(s,'five')),career=topDonors(s,pOpts(s,'career'));
+  const n=r=>r.tiers.flatMap(t=>t.list).find(d=>/NORPAC/i.test(d.name));
+  assert.equal(Math.round(n(five).a),13200);
+  assert.equal(Math.round(n(career).a),57227+0+0-0,'2014 check $4,827 + 2018 $39,200 + 2024 $13,200, each once, with the 2018 and 2024 forwarded readings the same payments');
+});

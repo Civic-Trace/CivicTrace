@@ -2753,3 +2753,10 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 .epf-n.epf-unk{font-size:1.5rem;line-height:1.15}
 .epf p{margin:0;font-size:.78rem;line-height:1.35;color:var(--muted)}
 .epf p.epf-note{color:var(--ink);font-weight:600}
+
+/* Top 3 donors: the time switch, and the collapsed notes (what's counted, not read yet, how this is counted) in light gray (Dec. 18, 2026) */
+.td-seg { display: flex; flex-wrap: wrap; margin: 10px 0 6px; }
+.td-seg button { padding: 6px 14px; font-size: .85rem; }
+.td-acc > summary, .td-acc .td-note, .td-acc ul, .td-acc li { color: var(--muted, #9aa4b2); }
+.td-acc > summary { font-weight: 600; font-size: .92rem; }
+.td-acc .td-note, .td-acc ul { font-size: .85rem; line-height: 1.5; }
