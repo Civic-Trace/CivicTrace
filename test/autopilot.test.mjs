@@ -274,3 +274,17 @@ test('a restart lifts the 6-hour wait, so a job fixed by a pull runs at the firs
   assert.ok(!JSON.parse(fs.readFileSync(path.join(root,REMINDERS),'utf8'))['job:exec-statements'],'the reminder is gone once it works');
   assert.deepEqual(retryAfterRestart(root),[],'nothing failing, nothing to retry');
 });
+
+// Dec. 15, 2026: the Senate reports failed on the Mac since Dec. 12 with "Playwright isn't installed here", but the
+// failure list showed only its last line ("then run this again.") and the one-time setup reminder never came.
+test('the Senate reports without Playwright: the setup reminder, and an error that says what is missing',async()=>{
+  const root=tmp();let clock=d('2026-12-12');
+  const out=(await import('../scripts/efd-browser.mjs')).NO_PLAYWRIGHT;
+  const opts={now:()=>clock,sleep:async()=>{},log:()=>{},notify:false,running:async()=>false,only:'senate-reports',
+    run:async()=>({error:new Error('exit 1'),out:out+'\n',err:''})};
+  await runDue(root,opts);clock=d('2026-12-13');await runDue(root,opts);
+  const st=JSON.parse(fs.readFileSync(path.join(root,STATE),'utf8'));
+  assert.match(st['senate-reports'].error,/Playwright isn't installed/);
+  const rem=JSON.parse(fs.readFileSync(path.join(root,REMINDERS),'utf8'));
+  assert.match(rem['setup:playwright']?.text||'',/npx playwright install chromium/);
+});

@@ -20,7 +20,7 @@ test('seat maps: Senate, each state split into its two seats, Democrats on the l
   const statusOf=m=>({a:'took',b:'none',c:'waiting',d:'took'})[m.id];
   const svg=senateMap(geo,list,{statusOf});
   assert.match(svg,/<a href="#b"[^>]*><path d="[^"]+" clip-path="url\(#sl-MI\)" fill="transparent"/,'the Democrat on the left half');
-  assert.match(svg,/<a href="#a"[^>]*><path d="[^"]+" clip-path="url\(#sr-MI\)" fill="#C04000"/,'the Republican on the right half');
+  assert.match(svg,new RegExp(`<a href="#a"[^>]*><path d="[^"]+" clip-path="url\\(#sr-MI\\)" fill="${SEAT_COLORS.took}"`),'the Republican on the right half');
   assert.match(svg,/<a href="#d"[^>]*><path d="[^"]+" clip-path="url\(#sl-VT\)"/,'a Democrat left of an independent');
   assert.match(svg,/<title>Cy C \(I-VT\): not read yet<\/title>/,'not read is not none');
   // VT is small, so it has its boxes too; a state with no senators in the list shows two vacant halves.
