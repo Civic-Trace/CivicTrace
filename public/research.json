@@ -411660,6 +411660,71 @@
               "u": "https://www.citizensforethics.org/legal-action/lawsuits/crew-v-donald-j-trump/"
             }
           ]
+        },
+        {
+          "title": "Qatar jet offered as a gift (Boeing 747-8)",
+          "type": "Reported tie",
+          "date": "2025-05",
+          "status": "context",
+          "kind": "ethics",
+          "sev": "neutral",
+          "summary": "In May 2025 Qatar offered the United States a Boeing 747-8 for use as an Air Force One. Former White House ethics lawyers said accepting it would violate the Foreign Emoluments Clause, and a House Democrat asked for an ethics review. It was a gift, not a purchase. No court ruling, formal complaint finding or official-body decision was found, so it is shown as context and scores no points.",
+          "outcome": "No ruling or official finding found as of Dec. 18, 2026.",
+          "sources": [
+            {
+              "t": "NPR: Ethics experts worry about the implications of Trump accepting Qatar's luxury plane (May 2025)",
+              "u": "https://www.npr.org/2025/05/12/nx-s1-5395696/qatar-trump-plane-gift-ethics"
+            },
+            {
+              "t": "PolitiFact: Trump Qatar plane unconstitutional gift (May 2025)",
+              "u": "https://politifact.com/article/2025/may/13/Trump-Qatar-plane-unconstitutional-gift/"
+            }
+          ]
+        },
+        {
+          "title": "Russia investigation (special counsel Mueller)",
+          "type": "Criminal case",
+          "date": "2019-03-24",
+          "status": "investigation",
+          "stage": "closed",
+          "kind": "criminal",
+          "decided": 2019,
+          "summary": "Special counsel Robert Mueller investigated Russian interference in the 2016 election. The Justice Department said the investigation did not find evidence that the Trump campaign conspired or coordinated with Russia. On obstruction of justice, Mueller did not reach a definitive answer: Attorney General William Barr said the report does not exonerate the president, and that Barr and the deputy attorney general found the evidence insufficient to establish an obstruction offense. Trump was not charged.",
+          "outcome": "Closed without charges. No conspiracy found; obstruction not resolved by the special counsel and not exonerated.",
+          "sources": [
+            {
+              "t": "PBS NewsHour: Barr sends principal conclusions of Mueller report to Congress (Mar. 24, 2019)",
+              "u": "https://www.pbs.org/newshour/politics/barr-sends-principal-conclusions-of-mueller-report-to-congress"
+            },
+            {
+              "t": "NPR: Mueller report does not find Russian collusion, but cannot exonerate on obstruction (Mar. 24, 2019)",
+              "u": "https://www.npr.org/2019/03/24/706318191/trump-white-house-havent-seen-or-been-briefed-on-mueller-investigation-report"
+            }
+          ]
+        },
+        {
+          "title": "Alien Enemies Act deportations to El Salvador (J.G.G. v. Trump)",
+          "type": "Civil/legal",
+          "date": "2025-12-22",
+          "status": "finding",
+          "kind": "ethics",
+          "decided": 2025,
+          "summary": "On Dec. 22, 2025, Chief Judge James Boasberg of the U.S. District Court for the District of Columbia (J.G.G. v. Trump, No. 25-cv-766) granted summary judgment to the plaintiffs and certified a class of men removed to El Salvador's CECOT prison on March 15 and 16, 2025 under the Alien Enemies Act proclamation. The court held they were denied due process: no meaningful notice of their designations and no chance to challenge them before removal. It ordered the government to facilitate a meaningful chance to contest their designations, which could mean returning them or a hearing abroad, and set a deadline of about Jan. 5, 2026 for its plan. In April 2025 he had found probable cause that officials defied his March order; an appeals court paused that contempt process. The administration said it plans to appeal.",
+          "outcome": "Summary judgment for the class on due process (Dec. 22, 2025). Government appeal expected.",
+          "sources": [
+            {
+              "t": "Memorandum Opinion, J.G.G. v. Trump, No. 25-766 (JEB), ECF 215 (D.D.C. Dec. 22, 2025), CourtListener",
+              "u": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.278436/gov.uscourts.dcd.278436.215.0_1.pdf"
+            },
+            {
+              "t": "Same opinion, as posted by the ACLU",
+              "u": "https://assets.aclu.org/live/uploads/2025/03/2025.12.22.d-MEMORANDUM.pdf"
+            },
+            {
+              "t": "NPR: Federal judge says U.S. must give due process to deported Venezuelans",
+              "u": "https://www.npr.org/nx-s1-5652187"
+            }
+          ]
         }
       ],
       "fecMissing": true,
