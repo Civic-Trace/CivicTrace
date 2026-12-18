@@ -3974,7 +3974,127 @@
      "type": null
     }
    ],
-   "transfers": []
+   "transfers": [],
+   "jfcs": [
+    {
+     "name": "TRUMP MAKE AMERICA GREAT AGAIN COMMITTEE",
+     "amount": 121242733.82,
+     "committee": "C00618371",
+     "receipts": 263736051.1,
+     "individuals": 263730928.53,
+     "transfersOut": 158842463.17,
+     "sizes": {
+      "brackets": [
+       {
+        "size": 0,
+        "label": "$200 and under",
+        "short": "Small",
+        "total": 205441280.48,
+        "count": 0,
+        "unitemized": 195299743.09
+       },
+       {
+        "size": 200,
+        "label": "$200.01 – $499.99",
+        "short": "Medium",
+        "total": 20464324,
+        "count": 81108,
+        "unitemized": null
+       },
+       {
+        "size": 500,
+        "label": "$500 – $999.99",
+        "short": "Large",
+        "total": 13589458.7,
+        "count": 27117,
+        "unitemized": null
+       },
+       {
+        "size": 1000,
+        "label": "$1,000 – $1,999.99",
+        "short": "Extra large",
+        "total": 13026563.03,
+        "count": 12988,
+        "unitemized": null
+       },
+       {
+        "size": 2000,
+        "label": "$2,000 and over",
+        "short": "Largest",
+        "total": 11248630.45,
+        "count": 3607,
+        "unitemized": null
+       }
+      ],
+      "notSorted": 0,
+      "total": 263770256.66,
+      "unitemized": 195299743.09,
+      "unitemizedIncluded": true,
+      "itemized": 68431185.44,
+      "start": "2016-04-01",
+      "end": "2016-12-31"
+     }
+    },
+    {
+     "name": "TRUMP VICTORY",
+     "amount": 13586851.9,
+     "committee": "C00618389",
+     "receipts": 108424870.96,
+     "individuals": 107546155.37,
+     "transfersOut": 94366240.55,
+     "sizes": {
+      "brackets": [
+       {
+        "size": 0,
+        "label": "$200 and under",
+        "short": "Small",
+        "total": 153563.61,
+        "count": 0,
+        "unitemized": 150663.61
+       },
+       {
+        "size": 200,
+        "label": "$200.01 – $499.99",
+        "short": "Medium",
+        "total": 111455,
+        "count": 423,
+        "unitemized": null
+       },
+       {
+        "size": 500,
+        "label": "$500 – $999.99",
+        "short": "Large",
+        "total": 390900.67,
+        "count": 746,
+        "unitemized": null
+       },
+       {
+        "size": 1000,
+        "label": "$1,000 – $1,999.99",
+        "short": "Extra large",
+        "total": 1380349.92,
+        "count": 1322,
+        "unitemized": null
+       },
+       {
+        "size": 2000,
+        "label": "$2,000 and over",
+        "short": "Largest",
+        "total": 105469336.17,
+        "count": 4941,
+        "unitemized": null
+       }
+      ],
+      "notSorted": 40550,
+      "total": 107546155.37,
+      "unitemized": 150663.61,
+      "unitemizedIncluded": true,
+      "itemized": 107395491.76,
+      "start": "2016-04-01",
+      "end": "2016-12-31"
+     }
+    }
+   ]
   },
   "2020": {
    "cycle": 2020,
@@ -12380,7 +12500,304 @@
      "type": null
     }
    ],
-   "transfers": []
+   "transfers": [],
+   "jfcs": [
+    {
+     "name": "TRUMP MAKE AMERICA GREAT AGAIN COMMITTEE",
+     "amount": 236595881.71,
+     "committee": "C00618371",
+     "receipts": 884035231.84,
+     "individuals": 883695871.59,
+     "transfersOut": 372651719.64,
+     "sizes": {
+      "brackets": [
+       {
+        "size": 0,
+        "label": "$200 and under",
+        "short": "Small",
+        "total": 695071295.46,
+        "count": 0,
+        "unitemized": 534617818.39
+       },
+       {
+        "size": 200,
+        "label": "$200.01 – $499.99",
+        "short": "Medium",
+        "total": 66007794.45,
+        "count": 280220,
+        "unitemized": null
+       },
+       {
+        "size": 500,
+        "label": "$500 – $999.99",
+        "short": "Large",
+        "total": 43649315.38,
+        "count": 100573,
+        "unitemized": null
+       },
+       {
+        "size": 1000,
+        "label": "$1,000 – $1,999.99",
+        "short": "Extra large",
+        "total": 40638062.83,
+        "count": 48915,
+        "unitemized": null
+       },
+       {
+        "size": 2000,
+        "label": "$2,000 and over",
+        "short": "Largest",
+        "total": 129173180.5,
+        "count": 15897,
+        "unitemized": null
+       }
+      ],
+      "notSorted": 0,
+      "total": 974539648.62,
+      "unitemized": 534617818.39,
+      "unitemizedIncluded": true,
+      "itemized": 349078053.2,
+      "start": "2019-01-01",
+      "end": "2020-12-31"
+     }
+    },
+    {
+     "name": "TRUMP VICTORY",
+     "amount": 43646108.85,
+     "committee": "C00618389",
+     "receipts": 366304966.62,
+     "individuals": 364935086.11,
+     "transfersOut": 311550464.71,
+     "sizes": {
+      "brackets": [
+       {
+        "size": 0,
+        "label": "$200 and under",
+        "short": "Small",
+        "total": 296098.96,
+        "count": 0,
+        "unitemized": 235387.24
+       },
+       {
+        "size": 200,
+        "label": "$200.01 – $499.99",
+        "short": "Medium",
+        "total": 648673.76,
+        "count": 2436,
+        "unitemized": null
+       },
+       {
+        "size": 500,
+        "label": "$500 – $999.99",
+        "short": "Large",
+        "total": 1279004.94,
+        "count": 2519,
+        "unitemized": null
+       },
+       {
+        "size": 1000,
+        "label": "$1,000 – $1,999.99",
+        "short": "Extra large",
+        "total": 4897111.02,
+        "count": 4816,
+        "unitemized": null
+       },
+       {
+        "size": 2000,
+        "label": "$2,000 and over",
+        "short": "Largest",
+        "total": 358584801.46,
+        "count": 15638,
+        "unitemized": null
+       }
+      ],
+      "notSorted": 0,
+      "total": 365705690.14,
+      "unitemized": 235387.24,
+      "unitemizedIncluded": true,
+      "itemized": 364699698.87,
+      "start": "2019-01-01",
+      "end": "2020-12-31"
+     }
+    },
+    {
+     "name": "COLORADO TRUMP VICTORY",
+     "amount": 248543.35,
+     "committee": "C00738633",
+     "receipts": 1113347.18,
+     "individuals": 1113308.96,
+     "transfersOut": 367152.79,
+     "sizes": {
+      "brackets": [
+       {
+        "size": 0,
+        "label": "$200 and under",
+        "short": "Small",
+        "total": 0,
+        "count": 0,
+        "unitemized": 0
+       },
+       {
+        "size": 200,
+        "label": "$200.01 – $499.99",
+        "short": "Medium",
+        "total": 0,
+        "count": 0,
+        "unitemized": null
+       },
+       {
+        "size": 500,
+        "label": "$500 – $999.99",
+        "short": "Large",
+        "total": 500,
+        "count": 1,
+        "unitemized": null
+       },
+       {
+        "size": 1000,
+        "label": "$1,000 – $1,999.99",
+        "short": "Extra large",
+        "total": 3841.98,
+        "count": 3,
+        "unitemized": null
+       },
+       {
+        "size": 2000,
+        "label": "$2,000 and over",
+        "short": "Largest",
+        "total": 1108966.98,
+        "count": 114,
+        "unitemized": null
+       }
+      ],
+      "notSorted": 0,
+      "total": 1113308.96,
+      "unitemized": 0,
+      "unitemizedIncluded": false,
+      "itemized": 1113308.96,
+      "start": "2020-01-01",
+      "end": "2020-12-31"
+     }
+    },
+    {
+     "name": "GEORGIA TRUMP VICTORY",
+     "amount": 126504.85,
+     "committee": "C00724971",
+     "receipts": 774450.4,
+     "individuals": 774400,
+     "transfersOut": 721209.3,
+     "sizes": {
+      "brackets": [
+       {
+        "size": 0,
+        "label": "$200 and under",
+        "short": "Small",
+        "total": -5600,
+        "count": 0,
+        "unitemized": -2800
+       },
+       {
+        "size": 200,
+        "label": "$200.01 – $499.99",
+        "short": "Medium",
+        "total": 0,
+        "count": 0,
+        "unitemized": null
+       },
+       {
+        "size": 500,
+        "label": "$500 – $999.99",
+        "short": "Large",
+        "total": 0,
+        "count": 0,
+        "unitemized": null
+       },
+       {
+        "size": 1000,
+        "label": "$1,000 – $1,999.99",
+        "short": "Extra large",
+        "total": 2800,
+        "count": 2,
+        "unitemized": null
+       },
+       {
+        "size": 2000,
+        "label": "$2,000 and over",
+        "short": "Largest",
+        "total": 774400,
+        "count": 34,
+        "unitemized": null
+       }
+      ],
+      "notSorted": 2800,
+      "total": 774400,
+      "unitemized": -2800,
+      "unitemizedIncluded": false,
+      "itemized": 777200,
+      "start": "2019-10-01",
+      "end": "2020-12-31"
+     }
+    },
+    {
+     "name": "SOUTH CAROLINA TRUMP VICTORY",
+     "amount": 120034.22,
+     "committee": "C00739730",
+     "receipts": 259340.92,
+     "individuals": 254340.92,
+     "transfersOut": 162197.11,
+     "sizes": {
+      "brackets": [
+       {
+        "size": 0,
+        "label": "$200 and under",
+        "short": "Small",
+        "total": 143.6,
+        "count": 0,
+        "unitemized": 142.25
+       },
+       {
+        "size": 200,
+        "label": "$200.01 – $499.99",
+        "short": "Medium",
+        "total": 0,
+        "count": 0,
+        "unitemized": null
+       },
+       {
+        "size": 500,
+        "label": "$500 – $999.99",
+        "short": "Large",
+        "total": 1000,
+        "count": 2,
+        "unitemized": null
+       },
+       {
+        "size": 1000,
+        "label": "$1,000 – $1,999.99",
+        "short": "Extra large",
+        "total": 8251.88,
+        "count": 8,
+        "unitemized": null
+       },
+       {
+        "size": 2000,
+        "label": "$2,000 and over",
+        "short": "Largest",
+        "total": 244945.44,
+        "count": 33,
+        "unitemized": null
+       }
+      ],
+      "notSorted": 0,
+      "total": 254340.92,
+      "unitemized": 142.25,
+      "unitemizedIncluded": true,
+      "itemized": 254198.67,
+      "start": "2020-01-01",
+      "end": "2020-12-31"
+     }
+    }
+   ]
   },
   "2024": {
    "cycle": 2024,
@@ -17584,7 +18001,251 @@
      "type": null
     }
    ],
-   "transfers": []
+   "transfers": [],
+   "jfcs": [
+    {
+     "name": "TRUMP NATIONAL COMMITTEE JFC, INC.",
+     "amount": 246821872.35,
+     "committee": "C00873893",
+     "receipts": 474483143.76,
+     "individuals": 471816388.69,
+     "transfersOut": 273762296.73,
+     "sizes": {
+      "brackets": [
+       {
+        "size": 0,
+        "label": "$200 and under",
+        "short": "Small",
+        "total": 327930340.74,
+        "count": 0,
+        "unitemized": 192393160.18
+       },
+       {
+        "size": 200,
+        "label": "$200.01 – $499.99",
+        "short": "Medium",
+        "total": 40385815.16,
+        "count": 160374,
+        "unitemized": null
+       },
+       {
+        "size": 500,
+        "label": "$500 – $999.99",
+        "short": "Large",
+        "total": 32456626.43,
+        "count": 65641,
+        "unitemized": null
+       },
+       {
+        "size": 1000,
+        "label": "$1,000 – $1,999.99",
+        "short": "Extra large",
+        "total": 34667874.93,
+        "count": 35845,
+        "unitemized": null
+       },
+       {
+        "size": 2000,
+        "label": "$2,000 and over",
+        "short": "Largest",
+        "total": 36343954.96,
+        "count": 11789,
+        "unitemized": null
+       }
+      ],
+      "notSorted": 31776.47,
+      "total": 471816388.69,
+      "unitemized": 192393160.18,
+      "unitemizedIncluded": true,
+      "itemized": 279423228.51,
+      "start": "2024-01-01",
+      "end": "2024-12-31"
+     }
+    },
+    {
+     "name": "TRUMP SAVE AMERICA JOINT FUNDRAISING COMMITTEE",
+     "amount": 136645820.48,
+     "committee": "C00770941",
+     "receipts": 244929841.7,
+     "individuals": 243733581.2,
+     "transfersOut": 162502905.75,
+     "sizes": {
+      "brackets": [
+       {
+        "size": 0,
+        "label": "$200 and under",
+        "short": "Small",
+        "total": 181231192.5,
+        "count": 0,
+        "unitemized": 101696729.2
+       },
+       {
+        "size": 200,
+        "label": "$200.01 – $499.99",
+        "short": "Medium",
+        "total": 15726230.06,
+        "count": 63028,
+        "unitemized": null
+       },
+       {
+        "size": 500,
+        "label": "$500 – $999.99",
+        "short": "Large",
+        "total": 11668686.03,
+        "count": 24085,
+        "unitemized": null
+       },
+       {
+        "size": 1000,
+        "label": "$1,000 – $1,999.99",
+        "short": "Extra large",
+        "total": 13486528.72,
+        "count": 14294,
+        "unitemized": null
+       },
+       {
+        "size": 2000,
+        "label": "$2,000 and over",
+        "short": "Largest",
+        "total": 22254311.6,
+        "count": 4964,
+        "unitemized": null
+       }
+      ],
+      "notSorted": 0,
+      "total": 244366948.91,
+      "unitemized": 101696729.2,
+      "unitemizedIncluded": true,
+      "itemized": 142036852,
+      "start": "2023-01-01",
+      "end": "2024-12-31"
+     }
+    },
+    {
+     "name": "TRUMP 47 COMMITTEE, INC.",
+     "amount": 27942849.91,
+     "committee": "C00867937",
+     "receipts": 368225256.08,
+     "individuals": 354365187.91,
+     "transfersOut": 243503360.87,
+     "sizes": {
+      "brackets": [
+       {
+        "size": 0,
+        "label": "$200 and under",
+        "short": "Small",
+        "total": 544084.31,
+        "count": 0,
+        "unitemized": 532184.31
+       },
+       {
+        "size": 200,
+        "label": "$200.01 – $499.99",
+        "short": "Medium",
+        "total": 149100.08,
+        "count": 538,
+        "unitemized": null
+       },
+       {
+        "size": 500,
+        "label": "$500 – $999.99",
+        "short": "Large",
+        "total": 553253.7,
+        "count": 1087,
+        "unitemized": null
+       },
+       {
+        "size": 1000,
+        "label": "$1,000 – $1,999.99",
+        "short": "Extra large",
+        "total": 1705805.45,
+        "count": 1574,
+        "unitemized": null
+       },
+       {
+        "size": 2000,
+        "label": "$2,000 and over",
+        "short": "Largest",
+        "total": 351349980.12,
+        "count": 7931,
+        "unitemized": null
+       }
+      ],
+      "notSorted": 62964.25,
+      "total": 354365187.91,
+      "unitemized": 532184.31,
+      "unitemizedIncluded": true,
+      "itemized": 353833003.6,
+      "start": "2024-01-01",
+      "end": "2024-12-31"
+     }
+    },
+    {
+     "name": "TRUMP 47 COMMITTEE JFC, INC.",
+     "amount": 7950631.2,
+     "committee": null,
+     "why": "no committee found by that name"
+    },
+    {
+     "name": "TRUMP 47 COMMITTEE",
+     "amount": 2799624.41,
+     "committee": "C00867937",
+     "receipts": 368225256.08,
+     "individuals": 354365187.91,
+     "transfersOut": 243503360.87,
+     "sizes": {
+      "brackets": [
+       {
+        "size": 0,
+        "label": "$200 and under",
+        "short": "Small",
+        "total": 544084.31,
+        "count": 0,
+        "unitemized": 532184.31
+       },
+       {
+        "size": 200,
+        "label": "$200.01 – $499.99",
+        "short": "Medium",
+        "total": 149100.08,
+        "count": 538,
+        "unitemized": null
+       },
+       {
+        "size": 500,
+        "label": "$500 – $999.99",
+        "short": "Large",
+        "total": 553253.7,
+        "count": 1087,
+        "unitemized": null
+       },
+       {
+        "size": 1000,
+        "label": "$1,000 – $1,999.99",
+        "short": "Extra large",
+        "total": 1705805.45,
+        "count": 1574,
+        "unitemized": null
+       },
+       {
+        "size": 2000,
+        "label": "$2,000 and over",
+        "short": "Largest",
+        "total": 351349980.12,
+        "count": 7931,
+        "unitemized": null
+       }
+      ],
+      "notSorted": 62964.25,
+      "total": 354365187.91,
+      "unitemized": 532184.31,
+      "unitemizedIncluded": true,
+      "itemized": 353833003.6,
+      "start": "2024-01-01",
+      "end": "2024-12-31"
+     }
+    }
+   ]
   }
  }
 }
