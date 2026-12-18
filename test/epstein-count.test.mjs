@@ -76,3 +76,16 @@ test('the shipped file shows "not counted yet" for everyone until a complete run
   assert.ok(f.complete===false||(f.asof&&f.complete===true));
   if(!f.complete)for(const p of people)assert.equal(epsteinState(p.id,f).state,'unknown');
 });
+
+// A scanned PDF (an image, no text layer) is read by OCR when Tesseract is installed (brew install tesseract poppler).
+import {execFileSync} from 'node:child_process';
+const haveOcr=(()=>{try{execFileSync('tesseract',['--version'],{stdio:'ignore'});execFileSync('pdftoppm',['-v'],{stdio:'ignore'});return true;}catch{return false;}})();
+test('a scanned PDF is read by OCR, and unread without it', {skip:!haveOcr&&'tesseract or poppler is not installed'}, () => {
+  const d=fs.mkdtempSync(path.join(os.tmpdir(),'ep-'));
+  fs.copyFileSync(new URL('./fixtures/epstein-scan.pdf',import.meta.url),path.join(d,'EFTA00000009.pdf'));
+  const off=count(d,{only:['plaskett'],ocr:false,root:d,log:()=>{}});
+  assert.equal(off.noText,1);assert.equal(off.res.plaskett.count,0);
+  const on=count(d,{only:['plaskett'],root:d,log:()=>{}});
+  assert.equal(on.ocred,1);assert.equal(on.noText,0);assert.equal(on.res.plaskett.count,1);
+  assert.ok(fs.existsSync(path.join(d,'.local/epstein/ocr/EFTA00000009.txt')));
+});

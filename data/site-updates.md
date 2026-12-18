@@ -5,6 +5,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 ## December 2026
 
 - **Dec. 18: The scanned-disclosure reader has a free OCR backup.** On a computer with Tesseract installed, each scanned page's printed words are read automatically. A page it can't read stays unknown, never an empty record. <!-- not news -->
+- **Dec. 18: The Epstein files counter can read scanned pages.** Files that are images with no text are now read with Tesseract on the owner's Mac, so mentions on scanned pages are counted too. <!-- not news -->
 - **Dec. 18: The president's yearly financial report is now read on its own.** When a new annual report appears, a job downloads the scan, reads it with free OCR and updates his holdings and gifts. <!-- not news -->
 - **Dec. 18: The president's holdings and gifts now refresh daily.** The autopilot rebuilds them from the OGE report text on file, so a new year's report shows up in his scores the day it is added. <!-- not news -->
 - **Dec. 18: Ethics Record tabs have a square "Epstein files" card.** It will show how many documents in the Justice Department's Epstein Library name the person, under the score breakdown. Until the files are read it says "Not counted yet", which is not zero. It is a count of mentions, not a finding of wrongdoing, and it changes no score.
