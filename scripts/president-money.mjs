@@ -39,10 +39,21 @@ export function cycleBlock({cycle,committee,totals,bySize,pacRows,transferRows,t
       .filter(r=>r.id&&r.amount!=null)};
 }
 
-async function get(url){return withRetry(()=>requestSource(url,process.env,{timeout:60000}));}
-async function all(url,keep=()=>true,cap=400){
+// The FEC sometimes answers 5xx under load: each page is tried up to 6 times, 5 seconds apart and growing.
+const gateway=e=>e?.statusCode>=500&&e?.statusCode<600;
+async function get(url){
+  for(let k=0;;k++){
+    try{return await withRetry(()=>requestSource(url,process.env,{timeout:90000}));}
+    catch(e){if(gateway(e)&&k<5){await new Promise(r=>setTimeout(r,5000*(k+1)));continue;}throw e;}
+  }
+}
+async function all(url,keep=()=>true,cap=1500){
   const rows=[];
-  for(let u=url,n=0;u&&n<cap;n++){const d=await get(u);rows.push(...d.results.filter(keep));u=fecNext(u,d);}
+  let u=url;
+  for(let n=0;u;n++){
+    if(n>=cap)throw new Error(`More than ${cap*100} lines for one request; refusing to save a partial list (${url})`);
+    const d=await get(u);rows.push(...d.results.filter(keep));u=fecNext(u,d);
+  }
   return rows;
 }
 
@@ -58,7 +69,7 @@ export async function readCycle(cycle,{log=console.log,today=new Date().toISOStr
   log(`${cycle}: reading PAC lines…`);
   const pacRows=await all(`${base}&contributor_type=committee`,r=>r.committee_id===committee);
   log(`${cycle}: reading transfers…`);
-  const transferRows=await all(`${base}&line_number=F3P-18`,r=>r.committee_id===committee).catch(()=>[]);
+  const transferRows=await all(`${base}&line_number=F3P-12`,r=>r.committee_id===committee);
   return cycleBlock({cycle,committee,totals,bySize,pacRows,transferRows,today});
 }
 
