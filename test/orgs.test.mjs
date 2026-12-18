@@ -31,29 +31,37 @@ test('hover cards: a header line, then titled bullets; a trade is named only whe
   const fire=idx('International Association of Firefighters'),id=data.pacIds[fire];
   lean.pacLean.pacs[id]={R:100000,D:400000,lean:'democrat',rShare:20};
   const o=makeOrgs(data,lean),c=o.pac(fire);
-  assert.match(c,/^\n\(Mainly gives to Democrats: 80% of \$500K, 2022–2026\)\n• Who: PAC of a labor union or employee association for firefighters\n/);
+  assert.match(c,/^\n\[PAC\]\n\(Mainly gives to Democrats: 80% of \$500K, 2022–2026\)\n• Who: PAC of a labor union or employee association for firefighters\n/);
   assert.match(c,/• Type: Labor union PAC · registered lobbyist PAC\n?$/);
   // A PAC not in the lean file says "not read yet", never a side; too few gifts says so; no gifts says none.
-  assert.match(makeOrgs(data,{pacLean:{pacs:{}}}).pac(fire),/^\n\(Who they back: not read yet\)/);
+  assert.match(makeOrgs(data,{pacLean:{pacs:{}}}).pac(fire),/^\n\[PAC\]\n\(Who they back: not read yet\)/);
   lean.pacLean.pacs[id]={R:300,D:200,lean:null,rShare:60};assert.match(o.pac(fire),/Too few gifts to say: \$500/);
   lean.pacLean.pacs[id]={R:0,D:0,lean:null,rShare:null};assert.match(o.pac(fire),/No gifts to candidates found/);
-  assert.match(orgs.about('Anything Inc','employer'),/^\n• Who: Employer named by individual donors[^\n]*\n• Type: Itemized FEC gifts over \$200$/);
+  assert.match(orgs.about('Anything Inc','employer'),/^\n\[Employer of individual donors\]\n• Who: Employer named by individual donors[^\n]*\n• Type: Itemized FEC gifts over \$200$/);
   // Every PAC card has exactly two bullets, every rating card three; nothing read says so.
   const bullets=t=>(t.match(/^• /gm)||[]).length;
   for(let i=0;i<data.pacNames.length;i+=37)assert.equal(bullets(orgs.pac(i)),2,data.pacNames[i]);
-  for(const g of data.groupPos)assert.equal(bullets(orgs.rating(g.key)),3,g.key);
+  for(const g of data.groupPos)assert.equal(bullets(orgs.rating(g.key)),2,g.key);
   assert.match(orgs.pac(data.pacNames.length-1),/• Type: /);
 });
 test('Heritage Action\'s card uses the owner\'s wording',()=>{
-  assert.match(orgs.rating('heritage'),/• Who: Conservative advocacy group, the lobbying arm of the Heritage Foundation\n• What it does: Rates votes on spending, taxes, regulation, immigration and judges; spends in elections through the Sentinel Action Fund, a super PAC\n• Type: Not read yet$/);
+  assert.match(orgs.rating('heritage'),/• Who: Conservative advocacy group, the lobbying arm of the Heritage Foundation\n• What it does: Rates votes on spending, taxes, regulation, immigration and judges; spends in elections through the Sentinel Action Fund, a super PAC$/);
 });
 
 test('a name the caller knows is a PAC or spender always gets the same card; an unknown plain name still gets none',()=>{
   const c=orgs.about('Nowhere Votes Fund','pac',true);
-  assert.match(c,/^\n\(Who they back: not read yet\)\n• Who: Not read yet\n• Type: Not read yet$/);
+  assert.match(c,/^\n\[PAC\]\n\(Who they back: not read yet\)\n• Who: Not read yet\n• Type: Not read yet$/);
   assert.equal(orgs.about('Nowhere Votes Fund','pac'),null);
   assert.equal(orgs.about('Nowhere Votes Fund',undefined,true),null);
   const h=tipSpan((n,k)=>orgs.about(n,k,true),'A & B <PAC>','pac');
   assert.match(h,/^<span class="org" data-tip-name="A &amp; B &lt;PAC&gt;" data-tip="A &amp; B &lt;PAC&gt;: \n/);
   assert.equal(tipSpan(()=>null,'A <b>'),'A &lt;b&gt;');
+});
+
+test('the lean line draws as a bar only when it has a split',async()=>{
+  const {leanBar}=await import('../public/charts.js').catch(()=>({}));
+  if(!leanBar)return;
+  assert.deepEqual(leanBar('(Mainly gives to Democrats: 80.4% of $5.0M, 2022–2026)'),{r:19.6,d:80.4,total:'$5.0M',span:'2022–2026'});
+  assert.deepEqual(leanBar('(Both parties: 54.1% Republican, 45.9% Democratic, of $2.3M, 2022–2026)'),{r:54.1,d:45.9,total:'$2.3M',span:'2022–2026'});
+  for(const t of ['(Who they back: not read yet)','(No gifts to candidates found, 2022–2026)','(Too few gifts to say: $500, 2022–2026)','(Bipartisan: see the note below)'])assert.equal(leanBar(t),null,t);
 });

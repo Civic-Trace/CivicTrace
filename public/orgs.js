@@ -142,8 +142,8 @@ const NAMED_ABOUT={
   'actblue':'Online fundraising platform that processes donations for Democratic candidates and groups.',
   'winred':'Online fundraising platform that processes donations for Republican candidates and groups.',
 };
-export const EMPLOYER_ABOUT='\n• Who: Employer named by individual donors; the employees\' own gifts, not company money (for example, 10 employees giving $500 each shows as $5,000)\n• Type: Itemized FEC gifts over $200';
-export const SMALL_DOLLAR_ABOUT='\n• Who: People who gave $200 or less in total; the FEC does not list them by name, so they appear as one total\n• Type: FEC totals, not itemized';
+export const EMPLOYER_ABOUT='\n[Employer of individual donors]\n• Who: Employer named by individual donors; the employees\' own gifts, not company money\n• Type: Itemized FEC gifts over $200';
+export const SMALL_DOLLAR_ABOUT='\n[Small donors]\n• Who: People who gave $200 or less in total; the FEC does not list them by name, so they appear as one total\n• Type: FEC totals, not itemized';
 const SPENDER_KIND={
   super_pac:'Super PAC: can raise and spend unlimited sums, but may not coordinate with campaigns.',
   other:'Outside group other than a super PAC (such as a nonprofit, union or trade group) reporting its own spending to the FEC.',
@@ -197,9 +197,10 @@ export function leanLine(x,years=[],verb='backs'){
     :`(Both parties: ${r}% Republican, ${d}% Democratic, of ${money$(t)}${span})`;
 }
 // lean: the header line or null for none. rows: [title, value] pairs, empty ones skipped.
-function card(lean,rows){
+// kind: the small line under the name ("PAC", "Rating group · conservative scorecard"), shown in brackets for the renderer.
+function card(lean,rows,kind){
   const b=rows.map(([t,v])=>`• ${t}: ${v?cut(v):'Not read yet'}`);
-  return `\n${lean?lean+'\n':''}${b.join('\n')}`;
+  return `\n${kind?`[${kind}]\n`:''}${lean?lean+'\n':''}${b.join('\n')}`;
 }
 // A hand-written description as rows: the first sentence is Who, the others are titled by what they say.
 const rowsOf=text=>{const [first,...rest]=sentences(text);const by={};
@@ -246,7 +247,7 @@ export function makeOrgs(data,extra=null){
     else who='Political action committee; sponsor and sector not identified';
     if(orient)who=`${cut(who)}; orientation: ${orient}`;
     if(note)who=`${cut(who)}. ${note}`;
-    return card(lean,[['Who',who],['Type',type]]);
+    return card(lean,[['Who',who],['Type',type]],'PAC');
   }
   function spender(c){
     const [,name,cls,note]=c,gk=groupByName.get(norm(name)),named=NAMED_ABOUT[norm(name)]||GROUP_ABOUT[gk];
@@ -254,24 +255,23 @@ export function makeOrgs(data,extra=null){
     const kind=SPENDER_KIND[cls]||'',kindFirst=kind.split(/:\s+/)[0]||null;
     let who=lead?whoLine(lead.replace(/[^.!?]$/,m=>m+'.')):kindFirst;
     if(g?.note)who=`${cut(who)}. ${g.note}`;
-    return card(g?g.line:'(Who they back: not read yet)',[['Who',who],['Type',kindFirst]]);
+    return card(g?g.line:'(Who they back: not read yet)',[['Who',who],['Type',kindFirst]],kindFirst&&/super PAC/i.test(kindFirst)?'Super PAC':cls==='party'?'Party committee':'Outside spender');
   }
   const groupCard=key=>{const t=GROUP_ABOUT[key];if(!t)return null;const g=groupLine(key),gp=(data.groupPos||[]).find(x=>x.key===key);
     const type=(gp?.fecIds||[]).map(c=>typeOfCmte(c.id)).find(Boolean)||null;
-    return card(g.line,[['Who',g.note?`${cut(whoLine(t))}. ${g.note}`:whoLine(t)],['Type',type]]);};
+    return card(g.line,[['Who',g.note?`${cut(whoLine(t))}. ${g.note}`:whoLine(t)],['Type',type]],'Advocacy group');};
   function ratingCard(key){
     const t=RATING_ABOUT[key]||GROUP_ABOUT[key];if(!t)return null;
     const l=L(),x=l.groupLean?.ratings?.[key]||l.groupLean?.groups?.[key],r=l.ratings?.groups?.[key],ov=RATING_CARD[key];
     const by=Object.fromEntries(rowsOf(t));
-    const sc=r&&r.rated?`Scorecard: ${r.year||'latest'}, ${r.rated.toLocaleString('en-US')} members rated`:null;
     const does=[ov?.rates||by['What it rates'],ov?.also||by['How it spends'],by.Also].filter(Boolean).map((x,i)=>{const y=cut(x);return i?y[0].toLowerCase()+y.slice(1):y;}).join('; ');
-    return card(leanLine(x,l.groupLean?.cycles),[['Who',x?.why?`${cut(ov?.who||by.Who)}. ${x.why}`:ov?.who||by.Who],['What it does',does],['Type',sc]]);
+    return card(leanLine(x,l.groupLean?.cycles),[['Who',x?.why?`${cut(ov?.who||by.Who)}. ${x.why}`:ov?.who||by.Who],['What it does',does]],`Rating group${r?.lean==='conservative'?' · conservative scorecard':r?.lean==='liberal'?' · liberal scorecard':''}`);
   }
   // kind narrows the lookup when the caller knows what the name is: 'pac', 'spender', 'employer' or 'group'.
   // fallback: the caller knows the name is a PAC or spender, so a name we have nothing on still gets the same card, saying so.
   function about(name,kind,fallback=false){
     const r=about1(name,kind);
-    return r||(fallback&&(kind==='pac'||kind==='spender')?card('(Who they back: not read yet)',[['Who',null],['Type',null]]):null);
+    return r||(fallback&&(kind==='pac'||kind==='spender')?card('(Who they back: not read yet)',[['Who',null],['Type',null]],kind==='spender'?'Outside spender':'PAC'):null);
   }
   function about1(name,kind){
     if(kind==='employer')return EMPLOYER_ABOUT;
@@ -281,7 +281,7 @@ export function makeOrgs(data,extra=null){
     if(kind!=='pac'&&cmByName.has(k))return spender(cmByName.get(k));
     if(kind!=='spender'&&pacByName.has(k))return pac(pacByName.get(k));
     const n=NAMED_ABOUT[k]||(g?GROUP_ABOUT[g]:null);
-    return n?card(g?groupLine(g).line:'(Who they back: not read yet)',[['Who',whoLine(n)],['Type',null]]):null;
+    return n?card(g?groupLine(g).line:'(Who they back: not read yet)',[['Who',whoLine(n)],['Type',null]],'Advocacy group'):null;
   }
   return {about,pac,spender,group:groupCard,rating:ratingCard};
 }
