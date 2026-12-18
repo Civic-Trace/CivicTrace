@@ -47,6 +47,7 @@
 // .local/fec-conduits/<cycle>/, and a past cycle's are read once). A cycle that can't be read keeps the last file's.
 //   {about, built, cycles: [1980, …, 2026], from, through, people: {id: 1} for every member read,
 //    trackers: {key: {id: [PAC dollars, number of its PACs, first cycle, last cycle]}}, only members who took some,
+//    byCycle: {cycle: {trackers, ie, ieAgainst}} for the last three cycles (see cycleTotals),
 //    routed: {aipac: {cycle: {id: dollars}}} for the cycles read, routedCycles: [the cycles read],
 //    routedMissing: [the cycles since 2022 not read], linked: {id: [their other candidate IDs]}}
 // Files for cycles before the last three are downloaded once (delete them from .local/fec-bulk/ to read them again);
@@ -385,6 +386,13 @@ export function careerSums(byCand){
       return out;
     }};
 }
+// One cycle's own totals, counted like the career's: {trackers: {key: {id: [PAC dollars, its PACs that gave]}}, ie: {key: {id:
+// dollars}}, ieAgainst: {key: {id: dollars}}}, only members who got some (a cycle's refunds subtracted).
+export function cycleTotals(checks,ies,opps,byCand,cycle){
+  const a=careerSums(byCand),b=careerSums(byCand),c=careerSums(byCand);a.add(checks,cycle);b.add(ies,cycle);c.add(opps,cycle);
+  const flat=t=>Object.fromEntries(Object.entries(t).map(([k,m])=>[k,Object.fromEntries(Object.entries(m).map(([id,v])=>[id,v[0]]))]));
+  return {trackers:a.totals(),ie:flat(b.totals()),ieAgainst:flat(c.totals())};
+}
 // AIPAC's passed-on gifts by cycle: this run's (got: {cycle: {id: dollars}}) and, for a cycle this run couldn't read, the
 // last file's. {routed: {aipac: {cycle: {...}}}, routedCycles, routedMissing}.
 export function careerRouted(got,prev,cycles){
@@ -397,7 +405,7 @@ export function careerRouted(got,prev,cycles){
 // (null when they weren't read); prev: the last file; legIds: congress-legislators' IDs by member.
 export async function careerHistory({cycle,dir,refresh=false,byCand,through='',links,legIds={},routedNow=null,prev=null,prevDonors=null,apiKey=false,donorDir=path.join(ROOT,'.local','fec-donors'),get=undefined,log=console.log}){
   const cycles=careerCycles(cycle),recent=new Set(cycles.slice(-HISTORY_CYCLES));let last=through;
-  const {both,linked}=careerIds(byCand,links?.linked,legIds),sums=careerSums(both),ieSums=careerSums(both),oppSums=careerSums(both),got={};
+  const {both,linked}=careerIds(byCand,links?.linked,legIds),sums=careerSums(both),ieSums=careerSums(both),oppSums=careerSums(both),got={},byCycle={};
   if(routedNow)got[cycle]=routedNow;
   const today=new Date().toISOString().slice(0,10);
   for(const cy of cycles){
@@ -431,6 +439,8 @@ export async function careerHistory({cycle,dir,refresh=false,byCand,through='',l
       if(cy===cycle){const d=iso(y.date);if(d>last&&d<=today)last=d;}
     }
     sums.add(checks,cy);ieSums.add(ies,cy);oppSums.add(opps,cy);
+    // The last three cycles on their own, for the Last 5 years and This election cycle switch (Dec. 18, 2026).
+    if(recent.has(cy))byCycle[cy]=cycleTotals(checks,ies,opps,both,cy);
     // AIPAC's passed-on gifts in an earlier cycle since 2022, from its payments that cycle.
     if(cy>=AIPAC_FROM&&cy<cycle&&apiKey){
       try{
@@ -443,7 +453,7 @@ export async function careerHistory({cycle,dir,refresh=false,byCand,through='',l
   }
   const named=await namedDonors({cycles,byCand:both,prev:prevDonors,apiKey,dir:donorDir,refresh,get,log});
   return {about:'Each sitting member\'s career totals from each tracker and from corporate PACs: PAC checks in every cycle since 1980 (the FEC\'s bulk files), under every candidate ID they\'ve had, and the gifts AIPAC passed on since its PAC began giving (2022), for the Career Totals page. See scripts/build-corporate-pacs.mjs.',
-    built:today,cycles,from:`${cycles[0]-1}-01-01`,through:last||null,
+    built:today,cycles,byCycle,from:`${cycles[0]-1}-01-01`,through:last||null,
     people:Object.fromEntries([...new Set(byCand.values())].map(id=>[id,1])),trackers:sums.totals(),ie:ieSums.totals(),ieAgainst:oppSums.totals(),...careerRouted(got,prev,cycles),linked,...named};
 }
 // Every tracker's named donors' own checks to each member's campaigns, in every cycle (with the FEC key). A donor whose

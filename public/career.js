@@ -51,3 +51,31 @@ export function chamberCareer(h,key,members){
   const clubs=Object.fromEntries(CLUB_KEYS.map(k=>[k,rows.filter(r=>r.club===k)]));
   return {rows,clubs,byId:Object.fromEntries(rows.map(r=>[r.m.id,r])),read:rows.length,took:rows.filter(r=>r.total>0).length,notRead:all.filter(r=>!r.a).map(r=>r.m)};
 }
+
+// The time filter (Dec. 18, 2026, the owner's call): Career total, The last 5 years, This election cycle. The file keeps the
+// last three cycles on their own (byCycle); "the last 5 years" is those three cycles (Jan. 1, 2021 on, since the FEC counts
+// in two-year cycles) and "this election cycle" is the newest one. periodHistory gives the same shape as the career file, so
+// careerAmount and chamberCareer work on it unchanged. null when the file has no cycle split yet.
+export const PERIODS=[['career','Career total'],['five','The last 5 years'],['cycle','This election cycle']];
+export const splitCycles=(h,period)=>{const all=Object.keys(h?.byCycle||{}).map(Number).sort((a,b)=>a-b);return period==='cycle'?all.slice(-1):period==='five'?all.slice(-3):[];};
+const PERIOD_CACHE=new WeakMap();
+export function periodHistory(h,period){
+  if(!period||period==='career')return h;
+  const cycles=splitCycles(h,period);if(!h?.trackers||!cycles.length)return null;
+  const mine=PERIOD_CACHE.get(h)||{};if(mine[period])return mine[period];
+  const out={...h,trackers:{},ie:{},ieAgainst:{},routed:{aipac:{}},donors:{}};
+  const keys=Object.keys(h.trackers);
+  for(const k of keys){
+    const t=out.trackers[k]={},ie=out.ie[k]={},ag=out.ieAgainst[k]={};
+    for(const c of cycles){const b=h.byCycle[c];
+      for(const [id,v] of Object.entries(b.trackers?.[k]||{})){const e=t[id]||(t[id]=[0,0,c,c]);e[0]+=v[0];e[1]=Math.max(e[1],v[1]);e[3]=c;}
+      for(const [id,v] of Object.entries(b.ie?.[k]||{}))ie[id]=[(ie[id]?.[0]||0)+v,1,c,c];
+      for(const [id,v] of Object.entries(b.ieAgainst?.[k]||{}))ag[id]=[(ag[id]?.[0]||0)+v,1,c,c];}
+    for(const m of [t,ie,ag])for(const v of Object.values(m))v[0]=cents(v[0]);
+  }
+  for(const c of cycles)if(h.routed?.aipac?.[c])out.routed.aipac[c]=h.routed.aipac[c];
+  for(const [k,byId] of Object.entries(h.donors||{})){out.donors[k]={};for(const [id,cys] of Object.entries(byId)){const keep=Object.fromEntries(Object.entries(cys).filter(([c])=>cycles.includes(Number(c))));if(Object.keys(keep).length)out.donors[k][id]=keep;}}
+  mine[period]=out;PERIOD_CACHE.set(h,mine);return out;
+}
+// What the period is called in a sentence ("their career", "the last 5 years", "this election cycle").
+export const PERIOD_WORDS={career:'their whole career',five:'the last 5 years (since Jan. 1, 2021)',cycle:'this election cycle (2025–26)'};
