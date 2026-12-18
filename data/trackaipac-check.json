@@ -1,6 +1,6 @@
 {
  "about": "Cross-check against trackaipac.com career totals (scripts/check-trackaipac.mjs). Never used in a score. Their total adds independent expenditures and a wider PAC list, so a gap is a lead, not an error.",
- "checked": "2026-12-15",
+ "checked": "2026-12-18",
  "pages": 533,
  "read": 527,
  "matched": 484,
@@ -1181,17 +1181,6 @@
    "status": "we-show-more"
   },
   {
-   "id": "mccormick",
-   "name": "David McCormick",
-   "theirs": 173074,
-   "ours": 357482,
-   "ourPac": 55296,
-   "ourPassedOn": 11,
-   "ourAdsFor": 38094,
-   "ourAdsAgainstPrimaryOpponents": 264081,
-   "status": "we-show-more"
-  },
-  {
    "id": "fetterman",
    "name": "John Fetterman",
    "theirs": 487491,
@@ -1200,6 +1189,17 @@
    "ourPassedOn": 0,
    "ourAdsFor": 216838,
    "ourAdsAgainstPrimaryOpponents": 486320,
+   "status": "we-show-more"
+  },
+  {
+   "id": "mccormick",
+   "name": "David McCormick",
+   "theirs": 173074,
+   "ours": 357482,
+   "ourPac": 55296,
+   "ourPassedOn": 11,
+   "ourAdsFor": 38094,
+   "ourAdsAgainstPrimaryOpponents": 264081,
    "status": "we-show-more"
   },
   {
