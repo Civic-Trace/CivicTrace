@@ -306,3 +306,14 @@ test('the Senate reports without Playwright: the setup reminder, and an error th
   const rem=JSON.parse(fs.readFileSync(path.join(root,REMINDERS),'utf8'));
   assert.match(rem['setup:playwright']?.text||'',/npx playwright install chromium/);
 });
+
+test('the manual scripts added on Dec. 18, 2026 run on their own',()=>{
+  assert.deepEqual(job('interviews-check').steps,[['scripts/interview-queue.mjs']]);
+  assert.equal(job('interviews-check').when,'day');
+  assert.equal(job('question-candidates').when,'week');
+  assert.deepEqual(job('portraits-fetch').steps,[['scripts/fetch-portrait-photos.mjs']]);
+  assert.equal(job('portraits-fetch').when,'month');
+  for(const k of ['interviews-check','question-candidates','portraits-fetch'])assert.ok(!job(k).needs,`${k} needs no key`);
+  const order=JOBS.map(j=>j.key);
+  assert.ok(order.indexOf('question-candidates')>order.indexOf('bills'),'the candidates read the index the bills job rebuilt');
+});
