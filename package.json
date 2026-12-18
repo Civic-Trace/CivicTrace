@@ -8,6 +8,7 @@
   },
   "scripts": {
     "donors:periods": "node scripts/build-donor-periods.mjs",
+    "money:periods": "node scripts/build-money-periods.mjs",
     "start": "node --env-file-if-exists=.dev.vars scripts/local.mjs",
     "test": "node --test test/*.test.mjs",
     "check": "node scripts/check.mjs",

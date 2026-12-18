@@ -106,6 +106,8 @@ export const JOBS=[
   {key:'employers',when:'days:7',what:'Top 3 donors: where each campaign\'s individual donors work (FEC bulk file)',hours:4,steps:[['scripts/build-employers.mjs']]},
   // Since Dec. 18, 2026: every PAC's checks over the last 5 years and the career, for Top 3 donors' time switch (FEC bulk files, no key).
   {key:'donor-periods',when:'days:7',what:'Top 3 donors: the last 5 years and career totals (FEC bulk files)',hours:1,steps:[['scripts/build-donor-periods.mjs']]},
+  // Since Dec. 18, 2026: the money map's time switch (the last 5 years and the career), from the FEC's candidate summary files (small, no key).
+  {key:'money-periods',when:'days:7',what:'Money map: the last 5 years and career totals (FEC candidate summary files)',hours:1,steps:[['scripts/build-money-periods.mjs']]},
   {key:'groups-lean',when:'days:7',what:'which way each group leans',steps:[['scripts/build-group-lean.mjs']]},
   // Since Dec. 18, 2026: which party each PAC mainly gives to, for the line under its name on the hover card. Monthly: gifts change slowly.
   {key:'pacs-lean',when:'days:30',what:'which party each PAC mainly gives to (FEC bulk files)',hours:2,steps:[['scripts/build-pac-lean.mjs']]},

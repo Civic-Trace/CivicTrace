@@ -47,7 +47,7 @@ test('Big Money Independence: parts that open, in points, and redrawn as a whole
 });
 
 test('the money map: a Map / Table switch, money in and out on one scale, PACs by kind as a card',()=>{
-  assert.ok(app.includes('moneyMapBlock(s,{...mm,...pkPeriodOpts(),v2:true,withBundled:false,'));
+  assert.ok(app.includes('moneyMapBlock(s,{...mm,...pkPeriodOpts(),sharedSwitch:true,v2:true,withBundled:false,'));
   assert.ok(mm.includes("toggle('Map','Table')")&&mm.includes('<div class="mm2-view" data-view="table" hidden>'));
   assert.ok(mm.includes('<b>Spending &amp; balance</b>'),'cash on hand isn\'t money out');
   assert.ok(app.includes("card.querySelectorAll('.mm2-view').forEach(v=>{v.hidden=v.dataset.view!==b.dataset.mm2;});"));
