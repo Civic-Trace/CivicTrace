@@ -420,6 +420,42 @@
    "wff": null,
    "none": "Bans divisive-concept training for contractors, agencies and the military; never mentions K-12 or critical race theory by name (Sec. 3, 4, 6)",
    "coded": "2026-12-18"
+  },
+  "eo-13947": {
+   "questions": [
+    {
+     "question": "drug-prices",
+     "side": 0,
+     "why": "Directs HHS to test a payment model so Medicare pays no more than the most-favored-nation price for costly Part B drugs (Sec. 2, 3)"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-13972": {
+   "questions": [
+    {
+     "question": "nuclear-energy",
+     "side": 0,
+     "why": "Policy to promote advanced and small modular reactors; orders military micro-reactor demonstration and $115M fuel demonstration (Sec. 2, 3, 6)"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-13929": {
+   "questions": [],
+   "wff": null,
+   "none": "Police credentialing, chokehold ban and data sharing; does not address body cameras, qualified immunity or funding shifts as the questions ask (Sec. 2, 3)",
+   "coded": "2026-12-18"
+  },
+  "eo-13925": {
+   "questions": [],
+   "wff": null,
+   "none": "Asks agencies to petition and study platform liability; does not regulate misinformation (Sec. 2 to 6)",
+   "coded": "2026-12-18"
   }
  }
 }
