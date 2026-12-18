@@ -39,6 +39,19 @@ export function attachExecActions(people,file){
     }
   }
 }
+// Everything a president's page scores with, attached the way the page does (public/boot.js): trades, the daily-found
+// actions, and the money, stock-holding and gift files (all null-safe: a missing file leaves that part unread).
+export function attachPresidentFiles(people,{trades=null,actions=null,money=null,holdings=null,gifts=null}={}){
+  attachExecTrades(people,trades);
+  for(const p of people||[])if(p.office){if(gifts)p.execGifts=gifts;if(money)p.execMoney=money;if(holdings)p.execHoldings=holdings;}
+  if(actions)attachExecActions(people,actions);
+}
+// A copy of research.json with the president's files on the featured profiles, for scripts that score without a browser.
+export function withPresident(research,files={}){
+  const out={...research,featured:(research.featured||[]).map(p=>({...p}))};
+  attachPresidentFiles(out.featured,{trades:files.execTrades,actions:files.execActions,money:files.execMoney,holdings:files.execHoldings,gifts:files.execGifts});
+  return out;
+}
 // Business PACs for the Corporation Compromised Index: the FEC's sponsor type when matched, otherwise this app's sector.
 const BUSINESS_KINDS=new Set(['corporate','trade','cooperative']),NOT_BUSINESS_SECTOR=new Set(['lead','labor','ideo','tribal','other']);
 // tallies: each saved roll call's party totals (public/vote-party.json "votes"), for the business-funder votes part.
