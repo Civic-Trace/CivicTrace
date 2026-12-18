@@ -117,3 +117,11 @@ test('a person is searched completely only when no read failed and no limit cut 
   const failed=await search(fakeFec({givers:{2026:[[gave(AIPAC,'AIPAC PAC')]]},fail:new Set([AIPAC])}),{prev:{aipac:{routed:5000,n:4}}});
   assert.equal(failed.complete,false);assert.deepEqual(failed.entries.aipac,{routed:5000,n:4});assert.match(failed.failed[0],/AIPAC: HTTP 500 \(kept the earlier \$5,000\)/);
 });
+
+import {searchOrder} from '../scripts/build-bundled.mjs';
+test('a run cut off at its time limit starts with the people searched longest ago, so it reaches everyone over several days (Dec. 18, 2026)',()=>{
+  const ps=['a','b','c','d'].map(id=>({id}));
+  assert.deepEqual(searchOrder(ps,{}).map(p=>p.id),['a','b','c','d'],'nobody searched: file order');
+  const at={a:'2026-12-17T10:00:00Z',b:'2026-12-17T09:00:00Z',c:'2026-12-17T11:00:00Z'};
+  assert.deepEqual(searchOrder(ps,at).map(p=>p.id),['d','b','a','c'],'never searched first, then oldest first');
+});

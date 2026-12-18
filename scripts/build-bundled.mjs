@@ -143,6 +143,11 @@ export async function searchPerson(p,{get,groups,known,allCycles,current,prev={}
   return {entries,failed,capped,listed,complete:!failed.length&&!capped.length};
 }
 
+// The order to search people in: the ones searched longest ago first (never searched first of all), in file order among equals,
+// so a run that is cut off at its time limit picks up where the last one stopped instead of redoing the same first people
+// every day and never reaching the rest (Dec. 18, 2026).
+export const searchOrder=(list,searchedAt={})=>list.map((p,i)=>[p,i]).sort((a,b)=>(Date.parse(searchedAt[a[0].id])||0)-(Date.parse(searchedAt[b[0].id])||0)||a[1]-b[1]).map(x=>x[0]);
+
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const env=process.env;
   // One time, for a file saved before each person's completeness was kept: every person with a campaign committee
@@ -179,7 +184,16 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   // their Earmarks part isn't marked partial. A run with --only keeps everyone else's as it was.
   const complete={...(data.bundled?.listed||{})},incomplete=[];
   let listed=0;
-  for(const p of people(data)){
+  const searchedAt={...(data.bundled?.searchedAt||{})};
+  // Saved after each person (with everyone not searched yet keeping what was saved), so a run stopped at its time limit
+  // keeps the work it did. The "discovered" flag is only set when the run finishes.
+  const save=(final)=>{
+    data.bundled={asOf:final?new Date().toISOString().slice(0,10):(data.bundled?.asOf||null),conduits:Object.fromEntries(groups.map(g=>[g.key,g.conduits])),names,
+      discovered:final?people(data).filter(p=>p.fecCmte).every(p=>complete[p.id]):false,listed:complete,cycles:allCycles,
+      people:final?out:{...before,...out},searchedAt};
+    return fs.writeFile(file,JSON.stringify(data,null,2));
+  };
+  for(const p of searchOrder(people(data),searchedAt)){
     if(!p.fecCmte)continue;
     if(only&&!only.includes(p.id)){if(before[p.id])out[p.id]=before[p.id];continue;}
     const r=await searchPerson(p,{get,groups,known,allCycles,current,prev:before[p.id]||{},names,limits});
@@ -187,6 +201,8 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     kept.push(...r.failed.map(m=>`${p.id} · ${m}`));cut.push(...r.capped.map(m=>`${p.id} · ${m}`));
     if(r.complete)complete[p.id]=true;else{delete complete[p.id];incomplete.push(p.id);}
     const mine=out[p.id];if(mine)console.log(`${p.id}: ${Object.entries(mine).map(([k,v])=>`${names[k]||k} $${Math.round(v.routed).toLocaleString()} this cycle (${Object.keys(v.byCycle||{}).length} cycle${Object.keys(v.byCycle||{}).length===1?'':'s'})`).join(', ')}`);
+    searchedAt[p.id]=new Date().toISOString();
+    if(!process.argv.includes('--check'))await save(false);
   }
   // A check against the one total researched by hand (Booker through AIPAC's PAC, from Sludge's reading of the filings).
   const hand=people(data).find(p=>p.id==='booker')?.conduit?.rows?.find(r=>r.id==='C00797670');
@@ -201,9 +217,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   if(!listed)console.log('\nThe FEC\'s totals by recipient couldn\'t be read, so only the 5 groups were read; the Earmarks part stays marked partial.');
   console.log(`\n${requests.toLocaleString()} FEC requests.`);
   if(!process.argv.includes('--check')){
-    data.bundled={asOf:new Date().toISOString().slice(0,10),conduits:Object.fromEntries(groups.map(g=>[g.key,g.conduits])),names,
-      discovered,listed:complete,cycles:allCycles,people:out};
-    await fs.writeFile(file,JSON.stringify(data,null,2));
+    await save(true);
     console.log('\nWrote "bundled" to public/research.json. Now run node scripts/build-funders.mjs, review the changes, and commit.');
   }
 }
