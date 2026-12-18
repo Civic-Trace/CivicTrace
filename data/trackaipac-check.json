@@ -5,24 +5,13 @@
  "read": 527,
  "matched": 484,
  "counts": {
-  "close": 375,
-  "theyShowMore": 95,
-  "weShowMore": 14
+  "close": 377,
+  "theyShowMore": 92,
+  "weShowMore": 15
  },
  "theirTotal": 259295469,
- "ourTotal": 198769889,
+ "ourTotal": 203709994,
  "theyShowMore": [
-  {
-   "id": "ivey",
-   "name": "Glenn Ivey",
-   "theirs": 7311424,
-   "ours": 2200323,
-   "ourPac": 6994,
-   "ourPassedOn": 35606,
-   "ourAdsFor": 2157723,
-   "ourAdsAgainstPrimaryOpponents": 0,
-   "status": "they-show-more"
-  },
   {
    "id": "schiff",
    "name": "Adam B. Schiff",
@@ -251,17 +240,6 @@
    "ourPac": 49500,
    "ourPassedOn": 37186,
    "ourAdsFor": 49899,
-   "ourAdsAgainstPrimaryOpponents": 0,
-   "status": "they-show-more"
-  },
-  {
-   "id": "duckworth",
-   "name": "Tammy Duckworth",
-   "theirs": 562709,
-   "ours": 141860,
-   "ourPac": 47050,
-   "ourPassedOn": 94810,
-   "ourAdsFor": 0,
    "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
   },
@@ -624,17 +602,6 @@
    "ours": 87618,
    "ourPac": 8700,
    "ourPassedOn": 78918,
-   "ourAdsFor": 0,
-   "ourAdsAgainstPrimaryOpponents": 0,
-   "status": "they-show-more"
-  },
-  {
-   "id": "schatz",
-   "name": "Brian Schatz",
-   "theirs": 213132,
-   "ours": 33700,
-   "ourPac": 33700,
-   "ourPassedOn": 0,
    "ourAdsFor": 0,
    "ourAdsAgainstPrimaryOpponents": 0,
    "status": "they-show-more"
@@ -1079,6 +1046,17 @@
    "ourPassedOn": 71106,
    "ourAdsFor": 0,
    "ourAdsAgainstPrimaryOpponents": 580767,
+   "status": "we-show-more"
+  },
+  {
+   "id": "duckworth",
+   "name": "Tammy Duckworth",
+   "theirs": 562709,
+   "ours": 644745,
+   "ourPac": 47050,
+   "ourPassedOn": 94810,
+   "ourAdsFor": 0,
+   "ourAdsAgainstPrimaryOpponents": 502885,
    "status": "we-show-more"
   },
   {
