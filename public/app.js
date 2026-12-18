@@ -18,7 +18,7 @@ import {applyLegalCheck} from './legal-checks.js';
 import {epsteinCardHTML} from './epstein-mentions.js';
 import {newTradesHTML,bindNewTrades,loadNewTrades} from './new-trades.js';
 import {money,hoverTips,fillTip,tableView,legend,rankBars,stackRows,divergingRows,leanRows,categoryBars,drawScatter,drawDelay,drawTradeTimeline,drawCaseTimeline,drawTreemap,sectorSpendBars,drawNetWorthYears,drawStocksTrades,drawTradeStrip,drawScoreCycles,pieSVG,squarify} from './charts.js';
-import {makeOrgs,SMALL_DOLLAR_ABOUT,EMPLOYER_ABOUT} from './orgs.js';
+import {makeOrgs,whoOf,SMALL_DOLLAR_ABOUT,EMPLOYER_ABOUT} from './orgs.js';
 import {billFamilies,groupInfo,issueEvidence} from './bills.js';
 import {npOf,npLine,npDetails,npChip} from './nonprofits.js';
 import BILL_QUESTIONS from './bill-questions.js';
@@ -294,7 +294,7 @@ const shortPer=(b)=>'through '+fmtDate(b);
 const cmOf=i=>IE.cm[i];
 // An organization's name with its one-line description (public/orgs.js) shown on hover, tap or focus; inner replaces the
 // plain name, for a name that is also a link.
-const ORGS=makeOrgs(DATA);
+const ORGS=makeOrgs(DATA,()=>({groupLean:window.GROUP_LEAN,pacLean:window.PAC_LEAN,ratings:window.GROUP_RATINGS}));
 const mmFor=s=>({bundled:DATA.bundled?.people?.[s.id],groups:{...Object.fromEntries((DATA.groupPos||[]).map(g=>[g.key,g.org])),...(DATA.bundled?.names||{})},categories:DATA.categories||{},pacNames:DATA.pacNames||[],pacType:i=>pacTypeOf(DATA,i)});
 const orgName=(name,about,inner,group)=>{const g=group?` data-group="${esc(group)}"`:'';return about?`<span class="org"${g} data-tip="${esc(`${name}: ${about}`)}">${inner??esc(name)}</span>`:g?`<span${g}>${inner??esc(name)}</span>`:(inner??esc(name));};
 const candName=id=>IE.cands[id]||id;
@@ -4871,8 +4871,8 @@ async function paintLean(root){
   for(const el of root.querySelectorAll('[data-group],[data-rating]')){
     const t=groupLeanTag(el.dataset.group?d.groups?.[el.dataset.group]:d.ratings?.[el.dataset.rating],years);if(!t)continue;
     el.classList.add('lean',t.cls);
-    const tip=el.getAttribute('data-tip'),text=tip?`${tip} ${t.text}`:`${el.textContent}: ${t.text}`;
-    el.setAttribute('data-tip',text);el.setAttribute('aria-label',text);
+    const tip=el.getAttribute('data-tip'),card=tip&&tip.includes('\n•'),text=card?tip:tip?`${tip} ${t.text}`:`${el.textContent}: ${t.text}`;
+    if(!card){el.setAttribute('data-tip',text);el.setAttribute('aria-label',text);}
     if(!tip){el.classList.add('org');bindTips({querySelectorAll:()=>[el]});}
   }
 }
@@ -5009,7 +5009,7 @@ const catLabel=c=>c==='small'?'Small-dollar donors':DATA.categories[c]||SECTOR_L
 function donorTreemapBlock(s){
   const p=s.pac||{},t=topDonors(p.rows,DATA.pacNames,s.camp&&!s.camp.missing?s.camp.unitemized:0);
   if(!t.tiles.length)return `<div class="chart"><h3>Top donors</h3><p class="small muted">No PAC contributions or small-dollar totals are on file for ${esc(s.short)}'s campaign.</p></div>`;
-  const tiles=t.tiles.map(x=>({...x,alignLabel:ALIGN_LABEL[x.align],catLabel:catLabel(x.cat),about:x.cat==='small'?SMALL_DOLLAR_ABOUT:ORGS.about(x.label,'pac')}));
+  const tiles=t.tiles.map(x=>({...x,alignLabel:ALIGN_LABEL[x.align],catLabel:catLabel(x.cat),about:x.cat==='small'?whoOf(SMALL_DOLLAR_ABOUT):whoOf(ORGS.about(x.label,'pac'))}));
   const sum=k=>tiles.filter(x=>x.align===k).reduce((n,x)=>n+x.value,0);
   return `<div class="chart" id="pvp-donors"><h3>Top ${tiles.length} donors</h3><div class="sub">${points([['Tile size',`The amount given${p.window?` (PAC contributions ${esc(p.window)}; small-dollar donors ${s.camp?period(s.camp.start,s.camp.end):''})`:''}.`],['People-aligned','Unions, plus small-dollar donors as one tile.'],['Profit-aligned','Corporate PACs and industry groups.'],['Other','Leadership, party and ideological committees.'],['Sectors','Assigned by this app from each committee\'s name.'],t.rest&&['Not shown',`${t.rest} smaller PACs (${fmtFull(t.restAmount)}).`]],'small')}</div>
     <div class="cx-plot" id="pvp-tm"></div>${legend([['var(--s1)',`People-aligned ${fmt$(sum('people'))}`],['var(--s5)',`Profit-aligned ${fmt$(sum('profit'))}`],['var(--cx-other)',`Other ${fmt$(sum('other'))}`]])}
@@ -5017,7 +5017,7 @@ function donorTreemapBlock(s){
     <p class="small" style="margin:8px 0 0"><a href="#${s.id}-finance">Outside spending by sector, for and against, on the Money &amp; Influence tab →</a></p></div>`;
 }
 function mountTreemap(s){const el=document.getElementById('pvp-tm');if(!el)return;const p=s.pac||{},t=topDonors(p.rows,DATA.pacNames,s.camp&&!s.camp.missing?s.camp.unitemized:0);
-  const tiles=t.tiles.map(x=>({...x,alignLabel:ALIGN_LABEL[x.align],catLabel:catLabel(x.cat),about:x.cat==='small'?SMALL_DOLLAR_ABOUT:ORGS.about(x.label,'pac')}));const f=()=>drawTreemap(document.getElementById('pvp-tm'),tiles);f();resizers.push(f);}
+  const tiles=t.tiles.map(x=>({...x,alignLabel:ALIGN_LABEL[x.align],catLabel:catLabel(x.cat),about:x.cat==='small'?whoOf(SMALL_DOLLAR_ABOUT):whoOf(ORGS.about(x.label,'pac'))}));const f=()=>drawTreemap(document.getElementById('pvp-tm'),tiles);f();resizers.push(f);}
 
 const H0=()=>window.FUNDHIST?monLabel(window.FUNDHIST.start.slice(0,7)):'2019';
 // Outside spending for and against, each split by the spenders' sectors and colored People- or Profit-aligned.

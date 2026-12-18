@@ -51,6 +51,7 @@
     "links:check": "node scripts/check-links.mjs",
     "news:build": "node scripts/build-news.mjs",
     "groups:lean": "node scripts/build-group-lean.mjs",
+    "pacs:lean": "node scripts/build-pac-lean.mjs",
     "nonprofits:990": "node scripts/build-990.mjs",
     "lobbying:bills": "node --env-file-if-exists=.dev.vars scripts/build-lobbied-bills.mjs",
     "business:donors": "node scripts/build-business-donors.mjs",

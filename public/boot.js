@@ -60,6 +60,8 @@ try {
   const billInfluence=fetch('/bill-influence.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Whose legal record was checked automatically with no case found (scripts/legal-check.mjs, since Dec. 3, 2026).
   const topIssues=fetch('/top-issues.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const groupLean=fetch('/group-lean.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const pacLean=fetch('/pac-lean.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const employerDonors=fetch('/employer-donors.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const legalChecks=fetch('/legal-checks.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // How many documents in the Justice Department's Epstein files name each person (scripts/epstein-count.mjs, since Dec. 18, 2026).
@@ -93,6 +95,8 @@ try {
   window.EPSTEIN=await epstein;
   window.TOP_ISSUES=await topIssues;
   window.EMPLOYER_DONORS=await employerDonors;
+  window.GROUP_LEAN=await groupLean;
+  window.PAC_LEAN=await pacLean;
   window.LOBBIED=await lobbied;
   window.BUSINESS_DONORS=await businessDonors;
   window.BILL_INFLUENCE=await billInfluence;
