@@ -1541,6 +1541,26 @@
      "url": "https://www.federalregister.gov/documents/2020/10/26/2020-23780/creating-schedule-f-in-the-excepted-service"
     },
     {
+     "question": "mental-health-funding",
+     "bill": "116-s-785",
+     "kind": "signed",
+     "date": "2020-10-17",
+     "side": 0,
+     "title": "Commander John Scott Hannon Veterans Mental Health Care Improvement Act of 2019",
+     "law": "116-171",
+     "url": "https://www.congress.gov/bill/116th-congress/senate-bill/785"
+    },
+    {
+     "question": "ev-support",
+     "bill": "116-s-2193",
+     "kind": "signed",
+     "date": "2020-10-01",
+     "side": 0,
+     "title": "Charging Helps Agencies Realize General Efficiencies Act",
+     "law": "116-160",
+     "url": "https://www.congress.gov/bill/116th-congress/senate-bill/2193"
+    },
+    {
      "question": "drug-prices",
      "bill": "eo-13947",
      "kind": "signed",
@@ -1579,6 +1599,26 @@
      "title": "Statement of Administration Policy: S. 3985 - Just and Unifying Solutions To Invigorate Communities Everywhere Act of 2020 (JUSTICE Act)",
      "law": null,
      "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-s-3985-just-and-unifying-solutions-invigorate-communities"
+    },
+    {
+     "question": "war-powers",
+     "bill": "116-sjres-68",
+     "kind": "vetoed",
+     "date": "2020-05-06",
+     "side": 1,
+     "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities against the Islamic Republic of Iran that have not been authorized by Congress.",
+     "law": null,
+     "url": "https://www.congress.gov/bill/116th-congress/senate-joint-resolution/68"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "116-sjres-68",
+     "kind": "vetoed",
+     "date": "2020-05-06",
+     "side": 0,
+     "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities against the Islamic Republic of Iran that have not been authorized by Congress.",
+     "law": null,
+     "url": "https://www.congress.gov/bill/116th-congress/senate-joint-resolution/68"
     },
     {
      "question": "war-powers",
@@ -1661,6 +1701,16 @@
      "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-68-joint-resolution-direct-the-removal-united-0"
     },
     {
+     "question": "usmca",
+     "bill": "116-hr-5430",
+     "kind": "signed",
+     "date": "2020-01-29",
+     "side": 0,
+     "title": "United States-Mexico-Canada Agreement Implementation Act",
+     "law": "116-113",
+     "url": "https://www.congress.gov/bill/116th-congress/house-bill/5430"
+    },
+    {
      "question": "war-powers",
      "bill": "116-hr-2456",
      "kind": "wh",
@@ -1731,6 +1781,16 @@
      "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hconres-83-directing-the-president-pursuant-section-5c-the"
     },
     {
+     "question": "mental-health-funding",
+     "bill": "116-hr-2333",
+     "kind": "signed",
+     "date": "2019-12-20",
+     "side": 0,
+     "title": "Support for Suicide Prevention Coordinators Act",
+     "law": "116-96",
+     "url": "https://www.congress.gov/bill/116th-congress/house-bill/2333"
+    },
+    {
      "question": "usmca",
      "bill": "116-hr-5430",
      "kind": "wh",
@@ -1773,12 +1833,52 @@
     {
      "question": "border-wall",
      "bill": "116-sjres-54",
+     "kind": "vetoed",
+     "date": "2019-10-15",
+     "side": 0,
+     "title": "A joint resolution relating to a national emergency declared by the President on February 15, 2019.",
+     "law": null,
+     "url": "https://www.congress.gov/bill/116th-congress/senate-joint-resolution/54"
+    },
+    {
+     "question": "border-wall",
+     "bill": "116-sjres-54",
      "kind": "wh",
      "date": "2019-09-25",
      "side": 0,
      "title": "Statement of Administration Policy: S.J. Res. 54 - Terminating the National Emergency Declared by the President on the Southern Border",
      "law": null,
      "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-54-terminating-the-national-emergency-declared-the"
+    },
+    {
+     "question": "arms-human-rights",
+     "bill": "116-sjres-36",
+     "kind": "vetoed",
+     "date": "2019-07-24",
+     "side": 1,
+     "title": "A joint resolution providing for congressional disapproval of the proposed transfer to the Kingdom of Saudi Arabia, the United Kingdom of Great Britain and Northern Ireland, the Kingdom of Spain, and the Italian Republic of certain defense articles and services.",
+     "law": null,
+     "url": "https://www.congress.gov/bill/116th-congress/senate-joint-resolution/36"
+    },
+    {
+     "question": "arms-human-rights",
+     "bill": "116-sjres-37",
+     "kind": "vetoed",
+     "date": "2019-07-24",
+     "side": 1,
+     "title": "A joint resolution providing for congressional disapproval of the proposed export to the United Arab Emirates, the United Kingdom of Great Britain and Northern Ireland, and the Republic of France of certain defense articles and services.",
+     "law": null,
+     "url": "https://www.congress.gov/bill/116th-congress/senate-joint-resolution/37"
+    },
+    {
+     "question": "arms-human-rights",
+     "bill": "116-sjres-38",
+     "kind": "vetoed",
+     "date": "2019-07-24",
+     "side": 1,
+     "title": "A joint resolution providing for congressional disapproval of the proposed export to the Kingdom of Saudi Arabia and the United Kingdom of Great Britain and Northern Ireland of certain defense articles and services.",
+     "law": null,
+     "url": "https://www.congress.gov/bill/116th-congress/senate-joint-resolution/38"
     },
     {
      "question": "minimum-wage",
@@ -1789,6 +1889,16 @@
      "title": "Statement of Administration Policy: H.R. 582 - Raise the Wage Act",
      "law": null,
      "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-582-raise-the-wage-act"
+    },
+    {
+     "question": "mental-health-funding",
+     "bill": "116-s-2047",
+     "kind": "signed",
+     "date": "2019-07-05",
+     "side": 0,
+     "title": "A bill to provide for a 2-week extension of the Medicaid community mental health services demonstration program, and for other purposes.",
+     "law": "116-29",
+     "url": "https://www.congress.gov/bill/116th-congress/senate-bill/2047"
     },
     {
      "question": "dreamers-citizenship",
@@ -1821,6 +1931,16 @@
      "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-986-protecting-americans-with-preexisting-conditions"
     },
     {
+     "question": "war-powers",
+     "bill": "116-sjres-7",
+     "kind": "vetoed",
+     "date": "2019-04-16",
+     "side": 1,
+     "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities in the Republic of Yemen that have not been authorized by Congress.",
+     "law": null,
+     "url": "https://www.congress.gov/bill/116th-congress/senate-joint-resolution/7"
+    },
+    {
      "question": "net-neutrality",
      "bill": "116-hr-1644",
      "kind": "wh",
@@ -1839,6 +1959,16 @@
      "title": "Statement of Administration Policy: S.J. Res. 7 - Directing the President to Remove United States Armed Forces from Hostilities in the Republic of Yemen that Have Not Been Authorized by Congress",
      "law": null,
      "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-7-directing-the-president-remove-united-states"
+    },
+    {
+     "question": "border-wall",
+     "bill": "116-hjres-46",
+     "kind": "vetoed",
+     "date": "2019-03-15",
+     "side": 0,
+     "title": "Relating to a national emergency declared by the President on February 15, 2019.",
+     "law": null,
+     "url": "https://www.congress.gov/bill/116th-congress/house-joint-resolution/46"
     },
     {
      "question": "war-powers",
@@ -1921,6 +2051,26 @@
      "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-s-109-no-taxpayer-funding-for-abortion-and-abortion"
     },
     {
+     "question": "nuclear-energy",
+     "bill": "115-s-512",
+     "kind": "signed",
+     "date": "2019-01-14",
+     "side": 0,
+     "title": "Nuclear Energy Innovation and Modernization Act",
+     "law": "115-439",
+     "url": "https://www.congress.gov/bill/115th-congress/senate-bill/512"
+    },
+    {
+     "question": "release-nonviolent",
+     "bill": "115-s-756",
+     "kind": "signed",
+     "date": "2018-12-21",
+     "side": 0,
+     "title": "Second Chance Reauthorization Act of 2018",
+     "law": "115-391",
+     "url": "https://www.congress.gov/bill/115th-congress/senate-bill/756"
+    },
+    {
      "question": "war-powers",
      "bill": "115-sjres-54",
      "kind": "wh",
@@ -1951,6 +2101,16 @@
      "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-63-disapproving-the-rule-submitted-the-departments"
     },
     {
+     "question": "nuclear-energy",
+     "bill": "115-s-97",
+     "kind": "signed",
+     "date": "2018-09-28",
+     "side": 0,
+     "title": "Nuclear Energy Innovation Capabilities Act of 2017",
+     "law": "115-248",
+     "url": "https://www.congress.gov/bill/115th-congress/senate-bill/97"
+    },
+    {
      "question": "tax-the-rich",
      "bill": "115-hr-6760",
      "kind": "wh",
@@ -1969,6 +2129,26 @@
      "title": "Statement of Administration Policy: H.R. 6136 - Border Security and Immigration Reform Act of 2018",
      "law": null,
      "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-6136-border-security-and-immigration-reform-act-2018"
+    },
+    {
+     "question": "whistleblowers",
+     "bill": "115-s-1869",
+     "kind": "signed",
+     "date": "2018-06-25",
+     "side": 0,
+     "title": "Whistleblower Protection Coordination Act",
+     "law": "115-192",
+     "url": "https://www.congress.gov/bill/115th-congress/senate-bill/1869"
+    },
+    {
+     "question": "va-privatization",
+     "bill": "115-s-2372",
+     "kind": "signed",
+     "date": "2018-06-06",
+     "side": 0,
+     "title": "John S. McCain III, Daniel K. Akaka, and Samuel R. Johnson VA Maintaining Internal Systems and Strengthening Integrated Outside Networks Act of 2018",
+     "law": "115-182",
+     "url": "https://www.congress.gov/bill/115th-congress/senate-bill/2372"
     },
     {
      "question": "fire-civil-servants",
@@ -2249,6 +2429,16 @@
      "title": "Statement of Administration Policy: H.R. 1628 – American Health Care Act of 2017",
      "law": null,
      "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-1628-american-health-care-act-2017"
+    },
+    {
+     "question": "space-funding",
+     "bill": "115-s-442",
+     "kind": "signed",
+     "date": "2017-03-21",
+     "side": 0,
+     "title": "To Research, Evaluate, Assess, and Treat Astronauts Act",
+     "law": "115-10",
+     "url": "https://www.congress.gov/bill/115th-congress/senate-bill/442"
     },
     {
      "question": "high-risk-entry-ban",

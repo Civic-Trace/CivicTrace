@@ -1,183 +1,8 @@
 {
  "about": "Executive orders, proclamations and memoranda not coded yet, oldest first, for the executive-order coding skill. A code is saved in data/exec-order-codes.json only after a reviewer approves it.",
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "people": {
   "trump": [
-   {
-    "id": "proc-9570",
-    "type": "proclamation",
-    "title": "National Day of Patriotic Devotion",
-    "signed": "2017-01-20",
-    "url": "https://www.federalregister.gov/documents/2017/01/24/2017-01798/national-day-of-patriotic-devotion"
-   },
-   {
-    "id": "eo-13765",
-    "type": "executive_order",
-    "title": "Minimizing the Economic Burden of the Patient Protection and Affordable Care Act Pending Repeal",
-    "signed": "2017-01-20",
-    "url": "https://www.federalregister.gov/documents/2017/01/24/2017-01799/minimizing-the-economic-burden-of-the-patient-protection-and-affordable-care-act-pending-repeal"
-   },
-   {
-    "id": "memo-2017-01842",
-    "type": "memorandum",
-    "title": "Hiring Freeze",
-    "signed": "2017-01-23",
-    "url": "https://www.federalregister.gov/documents/2017/01/25/2017-01842/hiring-freeze"
-   },
-   {
-    "id": "memo-2017-01843",
-    "type": "memorandum",
-    "title": "The Mexico City Policy",
-    "signed": "2017-01-23",
-    "url": "https://www.federalregister.gov/documents/2017/01/25/2017-01843/the-mexico-city-policy"
-   },
-   {
-    "id": "memo-2017-01845",
-    "type": "memorandum",
-    "title": "Withdrawal of the United States From the Trans- Pacific Partnership Negotiations and Agreement",
-    "signed": "2017-01-23",
-    "url": "https://www.federalregister.gov/documents/2017/01/25/2017-01845/withdrawal-of-the-united-states-from-the-trans--pacific-partnership-negotiations-and-agreement"
-   },
-   {
-    "id": "eo-13766",
-    "type": "executive_order",
-    "title": "Expediting Environmental Reviews and Approvals for High Priority Infrastructure Projects",
-    "signed": "2017-01-24",
-    "url": "https://www.federalregister.gov/documents/2017/01/30/2017-02029/expediting-environmental-reviews-and-approvals-for-high-priority-infrastructure-projects"
-   },
-   {
-    "id": "memo-2017-02031",
-    "type": "memorandum",
-    "title": "Construction of American Pipelines",
-    "signed": "2017-01-24",
-    "url": "https://www.federalregister.gov/documents/2017/01/30/2017-02031/construction-of-american-pipelines"
-   },
-   {
-    "id": "memo-2017-02032",
-    "type": "memorandum",
-    "title": "Construction of the Dakota Access Pipeline",
-    "signed": "2017-01-24",
-    "url": "https://www.federalregister.gov/documents/2017/01/30/2017-02032/construction-of-the-dakota-access-pipeline"
-   },
-   {
-    "id": "memo-2017-02035",
-    "type": "memorandum",
-    "title": "Construction of the Keystone XL Pipeline",
-    "signed": "2017-01-24",
-    "url": "https://www.federalregister.gov/documents/2017/01/30/2017-02035/construction-of-the-keystone-xl-pipeline"
-   },
-   {
-    "id": "memo-2017-02044",
-    "type": "memorandum",
-    "title": "Streamlining Permitting and Reducing Regulatory Burdens for Domestic Manufacturing",
-    "signed": "2017-01-24",
-    "url": "https://www.federalregister.gov/documents/2017/01/30/2017-02044/streamlining-permitting-and-reducing-regulatory-burdens-for-domestic-manufacturing"
-   },
-   {
-    "id": "memo-R1-2017-02032",
-    "type": "memorandum",
-    "title": "Construction of the Dakota Access Pipeline",
-    "signed": "2017-01-24",
-    "url": "https://www.federalregister.gov/documents/2017/02/17/R1-2017-02032/construction-of-the-dakota-access-pipeline"
-   },
-   {
-    "id": "proc-9571",
-    "type": "proclamation",
-    "title": "National School Choice Week, 2017",
-    "signed": "2017-01-25",
-    "url": "https://www.federalregister.gov/documents/2017/01/30/2017-02092/national-school-choice-week-2017"
-   },
-   {
-    "id": "eo-13767",
-    "type": "executive_order",
-    "title": "Border Security and Immigration Enforcement Improvements",
-    "signed": "2017-01-25",
-    "url": "https://www.federalregister.gov/documents/2017/01/30/2017-02095/border-security-and-immigration-enforcement-improvements"
-   },
-   {
-    "id": "eo-13768",
-    "type": "executive_order",
-    "title": "Enhancing Public Safety in the Interior of the United States",
-    "signed": "2017-01-25",
-    "url": "https://www.federalregister.gov/documents/2017/01/30/2017-02102/enhancing-public-safety-in-the-interior-of-the-united-states"
-   },
-   {
-    "id": "eo-13769",
-    "type": "executive_order",
-    "title": "Protecting the Nation From Foreign Terrorist Entry Into the United States",
-    "signed": "2017-01-27",
-    "url": "https://www.federalregister.gov/documents/2017/02/01/2017-02281/protecting-the-nation-from-foreign-terrorist-entry-into-the-united-states"
-   },
-   {
-    "id": "memo-2017-02282",
-    "type": "memorandum",
-    "title": "Rebuilding the U.S. Armed Forces",
-    "signed": "2017-01-27",
-    "url": "https://www.federalregister.gov/documents/2017/02/01/2017-02282/rebuilding-the-us-armed-forces"
-   },
-   {
-    "id": "eo-13770",
-    "type": "executive_order",
-    "title": "Ethics Commitments by Executive Branch Appointees",
-    "signed": "2017-01-28",
-    "url": "https://www.federalregister.gov/documents/2017/02/03/2017-02450/ethics-commitments-by-executive-branch-appointees"
-   },
-   {
-    "id": "eo-13771",
-    "type": "executive_order",
-    "title": "Reducing Regulation and Controlling Regulatory Costs",
-    "signed": "2017-01-30",
-    "url": "https://www.federalregister.gov/documents/2017/02/03/2017-02451/reducing-regulation-and-controlling-regulatory-costs"
-   },
-   {
-    "id": "proc-9572",
-    "type": "proclamation",
-    "title": "National African American History Month, 2017",
-    "signed": "2017-02-01",
-    "url": "https://www.federalregister.gov/documents/2017/02/06/2017-02559/national-african-american-history-month-2017"
-   },
-   {
-    "id": "proc-9573",
-    "type": "proclamation",
-    "title": "American Heart Month, 2017",
-    "signed": "2017-02-02",
-    "url": "https://www.federalregister.gov/documents/2017/02/07/2017-02655/american-heart-month-2017"
-   },
-   {
-    "id": "memo-2017-02656",
-    "type": "memorandum",
-    "title": "Fiduciary Duty Rule",
-    "signed": "2017-02-03",
-    "url": "https://www.federalregister.gov/documents/2017/02/07/2017-02656/fiduciary-duty-rule"
-   },
-   {
-    "id": "eo-13772",
-    "type": "executive_order",
-    "title": "Core Principles for Regulating the United States Financial System",
-    "signed": "2017-02-03",
-    "url": "https://www.federalregister.gov/documents/2017/02/08/2017-02762/core-principles-for-regulating-the-united-states-financial-system"
-   },
-   {
-    "id": "eo-13773",
-    "type": "executive_order",
-    "title": "Enforcing Federal Law With Respect to Transnational Criminal Organizations and Preventing International Trafficking",
-    "signed": "2017-02-09",
-    "url": "https://www.federalregister.gov/documents/2017/02/14/2017-03113/enforcing-federal-law-with-respect-to-transnational-criminal-organizations-and-preventing"
-   },
-   {
-    "id": "eo-13774",
-    "type": "executive_order",
-    "title": "Preventing Violence Against Federal, State, Tribal, and Local Law Enforcement Officers",
-    "signed": "2017-02-09",
-    "url": "https://www.federalregister.gov/documents/2017/02/14/2017-03115/preventing-violence-against-federal-state-tribal-and-local-law-enforcement-officers"
-   },
-   {
-    "id": "eo-13775",
-    "type": "executive_order",
-    "title": "Providing an Order of Succession Within the Department of Justice",
-    "signed": "2017-02-09",
-    "url": "https://www.federalregister.gov/documents/2017/02/14/2017-03116/providing-an-order-of-succession-within-the-department-of-justice"
-   },
    {
     "id": "eo-13776",
     "type": "executive_order",
@@ -191,13 +16,6 @@
     "title": "Enforcing the Regulatory Reform Agenda",
     "signed": "2017-02-24",
     "url": "https://www.federalregister.gov/documents/2017/03/01/2017-04107/enforcing-the-regulatory-reform-agenda"
-   },
-   {
-    "id": "eo-13778",
-    "type": "executive_order",
-    "title": "Restoring the Rule of Law, Federalism, and Economic Growth by Reviewing the \"Waters of the United States\" Rule",
-    "signed": "2017-02-28",
-    "url": "https://www.federalregister.gov/documents/2017/03/03/2017-04353/restoring-the-rule-of-law-federalism-and-economic-growth-by-reviewing-the-waters-of-the-united"
    },
    {
     "id": "eo-13779",
@@ -228,25 +46,11 @@
     "url": "https://www.federalregister.gov/documents/2017/03/06/2017-04505/womens-history-month-2017"
    },
    {
-    "id": "eo-13780",
-    "type": "executive_order",
-    "title": "Protecting the Nation From Foreign Terrorist Entry Into the United States",
-    "signed": "2017-03-06",
-    "url": "https://www.federalregister.gov/documents/2017/03/09/2017-04837/protecting-the-nation-from-foreign-terrorist-entry-into-the-united-states"
-   },
-   {
     "id": "proc-9577",
     "type": "proclamation",
     "title": "National Consumer Protection Week, 2017",
     "signed": "2017-03-06",
     "url": "https://www.federalregister.gov/documents/2017/03/09/2017-04859/national-consumer-protection-week-2017"
-   },
-   {
-    "id": "memo-2017-06702",
-    "type": "memorandum",
-    "title": "Implementing Immediate Heightened Screening and Vetting of Applications for Visas and Other Immigration Benefits, Ensuring Enforcement of All Laws for Entry Into the United States, and Increasing Transparency Among Departments and Agencies of the Federal Government and for the American People",
-    "signed": "2017-03-06",
-    "url": "https://www.federalregister.gov/documents/2017/04/03/2017-06702/implementing-immediate-heightened-screening-and-vetting-of-applications-for-visas-and-other"
    },
    {
     "id": "eo-13781",
@@ -289,13 +93,6 @@
     "title": "Revocation of Federal Contracting Executive Orders",
     "signed": "2017-03-27",
     "url": "https://www.federalregister.gov/documents/2017/03/30/2017-06382/revocation-of-federal-contracting-executive-orders"
-   },
-   {
-    "id": "eo-13783",
-    "type": "executive_order",
-    "title": "Promoting Energy Independence and Economic Growth",
-    "signed": "2017-03-28",
-    "url": "https://www.federalregister.gov/documents/2017/03/31/2017-06576/promoting-energy-independence-and-economic-growth"
    },
    {
     "id": "eo-13784",
@@ -345,13 +142,6 @@
     "title": "World Autism Awareness Day, 2017",
     "signed": "2017-03-31",
     "url": "https://www.federalregister.gov/documents/2017/04/05/2017-06949/world-autism-awareness-day-2017"
-   },
-   {
-    "id": "eo-13785",
-    "type": "executive_order",
-    "title": "Establishing Enhanced Collection and Enforcement of Antidumping and Countervailing Duties and Violations of Trade and Customs Laws",
-    "signed": "2017-03-31",
-    "url": "https://www.federalregister.gov/documents/2017/04/05/2017-06967/establishing-enhanced-collection-and-enforcement-of-antidumping-and-countervailing-duties-and"
    },
    {
     "id": "eo-13786",
@@ -466,13 +256,6 @@
     "url": "https://www.federalregister.gov/documents/2017/05/01/2017-08908/review-of-designations-under-the-antiquities-act"
    },
    {
-    "id": "eo-13793",
-    "type": "executive_order",
-    "title": "Improving Accountability and Whistleblower Protection at the Department of Veterans Affairs",
-    "signed": "2017-04-27",
-    "url": "https://www.federalregister.gov/documents/2017/05/02/2017-08990/improving-accountability-and-whistleblower-protection-at-the-department-of-veterans-affairs"
-   },
-   {
     "id": "proc-9595",
     "type": "proclamation",
     "title": "Asian American and Pacific Islander Heritage Month, 2017",
@@ -543,13 +326,6 @@
     "url": "https://www.federalregister.gov/documents/2017/05/03/2017-09087/implementing-an-america-first-offshore-energy-strategy"
    },
    {
-    "id": "eo-13796",
-    "type": "executive_order",
-    "title": "Addressing Trade Agreement Violations and Abuses",
-    "signed": "2017-04-29",
-    "url": "https://www.federalregister.gov/documents/2017/05/04/2017-09156/addressing-trade-agreement-violations-and-abuses"
-   },
-   {
     "id": "eo-13797",
     "type": "executive_order",
     "title": "Establishment of Office of Trade and Manufacturing Policy",
@@ -576,13 +352,6 @@
     "title": "National Day of Prayer, 2017",
     "signed": "2017-05-04",
     "url": "https://www.federalregister.gov/documents/2017/05/09/2017-09570/national-day-of-prayer-2017"
-   },
-   {
-    "id": "eo-13798",
-    "type": "executive_order",
-    "title": "Promoting Free Speech and Religious Liberty",
-    "signed": "2017-05-04",
-    "url": "https://www.federalregister.gov/documents/2017/05/09/2017-09574/promoting-free-speech-and-religious-liberty"
    },
    {
     "id": "proc-9606",
@@ -837,13 +606,6 @@
     "url": "https://www.federalregister.gov/documents/2017/08/01/2017-16327/national-korean-war-veterans-armistice-day-2017"
    },
    {
-    "id": "memo-2017-17528",
-    "type": "memorandum",
-    "title": "Addressing China's Laws, Policies, Practices, and Actions Related to Intellectual Property, Innovation, and Technology",
-    "signed": "2017-08-14",
-    "url": "https://www.federalregister.gov/documents/2017/08/17/2017-17528/addressing-chinas-laws-policies-practices-and-actions-related-to-intellectual-property-innovation"
-   },
-   {
     "id": "memo-2017-17947",
     "type": "memorandum",
     "title": "Elevation of U.S. Cyber Command to a Unified Combatant Command",
@@ -877,20 +639,6 @@
     "title": "Women's Equality Day, 2017",
     "signed": "2017-08-25",
     "url": "https://www.federalregister.gov/documents/2017/08/30/2017-18541/womens-equality-day-2017"
-   },
-   {
-    "id": "memo-2017-18544",
-    "type": "memorandum",
-    "title": "Military Service by Transgender Individuals",
-    "signed": "2017-08-25",
-    "url": "https://www.federalregister.gov/documents/2017/08/30/2017-18544/military-service-by-transgender-individuals"
-   },
-   {
-    "id": "eo-13809",
-    "type": "executive_order",
-    "title": "Restoring State, Tribal, and Local Law Enforcement's Access to Life-Saving Equipment and Resources",
-    "signed": "2017-08-28",
-    "url": "https://www.federalregister.gov/documents/2017/08/31/2017-18679/restoring-state-tribal-and-local-law-enforcements-access-to-life-saving-equipment-and-resources"
    },
    {
     "id": "proc-9632",
