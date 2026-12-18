@@ -4235,6 +4235,48 @@
    "wff": null,
    "none": "Eliminates four small agencies and some committees; no listed question covers it (Sec. 2)",
    "coded": "2026-12-18"
+  },
+  "eo-14376": {
+   "questions": [
+    {
+     "question": "investor-home-buying",
+     "side": 0,
+     "why": "Directs agencies and housing finance enterprises to prevent facilitating large institutional investors' purchases of single-family homes (Sec. 1, 3(a)(i))"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-14343": {
+   "questions": [
+    {
+     "question": "union-rights",
+     "side": 1,
+     "why": "Adds NASA, the Weather Service, Patent Office and others to agencies excluded from collective bargaining (Sec. 2)"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-14315": {
+   "questions": [
+    {
+     "question": "wind-subsidies",
+     "side": 1,
+     "why": "Directs Treasury to strictly enforce termination of wind and solar tax credits and Interior to end preferences for them (Sec. 3(a), 4)"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-14370": {
+   "questions": [],
+   "wff": null,
+   "none": "Directs finishing rescheduling of marijuana to Schedule III and hemp work with Congress; does not legalize it (Sec. 2)",
+   "coded": "2026-12-18"
   }
  }
 }
