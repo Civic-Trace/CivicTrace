@@ -9,7 +9,7 @@ import {mountLegislation} from './legislation.js';
 import {floorBills,keyVotes,recordCounts,billForItem,waitingNote} from './state-record.js';
 import {openScorecard,fundingParts} from './scorecard.js';
 import {topIssuesCard} from './top-issues.js';
-import {seatChart,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS,senateMap,houseMap,METROS,STATE_NAMES,amountRange,amountColor,amountInk,amountGradientBar,amountSteps,stepOf,stepColor,amountStepsBar,AMOUNT_LOW,SEAT_HIGH} from './seats.js';
+import {seatChart,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS,senateMap,houseMap,METROS,STATE_NAMES,amountRange,amountColor,amountInk,amountGradientBar,amountSteps,stepOf,stepColor,amountStepsBar,AMOUNT_LOW,SEAT_LOW,SEAT_HIGH} from './seats.js';
 import {compassOf,compassSvg,compassWord,signedLean} from './compass.js';
 import {KV_MIN,leanOfVote,whyNotMarked,sideTaken,keyVoteRows,keyVoteScore,positionByCategory,poolIdeo} from './lean.js';
 import {MIN_CHECKS,MIN_PVP_ACTIONS,ETHICS_COST,CASE_KIND,CASE_AGE,INDEX_COST,LATE_DAYS,WEIGHT,ACTION_TYPES,letter,gradeMark,gradeKey,markKey,GRADE_COLOR,GRADE_SCALE,pct1,ix1,num1,billKey,matchScore,promiseScore,promiseStatus,PROMISE_WEIGHT,moneyRatio,GAINS_STEPS,ACCESS_STEPS,BILL_GROUPS,BILL_STATUS,HOLDINGS,CORP_COMPROMISED,INSIDER,DODGER} from './grades.js';
@@ -978,7 +978,7 @@ function seatCharts(by){
   const charts=[house.length&&seatChart(house,{total:435,rows:12,r0:66,r1:168,dot:4.3,label:'House',statusOf,says,lost:houseLost,pending,...shadeOpts}),
     senate.length&&seatChart(senate,{total:100,rows:5,r0:44,r1:100,dot:5.6,label:'Senate',statusOf,says,lost:senateLost,...shadeOpts})].filter(Boolean);
   const dot=k=>`<i class="seats-dot" style="background:${SEAT_COLORS[k]}"></i>`,party={D:'Democrats',I:'Independents',R:'Republicans'};
-  const tookDot=amountOf?`<i class="seats-dot" style="background:linear-gradient(90deg in oklab,${AMOUNT_LOW},${SEAT_HIGH})"></i>`:dot('took');
+  const tookDot=amountOf?`<i class="seats-dot" style="background:linear-gradient(90deg in oklab,${SEAT_LOW},${SEAT_HIGH})"></i>`:dot('took');
   const legend=c=>[c.took&&`<span>${tookDot}${c.took} took</span>`,c.none&&`<span>${dot('none')}${c.none} none</span>`,c.waiting&&`<span>${dot('waiting')}${c.waiting} not read yet</span>`,c.pending&&`<span><i class="seats-dot seats-pending"></i>${c.pending} not called yet</span>`,c.lost&&`<span><i class="seats-dot seats-lost"></i>${c.lost} lost in 2026</span>`,c.vacant&&`<span><i class="seats-dot seats-vacant"></i>${c.vacant} vacant</span>`].filter(Boolean).join('');
   const any=charts.some(x=>x.counts.waiting),anyLost=charts.some(x=>x.counts.lost),anyPending=charts.some(x=>x.counts.pending),anyVacant=charts.some(x=>x.counts.vacant),cyc=cp?`${cp.cycle-1}–${cp.cycle}`:'this cycle',thru=cp?.through?` (through ${fmtDate(cp.through)})`:'';
   const counted=!t?'PAC checks from groups a corporation sponsors'

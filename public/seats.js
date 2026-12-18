@@ -164,7 +164,8 @@ export function houseMap(dist,geo,list,seats,{statusOf,says=SAYS,zoom=null,fillO
 export const AMOUNT_SHADES=['#f1a8c2','#dc829d','#bd6178','#983554','#713040','#4b1d1d'];
 export const AMOUNT_LOW=AMOUNT_SHADES[0],AMOUNT_HIGH=AMOUNT_SHADES.at(-1);
 // The home page's seat charts and maps (Dec. 16, 2026, the owner's call): light pink for the least, red for the most.
-export const SEAT_HIGH='#7a2917';
+// Dec. 18, 2026 (the owner's call): a slightly lighter pink and a deeper red, so each step reads a little darker than the one below.
+export const SEAT_LOW='#f6bdd3',SEAT_HIGH='#66200f';
 export function amountRange(values){
   const v=(values||[]).map(Number).filter(x=>Number.isFinite(x)&&x>0);
   return v.length?{min:Math.min(...v),max:Math.max(...v)}:null;
@@ -213,7 +214,7 @@ export function amountSteps(values){
   return {edges:AMOUNT_EDGES,min:Math.min(...v),max:Math.max(...v),count:AMOUNT_STEPS};
 }
 export const stepOf=(amount,steps)=>steps.edges.filter(e=>amount>=e).length;
-export const stepColor=(i,count,high=SEAT_HIGH)=>count<2?high:`color-mix(in oklab, ${AMOUNT_LOW} ${Math.round(100-100*i/(count-1))}%, ${high})`;
+export const stepColor=(i,count,high=SEAT_HIGH)=>count<2?high:`color-mix(in oklab, ${SEAT_LOW} ${Math.round(100-100*i/(count-1))}%, ${high})`;
 // Under $10K the legend keeps one decimal ($6.6K, $2.5K), since the steps there are only a few thousand dollars wide.
 const stepMoney=n=>n>=1e3&&n<1e4?`$${(n/1e3).toFixed(1).replace(/\.0$/,'')}K`:money(n);
 export function amountStepsBar(steps){
