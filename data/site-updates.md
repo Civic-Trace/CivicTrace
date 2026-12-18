@@ -4,7 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
-- **Dec. 18: The "How much" maps now use eight color steps.** Each step holds about an eighth of the members who took money, with the dollar range written next to it. For the Pro-Israel Lobby, "$630K and up" down to "Under $6.6K", so a few very large totals no longer turn nearly every district the same color.
+- **Dec. 18: The "How much" maps now use eight color steps, the same on every tracker.** Under $5K, $5K–$15K, $15K–$50K, $50K–$100K, $100K–$250K, $250K–$500K, $500K–$1M and $1M and up, so one color means the same amount on every lobby's map. A few very large totals, like the Pro-Israel Lobby's $18.7M, no longer turn nearly every district the same color.
 - **Dec. 18: The FEC job for gifts groups forward no longer loses a day's work.** It saves after each person, reads only the newest two election cycles each week and re-reads older ones monthly; before, 7 of its last 10 runs hit the 12-hour limit and lost everything. <!-- not news -->
 - **Dec. 18: Three more chores run on their own.** Autopilot now checks the interview answers queue daily, lists candidate bills for each alignment question weekly, and looks for free-licensed photos for people still on initials monthly. <!-- not news -->
 - **Dec. 18: The scanned-disclosure reader has a free OCR backup.** On a computer with Tesseract installed, each scanned page's printed words are read automatically. A page it can't read stays unknown, never an empty record. <!-- not news -->

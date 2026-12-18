@@ -202,17 +202,15 @@ export function amountBar(breaks,max){
     return `<li><i style="background:${c}"></i><span class="long">${i===0?`Under ${money(hi)}`:`${money(lo)}–${money(hi)}`}</span><span class="short">${i===0?`&lt;${money(hi)}`:`${money(lo)}+`}</span></li>`;}).reverse().join('');
   return `<div class="seats-scale" aria-hidden="true"><div class="seats-scale-h">Most</div><ol>${rows}</ol><div class="seats-scale-h">Least</div></div>`;
 }
-// Eight steps on the home page's "How much" maps (Dec. 18, 2026, the owner's call): each step holds about an eighth of the
-// members who took some, so a few very large totals can't squeeze everyone else into the lightest colors. Edges are rounded to
-// two significant digits; two edges that round to the same number merge, so a lopsided lobby (Crypto) gets 7 steps, not 8.
-export const AMOUNT_STEPS=8;
-const sig2=x=>{if(!(x>0))return 0;const p=10**(Math.floor(Math.log10(x))-1);return Math.round(x/p)*p;};
-export function amountSteps(values,n=AMOUNT_STEPS){
-  const v=(values||[]).map(Number).filter(x=>Number.isFinite(x)&&x>0).sort((a,b)=>a-b);
+// Eight steps on the home page's "How much" maps (Dec. 18, 2026, the owner's call: "Option B"). The same dollar edges on every
+// tracker, so one color means the same amount on every map. A tracker whose biggest total is under $1M simply has nothing in
+// the top step (Big Pharma, Health Insurers, Big Oil, Big Tech); the legend still shows it, so the colors line up between maps.
+export const AMOUNT_EDGES=[5e3,15e3,5e4,1e5,25e4,5e5,1e6];
+export const AMOUNT_STEPS=AMOUNT_EDGES.length+1;
+export function amountSteps(values){
+  const v=(values||[]).map(Number).filter(x=>Number.isFinite(x)&&x>0);
   if(!v.length)return null;
-  const min=v[0],max=v.at(-1),edges=[];
-  for(let i=1;i<n;i++){const b=sig2(v[Math.floor(i*v.length/n)]);if(b>(edges.at(-1)??min)&&b<=max)edges.push(b);}
-  return {edges,min,max,count:edges.length+1};
+  return {edges:AMOUNT_EDGES,min:Math.min(...v),max:Math.max(...v),count:AMOUNT_STEPS};
 }
 export const stepOf=(amount,steps)=>steps.edges.filter(e=>amount>=e).length;
 export const stepColor=(i,count,high=SEAT_HIGH)=>count<2?high:`color-mix(in oklab, ${AMOUNT_LOW} ${Math.round(100-100*i/(count-1))}%, ${high})`;
@@ -220,9 +218,9 @@ export const stepColor=(i,count,high=SEAT_HIGH)=>count<2?high:`color-mix(in okla
 const stepMoney=n=>n>=1e3&&n<1e4?`$${(n/1e3).toFixed(1).replace(/\.0$/,'')}K`:money(n);
 export function amountStepsBar(steps){
   if(!steps)return '';
-  const E=[steps.min,...steps.edges,steps.max],n=steps.count;
+  const E=[0,...steps.edges],n=steps.count;
   const rows=Array.from({length:n},(_,i)=>{const lo=E[i],hi=E[i+1];
-    const long=i===0&&n>1?`Under ${stepMoney(hi)}`:i===n-1?`${stepMoney(lo)} and up`:`${stepMoney(lo)} – ${stepMoney(hi)}`,short=i===0&&n>1?`&lt;${stepMoney(hi)}`:`${stepMoney(lo)}+`;
+    const long=i===0?`Under ${stepMoney(hi)}`:i===n-1?`${stepMoney(lo)} and up`:`${stepMoney(lo)} – ${stepMoney(hi)}`,short=i===0?`&lt;${stepMoney(hi)}`:`${stepMoney(lo)}+`;
     return `<li><i style="background:${stepColor(i,n)}"></i><span class="long">${long}</span><span class="short">${short}</span></li>`;}).reverse().join('');
   return `<div class="seats-scale" role="img" aria-label="Amount scale in ${n} steps, from ${stepMoney(steps.min)} in pink to ${stepMoney(steps.max)} in red"><div class="seats-scale-h">Most · ${stepMoney(steps.max)}</div><ol>${rows}</ol><div class="seats-scale-h">Least · ${stepMoney(steps.min)}</div></div>`;
 }

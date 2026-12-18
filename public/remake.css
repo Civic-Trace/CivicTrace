@@ -2607,7 +2607,8 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 .seats-row { display: flex; gap: 18px; align-items: flex-start; }
 .seats-row > .seats-charts, .seats-row > .seats-maps { flex: 1; min-width: 0; }
 .seats-scale { flex: none; margin-top: 34px; position: sticky; top: 80px; font-size: 11px; color: var(--ink-2); }
-.seats-scale-h { font: 700 11px ui-monospace, Menlo, Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; margin: 2px 0; }
+.seats-scale-h { font: 700 11px ui-monospace, Menlo, Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; margin: 2px 0; white-space: nowrap; }
+.seats-scale:not(.seats-scale-gradient) .seats-scale-h { font-size: 10px; letter-spacing: .02em; }
 .seats-scale ol { list-style: none; margin: 0; padding: 0; }
 .seats-scale li { display: flex; align-items: center; gap: 6px; line-height: 1; }
 .seats-scale li i { display: block; width: 16px; height: 26px; }
