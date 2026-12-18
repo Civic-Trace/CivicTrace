@@ -3692,7 +3692,9 @@ const tdOpts=s=>{const idn=new Map((DATA.pacIds||[]).map((id,i)=>[id,DATA.pacNam
   return {...mmFor(s),conduits:DATA.bundled?.conduits||{},employers:window.EMPLOYER_DONORS?.people?.[s.id],employerAsOf:window.EMPLOYER_DONORS?.through||'',about:(n,k)=>ORGS.about(n,k,true),
     period:tdPeriod,periods:window.DONOR_PERIODS||null,bundledFrom:Math.min(...(DATA.bundled?.cycles||[2026])),idName:id=>idn.get(id)||null};};
 document.addEventListener('click',e=>{const b=e.target.closest?.('[data-td-period]');if(!b)return;const card=b.closest('#top-donors'),s=card&&byId[card.dataset.tdId];if(!s)return;
-  tdPeriod=b.dataset.tdPeriod;card.outerHTML=topDonorsCard(s,tdOpts(s));});
+  tdPeriod=b.dataset.tdPeriod;card.outerHTML=topDonorsCard(s,tdOpts(s));
+  // The new card's names need their hover cards bound again (the old card's listeners went with it).
+  const nc=document.querySelector('#top-donors');if(nc)hoverTips(nc);});
 // The Overview's Summary (Dec. 16, 2026): the three cards that show what the record says without grading it, then the
 // stance on mainstream issues. Offices (not people running) have none of this.
 function summaryHTML(s){
@@ -5790,6 +5792,7 @@ function methodTree(root){
 })();
 function bindTips(root){
   root.querySelectorAll('[data-tip]').forEach(el=>{
+    if(el.dataset.tipBound)return;el.dataset.tipBound='1';
     el.addEventListener('mouseenter',()=>{fillTip(tip,el);tip.classList.add('show');});
     el.addEventListener('mousemove',e=>{const x=Math.max(10,Math.min(e.clientX+12,window.innerWidth-370));tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px';});
     el.addEventListener('mouseleave',()=>tip.classList.remove('show'));
@@ -5800,3 +5803,9 @@ function bindTips(root){
 }
 route();
 })();
+
+// Safety net (Dec. 18, 2026): any hover card that appears after a page's first draw (a card's time switch or filter redraws its
+// own part of the page) is bound here, so a redraw that forgets to bind its tips can't leave names without a hover card.
+(()=>{let q=false;
+  new MutationObserver(()=>{if(q)return;q=true;requestAnimationFrame(()=>{q=false;const a=document.getElementById('app');if(a)hoverTips(a);});})
+    .observe(document.getElementById('app')||document.body,{childList:true,subtree:true});})();
