@@ -1,43 +1,24 @@
 {
  "about": "Records that name someone whose legal record is checked automatically (scripts/legal-check.mjs): each waits to be read and decided individually (data/legal-reviews.json), as for a full profile. A name match can be someone else with the same name.",
- "built": "2026-12-13",
+ "built": "2026-12-17",
  "people": {
-  "gooden": {
-   "name": "Lance Gooden",
-   "checked": "2026-12-13",
+  "cuellar": {
+   "name": "Henry Cuellar",
+   "checked": "2026-12-17",
    "found": [
     {
      "source": "house-ethics",
-     "title": "Statement of the Chairman and Ranking Member of the Committee on Ethics Regarding Representative Lance Gooden",
-     "url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-lance-gooden-3/",
-     "date": "2026-12-04"
+     "title": "Statement of the Chairman and Ranking Member of the Committee on Ethics Regarding Representative Henry Cuellar",
+     "url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-henry-cuellar-3/",
+     "date": "2026-12-16"
     },
     {
      "source": "house-ethics",
-     "title": "In the Matter of Allegations Relating to Representative Lance Gooden",
-     "url": "https://ethics.house.gov/committee-reports/in-the-matter-of-allegations-relating-to-representative-lance-gooden/",
-     "date": "2026-12-04"
-    },
-    {
-     "source": "house-ethics",
-     "title": "Texas Rep. Lance Gooden's House Ethics probe is resolved",
-     "url": "https://ethics.house.gov/wp-content/uploads/2026/12/Committee-Report-Rep.-Gooden-12.4.26.pdf",
-     "date": "2026-12-04",
+     "title": "Ethics panel finds Rep. Henry Cuellar violated House rules for accepting $600,000 in impermissible gifts",
+     "url": "https://ethics.house.gov/wp-content/uploads/2026/12/Statement-of-Alleged-Violations-Rep.-Cuellar.pdf",
+     "date": "2026-12-16",
      "via": "research-scan",
-     "lead": "https://texastribune.org/2026/12/04/texas-lance-gooden-house-ethics-probe-resolved"
-    }
-   ],
-   "decided": 2
-  },
-  "meeks": {
-   "name": "Gregory W. Meeks",
-   "checked": "2026-12-13",
-   "found": [
-    {
-     "source": "conduct",
-     "title": "OCE Referral Regarding Rep. Gregory Meeks",
-     "url": "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-gregory-meeks",
-     "date": null
+     "lead": "https://cbsnews.com/news/house-ethics-committee-henry-cuellar-report"
     }
    ],
    "decided": 6

@@ -55,6 +55,7 @@ try {
   const billInfluence=fetch('/bill-influence.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Whose legal record was checked automatically with no case found (scripts/legal-check.mjs, since Dec. 3, 2026).
   const topIssues=fetch('/top-issues.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const employerDonors=fetch('/employer-donors.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const legalChecks=fetch('/legal-checks.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const response=await fetch('/research.json',{cache:'no-cache'});
   if(!response.ok)throw new Error('Research file unavailable');
@@ -67,7 +68,8 @@ try {
   window.INTEGRITYLOG=(await integrityLog)?.entries||[];
   window.SCOREMIGRATIONS=(await presentationLog)?.entries||[];
   window.EXEC_TRADES=await execTrades;
-  {const ea=await execActions;if(ea){const {attachExecActions}=await import('./scoring.js');attachExecActions(DATA.featured,ea);}}
+  {const {attachExecTrades}=await import('./scoring.js');attachExecTrades(DATA.featured,window.EXEC_TRADES);}
+  {const ea=await execActions;window.EXEC_ACTIONS=ea;if(ea){const {attachExecActions}=await import('./scoring.js');attachExecActions(DATA.featured,ea);}}
   window.VOTE_PARTY=(await voteParty)?.votes||null;
   window.ATTENDANCE=await attendance;
   window.GET_IT_DONE=await getItDone;
@@ -82,6 +84,7 @@ try {
   window.NONPROFITS=await nonprofits;
   window.LEGAL_CHECKS=await legalChecks;
   window.TOP_ISSUES=await topIssues;
+  window.EMPLOYER_DONORS=await employerDonors;
   window.LOBBIED=await lobbied;
   window.BUSINESS_DONORS=await businessDonors;
   window.BILL_INFLUENCE=await billInfluence;

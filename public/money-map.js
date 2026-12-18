@@ -42,17 +42,17 @@ export function pacsOf(s,kind,names=[],type=null){
 // research filed it. "lead" is kept apart: the tree map and the total above it leave it out. Each kind: {k, label,
 // align (People, Profit or Other, public/influence.js), a, pacs: [{name, a, n}] largest first}.
 export const POLITICIAN_KINDS=new Set(['leadership','candidate']);
-export function pacKindsFor(s,{categories={},pacNames=[],pacType=null}={}){
+export function pacKindsFor(s,{categories={},pacNames=[],pacType=null,skip=null}={}){
   const by=new Map();
   for(const [i,amt,k] of s?.pac?.rows||[]){
-    const a=num(amt);if(!(a>0))continue;
-    const t=pacType?pacType(i):null,kind=POLITICIAN_KINDS.has(t?.kind)?'lead':(k||'other');
+    const a=Number.isFinite(Number(amt))?Number(amt):0;if(!a)continue; // refunds (negative rows) net against the gifts, as the FEC's own total does
+    const t=pacType?pacType(i):null;if(skip?.(pacNames[i]||'',t))continue;const kind=POLITICIAN_KINDS.has(t?.kind)?'lead':(k||'other');
     const o=by.get(kind)||{k:kind,label:categories[kind]||kind,align:categoryAlign(kind),a:0,pacs:new Map()};
     // One line a committee: by its FEC ID when known (a name can be saved whole and cut short), with the longest name.
-    const name=pacNames[i]||`PAC #${i}`,key=t?.id||`name:${name}`,pc=o.pacs.get(key)||{name,a:0,n:0};
+    const name=pacNames[i]||`PAC #${i}`,key=t?.id||`name:${name}`,pc=o.pacs.get(key)||{name,a:0,n:0,id:t?.id||null};
     if(name.length>pc.name.length)pc.name=name;pc.a+=a;pc.n++;o.pacs.set(key,pc);o.a+=a;by.set(kind,o);
   }
-  const list=[...by.values()].map(o=>({...o,a:Math.round(o.a*100)/100,pacs:[...o.pacs.values()].sort((x,y)=>y.a-x.a||x.name.localeCompare(y.name))})).sort((x,y)=>y.a-x.a||x.label.localeCompare(y.label));
+  const list=[...by.values()].filter(o=>o.a>0).map(o=>({...o,a:Math.round(o.a*100)/100,pacs:[...o.pacs.values()].filter(x=>x.a>0).sort((x,y)=>y.a-x.a||x.name.localeCompare(y.name))})).sort((x,y)=>y.a-x.a||x.label.localeCompare(y.label));
   const lead=list.find(x=>x.k==='lead');
   return {kinds:list.filter(x=>x.k!=='lead'),lead:lead?lead.a:0,leadPacs:lead?lead.pacs:[],total:Math.round(list.reduce((t,x)=>t+x.a,0)*100)/100};
 }

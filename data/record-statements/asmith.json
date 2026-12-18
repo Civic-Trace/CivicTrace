@@ -2,12 +2,22 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "asmith",
  "name": "Adrian Smith",
- "built": "2026-12-13",
+ "built": "2026-12-17",
  "counts": {
-  "speeches": 12,
-  "sentences": 29
+  "speeches": 13,
+  "sentences": 30
  },
  "statements": [
+  {
+   "date": "2026-12-14",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR THE CONCURRENCE BY THE HOUSE IN THE SENATE AMENDMENTS TO H.R. 2290, WITH AMENDMENTS",
+   "title": "PROVIDING FOR THE CONCURRENCE BY THE HOUSE IN THE SENATE AMENDMENTS TO H.R. 2290, WITH AMENDMENTS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7072.htm",
+   "sentences": [
+    "I urge my colleagues to join me in supporting the Health Care Extenders and Improvement Act."
+   ]
+  },
   {
    "date": "2026-12-11",
    "source": "floor",

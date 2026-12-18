@@ -1,6 +1,6 @@
 {
- "about": "A president's signed and vetoed bills that Working Families First scores (an approved rule: signing counts for the bill's side, a veto for the other), from the bill index (GovInfo, no key). The profile adds them to the record it scores. Written by scripts/exec-actions.mjs every week.",
- "built": "2026-12-13",
+ "about": "What a president's signatures, vetoes and the White House's formal positions add to the scores (approved rules, Dec. 15, 2026): \"scored\" the signed or vetoed bills Working Families First scores, \"statements\" the White House's positions on those bills, \"ideology\" the items on the bills coded to alignment questions. From the bill index (GovInfo) and scripts/exec-statements.mjs. Written by scripts/exec-actions.mjs every day.",
+ "built": "2026-12-17",
  "people": {
   "trump": {
    "scored": [
@@ -82,7 +82,2126 @@
       "u": "https://www.congress.gov/bill/119th-congress/house-bill/1968"
      }
     }
+   ],
+   "statements": [
+    {
+     "bill": "119-hr-3633",
+     "pos": "support",
+     "date": "2025-07-15",
+     "title": "Statement of Administration Policy: H.R. 3633 - Digital Asset Market Clarity Act of 2025",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-3633-digital-asset-market-clarity-act-2025"
+    },
+    {
+     "bill": "119-hr-1",
+     "pos": "support",
+     "date": "2025-06-28",
+     "title": "Statement of Administration Policy: Senate Amendment to H.R. 1 - One Big Beautiful Bill Act",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-senate-amendment-hr-1-one-big-beautiful-bill-act"
+    },
+    {
+     "bill": "119-hr-4",
+     "pos": "support",
+     "date": "2025-06-10",
+     "title": "Statement of Administration Policy: H.R. 4 - Rescissions Act of 2025",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-4-rescissions-act-2025"
+    },
+    {
+     "bill": "119-s-1582",
+     "pos": "support",
+     "date": "2025-06-09",
+     "title": "Statement of Administration Policy: S. 1582 - Guiding and Establishing National Innovation for U.S. Stablecoins (GENIUS) Act",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-s-1582-guiding-and-establishing-national-innovation-for-us"
+    },
+    {
+     "bill": "119-hr-1",
+     "pos": "support",
+     "date": "2025-05-21",
+     "title": "Statement of Administration Policy: H.R. 1 - One Big Beautiful Bill Act",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-1-one-big-beautiful-bill-act"
+    },
+    {
+     "bill": "119-hconres-14",
+     "pos": "support",
+     "date": "2025-04-09",
+     "title": "Statement of Administration Policy: Senate Amendment to H.Con. Res. 14 - Concurrent Resolution Establishing the Congressional Budget for the United States Government for Fiscal Year 2025 and Setting Forth the Appropriate Budgetary Levels for Fiscal Years 2026 Through 2034",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-senate-amendment-hcon-res-14-concurrent-resolution"
+    },
+    {
+     "bill": "119-sjres-18",
+     "pos": "support",
+     "date": "2025-03-26",
+     "title": "Statement of Administration Policy: S.J. Res. 18 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Consumer Financial Protection Bureau Relating to \"Overdraft Lending: Very Large Financial Institutions\"",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-18-joint-resolution-providing-for-congressional"
+    },
+    {
+     "bill": "119-sjres-28",
+     "pos": "support",
+     "date": "2025-03-05",
+     "title": "Statement of Administration Policy: S.J. Res. 28 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Consumer Financial Protection Bureau Relating to \"Defining Larger Participants of a Market for General-Use Digital Consumer Payment Applications\"",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-28-joint-resolution-providing-for-congressional"
+    },
+    {
+     "bill": "116-hr-582",
+     "pos": "oppose",
+     "date": "2019-07-15",
+     "title": "Statement of Administration Policy: H.R. 582 - Raise the Wage Act",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-582-raise-the-wage-act"
+    },
+    {
+     "bill": "115-hr-1",
+     "pos": "support",
+     "date": "2017-12-18",
+     "title": "Statement of Administration Policy: Conference Report on H.R. 1 - Tax Cuts and Jobs Act",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-conference-report-hr-1-tax-cuts-and-jobs-act"
+    },
+    {
+     "bill": "115-hr-1",
+     "pos": "support",
+     "date": "2017-11-30",
+     "title": "Statement of Administration Policy: Senate Amendment to H.R. 1 - Tax Cuts and Jobs Act",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-senate-amendment-hr-1-tax-cuts-and-jobs-act"
+    },
+    {
+     "bill": "115-hr-1",
+     "pos": "support",
+     "date": "2017-11-14",
+     "title": "Statement of Administration Policy: H.R. 1 - Tax Cuts and Jobs Act",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-1-tax-cuts-and-jobs-act"
+    }
+   ],
+   "ideology": [
+    {
+     "question": "war-powers",
+     "bill": "119-hconres-126",
+     "kind": "wh",
+     "date": "2026-12-10",
+     "side": 1,
+     "title": "Statement of Administration Policy: H. Con. Res. 126 - Directing the President to Remove United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-126-directing-the-president-remove-united-states"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-hconres-126",
+     "kind": "wh",
+     "date": "2026-12-10",
+     "side": 0,
+     "title": "Statement of Administration Policy: H. Con. Res. 126 - Directing the President to Remove United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-126-directing-the-president-remove-united-states"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-hconres-93",
+     "kind": "wh",
+     "date": "2026-11-19",
+     "side": 1,
+     "title": "Statement of Administration Policy: H. Con. Res. 93 - Directing the President to Remove United States Armed Forces from Hostilities with Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-93-directing-the-president-remove-united-0"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-hconres-93",
+     "kind": "wh",
+     "date": "2026-11-19",
+     "side": 0,
+     "title": "Statement of Administration Policy: H. Con. Res. 93 - Directing the President to Remove United States Armed Forces from Hostilities with Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-93-directing-the-president-remove-united-0"
+    },
+    {
+     "question": "affordable-care-act",
+     "bill": "119-sjres-197",
+     "kind": "wh",
+     "date": "2026-09-29",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 197 - Providing for Congressional Disapproval Under Chapter 8 of Title 5, United States Code, of the Rule Submitted by the Centers for Medicare & Medicaid Services of the Department of Health and Human Services Relating to \"Patient Protection and Affordable Care Act, HHS Notice of Benefit and Payment Parameters for 2027; and Basic Health Program\"",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-197-providing-for-congressional-disapproval-under"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-hconres-89",
+     "kind": "wh",
+     "date": "2026-09-24",
+     "side": 1,
+     "title": "Statement of Administration Policy: H. Con. Res. 89 - Directing the President to Remove United States Armed Forces from Hostilities with Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-89-directing-the-president-remove-united-states"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-hconres-89",
+     "kind": "wh",
+     "date": "2026-09-24",
+     "side": 0,
+     "title": "Statement of Administration Policy: H. Con. Res. 89 - Directing the President to Remove United States Armed Forces from Hostilities with Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-89-directing-the-president-remove-united-states"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-hconres-93",
+     "kind": "wh",
+     "date": "2026-09-15",
+     "side": 1,
+     "title": "Statement of Administration Policy: H. Con. Res. 93 - Directing the President to Remove United States Armed Forces from Hostilities with Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-93-directing-the-president-remove-united-states"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-hconres-93",
+     "kind": "wh",
+     "date": "2026-09-15",
+     "side": 0,
+     "title": "Statement of Administration Policy: H. Con. Res. 93 - Directing the President to Remove United States Armed Forces from Hostilities with Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-93-directing-the-president-remove-united-states"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-sjres-181",
+     "kind": "wh",
+     "date": "2026-07-30",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 181 - Directing the Removal of United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-181-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-sjres-181",
+     "kind": "wh",
+     "date": "2026-07-30",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 181 - Directing the Removal of United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-181-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-sjres-180",
+     "kind": "wh",
+     "date": "2026-07-23",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 180 - Directing the Removal of United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-180-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-hconres-89",
+     "kind": "wh",
+     "date": "2026-07-23",
+     "side": 1,
+     "title": "Statement of Administration Policy: H. Con. Res. 89 - Directing the Removal of United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-89-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-sjres-180",
+     "kind": "wh",
+     "date": "2026-07-23",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 180 - Directing the Removal of United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-180-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-hconres-89",
+     "kind": "wh",
+     "date": "2026-07-23",
+     "side": 0,
+     "title": "Statement of Administration Policy: H. Con. Res. 89 - Directing the Removal of United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-89-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "congress-stock-trading",
+     "bill": "119-hr-7008",
+     "kind": "wh",
+     "date": "2026-07-22",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 7008 - Stop Insider Trading Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-7008-stop-insider-trading-act"
+    },
+    {
+     "question": "permanent-dst",
+     "bill": "119-hr-139",
+     "kind": "wh",
+     "date": "2026-07-14",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.R. 139 - Sunshine Protection Act of 2025",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-139-sunshine-protection-act-2025"
+    },
+    {
+     "question": "affordable-housing",
+     "bill": "119-hr-6644",
+     "kind": "signed",
+     "date": "2026-07-11",
+     "side": 0,
+     "title": "21st Century ROAD to Housing Act",
+     "law": "119-101",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/6644"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-hconres-108",
+     "kind": "wh",
+     "date": "2026-06-30",
+     "side": 1,
+     "title": "Statement of Administration Policy: H. Con. Res. 108 - Directing the President Pursuant to Section 5(c) of the War Powers Resolution to Remove United States Armed Forces from Hostilities in Lebanon",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-108-directing-the-president-pursuant-section-5c"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-hconres-86",
+     "kind": "wh",
+     "date": "2026-06-23",
+     "side": 1,
+     "title": "Statement of Administration Policy: H. Con. Res. 86 - Directing the Removal of United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-86-directing-the-removal-united-states-armed-0"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-hconres-86",
+     "kind": "wh",
+     "date": "2026-06-23",
+     "side": 0,
+     "title": "Statement of Administration Policy: H. Con. Res. 86 - Directing the Removal of United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-86-directing-the-removal-united-states-armed-0"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-sjres-172",
+     "kind": "wh",
+     "date": "2026-06-16",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 172 - Directing the Removal of United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-172-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-sjres-172",
+     "kind": "wh",
+     "date": "2026-06-16",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 172 - Directing the Removal of United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-172-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "border-security",
+     "bill": "119-s-2",
+     "kind": "signed",
+     "date": "2026-06-10",
+     "side": 0,
+     "title": "Secure America Act",
+     "law": "119-98",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2"
+    },
+    {
+     "question": "border-security",
+     "bill": "119-s-2",
+     "kind": "wh",
+     "date": "2026-06-03",
+     "side": 0,
+     "title": "Statement of Administration Policy: S. 2 - Secure America Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-s-2-secure-america-act"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-hconres-86",
+     "kind": "wh",
+     "date": "2026-06-03",
+     "side": 1,
+     "title": "Statement of Administration Policy: H. Con. Res. 86 - Directing the Removal of United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-86-directing-the-removal-united-states-armed-1"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-hconres-86",
+     "kind": "wh",
+     "date": "2026-06-03",
+     "side": 0,
+     "title": "Statement of Administration Policy: H. Con. Res. 86 - Directing the Removal of United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-86-directing-the-removal-united-states-armed-1"
+    },
+    {
+     "question": "gun-purchase-limits",
+     "bill": "119-hr-1041",
+     "kind": "wh",
+     "date": "2026-05-21",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 1041 - Veterans 2nd Amendment Protection Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-1041-veterans-2nd-amendment-protection-act"
+    },
+    {
+     "question": "school-bathrooms",
+     "bill": "119-hr-2616",
+     "kind": "wh",
+     "date": "2026-05-20",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 2616 - Stopping Indoctrination and Protecting Kids Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-2616-stopping-indoctrination-and-protecting-kids-act"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-hconres-86",
+     "kind": "wh",
+     "date": "2026-05-20",
+     "side": 1,
+     "title": "Statement of Administration Policy: H. Con. Res. 86 - Directing the Removal of United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-86-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-hconres-86",
+     "kind": "wh",
+     "date": "2026-05-20",
+     "side": 0,
+     "title": "Statement of Administration Policy: H. Con. Res. 86 - Directing the Removal of United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-86-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-sjres-185",
+     "kind": "wh",
+     "date": "2026-05-19",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 185 - Directing the Removal of United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-185-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-sjres-185",
+     "kind": "wh",
+     "date": "2026-05-19",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 185 - Directing the Removal of United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-185-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-hconres-75",
+     "kind": "wh",
+     "date": "2026-05-13",
+     "side": 1,
+     "title": "Statement of Administration Policy: H. Con. Res. 75 - Directing the Removal of United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-75-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-sjres-163",
+     "kind": "wh",
+     "date": "2026-05-13",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 163 - Directing the Removal of United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-163-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-hconres-75",
+     "kind": "wh",
+     "date": "2026-05-13",
+     "side": 0,
+     "title": "Statement of Administration Policy: H. Con. Res. 75 - Directing the Removal of United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-75-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-sjres-163",
+     "kind": "wh",
+     "date": "2026-05-13",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 163 - Directing the Removal of United States Armed Forces from Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-163-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-sjres-184",
+     "kind": "wh",
+     "date": "2026-04-30",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 184 - Directing the Removal of United States Armed Forces from Hostilities Within or Against the Islamic Republic of Iran that Have Not Been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-184-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-sjres-184",
+     "kind": "wh",
+     "date": "2026-04-30",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 184 - Directing the Removal of United States Armed Forces from Hostilities Within or Against the Islamic Republic of Iran that Have Not Been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-184-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-sjres-124",
+     "kind": "wh",
+     "date": "2026-04-28",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 124 - Directing the Removal of United States Armed Forces from Hostilities Within or Against the Republic of Cuba that Have Not Been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-124-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-hconres-40",
+     "kind": "wh",
+     "date": "2026-04-16",
+     "side": 1,
+     "title": "Statement of Administration Policy: H. Con. Res. 40 - Directing the President, Pursuant to Section 5(c) of the War Powers Resolution, to Remove United States Armed Forces from Hostilities with Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-40-directing-the-president-pursuant-section-5c"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-hconres-40",
+     "kind": "wh",
+     "date": "2026-04-16",
+     "side": 0,
+     "title": "Statement of Administration Policy: H. Con. Res. 40 - Directing the President, Pursuant to Section 5(c) of the War Powers Resolution, to Remove United States Armed Forces from Hostilities with Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-40-directing-the-president-pursuant-section-5c"
+    },
+    {
+     "question": "arms-human-rights",
+     "bill": "119-sjres-32",
+     "kind": "wh",
+     "date": "2026-04-15",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 32 and S.J. Res. 138 - Joint Resolutions Providing for Congressional Disapproval of Proposed Foreign Military Sales to Israel",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-32-and-sj-res-138-joint-resolutions-providing-for"
+    },
+    {
+     "question": "arms-human-rights",
+     "bill": "119-sjres-138",
+     "kind": "wh",
+     "date": "2026-04-15",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 32 and S.J. Res. 138 - Joint Resolutions Providing for Congressional Disapproval of Proposed Foreign Military Sales to Israel",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-32-and-sj-res-138-joint-resolutions-providing-for"
+    },
+    {
+     "question": "support-israel",
+     "bill": "119-sjres-32",
+     "kind": "wh",
+     "date": "2026-04-15",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 32 and S.J. Res. 138 - Joint Resolutions Providing for Congressional Disapproval of Proposed Foreign Military Sales to Israel",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-32-and-sj-res-138-joint-resolutions-providing-for"
+    },
+    {
+     "question": "support-israel",
+     "bill": "119-sjres-138",
+     "kind": "wh",
+     "date": "2026-04-15",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 32 and S.J. Res. 138 - Joint Resolutions Providing for Congressional Disapproval of Proposed Foreign Military Sales to Israel",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-32-and-sj-res-138-joint-resolutions-providing-for"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-sjres-123",
+     "kind": "wh",
+     "date": "2026-04-15",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 123 - Directing the Removal of United States Armed Forces from Hostilities Within or Against the Islamic Republic of Iran that Have Not Been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-123-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-sjres-123",
+     "kind": "wh",
+     "date": "2026-04-15",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 123 - Directing the Removal of United States Armed Forces from Hostilities Within or Against the Islamic Republic of Iran that Have Not Been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-123-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-sjres-116",
+     "kind": "wh",
+     "date": "2026-03-24",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 116 - Directing the Removal of United States Armed Forces from Hostilities Within or Against the Islamic Republic of Iran that Have Not Been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-116-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-sjres-116",
+     "kind": "wh",
+     "date": "2026-03-24",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 116 - Directing the Removal of United States Armed Forces from Hostilities Within or Against the Islamic Republic of Iran that Have Not Been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-116-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-sjres-118",
+     "kind": "wh",
+     "date": "2026-03-18",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 118 - Directing the Removal of United States Armed Forces from Hostilities Within or Against the Islamic Republic of Iran that Have Not Been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-118-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-sjres-118",
+     "kind": "wh",
+     "date": "2026-03-18",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 118 - Directing the Removal of United States Armed Forces from Hostilities Within or Against the Islamic Republic of Iran that Have Not Been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-118-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-hconres-38",
+     "kind": "wh",
+     "date": "2026-03-04",
+     "side": 1,
+     "title": "Statement of Administration Policy: H. Con. Res. 38 - Directing the Removal of United States Armed Forces from Unauthorized Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-38-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-sjres-104",
+     "kind": "wh",
+     "date": "2026-03-04",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 104 - Directing the Removal of United States Armed Forces from Hostilities Within or Against the Islamic Republic of Iran that Have Not Been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-104-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-hconres-38",
+     "kind": "wh",
+     "date": "2026-03-04",
+     "side": 0,
+     "title": "Statement of Administration Policy: H. Con. Res. 38 - Directing the Removal of United States Armed Forces from Unauthorized Hostilities in the Islamic Republic of Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-38-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "119-sjres-104",
+     "kind": "wh",
+     "date": "2026-03-04",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 104 - Directing the Removal of United States Armed Forces from Hostilities Within or Against the Islamic Republic of Iran that Have Not Been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-104-directing-the-removal-united-states-armed"
+    },
+    {
+     "question": "affordable-housing",
+     "bill": "119-hr-6644",
+     "kind": "wh",
+     "date": "2026-03-02",
+     "side": 0,
+     "title": "Statement of Administration Policy: Senate Amendment to H.R. 6644 - 21st Century ROAD to Housing Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-senate-amendment-hr-6644-21st-century-road-housing-act"
+    },
+    {
+     "question": "voter-id",
+     "bill": "119-s-1383",
+     "kind": "wh",
+     "date": "2026-02-11",
+     "side": 0,
+     "title": "Statement of Administration Policy: House Amendment to S. 1383 - SAVE America Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-house-amendment-s-1383-save-america-act"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-hconres-68",
+     "kind": "wh",
+     "date": "2026-01-22",
+     "side": 1,
+     "title": "Statement of Administration Policy: H. Con. Res. 68 - To Direct the Removal of United States Armed Forces from Venezuela That Have Not Been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-68-direct-the-removal-united-states-armed-forces"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-sjres-98",
+     "kind": "wh",
+     "date": "2026-01-08",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 98 - A Joint Resolution to Direct the Removal of United States Armed Forces from Hostilities Within or Against Venezuela That Have Not Been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-98-joint-resolution-direct-the-removal-united"
+    },
+    {
+     "question": "minors-transition-care",
+     "bill": "119-hr-498",
+     "kind": "wh",
+     "date": "2025-12-17",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 498 - Do No Harm in Medicaid Act & H.R. 3492 - Protect Children's Innocence Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-498-do-no-harm-medicaid-act-hr-3492-protect-childrens"
+    },
+    {
+     "question": "minors-transition-care",
+     "bill": "119-hr-3492",
+     "kind": "wh",
+     "date": "2025-12-17",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 498 - Do No Harm in Medicaid Act & H.R. 3492 - Protect Children's Innocence Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-498-do-no-harm-medicaid-act-hr-3492-protect-childrens"
+    },
+    {
+     "question": "military-vs-cartels",
+     "bill": "119-hconres-61",
+     "kind": "wh",
+     "date": "2025-12-16",
+     "side": 0,
+     "title": "Statement of Administration Policy: H. Con. Res. 61 - A Concurrent Resolution Directing the President to Remove United States Armed Forces from Hostilities with Presidentially Designated Terrorist Organizations in the Western Hemisphere",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-61-concurrent-resolution-directing-the-president"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-hconres-64",
+     "kind": "wh",
+     "date": "2025-12-16",
+     "side": 1,
+     "title": "Statement of Administration Policy: H. Con. Res. 64 - A Concurrent Resolution to Direct the Removal of United States Armed Forces from Hostilities Within or Against Venezuela That Have Not Been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-64-concurrent-resolution-direct-the-removal"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-hconres-61",
+     "kind": "wh",
+     "date": "2025-12-16",
+     "side": 1,
+     "title": "Statement of Administration Policy: H. Con. Res. 61 - A Concurrent Resolution Directing the President to Remove United States Armed Forces from Hostilities with Presidentially Designated Terrorist Organizations in the Western Hemisphere",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-61-concurrent-resolution-directing-the-president"
+    },
+    {
+     "question": "arctic-drilling",
+     "bill": "119-hjres-131",
+     "kind": "signed",
+     "date": "2025-12-11",
+     "side": 0,
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Coastal Plain Oil and Gas Leasing Program Record of Decision.",
+     "law": "119-52",
+     "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131"
+    },
+    {
+     "question": "epstein-files",
+     "bill": "119-hr-4405",
+     "kind": "signed",
+     "date": "2025-11-19",
+     "side": 0,
+     "title": "Epstein Files Transparency Act",
+     "law": "119-38",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/4405"
+    },
+    {
+     "question": "arctic-drilling",
+     "bill": "119-hjres-131",
+     "kind": "wh",
+     "date": "2025-11-17",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.J. Res. 131 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Bureau of Land Management Relating to \"Coastal Plain Oil and Gas Leasing Program Record of Decision\"",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hj-res-131-joint-resolution-providing-for-congressional"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-sjres-90",
+     "kind": "wh",
+     "date": "2025-11-06",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 90 - A Joint Resolution to Direct the Removal of United States Armed Forces from Hostilities Within or Against Venezuela That Have Not Been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-90-joint-resolution-direct-the-removal-united"
+    },
+    {
+     "question": "tariffs",
+     "bill": "119-sjres-88",
+     "kind": "wh",
+     "date": "2025-10-28",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 88 - A Joint Resolution Terminating the National Emergency Declared to Impose Global Tariffs",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-88-joint-resolution-terminating-the-national"
+    },
+    {
+     "question": "tariffs",
+     "bill": "119-sjres-81",
+     "kind": "wh",
+     "date": "2025-10-28",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 81 - A Joint Resolution Terminating the National Emergency Declared to Impose Duties on Articles Imported from Brazil",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-81-joint-resolution-terminating-the-national"
+    },
+    {
+     "question": "tariffs",
+     "bill": "119-sjres-77",
+     "kind": "wh",
+     "date": "2025-10-28",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 77 - A Joint Resolution Terminating the National Emergency Declared to Impose Duties on Articles Imported from Canada",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-77-joint-resolution-terminating-the-national"
+    },
+    {
+     "question": "military-vs-cartels",
+     "bill": "119-sjres-83",
+     "kind": "wh",
+     "date": "2025-10-07",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 83 - A Joint Resolution to Direct the Removal of United States Armed Forces From Hostilities That Have Not Been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-83-joint-resolution-direct-the-removal-united"
+    },
+    {
+     "question": "war-powers",
+     "bill": "119-sjres-83",
+     "kind": "wh",
+     "date": "2025-10-07",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 83 - A Joint Resolution to Direct the Removal of United States Armed Forces From Hostilities That Have Not Been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-83-joint-resolution-direct-the-removal-united"
+    },
+    {
+     "question": "arms-human-rights",
+     "bill": "119-sjres-34",
+     "kind": "wh",
+     "date": "2025-07-30",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 34, S.J. Res. 41 - Joint Resolutions Providing for Congressional Disapproval of Proposed Sales to Israel",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-34-sj-res-41-joint-resolutions-providing-for"
+    },
+    {
+     "question": "arms-human-rights",
+     "bill": "119-sjres-41",
+     "kind": "wh",
+     "date": "2025-07-30",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 34, S.J. Res. 41 - Joint Resolutions Providing for Congressional Disapproval of Proposed Sales to Israel",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-34-sj-res-41-joint-resolutions-providing-for"
+    },
+    {
+     "question": "support-israel",
+     "bill": "119-sjres-34",
+     "kind": "wh",
+     "date": "2025-07-30",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 34, S.J. Res. 41 - Joint Resolutions Providing for Congressional Disapproval of Proposed Sales to Israel",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-34-sj-res-41-joint-resolutions-providing-for"
+    },
+    {
+     "question": "support-israel",
+     "bill": "119-sjres-41",
+     "kind": "wh",
+     "date": "2025-07-30",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 34, S.J. Res. 41 - Joint Resolutions Providing for Congressional Disapproval of Proposed Sales to Israel",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-34-sj-res-41-joint-resolutions-providing-for"
+    },
+    {
+     "question": "cut-spending-debt",
+     "bill": "119-hr-4",
+     "kind": "signed",
+     "date": "2025-07-24",
+     "side": 0,
+     "title": "Rescissions Act of 2025",
+     "law": "119-28",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/4"
+    },
+    {
+     "question": "foreign-aid",
+     "bill": "119-hr-4",
+     "kind": "signed",
+     "date": "2025-07-24",
+     "side": 1,
+     "title": "Rescissions Act of 2025",
+     "law": "119-28",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/4"
+    },
+    {
+     "question": "crypto-regulation",
+     "bill": "119-hr-3633",
+     "kind": "wh",
+     "date": "2025-07-15",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 3633 - Digital Asset Market Clarity Act of 2025",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-3633-digital-asset-market-clarity-act-2025"
+    },
+    {
+     "question": "border-wall",
+     "bill": "119-hr-1",
+     "kind": "signed",
+     "date": "2025-07-04",
+     "side": 0,
+     "title": "FEHB Protection Act of 2025",
+     "law": "119-21",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/1"
+    },
+    {
+     "question": "medicaid-funding",
+     "bill": "119-hr-1",
+     "kind": "signed",
+     "date": "2025-07-04",
+     "side": 1,
+     "title": "FEHB Protection Act of 2025",
+     "law": "119-21",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/1"
+    },
+    {
+     "question": "medicaid-work",
+     "bill": "119-hr-1",
+     "kind": "signed",
+     "date": "2025-07-04",
+     "side": 0,
+     "title": "FEHB Protection Act of 2025",
+     "law": "119-21",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/1"
+    },
+    {
+     "question": "tax-the-rich",
+     "bill": "119-hr-1",
+     "kind": "signed",
+     "date": "2025-07-04",
+     "side": 1,
+     "title": "FEHB Protection Act of 2025",
+     "law": "119-21",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/1"
+    },
+    {
+     "question": "border-wall",
+     "bill": "119-hr-1",
+     "kind": "wh",
+     "date": "2025-06-28",
+     "side": 0,
+     "title": "Statement of Administration Policy: Senate Amendment to H.R. 1 - One Big Beautiful Bill Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-senate-amendment-hr-1-one-big-beautiful-bill-act"
+    },
+    {
+     "question": "medicaid-funding",
+     "bill": "119-hr-1",
+     "kind": "wh",
+     "date": "2025-06-28",
+     "side": 1,
+     "title": "Statement of Administration Policy: Senate Amendment to H.R. 1 - One Big Beautiful Bill Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-senate-amendment-hr-1-one-big-beautiful-bill-act"
+    },
+    {
+     "question": "medicaid-work",
+     "bill": "119-hr-1",
+     "kind": "wh",
+     "date": "2025-06-28",
+     "side": 0,
+     "title": "Statement of Administration Policy: Senate Amendment to H.R. 1 - One Big Beautiful Bill Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-senate-amendment-hr-1-one-big-beautiful-bill-act"
+    },
+    {
+     "question": "tax-the-rich",
+     "bill": "119-hr-1",
+     "kind": "wh",
+     "date": "2025-06-28",
+     "side": 1,
+     "title": "Statement of Administration Policy: Senate Amendment to H.R. 1 - One Big Beautiful Bill Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-senate-amendment-hr-1-one-big-beautiful-bill-act"
+    },
+    {
+     "question": "deport-serious-crime",
+     "bill": "119-hr-875",
+     "kind": "wh",
+     "date": "2025-06-23",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.R. 875 - Jeremy and Angel Seay and Sergeant Brandon Mendoza Protect Our Communities from DUIs Act of 2025",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-875-jeremy-and-angel-seay-and-sergeant-brandon-mendoza"
+    },
+    {
+     "question": "climate-regulations",
+     "bill": "119-hjres-87",
+     "kind": "signed",
+     "date": "2025-06-12",
+     "side": 1,
+     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Heavy-Duty Vehicle and Engine Emission Warranty and Maintenance Provisions; Advanced Clean Trucks; Zero Emission Airport Shuttle; Zero-Emission Power Train Certification; Waiver of Preemption; Notice of Decision\".",
+     "law": "119-15",
+     "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/87"
+    },
+    {
+     "question": "climate-regulations",
+     "bill": "119-hjres-88",
+     "kind": "signed",
+     "date": "2025-06-12",
+     "side": 1,
+     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Advanced Clean Cars II; Waiver of Preemption; Notice of Decision\".",
+     "law": "119-16",
+     "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/88"
+    },
+    {
+     "question": "climate-regulations",
+     "bill": "119-hjres-89",
+     "kind": "signed",
+     "date": "2025-06-12",
+     "side": 1,
+     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine and Nonroad Engine Pollution Control Standards; The 'Omnibus' Low NOX Regulation; Waiver of Preemption; Notice of Decision\".",
+     "law": "119-17",
+     "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/89"
+    },
+    {
+     "question": "diesel-emissions",
+     "bill": "119-hjres-89",
+     "kind": "signed",
+     "date": "2025-06-12",
+     "side": 1,
+     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine and Nonroad Engine Pollution Control Standards; The 'Omnibus' Low NOX Regulation; Waiver of Preemption; Notice of Decision\".",
+     "law": "119-17",
+     "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/89"
+    },
+    {
+     "question": "ev-mandate",
+     "bill": "119-hjres-87",
+     "kind": "signed",
+     "date": "2025-06-12",
+     "side": 1,
+     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Heavy-Duty Vehicle and Engine Emission Warranty and Maintenance Provisions; Advanced Clean Trucks; Zero Emission Airport Shuttle; Zero-Emission Power Train Certification; Waiver of Preemption; Notice of Decision\".",
+     "law": "119-15",
+     "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/87"
+    },
+    {
+     "question": "ev-mandate",
+     "bill": "119-hjres-88",
+     "kind": "signed",
+     "date": "2025-06-12",
+     "side": 1,
+     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Advanced Clean Cars II; Waiver of Preemption; Notice of Decision\".",
+     "law": "119-16",
+     "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/88"
+    },
+    {
+     "question": "arms-human-rights",
+     "bill": "119-sjres-54",
+     "kind": "wh",
+     "date": "2025-06-10",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 54 - Providing for Congressional Disapproval of Proposed Foreign Military Sales to the United Arab Emirates of Certain Defense Articles",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-54-providing-for-congressional-disapproval-proposed"
+    },
+    {
+     "question": "cut-spending-debt",
+     "bill": "119-hr-4",
+     "kind": "wh",
+     "date": "2025-06-10",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.R. 4 - Rescissions Act of 2025",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-4-rescissions-act-2025"
+    },
+    {
+     "question": "foreign-aid",
+     "bill": "119-hr-4",
+     "kind": "wh",
+     "date": "2025-06-10",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 4 - Rescissions Act of 2025",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-4-rescissions-act-2025"
+    },
+    {
+     "question": "noncitizen-voting",
+     "bill": "119-hr-884",
+     "kind": "wh",
+     "date": "2025-06-09",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 884 - To Prohibit Individuals Who Are Not Citizens of the United States From Voting in Elections in the District of Columbia and to Repeal the Local Resident Voting Rights Amendment Act of 2022",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-884-prohibit-individuals-who-are-not-citizens-the"
+    },
+    {
+     "question": "local-police-ice",
+     "bill": "119-hr-2931",
+     "kind": "wh",
+     "date": "2025-06-03",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.R. 2931 - Save SBA from Sanctuary Cities Act of 2025 & H.R. 2966 - American Entrepreneurs First Act of 2025",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-2931-save-sba-from-sanctuary-cities-act-2025-hr-2966"
+    },
+    {
+     "question": "sanctuary-funding",
+     "bill": "119-hr-2931",
+     "kind": "wh",
+     "date": "2025-06-03",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 2931 - Save SBA from Sanctuary Cities Act of 2025 & H.R. 2966 - American Entrepreneurs First Act of 2025",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-2931-save-sba-from-sanctuary-cities-act-2025-hr-2966"
+    },
+    {
+     "question": "border-wall",
+     "bill": "119-hr-1",
+     "kind": "wh",
+     "date": "2025-05-21",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.R. 1 - One Big Beautiful Bill Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-1-one-big-beautiful-bill-act"
+    },
+    {
+     "question": "medicaid-funding",
+     "bill": "119-hr-1",
+     "kind": "wh",
+     "date": "2025-05-21",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 1 - One Big Beautiful Bill Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-1-one-big-beautiful-bill-act"
+    },
+    {
+     "question": "medicaid-work",
+     "bill": "119-hr-1",
+     "kind": "wh",
+     "date": "2025-05-21",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.R. 1 - One Big Beautiful Bill Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-1-one-big-beautiful-bill-act"
+    },
+    {
+     "question": "tax-the-rich",
+     "bill": "119-hr-1",
+     "kind": "wh",
+     "date": "2025-05-21",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 1 - One Big Beautiful Bill Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-1-one-big-beautiful-bill-act"
+    },
+    {
+     "question": "climate-regulations",
+     "bill": "119-hjres-87",
+     "kind": "wh",
+     "date": "2025-04-28",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.J. Res. 87 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency Relating to \"Clean Air Act Waiver: Zero Emission Trucks\", H.J. Res. 88 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency Relating to \"Clean Air Act Waiver: EV Cars\" & H.J. Res. 89 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency Relating to \"Clean Air Act Waiver: Omnibus Low NOX Regulation\"",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hj-res-87-joint-resolution-providing-for-congressional"
+    },
+    {
+     "question": "climate-regulations",
+     "bill": "119-hjres-88",
+     "kind": "wh",
+     "date": "2025-04-28",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.J. Res. 87 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency Relating to \"Clean Air Act Waiver: Zero Emission Trucks\", H.J. Res. 88 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency Relating to \"Clean Air Act Waiver: EV Cars\" & H.J. Res. 89 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency Relating to \"Clean Air Act Waiver: Omnibus Low NOX Regulation\"",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hj-res-87-joint-resolution-providing-for-congressional"
+    },
+    {
+     "question": "climate-regulations",
+     "bill": "119-hjres-89",
+     "kind": "wh",
+     "date": "2025-04-28",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.J. Res. 87 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency Relating to \"Clean Air Act Waiver: Zero Emission Trucks\", H.J. Res. 88 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency Relating to \"Clean Air Act Waiver: EV Cars\" & H.J. Res. 89 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency Relating to \"Clean Air Act Waiver: Omnibus Low NOX Regulation\"",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hj-res-87-joint-resolution-providing-for-congressional"
+    },
+    {
+     "question": "diesel-emissions",
+     "bill": "119-hjres-89",
+     "kind": "wh",
+     "date": "2025-04-28",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.J. Res. 87 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency Relating to \"Clean Air Act Waiver: Zero Emission Trucks\", H.J. Res. 88 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency Relating to \"Clean Air Act Waiver: EV Cars\" & H.J. Res. 89 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency Relating to \"Clean Air Act Waiver: Omnibus Low NOX Regulation\"",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hj-res-87-joint-resolution-providing-for-congressional"
+    },
+    {
+     "question": "ev-mandate",
+     "bill": "119-hjres-87",
+     "kind": "wh",
+     "date": "2025-04-28",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.J. Res. 87 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency Relating to \"Clean Air Act Waiver: Zero Emission Trucks\", H.J. Res. 88 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency Relating to \"Clean Air Act Waiver: EV Cars\" & H.J. Res. 89 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency Relating to \"Clean Air Act Waiver: Omnibus Low NOX Regulation\"",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hj-res-87-joint-resolution-providing-for-congressional"
+    },
+    {
+     "question": "ev-mandate",
+     "bill": "119-hjres-88",
+     "kind": "wh",
+     "date": "2025-04-28",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.J. Res. 87 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency Relating to \"Clean Air Act Waiver: Zero Emission Trucks\", H.J. Res. 88 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency Relating to \"Clean Air Act Waiver: EV Cars\" & H.J. Res. 89 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency Relating to \"Clean Air Act Waiver: Omnibus Low NOX Regulation\"",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hj-res-87-joint-resolution-providing-for-congressional"
+    },
+    {
+     "question": "tariffs",
+     "bill": "119-sjres-49",
+     "kind": "wh",
+     "date": "2025-04-28",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 49 - A Joint Resolution Terminating the National Emergency Declared to Impose Global Tariffs",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-49-joint-resolution-terminating-the-national"
+    },
+    {
+     "question": "crypto-regulation",
+     "bill": "119-hjres-25",
+     "kind": "signed",
+     "date": "2025-04-10",
+     "side": 1,
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales\".",
+     "law": "119-5",
+     "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/25"
+    },
+    {
+     "question": "voter-id",
+     "bill": "119-hr-22",
+     "kind": "wh",
+     "date": "2025-04-08",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.R. 22 - Safeguard American Voter Eligibility (SAVE) Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-22-safeguard-american-voter-eligibility-save-act"
+    },
+    {
+     "question": "tariffs",
+     "bill": "119-s-1272",
+     "kind": "wh",
+     "date": "2025-04-07",
+     "side": 0,
+     "title": "Statement of Administration Policy: S. 1272 - Trade Review Act of 2025",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-s-1272-trade-review-act-2025"
+    },
+    {
+     "question": "arms-human-rights",
+     "bill": "119-sjres-26",
+     "kind": "wh",
+     "date": "2025-04-03",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 26, S.J. Res. 33 - Joint Resolutions Providing for Congressional Disapproval of Proposed Foreign Military Sales to Israel of Certain Defense Articles and Services",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-26-sj-res-33-joint-resolutions-providing-for"
+    },
+    {
+     "question": "arms-human-rights",
+     "bill": "119-sjres-33",
+     "kind": "wh",
+     "date": "2025-04-03",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 26, S.J. Res. 33 - Joint Resolutions Providing for Congressional Disapproval of Proposed Foreign Military Sales to Israel of Certain Defense Articles and Services",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-26-sj-res-33-joint-resolutions-providing-for"
+    },
+    {
+     "question": "support-israel",
+     "bill": "119-sjres-26",
+     "kind": "wh",
+     "date": "2025-04-03",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 26, S.J. Res. 33 - Joint Resolutions Providing for Congressional Disapproval of Proposed Foreign Military Sales to Israel of Certain Defense Articles and Services",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-26-sj-res-33-joint-resolutions-providing-for"
+    },
+    {
+     "question": "support-israel",
+     "bill": "119-sjres-33",
+     "kind": "wh",
+     "date": "2025-04-03",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 26, S.J. Res. 33 - Joint Resolutions Providing for Congressional Disapproval of Proposed Foreign Military Sales to Israel of Certain Defense Articles and Services",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-26-sj-res-33-joint-resolutions-providing-for"
+    },
+    {
+     "question": "climate-regulations",
+     "bill": "119-hjres-35",
+     "kind": "signed",
+     "date": "2025-03-14",
+     "side": 1,
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Waste Emissions Charge for Petroleum and Natural Gas Systems: Procedures for Facilitating Compliance, Including Netting and Exemptions\".",
+     "law": "119-2",
+     "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/35"
+    },
+    {
+     "question": "crypto-regulation",
+     "bill": "119-sjres-3",
+     "kind": "wh",
+     "date": "2025-03-04",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 3 - Joint Resolution Providing for Congressional Disapproval of the Rule Submitted by the Internal Revenue Service Relating to \"Gross Proceeds Reporting by Brokers that Regularly Provide Services Effectuating Digital Asset Sales\"",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-3-joint-resolution-providing-for-congressional"
+    },
+    {
+     "question": "gender-identity-protections",
+     "bill": "119-s-9",
+     "kind": "wh",
+     "date": "2025-03-03",
+     "side": 1,
+     "title": "Statement of Administration Policy: S. 9 - Protection of Women and Girls in Sports Act of 2025",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-s-9-protection-women-and-girls-sports-act-2025"
+    },
+    {
+     "question": "climate-regulations",
+     "bill": "119-hjres-35",
+     "kind": "wh",
+     "date": "2025-02-24",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.J. Res. 35 - A Joint Resolution Providing for Congressional Disapproval Under Chapter 8 of Title 5, United States Code, of the Rule Submitted by the Environmental Protection Agency Relating to \"Waste Emissions Charge for Petroleum and Natural Gas Systems: Procedures for Facilitating Compliance, Including Netting and Exemptions\"",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hj-res-35-joint-resolution-providing-for-congressional"
+    },
+    {
+     "question": "fracking",
+     "bill": "119-hr-26",
+     "kind": "wh",
+     "date": "2025-02-06",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.R. 26 - Protecting American Energy Production Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-26-protecting-american-energy-production-act"
+    },
+    {
+     "question": "deport-serious-crime",
+     "bill": "119-s-5",
+     "kind": "signed",
+     "date": "2025-01-29",
+     "side": 0,
+     "title": "Laken Riley Act",
+     "law": "119-1",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5"
+    },
+    {
+     "question": "local-police-ice",
+     "bill": "119-s-5",
+     "kind": "signed",
+     "date": "2025-01-29",
+     "side": 0,
+     "title": "Laken Riley Act",
+     "law": "119-1",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5"
+    },
+    {
+     "question": "abortion",
+     "bill": "119-hr-21",
+     "kind": "wh",
+     "date": "2025-01-23",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.R. 21 - Born-Alive Abortion Survivors Protection Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-21-born-alive-abortion-survivors-protection-act"
+    },
+    {
+     "question": "deport-serious-crime",
+     "bill": "119-s-5",
+     "kind": "wh",
+     "date": "2025-01-22",
+     "side": 0,
+     "title": "Statement of Administration Policy: S. 5 - Laken Riley Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-s-5-laken-riley-act"
+    },
+    {
+     "question": "local-police-ice",
+     "bill": "119-s-5",
+     "kind": "wh",
+     "date": "2025-01-22",
+     "side": 0,
+     "title": "Statement of Administration Policy: S. 5 - Laken Riley Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-s-5-laken-riley-act"
+    },
+    {
+     "question": "arms-human-rights",
+     "bill": "116-sjres-77",
+     "kind": "wh",
+     "date": "2020-12-09",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 77, S.J. Res. 78, S.J. Res. 79, and S.J. Res. 80 - Providing for Congressional Disapproval of the Proposed Export to the United Arab Emirates of Certain Defense Articles and Services",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-77-sj-res-78-sj-res-79-and-sj-res-80-providing-for"
+    },
+    {
+     "question": "arms-human-rights",
+     "bill": "116-sjres-78",
+     "kind": "wh",
+     "date": "2020-12-09",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 77, S.J. Res. 78, S.J. Res. 79, and S.J. Res. 80 - Providing for Congressional Disapproval of the Proposed Export to the United Arab Emirates of Certain Defense Articles and Services",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-77-sj-res-78-sj-res-79-and-sj-res-80-providing-for"
+    },
+    {
+     "question": "arms-human-rights",
+     "bill": "116-sjres-79",
+     "kind": "wh",
+     "date": "2020-12-09",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 77, S.J. Res. 78, S.J. Res. 79, and S.J. Res. 80 - Providing for Congressional Disapproval of the Proposed Export to the United Arab Emirates of Certain Defense Articles and Services",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-77-sj-res-78-sj-res-79-and-sj-res-80-providing-for"
+    },
+    {
+     "question": "arms-human-rights",
+     "bill": "116-sjres-80",
+     "kind": "wh",
+     "date": "2020-12-09",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 77, S.J. Res. 78, S.J. Res. 79, and S.J. Res. 80 - Providing for Congressional Disapproval of the Proposed Export to the United Arab Emirates of Certain Defense Articles and Services",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-77-sj-res-78-sj-res-79-and-sj-res-80-providing-for"
+    },
+    {
+     "question": "affordable-care-act",
+     "bill": "116-hr-1425",
+     "kind": "wh",
+     "date": "2020-06-29",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 1425 - Patient Protection and Affordable Care Enhancement Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-1425-patient-protection-and-affordable-care-enhancement"
+    },
+    {
+     "question": "medicaid-funding",
+     "bill": "116-hr-1425",
+     "kind": "wh",
+     "date": "2020-06-29",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 1425 - Patient Protection and Affordable Care Enhancement Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-1425-patient-protection-and-affordable-care-enhancement"
+    },
+    {
+     "question": "body-cameras",
+     "bill": "116-s-3985",
+     "kind": "wh",
+     "date": "2020-06-24",
+     "side": 0,
+     "title": "Statement of Administration Policy: S. 3985 - Just and Unifying Solutions To Invigorate Communities Everywhere Act of 2020 (JUSTICE Act)",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-s-3985-just-and-unifying-solutions-invigorate-communities"
+    },
+    {
+     "question": "war-powers",
+     "bill": "116-sjres-68",
+     "kind": "wh",
+     "date": "2020-03-10",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 68 - A Joint Resolution to Direct the Removal of United States Armed Forces from Hostilities Against the Islamic Republic of Iran that have not been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-68-joint-resolution-direct-the-removal-united"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "116-sjres-68",
+     "kind": "wh",
+     "date": "2020-03-10",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 68 - A Joint Resolution to Direct the Removal of United States Armed Forces from Hostilities Against the Islamic Republic of Iran that have not been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-68-joint-resolution-direct-the-removal-united"
+    },
+    {
+     "question": "union-rights",
+     "bill": "116-hr-1140",
+     "kind": "wh",
+     "date": "2020-03-02",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 1140 - Rights for Transportation Security Officers Act of 2020",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-1140-rights-for-transportation-security-officers-act"
+    },
+    {
+     "question": "youth-unhealthy-ads",
+     "bill": "116-hr-2339",
+     "kind": "wh",
+     "date": "2020-02-27",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 2339 - Reversing the Youth Tobacco Epidemic Act of 2019",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-2339-reversing-the-youth-tobacco-epidemic-act-2019"
+    },
+    {
+     "question": "abortion",
+     "bill": "116-s-3275",
+     "kind": "wh",
+     "date": "2020-02-25",
+     "side": 0,
+     "title": "Statement of Administration Policy: S. 3275 - Pain-Capable Unborn Child Protection Act & S. 311 - Born-Alive Abortion Survivors Protection Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-s-3275-pain-capable-unborn-child-protection-act-s-311-born"
+    },
+    {
+     "question": "abortion",
+     "bill": "116-s-311",
+     "kind": "wh",
+     "date": "2020-02-25",
+     "side": 0,
+     "title": "Statement of Administration Policy: S. 3275 - Pain-Capable Unborn Child Protection Act & S. 311 - Born-Alive Abortion Survivors Protection Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-s-3275-pain-capable-unborn-child-protection-act-s-311-born"
+    },
+    {
+     "question": "war-powers",
+     "bill": "116-sjres-68",
+     "kind": "wh",
+     "date": "2020-02-12",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 68 - A Joint Resolution to Direct the Removal of United States Armed Forces from Hostilities Against the Islamic Republic of Iran that have not been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-68-joint-resolution-direct-the-removal-united-0"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "116-sjres-68",
+     "kind": "wh",
+     "date": "2020-02-12",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 68 - A Joint Resolution to Direct the Removal of United States Armed Forces from Hostilities Against the Islamic Republic of Iran that have not been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-68-joint-resolution-direct-the-removal-united-0"
+    },
+    {
+     "question": "war-powers",
+     "bill": "116-hr-2456",
+     "kind": "wh",
+     "date": "2020-01-27",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 2456 (House Amendment to Senate Amendment to H.R. 550) - Repeal of the Authorization for Use of Military Force Against Iraq of 2002",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-2456-house-amendment-senate-amendment-hr-550-repeal-the"
+    },
+    {
+     "question": "war-powers",
+     "bill": "116-hr-550",
+     "kind": "wh",
+     "date": "2020-01-27",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 2456 (House Amendment to Senate Amendment to H.R. 550) - Repeal of the Authorization for Use of Military Force Against Iraq of 2002",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-2456-house-amendment-senate-amendment-hr-550-repeal-the"
+    },
+    {
+     "question": "war-powers",
+     "bill": "116-hr-550",
+     "kind": "wh",
+     "date": "2020-01-27",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 5543 (House Amendment to Senate Amendment to H.R. 550) - No War Against Iran Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-5543-house-amendment-senate-amendment-hr-550-no-war"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "116-hr-5543",
+     "kind": "wh",
+     "date": "2020-01-27",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.R. 5543 (House Amendment to Senate Amendment to H.R. 550) - No War Against Iran Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-5543-house-amendment-senate-amendment-hr-550-no-war"
+    },
+    {
+     "question": "usmca",
+     "bill": "116-hr-5430",
+     "kind": "wh",
+     "date": "2020-01-16",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.R. 5430 - United States-Mexico-Canada Agreement Implementation Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-5430-united-states-mexico-canada-agreement-0"
+    },
+    {
+     "question": "war-powers",
+     "bill": "116-hconres-83",
+     "kind": "wh",
+     "date": "2020-01-09",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.Con.Res. 83 - Directing the President Pursuant to Section 5(c) of the War Powers Resolution to Terminate the Use of United States Armed Forces to Engage in Hostilities in or Against Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hconres-83-directing-the-president-pursuant-section-5c-the"
+    },
+    {
+     "question": "war-with-iran",
+     "bill": "116-hconres-83",
+     "kind": "wh",
+     "date": "2020-01-09",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.Con.Res. 83 - Directing the President Pursuant to Section 5(c) of the War Powers Resolution to Terminate the Use of United States Armed Forces to Engage in Hostilities in or Against Iran",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hconres-83-directing-the-president-pursuant-section-5c-the"
+    },
+    {
+     "question": "usmca",
+     "bill": "116-hr-5430",
+     "kind": "wh",
+     "date": "2019-12-18",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.R. 5430 - United States-Mexico-Canada Agreement Implementation Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-5430-united-states-mexico-canada-agreement"
+    },
+    {
+     "question": "drug-prices",
+     "bill": "116-hr-3",
+     "kind": "wh",
+     "date": "2019-12-10",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 3 - The Elijah E. Cummings Lower Drug Costs Now Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-3-the-elijah-e-cummings-lower-drug-costs-now-act"
+    },
+    {
+     "question": "pre-existing-conditions",
+     "bill": "116-sjres-52",
+     "kind": "wh",
+     "date": "2019-10-28",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 52 - Disapproving the Rule Submitted by the Secretary of the Treasury and the Secretary of Health and Human Services Relating to \"State Relief and Empowerment Waivers\"",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-52-disapproving-the-rule-submitted-the-secretary"
+    },
+    {
+     "question": "climate-regulations",
+     "bill": "116-sjres-53",
+     "kind": "wh",
+     "date": "2019-10-17",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 53 - Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency Relating to \"Repeal of the Clean Power Plan\"",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-53-providing-for-congressional-disapproval-the-rule"
+    },
+    {
+     "question": "border-wall",
+     "bill": "116-sjres-54",
+     "kind": "wh",
+     "date": "2019-09-25",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 54 - Terminating the National Emergency Declared by the President on the Southern Border",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-54-terminating-the-national-emergency-declared-the"
+    },
+    {
+     "question": "minimum-wage",
+     "bill": "116-hr-582",
+     "kind": "wh",
+     "date": "2019-07-15",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 582 - Raise the Wage Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-582-raise-the-wage-act"
+    },
+    {
+     "question": "dreamers-citizenship",
+     "bill": "116-hr-6",
+     "kind": "wh",
+     "date": "2019-06-03",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 6 - American Dream and Promise Act of 2019",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-6-american-dream-and-promise-act-2019"
+    },
+    {
+     "question": "affordable-care-act",
+     "bill": "116-hr-986",
+     "kind": "wh",
+     "date": "2019-05-07",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 986 - Protecting Americans with Preexisting Conditions Act of 2019",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-986-protecting-americans-with-preexisting-conditions"
+    },
+    {
+     "question": "pre-existing-conditions",
+     "bill": "116-hr-986",
+     "kind": "wh",
+     "date": "2019-05-07",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.R. 986 - Protecting Americans with Preexisting Conditions Act of 2019",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-986-protecting-americans-with-preexisting-conditions"
+    },
+    {
+     "question": "net-neutrality",
+     "bill": "116-hr-1644",
+     "kind": "wh",
+     "date": "2019-04-08",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.R. 1644 - Save the Internet Act of 2019",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-1644-save-the-internet-act-2019"
+    },
+    {
+     "question": "war-powers",
+     "bill": "116-sjres-7",
+     "kind": "wh",
+     "date": "2019-04-01",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 7 - Directing the President to Remove United States Armed Forces from Hostilities in the Republic of Yemen that Have Not Been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-7-directing-the-president-remove-united-states"
+    },
+    {
+     "question": "war-powers",
+     "bill": "116-sjres-7",
+     "kind": "wh",
+     "date": "2019-03-13",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 7 - Directing the President to Remove United States Armed Forces from Hostilities in the Republic of Yemen that Have Not Been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-7-directing-the-president-remove-united-states-0"
+    },
+    {
+     "question": "automatic-registration",
+     "bill": "116-hr-1",
+     "kind": "wh",
+     "date": "2019-03-05",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 1 - For the People Act of 2019",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-1-for-the-people-act-2019"
+    },
+    {
+     "question": "border-wall",
+     "bill": "116-hjres-46",
+     "kind": "wh",
+     "date": "2019-02-26",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.J. Res. 46 - Terminating the National Emergency Declared by the President on the Southern Border",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hj-res-46-terminating-the-national-emergency-declared-the"
+    },
+    {
+     "question": "abortion",
+     "bill": "116-s-311",
+     "kind": "wh",
+     "date": "2019-02-25",
+     "side": 0,
+     "title": "Statement of Administration Policy: S. 311 - Born-Alive Abortion Survivors Protection Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-s-311-born-alive-abortion-survivors-protection-act"
+    },
+    {
+     "question": "gun-purchase-limits",
+     "bill": "116-hr-8",
+     "kind": "wh",
+     "date": "2019-02-25",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 8 - Bipartisan Background Checks Act of 2019 & H.R. 1112 - Enhanced Background Checks Act of 2019",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-8-bipartisan-background-checks-act-2019-hr-1112"
+    },
+    {
+     "question": "gun-purchase-limits",
+     "bill": "116-hr-1112",
+     "kind": "wh",
+     "date": "2019-02-25",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 8 - Bipartisan Background Checks Act of 2019 & H.R. 1112 - Enhanced Background Checks Act of 2019",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-8-bipartisan-background-checks-act-2019-hr-1112"
+    },
+    {
+     "question": "war-powers",
+     "bill": "116-hjres-37",
+     "kind": "wh",
+     "date": "2019-02-11",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.J. Res. 37 - Directing the President to Remove United States Armed Forces from Hostilities in the Republic of Yemen that Have Not Been Authorized by Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hj-res-37-directing-the-president-remove-united-states"
+    },
+    {
+     "question": "abortion",
+     "bill": "116-s-109",
+     "kind": "wh",
+     "date": "2019-01-17",
+     "side": 0,
+     "title": "Statement of Administration Policy: S. 109 - No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2019",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-s-109-no-taxpayer-funding-for-abortion-and-abortion"
+    },
+    {
+     "question": "war-powers",
+     "bill": "115-sjres-54",
+     "kind": "wh",
+     "date": "2018-11-28",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 54 - To Direct the Removal of United States Armed Forces from Hostilities in the Republic of Yemen that Have Not Been Authorized by the Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-54-direct-the-removal-united-states-armed-forces-0"
+    },
+    {
+     "question": "affordable-care-act",
+     "bill": "115-sjres-63",
+     "kind": "wh",
+     "date": "2018-10-09",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 63 - Disapproving the Rule Submitted by the Departments of Labor, Health and Human Services, and the Treasury Relating to Short-Term, Limited-Duration Insurance",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-63-disapproving-the-rule-submitted-the-departments"
+    },
+    {
+     "question": "pre-existing-conditions",
+     "bill": "115-sjres-63",
+     "kind": "wh",
+     "date": "2018-10-09",
+     "side": 0,
+     "title": "Statement of Administration Policy: S.J. Res. 63 - Disapproving the Rule Submitted by the Departments of Labor, Health and Human Services, and the Treasury Relating to Short-Term, Limited-Duration Insurance",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-63-disapproving-the-rule-submitted-the-departments"
+    },
+    {
+     "question": "tax-the-rich",
+     "bill": "115-hr-6760",
+     "kind": "wh",
+     "date": "2018-09-26",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 6760 - Protecting Family and Small Business Tax Cuts Act of 2018, H.R. 6757 - Family Savings Act of 2018, and H.R. 6756 - American Innovation Act of 2018",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-6760-protecting-family-and-small-business-tax-cuts-act"
+    },
+    {
+     "question": "border-security",
+     "bill": "115-hr-6136",
+     "kind": "wh",
+     "date": "2018-06-27",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.R. 6136 - Border Security and Immigration Reform Act of 2018",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-6136-border-security-and-immigration-reform-act-2018"
+    },
+    {
+     "question": "va-privatization",
+     "bill": "115-s-2372",
+     "kind": "wh",
+     "date": "2018-05-15",
+     "side": 0,
+     "title": "Statement of Administration Policy: S. 2372 - John S. McCain III, Daniel K. Akaka, and Samuel R. Johnson VA Maintaining Internal Systems and Strengthening Integrated Networks Act of 2018, or the VA MISSION Act of 2018",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-s-2372-john-s-mccain-iii-daniel-k-akaka-and-samuel-r"
+    },
+    {
+     "question": "cut-spending-debt",
+     "bill": "115-hjres-2",
+     "kind": "wh",
+     "date": "2018-04-11",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.J. Res. 2 - Proposing a Balanced Budget Amendment to the Constitution of the United States",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hj-res-2-proposing-balanced-budget-amendment-the"
+    },
+    {
+     "question": "war-powers",
+     "bill": "115-sjres-54",
+     "kind": "wh",
+     "date": "2018-03-20",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 54 - To Direct the Removal of United States Armed Forces from Hostilities in the Republic of Yemen that Have Not Been Authorized by the Congress",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-54-direct-the-removal-united-states-armed-forces"
+    },
+    {
+     "question": "abortion",
+     "bill": "115-s-2311",
+     "kind": "wh",
+     "date": "2018-01-29",
+     "side": 0,
+     "title": "Statement of Administration Policy: S. 2311 - Pain-Capable Unborn Child Protection Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-s-2311-pain-capable-unborn-child-protection-act"
+    },
+    {
+     "question": "corporate-tax",
+     "bill": "115-hr-1",
+     "kind": "wh",
+     "date": "2017-12-18",
+     "side": 1,
+     "title": "Statement of Administration Policy: Conference Report on H.R. 1 - Tax Cuts and Jobs Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-conference-report-hr-1-tax-cuts-and-jobs-act"
+    },
+    {
+     "question": "tax-the-rich",
+     "bill": "115-hr-1",
+     "kind": "wh",
+     "date": "2017-12-18",
+     "side": 1,
+     "title": "Statement of Administration Policy: Conference Report on H.R. 1 - Tax Cuts and Jobs Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-conference-report-hr-1-tax-cuts-and-jobs-act"
+    },
+    {
+     "question": "corporate-tax",
+     "bill": "115-hr-1",
+     "kind": "wh",
+     "date": "2017-11-30",
+     "side": 1,
+     "title": "Statement of Administration Policy: Senate Amendment to H.R. 1 - Tax Cuts and Jobs Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-senate-amendment-hr-1-tax-cuts-and-jobs-act"
+    },
+    {
+     "question": "tax-the-rich",
+     "bill": "115-hr-1",
+     "kind": "wh",
+     "date": "2017-11-30",
+     "side": 1,
+     "title": "Statement of Administration Policy: Senate Amendment to H.R. 1 - Tax Cuts and Jobs Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-senate-amendment-hr-1-tax-cuts-and-jobs-act"
+    },
+    {
+     "question": "corporate-tax",
+     "bill": "115-hr-1",
+     "kind": "wh",
+     "date": "2017-11-14",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 1 - Tax Cuts and Jobs Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-1-tax-cuts-and-jobs-act"
+    },
+    {
+     "question": "tax-the-rich",
+     "bill": "115-hr-1",
+     "kind": "wh",
+     "date": "2017-11-14",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 1 - Tax Cuts and Jobs Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-1-tax-cuts-and-jobs-act"
+    },
+    {
+     "question": "abortion",
+     "bill": "115-hr-36",
+     "kind": "wh",
+     "date": "2017-10-02",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.R. 36 - Pain-Capable Unborn Child Protection Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-36-pain-capable-unborn-child-protection-act-0"
+    },
+    {
+     "question": "deport-serious-crime",
+     "bill": "115-hr-3697",
+     "kind": "wh",
+     "date": "2017-09-12",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.R. 3697 - Criminal Alien Gang Member Removal Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-3697-criminal-alien-gang-member-removal-act"
+    },
+    {
+     "question": "affordable-care-act",
+     "bill": "115-hr-1628",
+     "kind": "wh",
+     "date": "2017-07-24",
+     "side": 1,
+     "title": "Statement of Administration Policy: Motion to Proceed to H.R. 1628 - American Health Care Act of 2017",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-motion-proceed-hr-1628-american-health-care-act-2017"
+    },
+    {
+     "question": "medicaid-funding",
+     "bill": "115-hr-1628",
+     "kind": "wh",
+     "date": "2017-07-24",
+     "side": 1,
+     "title": "Statement of Administration Policy: Motion to Proceed to H.R. 1628 - American Health Care Act of 2017",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-motion-proceed-hr-1628-american-health-care-act-2017"
+    },
+    {
+     "question": "local-police-ice",
+     "bill": "115-hr-3003",
+     "kind": "wh",
+     "date": "2017-06-27",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.R. 3003 - No Sanctuary for Criminals Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-3003-no-sanctuary-for-criminals-act"
+    },
+    {
+     "question": "sanctuary-funding",
+     "bill": "115-hr-3003",
+     "kind": "wh",
+     "date": "2017-06-27",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 3003 - No Sanctuary for Criminals Act",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-3003-no-sanctuary-for-criminals-act"
+    },
+    {
+     "question": "fire-civil-servants",
+     "bill": "115-s-1094",
+     "kind": "wh",
+     "date": "2017-06-13",
+     "side": 0,
+     "title": "Statement of Administration Policy: S. 1094 - Department of Veterans Affairs Accountability and Whistleblower Protection Act of 2017",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-s-1094-department-veterans-affairs-accountability-and"
+    },
+    {
+     "question": "data-privacy",
+     "bill": "115-sjres-34",
+     "kind": "wh",
+     "date": "2017-03-28",
+     "side": 1,
+     "title": "Statement of Administration Policy: S.J. Res. 34 - Disapproving the Federal Communications Commission's Rule on Privacy of Customers of Broadband Services",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-34-disapproving-the-federal-communications"
+    },
+    {
+     "question": "affordable-care-act",
+     "bill": "115-hr-1628",
+     "kind": "wh",
+     "date": "2017-03-22",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 1628 – American Health Care Act of 2017",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-1628-american-health-care-act-2017"
+    },
+    {
+     "question": "medicaid-funding",
+     "bill": "115-hr-1628",
+     "kind": "wh",
+     "date": "2017-03-22",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.R. 1628 – American Health Care Act of 2017",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-1628-american-health-care-act-2017"
+    },
+    {
+     "question": "welfare-restrictions",
+     "bill": "115-hjres-42",
+     "kind": "wh",
+     "date": "2017-02-07",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.J. Res. 42, H.J. Res. 44, H.J. Res. 57, H.J. & H.J. Res. 58",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hj-res-42-hj-res-44-hj-res-57-hj-hj-res-58"
+    },
+    {
+     "question": "gun-purchase-limits",
+     "bill": "115-hjres-40",
+     "kind": "wh",
+     "date": "2017-02-01",
+     "side": 1,
+     "title": "Statement of Administration Policy: H.J. Res. 38, H.J. Res. 36, H.J. Res. 41, H.J. Res. 40, & H.J. Res. 37",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hj-res-38-hj-res-36-hj-res-41-hj-res-40-hj-res-37"
+    },
+    {
+     "question": "abortion",
+     "bill": "115-hr-7",
+     "kind": "wh",
+     "date": "2017-01-24",
+     "side": 0,
+     "title": "Statement of Administration Policy: H.R. 7 - No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2017",
+     "law": null,
+     "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-7-no-taxpayer-funding-for-abortion-and-abortion"
+    }
    ]
   }
+ },
+ "effectiveness": {
+  "current": "trump2",
+  "terms": [
+   {
+    "id": "obama2",
+    "label": "Obama 2013–2017",
+    "benchmark": true,
+    "supported": 71,
+    "enacted": 0,
+    "unread": [],
+    "statementsUnread": false
+   },
+   {
+    "id": "trump1",
+    "label": "Trump 2017–2021",
+    "benchmark": true,
+    "supported": 84,
+    "enacted": 0,
+    "unread": [],
+    "statementsUnread": false
+   },
+   {
+    "id": "biden",
+    "label": "Biden 2021–2025",
+    "benchmark": true,
+    "supported": 129,
+    "enacted": 0,
+    "unread": [],
+    "statementsUnread": false
+   },
+   {
+    "id": "trump2",
+    "label": "Trump 2025–",
+    "benchmark": false,
+    "supported": 133,
+    "enacted": 34,
+    "unread": [],
+    "statementsUnread": false
+   }
+  ]
  }
 }

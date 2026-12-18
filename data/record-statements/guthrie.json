@@ -2,12 +2,83 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "guthrie",
  "name": "Brett Guthrie",
- "built": "2026-12-11",
+ "built": "2026-12-17",
  "counts": {
-  "speeches": 63,
-  "sentences": 317
+  "speeches": 69,
+  "sentences": 334
  },
  "statements": [
+  {
+   "date": "2026-12-14",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FAIR LEAVE ACT",
+   "title": "FAIR LEAVE ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7064.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of H.R. 2805, the PLAN for Broadband Act, led by Representatives Walberg and Peters."
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FOREIGN ROBOCALL ELIMINATION ACT",
+   "title": "FOREIGN ROBOCALL ELIMINATION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7067.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of S. 2666, the Foreign Robocall Elimination Act, which has a House companion, led by Representatives McDowell and Morrison."
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: CHIP EQUIPMENT QUALITY, USEFULNESS, AND INTEGRITY PROTECTION ACT OF 2026",
+   "title": "CHIP EQUIPMENT QUALITY, USEFULNESS, AND INTEGRITY PROTECTION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7070.htm",
+   "sentences": [
+    "Mr. Speaker, I move to suspend the rules and pass the bill (H.R. 6207) to prohibit purchases of certain semiconductor manufacturing equipment from foreign entities of concern or subsidiaries of foreign entities of concern, and for other purposes, as amended.",
+    "The CHIPS and Science Act of 2022 provided tens of billions of dollars to promote chip manufacturing in the United States.",
+    "However, the law failed to address a critical loophole, allowing chipmakers to purchase Chinese semiconductor manufacturing equipment for federally funded chip manufacturing projects.",
+    "This bill closes that loophole and ensures we do not have semiconductor manufacturing equipment from foreign entities of concern in federally funded chip factories.",
+    "Ensuring American leadership in semiconductors means American taxpayers should not be subsidizing the chip industry of our geopolitical adversaries.",
+    "Mr. Speaker, I rise in strong support of H.R. 6207, the Chip EQUIP Act."
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR THE CONCURRENCE BY THE HOUSE IN THE SENATE AMENDMENTS TO H.R. 2290, WITH AMENDMENTS",
+   "title": "PROVIDING FOR THE CONCURRENCE BY THE HOUSE IN THE SENATE AMENDMENTS TO H.R. 2290, WITH AMENDMENTS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7072.htm",
+   "sentences": [
+    "It also expands over-the-counter drugs and strengthens our Nation's infant formula supply.",
+    "Within the Medicaid program, this legislation delays Medicaid DSH cuts, the disproportionate share, and permanently fixes the Tennessee DSH allotment that we have been working on for years.",
+    "We expedite Medicaid coverage for breakthrough devices and continue transparency in Medicare Advantage for prior authorization.",
+    "The resolution further makes communities safer by preventing bad actors from using pill presses to illicitly manufacture the dangerous controlled substances that are poisoning our communities, such as xylazine, which the resolution makes a schedule III controlled substance, and gives tools to law enforcement.",
+    "Mr. Speaker, I rise today in strong support of H. Res. 1697."
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: RURAL OBSTETRICS READINESS ACT",
+   "title": "RURAL OBSTETRICS READINESS ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7114.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today in support of S. 380, the Rural Obstetrics Readiness Act, led by Senator Hassan and my colleague on Energy and Commerce Committee Representative Kelly.",
+    "I strongly support the measures included in this bill, and I urge my colleagues to vote ``yes'' on the measure that would help give moms and babies the opportunity to be as healthy as possible."
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: WASTEWATER INFRASTRUCTURE POLLUTION PREVENTION AND ENVIRONMENTAL SAFETY ACT",
+   "title": "WASTEWATER INFRASTRUCTURE POLLUTION PREVENTION AND ENVIRONMENTAL SAFETY ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7116-2.htm",
+   "sentences": [
+    "Improper disposable wipes create significant problems for wastewater systems across the country.",
+    "Mr. Speaker, I rise in strong support of S. 1092, otherwise known as the WIPPES Act."
+   ]
+  },
   {
    "date": "2026-12-09",
    "source": "floor",

@@ -22,7 +22,8 @@ export function clubOf(total){
   return total>=CLUB_MIN.club?'club':total>=CLUB_MIN.half?'half':total>=CLUB_MIN.six?'six':total>0?'under':'none';
 }
 // A member's career money from a tracker: {pac, pacs (how many of its PACs gave), routed, donors (the named donors' own
-// checks), total, first, last (the first and last cycles with some)}, or null when the file hasn't read them.
+// checks), ie (independent expenditures FOR them by the group's committees: ads and mail, not money to the campaign,
+// so not in the total), total, first, last (the first and last cycles with some)}, or null when the file hasn't read them.
 export function careerAmount(h,key,id){
   if(!h?.people?.[id])return null;
   const v=h.trackers?.[key]?.[id],pac=v?Math.max(0,Number(v[0])||0):0;
@@ -31,7 +32,8 @@ export function careerAmount(h,key,id){
   const given=Object.entries(h.donors?.[key]?.[id]||{}).map(([c,m])=>[Number(c),Object.values(m||{}).reduce((a,x)=>a+(Number(x)||0),0)]).filter(([,a])=>a>0);
   const donors=cents(given.reduce((a,[,x])=>a+x,0));
   const years=[...(v&&pac>0?[v[2],v[3]]:[]),...cycles.map(([c])=>Number(c)),...given.map(([c])=>c)].filter(Number.isFinite);
-  return {pac,pacs:v?Number(v[1])||0:0,routed,donors,total:cents(pac+routed+donors),first:years.length?Math.min(...years):null,last:years.length?Math.max(...years):null};
+  const ie=h.ie?.[key]?.[id],spent=ie?Math.max(0,Number(ie[0])||0):0,ag=h.ieAgainst?.[key]?.[id],against=ag?Math.max(0,Number(ag[0])||0):0;
+  return {pac,pacs:v?Number(v[1])||0:0,routed,donors,ie:spent,against,total:cents(pac+routed+donors),first:years.length?Math.min(...years):null,last:years.length?Math.max(...years):null};
 }
 // AIPAC's passed-on gifts: the cycles the file has, and those since 2022 it doesn't have yet.
 export const routedStatus=h=>({read:h?.routedCycles||[],missing:h?.routedMissing||[]});

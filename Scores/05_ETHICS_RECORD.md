@@ -56,6 +56,7 @@ A part waiting on its records (trades come from the update service) shows its no
   - A dismissal, "no further action" or insufficient evidence is closed without a finding.
   - A fine under the House's 2021 floor rules (masks, House Resolution 38; security screening, House Resolution 73) that stood is a technical finding; one withdrawn on appeal is closed without a finding. Fines under the same rule count as one case (Andrew Clyde's 35 mask fines are one).
   - A protest arrest or other minor misdemeanor charge, closed with no conviction, is closed without a finding, ethics; a pending indictment is an open criminal case (LaMonica McIver, 22.5 points). When a criminal case ended (Henry Cuellar's pardon) but the ethics investigation of it hasn't, the open investigation is the case.
+- **Matching guards added Dec. 16, 2026 (a sweep of all 498 saved FEC cases against their FEC pages found nine cases on the wrong person):** an initials-only name with a second initial that isn't their middle initial ("Smith, C C") isn't them; a case that also lists someone with their first name and a different middle initial ("Davis, Donald S." beside "Davis, Don; Treasurer") belongs to that person unless a respondent confirms their middle initial or one of their own committees; when the committee files couldn't all be read, a committee with no first name ("Johnson for Congress") counts for no one whose last name other members share; "Name, as treasurer" is a treasurer, not a respondent. A case found by hand to be someone else's is listed in `data/legal-not-theirs.json` and never attached again (a test checks it). Still open: a full-name match from before they could have run ("Terri Sewell for Congress" in 1998) isn't caught by date, and an individual donor with their name in a big case ("Kennedy, John") can't be told from them by the FEC page alone.
 
 ## THINGS STILL NOT ADDED, UPDATED, OR CALCULATED YET
 
@@ -63,10 +64,15 @@ A part waiting on its records (trades come from the update service) shows its no
 - **Committee sectors** (which industries each committee oversees, for Trade Conflicts) are a draft that needs review.
 - **Senate annual reports' due and filed dates** for the last 3 years, for Stock Disclosure Dodger's annual part.
 - **Legal cases:**
-  - Every case's tags (kind, year decided, open or closed) still need review.
+  - Every case's tags (kind, year decided, open or closed) were checked Dec. 16, 2026: no contradictions in 654 cases. Decided then: Talarico's FEC notice of excess contributions (no penalty) and El-Sayed's dismissed 2018 eligibility challenge are context, not scored; Barr's 1990 misdemeanor plea, Lawrence's expunged 2013 plea, Cooper's settled libel suit and the protest-arrest cases keep their tags; Bishop's, Hunt's and both of Ronny Jackson's campaign-spending matters are closed without a finding (the committee closed them Dec. 30, 2024). Open cases with no new statement for a year (Ogles, Cuellar, Mace) stay open and are rechecked monthly.
   - The placeholder weights (criminal × 1.5, technical × 0.5, half after 10 years) need confirming.
   - Who confirms legal leads before they count is still to be decided.
 - **The president:**
   - Their Legal Trouble review needs a dated recheck.
   - Their trades need a spot-check against the OGE reports, and a decision on whether to score them.
 - **Lobbyists' honorary and event spending for them** (LD-203) is shown on the Big Money Independence tab. Whether it should count toward Gifts & Travel isn't decided.
+
+## A president's trades (approved Dec. 15, 2026)
+
+- Stock Disclosure Dodger is unchanged (0.70 × share of trade reports filed over 45 days late). His OGE lines: 4,654 of 6,491 late, 71.7%.
+- Trade Conflicts drops the committee part for a president; the near-an-action and donor parts wait on matching trades to industries. Minimum 5 trades; the grade still needs 2 of 4 parts.

@@ -11,6 +11,8 @@
     "test": "node --test test/*.test.mjs",
     "check": "node scripts/check.mjs",
     "seed:export": "node --env-file-if-exists=.dev.vars scripts/export-seed.mjs",
+    "api:export": "node scripts/export-api.mjs",
+    "deploy:saved": "node scripts/deploy-saved.mjs",
     "jobs:times": "node scripts/job-times.mjs",
     "scores:monthly": "node scripts/scores-monthly.mjs",
     "integrity:monthly": "node scripts/integrity-preview-monthly.mjs",
@@ -50,6 +52,7 @@
     "nonprofits:990": "node scripts/build-990.mjs",
     "lobbying:bills": "node --env-file-if-exists=.dev.vars scripts/build-lobbied-bills.mjs",
     "business:donors": "node scripts/build-business-donors.mjs",
+    "employers:build": "node scripts/build-employers.mjs",
     "funders:bundled": "node --env-file-if-exists=.dev.vars scripts/build-bundled.mjs",
     "review:money": "node scripts/review-money.mjs",
     "review:pledges": "node scripts/review-pledges.mjs",
@@ -82,8 +85,10 @@
     "bills:record": "node scripts/build-question-record.mjs && node scripts/build-promises.mjs",
     "bills:auto": "node scripts/auto-bill-coding.mjs",
     "statements:find": "node scripts/question-statements.mjs --find",
+    "interviews:check": "node scripts/interview-queue.mjs",
     "statements:record": "node scripts/question-statements.mjs && node scripts/build-promises.mjs",
     "statements:auto": "node scripts/auto-statements.mjs",
+    "trackaipac:check": "node scripts/check-trackaipac.mjs",
     "legal:check": "node --env-file-if-exists=.dev.vars scripts/legal-check.mjs",
     "pulse:congress": "node --env-file-if-exists=.dev.vars scripts/pulse-congress.mjs",
     "promises:ai": "node --env-file-if-exists=.dev.vars --no-warnings=ExperimentalWarning scripts/find-promises-ai.mjs",
@@ -104,6 +109,7 @@
     "coverage:scores": "node scripts/score-coverage.mjs",
     "state:export": "node --env-file-if-exists=.dev.vars --no-warnings=ExperimentalWarning scripts/export-state-records.mjs",
     "state:acts": "node scripts/state-acts.mjs",
+    "state:openstates": "node --env-file-if-exists=.dev.vars --no-warnings=ExperimentalWarning scripts/openstates-records.mjs",
     "state:service": "node scripts/state-service.mjs",
     "state:positions": "node scripts/collect-state-positions.mjs",
     "state:pvp": "node scripts/build-state-pvp.mjs",
@@ -117,5 +123,9 @@
   "devDependencies": {
     "esbuild-wasm": "^0.28.2",
     "wrangler": "^4.0.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261023.1": true
   }
 }

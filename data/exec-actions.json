@@ -1,6 +1,6 @@
 {
- "about": "Every law signed, bill vetoed and order issued in each president's terms (scripts/exec-actions.mjs). \"coded\" lists the signed or vetoed bills already coded to an Ideology question: saved, not counted, until the owner approves how a president's signature counts for Ideology.",
- "built": "2026-12-13",
+ "about": "Every law signed, bill vetoed and order issued in each president's terms (scripts/exec-actions.mjs). \"coded\" lists the signed or vetoed bills coded to an Ideology question (they count, public/exec-actions.json \"ideology\").",
+ "built": "2026-12-17",
  "people": {
   "trump": {
    "name": "Donald J. Trump",
@@ -14,13 +14,28 @@
      "2029-01-20"
     ]
    ],
+   "unreadCongresses": [],
    "counts": {
-    "signed": 162,
-    "vetoed": 2,
+    "signed": 163,
+    "vetoed": 3,
     "unsigned": 0,
-    "orders": 1458
+    "orders": 1461
    },
    "laws": [
+    {
+     "bill": "119-hr-185",
+     "kind": "vetoed",
+     "date": "2026-12-16",
+     "law": null,
+     "title": "Epstein Files Transparency Act II"
+    },
+    {
+     "bill": "119-hr-1520",
+     "kind": "signed",
+     "date": "2026-12-12",
+     "law": "119-163",
+     "title": "Further Continuing Appropriations Act, 2027"
+    },
     {
      "bill": "119-hr-4624",
      "kind": "signed",
@@ -15912,6 +15927,36 @@
      "published": "2026-12-14",
      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice",
      "doc": "2026-25444"
+    },
+    {
+     "id": "eo-14442",
+     "type": "executive_order",
+     "number": "14442",
+     "title": "Protecting Americans From Foreign Extremism",
+     "signed": "2026-12-09",
+     "published": "2026-12-15",
+     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism",
+     "doc": "2026-25588"
+    },
+    {
+     "id": "eo-14443",
+     "type": "executive_order",
+     "number": "14443",
+     "title": "Establishing the National Compact To Defeat Violent Crime",
+     "signed": "2026-12-10",
+     "published": "2026-12-16",
+     "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25680/establishing-the-national-compact-to-defeat-violent-crime",
+     "doc": "2026-25680"
+    },
+    {
+     "id": "eo-14444",
+     "type": "executive_order",
+     "number": "14444",
+     "title": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
+     "signed": "2026-12-11",
+     "published": "2026-12-17",
+     "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on",
+     "doc": "2026-25792"
     }
    ]
   }

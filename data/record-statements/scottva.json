@@ -2,12 +2,34 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "scottva",
  "name": "Robert C. \"Bobby\" Scott",
- "built": "2026-12-10",
+ "built": "2026-12-17",
  "counts": {
-  "speeches": 47,
-  "sentences": 363
+  "speeches": 49,
+  "sentences": 367
  },
  "statements": [
+  {
+   "date": "2026-12-14",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FAIR LEAVE ACT",
+   "title": "FAIR LEAVE ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7064.htm",
+   "sentences": [
+    "This bipartisan, commonsense bill would ensure that married couples working for the same employer receive the full benefits under the Family and Medical Leave Act.",
+    "Mr. Speaker, I rise in support of S. 3321, the Fair Access for Individuals to Receive Leave Act, or the FAIR Leave Act."
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR THE CONCURRENCE BY THE HOUSE IN THE SENATE AMENDMENTS TO H.R. 2290, WITH AMENDMENTS",
+   "title": "PROVIDING FOR THE CONCURRENCE BY THE HOUSE IN THE SENATE AMENDMENTS TO H.R. 2290, WITH AMENDMENTS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7072.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of H. Res. 1697, the Health Care Extenders and Improvement Act.",
+    "Because of these meaningful improvements, I urge a ``yes'' vote on this resolution."
+   ]
+  },
   {
    "date": "2026-12-02",
    "source": "floor",

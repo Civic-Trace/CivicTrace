@@ -1,6 +1,6 @@
 {
  "note": "Bills that moved in Congress and aren't on the Legislation tab, and new roll calls on the ones that are, waiting for review (npm run bills:scan -- --list). Nothing here is on the site.",
- "checked": "2026-12-13",
+ "checked": "2026-12-17",
  "items": [
   {
    "kind": "new",
@@ -1226,6 +1226,15 @@
      "c": 119,
      "what": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 376 - 43 (Roll no. 355).",
      "url": "https://clerk.house.gov/Votes/2026355"
+    },
+    {
+     "ch": "S",
+     "roll": 307,
+     "date": "2026-12-14",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00307.htm"
     }
    ],
    "area": "Agriculture and Food",
@@ -1242,104 +1251,1483 @@
    },
    "found": "2026-12-13",
    "n": 22
-  }
- ],
- "ruleOne": [],
- "voiceOnly": [
-  {
-   "id": "119-hr-152",
-   "num": "H.R. 152",
-   "title": "Federal Disaster Assistance Coordination Act"
   },
   {
-   "id": "119-hr-226",
-   "num": "H.R. 226",
-   "title": "Eastern Band of Cherokee Historic Lands Reacquisition Act"
+   "kind": "new",
+   "id": "119-hjres-152",
+   "num": "H.J.Res. 152",
+   "congress": 119,
+   "title": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
+   "aka": [],
+   "status": "voted",
+   "steps": [
+    {
+     "date": "2026-12-16",
+     "ch": "H",
+     "what": "failed",
+     "roll": 372,
+     "text": "Failed of passage/not agreed to in House On motion to suspend the rules and pass Failed by the Yeas and Nays: (2/3 required): 250 - 173 (Roll no. 372)."
+    }
+   ],
+   "last": {
+    "date": "2026-12-16",
+    "text": "Failed of passage/not agreed to in House On motion to suspend the rules and pass Failed by the Yeas and Nays: (2/3 required): 250 - 173 (Roll no. 372)."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 372,
+     "date": "2026-12-17",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026372"
+    }
+   ],
+   "area": "Government Operations and Politics",
+   "summary": "This joint resolution proposes a constitutional amendment specifying that only U.S. citizens may vote in any primary or other election for (1) President or Vice President, (2) electors for President or Vice President, or (3) Senator or Representative in Congress.",
+   "sponsor": {
+    "id": "L000597",
+    "party": "R",
+    "state": "FL"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/152",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/152/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres152.xml"
+   },
+   "found": "2026-12-17",
+   "n": 23
   },
   {
-   "id": "119-hr-1612",
-   "num": "H.R. 1612",
-   "title": "Flatside Wilderness Additions Act"
+   "kind": "new",
+   "id": "119-hr-1144",
+   "num": "H.R. 1144",
+   "congress": 119,
+   "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025",
+   "aka": [],
+   "acronym": "FDTVPPRA",
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-12-16",
+     "ch": "H",
+     "what": "passed",
+     "roll": 369,
+     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 376 - 44 (Roll no. 369)."
+    }
+   ],
+   "last": {
+    "date": "2026-12-16",
+    "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 376 - 44 (Roll no. 369)."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 369,
+     "date": "2026-12-17",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026369"
+    }
+   ],
+   "area": "Crime and Law Enforcement",
+   "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced. Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025 This bill reauthorizes international antitrafficking programs and activities through FY2030 and establishes a new program to help victims of trafficking. It also allows certain humanitarian organizations to continue to receive U.S. assistance in countries for which assistance is otherwise restricted because of a failure to meet minimum standards for …",
+   "sponsor": {
+    "id": "S000522",
+    "party": "R",
+    "state": "NJ"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/1144",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/1144/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1144.xml"
+   },
+   "found": "2026-12-17",
+   "n": 24
   },
   {
-   "id": "119-hr-4284",
-   "num": "H.R. 4284",
-   "title": "Small Cemetery Conveyance Act"
+   "kind": "new",
+   "id": "119-hr-4931",
+   "num": "H.R. 4931",
+   "congress": 119,
+   "title": "National Park System Long-Term Lease Investment Act",
+   "aka": [],
+   "acronym": "NPSLTLIA",
+   "companions": [
+    "119-s-2498"
+   ],
+   "substitute": [
+    {
+     "id": "119-samdt-7046",
+     "purpose": "In the nature of a substitute.",
+     "sponsor": "T000476",
+     "date": "2026-12-07"
+    }
+   ],
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-09-14",
+     "ch": "H",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5562)"
+    },
+    {
+     "date": "2026-12-07",
+     "ch": "S",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent."
+    }
+   ],
+   "last": {
+    "date": "2026-12-07",
+    "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 373,
+     "date": "2026-12-17",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026373"
+    }
+   ],
+   "area": "Public Lands and Natural Resources",
+   "summary": "National Park System Long-Term Lease Investment Act This bill allows the National Park Service (NPS) to extend long-term leases of federal property within the national parks without complying with competitive bidding requirements if certain criteria are met. Specifically, the NPS may extend such leases if (1) the lessee has held the lease for at least five years, is in compliance with the terms and conditions of the lease, and has provided the NPS certain information about the extension; and (2) the NPS determines that extending the lease is in the best interests of the administration of the a …",
+   "sponsor": {
+    "id": "M001210",
+    "party": "R",
+    "state": "NC"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/4931",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/4931/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4931.xml"
+   },
+   "found": "2026-12-17",
+   "n": 25
   },
   {
-   "id": "119-hr-4463",
-   "num": "H.R. 4463",
-   "title": "To amend the Catawba Indian Tribe of South Carolina Land Claims Settlement Act of 1993."
+   "kind": "new",
+   "id": "119-hr-7273",
+   "num": "H.R. 7273",
+   "congress": 119,
+   "title": "NASA Reauthorization Act of 2026",
+   "aka": [],
+   "acronym": "NRA",
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-12-16",
+     "ch": "H",
+     "what": "passed",
+     "roll": 377,
+     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 413 - 10 (Roll no. 377)."
+    }
+   ],
+   "last": {
+    "date": "2026-12-16",
+    "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 413 - 10 (Roll no. 377)."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 377,
+     "date": "2026-12-17",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026377"
+    }
+   ],
+   "area": "Science, Technology, Communications",
+   "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced. NASA Authorization Act of 2026 This bill reauthorizes through FY2027 the programs and activities of the National Aeronautics and Space Administration (NASA). The bill also directs NASA to continue planning for the eventual deorbit of the International Space Station (ISS) and to continue lunar and Mars exploration missions. For example, the bill explicitly requires NASA to maintain the capability for a continuous U.S. human presence in low-E …",
+   "sponsor": {
+    "id": "B001291",
+    "party": "R",
+    "state": "TX"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/7273",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/7273/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7273.xml"
+   },
+   "found": "2026-12-17",
+   "n": 26
   },
   {
-   "id": "119-hr-6504",
-   "num": "H.R. 6504",
-   "title": "Haiti Economic Lift Program Extension Act"
+   "kind": "new",
+   "id": "119-hr-7613",
+   "num": "H.R. 7613",
+   "congress": 119,
+   "title": "ALERT Act",
+   "aka": [
+    "Airspace Location and Enhanced Risk Transparency Act of 2026",
+    "ROTOR Act",
+    "Rotorcraft Operations Transparency and Oversight Reform Act"
+   ],
+   "companions": [
+    "119-hr-2953",
+    "119-s-4499"
+   ],
+   "substitute": [
+    {
+     "id": "119-samdt-7070",
+     "purpose": "In the nature of a substitute.",
+     "sponsor": "C001098",
+     "date": "2026-12-10"
+    }
+   ],
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-04-14",
+     "ch": "H",
+     "what": "passed",
+     "roll": 110,
+     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 396 - 10 (Roll no. 110). (text: CR H2856-2870)"
+    },
+    {
+     "date": "2026-12-10",
+     "ch": "S",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote."
+    },
+    {
+     "date": "2026-12-16",
+     "ch": "H",
+     "what": "agreed",
+     "roll": 367,
+     "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 413 - 9 (Roll no. 367)."
+    }
+   ],
+   "last": {
+    "date": "2026-12-16",
+    "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 413 - 9 (Roll no. 367)."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 367,
+     "date": "2026-12-17",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026367"
+    }
+   ],
+   "area": "Transportation and Public Works",
+   "summary": "Rotorcraft Operations Transparency and Oversight Reform Act or the ROTOR Act This bill strengthens aviation safety requirements for aircraft tracking and communication using Automatic Dependent Surveillance-Broadcast (ADS-B) technology and expands federal oversight. As background, ADS-B Out broadcasts aircraft information, such as location, while ADS-B In receives information, such as traffic and weather data, among aircraft and air traffic control (ATC). The bill requires the Department of Defense (DOD) and the Department of Transportation (DOT) to enter into an agreement to require the use o …",
+   "sponsor": {
+    "id": "G000546",
+    "party": "R",
+    "state": "MO"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/7613",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/7613/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7613.xml"
+   },
+   "found": "2026-12-17",
+   "n": 27
   },
   {
-   "id": "119-hr-6869",
-   "num": "H.R. 6869",
-   "title": "To amend the Aamodt Litigation Settlement Act to modify a provision relating to the extension of certain dates for the completion of the Regional Water System, and for other purposes."
-  },
-  {
-   "id": "119-hr-7618",
-   "num": "H.R. 7618",
-   "title": "American Battlefield Protection Program Amendments Act of 2026"
-  },
-  {
-   "id": "119-hr-7954",
-   "num": "H.R. 7954",
-   "title": "Don Young Doug LaMalfa Indian Buffalo Management Act"
-  },
-  {
+   "kind": "new",
    "id": "119-hr-9237",
    "num": "H.R. 9237",
-   "title": "Take Care of America's Veterans Act"
+   "congress": 119,
+   "title": "Take Care of America's Veterans Act",
+   "aka": [
+    "Major Richard Star Take Care of America’s Veterans Act",
+    "VITAL Act of 2026",
+    "Veterans Infrastructure and Transformation Act of 2026"
+   ],
+   "acronym": "TCAVA",
+   "companions": [
+    "119-s-4744"
+   ],
+   "substitute": [
+    {
+     "id": "119-samdt-7077",
+     "purpose": "In the nature of a substitute.",
+     "sponsor": "M000934",
+     "date": "2026-12-11"
+    }
+   ],
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-11-11",
+     "ch": "H",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in House: On passage Passed by voice vote."
+    },
+    {
+     "date": "2026-12-11",
+     "ch": "S",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote."
+    },
+    {
+     "date": "2026-12-16",
+     "ch": "H",
+     "what": "agreed",
+     "roll": 378,
+     "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 372 - 51 (Roll no. 378)."
+    }
+   ],
+   "last": {
+    "date": "2026-12-16",
+    "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 372 - 51 (Roll no. 378)."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 378,
+     "date": "2026-12-17",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026378"
+    }
+   ],
+   "area": "Armed Forces and National Security",
+   "summary": "Major Richard Star Take Care of America's Veterans Act This bill addresses veterans’ benefits, health care, counseling, Department of Veterans Affairs (VA) personnel, VA infrastructure, and the Veterans Community Care Program (VCCP). The bill modifies compensation programs for veterans, including by (1) allowing concurrent receipt of disability compensation and military retired pay for certain retirees with a combat-related disability, (2) extending entitlement for various benefits and services to remarried surviving spouses, (3) increasing the rate of dependency and indemnity compensation, an …",
+   "sponsor": {
+    "id": "B001295",
+    "party": "R",
+    "state": "IL"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/9237",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/9237/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9237.xml"
+   },
+   "found": "2026-12-17",
+   "n": 28
   },
   {
-   "id": "119-hr-9416",
-   "num": "H.R. 9416",
-   "title": "Ocmulgee Mounds National Park Redesignation Act"
+   "kind": "new",
+   "id": "119-hr-11115",
+   "num": "H.R. 11115",
+   "congress": 119,
+   "title": "Fuel Freedom Act of 2026",
+   "aka": [],
+   "acronym": "FFA",
+   "status": "voted",
+   "steps": [
+    {
+     "date": "2026-12-16",
+     "ch": "H",
+     "what": "failed",
+     "roll": 371,
+     "text": "Failed of passage/not agreed to in House On motion to suspend the rules and pass the bill, as amended Failed by the Yeas and Nays: (2/3 required): 117 - 301 (Roll no. 371)."
+    }
+   ],
+   "last": {
+    "date": "2026-12-16",
+    "text": "Failed of passage/not agreed to in House On motion to suspend the rules and pass the bill, as amended Failed by the Yeas and Nays: (2/3 required): 117 - 301 (Roll no. 371)."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 371,
+     "date": "2026-12-17",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026371"
+    }
+   ],
+   "area": "Energy",
+   "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives. Corn Ethanol Mandate Elimination Act of 2026 The bill eliminates the requirement under the Renewable Fuel Standard (RFS) program for transportation fuel sold or introduced into commerce in the United States to contain minimum volumes of total renewable fuel (e.g., corn ethanol). Under the RFS program, the Environmental Protection Agency sets standards each year for total renewable fuel, total advanced biofuel, cellulosic biofuel, and biomass-based diesel. The bill only applies to the sta …",
+   "sponsor": {
+    "id": "R000614",
+    "party": "R",
+    "state": "TX"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/11115",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/11115/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11115.xml"
+   },
+   "found": "2026-12-17",
+   "n": 29
   },
   {
-   "id": "119-hr-9489",
-   "num": "H.R. 9489",
-   "title": "GRACE for Military Survivors Act"
+   "kind": "new",
+   "id": "119-hr-11158",
+   "num": "H.R. 11158",
+   "congress": 119,
+   "title": "Unaccompanied Children Protection and Accountability Act",
+   "aka": [],
+   "acronym": "UCPAA",
+   "status": "voted",
+   "steps": [
+    {
+     "date": "2026-12-16",
+     "ch": "H",
+     "what": "failed",
+     "roll": 370,
+     "text": "Failed of passage/not agreed to in House On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 204 - 213 (Roll no. 370)."
+    }
+   ],
+   "last": {
+    "date": "2026-12-16",
+    "text": "Failed of passage/not agreed to in House On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 204 - 213 (Roll no. 370)."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 370,
+     "date": "2026-12-17",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026370"
+    }
+   ],
+   "area": "Immigration",
+   "summary": "Unaccompanied Children Protection and Accountability Act This bill generally addresses the detention, removal, and other rights of children who are non-U.S. nationals ( aliens under federal law), including by revising detention restrictions and expanding expedited repatriation. First, the bill addresses the detention of accompanied children by providing that there is no presumption against detaining such a child; requiring detention to be governed by specified sections of the Immigration and Nationality Act, notwithstanding other laws, rulings, and settlements such as the 1997 Flores agreement …",
+   "sponsor": {
+    "id": "H001077",
+    "party": "R",
+    "state": "LA"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/11158",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/11158/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11158.xml"
+   },
+   "found": "2026-12-17",
+   "n": 30
   },
   {
-   "id": "119-s-921",
-   "num": "S. 921",
-   "title": "Tyler’s Law"
+   "kind": "new",
+   "id": "119-hr-11244",
+   "num": "H.R. 11244",
+   "congress": 119,
+   "title": "STOP CSAM Act of 2026",
+   "aka": [
+    "Strengthening Transparency and Obligations to Protect Children Suffering from Abuse and Mistreatment Act of 2026",
+    "CHILD Act of 2026",
+    "Comprehensive Health and Integrity in Licensing and Documentation Act of 2026",
+    "Protecting Americans from Russian Litigation Act of 2026",
+    "TREY'S Law",
+    "Terminating Restrictive Enforcement of Youth Settlements Law",
+    "Carla Walker Act",
+    "Tribal Warrant Fairness Act",
+    "PROTECT Act",
+    "Preservation of Rights and Ownership of Traditional Emblems, Crests, and Tributes Act",
+    "Stop Sextortion Act",
+    "Space Ready Act",
+    "Chip Security Act",
+    "Combating Organized Retail Crime Act of 2026",
+    "SHADOW Fleet Act of 2026",
+    "Sanctioning Harborers And Dodgers Of Western Sanctions Act of 2026",
+    "Dismantle SCAMS Act",
+    "Dismantle Scam Compounds through Accountability and Mobilization against crime Syndicates Act",
+    "Deter PRC Aggression Against Taiwan Act",
+    "Strategic Subsea Cables Act of 2026",
+    "DETERRENT Act",
+    "Defending Education Transparency and Ending Rogue Regimes Engaging in Nefarious Transactions Act",
+    "Connected Vehicle Security Act of 2026",
+    "America’s Olympic and Paralympic Games Commemorative Coins Act",
+    "Water Resources Development Act of 2026",
+    "Rotorcraft Operations Transparency and Oversight Reform Act",
+    "Sam Graves Water Resources Development Act of 2026",
+    "Intelligence Authorization Act for Fiscal Year 2027",
+    "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027"
+   ],
+   "acronym": "SCA",
+   "status": "voted",
+   "steps": [
+    {
+     "date": "2026-12-16",
+     "ch": "H",
+     "what": "failed",
+     "roll": 366,
+     "text": "Failed of passage/not agreed to in House On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 205 - 216 (Roll no. 366)."
+    }
+   ],
+   "last": {
+    "date": "2026-12-16",
+    "text": "Failed of passage/not agreed to in House On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 205 - 216 (Roll no. 366)."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 366,
+     "date": "2026-12-17",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026366"
+    }
+   ],
+   "area": "Armed Forces and National Security",
+   "summary": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027 This bill sets forth policies and authorities for FY2027 covering Department of Defense (DOD) programs and activities, military construction, the national security programs of the Department of Energy (DOE), the intelligence and intelligence-related activities of the federal government, the Department of State, and several other federal agencies. Among other provisions, the bill authorizes the procurement of aircraft, ships, and armored vehicles; sets active duty and reserve component personnel strength levels; sets poli …",
+   "sponsor": {
+    "id": "R000575",
+    "party": "R",
+    "state": "AL"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/11244",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/11244/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11244.xml"
+   },
+   "found": "2026-12-17",
+   "n": 31
   },
   {
-   "id": "119-s-1262",
-   "num": "S. 1262",
-   "title": "A bill to require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes."
+   "kind": "new",
+   "id": "119-hr-11346",
+   "num": "H.R. 11346",
+   "congress": 119,
+   "title": "To amend the definition of youth offender in the District of Columbia, and for other purposes.",
+   "aka": [],
+   "acronym": "ADYODCOP",
+   "status": "voted",
+   "steps": [
+    {
+     "date": "2026-12-16",
+     "ch": "H",
+     "what": "failed",
+     "roll": 374,
+     "text": "Failed of passage/not agreed to in House On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 217 - 206 (Roll no. 374)."
+    }
+   ],
+   "last": {
+    "date": "2026-12-16",
+    "text": "Failed of passage/not agreed to in House On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 217 - 206 (Roll no. 374)."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 374,
+     "date": "2026-12-17",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026374"
+    }
+   ],
+   "area": null,
+   "summary": null,
+   "sponsor": {
+    "id": "G000603",
+    "party": "R",
+    "state": "TX"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/11346",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/11346/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11346.xml"
+   },
+   "found": "2026-12-17",
+   "n": 32
   },
   {
-   "id": "119-s-1954",
-   "num": "S. 1954",
-   "title": "Biosimilar Red Tape Elimination Act"
+   "kind": "new",
+   "id": "119-hr-11373",
+   "num": "H.R. 11373",
+   "congress": 119,
+   "title": "Recover COVID Unemployment Fraud in Banks Act",
+   "aka": [
+    "TAS Act",
+    "Taxpayer Assistance and Service Act",
+    "SECURE 2.0 Technical Corrections Act of 2026"
+   ],
+   "acronym": "RCUFBA",
+   "companions": [
+    "119-hr-8873",
+    "119-s-5272",
+    "119-hr-5349",
+    "119-s-3931",
+    "119-s-5441"
+   ],
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-12-14",
+     "ch": "H",
+     "what": "passed",
+     "roll": 357,
+     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 355 - 9 (Roll no. 357). (text: CR H7123-7144)"
+    },
+    {
+     "date": "2026-12-16",
+     "ch": "S",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent."
+    }
+   ],
+   "last": {
+    "date": "2026-12-16",
+    "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 357,
+     "date": "2026-12-15",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026357"
+    }
+   ],
+   "area": "Taxation",
+   "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives. This bill makes various changes to federal tax administration, services, and dispute resolution; extends the statute of limitations applicable to fraud claims involving certain unemployment insurance programs established during the COVID-19 pandemic; and makes technical corrections and other changes to various retirement plan provisions enacted in the SECURE 2.0 Act of 2022 (Division T of the Consolidated Appropriations Act, 2023). Specifically, the bill expands electronic federal tax re …",
+   "sponsor": {
+    "id": "S001195",
+    "party": "R",
+    "state": "MO"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/11373",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/11373/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11373.xml"
+   },
+   "found": "2026-12-17",
+   "n": 33
   },
   {
-   "id": "119-s-3467",
-   "num": "S. 3467",
-   "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act"
+   "kind": "new",
+   "id": "119-hr-11424",
+   "num": "H.R. 11424",
+   "congress": 119,
+   "title": "Sam Graves Water Resources Development Act of 2026",
+   "aka": [
+    "Water Resources Development Act of 2026"
+   ],
+   "acronym": "SGWRDA",
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-12-16",
+     "ch": "H",
+     "what": "passed",
+     "roll": 368,
+     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 416 - 4 (Roll no. 368)."
+    }
+   ],
+   "last": {
+    "date": "2026-12-16",
+    "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 416 - 4 (Roll no. 368)."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 368,
+     "date": "2026-12-17",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026368"
+    }
+   ],
+   "area": "Water Resources Development",
+   "summary": "Sam Graves Water Resources Development Act of 2026 This bill authorizes or modifies certain water resource infrastructure projects and programs of the U.S. Army Corps of Engineers and a variety of programs of the Environmental Protection Agency (EPA). It also addresses oversight of public buildings. The bill authorizes or modifies various water resources feasibility studies and projects of the Corps of Engineers, such as studies or projects to maintain harbors, make certain waterways more navigable, reduce flood and storm damage, support water supply and storage projects, support dam safety, r …",
+   "sponsor": {
+    "id": "G000546",
+    "party": "R",
+    "state": "MO"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/11424",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/11424/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11424.xml"
+   },
+   "found": "2026-12-17",
+   "n": 34
   },
   {
-   "id": "119-s-3791",
-   "num": "S. 3791",
-   "title": "Regional Ocean Partnerships Reauthorization Act"
+   "kind": "new",
+   "id": "119-hres-1696",
+   "num": "H.Res. 1696",
+   "congress": 119,
+   "title": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes.",
+   "aka": [],
+   "status": "voted",
+   "steps": [
+    {
+     "date": "2026-12-15",
+     "ch": "H",
+     "what": "failed",
+     "roll": 362,
+     "text": "Failed of passage/not agreed to in House On motion to suspend the rules and agree to the resolution, as amended Failed by the Yeas and Nays: (2/3 required): 220 - 202 (Roll no. 362)."
+    }
+   ],
+   "last": {
+    "date": "2026-12-15",
+    "text": "Failed of passage/not agreed to in House On motion to suspend the rules and agree to the resolution, as amended Failed by the Yeas and Nays: (2/3 required): 220 - 202 (Roll no. 362)."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 362,
+     "date": "2026-12-15",
+     "session": 2,
+     "c": 119,
+     "what": "Failed of passage/not agreed to in House On motion to suspend the rules and agree to the resolution, as amended Failed by the Yeas and Nays: (2/3 required): 220 - 202 (Roll no. 362).",
+     "url": "https://clerk.house.gov/Votes/2026362"
+    }
+   ],
+   "area": "Congress",
+   "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives. This resolution requires House of Representatives employees to undergo criminal background checks and disclose foreign ties. This requirement takes effect January 1, 2028. First, the bill requires employing offices to pay the Capitol Police to conduct a criminal background check of each covered employee within 90 days after the employee commences employment. (Covered employees are those employed within a Member’s office or the office of a standing or select committee.) Covered employees  …",
+   "sponsor": {
+    "id": "C001039",
+    "party": "R",
+    "state": "FL"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-resolution/1696",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-resolution/1696/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1696.xml"
+   },
+   "found": "2026-12-17",
+   "n": 35
   },
   {
-   "id": "119-s-4109",
-   "num": "S. 4109",
-   "title": "Stem Cell Therapeutic and Research Reauthorization Act of 2025"
+   "kind": "new",
+   "id": "119-hres-1697",
+   "num": "H.Res. 1697",
+   "congress": 119,
+   "title": "Providing for the concurrence by the House in the Senate amendments to H.R. 2290, with amendments.",
+   "aka": [],
+   "acronym": "PCHSAHRA",
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-12-14",
+     "ch": "H",
+     "what": "passed",
+     "roll": 356,
+     "text": "Passed/agreed to in House: On motion to suspend the rules and agree to the resolution Agreed to by the Yeas and Nays: (2/3 required): 358 - 6 (Roll no. 356). (text: CR H7072-7108)"
+    }
+   ],
+   "last": {
+    "date": "2026-12-14",
+    "text": "Passed/agreed to in House: On motion to suspend the rules and agree to the resolution Agreed to by the Yeas and Nays: (2/3 required): 358 - 6 (Roll no. 356). (text: CR H7072-7108)"
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 356,
+     "date": "2026-12-15",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026356"
+    }
+   ],
+   "area": null,
+   "summary": null,
+   "sponsor": {
+    "id": "G000558",
+    "party": "R",
+    "state": "KY"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-resolution/1697",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-resolution/1697/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1697.xml"
+   },
+   "found": "2026-12-17",
+   "n": 36
   },
   {
-   "id": "119-s-4689",
-   "num": "S. 4689",
-   "title": "READ Act"
+   "kind": "new",
+   "id": "119-hres-1704",
+   "num": "H.Res. 1704",
+   "congress": 119,
+   "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 6703, with amendments.",
+   "aka": [],
+   "acronym": "PCHSAHRA",
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-12-16",
+     "ch": "H",
+     "what": "passed",
+     "roll": 376,
+     "text": "Passed/agreed to in House: On motion to suspend the rules and agree to the resolution Agreed to by the Yeas and Nays: (2/3 required): 408 - 15 (Roll no. 376)."
+    }
+   ],
+   "last": {
+    "date": "2026-12-16",
+    "text": "Passed/agreed to in House: On motion to suspend the rules and agree to the resolution Agreed to by the Yeas and Nays: (2/3 required): 408 - 15 (Roll no. 376)."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 376,
+     "date": "2026-12-17",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026376"
+    }
+   ],
+   "area": null,
+   "summary": null,
+   "sponsor": {
+    "id": "W000821",
+    "party": "R",
+    "state": "AR"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-resolution/1704",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-resolution/1704/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1704.xml"
+   },
+   "found": "2026-12-17",
+   "n": 37
+  },
+  {
+   "kind": "new",
+   "id": "119-s-1353",
+   "num": "S. 1353",
+   "congress": 119,
+   "title": "A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.",
+   "aka": [],
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-11-12",
+     "ch": "S",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent."
+    },
+    {
+     "date": "2026-12-16",
+     "ch": "H",
+     "what": "passed",
+     "roll": 365,
+     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 333 - 88 (Roll no. 365)."
+    }
+   ],
+   "last": {
+    "date": "2026-12-16",
+    "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 333 - 88 (Roll no. 365)."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 365,
+     "date": "2026-12-17",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026365"
+    }
+   ],
+   "area": "Public Lands and Natural Resources",
+   "summary": "This bill extends through September 30, 2032, the authority to modify the Second Division Memorial located in President’s Park in the District of Columbia. Specifically, it extends the authority of the Second Indianhead Division Association, Inc., Scholarship and Memorials Foundation to place additional commemorative elements or engravings on the raised platform or stone work to honor the members of the Second Infantry Division who have given their lives in service to the United States.",
+   "sponsor": {
+    "id": "M001153",
+    "party": "R",
+    "state": "AK"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/senate-bill/1353",
+    "actions": "https://www.congress.gov/bill/119th-congress/senate-bill/1353/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1353.xml"
+   },
+   "found": "2026-12-17",
+   "n": 38
+  },
+  {
+   "kind": "new",
+   "id": "119-s-4668",
+   "num": "S. 4668",
+   "congress": 119,
+   "title": "Protect College Sports Act of 2026",
+   "aka": [
+    "HBCU Sports Media and Connectivity Program"
+   ],
+   "acronym": "PCSA",
+   "companions": [
+    "119-hr-9137",
+    "119-hr-11170"
+   ],
+   "substitute": [
+    {
+     "id": "119-samdt-6776",
+     "purpose": "In the nature of a substitute.",
+     "sponsor": "C001098",
+     "date": "2026-09-17"
+    }
+   ],
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-09-28",
+     "ch": "S",
+     "what": "passed",
+     "roll": 250,
+     "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Yea-Nay Vote. 77 - 22. Record Vote Number: 250. (text: CR S5044-5063)"
+    },
+    {
+     "date": "2026-12-15",
+     "ch": "H",
+     "what": "passed",
+     "roll": 364,
+     "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 218 - 205 (Roll no. 364). (text: CR H7204-7225)"
+    }
+   ],
+   "last": {
+    "date": "2026-12-15",
+    "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 218 - 205 (Roll no. 364). (text: CR H7204-7225)"
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 363,
+     "date": "2026-12-16",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026363"
+    },
+    {
+     "ch": "H",
+     "roll": 364,
+     "date": "2026-12-16",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026364"
+    }
+   ],
+   "area": "Sports and Recreation",
+   "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate. Protect College Sports Act of 2026 This bill establishes requirements for name, image, or likeness (NIL) agreements for college student athletes and provides a limited antitrust exemption for schools and conferences to pool and sell certain college sports media rights. The requirements address elements of the court-approved agreement to settle In re College Athlete NIL Litigation (i.e., House settlement ). The bill also provides c …",
+   "sponsor": {
+    "id": "C001098",
+    "party": "R",
+    "state": "TX"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
+    "actions": "https://www.congress.gov/bill/119th-congress/senate-bill/4668/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4668.xml"
+   },
+   "found": "2026-12-17",
+   "n": 39
+  },
+  {
+   "kind": "new",
+   "id": "119-s-6019",
+   "num": "S. 6019",
+   "congress": 119,
+   "title": "A bill to prohibit threats to a minor, and for other purposes.",
+   "aka": [],
+   "acronym": "BPTMOP",
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-12-16",
+     "ch": "H",
+     "what": "passed",
+     "roll": 375,
+     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 423 - 0 (Roll no. 375)."
+    },
+    {
+     "date": "2026-12-16",
+     "ch": "S",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent."
+    }
+   ],
+   "last": {
+    "date": "2026-12-16",
+    "text": "Passed/agreed to in Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 375,
+     "date": "2026-12-17",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026375"
+    }
+   ],
+   "area": null,
+   "summary": null,
+   "sponsor": {
+    "id": "G000386",
+    "party": "R",
+    "state": "IA"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/senate-bill/6019",
+    "actions": "https://www.congress.gov/bill/119th-congress/senate-bill/6019/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6019.xml"
+   },
+   "found": "2026-12-17",
+   "n": 40
+  }
+ ],
+ "ruleOne": [
+  {
+   "id": "119-hres-1698",
+   "num": "H.Res. 1698",
+   "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+   "why": "a rule for debate"
+  },
+  {
+   "id": "119-hres-1699",
+   "num": "H.Res. 1699",
+   "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
+   "why": "a rule for debate"
+  }
+ ],
+ "voiceOnly": [
+  {
+   "id": "119-hr-197",
+   "num": "H.R. 197",
+   "title": "Lake Winnibigoshish Land Exchange Act of 2025"
+  },
+  {
+   "id": "119-hr-331",
+   "num": "H.R. 331",
+   "title": "To amend the Aquifer Recharge Flexibility Act to clarify a provision relating to conveyances for aquifer recharge purposes."
+  },
+  {
+   "id": "119-hr-831",
+   "num": "H.R. 831",
+   "title": "Lower Colorado River Multi-Species Conservation Program Amendment Act of 2025"
+  },
+  {
+   "id": "119-hr-900",
+   "num": "H.R. 900",
+   "title": "Sinkhole Mapping Act of 2025"
+  },
+  {
+   "id": "119-hr-1045",
+   "num": "H.R. 1045",
+   "title": "Utah Wildfire Research Institute Act of 2025"
+  },
+  {
+   "id": "119-hr-1681",
+   "num": "H.R. 1681",
+   "title": "Expediting Federal Broadband Deployment Reviews Act"
+  },
+  {
+   "id": "119-hr-1729",
+   "num": "H.R. 1729",
+   "title": "Bolts Ditch Act"
+  },
+  {
+   "id": "119-hr-2247",
+   "num": "H.R. 2247",
+   "title": "Airmen Certificate Accessibility Act"
+  },
+  {
+   "id": "119-hr-2290",
+   "num": "H.R. 2290",
+   "title": "World War II Women's Memorial Location Act"
+  },
+  {
+   "id": "119-hr-2306",
+   "num": "H.R. 2306",
+   "title": "Adams Memorial-Great American Heroes Act"
+  },
+  {
+   "id": "119-hr-2317",
+   "num": "H.R. 2317",
+   "title": "Pershing County Economic Development and Conservation Act"
+  },
+  {
+   "id": "119-hr-2332",
+   "num": "H.R. 2332",
+   "title": "SHARE Act of 2026"
+  },
+  {
+   "id": "119-hr-2385",
+   "num": "H.R. 2385",
+   "title": "CREATE AI Act of 2026"
+  },
+  {
+   "id": "119-hr-2480",
+   "num": "H.R. 2480",
+   "title": "Securing Semiconductor Supply Chains Act of 2025"
+  },
+  {
+   "id": "119-hr-2493",
+   "num": "H.R. 2493",
+   "title": "Improving Care in Rural America Reauthorization Act of 2025"
+  },
+  {
+   "id": "119-hr-2625",
+   "num": "H.R. 2625",
+   "title": "VERY Act of 2025"
+  },
+  {
+   "id": "119-hr-2709",
+   "num": "H.R. 2709",
+   "title": "Save Our Sequoias Act"
+  },
+  {
+   "id": "119-hr-2768",
+   "num": "H.R. 2768",
+   "title": "Benton MacKaye National Scenic Trail Feasibility Study Act of 2026"
+  },
+  {
+   "id": "119-hr-2785",
+   "num": "H.R. 2785",
+   "title": "New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act"
+  },
+  {
+   "id": "119-hr-2805",
+   "num": "H.R. 2805",
+   "title": "PLAN for Broadband Act"
+  },
+  {
+   "id": "119-hr-2916",
+   "num": "H.R. 2916",
+   "title": "To authorize, ratify, and confirm the Agreement of Settlement and Compromise to Resolve the Akwesasne Mohawk Land Claim in the State of New York, and for other purposes."
+  },
+  {
+   "id": "119-hr-3187",
+   "num": "H.R. 3187",
+   "title": "To require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes."
+  },
+  {
+   "id": "119-hr-3286",
+   "num": "H.R. 3286",
+   "title": "Mammoth Cave National Park Boundary Adjustment Act of 2026"
+  },
+  {
+   "id": "119-hr-3307",
+   "num": "H.R. 3307",
+   "title": "Eastern Mediterranean Gateway Act"
+  },
+  {
+   "id": "119-hr-3334",
+   "num": "H.R. 3334",
+   "title": "USCP Empowerment Act of 2025"
+  },
+  {
+   "id": "119-hr-3922",
+   "num": "H.R. 3922",
+   "title": "Cross-Boundary Wildfire Solutions Act"
+  },
+  {
+   "id": "119-hr-4490",
+   "num": "H.R. 4490",
+   "title": "Providing Appropriate Recognition and Treatment Needed to Enhance Relations Act"
+  },
+  {
+   "id": "119-hr-4684",
+   "num": "H.R. 4684",
+   "title": "Star-Spangled Summit Act of 2026"
+  },
+  {
+   "id": "119-hr-5584",
+   "num": "H.R. 5584",
+   "title": "Literacy in Future Technologies Artificial Intelligence Act"
+  },
+  {
+   "id": "119-hr-5682",
+   "num": "H.R. 5682",
+   "title": "To take certain land in the State of California into trust for the benefit of the Pechanga Band of Indians, and for other purposes."
+  },
+  {
+   "id": "119-hr-5729",
+   "num": "H.R. 5729",
+   "title": "North Rim Restoration Act"
+  },
+  {
+   "id": "119-hr-6207",
+   "num": "H.R. 6207",
+   "title": "Chip EQUIP Act"
+  },
+  {
+   "id": "119-hr-6365",
+   "num": "H.R. 6365",
+   "title": "Wintergreen Emergency Egress Act"
+  },
+  {
+   "id": "119-hr-7031",
+   "num": "H.R. 7031",
+   "title": "Making National Parks Safer Act"
+  },
+  {
+   "id": "119-hr-7254",
+   "num": "H.R. 7254",
+   "title": "To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes."
+  },
+  {
+   "id": "119-hr-7432",
+   "num": "H.R. 7432",
+   "title": "Fostering the Future Act"
+  },
+  {
+   "id": "119-hr-7934",
+   "num": "H.R. 7934",
+   "title": "Settlement Agreement Information Database Act of 2026"
+  },
+  {
+   "id": "119-hr-8195",
+   "num": "H.R. 8195",
+   "title": "Responsible Cormorant Management and Control Act of 2026"
+  },
+  {
+   "id": "119-hr-8409",
+   "num": "H.R. 8409",
+   "title": "Post-Disaster Protection Act"
+  },
+  {
+   "id": "119-hr-8658",
+   "num": "H.R. 8658",
+   "title": "Indian Health Service Emergency Claims Parity Act"
+  },
+  {
+   "id": "119-hr-8730",
+   "num": "H.R. 8730",
+   "title": "Connected Vehicle Security Act of 2026"
+  },
+  {
+   "id": "119-hr-8770",
+   "num": "H.R. 8770",
+   "title": "SAFEGUARDS Act of 2026"
+  },
+  {
+   "id": "119-hr-9327",
+   "num": "H.R. 9327",
+   "title": "Providing Emotional Assistance with Relief and Love Act"
+  },
+  {
+   "id": "119-hr-9342",
+   "num": "H.R. 9342",
+   "title": "GPO Modernization Act of 2026"
+  },
+  {
+   "id": "119-hr-9785",
+   "num": "H.R. 9785",
+   "title": "South Dakota Water Feasibility Studies Act"
+  },
+  {
+   "id": "119-hr-10136",
+   "num": "H.R. 10136",
+   "title": "Crossett Experimental Forest Act of 2026"
+  },
+  {
+   "id": "119-hr-11333",
+   "num": "H.R. 11333",
+   "title": "Registration Review of Glyphosate Act of 2026"
+  },
+  {
+   "id": "119-s-252",
+   "num": "S. 252",
+   "title": "GOOD Act"
+  },
+  {
+   "id": "119-s-277",
+   "num": "S. 277",
+   "title": "A bill to release a Federal reversionary interest and convey mineral interests in Chester County, Tennessee, and for other purposes."
+  },
+  {
+   "id": "119-s-296",
+   "num": "S. 296",
+   "title": "Finish the Arkansas Valley Conduit Act"
+  },
+  {
+   "id": "119-s-380",
+   "num": "S. 380",
+   "title": "Rural Obstetrics Readiness Act"
+  },
+  {
+   "id": "119-s-432",
+   "num": "S. 432",
+   "title": "Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act"
+  },
+  {
+   "id": "119-s-443",
+   "num": "S. 443",
+   "title": "Fire Management Assistance Grants for Tribal Governments Act"
+  },
+  {
+   "id": "119-s-444",
+   "num": "S. 444",
+   "title": "Federal Emergency Mobilization Accountability (FEMA) Workforce Planning Act"
+  },
+  {
+   "id": "119-s-638",
+   "num": "S. 638",
+   "title": "A bill to amend the Act of June 22, 1948."
+  },
+  {
+   "id": "119-s-855",
+   "num": "S. 855",
+   "title": "Royalty Transparency Act"
+  },
+  {
+   "id": "119-s-1092",
+   "num": "S. 1092",
+   "title": "WIPPES Act"
+  },
+  {
+   "id": "119-s-1135",
+   "num": "S. 1135",
+   "title": "A bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail."
+  },
+  {
+   "id": "119-s-1350",
+   "num": "S. 1350",
+   "title": "A bill to modify the boundaries of the Talladega National Forest, and for other purposes."
+  },
+  {
+   "id": "119-s-1510",
+   "num": "S. 1510",
+   "title": "Civil Rights Cold Case Records Collection Reauthorization Act"
+  },
+  {
+   "id": "119-s-1680",
+   "num": "S. 1680",
+   "title": "Virginia Wilderness Additions Act of 2025"
+  },
+  {
+   "id": "119-s-1681",
+   "num": "S. 1681",
+   "title": "Shenandoah Mountain Act"
+  },
+  {
+   "id": "119-s-1744",
+   "num": "S. 1744",
+   "title": "PORCUPINE Act"
+  },
+  {
+   "id": "119-s-1759",
+   "num": "S. 1759",
+   "title": "Supersonic Aviation Modernization Act"
+  },
+  {
+   "id": "119-s-1876",
+   "num": "S. 1876",
+   "title": "Stratton Ridge Air Force Memorial Act"
+  },
+  {
+   "id": "119-s-1939",
+   "num": "S. 1939",
+   "title": "BARK Act of 2025"
+  },
+  {
+   "id": "119-s-2184",
+   "num": "S. 2184",
+   "title": "Srebrenica Genocide Remembrance Act of 2025"
+  },
+  {
+   "id": "119-s-2273",
+   "num": "S. 2273",
+   "title": "Wyoming Education Trust Modernization Act"
+  },
+  {
+   "id": "119-s-2437",
+   "num": "S. 2437",
+   "title": "Snow Water Supply Forecasting Program Reauthorization Act of 2026"
+  },
+  {
+   "id": "119-s-2440",
+   "num": "S. 2440",
+   "title": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes."
+  },
+  {
+   "id": "119-s-2511",
+   "num": "S. 2511",
+   "title": "College Transparency Act"
+  },
+  {
+   "id": "119-s-2548",
+   "num": "S. 2548",
+   "title": "Shawnee National Forest Conservation Act of 2025"
+  },
+  {
+   "id": "119-s-2644",
+   "num": "S. 2644",
+   "title": "Camden National Battlefield Park Study Act"
+  },
+  {
+   "id": "119-s-2666",
+   "num": "S. 2666",
+   "title": "Foreign Robocall Elimination Act"
+  },
+  {
+   "id": "119-s-2765",
+   "num": "S. 2765",
+   "title": "Advisory Committee on the Records of Congress Sunset Act"
+  },
+  {
+   "id": "119-s-2807",
+   "num": "S. 2807",
+   "title": "RESPECT Act of 2026"
+  },
+  {
+   "id": "119-s-2933",
+   "num": "S. 2933",
+   "title": "A bill to redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer\"."
+  },
+  {
+   "id": "119-s-3175",
+   "num": "S. 3175",
+   "title": "CIPZIP Act of 2025"
+  },
+  {
+   "id": "119-s-3219",
+   "num": "S. 3219",
+   "title": "Albuquerque Indian School Act of 2026"
+  },
+  {
+   "id": "119-s-3321",
+   "num": "S. 3321",
+   "title": "Fair Access for Individuals to Receive Leave Act"
+  },
+  {
+   "id": "119-s-3618",
+   "num": "S. 3618",
+   "title": "No Fentanyl on Social Media Act of 2026"
+  },
+  {
+   "id": "119-s-3798",
+   "num": "S. 3798",
+   "title": "Safe Access to Cash Act of 2026"
+  },
+  {
+   "id": "119-s-4009",
+   "num": "S. 4009",
+   "title": "Falun Gong and Victims of Forced Organ Harvesting Protection Act"
+  },
+  {
+   "id": "119-s-4631",
+   "num": "S. 4631",
+   "title": "Expanding Whistleblower Protections for Contractors Act of 2026"
+  },
+  {
+   "id": "119-s-4802",
+   "num": "S. 4802",
+   "title": "Hurricane Hunter Aircraft Recapitalization Act"
+  },
+  {
+   "id": "119-s-5354",
+   "num": "S. 5354",
+   "title": "Native American Housing Assistance and Self-Determination Modernization Act of 2026"
   },
   {
    "id": "119-s-5948",
@@ -1347,19 +2735,54 @@
    "title": "A bill to amend the Toxic Substances Control Act to extend the fee authority, and for other purposes."
   },
   {
-   "id": "119-sres-954",
-   "num": "S.Res. 954",
-   "title": "A resolution recognizing the service and sacrifice of women veterans."
+   "id": "119-s-5985",
+   "num": "S. 5985",
+   "title": "A bill to extend the authority of the Export-Import Bank of the United States, and for other purposes."
   },
   {
-   "id": "119-sres-1000",
-   "num": "S.Res. 1000",
-   "title": "A resolution designating November 17, 2026, as \"National Jackie the Bald Eagle Day\"."
+   "id": "119-hjres-223",
+   "num": "H.J.Res. 223",
+   "title": "Providing for the appointment of Christine Udvar-Hazy as a citizen regent of the Board of Regents of the Smithsonian Institution."
   },
   {
-   "id": "119-hconres-128",
-   "num": "H.Con.Res. 128",
-   "title": "Providing for corrections in the enrollment of H.R. 1520."
+   "id": "119-hjres-224",
+   "num": "H.J.Res. 224",
+   "title": "Providing for the appointment of Rachel Brand as a citizen regent of the Board of Regents of the Smithsonian Institution."
+  },
+  {
+   "id": "119-hjres-225",
+   "num": "H.J.Res. 225",
+   "title": "Providing for the appointment of James Dicke II as a citizen regent of the Board of Regents of the Smithsonian Institution."
+  },
+  {
+   "id": "119-hjres-226",
+   "num": "H.J.Res. 226",
+   "title": "Providing for the appointment of Hope Eccles as a citizen regent of the Board of Regents of the Smithsonian Institution."
+  },
+  {
+   "id": "119-hjres-227",
+   "num": "H.J.Res. 227",
+   "title": "Providing for the reappointment of Franklin D. Raines as a citizen Regent of the Board of Regents of the Smithsonian Institution."
+  },
+  {
+   "id": "119-hjres-228",
+   "num": "H.J.Res. 228",
+   "title": "Providing for the reappointment of Denise O'Leary as a citizen Regent of the Board of Regents of the Smithsonian Institution."
+  },
+  {
+   "id": "119-sjres-222",
+   "num": "S.J.Res. 222",
+   "title": "A joint resolution providing for the appointment of Rachel Brand, James F. Dicke II, Hope Eccles, and Christine Udvar-Hazy, and the reappointment of Denise O'Leary and Franklin D. Raines, as citizen regents of the Board of Regents of the Smithsonian Institution."
+  },
+  {
+   "id": "119-hres-1703",
+   "num": "H.Res. 1703",
+   "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 2317, with an amendment."
+  },
+  {
+   "id": "119-sres-1001",
+   "num": "S.Res. 1001",
+   "title": "A resolution to authorize the production of records by the Secretary of the Senate."
   }
  ]
 }

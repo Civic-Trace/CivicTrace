@@ -2,125 +2,75 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "gooden",
  "name": "Lance Gooden",
- "built": "2026-12-11",
+ "built": "2026-12-17",
  "counts": {
   "bills": 523,
-  "votes": 518
+  "votes": 487
  },
  "bills": [
   {
    "state": "TX",
-   "session": "85th Legislature 1st Special Session",
+   "session": "851",
    "year": "2017",
-   "identifier": "HR355",
+   "identifier": "HR 355",
    "title": "Congratulating Richard Sanders on his retirement as Henderson County judge in 2018.",
    "role": "sponsor",
    "date": "2017-08-17",
-   "url": "https://legiscan.com/TX/bill/HR355/2017",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/851/HR355/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR355-2017"
   },
   {
    "state": "TX",
-   "session": "85th Legislature 1st Special Session",
+   "session": "851",
    "year": "2017",
-   "identifier": "HB215",
+   "identifier": "HB 215",
    "title": "Relating to reporting and certification requirements by certain physicians regarding certain abortions.",
    "role": "cosponsor",
    "date": "2017-08-16",
-   "url": "https://legiscan.com/TX/bill/HB215/2017",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2017-08-03",
-     "motion": "Point of order overruled RV#56",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-08-04",
-     "motion": "Statement of Leg. Intent Recorded in Journal RV#65",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/851/HB215/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HB215-2017"
   },
   {
    "state": "TX",
-   "session": "85th Legislature 1st Special Session",
+   "session": "851",
    "year": "2017",
-   "identifier": "HR70",
+   "identifier": "HR 70",
    "title": "Commemorating the 100th homecoming of the Ables Springs Cemetery.",
    "role": "sponsor",
    "date": "2017-08-16",
-   "url": "https://legiscan.com/TX/bill/HR70/2017",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/851/HR70/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR70-2017"
   },
   {
    "state": "TX",
-   "session": "85th Legislature 1st Special Session",
+   "session": "851",
    "year": "2017",
-   "identifier": "SB17",
+   "identifier": "SB 17",
    "title": "Relating to maternal health and safety, pregnancy-related deaths, and maternal morbidity, including postpartum depression.",
    "role": "cosponsor",
    "date": "2017-08-16",
-   "url": "https://legiscan.com/TX/bill/SB17/2017",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2017-08-14",
-     "motion": "Read 3rd time RV#163",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/851/SB17/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-SB17-2017"
   },
   {
    "state": "TX",
-   "session": "85th Legislature 1st Special Session",
+   "session": "851",
    "year": "2017",
-   "identifier": "HB13",
+   "identifier": "HB 13",
    "title": "Relating to reporting requirements by certain physicians and health care facilities for abortion complications; authorizing a civil penalty.",
    "role": "cosponsor",
    "date": "2017-08-15",
-   "url": "https://legiscan.com/TX/bill/HB13/2017",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/851/HB13/",
+   "source": "Open States",
    "votes": [
-    {
-     "date": "2017-07-27",
-     "motion": "RV#11",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-07-27",
-     "motion": "Amendment tabled RV#12",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-07-27",
-     "motion": "RV#12 RV#13",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-07-27",
-     "motion": "Amendment tabled RV#14",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-07-27",
-     "motion": "Record vote RV#15",
-     "option": "yes",
-     "result": "pass"
-    },
     {
      "date": "2017-07-28",
      "motion": "Read 3rd time RV#19",
@@ -132,63 +82,15 @@
   },
   {
    "state": "TX",
-   "session": "85th Legislature 1st Special Session",
+   "session": "851",
    "year": "2017",
-   "identifier": "HB214",
+   "identifier": "HB 214",
    "title": "Relating to health plan and health benefit plan coverage for elective abortion.",
    "role": "cosponsor",
    "date": "2017-08-15",
-   "url": "https://legiscan.com/TX/bill/HB214/2017",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/851/HB214/",
+   "source": "Open States",
    "votes": [
-    {
-     "date": "2017-08-08",
-     "motion": "Amendment tabled RV#77",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-08-08",
-     "motion": "Amendment tabled RV#78",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-08-08",
-     "motion": "Amendment tabled RV#79",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-08-08",
-     "motion": "Amendment tabled RV#81",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-08-08",
-     "motion": "Amendment tabled RV#82",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-08-08",
-     "motion": "Amendment tabled RV#83",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-08-08",
-     "motion": "Amendment tabled RV#84",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-08-08",
-     "motion": "Point of order overruled RV#85",
-     "option": "yes",
-     "result": "pass"
-    },
     {
      "date": "2017-08-09",
      "motion": "Read 3rd time RV#103",
@@ -197,6 +99,32 @@
     }
    ],
    "key": "TX-HB214-2017"
+  },
+  {
+   "state": "TX",
+   "session": "851",
+   "year": "2017",
+   "identifier": "HB 14",
+   "title": "Relating to prohibiting certain transactions between a governmental entity and an abortion provider or affiliate of the provider.",
+   "role": "cosponsor",
+   "date": "2017-08-14",
+   "url": "https://openstates.org/tx/bills/851/HB14/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB14-2017"
+  },
+  {
+   "state": "TX",
+   "session": "851",
+   "year": "2017",
+   "identifier": "HB 32",
+   "title": "Relating to the administration of the ad valorem tax system; authorizing fees.",
+   "role": "cosponsor",
+   "date": "2017-08-14",
+   "url": "https://openstates.org/tx/bills/851/HB32/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB32-2017"
   },
   {
    "state": "TX",
@@ -220,92 +148,67 @@
   },
   {
    "state": "TX",
-   "session": "85th Legislature 1st Special Session",
+   "session": "851",
    "year": "2017",
-   "identifier": "HB25",
+   "identifier": "HJR 31",
+   "title": "Proposing a constitutional amendment to restrict the power of the legislature to mandate unfunded costs and requirements on a municipality, county, or school district.",
+   "role": "cosponsor",
+   "date": "2017-08-09",
+   "url": "https://openstates.org/tx/bills/851/HJR31/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HJR31-2017"
+  },
+  {
+   "state": "TX",
+   "session": "851",
+   "year": "2017",
+   "identifier": "HB 25",
    "title": "Relating to reimbursement rates for Medicaid acute care therapy services; making an appropriation.",
    "role": "cosponsor",
-   "date": "2017-08-04",
-   "url": "https://legiscan.com/TX/bill/HB25/2017",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2017-08-03",
-     "motion": "Motion to table fails RV#53",
-     "option": "absent",
-     "result": "fail"
-    },
-    {
-     "date": "2017-08-03",
-     "motion": "Nonrecord vote recorded in Journal RV#54",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-08-04",
-     "motion": "Amendment fails of adoption RV#61",
-     "option": "absent",
-     "result": "fail"
-    },
-    {
-     "date": "2017-08-04",
-     "motion": "Reason for vote recorded in Journal RV#62",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "date": "2017-08-07",
+   "url": "https://openstates.org/tx/bills/851/HB25/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HB25-2017"
   },
   {
    "state": "TX",
-   "session": "85th Legislature 1st Special Session",
+   "session": "851",
    "year": "2017",
-   "identifier": "HB32",
-   "title": "Relating to the administration of the ad valorem tax system; authorizing fees.",
+   "identifier": "HB 11",
+   "title": "Relating to pregnancy-related deaths and maternal morbidity, including postpartum depression.",
    "role": "cosponsor",
-   "date": "2017-08-04",
-   "url": "https://legiscan.com/TX/bill/HB32/2017",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2017-08-03",
-     "motion": "Amended RV#46",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-HB32-2017"
+   "date": "2017-08-03",
+   "url": "https://openstates.org/tx/bills/851/HB11/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB11-2017"
   },
   {
    "state": "TX",
-   "session": "85th Legislature 1st Special Session",
+   "session": "851",
    "year": "2017",
-   "identifier": "HB20",
+   "identifier": "HB 12",
+   "title": "Relating to general procedures and requirements for do-not-resuscitate orders.",
+   "role": "cosponsor",
+   "date": "2017-08-03",
+   "url": "https://openstates.org/tx/bills/851/HB12/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB12-2017"
+  },
+  {
+   "state": "TX",
+   "session": "851",
+   "year": "2017",
+   "identifier": "HB 20",
    "title": "Relating to an appropriation of money from the economic stabilization fund to decrease participants' health insurance costs for certain health benefit plans administered by the Teacher Retirement System of Texas.",
    "role": "cosponsor",
-   "date": "2017-08-02",
-   "url": "https://legiscan.com/TX/bill/HB20/2017",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2017-08-01",
-     "motion": "Amendment tabled RV#32",
-     "option": "no",
-     "result": "pass"
-    },
-    {
-     "date": "2017-08-01",
-     "motion": "Statement(s) of vote recorded in Journal RV#33",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-08-02",
-     "motion": "Read 3rd time RV#40",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "date": "2017-08-03",
+   "url": "https://openstates.org/tx/bills/851/HB20/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HB20-2017"
   },
   {
@@ -330,73 +233,42 @@
   },
   {
    "state": "TX",
-   "session": "85th Legislature 1st Special Session",
+   "session": "851",
    "year": "2017",
-   "identifier": "HB11",
-   "title": "Relating to pregnancy-related deaths and maternal morbidity, including postpartum depression.",
-   "role": "cosponsor",
+   "identifier": "HB 264",
+   "title": "Relating to the admission policy of an open-enrollment charter school.",
+   "role": "sponsor",
    "date": "2017-08-01",
-   "url": "https://legiscan.com/TX/bill/HB11/2017",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2017-07-31",
-     "motion": "RV#24",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-07-31",
-     "motion": "Record vote RV#25",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-08-01",
-     "motion": "Amended RV#30",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-HB11-2017"
+   "url": "https://openstates.org/tx/bills/851/HB264/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB264-2017"
   },
   {
    "state": "TX",
-   "session": "85th Legislature 1st Special Session",
+   "session": "851",
    "year": "2017",
-   "identifier": "HB9",
+   "identifier": "HB 9",
    "title": "Relating to maternal health and safety, pregnancy-related deaths, and maternal morbidity, including postpartum depression.",
    "role": "cosponsor",
    "date": "2017-08-01",
-   "url": "https://legiscan.com/TX/bill/HB9/2017",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2017-07-31",
-     "motion": "RV#21",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-07-31",
-     "motion": "RV#21 RV#22",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-07-31",
-     "motion": "Amended RV#23",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2017-08-01",
-     "motion": "Read 3rd time RV#28",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/851/HB9/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HB9-2017"
+  },
+  {
+   "state": "TX",
+   "session": "851",
+   "year": "2017",
+   "identifier": "HB 24",
+   "title": "Relating to the salary paid to certain professional employees of public schools; making an appropriation.",
+   "role": "sponsor",
+   "date": "2017-07-31",
+   "url": "https://openstates.org/tx/bills/851/HB24/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB24-2017"
   },
   {
    "state": "TX",
@@ -420,92 +292,27 @@
   },
   {
    "state": "TX",
-   "session": "85th Legislature 1st Special Session",
+   "session": "851",
    "year": "2017",
-   "identifier": "HB14",
-   "title": "Relating to prohibiting certain transactions between a governmental entity and an abortion provider or affiliate of the provider.",
-   "role": "cosponsor",
-   "date": "2017-07-20",
-   "url": "https://legiscan.com/TX/bill/HB14/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB14-2017"
-  },
-  {
-   "state": "TX",
-   "session": "85th Legislature 1st Special Session",
-   "year": "2017",
-   "identifier": "HB24",
-   "title": "Relating to the salary paid to certain professional employees of public schools; making an appropriation.",
-   "role": "sponsor",
-   "date": "2017-07-20",
-   "url": "https://legiscan.com/TX/bill/HB24/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB24-2017"
-  },
-  {
-   "state": "TX",
-   "session": "85th Legislature 1st Special Session",
-   "year": "2017",
-   "identifier": "HB264",
-   "title": "Relating to the admission policy of an open-enrollment charter school.",
-   "role": "sponsor",
-   "date": "2017-07-20",
-   "url": "https://legiscan.com/TX/bill/HB264/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB264-2017"
-  },
-  {
-   "state": "TX",
-   "session": "85th Legislature 1st Special Session",
-   "year": "2017",
-   "identifier": "HB12",
-   "title": "Relating to general procedures and requirements for do-not-resuscitate orders.",
-   "role": "cosponsor",
-   "date": "2017-07-18",
-   "url": "https://legiscan.com/TX/bill/HB12/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB12-2017"
-  },
-  {
-   "state": "TX",
-   "session": "85th Legislature 1st Special Session",
-   "year": "2017",
-   "identifier": "HJR31",
-   "title": "Proposing a constitutional amendment to restrict the power of the legislature to mandate unfunded costs and requirements on a municipality, county, or school district.",
-   "role": "cosponsor",
-   "date": "2017-07-17",
-   "url": "https://legiscan.com/TX/bill/HJR31/2017",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HJR31-2017"
-  },
-  {
-   "state": "TX",
-   "session": "85th Legislature 1st Special Session",
-   "year": "2017",
-   "identifier": "HB151",
+   "identifier": "HB 151",
    "title": "Relating to the administration of certain group benefits by the Teacher Retirement System of Texas; making an appropriation.",
    "role": "sponsor",
-   "date": "2017-07-14",
-   "url": "https://legiscan.com/TX/bill/HB151/2017",
-   "source": "LegiScan",
+   "date": "2017-07-25",
+   "url": "https://openstates.org/tx/bills/851/HB151/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB151-2017"
   },
   {
    "state": "TX",
-   "session": "85th Legislature 1st Special Session",
+   "session": "851",
    "year": "2017",
-   "identifier": "HB76",
+   "identifier": "HB 76",
    "title": "Relating to a supplemental appropriation for Teacher Retirement System of Texas retiree health.",
    "role": "cosponsor",
-   "date": "2017-07-10",
-   "url": "https://legiscan.com/TX/bill/HB76/2017",
-   "source": "LegiScan",
+   "date": "2017-07-25",
+   "url": "https://openstates.org/tx/bills/851/HB76/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB76-2017"
   },
