@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 18: The president's Big Money Independence money parts are scored.** His 2016, 2020 and 2024 campaigns each get the members' formula, with the joint fundraising committees' money credited to the people who gave it. Donor support is 9.6 of 14 points. The grade itself waits for his OGE stock holdings.
 - **Dec. 17: A weekly job reads the president's 2016, 2020 and 2024 campaign money from the FEC.** It saves the gift sizes, PAC lines and transfers raw; nothing is scored from them yet. <!-- not news -->
 - **Dec. 18: Shared links now show a CivicTrace card, and a wrong address shows a proper page.** Pasting the site's link into a chat or social post shows the logo, "Every member of Congress, graded on six scores" and the six score names. An address that doesn't exist now shows a CivicTrace "We couldn't find that page" screen with links to Rankings, Trackers and Methodology instead of a blank error. <!-- not news -->
 - **Dec. 17: 25 of the president's first orders coded.** Seven count toward Ideology (their signatures) and 17 are marked as having no matching question. <!-- not news -->

@@ -14,6 +14,7 @@ import {fileURLToPath,pathToFileURL} from 'node:url';
 import {requestSource,fecNext,withRetry} from '../src/sources.mjs';
 import {donorSizes} from '../public/donor-sizes.js';
 import {pacLine} from '../public/fec-money.js';
+import {pacKind} from '../public/pac-types.js';
 
 const ROOT=path.join(path.dirname(fileURLToPath(import.meta.url)),'..'),OUT='data/president-money.json';
 export const CANDIDATE='P80001571',CYCLES=[2016,2020,2024];
@@ -52,6 +53,27 @@ export function cycleBlock({cycle,committee,totals,bySize,pacRows,transferRows,t
 
 // The FEC sometimes answers 5xx under load: each page is tried up to 6 times, 5 seconds apart and growing.
 const gateway=e=>e?.statusCode>=500&&e?.statusCode<600;
+// The slim copy the pages read (public/president-money.json): per cycle the FEC totals, the campaign's gift sizes scaled to its
+// individual total (the FEC's size groups also count some joint-committee gifts), the real PACs by type, the candidate's own
+// money, and each joint fundraising committee's transfer with the people behind it by gift size (its own mix, scaled).
+export function publicMoney(file){
+  const scale=(brs,to)=>{const t=brs.reduce((a,b)=>a+(b.total||0),0);return brs.map(b=>t>0?Math.round((b.total||0)/t*to*100)/100:0);};
+  const out={about:'The president\'s 2016, 2020 and 2024 campaign money for Big Money Independence (scripts/president-money.mjs).',built:new Date().toISOString().slice(0,10),cycles:{}};
+  for(const [cy,b] of Object.entries(file.cycles||{})){
+    const t=b.totals,ind=t.individuals||0;
+    const pac=(b.pacLines||[]).filter(l=>l.cid&&l.type).map(l=>({kind:pacKind(l.type),amount:l.amount})).filter(l=>l.kind&&l.kind!=='candidate'&&l.kind!=='joint'&&l.kind!=='party'&&l.kind!=='leadership');
+    // The FEC's PAC total also covers checks whose committee type isn't on the line: that remainder is kept as "other" so every
+    // PAC dollar counts (at the other rate) and none goes missing.
+    const typed=pac.reduce((a,l)=>a+l.amount,0),rest=Math.round(((t.pacs||0)-typed)*100)/100;
+    if(rest>0)pac.push({kind:'other',amount:rest});
+    const self=Math.round((b.pacLines||[]).filter(l=>/^TRUMP, DONALD/i.test(l.name||'')).reduce((a,l)=>a+l.amount,0)*100)/100;
+    out.cycles[cy]={committee:b.committee,start:t.start,end:t.end,receipts:t.receipts,individuals:ind,itemized:t.itemized,unitemized:t.unitemized,pacs:t.pacs,
+      sizes:scale(b.sizes.brackets,ind),pacRows:pac,self,
+      jfcs:(b.jfcs||[]).map(j=>({name:j.name,amount:j.amount,committee:j.committee||null,bands:j.sizes&&j.sizes.total>0?scale(j.sizes.brackets,j.amount):null,why:j.why||null}))};
+  }
+  return out;
+}
+
 async function get(url){
   for(let k=0;;k++){
     try{return await withRetry(()=>requestSource(url,process.env,{timeout:90000}));}
@@ -103,6 +125,7 @@ export async function readCycle(cycle,{log=console.log,today=new Date().toISOStr
 }
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
+  if(process.argv.includes('--rebuild-public')){fs.writeFileSync(path.join(ROOT,'public/president-money.json'),JSON.stringify(publicMoney(readIf(OUT)||{cycles:{}}),null,1)+'\n');console.log('Rebuilt public/president-money.json');process.exit(0);}
   if(!process.env.FEC_API_KEY){console.log('Set FEC_API_KEY in .dev.vars first.');process.exit(1);}
   const at=process.argv.indexOf('--cycle'),only=at>0?Number(process.argv[at+1]):null;
   const file=readIf(OUT)||{about:'The president\'s campaign money by cycle, read raw from the FEC for Big Money Independence (scripts/president-money.mjs). Not scored yet.',cycles:{}};
@@ -113,5 +136,6 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     const b=await readCycle(cy);file.cycles[cy]=b;
     console.log(`${cy}: ${b.committee}, raised $${Math.round(b.totals.receipts).toLocaleString('en-US')}, ${b.pacLines.length} PAC lines, ${b.transfers.length} transfer lines`);
     fs.mkdirSync(path.join(ROOT,'data'),{recursive:true});fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify(file,null,1)+'\n');
+    fs.writeFileSync(path.join(ROOT,'public/president-money.json'),JSON.stringify(publicMoney(file),null,1)+'\n');
   }
 }

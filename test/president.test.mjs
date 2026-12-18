@@ -219,3 +219,13 @@ test('president-money picks the joint fundraising committees that passed on $100
   const out=jfcSources([l('TRUMP VICTORY',10e6),l('TRUMP VICTORY',3e6),l('TRUMP SAVE AMERICA JOING FUNDRAISING COMMITTEE',5e6),l('TRUMP SAVE AMERICA JOINT FUNDRAISING COMMITTEE',7e6),l('SAFARI CLUB PAC',5000),l('Republican National Committee',9e6),l('TRUMP VICTORY X',50)]);
   assert.equal(out.length,2);assert.equal(out[0].amount,13e6);assert.equal(out[1].amount,12e6);
 });
+
+test('a president\'s Big Money Independence: money parts from three campaigns, grade waits on the OGE holdings',async()=>{
+  const {unbought}=await import('../public/six-scores.js');
+  const fs=await import('node:fs');
+  const mm=JSON.parse(fs.readFileSync(new URL('../public/president-money.json',import.meta.url)));
+  const r=unbought({office:'president',id:'trump',execMoney:mm},{});
+  assert.equal(r.pct,null);assert.match(r.why,/OGE/);
+  const donor=r.parts.find(p=>p.key==='donor');assert.ok(donor.points>8&&donor.points<11);
+  assert.equal(unbought({office:'president',id:'trump'},{}).pct,null);
+});

@@ -78,7 +78,7 @@ Each part adds or takes off percentage points, so the score is a percentage to o
   - The tab's own figure credits joint fundraising back to the people who gave, and fills in PAC lines from the refresh.
   - The profile's Overview, the home card, the rankings and the share card don't do this yet.
   - So for someone whose joint fundraising has been read, the numbers can differ.
-- **A president** isn't graded.
+- **A president** is graded on his 2016, 2020 and 2024 campaigns (approved Dec. 15 and 18, 2026): each is scored with the members' formula (Senate weights) and the parts are combined by money raised. Money passed on by joint fundraising committees is credited to the people behind it by each committee's own gift sizes. The campaign's own gift sizes are scaled to its individual total (the FEC's groups also count some joint-committee gifts). PAC checks the FEC totals but doesn't type count at the other rate. The grade waits until his OGE holdings are read, but the money parts show. A joint committee the FEC can't find by name is left out and listed.
 
 ## A president (approved Dec. 15, 2026; not built yet)
 

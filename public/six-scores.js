@@ -386,7 +386,27 @@ export function lobbySummary(list){
 export function unbought(person,{sizes=null,pacRows=null,earmarks=[],snapshot=null,trades=null,pledges=[],jfc=null,earmarksComplete=false,inCongress=true,pacSampled=null,lobby=null}={}){
   const c=person?.camp||{},R=c.receipts,W=UNBOUGHT[person?.chamber==='S'?'S':'H'];
   const needs=[['The cycle\'s FEC report',R>0&&!c.missing],[inCongress?'Their financial disclosure read (holdings and trades)':'Their candidate financial report read (holdings)',false]];
-  if(person?.office)return {pct:null,why:'Waiting: a president is graded on his 2016, 2020 and 2024 campaigns (approved Dec. 15), and the FEC\'s gift-size and PAC-type figures for those three campaigns are not read yet',parts:[],needs:[['The 2016, 2020 and 2024 campaign reports (gift sizes and PAC types)',false],['His OGE financial reports read (holdings and trades)',false]]};
+  if(person?.office){
+    // A president (approved Dec. 15, 2026): each campaign (2016, 2020, 2024) is scored with the members' own formula (Senate
+    // weights), its joint fundraising money credited to the people behind it by each committee's own gift sizes, and the
+    // parts are combined by money raised. Without the OGE holdings the grade waits, but the money parts show.
+    const cyc=Object.entries(person.execMoney?.cycles||{});
+    const needsP=[['The 2016, 2020 and 2024 campaign reports (gift sizes and PAC types)',cyc.length===3],['His OGE financial reports read (holdings and trades)',false]];
+    if(cyc.length<3)return {pct:null,why:"Waiting: his 2016, 2020 and 2024 campaign money isn't read yet",parts:[],needs:needsP};
+    const runs=cyc.map(([cy,m])=>{
+      const sizes={brackets:m.sizes.map(t=>({total:t})),notSorted:0,start:m.start,end:m.end};
+      const people=m.jfcs.reduce((t,j)=>t+(j.bands?j.amount:0),0),unread=m.jfcs.reduce((t,j)=>t+(j.bands?0:j.amount),0);
+      const bands=SIZE_BRACKETS.map((_,i)=>m.jfcs.reduce((t,j)=>t+(j.bands?j.bands[i]:0),0));
+      const camp={receipts:m.receipts,indiv:m.individuals,unitemized:m.unitemized,itemized:m.itemized,pac:m.pacs,transfers:people+unread,self:m.self,start:m.start,end:m.end};
+      const r=unbought({...person,office:null,chamber:'S',camp},{sizes,pacRows:m.pacRows,jfc:{transferred:people+unread,people,bands},inCongress:false});
+      return {cy,w:m.receipts,r,unread};
+    });
+    const tw=runs.reduce((t,x)=>t+x.w,0),pts=(x,k)=>x.r.parts.find(p=>p.key===k)?.points||0,avg=k=>runs.reduce((t,x)=>t+pts(x,k)*x.w,0)/tw;
+    const parts=['donor','pac','reliance','earmarks'].map(k=>({...runs[0].r.parts.find(p=>p.key===k),points:round1(avg(k)),note:`${runs.map(x=>`${x.cy}: ${pts(x,k)}`).join(' · ')} (combined by money raised)`}));
+    const unreadAll=runs.reduce((t,x)=>t+x.unread,0);
+    return {pct:null,raw:null,parts,needs:needsP,cycles:runs.map(x=>({cy:x.cy,receipts:x.w,parts:x.r.parts.map(p=>({key:p.key,points:p.points}))})),
+      why:`Waiting: his stock holdings and trades from his OGE reports aren't read yet${unreadAll?`; $${Math.round(unreadAll).toLocaleString('en-US')} passed on by joint committees not found is left out`:''}`};
+  }
   if(!(R>0)||c.missing)return {pct:null,why:'No FEC report for this cycle yet',parts:[],needs};
   const share=n=>Number.isFinite(n)?n/R:0;
   // Small-Donor Support: each gift-size band's share of receipts × its weight, when the FEC's gift sizes reconcile to what

@@ -18,6 +18,7 @@ try {
   // A president's scored bills signed or vetoed, found each week (scripts/exec-actions.mjs, since Dec. 10, 2026).
   const execActions=fetch('/exec-actions.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const execTrades=fetch('/exec-trades.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const execMoney=fetch('/president-money.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const voteParty=fetch('/vote-party.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const attendance=fetch('/attendance.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const getItDone=fetch('/get-it-done.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
@@ -70,7 +71,7 @@ try {
   window.INTEGRITYLOG=(await integrityLog)?.entries||[];
   window.SCOREMIGRATIONS=(await presentationLog)?.entries||[];
   window.EXEC_TRADES=await execTrades;
-  {const {attachExecTrades}=await import('./scoring.js');attachExecTrades(DATA.featured,window.EXEC_TRADES);}
+  {const {attachExecTrades}=await import('./scoring.js');attachExecTrades(DATA.featured,window.EXEC_TRADES);const mm=await execMoney;for(const p of DATA.featured||[])if(p.office&&mm)p.execMoney=mm;}
   {const ea=await execActions;window.EXEC_ACTIONS=ea;if(ea){const {attachExecActions}=await import('./scoring.js');attachExecActions(DATA.featured,ea);}}
   window.VOTE_PARTY=(await voteParty)?.votes||null;
   window.ATTENDANCE=await attendance;
