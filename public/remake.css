@@ -2714,3 +2714,20 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 .sum-grid > .st2-card, .sum-col > .st2-card { margin: 0; }
 .sum-col { display: grid; gap: 16px; min-width: 0; }
 .overview-summary #mi-host { margin-top: 16px; }
+
+/* Newly reported trades (public/new-trades.js): on the Big Money Independence tab, above the net worth history */
+.nt-sec h2{margin:0 0 4px}
+.nt-tag{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:600;background:#3a3320;color:#f0d27a;vertical-align:middle}
+.nt-stats{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.nt-stat{flex:1 1 140px;padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.04)}
+.nt-stat .l{font-size:12px;opacity:.7}.nt-stat .v{font-size:20px;font-weight:700}.nt-stat .v.nt-small{font-size:15px}
+.nt-sec table{width:100%;border-collapse:collapse;font-size:13px}
+.nt-sec th{font-size:11px;letter-spacing:.06em;text-transform:uppercase;opacity:.75}
+.nt-sec th,.nt-sec td{padding:6px 8px;text-align:left;border-bottom:1px solid rgba(255,255,255,.08);vertical-align:top}
+.nt-sec th.r,.nt-sec td.r{text-align:right}
+.nt-buy{color:#6fd39a;font-weight:600}.nt-sell{color:#f08a8a;font-weight:600}
+.nt-more{margin-top:8px}.nt-more button{background:none;border:1px solid rgba(255,255,255,.25);color:inherit;border-radius:8px;padding:6px 12px;cursor:pointer}
+@media(max-width:600px){.nt-sec .tablewrap{border:0;background:none}.nt-sec thead{display:none}.nt-sec table,.nt-sec tbody,.nt-sec tr,.nt-sec td{display:block}
+.nt-sec tr{padding:10px 4px;border-bottom:1px solid rgba(255,255,255,.1)}.nt-sec tr[hidden]{display:none}.nt-sec td{border:0;padding:2px 4px}
+.nt-sec td:nth-child(3){font-weight:600;font-size:14px}.nt-sec td:nth-child(1),.nt-sec td:nth-child(2),.nt-sec td:nth-child(4),.nt-sec td:nth-child(5),.nt-sec td:nth-child(6){display:inline-block;margin-right:6px}
+.nt-sec td.r{text-align:left}.nt-sec td:nth-child(6)::after{content:' days to report';opacity:.7}.nt-sec td:nth-child(7){display:block}}

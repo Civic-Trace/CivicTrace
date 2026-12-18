@@ -157,7 +157,7 @@ export async function run({root=ROOT,fetchOrdersImpl=fetchOrders,noFetch=false,l
     if(!noFetch)orders=await fetchOrdersImpl(p.federalRegister,p.terms,{log});
     const n=k=>acts.filter(a=>a.kind===k).length;
     log(`${p.name}: ${n('signed')} bills signed, ${n('vetoed')} vetoed, ${n('unsigned')} became law unsigned; ${scored.length} on Working Families First's scored list; ${codedActs.length} coded to Ideology questions (saved, not counted); ${orders.length} orders`);
-    pub.people[id]=publicFor(id,{acts,scored,statements:readIf('data/exec-statements.json')?.statements,marks,coded});
+    pub.people[id]=publicFor(id,{acts,scored,statements:readIf('data/exec-statements.json')?.statements,marks,coded,orders,codes});
     all.people[id]={name:p.name,terms:p.terms,unreadCongresses:unread,counts:{signed:n('signed'),vetoed:n('vetoed'),unsigned:n('unsigned'),orders:orders.length},laws:acts,coded:codedActs,orders};
     queue.people[id]=waiting(orders,codes).map(o=>({id:o.id,type:o.type,title:o.title,signed:o.signed,url:o.url}));
   }
@@ -186,7 +186,7 @@ export function agendaStats(statements,lawDate,have,{from=null,today}){
 // formal positions (statements: [{date, title, bills: ["119-hr-1"], pos: 'support'|'oppose'|null, url}]), on the bills coded
 // to a question (coded: data/question-bills.json): [{question, bill, kind: 'signed'|'vetoed'|'wh', date, side: the
 // question's side the item points to, title, law, url}]. A veto, and a position against a bill, point to the other side.
-export function ideologyItems(acts,statements,coded){
+export function ideologyItems(acts,statements,coded,orders=[],codes={}){
   const byBill=new Map();
   for(const [q,list] of Object.entries(coded||{}))if(q!=='about'&&list&&typeof list==='object')for(const [bill,v] of Object.entries(list)){
     const side=Array.isArray(v)?v[0]:null;if(side!==0&&side!==1)continue;
@@ -201,6 +201,10 @@ export function ideologyItems(acts,statements,coded){
     if(st.pos!=='support'&&st.pos!=='oppose')continue;
     for(const bill of st.bills||[])for(const c of byBill.get(bill)||[])out.push({question:c.question,bill,kind:'wh',date:st.date,side:st.pos==='support'?c.side:1-c.side,title:st.title,law:null,url:st.url});
   }
+  // An executive order a reviewer coded to a question: signing it takes that side (saved codes only; --none is no item).
+  for(const o of orders||[]){
+    for(const c of codes?.[o.id]?.questions||[])if(c&&(c.side===0||c.side===1))out.push({question:c.question,bill:o.id,kind:'signed',date:o.signed,side:c.side,title:o.title,law:null,url:o.url});
+  }
   const by=(x,y)=>String(y.date).localeCompare(String(x.date))||x.question.localeCompare(y.question);
   return out.sort(by);
 }
@@ -214,10 +218,10 @@ export function scoredPositions(statements,marks){
   return out.sort((x,y)=>String(y.date).localeCompare(String(x.date)));
 }
 // A president's part of public/exec-actions.json.
-export function publicFor(id,{acts,scored,statements,marks,coded}){
+export function publicFor(id,{acts,scored,statements,marks,coded,orders=[],codes={}}){
   const mine=(statements||[]).filter(s=>s.person===id);
   return {scored:scored.map(s=>({...s,src:{t:`Congress.gov: ${s.title}${s.law?` (Public Law ${s.law})`:''}`,u:billUrl(s.bill)}})),
-    statements:scoredPositions(mine,marks),ideology:ideologyItems(acts,mine,coded)};
+    statements:scoredPositions(mine,marks),ideology:ideologyItems(acts,mine,coded,orders,codes)};
 }
 
 // Rebuilds public/exec-actions.json from the saved data/exec-actions.json (its laws and vetoes) and the statements saved
@@ -230,7 +234,7 @@ export function rebuildPublic({today=new Date().toISOString().slice(0,10)}={}){
   if(old.effectiveness)pub.effectiveness=old.effectiveness;
   for(const id of Object.keys(all.people)){
     const acts=all.people[id].laws||[],scored=acts.filter(a=>a.kind!=='unsigned'&&marks.has(a.bill)).map(a=>({bill:a.bill,credit:marks.get(a.bill).id,kind:a.kind,date:a.date,law:a.law,title:a.title,side:marks.get(a.bill).side}));
-    pub.people[id]=publicFor(id,{acts,scored,statements,marks,coded});
+    pub.people[id]=publicFor(id,{acts,scored,statements,marks,coded,orders:all.people[id].orders||[],codes:readIf(CODES)?.codes||{}});
   }
   writeJSON(OUT,pub);return pub;
 }
