@@ -178,7 +178,7 @@ const TRADES=[[/rail labor attorneys/i,'attorneys who represent railroad workers
   [/aviation safety|\bFAA\b/i,'FAA employees'],[/teachers|\bAFT\b|\bNEA\b|education assoc|school employees/i,'teachers and school staff'],
   [/electrical workers|\bIBEW\b/i,'electrical workers'],[/machinists/i,'machinists and aerospace workers'],[/steelworkers/i,'steelworkers'],[/teamsters|d\.r\.i\.v\.e/i,'truck drivers and warehouse workers'],
   [/nurses/i,'nurses'],[/healthcare workers/i,'healthcare workers'],[/police|fraternal order/i,'police officers'],[/plumbers|pipefitters|journeymen & apprentices/i,'plumbers and pipefitters'],[/laborers/i,'construction laborers'],
-  [/postal|mail handlers|amer post work/i,'postal workers'],[/operating engineers|^engineers political education/i,'operating engineers'],[/boilermakers/i,'boilermakers'],[/iron ?workers|bridge, structur/i,'ironworkers'],
+  [/postal|mail handlers|amer post work|\bapwu\b/i,'postal workers'],[/operating engineers|^engineers political education/i,'operating engineers'],[/boilermakers/i,'boilermakers'],[/iron ?workers|bridge, structur/i,'ironworkers'],
   [/carpenters/i,'carpenters'],[/communications workers/i,'communications workers'],[/service employees|seiu/i,'service workers'],[/\bafscme\b|state,? county/i,'state, county and city government workers'],
   [/flight attendants/i,'flight attendants'],[/air traffic/i,'air traffic controllers'],[/utility workers/i,'utility workers'],[/sheet metal/i,'sheet metal workers'],
   [/transportation trades/i,'transportation workers\' unions'],[/transit|transport workers/i,'transit and transport workers'],[/smart td|\bsmart\b/i,'rail and transportation workers'],
@@ -248,7 +248,7 @@ export function makeOrgs(data,extra=null){
     const t=pacTypeOf(data,i),type=t?`${t.label}${t.lobbyist?' · registered lobbyist PAC':''}`:null;
     let who;
     if(named)who=whoLine(named);
-    else if(cat==='labor'&&!(t&&(t.kind==='trade'||t.kind==='corporate'))){const trade=tradeOf(name);who=`PAC of a labor union or employee association${trade?` for ${trade}`:''}`;}
+    else if((cat==='labor'||(!cat&&t?.kind==='labor')||(!cat&&/\bapwu\b/i.test(name)))&&!(t&&(t.kind==='trade'||t.kind==='corporate'))){const trade=tradeOf(name);who=`PAC of a labor union or employee association${trade?` for ${trade}`:''}`;}
     else if(cat==='labor')who='Political action committee; sponsor and sector not identified';
     else if(PAC_KIND[cat])who=PAC_KIND[cat].replace(/: /,', ');
     else if(cat)who=`${t?.kind==='corporate'?'Company PAC':t?.kind==='trade'?'Trade association PAC':'PAC of a company or a trade or professional group'} in ${label(cat).toLowerCase()} (sector assigned by this app from its name)`;
