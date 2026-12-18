@@ -142,7 +142,7 @@ const NAMED_ABOUT={
   'actblue':'Online fundraising platform that processes donations for Democratic candidates and groups.',
   'winred':'Online fundraising platform that processes donations for Republican candidates and groups.',
 };
-export const EMPLOYER_ABOUT='Named as their employer by individual donors. These are the employees\' own contributions, grouped by employer, plus its PAC\'s if it has one; a company cannot give to a federal campaign directly.';
+export const EMPLOYER_ABOUT='Employer named by individual donors. These are the employees\' own gifts, not company money.\n• Example: 10 employees give $500 each, so $5,000 is listed under their employer.';
 export const SMALL_DOLLAR_ABOUT='People who gave $200 or less in total. The FEC does not list them by name, so they appear as one total.';
 const SPENDER_KIND={
   super_pac:'Super PAC: can raise and spend unlimited sums, but may not coordinate with campaigns.',
