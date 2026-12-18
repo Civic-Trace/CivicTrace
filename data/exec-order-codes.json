@@ -4187,6 +4187,54 @@
    "wff": null,
    "none": "Only orders a list of IVF policy recommendations in 90 days (Sec. 2)",
    "coded": "2026-12-18"
+  },
+  "eo-14171": {
+   "questions": [
+    {
+     "question": "fire-civil-servants",
+     "side": 0,
+     "why": "Creates Schedule Policy/Career and says failure to faithfully implement administration policies is grounds for dismissal (Sec. 3(f))"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-14169": {
+   "questions": [
+    {
+     "question": "foreign-aid",
+     "side": 1,
+     "why": "Immediately pauses new obligations and disbursements of development assistance for 90 days (Sec. 3(a))"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-14159": {
+   "questions": [
+    {
+     "question": "sanctuary-funding",
+     "side": 1,
+     "why": "Directs that sanctuary jurisdictions not receive federal funds to the extent possible (Sec. 17)"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-14214": {
+   "questions": [],
+   "wff": null,
+   "none": "Covers only COVID-19 vaccine requirements for schools and ties discretionary funds to them; not routine child vaccines (Sec. 1, 3)",
+   "coded": "2026-12-18"
+  },
+  "eo-14217": {
+   "questions": [],
+   "wff": null,
+   "none": "Eliminates four small agencies and some committees; no listed question covers it (Sec. 2)",
+   "coded": "2026-12-18"
   }
  }
 }
