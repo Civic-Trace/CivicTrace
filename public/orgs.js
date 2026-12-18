@@ -142,8 +142,8 @@ const NAMED_ABOUT={
   'actblue':'Online fundraising platform that processes donations for Democratic candidates and groups.',
   'winred':'Online fundraising platform that processes donations for Republican candidates and groups.',
 };
-export const EMPLOYER_ABOUT='Named as their employer by individual donors. These are the employees\' own contributions, grouped by employer, plus its PAC\'s if it has one; a company cannot give to a federal campaign directly.';
-export const SMALL_DOLLAR_ABOUT='People who gave $200 or less in total. The FEC does not list them by name, so they appear as one total.';
+export const EMPLOYER_ABOUT='\n• Who: Employer named by individual donors\n• What it is: The employees\' own gifts, not company money\n• Example: 10 employees give $500 each, so $5,000 is listed under their employer';
+export const SMALL_DOLLAR_ABOUT='\n• Who: People who gave $200 or less in total\n• Why one total: The FEC does not list them by name';
 const SPENDER_KIND={
   super_pac:'Super PAC: can raise and spend unlimited sums, but may not coordinate with campaigns.',
   other:'Outside group other than a super PAC (such as a nonprofit, union or trade group) reporting its own spending to the FEC.',
@@ -158,9 +158,58 @@ const PAC_KIND={
   other:'PAC whose name does not say who sponsors it; many are lawmakers\' leadership PACs.',
 };
 const norm=v=>String(v||'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim();
-const alignNote=cat=>{const a=categoryAlign(cat);return a==='other'?'':` Counted as ${ALIGN_LABEL[a]} in this app's charts.`;};
+// ---- The hover card: a header line in parentheses (who the group mainly backs), then titled bullets. Every text starts
+// with a newline so it reads under the name ("Google:" then the lines). The hand-written descriptions above stay as they
+// are; they are split into their sentences here: the first is "Who", the rest are titled by what they say.
+const SENT=/(?<!\b(?:Sen|Rep|Gov|Inc|Jr|Sr|Dr|Mr|Ms|St|Co|Corp|Assoc|Int'l|U\.S|No)\.)(?<=[.!?])\s+(?=[A-Z])/;
+const sentences=t=>String(t||'').trim().split(SENT).map(x=>x.trim()).filter(Boolean);
+const cut=t=>String(t||'').replace(/\.$/,'');
+const up=t=>t?t[0].toUpperCase()+t.slice(1):t;
+// "It rates members on…" under the title "What it rates" becomes "Members on…".
+const ratesWhat=x=>up(x.replace(/^(?:Its [\w' -]+? |It )(?:rates|scores|grades) /,''));
+const titleOf=x=>/^(Its|The)\b.*\b(scorecard|Scorecard|Index|letter)\b|^It (scores|rates|grades)\b|^(Its scorecard|Scores)/.test(x)?'What it rates'
+  :/^(Its|Their) (PAC|super PAC)\b|^It (spends|gives)\b|\bspends on its own\b|\bgives directly\b/.test(x)?'How it spends':'Also';
+// Hand edits to a rating group's card (the owner's wording, Dec. 18, 2026).
+export const RATING_CARD={
+  heritage:{who:'Conservative advocacy group, the lobbying arm of the Heritage Foundation',rates:'Votes on spending, taxes, regulation, immigration and judges',also:'Spends in elections through the Sentinel Action Fund, a super PAC'},
+};
+// A union PAC's trade, only when the PAC's own name states it (never guessed).
+const TRADES=[[/firefighters?/i,'firefighters'],[/letter carriers/i,'rural letter carriers'],[/\bpilots?\b/i,'airline pilots'],[/teachers|\bAFT\b|education assoc/i,'teachers and school staff'],
+  [/electrical workers|\bIBEW\b/i,'electrical workers'],[/machinists/i,'machinists and aerospace workers'],[/steelworkers/i,'steelworkers'],[/teamsters/i,'truck drivers and warehouse workers'],
+  [/nurses/i,'nurses'],[/police|fraternal order/i,'police officers'],[/plumbers|pipefitters/i,'plumbers and pipefitters'],[/laborers/i,'construction laborers'],
+  [/postal|mail handlers/i,'postal workers'],[/operating engineers/i,'operating engineers'],[/boilermakers/i,'boilermakers'],[/iron ?workers/i,'ironworkers'],
+  [/carpenters/i,'carpenters'],[/communications workers/i,'communications workers'],[/service employees|seiu/i,'service workers'],[/\bafscme\b|state, county/i,'state, county and city government workers'],
+  [/flight attendants/i,'flight attendants'],[/air traffic/i,'air traffic controllers'],[/utility workers/i,'utility workers'],[/sheet metal/i,'sheet metal workers']];
+const tradeOf=name=>(TRADES.find(([re])=>re.test(name))||[])[1]||null;
+const money$=n=>n>=1e6?`$${(n/1e6).toFixed(1)}M`:n>=1e3?`$${Math.round(n/1e3)}K`:`$${Math.round(n)}`;
+// The header line from a lean entry (group-lean.json or pac-lean.json); x undefined means not read.
+export function leanLine(x,years=[],verb='backs'){
+  const span=years.length?`, ${years[0]}–${years.at(-1)}`:'';
+  if(!x)return '(Who they back: not read yet)';
+  if(x.basis==='scorecard')return x.lean==='bipartisan'?'(Bipartisan: its scorecard takes neither side)':`(${x.lean==='republican'?'Conservative':'Liberal'} scorecard: it rates ${x.lean==='republican'?'conservative':'liberal'} votes higher)`;
+  if(x.basis==='set')return `(${{republican:'Republican',democrat:'Democratic',bipartisan:'Bipartisan',libertarian:'Libertarian'}[x.lean]||'Mixed'}: see the note below)`;
+  const t=(x.R||0)+(x.D||0);
+  if(!t)return `(No gifts to candidates found${span})`;
+  if(!x.lean)return `(Too few gifts to say: ${money$(t)}${span})`;
+  const r=x.rShare,d=Math.round((100-r)*10)/10;
+  return x.lean==='republican'?`(Mainly ${verb} Republicans: ${r}% of ${money$(t)}${span})`
+    :x.lean==='democrat'?`(Mainly ${verb} Democrats: ${d}% of ${money$(t)}${span})`
+    :`(Both parties: ${r}% Republican, ${d}% Democratic, of ${money$(t)}${span})`;
+}
+// lean: the header line or null for none. rows: [title, value] pairs, empty ones skipped.
+function card(lean,rows){
+  const b=rows.filter(r=>r&&r[1]).map(([t,v])=>`• ${t}: ${cut(v)}`);
+  return `\n${lean?lean+'\n':''}${b.join('\n')}`;
+}
+// A hand-written description as rows: the first sentence is Who, the others are titled by what they say.
+const rowsOf=text=>{const [first,...rest]=sentences(text);const by={};
+  for(const x of rest){const t=titleOf(x),v=t==='What it rates'?ratesWhat(x):x;by[t]=by[t]?`${by[t]}. ${cut(v)}`:cut(v);}
+  return [['Who',first],...['What it rates','How it spends','Also'].map(t=>[t,by[t]])];};
+// The Who sentence of a card, for places that have room for one line only (the treemap tiles).
+export const whoOf=t=>{const m=/\n• Who: ([^\n]*)/.exec(t||'');return m?m[1]:String(t||'').trim();};
 
-export function makeOrgs(data){
+export function makeOrgs(data,extra=null){
+  const L=()=>(typeof extra==='function'?extra():extra)||{};
   const label=c=>(data.categories||{})[c]||SECTOR_LABEL_EXTRA[c]||c;
   // A PAC's sector is the same on every profile, so the first one seen is kept.
   const pacCat=new Map();
@@ -169,29 +218,59 @@ export function makeOrgs(data){
   const cmByName=new Map((data.ie?.cm||[]).map(c=>[norm(c[1]),c]));
   const groupByName=new Map();
   for(const g of data.groupPos||[])for(const n of [g.org,...(g.committees||[])])groupByName.set(norm(n),g.key);
+  const groupLine=(key,verb='backs')=>{const l=L(),x=l.groupLean?.groups?.[key];return {line:leanLine(x,l.groupLean?.cycles),note:x?.why};};
 
   function pac(i){
-    const name=(data.pacNames||[])[i],cat=pacCat.get(i),orient=(data.pacOrient||{})[i];
-    const named=NAMED_ABOUT[norm(name)]||GROUP_ABOUT[groupByName.get(norm(name))];
-    const kind=named||PAC_KIND[cat]||(cat?`PAC of a company or a trade or professional group in ${label(cat).toLowerCase()} (sector assigned by this app from its name).`:'Political action committee.');
-    const t=pacTypeOf(data,i);
-    return `${kind}${orient?` Orientation: ${orient}.`:''}${named?'':alignNote(cat)}${t?` FEC type: ${t.label}${t.lobbyist?', also registered as a lobbyist PAC':''}.`:''}`;
+    const name=(data.pacNames||[])[i],cat=pacCat.get(i),orient=(data.pacOrient||{})[i],gk=groupByName.get(norm(name));
+    const named=NAMED_ABOUT[norm(name)]||GROUP_ABOUT[gk];
+    const t=pacTypeOf(data,i),l=L(),id=(data.pacIds||[])[i];
+    // A PAC that belongs to a researched group takes the group's lean (its money counts the group's spending too).
+    let lean,note;
+    if(gk&&l.groupLean?.groups?.[gk]){({line:lean,note}=groupLine(gk));}
+    else lean=leanLine(id?l.pacLean?.pacs?.[id]:null,l.pacLean?.cycles,'gives to');
+    const fec=t?`${t.label}${t.lobbyist?', also registered as a lobbyist PAC':''}`:null;
+    const a=categoryAlign(cat),app=a==='other'?null:`Counted as ${ALIGN_LABEL[a]} in the charts`;
+    let rows;
+    if(named){rows=rowsOf(named);rows.push(['In this app',null]);}
+    else{
+      const trade=cat==='labor'?tradeOf(name):null;
+      const who=cat==='labor'?`PAC of a labor union or employee association${trade?` for ${trade}`:''}`
+        :PAC_KIND[cat]?cut(PAC_KIND[cat].replace(/^([^:]+): .*$/,'$1')):cat?'PAC of a company or a trade or professional group':'Political action committee. Sponsor and sector not identified';
+      rows=[['Who',who],['What it does',PAC_KIND[cat]&&/:/.test(PAC_KIND[cat])?up(PAC_KIND[cat].replace(/^[^:]+: /,'')):null],
+        ['Sector',cat&&!PAC_KIND[cat]?`${label(cat)} (assigned by this app from its name)`:null],['In this app',app]];
+    }
+    rows.push(['Orientation',orient],['FEC type',fec],['Note',note]);
+    return card(lean,rows);
   }
   function spender(c){
-    const [,name,cls,note]=c,named=NAMED_ABOUT[norm(name)]||GROUP_ABOUT[groupByName.get(norm(name))];
-    const cat=spenderSector(name,cls),sector=cat!=='ideo'&&cat!=='party'?` Sector (assigned by this app from its name): ${label(cat)}.${alignNote(cat)}`:'';
-    const lead=note||named;
-    return [lead&&!/[.!?]["')\]]?$/.test(lead)?lead+'.':lead,SPENDER_KIND[cls]].filter(Boolean).join(' ')+sector;
+    const [,name,cls,note]=c,gk=groupByName.get(norm(name)),named=NAMED_ABOUT[norm(name)]||GROUP_ABOUT[gk];
+    const cat=spenderSector(name,cls),lead=note||named;
+    const g=gk&&L().groupLean?.groups?.[gk]?groupLine(gk):null;
+    const a=categoryAlign(cat);
+    const kind=SPENDER_KIND[cls]||'';const [kindFirst,...kindRest]=kind.split(/:\s+/);
+    const rows=lead?rowsOf(lead.replace(/[^.!?]$/,m=>m+'.')):[['Who',kindFirst]];
+    rows.push(['Type',lead?kind:kindRest.join(': ')||null]);
+    if(cat!=='ideo'&&cat!=='party')rows.push(['Sector',`${label(cat)} (assigned by this app from its name)`],['In this app',a==='other'?null:`Counted as ${ALIGN_LABEL[a]} in the charts`]);
+    return card(g?g.line:'(Who they back: not read yet)',[...rows,['Note',g?.note]]);
+  }
+  const groupCard=key=>{const t=GROUP_ABOUT[key];if(!t)return null;const g=groupLine(key);return card(g.line,[...rowsOf(t),['Note',g.note]]);};
+  function ratingCard(key){
+    const t=RATING_ABOUT[key]||GROUP_ABOUT[key];if(!t)return null;
+    const l=L(),x=l.groupLean?.ratings?.[key]||l.groupLean?.groups?.[key],r=l.ratings?.groups?.[key],ov=RATING_CARD[key];
+    const base=rowsOf(t),by=Object.fromEntries(base);
+    const sc=r&&r.rated?`${r.year||'Latest scorecard'}, ${r.rated.toLocaleString('en-US')} members rated`:null;
+    return card(leanLine(x,l.groupLean?.cycles),[['Who',ov?.who||by.Who],['What it rates',ov?.rates||by['What it rates']],['How it spends',ov?.also||by['How it spends']],['Also',by.Also],['Scorecard',sc],['Note',x?.why]]);
   }
   // kind narrows the lookup when the caller knows what the name is: 'pac', 'spender', 'employer' or 'group'.
   function about(name,kind){
     if(kind==='employer')return EMPLOYER_ABOUT;
     if(kind==='small')return SMALL_DOLLAR_ABOUT;
     const k=norm(name),g=groupByName.get(k);
-    if(g&&(kind==='group'||!kind))return GROUP_ABOUT[g];
+    if(g&&(kind==='group'||!kind))return groupCard(g);
     if(kind!=='pac'&&cmByName.has(k))return spender(cmByName.get(k));
     if(kind!=='spender'&&pacByName.has(k))return pac(pacByName.get(k));
-    return NAMED_ABOUT[k]||(g?GROUP_ABOUT[g]:null);
+    const n=NAMED_ABOUT[k]||(g?GROUP_ABOUT[g]:null);
+    return n?card(g?groupLine(g).line:'(Who they back: not read yet)',rowsOf(n)):null;
   }
-  return {about,pac,spender,group:key=>GROUP_ABOUT[key]||null,rating:key=>RATING_ABOUT[key]||GROUP_ABOUT[key]||null};
+  return {about,pac,spender,group:groupCard,rating:ratingCard};
 }

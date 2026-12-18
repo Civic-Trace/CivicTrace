@@ -13,9 +13,23 @@ export const ALIGN_COLOR={people:'var(--s1)',profit:'var(--s5)',other:'var(--cx-
 // The shared hover tip: a mark's data-tip shows on hover and on keyboard focus.
 // Sets the pop-up text; an element with data-tip-name gets that name in bold at the start of its tip.
 export function fillTip(tip,el){
-  const t=el.dataset.tip,n=el.dataset.tipName;
-  if(n&&t.startsWith(n)){const b=document.createElement('b');b.textContent=n;tip.replaceChildren(b,t.slice(n.length));}
-  else tip.textContent=t;
+  const t=el.dataset.tip,n=el.dataset.tipName,rest=n&&t.startsWith(n)?t.slice(n.length):null;
+  // A card text (public/orgs.js) has lines: "(who they back)" and "• Title: value" bullets, titles in bold.
+  const body=rest??t;
+  if(!body.includes('\n')){
+    if(rest!==null){const b=document.createElement('b');b.textContent=n;tip.replaceChildren(b,rest);}else tip.textContent=t;
+    return;
+  }
+  const nodes=[];
+  if(rest!==null){const b=document.createElement('b');b.textContent=n;nodes.push(b);}
+  body.split('\n').forEach((line,i)=>{
+    if(i>0)nodes.push('\n');
+    const m=/^• ([^:]+:)(.*)$/.exec(line);
+    if(m){nodes.push('• ');const b=document.createElement('b');b.textContent=m[1];nodes.push(b,m[2]);}
+    else if(/^\(.*\)$/.test(line)){const e=document.createElement('i');e.textContent=line;nodes.push(e);}
+    else nodes.push(line);
+  });
+  tip.replaceChildren(...nodes);
 }
 export function hoverTips(root){
   const tip=document.querySelector('#tip');if(!tip||!root)return;
