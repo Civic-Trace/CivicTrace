@@ -86,3 +86,5 @@ Each part adds or takes off percentage points, so the score is a percentage to o
 - Until the FEC gift-size and PAC-type figures for those campaigns are read, the score shows "Waiting".
 
 In the Top 3 donors card, hovering a donor's name shows a short description of the organization (hand-written for the most common donors, otherwise built from the PAC's type). Descriptions say what a group advocates and does, never how its members vote. Nothing here is used in the grade.
+
+- **Data job (Dec. 17):** `npm run president:money` saves his three campaigns' FEC totals, gift sizes, PAC lines and transfers in `data/president-money.json`. The scoring is built from that real output.

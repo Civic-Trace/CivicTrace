@@ -201,3 +201,14 @@ test('a coded executive order counts as a signature on its question; a none code
   const it=ideologyItems([],[],{},orders,codes);
   assert.equal(it.length,1);assert.equal(it[0].question,'border-wall');assert.equal(it[0].side,0);assert.equal(it[0].kind,'signed');
 });
+
+test('president-money builds a cycle block: sizes, PAC lines without memos, transfers with memos marked',async()=>{
+  const {cycleBlock}=await import('../scripts/president-money.mjs');
+  const b=cycleBlock({cycle:2020,committee:'C1',today:'2026-12-18',
+    totals:{receipts:1000,individual_itemized_contributions:300,individual_unitemized_contributions:200,other_political_committee_contributions:5,coverage_start_date:'2019-01-01T00:00:00',coverage_end_date:'2020-12-31T00:00:00'},
+    bySize:[{size:0,total:500,count:9}],
+    pacRows:[{sub_id:'1',contribution_receipt_amount:5,contributor_name:'A PAC'},{sub_id:'2',contribution_receipt_amount:9,memo_code:'X'}],
+    transferRows:[{sub_id:'3',contribution_receipt_amount:70,contributor_name:'JFC',memo_code:'X'},{sub_id:'4',contribution_receipt_amount:80,contributor_name:'JFC'}]});
+  assert.equal(b.pacLines.length,1);assert.equal(b.transfers.length,2);assert.equal(b.transfers[0].memo,true);
+  assert.equal(b.totals.end,'2020-12-31');assert.equal(b.sizes.brackets[0].total,500);
+});

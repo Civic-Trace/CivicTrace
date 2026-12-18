@@ -84,6 +84,7 @@ export const JOBS=[
   // The president's trades: Disclosed Capitol's dataset of OGE reports is rebuilt nightly.
   {key:'exec-trades',when:'days:1',what:'President: stock trades from OGE reports',steps:[['scripts/build-exec-trades.mjs']]},
   // PolitiFact's promise trackers change whenever a promise is re-rated; two pages a day.
+  {key:'president-money',when:'days:7',what:'President: campaign money by cycle, for Big Money Independence',steps:[['scripts/president-money.mjs']]},
   {key:'trackers',when:'days:1',what:'Trustworthy: the president\'s PolitiFact promise-tracker counts',steps:[['scripts/refresh-trackers.mjs']]},
   // Court dockets naming the president (CourtListener, daily; needs COURTLISTENER_API_TOKEN) and the yearly OGE 278e
   // (looked for daily in May and June, monthly otherwise). Saved as leads for review.
