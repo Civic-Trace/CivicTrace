@@ -17,6 +17,9 @@ import {pacLine} from '../public/fec-money.js';
 
 const ROOT=path.join(path.dirname(fileURLToPath(import.meta.url)),'..'),OUT='data/president-money.json';
 export const CANDIDATE='P80001571',CYCLES=[2016,2020,2024];
+// His principal campaign committees (FEC): the 2016 and 2020 campaigns ran through one committee, 2024 through a new one. The
+// FEC's own list for the candidate is tried first; these are used when it names none for the cycle.
+export const KNOWN={2016:'C00580100',2020:'C00580100',2024:'C00828541'};
 const FEC='https://api.open.fec.gov/v1/';
 const num=v=>v==null||v===''||!Number.isFinite(Number(v))?null:Number(v);
 const readIf=f=>{try{return JSON.parse(fs.readFileSync(path.join(ROOT,f),'utf8'));}catch{return null;}};
@@ -44,8 +47,9 @@ async function all(url,keep=()=>true,cap=400){
 }
 
 export async function readCycle(cycle,{log=console.log,today=new Date().toISOString().slice(0,10)}={}){
-  const cm=await get(`${FEC}candidate/${CANDIDATE}/committees/?cycle=${cycle}&designation=P&per_page=20`);
-  const committee=cm.results?.[0]?.committee_id;if(!committee)throw new Error(`No principal committee for ${CANDIDATE} in ${cycle}`);
+  const cm=await get(`${FEC}candidate/${CANDIDATE}/committees/?cycle=${cycle}&designation=P&per_page=20`).catch(()=>({results:[]}));
+  const committee=cm.results?.[0]?.committee_id||KNOWN[cycle];if(!committee)throw new Error(`No principal committee for ${CANDIDATE} in ${cycle}`);
+  if(!cm.results?.length)log(`${cycle}: the FEC lists no principal committee for the cycle; using ${committee}`);
   const tot=await get(`${FEC}committee/${committee}/totals/?cycle=${cycle}&per_page=20`);
   const totals=(tot.results||[]).find(r=>Number(r.cycle)===cycle)||null;
   if(!totals)throw new Error(`No FEC totals for ${committee} in ${cycle}`);
