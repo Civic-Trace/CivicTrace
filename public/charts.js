@@ -26,6 +26,14 @@ export function leanBar(line){
 export function fillTip(tip,el){
   const t=el.dataset.tip,n=el.dataset.tipName,rest=n&&t.startsWith(n)?t.slice(n.length):null,body=rest??t;
   const isCard=rest!==null&&/\n• Who: /.test(body);
+  if(el.dataset.tipFact!==undefined){
+    // A plain definition (the profile's money boxes) in the same card: bold name, the note under it, then a labeled row.
+    const mk=(tag,cls,x)=>{const e=document.createElement(tag);e.className=cls;e.textContent=x;return e;};
+    const head=mk('div','tc-hd',''),rows=mk('div','tc-rows',''),row=mk('div','tc-row',''),v=mk('div','tc-v',body.replace(/^:\s*/,''));
+    head.append(mk('div','tc-nm',n));if(el.dataset.tipNote)head.append(mk('div','tc-kind',`(${el.dataset.tipNote})`));
+    row.append(mk('div','tc-k','What it means'),v);rows.append(row);
+    tip.classList.add('tip-card');tip.replaceChildren(head,rows);return;
+  }
   tip.classList.toggle('tip-card',isCard);
   if(!isCard){
     if(rest!==null){const b=document.createElement('b');b.textContent=n;tip.replaceChildren(b,rest);}else tip.textContent=t;
