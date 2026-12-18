@@ -3700,7 +3700,7 @@ function summaryHTML(s){
   const cats=Object.fromEntries((QUESTIONS.categories||[]).map(c=>[c.id,c.name]));
   const left=topDonorsCard(s,tdOpts(s));
   const right=topIssuesCard(s.id,window.TOP_ISSUES,cats)+topRatedCard(window.GROUP_RATINGS?.people?.[s.id],{about:key=>ORGS.rating(key)});
-  return `<section class="overview-summary" id="summary"><div class="overview-summary-head"><h2>Summary</h2><p class="intro">Who funds ${esc(s.short||s.name)}, what they talk about, who rates them, and where they say they stand. Shown, not graded.</p></div><div class="sum-grid">${left}<div class="sum-col">${right}</div></div><div id="mi-host"></div></section>`;
+  return `<section class="overview-summary" id="summary"><div class="overview-summary-head"><h2>Their Record at a Glance</h2><p class="intro">Who funds ${esc(s.short||s.name)}, what they talk about, who rates them, and where they say they stand. Shown, not graded.</p></div><div class="sum-grid">${left}<div class="sum-col">${right}</div></div><div id="mi-host"></div></section>`;
 }
 function paneOverview(s,pane){
   const pr=SCORER.promises(s),v=personPvp(s),e=personEthics(s);
