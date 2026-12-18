@@ -9,7 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
-import {makeScorer,gradedPeople,sixContext,markBasic} from '../public/scoring.js';
+import {makeScorer,gradedPeople,sixContext,markBasic,withPresident} from '../public/scoring.js';
 import {applyLegalCheck} from '../public/legal-checks.js';
 import {personStances} from '../public/question-scores.js';
 import {sixFiles} from './scores-monthly.mjs';
@@ -26,7 +26,7 @@ export const SCORES=[['ideology','Ideology'],['word','Trustworthy'],['showsup','
 export const coverageOf=x=>coverageRow(x,{unbought:null});
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
-  const research=read('public/research.json'),files=sixFiles(),today=new Date().toISOString().slice(0,10);
+  const files=sixFiles(),research=withPresident(read('public/research.json'),files),today=new Date().toISOString().slice(0,10);
   const scorer=makeScorer(research,read('public/committees.json'),read('public/committee-sectors.json').committees||{},readIf('public/vote-party.json')?.votes||null,{statePvp:files.statePvp||null});
   const Q=read('public/questions.json'),ctx=sixContext({...files,today,questions:{list:Q.questions,categories:Q.categories}});
   const elect=(readIf('public/members-elect.json')?.members||[]).map(x=>({...x,chamber:x.chamber||'H'}));

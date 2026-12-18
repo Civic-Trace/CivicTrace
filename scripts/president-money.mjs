@@ -33,7 +33,7 @@ export const JFC_NAME=/victory|joint|jfc|make america great again committee|nati
 export function jfcSources(pacLines,min=100000){
   const by=new Map();
   for(const l of pacLines||[]){if(!JFC_NAME.test(l.name||'')||/^republican national committee$/i.test(l.name))continue;
-    const k=l.name.toUpperCase().replace(/[.,]/g,'').replace(/\bJOING\b/,'JOINT');by.set(k,{name:l.name,amount:Math.round(((by.get(k)?.amount||0)+l.amount)*100)/100});}
+    const k=l.name.toUpperCase().replace(/[.,]/g,'').replace(/\bJOING\b/,'JOINT');by.set(k,{name:l.name,amount:Math.round(((by.get(k)?.amount||0)+l.amount)*100)/100,...((by.get(k)?.cid||l.cid)?{cid:by.get(k)?.cid||l.cid}:{})});}
   return [...by.values()].filter(x=>x.amount>=min).sort((a,b)=>b.amount-a.amount);
 }
 
@@ -114,7 +114,9 @@ export async function readCycle(cycle,{log=console.log,today=new Date().toISOStr
   for(const src of jfcSources(block.pacLines)){
     log(`${cycle}: reading ${src.name}…`);
     const found=await get(`${FEC}names/committees/?q=${encodeURIComponent(src.name)}`).catch(()=>({results:[]}));
-    const hit=(found.results||[]).find(r=>String(r.name).toUpperCase()===src.name.toUpperCase())||found.results?.[0];
+    const hit0=(found.results||[]).find(r=>String(r.name).toUpperCase()===src.name.toUpperCase())||found.results?.[0];
+    // A transfer line carries the paying committee's own FEC ID: when the name search finds nothing, that ID names the committee.
+    const hit=hit0||(src.cid?{id:src.cid}:null);
     if(!hit){block.jfcs.push({...src,committee:null,why:'no committee found by that name'});continue;}
     const t=((await get(`${FEC}committee/${hit.id}/totals/?cycle=${cycle}&per_page=20`)).results||[]).find(r=>Number(r.cycle)===cycle)||null;
     if(!t){block.jfcs.push({...src,committee:hit.id,why:'no FEC totals for the cycle'});continue;}
