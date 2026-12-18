@@ -8,10 +8,16 @@
 // Writes public/donor-periods.json: people: {member id: {five: [[committee id, name, dollars], ...], career: [...]}}, each
 // list the top places by amount with every committee tied into them, plus the committees that pass gifts on (research.json
 // bundled conduits) so the card can add their passed-on gifts to their own checks. A member not listed hasn't been read.
+// Also writes kinds: {member id: {five|career: {lead, cats: {sector: [dollars, PACs, [[committee id, name, dollars], ...top 25]]}}}} for the
+// "PACs by kind" tree map's time switch, for the members with a campaign on file (research.json members and candidates). A PAC's
+// sector is the one it has on the reviewed profiles by name, else from its FEC type and name (fill-pac-lines.mjs sectorOf).
+// lead: leadership PACs and politicians' committees, left out of the tree map as there.
 //   npm run donors:periods
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {normName} from './build-funders.mjs';
+import {sectorOf} from './fill-pac-lines.mjs';
 import {committeeKind,committeeCheck,membersByCandidate,careerIds,careerCycles,lines,download} from './build-corporate-pacs.mjs';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -39,15 +45,19 @@ async function main(){
   const {both}=careerIds(byCand,hist.linked);
   const keep=new Set(Object.values(research.bundled?.conduits||{}).flat().concat(Object.keys(research.bundled?.names||{}).filter(k=>k.startsWith('fec:')).map(k=>k.slice(4))));
   const cycle=Math.max(...(hist.cycles||[2026])),cycles=careerCycles(cycle),dir=path.join(ROOT,'.local','fec-bulk');fs.mkdirSync(dir,{recursive:true});
-  const per={},names={};let through='';const today=new Date().toISOString().slice(0,10);
+  const per={},names={},tuple={},kindOf={},all={},lead={};let through='';
+  const withCamp=new Set([...(research.members||[]),...(research.cands||[])].filter(p=>Number(p.camp?.receipts)>0).map(p=>p.id));const today=new Date().toISOString().slice(0,10);
   for(const cy of cycles){
     const yy=String(cy).slice(2),age=cy>=cycle-2?7*86400000:Infinity;
     const cm=await download(`cm${yy}.zip`,cy,dir,false,age),pas2=await download(`pas2${yy}.zip`,cy,dir,false,age);
     const kinds=new Map(),cmteCand=new Map();
-    for await(const l of lines(cm.file,'cm.txt')){const k=committeeKind(l);if(!k)continue;kinds.set(k[0],k[1]);names[k[0]]=k[2];if(k[3])cmteCand.set(k[0],k[3]);}
+    for await(const l of lines(cm.file,'cm.txt')){const k=committeeKind(l);if(!k)continue;kinds.set(k[0],k[1]);names[k[0]]=k[2];kindOf[k[0]]=k[1];{const c=l.split('|');tuple[k[0]]=[c[1],c[9],c[8],c[12]];}if(k[3])cmteCand.set(k[0],k[3]);}
     for await(const l of lines(pas2.file,'itpas2.txt')){
       const x=committeeCheck(l,cmteCand);if(!x)continue;const m=both.get(x.cand);if(!m)continue;
-      const kd=kinds.get(x.cmte);if(!kd||SKIP.has(kd)||SITES.has(x.cmte)||/\bnominee\b/i.test(names[x.cmte]||''))continue;
+      const kd=kinds.get(x.cmte);
+      if(withCamp.has(m)&&kd&&!['party','joint'].includes(kd)&&!SITES.has(x.cmte)&&!/\bnominee\b/i.test(names[x.cmte]||'')){
+        if(kd==='leadership'||kd==='candidate')((lead[m]??={})[cy]??=0,lead[m][cy]+=x.amount);else{const o=((all[m]??={})[cy]??={});o[x.cmte]=(o[x.cmte]||0)+x.amount;}}
+      if(!kd||SKIP.has(kd)||SITES.has(x.cmte)||/\bnominee\b/i.test(names[x.cmte]||''))continue;
       const o=((per[m]??={})[cy]??={});o[x.cmte]=(o[x.cmte]||0)+x.amount;
       const d=iso(x.date);if(d>through&&d<=today)through=d;
     }
@@ -59,8 +69,21 @@ async function main(){
     const split=cys=>{const t={};for(const c of cys)for(const [k,a] of Object.entries(byc[c]||{}))if(keep.has(k)&&Math.abs(a)>=0.005)(t[k]??={})[c]=Math.round(a*100)/100;return t;};
     people[m]={five:topPlaces(sum(FIVE),names,keep,PLACES,split(FIVE)),career:topPlaces(sum(cycles),names,keep,PLACES,split(cycles))};
   }
+  // Sectors: the one a PAC has on the reviewed profiles, else from its FEC type and name.
+  const known=new Map();for(const p of [...(research.members||[]),...(research.cands||[]),...(research.featured||[])])for(const r of p.pac?.rows||[])if(r[2])known.set(normName(research.pacNames[r[0]]),r[2]);
+  const sectorFor=id=>sectorOf(names[id],tuple[id],known);
+  const kinds={};
+  for(const m of withCamp){
+    if(!all[m]&&!lead[m])continue;kinds[m]={};
+    for(const [period,cys] of [['five',FIVE],['career',cycles]]){
+      const t={};for(const c of cys)for(const [k,a] of Object.entries(all[m]?.[c]||{}))t[k]=(t[k]||0)+a;
+      const cats={};for(const [k,a] of Object.entries(t)){if(!(a>0))continue;const sec=sectorFor(k);if(sec==='lead')continue;(cats[sec]??=[0,0,[]]);cats[sec][0]+=a;cats[sec][1]++;cats[sec][2].push([k,names[k]||k,Math.round(a*100)/100]);}
+      for(const v of Object.values(cats)){v[0]=Math.round(v[0]*100)/100;v[2]=v[2].sort((a,b)=>b[2]-a[2]||a[1].localeCompare(b[1])).slice(0,25);}
+      kinds[m][period]={lead:Math.round(cys.reduce((n,c)=>n+(lead[m]?.[c]||0),0)*100)/100,cats};
+    }
+  }
   const out={about:"Each member's top PAC donors for the last 5 years (2022, 2024 and 2026 cycles) and their career (every cycle since 1980), from the FEC's bulk files. See scripts/build-donor-periods.mjs. A member not listed hasn't been read.",
-    built:today,through,cycles:{five:FIVE,career:[cycles[0],cycle]},people};
+    built:today,through,cycles:{five:FIVE,career:[cycles[0],cycle]},people,kinds};
   fs.writeFileSync(path.join(ROOT,'public','donor-periods.json'),JSON.stringify(out)+'\n');
   console.log(`Wrote public/donor-periods.json: ${Object.keys(people).length} members, checks through ${through}.`);
 }
