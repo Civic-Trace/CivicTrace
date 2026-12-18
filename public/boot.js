@@ -1,5 +1,7 @@
 import {RecordLive} from './live.js';
 window.RecordLive=RecordLive;
+// A portrait that fails to load is removed so the initials show. (Done here, not in an onerror attribute, because the site's security headers block inline handlers.)
+document.addEventListener('error',e=>{const t=e.target;if(t&&t.tagName==='IMG'&&t.hasAttribute('data-drop-on-error'))t.remove();},true);
 try {
   const history=fetch('/funder-history.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const portraits=fetch('/portraits/index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);

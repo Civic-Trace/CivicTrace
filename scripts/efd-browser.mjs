@@ -33,6 +33,8 @@ import {SENATORS,surname,importEfd} from './import-efd.mjs';
 import {openDatabase} from './sqlite.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
+// One line, so the autopilot's failure list and reminder show what's missing (not just "then run this again.").
+export const NO_PLAYWRIGHT='Playwright isn\'t installed here. Run once: npm install --no-save playwright && npx playwright install chromium, then run this again.';
 export const EFD='https://efdsearch.senate.gov';
 const fold=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z]/g,'');
 
@@ -155,7 +157,7 @@ async function main(argv){
   if(doImport&&!fs.existsSync(dbFile)){console.log('No local database yet (.local/records.sqlite). Run npm start once, stop it, then run this again.');return 1;}
   let playwright;
   try{playwright=await import('playwright');}
-  catch{console.log('Playwright isn\'t installed here. Run once:\n  npm install --no-save playwright\n  npx playwright install chromium\nthen run this again.');return 1;}
+  catch{console.log(NO_PLAYWRIGHT);return 1;}
   const browser=await playwright.chromium.launch({headless:!argv.includes('--show')});
   const budget=pageBudget(batch);
   let page,saved=0,inBatch=0,already=0,papers=0,failed=0,batchNo=0,sharedBroken=false,toldRest=false;
