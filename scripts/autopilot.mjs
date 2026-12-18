@@ -83,6 +83,9 @@ export const JOBS=[
   {key:'exec-statements',when:'days:1',what:'President: the White House\'s formal positions on bills',hours:4,steps:[['scripts/exec-statements.mjs'],['scripts/exec-actions.mjs','--rebuild-public']]},
   // The president's trades: Disclosed Capitol's dataset of OGE reports is rebuilt nightly.
   {key:'exec-trades',when:'days:1',what:'President: stock trades from OGE reports',steps:[['scripts/build-exec-trades.mjs']]},
+  // The president's holdings and gifts from the OGE report text on file (data/oge-text/): quick, local, and unchanged until a new
+  // year's report is read with OCR on the owner's Mac, so a new report shows up in the scores the day it's added.
+  {key:'exec-oge-reports',when:'days:1',what:'President: holdings and gifts from the OGE 278e text on file',steps:[['scripts/build-exec-holdings.mjs'],['scripts/build-exec-gifts.mjs']]},
   // PolitiFact's promise trackers change whenever a promise is re-rated; two pages a day.
   {key:'president-money',when:'days:7',what:'President: campaign money by cycle, for Big Money Independence',steps:[['scripts/president-money.mjs']]},
   {key:'trackers',when:'days:1',what:'Trustworthy: the president\'s PolitiFact promise-tracker counts',steps:[['scripts/refresh-trackers.mjs']]},
