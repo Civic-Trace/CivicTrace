@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 18: Two more cases added to Trump's legal record.** The Mueller Russia investigation (closed without charges) and the judge's ruling that the Alien Enemies Act deportations denied due process (appeal expected). His Legal Trouble was already at its 100-point cap, so his grade does not change.
 - **Dec. 18: Qatar jet added to Trump's legal record as context.** The jet offered by Qatar in May 2025 appears on his Ethics Record with its sources. No ruling or official finding was found, so it scores no points; his Legal Trouble was already at the 100-point cap.
 - **Dec. 18: 593 recognition proclamations and about 90 more orders coded.** The 593 days, weeks, months and anniversaries are marked as having no matching question (Rule 1). Of the orders read in full, about 55 count toward Ideology (their signatures); the rest were read and have no matching question. <!-- not news -->
 - **Dec. 18: 11 more of the president's first orders coded.** Three count toward Ideology (the energy order, the second travel ban and the police equipment order); eight were read and marked as having no matching question. <!-- not news -->

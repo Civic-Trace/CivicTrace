@@ -411680,6 +411680,51 @@
               "u": "https://politifact.com/article/2025/may/13/Trump-Qatar-plane-unconstitutional-gift/"
             }
           ]
+        },
+        {
+          "title": "Russia investigation (special counsel Mueller)",
+          "type": "Criminal case",
+          "date": "2019-03-24",
+          "status": "investigation",
+          "stage": "closed",
+          "kind": "criminal",
+          "decided": 2019,
+          "summary": "Special counsel Robert Mueller investigated Russian interference in the 2016 election. The Justice Department said the investigation did not find evidence that the Trump campaign conspired or coordinated with Russia. On obstruction of justice, Mueller did not reach a definitive answer: Attorney General William Barr said the report does not exonerate the president, and that Barr and the deputy attorney general found the evidence insufficient to establish an obstruction offense. Trump was not charged.",
+          "outcome": "Closed without charges. No conspiracy found; obstruction not resolved by the special counsel and not exonerated.",
+          "sources": [
+            {
+              "t": "PBS NewsHour: Barr sends principal conclusions of Mueller report to Congress (Mar. 24, 2019)",
+              "u": "https://www.pbs.org/newshour/politics/barr-sends-principal-conclusions-of-mueller-report-to-congress"
+            },
+            {
+              "t": "NPR: Mueller report does not find Russian collusion, but cannot exonerate on obstruction (Mar. 24, 2019)",
+              "u": "https://www.npr.org/2019/03/24/706318191/trump-white-house-havent-seen-or-been-briefed-on-mueller-investigation-report"
+            }
+          ]
+        },
+        {
+          "title": "Alien Enemies Act deportations to El Salvador (J.G.G. class)",
+          "type": "Civil/legal",
+          "date": "2025-12",
+          "status": "finding",
+          "kind": "ethics",
+          "decided": 2025,
+          "summary": "Chief Judge James Boasberg of the federal court in Washington ruled that Venezuelan men deported to El Salvador under the Alien Enemies Act in March 2025 were denied due process, certified them as a class, and ordered the government to facilitate hearings or their return. In April 2025 he found probable cause that officials defied his March order; an appeals court paused that contempt process. The Supreme Court said deportees must get enough notice and time to seek relief, and ruled 5 to 4 that such suits belong in the district where the men are held. The administration said it plans to appeal the ruling. The stories give only the weekday of the ruling, so December 2025 is the best reading of its date.",
+          "outcome": "Court found due-process rights denied. Appeal expected or pending.",
+          "sources": [
+            {
+              "t": "NPR: Federal judge says U.S. must give due process to deported Venezuelans",
+              "u": "https://www.npr.org/nx-s1-5652187"
+            },
+            {
+              "t": "Yahoo News: Judge rules Trump deportations to El Salvador under Alien Enemies Act were illegal",
+              "u": "https://www.yahoo.com/news/judge-rules-trump-deportations-el-224010006.html"
+            },
+            {
+              "t": "NPR: Judge finds probable cause to hold U.S. in contempt over Alien Enemies Act deportations (Apr. 2025)",
+              "u": "https://www.mprnews.org/story/2025/04/16/npr-judge-probable-cause-to-hold-u-s-in-contempt-over-alien-enemies-act-deportations"
+            }
+          ]
         }
       ],
       "fecMissing": true,
