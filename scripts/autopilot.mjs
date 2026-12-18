@@ -54,6 +54,9 @@ export const JOBS=[
   {key:'truth',when:'day',what:'Trustworthy: fact-checked claims, and vote claims decided automatically',steps:[['scripts/export-truth.mjs'],['scripts/find-record-claims.mjs'],['scripts/check-vote-claims.mjs'],['scripts/auto-vote-claims.mjs'],['scripts/build-truth.mjs']]},
   // Since Dec. 3, 2026 a bill introduced again under the name of one already coded gets its side with no one reviewing.
   {key:'bills',when:'day',what:'Ideology and Working Families First: new bills on the questions, reintroduced ones coded automatically',hours:4,steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/auto-bill-coding.mjs'],['scripts/build-question-record.mjs'],['scripts/build-promises.mjs'],['scripts/build-bill-issues.mjs']];}},
+  // Since Dec. 18, 2026 (the owner's call): the candidate bills for each alignment question (npm run bills:candidates), from the bill
+  // index the job above just rebuilt. Writes only .local/question-candidates/, for whoever codes the next bills by hand.
+  {key:'question-candidates',when:'week',day:1,hour:7,what:'Ideology: candidate bills for each alignment question, for coding',steps:[['scripts/question-bills.mjs']]},
   // Added Dec. 10, 2026 (the owner's call): jobs that waited for someone to type them. The Legislation tab's issue tags
   // (bills:issues) are rebuilt as the last step of the bills job above, since its automatic coding can add a bill.
   // The Congressional Record's floor speeches (GovInfo, no key), every day Congress meets: the days not read yet.
@@ -121,6 +124,9 @@ export const JOBS=[
   // The 2028 presidential race page's Filed column, from the FEC's candidate totals (since Dec. 9, 2026; needs FEC_API_KEY).
   {key:'race-2028',when:'day',what:'2028 race: who has filed to run for president (FEC)',steps:[['scripts/build-race-2028.mjs']]},
   {key:'holdings',when:'day',what:'Ethics: blind trusts and stock holdings set from the annual reports',steps:[['scripts/review-holdings.mjs','--auto']]},
+  // Since Dec. 18, 2026 (the owner's call): the interview answers' review queue is checked every day (npm run interviews:check): a bad
+  // entry fails the job, so it shows as a reminder and in data/autopilot-failures.json instead of sitting there unseen.
+  {key:'interviews-check',when:'day',what:'Ideology: the interview answers queue checked for bad entries',steps:[['scripts/interview-queue.mjs']]},
   // Since Dec. 16, 2026 (the owner's call): the hosted copy on Cloudflare is only as fresh as its last upload, so each day, after
   // the daily jobs above, the tests run, every /api answer is saved again and the site is uploaded (npm run deploy:saved). Needs
   // `npx wrangler login` done once on this computer. A failed test stops the upload, and the site keeps yesterday's copy.
@@ -130,6 +136,9 @@ export const JOBS=[
   // What each member's Big Money Independence grade waits on, from npm start's own records, saved to data/bmi-coverage.json
   // (since Dec. 10, 2026); before the monthly coverage count, which reads it.
   {key:'trackaipac-check',when:'month',what:'cross-check of pro-Israel lobby career totals against TrackAIPAC',steps:[['scripts/check-trackaipac.mjs']]},
+  // Since Dec. 18, 2026 (the owner's call): a free-licensed Wikipedia photo for whoever still shows initials (npm run portraits:fetch; no key).
+  // It saves the photo and its credit only; the cut-out the site shows still comes from scripts/build-portraits.py (the Mac's .local/pv).
+  {key:'portraits-fetch',when:'month',what:'portraits: free-licensed photos for people still on initials (Wikipedia and Wikimedia Commons)',hours:2,steps:[['scripts/fetch-portrait-photos.mjs']]},
   {key:'bmi-why',when:'month',what:'Big Money Independence: what each member\'s grade waits on',steps:[['scripts/bmi-coverage.mjs','--save']]},
   {key:'scores-monthly',when:'month',what:'the monthly grade log, and who has each grade yet',steps:[['scripts/scores-monthly.mjs'],['scripts/integrity-preview-monthly.mjs'],['scripts/score-coverage.mjs']]},
   // Quarterly, after the lobbying deadlines; 990s monthly, as the IRS posts them.
