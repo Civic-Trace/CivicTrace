@@ -2,12 +2,23 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "subramanyam",
  "name": "Suhas Subramanyam",
- "built": "2026-12-11",
+ "built": "2026-12-17",
  "counts": {
-  "speeches": 105,
-  "sentences": 382
+  "speeches": 106,
+  "sentences": 384
  },
  "statements": [
+  {
+   "date": "2026-12-14",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: MEDICARE IS A PROMISE",
+   "title": "MEDICARE IS A PROMISE",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7051-4.htm",
+   "sentences": [
+    "She has been here since she was 2 years old, but the administration recently told her she has an unknown legal status for some reason, and because of this, she is losing her Medicare without any explanation and with a lot of confusion even for my office.",
+    "Her courage sparked a legal battle that reached the Supreme Court in Brown v. Board of Education, shattering the lie of ``separate but equal.'' Barbara's courage and resilience continue to inspire us every single day as we work toward a more perfect Union."
+   ]
+  },
   {
    "date": "2026-12-09",
    "source": "floor",

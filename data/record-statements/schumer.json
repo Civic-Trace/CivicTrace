@@ -2,12 +2,29 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "schumer",
  "name": "Charles E. Schumer",
- "built": "2026-12-13",
+ "built": "2026-12-17",
  "counts": {
-  "speeches": 444,
-  "sentences": 3650
+  "speeches": 445,
+  "sentences": 3658
  },
  "statements": [
+  {
+   "date": "2026-12-15",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026--Motion to Proceed",
+   "title": "FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026--Motion to Proceed",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/html/CREC-2026-12-15-pt1-PgS6509-9.htm",
+   "sentences": [
+    "Instead of helping families keep food on the table, Trump and the GOP sent grocery prices through the roof and enacted the biggest cuts to Federal food assistance in history--all to fund tax cuts for billionaires.",
+    "Working families everywhere will benefit from having Sherrod fighting for them on Capitol Hill once again.",
+    "So this week, I am launching a three-pronged cyber security plan to protect American critical infrastructure from AI-enabled cyber attacks.",
+    "I have been sounding this alarm since release of powerful new AI models earlier this year that showed capability to rapidly surpass humans in their ability to exploit vulnerability.",
+    "I urge my colleagues to get it over the finish line so we can keep Americans fed and farmers in business.",
+    "First, I urge my colleagues to reauthorize and fully fund the State and Local Cybersecurity Grant Program immediately in the next Congress, whose expiration has left States and cities from one end of the country to the other vulnerable to cyber attacks.",
+    "And third, and I am going to keep pushing Trump and the GOP to reverse the cuts they made to Cybersecurity and Infrastructure Security Agency.",
+    "It will be our job to reverse these cuts, and we are going to do it as soon as we can."
+   ]
+  },
   {
    "date": "2026-12-11",
    "source": "floor",

@@ -2,12 +2,25 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "hill",
  "name": "J. French Hill",
- "built": "2026-12-13",
+ "built": "2026-12-17",
  "counts": {
-  "speeches": 77,
-  "sentences": 382
+  "speeches": 78,
+  "sentences": 386
  },
  "statements": [
+  {
+   "date": "2026-12-15",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROTECT COLLEGE SPORTS ACT OF 2026",
+   "title": "PROTECT COLLEGE SPORTS ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/html/CREC-2026-12-15-pt1-PgH7204.htm",
+   "sentences": [
+    "The Protect College Sports Act would establish consistent national standards for NIL compensation, recruiting, transfers, and revenue sharing while strengthening scholarship protections and expanding across to medical care for student-athletes.",
+    "Mr. Speaker, I rise in strong support of S. 4668, the Protect College Sports Act of 2026, and Chairman Walberg's manager's amendment, which incorporates my bipartisan IGNITE HBCU Excellence Act.",
+    "While I support the ability of student-athletes to benefit financially from their name, image, and likeness, the current patchwork of state laws, NCAA policies, and court decisions has created considerable uncertainty for student-athletes, their families, coaches, and university adminstrators.",
+    "I am proud to support the Protect College Sports Act of 2026, and I look forward to working with my colleagues in the Senate to get this legislation across the finish line and onto President Trump's desk."
+   ]
+  },
   {
    "date": "2026-12-11",
    "source": "floor",

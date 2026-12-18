@@ -2,12 +2,23 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "nehls",
  "name": "Troy E. Nehls",
- "built": "2026-11-25",
+ "built": "2026-12-17",
  "counts": {
-  "speeches": 7,
-  "sentences": 17
+  "speeches": 8,
+  "sentences": 19
  },
  "statements": [
+  {
+   "date": "2026-12-14",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SUPERSONIC AVIATION MODERNIZATION ACT",
+   "title": "SUPERSONIC AVIATION MODERNIZATION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7057.htm",
+   "sentences": [
+    "Mr. Speaker, I am proud to support S. 1759, the Supersonic Aviation Modernization Act.",
+    "I urge all of my colleagues to support this bill."
+   ]
+  },
   {
    "date": "2026-09-14",
    "source": "floor",

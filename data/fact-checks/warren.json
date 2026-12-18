@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "warren",
  "name": "Elizabeth Warren",
- "built": "2026-12-15",
+ "built": "2026-12-17",
  "claims": [
   {
    "claim": "“If every one of the 340 million people in America paid a new $35 copay to visit the doctor, that still wouldn’t be enough to cover how much Meta would get from just one tax break in Donald Trump's ‘Big Beautiful Bill.’\"",
@@ -37,11 +37,11 @@
    "url": "https://politifact.com/factchecks/2020/feb/21/elizabeth-warren/elizabeth-warren-wrong-say-amy-klobuchars-health-p/"
   },
   {
-   "claim": "\"A billionaire who calls women ‘fat broads’ and ‘horse-faced lesbians’ — and no, I’m not talking about Donald Trump. I’m talking about Mayor Bloomberg.\"",
+   "claim": "\"Amy, I looked online at your (health care) plan. It’s two paragraphs.\" — Sen. Elizabeth Warren, D-Mass.",
    "claimant": "Elizabeth Warren",
    "date": "2020-02-20",
    "publisher": "PolitiFact",
-   "rating": "Words are in booklet",
+   "rating": "Lots more than that",
    "url": "https://politifact.com/article/2020/feb/20/fact-checking-las-vegas-democratic-debate-bloomber/"
   },
   {
@@ -77,11 +77,11 @@
    "url": "https://politifact.com/factchecks/2020/jan/29/elizabeth-warren/warren-right-presidents-have-power-address-drug-pr/"
   },
   {
-   "claim": "In the 2000s, mortgages had become so complex, \"they had a one in five chance of costing a family their home.\"",
+   "claim": "The Warren wealth tax would fall on \"the top 1/10 of 1%.\"",
    "claimant": "Elizabeth Warren",
    "date": "2020-01-23",
    "publisher": "PolitiFact",
-   "rating": "Correct",
+   "rating": "Largely correct",
    "url": "https://politifact.com/article/2020/jan/23/stump-speech-analyzer-elizabeth-warren/"
   },
   {
@@ -90,7 +90,7 @@
    "date": "2020-01-15",
    "publisher": "PolitiFact",
    "rating": "True",
-   "url": "https://www.politifact.com/factchecks/2020/jan/15/elizabeth-warren/democratic-debates-biggest-electoral-losers-number/"
+   "url": "https://politifact.com/factchecks/2020/jan/15/elizabeth-warren/democratic-debates-biggest-electoral-losers-number/"
   },
   {
    "claim": "Says Pete Buttigieg \"just recently had a fundraiser that was held in a wine cave full of crystals and served $900-a-bottle wine. Think about who comes to that. He had promised that every fundraiser he would do would be open door, but this one was closed door.\"",
@@ -245,6 +245,14 @@
    "url": "https://politifact.com/article/2019/jun/27/medicare-all-emerges-early-dividing-first-democrat/"
   },
   {
+   "claim": "Sen. Elizabeth Warren's Ultra Millionaire Tax \"will bring in $2.75 trillion in revenue over a ten-year period.\"",
+   "claimant": "Sen. Elizabeth Warren",
+   "date": "2019-06-25",
+   "publisher": "FactCheck.org",
+   "rating": "Some Experts Doubt It",
+   "url": "https://www.factcheck.org/2019/06/facts-on-warrens-wealth-tax-plan/"
+  },
+  {
    "claim": "\"Prison phone companies charge as much as $25 for a 15-minute call.\"",
    "claimant": "Elizabeth Warren",
    "date": "2019-06-21",
@@ -325,7 +333,7 @@
    "url": "https://politifact.com/article/2018/oct/15/elizabeth-warrens-dna-test-what-it-can-and-cant-te/"
   },
   {
-   "claim": "The facts behind Elizabeth Warren, her claimed Native American ties and Trump's 'Pocahontas' insult",
+   "claim": "The facts behind Elizabeth Warren, her claimed Native American ties and Trump’s ‘Pocahontas’ insult",
    "claimant": "Elizabeth Warren",
    "date": "2017-12-01",
    "publisher": "PolitiFact",

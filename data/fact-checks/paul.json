@@ -2,15 +2,23 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "paul",
  "name": "Rand Paul",
- "built": "2026-12-15",
+ "built": "2026-12-17",
  "claims": [
   {
-   "claim": "\"Natural infection ... is giving profound immunity and then giving an immunity better than the vaccine.\"",
+   "claim": "\"Natural infection ... is giving profound immunity and then giving an immunity better than the vaccine\".",
    "claimant": "Rand Paul",
-   "date": "2022-01-21",
+   "date": "2022-02-10",
    "publisher": "FactCheck.org",
    "rating": "Misleading",
    "url": "https://www.factcheck.org/2022/01/scicheck-studies-show-boosted-immunity-against-omicron-with-booster-doses/"
+  },
+  {
+   "claim": "\"Natural infection ... is giving profound immunity and then giving an immunity better than the vaccine\".",
+   "claimant": "Rand Paul",
+   "date": "2022-02-10",
+   "publisher": "FactCheck.org",
+   "rating": "Engañoso",
+   "url": "https://www.factcheck.org/es/2022/02/scicheck-estudios-muestran-que-las-dosis-de-refuerzo-potencian-la-inmunidad-contra-omicron/"
   },
   {
    "claim": "“We now have the scientific evidence that shows the risk of myocarditis for young males is greater for the vaccine than it is for the disease.”",
@@ -19,14 +27,6 @@
    "publisher": "FactCheck.org",
    "rating": "Vaccine Benefits Outweigh Risk",
    "url": "https://www.factcheck.org/2022/03/scicheck-benefits-of-covid-19-vaccination-outweigh-the-rare-risk-of-myocarditis-even-in-young-males/"
-  },
-  {
-   "claim": "\"Natural infection ... is giving profound immunity and then giving an immunity better than the vaccine.\"",
-   "claimant": "Rand Paul",
-   "date": "2022-01-21",
-   "publisher": "FactCheck.org",
-   "rating": "Engañoso",
-   "url": "https://www.factcheck.org/es/2022/02/scicheck-estudios-muestran-que-las-dosis-de-refuerzo-potencian-la-inmunidad-contra-omicron/"
   },
   {
    "claim": "“No one has been hospitalized for” the omicron variant of COVID-19.",
@@ -179,6 +179,14 @@
    "publisher": "PolitiFact",
    "rating": "False",
    "url": "https://politifact.com/factchecks/2017/jan/17/rand-paul/no-70-foreign-aid-not-stolen-top/"
+  },
+  {
+   "claim": "\"The vast majority of people that got insurance under President Obama's Obamacare, the Affordable Care Act, got it through Medicaid.\"",
+   "claimant": "Rand Paul",
+   "date": "2017-01-15",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2017/jan/15/rand-paul/medicaid-expansion-drove-health-insurance-coverage/"
   },
   {
    "claim": "Says John Bolton supported the Iraq War and said last year that \"I still think the decision to overthrow Saddam was correct.\"",
