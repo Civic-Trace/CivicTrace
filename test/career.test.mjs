@@ -80,3 +80,28 @@ test('the real file: every cycle since 1980, every sitting member ranked once in
   assert.ok(Array.isArray(h.routedCycles)&&Array.isArray(h.routedMissing));
   assert.deepEqual([...h.routedCycles,...h.routedMissing].sort(),careerCycles(cp.cycle).filter(c=>c>=AIPAC_FROM));
 });
+
+import {periodHistory,splitCycles} from '../public/career.js';
+test('the time filter: last 5 years and this cycle come from the cycle split, counted like the career',()=>{
+  const h={people:{a:1,b:1},cycles:[2022,2024,2026],
+    trackers:{aipac:{a:[900,3,2020,2026]},oil:{a:[500,2,2018,2026]}},ie:{aipac:{a:[400,1,2024,2026]},oil:{}},ieAgainst:{aipac:{},oil:{}},
+    routed:{aipac:{2022:{a:100},2024:{a:200},2026:{a:50}}},donors:{},
+    byCycle:{2022:{trackers:{aipac:{a:[100,1]},oil:{a:[30,1]}},ie:{aipac:{}},ieAgainst:{}},
+      2024:{trackers:{aipac:{a:[200,2]}},ie:{aipac:{a:300}},ieAgainst:{}},
+      2026:{trackers:{aipac:{a:[50,1],b:[10,1]},oil:{a:[40,1]}},ie:{aipac:{a:100}},ieAgainst:{aipac:{b:7}}}}};
+  assert.deepEqual(splitCycles(h,'five'),[2022,2024,2026]);assert.deepEqual(splitCycles(h,'cycle'),[2026]);
+  assert.equal(periodHistory(h,'career'),h);
+  const five=careerAmount(periodHistory(h,'five'),'aipac','a'),cyc=careerAmount(periodHistory(h,'cycle'),'aipac','a');
+  assert.equal(five.pac,350);assert.equal(five.routed,350);assert.equal(five.ie,400);
+  assert.equal(cyc.pac,50);assert.equal(cyc.routed,50);assert.equal(cyc.ie,100);assert.equal(cyc.first,2026);
+  assert.equal(careerAmount(periodHistory(h,'cycle'),'aipac','b').against,7,'ads against count');
+  assert.equal(careerAmount(periodHistory(h,'cycle'),'oil','a').pac,40);
+  assert.equal(periodHistory({...h,byCycle:undefined},'five'),null,'no cycle split yet: unknown, not zero');
+});
+
+import {cycleTotals} from '../scripts/build-corporate-pacs.mjs';
+test('cycleTotals keeps one cycle on its own, with refunds netted inside it',()=>{
+  const by=new Map([['H1','a']]);
+  const t=cycleTotals([{cand:'H1',cmte:'C1',amount:5000,keys:['oil']},{cand:'H1',cmte:'C1',amount:-1000,keys:['oil']}],[{cand:'H1',cmte:'C2',amount:700,keys:['oil']}],[],by,2026);
+  assert.deepEqual(t.trackers.oil.a,[4000,1,2026,2026]);assert.equal(t.ie.oil.a,700);assert.deepEqual(t.ieAgainst.oil,{});
+});

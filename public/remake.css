@@ -2609,6 +2609,9 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 .seats-hatch { background: repeating-linear-gradient(45deg, #2a303a 0 2px, #c9d1dc 2px 3.4px); }
 /* Who takes money from: the continuous How much scale (public/seats.js amountGradientBar). */
 .seats-shadeseg { margin-left: 0; }
+.seats-periodseg { margin-left: 0; flex-wrap: wrap; }
+.ti-periodseg { margin-left: 0; }
+.ti-per { flex-basis: 100%; font-size: .42em; font-weight: 600; color: var(--ink-2); letter-spacing: .02em; }
 .seats-row { display: flex; gap: 18px; align-items: flex-start; }
 .seats-row > .seats-charts, .seats-row > .seats-maps { flex: 1; min-width: 0; }
 .seats-scale { flex: none; margin-top: 34px; position: sticky; top: 80px; font-size: 11px; color: var(--ink-2); }
