@@ -76,3 +76,6 @@ A part waiting on its records (trades come from the update service) shows its no
 
 - Stock Disclosure Dodger is unchanged (0.70 × share of trade reports filed over 45 days late). His OGE lines: 4,654 of 6,491 late, 71.7%.
 - Trade Conflicts drops the committee part for a president; the near-an-action and donor parts wait on matching trades to industries. Minimum 5 trades; the grade still needs 2 of 4 parts.
+
+## Why a disclosure is "not read yet" (Dec. 18, 2026)
+`scripts/disclosure-gaps.mjs` (weekly, `data/disclosure-gaps.json`) gives each unread sitting member one reason: **scanned** (filed as an image with no text), **readable** (has text; the refresh hasn't read it), **senate** (Senate eFD backlog, 30 pages a day), **not-filed**, or **not-checked** (the Clerk couldn't be reached). Scanned reports are read from their page images by the `disclosure-reader` plugin into `data/scanned-disclosures.json`: every item cites its page and quotes the line, an unread schedule is unknown (null), and "none" needs the page that shows it empty. Nothing from that file is scored yet; feeding it into the four parts needs approval first. No formula or minimum changed. Members the House Clerk lists under a legal first name need a `nicknames` entry in `data/config.json` to be matched.

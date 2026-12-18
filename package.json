@@ -27,6 +27,8 @@
     "trackers:refresh": "node scripts/refresh-trackers.mjs",
     "legal:president": "node --env-file-if-exists=.dev.vars scripts/president-legal.mjs",
     "trades:watch": "node scripts/trade-watch.mjs",
+    "disclosures:gaps": "node scripts/disclosure-gaps.mjs",
+    "disclosures:scanned": "node scripts/scanned-disclosures.mjs",
     "bill-influence": "node scripts/bill-influence.mjs",
     "votes:party": "node scripts/build-vote-party.mjs",
     "attendance:build": "node scripts/build-attendance.mjs",
