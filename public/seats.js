@@ -164,7 +164,8 @@ export function houseMap(dist,geo,list,seats,{statusOf,says=SAYS,zoom=null,fillO
 export const AMOUNT_SHADES=['#f1a8c2','#dc829d','#bd6178','#983554','#713040','#4b1d1d'];
 export const AMOUNT_LOW=AMOUNT_SHADES[0],AMOUNT_HIGH=AMOUNT_SHADES.at(-1);
 // The home page's seat charts and maps (Dec. 16, 2026, the owner's call): light pink for the least, red for the most.
-export const SEAT_HIGH='#7a2917';
+// Dec. 18, 2026 (the owner's call): a slightly lighter pink and a deeper red, so each step reads a little darker than the one below.
+export const SEAT_LOW='#f6bdd3',SEAT_HIGH='#66200f';
 export function amountRange(values){
   const v=(values||[]).map(Number).filter(x=>Number.isFinite(x)&&x>0);
   return v.length?{min:Math.min(...v),max:Math.max(...v)}:null;
@@ -201,6 +202,28 @@ export function amountBar(breaks,max){
   const rows=shades(n).map((c,i)=>{const lo=edges[i],hi=i+1<n?edges[i+1]:max;
     return `<li><i style="background:${c}"></i><span class="long">${i===0?`Under ${money(hi)}`:`${money(lo)}–${money(hi)}`}</span><span class="short">${i===0?`&lt;${money(hi)}`:`${money(lo)}+`}</span></li>`;}).reverse().join('');
   return `<div class="seats-scale" aria-hidden="true"><div class="seats-scale-h">Most</div><ol>${rows}</ol><div class="seats-scale-h">Least</div></div>`;
+}
+// Six steps on the home page's "How much" maps (Dec. 18, 2026, the owner's call: "Option C"). The same dollar edges on every
+// tracker, so one color means the same amount on every map. A tracker whose biggest total is under $1M simply has nothing in
+// the top step (Big Pharma, Health Insurers, Big Oil, Big Tech); the legend still shows it, so the colors line up between maps.
+export const AMOUNT_EDGES=[5e3,25e3,1e5,5e5,1e6];
+export const AMOUNT_STEPS=AMOUNT_EDGES.length+1;
+export function amountSteps(values){
+  const v=(values||[]).map(Number).filter(x=>Number.isFinite(x)&&x>0);
+  if(!v.length)return null;
+  return {edges:AMOUNT_EDGES,min:Math.min(...v),max:Math.max(...v),count:AMOUNT_STEPS};
+}
+export const stepOf=(amount,steps)=>steps.edges.filter(e=>amount>=e).length;
+export const stepColor=(i,count,high=SEAT_HIGH)=>count<2?high:`color-mix(in oklab, ${SEAT_LOW} ${Math.round(100-100*i/(count-1))}%, ${high})`;
+// Under $10K the legend keeps one decimal ($6.6K, $2.5K), since the steps there are only a few thousand dollars wide.
+const stepMoney=n=>n>=1e3&&n<1e4?`$${(n/1e3).toFixed(1).replace(/\.0$/,'')}K`:money(n);
+export function amountStepsBar(steps){
+  if(!steps)return '';
+  const E=[0,...steps.edges],n=steps.count;
+  const rows=Array.from({length:n},(_,i)=>{const lo=E[i],hi=E[i+1];
+    const long=i===0?`Under ${stepMoney(hi)}`:i===n-1?`${stepMoney(lo)} and up`:`${stepMoney(lo)} – ${stepMoney(hi)}`,short=i===0?`&lt;${stepMoney(hi)}`:`${stepMoney(lo)}+`;
+    return `<li><i style="background:${stepColor(i,n)}"></i><span class="long">${long}</span><span class="short">${short}</span></li>`;}).reverse().join('');
+  return `<div class="seats-scale" role="img" aria-label="Amount scale in ${n} steps, from ${stepMoney(steps.min)} in pink to ${stepMoney(steps.max)} in red"><div class="seats-scale-h">Most · ${stepMoney(steps.max)}</div><ol>${rows}</ol><div class="seats-scale-h">Least · ${stepMoney(steps.min)}</div></div>`;
 }
 export function amountGradientBar(range){
   if(!range)return '';
