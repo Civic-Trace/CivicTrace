@@ -24,6 +24,7 @@
 //   npm run bills:index -- --from 118 --to 119   just these Congresses
 //   npm run bills:index -- --types hr,s          just these kinds (default: hr, s, hjres, sjres, hconres, sconres, hres, sres)
 //   npm run bills:index -- --refresh             download every zip again
+//   npm run bills:index -- --reparse             read the saved zips again (no download), e.g. after the file layout gained a field
 import fs from 'node:fs';
 import path from 'node:path';
 import {spawnSync} from 'node:child_process';
@@ -154,7 +155,7 @@ async function download(url,file,{maxAge,refresh}){
 
 async function main(argv){
   const arg=k=>{const i=argv.indexOf(k);return i>=0?argv[i+1]:null;};
-  const now=congressOf(),from=Number(arg('--from'))||113,to=Number(arg('--to'))||now,types=(arg('--types')||TYPES.join(',')).split(',').filter(t=>TYPES.includes(t)),refresh=argv.includes('--refresh');
+  const now=congressOf(),from=Number(arg('--from'))||113,to=Number(arg('--to'))||now,types=(arg('--types')||TYPES.join(',')).split(',').filter(t=>TYPES.includes(t)),refresh=argv.includes('--refresh'),reparse=argv.includes('--reparse');
   const zips=path.join(ROOT,'.local','billstatus'),out=path.join(ROOT,'.local','bills'),amdts=path.join(ROOT,'.local','amendments');
   for(const d of [zips,out,amdts])fs.mkdirSync(d,{recursive:true});
   for(let c=from;c<=to;c++)for(const t of types){
@@ -163,7 +164,9 @@ async function main(argv){
     if(got===null){console.log(`${c} ${t}: no file`);continue;}
     const dest=path.join(out,`${c}-${t}.jsonl`),adest=path.join(amdts,`${c}-${t}.jsonl`);
     const fresh=f=>fs.existsSync(f)&&fs.statSync(f).mtimeMs>=fs.statSync(zip).mtimeMs;
-    if(got===false&&fresh(dest)&&fresh(adest)){console.log(`${c} ${t}: up to date`);continue;}
+    // A file built before the bills' floor steps (and the became-law step) existed has no "steps": it is read again from its zip.
+    const hasSteps=f=>{try{const t=fs.readFileSync(f,'utf8');return t.trim()===''||t.includes('"steps"');}catch{return false;}};
+    if(got===false&&!reparse&&fresh(dest)&&fresh(adest)&&hasSteps(dest)){console.log(`${c} ${t}: up to date`);continue;}
     const dir=fs.mkdtempSync(path.join(zips,'x-'));
     try{
       const u=spawnSync('unzip',['-q','-o',zip,'-d',dir]);if(u.status)throw new Error(`unzip failed for ${name}: ${u.stderr}`);
