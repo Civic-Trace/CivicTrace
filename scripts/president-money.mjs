@@ -69,7 +69,12 @@ export async function readCycle(cycle,{log=console.log,today=new Date().toISOStr
   log(`${cycle}: reading PAC lines…`);
   const pacRows=await all(`${base}&contributor_type=committee`,r=>r.committee_id===committee);
   log(`${cycle}: reading transfers…`);
-  const transferRows=await all(`${base}&line_number=F3P-12`,r=>r.committee_id===committee);
+  // A wide search by line number makes the FEC time out, so the transfers are read a month at a time.
+  const transferRows=[];
+  for(let y=cycle-1;y<=cycle;y++)for(let m=1;m<=12;m++){
+    const a=`${y}-${String(m).padStart(2,'0')}-01`,b=new Date(Date.UTC(y,m,0)).toISOString().slice(0,10);
+    transferRows.push(...await all(`${base}&line_number=F3P-12&min_date=${a}&max_date=${b}`,r=>r.committee_id===committee));
+  }
   return cycleBlock({cycle,committee,totals,bySize,pacRows,transferRows,today});
 }
 
