@@ -75,7 +75,7 @@ try {
   window.INTEGRITYLOG=(await integrityLog)?.entries||[];
   window.SCOREMIGRATIONS=(await presentationLog)?.entries||[];
   window.EXEC_TRADES=await execTrades;
-  {const {attachExecTrades}=await import('./scoring.js');attachExecTrades(DATA.featured,window.EXEC_TRADES);const mm=await execMoney,hh=await execHold,gg=await execGifts;for(const p of DATA.featured||[])if(p.office){if(gg)p.execGifts=gg;if(mm)p.execMoney=mm;if(hh)p.execHoldings=hh;}}
+  {const {attachPresidentFiles}=await import('./scoring.js');const mm=await execMoney,hh=await execHold,gg=await execGifts;attachPresidentFiles(DATA.featured,{trades:window.EXEC_TRADES,money:mm,holdings:hh,gifts:gg});}
   {const ea=await execActions;window.EXEC_ACTIONS=ea;if(ea){const {attachExecActions}=await import('./scoring.js');attachExecActions(DATA.featured,ea);}}
   window.VOTE_PARTY=(await voteParty)?.votes||null;
   window.ATTENDANCE=await attendance;

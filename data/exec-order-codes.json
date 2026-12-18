@@ -368,9 +368,15 @@
    "coded": "2026-12-18"
   },
   "eo-13859": {
-   "questions": [],
+   "questions": [
+    {
+     "question": "ai-regulation",
+     "side": 1,
+     "why": "Promotes AI and reduces barriers; leaves regulatory approaches to light-touch guidance (Sec. 1, 2, 6). Coded on Mak's approval"
+    }
+   ],
    "wff": null,
-   "none": "Mostly promotes AI and reduces barriers; leaves the regulatory approach to later guidance (Sec. 1, 2, 6)",
+   "none": null,
    "coded": "2026-12-18"
   },
   "eo-13847": {
@@ -4854,6 +4860,198 @@
      "question": "tariffs",
      "side": 0,
      "why": "Imposes a 25 percent duty on medium and heavy trucks and parts and 10 percent on buses (clause 1)"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-13813": {
+   "questions": [
+    {
+     "question": "affordable-care-act",
+     "side": 1,
+     "why": "Expands association and short-term health plans outside ACA rules; Sec. 1 faults the ACA (Sec. 1 to 3). Coded on Mak's approval of the review list"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-13890": {
+   "questions": [
+    {
+     "question": "single-payer",
+     "side": 1,
+     "why": "Sec. 1 says Medicare for All would destroy Medicare; Sec. 3 expands Medicare Advantage. Coded on Mak's approval"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-14161": {
+   "questions": [
+    {
+     "question": "high-risk-entry-ban",
+     "side": 0,
+     "why": "Orders a 60-day report naming countries whose vetting is so deficient they warrant a suspension of entry (Sec. 2(b)). Coded on Mak's approval"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-14163": {
+   "questions": [
+    {
+     "question": "high-risk-entry-ban",
+     "side": 0,
+     "why": "Suspends refugee entry until a finding that resuming is in the US interest (Sec. 3(a)). Coded on Mak's approval"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-14178": {
+   "questions": [
+    {
+     "question": "crypto-regulation",
+     "side": 1,
+     "why": "Revokes the 2022 crypto order and bars a central bank digital currency (Sec. 3, 5(a)). Coded on Mak's approval"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-14190": {
+   "questions": [
+    {
+     "question": "critical-race-theory",
+     "side": 1,
+     "why": "Asks agencies how to rescind federal funds for discriminatory equity ideology in K-12 (Sec. 3(b)). Coded on Mak's approval"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-14206": {
+   "questions": [
+    {
+     "question": "gun-purchase-limits",
+     "side": 1,
+     "why": "Orders a 30-day review of gun rules for infringements of Second Amendment rights (Sec. 2). Coded on Mak's approval"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-14297": {
+   "questions": [
+    {
+     "question": "drug-prices",
+     "side": 0,
+     "why": "HHS sends most-favored-nation price targets and, if progress falls short, proposes a rule to impose them (Sec. 5). Coded on Mak's approval"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-14341": {
+   "questions": [
+    {
+     "question": "flag-burning",
+     "side": 0,
+     "why": "Tells DOJ to vigorously prosecute flag desecration under content-neutral laws (Sec. 2(a), 2(c)). Coded on Mak's approval"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-14365": {
+   "questions": [
+    {
+     "question": "ai-regulation",
+     "side": 1,
+     "why": "Sets up a task force and funding conditions against state AI laws to build a minimally burdensome framework (Sec. 2 to 5). Coded on Mak's approval"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-14383": {
+   "questions": [
+    {
+     "question": "arms-human-rights",
+     "side": 1,
+     "why": "Sets arms-sale priorities by defense spending and strategy with no human rights condition (Sec. 3(a)). Coded on Mak's approval"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-14245": {
+   "questions": [
+    {
+     "question": "tariffs",
+     "side": 0,
+     "why": "Says a 25 percent tariff may be imposed on countries importing Venezuelan oil (Sec. 2(a), 2(b)). Coded on Mak's approval"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "memo-2025-02729": {
+   "questions": [
+    {
+     "question": "union-rights",
+     "side": 1,
+     "why": "Bars new or changed union contracts signed in the 30 days before an inauguration (Sec. 1, 2). Coded on Mak's approval"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-13954": {
+   "questions": [
+    {
+     "question": "mental-health-funding",
+     "side": 0,
+     "why": "Directs more access to treatment, telehealth and community grants within existing funds (Sec. 2, 5(b)). Coded on Mak's approval"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-13791": {
+   "questions": [
+    {
+     "question": "common-core",
+     "side": 1,
+     "why": "Tells Education to rescind rules that control curriculum, tied to the ESEA limit on Common Core (Sec. 1, 2). Coded on Mak's approval"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "proc-9844": {
+   "questions": [
+    {
+     "question": "border-wall",
+     "side": 0,
+     "why": "Declares a border emergency and invokes military construction authority along the southern border (preamble, Sec. 2). Coded on Mak's approval"
     }
    ],
    "wff": null,
