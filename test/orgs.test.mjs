@@ -18,9 +18,9 @@ test('outside spenders: the researched note first, then what kind of committee i
 });
 test('PACs: built from the assigned sector and stated orientation; employers say they are employees\' giving',()=>{
   const i=Object.keys(data.pacOrient).map(Number).find(n=>data.members.some(s=>s.pac.rows.some(r=>r[0]===n)));
-  assert.match(orgs.pac(i),new RegExp(`Orientation: ${data.pacOrient[i].replace(/[()]/g,'\\$&')}`));
+  assert.match(orgs.pac(i),new RegExp(`orientation: ${data.pacOrient[i].replace(/[()]/g,'\\$&')}`));
   const labor=data.members.flatMap(s=>s.pac.rows).find(r=>r[2]==='labor');
-  assert.match(orgs.pac(labor[0]),/Who: PAC of a labor union[\s\S]*People-aligned/);
+  assert.match(orgs.pac(labor[0]),/Who: PAC of a labor union or employee association/);
   assert.equal(orgs.about('Anything Inc','employer'),EMPLOYER_ABOUT);
   assert.equal(orgs.about('A name found nowhere'),null,'no description is made up for an unknown name');
 });
@@ -32,13 +32,18 @@ test('hover cards: a header line, then titled bullets; a trade is named only whe
   lean.pacLean.pacs[id]={R:100000,D:400000,lean:'democrat',rShare:20};
   const o=makeOrgs(data,lean),c=o.pac(fire);
   assert.match(c,/^\n\(Mainly gives to Democrats: 80% of \$500K, 2022–2026\)\n• Who: PAC of a labor union or employee association for firefighters\n/);
-  assert.match(c,/• FEC type: Labor union PAC/);
+  assert.match(c,/• Type: Labor union PAC · registered lobbyist PAC\n?$/);
   // A PAC not in the lean file says "not read yet", never a side; too few gifts says so; no gifts says none.
   assert.match(makeOrgs(data,{pacLean:{pacs:{}}}).pac(fire),/^\n\(Who they back: not read yet\)/);
   lean.pacLean.pacs[id]={R:300,D:200,lean:null,rShare:60};assert.match(o.pac(fire),/Too few gifts to say: \$500/);
   lean.pacLean.pacs[id]={R:0,D:0,lean:null,rShare:null};assert.match(o.pac(fire),/No gifts to candidates found/);
-  assert.match(orgs.about('Anything Inc','employer'),/\n• Example: /);
+  assert.match(orgs.about('Anything Inc','employer'),/^\n• Who: Employer named by individual donors[^\n]*\n• Type: Itemized FEC gifts over \$200$/);
+  // Every PAC card has exactly two bullets, every rating card three; nothing read says so.
+  const bullets=t=>(t.match(/^• /gm)||[]).length;
+  for(let i=0;i<data.pacNames.length;i+=37)assert.equal(bullets(orgs.pac(i)),2,data.pacNames[i]);
+  for(const g of data.groupPos)assert.equal(bullets(orgs.rating(g.key)),3,g.key);
+  assert.match(orgs.pac(data.pacNames.length-1),/• Type: /);
 });
 test('Heritage Action\'s card uses the owner\'s wording',()=>{
-  assert.match(orgs.rating('heritage'),/• Who: Conservative advocacy group, the lobbying arm of the Heritage Foundation\n• What it rates: Votes on spending, taxes, regulation, immigration and judges/);
+  assert.match(orgs.rating('heritage'),/• Who: Conservative advocacy group, the lobbying arm of the Heritage Foundation\n• What it does: Rates votes on spending, taxes, regulation, immigration and judges; spends in elections through the Sentinel Action Fund, a super PAC\n• Type: Not read yet$/);
 });
