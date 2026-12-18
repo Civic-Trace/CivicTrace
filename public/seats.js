@@ -202,10 +202,10 @@ export function amountBar(breaks,max){
     return `<li><i style="background:${c}"></i><span class="long">${i===0?`Under ${money(hi)}`:`${money(lo)}–${money(hi)}`}</span><span class="short">${i===0?`&lt;${money(hi)}`:`${money(lo)}+`}</span></li>`;}).reverse().join('');
   return `<div class="seats-scale" aria-hidden="true"><div class="seats-scale-h">Most</div><ol>${rows}</ol><div class="seats-scale-h">Least</div></div>`;
 }
-// Eight steps on the home page's "How much" maps (Dec. 18, 2026, the owner's call: "Option B"). The same dollar edges on every
+// Six steps on the home page's "How much" maps (Dec. 18, 2026, the owner's call: "Option C"). The same dollar edges on every
 // tracker, so one color means the same amount on every map. A tracker whose biggest total is under $1M simply has nothing in
 // the top step (Big Pharma, Health Insurers, Big Oil, Big Tech); the legend still shows it, so the colors line up between maps.
-export const AMOUNT_EDGES=[5e3,15e3,5e4,1e5,25e4,5e5,1e6];
+export const AMOUNT_EDGES=[5e3,25e3,1e5,5e5,1e6];
 export const AMOUNT_STEPS=AMOUNT_EDGES.length+1;
 export function amountSteps(values){
   const v=(values||[]).map(Number).filter(x=>Number.isFinite(x)&&x>0);
