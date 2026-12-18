@@ -404,8 +404,26 @@ export function unbought(person,{sizes=null,pacRows=null,earmarks=[],snapshot=nu
     const tw=runs.reduce((t,x)=>t+x.w,0),pts=(x,k)=>x.r.parts.find(p=>p.key===k)?.points||0,avg=k=>runs.reduce((t,x)=>t+pts(x,k)*x.w,0)/tw;
     const parts=['donor','pac','reliance','earmarks'].map(k=>({...runs[0].r.parts.find(p=>p.key===k),points:round1(avg(k)),note:`${runs.map(x=>`${x.cy}: ${pts(x,k)}`).join(' · ')} (combined by money raised)`}));
     const unreadAll=runs.reduce((t,x)=>t+x.unread,0);
-    return {pct:null,raw:null,parts,needs:needsP,cycles:runs.map(x=>({cy:x.cy,receipts:x.w,parts:x.r.parts.map(p=>({key:p.key,points:p.points}))})),
-      why:`Waiting: his stock holdings and trades from his OGE reports aren't read yet${unreadAll?`; $${Math.round(unreadAll).toLocaleString('en-US')} passed on by joint committees not found is left out`:''}`};
+    const cycles=runs.map(x=>({cy:x.cy,receipts:x.w,parts:x.r.parts.map(p=>({key:p.key,points:p.points}))}));
+    const unreadNote=unreadAll?`; $${Math.round(unreadAll).toLocaleString('en-US')} passed on by joint committees not found is left out`:'';
+    const hold=person.execHoldings,tc=person.execTradeCounts;
+    needsP[1][1]=!!(hold&&tc);
+    if(!hold||!tc)return {pct:null,raw:null,parts,needs:needsP,cycles,why:`Waiting: his stock holdings and trades from his OGE reports aren't read yet${unreadNote}`};
+    // Stocks Owned and Stock Trading from his OGE reports (a floor: Part 6 stock lines at the low end of each range, and every
+    // trade line on his transaction reports). Each applies once, not per campaign.
+    const stockValue=(hold.valueAtLeast||0)+(hold.partTwoStock?.valueAtLeast||0),stocks=UNBOUGHT.stocks.max*(hill(stockValue,UNBOUGHT.stocks.midpoint)||0);
+    const trades=UNBOUGHT.trades.countMax*(hill(tc.n,UNBOUGHT.trades.countMidpoint)||0);
+    parts.push({key:'stocks',label:'Stocks Owned',points:-round1(stocks),floor:true,floorText:'or more',note:`At least $${Math.round(stockValue).toLocaleString('en-US')} in individual stocks on his OGE report (${hold.stocks} stock lines read, each at the low end of its range, plus Trump Media)`},
+      {key:'trades',label:'Stock Trading',points:-round1(trades),note:`${tc.n} trade reports on his OGE transaction reports`});
+    const corporate=runs.some(x=>(x.r.pacBy?.corporate||0)>0);
+    const bonusItems=[{label:'No corporate PAC money',max:UNBOUGHT.bonus.noCorporatePac,status:corporate?'no':'yes',why:corporate?'some PAC money is from corporate PACs':'none of his PAC money is from corporate PACs',points:corporate?0:UNBOUGHT.bonus.noCorporatePac},
+      {label:'No lobby money',max:UNBOUGHT.bonus.noLobby,status:'waiting',why:'not every lobby tracker read for his campaigns',points:0},
+      {label:'Holds no individual stocks',max:UNBOUGHT.bonus.noStocks,status:'no',why:'he holds individual stocks',points:0}];
+    const bonus=bonusItems.reduce((t,b)=>t+b.points,0);
+    parts.push({key:'bonuses',label:'Independence Bonuses',points:bonus,note:bonusItems.map(b=>`${b.status==='yes'?'✓':b.status==='waiting'?'…':'✕'} ${b.label}${b.status==='yes'?` +${b.points}`:''} (${b.why})`).join(' · '),items:bonusItems});
+    const raw=UNBOUGHT.base+parts.reduce((t,p)=>t+(p.points||0),0);
+    const pct=Math.min(UNBOUGHT.ceiling,Math.max(0,round1(raw)));
+    return {pct,raw,parts,needs:needsP,cycles,why:null,note:`Floors: his stocks and trades are counted from what could be read${unreadNote}`};
   }
   if(!(R>0)||c.missing)return {pct:null,why:'No FEC report for this cycle yet',parts:[],needs};
   const share=n=>Number.isFinite(n)?n/R:0;

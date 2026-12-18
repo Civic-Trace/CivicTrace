@@ -88,3 +88,5 @@ Each part adds or takes off percentage points, so the score is a percentage to o
 In the Top 3 donors card, hovering a donor's name shows a short description of the organization (hand-written for the most common donors, otherwise built from the PAC's type). Descriptions say what a group advocates and does, never how its members vote. Nothing here is used in the grade.
 
 - **Data job (Dec. 17):** `npm run president:money` saves his three campaigns' FEC totals, gift sizes, PAC lines and transfers in `data/president-money.json`. The scoring is built from that real output.
+
+- **Stocks and trades (Dec. 18):** his Stocks Owned counts the individual stocks on Part 6 of his OGE 278e (read from the scanned pages with OCR, at the low end of each value range, plus Trump Media at $50 million or more) and Stock Trading counts his 6491 trade reports; each takes off its full 20 points, once, not per campaign. Grade: 44.8% (F). Bonuses: no corporate PAC money is not earned (some PAC money is corporate); no lobby money waits.
