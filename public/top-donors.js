@@ -9,7 +9,8 @@
 // Since Dec. 18, 2026 a three-way switch (the same as the trackers): This election cycle (the campaign's own FEC reports, as
 // before), The last 5 years (the 2022, 2024 and 2026 cycles) and Career total (every cycle since 1980), the last two from
 // public/donor-periods.json (npm run donors:periods) with the gifts a group passed on from research.json bundled byCycle.
-import {pacKindsFor,short$} from './money-map.js';
+import {pacKindsFor,short$,niceName} from './money-map.js';
+export {niceName};
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const full$=n=>'$'+Math.round(n).toLocaleString('en-US');
@@ -51,12 +52,6 @@ export function topDonors(s,opts={}){
 // as in the cycle view: the gifts it passed on in those cycles (research.json bundled byCycle) plus its own checks.
 // {unread:true} when the member isn't in the file (unknown, not none).
 export const FIVE_CYCLES=[2022,2024,2026];
-const KEEP_UP=/^(PAC|USA|UAW|SEIU|AFL-CIO|AFSCME|IBEW|NRA|AIPAC|NORPAC|DCCC|DSCC|NRCC|NRSC|LLC|LLP|II|III|CPA|MD|CWA|UFCW|USW|AFT|NEA|COPE|CAP|NJ|NY|DC|US|U\.S\.|AT&T|UPS|CVS|3M|ALSOPAC|SD)$/;
-export function niceName(n){
-  const t=String(n||'').trim();if(!t||/[a-z]/.test(t))return t;
-  return t.split(/(\s+)/).map(w=>{if(!w.trim())return w;const b=w.replace(/[(),]/g,'');if(KEEP_UP.test(b)||b.length<=1)return w;return w[0]+w.slice(1).toLowerCase();}).join('')
-    .replace(/\b(Of|The|And|For|To|In|On)\b/g,m=>m.toLowerCase()).replace(/\bPac\b/g,'PAC').replace(/^./,c=>c.toUpperCase());
-}
 function periodDonors(s,{bundled,groups,conduits,period,periods,idName}){
   const c=s.camp,mine=periods?.people?.[s.id]?.[period];
   const base={receipts:num(c.receipts),pacTotal:num(c.pac),period,pacLines:true,leadOut:0,window:null};
