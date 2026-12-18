@@ -22,7 +22,7 @@ const LABEL={D:'Democrats',R:'Republicans',O:'Other parties and independents'};
 const FEC=id=>`https://www.fec.gov/data/candidate/${encodeURIComponent(id)}/`;
 
 function photo(p,k,linked){
-  const img=linked?`<img src="/portraits/${esc(p.id)}.webp" alt="" loading="lazy" onerror="this.remove()">`:'';
+  const img=linked?`<img src="/portraits/${esc(p.id)}.webp" alt="" loading="lazy" data-drop-on-error>`:'';
   return `<div class="r28-photo ${k}" aria-hidden="true"><span>${esc(initials(p.name))}</span>${img}</div>`;
 }
 function head(p,k,ids){
