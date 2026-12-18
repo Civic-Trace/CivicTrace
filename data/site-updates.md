@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 18: Three more chores run on their own.** Autopilot now checks the interview answers queue daily, lists candidate bills for each alignment question weekly, and looks for free-licensed photos for people still on initials monthly. <!-- not news -->
 - **Dec. 18: The scanned-disclosure reader has a free OCR backup.** On a computer with Tesseract installed, each scanned page's printed words are read automatically. A page it can't read stays unknown, never an empty record. <!-- not news -->
 - **Dec. 18: The Epstein files counter can read scanned pages.** Files that are images with no text are now read with Tesseract on the owner's Mac, so mentions on scanned pages are counted too. <!-- not news -->
 - **Dec. 18: The president's yearly financial report is now read on its own.** When a new annual report appears, a job downloads the scan, reads it with free OCR and updates his holdings and gifts. <!-- not news -->
