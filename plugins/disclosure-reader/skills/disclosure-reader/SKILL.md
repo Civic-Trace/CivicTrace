@@ -18,6 +18,7 @@ Some members file their annual report as a scanned image, so the refresh's text 
 ## Rules
 
 - Unknown is not none. A schedule you could not read or did not reach is `null`. "None" is only `{none:true,page}` for a page you saw that shows the schedule empty.
+- Page 1's Yes/No answers must agree with the schedule pages. If the form says Yes but the schedule is blank (or the reverse), leave that schedule null and say why in `notes`.
 - Values are the ranges printed on the form (for example $15,001 - $50,000). Never turn a range into a number, and never fill in a value you can't read: leave the item out and say so.
 - Check the name and state on the form against the person. A namesake or a spouse's line is not theirs: owner SP, DC or JT stays marked as printed.
 - Never say or imply wrongdoing. Never change a score, Ethics Record or any other file. Never open a pull request; after a push give the compare link and say "Create pull request → Merge pull request → Confirm merge".
