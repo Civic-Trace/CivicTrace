@@ -1697,6 +1697,8 @@ input, select { accent-color: var(--accent); }
 .cc-band.half header { background: color-mix(in srgb, var(--pac-wine) 18%, var(--surface)); border-left-color: var(--pac-wine); } .cc-band.half header b { color: color-mix(in srgb, var(--pac-wine) 35%, var(--ink)); }
 .cc-band.six header { background: color-mix(in srgb, var(--pac-rose) 16%, var(--surface)); border-left-color: var(--pac-rose); } .cc-band.six header b { color: color-mix(in srgb, var(--pac-rose) 35%, var(--ink)); }
 .cc-band.under header { background: color-mix(in srgb, var(--pac-pink) 12%, var(--surface)); border-left-color: var(--pac-pink); } .cc-band.under header b { color: color-mix(in srgb, var(--pac-pink) 35%, var(--ink)); }
+.cc-band.mid header { background: color-mix(in srgb, var(--pac-rose) 8%, var(--pac-pink) 8%, var(--surface)); border-left-color: color-mix(in srgb, var(--pac-rose) 50%, var(--pac-pink)); } .cc-band.mid header b { color: color-mix(in srgb, var(--pac-rose) 25%, var(--pac-pink) 20%, var(--ink)); }
+.cc-band.low header { background: color-mix(in srgb, var(--pac-pink) 16%, var(--surface)); border-left-color: color-mix(in srgb, var(--pac-pink) 80%, var(--line)); } .cc-band.low header b { color: color-mix(in srgb, var(--pac-pink) 45%, var(--ink)); }
 .cc-band.none header { background: var(--surface-2); border-left-color: var(--line-2); } .cc-band.none header b { color: var(--ink-2); }
 .cc-scale { display: flex; align-items: center; gap: 9px; width: fit-content; max-width: 100%; margin: -4px 0 16px; color: var(--ink-2); font-size: .74rem; }
 .cc-scale span { white-space: nowrap; }
@@ -1709,6 +1711,7 @@ input, select { accent-color: var(--accent); }
 .cc-rk { min-width: 34px; height: 34px; padding: 0 4px; display: grid; place-items: center; border-radius: 8px; font-weight: 800; font-size: .9rem; background: var(--surface); color: var(--ink-2); }
 .cc-row.club .cc-rk { background: var(--pac-mahogany); color: #fff8fa; } .cc-row.half .cc-rk { background: var(--pac-wine); color: #fff8fa; }
 .cc-row.six .cc-rk { background: var(--pac-rose); color: #1a0710; } .cc-row.under .cc-rk { background: var(--pac-pink); color: #1a0710; }
+.cc-row.mid .cc-rk { background: color-mix(in srgb, var(--pac-rose) 50%, var(--pac-pink)); color: #1a0710; } .cc-row.low .cc-rk { background: color-mix(in srgb, var(--pac-pink) 80%, var(--surface)); color: #1a0710; }
 .cc-nm { min-width: 0; }
 .cc-nm b { display: block; font-size: .9rem; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .cc-nm small { font-size: .72rem; color: var(--muted); }
@@ -1719,6 +1722,8 @@ input, select { accent-color: var(--accent); }
 .ti-tag.club, body[data-party] #pane a.ti-tag.ti-tag.club { background: color-mix(in srgb, var(--pac-mahogany) 22%, var(--surface)); color: color-mix(in srgb, var(--pac-mahogany) 35%, var(--ink)); }
 .ti-tag.half, body[data-party] #pane a.ti-tag.ti-tag.half { background: color-mix(in srgb, var(--pac-wine) 18%, var(--surface)); color: color-mix(in srgb, var(--pac-wine) 35%, var(--ink)); }
 .ti-tag.six, body[data-party] #pane a.ti-tag.ti-tag.six { background: color-mix(in srgb, var(--pac-rose) 16%, var(--surface)); color: color-mix(in srgb, var(--pac-rose) 35%, var(--ink)); }
+.ti-tag.mid, body[data-party] #pane a.ti-tag.ti-tag.mid { background: color-mix(in srgb, var(--pac-rose) 8%, var(--pac-pink) 8%, var(--surface)); color: color-mix(in srgb, var(--pac-rose) 25%, var(--pac-pink) 20%, var(--ink)); }
+.ti-tag.low, body[data-party] #pane a.ti-tag.ti-tag.low { background: color-mix(in srgb, var(--pac-pink) 16%, var(--surface)); color: color-mix(in srgb, var(--pac-pink) 45%, var(--ink)); }
 .ti-tag.under, body[data-party] #pane a.ti-tag.ti-tag.under { background: color-mix(in srgb, var(--pac-pink) 12%, var(--surface)); color: color-mix(in srgb, var(--pac-pink) 35%, var(--ink)); }
 .ti-tag.none, body[data-party] #pane a.ti-tag.ti-tag.none { background: var(--surface-2); color: var(--ink-2); }
 @media (max-width: 700px) { .cc-list, .cc-list.big { grid-template-columns: minmax(0, 1fr); } .cc-band header em { margin-left: 0; } .cc-band.club header b { font-size: 1.3rem; } }
