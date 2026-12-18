@@ -25,6 +25,17 @@ const num=v=>v==null||v===''||!Number.isFinite(Number(v))?null:Number(v);
 const readIf=f=>{try{return JSON.parse(fs.readFileSync(path.join(ROOT,f),'utf8'));}catch{return null;}};
 const isMemo=r=>String(r?.memo_code||'').toUpperCase()==='X'||r?.memoed_subtotal===true||r?.memoed_subtotal==='true';
 
+// The joint fundraising committees that passed money on: the committee-sourced lines grouped by name, keeping the names that
+// look like joint fundraisers and gave $100,000 or more. Each one's own totals and gift-size groups are read next, so a transfer
+// can be credited back to the people who gave it by the committee's own mix of gift sizes.
+export const JFC_NAME=/victory|joint|jfc|make america great again committee|national committee|save america|47 committee/i;
+export function jfcSources(pacLines,min=100000){
+  const by=new Map();
+  for(const l of pacLines||[]){if(!JFC_NAME.test(l.name||'')||/^republican national committee$/i.test(l.name))continue;
+    const k=l.name.toUpperCase().replace(/[.,]/g,'').replace(/\bJOING\b/,'JOINT');by.set(k,{name:l.name,amount:Math.round(((by.get(k)?.amount||0)+l.amount)*100)/100});}
+  return [...by.values()].filter(x=>x.amount>=min).sort((a,b)=>b.amount-a.amount);
+}
+
 // One cycle's saved block from the FEC's answers (pure, so it can be tested without the network).
 export function cycleBlock({cycle,committee,totals,bySize,pacRows,transferRows,today}){
   const t=totals||{};
@@ -75,7 +86,20 @@ export async function readCycle(cycle,{log=console.log,today=new Date().toISOStr
     const a=`${y}-${String(m).padStart(2,'0')}-01`,b=new Date(Date.UTC(y,m,0)).toISOString().slice(0,10);
     transferRows.push(...await all(`${base}&line_number=F3P-12&min_date=${a}&max_date=${b}`,r=>r.committee_id===committee));
   }
-  return cycleBlock({cycle,committee,totals,bySize,pacRows,transferRows,today});
+  const block=cycleBlock({cycle,committee,totals,bySize,pacRows,transferRows,today});
+  // Each joint fundraising committee's own totals and gift sizes for the cycle, found by name.
+  block.jfcs=[];
+  for(const src of jfcSources(block.pacLines)){
+    log(`${cycle}: reading ${src.name}…`);
+    const found=await get(`${FEC}names/committees/?q=${encodeURIComponent(src.name)}`).catch(()=>({results:[]}));
+    const hit=(found.results||[]).find(r=>String(r.name).toUpperCase()===src.name.toUpperCase())||found.results?.[0];
+    if(!hit){block.jfcs.push({...src,committee:null,why:'no committee found by that name'});continue;}
+    const t=((await get(`${FEC}committee/${hit.id}/totals/?cycle=${cycle}&per_page=20`)).results||[]).find(r=>Number(r.cycle)===cycle)||null;
+    if(!t){block.jfcs.push({...src,committee:hit.id,why:'no FEC totals for the cycle'});continue;}
+    const bs=(await get(`${FEC}schedules/schedule_a/by_size/?committee_id=${hit.id}&cycle=${cycle}&per_page=100`)).results||[];
+    block.jfcs.push({...src,committee:hit.id,receipts:num(t.receipts),individuals:num(t.individual_contributions),transfersOut:num(t.transfers_to_affiliated_committee)??num(t.total_disbursements),sizes:donorSizes(bs,t)});
+  }
+  return block;
 }
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){

@@ -212,3 +212,10 @@ test('president-money builds a cycle block: sizes, PAC lines without memos, tran
   assert.equal(b.pacLines.length,1);assert.equal(b.transfers.length,2);assert.equal(b.transfers[0].memo,true);
   assert.equal(b.totals.end,'2020-12-31');assert.equal(b.sizes.brackets[0].total,500);
 });
+
+test('president-money picks the joint fundraising committees that passed on $100,000 or more',async()=>{
+  const {jfcSources}=await import('../scripts/president-money.mjs');
+  const l=(name,amount)=>({name,amount});
+  const out=jfcSources([l('TRUMP VICTORY',10e6),l('TRUMP VICTORY',3e6),l('TRUMP SAVE AMERICA JOING FUNDRAISING COMMITTEE',5e6),l('TRUMP SAVE AMERICA JOINT FUNDRAISING COMMITTEE',7e6),l('SAFARI CLUB PAC',5000),l('Republican National Committee',9e6),l('TRUMP VICTORY X',50)]);
+  assert.equal(out.length,2);assert.equal(out[0].amount,13e6);assert.equal(out[1].amount,12e6);
+});
