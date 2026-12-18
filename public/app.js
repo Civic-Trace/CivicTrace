@@ -5417,7 +5417,7 @@ function renderMethod(sub){
     <ul class="list">
       <li><b>Sources:</b> for people who served in Congress, usually their official congressional portrait, a public-domain U.S. government photo, from the <a href="https://github.com/unitedstates/images" target="_blank" rel="noopener">unitedstates/images</a> project. Photos of the other candidates, and of Sens. Cory Booker and Jon Husted, were supplied by the site's editor for use here.</li>
       <li><b>Same size for everyone:</b> the background is removed automatically, and each face is scaled and placed the same way. One person is shown about 15% smaller so a wide-brimmed hat fits the frame.</li>
-      <li><b>Clothing:</b> where a photo was cropped tightly, the clothing is extended into the bottom of the circle.</li>
+      <li><b>Framing:</b> where a photo was cropped tightly, it is zoomed in a little so the real photo fills the frame, instead of painting extra clothing.</li>
       <li><b>Older photos:</b> former members' official photos date from their time in Congress, which for some was years ago.</li>
       <li><b>Missing photo:</b> every profiled person has one now. If one fails to load, the card shows their initials.</li>
     </ul>

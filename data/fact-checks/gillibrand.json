@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "gillibrand",
  "name": "Kirsten E. Gillibrand",
- "built": "2026-12-15",
+ "built": "2026-12-17",
  "claims": [
   {
    "claim": "“President Trump’s tariffs are costing New York households an estimated $4,200 annually.”",
@@ -133,6 +133,14 @@
    "url": "https://politifact.com/factchecks/2019/mar/29/kirsten-gillibrand/gillibrand-claims-most-votes-against-trump-cabinet/"
   },
   {
+   "claim": "\"Almost every day another 9/11 survivor or responder dies from a 9/11-related cancer.\"",
+   "claimant": "Kirsten Gillibrand",
+   "date": "2019-03-11",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2019/mar/09/kirsten-gillibrand/gillibrand-highlights-911-cancer-deaths/"
+  },
+  {
    "claim": "\"A black woman in New York City is 12 times more likely to die in childbirth than a white woman.\"",
    "claimant": "Kirsten Gillibrand",
    "date": "2019-03-04",
@@ -163,6 +171,14 @@
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2017/dec/22/kirsten-gillibrand/will-republican-tax-law-raise-middle-class-taxes/"
+  },
+  {
+   "claim": "A national paid leave program \"would potentially put into the economy $21 billion dollars annually.\"",
+   "claimant": "Kirsten Gillibrand",
+   "date": "2017-06-15",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2017/jun/15/kirsten-gillibrand/gillibrand-claim-ignores-cost-paid-leave-program/"
   },
   {
    "claim": "The Keystone XL pipeline \"doesn’t even have any oil for America.\"",

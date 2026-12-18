@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "schumer",
  "name": "Charles E. Schumer",
- "built": "2026-12-15",
+ "built": "2026-12-17",
  "claims": [
   {
    "claim": "“The leading cause of death among children is a firearm.”",
@@ -29,7 +29,7 @@
    "url": "https://politifact.com/factchecks/2020/jan/28/charles-schumer/schumer-accurately-says-public-supports-calling-wi/"
   },
   {
-   "claim": "“When the price for oil goes up on the markets, it goes right up, but it never goes down.”",
+   "claim": "\"When the price for oil goes up on the markets, it goes right up, but it never goes down.\"",
    "claimant": "Charles Schumer",
    "date": "2017-07-25",
    "publisher": "PolitiFact",

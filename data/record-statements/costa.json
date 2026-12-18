@@ -2,12 +2,24 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "costa",
  "name": "Jim Costa",
- "built": "2026-12-13",
+ "built": "2026-12-17",
  "counts": {
-  "speeches": 16,
-  "sentences": 77
+  "speeches": 17,
+  "sentences": 80
  },
  "statements": [
+  {
+   "date": "2026-12-15",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: END OF YEAR REPORT",
+   "title": "END OF YEAR REPORT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/html/CREC-2026-12-15-pt1-PgH7174.htm",
+   "sentences": [
+    "We have also worked to bring our fair share of Federal tax dollars back to the valley, including $61 million for Head Start programs in Fresno and Tulare Counties.",
+    "In addition to bringing Federal dollars home, we passed the historic, bipartisan 21st Century ROAD to Housing Act to increase the supply of affordable housing, reduce barriers to housing construction, and expand homeownership opportunities.",
+    "I am also proud that the farm bill includes language from five bipartisan bills that I introduced."
+   ]
+  },
   {
    "date": "2026-12-11",
    "source": "floor",

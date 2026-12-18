@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "lankford",
  "name": "James Lankford",
- "built": "2026-12-15",
+ "built": "2026-12-17",
  "claims": [
   {
    "claim": "\"Just in the past four months, we’ve had tens of thousands of people that came across our border that were identified as a national security risk.\"",
@@ -27,6 +27,14 @@
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2017/oct/02/james-lankford/sen-james-lankfords-misleading-comparison-about-nf/"
+  },
+  {
+   "claim": "\"This year, a majority of states are seeing premiums and costs double\" under Obamacare.",
+   "claimant": "James Lankford",
+   "date": "2017-05-25",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2017/may/25/james-lankford/did-obamacare-premiums-double-most-states-year-no/"
   },
   {
    "claim": "Says known or suspected terrorists “cannot just walk in and buy a firearm” at a gun store.",

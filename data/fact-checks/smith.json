@@ -2,8 +2,16 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "smith",
  "name": "Tina Smith",
- "built": "2026-12-15",
+ "built": "2026-12-17",
  "claims": [
+  {
+   "claim": "“Taking into account inflation, the federal minimum wage is actually worth less than what it was worth 50 years ago.”",
+   "claimant": "Tina Smith",
+   "date": "2018-05-22",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2018/may/22/tina-smith/minimum-wage-worth-less-now-50-years-ago/"
+  },
   {
    "claim": "\"On average, American women only earn 80 cents for every dollar a man earns for doing the same job.\"",
    "claimant": "Tina Smith",

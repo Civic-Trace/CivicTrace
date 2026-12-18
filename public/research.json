@@ -2284,7 +2284,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -5206,6 +5206,36 @@
             "reviewed": "2026-12-16",
             "auto": true
           }
+        },
+        {
+          "topic": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by Bureau of Consumer Financial Protection relating to \"Indirect Auto Lending and Compliance with the Equal Credit Opportunity Act\". (S.J.Res. 57)",
+          "said": {
+            "text": "\"By passing this measure, we will be sending a message to millions of Americans that this body isn't just willfully out of touch but that we are going out of our way to create an environment where this practice is going to thrive, where the practice and the perpetration of discrimination against Americans of color persists in our country.\"",
+            "date": "2018-04-18",
+            "src": {
+              "t": "Congressional Record, April 18, 2018: Providing for Congressional Disapproval of a Rule Submitted by Bureau of Consumer Financial Protecti",
+              "u": "https://www.govinfo.gov/app/details/CREC-2018-04-18/CREC-2018-04-18-pt1-PgS2227-6"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on joint resolution of S.J.Res. 57, A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by Bureau of Consumer Financial Protection relating to \"Indirect Auto Lending and Compliance with the Equal Credit Opportunity Act\". (Apr 18, 2018).",
+            "date": "2018-04-18",
+            "src": {
+              "t": "Senate roll call 115-2-76",
+              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00076.htm"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (joint resolution, Apr 18, 2018), as the statement said they would.",
+          "promise": true,
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
         }
       ],
       "ethics": [
@@ -6124,7 +6154,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -9502,7 +9532,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -12576,6 +12606,471 @@
             "source": "floor",
             "link": "subject",
             "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Energy and Water Development and Related Agencies Appropriations Act, 2026 (H.R. 4553)",
+          "said": {
+            "text": "\"Mr. Chair, I urge my colleagues to oppose this bill.\"",
+            "date": "2025-09-03",
+            "src": {
+              "t": "Congressional Record, September 3, 2025: Energy and Water Development and Related Agencies Appropriations Act, 2026",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-09-03/CREC-2025-09-03-pt1-PgH3796"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 4553, Energy and Water Development and Related Agencies Appropriations Act, 2026 (Sep 4, 2025). Also voted Nay on agreeing to the amendment (Sep 4, 2025); voted Nay on agreeing to the amendment (Sep 4, 2025); voted Yea on motion to recommit (Sep 4, 2025).",
+            "date": "2025-09-04",
+            "src": {
+              "t": "House roll call 239, 2025",
+              "u": "https://clerk.house.gov/Votes/2025239"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Sep 4, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "National Apprenticeship Act (H.R. 8294)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in strong support of H.R. 8294, the National Apprenticeship Act of 2020, and thank the gentleman for his enormous leadership, as well as Chairwoman Susan Davis.\"",
+            "date": "2020-11-19",
+            "src": {
+              "t": "Congressional Record, November 19, 2020: National Apprenticeship Act of 2020",
+              "u": "https://www.govinfo.gov/app/details/CREC-2020-11-19/CREC-2020-11-19-pt1-PgH5950-3"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 8294, National Apprenticeship Act (Nov 20, 2020). Also voted Yea on agreeing to the amendment (Nov 20, 2020); voted Nay on agreeing to the amendment (Nov 20, 2020).",
+            "date": "2020-11-20",
+            "src": {
+              "t": "House roll call 227, 2020",
+              "u": "https://clerk.house.gov/Votes/2020227"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Nov 20, 2020), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Condemning all forms of anti-Asian sentiment as related to COVID-19. (H.Res. 908)",
+          "said": {
+            "text": "\"I urge support for H. Res. 908.\"",
+            "date": "2020-09-17",
+            "src": {
+              "t": "Congressional Record, September 17, 2020: Condemning All Forms of Anti-Asian Sentiment As Related to Covid-19",
+              "u": "https://www.govinfo.gov/app/details/CREC-2020-09-17/CREC-2020-09-17-pt1-PgH4495-3"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on agreeing to the resolution of H.Res. 908, Condemning all forms of anti-Asian sentiment as related to COVID-19. (Sep 17, 2020).",
+            "date": "2020-09-17",
+            "src": {
+              "t": "House roll call 193, 2020",
+              "u": "https://clerk.house.gov/Votes/2020193"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (agreeing to the resolution, Sep 17, 2020), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Child Care for Economic Recovery Act (H.R. 7327)",
+          "said": {
+            "text": "\"I rise in support of the Child Care Is Essential Act and the Child Care for Economic Recovery Act.\"",
+            "date": "2020-07-29",
+            "src": {
+              "t": "Congressional Record, July 29, 2020: Child Care Is Essential Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2020-07-29/CREC-2020-07-29-pt1-PgH3897"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 7327, Child Care for Economic Recovery Act (Jul 29, 2020).",
+            "date": "2020-07-29",
+            "src": {
+              "t": "House roll call 172, 2020",
+              "u": "https://clerk.house.gov/Votes/2020172"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jul 29, 2020), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "INVEST in America Act (H.R. 2)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in strong support of H.R. 2, the INVEST in America Act.\"",
+            "date": "2020-06-30",
+            "src": {
+              "t": "Congressional Record, June 30, 2020: Investing in a New Vision for the Environment and Surface Transportation in America Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2020-06-30/CREC-2020-06-30-pt1-PgH2694-3"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 2, INVEST in America Act (Jul 1, 2020). Also voted Nay on agreeing to the amendment (Jul 1, 2020); voted Yea on agreeing to the amendment (Jul 1, 2020); voted Nay on motion to recommit with instructions (Jul 1, 2020).",
+            "date": "2020-07-01",
+            "src": {
+              "t": "House roll call 138, 2020",
+              "u": "https://clerk.house.gov/Votes/2020138"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jul 1, 2020), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "(H.R. 5687)",
+          "said": {
+            "text": "\"Madam Chair, I rise in support of H.R. 5687, the Puerto Rico earthquake supplemental funding.\"",
+            "date": "2020-02-07",
+            "src": {
+              "t": "Congressional Record, February 7, 2020: Emergency Supplemental Appropriations for Disaster Relief and Puerto Rico Disaster Tax Relief Act, 2",
+              "u": "https://www.govinfo.gov/app/details/CREC-2020-02-07/CREC-2020-02-07-pt1-PgH941-3"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 5687 (Feb 7, 2020). Also voted Yea on agreeing to the amendment (Feb 7, 2020); voted Nay on motion to recommit (Feb 7, 2020).",
+            "date": "2020-02-07",
+            "src": {
+              "t": "House roll call 54, 2020",
+              "u": "https://clerk.house.gov/Votes/202054"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Feb 7, 2020), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Tribal Coastal Resiliency Act (H.R. 729)",
+          "said": {
+            "text": "\"Madam Chair, I rise to support H.R. 729.\"",
+            "date": "2019-12-10",
+            "src": {
+              "t": "Congressional Record, December 10, 2019: Tribal Coastal Resiliency Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-12-10/CREC-2019-12-10-pt1-PgH9969-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 729, Tribal Coastal Resiliency Act (Dec 10, 2019). Also voted Yea on agreeing to the amendment (Dec 10, 2019); voted Nay on agreeing to the amendment (Dec 10, 2019); voted Yea on table motion to reconsider (Dec 11, 2019).",
+            "date": "2019-12-10",
+            "src": {
+              "t": "House roll call 667, 2019",
+              "u": "https://clerk.house.gov/Votes/2019667"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Dec 10, 2019), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Federal Civilian Workforce Pay Raise Fairness Act (H.R. 790)",
+          "said": {
+            "text": "\"Mr. Chair, I rise today in support of the Federal Civilian Workforce Pay Raise Fairness Act.\"",
+            "date": "2019-01-30",
+            "src": {
+              "t": "Congressional Record, January 30, 2019: Federal Civilian Workforce Pay Raise Fairness Act of 2019",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-01-30/CREC-2019-01-30-pt1-PgH1295"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 790, Federal Civilian Workforce Pay Raise Fairness Act (Jan 30, 2019). Also voted Yea on agreeing to the amendment (Jan 30, 2019); voted Nay on motion to recommit with instructions (Jan 30, 2019).",
+            "date": "2019-01-30",
+            "src": {
+              "t": "House roll call 64, 2019",
+              "u": "https://clerk.house.gov/Votes/201964"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jan 30, 2019), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "(H.R. 268)",
+          "said": {
+            "text": "\"Madam Chair, I rise in support of H.R. 268, the emergency disaster recovery package.\"",
+            "date": "2019-01-16",
+            "src": {
+              "t": "Congressional Record, January 16, 2019: Supplemental Appropriations Act, 2019",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-01-16/CREC-2019-01-16-pt1-PgH626-3"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 268 (Jan 16, 2019). Also voted Yea on agreeing to the amendment (Jan 16, 2019); voted Nay on motion to recommit with instructions (Jan 16, 2019).",
+            "date": "2019-01-16",
+            "src": {
+              "t": "House roll call 39, 2019",
+              "u": "https://clerk.house.gov/Votes/201939"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jan 16, 2019), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Financial CHOICE Act of 2017 (H.R. 10)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today to oppose the Financial CHOICE Act, which abandons the American people, as well as safety and soundness, in favor of Wall Street.\"",
+            "date": "2017-06-08",
+            "src": {
+              "t": "Congressional Record, June 8, 2017: Repeal of Consumer Protections Is Not What American People Want",
+              "u": "https://www.govinfo.gov/app/details/CREC-2017-06-08/CREC-2017-06-08-pt1-PgH4715-5"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 10, Financial CHOICE Act of 2017 (Jun 8, 2017). Also voted Nay on agreeing to the amendment (Jun 8, 2017); voted Nay on agreeing to the amendment (Jun 8, 2017); voted Nay on agreeing to the amendment (Jun 8, 2017).",
+            "date": "2017-06-08",
+            "src": {
+              "t": "House roll call 299, 2017",
+              "u": "https://clerk.house.gov/Votes/2017299"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Jun 8, 2017), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "(H.R. 6938)",
+          "said": {
+            "text": "\"Mr. Speaker, I urge my colleagues to support this bill.\"",
+            "date": "2026-01-08",
+            "src": {
+              "t": "Congressional Record, January 8, 2026: Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriation",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-01-08/CREC-2026-01-08-pt1-PgH151"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 6938 (Jan 8, 2026). Also voted Yea on retaining division a (Jan 8, 2026); voted Yea on retaining divisions b and c (Jan 8, 2026).",
+            "date": "2026-01-08",
+            "src": {
+              "t": "House roll call 7, 2026",
+              "u": "https://clerk.house.gov/Votes/20267"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jan 8, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "(H.R. 7617)",
+          "said": {
+            "text": "\"I urge my colleagues to support this bill.\"",
+            "date": "2020-07-30",
+            "src": {
+              "t": "Congressional Record, July 30, 2020: Department of Defense Appropriations Act, 2021",
+              "u": "https://www.govinfo.gov/app/details/CREC-2020-07-30/CREC-2020-07-30-pt1-PgH3994-4"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 7617 (Jul 31, 2020). Also voted Yea on agreeing to the amendment (Jul 30, 2020); voted Nay on agreeing to the amendment (Jul 31, 2020); voted Nay on motion to recommit with instructions (Jul 31, 2020).",
+            "date": "2020-07-31",
+            "src": {
+              "t": "House roll call 178, 2020",
+              "u": "https://clerk.house.gov/Votes/2020178"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jul 31, 2020), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "(H.R. 266)",
+          "said": {
+            "text": "\"I urge my colleagues to vote for this important bill.\"",
+            "date": "2020-04-23",
+            "src": {
+              "t": "Congressional Record, April 23, 2020: Department of the Interior, Environment, and Related Agencies Appropriations Act, 2019",
+              "u": "https://www.govinfo.gov/app/details/CREC-2020-04-23/CREC-2020-04-23-pt1-PgH1920-3"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and concur in the senate amendment of H.R. 266 (Apr 23, 2020).",
+            "date": "2020-04-23",
+            "src": {
+              "t": "House roll call 104, 2020",
+              "u": "https://clerk.house.gov/Votes/2020104"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and concur in the senate amendment, Apr 23, 2020), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "(H.R. 3055)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of this continuing resolution.\"",
+            "date": "2019-11-19",
+            "src": {
+              "t": "Congressional Record, November 19, 2019: Commerce, Justice, Science, Agriculture, Rural Development, Food and Drug Administration, Interior, ",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-11-19/CREC-2019-11-19-pt1-PgH8972"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to concur in the senate amendment with an amendment of H.R. 3055 (Nov 19, 2019).",
+            "date": "2019-11-19",
+            "src": {
+              "t": "House roll call 631, 2019",
+              "u": "https://clerk.house.gov/Votes/2019631"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to concur in the senate amendment with an amendment, Nov 19, 2019), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2026 (H.R. 3944)",
+          "said": {
+            "text": "\"I will vote ``no'' on the military construction bill also because the underlying bill underfunds our military construction accounts by nearly $1 billion.\"",
+            "date": "2025-06-25",
+            "src": {
+              "t": "Congressional Record, June 25, 2025: Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2026",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-06-25/CREC-2025-06-25-pt1-PgH2937"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 3944, Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2026 (Jun 25, 2025). Also voted Nay on agreeing to the amendment (Jun 25, 2025); voted Yea on motion to recommit (Jun 25, 2025); voted Yea on motion to instruct conferees (Sep 11, 2025).",
+            "date": "2025-06-25",
+            "src": {
+              "t": "House roll call 182, 2025",
+              "u": "https://clerk.house.gov/Votes/2025182"
+            }
+          },
+          "assessment": "unclear",
+          "note": "Voted Nay (passage, Jun 25, 2025); the statement doesn't say which way they'd vote.",
+          "promise": true,
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "(H.Res. 1129)",
+          "said": {
+            "text": "\"Madam Speaker, I urge my colleagues to support this short-term resolution.\"",
+            "date": "2020-09-22",
+            "src": {
+              "t": "Congressional Record, September 22, 2020: Continuing Appropriations Act, 2021 and Other Extensions Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2020-09-22/CREC-2020-09-22-pt1-PgH4689-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on agreeing to the resolution of H.Res. 1129 (Sep 23, 2020). Also voted Yea on ordering the previous question (Sep 23, 2020).",
+            "date": "2020-09-23",
+            "src": {
+              "t": "House roll call 200, 2020",
+              "u": "https://clerk.house.gov/Votes/2020200"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (agreeing to the resolution, Sep 23, 2020), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-17",
             "auto": true
           }
         }
@@ -17003,7 +17498,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -22819,7 +23314,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -29683,7 +30178,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -32886,6 +33381,674 @@
             "reviewed": "2026-12-16",
             "auto": true
           }
+        },
+        {
+          "topic": "Reliable Federal Infrastructure Act (H.R. 4690)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in opposition to H.R. 4690.\"",
+            "date": "2026-04-22",
+            "src": {
+              "t": "Congressional Record, April 22, 2026: Reliable Federal Infrastructure Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-04-22/CREC-2026-04-22-pt1-PgH3057-2"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 4690, Reliable Federal Infrastructure Act (Apr 22, 2026). Also voted Yea on motion to recommit (Apr 22, 2026).",
+            "date": "2026-04-22",
+            "src": {
+              "t": "House roll call 134, 2026",
+              "u": "https://clerk.house.gov/Votes/2026134"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Apr 22, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Homeowner Energy Freedom Act (H.R. 4758)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in strong opposition to H.R. 4758.\"",
+            "date": "2026-02-25",
+            "src": {
+              "t": "Congressional Record, February 25, 2026: Homeowner Energy Freedom Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-02-25/CREC-2026-02-25-pt1-PgH2301-2"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 4758, Homeowner Energy Freedom Act (Feb 25, 2026). Also voted Yea on motion to recommit (Feb 25, 2026).",
+            "date": "2026-02-25",
+            "src": {
+              "t": "House roll call 78, 2026",
+              "u": "https://clerk.house.gov/Votes/202678"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Feb 25, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Don’t Mess With My Home Appliances Act (H.R. 4626)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in opposition to H.R. 4626.\"",
+            "date": "2026-02-24",
+            "src": {
+              "t": "Congressional Record, February 24, 2026: (1420) Don'T Mess with My Home Appliances Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-02-24/CREC-2026-02-24-pt1-PgH2279"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 4626, Don’t Mess With My Home Appliances Act (Feb 24, 2026). Also voted Yea on motion to recommit (Feb 24, 2026).",
+            "date": "2026-02-24",
+            "src": {
+              "t": "House roll call 76, 2026",
+              "u": "https://clerk.house.gov/Votes/202676"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Feb 24, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Securing America’s Critical Minerals Supply Act (H.R. 3617)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in opposition to H.R. 3617.\"",
+            "date": "2026-02-11",
+            "src": {
+              "t": "Congressional Record, February 11, 2026: Securing America'S Critical Minerals Supply Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-02-11/CREC-2026-02-11-pt1-PgH2150"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 3617, Securing America’s Critical Minerals Supply Act (Feb 11, 2026). Also voted Yea on motion to recommit (Feb 11, 2026).",
+            "date": "2026-02-11",
+            "src": {
+              "t": "House roll call 64, 2026",
+              "u": "https://clerk.house.gov/Votes/202664"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Feb 11, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Affordable HOMES Act (H.R. 5184)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in opposition to H.R. 5184 because it will lead to higher costs for hardworking American families, especially higher electric bills that are spiking under Republican policies.\"",
+            "date": "2026-01-09",
+            "src": {
+              "t": "Congressional Record, January 9, 2026: Affordable Housing Over Mandating Efficiency Standards Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-01-09/CREC-2026-01-09-pt1-PgH595-2"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 5184, Affordable HOMES Act (Jan 9, 2026).",
+            "date": "2026-01-09",
+            "src": {
+              "t": "House roll call 12, 2026",
+              "u": "https://clerk.house.gov/Votes/202612"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Jan 9, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Reliable Power Act (H.R. 3616)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in opposition to H.R. 3616.\"",
+            "date": "2025-12-17",
+            "src": {
+              "t": "Congressional Record, December 17, 2025: Reliable Power Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-12-17/CREC-2025-12-17-pt1-PgH6000"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 3616, Reliable Power Act (Dec 17, 2025).",
+            "date": "2025-12-17",
+            "src": {
+              "t": "House roll call 347, 2025",
+              "u": "https://clerk.house.gov/Votes/2025347"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Dec 17, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Power Plant Reliability Act (H.R. 3632)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in opposition to H.R. 3632.\"",
+            "date": "2025-12-16",
+            "src": {
+              "t": "Congressional Record, December 16, 2025: Power Plant Reliability Act of 2025",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-12-16/CREC-2025-12-16-pt1-PgH5927"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 3632, Power Plant Reliability Act (Dec 16, 2025). Also voted Yea on motion to recommit (Dec 16, 2025).",
+            "date": "2025-12-16",
+            "src": {
+              "t": "House roll call 342, 2025",
+              "u": "https://clerk.house.gov/Votes/2025342"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Dec 16, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "State Planning for Reliability and Affordability Act (H.R. 3628)",
+          "said": {
+            "text": "\"Madam Speaker, I rise in opposition to H.R. 3628.\"",
+            "date": "2025-12-10",
+            "src": {
+              "t": "Congressional Record, December 10, 2025: State Planning for Reliability and Affordability Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-12-10/CREC-2025-12-10-pt1-PgH5522"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 3628, State Planning for Reliability and Affordability Act (Dec 11, 2025).",
+            "date": "2025-12-11",
+            "src": {
+              "t": "House roll call 323, 2025",
+              "u": "https://clerk.house.gov/Votes/2025323"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Dec 11, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Unlocking our Domestic LNG Potential Act (H.R. 1949)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in opposition to H.R. 1949.\"",
+            "date": "2025-11-20",
+            "src": {
+              "t": "Congressional Record, November 20, 2025: Unlocking Our Domestic Lng Potential Act of 2025",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-11-20/CREC-2025-11-20-pt1-PgH4841-2"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 1949, Unlocking our Domestic LNG Potential Act (Nov 20, 2025).",
+            "date": "2025-11-20",
+            "src": {
+              "t": "House roll call 304, 2025",
+              "u": "https://clerk.house.gov/Votes/2025304"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Nov 20, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Promoting Cross-border Energy Infrastructure Act (H.R. 3062)",
+          "said": {
+            "text": "\"I urge my colleagues to vote against this bill and get back to work on serious solutions for people's pocketbooks.\"",
+            "date": "2025-09-18",
+            "src": {
+              "t": "Congressional Record, September 18, 2025: Promoting Cross-Border Energy Infrastructure Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-09-18/CREC-2025-09-18-pt1-PgH4423-7"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 3062, Promoting Cross-border Energy Infrastructure Act (Sep 18, 2025).",
+            "date": "2025-09-18",
+            "src": {
+              "t": "House roll call 277, 2025",
+              "u": "https://clerk.house.gov/Votes/2025277"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Sep 18, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "National Coal Council Reestablishment Act (H.R. 3015)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in opposition to H.R. 3015.\"",
+            "date": "2025-09-18",
+            "src": {
+              "t": "Congressional Record, September 18, 2025: National Coal Council Reestablishment Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-09-18/CREC-2025-09-18-pt1-PgH4428"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 3015, National Coal Council Reestablishment Act (Sep 18, 2025).",
+            "date": "2025-09-18",
+            "src": {
+              "t": "House roll call 278, 2025",
+              "u": "https://clerk.house.gov/Votes/2025278"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Sep 18, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Review of Final Rule Reclassification of Major Sources as Area Sources Under Section 112 of the Clean Air Act\". (S.J.Res. 31)",
+          "said": {
+            "text": "\"Mr. Speaker, this is a dirty, pro-polluter resolution, so I rise in strong opposition to S.J. Res. 31.\"",
+            "date": "2025-05-21",
+            "src": {
+              "t": "Congressional Record, May 21, 2025: Providing for Congressional Disapproval of the Rule Submitted by the Environmental Protection Agency",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-05-21/CREC-2025-05-21-pt1-PgH2212-7"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of S.J.Res. 31, A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Review of Final Rule Reclassification of Major Sources as Area Sources Under Section 112 of the Clean Air Act\". (May 22, 2025).",
+            "date": "2025-05-22",
+            "src": {
+              "t": "House roll call 143, 2025",
+              "u": "https://clerk.house.gov/Votes/2025143"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, May 22, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Gulf of America Act (H.R. 276)",
+          "said": {
+            "text": "\"Mr. Speaker, I thank the ranking member for yielding the time, and I rise in opposition to this farcical bill.\"",
+            "date": "2025-05-08",
+            "src": {
+              "t": "Congressional Record, May 8, 2025: Gulf of America Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-05-08/CREC-2025-05-08-pt1-PgH1914-3"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 276, Gulf of America Act (May 8, 2025). Also voted Yea on motion to recommit (May 8, 2025).",
+            "date": "2025-05-08",
+            "src": {
+              "t": "House roll call 122, 2025",
+              "u": "https://clerk.house.gov/Votes/2025122"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, May 8, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Office of Energy Efficiency and Renewable Energy, Department of Energy relating to \"Energy Conservation Program: Energy Conservation Standards for Commercial Refrigerators, Freezers, and Refrigerator-Freezers\". (H.J.Res. 75)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in opposition to H.J. Res. 75, a bill to force small business owners to use more energy and spend more money.\"",
+            "date": "2025-03-26",
+            "src": {
+              "t": "Congressional Record, March 26, 2025: Providing for Congressional Disapproval of the Rule Submitted by the Office of Energy Efficiency and",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-03-26/CREC-2025-03-26-pt1-PgH1284-7"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.J.Res. 75, Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Office of Energy Efficiency and Renewable Energy, Department of Energy relating to \"Energy Conservation Program: Energy Conservation Standards for Commercial Refrigerators, Freezers, and Refrigerator-Freezers\". (Mar 27, 2025).",
+            "date": "2025-03-27",
+            "src": {
+              "t": "House roll call 78, 2025",
+              "u": "https://clerk.house.gov/Votes/202578"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Mar 27, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program for Appliance Standards: Certification Requirements, Labeling Requirements, and Enforcement Provisions for Certain Consumer Products and Commercial Equipment\". (H.J.Res. 42)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in opposition to H.J. Res. 42.\"",
+            "date": "2025-03-05",
+            "src": {
+              "t": "Congressional Record, March 5, 2025: Providing for Congressional Disapproval of the Rule Submitted by the Department of Energy Relating t",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-03-05/CREC-2025-03-05-pt1-PgH991"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.J.Res. 42, Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program for Appliance Standards: Certification Requirements, Labeling Requirements, and Enforcement Provisions for Certain Consumer Products and Commercial Equipment\". (Mar 5, 2025).",
+            "date": "2025-03-05",
+            "src": {
+              "t": "House roll call 59, 2025",
+              "u": "https://clerk.house.gov/Votes/202559"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Mar 5, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "HALT Fentanyl Act (H.R. 27)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in opposition to H.R. 27.\"",
+            "date": "2025-02-06",
+            "src": {
+              "t": "Congressional Record, February 6, 2025: Halt All Lethal Trafficking of Fentanyl Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-02-06/CREC-2025-02-06-pt1-PgH520-3"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 27, HALT Fentanyl Act (Feb 6, 2025). Also voted Yea on agreeing to the amendment (Feb 6, 2025).",
+            "date": "2025-02-06",
+            "src": {
+              "t": "House roll call 33, 2025",
+              "u": "https://clerk.house.gov/Votes/202533"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Feb 6, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Reversing the Youth Tobacco Epidemic Act of 2019 (H.R. 2339)",
+          "said": {
+            "text": "\"Madam Speaker, I rise today in support of H.R. 2339, the Protecting American Lungs and Reversing the Youth Tobacco Epidemic Act of 2019 and the efforts by the House to curb the youth e- cigarette and vaping epidemic.\"",
+            "date": "2020-02-28",
+            "src": {
+              "t": "Congressional Record, February 28, 2020: Reversing the Youth Tobacco Epidemic Act of 2019",
+              "u": "https://www.govinfo.gov/app/details/CREC-2020-02-28/CREC-2020-02-28-pt1-PgH1257-5"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 2339, Reversing the Youth Tobacco Epidemic Act of 2019 (Feb 28, 2020). Also voted Nay on motion to recommit with instructions (Feb 28, 2020).",
+            "date": "2020-02-28",
+            "src": {
+              "t": "House roll call 78, 2020",
+              "u": "https://clerk.house.gov/Votes/202078"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Feb 28, 2020), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Tribal Coastal Resiliency Act (H.R. 729)",
+          "said": {
+            "text": "\"I rise today in support of the Coastal and Great Lakes Communities Enhancement Act, H.R. 729.\"",
+            "date": "2019-12-10",
+            "src": {
+              "t": "Congressional Record, December 10, 2019: Tribal Coastal Resiliency Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-12-10/CREC-2019-12-10-pt1-PgH9969-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 729, Tribal Coastal Resiliency Act (Dec 10, 2019). Also voted Yea on agreeing to the amendment (Dec 10, 2019); voted Nay on agreeing to the amendment (Dec 10, 2019); voted Yea on table motion to reconsider (Dec 11, 2019).",
+            "date": "2019-12-10",
+            "src": {
+              "t": "House roll call 667, 2019",
+              "u": "https://clerk.house.gov/Votes/2019667"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Dec 10, 2019), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Protecting and Securing Florida’s Coastline Act of 2019 (H.R. 205)",
+          "said": {
+            "text": "\"That is why I rise in strong support of H.R. 205, Protecting and Securing Florida's Coastline Act of 2019.\"",
+            "date": "2019-09-11",
+            "src": {
+              "t": "Congressional Record, September 11, 2019: Protecting and Securing Florida'S Coastline Act of 2019",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-09-11/CREC-2019-09-11-pt1-PgH7622"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 205, Protecting and Securing Florida’s Coastline Act of 2019 (Sep 11, 2019). Also voted Nay on agreeing to the amendment (Sep 11, 2019).",
+            "date": "2019-09-11",
+            "src": {
+              "t": "House roll call 521, 2019",
+              "u": "https://clerk.house.gov/Votes/2019521"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Sep 11, 2019), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Protecting Americans with Preexisting Conditions Act (H.R. 986)",
+          "said": {
+            "text": "\"I am cosponsoring the Protecting Americans with Preexisting Conditions Act to safeguard Americans from the Trump administration's efforts to undo the affordability and comprehensiveness of our health care.\"",
+            "date": "2019-05-09",
+            "src": {
+              "t": "Congressional Record, May 9, 2019: Protecting Americans with Preexisting Conditions Act of 2019",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-05-09/CREC-2019-05-09-pt1-PgH3519-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 986, Protecting Americans with Preexisting Conditions Act (May 9, 2019). Also voted Yea on agreeing to the amendment (May 9, 2019); voted Yea on agreeing to the amendment (May 9, 2019); voted Nay on motion to recommit with instructions (May 9, 2019).",
+            "date": "2019-05-09",
+            "src": {
+              "t": "House roll call 196, 2019",
+              "u": "https://clerk.house.gov/Votes/2019196"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, May 9, 2019), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Bipartisan Background Checks Act (H.R. 8)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in strong support of this rule and H.R. 8, the Bipartisan Background Checks Act of 2019.\"",
+            "date": "2019-02-26",
+            "src": {
+              "t": "Congressional Record, February 26, 2019: Providing for Consideration of H.R. 8, Bipartisan Background Checks Act of 2019, and Providing for C",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-02-26/CREC-2019-02-26-pt1-PgH2119"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 8, Bipartisan Background Checks Act (Feb 27, 2019). Also voted Nay on agreeing to the amendment (Feb 27, 2019); voted Yea on agreeing to the amendment (Feb 27, 2019); voted Nay on motion to recommit with instructions (Feb 27, 2019).",
+            "date": "2019-02-27",
+            "src": {
+              "t": "House roll call 99, 2019",
+              "u": "https://clerk.house.gov/Votes/201999"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Feb 27, 2019), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program: Energy Conservation Standards for Walk-In Coolers and Walk-In Freezers\". (H.J.Res. 24)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in opposition to this Republican bill that requires businessowners to spend more money and use more energy.\"",
+            "date": "2025-03-27",
+            "src": {
+              "t": "Congressional Record, March 27, 2025: Providing for Congressional Disapproval of the Rule Submitted by the Department of Energy Relating t",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-03-27/CREC-2025-03-27-pt1-PgH1307-2"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.J.Res. 24, Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program: Energy Conservation Standards for Walk-In Coolers and Walk-In Freezers\". (Mar 27, 2025).",
+            "date": "2025-03-27",
+            "src": {
+              "t": "House roll call 77, 2025",
+              "u": "https://clerk.house.gov/Votes/202577"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Mar 27, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Climate Action Now Act (H.R. 9)",
+          "said": {
+            "text": "\"If this bill becomes law, we never will, because America does not cut and run, America keeps its commitments, and we will recommit to doing so when we pass this bill.\"",
+            "date": "2019-05-01",
+            "src": {
+              "t": "Congressional Record, May 1, 2019: Climate Action Now Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-05-01/CREC-2019-05-01-pt1-PgH3363-3"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 9, Climate Action Now Act (May 2, 2019). Also voted Yea on agreeing to the amendment (May 2, 2019); voted Yea on agreeing to the amendment (May 2, 2019); voted Nay on motion to recommit with instructions (May 2, 2019).",
+            "date": "2019-05-02",
+            "src": {
+              "t": "House roll call 184, 2019",
+              "u": "https://clerk.house.gov/Votes/2019184"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, May 2, 2019), as the statement said they would.",
+          "promise": true,
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
         }
       ],
       "ethics": [
@@ -35564,7 +36727,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -63343,7 +64506,7 @@
       }
     }
   ],
-  "ie_asof": "2026-12-14",
+  "ie_asof": "2026-12-16",
   "cands": [
     {
       "id": "talarico",
@@ -64621,7 +65784,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -66636,7 +67799,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -70057,7 +71220,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -72670,7 +73833,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -74293,6 +75456,122 @@
             "source": "floor",
             "link": "subject",
             "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Major Richard Star Act (H.R. 2102)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in strong support of the Major Richard Star Act because it is time to correct the injustice faced by thousands of combat-injured veterans who are seeing their benefits drastically reduced.\"",
+            "date": "2026-11-12",
+            "src": {
+              "t": "Congressional Record, November 12, 2026: Providing for Consideration of H.R. 2102, Major Richard Star Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-11-12/CREC-2026-11-12-pt1-PgH6194-4"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 2102, Major Richard Star Act (Nov 12, 2026).",
+            "date": "2026-11-12",
+            "src": {
+              "t": "House roll call 323, 2026",
+              "u": "https://clerk.house.gov/Votes/2026323"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Nov 12, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Medal of Honor Act (H.R. 695)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in strong support of the Medal of Honor Act.\"",
+            "date": "2025-02-26",
+            "src": {
+              "t": "Congressional Record, February 26, 2025: Medal of Honor Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-02-26/CREC-2025-02-26-pt1-PgH857"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 695, Medal of Honor Act (Feb 26, 2025).",
+            "date": "2025-02-26",
+            "src": {
+              "t": "House roll call 51, 2025",
+              "u": "https://clerk.house.gov/Votes/202551"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Feb 26, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Elijah E. Cummings Lower Drug Costs Now Act (H.R. 3)",
+          "said": {
+            "text": "\"That is why I am proud to support H.R. 3, which makes historic reforms to drive down the cost of prescription drugs while expanding and strengthening Medicare.\"",
+            "date": "2019-12-11",
+            "src": {
+              "t": "Congressional Record, December 11, 2019: Providing for Consideration of H.R. 3, Lower Drug Costs Now Act of 2019; Providing for Consideration",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-12-11/CREC-2019-12-11-pt1-PgH10033-6"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 3, Elijah E. Cummings Lower Drug Costs Now Act (Dec 12, 2019). Also voted Yea on agreeing to the amendment (Dec 12, 2019); voted Yea on agreeing to the amendment (Dec 12, 2019); voted Nay on motion to recommit with instructions (Dec 12, 2019).",
+            "date": "2019-12-12",
+            "src": {
+              "t": "House roll call 682, 2019",
+              "u": "https://clerk.house.gov/Votes/2019682"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Dec 12, 2019), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "INVEST in America Act (H.R. 2)",
+          "said": {
+            "text": "\"I urge my colleagues to come together to support this legislation and a stronger future for all Americans.\"",
+            "date": "2020-06-30",
+            "src": {
+              "t": "Congressional Record, June 30, 2020: Investing in a New Vision for the Environment and Surface Transportation in America Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2020-06-30/CREC-2020-06-30-pt1-PgH2694-3"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 2, INVEST in America Act (Jul 1, 2020). Also voted Nay on agreeing to the amendment (Jul 1, 2020); voted Yea on agreeing to the amendment (Jul 1, 2020); voted Yea on motion to recommit with instructions (Jul 1, 2020).",
+            "date": "2020-07-01",
+            "src": {
+              "t": "House roll call 138, 2020",
+              "u": "https://clerk.house.gov/Votes/2020138"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jul 1, 2020), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-17",
             "auto": true
           }
         }
@@ -77172,7 +78451,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -80178,7 +81457,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -82188,7 +83467,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -83935,6 +85214,412 @@
             "source": "floor",
             "link": "named",
             "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Protecting Privacy in Purchases Act (H.R. 1181)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of H.R. 1181, the Protecting Privacy in Purchases Act.\"",
+            "date": "2026-07-14",
+            "src": {
+              "t": "Congressional Record, July 14, 2026: Protecting Privacy in Purchases Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-07-14/CREC-2026-07-14-pt1-PgH4441-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 1181, Protecting Privacy in Purchases Act (Jul 14, 2026). Also voted Nay on motion to recommit (Jul 14, 2026).",
+            "date": "2026-07-14",
+            "src": {
+              "t": "House roll call 240, 2026",
+              "u": "https://clerk.house.gov/Votes/2026240"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jul 14, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Stop Chinese Fentanyl Act (H.R. 747)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of my legislation, H.R. 747, the Stop Chinese Fentanyl Act.\"",
+            "date": "2025-09-02",
+            "src": {
+              "t": "Congressional Record, September 2, 2025: Stop Chinese Fentanyl Act of 2025",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-09-02/CREC-2025-09-02-pt1-PgH3728"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 747, Stop Chinese Fentanyl Act (Sep 2, 2025).",
+            "date": "2025-09-02",
+            "src": {
+              "t": "House roll call 220, 2025",
+              "u": "https://clerk.house.gov/Votes/2025220"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Sep 2, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Anti-CBDC Surveillance State Act (H.R. 1919)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in strong support of my friend from Minnesota, Whip Emmer's bill, the Anti-CBDC Surveillance State Act, a bill I am proud to cosponsor.\"",
+            "date": "2025-07-17",
+            "src": {
+              "t": "Congressional Record, July 17, 2025: Anti-Cbdc Surveillance State Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-07-17/CREC-2025-07-17-pt1-PgH3427"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 1919, Anti-CBDC Surveillance State Act (Jul 17, 2025).",
+            "date": "2025-07-17",
+            "src": {
+              "t": "House roll call 201, 2025",
+              "u": "https://clerk.house.gov/Votes/2025201"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jul 17, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Student Borrower Credit Improvement Act (H.R. 3621)",
+          "said": {
+            "text": "\"Mr. Chair, I rise today in strong opposition to H.R. 3621, a bill that has been misnamed as the Comprehensive CREDIT Act of 2020.\"",
+            "date": "2020-01-29",
+            "src": {
+              "t": "Congressional Record, January 29, 2020: Student Borrower Credit Improvement Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2020-01-29/CREC-2020-01-29-pt1-PgH653"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 3621, Student Borrower Credit Improvement Act (Jan 29, 2020). Also voted Nay on agreeing to the amendment (Jan 29, 2020); voted Yea on agreeing to the amendment (Jan 29, 2020); voted Yea on motion to recommit with instructions (Jan 29, 2020).",
+            "date": "2020-01-29",
+            "src": {
+              "t": "House roll call 31, 2020",
+              "u": "https://clerk.house.gov/Votes/202031"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Jan 29, 2020), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "United States Export Finance Agency Act (H.R. 4863)",
+          "said": {
+            "text": "\"Mr. Chair, I urge my colleagues to oppose this bill, which will allow U.S. taxpayer funds to subsidize Chinese ascendency and its Communist state-owned enterprises and enable China's theft of our intellectual property, its forced transfer of technology, and its blatant violation of human rights.\"",
+            "date": "2019-11-14",
+            "src": {
+              "t": "Congressional Record, November 14, 2019: United States Export Finance Agency Act of 2019",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-11-14/CREC-2019-11-14-pt1-PgH8845-6"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 4863, United States Export Finance Agency Act (Nov 15, 2019). Also voted Yea on agreeing to the amendment (Nov 15, 2019); voted Yea on agreeing to the amendment (Nov 15, 2019); voted Yea on motion to recommit with instructions (Nov 15, 2019).",
+            "date": "2019-11-15",
+            "src": {
+              "t": "House roll call 624, 2019",
+              "u": "https://clerk.house.gov/Votes/2019624"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Nov 15, 2019), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Deborah Sampson Act (H.R. 3224)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in strong support of H.R. 3224, as amended, the Deborah Sampson Act.\"",
+            "date": "2019-11-12",
+            "src": {
+              "t": "Congressional Record, November 12, 2019: Deborah Sampson Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-11-12/CREC-2019-11-12-pt1-PgH8763"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 3224, Deborah Sampson Act (Nov 12, 2019).",
+            "date": "2019-11-12",
+            "src": {
+              "t": "House roll call 611, 2019",
+              "u": "https://clerk.house.gov/Votes/2019611"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Nov 12, 2019), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Corporate Transparency Act (H.R. 2513)",
+          "said": {
+            "text": "\"Mr. Chairman, I rise today in opposition to H.R. 2513, the Corporate Transparency Act.\"",
+            "date": "2019-10-22",
+            "src": {
+              "t": "Congressional Record, October 22, 2019: Corporate Transparency Act of 2019",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-10-22/CREC-2019-10-22-pt1-PgH8316"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 2513, Corporate Transparency Act (Oct 22, 2019). Also voted Nay on agreeing to the amendment (Oct 22, 2019); voted Nay on agreeing to the amendment (Oct 22, 2019); voted Yea on motion to recommit with instructions (Oct 22, 2019).",
+            "date": "2019-10-22",
+            "src": {
+              "t": "House roll call 577, 2019",
+              "u": "https://clerk.house.gov/Votes/2019577"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, Oct 22, 2019), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "SAFE Banking Act (H.R. 1595)",
+          "said": {
+            "text": "\"Again, I thank the gentleman from Colorado (Mr. Perlmutter), my friend, for working with me in a bipartisan way, and I urge support for H.R. 1595.\"",
+            "date": "2019-09-25",
+            "src": {
+              "t": "Congressional Record, September 25, 2019: Secure and Fair Enforcement Banking Act of 2019",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-09-25/CREC-2019-09-25-pt1-PgH7962-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 1595, SAFE Banking Act (Sep 25, 2019).",
+            "date": "2019-09-25",
+            "src": {
+              "t": "House roll call 544, 2019",
+              "u": "https://clerk.house.gov/Votes/2019544"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Sep 25, 2019), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Whistleblower Protection Reform Act (H.R. 2515)",
+          "said": {
+            "text": "\"I rise in support of H.R. 2515, the Whistleblower Protection Reform Act of 2019.\"",
+            "date": "2019-07-09",
+            "src": {
+              "t": "Congressional Record, July 9, 2019: Whistleblower Protection Reform Act of 2019",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-07-09/CREC-2019-07-09-pt1-PgH5276"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 2515, Whistleblower Protection Reform Act (Jul 9, 2019).",
+            "date": "2019-07-09",
+            "src": {
+              "t": "House roll call 431, 2019",
+              "u": "https://clerk.house.gov/Votes/2019431"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Jul 9, 2019), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Expanding Investment in Small Businesses Act (H.R. 3050)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in strong support of H.R. 3050, the Expanding Investment in Small Business Act.\"",
+            "date": "2019-07-09",
+            "src": {
+              "t": "Congressional Record, July 9, 2019: Expanding Investment in Small Business Act of 2019",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-07-09/CREC-2019-07-09-pt1-PgH5283"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 3050, Expanding Investment in Small Businesses Act (Jul 9, 2019).",
+            "date": "2019-07-09",
+            "src": {
+              "t": "House roll call 432, 2019",
+              "u": "https://clerk.house.gov/Votes/2019432"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, as amended, Jul 9, 2019), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Expanding Access to Capital for Rural Job Creators Act (H.R. 2409)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of H.R. 2409, the Expanding Access to Capital for Rural Job Creators Act.\"",
+            "date": "2019-07-09",
+            "src": {
+              "t": "Congressional Record, July 9, 2019: Expanding Access to Capital for Rural Job Creators Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-07-09/CREC-2019-07-09-pt1-PgH5285"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of H.R. 2409, Expanding Access to Capital for Rural Job Creators Act (Jul 9, 2019).",
+            "date": "2019-07-09",
+            "src": {
+              "t": "House roll call 433, 2019",
+              "u": "https://clerk.house.gov/Votes/2019433"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Jul 9, 2019), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Office of the Comptroller of the Currency of the Department of the Treasury relating to the review of applications under the Bank Merger Act. (S.J.Res. 13)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of this joint resolution of disapproval that would nullify the Office of the Comptroller of the Currency's final rule that makes it more difficult for banks to merge and merge in a healthy way.\"",
+            "date": "2025-05-20",
+            "src": {
+              "t": "Congressional Record, May 20, 2025: Providing for Congressional Disapproval of the Rule Submitted by the Office of the Comptroller of th",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-05-20/CREC-2025-05-20-pt1-PgH2168-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of S.J.Res. 13, A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Office of the Comptroller of the Currency of the Department of the Treasury relating to the review of applications under the Bank Merger Act. (May 20, 2025).",
+            "date": "2025-05-20",
+            "src": {
+              "t": "House roll call 137, 2025",
+              "u": "https://clerk.house.gov/Votes/2025137"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, May 20, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "CLARITY Act (H.R. 3633)",
+          "said": {
+            "text": "\"That is why I support this legislation, and I urge all of my colleagues to do so, as well.\"",
+            "date": "2025-07-17",
+            "src": {
+              "t": "Congressional Record, July 17, 2025: Anti-Cbdc Surveillance State Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-07-17/CREC-2025-07-17-pt1-PgH3427"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 3633, CLARITY Act (Jul 17, 2025).",
+            "date": "2025-07-17",
+            "src": {
+              "t": "House roll call 199, 2025",
+              "u": "https://clerk.house.gov/Votes/2025199"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jul 17, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "United States-Mexico Economic Partnership Act (H.R. 133)",
+          "said": {
+            "text": "\"I also support the bill's extension of troubled debt restructuring relief, which allows lenders to work with their borrowers to modify loans.\"",
+            "date": "2020-12-21",
+            "src": {
+              "t": "Congressional Record, December 21, 2020: Providing for Consideration of Senate Amendment to H.R. 133, United States-Mexico Economic Partnersh",
+              "u": "https://www.govinfo.gov/app/details/CREC-2020-12-21/CREC-2020-12-21-pt1-PgH7290-9"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on concurring in senate amdt with amdt (except divisions b, c, e, and f) of H.R. 133, United States-Mexico Economic Partnership Act (Dec 21, 2020). Also voted Yea on concurring in senate amdt with portion of amdt comprising of divisions b, c, e, and f (Dec 21, 2020).",
+            "date": "2020-12-21",
+            "src": {
+              "t": "House roll call 251, 2020",
+              "u": "https://clerk.house.gov/Votes/2020251"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (concurring in senate amdt with amdt (except divisions b, c, e, and f), Dec 21, 2020), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-17",
             "auto": true
           }
         }
@@ -88368,7 +90053,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -89847,6 +91532,35 @@
             "source": "floor",
             "link": "subject",
             "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Defending American Property Abroad Act (H.R. 7084)",
+          "said": {
+            "text": "\"I urge my colleagues to stand with the American workers, stand with the rule of law, and support this bill.\"",
+            "date": "2026-03-27",
+            "src": {
+              "t": "Congressional Record, March 27, 2026: Defending American Property Abroad Act of 2026",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-03-27/CREC-2026-03-27-pt1-PgH2782-8"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 7084, Defending American Property Abroad Act (Mar 27, 2026).",
+            "date": "2026-03-27",
+            "src": {
+              "t": "House roll call 105, 2026",
+              "u": "https://clerk.house.gov/Votes/2026105"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Mar 27, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "subject",
+            "reviewed": "2026-12-17",
             "auto": true
           }
         }
@@ -91787,7 +93501,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -94491,7 +96205,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": true,
         "incomplete": [
           "Independent expenditures for or against independent candidate Seth Bodnar are not in the compiled data set used here (it leaves out spending on third-party and independent candidates), so outside spending in this race is undercounted for all three candidates."
@@ -95722,6 +97436,470 @@
             "source": "floor",
             "link": "named",
             "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "American Franchise Act (H.R. 5267)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in strong support of H.R. 5267, the American Franchise Act, which codifies a clear joint employer standard and provides much needed certainty for franchise businesses across our great Nation.\"",
+            "date": "2026-12-02",
+            "src": {
+              "t": "Congressional Record, December 2, 2026: American Franchise Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-12-02/CREC-2026-12-02-pt1-PgH6506"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 5267, American Franchise Act (Dec 2, 2026).",
+            "date": "2026-12-02",
+            "src": {
+              "t": "House roll call 337, 2026",
+              "u": "https://clerk.house.gov/Votes/2026337"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Dec 2, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "National Fraud Enforcement Division Act (H.R. 9576)",
+          "said": {
+            "text": "\"Madam Speaker, I rise today in strong support of H.R. 9576, the National Fraud Enforcement Division Act of 2026.\"",
+            "date": "2026-09-16",
+            "src": {
+              "t": "Congressional Record, September 16, 2026: National Fraud Enforcement Division Act of 2026",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-09-16/CREC-2026-09-16-pt1-PgH5941"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 9576, National Fraud Enforcement Division Act (Sep 16, 2026).",
+            "date": "2026-09-16",
+            "src": {
+              "t": "House roll call 309, 2026",
+              "u": "https://clerk.house.gov/Votes/2026309"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Sep 16, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Proposing an amendment to the Constitution of the United States to require that the Supreme Court of the United States be composed of nine justices. (H.J.Res. 1)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in strong support of H.J. Res. 1, proposing a constitutional amendment to maintain nine Justices on the United States Supreme Court.\"",
+            "date": "2026-09-02",
+            "src": {
+              "t": "Congressional Record, September 2, 2026: Proposing an Amendment to the Constitution of the United States to Require That the Supreme Court of",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-09-02/CREC-2026-09-02-pt1-PgH5443-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of H.J.Res. 1, Proposing an amendment to the Constitution of the United States to require that the Supreme Court of the United States be composed of nine justices. (Sep 2, 2026).",
+            "date": "2026-09-02",
+            "src": {
+              "t": "House roll call 293, 2026",
+              "u": "https://clerk.house.gov/Votes/2026293"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Sep 2, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Northeast Lobsterman Protection Act of 2026 (H.R. 9436)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in strong support of H.R. 9436, the Northeast Lobsterman Protection Act.\"",
+            "date": "2026-09-01",
+            "src": {
+              "t": "Congressional Record, September 1, 2026: Northeast Lobsterman Protection Act of 2026",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-09-01/CREC-2026-09-01-pt1-PgH5395"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 9436, Northeast Lobsterman Protection Act of 2026 (Sep 1, 2026). Also voted Nay on motion to recommit (Sep 1, 2026).",
+            "date": "2026-09-01",
+            "src": {
+              "t": "House roll call 291, 2026",
+              "u": "https://clerk.house.gov/Votes/2026291"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Sep 1, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "National Security, Department of State, and Related Programs Appropriations Act, 2027 (H.R. 8595)",
+          "said": {
+            "text": "\"Mr. Chair, I rise today in strong support of H.R. 8595, the National Security, Department of State, and Related Programs Appropriations Act.\"",
+            "date": "2026-07-15",
+            "src": {
+              "t": "Congressional Record, July 15, 2026: National Security, Department of State, and Related Programs Appropriations Act, 2027",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-07-15/CREC-2026-07-15-pt1-PgH4480"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 8595, National Security, Department of State, and Related Programs Appropriations Act, 2027 (Jul 15, 2026). Also voted Nay on agreeing to the amendment (Jul 15, 2026); voted Yea on agreeing to the amendment (Jul 15, 2026); voted Nay on motion to recommit (Jul 15, 2026).",
+            "date": "2026-07-15",
+            "src": {
+              "t": "House roll call 247, 2026",
+              "u": "https://clerk.house.gov/Votes/2026247"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jul 15, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Veterans 2nd Amendment Protection Act (H.R. 1041)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in strong support of H.R. 1041, the Veterans 2nd Amendment Protection Act because I do, in fact, care about our veterans.\"",
+            "date": "2026-05-21",
+            "src": {
+              "t": "Congressional Record, May 21, 2026: Veterans 2nd Amendment Protection Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-05-21/CREC-2026-05-21-pt1-PgH3684-5"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 1041, Veterans 2nd Amendment Protection Act (May 21, 2026). Also voted Nay on motion to recommit (May 21, 2026).",
+            "date": "2026-05-21",
+            "src": {
+              "t": "House roll call 190, 2026",
+              "u": "https://clerk.house.gov/Votes/2026190"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, May 21, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Veterans Accessibility Advisory Committee Act (S. 1383)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in strong support of S. 1383, the SAVE America Act, which I am proud to cosponsor and hope will pass the House floor today.\"",
+            "date": "2026-02-11",
+            "src": {
+              "t": "Congressional Record, February 11, 2026: Veterans Accessibility Advisory Committee Act of 2025",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-02-11/CREC-2026-02-11-pt1-PgH2138"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of S. 1383, Veterans Accessibility Advisory Committee Act (Feb 11, 2026). Also voted Nay on motion to commit (Feb 11, 2026).",
+            "date": "2026-02-11",
+            "src": {
+              "t": "House roll call 69, 2026",
+              "u": "https://clerk.house.gov/Votes/202669"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Feb 11, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Disapproving the action of the District of Columbia Council in approving the D.C. Income and Franchise Tax Conformity and Revision Temporary Amendment Act of 2025. (H.J.Res. 142)",
+          "said": {
+            "text": "\"I urge my colleagues to join me in voting in favor of H.J. Res. 142.\"",
+            "date": "2026-02-04",
+            "src": {
+              "t": "Congressional Record, February 4, 2026: Disapproving the Action of the District of Columbia Council in Approving the D.C. Income and Franchi",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-02-04/CREC-2026-02-04-pt1-PgH2002-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.J.Res. 142, Disapproving the action of the District of Columbia Council in approving the D.C. Income and Franchise Tax Conformity and Revision Temporary Amendment Act of 2025. (Feb 4, 2026).",
+            "date": "2026-02-04",
+            "src": {
+              "t": "House roll call 56, 2026",
+              "u": "https://clerk.house.gov/Votes/202656"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Feb 4, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Affordable HOMES Act (H.R. 5184)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of H.R. 5184, the Affordable HOMES Act.\"",
+            "date": "2026-01-09",
+            "src": {
+              "t": "Congressional Record, January 9, 2026: Affordable Housing Over Mandating Efficiency Standards Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-01-09/CREC-2026-01-09-pt1-PgH595-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 5184, Affordable HOMES Act (Jan 9, 2026).",
+            "date": "2026-01-09",
+            "src": {
+              "t": "House roll call 12, 2026",
+              "u": "https://clerk.house.gov/Votes/202612"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jan 9, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "SPEED Act (H.R. 4776)",
+          "said": {
+            "text": "\"Mr. Chairman, I rise today in strong support of modernizing our permitting system through the SPEED Act.\"",
+            "date": "2025-12-18",
+            "src": {
+              "t": "Congressional Record, December 18, 2025: Standardizing Permitting and Expediting Economic Development Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-12-18/CREC-2025-12-18-pt1-PgH6033-2"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 4776, SPEED Act (Dec 18, 2025). Also voted Yea on agreeing to the amendment (Dec 18, 2025); voted Yea on agreeing to the amendment (Dec 18, 2025); voted Nay on motion to recommit (Dec 18, 2025).",
+            "date": "2025-12-18",
+            "src": {
+              "t": "House roll call 356, 2025",
+              "u": "https://clerk.house.gov/Votes/2025356"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Dec 18, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Secure Rural Schools Reauthorization Act (S. 356)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of S. 356 to reauthorize the Secure Rural Schools program.\"",
+            "date": "2025-12-09",
+            "src": {
+              "t": "Congressional Record, December 9, 2025: Secure Rural Schools Reauthorization Act of 2025",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-12-09/CREC-2025-12-09-pt1-PgH5066-5"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of S. 356, Secure Rural Schools Reauthorization Act (Dec 9, 2025).",
+            "date": "2025-12-09",
+            "src": {
+              "t": "House roll call 315, 2025",
+              "u": "https://clerk.house.gov/Votes/2025315"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Dec 9, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "DUMP Red Tape Act (H.R. 4305)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in strong support of the DUMP Red Tape Act and thank Representative Wied for his leadership on this crucial deregulatory initiative.\"",
+            "date": "2025-12-02",
+            "src": {
+              "t": "Congressional Record, December 2, 2025: Destroying Unnecessary, Misaligned, and Prohibitive Red Tape Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-12-02/CREC-2025-12-02-pt1-PgH4989"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 4305, DUMP Red Tape Act (Dec 3, 2025).",
+            "date": "2025-12-03",
+            "src": {
+              "t": "House roll call 311, 2025",
+              "u": "https://clerk.house.gov/Votes/2025311"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Dec 3, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "To repeal certain provisions relating to notification to Senate offices regarding legal process on disclosure of Senate data, and for other purposes. (H.R. 6019)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of H.R. 6019.\"",
+            "date": "2025-11-19",
+            "src": {
+              "t": "Congressional Record, November 19, 2025: Repeal of Senate Notification Requirements Relating to Legal Process on Disclosures of Senate Data",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-11-19/CREC-2025-11-19-pt1-PgH4790"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of H.R. 6019, To repeal certain provisions relating to notification to Senate offices regarding legal process on disclosure of Senate data, and for other purposes. (Nov 19, 2025).",
+            "date": "2025-11-19",
+            "src": {
+              "t": "House roll call 301, 2025",
+              "u": "https://clerk.house.gov/Votes/2025301"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Nov 19, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "National Coal Council Reestablishment Act (H.R. 3015)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of H.R. 3015, the National Coal Council Reestablishment Act.\"",
+            "date": "2025-09-18",
+            "src": {
+              "t": "Congressional Record, September 18, 2025: National Coal Council Reestablishment Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-09-18/CREC-2025-09-18-pt1-PgH4428"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 3015, National Coal Council Reestablishment Act (Sep 18, 2025).",
+            "date": "2025-09-18",
+            "src": {
+              "t": "House roll call 278, 2025",
+              "u": "https://clerk.house.gov/Votes/2025278"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Sep 18, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"Miles City Field Office Record of Decision and Approved Resource Management Plan Amendment\". (H.J.Res. 104)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in strong support of the Congressional Review Act joint resolutions that we are bringing forward to overturn the Biden administration's disastrous and radical resource management plans, beginning with H.J. Res. 104 to repeal the Miles City RMP in Montana to ensure continued access to the Powder River Basin.\"",
+            "date": "2025-09-03",
+            "src": {
+              "t": "Congressional Record, September 3, 2025: Providing for Congressional Disapproval of the Rule Submitted by the Bureau of Land Management Relat",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-09-03/CREC-2025-09-03-pt1-PgH3782"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.J.Res. 104, Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"Miles City Field Office Record of Decision and Approved Resource Management Plan Amendment\". (Sep 3, 2025).",
+            "date": "2025-09-03",
+            "src": {
+              "t": "House roll call 224, 2025",
+              "u": "https://clerk.house.gov/Votes/2025224"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Sep 3, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Protection of Women and Girls in Sports Act (H.R. 28)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of H.R. 28 to prohibit federally funded schools from allowing men to compete in women's sports.\"",
+            "date": "2025-01-14",
+            "src": {
+              "t": "Congressional Record, January 14, 2025: Protection of Women and Girls in Sports Act of 2025",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-01-14/CREC-2025-01-14-pt1-PgH126"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 28, Protection of Women and Girls in Sports Act (Jan 14, 2025). Also voted Nay on motion to recommit (Jan 14, 2025).",
+            "date": "2025-01-14",
+            "src": {
+              "t": "House roll call 12, 2025",
+              "u": "https://clerk.house.gov/Votes/202512"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jan 14, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
             "auto": true
           }
         }
@@ -97151,7 +99329,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -98667,6 +100845,151 @@
             "source": "floor",
             "link": "named",
             "reviewed": "2026-12-16",
+            "auto": true
+          }
+        },
+        {
+          "topic": "To amend the Internal Revenue Code of 1986 to provide special rules for the taxation of certain residents of Taiwan with income from sources within the United States. (H.R. 33)",
+          "said": {
+            "text": "\"Mr. Speaker, I am proud to support H.R. 33 today, and I urge all of my colleagues to vote ``yes.''\"",
+            "date": "2025-01-15",
+            "src": {
+              "t": "Congressional Record, January 15, 2025: United States-Taiwan Expedited Double-Tax Relief Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2025-01-15/CREC-2025-01-15-pt1-PgH160-6"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 33, To amend the Internal Revenue Code of 1986 to provide special rules for the taxation of certain residents of Taiwan with income from sources within the United States. (Jan 15, 2025).",
+            "date": "2025-01-15",
+            "src": {
+              "t": "House roll call 15, 2025",
+              "u": "https://clerk.house.gov/Votes/202515"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Jan 15, 2025), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "SCORE for Small Business Act (H.R. 4407)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise in support of H.R. 4407.\"",
+            "date": "2019-10-21",
+            "src": {
+              "t": "Congressional Record, October 21, 2019: Score for Small Business Act of 2019",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-10-21/CREC-2019-10-21-pt1-PgH8274"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of H.R. 4407, SCORE for Small Business Act (Oct 21, 2019).",
+            "date": "2019-10-21",
+            "src": {
+              "t": "House roll call 570, 2019",
+              "u": "https://clerk.house.gov/Votes/2019570"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Oct 21, 2019), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Climate Action Now Act (H.R. 9)",
+          "said": {
+            "text": "\"Mr. Chairman, I rise in opposition to H.R. 9, the Climate Action Now Act.\"",
+            "date": "2019-05-01",
+            "src": {
+              "t": "Congressional Record, May 1, 2019: Climate Action Now Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-05-01/CREC-2019-05-01-pt1-PgH3363-3"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 9, Climate Action Now Act (May 2, 2019). Also voted Nay on agreeing to the amendment (May 2, 2019); voted Nay on agreeing to the amendment (May 2, 2019); voted Yea on motion to recommit with instructions (May 2, 2019).",
+            "date": "2019-05-02",
+            "src": {
+              "t": "House roll call 184, 2019",
+              "u": "https://clerk.house.gov/Votes/2019184"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Nay (passage, May 2, 2019), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Farm, Food, and National Security Act (H.R. 7567)",
+          "said": {
+            "text": "\"Hern Backs Farm Bill.\"",
+            "date": "2026-04-30",
+            "src": {
+              "t": "Press release: Hern Backs Farm Bill",
+              "u": "https://hern.house.gov/news/documentsingle.aspx?DocumentID=4172"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on passage of H.R. 7567, Farm, Food, and National Security Act (Apr 30, 2026). Also voted Nay on agreeing to the amendment (Apr 30, 2026); voted Yea on agreeing to the amendment (Apr 30, 2026); voted Nay on motion to recommit (Apr 30, 2026).",
+            "date": "2026-04-30",
+            "src": {
+              "t": "House roll call 154, 2026",
+              "u": "https://clerk.house.gov/Votes/2026154"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (passage, Apr 30, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "press",
+            "link": "subject",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
+        },
+        {
+          "topic": "Arctic Cultural and Coastal Plain Protection Act (H.R. 1146)",
+          "said": {
+            "text": "\"Mr. Chair, I urge my colleagues to think about the future of our country and vote ``no'' today on H.R. 1146.\"",
+            "date": "2019-09-12",
+            "src": {
+              "t": "Congressional Record, September 12, 2019: Arctic Cultural and Coastal Plain Protection Act",
+              "u": "https://www.govinfo.gov/app/details/CREC-2019-09-12/CREC-2019-09-12-pt1-PgH7671"
+            }
+          },
+          "did": {
+            "text": "Voted Nay on passage of H.R. 1146, Arctic Cultural and Coastal Plain Protection Act (Sep 12, 2019). Also voted Yea on agreeing to the amendment (Sep 12, 2019); voted Yea on agreeing to the amendment (Sep 12, 2019); voted Yea on motion to recommit with instructions (Sep 12, 2019).",
+            "date": "2019-09-12",
+            "src": {
+              "t": "House roll call 530, 2019",
+              "u": "https://clerk.house.gov/Votes/2019530"
+            }
+          },
+          "assessment": "unclear",
+          "note": "Voted Nay (passage, Sep 12, 2019); the statement doesn't say which way they'd vote.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
             "auto": true
           }
         }
@@ -100847,7 +103170,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -102556,6 +104879,35 @@
             "reviewed": "2026-12-16",
             "auto": true
           }
+        },
+        {
+          "topic": "Emergency Conservation Program Improvement Act (H.R. 1011)",
+          "said": {
+            "text": "\"Mr. Speaker, I rise today in support of H.R. 1011, the Emergency Conservation Program Improvement Act of 2025.\"",
+            "date": "2026-04-14",
+            "src": {
+              "t": "Congressional Record, April 14, 2026: Emergency Conservation Program Improvement Act of 2025",
+              "u": "https://www.govinfo.gov/app/details/CREC-2026-04-14/CREC-2026-04-14-pt1-PgH2844-4"
+            }
+          },
+          "did": {
+            "text": "Voted Yea on motion to suspend the rules and pass of H.R. 1011, Emergency Conservation Program Improvement Act (Apr 14, 2026).",
+            "date": "2026-04-14",
+            "src": {
+              "t": "House roll call 109, 2026",
+              "u": "https://clerk.house.gov/Votes/2026109"
+            }
+          },
+          "assessment": "consistent",
+          "note": "Voted Yea (motion to suspend the rules and pass, Apr 14, 2026), as the statement said they would.",
+          "debate": true,
+          "found": {
+            "by": "promise finder",
+            "source": "floor",
+            "link": "named",
+            "reviewed": "2026-12-17",
+            "auto": true
+          }
         }
       ],
       "ethicsSearched": "Searched news coverage and House Ethics/Office of Congressional Conduct references for ethics complaints, STOCK Act and financial-disclosure issues, FEC complaints, and criminal or civil cases involving Julia Letlow. Rechecked Nov. 14, 2026 against the House Ethics Committee's press releases and the Office of Congressional Conduct's investigations.",
@@ -104150,7 +106502,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -108018,29 +110370,29 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
-          "super_pac": 131017450.14,
+          "super_pac": 131400567.14,
           "other": 2872329,
           "party": 0,
-          "total": 133889779.14
+          "total": 134272896.14
         },
         "against": {
-          "super_pac": 191738571.15,
+          "super_pac": 191355454.15,
           "other": 1555107.44,
           "party": 1152180,
-          "total": 194445858.59
+          "total": 194062741.59
         },
         "parts": {
           "S": {
-            "super_pac": 24375630.64,
+            "super_pac": 24758747.64,
             "other": 1124084.58,
             "party": 0
           },
           "O": {
-            "super_pac": 147683849.14,
+            "super_pac": 147300732.14,
             "other": 299055.98,
             "party": 0
           },
@@ -108157,8 +110509,8 @@
           ],
           [
             166,
-            0,
-            7845148.47,
+            383117,
+            7462031.47,
             0,
             0,
             17,
@@ -108810,7 +111162,7 @@
           "end": "2026-11-23",
           "receipts": 77242027.47,
           "forBy": {
-            "super_pac": 131017450.14,
+            "super_pac": 131400567.14,
             "other": 2872329,
             "party": 0
           },
@@ -108819,7 +111171,7 @@
             "other": 0,
             "party": 0
           },
-          "for": 133889779.14,
+          "for": 134272896.14,
           "after": 0
         },
         "dupRemoved": {
@@ -114465,7 +116817,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [
           "Independent expenditures for or against independent candidate Dan Osborn are not in the compiled data set used here (it leaves out spending on third-party and independent candidates), so outside spending in this race is undercounted for both candidates."
@@ -117339,7 +119691,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -120194,7 +122546,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -121925,7 +124277,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -124822,7 +127174,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -126758,7 +129110,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -129121,7 +131473,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -132035,7 +134387,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -134201,7 +136553,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -135312,7 +137664,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -138027,7 +140379,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -140400,14 +142752,14 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
           "super_pac": 14277602.77,
-          "other": 1024557.75,
+          "other": 1024944,
           "party": 0,
-          "total": 15302160.52
+          "total": 15302546.77
         },
         "against": {
           "super_pac": 3773039.86,
@@ -140418,7 +142770,7 @@
         "parts": {
           "S": {
             "super_pac": 1844434.55,
-            "other": 684152.55,
+            "other": 684538.8,
             "party": 0
           },
           "O": {
@@ -140466,7 +142818,7 @@
           "receipts": 6731076.27,
           "forBy": {
             "super_pac": 14277602.77,
-            "other": 1024557.75,
+            "other": 1024944,
             "party": 0
           },
           "forAfter": {
@@ -140474,7 +142826,7 @@
             "other": 0,
             "party": 0
           },
-          "for": 15302160.52,
+          "for": 15302546.77,
           "after": 0
         },
         "dupRemoved": {
@@ -140845,6 +143197,16 @@
             "2026-10-29"
           ],
           [
+            294,
+            13320.67,
+            0,
+            0,
+            0,
+            18,
+            "2026-10-19",
+            "2026-10-31"
+          ],
+          [
             23,
             13230.57,
             0,
@@ -140853,16 +143215,6 @@
             7,
             "2026-10-12",
             "2026-10-20"
-          ],
-          [
-            294,
-            12934.42,
-            0,
-            0,
-            0,
-            18,
-            "2026-10-19",
-            "2026-10-31"
           ],
           [
             293,
@@ -142210,7 +144562,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -144346,7 +146698,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -145448,7 +147800,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -147468,7 +149820,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -149346,7 +151698,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -151149,7 +153501,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -153413,14 +155765,14 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
-          "super_pac": 10237800.88,
+          "super_pac": 10242967.55,
           "other": 637378.98,
           "party": 100000,
-          "total": 10975179.86
+          "total": 10980346.53
         },
         "against": {
           "super_pac": 3489838.59,
@@ -153430,7 +155782,7 @@
         },
         "parts": {
           "S": {
-            "super_pac": 1540493.85,
+            "super_pac": 1545660.52,
             "other": 259415.02,
             "party": 100000
           },
@@ -153467,13 +155819,13 @@
           "n": 4,
           "amount": 67806.72
         },
-        "n": 547,
+        "n": 549,
         "uncertain": 3,
         "same": {
           "end": "2026-11-23",
           "receipts": 5779870.36,
           "forBy": {
-            "super_pac": 10237800.88,
+            "super_pac": 10242967.55,
             "other": 637378.98,
             "party": 100000
           },
@@ -153482,7 +155834,7 @@
             "other": 0,
             "party": 0
           },
-          "for": 10975179.86,
+          "for": 10980346.53,
           "after": 0
         },
         "dupRemoved": {
@@ -153901,6 +156253,16 @@
             16,
             "2026-10-14",
             "2026-11-03"
+          ],
+          [
+            296,
+            5166.67,
+            0,
+            0,
+            0,
+            2,
+            "2026-10-28",
+            "2026-10-28"
           ],
           [
             295,
@@ -156131,7 +158493,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -158233,7 +160595,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -160458,7 +162820,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -163370,7 +165732,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -164557,7 +166919,7 @@
       },
       "out": {
         "start": "2025-01-01",
-        "end": "2026-12-14",
+        "end": "2026-12-16",
         "multi": false,
         "incomplete": [],
         "for": {
@@ -164697,7 +167059,7 @@
     }
   ],
   "ie": {
-    "asof": "2026-12-14",
+    "asof": "2026-12-16",
     "start": "2025-01-01",
     "cm": [
       [
@@ -167074,7 +169436,7 @@
         "super_pac",
         null,
         null,
-        1
+        2
       ],
       [
         "C00948869",
@@ -170077,7 +172439,8 @@
       "Non-Contribution Account; Canvassing",
       "In-Kind: Digital Ad Buy",
       "Canvasser Expenses",
-      "Mobile Billboards (Estimate)"
+      "Mobile Billboards (Estimate)",
+      "Social Media Consulting"
     ],
     "cands": {
       "S6ME00159": "Susan M. Collins",
@@ -221496,18 +223859,6 @@
         ],
         [
           "2026-10-16",
-          312,
-          "H4CO08034",
-          "S",
-          14117.65,
-          1025,
-          "2028469",
-          "",
-          "2026-10-16",
-          "SE.4543"
-        ],
-        [
-          "2026-10-16",
           79,
           "H4CO08034",
           "O",
@@ -221661,6 +224012,18 @@
           "",
           "2026-10-23",
           "500366914"
+        ],
+        [
+          "2026-10-16",
+          312,
+          "H4CO08034",
+          "S",
+          14117.65,
+          1025,
+          "2061186",
+          "",
+          "2026-12-16",
+          "SE.4543"
         ],
         [
           "2026-10-17",
@@ -227726,18 +230089,6 @@
         ],
         [
           "2026-10-16",
-          312,
-          "H8IA02043",
-          "S",
-          14117.65,
-          1025,
-          "2028469",
-          "",
-          "2026-10-16",
-          "SE.4546"
-        ],
-        [
-          "2026-10-16",
           292,
           "H2IA02111",
           "S",
@@ -227747,6 +230098,18 @@
           "",
           "2026-10-29",
           "500005068"
+        ],
+        [
+          "2026-10-16",
+          312,
+          "H8IA02043",
+          "S",
+          14117.65,
+          1025,
+          "2061186",
+          "",
+          "2026-12-16",
+          "SE.4546"
         ],
         [
           "2026-10-17",
@@ -236562,18 +238925,6 @@
         ],
         [
           "2026-10-16",
-          312,
-          "H6WA03275",
-          "S",
-          14117.6,
-          1025,
-          "2028469",
-          "",
-          "2026-10-16",
-          "SE.4576"
-        ],
-        [
-          "2026-10-16",
           57,
           "H2WA03217",
           "S",
@@ -236595,6 +238946,18 @@
           "",
           "2026-10-17",
           "500687763"
+        ],
+        [
+          "2026-10-16",
+          312,
+          "H6WA03275",
+          "S",
+          14117.6,
+          1025,
+          "2061186",
+          "",
+          "2026-12-16",
+          "SE.4576"
         ],
         [
           "2026-10-17",
@@ -240200,18 +242563,6 @@
         ],
         [
           "2026-10-16",
-          312,
-          "H6TX34080",
-          "S",
-          14117.65,
-          1025,
-          "2028469",
-          "",
-          "2026-10-16",
-          "SE.4574"
-        ],
-        [
-          "2026-10-16",
           19,
           "H6TX34080",
           "S",
@@ -240341,6 +242692,18 @@
           "",
           "2026-10-26",
           "SE.4767"
+        ],
+        [
+          "2026-10-16",
+          312,
+          "H6TX34080",
+          "S",
+          14117.65,
+          1025,
+          "2061186",
+          "",
+          "2026-12-16",
+          "SE.4574"
         ],
         [
           "2026-10-17",
@@ -314630,18 +316993,6 @@
         ],
         [
           "2026-09-28",
-          166,
-          "S6OH00163",
-          "O",
-          383117,
-          56,
-          "2014907",
-          "",
-          "2026-09-23",
-          "SE.4893"
-        ],
-        [
-          "2026-09-28",
           19,
           "S6OH00163",
           "O",
@@ -314699,6 +317050,18 @@
           "u",
           "2026-09-30",
           "SE.5"
+        ],
+        [
+          "2026-09-28",
+          166,
+          "S6OH00163",
+          "S",
+          383117,
+          56,
+          "2061245",
+          "",
+          "2026-12-16",
+          "SE.4893"
         ],
         [
           "2026-09-29",
@@ -334841,6 +337204,30 @@
           "CDD-0000000454190854"
         ],
         [
+          "2026-10-28",
+          296,
+          "H6PA07188",
+          "S",
+          166.67,
+          1704,
+          "2061076",
+          "",
+          "2026-12-15",
+          "SE.5233"
+        ],
+        [
+          "2026-10-28",
+          296,
+          "H6PA07188",
+          "S",
+          5000,
+          1704,
+          "2061076",
+          "",
+          "2026-12-15",
+          "SE.5230"
+        ],
+        [
           "2026-10-29",
           59,
           "H6PA07188",
@@ -352200,126 +354587,6 @@
         ],
         [
           "2026-10-30",
-          294,
-          "H6CA22190",
-          "S",
-          643.75,
-          427,
-          "2046645",
-          "",
-          "2026-11-06",
-          "F57.000014"
-        ],
-        [
-          "2026-10-30",
-          294,
-          "H6CA22190",
-          "S",
-          50,
-          427,
-          "2046645",
-          "",
-          "2026-11-06",
-          "F57.000017"
-        ],
-        [
-          "2026-10-30",
-          294,
-          "H6CA22190",
-          "S",
-          618.75,
-          427,
-          "2046645",
-          "",
-          "2026-11-06",
-          "F57.000008"
-        ],
-        [
-          "2026-10-30",
-          294,
-          "H6CA22190",
-          "S",
-          1025,
-          427,
-          "2046645",
-          "",
-          "2026-11-06",
-          "F57.000010"
-        ],
-        [
-          "2026-10-30",
-          294,
-          "H6CA22190",
-          "S",
-          1018.75,
-          427,
-          "2046645",
-          "",
-          "2026-11-06",
-          "F57.000009"
-        ],
-        [
-          "2026-10-30",
-          294,
-          "H6CA22190",
-          "S",
-          1010,
-          427,
-          "2046645",
-          "",
-          "2026-11-06",
-          "F57.000005"
-        ],
-        [
-          "2026-10-30",
-          294,
-          "H6CA22190",
-          "S",
-          981.75,
-          427,
-          "2046645",
-          "",
-          "2026-11-06",
-          "F57.000011"
-        ],
-        [
-          "2026-10-30",
-          294,
-          "H6CA22190",
-          "S",
-          186.25,
-          427,
-          "2046645",
-          "",
-          "2026-11-06",
-          "F57.000016"
-        ],
-        [
-          "2026-10-30",
-          294,
-          "H6CA22190",
-          "S",
-          937.5,
-          427,
-          "2046645",
-          "",
-          "2026-11-06",
-          "F57.000004"
-        ],
-        [
-          "2026-10-30",
-          294,
-          "H6CA22190",
-          "S",
-          781.25,
-          427,
-          "2046645",
-          "",
-          "2026-11-06",
-          "F57.000013"
-        ],
-        [
-          "2026-10-30",
           265,
           "H2CA20094",
           "O",
@@ -352341,6 +354608,126 @@
           "d",
           "2026-12-07",
           "500104211"
+        ],
+        [
+          "2026-10-30",
+          294,
+          "H6CA22190",
+          "S",
+          792.5,
+          427,
+          "2061087",
+          "",
+          "2026-12-15",
+          "F57.000014"
+        ],
+        [
+          "2026-10-30",
+          294,
+          "H6CA22190",
+          "S",
+          50,
+          427,
+          "2061087",
+          "",
+          "2026-12-15",
+          "F57.000017"
+        ],
+        [
+          "2026-10-30",
+          294,
+          "H6CA22190",
+          "S",
+          681.25,
+          427,
+          "2061087",
+          "",
+          "2026-12-15",
+          "F57.000008"
+        ],
+        [
+          "2026-10-30",
+          294,
+          "H6CA22190",
+          "S",
+          1025,
+          427,
+          "2061087",
+          "",
+          "2026-12-15",
+          "F57.000010"
+        ],
+        [
+          "2026-10-30",
+          294,
+          "H6CA22190",
+          "S",
+          1018.75,
+          427,
+          "2061087",
+          "",
+          "2026-12-15",
+          "F57.000009"
+        ],
+        [
+          "2026-10-30",
+          294,
+          "H6CA22190",
+          "S",
+          1010,
+          427,
+          "2061087",
+          "",
+          "2026-12-15",
+          "F57.000005"
+        ],
+        [
+          "2026-10-30",
+          294,
+          "H6CA22190",
+          "S",
+          981.75,
+          427,
+          "2061087",
+          "",
+          "2026-12-15",
+          "F57.000011"
+        ],
+        [
+          "2026-10-30",
+          294,
+          "H6CA22190",
+          "S",
+          261.25,
+          427,
+          "2061087",
+          "",
+          "2026-12-15",
+          "F57.000016"
+        ],
+        [
+          "2026-10-30",
+          294,
+          "H6CA22190",
+          "S",
+          937.5,
+          427,
+          "2061087",
+          "",
+          "2026-12-15",
+          "F57.000004"
+        ],
+        [
+          "2026-10-30",
+          294,
+          "H6CA22190",
+          "S",
+          781.25,
+          427,
+          "2061087",
+          "",
+          "2026-12-15",
+          "F57.000013"
         ],
         [
           "2026-10-31",
@@ -352380,90 +354767,6 @@
         ],
         [
           "2026-10-31",
-          294,
-          "H6CA22190",
-          "S",
-          293.75,
-          427,
-          "2046645",
-          "",
-          "2026-11-06",
-          "F57.000012"
-        ],
-        [
-          "2026-10-31",
-          294,
-          "H6CA22190",
-          "S",
-          850,
-          427,
-          "2046645",
-          "",
-          "2026-11-06",
-          "F57.000015"
-        ],
-        [
-          "2026-10-31",
-          294,
-          "H6CA22190",
-          "S",
-          743.75,
-          427,
-          "2046645",
-          "",
-          "2026-11-06",
-          "F57.000001"
-        ],
-        [
-          "2026-10-31",
-          294,
-          "H6CA22190",
-          "S",
-          700,
-          427,
-          "2046645",
-          "",
-          "2026-11-06",
-          "F57.000003"
-        ],
-        [
-          "2026-10-31",
-          294,
-          "H6CA22190",
-          "S",
-          681.25,
-          427,
-          "2046645",
-          "",
-          "2026-11-06",
-          "F57.000006"
-        ],
-        [
-          "2026-10-31",
-          294,
-          "H6CA22190",
-          "S",
-          668.75,
-          427,
-          "2046645",
-          "",
-          "2026-11-06",
-          "F57.000007"
-        ],
-        [
-          "2026-10-31",
-          294,
-          "H6CA22190",
-          "S",
-          250,
-          427,
-          "2046645",
-          "",
-          "2026-11-06",
-          "F57.000002"
-        ],
-        [
-          "2026-10-31",
           265,
           "H2CA20094",
           "O",
@@ -352473,6 +354776,90 @@
           "",
           "2026-12-03",
           "500014337"
+        ],
+        [
+          "2026-10-31",
+          294,
+          "H6CA22190",
+          "S",
+          293.75,
+          427,
+          "2061087",
+          "",
+          "2026-12-15",
+          "F57.000012"
+        ],
+        [
+          "2026-10-31",
+          294,
+          "H6CA22190",
+          "S",
+          850,
+          427,
+          "2061087",
+          "",
+          "2026-12-15",
+          "F57.000015"
+        ],
+        [
+          "2026-10-31",
+          294,
+          "H6CA22190",
+          "S",
+          743.75,
+          427,
+          "2061087",
+          "",
+          "2026-12-15",
+          "F57.000001"
+        ],
+        [
+          "2026-10-31",
+          294,
+          "H6CA22190",
+          "S",
+          800,
+          427,
+          "2061087",
+          "",
+          "2026-12-15",
+          "F57.000003"
+        ],
+        [
+          "2026-10-31",
+          294,
+          "H6CA22190",
+          "S",
+          681.25,
+          427,
+          "2061087",
+          "",
+          "2026-12-15",
+          "F57.000006"
+        ],
+        [
+          "2026-10-31",
+          294,
+          "H6CA22190",
+          "S",
+          668.75,
+          427,
+          "2061087",
+          "",
+          "2026-12-15",
+          "F57.000007"
+        ],
+        [
+          "2026-10-31",
+          294,
+          "H6CA22190",
+          "S",
+          250,
+          427,
+          "2061087",
+          "",
+          "2026-12-15",
+          "F57.000002"
         ],
         [
           "2026-11-01",
@@ -354674,18 +357061,6 @@
         ],
         [
           "2026-10-16",
-          312,
-          "H2IA03119",
-          "S",
-          14117.65,
-          1025,
-          "2028469",
-          "",
-          "2026-10-16",
-          "SE.4548"
-        ],
-        [
-          "2026-10-16",
           42,
           "H2IA03119",
           "S",
@@ -354707,6 +357082,18 @@
           "",
           "2026-10-17",
           "SE.1192377"
+        ],
+        [
+          "2026-10-16",
+          312,
+          "H2IA03119",
+          "S",
+          14117.65,
+          1025,
+          "2061186",
+          "",
+          "2026-12-16",
+          "SE.4548"
         ],
         [
           "2026-10-17",
@@ -360304,18 +362691,6 @@
         ],
         [
           "2026-10-16",
-          312,
-          "H2MI07123",
-          "S",
-          14117.65,
-          1025,
-          "2028469",
-          "",
-          "2026-10-16",
-          "SE.4550"
-        ],
-        [
-          "2026-10-16",
           36,
           "H2MI07123",
           "S",
@@ -360445,6 +362820,18 @@
           "",
           "2026-11-02",
           "500081313"
+        ],
+        [
+          "2026-10-16",
+          312,
+          "H2MI07123",
+          "S",
+          14117.65,
+          1025,
+          "2061186",
+          "",
+          "2026-12-16",
+          "SE.4550"
         ],
         [
           "2026-10-17",
@@ -381170,18 +383557,6 @@
         ],
         [
           "2026-10-16",
-          312,
-          "H0WI03175",
-          "S",
-          14117.65,
-          1025,
-          "2028469",
-          "",
-          "2026-10-16",
-          "SE.4556"
-        ],
-        [
-          "2026-10-16",
           95,
           "H0WI03175",
           "O",
@@ -381323,6 +383698,18 @@
           "",
           "2026-10-21",
           "CDD-0000000454189282"
+        ],
+        [
+          "2026-10-16",
+          312,
+          "H0WI03175",
+          "S",
+          14117.65,
+          1025,
+          "2061186",
+          "",
+          "2026-12-16",
+          "SE.4556"
         ],
         [
           "2026-10-17",
@@ -385828,18 +388215,6 @@
         ],
         [
           "2026-10-16",
-          312,
-          "H2VA02064",
-          "S",
-          14117.65,
-          1025,
-          "2028469",
-          "",
-          "2026-10-16",
-          "SE.4552"
-        ],
-        [
-          "2026-10-16",
           57,
           "H8VA02111",
           "S",
@@ -385861,6 +388236,18 @@
           "",
           "2026-10-17",
           "500687768"
+        ],
+        [
+          "2026-10-16",
+          312,
+          "H2VA02064",
+          "S",
+          14117.65,
+          1025,
+          "2061186",
+          "",
+          "2026-12-16",
+          "SE.4552"
         ],
         [
           "2026-10-17",
@@ -398264,10 +400651,10 @@
       "S-LA": 3879007.78,
       "S-OH": 332188958.04,
       "S-NE": 59184214.63,
-      "H-PA-07": 14509043.45,
+      "H-PA-07": 14514210.12,
       "H-PA-08": 16769544.28,
       "H-AZ-06": 16808085.87,
-      "H-CA-22": 19153103.22,
+      "H-CA-22": 19153489.47,
       "H-IA-03": 13637024.03,
       "H-MI-07": 30436867.11,
       "H-MI-10": 20539437.3,
@@ -398282,7 +400669,7 @@
       "S-SC": 48884735.49,
       "H-NC-09": 372241.72
     },
-    "source": "FEC Schedule E independent expenditures: through Sept. 30, 2026 as compiled by the Follow the Money 2026 project (bulk file plus processed and e-filed data), each row matched to its FEC transaction ID where the bulk file has it; after that, the FEC bulk file (independent_expenditure_2026.csv), each transaction once in its latest version, filed through 2026-12-14. General-election designations only."
+    "source": "FEC Schedule E independent expenditures: through Sept. 30, 2026 as compiled by the Follow the Money 2026 project (bulk file plus processed and e-filed data), each row matched to its FEC transaction ID where the bulk file has it; after that, the FEC bulk file (independent_expenditure_2026.csv), each transaction once in its latest version, filed through 2026-12-16. General-election designations only."
   },
   "pacNames": [
     "Oorah! PAC",
@@ -402656,9 +405043,9 @@
             },
             "against": {
               "super_pac": 14277602.77,
-              "other": 1024557.75,
+              "other": 1024944,
               "party": 0,
-              "total": 15302160.52
+              "total": 15302546.77
             },
             "others": [
               {
@@ -402702,9 +405089,9 @@
           "out": {
             "for": {
               "super_pac": 14277602.77,
-              "other": 1024557.75,
+              "other": 1024944,
               "party": 0,
-              "total": 15302160.52
+              "total": 15302546.77
             },
             "against": {
               "super_pac": 3773039.86,
@@ -402738,7 +405125,7 @@
           "profile": "villegas"
         }
       ],
-      "ieTotal": 19153103.22,
+      "ieTotal": 19153489.47,
       "notes": "Top-two system. Verified from Ballotpedia News headline in search results; article not fetched.",
       "result": {
         "winner": "H6CA22190",
@@ -403781,10 +406168,10 @@
               "total": 3489838.59
             },
             "against": {
-              "super_pac": 10237800.88,
+              "super_pac": 10242967.55,
               "other": 637378.98,
               "party": 100000,
-              "total": 10975179.86
+              "total": 10980346.53
             },
             "others": [
               {
@@ -403802,7 +406189,7 @@
               "amount": 0
             },
             "possibleRepeat": 24056,
-            "n": 547
+            "n": 549
           },
           "bioguide": "M001230"
         },
@@ -403822,10 +406209,10 @@
           "campNote": "",
           "out": {
             "for": {
-              "super_pac": 10237800.88,
+              "super_pac": 10242967.55,
               "other": 637378.98,
               "party": 100000,
-              "total": 10975179.86
+              "total": 10980346.53
             },
             "against": {
               "super_pac": 3489838.59,
@@ -403849,12 +406236,12 @@
               "amount": 0
             },
             "possibleRepeat": 24056,
-            "n": 547
+            "n": 549
           },
           "profile": "brooks"
         }
       ],
-      "ieTotal": 14509043.45,
+      "ieTotal": 14514210.12,
       "notes": "",
       "result": {
         "winner": "H6PA07188",

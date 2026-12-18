@@ -1,7 +1,7 @@
 {
  "note": "FEC candidate totals for President, 2028 (api.open.fec.gov /candidates/totals/?office=P&election_year=2028, active candidates). The totals only count committees the candidate authorized. Written by npm run race:2028. This first copy was read Dec. 9, 2026 with the public DEMO_KEY and keeps only those who reported money, plus Royce White.",
- "read": "2026-12-15",
- "filedTotal": 555,
+ "read": "2026-12-17",
+ "filedTotal": 561,
  "candidates": [
   {
    "id": "P80009285",
@@ -35,8 +35,8 @@
    "id": "P40014755",
    "name": "PRINCE, JOHN ALLEN",
    "party": "IND",
-   "raised": 29950,
-   "through": "2026-11-20"
+   "raised": 31150,
+   "through": "2026-12-20"
   },
   {
    "id": "P40012015",
@@ -197,7 +197,7 @@
    "name": "LEVAN, JEREMY WADE MR.",
    "party": "IND",
    "raised": 345,
-   "through": "2026-10-31"
+   "through": "2026-11-30"
   },
   {
    "id": "P80008659",

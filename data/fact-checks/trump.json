@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "trump",
  "name": "Donald J. Trump",
- "built": "2026-12-15",
+ "built": "2026-12-17",
  "claims": [
   {
    "claim": "The U.S. Bureau of Economic Analysis' late October estimate of 3.4% GDP growth in the third quarter of 2026 was “fake” and a “massive, and purposeful, error.”",
@@ -19,6 +19,14 @@
    "publisher": "FactCheck.org",
    "rating": "False",
    "url": "https://www.factcheck.org/2026/11/trump-makes-false-and-misleading-claims-about-funding-for-hbcus/"
+  },
+  {
+   "claim": "\"I got Greenland. We have Greenland, and nobody talks about it.”",
+   "claimant": "Donald Trump",
+   "date": "2026-11-09",
+   "publisher": "FactCheck.org",
+   "rating": "Misleading",
+   "url": "https://www.factcheck.org/2026/11/explaining-the-u-s-defense-agreement-with-greenland-and-denmark/"
   },
   {
    "claim": "Solar panels kill all the animals",

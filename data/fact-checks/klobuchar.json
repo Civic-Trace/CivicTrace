@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "klobuchar",
  "name": "Amy Klobuchar",
- "built": "2026-12-15",
+ "built": "2026-12-17",
  "claims": [
   {
    "claim": "People with insurance through the Affordable Care Act will see a “75% increase in premiums starting Nov. 1” if enhanced subsidies are not extended, including “twice as much in the rural areas.”",
@@ -77,11 +77,11 @@
    "url": "https://politifact.com/factchecks/2020/feb/20/amy-klobuchar/amy-klobuchar-says-majority-trump-voters-hunters-w/"
   },
   {
-   "claim": "\"You have 64 public health mental health beds in the state of Iowa.\"",
+   "claim": "To bring in less expensive drugs from other countries, \"you don't need Congress to get this done. The president can do this herself.",
    "claimant": "Amy Klobuchar",
    "date": "2020-01-23",
    "publisher": "PolitiFact",
-   "rating": "Correct",
+   "rating": "Correct, for Canada",
    "url": "https://politifact.com/article/2020/jan/23/stump-speech-analyzer-amy-klobuchar/"
   },
   {
@@ -155,14 +155,6 @@
    "publisher": "PolitiFact",
    "rating": "Mostly True",
    "url": "https://politifact.com/factchecks/2019/feb/22/amy-klobuchar/20-health-costs-are-prescription-drugs-presidentia/"
-  },
-  {
-   "claim": "\"Comprehensive immigration reform, the bill we had back in 2013 ... brought the debt down $158 billion.\"",
-   "claimant": "Amy Klobuchar",
-   "date": "2019-02-20",
-   "publisher": "PolitiFact",
-   "rating": "Half True",
-   "url": "https://politifact.com/factchecks/2019/feb/20/amy-klobuchar/would-2013-immigration-bill-have-saved-158-b/"
   },
   {
    "claim": "\"Human trafficking is the third-biggest criminal enterprise in the world.\"",

@@ -2,12 +2,28 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "rscott",
  "name": "Rick Scott",
- "built": "2026-11-25",
+ "built": "2026-12-17",
  "counts": {
-  "speeches": 25,
-  "sentences": 210
+  "speeches": 26,
+  "sentences": 217
  },
  "statements": [
+  {
+   "date": "2026-12-15",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026--Motion to Proceed",
+   "title": "FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026--Motion to Proceed",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/html/CREC-2026-12-15-pt1-PgS6520-3.htm",
+   "sentences": [
+    "But I made a promise to Floridians on this; and when I told them I would do everything I could to get a vote on the Sunshine Protection Act, I meant it.",
+    "The Sunshine Protection Act is the answer.",
+    "What I will do now is simply call for a vote on the final passage of the Sunshine Protection Act so we can pass the bill and get it to the President so he can lock the clock.",
+    "Mr. President, notwithstanding rule XXII, I ask unanimous consent that the Committee on Commerce, Science, and Transportation be discharged from further consideration of H.R. 139 and the Senate proceed to its immediate consideration; further, that the bill be considered read a third time and passed, and that the motion to reconsider be considered made and laid upon the table.",
+    "They like the tax cuts, they like a balanced budget and things like that, but they like to save their sunshine.",
+    "But the Federal Government is still standing in the way of Floridians getting what their elected legislature voted for, and I am constantly asked when we will lock the clock.",
+    "So I am going to keep working on this."
+   ]
+  },
   {
    "date": "2026-11-18",
    "source": "floor",
