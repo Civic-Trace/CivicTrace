@@ -4277,6 +4277,54 @@
    "wff": null,
    "none": "Directs finishing rescheduling of marijuana to Schedule III and hemp work with Congress; does not legalize it (Sec. 2)",
    "coded": "2026-12-18"
+  },
+  "eo-14287": {
+   "questions": [
+    {
+     "question": "sanctuary-funding",
+     "side": 1,
+     "why": "Directs agencies to identify federal funds to sanctuary jurisdictions for suspension or termination (Sec. 3(a))"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-14173": {
+   "questions": [
+    {
+     "question": "end-dei-hiring",
+     "side": 0,
+     "why": "Revokes EO 11246, ends contractor affirmative action and requires certification of no DEI programs (Sec. 3(b))"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-14242": {
+   "questions": [
+    {
+     "question": "abolish-education-dept",
+     "side": 0,
+     "why": "Orders the Education Secretary to take all necessary steps to facilitate closure of the Department (Sec. 2(a))"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-14183": {
+   "questions": [],
+   "wff": null,
+   "none": "Sets military service standards on gender identity and facilities; no listed question covers it (Sec. 2, 4)",
+   "coded": "2026-12-18"
+  },
+  "eo-14233": {
+   "questions": [],
+   "wff": null,
+   "none": "Sets up a bitcoin reserve from forfeited assets; no listed question covers it (Sec. 3)",
+   "coded": "2026-12-18"
   }
  }
 }
