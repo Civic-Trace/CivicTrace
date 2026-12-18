@@ -4351,9 +4351,15 @@
    "coded": "2026-12-18"
   },
   "eo-14285": {
-   "questions": [],
+   "questions": [
+    {
+     "question": "deep-sea-mining",
+     "side": 0,
+     "why": "Directs Commerce and Interior to expedite seabed mineral exploration licenses, recovery permits and Outer Continental Shelf leases (Sec. 3(a)(i), 3(b)(i))"
+    }
+   ],
    "wff": null,
-   "none": "Speeds seabed mineral leases and licenses; oil and gas not covered (Sec. 3, 4(b))",
+   "none": null,
    "coded": "2026-12-18"
   },
   "eo-14280": {
@@ -4366,6 +4372,30 @@
    "questions": [],
    "wff": null,
    "none": "Declares an energy emergency and speeds permits; never names drilling, ANWR or fracking (Sec. 2, 3, 8)",
+   "coded": "2026-12-18"
+  },
+  "eo-14321": {
+   "questions": [
+    {
+     "question": "homeless-encampments",
+     "side": 1,
+     "why": "Gives grant priority to places that enforce urban camping bans and directs funds for encampment removal (Sec. 3(a)(ii), 3(b)(ii))"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-14202": {
+   "questions": [],
+   "wff": null,
+   "none": "Creates a task force to review agencies for anti-Christian bias; no listed question covers it (Sec. 2, 3)",
+   "coded": "2026-12-18"
+  },
+  "eo-13868": {
+   "questions": [],
+   "wff": null,
+   "none": "Clean Water Act section 401 review and right-of-way renewals; pipelines not named (Sec. 3, 6)",
    "coded": "2026-12-18"
   }
  }
