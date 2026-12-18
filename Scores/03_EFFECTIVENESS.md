@@ -47,6 +47,7 @@ Working Across the Aisle = ½ × 100% × min(1, their share of bills with an oth
 - **Get It Done for everyone:** read for all 497 members on Nov. 19, 2026, with typical rates for both parties in every Congress since 2017. Someone with fewer than 10 sponsored bills has no Lawmaking part. Rerun `npm run getitdone:build` now and then to keep it current.
 - **Working Across the Aisle is this Congress only:** earlier Congresses' cross-party work isn't counted yet.
 - **Attendance is as of its last build:** `public/attendance.json` was built Nov. 8, 2026, so later roll calls aren't counted until `npm run attendance:build` runs again.
+- **Former members running again (Dec. 18, 2026):** a candidate or member-elect who served in Congress before has their old roll calls read too, through `data/former-members.json` (site id to Bioguide ID): Luria, Carl, Allred and McAdams. No rule or minimum changed; they just have votes to count now.
 - **Older votes:** roll calls are read from 2018 on. Earlier years can be added with `npm run attendance:build -- --from 2016`.
 - **Committee hearing attendance** isn't counted: there's no complete public record of it. Neither is help for people back home.
 
