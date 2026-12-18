@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 18: Shared links now show a CivicTrace card, and a wrong address shows a proper page.** Pasting the site's link into a chat or social post shows the logo, "Every member of Congress, graded on six scores" and the six score names. An address that doesn't exist now shows a CivicTrace "We couldn't find that page" screen with links to Rankings, Trackers and Methodology instead of a blank error. <!-- not news -->
 - **Dec. 17: 25 of the president's first orders coded.** Seven count toward Ideology (their signatures) and 17 are marked as having no matching question. <!-- not news -->
 - **Dec. 18: The site now sends security headers and a robots.txt.** Pages can be loaded only from CivicTrace's own scripts, can't be shown inside another site's frame, and tell other sites less about where a visitor came from; search engines are asked to skip the data endpoints. <!-- not news -->
 - **Dec. 18: Henry Cuellar's House Ethics case updated.** The committee's Dec. 16 statement says its subcommittee found substantial reason to believe he accepted more than $600,000 in impermissible gifts and broke conflict-of-interest and disclosure rules, and recommends censure and a fine. It is still an open investigation: the full committee decides next year.
