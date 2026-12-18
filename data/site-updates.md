@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 18: The president's yearly financial report is now read on its own.** When a new annual report appears, a job downloads the scan, reads it with free OCR and updates his holdings and gifts. <!-- not news -->
 - **Dec. 18: The president's holdings and gifts now refresh daily.** The autopilot rebuilds them from the OGE report text on file, so a new year's report shows up in his scores the day it is added. <!-- not news -->
 - **Dec. 18: Ethics Record tabs have a square "Epstein files" card.** It will show how many documents in the Justice Department's Epstein Library name the person, under the score breakdown. Until the files are read it says "Not counted yet", which is not zero. It is a count of mentions, not a finding of wrongdoing, and it changes no score.
 - **Dec. 18: A joint fundraiser the president's money job missed can now be found.** When the FEC name search finds nothing, the job uses the committee ID on the transfer line itself; this covers $7,950,631 of 2024 money sent through "Trump 47 Committee JFC, Inc." once the job is rerun. <!-- not news -->

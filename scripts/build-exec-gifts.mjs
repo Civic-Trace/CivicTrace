@@ -5,9 +5,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
+import {latestReport} from './oge-report.mjs';
 
 const ROOT=path.join(path.dirname(fileURLToPath(import.meta.url)),'..');
-const IN='data/oge-text/trump-2025-annual-ocr.txt',OUT='public/exec-gifts.json';
+const REPORT=latestReport(),IN=REPORT?.file,OUT='public/exec-gifts.json';
 
 // The gifts on the pages headed Part 9: each line ends with its value ($250,000.00). The line's number, source and description
 // are kept as printed, split at the city and state.
@@ -26,7 +27,7 @@ export function giftsFrom(text){
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const gifts=giftsFrom(fs.readFileSync(path.join(ROOT,IN),'utf8')),total=Math.round(gifts.reduce((t,g)=>t+g.value,0)*100)/100;
   const out={about:'The president\'s gifts from his OGE 278e annual report, Part 9 (scripts/build-exec-gifts.mjs). Read from OCR of the scanned pages.',
-    report:'2025 annual report (278e)',source:'https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf',
+    report:REPORT.report,source:REPORT.source,
     built:new Date().toISOString().slice(0,10),count:gifts.length,total,gifts};
   fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify(out,null,1)+'\n');
   console.log(`${gifts.length} gifts, $${total.toLocaleString('en-US')}`);

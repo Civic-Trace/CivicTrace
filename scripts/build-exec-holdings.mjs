@@ -9,9 +9,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
+import {latestReport} from './oge-report.mjs';
 
 const ROOT=path.join(path.dirname(fileURLToPath(import.meta.url)),'..');
-const IN='data/oge-text/trump-2025-annual-ocr.txt',OUT='public/exec-holdings.json';
+const REPORT=latestReport(),IN=REPORT?.file,OUT='public/exec-holdings.json';
 const R=(a,b)=>new RegExp(`\\$${a}\\s*[-_]\\s*\\$${b}`);
 // OGE's value ranges, as printed, with each one's low end.
 export const BANDS=[[R('1,000,001','5,000,000'),1000001],[R('5,000,001','25,000,000'),5000001],[R('25,000,001','50,000,000'),25000001],[R('500,001','1,000,000'),500001],
@@ -37,10 +38,10 @@ export function holdingsFrom(text){
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const text=fs.readFileSync(path.join(ROOT,IN),'utf8'),h=holdingsFrom(text);
   const out={about:'The president\'s stock holdings from his OGE 278e annual report, Part 6 (scripts/build-exec-holdings.mjs). The value is a floor: each line at the low end of its range, from OCR of the scanned pages.',
-    report:'2025 annual report (278e)',source:'https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf',
+    report:REPORT.report,source:REPORT.source,
     built:new Date().toISOString().slice(0,10),stocks:h.stocks,valueAtLeast:h.low,funds:h.funds,bonds:h.bonds,
     // Trump Media & Technology Group common stock, "Over $50,000,000" on Part 2, line 349.
-    partTwoStock:{name:'Trump Media & Technology Group Corp. common stock',valueAtLeast:50000000}};
+    partTwoStock:{name:'Trump Media & Technology Group Corp. common stock',valueAtLeast:50000000,...(REPORT.year===2025?{}:{note:'Carried over from the 2025 report (Part 2, line 349); check it against the '+REPORT.year+' report.'})}};
   fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify(out,null,1)+'\n');
   console.log(`${h.stocks} stock lines (at least $${h.low.toLocaleString('en-US')}), ${h.funds} funds, ${h.bonds} bonds`);
 }
