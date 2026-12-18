@@ -1,0 +1,197 @@
+{
+ "about": "Reviewer-approved codes for a president's orders: the alignment questions each takes a side on, and its Working Families First side. Saved only, not counted yet (scripts/exec-actions.mjs --code).",
+ "codes": {
+  "eo-13765": {
+   "questions": [
+    {
+     "question": "affordable-care-act",
+     "side": 1,
+     "why": "Agencies waive, defer or delay Affordable Care Act provisions (Sec. 2)"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "memo-2017-01843": {
+   "questions": [
+    {
+     "question": "abortion",
+     "side": 0,
+     "why": "Bars global health aid to groups supporting abortion (the Mexico City Policy)"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "memo-2017-02032": {
+   "questions": [
+    {
+     "question": "dakota-access",
+     "side": 1,
+     "why": "Corps to approve the Dakota Access pipeline in an expedited manner"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "memo-R1-2017-02032": {
+   "questions": [
+    {
+     "question": "dakota-access",
+     "side": 1,
+     "why": "Reissue of the Dakota Access memo: expedited approval of the pipeline"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-13767": {
+   "questions": [
+    {
+     "question": "border-wall",
+     "side": 0,
+     "why": "Immediate construction of a physical wall on the southern border (Sec. 2(a), 4(a))"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-13768": {
+   "questions": [
+    {
+     "question": "sanctuary-funding",
+     "side": 1,
+     "why": "Jurisdictions refusing to comply with 8 USC 1373 are not eligible for federal grants (Sec. 9(a))"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "eo-13769": {
+   "questions": [
+    {
+     "question": "high-risk-entry-ban",
+     "side": 0,
+     "why": "Suspends entry of nationals of listed countries for 90 days (Sec. 3(c))"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-18"
+  },
+  "proc-9570": {
+   "questions": [],
+   "wff": null,
+   "none": "Proclamation of a day, week or month of recognition (Rule 1)",
+   "coded": "2026-12-18"
+  },
+  "proc-9571": {
+   "questions": [],
+   "wff": null,
+   "none": "Proclamation of a day, week or month of recognition (Rule 1)",
+   "coded": "2026-12-18"
+  },
+  "proc-9572": {
+   "questions": [],
+   "wff": null,
+   "none": "Proclamation of a day, week or month of recognition (Rule 1)",
+   "coded": "2026-12-18"
+  },
+  "proc-9573": {
+   "questions": [],
+   "wff": null,
+   "none": "Proclamation of a day, week or month of recognition (Rule 1)",
+   "coded": "2026-12-18"
+  },
+  "eo-13775": {
+   "questions": [],
+   "wff": null,
+   "none": "Internal order of succession within the Justice Department",
+   "coded": "2026-12-18"
+  },
+  "memo-2017-01842": {
+   "questions": [],
+   "wff": null,
+   "none": "Hiring freeze: no matching question",
+   "coded": "2026-12-18"
+  },
+  "memo-2017-01845": {
+   "questions": [],
+   "wff": null,
+   "none": "Trade-agreement withdrawal: no matching question",
+   "coded": "2026-12-18"
+  },
+  "memo-2017-02031": {
+   "questions": [],
+   "wff": null,
+   "none": "Pipeline permitting memo: no matching question",
+   "coded": "2026-12-18"
+  },
+  "memo-2017-02035": {
+   "questions": [],
+   "wff": null,
+   "none": "Keystone XL permit invitation: no matching question",
+   "coded": "2026-12-18"
+  },
+  "memo-2017-02044": {
+   "questions": [],
+   "wff": null,
+   "none": "Manufacturing permitting memo: no matching question",
+   "coded": "2026-12-18"
+  },
+  "eo-13766": {
+   "questions": [],
+   "wff": null,
+   "none": "Infrastructure review streamlining: no matching question",
+   "coded": "2026-12-18"
+  },
+  "memo-2017-02282": {
+   "questions": [],
+   "wff": null,
+   "none": "Military readiness review: no matching question",
+   "coded": "2026-12-18"
+  },
+  "eo-13770": {
+   "questions": [],
+   "wff": null,
+   "none": "Ethics pledge for appointees: no matching question",
+   "coded": "2026-12-18"
+  },
+  "eo-13771": {
+   "questions": [],
+   "wff": null,
+   "none": "Two-for-one regulation rule: no matching question",
+   "coded": "2026-12-18"
+  },
+  "memo-2017-02656": {
+   "questions": [],
+   "wff": null,
+   "none": "Fiduciary Duty Rule review: no matching question",
+   "coded": "2026-12-18"
+  },
+  "eo-13772": {
+   "questions": [],
+   "wff": null,
+   "none": "Financial-regulation principles: no matching question",
+   "coded": "2026-12-18"
+  },
+  "eo-13773": {
+   "questions": [],
+   "wff": null,
+   "none": "Transnational criminal organizations: no matching question",
+   "coded": "2026-12-18"
+  },
+  "eo-13774": {
+   "questions": [],
+   "wff": null,
+   "none": "Violence against law enforcement officers: no matching question",
+   "coded": "2026-12-18"
+  }
+ }
+}

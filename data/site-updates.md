@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 17: 25 of the president's first orders coded.** Seven count toward Ideology (their signatures) and 17 are marked as having no matching question. <!-- not news -->
 - **Dec. 18: The site now sends security headers and a robots.txt.** Pages can be loaded only from CivicTrace's own scripts, can't be shown inside another site's frame, and tell other sites less about where a visitor came from; search engines are asked to skip the data endpoints. <!-- not news -->
 - **Dec. 18: Henry Cuellar's House Ethics case updated.** The committee's Dec. 16 statement says its subcommittee found substantial reason to believe he accepted more than $600,000 in impermissible gifts and broke conflict-of-interest and disclosure rules, and recommends censure and a fine. It is still an open investigation: the full committee decides next year.
 - **Dec. 17: Weekly state records job gets 8 hours; FEC timeouts no longer stop the money update.** The state legislature export was being stopped at its 2-hour limit while still reading sessions, and one slow FEC answer ended the whole campaign money run. A committee the FEC will not answer for is now listed as waiting and left as it was. <!-- not news -->
