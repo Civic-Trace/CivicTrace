@@ -49,3 +49,11 @@ test('a reading is refused: wrong report, other site, no quote, "none" without a
   assert.match(check({id:'quigley',doc:'9116166',url,pages:5},gap).join(),/nothing was read/);
   assert.match(check(good,{...gap,why:'readable'})[0],/not listed as a scanned/);
 });
+
+import {ocrPage} from '../scripts/scanned-disclosures.mjs';
+test('OCR: text is read, a near-empty page is unread (not empty), and a missing Tesseract is said plainly',()=>{
+  assert.equal(ocrPage('p-1.png',()=>'Cook County Pension 28,437.27 University of Chicago Teaching Fee 23,425.25').status,'read');
+  const blank=ocrPage('p-5.png',()=>'  \n 7 ');assert.equal(blank.status,'unread');assert.match(blank.why,/too little/);
+  const none=ocrPage('p-1.png',()=>{const e=new Error('spawn tesseract ENOENT');e.code='ENOENT';throw e;});
+  assert.equal(none.status,'not-installed');assert.match(none.why,/brew install tesseract/);
+});
