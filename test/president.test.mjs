@@ -229,3 +229,23 @@ test('a president\'s Big Money Independence: money parts from three campaigns, g
   const donor=r.parts.find(p=>p.key==='donor');assert.ok(donor.points>8&&donor.points<11);
   assert.equal(unbought({office:'president',id:'trump'},{}).pct,null);
 });
+
+test('president holdings: bonds and funds are not stocks; a Part 6 page is read for stock lines at the low end of each range',async()=>{
+  const {holdingsFrom}=await import('../scripts/build-exec-holdings.mjs');
+  const page=['Part 6: Other Assets and Income',
+    '1 | APPLE INC  | N/A | $1,000,001 - $5,000,000 None (or less than $201)',
+    '2 | PHILADELPHIA PA SCH DIST SER A B/E 5.00 % Due Sep 1, 2025 | N/A | $15,001 - $50,000 Interest',
+    '3 | VANGUARD GROWTH ETF | Yes | $1,000,001 - $5,000,000 DIVIDEND'].join('\n');
+  const other='Part 7: Transactions\n9 | ACME INC | $1,001 - $15,000';
+  const h=holdingsFrom(page+'\f'+other);
+  assert.deepEqual([h.stocks,h.bonds,h.funds,h.low],[1,1,1,1000001]);
+});
+
+test('a president\'s Big Money Independence is graded once the money, holdings and trade counts are read',async()=>{
+  const {unbought}=await import('../public/six-scores.js');
+  const fs=await import('node:fs');
+  const rd=f=>JSON.parse(fs.readFileSync(new URL(`../public/${f}`,import.meta.url)));
+  const r=unbought({office:'president',id:'trump',execMoney:rd('president-money.json'),execHoldings:rd('exec-holdings.json'),execTradeCounts:{n:6491,late:4654}},{});
+  assert.ok(r.pct>30&&r.pct<60);
+  assert.ok(r.parts.find(p=>p.key==='stocks').points<-19);
+});
