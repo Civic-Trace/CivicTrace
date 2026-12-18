@@ -1178,6 +1178,9 @@ function electDetails(s){
 }
 // Shared profile presentation. The evidence panes and scorer remain the source of truth.
 const profileAmount=n=>n==null?'Not available':Math.abs(n)>=1e6?'$'+(n/1e6).toFixed(2)+'M':fmtFull(n);
+const FACT_TIPS={"Raised": "All the money the campaign took in during these dates, from individuals, PACs, the party and the candidate's own money.", "Cash on hand": "Money the campaign has in the bank as of its latest report.", "Spent": "All the money the campaign paid out during these dates, on staff, ads, travel, fundraising and gifts to other campaigns.", "Net worth": "Their assets minus their debts, from their latest annual financial disclosure.", "Stocks held": "Shares of individual companies they, their spouse or their dependent children own, from the same disclosure.", "Stock trades": "How many individual stock trades they reported buying or selling."};
+const FACT_NOTES={'Cash on hand':"It's a snapshot on one date, not a total.",'Spent':'It can be more than "Raised" when the campaign spends money saved from earlier years.','Net worth':"It's a range because officials only report values in wide brackets, like $1M–$5M.",'Stocks held':"Mutual funds and index funds don't count.",'Stock trades':'Members of Congress must report each one within 45 days.'};
+const factLabel=l=>FACT_TIPS[l]?`<span class="org" data-tip-name="${esc(l)}"${FACT_NOTES[l]?` data-tip-note="${esc(FACT_NOTES[l])}"`:''} data-tip="${esc(`${l}: ${FACT_TIPS[l]}`)}">${l}</span>`:l;
 function profileHeader(s,showFacts=false){
   const basic=!!s.basic,c=s.camp&&!s.camp.missing&&!s.office?s.camp:null;
   const photo=portrait(s), office=s.elect?'U.S. House (member-elect)':basic?(s.chamber==='H'?(s.delegate?'U.S. House (delegate)':'U.S. House'):'U.S. Senate'):s.office?'President':s.chamber==='S'?'U.S. Senate':'U.S. House', res=!basic&&!s.office&&personResult(s);
@@ -1206,7 +1209,7 @@ function profileHeader(s,showFacts=false){
       ${res?`<p class="small profile-result">${resultChip(res.o)} ${esc(res.after)} <span class="muted">(${esc(RESULTS_ASOF())})</span></p>`:''}
       ${s.cand?`<p class="small profile-background">${esc(s.status||s.background||'')}</p>`:''}
     </div><div class="profile-actions"><a class="profile-compare" href="${compareHref}">${s.office?'Explore people':'Compare'}</a><button class="profile-share" type="button">Share scorecard <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M11 3h6v6M17 3l-8 8M8 4H4v12h12v-4"/></svg></button></div></div>
-    ${showFacts?`<div class="profile-facts">${c?[['Raised',c.receipts],['Cash on hand',c.cash],['Spent',c.disbursements]].map(([label,n])=>`<div class="profile-fact"><span>${label}</span><b title="${esc(n==null?'Not available':fmtFull(n))}">${profileAmount(n)}</b></div>`).join(''):`<div class="profile-fact profile-fact-empty"><span>${s.office?'Officeholder profile':'Campaign records'}</span><b>${s.office?'Not on the 2026 ballot':basic?'Awaiting reviewed data':'No FEC report available'}</b></div>`}</div>
+    ${showFacts?`<div class="profile-facts">${c?[['Raised',c.receipts],['Cash on hand',c.cash],['Spent',c.disbursements]].map(([label,n])=>`<div class="profile-fact"><span>${factLabel(label)}</span><b title="${esc(n==null?'Not available':fmtFull(n))}">${profileAmount(n)}</b></div>`).join(''):`<div class="profile-fact profile-fact-empty"><span>${s.office?'Officeholder profile':'Campaign records'}</span><b>${s.office?'Not on the 2026 ballot':basic?'Awaiting reviewed data':'No FEC report available'}</b></div>`}</div>
     <p class="profile-period small muted">${c?`Campaign filings: ${period(c.start,c.end)}${c.src?` · <a href="${esc(c.src)}" target="_blank" rel="noopener">FEC source ↗</a>`:''}`:basic?'Official records remain available in the tabs below.':esc(s.seat||'Campaign records are on the Money & Influence tab.')}</p>
     ${s.office?'':wealthRowHTML(s,'loading')}
     `:''}
@@ -1227,7 +1230,7 @@ function wealthRange(low,high){
 function wealthRowHTML(s,st){
   // --n: the value's length, so its text can shrink to fit a narrow box (remake.css) while the box keeps its height.
   const box=(label,v,wait)=>{const html=v?.html??esc(v),n=html.replace(/<[^>]+>/g,'').replace(/&[a-z#0-9]+;/g,'x').length;
-    return `<div class="profile-fact${wait?' pw-wait':''}"><span>${label}</span><b${v?.title?` title="${esc(v.title)}"`:''}><span class="pw-v" style="--n:${n}">${html}</span></b></div>`;};
+    return `<div class="profile-fact${wait?' pw-wait':''}"><span>${factLabel(label)}</span><b${v?.title?` title="${esc(v.title)}"`:''}><span class="pw-v" style="--n:${n}">${html}</span></b></div>`;};
   const row=(boxes,note)=>`<div id="profile-wealth"><div class="profile-facts profile-wealth">${boxes.join('')}</div><p class="profile-wealth-note">${note}</p></div>`;
   const all=(text,note)=>row([box('Net worth',text,true),box('Stocks held',text,true),box('Stock trades',text,true)],note);
   if(st==='loading')return all('…','Reading their financial disclosures…');
@@ -1248,6 +1251,7 @@ async function fillWealthHeader(s){
   const d=await window.RecordLive.disclosure(s.id,s.chamber);
   const el=document.getElementById('profile-wealth');if(!el||!location.hash.startsWith('#'+s.id))return;
   el.outerHTML=wealthRowHTML(s,d?wealthOf(s,d):'offline');
+  bindTips(document.getElementById('profile-wealth'));
   if(flapOn)splitFlap(document.getElementById('profile-wealth'),'wealth');
 }
 // Net worth, stocks held and trades from their disclosures (d: RecordLive.disclosure), for the profile's top and the
@@ -2938,6 +2942,7 @@ function renderProfile(s,requested='overview',focus){
   if(flapOn)splitFlap(document.querySelector('.hc-six'),'tile');
   if(flapOn)splitFlap(document.querySelector('.profile-facts:not(.profile-wealth)'),'money');
   if(overview)fillProfileTiles(s);
+  bindTips(app.querySelector('.profile-facts')?.parentElement||app);
   if(overview&&!s.office)fillWealthHeader(s);
   if(!overview)content.insertAdjacentHTML('beforeend',evidenceStrip(s));
   bindProfileActions(s,pane);

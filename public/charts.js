@@ -28,7 +28,8 @@ export function fillTip(tip,el){
   const isCard=rest!==null&&/\n• Who: /.test(body);
   tip.classList.toggle('tip-card',isCard);
   if(!isCard){
-    if(rest!==null){const b=document.createElement('b');b.textContent=n;tip.replaceChildren(b,rest);}else tip.textContent=t;
+    if(rest!==null&&el.dataset.tipNote){const b=document.createElement('b'),s=document.createElement('div');b.textContent=n;s.textContent=`(${el.dataset.tipNote})`;s.style.cssText='text-align:center;font-size:.85em;font-weight:400;margin:3px 0';tip.replaceChildren(b,s,rest.replace(/^:\s*/,''));}
+    else if(rest!==null){const b=document.createElement('b');b.textContent=n;tip.replaceChildren(b,rest);}else tip.textContent=t;
     return;
   }
   const h=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;};
