@@ -563,7 +563,7 @@ export const PROBED={
   network:['NETWORK Lobby for Catholic Social Justice','liberal','Taxes & spending','image','https://networklobby.org/news/11526-voting-record/'],
   naacp:['NAACP','liberal','Civil rights','old','https://naacp.org/find-resources/legislative-report-cards'],
   civilrights:['The Leadership Conference on Civil and Human Rights','liberal','Civil rights','unreadable','https://civilrights.org/voting-record/'],
-  aauw:['AAUW','liberal','Civil rights','image','https://www.aauwaction.org/voter-education/congressional-voting-record/'],
+  aauw:['AAUW','liberal','Civil rights','none','https://www.aauwaction.org/voter-education/congressional-voting-record/'],
   ada:['Americans for Democratic Action','liberal','Overall','to-build','https://adaction.org/'],
   ncpssm:['National Committee to Preserve Social Security and Medicare','liberal','Seniors','to-build','https://www.ncpssm.org/scorecard/'],
   ecu:['End Citizens United','liberal','Money in politics','none','https://www.endcitizensunited.org/'],

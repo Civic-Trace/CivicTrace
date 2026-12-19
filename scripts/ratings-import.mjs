@@ -1,7 +1,7 @@
 // Ratings pulled by a Claude session through the built-in browser on the owner's Mac (plugins/ratings-finder), checked and
 // added to public/group-ratings.json beside the ones scripts/collect-ratings.mjs reads itself.
 //   node scripts/ratings-import.mjs .local/ratings-pulled/ntu.json [more files]
-// A pulled file: {group, year, source:'page'|'image', confirmed?, url, rows:[{name, state, chamber:'S'|'H', district?, party?,
+// A pulled file: {group, year, source:'page'|'pdf'|'image', confirmed?, url, rows:[{name, state, chamber:'S'|'H', district?, party?,
 //   score? (0-100) | grade? (A+ to F), lifetime?, year?, url?}]}.
 // Nothing is typed in by hand: a group on the "waiting on their permission" list is refused, a page that was a bot check is
 // refused, and ratings read from a picture are kept only once the owner has checked them (confirmed:true).
@@ -21,7 +21,7 @@ export function checkPulled(f){
   if(!/^https:\/\//.test(f.url||''))throw new Error('the file names no page link');
   if(!f.year)throw new Error('the file names no year or Congress');
   if(f.source==='image'&&f.confirmed!==true)throw new Error('read from a picture and not yet confirmed by the owner; check the names and scores beside the picture, then set confirmed:true');
-  if(!['page','image'].includes(f.source))throw new Error('source must be "page" or "image"');
+  if(!['page','image','pdf'].includes(f.source))throw new Error('source must be "page", "pdf" (the text of the group\'s own PDF) or "image"');
   if(/just a moment|verify (that )?you are (a )?human|captcha/i.test(f.pageTitle||''))throw new Error('the page was a bot check');
   const rows=[],dropped=[];
   for(const r of f.rows||[]){
@@ -61,7 +61,7 @@ export function addPulled(out,f,people,{today=new Date()}={}){
   const matched=[];
   for(const [id,list] of found)if(new Set(list.map(r=>`${r.score??''}|${r.grade??''}`)).size===1)matched.push({id,row:list[0]});
   const read=today.toISOString().slice(0,10);
-  out.groups[f.group]={org,lean,issue,url:f.url||url,read,rated:rows.length,matched:matched.length,year:String(f.year),source:f.source==='image'?'picture, checked by the owner':'page, read in a browser'};
+  out.groups[f.group]={org,lean,issue,url:f.url||url,read,rated:rows.length,matched:matched.length,year:String(f.year),source:f.source==='image'?'picture, checked by the owner':f.source==='pdf'?'the text of the group\'s own PDF':'page, read in a browser'};
   for(const id of Object.keys(out.people))out.people[id]=out.people[id].filter(x=>x.group!==f.group);
   for(const {id,row} of matched)(out.people[id]||=[]).push({group:f.group,org,lean,issue,...(row.score!=null?{score:row.score}:{}),...(row.grade?{grade:row.grade}:{}),...(row.lifetime!=null?{lifetime:row.lifetime}:{}),year:row.year,url:row.url||f.url,name:row.name});
   return {rated:rows.length,matched:matched.length,dropped,unmatched,loose};
