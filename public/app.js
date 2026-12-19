@@ -563,7 +563,7 @@ function route(){
   const lgm=/^legislation(?:-(\d+-[a-z]+-\d+))?$/.exec(h);
   // The 2028 presidential race page (#race-2028, since Dec. 9, 2026; public/race-2028.js) and its Congressional races map
   // (#race-2028-congress; public/race-2028-congress.js): their addresses have digits after the dash.
-  const m=lgm?['',  'legislation',lgm[1]]:h==='race-2028'?['','race2028']:h==='race-2028-congress'?['','race2028congress']:h.match(/^([a-zA-Z0-9]+)(?:-([a-z]+))?$/)||[];
+  const m=lgm?['',  'legislation',lgm[1]]:h==='race-2028'?['','race2028']:h==='race-2028-congress'?['','race2028congress']:h==='rating-groups'?['','ratinggroups']:h.match(/^([a-zA-Z0-9]+)(?:-([a-z]+))?$/)||[];
   const current=byId[m[1]]||BASIC[m[1]];
   if(!current)flapSeen=null;
   document.body.dataset.party=current?(['D','R'].includes(current.party)?current.party:'I'):'';
@@ -572,7 +572,7 @@ function route(){
   document.body.dataset.view=current?(TAB_ALIAS[m[2]]?.[0]||m[2]||'overview'):'';
   document.title=current?`${current.name} · CivicTrace`:'CivicTrace · Follow the money. Follow the records.';
   document.querySelectorAll('.nav-more[open]').forEach(el=>el.open=false);
-  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('active',a.dataset.route===m[1]||(a.dataset.route==='trackers'&&(m[1]==='superpacs'||m[1]==='career'||m[1]==='tiers'))||(a.dataset.route==='rankings'&&m[1]==='graded')||(a.dataset.route==='race2028'&&m[1]==='race2028congress')||(a.dataset.route==='latest'&&m[1]==='latest')||(a.dataset.route==='home'&&!!byId[m[1]])||(a.dataset.route==='senate'&&BASIC[m[1]]?.chamber==='S')||(a.dataset.route==='house'&&BASIC[m[1]]?.chamber==='H')));
+  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('active',a.dataset.route===m[1]||(a.dataset.route==='ratinggroups'&&m[1]==='ratinggroups')||(a.dataset.route==='trackers'&&(m[1]==='superpacs'||m[1]==='career'||m[1]==='tiers'))||(a.dataset.route==='rankings'&&m[1]==='graded')||(a.dataset.route==='race2028'&&m[1]==='race2028congress')||(a.dataset.route==='latest'&&m[1]==='latest')||(a.dataset.route==='home'&&!!byId[m[1]])||(a.dataset.route==='senate'&&BASIC[m[1]]?.chamber==='S')||(a.dataset.route==='house'&&BASIC[m[1]]?.chamber==='H')));
   newGradeDots(m[1]);
   if(!h||m[1]==='home'){homeCh=m[2]==='senate'?'S':m[2]==='house'?'H':m[2]==='candidates'?'C':homeCh;renderHome();}
   else if(m[1]==='updates'){window.RecordLive.dashboard(app);}
@@ -582,6 +582,7 @@ function route(){
   else if(m[1]==='stocks'){mountStocks(app,financeExplorerModel());}
   // The Races page was taken down on Nov. 19, 2026, the midterms over: its old links open the home page.
   else if(m[1]==='races'){location.replace('#home');}
+  else if(m[1]==='ratinggroups'){import('./rating-groups.js').then(r=>{r.renderRatingGroups(app,window.GROUP_RATINGS);paintLean(app);});}
   else if(m[1]==='race2028congress'){document.title='The 2028 Congressional races · CivicTrace';import('./race-2028-congress.js').then(r=>r.renderCongress(app,new Set([...Object.keys(byId),...Object.keys(BASIC)])));}
   else if(m[1]==='race2028'){document.title='The 2028 presidential race · CivicTrace';import('./race-2028.js').then(r=>r.renderRace(app,new Set([...Object.keys(byId),...Object.keys(BASIC)])));}
   else if(m[1]==='legislation'){if(m[2])renderBill(m[2]);else renderLegislation();}

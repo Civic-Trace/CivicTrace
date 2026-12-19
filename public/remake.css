@@ -2766,3 +2766,35 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 .td-acc > summary, .td-acc .td-note, .td-acc ul, .td-acc li { color: var(--muted, #9aa4b2); }
 .td-acc > summary { font-weight: 600; font-size: .92rem; }
 .td-acc .td-note, .td-acc ul { font-size: .85rem; line-height: 1.5; }
+
+/* Rating Groups page (#rating-groups, Dec. 19, 2026): lean columns, issue rows. */
+.rg-note { max-width: 70ch; }
+.rg-key { display: flex; gap: 16px; flex-wrap: wrap; margin: 10px 0 14px; font-size: .82rem; color: var(--muted); }
+.rg-key i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; box-sizing: border-box; }
+.rg-key i.on { background: var(--good); }
+.rg-key i.offk { border: 2px solid var(--muted); }
+.rg-grid { display: grid; grid-template-columns: 150px repeat(3, minmax(0, 1fr)); border: 2px solid var(--line); border-radius: 12px; background: var(--surface); }
+.rg-grid > div { padding: 10px 12px; border-bottom: 2px solid var(--line); border-right: 2px solid var(--line); min-width: 0; }
+.rg-grid > div:nth-child(4n) { border-right: 0; }
+.rg-hd { font-weight: 700; font-size: .78rem; letter-spacing: .07em; text-transform: uppercase; background: var(--surface-2); }
+.rg-hd.liberal { color: #6aa0ff; }
+.rg-hd.none { color: var(--muted); }
+.rg-hd.conservative { color: #ff7a70; }
+.rg-hd small { font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--muted); margin-left: 6px; }
+.rg-issue { font-weight: 700; font-size: .9rem; background: var(--surface-2); display: flex; align-items: center; }
+.rg-cell { display: flex; flex-wrap: wrap; gap: 6px; align-content: flex-start; min-height: 52px; }
+.rg-chip { position: relative; display: inline-flex; align-items: center; gap: 6px; border: 2px solid var(--line-2); border-radius: 8px; padding: 5px 9px; font-size: .84rem; line-height: 1.2; background: var(--surface); color: var(--ink); }
+.rg-chip i { width: 8px; height: 8px; border-radius: 50%; background: var(--good); flex: none; }
+.rg-chip.off { color: var(--muted); border-style: dashed; }
+.rg-chip.off i { background: transparent; border: 2px solid var(--muted); box-sizing: border-box; }
+.rg-chip em { font-style: normal; font-size: .74rem; color: var(--muted); }
+.rg-empty { color: var(--muted); font-size: .8rem; align-self: center; }
+@media (max-width: 760px) {
+  .rg-grid { display: block; }
+  .rg-grid > div { border-right: 0; }
+  .rg-hd { display: none; }
+  .rg-cell { display: block; padding: 8px 12px; }
+  .rg-cell::before { content: attr(data-lean); display: block; font-weight: 700; font-size: .68rem; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin: 2px 0 5px; }
+  .rg-cell.empty { display: none; }
+  .rg-cell .rg-chip { margin: 0 6px 6px 0; }
+}
