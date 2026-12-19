@@ -41,3 +41,10 @@ Some groups' scorecards can't be collected by `npm run ratings:collect` (no read
 - **Common Cause** (`democracyscorecard.org/by-party/`): served an unrelated gambling spam page on December 9, 2026. Not used. Try Vote Smart or the group's own PDF.
 - **Climate Hawks Vote**: endorsements only, no per-member rating.
 - **National Right to Life**: Cloudflare check. Leave unread.
+
+## Groups whose scorecard is a PDF or a picture (added Dec. 19, 2026)
+`npm run ratings:pictures` saves each group's file in `.local/ratings-pictures/<key>/` and lists it in `queue.json`. A PDF with real text
+(NSSF, NETWORK) is read with `pdftotext -layout` (needs poppler: `brew install poppler`) by `scripts/ratings-pdf.mjs`, which writes
+`.local/ratings-pulled/<key>.json` with `source:"pdf"`; `npm run ratings:import` keeps those without a `confirmed` flag because it is
+the group's own text. A real picture is read by a session (or `npm run ratings:ai`) and stays `source:"image"` until confirmed.
+A page that answers with HTML (Defenders) is recorded `not-a-file` and never worked around. AAUW publishes check marks and no score, so it is "none".
