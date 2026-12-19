@@ -42,14 +42,14 @@ test('hover cards: a header line, then titled bullets; a trade is named only whe
   assert.match(orgs.about('Kirkland and Ellis','employer'),/• Industry type: Law firm$/);
   assert.match(orgs.about('National Diaper Bank Network','employer'),/• Industry type: Not read yet$/);
   assert.doesNotMatch(orgs.about('Google','employer'),/\n• Type:/);
-  // Every PAC card has exactly two bullets, every rating card three; nothing read says so.
+  // Every PAC card has exactly two bullets, every rating card one; nothing read says so.
   const bullets=t=>(t.match(/^• /gm)||[]).length;
   for(let i=0;i<data.pacNames.length;i+=37)assert.equal(bullets(orgs.pac(i)),2,data.pacNames[i]);
-  for(const g of data.groupPos)assert.equal(bullets(orgs.rating(g.key)),2,g.key);
+  for(const g of data.groupPos)assert.equal(bullets(orgs.rating(g.key)),1,g.key);
   assert.match(orgs.pac(data.pacNames.length-1),/• Type: /);
 });
 test('Heritage Action\'s card uses the owner\'s wording',()=>{
-  assert.match(orgs.rating('heritage'),/• Who: Conservative advocacy group, the lobbying arm of the Heritage Foundation\n• What it does: Rates votes on spending, taxes, regulation, immigration and judges; spends in elections through the Sentinel Action Fund, a super PAC$/);
+  assert.match(orgs.rating('heritage'),/• Who: Conservative advocacy group, the lobbying arm of the Heritage Foundation$/);
 });
 
 test('a name the caller knows is a PAC or spender always gets the same card; an unknown plain name still gets none',()=>{

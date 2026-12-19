@@ -243,7 +243,7 @@ export function makeOrgs(data,extra=null){
   const groupLine=(key,verb='backs')=>{const l=L(),x=l.groupLean?.groups?.[key];return {line:leanLine(x,l.groupLean?.cycles),note:x?.why};};
 
   // Every card has the same bullets (the owner's call, Dec. 18, 2026): PACs, groups, spenders and employers: Who and Type;
-  // rating groups: Who, What it does and Type. A bullet with nothing read says "Not read yet", never drops out.
+  // rating groups: Who only ("What it does" removed at the owner's request, Dec. 19, 2026). A bullet with nothing read says "Not read yet", never drops out.
   // A hand-written description as one "Who" line: the first sentence, then the others after semicolons.
   const whoLine=text=>{const [f,...r]=sentences(text);return [cut(f),...r.map(x=>{const y=cut(x);return y[0].toLowerCase()+y.slice(1);})].filter(Boolean).join('; ');};
   const typeOfCmte=id=>{const c=id&&(data.pacCommittees||{})[id];if(!c)return null;const k=pacKind(c);if(k==='other')return null;
@@ -286,8 +286,7 @@ export function makeOrgs(data,extra=null){
     const t=RATING_ABOUT[key]||GROUP_ABOUT[key];if(!t)return null;
     const l=L(),x=l.groupLean?.ratings?.[key]||l.groupLean?.groups?.[key],r=l.ratings?.groups?.[key],ov=RATING_CARD[key];
     const by=Object.fromEntries(rowsOf(t));
-    const does=[ov?.rates||by['What it rates'],ov?.also||by['How it spends'],by.Also].filter(Boolean).map((x,i)=>{const y=cut(x);return i?y[0].toLowerCase()+y.slice(1):y;}).join('; ');
-    return card(leanLine(x,l.groupLean?.cycles),[['Who',x?.why?`${cut(ov?.who||by.Who)}. ${x.why}`:ov?.who||by.Who],['What it does',does]],`Rating group${r?.lean==='conservative'?' · conservative scorecard':r?.lean==='liberal'?' · liberal scorecard':''}`);
+    return card(leanLine(x,l.groupLean?.cycles),[['Who',x?.why?`${cut(ov?.who||by.Who)}. ${x.why}`:ov?.who||by.Who]],`Rating group${r?.lean==='conservative'?' · conservative scorecard':r?.lean==='liberal'?' · liberal scorecard':''}`);
   }
   // kind narrows the lookup when the caller knows what the name is: 'pac', 'spender', 'employer' or 'group'.
   // fallback: the caller knows the name is a PAC or spender, so a name we have nothing on still gets the same card, saying so.
