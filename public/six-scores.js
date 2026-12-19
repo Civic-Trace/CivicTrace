@@ -677,6 +677,21 @@ export function provisionalExplain(key,prov){
     return `Provisional: the letter grade isn't decided yet. A stock on their financial disclosure is reported only as open-ended (like "Over $1,000,000"), so the score is somewhere from ${prov.low}% to ${prov.pct}%, and those fall under different letters.${UNRANKED}`;
   return `Provisional: not enough evidence for a letter grade yet.${UNRANKED}`;
 }
+// The same text as labeled rows for the hover card (Dec. 19, 2026), like the Score breakdown cards: a title, then
+// Why no letter / What it's based on / What a grade needs / Ranking. Returns {title, rows:[[label,text]]}; the words
+// are the provisionalExplain text split apart, so the two can't disagree.
+export function provisionalCard(text){
+  const t=String(text||'').replace(/^Provisional:\s*/,''),cap=x=>x.charAt(0).toUpperCase()+x.slice(1);
+  const sent=t.split(/\.\s+(?=[A-Z])/).map(x=>x.replace(/\.$/,'')).filter(Boolean);
+  const rows=[],ranked=sent.length>1&&/isn't ranked/.test(sent[sent.length-1])?sent.pop():null,[lead,...mid]=sent;
+  rows.push(['Why no letter',cap(lead)+'.']);
+  for(const m of mid){
+    const x=/^This is based on (.*?),? and ((?:a grade|placing them) needs .*)$/.exec(m);
+    if(x){rows.push(['What it\'s based on',cap(x[1])+'.']);rows.push(['What a grade needs',cap(x[2].replace(/^(?:a grade|placing them) needs /,'').replace(/^(\d+) \(or /,'$1 decided promises (or '))+'.']);}
+    else rows.push(['Why',cap(m)+'.']);}
+  if(ranked)rows.push(['Ranking','Not ranked until then.']);
+  return {title:'Provisional',rows};
+}
 // The same for one Trustworthy part marked provisional in the Score breakdown. part: 'promises' or 'truth';
 // clear: decided promises; n: checked claims; factChecked: those from fact-checkers.
 export function provisionalPartExplain(part,{clear=0,n=0,factChecked=0}={}){

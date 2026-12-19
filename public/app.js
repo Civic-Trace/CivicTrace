@@ -40,7 +40,7 @@ import {wealthTimeline,headerWealth} from './wealth-timeline.js';
 import {pledgeCheck} from './pledges.js';
 import {holdingsLead,reviewedHoldingsSummary,assetKind} from './holdings.js';
 import {splitFlap} from './split-flap.js';
-import {SIX,UNBOUGHT,UNBOUGHT_MEANING,PART_MEANING,TRUSTWORTHY,TRUTH_RULE,TRUTH_POINTS,TRUTH_LABEL,UNBOUGHT_PAC_LABEL,unbought,unboughtPledges,lobbySummary,bonusBadges,aboveBoard,leanLabel,PEOPLE_FIRST,tradeCoverage,PROMISE_RULE,provisionalDetail,provisionalExplain,provisionalPartExplain} from './six-scores.js';
+import {SIX,UNBOUGHT,UNBOUGHT_MEANING,PART_MEANING,TRUSTWORTHY,TRUTH_RULE,TRUTH_POINTS,TRUTH_LABEL,UNBOUGHT_PAC_LABEL,unbought,unboughtPledges,lobbySummary,bonusBadges,aboveBoard,leanLabel,PEOPLE_FIRST,tradeCoverage,PROMISE_RULE,provisionalDetail,provisionalExplain,provisionalPartExplain,provisionalCard} from './six-scores.js';
 import {METHOD_TREE,BUILT_SECTIONS,topicOf,blurbOf} from './method-tree.js';
 import {keyQuestions,QPOINTS,IMPORTANCE,MIN_POINTS,IDEOLOGY_MIN_CATEGORIES,QFORMULA,LEGACY_ISSUES,personStances,matchFrom,stanceWord,recordRows,stanceNet,questionLean,billLink,rollUrl} from './question-scores.js';
 import {OUTCOME,raceResult,outcomeOf,seatNote,resultCounts,termAfter,tallyOf,sharePct,nomineeKey,seatChange} from './results.js';
@@ -5772,8 +5772,10 @@ function methodTree(root){
 // a tap elsewhere or Escape hides it. The tile's own title is held back while the label is hovered, so two tips don't stack.
 (function provTips(){
   let on=null;
-  const place=el=>{const r=el.getBoundingClientRect(),t=el.dataset.prov,m=/^Provisional:/.exec(t);tip.textContent='';
-    if(m){const b=document.createElement('b');b.textContent=m[0];tip.append(b,t.slice(m[0].length));}else tip.textContent=t;tip.classList.add('show');
+  const place=el=>{const r=el.getBoundingClientRect(),c=provisionalCard(el.dataset.prov),mk=(cls,x)=>{const e=document.createElement('div');e.className=cls;e.textContent=x;return e;};
+    const head=mk('tc-hd',''),rows=mk('tc-rows','');head.append(mk('tc-nm',c.title));
+    for(const [k,v] of c.rows){const row=mk('tc-row','');row.append(mk('tc-k',k),mk('tc-v',v));rows.append(row);}
+    tip.classList.add('tip-card');tip.replaceChildren(head,rows);tip.classList.add('show');
     const w=tip.offsetWidth,h=tip.offsetHeight,x=Math.max(10,Math.min(r.left,window.innerWidth-w-10)),below=r.bottom+6+h<=window.innerHeight;
     tip.style.left=x+'px';tip.style.top=(below?r.bottom+6:Math.max(6,r.top-6-h))+'px';on=el;};
   const hide=()=>{tip.classList.remove('show');if(on){const t=on.closest('[data-title-held]');if(t){t.title=t.dataset.titleHeld;delete t.dataset.titleHeld;}}on=null;};
