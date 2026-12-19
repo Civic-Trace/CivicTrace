@@ -17,12 +17,14 @@ export function ratingGroupsModel(file){
 }
 // The group's name carries data-rating, so the same hover card as on the politician pages (public/orgs.js: its lean from where its money goes,
 // and who it is and what its scorecard rates) opens on it: app.js paintLean fills it in after the page is drawn.
+export const rgTabs=on=>`<nav class="rgt" aria-label="Rating Groups views">${[['rating-groups','lean','By lean'],['rating-groups-grades','grade','By grade']].map(([h,k,l])=>`<a href="#${h}"${k===on?' class="on" aria-current="page"':''}>${l}</a>`).join('')}</nav>`;
 const chip=g=>`<span class="rg-chip${g.read?'':' off'}"><i aria-hidden="true"></i><span data-rating="${esc(g.key)}">${esc(g.org)}</span> <em>${g.read?g.matched:'not read yet'}</em></span>`;
 export function ratingGroupsHTML(file){
   const m=ratingGroupsModel(file);
   const rows=m.issues.map(i=>`<div class="rg-issue">${esc(i)}</div>`+LEANS.map(([k,w])=>{const l=m.cell(i,k);
     return `<div class="rg-cell${l.length?'':' empty'}" data-lean="${w}">${l.length?l.map(chip).join(''):'<span class="rg-empty" aria-label="none on the list">—</span>'}</div>`;}).join('')).join('');
   return `<section class="section"><div class="kicker">Rating Groups</div><h1>Who rates Congress, and from where</h1>
+    ${rgTabs('lean')}
     <p class="intro rg-note">The ${m.total} interest groups whose scorecards the site follows, by where they lean and what issue they rate. Shown beside the Ideology tab, never part of a grade. Ratings are read for ${m.read} of them so far.</p>
     <div class="rg-key"><span><i class="on"></i>Ratings read; the number is how many members we matched</span><span><i class="offk"></i>On the list, scorecard not read yet</span></div>
     <div class="rg-grid"><div class="rg-hd"></div>${LEANS.map(([k,w])=>`<div class="rg-hd ${k}">${w} <small>${m.count[k]} group${m.count[k]===1?'':'s'}</small></div>`).join('')}${rows}</div>
@@ -31,4 +33,73 @@ export function ratingGroupsHTML(file){
 export function renderRatingGroups(app,file){
   document.title='Rating Groups · CivicTrace';
   app.innerHTML=ratingGroupsHTML(file);
+}
+
+// ----- By grade (#rating-groups-grades, #rating-groups-grades-lcv): one group's grades for every member it rated, in A–F columns. -----
+// A group that gives its own letter grade shows it as given (A+ and A- sit in the A column); a group that publishes a percent
+// gets a letter on this site's scale (grades.js letter: A 90 and up, B 80, C 70, D 60, F below 60). Shown only, never part of a grade.
+export const GRADES=['A','B','C','D','F'];
+export const RANGE={A:'90–100%',B:'80–89%',C:'70–79%',D:'60–69%',F:'under 60%'};
+export const letterOf=pct=>pct>=90?'A':pct>=80?'B':pct>=70?'C':pct>=60?'D':'F';
+const PARTY={Democrats:'D',Republicans:'R',Independents:'I'};
+// The groups with ratings to show, by name.
+export const ratedGroups=file=>Object.entries(file?.groups||{}).filter(([,g])=>g.rated).sort((a,b)=>a[1].org.localeCompare(b[1].org)).map(([key,g])=>({key,...g}));
+// members: [{id,party,state,district,chamber}] (the House and Senate lists). Filters: chamber 'S'|'H'|'', party 'D'|'R'|'I'|'', q (name search).
+export function gradeModel(file,members,key,{chamber='',party='',q=''}={}){
+  const g=file?.groups?.[key];if(!g||!g.rated)return null;
+  const meta=new Map((members||[]).map(m=>[m.id,m]));
+  const all=[];
+  for(const [pid,list] of Object.entries(file.people||{})){
+    const r=(list||[]).find(x=>x.group===key);if(!r)continue;
+    const own=!!r.grade,L=own?String(r.grade):Number.isFinite(r.score)?letterOf(r.score):null;if(!L)continue;
+    const m=meta.get(pid)||{};
+    all.push({id:pid,name:r.name||m.name||pid,own,grade:L,col:L[0].toUpperCase(),score:Number.isFinite(r.score)?r.score:null,party:m.party||'',chamber:m.chamber||'',seat:m.chamber==='H'?`${m.state}${m.district?'-'+m.district:''}`:(m.state||'')});
+  }
+  const norm=x=>String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  const rows=all.filter(x=>(!chamber||x.chamber===chamber)&&(!party||x.party===party)&&(!q||norm(x.name).includes(norm(q))));
+  const own=all.some(x=>x.own);
+  const rank=x=>(x.score??0);
+  const cols=GRADES.map(c=>{const l=rows.filter(x=>x.col===c).sort((a,b)=>rank(b)-rank(a)||a.grade.localeCompare(b.grade)||a.name.localeCompare(b.name));
+    return {grade:c,rows:l,D:l.filter(x=>x.party==='D').length,R:l.filter(x=>x.party==='R').length,I:l.filter(x=>x.party==='I').length};});
+  return {group:{key,...g},own,total:all.length,shown:rows.length,cols,top:cols.reduce((a,b)=>b.rows.length>a.rows.length?b:a,cols[0])};
+}
+const num=n=>n.toLocaleString('en-US');
+export function gradeColsHTML(m){
+  return m.cols.map(c=>`<section class="gb-col ${c.grade}"><div class="gb-hd"><span class="l">${c.grade}</span><span class="rng">${m.own?'as given':RANGE[c.grade]}</span>
+    <div class="n"><b>${num(c.rows.length)}</b> ${c.rows.length===1?'member':'members'}</div><div class="pp">${c.D} D · ${c.R} R${c.I?` · ${c.I} I`:''}</div></div>
+    ${c.rows.length?`<ul class="gb-list">${c.rows.map(x=>`<li><span><a href="#${esc(x.id)}">${esc(x.name)}</a>${x.party?`<span class="pc ${esc(x.party)}">${esc(x.party)}${x.seat?' · '+esc(x.seat):''}</span>`:''}</span><span class="v">${m.own?esc(x.grade):x.score==null?'':x.score+'%'}</span></li>`).join('')}</ul>`:'<div class="gb-empty">No one</div>'}</section>`).join('');
+}
+export function gradesHTML(file,members,key,filters={}){
+  const groups=ratedGroups(file),m=gradeModel(file,members,key,filters);
+  if(!m)return `<section class="section"><div class="kicker">Rating Groups</div><h1>Who rates Congress, and from where</h1>${rgTabs('grade')}<p class="muted">No ratings have been read for that group yet.</p></section>`;
+  const g=m.group,lean=g.lean==='liberal'?'liberal':g.lean==='conservative'?'conservative':'nonpartisan';
+  const opt=(v,l,sel)=>`<option value="${esc(v)}"${sel?' selected':''}>${esc(l)}</option>`;
+  return `<section class="section"><div class="kicker">Rating Groups</div><h1>Who rates Congress, and from where</h1>${rgTabs('grade')}
+    <div class="gb-bar"><label class="grp">Rating group<select data-gb="group">${groups.map(x=>opt(x.key,`${x.org} (${x.issue})`,x.key===key)).join('')}</select></label>
+      <label>Chamber<select data-gb="chamber">${opt('','Both',!filters.chamber)}${opt('S','Senate',filters.chamber==='S')}${opt('H','House',filters.chamber==='H')}</select></label>
+      <label>Party<select data-gb="party">${opt('','All',!filters.party)}${opt('D','Democrats',filters.party==='D')}${opt('R','Republicans',filters.party==='R')}${opt('I','Independents',filters.party==='I')}</select></label>
+      <label>Find a name<input data-gb="q" type="search" placeholder="e.g. Murkowski" value="${esc(filters.q||'')}" autocomplete="off"></label></div>
+    <p class="gb-sum" data-gb-sum>${sumHTML(m,lean)}</p>
+    <p class="gb-how">${m.own?'This group gives its own letter grades; they are shown as it gave them (A+ and A- sit in the A column).':'This group publishes a percent, not a letter. We turn it into a letter on the site\u2019s scale: A 90 and up, B 80, C 70, D 60, F below 60.'} Shown, never part of a grade.</p>
+    <div class="gb-cols" data-gb-cols>${gradeColsHTML(m)}</div>
+    <p class="gb-notrated">Members this group didn\u2019t score (new members, or those it left out) aren\u2019t listed: they are not rated, never a low grade. ${esc(g.org)} rated ${num(m.total)} of the members we follow.</p></section>`;
+}
+const sumHTML=(m,lean)=>`<b>${esc(m.group.org)}</b> (${esc(m.group.issue)}, ${lean}) rated <b>${num(m.total)}</b> of the members we follow${m.group.year?`, ${esc(m.group.year)}`:''}. ${m.shown!==m.total?`Showing <b>${num(m.shown)}</b> after your filters. `:''}Most common grade: <b>${m.top.grade}</b> (${num(m.top.rows.length)}).`;
+export function renderGrades(app,file,members,key){
+  document.title='Rating Groups by grade · CivicTrace';
+  const groups=ratedGroups(file);
+  if(!groups.some(g=>g.key===key))key=(groups.find(g=>g.key==='lcv')||groups[0])?.key;
+  const f={chamber:'',party:'',q:''};
+  app.innerHTML=gradesHTML(file,members,key,f);
+  const redraw=()=>{const m=gradeModel(file,members,key,f);if(!m)return;
+    app.querySelector('[data-gb-cols]').innerHTML=gradeColsHTML(m);
+    app.querySelector('[data-gb-sum]').innerHTML=sumHTML(m,m.group.lean==='liberal'?'liberal':m.group.lean==='conservative'?'conservative':'nonpartisan');};
+  function bind(){
+    const g=s=>app.querySelector(`[data-gb="${s}"]`);
+    g('group').addEventListener('change',e=>{key=e.target.value;history.replaceState(null,'',`#rating-groups-grades-${key}`);app.innerHTML=gradesHTML(file,members,key,f);bind();});
+    g('chamber').addEventListener('change',e=>{f.chamber=e.target.value;redraw();});
+    g('party').addEventListener('change',e=>{f.party=e.target.value;redraw();});
+    g('q').addEventListener('input',e=>{f.q=e.target.value.trim();redraw();});
+  }
+  bind();
 }

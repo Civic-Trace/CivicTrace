@@ -563,7 +563,7 @@ function route(){
   const lgm=/^legislation(?:-(\d+-[a-z]+-\d+))?$/.exec(h);
   // The 2028 presidential race page (#race-2028, since Dec. 9, 2026; public/race-2028.js) and its Congressional races map
   // (#race-2028-congress; public/race-2028-congress.js): their addresses have digits after the dash.
-  const m=lgm?['',  'legislation',lgm[1]]:h==='race-2028'?['','race2028']:h==='race-2028-congress'?['','race2028congress']:h==='rating-groups'?['','ratinggroups']:h.match(/^([a-zA-Z0-9]+)(?:-([a-z]+))?$/)||[];
+  const m=lgm?['',  'legislation',lgm[1]]:h==='race-2028'?['','race2028']:h==='race-2028-congress'?['','race2028congress']:h==='rating-groups'?['','ratinggroups']:/^rating-groups-grades(?:-[a-z0-9]+)?$/.test(h)?['','ratinggroups',h.replace(/^rating-groups-grades-?/,'')||null,'grades']:h.match(/^([a-zA-Z0-9]+)(?:-([a-z]+))?$/)||[];
   const current=byId[m[1]]||BASIC[m[1]];
   if(!current)flapSeen=null;
   document.body.dataset.party=current?(['D','R'].includes(current.party)?current.party:'I'):'';
@@ -582,7 +582,7 @@ function route(){
   else if(m[1]==='stocks'){mountStocks(app,financeExplorerModel());}
   // The Races page was taken down on Nov. 19, 2026, the midterms over: its old links open the home page.
   else if(m[1]==='races'){location.replace('#home');}
-  else if(m[1]==='ratinggroups'){import('./rating-groups.js').then(r=>{r.renderRatingGroups(app,window.GROUP_RATINGS);paintLean(app);});}
+  else if(m[1]==='ratinggroups'){import('./rating-groups.js').then(r=>{if(m[3]==='grades')r.renderGrades(app,window.GROUP_RATINGS,[...SENATE,...HOUSE],m[2]);else{r.renderRatingGroups(app,window.GROUP_RATINGS);paintLean(app);}});}
   else if(m[1]==='race2028congress'){document.title='The 2028 Congressional races · CivicTrace';import('./race-2028-congress.js').then(r=>r.renderCongress(app,new Set([...Object.keys(byId),...Object.keys(BASIC)])));}
   else if(m[1]==='race2028'){document.title='The 2028 presidential race · CivicTrace';import('./race-2028.js').then(r=>r.renderRace(app,new Set([...Object.keys(byId),...Object.keys(BASIC)])));}
   else if(m[1]==='legislation'){if(m[2])renderBill(m[2]);else renderLegislation();}
