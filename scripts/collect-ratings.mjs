@@ -7,7 +7,7 @@
 // Writes public/group-ratings.json:
 //   {checked, groups: {key: {org, lean, issue, url, year, read, why?}},
 //    people: {id: [{group, org, lean, issue, score?, grade?, year, url, name}]}}
-// It asks as Public Ledger, a page at a time with a pause between. A site that answers with a bot check is left out
+// It asks as CivicTrace, a page at a time with a pause between. A site that answers with a bot check is left out
 // and said so; nothing is typed in by hand.
 import fs from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
@@ -225,7 +225,7 @@ export const araLatest=html=>{const links=[...String(html).matchAll(/href="([^"]
 export async function browserData(page,match,{settle=8000,need=null,act=null,timeout=90000}={}){
   let playwright;
   try{playwright=await import('playwright');}
-  catch{throw new Error('this group is read in a browser: run npm install --no-save playwright && npx playwright install chromium once');}
+  catch{throw new Error('this group is read in a browser: run npm install && npx playwright install chromium once');}
   const browser=await playwright.chromium.launch();
   try{
     const p=await browser.newPage(),got=[],seen=[],pending=[];

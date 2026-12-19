@@ -2,15 +2,33 @@
  "about": "What this person said that the local refresh collected (floor speeches in their own words, press releases, Bluesky and Threads posts), keeping only the sentences that name an alignment question's search phrases, for tagging to the questions (data/question-statements.json). From scripts/export-statements.mjs.",
  "person": "mendoza",
  "name": "JoAnna Mendoza",
- "built": "2026-12-08",
+ "built": "2026-12-19",
  "since": 2016,
  "counts": {
   "floor": 0,
   "press": 0,
-  "bluesky": 16,
+  "bluesky": 15,
   "threads": 0
  },
  "statements": [
+  {
+   "date": "2026-12-17",
+   "source": "bluesky",
+   "where": "Bluesky post",
+   "url": "https://bsky.app/profile/joannamendoza.com/post/3n4vbwut2dp2g",
+   "sentences": [
+    "Today, Congress has overwhelmingly voted to override Trump’s veto to release the Epstein files."
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "source": "bluesky",
+   "where": "Bluesky post",
+   "url": "https://bsky.app/profile/joannamendoza.com/post/3n4isbfpbgg2g",
+   "sentences": [
+    "Thank you to the Tucson Police Officers Association Charitable Foundation and the Tucson Police Department for making the holidays a little merrier."
+   ]
+  },
   {
    "date": "2026-12-06",
    "source": "bluesky",
@@ -130,33 +148,6 @@
    "url": "https://bsky.app/profile/joannamendoza.com/post/3mykrv4snpk2i",
    "sentences": [
     "Today is the LAST day to request a mail-in ballot."
-   ]
-  },
-  {
-   "date": "2026-10-19",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/joannamendoza.com/post/3myaokuya6e27",
-   "sentences": [
-    "My position on taxes is simple: corporations and billionaires need to pay their fair share, and our working families need PERMANENT relief."
-   ]
-  },
-  {
-   "date": "2026-10-18",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/joannamendoza.com/post/3my6fnxferk26",
-   "sentences": [
-    "No kings, and no puppets. #AZ06 is ready for real leadership, and it's important that we bring this energy to the voting booth."
-   ]
-  },
-  {
-   "date": "2026-10-15",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/joannamendoza.com/post/3mxwndpsmdl22",
-   "sentences": [
-    "Southern AZ workers deserve fair pay, a safe workplace, and the right to organize without fear."
    ]
   }
  ]

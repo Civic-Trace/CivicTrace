@@ -22,6 +22,21 @@ test('provisional labels work on hover, tap and keyboard focus, everywhere they 
   const app=readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
   assert.match(app,/class="prov-q\$\{cls\?' '\+cls:''\}" tabindex="0" role="button" aria-label="\$\{esc\(explain\)\}" data-prov=/);
   for(const ev of ['mouseover','focusin','click','keydown'])assert.ok(app.includes(`document.addEventListener('${ev}'`),ev);
-  assert.ok(app.includes("b.textContent=m[0];tip.append(b,t.slice(m[0].length))"),'"Provisional:" in bold at the start of the hover text');
+  assert.ok(app.includes("provisionalCard(el.dataset.prov)")&&app.includes("mk('div','tc-nm',c.title)"),'the hover text is a card with a bold "Provisional" title');
   assert.ok(!/>Provisional<\/b>|<small class="muted">provisional<\/small>|'Provisional':`/.test(app),'no provisional label left without its reason');
+});
+
+import {provisionalCard} from '../public/six-scores.js';
+test('a card with no counts splits its text into labeled rows',()=>{
+  const c=provisionalCard(provisionalPartExplain('promises',{clear:1}));
+  assert.equal(c.rows.length,2);
+  const o=provisionalCard(provisionalExplain('unbought',{pct:81.2,low:74.9,openEnded:true}));
+  assert.deepEqual(o.rows.map(r=>r[0]),['Why no letter','Why','Ranking']);
+});
+
+test('the hover card lists what they have, with how many a grade needs',()=>{
+  const c=provisionalCard(provisionalExplain('word',{pct:70,promises:5,claims:6,factChecked:2}));
+  assert.deepEqual(c.lines.map(l=>[l.lead,l.n,l.what,l.need]),[['',5,'decided promises',7],['or ',6,'checked claims',10],['of those ',2,'from fact-checkers',3]]);
+  assert.equal(provisionalCard(provisionalExplain('ideology',{lean:-30,questions:13,categories:3})).lines[0].need,15);
+  assert.equal(provisionalCard(provisionalExplain('peoplefirst',{pct:62,n:7,bills:4})).lines[1].need,5);
 });

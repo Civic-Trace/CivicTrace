@@ -14,13 +14,13 @@ const win={from:'2026-12-01',to:'2026-12-09'};
 const web=pages=>async url=>{const p=pages[url]||{status:404,body:''};return {ok:p.status<300,status:p.status,text:async()=>p.body};};
 const empty={queue:{items:[]},reviews:{decisions:[]},congress:{seats:[]}};
 
-test('a weekly job in autopilot, with the other weekly jobs ahead of the monthly FEC chain',()=>{
+test('a daily job in autopilot (Dec. 10, 2026), with the other daily jobs ahead of the FEC chain',()=>{
   const j=JOBS.find(j=>j.key==='race-2028-scan'),order=JOBS.map(j=>j.key);
-  assert.equal(j.when,'days:7');
+  assert.equal(j.when,'day');
   assert.deepEqual(j.steps,[['scripts/scan-2028.mjs']]);
   assert.ok(order.indexOf('race-2028-scan')<order.indexOf('corporate-pacs'));
-  // The Pulse pull for the Top 3 issues was already weekly (Dec. 8), with the Top 3 rebuilt after it.
-  assert.equal(JOBS.find(j=>j.key==='pulse-congress').when,'days:7');
+  // The Pulse pull for the Top 3 issues, daily too, with the Top 3 rebuilt after it.
+  assert.equal(JOBS.find(j=>j.key==='pulse-congress').when,'day');
   assert.ok(order.indexOf('pulse-congress')<order.indexOf('top-issues'));
 });
 

@@ -167,3 +167,12 @@ test('PACs by kind: a tree map without leadership PACs and politicians\' committ
   assert.match(app,/function mountPacKinds\(root\)/);assert.match(app,/mountPacKinds\(content\);/);
   for(const c of ['.pk-tile','.pk-list','.pk-bare','.pk-excl'])assert.ok(css.includes(c),c);
 });
+
+test('a PAC refund nets against the gifts in its kind, so the kinds add up to the FEC\'s net, not the gifts alone',()=>{
+  const s={pac:{rows:[[1,5000,'labor',0],[1,-1000,'labor',1],[2,2500,'lead',0],[3,-500,'lead',1],[4,-300,'oil',0]]}};
+  const k=pacKindsFor(s,{pacNames:{1:'Union PAC',2:'Leader PAC',3:'Other PAC',4:'Oil PAC'}});
+  assert.equal(k.kinds.find(x=>x.k==='labor').a,4000);
+  assert.equal(k.lead,2000);
+  assert.ok(!k.kinds.some(x=>x.k==='oil'),'a kind that nets to nothing or less is not drawn');
+  assert.ok(k.kinds.every(x=>x.pacs.every(p=>p.a>0)),'a committee whose refunds exceed its gifts in the window is not listed');
+});

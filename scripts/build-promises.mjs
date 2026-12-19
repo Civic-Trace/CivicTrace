@@ -16,8 +16,8 @@
 //                after the promise (or after taking office, for a promise made as a candidate), while others in their
 //                chamber acted on the question (activityIndex: every member's question evidence). It counts the same as
 //                broken; the reason says whether they have said anything on it since.
-//   unclear      some actions each way (often a bill that mixed several things); or no action from them when nobody
-//                else in their chamber acted on it either in the records read: a reviewer decides
+//   unclear      some actions each way (often a bill that mixed several things): a reviewer decides
+//   (kept also: rule joined-this-congress, rule B; not-tested also: rule no-record, rule A, when nobody else in their chamber acted either)
 //   no-action    in office, nothing on it yet, and the grace months haven't run out (the date they do is shown)
 //   not-tested   not in Congress (a candidate, a member-elect, or out of office) while the promise could be acted on
 //                or only one bill on it since the promise, every action on it the same way (rule one-bill)
@@ -39,6 +39,9 @@ import {sentences,commitmentIn} from '../src/promise-finder.mjs';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 export const GRACE_MONTHS=6;
 export const CLEAR_SHARE=0.8;
+export const JOINED_MIN=2;
+// The day this Congress began: the Jan. 3 of the latest odd year on or before today.
+export const congressStart=today=>{const y=+String(today||'').slice(0,4);if(!y)return '9999-12-31';const odd=y%2?y:y-1;return `${odd}-01-03`;};
 export const STATUSES=['kept','partly','broken','alleged','unclear','no-action','not-tested'];
 const MERGED={step:'partly',compromise:'partly'};
 const REVIEWABLE=new Set([...STATUSES,...Object.keys(MERGED),'not-a-promise','promise']);
@@ -154,10 +157,17 @@ export function judge(promise,acts,office,{today,grace=GRACE_MONTHS,review=null,
   const start=promise.date>office.from?promise.date:office.from,end=office.current?today:office.to;
   if(start>end)return {...base,...elect,status:'not-tested',rule:'not-in-office',why:office.takes?won:office.state?`Made after their last action on file in the state legislature (${fmt(office.to)}), so nothing of theirs after it can be checked yet.`:`Made after they left Congress (their last action on file is from ${fmt(office.to)}).`};
   if(promise.reactive)return {...base,status:'not-tested',rule:'nothing-to-oppose',why:'A promise to oppose or defend against something, and nothing on it has come up for them to act on.'};
+  // Rule B (since Dec. 16, 2026, the owner's call): no action after the promise, but this Congress they already sponsored or
+  // cosponsored at least 2 bills coded to the question on the promise's side, and none coded the other way: kept. A vote
+  // doesn't count here, only putting their name on a bill. Adds kept promises only, never broken ones.
+  const since=congressStart(today),inCongress=acts.filter(a=>a[3]>=since),joined=new Set(inCongress.filter(a=>a[4]===sideOf.get(a[0])&&(a[2]==='s'||a[2]==='c')).map(a=>a[1].split('#')[0]));
+  if(today&&joined.size>=JOINED_MIN&&!inCongress.some(a=>a[4]!==sideOf.get(a[0])))
+    return {...base,status:'kept',rule:'joined-this-congress',why:`They sponsored or cosponsored ${joined.size} bills on its side since ${fmt(since)}, the start of this Congress, and none went against it.`};
   const deadline=addMonths(start,grace),house=office.chamber==='S'?'Senate':'House';
   if(deadline<=end){const m=monthsBetween(start,end),span=m>=24?`${Math.floor(m/12)} years`:plural(m,'month');
     const others=activity?activity(promise.qs.map(([q])=>q),office.chamber,start,end):null;
-    if(others===0)return {...base,status:'unclear',rule:'no-record',why:`No bill or vote on it from them in ${span} in office after the promise, but none from anyone else in the ${house} either in the records read, so whether there was a bill to join is for a reviewer.`};
+    // Rule A (since Dec. 16, 2026, the owner's call): nobody in their chamber acted on it either, so there was nothing to join or vote on.
+    if(others===0)return {...base,status:'not-tested',rule:'no-record',why:`No bill or vote on it from them in ${span} in office after the promise, and none from anyone else in the ${house} either in the records read, so nothing on it has come up to act on yet.`};
     const said=spoke?` They last spoke on it on ${fmt(spoke)}.`:' Nothing they said on it since is on file.';
     return {...base,status:'alleged',rule:'no-action',why:`No bill on it introduced, sponsored or cosponsored, and no vote on it, in ${span} in ${office.state?'the state legislature':'office'} after the promise${others?`, while other members of the ${house} acted on it ${others===1?'once':`${others.toLocaleString('en-US')} times`}`:''}.${said}`};}
   if(office.current)return {...base,status:'no-action',rule:'grace',deadline,why:`Nothing on it yet. Counted as allegedly broken if there's still no bill or vote on it by ${fmt(deadline)}.`};

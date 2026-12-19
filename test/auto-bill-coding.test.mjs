@@ -71,8 +71,8 @@ test('holdings, automatically: only a report that makes it sure, for someone wit
 test('the autopilot runs the automatic rules where their inputs are ready',async()=>{
   const {JOBS}=await import('../scripts/autopilot.mjs');
   const steps=k=>{const j=JOBS.find(x=>x.key===k);return (typeof j.steps==='function'?j.steps(new Date()):j.steps).map(s=>s[0]);};
-  assert.deepEqual(steps('bills'),['scripts/build-bill-index.mjs','scripts/auto-bill-coding.mjs','scripts/build-question-record.mjs','scripts/build-promises.mjs']);
-  assert.deepEqual(steps('state-export'),['scripts/state-service.mjs','scripts/export-state-records.mjs','scripts/auto-bill-coding.mjs','scripts/state-acts.mjs']);
+  assert.deepEqual(steps('bills'),['scripts/build-bill-index.mjs','scripts/auto-bill-coding.mjs','scripts/build-question-record.mjs','scripts/build-promises.mjs','scripts/build-bill-issues.mjs']);
+  assert.deepEqual(steps('state-export'),['scripts/state-service.mjs','scripts/export-state-records.mjs','scripts/auto-bill-coding.mjs','scripts/state-acts.mjs','scripts/collect-state-positions.mjs','scripts/collect-state-positions.mjs','scripts/build-state-pvp.mjs']);
   assert.deepEqual(steps('statements-export'),['scripts/export-statements.mjs','scripts/auto-statements.mjs','scripts/question-statements.mjs','scripts/build-promises.mjs']);
   assert.deepEqual(JOBS.find(x=>x.key==='holdings').steps,[['scripts/review-holdings.mjs','--auto']]);
 });

@@ -1,42 +1,5 @@
 {
- "about": "Pledges Claude read out of saved campaign text, checked word for word, waiting for a person to approve them (npm run promises:extract -- --approve). Nothing here counts on the site yet. From scripts/promise-extractions.mjs.",
- "built": "2026-12-06",
- "items": [
-  {
-   "person": "larson",
-   "question": "abortion",
-   "side": 1,
-   "quote": "I'll be proud to work alongside @HillaryClinton to protect a woman's right to make her own decisions about her body & health",
-   "date": "2016-11-02",
-   "url": "https://web.archive.org/web/20161102232006/http://larsonforcongress.org/",
-   "where": "Campaign website, 2016: Home | John B. Larson For Congress"
-  },
-  {
-   "person": "walberg",
-   "question": "gun-purchase-limits",
-   "side": 1,
-   "quote": "I do not support this legislation and will continue to stand up for your right to keep and bear arms.",
-   "date": "2021-02-27",
-   "url": "https://web.archive.org/web/20210227055238/https://walbergforcongress.com/issues/_",
-   "where": "Campaign website, 2022: Issues | Tim Walberg for Congress"
-  },
-  {
-   "person": "quigley",
-   "question": "abortion",
-   "side": 1,
-   "quote": "He supports a full repeal of the Hyde Amendment",
-   "date": "2018-10-17",
-   "url": "https://web.archive.org/web/20181017153205/https://quigleyforcongress.com/issues/",
-   "where": "Campaign website, 2018: Issues - Quigley"
-  },
-  {
-   "person": "cloud",
-   "question": "abortion",
-   "side": 0,
-   "quote": "Michael Cloud will always fight to keep taxpayer dollars from funding abortion.",
-   "date": "2022-11-04",
-   "url": "https://web.archive.org/web/20221104215500/https://www.cloudforcongress.com/vision/health-care/",
-   "where": "Campaign website, 2022: Health Care - Cloud for Congress | Michael Cloud"
-  }
- ]
+ "about": "Pledges Claude read out of saved campaign text, checked word for word, waiting for a person to approve them (npm run promises:extract -- --approve, or one at a time in npm run review:desk). Nothing here counts on the site yet. From scripts/promise-extractions.mjs.",
+ "built": "2026-12-18",
+ "items": []
 }

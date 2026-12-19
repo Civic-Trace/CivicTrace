@@ -1,13 +1,13 @@
 {
   "name": "public-ledger",
   "owner": {
-    "name": "Public Ledger"
+    "name": "CivicTrace"
   },
   "plugins": [
     {
       "name": "morning-update",
       "source": "./plugins/morning-update",
-      "description": "Each morning: refresh the Public Ledger data that is due, check it (tests and a rebuild comparison), and report in plain English."
+      "description": "Each morning: refresh the CivicTrace data that is due, check it (tests and a rebuild comparison), and report in plain English."
     },
     {
       "name": "stock-trade-watch",

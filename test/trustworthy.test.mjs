@@ -79,6 +79,12 @@ test('the export keeps only claims the person made',()=>{
   const p={name:'Jon Ossoff',short:'Jon'};
   assert.ok(claimantIs('Jon Ossoff',p));assert.ok(claimantIs('Sen. Jon Ossoff',p));
   assert.ok(!claimantIs('Ossoff',p),'a surname alone could be anyone');assert.ok(!claimantIs('Viral image',p));assert.ok(!claimantIs('Jon Smith',p));
+  const trump={name:'Donald J. Trump',short:'Trump'};
+  assert.ok(claimantIs('Donald Trump',trump));assert.ok(claimantIs('Donald J. Trump',trump));
+  assert.ok(!claimantIs('Donald Trump Jr.',trump),'his son is someone else');assert.ok(!claimantIs('Donald J. Trump Jr.',trump));
+  assert.ok(!claimantIs('Eric Trump',trump));
+  const jr={name:'Hank Johnson Jr.',short:'Johnson'};
+  assert.ok(claimantIs('Hank Johnson Jr.',jr));assert.ok(claimantIs('Hank Johnson',jr),'people often drop their own suffix');assert.ok(!claimantIs('Hank Johnson Sr.',jr));
   const out=exportClaims([{subject:'ossoff',payload:JSON.stringify({claim:'X',claimant:'Jon Ossoff',url:'https://p/1',date:'2024-05-01',rating:'True',publisher:'PolitiFact'})},
     {subject:'ossoff',payload:{claim:'Y',claimant:'Facebook posts',url:'https://p/2'}}],new Map([['ossoff',p]]));
   assert.deepEqual(out.ossoff.map(c=>c.claim),['X']);

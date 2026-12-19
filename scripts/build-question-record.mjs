@@ -25,6 +25,7 @@
 //   public/question-evidence/<bioguide>.json   their items on each question, [[bill, kind, date, side]]
 //   public/question-meta.json      each coded bill's side, reason and title, by question
 //   npm run bills:record
+import {issueBills} from '../public/mainstream-issues.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import readline from 'node:readline';
@@ -158,6 +159,9 @@ function writePublic({built,questions,people,read}){
   fs.writeFileSync(path.join(ROOT,'public','question-stances.json'),JSON.stringify({about:'Each person\'s points on each alignment question from the bills, amendments and roll calls coded to it (data/question-bills.json), one credit per bill and repeats once (a reintroduced bill\'s (co)sponsorship, votes on one bill in one Congress): {bioguide: {question: [points for sides[0], points for sides[1], and, for the reviewed profiles, the first and latest vote toward sides[0] and toward sides[1]]}}. coded: how many bills, amendments and roll calls are coded to each question. Written by scripts/build-question-record.mjs; the stances, leans and matches are worked out in public/question-scores.js.',formula:QFORMULA,built,coded,people:stances}));
   const meta={};for(const [q,{bills}] of Object.entries(questions))meta[q]=Object.fromEntries(Object.entries(bills).map(([id,b])=>[id,[b.side,b.why,b.title]]));
   fs.writeFileSync(path.join(ROOT,'public','question-meta.json'),JSON.stringify({about:'Each coded bill, amendment or roll call on each alignment question: [side, why, title]. Written by scripts/build-question-record.mjs.',built,questions:meta}));
+  // The bills that count for each narrowed mainstream issue on the Ideology tab (public/mainstream-issues.js), so the page
+  // can count them without loading question-meta.json.
+  fs.writeFileSync(path.join(ROOT,'public','mainstream-issues.json'),JSON.stringify({about:'The coded bills that count for each narrowed mainstream issue, with their titles so a reintroduced bill counts once (public/mainstream-issues.js). Written by scripts/build-question-record.mjs.',built,bills:issueBills(meta)}));
   console.log(`Site files: stances for ${Object.keys(stances).length} people, ${files} evidence files, ${Object.keys(coded).length} coded questions.`);
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url))main().catch(e=>{console.error(e.message);process.exit(1);});

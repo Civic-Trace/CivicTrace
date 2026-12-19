@@ -1,6 +1,6 @@
 ---
 name: bill-influence
-description: Pull who lobbied on each bill Public Ledger follows (Gov Relations) and how its sponsor was funded (Poliscope), and save them for the bill pages. Use when asked to run or refresh bill lobbying or sponsor funding.
+description: Pull who lobbied on each bill CivicTrace follows (Gov Relations) and how its sponsor was funded (Poliscope), and save them for the bill pages. Use when asked to run or refresh bill lobbying or sponsor funding.
 ---
 
 # Bill influence
@@ -9,7 +9,7 @@ The Gov Relations and Poliscope connectors only work inside a Claude session, so
 
 ## Run it
 
-1. In the Public Ledger folder, merge origin/main first.
+1. In the CivicTrace folder, merge origin/main first.
 2. List the bills to pull: the ids in `public/research.json` `bills` (for example `119-s-1582`). For a first run do all; later runs only bills that have no entry in `public/bill-influence.json` or are older than 90 days (`pulled`).
 3. For each bill, with its number written the usual way (`119-s-1582` is "S. 1582", congress 119; Poliscope writes it `S-119-1582`):
    - Gov Relations `who_lobbies_on_bill` (bill "S. 1582", congress 119). Keep `reports_naming_it`, `firms_naming_it`, `clients_naming_it`, `url`, and for each of the top 15 `companies` by reports: `name`, `url`, `reports`, `lobbying_through`.

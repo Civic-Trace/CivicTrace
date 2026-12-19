@@ -13,7 +13,7 @@ CONGRESS_API_KEY=
 # https://www.govinfo.gov/api-signup
 GOVINFO_API_KEY=
 
-# Open States: state legislators' bills, votes and sponsorships
+# Open States: state legislators' bills, votes and sponsorships. Also read by npm run state:openstates (the daily "Before Congress" job).
 # https://openstates.org/accounts/signup/
 OPENSTATES_API_KEY=
 
@@ -93,3 +93,6 @@ LOCAL_AUTORUN=true
 LOCAL_STEPS=40
 # Optional: change the local port.
 PORT=8787
+
+# Your email, sent to the SEC with each request (the SEC refuses requests that name no contact): used by npm run employers:industries
+SEC_CONTACT=

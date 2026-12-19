@@ -109,6 +109,10 @@ test('Rule 1 leaves out rules for debate and namings; Rule 2 waits on a voice vo
   // a bill on the tab under another number but the same name is flagged, not skipped
   const maybe=scanBills(ALL,{...WEEK,research:{billIndex:[{id:'118-hr-1',title:'American Franchise Act'}]}}).items.find(x=>x.id==='119-hr-5267');
   assert.deepEqual(maybe.maybeOnSite,['118-hr-1']);
+  // a House and Senate pair with the same name is a companion, not text that moved (seen in the first real run, Dec. 9)
+  const s3525=billRecord(xml({n:3525,type:'S',title:'American Franchise Act',titles:[['Short Titles as Introduced','American Franchise Act']],actions:[['2025-10-01','Introduced in Senate']]}));
+  const pair=scanBills([...ALL,s3525],{...WEEK,research:{billIndex:[]}}).items.find(x=>x.id==='119-hr-5267');
+  assert.deepEqual(pair.companions,['119-s-3525']);assert.equal(pair.sameAs,undefined);
 });
 
 test('the queue: decided items never come back, a rejected bill comes back once as a law, approving puts it on the tab',()=>{

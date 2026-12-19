@@ -2,12 +2,34 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "king",
  "name": "Angus S. King, Jr.",
- "built": "2026-11-25",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 14,
-  "sentences": 110
+  "speeches": 16,
+  "sentences": 114
  },
  "statements": [
+  {
+   "date": "2026-12-17",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: MAPPING AMERICA'S PHARMACEUTICAL SUPPLY ACT",
+   "title": "MAPPING AMERICA'S PHARMACEUTICAL SUPPLY ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-17/html/CREC-2026-12-17-pt1-PgS6654.htm",
+   "sentences": [
+    "Mr. President, therefore, notwithstanding rule XXII, I ask unanimous consent that the Commerce, Science, and Transportation Committee be discharged from further consideration of H.R. 9436 and the Senate proceed to its immediate consideration; further, that the bill be considered read a third time and passed and that the motion to reconsider be considered made and laid upon the table.",
+    "What this bill does that I am going to be speaking about is simply-- it is very simple.",
+    "It is unfortunate that he has objected to this today, but we will see if there is any opportunity to move forward in the future."
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: GOVERNMENT FUNDING",
+   "title": "GOVERNMENT FUNDING",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgS6088-3.htm",
+   "sentences": [
+    "I think I heard the Senator express an openness to considering an amendment involving funding for Iran."
+   ]
+  },
   {
    "date": "2026-03-21",
    "source": "floor",

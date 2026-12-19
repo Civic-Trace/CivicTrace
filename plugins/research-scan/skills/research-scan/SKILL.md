@@ -1,9 +1,9 @@
 ---
 name: research-scan
-description: Search recent news and public records for developments that bear on Public Ledger's six scores, check each finding's identity match, log it in data/research-log.json and feed the review queues. Use when asked to run the research scan, brief on developments, or on the weekly schedule.
+description: Search recent news and public records for developments that bear on CivicTrace's six scores, check each finding's identity match, log it in data/research-log.json and feed the review queues. Use when asked to run the research scan, brief on developments, or on the weekly schedule.
 ---
 
-# Public Ledger research scan
+# CivicTrace research scan
 
 Find recent articles and official records about members of Congress and candidates that bear on the six scores, summarize each in our own words, rate it, and log it. `scripts/research-scan.mjs` checks every finding before it is logged.
 
@@ -48,7 +48,7 @@ Find recent articles and official records about members of Congress and candidat
 
 - Never change a score, a verdict, a score formula or a minimum from a finding. Never write to `public/` or to `data/legal-reviews.json` from a scan.
 - Unknown is not none: no finding means nothing was found in this scan, not that someone's record is clean.
-- A finding about a person is not a finding of ours. Write "the committee said", "the FEC records", not "Public Ledger found".
+- A finding about a person is not a finding of ours. Write "the committee said", "the FEC records", not "CivicTrace found".
 - Allegations, investigations, charges and convictions are different things; say which the source says.
 - Don't send email or post anything.
 

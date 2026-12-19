@@ -1,6 +1,6 @@
 {
  "note": "The 2028 presidential race page (#race-2028). Filed comes from the FEC by itself (npm run race:2028, Rule 1). Considering and Media speculated are listed here by hand, each with a dated source: Considering needs the person's own words that they are weighing a run, or an exploratory committee (Rule 2). Media speculated needs a news outlet naming them (Rule 3), never their own words. Someone who says they won't run goes in 'off'. Starting list: Wikipedia's 2028 Democratic, Republican and third-party primary pages, read Dec. 9, 2026. Rules: docs/RACE_2028.md.",
- "checked": "2026-12-09",
+ "checked": "2026-12-10",
  "considering": [
   {
    "party": "D",
@@ -282,6 +282,14 @@
    "date": "2026-11-16",
    "source": "Reuters",
    "url": "https://www.cp24.com/news/world/2026/11/16/here-are-the-republicans-emerging-as-potential-2028-contenders/"
+  },
+  {
+   "party": "R",
+   "name": "Marco Rubio",
+   "role": "U.S. Secretary of State",
+   "date": "2026-12-09",
+   "source": "Sinclair (ABC 33/40)",
+   "url": "https://abc3340.com/news/nation-world/marco-rubio-to-potentially-run-for-president-in-2028-jd-vance-secretary-of-state-2028-gop-new-york-rrt"
   }
  ],
  "checking": {

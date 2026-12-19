@@ -1,6 +1,6 @@
 ---
 name: claim-checker
-description: Link the sentences where a member of Congress says how they voted to one federal bill, so the roll calls can decide whether each matches, and queue them for review in Public Ledger. Use when asked to run the claim checker, check vote claims, or fill out Truthful Statements.
+description: Link the sentences where a member of Congress says how they voted to one federal bill, so the roll calls can decide whether each matches, and queue them for review in CivicTrace. Use when asked to run the claim checker, check vote claims, or fill out Truthful Statements.
 ---
 
 # Claim checker
@@ -9,7 +9,7 @@ Members often say how they voted without naming the bill by number ("I voted for
 
 ## Run it
 
-1. In the Public Ledger folder, merge origin/main first.
+1. In the CivicTrace folder, merge origin/main first.
 2. Run `npm run truth:find`. It collects the sentences from the saved campaign text, speeches and statements (in `.local/record-claim-candidates/`). Then run `npm run claims:check` to see how many wait.
 3. Run `npm run claims:check -- --batch 20`. It prints 20 unread sentences, each with the person, date, source and link.
 4. For each sentence, decide one of:

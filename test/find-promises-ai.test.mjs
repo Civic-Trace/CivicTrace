@@ -31,7 +31,7 @@ test('promise finder on autopilot: the prompt lists the questions and numbers th
 });
 test('promise finder on autopilot: a weekly job runs after the statements job',()=>{
   const keys=JOBS.map(j=>j.key),i=keys.indexOf('promise-finder');
-  assert.ok(i>keys.indexOf('statements-export'));assert.equal(JOBS[i].when,'days:7');
+  assert.ok(i>keys.indexOf('statements-export'));assert.equal(JOBS[i].when,'day');
 });
 
 test('promise finder on autopilot: no key is a quiet note, not a failure; a batch can be made and finished',async()=>{

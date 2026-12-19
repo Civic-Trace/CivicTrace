@@ -5,6 +5,7 @@
 import {gradeMark,gradeKey,pct1} from './grades.js';
 import {leanLabel,TRUSTWORTHY,IDEOLOGY_FIRM,provisionalExplain} from './six-scores.js';
 import {WHO} from './rankings.js';
+import {NEW_DAYS} from './first-graded.js';
 
 export const COVER_SCORES=[
   {key:'ideology',name:'Ideology',done:'placed'},
@@ -62,17 +63,36 @@ const inWho=(r,who)=>!who||(who==='C'?!!r.cand:!r.cand&&!r.office&&r.chamber===w
 // A reason, with its numbers taken out, so people waiting on the same thing are counted together.
 export const reasonOf=c=>c.group||reasonKey(c.why);
 export const reasonKey=w=>String(w||'No reason given').replace(/\s*\(\d[^)]*\)/g,'').replace(/\d[\d,.]*/g,'#').trim();
-export const SHOW=[['not','Not graded yet'],['graded','Graded'],['','Everyone']];
+export const SHOW=[['not','Not graded yet'],['graded','Graded'],['new','Newly graded'],['','Everyone']];
+// Dates the AP way ("Dec. 4"), for the new-grades note.
+const MON=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'];
+export const shortDate=d=>`${MON[Number(d.slice(5,7))-1]} ${Number(d.slice(8,10))}`;
+const dateSpan=ds=>{const a=ds.reduce((x,y)=>x<y?x:y),b=ds.reduce((x,y)=>x>y?x:y);return a===b?shortDate(a):a.slice(0,7)===b.slice(0,7)?`${shortDate(a)}–${Number(b.slice(8,10))}`:`${shortDate(a)} – ${shortDate(b)}`;};
+// The note above the tiles: who got a first grade in the last 14 days, score by score (public/first-graded.js).
+// fresh: {byKey: {key: Map(id → date)}, seen: the newest first grade this browser had seen before this visit}.
+export function freshNote(rows,fresh){
+  const name=new Map((rows||[]).map(r=>[r.id,r.name])),parts=[];let unseen=false;
+  for(const sc of COVER_SCORES){const m=fresh?.byKey?.[sc.key];if(!m?.size)continue;const ds=[...m.values()];if(!fresh.seen||ds.some(d=>d>fresh.seen))unseen=true;
+    const btn=`<button type="button" data-newkey="${sc.key}">${esc(sc.name)}</button>`;
+    parts.push(m.size===1?`${esc(name.get([...m.keys()][0])||'1 person')} got a first ${btn} grade (${dateSpan(ds)})`:`${m.size.toLocaleString('en-US')} people got their first ${btn} grade (${dateSpan(ds)})`);}
+  if(!parts.length)return '';
+  const list=parts.length<3?parts.join(', and '):`${parts.slice(0,-1).join(', ')}, and ${parts.at(-1)}`;
+  return `<div class="cv-new" role="status"><b>${unseen&&fresh.seen?'New since your last visit:':`New in the last ${NEW_DAYS} days:`}</b> ${list}.</div>`;
+}
 export const COVER_PAGE=50;
 
 // rows: Rankings rows, each with cover (coverageRow). state: {key, show, state, who, q, reason, all}. Returns the page.
-export function coverageHTML(rows,state={},{states=[],loading=false}={}){
-  const score=COVER_SCORES.find(s=>s.key===state.key)||COVER_SCORES[1],k=score.key,show=state.show??'not';
+export function coverageHTML(rows,state={},{states=[],loading=false,fresh=null}={}){
+  // "New" only counts people the page grades right now, so a tag can never outnumber the tile's graded count.
+  const gradedOn=key=>new Set((rows||[]).filter(r=>r.cover?.[key]?.graded===true).map(r=>r.id));
+  if(fresh?.byKey)fresh={...fresh,byKey:Object.fromEntries(Object.entries(fresh.byKey).map(([key,m])=>{const ok=gradedOn(key);return [key,new Map([...m].filter(([id])=>ok.has(id)))];}))};
+  const score=COVER_SCORES.find(s=>s.key===state.key)||COVER_SCORES[1],k=score.key,show=state.show??'not',isNew=fresh?.byKey?.[k]||new Map();
+  const newChip=key=>{const c=fresh?.byKey?.[key]?.size;return c?`<span class="cv-newchip">${c.toLocaleString('en-US')} new</span>`:'';};
   const scope=(rows||[]).filter(r=>(!state.state||r.state===state.state)&&inWho(r,state.who));
   const tiles=COVER_SCORES.map(s=>{
     const wait=loading&&s.disclosure,g=scope.filter(r=>r.cover?.[s.key]?.graded===true).length,all=scope.length,p=all?Math.round(g/all*100):0;
     if(!wait&&!g&&scope.some(r=>r.cover?.[s.key]?.graded==null))return `<button type="button" class="cv-tile" data-cover="${s.key}" aria-pressed="${s.key===k}"><span class="cv-name">${esc(s.name)}</span><span class="cv-num">Can't read disclosures right now</span><span class="cv-track" aria-hidden="true"><i style="width:0"></i></span><span class="cv-sub">The update service is offline</span></button>`;
-    return `<button type="button" class="cv-tile" data-cover="${s.key}" aria-pressed="${s.key===k}"><span class="cv-name">${esc(s.name)}</span>`
+    return `<button type="button" class="cv-tile" data-cover="${s.key}" aria-pressed="${s.key===k}"><span class="cv-name">${esc(s.name)}${newChip(s.key)}</span>`
       +`<span class="cv-num">${wait?'…':`<b>${g.toLocaleString('en-US')}</b> of ${all.toLocaleString('en-US')} ${s.done}`}</span>`
       +`<span class="cv-track" aria-hidden="true"><i style="width:${wait?0:p}%"></i></span><span class="cv-sub">${wait?'Reading their disclosures…':`${(all-g).toLocaleString('en-US')} not yet`}</span></button>`;
   }).join('');
@@ -81,25 +101,25 @@ export function coverageHTML(rows,state={},{states=[],loading=false}={}){
   const reasons=[...tally].sort((a,b)=>b[1]-a[1]);
   const q=String(state.q||'').trim().toLowerCase();
   const list=scope.filter(r=>{const c=r.cover?.[k];if(!c)return false;
-    if(show==='not'&&c.graded!==false)return false;if(show==='graded'&&c.graded!==true)return false;
+    if(show==='not'&&c.graded!==false)return false;if(show==='graded'&&c.graded!==true)return false;if(show==='new'&&!isNew.has(r.id))return false;
     if(state.reason&&reasonOf(c)!==state.reason)return false;
     return !q||String(r.name).toLowerCase().includes(q);}).sort((a,b)=>String(a.name).localeCompare(String(b.name)));
   const shown=state.all?list:list.slice(0,COVER_PAGE);
   const value=c=>!c.graded?(c.provisional&&Number.isFinite(c.value)?`<span class="cv-prov">${score.key==='ideology'?esc(signed(c.value)):pct1(c.value)} ${c.explain?`<span class="prov-q" tabindex="0" role="button" aria-label="${esc(c.explain)}" data-prov="${esc(c.explain)}">provisional</span>`:'provisional'}</span>`:'<span class="cv-none">—</span>')
     :score.key==='ideology'?`<b>${esc(signed(c.value))}</b> <span class="rk-chip rk-lean rk-${c.value<0?'lib':'con'}">${esc(leanLabel(c.value))}</span>`
     :`<b>${pct1(c.value)}</b> <span class="rk-chip gr-${gradeKey(c.value)}">${gradeMark(c.value)}</span>`;
-  const row=r=>{const c=r.cover[k];return `<tr><th scope="row"><a href="#${esc(r.id)}">${esc(r.name)}</a><span class="cv-meta">${esc([r.party,r.state,r.officeLabel||(r.cand?'Candidate':r.chamber==='S'?'Senate':r.chamber==='H'?'House':'')].filter(Boolean).join(' · '))}</span></th>`
+  const row=r=>{const c=r.cover[k];return `<tr><th scope="row"><a href="#${esc(r.id)}">${esc(r.name)}</a>${isNew.has(r.id)?`<span class="upd-new cv-newtag" title="First graded ${esc(shortDate(isNew.get(r.id)))}">New</span>`:''}<span class="cv-meta">${esc([r.party,r.state,r.officeLabel||(r.cand?'Candidate':r.chamber==='S'?'Senate':r.chamber==='H'?'House':'')].filter(Boolean).join(' · '))}</span></th>`
     +`<td class="cv-val">${value(c)}</td><td>${esc(String(c.what).replace(/^./,ch=>ch.toUpperCase()))}</td><td class="cv-why"${c.gap&&c.why?` title="${esc(c.why)}"`:''}>${c.graded?'':esc(c.gap||c.why||'')}</td></tr>`;};
   return `<div class="page-eyebrow">RANKINGS</div>${state.views||''}<h1>Who's graded</h1>
     <p class="rk-lede">A score needs enough evidence before it grades anyone. Here's who has each one, who doesn't yet, and why.</p>
-    <div class="cv-tiles">${tiles}</div>
+    ${freshNote(rows,fresh)}<div class="cv-tiles">${tiles}</div>
     <h2 class="cv-h">${esc(score.name)}: why ${not.length.toLocaleString('en-US')} ${not.length===1?'person isn\'t':'people aren\'t'} ${score.done} yet</h2>
     ${reasons.length?`<div class="cv-reasons">${reasons.slice(0,5).map(([w,c])=>`<button type="button" class="cv-reason" data-reason="${esc(w)}" aria-pressed="${w===state.reason}"><b>${c.toLocaleString('en-US')}</b> ${esc(label.get(w))}</button>`).join('')}</div>`:''}
     <div class="rk-bar"><label><span class="sr-only">Show</span><select class="rk-sel" data-cfilter="show">${SHOW.map(([c,l])=>`<option value="${c}"${c===show?' selected':''}>${l}</option>`).join('')}</select></label>
       <label><span class="sr-only">State</span><select class="rk-sel" data-cfilter="state"><option value="">All states</option>${states.map(([c,nm])=>`<option value="${esc(c)}"${c===state.state?' selected':''}>${esc(nm)}</option>`).join('')}</select></label>
       <label><span class="sr-only">Who</span><select class="rk-sel" data-cfilter="who">${WHO.map(([c,nm])=>`<option value="${c}"${c===(state.who||'')?' selected':''}>${nm}</option>`).join('')}</select></label>
       <label class="cv-q"><span class="sr-only">Name</span><input class="rk-sel" type="search" data-cfilter="q" placeholder="Find a name" value="${esc(state.q||'')}"></label>
-      <p>${list.length.toLocaleString('en-US')} ${list.length===1?'person':'people'}${state.reason?' with this reason':''}.</p></div>
+      <p>${list.length.toLocaleString('en-US')} ${list.length===1?'person':'people'}${show==='new'?` graded for the first time in the last ${NEW_DAYS} days`:''}${state.reason?' with this reason':''}.</p></div>
     <div class="cv-wrap"><table class="cv-table"><thead><tr><th scope="col">Name</th><th scope="col">${score.key==='ideology'?'Position':'Grade'}</th><th scope="col">Evidence counted</th><th scope="col">Why not yet</th></tr></thead>
       <tbody>${shown.map(row).join('')||`<tr><td colspan="4" class="rk-empty">${loading&&score.disclosure?'Reading their disclosures…':'No one matches.'}</td></tr>`}</tbody></table></div>
     ${list.length>shown.length?`<div class="rk-foot"><button type="button" class="rk-viewall" data-call>Show all ${list.length.toLocaleString('en-US')}</button></div>`:''}`;

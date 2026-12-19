@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "gillibrand",
  "name": "Kirsten E. Gillibrand",
- "built": "2026-12-09",
+ "built": "2026-12-19",
  "claims": [
   {
    "claim": "“President Trump’s tariffs are costing New York households an estimated $4,200 annually.”",
@@ -101,6 +101,14 @@
    "url": "https://politifact.com/article/2019/jul/01/kirsten-gillibrand-sexual-misconduct-al-franken/"
   },
   {
+   "claim": "\"Remember after the shooting in Las Vegas, (President Donald Trump) said, ‘Yeah, yeah, we’re going to ban the bump stocks.’ Did he ban the bump stocks? No.\"",
+   "claimant": "Kirsten Gillibrand",
+   "date": "2019-06-02",
+   "publisher": "PolitiFact",
+   "rating": "Pants on Fire",
+   "url": "https://politifact.com/factchecks/2019/jun/06/kirsten-gillibrand/kirsten-gillibrand-wrong-about-donald-trump-and-bu/"
+  },
+  {
    "claim": "\"I actually in 2005 ran on Medicare for all.\"",
    "claimant": "Kirsten Gillibrand",
    "date": "2019-05-22",
@@ -125,20 +133,28 @@
    "url": "https://politifact.com/factchecks/2019/mar/29/kirsten-gillibrand/gillibrand-claims-most-votes-against-trump-cabinet/"
   },
   {
+   "claim": "\"Almost every day another 9/11 survivor or responder dies from a 9/11-related cancer.\"",
+   "claimant": "Kirsten Gillibrand",
+   "date": "2019-03-11",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2019/mar/09/kirsten-gillibrand/gillibrand-highlights-911-cancer-deaths/"
+  },
+  {
+   "claim": "\"A black woman in New York City is 12 times more likely to die in childbirth than a white woman.\"",
+   "claimant": "Kirsten Gillibrand",
+   "date": "2019-03-04",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2019/mar/02/kirsten-gillibrand/gillibrand-raises-issue-racial-disparity-maternal/"
+  },
+  {
    "claim": "“Studies even show that when women go to Congress they get more things done - more bipartisan effort, more bills passed.”",
    "claimant": "Kirsten Gillibrand",
    "date": "2018-11-17",
    "publisher": "PolitiFact",
    "rating": "Mostly True",
    "url": "https://politifact.com/factchecks/2018/nov/16/kirsten-gillibrand/gilibrand-champions-women-legislators/"
-  },
-  {
-   "claim": "“When they declare victory at 4 percent unemployment, it is\nnot good enough. Because 4 percent unemployment means an 8 or\n9 percent unemployment in some cities for black women. It means\na 16 percent unemployment rate for black men. It means young\nveterans coming out of Iraq and Afghanistan, a 20 percent unemployment\nrate.\"",
-   "claimant": "Kirsten Gillibrand",
-   "date": "2018-11-15",
-   "publisher": "The Washington Post",
-   "rating": "Wrong",
-   "url": "https://www.washingtonpost.com/politics/2018/11/15/gillibrands-cascade-misfired-employment-stats/"
   },
   {
    "claim": "\"Black and Latino people in NYC are arrested at TEN times the rate of white people for virtually the same rate of marijuana usage.\"",
@@ -173,36 +189,12 @@
    "url": "https://politifact.com/factchecks/2017/apr/16/kirsten-gillibrand/will-oil-keystone-xl-pipeline-stay-us/"
   },
   {
-   "claim": "“When someone gets shot by a gun with a silencer, it’s quiet. Witnesses might not hear. Police will be less likely to track down the shooter.”",
-   "claimant": "Kirsten Gillibrand",
-   "date": "2017-03-14",
-   "publisher": "The Washington Post",
-   "rating": "Three Pinocchios",
-   "url": "https://www.washingtonpost.com/news/fact-checker/wp/2017/03/20/are-firearms-with-a-silencer-quiet/"
-  },
-  {
    "claim": "“Donald Trump actually stood on a debate stage and said that wages are ‘too high.’”",
    "claimant": "Kirsten Gillibrand",
    "date": "2016-08-12",
    "publisher": "FactCheck.org",
    "rating": "Out of Context",
    "url": "https://www.factcheck.org/2016/08/groundhog-friday-5/"
-  },
-  {
-   "claim": "“Donald Trump actually stood on a debate stage and said that wages are ‘too high.’”",
-   "claimant": "Kirsten Gillibrand",
-   "date": "2016-08-12",
-   "publisher": "FactCheck.org",
-   "rating": "Out of Context",
-   "url": "https://www.factcheck.org/2016/09/groundhog-friday-11/"
-  },
-  {
-   "claim": "“Donald Trump actually stood on a debate stage and said that wages are ‘too high.’”",
-   "claimant": "Kirsten Gillibrand",
-   "date": "2016-08-12",
-   "publisher": "FactCheck.org",
-   "rating": "Out of Context",
-   "url": "https://www.factcheck.org/2016/09/groundhog-friday-13/"
   }
  ]
 }

@@ -1,4 +1,4 @@
-// The 2028 presidential race page (#race-2028): npm run race:2028 (monthly, through scripts/autopilot.mjs).
+// The 2028 presidential race page (#race-2028): npm run race:2028 (daily since Dec. 10, 2026, through scripts/autopilot.mjs).
 // Reads the FEC's candidate totals for President, 2028 (needs FEC_API_KEY in .dev.vars, or FEC_API_KEY=header
 // where the network adds the key; DEMO_KEY works for a test but allows 40 calls an hour), saves them to
 // data/race-2028-fec.json, and writes public/race-2028.json with the three columns:

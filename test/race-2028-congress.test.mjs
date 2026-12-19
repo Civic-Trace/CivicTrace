@@ -41,7 +41,7 @@ test('hover lays out the race by party: incumbent with (Retiring) or (Up for re-
   const az=senatePanel(m,'AZ',allIds);assert.match(az,/Mark Kelly<\/a>[\s\S]*\(Up for re-election\)/);assert.match(az,/href="#kelly"/);
   assert.equal((az.match(/Not Yet Announced/g)||[]).length,2);
   const ca7=housePanel(T,'CA',allIds,'CA-7');
-  assert.match(ca7,/CA-7 House Race/);assert.match(ca7,/Doris O\. Matsui<\/a>[\s\S]*\(Retiring\)/);
+  assert.match(ca7,/CA-7 House Race/);assert.match(ca7,/Doris (O\. )?Matsui<\/a>[\s\S]*\(Retiring\)/,"her name as the House seats file has it, with or without the middle initial");
   assert.match(ca7,/Republican:<\/h4><div class="cg-newh">New Challengers\/Nominees:<\/div>[\s\S]*Jane Roe/);
   assert.doesNotMatch(ca7,/CA-1|Mike McGuire/,'a district panel shows only that seat');
   assert.match(housePanel(T,'AZ',allIds,'AZ-1'),/\(Up for re-election\)/);

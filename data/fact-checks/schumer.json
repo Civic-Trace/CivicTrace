@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "schumer",
  "name": "Charles E. Schumer",
- "built": "2026-12-09",
+ "built": "2026-12-19",
  "claims": [
   {
    "claim": "“The leading cause of death among children is a firearm.”",
@@ -21,22 +21,6 @@
    "url": "https://politifact.com/factchecks/2021/mar/26/charles-schumer/charles-schumer-misleads-georgia-voting-legislatio/"
   },
   {
-   "claim": "“Sure, it would be nice if the Republicans would join us, but they didn’t. I thought it was a little bit hypocritical of Mitch McConnell to say, ‘Oh, we did it bipartisan.’ Yeah, when Trump was president, Democrats in the minority didn’t block things. We worked to get something done.”",
-   "claimant": "Charles Schumer",
-   "date": "2021-03-06",
-   "publisher": "The Washington Post",
-   "rating": "Lacks context",
-   "url": "https://www.washingtonpost.com/politics/2021/03/11/schumers-claim-that-democrats-didnt-block-coronavirus-bills-when-minority/"
-  },
-  {
-   "claim": "\"You know what’s in this bill? No medical malpractice suits till 2024, even if they’re not covid-related.\"",
-   "claimant": "Charles E. Schumer",
-   "date": "2020-07-28",
-   "publisher": "The Washington Post",
-   "rating": "Three Pinocchios",
-   "url": "https://www.washingtonpost.com/politics/2020/08/06/schumers-overblown-attack-gop-proposal-medical-malpractice-lawsuits/"
-  },
-  {
    "claim": "\"The American people are overwhelmingly with us\" in calling witnesses in Senate trial",
    "claimant": "Charles Schumer",
    "date": "2020-01-24",
@@ -45,52 +29,12 @@
    "url": "https://politifact.com/factchecks/2020/jan/28/charles-schumer/schumer-accurately-says-public-supports-calling-wi/"
   },
   {
-   "claim": "Mitch McConnell \"ordered the Republican Judiciary Committee Chairman to do away with the long-standing requirement that senators be consulted about circuit court judicial nominees in their home states.\"",
-   "claimant": "Charles Schumer",
-   "date": "2019-04-05",
-   "publisher": "The Washington Post",
-   "rating": "Two Pinocchios",
-   "url": "https://www.washingtonpost.com/politics/2019/04/05/schumers-claim-that-blue-slips-were-longstanding-requirement-judicial-nominees/"
-  },
-  {
-   "claim": "“It is unbelievable the Trump budget calls for ... $850 billion cut in Medicare.”",
-   "claimant": "Charles Schumer",
-   "date": "2019-03-15",
-   "publisher": "The Washington Post",
-   "rating": "Two Pinocchios",
-   "url": "https://www.washingtonpost.com/politics/2019/03/15/democrats-engage-mediscare-spin-trump-budget/"
-  },
-  {
-   "claim": "“He sort of slammed the table and when Leader [Nancy] Pelosi\nsaid she didn’t agree with the wall, he just walked out and said\nwe have nothing to discuss.”",
-   "claimant": "Charles E. Schumer",
-   "date": "2019-01-15",
-   "publisher": "The Washington Post",
-   "rating": "In dispute",
-   "url": "https://www.washingtonpost.com/politics/2019/01/15/what-really-happened-white-house-situation-room/"
-  },
-  {
-   "claim": "“We’re kicking 13 million people off health insurance to give tax cuts to the wealthy.”",
-   "claimant": "Charles Schumer",
-   "date": "2017-11-16",
-   "publisher": "The Washington Post",
-   "rating": "Two Pinocchios",
-   "url": "https://www.washingtonpost.com/news/fact-checker/wp/2017/11/16/schumers-claim-that-the-gop-is-kicking-13-million-people-off-of-health-insurance/"
-  },
-  {
-   "claim": "“When the price for oil goes up on the markets, it goes right up, but it never goes down.”",
+   "claim": "\"When the price for oil goes up on the markets, it goes right up, but it never goes down.\"",
    "claimant": "Charles Schumer",
    "date": "2017-07-25",
    "publisher": "PolitiFact",
    "rating": "False",
    "url": "https://politifact.com/factchecks/2017/jul/25/charles-schumer/yes-chuck-schumer-oil-prices-do-fall/"
-  },
-  {
-   "claim": "“Twenty-five days of consecutive session on a bill that was partisan in the sense that Republicans were angry with it, but we still had the courage of our convictions to have a debate on the floor.”",
-   "claimant": "Charles Schumer",
-   "date": "2017-06-22",
-   "publisher": "The Washington Post",
-   "rating": "Not the Whole Story",
-   "url": "https://www.washingtonpost.com/news/fact-checker/wp/2017/06/22/history-lesson-how-the-democrats-pushed-obamacare-through-the-senate/"
   },
   {
    "claim": "\"President Obama became the first president since Carter to leave the White House with a smaller federal prison population than when he took office.\"",

@@ -1,6 +1,6 @@
 ---
 name: ratings-finder
-description: Pull the missing interest-group scorecard ratings (NTU, CCAGW, AFL-CIO and others) from each group's own page through the built-in browser on the owner's Mac, then add them to Public Ledger. Use when asked to fill in interest group ratings or read a group that says "reader still to be written" or "its site turns scripts away".
+description: Pull the missing interest-group scorecard ratings (NTU, CCAGW, AFL-CIO and others) from each group's own page through the built-in browser on the owner's Mac, then add them to CivicTrace. Use when asked to fill in interest group ratings or read a group that says "reader still to be written" or "its site turns scripts away".
 ---
 
 # Ratings finder

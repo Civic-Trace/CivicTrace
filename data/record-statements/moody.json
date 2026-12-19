@@ -2,12 +2,37 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "moody",
  "name": "Ashley Moody",
- "built": "2026-11-25",
+ "built": "2026-12-13",
  "counts": {
-  "speeches": 26,
-  "sentences": 205
+  "speeches": 28,
+  "sentences": 212
  },
  "statements": [
+  {
+   "date": "2026-12-11",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FEDERAL DISASTER ASSISTANCE COORDINATION ACT",
+   "title": "FEDERAL DISASTER ASSISTANCE COORDINATION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/html/CREC-2026-12-11-pt1-PgS6399.htm",
+   "sentences": [
+    "So, again, I urge my colleagues today to pass this important legislation."
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: HOME SCHOOL GRADUATION RECOGNITION ACT",
+   "title": "HOME SCHOOL GRADUATION RECOGNITION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-03/html/CREC-2026-12-03-pt1-PgS5944.htm",
+   "sentences": [
+    "Our State has become a national leader in school choice because we understand that every child learns differently, and parents should have the freedom to choose the educational path that works best for their family.",
+    "This is a straightforward, bipartisan measure that respects parental rights, supports educational freedom, and ensures qualified homeschool graduates are treated fairly.",
+    "Adam is not a firefighter, he is not a paramedic or a law enforcement officer, but when there is a house on fire, mere seconds can mean the difference between life and death.",
+    "And while we often have the privilege of presenting this award to members of law enforcement or our first responder communities, Adam's story reminds us that heroism is not exclusive to those that wear a badge.",
+    "Today, I am going to be asking unanimous consent to pass my Home School Graduation Recognition Act.",
+    "I urge my colleagues to join me in passing the Home School Graduation Recognition Act by unanimous consent."
+   ]
+  },
   {
    "date": "2026-11-19",
    "source": "floor",

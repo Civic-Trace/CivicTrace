@@ -1,4 +1,4 @@
-// The weekly new-legislation scan (since Dec. 9, 2026): npm run bills:scan, every Monday from 7 AM through scripts/autopilot.mjs.
+// The new-legislation scan (since Dec. 9, 2026; daily since Dec. 10, weekly on Mondays before): npm run bills:scan, through scripts/autopilot.mjs.
 // It finds the bills that moved in Congress since the last scan and aren't on the Legislation tab yet, and the new roll
 // calls and laws on the bills that are. It reads the bill index (scripts/build-bill-index.mjs: GovInfo's BILLSTATUS files,
 // no key), which the job reads again first, so nothing here needs an API key.
@@ -158,7 +158,8 @@ export function scanBills(bills,{from,to,research,amendments=[]}){
     const last=[...(b.steps||[])].reverse().find(s=>s.date<=to)||null;
     items.push({kind:'new',id:b.id,num:billNum(b),congress:b.c,title:n.headline,aka:n.aka,
       ...(n.renamed?{renamed:n.renamed}:{}),...(n.acronym?{acronym:n.acronym}:{}),
-      ...(sameAs.length?{sameAs}:{}),...(subs.length?{substitute:subs}:{}),...(maybe.length?{maybeOnSite:maybe}:{}),
+      // the same name on another bill means its text moved here only when this bill was renamed; otherwise it's a companion
+      ...(sameAs.length?(n.renamed?{sameAs}:{companions:sameAs}):{}),...(subs.length?{substitute:subs}:{}),...(maybe.length?{maybeOnSite:maybe}:{}),
       status:lawStep&&lawStep.date<=to?'law':(b.steps||[]).some(s=>s.date<=to&&(s.what==='passed'||s.what==='agreed'))?'passed':'voted',
       ...(lawStep&&lawStep.date<=to?{law:`Public Law ${lawStep.law}`,date:lawStep.date}:{}),
       steps:(b.steps||[]).filter(s=>s.date<=to),last:last?{date:last.date,text:last.text}:b.latest||null,
@@ -251,7 +252,7 @@ export function decide(queue,reviews,nums,decision,at){
 export function describe(it){
   const rolls=(it.rolls||[]).map(v=>`   ${CH[v.ch]} roll call ${v.roll}, ${v.date}${v.what?`: ${v.what}`:''} ${v.url}`).join('\n');
   if(it.kind==='update')return `${it.n}. ${it.num}, already on the tab as "${it.title}": ${[it.law?`became ${it.law} on ${it.date}`:null,(it.rolls||[]).length?`${it.rolls.length} new roll call${it.rolls.length>1?'s':''}`:null].filter(Boolean).join('; ')}\n${rolls}`;
-  const flags=[it.renamed?`RENAMED: introduced as "${it.renamed.from}"`:null,it.sameAs?.length?`same name as ${it.sameAs.join(', ')} (its text likely moved here)`:null,
+  const flags=[it.renamed?`RENAMED: introduced as "${it.renamed.from}"`:null,it.sameAs?.length?`same name as ${it.sameAs.join(', ')} (its text likely moved here)`:null,it.companions?.length?`companion bill${it.companions.length>1?'s':''} with the same name: ${it.companions.join(', ')}`:null,
     it.substitute?.length?`text replaced by ${it.substitute.map(a=>a.id).join(', ')}`:null,it.aka?.length?`also called: ${it.aka.join('; ')}`:null,
     it.acronym?`suggested short form (not in records; check it's used): ${it.acronym}`:null,it.maybeOnSite?.length?`a bill on the tab has this name: ${it.maybeOnSite.join(', ')}`:null].filter(Boolean);
   return `${it.n}. ${it.num}: ${String(it.title).replace(/[.\s]+$/,'')}. ${it.status==='law'?`Became ${it.law} on ${it.date}.`:it.last?`Latest: ${it.last.text} (${it.last.date})`:''}\n${flags.map(f=>`   ${f}`).join('\n')}${flags.length?'\n':''}${rolls}${rolls?'\n':''}   ${it.links.congress}`;

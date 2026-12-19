@@ -1,6 +1,6 @@
 ---
 name: promise-finder
-description: Find specific, checkable campaign promises in a person's saved campaign text and queue them for review in Public Ledger. Use when asked to run the promise finder, find promises for someone, or fill out the Trustworthy score.
+description: Find specific, checkable campaign promises in a person's saved campaign text and queue them for review in CivicTrace. Use when asked to run the promise finder, find promises for someone, or fill out the Trustworthy score.
 ---
 
 # Promise finder
@@ -9,7 +9,7 @@ You read what a person said and pick out the pledges a voter could later check. 
 
 ## Run it
 
-1. In the Public Ledger folder, merge origin/main first.
+1. In the CivicTrace folder, merge origin/main first.
 2. Choose the people. If the owner named some, use them. Otherwise take people with no promises found yet: `node scripts/score-coverage.mjs` lists who lacks a Trustworthy grade and why. Do a handful per run (5 to 10), not hundreds.
 3. For each person run `npm run promises:extract -- --text <id>`. It prints the issue questions (id, label, what side 0 and side 1 mean) and every saved document with its link and date. If it says no saved documents, say that person was not read. Do not look for the text elsewhere, and never write from memory.
 4. Pick out pledges. Count one only when all of these are true:

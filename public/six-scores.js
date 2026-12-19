@@ -155,7 +155,37 @@ export function acrossComponent(person,across){
   if(!have.length)return {...none(`Fewer than ${ACROSS_MIN.bills} sponsored bills and ${ACROSS_MIN.cosponsored} cosponsorships this Congress`),bills,cross};
   return {complete:true,value:have.reduce((t,x)=>t+x.value,0)/have.length,bills,cross,congress:across.congress,chamber:r.chamber,why:null};
 }
+// A president's Effectiveness (approved Dec. 15, 2026): Agenda Enacted, the share of the bills the White House formally
+// supported (a Statement of Administration Policy that supports the bill) that became law in the term, against the
+// median share of the three completed terms before it (Obama's second, Trump's first and Biden's).
+//   Agenda Enacted = 100% × min(1, their term's share ÷ the median of those three shares); minimum 10 supported bills in
+//   each of the four terms. A term whose bill files or statements aren't read yet is unknown, and waits the whole score.
+// stats: public/exec-actions.json "effectiveness": {current: 'trump2', terms: [{id, label, benchmark, supported, enacted, unread: [congresses]}]}.
+export const AGENDA={minSupported:10};
+export function agendaEnacted(stats){
+  const terms=stats?.terms||[],cur=terms.find(t=>t.id===stats?.current),bench=terms.filter(t=>t.benchmark);
+  const share=t=>t.supported>0?t.enacted/t.supported:null;
+  const waits=[];
+  const check=t=>{if(!t)return 'not read yet';if(t.statementsUnread)return 'the White House statements back to its start aren\'t read yet';if(t.unread?.length)return `the ${t.unread.join(', ')} Congress bill files aren't read yet`;
+    if(!(t.supported>=AGENDA.minSupported))return `only ${t.supported||0} supported bills read (it takes ${AGENDA.minSupported})`;return null;};
+  const why=check(cur);if(why)waits.push(`${cur?.label||'This term'}: ${why}`);
+  if(bench.length<3)waits.push('the three comparison terms (Obama 2013–2017, Trump 2017–2021, Biden 2021–2025) aren\'t all read yet');
+  for(const t of bench){const w=check(t);if(w)waits.push(`${t.label}: ${w}`);}
+  const sh=bench.map(share).filter(x=>x!=null).sort((a,b)=>a-b),median=sh.length===3?sh[1]:null;
+  if(waits.length||!median)return {pct:null,share:cur?share(cur):null,median,why:`Waiting: ${waits.join('; ')||'no comparison yet'}`,terms};
+  const v=100*Math.min(1,share(cur)/median);
+  return {pct:round1(v),share:share(cur),median,why:null,terms};
+}
 export function showsUp(person,{attendance=null,getItDone=null,across=null,asOfYear=null}={}){
+  const r=showsUpMembers(person,{attendance,getItDone,across,asOfYear});
+  if(!person?.office)return r;
+  const e=agendaEnacted(person.execEffectiveness),g=e.pct!=null?graded(e.pct):null,pc=v=>`${(v*100).toFixed(1)}%`;
+  const note=e.pct!=null?`${e.terms.find(t=>t.id===person.execEffectiveness.current).enacted} of ${e.terms.find(t=>t.id===person.execEffectiveness.current).supported} bills the White House supported became law (${pc(e.share)}); the median of the three terms before is ${pc(e.median)}`:e.why;
+  return {...r,...g,pct:g?.pct??null,basis:g?'agenda':null,agenda:e,
+    parts:[{key:'agenda',label:'Agenda Enacted',value:e.pct,weight:e.pct!=null?1:0,base:1,note}],
+    why:g?null:e.why,needs:[['The White House\'s formal positions on bills, four terms back to 2013 (American Presidency Project)',!!person.execEffectiveness?.terms?.length],['Which of those bills became law (GovInfo bill files, 113th Congress on)',e.pct!=null]]};
+}
+function showsUpMembers(person,{attendance=null,getItDone=null,across=null,asOfYear=null}={}){
   const a=showingUpComponent(person,attendance,{asOfYear}),d=getItDoneComponent(person,getItDone),x=acrossComponent(person,across);
   const law={complete:!!d.complete,value:d.complete?d.value:null,getItDone:d,cel:null,why:d.why};
   const list=[['attendance','Attendance',a],['lawmaking','Lawmaking',law],['across','Working Across the Aisle',x]];
@@ -240,6 +270,43 @@ export const PART_MEANING={
     action:['How often their votes and bills favor working people over the wealthy and corporations.','It shows whose side they take when the two want different things.'],
     cci:['How closely their votes follow their business funders\' positions and the bills those funders lobbied on.','Siding with your funders over your voters is the warning sign this looks for.']},
 };
+// One plain example of what each part is (Dec. 18, 2026), the third row of its hover card: no calculation, just what the
+// thing looks like, with made-up cases. Added to the [what, why] pairs above, so each entry is [what, why, example].
+const MEANING_EXAMPLE={
+  big:{
+    donor:'A campaign funded mostly by thousands of $25 and $50 online gifts scores high here. One funded mostly by $2,900 checks from a few hundred wealthy donors scores low.',
+    pac:'A campaign that takes checks from a big company\'s PAC and a lobbyist\'s PAC loses more than one that takes a check from a union\'s PAC.',
+    reliance:'If most of a campaign\'s money arrives in PAC checks, it loses far more than one where PACs gave a small slice.',
+    earmarks:'A group collects $2,900 checks from its members, bundles them and hands the pile to the campaign. The group gets the credit for all of it.',
+    stocks:'Owning shares of an oil company and a bank counts. A mutual fund or a blind trust the member doesn\'t control does not.',
+    trades:'A member who buys and sells shares of companies several times a year while in office. A member who owns stock but never trades it has no trading penalty.',
+    bonuses:'A campaign that took no corporate PAC money and none from a tracked lobby earns the bonus. One that took a single check from a drug company\'s PAC does not.',
+    pledges:'A member who signed the pledge to take no corporate PAC money, or who cosponsored a bill to ban stock trading in Congress, earns a point for it.'},
+  trust:{
+    promises:'They promised voters to cap insulin prices, and later voted for a bill that does it. That promise is checked against the vote.',
+    truth:'They say a bill "cut taxes for everyone" and a fact-checker rates that False. Or they say "I voted against the bill" and the roll call shows they did.'},
+  word:{
+    kept:'They promised to back a cap on insulin prices and then voted for it.',
+    partly:'They promised to lower prescription drug costs, and backed a bill that lowers the price of only one kind of drug.',
+    broken:'They promised to back a cap on insulin prices and then voted against it.',
+    alleged:'They promised to act on childcare costs, then for a year introduced and voted on nothing about it while others in their chamber did.',
+    waiting:'A promise about a bill that hasn\'t come to a vote yet, or one too vague to test, like "I will fight for families".'},
+  showsup:{
+    attendance:'A senator who skips the vote on a bill because of a campaign trip has a missed vote. One who votes on nearly every bill has none.',
+    lawmaking:'A member whose bills often get out of committee and pass does well here. One whose bills never leave the committee does not.',
+    across:'A Republican whose bill draws a Democratic cosponsor, or who cosponsors a Democrat\'s bill, is working across the aisle.'},
+  aboveboard:{
+    outside:'A member who sits on a banking committee and takes a board seat at a bank, or a consulting fee from one, loses points here.',
+    gifts:'A paid trip to a resort conference from a trade group that lobbies their committee counts. Coffee with a constituent does not.',
+    tradeConflicts:'A member on the energy committee who buys oil company shares just before a vote on drilling rules.',
+    dodger:'A stock trade reported eight months after the 45-day deadline, or an annual report never filed.',
+    legal:'An FEC fine for filing campaign paperwork late is a confirmed finding. A complaint no one has decided yet is an allegation, which counts less.'},
+  peoplefirst:{
+    action:'A vote to raise the minimum wage favors working people. A vote for a tax break aimed at big corporations favors the other side.',
+    cci:'A member whose biggest funders are pharma companies, and who votes their way on drug pricing more than others in their party do.'},
+};
+for(const [k,v] of Object.entries(MEANING_EXAMPLE.big))UNBOUGHT_MEANING[k].push(v);
+for(const [score,m] of Object.entries(MEANING_EXAMPLE))if(score!=='big')for(const [k,v] of Object.entries(m))PART_MEANING[score][k].push(v);
 // The FEC's PAC types (public/pac-types.js) in their formula's groups.
 export const UNBOUGHT_PAC_GROUP={corporate:'corporate',lobbyist:'lobbyist',trade:'trade',membership:'trade',cooperative:'trade',
   leadership:'political',party:'political',candidate:'political',unconnected:'ideological',labor:'union',joint:'other',other:'other'};
@@ -356,7 +423,45 @@ export function lobbySummary(list){
 export function unbought(person,{sizes=null,pacRows=null,earmarks=[],snapshot=null,trades=null,pledges=[],jfc=null,earmarksComplete=false,inCongress=true,pacSampled=null,lobby=null}={}){
   const c=person?.camp||{},R=c.receipts,W=UNBOUGHT[person?.chamber==='S'?'S':'H'];
   const needs=[['The cycle\'s FEC report',R>0&&!c.missing],[inCongress?'Their financial disclosure read (holdings and trades)':'Their candidate financial report read (holdings)',false]];
-  if(person?.office)return {pct:null,why:'Not graded for a president: there is no 2026 campaign to compare',parts:[],needs};
+  if(person?.office){
+    // A president (approved Dec. 15, 2026): each campaign (2016, 2020, 2024) is scored with the members' own formula (Senate
+    // weights), its joint fundraising money credited to the people behind it by each committee's own gift sizes, and the
+    // parts are combined by money raised. Without the OGE holdings the grade waits, but the money parts show.
+    const cyc=Object.entries(person.execMoney?.cycles||{});
+    const needsP=[['The 2016, 2020 and 2024 campaign reports (gift sizes and PAC types)',cyc.length===3],['His OGE financial reports read (holdings and trades)',false]];
+    if(cyc.length<3)return {pct:null,why:"Waiting: his 2016, 2020 and 2024 campaign money isn't read yet",parts:[],needs:needsP};
+    const runs=cyc.map(([cy,m])=>{
+      const sizes={brackets:m.sizes.map(t=>({total:t})),notSorted:0,start:m.start,end:m.end};
+      const people=m.jfcs.reduce((t,j)=>t+(j.bands?j.amount:0),0),unread=m.jfcs.reduce((t,j)=>t+(j.bands?0:j.amount),0);
+      const bands=SIZE_BRACKETS.map((_,i)=>m.jfcs.reduce((t,j)=>t+(j.bands?j.bands[i]:0),0));
+      const camp={receipts:m.receipts,indiv:m.individuals,unitemized:m.unitemized,itemized:m.itemized,pac:m.pacs,transfers:people+unread,self:m.self,start:m.start,end:m.end};
+      const r=unbought({...person,office:null,chamber:'S',camp},{sizes,pacRows:m.pacRows,jfc:{transferred:people+unread,people,bands},inCongress:false});
+      return {cy,w:m.receipts,r,unread};
+    });
+    const tw=runs.reduce((t,x)=>t+x.w,0),pts=(x,k)=>x.r.parts.find(p=>p.key===k)?.points||0,avg=k=>runs.reduce((t,x)=>t+pts(x,k)*x.w,0)/tw;
+    const parts=['donor','pac','reliance','earmarks'].map(k=>({...runs[0].r.parts.find(p=>p.key===k),points:round1(avg(k)),note:`${runs.map(x=>`${x.cy}: ${pts(x,k)}`).join(' · ')} (combined by money raised)`}));
+    const unreadAll=runs.reduce((t,x)=>t+x.unread,0);
+    const cycles=runs.map(x=>({cy:x.cy,receipts:x.w,parts:x.r.parts.map(p=>({key:p.key,points:p.points}))}));
+    const unreadNote=unreadAll?`; $${Math.round(unreadAll).toLocaleString('en-US')} passed on by joint committees not found is left out`:'';
+    const hold=person.execHoldings,tc=person.execTradeCounts;
+    needsP[1][1]=!!(hold&&tc);
+    if(!hold||!tc)return {pct:null,raw:null,parts,needs:needsP,cycles,why:`Waiting: his stock holdings and trades from his OGE reports aren't read yet${unreadNote}`};
+    // Stocks Owned and Stock Trading from his OGE reports (a floor: Part 6 stock lines at the low end of each range, and every
+    // trade line on his transaction reports). Each applies once, not per campaign.
+    const stockValue=(hold.valueAtLeast||0)+(hold.partTwoStock?.valueAtLeast||0),stocks=UNBOUGHT.stocks.max*(hill(stockValue,UNBOUGHT.stocks.midpoint)||0);
+    const trades=UNBOUGHT.trades.countMax*(hill(tc.n,UNBOUGHT.trades.countMidpoint)||0);
+    parts.push({key:'stocks',label:'Stocks Owned',points:-round1(stocks),floor:true,floorText:'or more',note:`At least $${Math.round(stockValue).toLocaleString('en-US')} in individual stocks on his OGE report (${hold.stocks} stock lines read, each at the low end of its range, plus Trump Media)`},
+      {key:'trades',label:'Stock Trading',points:-round1(trades),note:`${tc.n} trade reports on his OGE transaction reports`});
+    const corporate=runs.some(x=>(x.r.pacBy?.corporate||0)>0);
+    const bonusItems=[{label:'No corporate PAC money',max:UNBOUGHT.bonus.noCorporatePac,status:corporate?'no':'yes',why:corporate?'some PAC money is from corporate PACs':'none of his PAC money is from corporate PACs',points:corporate?0:UNBOUGHT.bonus.noCorporatePac},
+      {label:'No lobby money',max:UNBOUGHT.bonus.noLobby,status:'waiting',why:'not every lobby tracker read for his campaigns',points:0},
+      {label:'Holds no individual stocks',max:UNBOUGHT.bonus.noStocks,status:'no',why:'he holds individual stocks',points:0}];
+    const bonus=bonusItems.reduce((t,b)=>t+b.points,0);
+    parts.push({key:'bonuses',label:'Independence Bonuses',points:bonus,note:bonusItems.map(b=>`${b.status==='yes'?'✓':b.status==='waiting'?'…':'✕'} ${b.label}${b.status==='yes'?` +${b.points}`:''} (${b.why})`).join(' · '),items:bonusItems});
+    const raw=UNBOUGHT.base+parts.reduce((t,p)=>t+(p.points||0),0);
+    const pct=Math.min(UNBOUGHT.ceiling,Math.max(0,round1(raw)));
+    return {pct,raw,parts,needs:needsP,cycles,why:null,note:`Floors: his stocks and trades are counted from what could be read${unreadNote}`};
+  }
   if(!(R>0)||c.missing)return {pct:null,why:'No FEC report for this cycle yet',parts:[],needs};
   const share=n=>Number.isFinite(n)?n/R:0;
   // Small-Donor Support: each gift-size band's share of receipts × its weight, when the FEC's gift sizes reconcile to what
@@ -483,18 +588,25 @@ export function aboveBoard(person,{trades=null,conflicts=null,asOfYear=null}={})
   const checked=tradeChecks(ownTrades(norm,person?.holdings),trades?.overseen||[]);
   const covered=!!trades?.covered;
   const legal=legalTrouble(person?.ethics,{asOfYear,stockActCovered:covered&&checked.rows.length>0});
-  const tc=tradeConflicts(checked.rows,{covered,inDonors:trades?.inDonors||0,why:trades?.why,known:trades?.known});
-  const dodger=disclosureDodger(checked.rows,person?.annualDisclosures||[],{covered,why:trades?.why});
-  if(covered&&!checked.rows.length){dodger.index=null;dodger.why='No trades to report';}
+  const tc0=tradeConflicts(checked.rows,{covered,inDonors:trades?.inDonors||0,why:trades?.why,known:trades?.known}),tc=person?.office&&person.execTradeCounts?.n>0?{index:null,why:'Waiting: the trades aren\'t matched yet to the industries and the actions (orders, tariffs, laws) they follow',n:person.execTradeCounts.n,parts:null}:tc0;
+  // A president's trades are counted from the OGE reports' summary (person.execTradeCounts, since Dec. 15, 2026): Stock
+  // Disclosure Dodger on them, the trade-conflict parts waiting for the trades to be matched to industries and actions.
+  const pc=person?.office&&person.execTradeCounts?.n>0?person.execTradeCounts:null;
+  const dodger=pc?disclosureDodger([],person?.annualDisclosures||[],{counts:pc}):disclosureDodger(checked.rows,person?.annualDisclosures||[],{covered,why:trades?.why});
+  if(!pc&&covered&&!checked.rows.length){dodger.index=null;dodger.why='No trades to report';}
   const coi=conflictsComponent(person,conflicts);
-  const idx={outside:coi.complete?coi.outside:null,gifts:coi.complete?coi.gifts:null,tradeConflicts:tc.index,dodger:dodger.index};
+  // A president's gifts are every gift on his OGE report's Part 9 (approved Dec. 18, 2026): he has no committee to decide whose
+  // gifts count, and the members' Gifts & Travel formula applies to all of them.
+  const eg=person?.office&&person.execGifts?.count>0?person.execGifts:null;
+  const egIndex=eg?Math.min(100,round1(60*hill(eg.total,10000)+Math.min(40,10*eg.count))):null;
+  const idx={outside:coi.complete?coi.outside:null,gifts:coi.complete?coi.gifts:egIndex,tradeConflicts:tc.index,dodger:dodger.index};
   const W=ABOVE_BOARD.weights,used=Object.keys(W).filter(k=>Number.isFinite(idx[k])),wsum=used.reduce((t,k)=>t+W[k],0);
   const deduction=used.length?used.reduce((t,k)=>t+W[k]*idx[k],0)/wsum:null;
   const parts=[
     {key:'outside',label:'Outside Income & Conflicts',index:idx.outside,points:idx.outside==null?null:-round1(W.outside/wsum*idx.outside),note:coi.complete?null:coi.why},
-    {key:'gifts',label:'Gifts & Travel',index:idx.gifts,points:idx.gifts==null?null:-round1(W.gifts/wsum*idx.gifts),note:coi.complete?null:coi.why},
+    {key:'gifts',label:'Gifts & Travel',index:idx.gifts,points:idx.gifts==null?null:-round1(W.gifts/wsum*idx.gifts),note:coi.complete?null:eg?`${eg.count} gifts worth $${Math.round(eg.total).toLocaleString('en-US')} on his OGE report, every one counted`:coi.why},
     {key:'tradeConflicts',label:'Trade Conflicts',index:tc.index,points:tc.index==null?null:-round1(W.tradeConflicts/wsum*tc.index),note:tc.why||(tc.none?'No trades in the reports read':`${tc.n} trades`)},
-    {key:'dodger',label:'Stock Disclosure Dodger',index:dodger.index,points:dodger.index==null?null:-round1(W.dodger/wsum*dodger.index),note:dodger.why||`${dodger.late||0} late or missing of ${checked.rows.length} trade reports (due within ${LATE_DAYS} days)`},
+    {key:'dodger',label:'Stock Disclosure Dodger',index:dodger.index,points:dodger.index==null?null:-round1(W.dodger/wsum*dodger.index),note:dodger.why||`${dodger.late||0} late or missing of ${pc?pc.n:checked.rows.length} trade reports (due within ${LATE_DAYS} days)`},
     {key:'legal',label:'Legal Trouble',index:reviewed?legal.index:null,points:reviewed?-round1(legal.index):null,note:reviewed?`${legal.finding} confirmed, ${legal.open} open, ${legal.allegation} unresolved allegation${legal.allegation===1?'':'s'}, ${legal.closed} closed without a finding`:'Not reviewed yet'},
   ];
   const needs=[['Financial disclosures read (income, gifts, trips, trades and filing dates)',covered||coi.complete],['Connections checked (lobbying, contracts, foreign-agent filings, committees, votes)',coi.complete],['Legal records reviewed (court, ethics and enforcement cases)',reviewed]];
@@ -552,7 +664,23 @@ export function provisionalDetail(key,prov){
 // the score's own minimum (the same constants the grades use), shown on hover, tap and keyboard focus. key: a SIX key;
 // prov: that score's .provisional.
 const UNRANKED=' It isn\'t ranked until then.';
+// The hover card's rows, one per count: what they have now, and in parentheses how many a grade needs (Dec. 19, 2026).
+// Keyed by the explain text, which provisionalExplain returns, so the card needs no second lookup.
+const CARD_ROWS=new Map();
+function cardRows(key,prov){
+  const num=v=>Number.isFinite(v)?v:0;
+  if(key==='word'){const F=TRUSTWORTHY.firm;
+    return [[num(prov.promises),'decided promises',F.promises],[num(prov.claims),'checked claims',F.claims,'or '],[num(prov.factChecked),'from fact-checkers',F.factChecks,'of those ']];}
+  if(key==='peoplefirst'){const F=PEOPLE_FIRST.firm;
+    return [[num(prov.n),'scored actions',F.actions],[num(prov.bills),'different bills',F.bills]];}
+  if(key==='ideology'){const F=IDEOLOGY_FIRM;
+    return [[num(prov.questions),'questions with a stance',F.questions],[num(prov.categories),`categories with ${F.perCategory} or more`,F.categories]];}
+  return null;
+}
 export function provisionalExplain(key,prov){
+  const t=provisionalExplainText(key,prov);if(t){const r=cardRows(key,prov);if(r)CARD_ROWS.set(t,r);}return t;
+}
+function provisionalExplainText(key,prov){
   if(!prov)return '';
   const num=v=>Number.isFinite(v)?v:0;
   if(key==='word'){const F=TRUSTWORTHY.firm,c=num(prov.claims);
@@ -564,6 +692,23 @@ export function provisionalExplain(key,prov){
   if(key==='unbought'&&prov.openEnded)
     return `Provisional: the letter grade isn't decided yet. A stock on their financial disclosure is reported only as open-ended (like "Over $1,000,000"), so the score is somewhere from ${prov.low}% to ${prov.pct}%, and those fall under different letters.${UNRANKED}`;
   return `Provisional: not enough evidence for a letter grade yet.${UNRANKED}`;
+}
+// The same text as labeled rows for the hover card (Dec. 19, 2026), like the Score breakdown cards: a title, then
+// Why no letter / What it's based on / What a grade needs / Ranking. Returns {title, rows:[[label,text]]}; the words
+// are the provisionalExplain text split apart, so the two can't disagree.
+export function provisionalCard(text){
+  const known=CARD_ROWS.get(text);
+  if(known)return {title:'Provisional',sub:/stance/.test(known[0][1])?'Not enough information yet to place them on the scale or rank them':'Not enough information yet to input a grade or ranking',lines:known.map(([n,what,need,lead])=>({lead:lead||'',n,what,need}))};
+  const t=String(text||'').replace(/^Provisional:\s*/,''),cap=x=>x.charAt(0).toUpperCase()+x.slice(1);
+  const sent=t.split(/\.\s+(?=[A-Z])/).map(x=>x.replace(/\.$/,'')).filter(Boolean);
+  const rows=[],ranked=sent.length>1&&/isn't ranked/.test(sent[sent.length-1])?sent.pop():null,[lead,...mid]=sent;
+  rows.push(['Why no letter',cap(lead)+'.']);
+  for(const m of mid){
+    const x=/^This is based on (.*?),? and ((?:a grade|placing them) needs .*)$/.exec(m);
+    if(x){rows.push(['What it\'s based on',cap(x[1])+'.']);rows.push(['What a grade needs',cap(x[2].replace(/^(?:a grade|placing them) needs /,'').replace(/^(\d+) \(or /,'$1 decided promises (or '))+'.']);}
+    else rows.push(['Why',cap(m)+'.']);}
+  if(ranked)rows.push(['Ranking','Not ranked until then.']);
+  return {title:'Provisional',rows};
 }
 // The same for one Trustworthy part marked provisional in the Score breakdown. part: 'promises' or 'truth';
 // clear: decided promises; n: checked claims; factChecked: those from fact-checkers.

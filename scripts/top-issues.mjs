@@ -28,7 +28,7 @@ const WORDS={
   economic:"inflation|tax cuts?|taxes\\b|tax code|tariffs?|trade deals?|minimum wage|wages\\b|paychecks?|jobs\\b|unemploy|small business|economy|economic growth|federal deficit|national debt|social security|labor unions?|collective bargaining|cost of living|grocer|price gouging|farmers|agricultur|farm bill|retirement",
   guns:"\\bguns?\\b|firearms?|second amendment|2nd amendment|gun violence|assault weapons|background checks?|concealed carry|mass shooting",
   social:"abortion|reproductive|roe v|pro-life|\\bivf\\b|transgender|lgbtq|same-sex|marriage equality|religious liberty|religious freedom|\\bdei\\b|diversity, equity|civil rights|racial|free speech",
-  criminal:"\\bcrime\\b|criminals|police|policing|law enforcement|prisons?\\b|incarcerat|sentencing|death penalty|marijuana|cannabis|violent crime|cartels?\\b|drug traffick",
+  criminal:"\\bcrime\\b|criminals|police|policing|law enforcement|prisons?\\b|incarcerat|sentencing|death penalty|marijuana|cannabis|violent crime|cartels?\\b|drug traffick|epstein",
   foreign:"ukraine|russia|putin|israel|gaza|hamas|iran\\b|china\\b|chinese communist|\\bccp\\b|taiwan|nato|foreign aid|venezuela|north korea|middle east",
   'national-security':"national security|military|troops|service ?members|pentagon|armed forces|defense budget|national defense|veterans?\\b|\\bva\\b|terroris|missile|navy|army|air force",
   environmental:"climate|clean energy|renewable|fossil fuel|oil and gas|emissions|carbon|pollution|clean air|clean water|wildlife|conservation|public lands|\\bepa\\b|energy prices|electricity|power grid|drilling|solar|wind energy|nuclear energy",

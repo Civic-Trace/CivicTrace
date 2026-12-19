@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-09",
- "peopleChecked": "2026-12-09",
+ "asOf": "2026-12-19",
+ "peopleChecked": "2026-12-10",
  "minRaised": 50000,
- "filedTotal": 542,
+ "filedTotal": 568,
  "counts": {
   "filed": 3,
   "considering": 19,
-  "media": 11
+  "media": 12
  },
  "parties": {
   "D": {
@@ -390,6 +390,14 @@
      "date": "2026-11-16",
      "source": "Reuters",
      "url": "https://www.cp24.com/news/world/2026/11/16/here-are-the-republicans-emerging-as-potential-2028-contenders/"
+    },
+    {
+     "party": "R",
+     "name": "Marco Rubio",
+     "role": "U.S. Secretary of State",
+     "date": "2026-12-09",
+     "source": "Sinclair (ABC 33/40)",
+     "url": "https://abc3340.com/news/nation-world/marco-rubio-to-potentially-run-for-president-in-2028-jd-vance-secretary-of-state-2028-gop-new-york-rrt"
     }
    ],
    "checking": {
@@ -432,8 +440,8 @@
      "name": "John Allen Prince",
      "party": "O",
      "fecParty": "IND",
-     "raised": 29950,
-     "through": "2026-11-20",
+     "raised": 31150,
+     "through": "2026-12-20",
      "role": null
     },
     {

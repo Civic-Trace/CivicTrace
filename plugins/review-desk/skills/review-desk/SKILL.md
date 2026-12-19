@@ -1,6 +1,6 @@
 ---
 name: review-desk
-description: Walk the Public Ledger owner through everything that waits for a person (vote claims, pledges, stock trades, legal records, promises against the record) a few at a time, and record their one-letter answers. Use when the owner asks to review the queues, run the review desk, or approve what the plugins found.
+description: Walk the CivicTrace owner through everything that waits for a person (vote claims, pledges, stock trades, legal records, promises against the record) a few at a time, and record their one-letter answers. Use when the owner asks to review the queues, run the review desk, or approve what the plugins found.
 ---
 
 # Review desk
@@ -9,7 +9,7 @@ The promise finder, claim checker, stock-trade watch and legal check all end wit
 
 ## Run it
 
-1. In the Public Ledger folder, merge origin/main first.
+1. In the CivicTrace folder, merge origin/main first.
 2. Run `npm run review:desk` and tell the owner how many wait in each queue.
 3. Run `npm run review:desk -- --next 10`. Show the 10 items in the chat, numbered as printed, each in a few plain lines: who, what they said or what was found, the link, the date, what the record shows and what each answer does. Keep the links clickable. Don't add your own verdict. If the owner asks what you think, give your reasons from the item's own text and record, and say it's their call.
 4. Collect the owner's answers, for example "1 y, 2 n, 3 through 5 y". The letters:

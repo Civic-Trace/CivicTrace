@@ -1,4 +1,4 @@
-// The weekly 2028 announcements scan (since Dec. 9, 2026): npm run race:2028:scan, weekly through scripts/autopilot.mjs.
+// The 2028 announcements scan (since Dec. 9, 2026): npm run race:2028:scan, daily through scripts/autopilot.mjs (weekly until Dec. 10).
 // Claude searches the news (the API's web search tool; needs ANTHROPIC_API_KEY in .dev.vars) for what was announced since
 // the last scan: presidential launches, exploratory committees, people saying they're weighing a run, people saying they
 // won't run, news outlets naming possible candidates, members of Congress retiring or running again in 2028, and announced

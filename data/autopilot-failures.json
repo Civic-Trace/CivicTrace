@@ -1,0 +1,51 @@
+{
+ "note": "Autopilot jobs failing on the computer that runs npm start, written by scripts/autopilot.mjs. Empty when every job is working.",
+ "jobs": {
+  "get-it-done": {
+   "what": "Effectiveness: bills advanced",
+   "failures": 1,
+   "since": "2026-12-19T05:37:44.178Z",
+   "lastFailedAt": "2026-12-19T05:37:44.178Z",
+   "error": "DOMException [TimeoutError]: The operation was aborted due to timeout",
+   "step": "scripts/build-get-it-done.mjs",
+   "log": "  S115: 106 members\n  H115: 451 members\n  S116: 103 members\n  H116: 452 members\n  S117: 104 members\n  H117: 457 members\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\nDOMException [TimeoutError]: The operation was aborted due to timeout\n    at new DOMException (node:internal/per_context/domexception:79:18)\n    at Timeout._onTimeout (node:internal/abort_controller:210:9)\n    at listOnTimeout (node:internal/timers:685:17)\n    at process.processTimers (node:internal/timers:618:7)\nNode.js v26.7.0"
+  },
+  "pulse-congress": {
+   "what": "Trustworthy: press releases and newsletters for the top 3 issues (America's Political Pulse)",
+   "failures": 1,
+   "since": "2026-12-19T07:42:17.138Z",
+   "lastFailedAt": "2026-12-19T07:42:17.138Z",
+   "error": "stopped after 2 hours, its time limit (it was still working: clark               283 with a main issue (bioguide))",
+   "step": "scripts/pulse-congress.mjs",
+   "log": "bmoore              143 with a main issue (bioguide)\nboafo                 0 with a main issue (name)\nbohannan           not in Pulse (none)\nbonamici            179 with a main issue (bioguide)\nbooker              534 with a main issue (bioguide)\nboozman             238 with a main issue (bioguide)\nbost                129 with a main issue (bioguide)\nboyle               152 with a main issue (bioguide)\nbrecheen             69 with a main issue (bioguide)\nbritt               350 with a main issue (bioguide)\nbronin             not in Pulse (none)\nbrooks             not in Pulse (none)\nbrown                 0 with a main issue (bioguide)\nbrownley            174 with a main issue (bioguide)\nbthompson            92 with a main issue (bioguide)\nbuchanan            291 with a main issue (bioguide)\nbudd                143 with a main issue (bioguide)\nbudzinski           181 with a main issue (bioguide)\nburchett             70 with a main issue (bioguide)\nburlison            154 with a main issue (bioguide)\nbynum                87 with a main issue (bioguide)\ncalvert             113 with a main issue (bioguide)\ncammack             121 with a main issue (bioguide)\ncantwell            505 with a main issue (bioguide)\ncapito              549 with a main issue (bioguide)\ncarbajal            208 with a main issue (bioguide)\ncarl               not in Pulse (none)\n  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again\ncarson              112 with a main issue (bioguide)\ncasar                65 with a main issue (bioguide)\ncase                118 with a main issue (bioguide)\ncassidy             457 with a main issue (bioguide)\n  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again\ncasten              189 with a main issue (bioguide)\ncastor              211 with a main issue (bioguide)\ncastro              214 with a main issue (bioguide)\ncgoldman             25 with a main issue (bioguide)\nchu                 241 with a main issue (bioguide)\ncisneros             92 with a main issue (bioguide)\nclark               283 with a main issue (bioguide)"
+  },
+  "bills": {
+   "what": "Ideology and Working Families First: new bills on the questions, reintroduced ones coded automatically",
+   "failures": 1,
+   "since": "2026-12-19T08:00:45.147Z",
+   "lastFailedAt": "2026-12-19T08:00:45.147Z",
+   "error": "The operation was aborted due to timeout",
+   "step": "scripts/build-question-record.mjs",
+   "log": "The operation was aborted due to timeout"
+  },
+  "members-elect": {
+   "what": "House members-elect and who won each seat",
+   "failures": 1,
+   "since": "2026-12-19T09:04:06.387Z",
+   "lastFailedAt": "2026-12-19T09:04:06.387Z",
+   "error": "fetch failed",
+   "step": "scripts/build-members-elect.mjs",
+   "log": "Downloading https://www.fec.gov/files/bulk-downloads/2026/weball26.zip…\nDownloading https://www.fec.gov/files/bulk-downloads/2026/ccl26.zip…\nDownloading https://www.fec.gov/files/bulk-downloads/2026/cm26.zip…\nDownloading https://www.fec.gov/files/bulk-downloads/2026/committee_summary_2026.csv…\nfetch failed"
+  },
+  "senate-reports": {
+   "what": "Senate annual and trade reports",
+   "failures": 1,
+   "since": "2026-12-19T09:04:06.842Z",
+   "lastFailedAt": "2026-12-19T09:04:06.842Z",
+   "error": "Playwright isn't installed here. Run once: npm install --no-save playwright && npx playwright install chromium, then run this again.",
+   "step": "scripts/efd-browser.mjs --batch 30 --import",
+   "log": "Playwright isn't installed here. Run once: npm install --no-save playwright && npx playwright install chromium, then run this again."
+  }
+ },
+ "updated": "2026-12-19T09:04:06.844Z"
+}

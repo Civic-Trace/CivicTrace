@@ -80,7 +80,7 @@ async function stat(cwd){
 }
 async function commit(cwd,message){
   await git(cwd,['add','--',...WATCH]);
-  const c=await git(cwd,['-c','user.name=Public Ledger morning update','-c','user.email=morning@public-ledger.invalid','commit','-q','-m',message]);
+  const c=await git(cwd,['-c','user.name=CivicTrace morning update','-c','user.email=morning@public-ledger.invalid','commit','-q','-m',message]);
   return !c.error;
 }
 

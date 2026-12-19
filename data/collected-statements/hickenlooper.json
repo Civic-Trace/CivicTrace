@@ -2,15 +2,33 @@
  "about": "What this person said that the local refresh collected (floor speeches in their own words, press releases, Bluesky and Threads posts), keeping only the sentences that name an alignment question's search phrases, for tagging to the questions (data/question-statements.json). From scripts/export-statements.mjs.",
  "person": "hickenlooper",
  "name": "John W. Hickenlooper",
- "built": "2026-12-08",
+ "built": "2026-12-19",
  "since": 2016,
  "counts": {
   "floor": 39,
   "press": 0,
-  "bluesky": 35,
+  "bluesky": 25,
   "threads": 0
  },
  "statements": [
+  {
+   "date": "2026-12-17",
+   "source": "bluesky",
+   "where": "Bluesky post",
+   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3n4vafii5jk2t",
+   "sentences": [
+    "Epstein’s victims deserve justice."
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "source": "bluesky",
+   "where": "Bluesky post",
+   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3n4dilico6c22",
+   "sentences": [
+    "We must end Trump’s war in Iran and reverse his illegal tariffs."
+   ]
+  },
   {
    "date": "2026-12-06",
    "source": "bluesky",
@@ -217,122 +235,10 @@
    "date": "2026-10-30",
    "source": "bluesky",
    "where": "Bluesky post",
-   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3mz2kfvbxsk2x",
-   "sentences": [
-    "It’s time for serious leadership that delivers affordable housing to American families, because right now it’s out of reach for too many Coloradans."
-   ]
-  },
-  {
-   "date": "2026-10-30",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3mz4jiq2zsk2p",
-   "sentences": [
-    "We’re in a cost-of-living emergency that won’t end until we end Trump’s tariffs and his illegal war in Iran."
-   ]
-  },
-  {
-   "date": "2026-10-30",
-   "source": "bluesky",
-   "where": "Bluesky post",
    "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3mz4qhzzc2c2m",
    "sentences": [
     "Trump said his illegal war in Iran would last four weeks.",
     "Nine months later, diesel prices have doubled."
-   ]
-  },
-  {
-   "date": "2026-10-28",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3myxpr5bnoc22",
-   "sentences": [
-    "Trump’s war in Iran has cost taxpayers more than $47 billion."
-   ]
-  },
-  {
-   "date": "2026-10-28",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3myxxdheozs2b",
-   "sentences": [
-    "Glad to join the Protect Our Care Sick of It Bus Tour to raise awareness of the impacts of MAGA’s cruel cuts to our healthcare system."
-   ]
-  },
-  {
-   "date": "2026-10-25",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3mypt4e643k2z",
-   "sentences": [
-    "As a former small business owner, I can’t imagine trying to build a business with Trump’s tariffs and diesel prices having doubled because of his war with Iran."
-   ]
-  },
-  {
-   "date": "2026-10-25",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3myqbkip45c2x",
-   "sentences": [
-    "Building data centers isn’t the responsibility of communities.",
-    "If Big Tech wants data centers, they foot the bill for them."
-   ]
-  },
-  {
-   "date": "2026-10-24",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3myn3m3odfs2t",
-   "sentences": [
-    "Trump will try anything to pump his flailing approval rating even if that means selling you out and cutting a deal with Putin.",
-    "He’s using your taxpayer dollars to pay for Russian diesel, money that Putin will use in his war against Ukraine."
-   ]
-  },
-  {
-   "date": "2026-10-24",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3mynowrgyfk2u",
-   "sentences": [
-    "Before President Trump’s illegal war in Iran, diesel was at $3.27/gallon.",
-    "We met with truckers and other Coloradans impacted by diesel prices in Commerce City that have DOUBLED here in the past year."
-   ]
-  },
-  {
-   "date": "2026-10-23",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3myl5pozauk2e",
-   "sentences": [
-    "We need to end the tariffs, end the Iran war, and put a stop to an admin that prioritizes billionaires over families."
-   ]
-  },
-  {
-   "date": "2026-10-22",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3myiak3adqc22",
-   "sentences": [
-    "Being able to predict extreme weather saves lives and this ability is crucial to combat the impacts of a changing climate."
-   ]
-  },
-  {
-   "date": "2026-10-20",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3mydrirlj6k2v",
-   "sentences": [
-    "Colorado diesel prices have doubled in a year.",
-    "Here's who's paying for Trump's war in Iran."
-   ]
-  },
-  {
-   "date": "2026-10-19",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3myb5wfzbos27",
-   "sentences": [
-    "Science is the key to understanding climate change and our new water future in the West."
    ]
   },
   {

@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "cortezmasto",
  "name": "Catherine Cortez Masto",
- "built": "2026-12-09",
+ "built": "2026-12-19",
  "claims": [
   {
    "claim": "“Adam Laxalt said it was ‘good news’ that small Latino businesses suffered during the pandemic because he thought it would benefit him politically.\"",
@@ -11,14 +11,6 @@
    "publisher": "FactCheck.org",
    "rating": "We Provide the Context",
    "url": "https://www.factcheck.org/2022/10/in-context-laxalts-comments-on-latino-businesses/"
-  },
-  {
-   "claim": "“When the city of Reno wanted to go after the opioid manufacturers for the damage they’ve caused, Nevada’s attorney general, Adam Laxalt, tried to block Reno from holding them accountable. Maybe that’s because Laxalt took over $20,000 from opioid companies for his campaign.”",
-   "claimant": "Catherine Cortez-Masto ad voiceover",
-   "date": "2022-08-18",
-   "publisher": "The Washington Post",
-   "rating": "Three Pinocchios",
-   "url": "https://www.washingtonpost.com/politics/2022/08/17/cortez-mastos-misfired-attack-laxalts-opioid-record/"
   },
   {
    "claim": "\"Adam Laxalt fought an investigation into the oil industry, then they funded his campaign.\"",

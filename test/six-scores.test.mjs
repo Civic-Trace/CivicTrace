@@ -99,7 +99,7 @@ test('Big Money Independence: their published formula, with the House weights',(
   assert.match(stockHoldings({assets:[{name:'Acme',type:'Stock',value:'Undetermined'}]}).why,/can't be read/,'unknown stays unknown');
   assert.equal(stockHoldings({assets:[{name:'Acme',type:'Stock',value:'Undetermined'}]}).value,null);
   assert.equal(stockHoldings(null,{status:'blind-trust'}).value,0);
-  assert.match(unbought({...member,office:'President'}).why,/president/);
+  assert.match(unbought({...member,office:'President'}).why,/2016, 2020 and 2024/);
   // Not in Congress (a candidate, a member-elect): no trade reports are filed, so the grade needs only their report.
   const cand=unbought(member,{sizes,pacRows:[{kind:'corporate',amount:300_000},{kind:'labor',amount:100_000}],earmarks:[{group:'J Street',amount:50_000}],snapshot,trades:null,pledges,inCongress:false});
   assert.equal(cand.parts.find(p=>p.key==='trades').points,0);assert.match(cand.parts.find(p=>p.key==='trades').note,/Not in Congress/);

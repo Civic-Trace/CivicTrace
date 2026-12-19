@@ -1,6 +1,6 @@
 ---
 name: morning-update
-description: Run the Public Ledger morning update on the computer that has the API keys, then explain the result in plain English. Use when asked to run, check or schedule the morning data update.
+description: Run the CivicTrace morning update on the computer that has the API keys, then explain the result in plain English. Use when asked to run, check or schedule the morning data update.
 ---
 
 # Morning update
@@ -9,7 +9,7 @@ The job is `npm run morning` (scripts/morning.mjs). It does the checking around 
 
 ## Run it
 
-1. Work in the Public Ledger folder on the Mac that has `.dev.vars`. Merge origin/main first.
+1. Work in the CivicTrace folder on the Mac that has `.dev.vars`. Merge origin/main first.
 2. Run `npm run morning`. Add `-- --no-push` to keep the branch local, `-- --skip-sources` to skip the source check.
 3. Read `.local/morning-report.md`. It is already in plain English. Pass it on, then say what the owner needs to do.
 
