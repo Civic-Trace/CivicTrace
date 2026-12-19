@@ -133,3 +133,15 @@ import {endsBefore} from '../scripts/ratings-import.mjs';
 test('when a scorecard ended: Dec. 31 of a plain year, or the day the next Congress was sworn in (the last number named)',()=>{
   assert.equal(endsBefore('2023'),'2023-12-31');assert.equal(endsBefore('118th Congress'),'2025-01-03');assert.equal(endsBefore('117th–119th Congress'),'2027-01-03');
 });
+
+import {parseNea,parseFp4a} from '../scripts/ratings-text.mjs';
+test('NEA: senate and house letter grades, with the PDF\'s NES typo for Nebraska',()=>{
+  const t=['State  Senator  119th Congressional Grade','NES   Pete Ricketts   F','AK   Lisa Murkowski   D','NEA Report - U.S. House of Representatives','State  District  Representative  Grade','AL   AL07   Terri Sewell   A'].join('\n');
+  const {rows}=parseNea(t);
+  assert.deepEqual(rows.map(r=>[r.name,r.state,r.chamber,r.grade,r.district]),[['Pete Ricketts','NE','S','F',undefined],['Lisa Murkowski','AK','S','D',undefined],['Terri Sewell','AL','H','A',7]]);
+});
+test('FP4A: state headings with stray letters and an apostrophe, score and lifetime',()=>{
+  const t=['FOREIGN POLICY FOR AMERICA        SENATE SCORECARD',' H AWAI ’ I','  Hirono, Mazie      D     ✔   ✔      100     92','FOREIGN POLICY FOR AMERICA        HOUSE SCORECARD',' A L A B AM A','  7    Sewell, Terri       D    ✔  ✔     80    79'].join('\n');
+  const {rows}=parseFp4a(t);
+  assert.deepEqual(rows.map(r=>[r.name,r.state,r.chamber,r.score,r.lifetime,r.district]),[['Mazie Hirono','HI','S',100,92,undefined],['Terri Sewell','AL','H',80,79,7]]);
+});

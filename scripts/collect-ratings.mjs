@@ -570,7 +570,7 @@ export const PROBED={
   aflcio:['AFL-CIO','liberal','Labor','blocked','https://aflcio.org/scorecard'],
   seiu:['SEIU','liberal','Labor','none','https://www.seiu.org/'],
   afscme:['AFSCME','liberal','Labor','none','https://www.afscme.org/'],
-  nea:['NEA','liberal','Labor','none','https://educationvotes.nea.org/'],
+  nea:['NEA','liberal','Labor','to-build','https://educationvotes.nea.org/'],
   aft:['AFT','liberal','Labor','none','https://www.aft.org/'],
   giffords:['Giffords','liberal','Guns','states','https://giffords.org/lawcenter/resources/scorecard/'],
   everytown:['Everytown','liberal','Guns','none','https://www.everytown.org/'],
@@ -598,6 +598,7 @@ export const PROBED={
   imeu:['IMEU Policy Project','liberal','Israel, Palestine & Iran','blocked','https://imeupolicyproject.org/scorecard'],
   napo:['National Association of Police Organizations','conservative','Policing','none','https://www.napo.org/'],
   norml:['NORML','liberal','Marijuana','to-build','https://vote.norml.org/'],
+  fp4a:['Foreign Policy for America','none','Foreign policy','to-build','https://fp4a.org/scorecard/'],
   afa:['America First Foundation','none','Immigration','to-build','https://americafirstfoundation.org/scorecard'],
   lugar:['The Lugar Center (Bipartisan Index)','none','Bipartisanship','to-build','https://www.thelugarcenter.org/ourwork-Bipartisan-Index.html'],
 };

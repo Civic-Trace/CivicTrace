@@ -5,7 +5,7 @@
 // ratingGroupsModel and ratingGroupsHTML are pure so the tests can run them; renderRatingGroups mounts the page.
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const LEANS=[['liberal','Liberal'],['none','Nonpartisan'],['conservative','Conservative']];
-export const ISSUE_ORDER=['Overall','Taxes & spending','Labor','Guns','Abortion','Environment','Civil rights','Immigration','Seniors','Family & religion','Money in politics','Animal welfare','Crypto & tech','Israel, Palestine & Iran','Policing','Marijuana','Bipartisanship'];
+export const ISSUE_ORDER=['Overall','Taxes & spending','Labor','Guns','Abortion','Environment','Civil rights','Immigration','Seniors','Family & religion','Money in politics','Animal welfare','Crypto & tech','Israel, Palestine & Iran','Policing','Marijuana','Bipartisanship','Foreign policy'];
 const leanKey=l=>l==='liberal'||l==='conservative'?l:'none';
 export function ratingGroupsModel(file){
   const groups=Object.entries(file?.groups||{}).map(([key,g])=>({key,org:g.org,issue:g.issue,lean:leanKey(g.lean),url:g.url||'',year:g.year??null,
