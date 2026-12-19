@@ -303,8 +303,8 @@ export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(
       state[job.key]={...st,since:st.since||(st.failures?st.failedAt:now().toISOString()),failedAt:now().toISOString(),failures:(st.failures||0)+1,error:failed.slice(0,300)};
       log(`Autopilot: ${job.key} failed (tried again in 6 hours): ${failed.slice(0,200)}`);
       if(state[job.key].failures>=2)remind(root,`job:${job.key}`,`${job.what} (${job.key}) failed ${state[job.key].failures} times in a row: ${failed.slice(0,160)}`,{notify});
-      if(job.key==='senate-reports'&&/Playwright isn't installed|Cannot find (package|module) 'playwright'|Executable doesn't exist|browserType\.launch/i.test(`${failed}\n${logs[job.key]?.log||''}`))
-        remind(root,'setup:playwright','The Senate reports need a browser once: in Terminal, npm install --no-save playwright && npx playwright install chromium',{notify});
+      if(job.key==='senate-reports'&&/Playwright isn't installed|Playwright is installed but its Chromium|Cannot find (package|module) 'playwright'|Executable doesn't exist|browserType\.launch/i.test(`${failed}\n${logs[job.key]?.log||''}`))
+        remind(root,'setup:playwright','The Senate reports need a browser once: in Terminal, npm install && npx playwright install chromium',{notify});
     }else{
       state[job.key]={at:now().toISOString()};clearReminder(root,`job:${job.key}`);if(job.key==='senate-reports')clearReminder(root,'setup:playwright');
       log(`Autopilot: ${job.key} done in ${took(now()-t0)}.`);

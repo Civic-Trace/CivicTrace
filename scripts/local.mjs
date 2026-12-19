@@ -9,7 +9,8 @@ import {openDatabase} from './sqlite.mjs';
 import {execFile} from 'node:child_process';
 import {newestNews} from './news-file.mjs';
 import {applyFixes,REPORT as LINK_REPORT} from './check-links.mjs';
-import {runDue,liveSite,REMINDERS,retryAfterRestart} from './autopilot.mjs';
+import {runDue,liveSite,REMINDERS,retryAfterRestart,clearReminder} from './autopilot.mjs';
+import {playwrightReady} from './playwright-check.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 await fs.mkdir(path.join(root,'.local'),{recursive:true});
 const db=openDatabase(path.join(root,'.local','records.sqlite'));
@@ -147,6 +148,8 @@ async function autopilot(){
 // A failing job is tried again at the first upkeep check after a restart (retryAfterRestart), so its reminder says so
 // instead of "Waiting on you"; it goes away when the job works.
 async function printReminders(){
+  // A setup reminder for the browser goes away once the browser is there, without waiting for the next Senate run.
+  if((await playwrightReady()).ok)clearReminder(root,'setup:playwright');
   const retry=new Set(retryAfterRestart(root).map(k=>`job:${k}`));
   try{const all=JSON.parse(await fs.readFile(path.join(root,REMINDERS),'utf8'));
     for(const [k,r] of Object.entries(all))console.log(retry.has(k)?`Trying again within 30 minutes (after the restart): ${r.text}`:`Waiting on you: ${r.text}`);}catch{}
