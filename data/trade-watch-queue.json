@@ -5860,7 +5860,27 @@
    "amount": "$1K–$15K",
    "filing": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf",
    "foundBy": "Disclosed"
+  },
+  {
+   "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038013.pdf|2026-11-27|ustresbillintmatdtd|buy|$250K–$500K|member#1",
+   "status": "new",
+   "found": "2026-12-19",
+   "person": "cohen",
+   "name": "Steve Cohen",
+   "chamber": "H",
+   "owner": "member",
+   "ownerAsFiled": "self",
+   "asset": "US Tres Bill Int 0.000% mat 11/26/2027 dtd 11/27/2026",
+   "ticker": null,
+   "kind": "bond",
+   "side": "buy",
+   "traded": "2026-11-27",
+   "disclosed": "2026-12-17",
+   "daysToDisclose": 20,
+   "amount": "$250K–$500K",
+   "filing": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038013.pdf",
+   "foundBy": "Disclosed"
   }
  ],
- "built": "2026-12-18"
+ "built": "2026-12-19"
 }
