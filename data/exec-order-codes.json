@@ -5111,6 +5111,90 @@
    "wff": null,
    "none": "Creates an NIH Women's Health Division and a task force and revokes EO 14120 (Sec. 2, 3, 5); no listed question is acted on directly",
    "coded": "2026-12-18"
+  },
+  "eo-14442": {
+   "questions": [],
+   "wff": null,
+   "none": "Visa-screening guidance on conduct of applicants (Sec. 3); not about any country ban or other listed question",
+   "coded": "2026-12-19"
+  },
+  "memo-2026-24236": {
+   "questions": [],
+   "wff": null,
+   "none": "Directs the Attorney General to seek and carry out federal death sentences for heinous crimes (Sec. 2-3); the only death-penalty question is about drug traffickers",
+   "coded": "2026-12-19"
+  },
+  "eo-14439": {
+   "questions": [],
+   "wff": null,
+   "none": "Requires federal contractors to notify the White House of congressional requests (Sec. 2); no listed question",
+   "coded": "2026-12-19"
+  },
+  "proc-11077": {
+   "questions": [],
+   "wff": null,
+   "none": "Only orders trade negotiations and monitoring; tariffs are left as a possible future step (Sec. 1-3)",
+   "coded": "2026-12-19"
+  },
+  "proc-11074": {
+   "questions": [],
+   "wff": null,
+   "none": "Only orders negotiations and monitoring of wind turbine imports; says it changes no tariffs (Sec. 1-4)",
+   "coded": "2026-12-19"
+  },
+  "eo-14438": {
+   "questions": [],
+   "wff": null,
+   "none": "Pilot to cancel mortgage insurance, a task force study and lower title-insurance and direct-loan costs (Sec. 2-5); none of them is a listed housing question",
+   "coded": "2026-12-19"
+  },
+  "memo-2026-21061": {
+   "questions": [],
+   "wff": null,
+   "none": "Sets up a committee of inquiry into one Fed governor, a personnel matter",
+   "coded": "2026-12-19"
+  },
+  "eo-14435": {
+   "questions": [],
+   "wff": null,
+   "none": "Temporary deferral of diesel excise tax payments for farmers and truckers (Sec. 2); not a company-specific jobs tax break",
+   "coded": "2026-12-19"
+  },
+  "eo-14432": {
+   "questions": [],
+   "wff": null,
+   "none": "Creates the America.gov single point of entry for government services (Sec. 4); no listed question",
+   "coded": "2026-12-19"
+  },
+  "eo-14433": {
+   "questions": [],
+   "wff": null,
+   "none": "Tick and mosquito control campaign in Washington, DC (Sec. 3); no listed question",
+   "coded": "2026-12-19"
+  },
+  "eo-14434": {
+   "questions": [],
+   "wff": null,
+   "none": "Renames Artificial Intelligence as Super Intelligence in federal documents (Sec. 2); no regulation",
+   "coded": "2026-12-19"
+  },
+  "eo-14431": {
+   "questions": [],
+   "wff": null,
+   "none": "Tells agencies to weigh employer layoffs and review H-1B filings (Sec. 3); sets no cap or ban, so no visa-quantity question",
+   "coded": "2026-12-19"
+  },
+  "proc-11069": {
+   "questions": [
+    {
+     "question": "skilled-visas",
+     "side": 1,
+     "why": "Restricts entry of H-1B workers unless the employer pays $100,000 per petition (Sec. 1(a))"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-19"
   }
  }
 }
