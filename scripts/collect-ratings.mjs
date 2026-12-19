@@ -593,7 +593,7 @@ export const PROBED={
   aauw:['AAUW','liberal','Civil rights','none','https://www.aauwaction.org/voter-education/congressional-voting-record/'],
   ada:['Americans for Democratic Action','liberal','Overall','to-build','https://adaction.org/'],
   ncpssm:['National Committee to Preserve Social Security and Medicare','liberal','Seniors','to-build','https://www.ncpssm.org/scorecard/'],
-  ecu:['End Citizens United','liberal','Money in politics','none','https://www.endcitizensunited.org/'],
+  ecu:['End Citizens United','liberal','Money in politics','to-build','https://www.endcitizensunited.org/'],
   commoncause:['Common Cause','liberal','Money in politics','to-build','https://democracyscorecard.org/'],
   imeu:['IMEU Policy Project','liberal','Israel, Palestine & Iran','blocked','https://imeupolicyproject.org/scorecard'],
   napo:['National Association of Police Organizations','conservative','Policing','none','https://www.napo.org/'],

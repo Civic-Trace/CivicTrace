@@ -130,7 +130,28 @@ export function parseLccr(text,{year='118th Congress'}={}){
   }
   return {rows,skipped};
 }
+// End Citizens United's 2026 Anti-Corruption Scorecard (119th Congress), as printed from its page: bullets "Name [P-ST] - G" for the Senate and
+// "Name, ST-NN (P) - G" for the House, with stray spaces and typos in the page's own text (a name of "Shelia", "CA-0 9(D)", "-F").
+export function parseEcu(text,{year='119th Congress'}={}){
+  const clean=String(text||'').split('\n').map(l=>l.replace(/^\s*•\s*/,'')).filter(l=>!/^(Page \d+ of \d+|https?:\/\/|\d+\/\d+\/\d+,|End Citizens United Scorecard)/.test(l.trim())).join(' ').replace(/&#34;/g,'"').replace(/\s+/g,' ');
+  const cut=clean.search(/U\.S\. HOUSE OF/),sen=cut<0?clean:clean.slice(0,cut),hou=cut<0?'':clean.slice(cut);
+  const rows=[],G='([A-F])\\s?([+-])?(?![A-Za-z])';
+  // The words just before the grade that look like a name; page headers and sidebar text that ran in before them are dropped.
+  const nameOf=n=>{
+    const w=n.replace(/[“”"]/g,' ').replace(/(\p{Ll}{4})(\p{Lu})/gu,'$1 $2').split(/\s+/).filter(Boolean),out=[];
+    for(let i=w.length-1;i>=0&&out.length<5;i--){if(!/^\p{Lu}[\p{L}.'’\-]*$/u.test(w[i])||/^\p{Lu}{2,}$/u.test(w[i])||w[i]==='U.S.')break;out.unshift(w[i]);}
+    if(out.length>2&&/^\p{Lu}$/u.test(out[0]))out.shift();
+    return out.join(' ');
+  };
+  for(const m of sen.matchAll(new RegExp("([\\p{L}][\\p{L}.'’\\- ]*?) \\[([DRI])- ?([A-Z]{2})\\] ?-? ?"+G,'gu')))
+    rows.push({name:nameOf(m[1]),state:m[3],chamber:'S',party:m[2],grade:m[4]+(m[5]||''),year});
+  for(const m of hou.matchAll(new RegExp("([\\p{L}][\\p{L}.'’\"\\- ]*?) ?, ?([A-Z]{2})-\\s?(\\d\\s?\\d|AL) ?\\( ?([DRI]) ?\\) ?-? ?"+G,'gu'))){
+    rows.push({name:nameOf(m[1]),state:m[2],chamber:'H',district:m[3]==='AL'?0:Number(m[3].replace(/\s/g,'')),party:m[4],grade:m[5]+(m[6]||''),year});
+  }
+  return {rows,skipped:0};
+}
 export const TEXT_READERS={
+  ecu:{parse:parseEcu,year:'119th Congress',url:'https://www.endcitizensunited.org/end-citizens-united-scorecard'},
   nrlcs:{parse:parseNrlcSenate,year:'118th Congress',url:'https://nrlc.org/wp-content/uploads/2026/09/118th-Senate-Scorecard.pdf',group:'nrlc'},
   sfla:{parse:parseSfla,year:'118th Congress',url:'https://www.studentsforlifeaction.org/reportcard/'},
   lccr:{parse:parseLccr,year:'118th Congress',url:'https://civilrights.org/voting-record/',group:'civilrights'},
@@ -144,7 +165,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const [key,file]=process.argv.slice(2),rd=TEXT_READERS[key];
   if(!rd||!file){console.log('usage: node scripts/ratings-text.mjs ada|hrc path/to/text.txt');process.exit(1);}
   // A PDF is turned into text first: -layout keeps the columns of ADA and NRLC; HRC's table reads in order only with -raw.
-  const text=/\.pdf$/i.test(file)?(await run('pdftotext',[key==='hrc'?'-raw':'-layout',file,'-'],{maxBuffer:64e6})).stdout:await fs.readFile(file,'utf8');
+  const text=/\.pdf$/i.test(file)?(await run('pdftotext',[key==='hrc'||key==='ecu'?'-raw':'-layout',file,'-'],{maxBuffer:64e6})).stdout:await fs.readFile(file,'utf8');
   const {rows,skipped}=rd.parse(text,{year:rd.year});
   console.log(`${key}: ${rows.length} rows (${rows.filter(r=>r.chamber==='S').length} Senate, ${rows.filter(r=>r.chamber==='H').length} House), ${skipped} lines skipped`);
   await fs.mkdir(new URL('.local/ratings-pulled/',root),{recursive:true});
