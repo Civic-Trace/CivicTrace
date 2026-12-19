@@ -225,7 +225,15 @@ export function makeOrgs(data,extra=null){
   // A PAC's sector is the same on every profile, so the first one seen is kept.
   const pacCat=new Map();
   for(const s of [...(data.members||[]),...(data.cands||[]),...(data.featured||[])])for(const [ni,,cat] of s.pac?.rows||[])if(!pacCat.has(ni))pacCat.set(ni,cat);
+  // A long committee name is cut by the FEC's records and restored when the data loads (expandPacNames), so each PAC is
+  // also findable by the cut spelling that older lists and hand-written entries are keyed to.
   const pacByName=new Map((data.pacNames||[]).map((n,i)=>[norm(n),i]));
+  (data.pacNamesCut||[]).forEach((n,i)=>{const k=norm(n);if(!pacByName.has(k))pacByName.set(k,i);});
+  // "American Association for Justice Political Action Committee" is the same committee as the entry "american association for justice".
+  const stripPac=k=>k.replace(/ (?:political action committee|political committee|federal pac|pac|fund)(?: inc)?$/,'').trim();
+  const keysOfPac=i=>[...new Set([norm((data.pacNames||[])[i]),norm((data.pacNamesCut||[])[i]),stripPac(norm((data.pacNames||[])[i]))].filter(Boolean))];
+  const namedOfPac=i=>{for(const k of keysOfPac(i))if(NAMED_ABOUT[k])return NAMED_ABOUT[k];return null;};
+  const groupOfPac=i=>{for(const k of keysOfPac(i))if(groupByName.has(k))return groupByName.get(k);return undefined;};
   const cmByName=new Map((data.ie?.cm||[]).map(c=>[norm(c[1]),c]));
   const groupByName=new Map();
   for(const g of data.groupPos||[])for(const n of [g.org,...(g.committees||[])])groupByName.set(norm(n),g.key);
@@ -238,8 +246,8 @@ export function makeOrgs(data,extra=null){
   const typeOfCmte=id=>{const c=id&&(data.pacCommittees||{})[id];if(!c)return null;const k=pacKind(c);if(k==='other')return null;
     return `${PAC_KINDS[k].label}${String(c[2]||'').toUpperCase()==='B'&&k!=='lobbyist'?' · registered lobbyist PAC':''}`;};
   function pac(i){
-    const name=(data.pacNames||[])[i],cat=pacCat.get(i),orient=(data.pacOrient||{})[i],gk=groupByName.get(norm(name));
-    const named=NAMED_ABOUT[norm(name)]||GROUP_ABOUT[gk];
+    const name=(data.pacNames||[])[i],cat=pacCat.get(i),orient=(data.pacOrient||{})[i],gk=groupOfPac(i);
+    const named=namedOfPac(i)||GROUP_ABOUT[gk];
     const id=(data.pacIds||[])[i],l=L();
     // A PAC that belongs to a researched group takes the group's lean (its money counts the group's spending too).
     let lean,note;
@@ -251,7 +259,10 @@ export function makeOrgs(data,extra=null){
     else if((cat==='labor'||(!cat&&t?.kind==='labor')||(!cat&&/\bapwu\b/i.test(name)))&&!(t&&(t.kind==='trade'||t.kind==='corporate'))){const trade=tradeOf(name);who=`PAC of a labor union or employee association${trade?` for ${trade}`:''}`;}
     else if(cat==='labor')who='Political action committee; sponsor and sector not identified';
     else if(PAC_KIND[cat])who=PAC_KIND[cat].replace(/: /,', ');
-    else if(cat)who=`${t?.kind==='corporate'?'Company PAC':t?.kind==='trade'?'Trade association PAC':'PAC of a company or a trade or professional group'} in ${label(cat).toLowerCase()} (sector assigned by this app from its name)`;
+    else if(cat){
+      const sector=label(cat).toLowerCase(),kindName=t?.kind==='corporate'?'Company PAC':t?.kind==='trade'?'Trade association PAC':t?.kind==='membership'?'Professional or membership association PAC':null;
+      who=`${kindName||'PAC of a company or a trade or professional group'} in ${sector} (sector assigned by this app from its name)`;
+    }
     else who='Political action committee; sponsor and sector not identified';
     if(orient)who=`${cut(who)}; orientation: ${orient}`;
     if(note)who=`${cut(who)}. ${note}`;
@@ -284,7 +295,7 @@ export function makeOrgs(data,extra=null){
   function about1(name,kind){
     if(kind==='employer')return EMPLOYER_ABOUT;
     if(kind==='small')return SMALL_DOLLAR_ABOUT;
-    const k=norm(name),g=groupByName.get(k);
+    const k=norm(name),pi=pacByName.get(k),g=groupByName.get(k)||(pi!=null&&kind!=='spender'?groupOfPac(pi):undefined);
     if(g&&(kind==='group'||!kind))return groupCard(g);
     if(kind!=='pac'&&cmByName.has(k))return spender(cmByName.get(k));
     if(kind!=='spender'&&pacByName.has(k))return pac(pacByName.get(k));
