@@ -42,11 +42,21 @@ export function checkPulled(f){
 export function addPulled(out,f,people,{today=new Date()}={}){
   const {rows,dropped}=checkPulled(f),[org,lean,issue,,url]=PROBED[f.group];
   const found=new Map();
-  const unmatched=[];
-  for(const r of rows){
-    // The name the group's page shows, else the one its link uses (a legal first name against the one they go by).
-    const p=matchPerson(r,people)||(r.alt&&matchPerson({...r,name:r.alt},people));
-    if(p)(found.get(p.id)||found.set(p.id,[]).get(p.id)).push(r);else unmatched.push(r.name);
+  const unmatched=[],loose=[];
+  // Hyphens and spaces in a surname are the same to us (a link says "hyde-smith", a profile "Hyde-Smith").
+  const flat=people.map(p=>({...p,name:p.name.replace(/-/g,' '),short:p.short&&p.short.replace(/-/g,' ')}));
+  const byId=new Map(people.map(p=>[p.id,p]));
+  const lastOf=n=>String(n).toLowerCase().replace(/[^a-z\s]/g,' ').trim().split(/\s+/).at(-1);
+  for(const r0 of rows){
+    const r={...r0,name:r0.name.replace(/-/g,' ')};
+    // 1. the name the page shows, else the one its link uses (a legal first name against the one a member goes by).
+    let p=matchPerson(r,flat)||(r.alt&&matchPerson({...r,name:r.alt},flat));
+    // 2. a group that files a senator under the House (or the reverse): the same full name and state still has to fit.
+    if(!p){const q=matchPerson({...r,chamber:null},flat);if(q&&!q.cand){p=q;loose.push(`${r.name} (page: ${r.chamber}) -> ${q.name} (${q.chamber})`);}}
+    // 3. a nickname or middle name: the only sitting member of that chamber and state with that last name.
+    if(!p){const c=flat.filter(x=>!x.cand&&x.state===r.state&&x.chamber===r.chamber&&lastOf(x.name)===lastOf(r.name));const same=rows.filter(x=>x.state===r.state&&x.chamber===r.chamber&&lastOf(x.name)===lastOf(r.name)).length;
+      if(c.length===1&&same===1){p=c[0];loose.push(`${r.name} -> ${p.name} (the only ${r.state} ${r.chamber==='S'?'senator':'House member'} with that last name, in the page and in our profiles)`);}}
+    if(p){const q=byId.get(p.id);(found.get(q.id)||found.set(q.id,[]).get(q.id)).push(r0);}else unmatched.push(r0.name);
   }
   const matched=[];
   for(const [id,list] of found)if(new Set(list.map(r=>`${r.score??''}|${r.grade??''}`)).size===1)matched.push({id,row:list[0]});
@@ -54,7 +64,7 @@ export function addPulled(out,f,people,{today=new Date()}={}){
   out.groups[f.group]={org,lean,issue,url:f.url||url,read,rated:rows.length,matched:matched.length,year:String(f.year),source:f.source==='image'?'picture, checked by the owner':'page, read in a browser'};
   for(const id of Object.keys(out.people))out.people[id]=out.people[id].filter(x=>x.group!==f.group);
   for(const {id,row} of matched)(out.people[id]||=[]).push({group:f.group,org,lean,issue,...(row.score!=null?{score:row.score}:{}),...(row.grade?{grade:row.grade}:{}),...(row.lifetime!=null?{lifetime:row.lifetime}:{}),year:row.year,url:row.url||f.url,name:row.name});
-  return {rated:rows.length,matched:matched.length,dropped,unmatched};
+  return {rated:rows.length,matched:matched.length,dropped,unmatched,loose};
 }
 export async function loadPeople(){
   const research=JSON.parse(await fs.readFile(new URL('public/research.json',root),'utf8'));
@@ -69,6 +79,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   for(const p of files){
     try{const f=JSON.parse(await fs.readFile(p,'utf8')),r=addPulled(out,f,people);
       console.log(`${f.group}: ${r.rated} rated, ${r.matched} of our profiles matched, ${r.dropped.length} rows left out${r.dropped.length?` (${[...new Set(r.dropped.map(d=>d.why))].join('; ')})`:''}.`);
+      if(r.loose.length)console.log(`  matched less strictly (${r.loose.length}), check these: ${r.loose.join('; ')}`);
       if(r.unmatched.length)console.log(`  not matched to a profile (${r.unmatched.length}): ${r.unmatched.slice(0,40).join(', ')}${r.unmatched.length>40?' …':''}`);}
     catch(e){console.log(`${p}: not added: ${e.message}`);}
   }
