@@ -698,7 +698,7 @@ function provisionalExplainText(key,prov){
 // are the provisionalExplain text split apart, so the two can't disagree.
 export function provisionalCard(text){
   const known=CARD_ROWS.get(text);
-  if(known)return {title:'Provisional',sub:'No letter grade or ranking yet',lines:known.map(([n,what,need,lead])=>({lead:lead||'',n,what,need}))};
+  if(known)return {title:'Provisional',sub:/stance/.test(known[0][1])?'Not enough information yet to place them on the scale or rank them':'Not enough information yet to input a grade or ranking',lines:known.map(([n,what,need,lead])=>({lead:lead||'',n,what,need}))};
   const t=String(text||'').replace(/^Provisional:\s*/,''),cap=x=>x.charAt(0).toUpperCase()+x.slice(1);
   const sent=t.split(/\.\s+(?=[A-Z])/).map(x=>x.replace(/\.$/,'')).filter(Boolean);
   const rows=[],ranked=sent.length>1&&/isn't ranked/.test(sent[sent.length-1])?sent.pop():null,[lead,...mid]=sent;
