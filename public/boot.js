@@ -71,6 +71,7 @@ try {
   const response=await fetch('/research.json',{cache:'no-cache'});
   if(!response.ok)throw new Error('Research file unavailable');
   window.DATA=await response.json();
+  {const {expandPacNames}=await import('./pac-types.js');expandPacNames(window.DATA);}
   window.FUNDHIST=await history;
   window.PORTRAITS=(await portraits)?.people||{};
   window.COMMITTEES=(await committees)||{committees:{},people:{}};
