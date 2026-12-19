@@ -5772,10 +5772,14 @@ function methodTree(root){
 // a tap elsewhere or Escape hides it. The tile's own title is held back while the label is hovered, so two tips don't stack.
 (function provTips(){
   let on=null;
-  const place=el=>{const r=el.getBoundingClientRect(),c=provisionalCard(el.dataset.prov),mk=(cls,x)=>{const e=document.createElement('div');e.className=cls;e.textContent=x;return e;};
-    const head=mk('tc-hd',''),rows=mk('tc-rows','');head.append(mk('tc-nm',c.title));
-    for(const [k,v] of c.rows){const row=mk('tc-row','');row.append(mk('tc-k',k),mk('tc-v',v));rows.append(row);}
-    tip.classList.add('tip-card');tip.replaceChildren(head,rows);tip.classList.add('show');
+  const place=el=>{const r=el.getBoundingClientRect(),c=provisionalCard(el.dataset.prov),mk=(tag,cls,x)=>{const e=document.createElement(tag);e.className=cls;if(x)e.textContent=x;return e;};
+    const head=mk('div','tc-hd'),rows=mk('div','tc-rows');head.append(mk('div','tc-nm',c.title));
+    if(c.lines){head.append(mk('div','tc-kind',c.sub));const box=mk('div','tc-lean');
+      for(const l of c.lines){const d=mk('div','tc-lt'),b=mk('b','',`${l.n} ${l.what}`);d.append(l.lead?document.createTextNode(l.lead):'',b,mk('span','m',` (${l.need} needed)`));box.append(d);}
+      head.append(box);tip.classList.add('tip-card');tip.replaceChildren(head);}
+    else{for(const [k,v] of c.rows){const row=mk('div','tc-row');row.append(mk('div','tc-k',k),mk('div','tc-v',v));rows.append(row);}
+      tip.classList.add('tip-card');tip.replaceChildren(head,rows);}
+    tip.classList.add('show');
     const w=tip.offsetWidth,h=tip.offsetHeight,x=Math.max(10,Math.min(r.left,window.innerWidth-w-10)),below=r.bottom+6+h<=window.innerHeight;
     tip.style.left=x+'px';tip.style.top=(below?r.bottom+6:Math.max(6,r.top-6-h))+'px';on=el;};
   const hide=()=>{tip.classList.remove('show');if(on){const t=on.closest('[data-title-held]');if(t){t.title=t.dataset.titleHeld;delete t.dataset.titleHeld;}}on=null;};

@@ -22,7 +22,7 @@ test('provisional labels work on hover, tap and keyboard focus, everywhere they 
   const app=readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
   assert.match(app,/class="prov-q\$\{cls\?' '\+cls:''\}" tabindex="0" role="button" aria-label="\$\{esc\(explain\)\}" data-prov=/);
   for(const ev of ['mouseover','focusin','click','keydown'])assert.ok(app.includes(`document.addEventListener('${ev}'`),ev);
-  assert.ok(app.includes("provisionalCard(el.dataset.prov)")&&app.includes("mk('tc-nm',c.title)"),'the hover text is a card with a bold "Provisional" title');
+  assert.ok(app.includes("provisionalCard(el.dataset.prov)")&&app.includes("mk('div','tc-nm',c.title)"),'the hover text is a card with a bold "Provisional" title');
   assert.ok(!/>Provisional<\/b>|<small class="muted">provisional<\/small>|'Provisional':`/.test(app),'no provisional label left without its reason');
 });
 
@@ -34,9 +34,9 @@ test('a card with no counts splits its text into labeled rows',()=>{
   assert.deepEqual(o.rows.map(r=>r[0]),['Why no letter','Why','Ranking']);
 });
 
-test('the hover card lists what they have, with how many a grade needs in parentheses',()=>{
+test('the hover card lists what they have, with how many a grade needs',()=>{
   const c=provisionalCard(provisionalExplain('word',{pct:70,promises:5,claims:6,factChecked:2}));
-  assert.deepEqual(c.rows,[['Decided promises','5 (7 needed)'],['Or checked claims','6 (10 needed)'],['Of those, from fact-checkers','2 (3 needed)'],['Ranking','Not ranked until then.']]);
-  assert.equal(provisionalCard(provisionalExplain('ideology',{lean:-30,questions:13,categories:3})).rows[0][1],'13 (15 needed)');
-  assert.equal(provisionalCard(provisionalExplain('peoplefirst',{pct:62,n:7,bills:4})).rows[1][1],'4 (5 needed)');
+  assert.deepEqual(c.lines.map(l=>[l.lead,l.n,l.what,l.need]),[['',5,'decided promises',7],['or ',6,'checked claims',10],['of those ',2,'from fact-checkers',3]]);
+  assert.equal(provisionalCard(provisionalExplain('ideology',{lean:-30,questions:13,categories:3})).lines[0].need,15);
+  assert.equal(provisionalCard(provisionalExplain('peoplefirst',{pct:62,n:7,bills:4})).lines[1].need,5);
 });

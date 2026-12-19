@@ -669,12 +669,12 @@ const UNRANKED=' It isn\'t ranked until then.';
 const CARD_ROWS=new Map();
 function cardRows(key,prov){
   const num=v=>Number.isFinite(v)?v:0;
-  if(key==='word'){const F=TRUSTWORTHY.firm,c=num(prov.claims);
-    return [['Decided promises',`${num(prov.promises)} (${F.promises} needed)`],['Or checked claims',`${c} (${F.claims} needed)`],['Of those, from fact-checkers',`${num(prov.factChecked)} (${F.factChecks} needed)`]];}
+  if(key==='word'){const F=TRUSTWORTHY.firm;
+    return [[num(prov.promises),'decided promises',F.promises],[num(prov.claims),'checked claims',F.claims,'or '],[num(prov.factChecked),'from fact-checkers',F.factChecks,'of those ']];}
   if(key==='peoplefirst'){const F=PEOPLE_FIRST.firm;
-    return [['Scored actions',`${num(prov.n)} (${F.actions} needed)`],['Different bills',`${num(prov.bills)} (${F.bills} needed)`]];}
+    return [[num(prov.n),'scored actions',F.actions],[num(prov.bills),'different bills',F.bills]];}
   if(key==='ideology'){const F=IDEOLOGY_FIRM;
-    return [['Questions with a stance',`${num(prov.questions)} (${F.questions} needed)`],['Categories with '+F.perCategory+' or more',`${num(prov.categories)} (${F.categories} needed)`]];}
+    return [[num(prov.questions),'questions with a stance',F.questions],[num(prov.categories),`categories with ${F.perCategory} or more`,F.categories]];}
   return null;
 }
 export function provisionalExplain(key,prov){
@@ -698,7 +698,7 @@ function provisionalExplainText(key,prov){
 // are the provisionalExplain text split apart, so the two can't disagree.
 export function provisionalCard(text){
   const known=CARD_ROWS.get(text);
-  if(known)return {title:'Provisional',rows:[...known,['Ranking','Not ranked until then.']]};
+  if(known)return {title:'Provisional',sub:'No letter grade or ranking yet',lines:known.map(([n,what,need,lead])=>({lead:lead||'',n,what,need}))};
   const t=String(text||'').replace(/^Provisional:\s*/,''),cap=x=>x.charAt(0).toUpperCase()+x.slice(1);
   const sent=t.split(/\.\s+(?=[A-Z])/).map(x=>x.replace(/\.$/,'')).filter(Boolean);
   const rows=[],ranked=sent.length>1&&/isn't ranked/.test(sent[sent.length-1])?sent.pop():null,[lead,...mid]=sent;
