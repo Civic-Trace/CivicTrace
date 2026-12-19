@@ -2,12 +2,25 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "dingell",
  "name": "Debbie Dingell",
- "built": "2026-12-17",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 32,
-  "sentences": 100
+  "speeches": 33,
+  "sentences": 104
  },
  "statements": [
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: CONNECTED VEHICLE SECURITY ACT OF 2026",
+   "title": "CONNECTED VEHICLE SECURITY ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7496.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today in strong support of H.R. 8730, the bipartisan, bicameral Connected Vehicle Security Act of 2026, as amended.",
+    "For far too long, Chinese automakers have aggressively expanded into markets around the world, using unfair trade practices such as subsidizing by more than 50 percent the manufacturing of their products, using slave labor, and manipulating their currency.",
+    "Under China's national intelligence law, companies are compelled to turn that information over to the Chinese Communist Party.",
+    "I strongly urge my colleagues to support the Connected Vehicle Security Act of 2026."
+   ]
+  },
   {
    "date": "2026-12-14",
    "source": "floor",

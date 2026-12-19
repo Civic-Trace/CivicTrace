@@ -2,12 +2,58 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "stansbury",
  "name": "Melanie A. Stansbury",
- "built": "2026-12-11",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 114,
-  "sentences": 485
+  "speeches": 118,
+  "sentences": 495
  },
  "statements": [
+  {
+   "date": "2026-12-17",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EPSTEIN FILES TRANSPARENCY ACT II--VETO MESSAGE FROM THE PRESIDENT OF THE UNITED STATES",
+   "title": "EPSTEIN FILES TRANSPARENCY ACT II--VETO MESSAGE FROM THE PRESIDENT OF THE UNITED STATES",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-17/html/CREC-2026-12-17-pt1-PgH8032-7.htm",
+   "sentences": [
+    "Mr. Speaker, we will not let this stand.",
+    "Today, we will override your veto.",
+    "Today and every day, we will stand with the survivors, the American people, and everyone demanding justice and accountability."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: GOODBYE TO THE 119TH CONGRESS",
+   "title": "GOODBYE TO THE 119TH CONGRESS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7266.htm",
+   "sentences": [
+    "As we reboot in the 120th Congress in just a few weeks, we will welcome one of the largest Democratic majorities in generations, the largest class of women ever, the largest class of Latino and LGBTQ+ members, and the most diverse class this country has ever seen, and we couldn't be more excited.",
+    "We will lower cost, invest in care, and crack down on corruption, repeal draconian cuts to healthcare and food assistance, invest in the well-being and dignity of our communities, ban stock trading, and end Citizens United."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: ALBUQUERQUE INDIAN SCHOOL ACT OF 2026",
+   "title": "ALBUQUERQUE INDIAN SCHOOL ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7298.htm",
+   "sentences": [
+    "Today, I rise to call for the final passage of the Albuquerque Indian School Act of 2026 that will transfer nearly 10 acres of land to the Indian Pueblo Cultural Center in Albuquerque and the 19 sovereign Pueblos of New Mexico.",
+    "This piece of land was used in the 19th century as an Indian boarding school, but today it has been transformed into a major cultural center in New Mexico: a museum, a gathering place, a place for celebration and the arts.",
+    "Mr. Speaker, today we call for the passage of the Albuquerque Indian School Act once again and for the President to sign this bill into law."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: WYOMING EDUCATION TRUST MODERNIZATION ACT",
+   "title": "WYOMING EDUCATION TRUST MODERNIZATION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7299.htm",
+   "sentences": [
+    "I thank her for her partnership, especially working on the fentanyl and opioid crisis and the many issues that she helped us support across Indian Country.",
+    "Mr. Speaker, I rise in support of S. 2273, the Wyoming Education Trust Modernization Act."
+   ]
+  },
   {
    "date": "2026-12-09",
    "source": "floor",

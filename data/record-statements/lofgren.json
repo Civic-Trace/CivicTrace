@@ -2,12 +2,30 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "lofgren",
  "name": "Zoe Lofgren",
- "built": "2026-12-17",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 21,
-  "sentences": 78
+  "speeches": 22,
+  "sentences": 87
  },
  "statements": [
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: NASA AUTHORIZATION ACT OF 2026",
+   "title": "NASA AUTHORIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7407.htm",
+   "sentences": [
+    "I am pleased to join Chairman Babin as the original cosponsor of this bill, the NASA Authorization Act of 2026, as Congress continues the long history of bipartisanship in supporting NASA.",
+    "This legislation underscores Congress' role in providing constancy of purpose for NASA's space exploration programs and the return of U.S. astronauts to the Moon.",
+    "In these efforts, the bill reaffirms NASA's lunar efforts to advance our next giant leap: human exploration of Mars.",
+    "As we saw just last week with the jaw-dropping first images released from the Nancy Grace Roman Space Telescope, NASA does much more than human spaceflight.",
+    "For example, it directs a mission to return Mars samples to Earth, authorizes a program to mature the technologies and concepts that will enable our next great astronomical observatories, and directs that NASA continue to leverage Earth science research for applications that benefit society.",
+    "Consider the powerful the response there was to last spring's successful Artemis II mission.",
+    "I am sad at what they have had to endure over the last 2 years with efforts to push them out the door through the Deferred Resignation Program, robbing them of their collective bargaining rights, gutting of equal opportunity programs, and now the attempt to chill Federal workers' speech and rights by requiring nondisclosure agreements.",
+    "I am going to urge my colleagues to vote ``yes'' on this bill, the NASA Authorization Act of 2026, so that we can send it immediately for Senate action and on to the President to sign into law.",
+    "I am committed to rebuilding our Nation's scientific enterprise, including the people who comprise it."
+   ]
+  },
   {
    "date": "2026-12-14",
    "source": "floor",

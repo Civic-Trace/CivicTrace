@@ -2,12 +2,35 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "jwilson",
  "name": "Joe Wilson",
- "built": "2026-12-17",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 162,
-  "sentences": 529
+  "speeches": 164,
+  "sentences": 534
  },
  "statements": [
+  {
+   "date": "2026-12-17",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FREE TUNISIA",
+   "title": "FREE TUNISIA",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-17/html/CREC-2026-12-17-pt1-PgE1431-2.htm",
+   "sentences": [
+    "Like other dictators, Saied works directly with the terrorist, extremist regime in Iran, as well as war criminal Putin.",
+    "I stand with the people of Tunisia and for the fall of this dictatorial brutal and corrupt regime."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: REPUBLICANS SUPPORT FARMERS",
+   "title": "REPUBLICANS SUPPORT FARMERS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7262-5.htm",
+   "sentences": [
+    "With 22,600 farms and 5 million acres of farmland, South Carolina appreciates agriculture.",
+    "Mr. Speaker, I am grateful for the opportunity for the next 2 years to be supporting the policies of President Donald Trump and Governor Alan Wilson at home, while also abroad, promoting fair and free elections in Iran, the Republic of Georgia, Albania, and Belarus as has been achieved by the citizens of Serbia and Syria.",
+    "Trump is reinstituting Peace Through Strength, revealing war criminal Putin lies, insulting Trump and mocking Trump, with war criminal Putin attacking Poland and sabotaging Serbia."
+   ]
+  },
   {
    "date": "2026-12-15",
    "source": "floor",

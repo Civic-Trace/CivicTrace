@@ -2,12 +2,24 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "guthrie",
  "name": "Brett Guthrie",
- "built": "2026-12-17",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 69,
-  "sentences": 334
+  "speeches": 70,
+  "sentences": 337
  },
  "statements": [
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: CONNECTED VEHICLE SECURITY ACT OF 2026",
+   "title": "CONNECTED VEHICLE SECURITY ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7496.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today to speak in support of H.R. 8730, the Connected Vehicle Security Act, as amended.",
+    "While I prefer the thresholds contained in the version we passed last week, it is critical Congress enact the Connected Vehicle Security Act this year.",
+    "I am not sure how many vehicles are coming out of North Korea and Iran."
+   ]
+  },
   {
    "date": "2026-12-14",
    "source": "floor",

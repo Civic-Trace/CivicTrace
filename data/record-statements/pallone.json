@@ -2,12 +2,48 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "pallone",
  "name": "Frank Pallone, Jr.",
- "built": "2026-12-17",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 116,
-  "sentences": 817
+  "speeches": 119,
+  "sentences": 826
  },
  "statements": [
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: CORN ETHANOL MANDATE ELIMINATION ACT OF 2026",
+   "title": "CORN ETHANOL MANDATE ELIMINATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7305.htm",
+   "sentences": [
+    "Mr. Speaker, I claim the time in opposition to H.R. 11115, the Corn Ethanol Mandate Elimination Act, because it would significantly undermine the Renewable Fuel Standard, or RFS as we know it, which I cannot support.",
+    "That is why I oppose this bill."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SAM GRAVES WATER RESOURCES DEVELOPMENT ACT OF 2026",
+   "title": "SAM GRAVES WATER RESOURCES DEVELOPMENT ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7327-2.htm",
+   "sentences": [
+    "Communities across the Nation live with the consequences of this underinvestment--from legacy lead service lines in my home State of New Jersey to the sewage pipe break right here in Washington, D.C. While the bipartisan infrastructure law provided historic investments to address our infrastructure challenges, that funding was just a downpayment on the $625 billion needed over the next 20 years.",
+    "The legislation does include two provisions that are a good step forward in bolstering our domestic recycling and composting systems through improved accessibility in underserved communities and improved data collection and reporting.",
+    "Mr. Speaker, I rise in support of H.R. 11424, the Sam Graves Water Resources Development Act."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: CONNECTED VEHICLE SECURITY ACT OF 2026",
+   "title": "CONNECTED VEHICLE SECURITY ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7496.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today in support of H.R. 8730, the Connected Vehicle Security Act, as amended.",
+    "The Connected Vehicle Security Act protects American consumers and millions of high-quality and good-paying jobs in our automotive industry.",
+    "I supported this bill when it passed the House this week, and I still support this updated version which is amended by the Senate.",
+    "Mr. Speaker, I urge all of my colleagues on both sides of the aisle to support this important legislation."
+   ]
+  },
   {
    "date": "2026-12-15",
    "source": "floor",

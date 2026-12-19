@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "baldwin",
  "name": "Tammy Baldwin",
- "built": "2026-12-17",
+ "built": "2026-12-19",
  "claims": [
   {
    "claim": "“When I worked on the Affordable Care Act, I wrote the amendment that allows all young people to stay on their parents’ health insurance until they turn 26. Overnight, millions of young Americans got health care.”",
@@ -139,14 +139,6 @@
    "publisher": "PolitiFact",
    "rating": "False",
    "url": "https://politifact.com/factchecks/2018/aug/17/tammy-baldwin/sen-tammy-baldwins-claim-about-trump-administratio/"
-  },
-  {
-   "claim": "\"New reports show Kevin Nicholson made over $1 million advising companies that shut down Wisconsin plants and laid off 1,900 people.\"",
-   "claimant": "Tammy Baldwin",
-   "date": "2018-08-07",
-   "publisher": "PolitiFact",
-   "rating": "Mostly False",
-   "url": "https://politifact.com/factchecks/2018/aug/07/tammy-baldwin/tammy-baldwin-ad-claiming-kevin-nicholson-made-1-m/"
   },
   {
    "claim": "Says that \"when federal bureaucrats wanted to prohibit the use of wooden cheese boards, which help make tens of millions of pounds of cheese a year\" she \"stepped in, helped eliminate the regulations.\"",

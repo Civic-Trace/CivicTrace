@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "cornyn",
  "name": "John Cornyn",
- "built": "2026-12-17",
+ "built": "2026-12-19",
  "claims": [
   {
    "claim": "Says Democratic senators were missing “masks” as they huddled close together at the Judiciary Committee hearing for Amy Coney Barrett.",
@@ -35,14 +35,6 @@
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2019/jun/21/john-cornyn/fact-checking-john-cornyn-drug-trafficking-drug-ov/"
-  },
-  {
-   "claim": "\"America is the most generous country in the world when it comes to legal immigration.\"",
-   "claimant": "John Cornyn",
-   "date": "2018-01-09",
-   "publisher": "FactCheck.org",
-   "rating": "Not the Whole Story",
-   "url": "https://www.factcheck.org/2018/01/cornyns-generous-immigration-claim/"
   },
   {
    "claim": "Says that under the Obamacare law, health insurance \"premiums have increased by more than 105 percent since\" 2013.",

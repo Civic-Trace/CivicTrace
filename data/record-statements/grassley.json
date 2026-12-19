@@ -2,12 +2,37 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "grassley",
  "name": "Chuck Grassley",
- "built": "2026-12-17",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 223,
-  "sentences": 1358
+  "speeches": 225,
+  "sentences": 1365
  },
  "statements": [
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: GOVERNMENT SPENDING",
+   "title": "GOVERNMENT SPENDING",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgS6569-6.htm",
+   "sentences": [
+    "Mr. President, thinking about the problems that face us with preserving Social Security and Medicare--and considering alongside that some of the talk of the new Democratic majority of what they want to do next year--I thought I ought to reflect on that and bring attention to life's problems facing this Congress over the next few years in comparison to what other people are talking about.",
+    "Our annual deficits and national debt stand at levels never seen before outside of a handful of years after war or recession.",
+    "At the same time, programs vital to all Americans are headed for insolvency, which gets me back to Social Security and Medicare.",
+    "Social Security--one of President Roosevelt's greatest legacies--is projected to be unable to pay full benefits in just 6 years, yet the minority leader referenced no plan to ensure this program remains strong for generations to come, nor did the minority leader discuss how he plans to fix the Medicare Hospital Insurance Trust Fund, which is projected to be depleted by 2033.",
+    "Over the next 30 years, these programs alone--meaning Social Security and Medicare--are projected to run cash shortfalls of $157 trillion, yet instead of talking about paving a path for bipartisan action to protect Social Security and Medicare, my Democratic colleagues prefer a daydream about spending trillions of dollars on brandnew and expanded programs.",
+    "For the sake of all Americans, Congress must focus on finding bipartisan solutions to the serious fiscal challenges that we face as a nation-- and that obviously includes Social Security and Medicare, just to mention two."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: JAMES T. WOODS ACT",
+   "title": "JAMES T. WOODS ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgS6598-3.htm",
+   "sentences": [
+    "So this is my request, Mr. President: As if in legislative session and notwithstanding rule XXII, I ask unanimous consent that the Senate proceed to the immediate consideration of S. 6019, which is at the desk."
+   ]
+  },
   {
    "date": "2026-12-15",
    "source": "floor",

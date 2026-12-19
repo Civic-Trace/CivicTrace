@@ -2,12 +2,50 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "subramanyam",
  "name": "Suhas Subramanyam",
- "built": "2026-12-17",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 106,
-  "sentences": 384
+  "speeches": 109,
+  "sentences": 395
  },
  "statements": [
+  {
+   "date": "2026-12-17",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EPSTEIN FILES TRANSPARENCY ACT II--VETO MESSAGE FROM THE PRESIDENT OF THE UNITED STATES",
+   "title": "EPSTEIN FILES TRANSPARENCY ACT II--VETO MESSAGE FROM THE PRESIDENT OF THE UNITED STATES",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-17/html/CREC-2026-12-17-pt1-PgH8032-7.htm",
+   "sentences": [
+    "You don't stage a late night veto to shield Jeffrey Epstein's international multibillion dollar sex trafficking of underage girls unless you are trying to keep a coverup alive.",
+    "It is about whether the system is so broken that it protects the rich and powerful even when they are raping and trafficking girls."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: CUTS TO SSA IMPACTING BENEFITS FOR AMERICANS",
+   "title": "CUTS TO SSA IMPACTING BENEFITS FOR AMERICANS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7263.htm",
+   "sentences": [
+    "Mr. Speaker, Social Security is an earned benefit, not an entitlement.",
+    "However, the Social Security Administration, under this President, has been decimated, impacting the benefits for Americans across the country.",
+    "Back then, there were 52 million fewer people on Social Security.",
+    "The Social Security Administrator is literally Ebenezer Scrooge at this point.",
+    "Many of my constituents have been having trouble getting ahold of the Social Security office."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: D.C. VIOLENT CRIME ACCOUNTABILITY ACT",
+   "title": "D.C. VIOLENT CRIME ACCOUNTABILITY ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7398-2.htm",
+   "sentences": [
+    "They federalized the D.C. Metropolitan Police and sent National Guard troops into D.C. at the expense of programs that are already working.",
+    "Yes, violent crime is a very, very serious issue, but it has been shown repeatedly that mandatory minimum sentences don't actually reduce crime.",
+    "Mr. Speaker, I rise in opposition to H.R. 11346, the D.C. Violent Crime Accountability Act.",
+    "Mr. Speaker, I urge my colleagues to vote ``no'' on the D.C. Violent Crime Accountability Act."
+   ]
+  },
   {
    "date": "2026-12-14",
    "source": "floor",

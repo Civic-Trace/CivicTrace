@@ -2,12 +2,25 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "mejia",
  "name": "Analilia Mejia",
- "built": "2026-12-13",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 14,
-  "sentences": 42
+  "speeches": 15,
+  "sentences": 46
  },
  "statements": [
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SURVIVORS DESERVE ANSWERS",
+   "title": "SURVIVORS DESERVE ANSWERS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7257-2.htm",
+   "sentences": [
+    "Mr. Speaker, I stand before you to demand the signing of the Epstein Files Transparency Act II.",
+    "The House passed the Epstein Files Transparency Act II 419-4.",
+    "From pre-K through high school graduation, they help students build the skills and confidence that they need in order to succeed.",
+    "As a fellow survivor of sexual assault: I see you, I believe you, and I won't back down."
+   ]
+  },
   {
    "date": "2026-12-11",
    "source": "floor",

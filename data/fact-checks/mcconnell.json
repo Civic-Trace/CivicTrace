@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "mcconnell",
  "name": "Mitch McConnell",
- "built": "2026-12-17",
+ "built": "2026-12-19",
  "claims": [
   {
    "claim": "President Biden’s student loan forgiveness plan is a “wildly unfair redistribution of wealth toward higher-earning people.”",
@@ -77,6 +77,14 @@
    "url": "https://politifact.com/factchecks/2019/mar/07/mitch-mcconnell/mcconnell-wrong-about-tracking-absentee-ballots-nc/"
   },
   {
+   "claim": "HR 1 \"is simply a naked attempt to change the rules of American politics to benefit one party.\"",
+   "claimant": "Mitch McConnell",
+   "date": "2019-02-08",
+   "publisher": "PolitiFact",
+   "rating": "Congress can set rules",
+   "url": "https://politifact.com/article/2019/feb/08/democrats-seek-expand-voting-access-2020-election/"
+  },
+  {
    "claim": "“The bottom line is clear: Under the policies of this unified Republican government, American workers, families, and business owners are achieving economic growth that is unmatched in recent memory. … More than 1 million new jobs have been created just since we passed tax reform last December.”",
    "claimant": "Mitch McConnell",
    "date": "2018-06-05",
@@ -115,6 +123,14 @@
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2016/jul/20/mitch-mcconnell/did-hillary-clinton-lie-about-being-named-after-si/"
+  },
+  {
+   "claim": "Says Obama “called Kagan a moderate. He called Sotomayor a moderate.”",
+   "claimant": "Mitch McConnell",
+   "date": "2016-06-07",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2016/jun/07/mitch-mcconnell/mcconnell-mostly-right-about-obama-selling-previou/"
   },
   {
    "claim": "“The average person is about $3,000 or $4,000 a year worse off today than when President Obama came to office.”",

@@ -2,12 +2,36 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "latimer",
  "name": "George Latimer",
- "built": "2026-12-17",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 101,
-  "sentences": 309
+  "speeches": 103,
+  "sentences": 315
  },
  "statements": [
+  {
+   "date": "2026-12-17",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: OUTSOURCING TO ARTIFICIAL INTELLIGENCE",
+   "title": "OUTSOURCING TO ARTIFICIAL INTELLIGENCE",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-17/html/CREC-2026-12-17-pt1-PgH8032-5.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today to bring attention to the outsourcing of our children's civil rights to artificial intelligence.",
+    "Mr. Speaker, I urge my colleagues to join me in demanding the reinstatement of the Federal workers our students rely on to protect their rights. ____________________"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SALUTING LEADERSHIP OF PORT CHESTER-RYE BROOK-TOWN OF RYE CHAMBER OF COMMERCE",
+   "title": "SALUTING LEADERSHIP OF PORT CHESTER-RYE BROOK-TOWN OF RYE CHAMBER OF COMMERCE",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7252.htm",
+   "sentences": [
+    "Resume Capital Investment Grants Program Mr. Speaker, I rise today to discuss the Capital Investment Grants program, a multibillion-dollar transportation initiative that provides critical transit funding for communities in need.",
+    "Congressionally approved funds from this program build new train stations, expand transit lines, and modernize bus systems.",
+    "While we wait, commuters are losing out on reliable transit options, and the jobs these projects would create remain on hold.",
+    "Mr. Speaker, I urge the Trump administration to resume awarding these grants immediately so we can continue investing in our communities and delivering reliable transit for the future. ____________________"
+   ]
+  },
   {
    "date": "2026-12-15",
    "source": "floor",

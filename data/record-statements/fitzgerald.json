@@ -2,12 +2,22 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "fitzgerald",
  "name": "Scott Fitzgerald",
- "built": "2026-12-11",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 9,
-  "sentences": 64
+  "speeches": 10,
+  "sentences": 65
  },
  "statements": [
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SAFE ACCESS TO CASH ACT OF 2026",
+   "title": "SAFE ACCESS TO CASH ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7281.htm",
+   "sentences": [
+    "Mr. Speaker, I, once again, urge its adoption, and I yield back the balance of my time."
+   ]
+  },
   {
    "date": "2026-12-09",
    "source": "floor",
