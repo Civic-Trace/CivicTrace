@@ -578,7 +578,7 @@ export const PROBED={
   aclu:['ACLU','liberal','Civil rights','permission','https://www.aclu.org/congressional-scorecards'],
   // Added November 8, 2026 (data/ratings-probe.txt).
   nssf:['National Shooting Sports Foundation','conservative','Guns','image','https://www.nssf.org/government-relations/report-card/'],
-  sfla:['Students for Life Action','conservative','Abortion','blocked','https://www.studentsforlifeaction.org/'],
+  sfla:['Students for Life Action','conservative','Abortion','to-build','https://www.studentsforlifeaction.org/'],
   aea:['American Energy Alliance','conservative','Environment','to-build','https://www.americanenergyalliance.org/american-energy-scorecard/'],
   defenders:['Defenders of Wildlife','liberal','Environment','image','https://defenders.org/sites/default/files/2026-03/Conservation-Report-Card-2025.pdf'],
   climatehawks:['Climate Hawks Vote','liberal','Environment','to-build','https://climatehawksvote.com/'],
@@ -589,7 +589,7 @@ export const PROBED={
   ccagw:['Council for Citizens Against Government Waste','conservative','Taxes & spending','to-build','https://ccagwratings.org/'],
   network:['NETWORK Lobby for Catholic Social Justice','liberal','Taxes & spending','image','https://networklobby.org/news/11526-voting-record/'],
   naacp:['NAACP','liberal','Civil rights','old','https://naacp.org/find-resources/legislative-report-cards'],
-  civilrights:['The Leadership Conference on Civil and Human Rights','liberal','Civil rights','unreadable','https://civilrights.org/voting-record/'],
+  civilrights:['The Leadership Conference on Civil and Human Rights','liberal','Civil rights','to-build','https://civilrights.org/voting-record/'],
   aauw:['AAUW','liberal','Civil rights','none','https://www.aauwaction.org/voter-education/congressional-voting-record/'],
   ada:['Americans for Democratic Action','liberal','Overall','to-build','https://adaction.org/'],
   ncpssm:['National Committee to Preserve Social Security and Medicare','liberal','Seniors','to-build','https://www.ncpssm.org/scorecard/'],

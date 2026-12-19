@@ -145,3 +145,21 @@ test('FP4A: state headings with stray letters and an apostrophe, score and lifet
   const {rows}=parseFp4a(t);
   assert.deepEqual(rows.map(r=>[r.name,r.state,r.chamber,r.score,r.lifetime,r.district]),[['Mazie Hirono','HI','S',100,92,undefined],['Terri Sewell','AL','H',80,79,7]]);
 });
+
+import {parseNrlcSenate,parseSfla,parseLccr} from '../scripts/ratings-text.mjs';
+test('NRLC Senate: state comes from the parentheses, members with no marks are left out',()=>{
+  const t=['Heinrich, Martin (D-NM)          O   O   O   O    O    O    0%','Feinstein, Dianne (D-CA)    NV   NV   I   I   I   I','Schumer, Charles E. (D-NY)    O   X   O   X    X    X    67%'].join('\n');
+  const {rows,skipped}=parseNrlcSenate(t);
+  assert.deepEqual(rows.map(r=>[r.name,r.state,r.score]),[['Martin Heinrich','NM',0],['Charles E. Schumer','NY',67]]);assert.equal(skipped,1);
+});
+test('SFLA: a party letter D is not read as a grade D',()=>{
+  const u='(https://www.studentsforlifeaction.org/reportcard/#/legislator/1)';
+  const t=[`[A+]${u}`,`[score]${u}`,`[R]${u}`,`[party]${u}`,'CLINE, BEN','House Representative','VA District 06',`[Voting Record]${u}`,`[D]${u}`,`[party]${u}`,'[x]','[y]','SUOZZI, TOM','House Representative','NY District 03'].join('\n');
+  const {rows}=parseSfla(t);
+  assert.deepEqual(rows.map(r=>[r.name,r.state,r.district,r.grade]),[['Ben Cline','VA',6,'A+']]);
+});
+test('Leadership Conference: last, first, party, district, percent; stars and plus signs dropped',()=>{
+  const t=['HOUSE','ALABAMA','Sewell       Terri      D         7       100%','SENATE','CALIFORNIA','Butler+        Laphonza    D         1       100%'].join('\n');
+  const {rows}=parseLccr(t);
+  assert.deepEqual(rows.map(r=>[r.name,r.state,r.chamber,r.district,r.score]),[['Terri Sewell','AL','H',7,100],['Laphonza Butler','CA','S',undefined,100]]);
+});

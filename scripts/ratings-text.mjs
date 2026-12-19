@@ -89,7 +89,51 @@ export function parseFp4a(text,{year='118th Congress'}={}){
   }
   return {rows,skipped};
 }
+// NRLC's Senate scorecard (118th Congress): "Last, First (P-ST)  X O …  86%". The state is in the parentheses.
+export function parseNrlcSenate(text,{year='118th Congress'}={}){
+  const rows=[];let skipped=0;
+  for(const line of String(text||'').split('\n')){
+    const m=/^\s*([^,\d(]+?),\s*(.+?)\s*\(([DRI])-([A-Z]{2})\)\s+(?:(?:X|O|NV|P|I|S)\s+){3,8}(\d{1,3})%\s*$/.exec(line);
+    if(!m){if(/\([DRI]-[A-Z]{2}\)/.test(line))skipped++;continue;}
+    rows.push({name:`${m[2].trim()} ${m[1].trim()}`.replace(/\s+/g,' '),state:m[4],chamber:'S',party:m[3],score:Number(m[5]),year});
+  }
+  return {rows,skipped};
+}
+// Students for Life Action's report card (118th Congress), from the page text saved by the owner: each member is a block of lines
+// "[grade](link)", "[score]", "[party]", "[party]", "LAST, FIRST", "House Representative"|"Senator", "ST District NN" | "State name".
+export function parseSfla(text,{year='118th Congress'}={}){
+  const L=String(text||'').split('\n').map(l=>l.trim()),rows=[];let skipped=0;
+  for(let i=0;i<L.length;i++){
+    const g=/^\[([A-F][+-]?)\]\(https:\/\/www\.studentsforlifeaction\.org\/reportcard\/#\/legislator/.exec(L[i]);if(!g||!/^\[score\]/.test(L[i+1]||''))continue;
+    const party=/^\[([DRI])\]/.exec(L[i+2]||'')?.[1],name=L[i+4],ch=L[i+5],where=L[i+6];
+    const nm=/^([^,]+),\s*(.+)$/.exec(name||'');if(!nm||!party){skipped++;continue;}
+    const person=`${nm[2].trim()} ${nm[1].trim()}`.replace(/\b(\p{Lu})(\p{Lu}+)\b/gu,(_,a,b)=>a+b.toLowerCase());
+    if(/^Senator/.test(ch)){const st=stateCode(where);if(!st){skipped++;continue;}rows.push({name:person,state:st,chamber:'S',party,grade:g[1],year});}
+    else if(/^House/.test(ch)){const w=/^([A-Z]{2}) District -?(\d{2})$/.exec(where);if(!w||['PR','GU','AS','VI','MP','DC'].includes(w[1])){skipped++;continue;}rows.push({name:person,state:w[1],chamber:'H',district:Number(w[2]),party,grade:g[1],year});}
+    else skipped++;
+  }
+  return {rows,skipped};
+}
+// The Leadership Conference's Voting Record (118th Congress): "Last  First  P  district  NN%" under an ALL CAPS state heading, the House
+// scorecard first and then the Senate's (where the number is the seat). * and + mark members who left or arrived mid-Congress.
+export function parseLccr(text,{year='118th Congress'}={}){
+  const rows=[];let state=null,chamber=null,skipped=0;
+  for(const line of String(text||'').split('\n')){
+    if(/^\s*HOUSE\s*$/.test(line)){chamber='H';continue;}
+    if(/^\s*SENATE\s*$/.test(line)){chamber='S';continue;}
+    const st=stateOf(line);if(st&&!/\d/.test(line)){state=st;continue;}
+    const m=/^\s*(\S.*?)\s{2,}(\S.*?)\s{2,}([DRI])\s+(\d{1,2})\s+(\d{1,3})%\s*$/.exec(line);
+    if(!m||!state||!chamber){if(state&&chamber&&/\d+%\s*$/.test(line))skipped++;continue;}
+    const r={name:`${m[2].trim()} ${m[1].replace(/[*+]/g,'').trim()}`,state,chamber,party:m[3],score:Number(m[5]),year};
+    if(chamber==='H')r.district=Number(m[4]);
+    rows.push(r);
+  }
+  return {rows,skipped};
+}
 export const TEXT_READERS={
+  nrlcs:{parse:parseNrlcSenate,year:'118th Congress',url:'https://nrlc.org/wp-content/uploads/2026/09/118th-Senate-Scorecard.pdf',group:'nrlc'},
+  sfla:{parse:parseSfla,year:'118th Congress',url:'https://www.studentsforlifeaction.org/reportcard/'},
+  lccr:{parse:parseLccr,year:'118th Congress',url:'https://civilrights.org/voting-record/',group:'civilrights'},
   nea:{parse:parseNea,year:'119th Congress',url:'https://educationvotes.nea.org/'},
   fp4a:{parse:parseFp4a,year:'118th Congress',url:'https://fp4a.org/scorecard/'},
   nrlc:{parse:parseNrlcHouse,year:'118th Congress',url:'https://nrlc.org/wp-content/uploads/2026/09/118th-House-Scorecard.pdf'},
@@ -104,5 +148,10 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const {rows,skipped}=rd.parse(text,{year:rd.year});
   console.log(`${key}: ${rows.length} rows (${rows.filter(r=>r.chamber==='S').length} Senate, ${rows.filter(r=>r.chamber==='H').length} House), ${skipped} lines skipped`);
   await fs.mkdir(new URL('.local/ratings-pulled/',root),{recursive:true});
-  await fs.writeFile(new URL(`.local/ratings-pulled/${key}.json`,root),JSON.stringify({group:key,year:rd.year,source:'pdf',url:rd.url,rows},null,1)+'\n');
+  // The Senate and House scorecards of one group are separate files: the rows of the other chamber already read are kept.
+  const group=rd.group||key,out=new URL(`.local/ratings-pulled/${group}.json`,root);
+  let keep=[];if(rd.group){try{const prev=JSON.parse(await fs.readFile(out,'utf8'));const mine=new Set(rows.map(r=>r.chamber));keep=prev.rows.filter(r=>!mine.has(r.chamber));}catch{}}
+  const all=[...keep,...rows];
+  if(rd.group)console.log(`${group}: ${all.length} rows in the file now (${all.filter(r=>r.chamber==='S').length} Senate, ${all.filter(r=>r.chamber==='H').length} House)`);
+  await fs.writeFile(out,JSON.stringify({group,year:rd.year,source:/\.pdf$/i.test(file)?'pdf':'page',url:rd.url,rows:all},null,1)+'\n');
 }
