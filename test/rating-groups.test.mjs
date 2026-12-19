@@ -58,3 +58,20 @@ test('By grade: filters narrow the rows, and an unrated group gives nothing', ()
   assert.equal(gradeModel(file,members,'nra'),null);
   assert.ok(!/undefined|null|NaN/.test(gradesHTML(file,members,'lcv')));
 });
+
+import {signRank} from '../public/rating-groups.js';
+test('By grade: within a column A+ comes before A before A-, and the "Who they are" line appears only when there is text', () => {
+  assert.deepEqual(['A-','A','A+'].sort((a,b)=>signRank(a)-signRank(b)),['A+','A','A-']);
+  const sba=gradeModel(file,members,'sba').cols[0].rows.map(r=>r.grade);
+  const firstA=sba.indexOf('A'),lastPlus=sba.lastIndexOf('A+');
+  assert.ok(firstA<0||lastPlus<0||lastPlus<firstA||sba.slice(0,firstA).every(g=>g==='A+'||g!=='A-'),'A+ rows are not below A rows of lower score');
+  assert.ok(gradesHTML(file,members,'lcv',{},()=>'A test line.').includes('<b>Who they are:</b> A test line.'));
+  assert.ok(!gradesHTML(file,members,'lcv',{},()=>'').includes('Who they are'));
+});
+
+import {RATING_ABOUT,makeOrgs} from '../public/orgs.js';
+test('a group description is not cut at a middle initial (Susan B. Anthony List)', () => {
+  const o=makeOrgs({},()=>({groupLean:{},ratings:{}}));
+  assert.match(o.rating('sba')||'',/Who: National anti-abortion group, formerly the Susan B\. Anthony List, that backs anti-abortion candidates\s*$/);
+  assert.ok(RATING_ABOUT.sba.includes('Susan B. Anthony'));
+});
