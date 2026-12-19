@@ -13,6 +13,9 @@ const run=promisify(execFile);
 const root=new URL('../',import.meta.url);
 const STATES=['ALABAMA','ALASKA','ARIZONA','ARKANSAS','CALIFORNIA','COLORADO','CONNECTICUT','DELAWARE','FLORIDA','GEORGIA','HAWAII','IDAHO','ILLINOIS','INDIANA','IOWA','KANSAS','KENTUCKY','LOUISIANA','MAINE','MARYLAND','MASSACHUSETTS','MICHIGAN','MINNESOTA','MISSISSIPPI','MISSOURI','MONTANA','NEBRASKA','NEVADA','NEW HAMPSHIRE','NEW JERSEY','NEW MEXICO','NEW YORK','NORTH CAROLINA','NORTH DAKOTA','OHIO','OKLAHOMA','OREGON','PENNSYLVANIA','RHODE ISLAND','SOUTH CAROLINA','SOUTH DAKOTA','TENNESSEE','TEXAS','UTAH','VERMONT','VIRGINIA','WASHINGTON','WEST VIRGINIA','WISCONSIN','WYOMING','DISTRICT OF COLUMBIA','PUERTO RICO','GUAM','AMERICAN SAMOA','U.S. VIRGIN ISLANDS','NORTHERN MARIANA ISLANDS'];
 const stateOf=line=>{const t=line.trim().toUpperCase().replace(/\s*\(CONT\.?\)$/,'');return STATES.includes(t)?stateCode(t.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase())):null;};
+// A small-caps heading comes out of the PDF with stray or missing letters ("KANASAS"): one letter off still counts, on names of 5 letters or more.
+const off1=(a,b)=>{if(Math.abs(a.length-b.length)>1)return false;let i=0;while(i<a.length&&a[i]===b[i])i++;return a.slice(i+1)===b.slice(i+1)||a.slice(i)===b.slice(i+1)||a.slice(i+1)===b.slice(i);};
+const stateNear=h=>stateOf(h)||(h.length>=5?stateOf(STATES.find(n=>n.length>=5&&off1(h,n))||''):null);
 // ADA lists "district Last [First] P votes… NN%" (the House) or "Last [First] P votes… NN%" (the Senate) under each state heading, the
 // House first. The first name is printed after the last name, so it is dropped: the match goes on chamber, state and district.
 export function parseAda(text,{year='2023'}={}){
@@ -57,7 +60,38 @@ export function parseNrlcHouse(text,{year='118th Congress'}={}){
   }
   return {rows,skipped};
 }
+// NEA's 119th report card (2025): a letter grade per member. "ST  Name  G" for the Senate, "ST  ST##  Name  G" for the House.
+export function parseNea(text,{year='119th Congress'}={}){
+  const rows=[];let chamber='S',skipped=0;
+  for(const line of String(text||'').split('\n')){
+    if(/U\.S\. House/.test(line)){chamber='H';continue;}
+    const m=chamber==='S'?/^\s*([A-Z]{2,3})\s+(\S.*?)\s+([A-DF])\s*$/.exec(line):/^\s*([A-Z]{2})\s+[A-Z]{2}(\d{2})\s+(\S.*?)\s+([A-DF])\s*$/.exec(line);
+    if(!m){if(/^\s*[A-Z]{2}\s+\S/.test(line)&&!/State\s/.test(line))skipped++;continue;}
+    const st=m[1]==='NES'?'NE':m[1];
+    rows.push(chamber==='S'?{name:m[2].trim(),state:st,chamber,grade:m[3],year}:{name:m[3].trim(),state:st,chamber,district:Number(m[2]),grade:m[4],year});
+  }
+  return {rows,skipped};
+}
+// Foreign Policy for America's 118th Congress scorecard: "[district] Last, First  P  marks…  score  lifetime" under a small-caps state
+// heading, in a Senate part then a House part. The score is a percent; the last number is the lifetime score.
+export function parseFp4a(text,{year='118th Congress'}={}){
+  const rows=[];let state=null,chamber=null,skipped=0;
+  for(const line of String(text||'').split('\n')){
+    if(/SENATE SCORECARD/.test(line)){chamber='S';continue;}
+    if(/HOUSE SCORECARD/.test(line)){chamber='H';continue;}
+    const head=line.trim().split(/\s{3,}|▼/)[0].replace(/[\s’']+/g,''),st=/^[A-Z]+$/.test(head)?stateNear(head):null;if(st){state=st;continue;}
+    if(!chamber||!state)continue;
+    const m=/^\s*(?:(\d{1,2}|AL)\s+)?([^,\d✔▼*]+?)\*?,\s*([^\d✔▼]+?)\*?\s{2,}([DRI])\b.*?(\d{1,3})\s+(\d{1,3})\s*$/.exec(line);
+    if(!m){if(/^\s*(?:\d{1,2}|AL)?\s*[A-Z][\p{L}'’.\- ]+,\s/u.test(line)&&/[DRI]\s/.test(line))skipped++;continue;}
+    const r={name:`${m[3].replace(/\*/g,'').trim()} ${m[2].replace(/\*/g,'').trim()}`,state,chamber,party:m[4],score:Number(m[5]),lifetime:Number(m[6]),year};
+    if(chamber==='H'){if(m[1]===undefined)continue;r.district=m[1]==='AL'?0:Number(m[1]);}
+    rows.push(r);
+  }
+  return {rows,skipped};
+}
 export const TEXT_READERS={
+  nea:{parse:parseNea,year:'119th Congress',url:'https://educationvotes.nea.org/'},
+  fp4a:{parse:parseFp4a,year:'118th Congress',url:'https://fp4a.org/scorecard/'},
   nrlc:{parse:parseNrlcHouse,year:'118th Congress',url:'https://nrlc.org/wp-content/uploads/2026/09/118th-House-Scorecard.pdf'},
   ada:{parse:parseAda,year:'2023',url:'https://adaction.org/voting-records/'},
   hrc:{parse:parseHrc,year:'119th Congress',url:'https://www.hrc.org/resources/congressional-scorecard'},
