@@ -163,3 +163,10 @@ test('Leadership Conference: last, first, party, district, percent; stars and pl
   const {rows}=parseLccr(t);
   assert.deepEqual(rows.map(r=>[r.name,r.state,r.chamber,r.district,r.score]),[['Terri Sewell','AL','H',7,100],['Laphonza Butler','CA','S',undefined,100]]);
 });
+
+import {parseEcu} from '../scripts/ratings-text.mjs';
+test('ECU: bullets, wrapped entries, a missing space and a nickname in quotes',()=>{
+  const t=['U.S. SENATE','• Catherine Cortez Masto [D-','NV] - A','• Ted Cruz [R-TX] - F','U.S. HOUSE OF REPRESENTATIVES','• Earl &#34;Buddy&#34;Carter, GA-01 (R) - F','• RobertMenendez, NJ-0 8(D) - A','Page 2 of 20','• Becca Balint, VT-AL (D) - A+'].join('\n');
+  const {rows}=parseEcu(t);
+  assert.deepEqual(rows.map(r=>[r.name,r.state,r.chamber,r.district,r.grade]),[['Catherine Cortez Masto','NV','S',undefined,'A'],['Ted Cruz','TX','S',undefined,'F'],['Earl Buddy Carter','GA','H',1,'F'],['Robert Menendez','NJ','H',8,'A'],['Becca Balint','VT','H',0,'A+']]);
+});
