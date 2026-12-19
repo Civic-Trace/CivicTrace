@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
-import {makeOrgs,GROUP_ABOUT,EMPLOYER_ABOUT,tipSpan} from '../public/orgs.js';
+import {makeOrgs,GROUP_ABOUT,employerAbout,tipSpan} from '../public/orgs.js';
 const data=JSON.parse(await fs.readFile(new URL('../public/research.json',import.meta.url),'utf8'));
 const orgs=makeOrgs(data);
 
@@ -21,7 +21,7 @@ test('PACs: built from the assigned sector and stated orientation; employers say
   assert.match(orgs.pac(i),new RegExp(`orientation: ${data.pacOrient[i].replace(/[()]/g,'\\$&')}`));
   const labor=data.members.flatMap(s=>s.pac.rows).find(r=>r[2]==='labor');
   assert.match(orgs.pac(labor[0]),/Who: PAC of a labor union or employee association/);
-  assert.equal(orgs.about('Anything Inc','employer'),EMPLOYER_ABOUT);
+  assert.equal(orgs.about('Anything Inc','employer'),employerAbout('Anything Inc'));
   assert.equal(orgs.about('A name found nowhere'),null,'no description is made up for an unknown name');
 });
 
@@ -37,7 +37,11 @@ test('hover cards: a header line, then titled bullets; a trade is named only whe
   assert.match(makeOrgs(data,{pacLean:{pacs:{}}}).pac(fire),/^\n\[PAC\]\n\(Who they back: not read yet\)/);
   lean.pacLean.pacs[id]={R:300,D:200,lean:null,rShare:60};assert.match(o.pac(fire),/Too few gifts to say: \$500/);
   lean.pacLean.pacs[id]={R:0,D:0,lean:null,rShare:null};assert.match(o.pac(fire),/No gifts to candidates found/);
-  assert.match(orgs.about('Anything Inc','employer'),/^\n\[Employer of individual donors\]\n• Who: Employer named by individual donors[^\n]*\n• Type: Itemized FEC gifts over \$200$/);
+  assert.match(orgs.about('Anything Inc','employer'),/^\n\[Employer of individual donors\]\n• Who: Employer named by individual donors[^\n]*\n• Industry type: Not read yet$/);
+  assert.match(orgs.about('Google','employer'),/• Industry type: Technology \(from name list\)$/);
+  assert.match(orgs.about('Kirkland and Ellis','employer'),/• Industry type: Law firm \(from name list\)$/);
+  assert.match(orgs.about('National Diaper Bank Network','employer'),/• Industry type: Not read yet$/);
+  assert.doesNotMatch(orgs.about('Google','employer'),/\n• Type:/);
   // Every PAC card has exactly two bullets, every rating card one; nothing read says so.
   const bullets=t=>(t.match(/^• /gm)||[]).length;
   for(let i=0;i<data.pacNames.length;i+=37)assert.equal(bullets(orgs.pac(i)),2,data.pacNames[i]);
@@ -72,4 +76,21 @@ test('a union PAC names who it represents when its name says so; a credit union 
   assert.match(who('American Federation of Government Employees PAC'),/for federal government employees/);
   assert.match(who('Brotherhood of Locomotive Engineers'),/for railroad workers/);
   assert.match(who('America\'s Credit Unions PAC'),/Who: Political action committee; sponsor and sector not identified/);
+});
+
+test('an employer that files with the SEC takes its SEC industry; a name list entry still wins',async()=>{
+  const {setEmployerIndustries,employerIndustry}=await import('../public/employer-type.js');
+  const {labelOfSic,matchSec}=await import('../scripts/employer-industries.mjs');
+  setEmployerIndustries({names:{'KROGER':{label:'Retail: Grocery Stores'}}});
+  assert.deepEqual(employerIndustry('Kroger Co'),{label:'Retail: Grocery Stores',source:'SEC filing code'});
+  assert.equal(employerIndustry('Google').source,'name list');
+  setEmployerIndustries(null);
+  assert.equal(employerIndustry('Kroger Co'),null);
+  assert.equal(labelOfSic('7372','Services-Prepackaged Software'),'Technology');
+  assert.equal(labelOfSic('4953','Refuse Systems'),'Waste and environmental services');
+  assert.equal(labelOfSic('5411','Retail-Grocery Stores'),'Retail: Grocery Stores');
+  const rows=[{name:'Apollo Inc.',cik:1},{name:'Apollo Corp',cik:2},{name:'Kroger Co',cik:3}];
+  const m=matchSec(['Apollo','Kroger','Kroger Fan Club'],rows);
+  assert.equal(m.has('APOLLO'),false,'two companies share the name: not matched');
+  assert.equal(m.get('KROGER'),3);assert.equal(m.has('KROGER FAN CLUB'),false,'no looser match');
 });
