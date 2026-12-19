@@ -86,7 +86,7 @@ test('the ratings become the Ratings lean; every group without a reader says why
   assert.deepEqual(ratingsLean([{org:'SBA',lean:'conservative',grade:'F'},{org:'LCV',lean:'liberal',score:94},{org:'RFA',lean:'liberal',score:100}]).lean,-96);
   const g=probedGroups();
   for(const [k,x] of Object.entries(g))assert.ok(['blocked','none','states','no-list','permission','to-build','old','image','unreadable','not-found'].includes(x.status),k);
-  assert.equal(g.aflcio.status,'blocked');assert.equal(g.hrc.status,'permission');assert.equal(g.chamber.status,'not-found');for(const k of ['heritage','clubforgrowth','ppaction','afp','goa','ara','rlc','ajp','jbs','progressivepunch','standwithcrypto','c4ip','cpac','numbersusa','niac','humane','frc'])assert.ok(!g[k],`${k} has a reader`);
+  assert.equal(g.aflcio.status,'blocked');assert.equal(g.aclu.status,'permission');assert.equal(g.chamber.status,'not-found');for(const k of ['heritage','clubforgrowth','ppaction','afp','goa','ara','rlc','ajp','jbs','progressivepunch','standwithcrypto','c4ip','cpac','numbersusa','niac','humane','frc'])assert.ok(!g[k],`${k} has a reader`);
   assert.equal(g.giffords.status,'states');assert.ok(HIDDEN.has('states')&&HIDDEN.has('none')&&HIDDEN.has('old'),'groups with no current ratings of members are not shown');
   for(const r of READERS)assert.ok(!g[r.key],`${r.key} has a reader`);
 });
