@@ -26,7 +26,7 @@ export const LEAN_SET={
   fairshake:{lean:'bipartisan',why:'Only its Republican-side super PAC (Defend American Jobs) is tracked here; the Fairshake network also runs Protect Progress, which backs Democrats.'},
 };
 export const RATING_SAME={clubforgrowth:'cfg',ppaction:'ppaf',rfa:'rffa'};
-export const RATING_SET={lugar:{lean:'bipartisan',why:'It rates how often members work with the other party.'}};
+export const RATING_SET={afa:{lean:'bipartisan',why:'Its scorecard grades members of both parties on immigration, trade and foreign policy; no side is set for it here.'},lugar:{lean:'bipartisan',why:'It rates how often members work with the other party.'}};
 // A rating group's color: its money group's when it has one, else its scorecard's side.
 export function ratingLean(key,g,money){
   const same=RATING_SAME[key]||(money?.[key]?key:null);

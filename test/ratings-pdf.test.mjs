@@ -99,3 +99,13 @@ test('a last-name-only row for a House seat is never matched to a senator with t
   const r=addPulled(out,f,people);
   assert.equal(out.people.cruz,undefined);assert.equal(r.matched,0);
 });
+
+import {cardsIn,toRows} from '../scripts/ratings-afa.mjs';
+test('America First Scorecard: cards read from the page text; Ungraded is left out, never made a grade',()=>{
+  const t='New Jersey\n\nJosh Gottheimer\n\nRepresentative\n\nF\n\n103 of 289 actions aligned\n\nwith America First positions\n\nOhio\n\nJon Husted\n\nSenator\n\nUngraded\n\nNot enough data to grade\n\nNorth Dakota\n\nJulie Fedorchak\n\nRepresentative\n\nD+\n\n29 of 35\n\n';
+  const seen=cardsIn(t);cardsIn(t,seen);
+  assert.equal(seen.size,3,'a card seen twice while scrolling counts once');
+  const {rows,ungraded}=toRows([...seen.values()]);
+  assert.deepEqual(rows.map(r=>[r.name,r.state,r.chamber,r.grade]),[['Josh Gottheimer','NJ','H','F'],['Julie Fedorchak','ND','H','D+']]);
+  assert.equal(ungraded,1);
+});

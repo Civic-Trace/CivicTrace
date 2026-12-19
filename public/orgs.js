@@ -109,6 +109,7 @@ export const RATING_ABOUT={
   niac:'NIAC Action, the lobbying arm of the National Iranian American Council, which advocates diplomacy with Iran. It scores members of Congress on votes about Iran and Middle East policy.',
   napo:'Association of police unions and organizations. It rates members of Congress on votes about law enforcement.',
   norml:'Group that campaigns to legalize marijuana. It grades members of Congress on their votes and positions on marijuana laws.',
+  afa:'Nonprofit behind the America First Scorecard. It gives members of Congress a letter grade on stand-alone bills about immigration, trade and foreign policy.',
   lugar:'Nonpartisan group founded by former Sen. Richard Lugar that promotes bipartisan governance. Its Bipartisan Index scores members on how often they work across the aisle.',
 };
 // Well-known committees by name (compared without case or punctuation).

@@ -597,6 +597,7 @@ export const PROBED={
   imeu:['IMEU Policy Project','liberal','Israel, Palestine & Iran','blocked','https://imeupolicyproject.org/scorecard'],
   napo:['National Association of Police Organizations','conservative','Policing','none','https://www.napo.org/'],
   norml:['NORML','liberal','Marijuana','to-build','https://vote.norml.org/'],
+  afa:['America First Foundation','none','Immigration','to-build','https://americafirstfoundation.org/scorecard'],
   lugar:['The Lugar Center (Bipartisan Index)','none','Bipartisanship','to-build','https://www.thelugarcenter.org/ourwork-Bipartisan-Index.html'],
 };
 // The statuses not shown on profiles.
