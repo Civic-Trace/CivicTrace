@@ -2808,7 +2808,7 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 .gb-bar { display: flex; gap: 10px; flex-wrap: wrap; align-items: end; margin: 6px 0 10px; }
 .gb-bar label { display: flex; flex-direction: column; gap: 4px; font-size: .7rem; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
 .gb-bar select, .gb-bar input { min-height: 40px; border: 2px solid var(--line-2); border-radius: 8px; background: var(--surface); color: var(--ink); padding: 0 10px; font-size: .92rem; font-family: inherit; }
-.gb-bar .grp { min-width: 380px; }
+.gb-bar .grp { min-width: 460px; }
 .gb-sum { margin: 8px 0 12px; font-size: .92rem; color: var(--ink-2); max-width: 78ch; }
 .gb-sum b { color: var(--ink); }
 .gb-how { font-size: .82rem; color: var(--muted); margin: 0 0 12px; max-width: 78ch; }
@@ -2842,3 +2842,5 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
   .gb-bar .grp { min-width: 0; width: 100%; }
   .gb-bar label { flex: 1 1 45%; }
 }
+.gb-who { font-size: .92rem; color: var(--ink-2); margin: 0 0 12px; max-width: 78ch; }
+.gb-who b { color: var(--ink); }

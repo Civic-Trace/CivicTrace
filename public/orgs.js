@@ -164,7 +164,7 @@ const norm=v=>String(v||'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-
 // ---- The hover card: a header line in parentheses (who the group mainly backs), then titled bullets. Every text starts
 // with a newline so it reads under the name ("Google:" then the lines). The hand-written descriptions above stay as they
 // are; they are split into their sentences here: the first is "Who", the rest are titled by what they say.
-const SENT=/(?<!\b(?:Sen|Rep|Gov|Inc|Jr|Sr|Dr|Mr|Ms|St|Co|Corp|Assoc|Int'l|U\.S|No)\.)(?<=[.!?])\s+(?=[A-Z])/;
+const SENT=/(?<!\b(?:[A-Z]|Sen|Rep|Gov|Inc|Jr|Sr|Dr|Mr|Ms|St|Co|Corp|Assoc|Int'l|U\.S|No)\.)(?<=[.!?])\s+(?=[A-Z])/;
 const sentences=t=>String(t||'').trim().split(SENT).map(x=>x.trim()).filter(Boolean);
 const cut=t=>String(t||'').replace(/\.$/,'');
 const up=t=>t?t[0].toUpperCase()+t.slice(1):t;

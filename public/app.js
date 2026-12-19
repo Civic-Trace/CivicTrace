@@ -582,7 +582,7 @@ function route(){
   else if(m[1]==='stocks'){mountStocks(app,financeExplorerModel());}
   // The Races page was taken down on Nov. 19, 2026, the midterms over: its old links open the home page.
   else if(m[1]==='races'){location.replace('#home');}
-  else if(m[1]==='ratinggroups'){import('./rating-groups.js').then(r=>{if(m[3]==='grades')r.renderGrades(app,window.GROUP_RATINGS,[...SENATE,...HOUSE],m[2]);else{r.renderRatingGroups(app,window.GROUP_RATINGS);paintLean(app);}});}
+  else if(m[1]==='ratinggroups'){import('./rating-groups.js').then(r=>{if(m[3]==='grades')r.renderGrades(app,window.GROUP_RATINGS,[...SENATE,...HOUSE],m[2],k=>whoOf(ORGS.rating(k)||''));else{r.renderRatingGroups(app,window.GROUP_RATINGS);paintLean(app);}});}
   else if(m[1]==='race2028congress'){document.title='The 2028 Congressional races · CivicTrace';import('./race-2028-congress.js').then(r=>r.renderCongress(app,new Set([...Object.keys(byId),...Object.keys(BASIC)])));}
   else if(m[1]==='race2028'){document.title='The 2028 presidential race · CivicTrace';import('./race-2028.js').then(r=>r.renderRace(app,new Set([...Object.keys(byId),...Object.keys(BASIC)])));}
   else if(m[1]==='legislation'){if(m[2])renderBill(m[2]);else renderLegislation();}
