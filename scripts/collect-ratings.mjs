@@ -225,7 +225,7 @@ export const araLatest=html=>{const links=[...String(html).matchAll(/href="([^"]
 export async function browserData(page,match,{settle=8000,need=null,act=null,timeout=90000}={}){
   let playwright;
   try{playwright=await import('playwright');}
-  catch{throw new Error('this group is read in a browser: run npm install --no-save playwright && npx playwright install chromium once');}
+  catch{throw new Error('this group is read in a browser: run npm install && npx playwright install chromium once');}
   const browser=await playwright.chromium.launch();
   try{
     const p=await browser.newPage(),got=[],seen=[],pending=[];

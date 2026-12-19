@@ -98,7 +98,7 @@ test('a reminder is shown at most once a day unless it changes',()=>{
 
 test('npm start runs it every hour, and prints what\'s waiting when it starts',()=>{
   const local=fs.readFileSync(new URL('../scripts/local.mjs',import.meta.url),'utf8');
-  assert.ok(local.includes("import {runDue,liveSite,REMINDERS,retryAfterRestart} from './autopilot.mjs';"));
+  assert.ok(local.includes("import {runDue,liveSite,REMINDERS,retryAfterRestart,clearReminder} from './autopilot.mjs';"));
   assert.ok(local.includes('updateConflicts();updatePromises();autopilot();},60*60_000);')&&local.includes('setTimeout(autopilot,30*60_000);'));
   assert.ok(local.includes('`Waiting on you: ${r.text}`')&&local.includes('retryAfterRestart(root)'),'a failing job is tried again after a restart, and says so');
 });
@@ -319,4 +319,23 @@ test('the manual scripts added on Dec. 18, 2026 run on their own',()=>{
   for(const k of ['interviews-check','question-candidates','portraits-fetch'])assert.ok(!job(k).needs,`${k} needs no key`);
   const order=JOBS.map(j=>j.key);
   assert.ok(order.indexOf('question-candidates')>order.indexOf('bills'),'the candidates read the index the bills job rebuilt');
+});
+
+// Dec. 19, 2026: npm start kept printing "The Senate reports need a browser once" after the setup was done, because the
+// reminder only went away when the next Senate run succeeded.
+test('the browser check tells apart a missing package, a missing Chromium and a ready browser',async()=>{
+  const {playwrightReady}=await import('../scripts/playwright-check.mjs');
+  assert.deepEqual(await playwrightReady(async()=>{throw new Error('Cannot find package');}),{ok:false,why:'package'});
+  const pw={chromium:{executablePath:()=>'/x/chrome'}};
+  assert.deepEqual(await playwrightReady(async()=>pw,()=>false),{ok:false,why:'browser'});
+  assert.deepEqual(await playwrightReady(async()=>({default:pw}),()=>false),{ok:false,why:'browser'});
+  assert.deepEqual(await playwrightReady(async()=>pw,()=>true),{ok:true});
+});
+test('playwright is a real devDependency, so npm install keeps it',()=>{
+  const pkg=JSON.parse(fs.readFileSync(new URL('../package.json',import.meta.url),'utf8'));
+  assert.ok(pkg.devDependencies.playwright);
+});
+test('the setup reminder goes away on npm start once the browser is ready',()=>{
+  const src=fs.readFileSync(new URL('../scripts/local.mjs',import.meta.url),'utf8');
+  assert.match(src,/playwrightReady\(\)\)\.ok\)clearReminder\(root,'setup:playwright'\)/);
 });
