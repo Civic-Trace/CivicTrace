@@ -239,7 +239,53 @@
    "query": "congressman ethics investigation",
    "status": "new",
    "queued": "legal"
+  },
+  {
+   "run": "2026-12-19-daily",
+   "found": "2026-12-19",
+   "url": "https://pbs.org/newshour/politics/rep-andy-ogles-referred-for-possible-prosecution-by-house-ethics-panel",
+   "title": "Rep. Andy Ogles referred for possible prosecution by House ethics panel",
+   "publisher": "PBS NewsHour (AP)",
+   "published": "2026-12-17",
+   "source_type": "news",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "The House Ethics Committee sent Rep. Andy Ogles of Tennessee to the Justice Department after saying its investigation found substantial evidence of possible federal crimes. Per the coverage, it says he overstated his 2022 campaign fundraising, including a reported $320,000 loan of which only $20,000 was put in, and steered donors to an unregistered committee. He invoked the Fifth Amendment and his office called the claims old.",
+   "people": [
+    {
+     "id": "ogles",
+     "name": "Andrew Ogles",
+     "as_written": "Rep. Andy Ogles",
+     "state": "TN"
+    }
+   ],
+   "topics": [
+    "ethics",
+    "fec",
+    "legal"
+   ],
+   "scores": [
+    "ethics",
+    "bmi"
+   ],
+   "touches": [
+    {
+     "id": "ogles",
+     "score": "ethics",
+     "grade": "not graded"
+    },
+    {
+     "id": "ogles",
+     "score": "bmi",
+     "grade": "not graded"
+    }
+   ],
+   "significance": "medium",
+   "rationale": "An official committee referral about a member with a tracked record on Ethics Record and Big Money Independence; it is a referral, not a charge or finding of guilt.",
+   "action": "Find the committee's report on ethics.house.gov and decide it in the legal review queue; check whether Ogles has an FEC case on the same facts. Primary record not yet located.",
+   "query": "House Ethics Committee statement December 2026",
+   "status": "new"
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-19"
 }
