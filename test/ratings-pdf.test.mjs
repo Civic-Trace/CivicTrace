@@ -33,3 +33,25 @@ test('stageOne records a web page answer as not-a-file',async()=>{
   assert.equal(out.status,'not-a-file');
   assert.equal(waiting([out]).length,0);
 });
+
+import {buildRequest,rowsOf,agree,readTwice} from '../scripts/ratings-ai-read.mjs';
+const cfg={endpoint:'https://x/v1/responses',model:'m',auth_header:'Authorization',auth_prefix:'Bearer '};
+const R=(name,score,extra={})=>({name,state:'AK',chamber:'S',district:null,party:null,score,grade:null,...extra});
+test('AI reader keeps only rows both reads agree on, and lists the rest',()=>{
+  const a=[R('Lisa Murkowski',43),R('Dan Sullivan',10),R('Only One',5)],b=[R('Lisa Murkowski',43),R('Dan Sullivan',12)];
+  const r=agree(a,b);
+  assert.deepEqual(r.keep.map(x=>x.name),['Lisa Murkowski']);
+  assert.equal(r.differ.length,2);
+});
+test('AI reader: request carries the file and a strict schema; a refusal or empty answer is an error, not rows',()=>{
+  const q=buildRequest(cfg,{kind:'pdf',b64:'AAAA',org:'Org',from:'Alabama',to:'Georgia'});
+  assert.equal(q.store,false);assert.match(q.input[0].content[0].file_data,/^data:application\/pdf;base64,AAAA/);assert.equal(q.text.format.strict,true);
+  assert.throws(()=>rowsOf({output:[]}),/no text/);
+  assert.throws(()=>rowsOf({error:{message:'nope'}}),/nope/);
+});
+test('AI reader end to end with a fake OpenAI: two reads per slice, HTTP errors stop it',async()=>{
+  let n=0;const ok=async()=>({ok:true,status:200,json:async()=>({output:[{content:[{type:'output_text',text:JSON.stringify({rows:n++<2?[R('Lisa Murkowski',43)]:[]})}]}]})});
+  const r=await readTwice({cfg,key:'k',kind:'pdf',b64:'AA',org:'O',fetchFn:ok,apiKey:'test'});
+  assert.equal(r.keep.length,1);assert.equal(r.differ.length,0);
+  await assert.rejects(readTwice({cfg,key:'k',kind:'pdf',b64:'AA',org:'O',apiKey:'test',fetchFn:async()=>({ok:false,status:401,json:async()=>({error:{message:'bad key'}})})}),/401.*bad key/);
+});
