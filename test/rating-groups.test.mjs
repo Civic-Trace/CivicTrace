@@ -30,3 +30,31 @@ test('escapes group names', () => {
   const html=ratingGroupsHTML({groups:{x:{org:'<b>Bad</b>',lean:'liberal',issue:'Labor',status:'none',url:'https://e.com/?a=1&b=2'}}});
   assert.ok(!html.includes('<b>Bad</b>')&&html.includes('&lt;b&gt;Bad'));
 });
+
+import {gradeModel,gradesHTML,ratedGroups,letterOf,GRADES} from '../public/rating-groups.js';
+const members=[...JSON.parse(fs.readFileSync('public/senate.json','utf8')).senators.map(x=>({...x,chamber:'S'})),...JSON.parse(fs.readFileSync('public/house.json','utf8')).members.map(x=>({...x,chamber:'H'}))];
+test('By grade: the letter scale matches the site (grades.js letter)', () => {
+  assert.deepEqual([95,90,89.9,80,79,70,69,60,59,0].map(letterOf),['A','A','B','B','C','C','D','D','F','F']);
+});
+test('By grade: every rated member lands in exactly one column, and the counts equal the file', () => {
+  for(const g of ratedGroups(file)){
+    const gm=gradeModel(file,members,g.key);
+    const want=Object.values(file.people).filter(l=>l.some(r=>r.group===g.key&&(r.grade||Number.isFinite(r.score)))).length;
+    assert.equal(gm.total,want,g.key);
+    assert.equal(gm.cols.reduce((n,c)=>n+c.rows.length,0),want,g.key);
+    assert.deepEqual(gm.cols.map(c=>c.grade),GRADES);
+  }
+});
+test('By grade: a group with its own letter grades shows them as given; a percent group is converted', () => {
+  const sba=gradeModel(file,members,'sba'),lcv=gradeModel(file,members,'lcv');
+  assert.ok(sba.own&&!lcv.own);
+  assert.ok(sba.cols[0].rows.some(r=>r.grade==='A+'),'A+ sits in the A column as given');
+  for(const r of lcv.cols[0].rows)assert.ok(r.score>=90);
+  for(const r of lcv.cols[4].rows)assert.ok(r.score<60);
+});
+test('By grade: filters narrow the rows, and an unrated group gives nothing', () => {
+  const all=gradeModel(file,members,'lcv'),sen=gradeModel(file,members,'lcv',{chamber:'S'}),dem=gradeModel(file,members,'lcv',{party:'D'}),q=gradeModel(file,members,'lcv',{q:'murkowski'});
+  assert.ok(sen.shown>0&&sen.shown<all.shown);assert.ok(dem.shown<all.shown);assert.ok(q.shown<=2);
+  assert.equal(gradeModel(file,members,'nra'),null);
+  assert.ok(!/undefined|null|NaN/.test(gradesHTML(file,members,'lcv')));
+});
