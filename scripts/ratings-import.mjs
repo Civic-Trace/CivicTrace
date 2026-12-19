@@ -53,7 +53,7 @@ export function addPulled(out,f,people,{today=new Date()}={}){
     // 1. the name the page shows, else the one its link uses (a legal first name against the one a member goes by).
     let p=matchPerson(r,flat)||(r.alt&&matchPerson({...r,name:r.alt},flat));
     // 2. a group that files a senator under the House (or the reverse): the same full name and state still has to fit.
-    if(!p){const q=matchPerson({...r,chamber:null},flat);if(q&&!q.cand){p=q;loose.push(`${r.name} (page: ${r.chamber}) -> ${q.name} (${q.chamber})`);}}
+    if(!p&&!r.lastOnly){const q=matchPerson({...r,chamber:null},flat);if(q&&!q.cand){p=q;loose.push(`${r.name} (page: ${r.chamber}) -> ${q.name} (${q.chamber})`);}}
     // 3. a nickname or middle name: the only sitting member of that chamber and state with that last name.
     if(!p){const c=flat.filter(x=>!x.cand&&x.state===r.state&&x.chamber===r.chamber&&lastOf(x.name)===lastOf(r.name));const same=rows.filter(x=>x.state===r.state&&x.chamber===r.chamber&&lastOf(x.name)===lastOf(r.name)).length;
       if(c.length===1&&same===1){p=c[0];loose.push(`${r.name} -> ${p.name} (the only ${r.state} ${r.chamber==='S'?'senator':'House member'} with that last name, in the page and in our profiles)`);}}

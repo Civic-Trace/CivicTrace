@@ -23,6 +23,8 @@ export const DIR='.local/ratings-pictures/';
 export const SOURCES={
   nssf:{page:'https://www.nssf.org/articles/nssf-releases-2026-congressional-report-card/',find:/href="([^"]*\/download\/[^"]*wpdmdl=\d+[^"]*)"/i},
   defenders:{url:'https://defenders.org/sites/default/files/2026-03/Conservation-Report-Card-2025.pdf'},
+  ncpssm:{url:'https://www.ncpssm.org/wp-content/uploads/2024/10/scorecard-2024-full.pdf'},
+  nfib:{url:'https://www.nfib.com/wp-content/uploads/2026/09/HCV-119-Pre-Election-Digital.pdf'},
   network:{url:'https://media.networklobby.org/uploads/2026/01/2025-NETWORK-Voting-Record.pdf'},
 };
 // What a downloaded file is, by its first bytes: 'pdf', 'image', or 'page' (HTML: a bot wall or a moved link) / 'unknown'.

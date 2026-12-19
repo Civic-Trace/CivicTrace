@@ -65,7 +65,7 @@ test('CPAC: scores joined to lawmakers by Bioguide ID; state-legislator ids are 
 });
 
 import {parseLugar} from '../scripts/ratings-lugar.mjs';
-import {checkPulled} from '../scripts/ratings-import.mjs';
+import {checkPulled,addPulled} from '../scripts/ratings-import.mjs';
 test('Lugar: two copies of the table per line are read once each, with the center\'s own rank; accents repaired',()=>{
   const t=[' 1 Susan    Collins      ME R         2.41047    31 Tammy Baldwin          WI     D     0.28627',
            ' 7 Lisa     Murkowski AK        R     1.53979   374 Nanette      BarragÃ¡n      CA   D     -1.19991'].join('\n');
@@ -77,4 +77,25 @@ test('a pulled file may carry a rank instead of a score; a rank beyond the numbe
   const mk=(rank,of)=>({group:'lugar',year:'2023',source:'pdf',url:'https://x.org/',rows:Array.from({length:25},(_,i)=>({name:`N ${i}`,state:'AK',chamber:'S',rank:i===0?rank:i+1,of}))});
   assert.equal(checkPulled(mk(1,98)).rows.length,25);
   assert.equal(checkPulled(mk(99,98)).dropped.length,1);
+});
+
+import {parseNcpssm,parseNfib} from '../scripts/ratings-pdf.mjs';
+test('NCPSSM: state, district or S, party, full name and percent from one line; legend lines are left out',()=>{
+  const t='                        AK          S       Senator            R          Lisa Murkowski            67%      N   Y   N\n'+
+          '                        AL          2       Representative     R          Barry Moore               33%      Y   N   Y\n  Reading the Scorecard 100% of nothing\n';
+  const r=parseNcpssm(t).rows;
+  assert.equal(r.length,2);assert.deepEqual([r[0].name,r[0].chamber,r[0].score],['Lisa Murkowski','S',67]);assert.deepEqual([r[1].chamber,r[1].district,r[1].score],['H',2,33]);
+});
+test('NFIB: House rows by district under a state heading, senators after SENATE, a dash is no score, an initial is not part of the name',()=>{
+  const t=[' ALASKA                119th Pre-Election %   118th %',' AL   Begich      100     N/A',' CALIFORNIA           119th Pre-Election %      118th %',' 1    Gallagher*      -      N/A',' 4    Thompson, M.     0       0','  SENATE',' ALASKA                     119th Pre-Election %      118th %',' 1    Murkowski                      100                 100'].join('\n');
+  const r=parseNfib(t);
+  assert.deepEqual(r.rows.map(x=>[x.name,x.chamber,x.state,x.district??null,x.score]),[['Begich','H','AK',0,100],['Thompson','H','CA',4,0],['Murkowski','S','AK',null,100]]);
+  assert.equal(r.skipped,1);
+});
+test('a last-name-only row for a House seat is never matched to a senator with that last name (De La Cruz is not Ted Cruz)',()=>{
+  const people=[{id:'cruz',name:'Ted Cruz',state:'TX',chamber:'S',district:null}];
+  const rows=Array.from({length:25},(_,i)=>({name:`Zed${i}`,state:'AK',chamber:'S',score:50}));
+  const out={groups:{},people:{}};const f={group:'nfib',year:'2026',source:'pdf',url:'https://x.org/',rows:[...rows,{name:'De La Cruz',lastOnly:true,state:'TX',chamber:'H',district:15,score:100}]};
+  const r=addPulled(out,f,people);
+  assert.equal(out.people.cruz,undefined);assert.equal(r.matched,0);
 });
