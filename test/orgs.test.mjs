@@ -32,16 +32,16 @@ test('hover cards: a header line, then titled bullets; a trade is named only whe
   lean.pacLean.pacs[id]={R:100000,D:400000,lean:'democrat',rShare:20};
   const o=makeOrgs(data,lean),c=o.pac(fire);
   assert.match(c,/^\n\[PAC\]\n\(Mainly gives to Democrats: 80% of \$500K, 2022–2026\)\n• Who: PAC of a labor union or employee association for firefighters\n/);
-  assert.match(c,/• Type: Labor union PAC · registered lobbyist PAC\n?$/);
+  assert.match(c,/• Type: Labor union PAC · registered lobbyist PAC · Firefighters\n?$/);
   // A PAC not in the lean file says "not read yet", never a side; too few gifts says so; no gifts says none.
   assert.match(makeOrgs(data,{pacLean:{pacs:{}}}).pac(fire),/^\n\[PAC\]\n\(Who they back: not read yet\)/);
   lean.pacLean.pacs[id]={R:300,D:200,lean:null,rShare:60};assert.match(o.pac(fire),/Too few gifts to say: \$500/);
   lean.pacLean.pacs[id]={R:0,D:0,lean:null,rShare:null};assert.match(o.pac(fire),/No gifts to candidates found/);
-  assert.match(orgs.about('Anything Inc','employer'),/^\n\[Employer of individual donors\]\n• Who: Employer named by individual donors[^\n]*\n• Industry type: Not read yet$/);
-  assert.match(orgs.about('Google','employer'),/• Industry type: Technology \(from name list\)$/);
-  assert.match(orgs.about('Kirkland and Ellis','employer'),/• Industry type: Law firm \(from name list\)$/);
-  assert.match(orgs.about('National Diaper Bank Network','employer'),/• Industry type: Not read yet$/);
-  assert.doesNotMatch(orgs.about('Google','employer'),/\n• Type:/);
+  assert.match(orgs.about('Anything Inc','employer'),/^\n\[Employer of individual donors\]\n• Who: Employer named by individual donors[^\n]*\n• Type: Not read yet$/);
+  assert.match(orgs.about('Google','employer'),/• Type: Technology$/);
+  assert.match(orgs.about('Kirkland and Ellis','employer'),/• Type: Law firm$/);
+  assert.match(orgs.about('National Diaper Bank Network','employer'),/• Type: Not read yet$/);
+  
   // Every PAC card has exactly two bullets, every rating card one; nothing read says so.
   const bullets=t=>(t.match(/^• /gm)||[]).length;
   for(let i=0;i<data.pacNames.length;i+=37)assert.equal(bullets(orgs.pac(i)),2,data.pacNames[i]);
@@ -84,6 +84,9 @@ test('an employer that files with the SEC takes its SEC industry; a name list en
   setEmployerIndustries({names:{'KROGER':{label:'Retail: Grocery Stores'}}});
   assert.deepEqual(employerIndustry('Kroger Co'),{label:'Retail: Grocery Stores',source:'SEC filing code'});
   assert.equal(employerIndustry('Google').source,'name list');
+  const {pacIndustry}=await import('../public/orgs.js');
+  assert.equal(pacIndustry('National Rural Letter Carriers Assoc PAC','labor'),'Rural letter carriers'.replace('Rural letter carriers','Rural letter carriers'));
+  assert.equal(pacIndustry('X PAC','finance'),'Finance');assert.equal(pacIndustry('X PAC','ideo'),null);assert.equal(pacIndustry('X PAC','labor'),null);
   setEmployerIndustries(null);
   assert.equal(employerIndustry('Kroger Co'),null);
   assert.equal(labelOfSic('7372','Services-Prepackaged Software'),'Technology');
