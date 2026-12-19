@@ -66,6 +66,7 @@
     "promises:review": "node scripts/review-promises.mjs",
     "ratings:collect": "node --no-warnings=ExperimentalWarning scripts/collect-ratings.mjs",
     "ratings:import": "node --no-warnings=ExperimentalWarning scripts/ratings-import.mjs",
+    "ratings:afa": "node --no-warnings=ExperimentalWarning scripts/ratings-afa.mjs",
     "ratings:lugar": "node --no-warnings=ExperimentalWarning scripts/ratings-lugar.mjs",
     "ratings:pictures": "node --no-warnings=ExperimentalWarning scripts/ratings-pictures.mjs",
     "ratings:ai": "node --no-warnings=ExperimentalWarning scripts/ratings-ai-read.mjs",

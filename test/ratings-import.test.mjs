@@ -28,7 +28,7 @@ test('an older year\'s row on the same page is left out, not taken as this year\
   assert.equal(rows.length,ntu.rows.length);assert.deepEqual(dropped.map(d=>d.why),['from 2014, not 2025']);
 });
 test('refused: a group waiting on permission, one with its own reader, an unconfirmed picture, too few rows, a bad score',()=>{
-  assert.throws(()=>checkPulled({...ntu,group:'hrc'}),/waiting on their permission/);
+  assert.throws(()=>checkPulled({...ntu,group:'aclu'}),/waiting on their permission/);
   assert.throws(()=>checkPulled({...ntu,group:'lcv'}),/already has a reader/);
   assert.throws(()=>checkPulled({...ntu,group:'nssf',source:'image'}),/not yet confirmed/);
   assert.throws(()=>checkPulled({...ntu,rows:ntu.rows.slice(0,5)}),/only 5 usable rows/);

@@ -573,7 +573,7 @@ export const PROBED={
   aft:['AFT','liberal','Labor','none','https://www.aft.org/'],
   giffords:['Giffords','liberal','Guns','states','https://giffords.org/lawcenter/resources/scorecard/'],
   everytown:['Everytown','liberal','Guns','none','https://www.everytown.org/'],
-  hrc:['Human Rights Campaign','liberal','Civil rights','permission','https://www.hrc.org/resources/congressional-scorecard'],
+  hrc:['Human Rights Campaign','liberal','Civil rights','to-build','https://www.hrc.org/resources/congressional-scorecard'],
   aclu:['ACLU','liberal','Civil rights','permission','https://www.aclu.org/congressional-scorecards'],
   // Added November 8, 2026 (data/ratings-probe.txt).
   nssf:['National Shooting Sports Foundation','conservative','Guns','image','https://www.nssf.org/government-relations/report-card/'],
@@ -597,6 +597,7 @@ export const PROBED={
   imeu:['IMEU Policy Project','liberal','Israel, Palestine & Iran','blocked','https://imeupolicyproject.org/scorecard'],
   napo:['National Association of Police Organizations','conservative','Policing','none','https://www.napo.org/'],
   norml:['NORML','liberal','Marijuana','to-build','https://vote.norml.org/'],
+  afa:['America First Foundation','none','Immigration','to-build','https://americafirstfoundation.org/scorecard'],
   lugar:['The Lugar Center (Bipartisan Index)','none','Bipartisanship','to-build','https://www.thelugarcenter.org/ourwork-Bipartisan-Index.html'],
 };
 // The statuses not shown on profiles.

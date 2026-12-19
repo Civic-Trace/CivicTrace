@@ -57,7 +57,35 @@ export function parseNetwork(text,{year='2025'}={}){
   }
   return {rows,skipped:unread,note:unread?`${unread} rows had no percent in the text and are left out`:''};
 }
+// NCPSSM's scorecard (118th Congress, 2023-24): one line a member, "ST  district|S  Representative|Senator  P  Full Name  67%  votes…".
+export function parseNcpssm(text,{year='2024'}={}){
+  const rows=[],RE=/^\s*([A-Z]{2})\s+(S|\d+|AL)\s+(?:Representative|Senator|Delegate|Resident Commissioner)\s+([DRI])\s+(.+?)\s{2,}(\d{1,3})%/;
+  for(const line of String(text||'').split('\n')){
+    const m=RE.exec(line);if(!m)continue;
+    const chamber=m[2]==='S'?'S':'H';
+    rows.push({name:m[4].replace(/\s+/g,' ').trim(),state:m[1],chamber,party:m[3],...(chamber==='H'?{district:m[2]==='AL'?0:Number(m[2])}:{}),score:Number(m[5]),year});
+  }
+  return {rows,skipped:0,note:''};
+}
+// NFIB's pre-election voting record (119th Congress): state blocks "ALASKA  119th Pre-Election %  118th %", then "district Lastname  100  89"
+// for the House (district AL = at large) and "1 Lastname  100  100" for each senator after the SENATE heading. Only the last name is
+// printed ("Thompson, M." has an initial), so rows carry lastOnly and the import matches on chamber, state and district.
+export function parseNfib(text,{year='2026'}={}){
+  const rows=[],lines=String(text||'').split('\n');let state=null,chamber='H',skipped=0;
+  const HEAD=/^\s*([A-Z][A-Z .]+?)\s+119th Pre-Election %/,ROW=/^\s*(\d{1,2}|AL)\s+([A-Z][A-Za-z'’.\- ]*?(?:, [A-Z]\.)?)\*?\s+(\d{1,3}|-)[*#]*\s+(\d{1,3}[*#]*|N\/A|-)\s*$/;
+  for(const line of lines){
+    if(/^\s*SENATE\s*$/.test(line))chamber='S';
+    const h=HEAD.exec(line);if(h){state=STATE_NAMES[h[1].trim()]||null;continue;}
+    const m=ROW.exec(line);if(!m||!state)continue;
+    if(m[3]==='-'){skipped++;continue;}
+    const last=m[2].replace(/,\s*[A-Z]\.$/,'').trim();
+    rows.push({name:last,lastOnly:true,state,chamber,...(chamber==='H'?{district:m[1]==='AL'?0:Number(m[1])}:{}),score:Number(m[3]),year});
+  }
+  return {rows,skipped,note:skipped?`${skipped} members with no 119th percent are left out`:''};
+}
 export const PDF_READERS={
   nssf:{parse:parseNssf,year:'2026',source:'https://www.nssf.org/government-relations/report-card/'},
   network:{parse:parseNetwork,year:'2025',source:'https://networklobby.org/news/11526-voting-record/'},
+  ncpssm:{parse:parseNcpssm,year:'118th Congress',source:'https://www.ncpssm.org/scorecard/'},
+  nfib:{parse:parseNfib,year:'119th Congress (pre-election)',source:'https://www.nfib.com/candidate-scorecard/'},
 };

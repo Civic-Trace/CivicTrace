@@ -65,7 +65,7 @@ test('CPAC: scores joined to lawmakers by Bioguide ID; state-legislator ids are 
 });
 
 import {parseLugar} from '../scripts/ratings-lugar.mjs';
-import {checkPulled} from '../scripts/ratings-import.mjs';
+import {checkPulled,addPulled} from '../scripts/ratings-import.mjs';
 test('Lugar: two copies of the table per line are read once each, with the center\'s own rank; accents repaired',()=>{
   const t=[' 1 Susan    Collins      ME R         2.41047    31 Tammy Baldwin          WI     D     0.28627',
            ' 7 Lisa     Murkowski AK        R     1.53979   374 Nanette      BarragÃ¡n      CA   D     -1.19991'].join('\n');
@@ -77,4 +77,47 @@ test('a pulled file may carry a rank instead of a score; a rank beyond the numbe
   const mk=(rank,of)=>({group:'lugar',year:'2023',source:'pdf',url:'https://x.org/',rows:Array.from({length:25},(_,i)=>({name:`N ${i}`,state:'AK',chamber:'S',rank:i===0?rank:i+1,of}))});
   assert.equal(checkPulled(mk(1,98)).rows.length,25);
   assert.equal(checkPulled(mk(99,98)).dropped.length,1);
+});
+
+import {parseNcpssm,parseNfib} from '../scripts/ratings-pdf.mjs';
+test('NCPSSM: state, district or S, party, full name and percent from one line; legend lines are left out',()=>{
+  const t='                        AK          S       Senator            R          Lisa Murkowski            67%      N   Y   N\n'+
+          '                        AL          2       Representative     R          Barry Moore               33%      Y   N   Y\n  Reading the Scorecard 100% of nothing\n';
+  const r=parseNcpssm(t).rows;
+  assert.equal(r.length,2);assert.deepEqual([r[0].name,r[0].chamber,r[0].score],['Lisa Murkowski','S',67]);assert.deepEqual([r[1].chamber,r[1].district,r[1].score],['H',2,33]);
+});
+test('NFIB: House rows by district under a state heading, senators after SENATE, a dash is no score, an initial is not part of the name',()=>{
+  const t=[' ALASKA                119th Pre-Election %   118th %',' AL   Begich      100     N/A',' CALIFORNIA           119th Pre-Election %      118th %',' 1    Gallagher*      -      N/A',' 4    Thompson, M.     0       0','  SENATE',' ALASKA                     119th Pre-Election %      118th %',' 1    Murkowski                      100                 100'].join('\n');
+  const r=parseNfib(t);
+  assert.deepEqual(r.rows.map(x=>[x.name,x.chamber,x.state,x.district??null,x.score]),[['Begich','H','AK',0,100],['Thompson','H','CA',4,0],['Murkowski','S','AK',null,100]]);
+  assert.equal(r.skipped,1);
+});
+test('a last-name-only row for a House seat is never matched to a senator with that last name (De La Cruz is not Ted Cruz)',()=>{
+  const people=[{id:'cruz',name:'Ted Cruz',state:'TX',chamber:'S',district:null}];
+  const rows=Array.from({length:25},(_,i)=>({name:`Zed${i}`,state:'AK',chamber:'S',score:50}));
+  const out={groups:{},people:{}};const f={group:'nfib',year:'2026',source:'pdf',url:'https://x.org/',rows:[...rows,{name:'De La Cruz',lastOnly:true,state:'TX',chamber:'H',district:15,score:100}]};
+  const r=addPulled(out,f,people);
+  assert.equal(out.people.cruz,undefined);assert.equal(r.matched,0);
+});
+
+import {cardsIn,toRows} from '../scripts/ratings-afa.mjs';
+test('America First Scorecard: cards read from the page text; Ungraded is left out, never made a grade',()=>{
+  const t='New Jersey\n\nJosh Gottheimer\n\nRepresentative\n\nF\n\n103 of 289 actions aligned\n\nwith America First positions\n\nOhio\n\nJon Husted\n\nSenator\n\nUngraded\n\nNot enough data to grade\n\nNorth Dakota\n\nJulie Fedorchak\n\nRepresentative\n\nD+\n\n29 of 35\n\n';
+  const seen=cardsIn(t);cardsIn(t,seen);
+  assert.equal(seen.size,3,'a card seen twice while scrolling counts once');
+  const {rows,ungraded}=toRows([...seen.values()]);
+  assert.deepEqual(rows.map(r=>[r.name,r.state,r.chamber,r.grade]),[['Josh Gottheimer','NJ','H','F'],['Julie Fedorchak','ND','H','D+']]);
+  assert.equal(ungraded,1);
+});
+
+import {parseAda,parseHrc} from '../scripts/ratings-text.mjs';
+test('ADA text: House rows by district, Senate rows after the second Alabama; the first name is dropped',()=>{
+  const t='Alabama\n4 Aderholt R- - - - - - X - 5%\n7 Sewell D + + + (+) + 95%\nAlaska\nAL Peltola D + + + X + 65%\nTotal\nAlabama\nBritt R- - - - - - 0%\nKelly Mark D- + + + - 85%\n';
+  const r=parseAda(t).rows;
+  assert.deepEqual(r.map(x=>[x.name,x.chamber,x.state,x.district??null,x.score]),[['Aderholt','H','AL',4,5],['Sewell','H','AL',7,95],['Peltola','H','AK',0,65],['Britt','S','AL',null,0],['Kelly','S','AL',null,85]]);
+});
+test('HRC text: "Last, First (P) score" lines, a leading district means the House, N/A is no score',()=>{
+  const t='ALABAMA\nBritt, Katie (R) 0 0 N/A     \nALASKA\nMurkowski, Lisa (R) 27 39 55\nCALIFORNIA\n18 Lofgren, Zoe (D) 100 95 100\n20 Fong, Vince (R) 3 N/A N/A\n';
+  const r=parseHrc(t).rows;
+  assert.deepEqual(r.map(x=>[x.name,x.chamber,x.state,x.district??null,x.score]),[['Katie Britt','S','AL',null,0],['Lisa Murkowski','S','AK',null,27],['Zoe Lofgren','H','CA',18,100],['Vince Fong','H','CA',20,3]]);
 });
