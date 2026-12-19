@@ -121,3 +121,15 @@ test('HRC text: "Last, First (P) score" lines, a leading district means the Hous
   const r=parseHrc(t).rows;
   assert.deepEqual(r.map(x=>[x.name,x.chamber,x.state,x.district??null,x.score]),[['Katie Britt','S','AL',null,0],['Lisa Murkowski','S','AK',null,27],['Zoe Lofgren','H','CA',18,100],['Vince Fong','H','CA',20,3]]);
 });
+
+import {matchPerson} from '../scripts/collect-ratings.mjs';
+test('a row that names a party is never matched to a profile of another party (Gabe Evans is not Dwight Evans)',()=>{
+  const people=[{id:'devans',name:'Dwight Evans',state:'PA',chamber:'H',party:'D'}];
+  assert.equal(matchPerson({name:'Gabe Evans',lastOnly:true,clipped:true,party:'R',chamber:'H',state:null},people),null);
+  assert.equal(matchPerson({name:'Dwight Evans',lastOnly:true,party:'D',chamber:'H',state:'PA'},people)?.id,'devans');
+});
+
+import {endsBefore} from '../scripts/ratings-import.mjs';
+test('when a scorecard ended: Dec. 31 of a plain year, or the day the next Congress was sworn in (the last number named)',()=>{
+  assert.equal(endsBefore('2023'),'2023-12-31');assert.equal(endsBefore('118th Congress'),'2025-01-03');assert.equal(endsBefore('117th–119th Congress'),'2027-01-03');
+});

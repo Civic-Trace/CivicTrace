@@ -7,7 +7,14 @@
 // refused, and ratings read from a picture are kept only once the owner has checked them (confirmed:true).
 import fs from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
-import {PROBED,READERS,matchPerson,stateCode,districtOf} from './collect-ratings.mjs';
+import {PROBED,READERS,matchPerson,stateCode,districtOf,dirInfo} from './collect-ratings.mjs';
+const INFO=dirInfo(),PARTY=new Map([...INFO].map(([k,v])=>[k,v.party]));
+// When a scorecard's term ended: Dec. 31 of a plain year, or the day the next Congress was sworn in (the last Congress number named).
+export function endsBefore(year){
+  const n=[...String(year).matchAll(/(\d{2,3})(?:st|nd|rd|th)/g)].map(m=>Number(m[1])).sort((a,b)=>b-a)[0];
+  if(n)return `${1789+2*n}-01-03`;
+  const y=/\d{4}/.exec(String(year))?.[0];return y?`${y}-12-31`:null;
+}
 
 const root=new URL('../',import.meta.url);
 const GRADE=/^[A-F][+-]?$/;
@@ -56,7 +63,15 @@ export function addPulled(out,f,people,{today=new Date()}={}){
     if(!p&&!r.lastOnly){const q=matchPerson({...r,chamber:null},flat);if(q&&!q.cand){p=q;loose.push(`${r.name} (page: ${r.chamber}) -> ${q.name} (${q.chamber})`);}}
     // 3. a nickname or middle name: the only sitting member of that chamber and state with that last name.
     if(!p){const c=flat.filter(x=>!x.cand&&x.state===r.state&&x.chamber===r.chamber&&lastOf(x.name)===lastOf(r.name));const same=rows.filter(x=>x.state===r.state&&x.chamber===r.chamber&&lastOf(x.name)===lastOf(r.name)).length;
-      if(c.length===1&&same===1){p=c[0];loose.push(`${r.name} -> ${p.name} (the only ${r.state} ${r.chamber==='S'?'senator':'House member'} with that last name, in the page and in our profiles)`);}}
+      // A first name the profile doesn't share by even its first letter is another person in the same seat (Raul Grijalva's seat is
+      // Adelita Grijalva's now): only a page that gives a last name alone, or a first name that fits, is matched this way.
+      const fold=t=>String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z]/g,'');
+      const toks=String(r.name).trim().split(/\s+/),firstIn=toks.length>1&&fold(toks[0]).length>1?fold(toks[0]):'';
+      const fits=x=>!firstIn||String(x.name).split(/\s+/).some(t=>fold(t)[0]===firstIn[0]);
+      if(c.length===1&&same===1&&fits(c[0])){p=c[0];loose.push(`${r.name} -> ${p.name} (the only ${r.state} ${r.chamber==='S'?'senator':'House member'} with that last name, in the page and in our profiles)`);}}
+    // A sitting member who took office after this scorecard ended can't have been rated by it (Adelita Grijalva holds the seat Raúl Grijalva held).
+    const end=endsBefore(f.year),sinceP=INFO.get(p?.id)?.since;
+    if(p&&end&&sinceP&&sinceP>=end&&(/\d{2,3}(?:st|nd|rd|th)/.test(String(f.year))?sinceP>=end:sinceP>end)){unmatched.push(`${r0.name} (${p.name} took office after this scorecard)`);continue;}
     if(p){const q=byId.get(p.id);(found.get(q.id)||found.set(q.id,[]).get(q.id)).push(r0);}else unmatched.push(r0.name);
   }
   const matched=[];
@@ -71,7 +86,7 @@ export async function loadPeople(){
   const research=JSON.parse(await fs.readFile(new URL('public/research.json',root),'utf8'));
   const config=JSON.parse(await fs.readFile(new URL('data/config.json',root),'utf8'));
   const full=[...research.members,...research.cands],have=new Set(full.map(p=>p.id));
-  return [...full,...config.people.filter(p=>p.basic&&!have.has(p.id))].map(p=>({id:p.id,name:p.name,short:p.short,state:stateCode(p.state)||stateCode(p.stateName),chamber:p.chamber,district:p.chamber==='H'?districtOf(p.district):null,bioguide:p.bioguide||null,cand:!!p.cand}));
+  return [...full,...config.people.filter(p=>p.basic&&!have.has(p.id))].map(p=>({id:p.id,name:p.name,short:p.short,state:stateCode(p.state)||stateCode(p.stateName),party:p.party||PARTY.get(p.id)||null,chamber:p.chamber,district:p.chamber==='H'?districtOf(p.district):null,bioguide:p.bioguide||null,cand:!!p.cand}));
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const dry=process.argv.includes('--dry-run'),files=process.argv.slice(2).filter(a=>a!=='--dry-run');if(!files.length){console.log('usage: node scripts/ratings-import.mjs .local/ratings-pulled/<group>.json …');process.exit(1);}

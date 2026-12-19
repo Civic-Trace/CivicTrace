@@ -10,6 +10,7 @@
 // It asks as CivicTrace, a page at a time with a pause between. A site that answers with a bot check is left out
 // and said so; nothing is typed in by hand.
 import fs from 'node:fs/promises';
+import fsSync from 'node:fs';
 import {pathToFileURL} from 'node:url';
 import {botCheck} from './page-tools.mjs';
 import {pdfText} from '../src/pdf.mjs';
@@ -608,13 +609,24 @@ export const probedGroups=()=>Object.fromEntries(Object.entries(PROBED).map(([k,
 const plain=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/\b(jr|sr|ii|iii|iv)\b\.?/g,'').replace(/[^a-z\s'-]/g,' ').replace(/\s+/g,' ').trim();
 const lastOf=s=>{const w=plain(s).split(' ').filter(Boolean);return w.at(-1)||'';};
 const firstOf=s=>plain(s).split(' ').filter(Boolean)[0]||'';
+// Each sitting member's party by profile id, from the two directories (the profile files themselves don't carry it).
+export function partyById(){return new Map([...dirInfo()].map(([k,v])=>[k,v.party]));}
+export function dirInfo(){
+  const out=new Map();
+  for(const f of ['senate.json','house.json']){
+    try{const j=JSON.parse(fsSync.readFileSync(new URL(`public/${f}`,root),'utf8'));for(const m of j.senators||j.members||[])if(m.party)out.set(m.id,{party:m.party,since:m.since||null});}catch{}
+  }
+  return out;
+}
 export function matchPerson(row,people){
   // A group that lists each member's Bioguide ID is matched on it.
   if(row.bioguide){const b=people.find(p=>p.bioguide===row.bioguide);if(b)return b;}
   const last=lastOf(row.name),first=firstOf(row.name);
   // A list whose letters may be cut off (row.clipped) matches a last name of five or more letters on its end.
   const sameLast=p=>{const l=lastOf(p.name);return l===last||!!row.clipped&&last.length>=5&&l.endsWith(last);};
-  let hits=people.filter(p=>sameLast(p)&&(!row.state||!p.state||row.state===p.state)&&(!row.chamber||!p.chamber||row.chamber===p.chamber||p.cand));
+  // A row that names a party (the Republican Liberty Caucus lists only Republicans) is never matched to a profile of another party.
+  const sameParty=p=>!row.party||!p.party||String(row.party)[0]===String(p.party)[0];
+  let hits=people.filter(p=>sameLast(p)&&sameParty(p)&&(!row.state||!p.state||row.state===p.state)&&(!row.chamber||!p.chamber||row.chamber===p.chamber||p.cand));
   // A House district, when both give one, must agree: it tells apart two members of one state with the same last name,
   // and a former member from another district.
   // An at-large seat is 0 here and 1 in some groups' lists; a state with one seat has no other.
@@ -675,7 +687,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   // shows the same ratings.
   const config=JSON.parse(await fs.readFile(new URL('data/config.json',root),'utf8'));
   const full=[...research.members,...research.cands],have=new Set(full.map(p=>p.id));
-  const people=[...full,...config.people.filter(p=>p.basic&&!have.has(p.id))].map(p=>({id:p.id,name:p.name,short:p.short,state:stateCode(p.state)||stateCode(p.stateName),chamber:p.chamber,district:p.chamber==='H'?districtOf(p.district):null,bioguide:p.bioguide||null,cand:!!p.cand}));
+  const people=[...full,...config.people.filter(p=>p.basic&&!have.has(p.id))].map(p=>({id:p.id,name:p.name,short:p.short,state:stateCode(p.state)||stateCode(p.stateName),party:p.party||partyById().get(p.id)||null,chamber:p.chamber,district:p.chamber==='H'?districtOf(p.district):null,bioguide:p.bioguide||null,cand:!!p.cand}));
   const file=new URL('public/group-ratings.json',root);
   const out=await fs.readFile(file,'utf8').then(JSON.parse,()=>({groups:{},people:{}}));
   const checked=new Date().toISOString().slice(0,10);

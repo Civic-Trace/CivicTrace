@@ -5,7 +5,10 @@
 //   node scripts/ratings-text.mjs hrc path/to/text.txt
 import fs from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
+import {execFile} from 'node:child_process';
+import {promisify} from 'node:util';
 import {stateCode} from './collect-ratings.mjs';
+const run=promisify(execFile);
 
 const root=new URL('../',import.meta.url);
 const STATES=['ALABAMA','ALASKA','ARIZONA','ARKANSAS','CALIFORNIA','COLORADO','CONNECTICUT','DELAWARE','FLORIDA','GEORGIA','HAWAII','IDAHO','ILLINOIS','INDIANA','IOWA','KANSAS','KENTUCKY','LOUISIANA','MAINE','MARYLAND','MASSACHUSETTS','MICHIGAN','MINNESOTA','MISSISSIPPI','MISSOURI','MONTANA','NEBRASKA','NEVADA','NEW HAMPSHIRE','NEW JERSEY','NEW MEXICO','NEW YORK','NORTH CAROLINA','NORTH DAKOTA','OHIO','OKLAHOMA','OREGON','PENNSYLVANIA','RHODE ISLAND','SOUTH CAROLINA','SOUTH DAKOTA','TENNESSEE','TEXAS','UTAH','VERMONT','VIRGINIA','WASHINGTON','WEST VIRGINIA','WISCONSIN','WYOMING','DISTRICT OF COLUMBIA','PUERTO RICO','GUAM','AMERICAN SAMOA','U.S. VIRGIN ISLANDS','NORTHERN MARIANA ISLANDS'];
@@ -28,8 +31,11 @@ export function parseAda(text,{year='2023'}={}){
 // HRC: "Last, First (P) 119th 118th 117th" lines, the House ones with the district in front (that is what tells the chambers apart), under an ALL CAPS state heading. "N/A" is no score.
 export function parseHrc(text,{year='119th Congress'}={}){
   const rows=[];let state=null;
-  const ROW=/^\s*(?:(\d{1,2}|AL)\s+)?([^()\d][^()]*?,\s*[^()]+?)\s+\(([DRI])\)\s+(\d{1,3}|N\/A)\b/;
-  for(const line of String(text||'').split('\n')){
+  // A footnote number may sit between the name and the party ("Schumer, Charles 1 (D)", "Welch, Peter6 (D)").
+  const ROW=/^\s*(?:(\d{1,2}|AL)\s+)?([^()\d][^()]*?,\s*[^()\d]+?)\s*\d{0,2}\s+\(([DRI])\)\s+(\d{1,3}|N\/A)\b/;
+  // A name with a footnote mark can put its party and scores on the next line.
+  const joined=String(text||'').replace(/(,[^\n()]*?)[ \t]*\n[ \t]*(\([DRI]\))/g,'$1 $2');
+  for(const line of joined.split('\n')){
     const st=stateOf(line);if(st&&!/\d/.test(line)){state=st;continue;}
     const m=ROW.exec(line);if(!m||!state||m[4]==='N/A')continue;
     const chamber=m[1]?'H':'S';
@@ -38,14 +44,30 @@ export function parseHrc(text,{year='119th Congress'}={}){
   }
   return {rows,skipped:0};
 }
+// NRLC's House scorecard (118th Congress): "district Last, First  X X X O …  86%" under an ALL CAPS state heading. A member who was not in
+// office has I marks and no percent, and is left out. The Senate scorecard is a separate PDF.
+export function parseNrlcHouse(text,{year='118th Congress'}={}){
+  const rows=[];let state=null,skipped=0;
+  const ROW=/^\s*(\d{1,2}|AL)\s+([^,\d][^,]*?,\s*.+?)\s+(?:(?:X|O|NV|P|I|S)\s+){3,8}(\d{1,3})%\s*$/;
+  for(const line of String(text||'').split('\n')){
+    const st=stateOf(line);if(st&&!/\d/.test(line)){state=st;continue;}
+    const m=ROW.exec(line);if(!m||!state){if(state&&/^\s*(\d{1,2}|AL)\s+\S+,/.test(line))skipped++;continue;}
+    const [last,...rest]=m[2].split(/,\s*/);
+    rows.push({name:`${rest.join(' ').trim()} ${last.trim()}`.replace(/\s+/g,' '),state,chamber:'H',district:m[1]==='AL'?0:Number(m[1]),score:Number(m[3]),year});
+  }
+  return {rows,skipped};
+}
 export const TEXT_READERS={
+  nrlc:{parse:parseNrlcHouse,year:'118th Congress',url:'https://nrlc.org/wp-content/uploads/2026/09/118th-House-Scorecard.pdf'},
   ada:{parse:parseAda,year:'2023',url:'https://adaction.org/voting-records/'},
   hrc:{parse:parseHrc,year:'119th Congress',url:'https://www.hrc.org/resources/congressional-scorecard'},
 };
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const [key,file]=process.argv.slice(2),rd=TEXT_READERS[key];
   if(!rd||!file){console.log('usage: node scripts/ratings-text.mjs ada|hrc path/to/text.txt');process.exit(1);}
-  const {rows,skipped}=rd.parse(await fs.readFile(file,'utf8'),{year:rd.year});
+  // A PDF is turned into text first: -layout keeps the columns of ADA and NRLC; HRC's table reads in order only with -raw.
+  const text=/\.pdf$/i.test(file)?(await run('pdftotext',[key==='hrc'?'-raw':'-layout',file,'-'],{maxBuffer:64e6})).stdout:await fs.readFile(file,'utf8');
+  const {rows,skipped}=rd.parse(text,{year:rd.year});
   console.log(`${key}: ${rows.length} rows (${rows.filter(r=>r.chamber==='S').length} Senate, ${rows.filter(r=>r.chamber==='H').length} House), ${skipped} lines skipped`);
   await fs.mkdir(new URL('.local/ratings-pulled/',root),{recursive:true});
   await fs.writeFile(new URL(`.local/ratings-pulled/${key}.json`,root),JSON.stringify({group:key,year:rd.year,source:'pdf',url:rd.url,rows},null,1)+'\n');
