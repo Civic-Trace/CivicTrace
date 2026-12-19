@@ -57,7 +57,7 @@ export function fillTip(tip,el){
   const rows=h('div','tc-rows');
   for(const l of lines){const m=/^• ([^:]+): (.*)$/.exec(l);if(!m)continue;
     const row=h('div','tc-row'),v=h('div','tc-v');row.append(h('div','tc-k',m[1]),v);
-    if(m[1]==='Type'&&m[2].includes(' · '))for(const x of m[2].split(' · '))v.append(h('span','tc-pill',x[0].toUpperCase()+x.slice(1)));else v.textContent=m[2];
+    if(m[1]==='Type'&&m[2]!=='Not read yet')for(const x of m[2].split(' · '))v.append(h('span','tc-pill',x[0].toUpperCase()+x.slice(1)));else v.textContent=m[2];
     rows.append(row);}
   tip.replaceChildren(head,rows);
 }

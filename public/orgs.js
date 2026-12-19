@@ -145,7 +145,7 @@ const NAMED_ABOUT={
 };
 // An employer's card: who gave (itemized gifts over $200, the employees' own, not company money) and its industry, read from the name
 // by public/employer-type.js. An industry nothing settles says "Not read yet", never a guess.
-export const employerAbout=name=>`\n[Employer of individual donors]\n• Who: Employer named by individual donors; the employees' own itemized gifts over $200, not company money\n• Industry type: ${(i=>i?`${i.label} (from ${i.source})`:'Not read yet')(employerIndustry(name))}`;
+export const employerAbout=name=>`\n[Employer of individual donors]\n• Who: Employer named by individual donors; the employees' own itemized gifts over $200, not company money\n• Type: ${employerIndustry(name)?.label||'Not read yet'}`;
 export const SMALL_DOLLAR_ABOUT='\n[Small donors]\n• Who: People who gave $200 or less in total; the FEC does not list them by name, so they appear as one total\n• Type: FEC totals, not itemized';
 const SPENDER_KIND={
   super_pac:'Super PAC: can raise and spend unlimited sums, but may not coordinate with campaigns.',
@@ -190,6 +190,10 @@ const TRADES=[[/rail labor attorneys/i,'attorneys who represent railroad workers
   [/building trades/i,'building trades workers'],[/plasterers|cement masons/i,'plasterers and cement masons'],[/bricklayers/i,'bricklayers and allied craftworkers'],[/painters and all/i,'painters and allied trades workers'],
   [/longshore/i,'longshore and dock workers'],[/mine workers/i,'coal miners'],[/railroad|rail labor|locomotive|train dispatchers/i,'railroad workers'],[/maritime|marine engineers|seafarers/i,'merchant mariners'],
   [/\bUAW\b/i,'autoworkers'],[/international alliance of th/i,'stage and film workers'],[/actors' equity/i,'stage actors and stage managers']];
+// The industry chip on a PAC card (Dec. 19, 2026): what a union's members do, or the short name of the sector this app assigned from
+// the PAC's name. Not for party, leadership, ideological, tribal or unclassified PACs, which have no industry.
+const PAC_INDUSTRY={health:'Health care',pharma:'Drugs and biotech',insur:'Insurance',finance:'Finance',oil:'Oil, gas and mining',utility:'Energy: utilities',defense:'Defense and aerospace',ag:'Agriculture and food',tech:'Technology, telecom and media',transport:'Transportation',realestate:'Real estate and construction',retail:'Retail and hospitality',law:'Law and lobbying',prof:'Professional services',manuf:'Manufacturing',biz:'Cross-industry business'};
+export const pacIndustry=(name,cat)=>{if(cat==='labor'){const t=tradeOf(name);return t?t[0].toUpperCase()+t.slice(1):null;}return PAC_INDUSTRY[cat]||null;};
 const tradeOf=name=>(TRADES.find(([re])=>re.test(name))||[])[1]||null;
 const money$=n=>n>=1e6?`$${(n/1e6).toFixed(1)}M`:n>=1e3?`$${Math.round(n/1e3)}K`:`$${Math.round(n)}`;
 // The header line from a lean entry (group-lean.json or pac-lean.json); x undefined means not read.
@@ -256,7 +260,7 @@ export function makeOrgs(data,extra=null){
     let lean,note;
     if(gk&&l.groupLean?.groups?.[gk]){({line:lean,note}=groupLine(gk));}
     else lean=leanLine(id?l.pacLean?.pacs?.[id]:null,l.pacLean?.cycles,'gives to');
-    const t=pacTypeOf(data,i),type=t?`${t.label}${t.lobbyist?' · registered lobbyist PAC':''}`:null;
+    const t=pacTypeOf(data,i),ind=pacIndustry(name,cat),type=[t&&`${t.label}${t.lobbyist?' · registered lobbyist PAC':''}`,ind].filter(Boolean).join(' · ')||null;
     let who;
     if(named)who=whoLine(named);
     else if((cat==='labor'||(!cat&&t?.kind==='labor')||(!cat&&/\bapwu\b/i.test(name)))&&!(t&&(t.kind==='trade'||t.kind==='corporate'))){const trade=tradeOf(name);who=`PAC of a labor union or employee association${trade?` for ${trade}`:''}`;}
