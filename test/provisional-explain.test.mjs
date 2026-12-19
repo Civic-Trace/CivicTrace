@@ -27,11 +27,16 @@ test('provisional labels work on hover, tap and keyboard focus, everywhere they 
 });
 
 import {provisionalCard} from '../public/six-scores.js';
-test('the hover card splits the same text into labeled rows',()=>{
-  const c=provisionalCard(provisionalExplain('word',{pct:80,promises:5,claims:0,factChecked:0}));
-  assert.equal(c.title,'Provisional');
-  assert.deepEqual(c.rows.map(r=>r[0]),['Why no letter','What it\'s based on','What a grade needs','Ranking']);
-  assert.equal(c.rows[1][1],'5 decided promises.');
-  assert.match(c.rows[2][1],/^7 decided promises \(or 10 checked claims with 3 from fact-checkers\)\.$/);
-  assert.equal(provisionalCard(provisionalPartExplain('promises',{clear:1})).rows.length,2);
+test('a card with no counts splits its text into labeled rows',()=>{
+  const c=provisionalCard(provisionalPartExplain('promises',{clear:1}));
+  assert.equal(c.rows.length,2);
+  const o=provisionalCard(provisionalExplain('unbought',{pct:81.2,low:74.9,openEnded:true}));
+  assert.deepEqual(o.rows.map(r=>r[0]),['Why no letter','Why','Ranking']);
+});
+
+test('the hover card lists what they have, with how many a grade needs in parentheses',()=>{
+  const c=provisionalCard(provisionalExplain('word',{pct:70,promises:5,claims:6,factChecked:2}));
+  assert.deepEqual(c.rows,[['Decided promises','5 (7 needed)'],['Or checked claims','6 (10 needed)'],['Of those, from fact-checkers','2 (3 needed)'],['Ranking','Not ranked until then.']]);
+  assert.equal(provisionalCard(provisionalExplain('ideology',{lean:-30,questions:13,categories:3})).rows[0][1],'13 (15 needed)');
+  assert.equal(provisionalCard(provisionalExplain('peoplefirst',{pct:62,n:7,bills:4})).rows[1][1],'4 (5 needed)');
 });

@@ -664,7 +664,23 @@ export function provisionalDetail(key,prov){
 // the score's own minimum (the same constants the grades use), shown on hover, tap and keyboard focus. key: a SIX key;
 // prov: that score's .provisional.
 const UNRANKED=' It isn\'t ranked until then.';
+// The hover card's rows, one per count: what they have now, and in parentheses how many a grade needs (Dec. 19, 2026).
+// Keyed by the explain text, which provisionalExplain returns, so the card needs no second lookup.
+const CARD_ROWS=new Map();
+function cardRows(key,prov){
+  const num=v=>Number.isFinite(v)?v:0;
+  if(key==='word'){const F=TRUSTWORTHY.firm,c=num(prov.claims);
+    return [['Decided promises',`${num(prov.promises)} (${F.promises} needed)`],['Or checked claims',`${c} (${F.claims} needed)`],['Of those, from fact-checkers',`${num(prov.factChecked)} (${F.factChecks} needed)`]];}
+  if(key==='peoplefirst'){const F=PEOPLE_FIRST.firm;
+    return [['Scored actions',`${num(prov.n)} (${F.actions} needed)`],['Different bills',`${num(prov.bills)} (${F.bills} needed)`]];}
+  if(key==='ideology'){const F=IDEOLOGY_FIRM;
+    return [['Questions with a stance',`${num(prov.questions)} (${F.questions} needed)`],['Categories with '+F.perCategory+' or more',`${num(prov.categories)} (${F.categories} needed)`]];}
+  return null;
+}
 export function provisionalExplain(key,prov){
+  const t=provisionalExplainText(key,prov);if(t){const r=cardRows(key,prov);if(r)CARD_ROWS.set(t,r);}return t;
+}
+function provisionalExplainText(key,prov){
   if(!prov)return '';
   const num=v=>Number.isFinite(v)?v:0;
   if(key==='word'){const F=TRUSTWORTHY.firm,c=num(prov.claims);
@@ -681,6 +697,8 @@ export function provisionalExplain(key,prov){
 // Why no letter / What it's based on / What a grade needs / Ranking. Returns {title, rows:[[label,text]]}; the words
 // are the provisionalExplain text split apart, so the two can't disagree.
 export function provisionalCard(text){
+  const known=CARD_ROWS.get(text);
+  if(known)return {title:'Provisional',rows:[...known,['Ranking','Not ranked until then.']]};
   const t=String(text||'').replace(/^Provisional:\s*/,''),cap=x=>x.charAt(0).toUpperCase()+x.slice(1);
   const sent=t.split(/\.\s+(?=[A-Z])/).map(x=>x.replace(/\.$/,'')).filter(Boolean);
   const rows=[],ranked=sent.length>1&&/isn't ranked/.test(sent[sent.length-1])?sent.pop():null,[lead,...mid]=sent;
