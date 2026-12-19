@@ -4,7 +4,7 @@
 // spender already carries; otherwise a description built from what the app knows about the committee (its type, the
 // sector this app assigned from its name, and its stated orientation). Nothing here is used in a grade.
 import {categoryAlign,spenderSector,ALIGN_LABEL,SECTOR_LABEL_EXTRA} from './influence.js';
-import {employerType} from './employer-type.js';
+import {employerIndustry} from './employer-type.js';
 import {pacTypeOf,pacKind,PAC_KINDS} from './pac-types.js';
 
 // The groups whose scorecards and key-vote letters are collected (research.json groupPos), by key.
@@ -145,7 +145,7 @@ const NAMED_ABOUT={
 };
 // An employer's card: who gave (itemized gifts over $200, the employees' own, not company money) and its industry, read from the name
 // by public/employer-type.js. An industry nothing settles says "Not read yet", never a guess.
-export const employerAbout=name=>`\n[Employer of individual donors]\n• Who: Employer named by individual donors; the employees' own itemized gifts over $200, not company money\n• Industry type: ${employerType(name)||'Not read yet'}`;
+export const employerAbout=name=>`\n[Employer of individual donors]\n• Who: Employer named by individual donors; the employees' own itemized gifts over $200, not company money\n• Industry type: ${(i=>i?`${i.label} (from ${i.source})`:'Not read yet')(employerIndustry(name))}`;
 export const SMALL_DOLLAR_ABOUT='\n[Small donors]\n• Who: People who gave $200 or less in total; the FEC does not list them by name, so they appear as one total\n• Type: FEC totals, not itemized';
 const SPENDER_KIND={
   super_pac:'Super PAC: can raise and spend unlimited sums, but may not coordinate with campaigns.',

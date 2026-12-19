@@ -1,3 +1,4 @@
+import {setEmployerIndustries} from './employer-type.js';
 import {RecordLive} from './live.js';
 window.RecordLive=RecordLive;
 // A portrait that fails to load is removed so the initials show. (Done here, not in an onerror attribute, because the site's security headers block inline handlers.)
@@ -65,6 +66,7 @@ try {
   const moneyPeriods=fetch('/money-periods.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const donorPeriods=fetch('/donor-periods.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const employerDonors=fetch('/employer-donors.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const employerIndustries=fetch('/employer-industries.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const legalChecks=fetch('/legal-checks.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // How many documents in the Justice Department's Epstein files name each person (scripts/epstein-count.mjs, since Dec. 18, 2026).
   const epstein=fetch('/epstein-mentions.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
@@ -98,6 +100,7 @@ try {
   window.EPSTEIN=await epstein;
   window.TOP_ISSUES=await topIssues;
   window.EMPLOYER_DONORS=await employerDonors;
+  setEmployerIndustries(await employerIndustries);
   window.DONOR_PERIODS=await donorPeriods;
   window.MONEY_PERIODS=await moneyPeriods;
   window.GROUP_LEAN=await groupLean;

@@ -58,6 +58,7 @@
     "lobbying:bills": "node --env-file-if-exists=.dev.vars scripts/build-lobbied-bills.mjs",
     "business:donors": "node scripts/build-business-donors.mjs",
     "employers:build": "node scripts/build-employers.mjs",
+    "employers:industries": "node scripts/employer-industries.mjs",
     "funders:bundled": "node --env-file-if-exists=.dev.vars scripts/build-bundled.mjs",
     "review:money": "node scripts/review-money.mjs",
     "review:pledges": "node scripts/review-pledges.mjs",

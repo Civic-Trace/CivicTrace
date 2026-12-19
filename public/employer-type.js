@@ -58,9 +58,16 @@ const WORDS=[
   ['nonprofit',/\b(FOUNDATION|CHARITABLE TRUST|CHURCH)\b/],
   ['tech',/\b(SOFTWARE|CYBER ?SECURITY|SEMICONDUCTOR)\b/],
 ];
-// The industry as a plain label, or null when nothing here settles it.
-export function employerType(name){
+// Companies that file with the SEC: public/employer-industries.json (scripts/employer-industries.mjs), exact name matches only,
+// each with the SEC's own industry code. Loaded by boot.js; until then, or for a name not in it, only the rules above apply.
+let SEC={};
+export const setEmployerIndustries=file=>{SEC=file?.names||{};};
+// The industry as {label, source}, or null when nothing settles it. Order: a name listed above, the SEC's code, then words in the name.
+export function employerIndustry(name){
   const n=normEmployer(name);if(!n||/^(SENIOR|SOFTWARE ENGINEER)\b/.test(n))return null;
-  const k=BY_NAME.get(n)||WORDS.find(([,re])=>re.test(n))?.[0];
-  return k?T[k]:null;
+  if(BY_NAME.has(n))return {label:T[BY_NAME.get(n)],source:'name list'};
+  if(SEC[n])return {label:SEC[n].label,source:'SEC filing code'};
+  const k=WORDS.find(([,re])=>re.test(n))?.[0];
+  return k?{label:T[k],source:'words in the name'}:null;
 }
+export const employerType=name=>employerIndustry(name)?.label||null;
