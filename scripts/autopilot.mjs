@@ -156,7 +156,7 @@ export const JOBS=[
   // What each group's scorecard pages serve, plain and in a headless browser (since Dec. 10, 2026), so a reader can be
   // written or fixed when a page changes. Nothing is scored from these; the browser needs Playwright, as the Senate reports do.
   // Fetches the scorecard files that are PDFs or pictures (NSSF, NETWORK, Defenders) and reads the ones with real text; then keeps those read from their own text (source:pdf). A real picture read by `npm run ratings:ai` is never kept by itself: it waits for you to set confirmed:true.
-  {key:'ratings-pictures',when:'month',what:'Ideology: scorecard files that are pictures or PDFs, fetched and read',hours:2,steps:[['scripts/ratings-pictures.mjs'],['scripts/ratings-import.mjs','.local/ratings-pulled/nssf.json','.local/ratings-pulled/network.json']]},
+  {key:'ratings-pictures',when:'month',what:'Ideology: scorecard files that are pictures or PDFs, fetched and read',hours:2,steps:[['scripts/ratings-pictures.mjs'],['scripts/ratings-lugar.mjs'],['scripts/ratings-import.mjs','.local/ratings-pulled/nssf.json','.local/ratings-pulled/network.json','.local/ratings-pulled/lugar.json']]},
   {key:'ratings-pages',when:'month',what:'Ideology: what the scorecard pages serve, for writing their readers',hours:3,steps:[['scripts/ratings-probe.mjs'],['scripts/ratings-browse.mjs']]},
   // Statement–action consistency (since Dec. 10, 2026): the next 20 statement and action pairs read by the model, at the
   // confidence and margin already set (scripts/consistency/cli.py), then the profiles' file. Uses the owner's OpenAI key,

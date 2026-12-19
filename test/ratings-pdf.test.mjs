@@ -63,3 +63,18 @@ test('CPAC: scores joined to lawmakers by Bioguide ID; state-legislator ids are 
   const r=readCpacApi(law,sc);
   assert.equal(r.length,1);assert.deepEqual([r[0].name,r[0].chamber,r[0].score,r[0].lifetime,r[0].bioguide],['Lisa Murkowski','S',50,54,'M001153']);
 });
+
+import {parseLugar} from '../scripts/ratings-lugar.mjs';
+import {checkPulled} from '../scripts/ratings-import.mjs';
+test('Lugar: two copies of the table per line are read once each, with the center\'s own rank; accents repaired',()=>{
+  const t=[' 1 Susan    Collins      ME R         2.41047    31 Tammy Baldwin          WI     D     0.28627',
+           ' 7 Lisa     Murkowski AK        R     1.53979   374 Nanette      BarragÃ¡n      CA   D     -1.19991'].join('\n');
+  const r=parseLugar(t,'S');
+  assert.deepEqual(r.map(x=>x.rank).sort((a,b)=>a-b),[1,7,31,374]);
+  assert.equal(r.find(x=>x.rank===7).name,'Lisa Murkowski');assert.equal(r.find(x=>x.rank===374).name,'Nanette Barragán');
+});
+test('a pulled file may carry a rank instead of a score; a rank beyond the number ranked is refused',()=>{
+  const mk=(rank,of)=>({group:'lugar',year:'2023',source:'pdf',url:'https://x.org/',rows:Array.from({length:25},(_,i)=>({name:`N ${i}`,state:'AK',chamber:'S',rank:i===0?rank:i+1,of}))});
+  assert.equal(checkPulled(mk(1,98)).rows.length,25);
+  assert.equal(checkPulled(mk(99,98)).dropped.length,1);
+});
