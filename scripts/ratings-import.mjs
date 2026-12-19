@@ -32,7 +32,8 @@ export function checkPulled(f){
     else if(r.year&&String(r.year)!==String(f.year))bad(`from ${r.year}, not ${f.year}`);
     else if(r.score!=null&&!(Number.isFinite(r.score)&&r.score>=0&&r.score<=100))bad('a score outside 0-100');
     else if(r.grade!=null&&!GRADE.test(r.grade))bad('a grade that is not A to F');
-    else if(r.score==null&&!r.grade)bad('no score or grade');
+    else if(r.rank!=null&&!(Number.isInteger(r.rank)&&r.rank>=1&&Number.isInteger(r.of)&&r.of>=r.rank))bad('a rank that is not 1 to the number ranked');
+    else if(r.score==null&&!r.grade&&r.rank==null)bad('no score or grade (or rank)');
     else rows.push({...r,chamber,state,year:f.year});
   }
   if(rows.length<20)throw new Error(`only ${rows.length} usable rows; a group's list has hundreds, so this was not read in full`);
@@ -59,11 +60,11 @@ export function addPulled(out,f,people,{today=new Date()}={}){
     if(p){const q=byId.get(p.id);(found.get(q.id)||found.set(q.id,[]).get(q.id)).push(r0);}else unmatched.push(r0.name);
   }
   const matched=[];
-  for(const [id,list] of found)if(new Set(list.map(r=>`${r.score??''}|${r.grade??''}`)).size===1)matched.push({id,row:list[0]});
+  for(const [id,list] of found)if(new Set(list.map(r=>`${r.score??''}|${r.grade??''}|${r.rank??''}`)).size===1)matched.push({id,row:list[0]});
   const read=today.toISOString().slice(0,10);
   out.groups[f.group]={org,lean,issue,url:f.url||url,read,rated:rows.length,matched:matched.length,year:String(f.year),source:f.source==='image'?'picture, checked by the owner':f.source==='pdf'?'the text of the group\'s own PDF':'page, read in a browser'};
   for(const id of Object.keys(out.people))out.people[id]=out.people[id].filter(x=>x.group!==f.group);
-  for(const {id,row} of matched)(out.people[id]||=[]).push({group:f.group,org,lean,issue,...(row.score!=null?{score:row.score}:{}),...(row.grade?{grade:row.grade}:{}),...(row.lifetime!=null?{lifetime:row.lifetime}:{}),year:row.year,url:row.url||f.url,name:row.name});
+  for(const {id,row} of matched)(out.people[id]||=[]).push({group:f.group,org,lean,issue,...(row.score!=null?{score:row.score}:{}),...(row.grade?{grade:row.grade}:{}),...(row.rank!=null?{rank:row.rank,of:row.of,rankIn:row.chamber==='S'?'Senate':'House'}:{}),...(row.lifetime!=null?{lifetime:row.lifetime}:{}),year:row.year,url:row.url||f.url,name:row.name});
   return {rated:rows.length,matched:matched.length,dropped,unmatched,loose};
 }
 export async function loadPeople(){

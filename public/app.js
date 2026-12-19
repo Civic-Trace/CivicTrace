@@ -1590,6 +1590,8 @@ const ratingGrade=(L,tip)=>`<b class="st-rg gr-${esc(String(L)[0].toUpperCase())
 function ratingCell(s,org){
   const g=Object.entries(GROUP_RATINGS.groups||{}).find(([,x])=>x.org===org),key=g?.[0],grp=g?.[1];
   const mine=(GROUP_RATINGS.people?.[s.id]||[]).find(r=>r.group===key);
+  // A group that ranks members rather than scoring them (the Lugar Center's Bipartisan Index): "7th of 98", never a letter.
+  if(mine&&mine.rank!=null&&!Number.isFinite(mine.score)&&!mine.grade)return `<a href="${esc(mine.url)}" target="_blank" rel="noopener"${key?` data-rating="${esc(key)}"`:''}>${esc(org)}</a> <b>#${esc(String(mine.rank))} of ${esc(String(mine.of))}${mine.rankIn?` in the ${esc(mine.rankIn)}`:''}</b> <span class="muted small">· ${esc(String(mine.year||grp?.year||''))} · a rank, not a grade</span>`;
   if(mine){const L=ratingLetter(mine),pct=Number.isFinite(mine.score)?`${mine.score}%`:null;
     const tip=mine.grade?`${org}'s own grade`:`${org} rates them ${mine.score}%: ${L} on this site's scale`;
     const life=mine.lifetime!=null?`lifetime ${ratingGrade(letter(mine.lifetime),`${org}'s lifetime rating, ${mine.lifetime}%`)} ${mine.lifetime}%`:null;
