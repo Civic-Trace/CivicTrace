@@ -583,9 +583,15 @@
     {
      "name": "TRUMP 47 COMMITTEE JFC, INC.",
      "amount": 7950631.2,
-     "committee": null,
-     "bands": null,
-     "why": "no committee found by that name"
+     "committee": "C00867937",
+     "bands": [
+      12209.39,
+      3345.84,
+      12415.15,
+      38278.7,
+      7884382.11
+     ],
+     "why": null
     },
     {
      "name": "TRUMP 47 COMMITTEE",

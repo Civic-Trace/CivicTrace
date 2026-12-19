@@ -2,8 +2,26 @@
  "about": "Court dockets naming a president, from CourtListener, for review. Nothing here counts until a reviewer adds a case to the legal record (scripts/president-legal.mjs).",
  "people": {
   "trump": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "leads": [
+    {
+     "docket": "6:26-cv-07359",
+     "caseName": "City of Rochester v. President Donald J. Trump, in his Official Capacity as President of the United States",
+     "court": "District Court, W.D. New York",
+     "filed": "2026-12-18",
+     "nature": "899 Other Statutes: Administrative Procedures Act/Review or Appeal of Agency Decision",
+     "url": "https://www.courtlistener.com/docket/75542913/city-of-rochester-v-president-donald-j-trump-in-his-official-capacity-as/",
+     "named": "named"
+    },
+    {
+     "docket": "26-8334",
+     "caseName": "Wilson, et al. v. Trump",
+     "court": "Court of Appeals for the Ninth Circuit",
+     "filed": "2026-12-17",
+     "nature": null,
+     "url": "https://www.courtlistener.com/docket/75541954/wilson-et-al-v-trump/",
+     "named": "other"
+    },
     {
      "docket": "5:26-cv-02109",
      "caseName": "Seoane v. Trump",

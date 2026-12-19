@@ -18006,6 +18006,7 @@
     {
      "name": "TRUMP NATIONAL COMMITTEE JFC, INC.",
      "amount": 246821872.35,
+     "cid": "C00873893",
      "committee": "C00873893",
      "receipts": 474483143.76,
      "individuals": 471816388.69,
@@ -18065,6 +18066,7 @@
     {
      "name": "TRUMP SAVE AMERICA JOINT FUNDRAISING COMMITTEE",
      "amount": 136645820.48,
+     "cid": "C00770941",
      "committee": "C00770941",
      "receipts": 244929841.7,
      "individuals": 243733581.2,
@@ -18124,6 +18126,7 @@
     {
      "name": "TRUMP 47 COMMITTEE, INC.",
      "amount": 27942849.91,
+     "cid": "C00867937",
      "committee": "C00867937",
      "receipts": 368225256.08,
      "individuals": 354365187.91,
@@ -18183,12 +18186,67 @@
     {
      "name": "TRUMP 47 COMMITTEE JFC, INC.",
      "amount": 7950631.2,
-     "committee": null,
-     "why": "no committee found by that name"
+     "cid": "C00867937",
+     "committee": "C00867937",
+     "receipts": 368225256.08,
+     "individuals": 354365187.91,
+     "transfersOut": 243503360.87,
+     "sizes": {
+      "brackets": [
+       {
+        "size": 0,
+        "label": "$200 and under",
+        "short": "Small",
+        "total": 544084.31,
+        "count": 0,
+        "unitemized": 532184.31
+       },
+       {
+        "size": 200,
+        "label": "$200.01 – $499.99",
+        "short": "Medium",
+        "total": 149100.08,
+        "count": 538,
+        "unitemized": null
+       },
+       {
+        "size": 500,
+        "label": "$500 – $999.99",
+        "short": "Large",
+        "total": 553253.7,
+        "count": 1087,
+        "unitemized": null
+       },
+       {
+        "size": 1000,
+        "label": "$1,000 – $1,999.99",
+        "short": "Extra large",
+        "total": 1705805.45,
+        "count": 1574,
+        "unitemized": null
+       },
+       {
+        "size": 2000,
+        "label": "$2,000 and over",
+        "short": "Largest",
+        "total": 351349980.12,
+        "count": 7931,
+        "unitemized": null
+       }
+      ],
+      "notSorted": 62964.25,
+      "total": 354365187.91,
+      "unitemized": 532184.31,
+      "unitemizedIncluded": true,
+      "itemized": 353833003.6,
+      "start": "2024-01-01",
+      "end": "2024-12-31"
+     }
     },
     {
      "name": "TRUMP 47 COMMITTEE",
      "amount": 2799624.41,
+     "cid": "C00867937",
      "committee": "C00867937",
      "receipts": 368225256.08,
      "individuals": 354365187.91,
