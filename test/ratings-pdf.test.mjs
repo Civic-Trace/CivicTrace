@@ -109,3 +109,15 @@ test('America First Scorecard: cards read from the page text; Ungraded is left o
   assert.deepEqual(rows.map(r=>[r.name,r.state,r.chamber,r.grade]),[['Josh Gottheimer','NJ','H','F'],['Julie Fedorchak','ND','H','D+']]);
   assert.equal(ungraded,1);
 });
+
+import {parseAda,parseHrc} from '../scripts/ratings-text.mjs';
+test('ADA text: House rows by district, Senate rows after the second Alabama; the first name is dropped',()=>{
+  const t='Alabama\n4 Aderholt R- - - - - - X - 5%\n7 Sewell D + + + (+) + 95%\nAlaska\nAL Peltola D + + + X + 65%\nTotal\nAlabama\nBritt R- - - - - - 0%\nKelly Mark D- + + + - 85%\n';
+  const r=parseAda(t).rows;
+  assert.deepEqual(r.map(x=>[x.name,x.chamber,x.state,x.district??null,x.score]),[['Aderholt','H','AL',4,5],['Sewell','H','AL',7,95],['Peltola','H','AK',0,65],['Britt','S','AL',null,0],['Kelly','S','AL',null,85]]);
+});
+test('HRC text: "Last, First (P) score" lines, a leading district means the House, N/A is no score',()=>{
+  const t='ALABAMA\nBritt, Katie (R) 0 0 N/A     \nALASKA\nMurkowski, Lisa (R) 27 39 55\nCALIFORNIA\n18 Lofgren, Zoe (D) 100 95 100\n20 Fong, Vince (R) 3 N/A N/A\n';
+  const r=parseHrc(t).rows;
+  assert.deepEqual(r.map(x=>[x.name,x.chamber,x.state,x.district??null,x.score]),[['Katie Britt','S','AL',null,0],['Lisa Murkowski','S','AK',null,27],['Zoe Lofgren','H','CA',18,100],['Vince Fong','H','CA',20,3]]);
+});

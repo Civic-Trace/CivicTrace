@@ -1,0 +1,52 @@
+// Scorecards whose text was copied out of the group's PDF (the owner pastes or uploads it when a site turns scripts away): ADA's
+// 2023 Voting Record and HRC's 119th Congressional Scorecard. Each is one line a member, so they are read by their own text,
+// with no guessing. Writes .local/ratings-pulled/<group>.json for scripts/ratings-import.mjs.
+//   node scripts/ratings-text.mjs ada path/to/text.txt
+//   node scripts/ratings-text.mjs hrc path/to/text.txt
+import fs from 'node:fs/promises';
+import {pathToFileURL} from 'node:url';
+import {stateCode} from './collect-ratings.mjs';
+
+const root=new URL('../',import.meta.url);
+const STATES=['ALABAMA','ALASKA','ARIZONA','ARKANSAS','CALIFORNIA','COLORADO','CONNECTICUT','DELAWARE','FLORIDA','GEORGIA','HAWAII','IDAHO','ILLINOIS','INDIANA','IOWA','KANSAS','KENTUCKY','LOUISIANA','MAINE','MARYLAND','MASSACHUSETTS','MICHIGAN','MINNESOTA','MISSISSIPPI','MISSOURI','MONTANA','NEBRASKA','NEVADA','NEW HAMPSHIRE','NEW JERSEY','NEW MEXICO','NEW YORK','NORTH CAROLINA','NORTH DAKOTA','OHIO','OKLAHOMA','OREGON','PENNSYLVANIA','RHODE ISLAND','SOUTH CAROLINA','SOUTH DAKOTA','TENNESSEE','TEXAS','UTAH','VERMONT','VIRGINIA','WASHINGTON','WEST VIRGINIA','WISCONSIN','WYOMING','DISTRICT OF COLUMBIA','PUERTO RICO','GUAM','AMERICAN SAMOA','U.S. VIRGIN ISLANDS','NORTHERN MARIANA ISLANDS'];
+const stateOf=line=>{const t=line.trim().toUpperCase().replace(/\s*\(CONT\.?\)$/,'');return STATES.includes(t)?stateCode(t.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase())):null;};
+// ADA lists "district Last [First] P votes… NN%" (the House) or "Last [First] P votes… NN%" (the Senate) under each state heading, the
+// House first. The first name is printed after the last name, so it is dropped: the match goes on chamber, state and district.
+export function parseAda(text,{year='2023'}={}){
+  const rows=[],seen=new Set();let chamber='H',state=null,skipped=0;
+  const ROW=/^\s*(?:(\d{1,2}|AL)\s+)?([A-Za-zÀ-ÿ'’.\- ]+?)\s+([DRI])-?\s+(?:\S+\s+)*?(\d{1,3})%\s*$/;
+  for(const line of String(text||'').split('\n')){
+    const st=stateOf(line.replace(/^\s+|\s+$/g,'').replace(/^(.)(.*)$/,(m,a,b)=>a.toUpperCase()+b.toLowerCase()).replace(/\b\w/g,c=>c.toUpperCase()));
+    if(st&&!/\d/.test(line)&&line.trim().split(/\s+/).length<=3&&!ROW.test(line)){if(seen.has(st))chamber='S';seen.add(st);state=st;continue;}
+    const m=ROW.exec(line);if(!m||!state)continue;
+    const district=m[1];if(chamber==='H'&&!district){skipped++;continue;}
+    const parts=m[2].trim().split(/\s+/),last=parts.length>1?parts.slice(0,-1).join(' '):parts[0];
+    rows.push({name:last,...(parts.length>1?{alt:parts.join(' ')}:{}),lastOnly:true,state,chamber,party:m[3],...(chamber==='H'?{district:district==='AL'?0:Number(district)}:{}),score:Number(m[4]),year});
+  }
+  return {rows,skipped};
+}
+// HRC: "Last, First (P) 119th 118th 117th" lines, the House ones with the district in front (that is what tells the chambers apart), under an ALL CAPS state heading. "N/A" is no score.
+export function parseHrc(text,{year='119th Congress'}={}){
+  const rows=[];let state=null;
+  const ROW=/^\s*(?:(\d{1,2}|AL)\s+)?([^()\d][^()]*?,\s*[^()]+?)\s+\(([DRI])\)\s+(\d{1,3}|N\/A)\b/;
+  for(const line of String(text||'').split('\n')){
+    const st=stateOf(line);if(st&&!/\d/.test(line)){state=st;continue;}
+    const m=ROW.exec(line);if(!m||!state||m[4]==='N/A')continue;
+    const chamber=m[1]?'H':'S';
+    const [last,first]=m[2].split(/,\s*/);
+    rows.push({name:`${first.trim()} ${last.trim()}`,state,chamber,party:m[3],...(chamber==='H'?{district:m[1]==='AL'?0:Number(m[1])}:{}),score:Number(m[4]),year});
+  }
+  return {rows,skipped:0};
+}
+export const TEXT_READERS={
+  ada:{parse:parseAda,year:'2023',url:'https://adaction.org/voting-records/'},
+  hrc:{parse:parseHrc,year:'119th Congress',url:'https://www.hrc.org/resources/congressional-scorecard'},
+};
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
+  const [key,file]=process.argv.slice(2),rd=TEXT_READERS[key];
+  if(!rd||!file){console.log('usage: node scripts/ratings-text.mjs ada|hrc path/to/text.txt');process.exit(1);}
+  const {rows,skipped}=rd.parse(await fs.readFile(file,'utf8'),{year:rd.year});
+  console.log(`${key}: ${rows.length} rows (${rows.filter(r=>r.chamber==='S').length} Senate, ${rows.filter(r=>r.chamber==='H').length} House), ${skipped} lines skipped`);
+  await fs.mkdir(new URL('.local/ratings-pulled/',root),{recursive:true});
+  await fs.writeFile(new URL(`.local/ratings-pulled/${key}.json`,root),JSON.stringify({group:key,year:rd.year,source:'pdf',url:rd.url,rows},null,1)+'\n');
+}

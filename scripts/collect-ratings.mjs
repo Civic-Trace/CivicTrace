@@ -573,7 +573,7 @@ export const PROBED={
   aft:['AFT','liberal','Labor','none','https://www.aft.org/'],
   giffords:['Giffords','liberal','Guns','states','https://giffords.org/lawcenter/resources/scorecard/'],
   everytown:['Everytown','liberal','Guns','none','https://www.everytown.org/'],
-  hrc:['Human Rights Campaign','liberal','Civil rights','permission','https://www.hrc.org/resources/congressional-scorecard'],
+  hrc:['Human Rights Campaign','liberal','Civil rights','to-build','https://www.hrc.org/resources/congressional-scorecard'],
   aclu:['ACLU','liberal','Civil rights','permission','https://www.aclu.org/congressional-scorecards'],
   // Added November 8, 2026 (data/ratings-probe.txt).
   nssf:['National Shooting Sports Foundation','conservative','Guns','image','https://www.nssf.org/government-relations/report-card/'],
