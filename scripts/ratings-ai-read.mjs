@@ -64,6 +64,11 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const apiKey=await envKey();if(!apiKey){console.log('No OPENAI_API_KEY in .dev.vars, so nothing was read.');process.exit(1);}
   const cfg=JSON.parse(await fs.readFile(cfgFile,'utf8'));
   const queue=JSON.parse(await fs.readFile(new URL('.local/ratings-pictures/queue.json',root),'utf8').catch(()=>'[]'));
+  // A file the owner saved by hand (a site that blocks scripts) counts too: .local/ratings-pictures/<group>/<group>.pdf (or .png).
+  for(const [key,ext,kind] of Object.keys(PROBED).flatMap(k=>[[k,'pdf','pdf'],[k,'png','image']])){
+    const file=`.local/ratings-pictures/${key}/${key}.${ext}`;
+    if(!queue.some(q=>q.key===key&&q.file)&&await fs.stat(new URL(file,root)).then(()=>true,()=>false))queue.push({key,org:PROBED[key][0],file,kind,source:PROBED[key][4]});
+  }
   for(const q of queue){
     if(!q.file||(only&&q.key!==only)||(!only&&PDF_READERS[q.key]))continue;
     const bytes=await fs.readFile(new URL(q.file,root));

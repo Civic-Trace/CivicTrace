@@ -316,6 +316,18 @@ export const C4IP_YEAR=2026;
 export const AJP_XLSX='https://ajpaction.org/wp-content/uploads/2026/05/AJP-Action-Congressional-Scorecard-2026.xlsx';
 // CPAC (the ratings its Congress page draws from its site's database): each member's latest yearly rating and lifetime
 // rating, keyed by Bioguide ID.
+// ratings.cpac.org: scores joined to lawmakers by Bioguide ID (the id's capital letter + six digits marks a member of Congress).
+export function readCpacApi(lawmakers,scores){
+  const by=new Map((lawmakers||[]).map(l=>[l.ratings_mycpac_id,l])),out=[];
+  for(const sc of scores||[]){
+    const id=sc?.ratings_mycpac_id,l=by.get(id);
+    if(!/^[A-Z]\d{6}$/.test(id||'')||!l||!Number.isFinite(sc.score))continue;
+    const chamber=/sen/i.test(sc.Title||'')?'S':/rep|del|com/i.test(sc.Title||'')?'H':null;if(!chamber)continue;
+    out.push({name:l.Name,state:l.state_code,chamber,party:l.Party||null,bioguide:id,score:Math.round(sc.score),
+      ...(Number.isFinite(sc.lifetimeScore)?{lifetime:Math.round(sc.lifetimeScore)}:{}),year:Number.isFinite(sc.year)?Math.round(sc.year):null});
+  }
+  return out;
+}
 export function readCpac(items){
   const out=[];
   for(const it of items||[]){
@@ -489,9 +501,23 @@ export const READERS=[
         const by=new Map();for(const j of pages(got))for(const r of readC4ip(j,{year:C4IP_YEAR}))by.set(r.bioguide||r.name,r);
         return [...by.values()];
       }}},
-  // Its site's database answers only the page's own session, so it's read in a browser.
-  {key:'cpac',org:'CPAC',lean:'conservative',issue:'Overall',url:'https://www.cpac.org/foundation/ratings/us',
-    rows:async(fetchPage,{browse=browserData}={})=>readCpac(cloudItems(await browse('https://www.cpac.org/foundation/ratings/us',/\/_api\/cloud-data\/v2\/items\/query/)))},
+  // CPAC's ratings site (ratings.cpac.org, moved from the old Wix page on Oct. 2026) serves its own JSON: every lawmaker and each
+  // year's scores, keyed by Bioguide ID. Read directly, no browser; the newest year's scores are asked for first.
+  {key:'cpac',org:'CPAC',lean:'conservative',issue:'Overall',url:'https://ratings.cpac.org/',
+    rows:async(fetchPage,{today=new Date()}={})=>{
+      const B='https://ratings.cpac.org/api/apps/6a1762f455c4e8dd8e3b0424/entities';
+      const law=JSON.parse(await fetchPage(`${B}/Lawmakers?q=${encodeURIComponent('{"State":"US"}')}&sort=Name&limit=5000`));
+      for(let y=today.getUTCFullYear();y>=today.getUTCFullYear()-2;y--){
+        const scores=[];
+        for(let skip=0;skip<20000;skip+=5000){
+          const page=JSON.parse(await fetchPage(`${B}/Scores?q=${encodeURIComponent(`{"year":${y}}`)}&sort=ratings_mycpac_id&limit=5000&skip=${skip}`));
+          scores.push(...page);
+          // Ids sort capitals first, so the Congress (Bioguide IDs) comes before the state legislators' ids.
+          if(page.length<5000||!/^[A-Z]\d{6}$/.test(page.at(-1)?.ratings_mycpac_id||''))break;
+        }
+        const got=readCpacApi(law,scores);if(got.length)return got;
+      }
+      return [];}},
   // The sitting Congress's grades; early in a new Congress, before any are posted, the one before.
   {key:'numbersusa',org:'NumbersUSA',lean:'conservative',issue:'Immigration',url:'https://www.numbersusa.org/grades/',
     rows:async(fetchPage,{wait=2000,today=new Date(),browse=browserData}={})=>{const now=congressOf(today.getUTCFullYear());

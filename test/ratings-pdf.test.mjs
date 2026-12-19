@@ -55,3 +55,11 @@ test('AI reader end to end with a fake OpenAI: two reads per slice, HTTP errors 
   assert.equal(r.keep.length,1);assert.equal(r.differ.length,0);
   await assert.rejects(readTwice({cfg,key:'k',kind:'pdf',b64:'AA',org:'O',apiKey:'test',fetchFn:async()=>({ok:false,status:401,json:async()=>({error:{message:'bad key'}})})}),/401.*bad key/);
 });
+
+import {readCpacApi} from '../scripts/collect-ratings.mjs';
+test('CPAC: scores joined to lawmakers by Bioguide ID; state-legislator ids are left out',()=>{
+  const law=[{ratings_mycpac_id:'M001153',Name:'Lisa Murkowski',Party:'R',state_code:'AK'},{ratings_mycpac_id:'ak-jamie-allard',Name:'Jamie Allard',Party:'R',state_code:'AK'}];
+  const sc=[{ratings_mycpac_id:'M001153',year:2025,score:50,lifetimeScore:54,Title:'Sen.'},{ratings_mycpac_id:'ak-jamie-allard',year:2025,score:88,Title:'Rep.'}];
+  const r=readCpacApi(law,sc);
+  assert.equal(r.length,1);assert.deepEqual([r[0].name,r[0].chamber,r[0].score,r[0].lifetime,r[0].bioguide],['Lisa Murkowski','S',50,54,'M001153']);
+});
