@@ -302,8 +302,8 @@ export async function addStateLeg(members,rows,{cached=false,read=wiki,now=new D
   }
   return found;
 }
-// Their entries in data/config.json: elect and light, with no FEC or congressional IDs, so the refresh reads only their
-// state record (src/feeds.mjs state-openstates and state-legiscan) and their money stays the bulk files' above. Hand-set
+// Their entries in data/config.json: elect, with no FEC or congressional IDs, so the only currently eligible automatic
+// checks are their state records (src/feeds.mjs state-openstates and state-legiscan); their money stays the bulk files' above. Hand-set
 // Open States and LegiScan IDs and nicknames are kept; the entries of members-elect who left this file are dropped.
 // Returns the IDs added and dropped.
 export function electConfig(config,members){
@@ -315,7 +315,7 @@ export function electConfig(config,members){
     const i=config.people.findIndex(p=>p.id===m.id),p=config.people[i];
     if(p&&!p.elect){console.log(`  ${m.id} is already someone else's ID in data/config.json; not added`);continue;}
     const entry={id:m.id,name:m.name,short:m.short,bioguide:null,lis:null,fecCand:null,fecCmte:null,chamber:'H',state:m.state,district:m.district,race:null,
-      elect:true,light:true,stateLeg:legislatureState(m.stateLeg)||m.state,stateLegYears:m.stateLegYears,openstates:p?.openstates||null,legiscan:p?.legiscan||null,
+      elect:true,stateLeg:legislatureState(m.stateLeg)||m.state,stateLegYears:m.stateLegYears,openstates:p?.openstates||null,legiscan:p?.legiscan||null,
       ...(p?.nicknames?{nicknames:p.nicknames}:{})};
     if(p)config.people[i]=entry;else{config.people.push(entry);added.push(m.id);}
   }
