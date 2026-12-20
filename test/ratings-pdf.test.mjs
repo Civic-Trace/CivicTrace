@@ -170,3 +170,12 @@ test('ECU: bullets, wrapped entries, a missing space and a nickname in quotes',(
   const {rows}=parseEcu(t);
   assert.deepEqual(rows.map(r=>[r.name,r.state,r.chamber,r.district,r.grade]),[['Catherine Cortez Masto','NV','S',undefined,'A'],['Ted Cruz','TX','S',undefined,'F'],['Earl Buddy Carter','GA','H',1,'F'],['Robert Menendez','NJ','H',8,'A'],['Becca Balint','VT','H',0,'A+']]);
 });
+
+import {parseLabel,toRows as imeuRows,tableOf} from '../scripts/ratings-imeu.mjs';
+test('IMEU: labels with titles, nicknames and districts; the score is a share of the action columns',()=>{
+  assert.deepEqual(parseLabel('Sen. Richard "Dick" Blumenthal (D-CT)'),{name:'Richard Dick Blumenthal',party:'D',state:'CT',district:undefined});
+  assert.deepEqual(parseLabel('Whip Dick Durbin (D-IL)'),{name:'Dick Durbin',party:'D',state:'IL',district:undefined});
+  assert.equal(parseLabel('Rep. Summer Lee (D-PA-12)').district,12);assert.equal(parseLabel('Del. Someone (D-VT-AL)').district,0);
+  const t=tableOf({headers:['title','Score','a1','a2','a3','a4'],rows:[{left:['1','Rep. Summer Lee (D-PA-12)'],right:['3','1','1','1','']}]});
+  assert.equal(imeuRows(t,'H').rows[0].score,75);
+});
