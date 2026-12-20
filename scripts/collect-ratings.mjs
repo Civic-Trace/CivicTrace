@@ -599,6 +599,7 @@ export const PROBED={
   napo:['National Association of Police Organizations','conservative','Policing','none','https://www.napo.org/'],
   norml:['NORML','liberal','Marijuana','to-build','https://vote.norml.org/'],
   fp4a:['Foreign Policy for America','none','Foreign policy','to-build','https://fp4a.org/scorecard/'],
+  iaff:['International Association of Fire Fighters','none','Labor','to-build','https://www.iaff.org/legislative-scorecard/'],
   afa:['America First Foundation','none','Immigration','to-build','https://americafirstfoundation.org/scorecard'],
   lugar:['The Lugar Center (Bipartisan Index)','none','Bipartisanship','to-build','https://www.thelugarcenter.org/ourwork-Bipartisan-Index.html'],
 };

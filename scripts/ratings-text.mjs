@@ -150,7 +150,23 @@ export function parseEcu(text,{year='119th Congress'}={}){
   }
   return {rows,skipped:0};
 }
+// The IAFF's Legislative Scorecard (119th Congress), printed from its page: each member is a block of lines "NN", "score", "P", "party",
+// "LAST, FIRST", "House Representative"|"Senator", "ST District NN"|"State name", "Voting Record", with page headers and footers between.
+export function parseIaff(text,{year='119th Congress'}={}){
+  const L=String(text||'').split('\n').map(l=>l.trim()).filter(l=>l&&!/^(https?:\/\/|Page \d+ of \d+|Legislative Scorecard - IAFF|\d+\/\d+\/\d+, )/.test(l)),rows=[];let skipped=0;
+  for(let i=0;i<L.length;i++){
+    if(L[i]!=='score'||!/^\d{1,3}$/.test(L[i-1]||'')||L[i+2]!=='party')continue;
+    const party=L[i+1],name=L[i+3],ch=L[i+4],where=L[i+5],nm=/^([^,]+),\s*(.+)$/.exec(name||'');
+    if(!nm||!/^[DRI]$/.test(party)){skipped++;continue;}
+    const person=`${nm[2].trim()} ${nm[1].trim()}`.replace(/\b(\p{Lu})(\p{Lu}+)\b/gu,(_,a,b)=>a+b.toLowerCase()),score=Number(L[i-1]);
+    if(/^Senator/.test(ch)){const st=stateCode(where);if(!st){skipped++;continue;}rows.push({name:person,state:st,chamber:'S',party,score,year});}
+    else if(/^House/.test(ch)){const w=/^([A-Z]{2}) District -?(\d{2})$/.exec(where);if(!w||['PR','GU','AS','VI','MP','DC'].includes(w[1])){skipped++;continue;}rows.push({name:person,state:w[1],chamber:'H',district:Number(w[2]),party,score,year});}
+    else skipped++;
+  }
+  return {rows,skipped};
+}
 export const TEXT_READERS={
+  iaff:{parse:parseIaff,year:'119th Congress',url:'https://www.iaff.org/legislative-scorecard/'},
   ecu:{parse:parseEcu,year:'119th Congress',url:'https://www.endcitizensunited.org/end-citizens-united-scorecard'},
   nrlcs:{parse:parseNrlcSenate,year:'118th Congress',url:'https://nrlc.org/wp-content/uploads/2026/09/118th-Senate-Scorecard.pdf',group:'nrlc'},
   sfla:{parse:parseSfla,year:'118th Congress',url:'https://www.studentsforlifeaction.org/reportcard/'},
