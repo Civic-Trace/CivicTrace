@@ -1,6 +1,6 @@
 # Ratings watch, 2026-12-20
 
-40 of 60 groups have members loaded. 495 of 495 sitting members have at least one rating; 0 have fewer than 3.
+41 of 61 groups have members loaded. 495 of 495 sitting members have at least one rating; 0 have fewer than 3.
 
 ## Out of date
 - Americans for Democratic Action: 2023 (the 117th Congress). Look for a 119th edition.

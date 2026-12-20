@@ -179,3 +179,10 @@ test('IMEU: labels with titles, nicknames and districts; the score is a share of
   const t=tableOf({headers:['title','Score','a1','a2','a3','a4'],rows:[{left:['1','Rep. Summer Lee (D-PA-12)'],right:['3','1','1','1','']}]});
   assert.equal(imeuRows(t,'H').rows[0].score,75);
 });
+
+import {parseIaff} from '../scripts/ratings-text.mjs';
+test('IAFF: blocks of score, party, name and place, with page footers in between; delegates left out',()=>{
+  const t=['8','score','R','party','ADERHOLT, ROBERT','House Representative','AL District 04','Voting Record','https://www.iaff.org/legislative-scorecard/#/      Page 13 of 552','Legislative Scorecard - IAFF   12/19/26, 10:48 PM','100','score','R','party','CRUZ, TED','Senator','Texas','Voting Record','100','score','D','party','PLASKETT, STACEY','House Representative','VI District -01'].join('\n');
+  const {rows,skipped}=parseIaff(t);
+  assert.deepEqual(rows.map(r=>[r.name,r.state,r.chamber,r.district,r.score]),[['Robert Aderholt','AL','H',4,8],['Ted Cruz','TX','S',undefined,100]]);assert.equal(skipped,1);
+});
