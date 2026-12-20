@@ -750,9 +750,9 @@ function homeCard(s){
       <div class="name">${esc(s.name)}</div><div class="hc-sub">${esc(sub)}</div></div></div>
     <div class="hc-ideo">${esc(ideo)}</div>
     ${hcHead('$','mi','Dark Money Affiliated Scores','Three A–F grades on money and influence')}
-    ${sixTiles(s,false,MONEY_SCORES)}
+    ${sixTiles(s,true,MONEY_SCORES)}
     ${hcHead('✓','rc','Other Scores','The Ideology lean and two A–F grades from the voting record and promises')}
-    ${sixTiles(s,false,OTHER_SCORES)}
+    ${sixTiles(s,true,OTHER_SCORES)}
     ${hcHead('◆','wl','Wealth','What their own disclosures show they own and trade')}
     <div class="hc-live" data-wealth="${s.id}">${wealthTiles(s,undefined)}</div>
     <div class="hc-ft"><span>${race?esc(race.label):''}</span><span class="hc-vs">${riv.length?'vs. '+esc(riv.map(x=>x.short).join(', ')):'No profiled opponent'}</span></div>
@@ -768,9 +768,9 @@ function featuredCard(s){
       <div class="name">${esc(s.name)}</div><div class="hc-sub">${esc(s.term)}</div></div></div>
     <div class="hc-ideo">${esc(REC_SHORT[s.recordType]||'')} · ${esc(s.seat)}</div>
     ${hcHead('$','mi','Dark Money Affiliated Scores','Three A–F grades on money and influence')}
-    ${sixTiles(s,false,MONEY_SCORES)}
+    ${sixTiles(s,true,MONEY_SCORES)}
     ${hcHead('✓','rc','Other Scores','The Ideology lean and two A–F grades from the voting record and promises')}
-    ${sixTiles(s,false,OTHER_SCORES)}
+    ${sixTiles(s,true,OTHER_SCORES)}
     ${hcHead('◆','wl','Wealth','What their own disclosures show they own and trade')}
     <div class="hc-live" data-wealth="${s.id}">${wealthTiles(s,undefined)}</div>
     <div class="hc-ft"><span>Not on the 2026 ballot</span><span class="hc-vs">Open profile →</span></div>
@@ -1102,8 +1102,8 @@ function renderHome(){
   // The Latest updates cards (public/ticker.js): races, grades, super PACs, promises, legal cases, PAC checks, FEC reports and net worth.
   import('./ticker.js').then(t=>t.mountCards($('#home-updates'),{research:window.DATA,log:window.SCOREMIGRATIONS,ratings:window.GROUP_RATINGS,news:window.NEWS,people:t.pagePeople(window),portraits:window.PORTRAITS})).catch(()=>{});
   for(const host of [cards,$('.hero-side')].filter(Boolean)){
-    host.addEventListener('click',e=>{const c=e.target.closest('.sen-card');if(c)location.hash=c.dataset.id;});
-    host.addEventListener('keydown',e=>{const c=e.target.closest('.sen-card');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();location.hash=c.dataset.id;}});
+    host.addEventListener('click',e=>{if(e.target.closest('.hc-gt[href]'))return;const c=e.target.closest('.sen-card');if(c)location.hash=c.dataset.id;});
+    host.addEventListener('keydown',e=>{if(e.target.closest('.hc-gt[href]'))return;const c=e.target.closest('.sen-card');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();location.hash=c.dataset.id;}});
   }
 }
 
@@ -3391,9 +3391,9 @@ function basicCard(s){
       <div class="name">${esc(s.name)}</div><div class="hc-sub">${esc(s.elect?[s.how||'Elected Nov. 3, 2026',`takes office ${fmtDate(s.takesOffice||'2027-01-03')}`].join(' · '):`In the ${s.chamber==='H'?'House':'Senate'} since ${String(s.since).slice(0,4)} · ${electionNote(s)||`Next election ${s.nextElection}`}`)}</div></div></div>
     <div class="hc-ideo">${esc(s.ideo?ideoText(s).short:'No voting score yet')}</div>
     ${hcHead('$','mi','Dark Money Affiliated Scores','Three A–F grades on money and influence')}
-    ${sixTiles(s,false,MONEY_SCORES)}
+    ${sixTiles(s,true,MONEY_SCORES)}
     ${hcHead('✓','rc','Other Scores','The Ideology lean and two A–F grades from the voting record and promises')}
-    ${sixTiles(s,false,OTHER_SCORES)}
+    ${sixTiles(s,true,OTHER_SCORES)}
     ${hcHead('◆','wl','Wealth','What their own disclosures show they own and trade')}
     <div class="hc-live" data-wealth="${s.id}">${wealthTiles(s,undefined)}</div>
     <div class="hc-ft"><span>${esc(ballotLine(s))}</span><span class="hc-vs">Basic profile →</span></div>
