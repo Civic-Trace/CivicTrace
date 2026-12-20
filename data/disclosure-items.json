@@ -1,6 +1,6 @@
 {
  "about": "Every sitting member's (and each full profile's) latest annual financial disclosures as the refresh read them (src/schedules.mjs): earned income, positions held outside government, agreements, gifts and paid travel, from the newest two reports read. Written by npm run disclosures:export; matched by scripts/match-conflicts.mjs.",
- "built": "2026-12-19",
+ "built": "2026-12-20",
  "people": {
   "ossoff": {
    "name": "Jon Ossoff",
@@ -44163,6 +44163,86 @@
        "to": "02/24/2024",
        "itinerary": "St. Croix, USVI - Doha, Qatar - Washington, DC",
        "text": "State of Qatar 02/19/2024 02/24/2024 St. Croix, USVI - Doha, Qatar - Washington, DC 0"
+      }
+     ]
+    }
+   ]
+  },
+  "balint": {
+   "name": "Becca Balint",
+   "chamber": "H",
+   "reports": [
+    {
+     "year": 2025,
+     "filed": "2026-04-30",
+     "type": "O",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075825.pdf",
+     "income": [
+      {
+       "source": "Brattleboro Retreat",
+       "type": "Spouse Salary",
+       "amounts": [
+        null
+       ],
+       "text": "Brattleboro Retreat Spouse Salary N/A"
+      },
+      {
+       "source": "Arc Benders Circus Opera LLC Spouse self-employment income",
+       "amounts": [
+        null
+       ],
+       "text": "Arc Benders Circus Opera LLC Spouse self-employment income N/A"
+      }
+     ],
+     "positions": [],
+     "agreements": [
+      {
+       "date": "June 2019",
+       "terms": "Vermont State Teachers' Retirement System Defined benefit plan that provides service retirement benefits.",
+       "text": "June 2019 Vermont State Teachers' Retirement System Defined benefit plan that provides service retirement benefits."
+      }
+     ],
+     "gifts": [],
+     "travel": []
+    },
+    {
+     "year": 2024,
+     "filed": "2025-05-06",
+     "type": "O",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10066161.pdf",
+     "income": [
+      {
+       "source": "Brattleboro Retreat",
+       "type": "Spouse Salary",
+       "amounts": [
+        null
+       ],
+       "text": "Brattleboro Retreat Spouse Salary N/A"
+      },
+      {
+       "source": "Arc Benders Circus Opera LLC Spouse self-employment income",
+       "amounts": [
+        null
+       ],
+       "text": "Arc Benders Circus Opera LLC Spouse self-employment income N/A"
+      }
+     ],
+     "positions": [],
+     "agreements": [
+      {
+       "date": "June 2019",
+       "terms": "Vermont State Teachers' Retirement System Defined benefit plan that provides service retirement benefits.",
+       "text": "June 2019 Vermont State Teachers' Retirement System Defined benefit plan that provides service retirement benefits."
+      }
+     ],
+     "gifts": [],
+     "travel": [
+      {
+       "source": "J Street Education Fund",
+       "from": "02/17/2024",
+       "to": "02/23/2024",
+       "itinerary": "Washington, DC - Tel Aviv - Hartford",
+       "text": "J Street Education Fund 02/17/2024 02/23/2024 Washington, DC - Tel Aviv - Hartford 0"
       }
      ]
     }
