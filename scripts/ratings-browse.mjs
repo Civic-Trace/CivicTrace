@@ -27,7 +27,6 @@ export const PAGES=[
   {key:'ntu',org:'National Taxpayers Union',urls:['https://www.ntu.org/ratecongress/']},
   {key:'ccagw',org:'Council for Citizens Against Government Waste',urls:['https://ccagwratings.org/']},
   {key:'cwa',org:'Communications Workers of America',urls:['https://scorecard.cwa-union.org/']},
-  {key:'commoncause',org:'Common Cause',urls:['https://democracyscorecard.org/']},
   {key:'ada',org:'Americans for Democratic Action',urls:['https://adaction.org/']},
   {key:'aea',org:'American Energy Alliance',urls:['https://www.americanenergyalliance.org/american-energy-scorecard/']},
   {key:'norml',org:'NORML',urls:['https://vote.norml.org/']},
