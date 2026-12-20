@@ -8,7 +8,9 @@ export const LEANS=[['liberal','Liberal'],['none','Nonpartisan'],['conservative'
 export const ISSUE_ORDER=['Overall','Taxes & spending','Labor','Guns','Abortion','Environment','Civil rights','Immigration','Seniors','Family & religion','Money in politics','Animal welfare','Crypto & tech','Israel, Palestine & Iran','Policing','Marijuana','Bipartisanship','Foreign policy'];
 const leanKey=l=>l==='liberal'||l==='conservative'?l:'none';
 export function ratingGroupsModel(file){
-  const groups=Object.entries(file?.groups||{}).map(([key,g])=>({key,org:g.org,issue:g.issue,lean:leanKey(g.lean),url:g.url||'',year:g.year??null,
+  // A group that publishes no scores for members of Congress (no scorecard, or one for states only) isn't listed (since Dec. 19, 2026).
+  const NO_SCORES=new Set(['none','states']);
+  const groups=Object.entries(file?.groups||{}).filter(([,g])=>g.rated||!NO_SCORES.has(g.status)).map(([key,g])=>({key,org:g.org,issue:g.issue,lean:leanKey(g.lean),url:g.url||'',year:g.year??null,
     read:!!g.rated,matched:g.matched||0,rated:g.rated||0,status:g.status||(g.rated?'read':'unread')}));
   const issues=[...ISSUE_ORDER.filter(i=>groups.some(g=>g.issue===i)),...[...new Set(groups.map(g=>g.issue))].filter(i=>!ISSUE_ORDER.includes(i)).sort()];
   const count=Object.fromEntries(LEANS.map(([k])=>[k,groups.filter(g=>g.lean===k).length]));

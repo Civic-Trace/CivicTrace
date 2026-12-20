@@ -5,7 +5,7 @@ import {ratingGroupsModel,ratingGroupsHTML,ISSUE_ORDER} from '../public/rating-g
 const file=JSON.parse(fs.readFileSync('public/group-ratings.json','utf8'));
 const m=ratingGroupsModel(file);
 test('every group in group-ratings.json lands in exactly one lean column and one issue row', () => {
-  assert.equal(m.total,Object.keys(file.groups).length);
+  assert.equal(m.total,Object.values(file.groups).filter(g=>g.rated||!['none','states'].includes(g.status)).length);
   let seen=0;for(const i of m.issues)for(const l of ['liberal','none','conservative'])seen+=m.cell(i,l).length;
   assert.equal(seen,m.total);
   assert.equal(m.count.liberal+m.count.none+m.count.conservative,m.total);
@@ -27,7 +27,7 @@ test('issues keep the set order, and every group name carries its key so the sha
   for(const g of m.groups)assert.ok(html.includes(`data-rating="${g.key}"`),g.key);
 });
 test('escapes group names', () => {
-  const html=ratingGroupsHTML({groups:{x:{org:'<b>Bad</b>',lean:'liberal',issue:'Labor',status:'none',url:'https://e.com/?a=1&b=2'}}});
+  const html=ratingGroupsHTML({groups:{x:{org:'<b>Bad</b>',lean:'liberal',issue:'Labor',status:'blocked',url:'https://e.com/?a=1&b=2'}}});
   assert.ok(!html.includes('<b>Bad</b>')&&html.includes('&lt;b&gt;Bad'));
 });
 
@@ -74,4 +74,9 @@ test('a group description is not cut at a middle initial (Susan B. Anthony List)
   const o=makeOrgs({},()=>({groupLean:{},ratings:{}}));
   assert.match(o.rating('sba')||'',/Who: National anti-abortion group, formerly the Susan B\. Anthony List, that backs anti-abortion candidates\s*$/);
   assert.ok(RATING_ABOUT.sba.includes('Susan B. Anthony'));
+});
+
+test('a group that publishes no member scores is not listed, but one that is only blocked or unread still is',()=>{
+  const m=ratingGroupsModel({groups:{a:{org:'A',lean:'liberal',issue:'Labor',status:'none'},b:{org:'B',lean:'liberal',issue:'Guns',status:'states'},c:{org:'C',lean:'liberal',issue:'Labor',status:'blocked'},d:{org:'D',lean:'liberal',issue:'Labor',rated:5,matched:4}}});
+  assert.deepEqual(m.groups.map(g=>g.key).sort(),['c','d']);
 });
