@@ -6,7 +6,52 @@
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const LEANS=[['liberal','Liberal'],['none','Nonpartisan'],['conservative','Conservative']];
 export const ISSUE_ORDER=['Overall','Taxes & spending','Labor','Guns','Abortion','Environment','Civil rights','Immigration','Seniors','Family & religion','Money in politics','Animal welfare','Crypto & tech','Israel, Palestine & Iran','Policing','Marijuana','Bipartisanship','Foreign policy'];
+// Three short summaries of each rated group's public policy priorities.
+export const RATING_STANCES={
+  heritage:['Lowering Taxes','Reducing Federal Spending','Deregulating Business'],
+  clubforgrowth:['Deregulating Markets','Lowering Taxes','Lowering Spending'],
+  afp:['Lowering Taxes','Cutting Red Tape','Limiting Government Spending'],
+  nrlc:['Protecting Unborn Life','Restricting Abortion','Opposing Abortion Funding'],
+  nfib:['Lowering Business Taxes','Reducing Regulations','Affordable Health Coverage'],
+  aflcio:['Strengthening Worker Rights','Raising Wages','Safer Workplaces'],
+  nea:['Funding Public Schools','Supporting Educators','Opposing School Vouchers'],
+  ppaction:['Protecting Abortion Rights','Expanding Reproductive Health','Protecting Contraception Access'],
+  hrc:['LGBTQ+ Equality','Protecting Trans Rights','Ending Discrimination'],
+  sba:['Protecting Unborn Life','Restricting Abortion','Defunding Abortion Providers'],
+  lcv:['Climate Action','Clean Energy','Wildlife Conservation'],
+  rfa:['Protecting Abortion Rights','Expanding Contraception Access','Paid Family Leave'],
+  goa:['Expanding Gun Rights','Opposing Gun Control','Defending the Second Amendment'],
+  numbersusa:['Lower Immigration Levels','Stronger Border Enforcement','Mandatory E-Verify'],
+  ara:['Expanding Social Security','Strengthening Medicare','Lowering Drug Costs'],
+  nssf:['Protecting Gun Rights','Defending Firearm Commerce','Promoting Hunting Access'],
+  sfla:['Protecting Unborn Life','Restricting Abortion','Defunding Abortion Providers'],
+  aea:['Expanding Fossil Fuels','Deregulating Energy Markets','Opposing Climate Rules'],
+  cwa:['Strengthening Worker Rights','Raising Wages','Protecting Communications Jobs'],
+  ntu:['Lowering Taxes','Reducing Government Spending','Reducing Regulation'],
+  ccagw:['Cutting Federal Spending','Reducing Government Waste','Limiting Government Growth'],
+  network:['Supporting Low-Income Families','Expanding Health Care','Protecting Social Programs'],
+  civilrights:['Protecting Voting Rights','Advancing Civil Rights','Reforming Criminal Justice'],
+  cpac:['Free Market Policies','Limited Government','Secure Borders'],
+  jbs:['Limiting Federal Power','Upholding the Constitution','Protecting National Sovereignty'],
+  rlc:['Limited Government','Protecting Individual Liberty','Reducing Government Spending'],
+  progressivepunch:['Progressive Vote Alignment','Broad Issue Coverage','Congressional Vote Tracking'],
+  ada:['Protecting Voting Rights','Funding Public Education','Progressive Tax Reform'],
+  frc:['Protecting Religious Liberty','Supporting Traditional Families','Opposing Abortion'],
+  ncpssm:['Protecting Social Security','Strengthening Medicare','Opposing Benefit Cuts'],
+  ecu:['Ending Dark Money','Disclosing Political Donors','Protecting Voting Rights'],
+  humane:['Ending Animal Cruelty','Protecting Farm Animals','Defending Wildlife'],
+  standwithcrypto:['Clear Crypto Rules','Protecting Digital Assets','Supporting Crypto Innovation'],
+  c4ip:['Protecting Patent Rights','Strengthening IP Protections','Advancing Innovation'],
+  ajp:['Protecting Palestinian Rights','Expanding Humanitarian Access','Restricting Arms Transfers'],
+  imeu:['Amplifying Palestinian Voices','Accurate Palestine Coverage','Equal Human Rights'],
+  niac:['Preventing War With Iran','Diplomacy Over Sanctions','Protecting Iranian Americans'],
+  lugar:['Bipartisan Cooperation','Cross-Party Collaboration','Legislative Problem Solving'],
+  afa:['Christian Nationalism','Restricting Immigration','Opposing Zionism'],
+  fp4a:['Strengthening U.S. Diplomacy','Supporting Global Partnerships','Defending Human Rights'],
+  iaff:['Firefighter Safety','Protecting Firefighter Jobs','Funding Emergency Services']
+};
 const leanKey=l=>l==='liberal'||l==='conservative'?l:'none';
+const leanLabel=l=>({liberal:'Liberal',conservative:'Conservative',none:'Nonpartisan'}[leanKey(l)]);
 export function ratingGroupsModel(file){
   // A group that publishes no scores for members of Congress (no scorecard, or one for states only) isn't listed (since Dec. 19, 2026).
   const NO_SCORES=new Set(['none','states']);
@@ -48,6 +93,11 @@ export const letterOf=pct=>pct>=90?'A':pct>=80?'B':pct>=70?'C':pct>=60?'D':'F';
 const PARTY={Democrats:'D',Republicans:'R',Independents:'I'};
 // The groups with ratings to show, by name.
 export const ratedGroups=file=>Object.entries(file?.groups||{}).filter(([,g])=>g.rated).sort((a,b)=>a[1].org.localeCompare(b[1].org)).map(([key,g])=>({key,...g}));
+const ratedGroupsByIssue=file=>{
+  const groups=ratedGroups(file),order=new Map(ISSUE_ORDER.map((issue,index)=>[issue,index]));
+  const issues=[...new Set(groups.map(g=>g.issue||'Other'))].sort((a,b)=>(order.get(a)??Infinity)-(order.get(b)??Infinity)||a.localeCompare(b));
+  return issues.map(issue=>({issue,groups:groups.filter(g=>(g.issue||'Other')===issue)}));
+};
 // members: [{id,party,state,district,chamber}] (the House and Senate lists). Filters: chamber 'S'|'H'|'', party 'D'|'R'|'I'|'', q (name search).
 export function gradeModel(file,members,key,{chamber='',party='',q=''}={}){
   const g=file?.groups?.[key];if(!g||!g.rated)return null;
@@ -74,24 +124,27 @@ export function gradeColsHTML(m){
     ${c.rows.length?`<ul class="gb-list">${c.rows.map(x=>`<li><span><a href="#${esc(x.id)}">${esc(x.name)}</a>${x.party?`<span class="pc ${esc(x.party)}">${esc(x.party)}${x.seat?' · '+esc(x.seat):''}</span>`:''}</span><span class="v">${m.own?esc(x.grade):x.score==null?'':x.score+'%'}</span></li>`).join('')}</ul>`:'<div class="gb-empty">No one</div>'}</section>`).join('');
 }
 export function gradesHTML(file,members,key,filters={},who=null){
-  const groups=ratedGroups(file),m=gradeModel(file,members,key,filters);
+  const m=gradeModel(file,members,key,filters);
   if(!m)return `<section class="section"><div class="kicker">Rating Groups</div><h1>Who rates Congress, and from where</h1>${rgTabs('grade')}<p class="muted">No ratings have been read for that group yet.</p></section>`;
   const g=m.group,lean=g.lean==='liberal'?'liberal':g.lean==='conservative'?'conservative':'nonpartisan';
   const opt=(v,l,sel)=>`<option value="${esc(v)}"${sel?' selected':''}>${esc(l)}</option>`;
   return `<section class="section"><div class="kicker">Rating Groups</div><h1>Who rates Congress, and from where</h1>${rgTabs('grade')}
-    <div class="gb-bar"><label class="grp">Rating group<select data-gb="group">${groups.map(x=>opt(x.key,`${x.org} (${x.issue})`,x.key===key)).join('')}</select></label>
+    <div class="gb-bar"><div class="grp gb-group-filter"><span>Rating group</span><details class="gb-picker"><summary class="gb-picker-current ${leanKey(g.lean)}" aria-label="Rating group: ${esc(g.org)}, ${leanLabel(g.lean)}">${esc(g.org)}</summary>
+      <div class="gb-picker-menu" role="group" aria-label="Rating groups by issue">${ratedGroupsByIssue(file).map(({issue,groups:issueGroups})=>`<div class="gb-picker-issue-group" role="group" aria-label="${esc(issue)}"><div class="gb-picker-issue">${esc(issue)}</div>${issueGroups.map(x=>`<a class="gb-picker-option ${leanKey(x.lean)}" href="#rating-groups-grades-${esc(x.key)}" data-gb-option="${esc(x.key)}" aria-label="${esc(x.org)}, ${leanLabel(x.lean)}"${x.key===key?' aria-current="true"':''}>${esc(x.org)}</a>`).join('')}</div>`).join('')}</div>
+    </details></div>
       <label>Chamber<select data-gb="chamber">${opt('','Both',!filters.chamber)}${opt('S','Senate',filters.chamber==='S')}${opt('H','House',filters.chamber==='H')}</select></label>
       <label>Party<select data-gb="party">${opt('','All',!filters.party)}${opt('D','Democrats',filters.party==='D')}${opt('R','Republicans',filters.party==='R')}${opt('I','Independents',filters.party==='I')}</select></label>
       <label>Find a name<input data-gb="q" type="search" placeholder="e.g. Murkowski" value="${esc(filters.q||'')}" autocomplete="off"></label></div>
     <p class="gb-sum" data-gb-sum>${sumHTML(m,lean)}</p>
     <p class="gb-how">${m.own?'This group gives its own letter grades; they are shown as it gave them (A+ and A- sit in the A column).':'This group publishes a percent, not a letter. We turn it into a letter on the site\u2019s scale: A 90 and up, B 80, C 70, D 60, F below 60.'} Shown, never part of a grade.</p>
-    ${whoLine(who?.(key))}
+    ${whoLine(who?.(key))}${stancesHTML(g.key)}
     <div class="gb-cols" data-gb-cols>${gradeColsHTML(m)}</div>
-    <p class="gb-notrated">Members this group didn\u2019t score (new members, or those it left out) aren\u2019t listed: they are not rated, never a low grade. ${esc(g.org)} rated ${num(m.total)} of the members we follow.</p></section>`;
+    <p class="gb-notrated">Members this group didn\u2019t score (new members, or those it left out) aren\u2019t listed: they are not rated, never a low grade. <span class="gb-group-name ${leanKey(g.lean)}">${esc(g.org)}</span> rated ${num(m.total)} of the members we follow.</p></section>`;
 }
 // "Who they are": the same line the group's hover card gives (public/orgs.js), when there is one.
 const whoLine=t=>t?`<p class="gb-who"><b>Who they are:</b> ${esc(t)}</p>`:'';
-const sumHTML=(m,lean)=>`<b>${esc(m.group.org)}</b> (${esc(m.group.issue)}, ${lean}) rated <b>${num(m.total)}</b> of the members we follow${m.group.year?`, ${esc(m.group.year)}`:''}. ${m.shown!==m.total?`Showing <b>${num(m.shown)}</b> after your filters. `:''}Most common grade: <b>${m.top.grade}</b> (${num(m.top.rows.length)}).`;
+const stancesHTML=key=>{const items=RATING_STANCES[key]||[];return items.length?`<ul class="gb-stances" aria-label="Key stances">${items.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:'';};
+const sumHTML=(m,lean)=>`<b class="gb-group-name ${leanKey(m.group.lean)}">${esc(m.group.org)}</b> (${esc(m.group.issue)}, ${lean}) rated <b>${num(m.total)}</b> of the members we follow${m.group.year?`, ${esc(m.group.year)}`:''}. ${m.shown!==m.total?`Showing <b>${num(m.shown)}</b> after your filters. `:''}Most common grade: <b>${m.top.grade}</b> (${num(m.top.rows.length)}).`;
 export function renderGrades(app,file,members,key,who=null){
   document.title='Rating Groups by grade · CivicTrace';
   const groups=ratedGroups(file);
@@ -103,7 +156,9 @@ export function renderGrades(app,file,members,key,who=null){
     app.querySelector('[data-gb-sum]').innerHTML=sumHTML(m,m.group.lean==='liberal'?'liberal':m.group.lean==='conservative'?'conservative':'nonpartisan');};
   function bind(){
     const g=s=>app.querySelector(`[data-gb="${s}"]`);
-    g('group').addEventListener('change',e=>{key=e.target.value;history.replaceState(null,'',`#rating-groups-grades-${key}`);app.innerHTML=gradesHTML(file,members,key,f,who);bind();});
+    const picker=app.querySelector('.gb-picker');
+    picker.addEventListener('keydown',e=>{if(e.key==='Escape'){picker.open=false;picker.querySelector('summary').focus();}});
+    app.querySelectorAll('[data-gb-option]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();key=e.currentTarget.dataset.gbOption;history.replaceState(null,'',`#rating-groups-grades-${key}`);app.innerHTML=gradesHTML(file,members,key,f,who);bind();}));
     g('chamber').addEventListener('change',e=>{f.chamber=e.target.value;redraw();});
     g('party').addEventListener('change',e=>{f.party=e.target.value;redraw();});
     g('q').addEventListener('input',e=>{f.q=e.target.value.trim();redraw();});

@@ -2,12 +2,25 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "king",
  "name": "Angus S. King, Jr.",
- "built": "2026-12-19",
+ "built": "2026-12-20",
  "counts": {
-  "speeches": 16,
-  "sentences": 114
+  "speeches": 17,
+  "sentences": 118
  },
  "statements": [
+  {
+   "date": "2026-12-18",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: National Defense Authorization Act (Executive Calendar)",
+   "title": "National Defense Authorization Act (Executive Calendar)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6710-3.htm",
+   "sentences": [
+    "The Chinese Communist Party is arming itself with nuclear weapons, expanding its nuclear arsenal as we stand here and speak.",
+    "Russia, of course, is pursuing an illegal invasion of Ukraine--the first such invasion since World War II--but is also--I think in many ways very concerning--probing and pushing into Eastern Europe, what they call hybrid war--sabotage, assassination, disinformation, cyber attacks.",
+    "It does not specifically fund the Iran war.",
+    "I am not going to try to go through the details of the bill, as he has so ably done, but I do want to underline the urgency of the moment."
+   ]
+  },
   {
    "date": "2026-12-17",
    "source": "floor",

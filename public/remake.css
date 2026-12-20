@@ -2844,3 +2844,21 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 }
 .gb-who { font-size: .92rem; color: var(--ink-2); margin: 0 0 12px; max-width: 78ch; }
 .gb-who b { color: var(--ink); }
+.gb-stances { margin: -6px 0 12px; padding-left: 1.25rem; max-width: 78ch; color: var(--ink-2); font-size: .84rem; line-height: 1.45; }
+.gb-stances li + li { margin-top: 2px; }
+.gb-bar .gb-group-filter { display: flex; flex-direction: column; gap: 4px; font-size: .7rem; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+.gb-picker { position: relative; width: 100%; }
+.gb-picker > summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 40px; padding: 0 10px; border: 2px solid var(--line-2); border-radius: 8px; background: var(--surface); color: var(--ink); cursor: pointer; font-size: .92rem; font-weight: 400; letter-spacing: normal; text-transform: none; }
+.gb-picker > summary::-webkit-details-marker { display: none; }
+.gb-picker > summary::after { content: "▾"; color: var(--muted); font-size: .8rem; }
+.gb-picker[open] > summary { border-color: var(--accent); }
+.gb-picker-menu { position: absolute; z-index: 40; top: calc(100% + 4px); left: 0; width: 100%; max-height: min(420px, 60vh); overflow-y: auto; padding: 4px 0; border: 2px solid var(--line-2); border-radius: 8px; background: var(--surface); box-shadow: 0 12px 30px rgba(0,0,0,.25); }
+.gb-picker-issue-group + .gb-picker-issue-group { border-top: 1px solid var(--line); margin-top: 3px; padding-top: 3px; }
+.gb-picker-issue { padding: 5px 10px 3px; color: var(--muted); font-size: .66rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
+.gb-picker-option { display: block; padding: 7px 10px; color: var(--ink); font-size: .9rem; font-weight: 400; line-height: 1.3; letter-spacing: normal; text-decoration: none; text-transform: none; }
+.gb-picker-option:hover, .gb-picker-option:focus-visible { background: var(--surface-2); text-decoration: none; }
+.gb-picker-option:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.gb-picker-option[aria-current="true"] { background: var(--accent-soft); }
+.gb-group-name.liberal, .gb-picker-current.liberal, .gb-picker-option.liberal { color: #6aa0ff; }
+.gb-group-name.conservative, .gb-picker-current.conservative, .gb-picker-option.conservative { color: #ff7a70; }
+.gb-group-name.none, .gb-picker-current.none, .gb-picker-option.none { color: var(--muted); }

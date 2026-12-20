@@ -1,6 +1,6 @@
 {
  "about": "The House members-elect of the November 3, 2026 election with no profile on the site yet, each with a basic profile and the race they won, and the races of winners profiled after the election. From scripts/build-members-elect.mjs (npm run house:elect): who won from Wikipedia's list of new members of the 120th Congress and the news report of each win it cites, the count from Wikipedia's state pages, and the money from the FEC's bulk files. Unofficial until each state certifies.",
- "built": "2026-12-19",
+ "built": "2026-12-20",
  "source": {
   "list": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress",
   "fec": "https://www.fec.gov/data/browse-data/?tab=bulk-data"
@@ -718,13 +718,10 @@
    },
    "race": "H-CA-06",
    "stateLeg": [
-    "California Senate, 2014–2022",
-    "California Assembly, 2010–2014"
+    "California State Senate",
+    "California State Assembly"
    ],
-   "stateLegYears": [
-    2010,
-    2022
-   ],
+   "stateLegYears": null,
    "stateLegSrc": {
     "t": "Wikipedia: Richard Pan",
     "u": "https://en.wikipedia.org/wiki/Richard_Pan"
@@ -15215,11 +15212,6 @@
      "name": "Chuck Gray",
      "party": "R",
      "fecCand": "H6WY00217"
-    },
-    {
-     "name": "Lisa Kinney",
-     "party": "D",
-     "fecCand": "H6WY01173"
     }
    ],
    "result": {
@@ -15230,30 +15222,7 @@
      "t": "Gray wins open Wyoming House seat, The Hill (newspaper), November 3, 2026",
      "u": "https://thehill.com/homenews/campaign/6181955-wyoming-chuck-gray-wins-congress/"
     },
-    "tally": {
-     "shares": {
-      "graywy": 54.22,
-      "H6WY01173": 33.48
-     },
-     "votes": {
-      "graywy": 99906,
-      "H6WY01173": 61689
-     },
-     "others": [
-      {
-       "name": "Shawn Johnson",
-       "party": "L",
-       "pct": 7.42,
-       "votes": 13667
-      }
-     ],
-     "counted": "",
-     "src": {
-      "t": "Wikipedia: 2026 United States House of Representatives elections in Wyoming, Wyoming at-large",
-      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wyoming"
-     },
-     "asof": null
-    }
+    "tally": null
    },
    "held": {
     "party": "R",

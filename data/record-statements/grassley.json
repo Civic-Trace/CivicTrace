@@ -2,12 +2,24 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "grassley",
  "name": "Chuck Grassley",
- "built": "2026-12-19",
+ "built": "2026-12-20",
  "counts": {
-  "speeches": 225,
-  "sentences": 1365
+  "speeches": 226,
+  "sentences": 1368
  },
  "statements": [
+  {
+   "date": "2026-12-18",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: NDO FAIRNESS ACT (Executive Calendar)",
+   "title": "NDO FAIRNESS ACT (Executive Calendar)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6732-4.htm",
+   "sentences": [
+    "Mr. President, finding a balance between protecting civil liberties and giving our law enforcement agencies every tool possible to keep our communities safe is no easy feat.",
+    "Nondisclosure orders are often an essential tool for law enforcement to keep their investigation secure and, most importantly, to keep victims safe.",
+    "So as if in legislative session and notwithstanding rule XXII, I ask unanimous consent that the Senate proceed to the immediate consideration of S. 6085, which is at the desk."
+   ]
+  },
   {
    "date": "2026-12-16",
    "source": "floor",

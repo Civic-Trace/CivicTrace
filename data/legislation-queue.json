@@ -1,6 +1,6 @@
 {
  "note": "Bills that moved in Congress and aren't on the Legislation tab, and new roll calls on the ones that are, waiting for review (npm run bills:scan -- --list). Nothing here is on the site.",
- "checked": "2026-12-19",
+ "checked": "2026-12-20",
  "items": [
   {
    "kind": "new",
@@ -1238,19 +1238,11 @@
    "companions": [
     "119-hr-7567"
    ],
-   "status": "passed",
-   "steps": [
-    {
-     "date": "2026-12-11",
-     "ch": "H",
-     "what": "passed",
-     "roll": 355,
-     "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 376 - 43 (Roll no. 355)."
-    }
-   ],
+   "status": "voted",
+   "steps": [],
    "last": {
-    "date": "2026-12-11",
-    "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 376 - 43 (Roll no. 355)."
+    "date": "2026-12-18",
+    "text": "Presented to President."
    },
    "rolls": [
     {
@@ -1279,6 +1271,15 @@
      "c": 119,
      "what": null,
      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.htm"
+    },
+    {
+     "ch": "S",
+     "roll": 317,
+     "date": "2026-12-18",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm"
     }
    ],
    "area": "Agriculture and Food",
@@ -2422,309 +2423,9 @@
  "ruleOne": [],
  "voiceOnly": [
   {
-   "id": "119-hr-197",
-   "num": "H.R. 197",
-   "title": "Lake Winnibigoshish Land Exchange Act of 2025"
-  },
-  {
-   "id": "119-hr-331",
-   "num": "H.R. 331",
-   "title": "To amend the Aquifer Recharge Flexibility Act to clarify a provision relating to conveyances for aquifer recharge purposes."
-  },
-  {
-   "id": "119-hr-831",
-   "num": "H.R. 831",
-   "title": "Lower Colorado River Multi-Species Conservation Program Amendment Act of 2025"
-  },
-  {
-   "id": "119-hr-900",
-   "num": "H.R. 900",
-   "title": "Sinkhole Mapping Act of 2025"
-  },
-  {
-   "id": "119-hr-1045",
-   "num": "H.R. 1045",
-   "title": "Utah Wildfire Research Institute Act of 2025"
-  },
-  {
-   "id": "119-hr-1729",
-   "num": "H.R. 1729",
-   "title": "Bolts Ditch Act"
-  },
-  {
-   "id": "119-hr-2306",
-   "num": "H.R. 2306",
-   "title": "Adams Memorial-Great American Heroes Act"
-  },
-  {
    "id": "119-hr-2317",
    "num": "H.R. 2317",
    "title": "Pershing County Economic Development and Conservation Act"
-  },
-  {
-   "id": "119-hr-2332",
-   "num": "H.R. 2332",
-   "title": "SHARE Act of 2026"
-  },
-  {
-   "id": "119-hr-2625",
-   "num": "H.R. 2625",
-   "title": "VERY Act of 2025"
-  },
-  {
-   "id": "119-hr-2709",
-   "num": "H.R. 2709",
-   "title": "Save Our Sequoias Act"
-  },
-  {
-   "id": "119-hr-2768",
-   "num": "H.R. 2768",
-   "title": "Benton MacKaye National Scenic Trail Feasibility Study Act of 2026"
-  },
-  {
-   "id": "119-hr-2805",
-   "num": "H.R. 2805",
-   "title": "PLAN for Broadband Act"
-  },
-  {
-   "id": "119-hr-3187",
-   "num": "H.R. 3187",
-   "title": "To require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes."
-  },
-  {
-   "id": "119-hr-3286",
-   "num": "H.R. 3286",
-   "title": "Mammoth Cave National Park Boundary Adjustment Act of 2026"
-  },
-  {
-   "id": "119-hr-3307",
-   "num": "H.R. 3307",
-   "title": "Eastern Mediterranean Gateway Act"
-  },
-  {
-   "id": "119-hr-3334",
-   "num": "H.R. 3334",
-   "title": "USCP Empowerment Act of 2026"
-  },
-  {
-   "id": "119-hr-3922",
-   "num": "H.R. 3922",
-   "title": "Cross-Boundary Wildfire Solutions Act"
-  },
-  {
-   "id": "119-hr-4490",
-   "num": "H.R. 4490",
-   "title": "Providing Appropriate Recognition and Treatment Needed to Enhance Relations Act"
-  },
-  {
-   "id": "119-hr-4684",
-   "num": "H.R. 4684",
-   "title": "Star-Spangled Summit Act of 2026"
-  },
-  {
-   "id": "119-hr-5729",
-   "num": "H.R. 5729",
-   "title": "North Rim Restoration Act"
-  },
-  {
-   "id": "119-hr-6207",
-   "num": "H.R. 6207",
-   "title": "Chip EQUIP Act"
-  },
-  {
-   "id": "119-hr-6365",
-   "num": "H.R. 6365",
-   "title": "Wintergreen Emergency Egress Act"
-  },
-  {
-   "id": "119-hr-6685",
-   "num": "H.R. 6685",
-   "title": "To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment."
-  },
-  {
-   "id": "119-hr-7031",
-   "num": "H.R. 7031",
-   "title": "Making National Parks Safer Act"
-  },
-  {
-   "id": "119-hr-7254",
-   "num": "H.R. 7254",
-   "title": "To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes."
-  },
-  {
-   "id": "119-hr-8195",
-   "num": "H.R. 8195",
-   "title": "Responsible Cormorant Management and Control Act of 2026"
-  },
-  {
-   "id": "119-hr-8409",
-   "num": "H.R. 8409",
-   "title": "Post-Disaster Protection Act"
-  },
-  {
-   "id": "119-hr-8770",
-   "num": "H.R. 8770",
-   "title": "SAFEGUARDS Act of 2026"
-  },
-  {
-   "id": "119-hr-9342",
-   "num": "H.R. 9342",
-   "title": "GPO Modernization Act of 2026"
-  },
-  {
-   "id": "119-hr-9785",
-   "num": "H.R. 9785",
-   "title": "South Dakota Water Feasibility Studies Act"
-  },
-  {
-   "id": "119-hr-10136",
-   "num": "H.R. 10136",
-   "title": "Crossett Experimental Forest Act of 2026"
-  },
-  {
-   "id": "119-hr-11373",
-   "num": "H.R. 11373",
-   "title": "Recover COVID Unemployment Fraud in Banks Act"
-  },
-  {
-   "id": "119-s-296",
-   "num": "S. 296",
-   "title": "Finish the Arkansas Valley Conduit Act"
-  },
-  {
-   "id": "119-s-432",
-   "num": "S. 432",
-   "title": "Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act"
-  },
-  {
-   "id": "119-s-638",
-   "num": "S. 638",
-   "title": "A bill to amend the Act of June 22, 1948."
-  },
-  {
-   "id": "119-s-855",
-   "num": "S. 855",
-   "title": "Royalty Transparency Act"
-  },
-  {
-   "id": "119-s-1135",
-   "num": "S. 1135",
-   "title": "A bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail."
-  },
-  {
-   "id": "119-s-1744",
-   "num": "S. 1744",
-   "title": "PORCUPINE Act"
-  },
-  {
-   "id": "119-s-1784",
-   "num": "S. 1784",
-   "title": "MAPS Act"
-  },
-  {
-   "id": "119-s-1924",
-   "num": "S. 1924",
-   "title": "Improving Mental Health Access for Students Act"
-  },
-  {
-   "id": "119-s-1939",
-   "num": "S. 1939",
-   "title": "BARK Act of 2025"
-  },
-  {
-   "id": "119-s-2273",
-   "num": "S. 2273",
-   "title": "Wyoming Education Trust Modernization Act"
-  },
-  {
-   "id": "119-s-2437",
-   "num": "S. 2437",
-   "title": "Snow Water Supply Forecasting Program Reauthorization Act of 2026"
-  },
-  {
-   "id": "119-s-2440",
-   "num": "S. 2440",
-   "title": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes."
-  },
-  {
-   "id": "119-s-2511",
-   "num": "S. 2511",
-   "title": "College Transparency Act"
-  },
-  {
-   "id": "119-s-2644",
-   "num": "S. 2644",
-   "title": "Camden National Battlefield Park Study Act"
-  },
-  {
-   "id": "119-s-2807",
-   "num": "S. 2807",
-   "title": "RESPECT Act of 2026"
-  },
-  {
-   "id": "119-s-2933",
-   "num": "S. 2933",
-   "title": "A bill to redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer\"."
-  },
-  {
-   "id": "119-s-3219",
-   "num": "S. 3219",
-   "title": "Albuquerque Indian School Act of 2026"
-  },
-  {
-   "id": "119-s-3798",
-   "num": "S. 3798",
-   "title": "Safe Access to Cash Act of 2026"
-  },
-  {
-   "id": "119-s-4009",
-   "num": "S. 4009",
-   "title": "Falun Gong and Victims of Forced Organ Harvesting Protection Act"
-  },
-  {
-   "id": "119-s-5985",
-   "num": "S. 5985",
-   "title": "A bill to extend the authority of the Export-Import Bank of the United States, and for other purposes."
-  },
-  {
-   "id": "119-hjres-223",
-   "num": "H.J.Res. 223",
-   "title": "Providing for the appointment of Christine Udvar-Hazy as a citizen regent of the Board of Regents of the Smithsonian Institution."
-  },
-  {
-   "id": "119-hjres-224",
-   "num": "H.J.Res. 224",
-   "title": "Providing for the appointment of Rachel Brand as a citizen regent of the Board of Regents of the Smithsonian Institution."
-  },
-  {
-   "id": "119-hjres-225",
-   "num": "H.J.Res. 225",
-   "title": "Providing for the appointment of James Dicke II as a citizen regent of the Board of Regents of the Smithsonian Institution."
-  },
-  {
-   "id": "119-hjres-226",
-   "num": "H.J.Res. 226",
-   "title": "Providing for the appointment of Hope Eccles as a citizen regent of the Board of Regents of the Smithsonian Institution."
-  },
-  {
-   "id": "119-hjres-227",
-   "num": "H.J.Res. 227",
-   "title": "Providing for the reappointment of Franklin D. Raines as a citizen Regent of the Board of Regents of the Smithsonian Institution."
-  },
-  {
-   "id": "119-hjres-228",
-   "num": "H.J.Res. 228",
-   "title": "Providing for the reappointment of Denise O’Leary as a citizen Regent of the Board of Regents of the Smithsonian Institution."
-  },
-  {
-   "id": "119-sjres-222",
-   "num": "S.J.Res. 222",
-   "title": "A joint resolution providing for the appointment of Rachel Brand, James F. Dicke II, Hope Eccles, and Christine Udvar-Hazy, and the reappointment of Denise O'Leary and Franklin D. Raines, as citizen regents of the Board of Regents of the Smithsonian Institution."
-  },
-  {
-   "id": "119-hres-1703",
-   "num": "H.Res. 1703",
-   "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 2317, with an amendment."
   }
  ]
 }
