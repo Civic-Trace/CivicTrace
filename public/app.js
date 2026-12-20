@@ -750,9 +750,9 @@ function homeCard(s){
       <div class="name">${esc(s.name)}</div><div class="hc-sub">${esc(sub)}</div></div></div>
     <div class="hc-ideo">${esc(ideo)}</div>
     ${hcHead('$','mi','Dark Money Affiliated Scores','Three A–F grades on money and influence')}
-    ${sixTiles(s,false,MONEY_SCORES)}
+    ${sixTiles(s,true,MONEY_SCORES)}
     ${hcHead('✓','rc','Other Scores','The Ideology lean and two A–F grades from the voting record and promises')}
-    ${sixTiles(s,false,OTHER_SCORES)}
+    ${sixTiles(s,true,OTHER_SCORES)}
     ${hcHead('◆','wl','Wealth','What their own disclosures show they own and trade')}
     <div class="hc-live" data-wealth="${s.id}">${wealthTiles(s,undefined)}</div>
     <div class="hc-ft"><span>${race?esc(race.label):''}</span><span class="hc-vs">${riv.length?'vs. '+esc(riv.map(x=>x.short).join(', ')):'No profiled opponent'}</span></div>
@@ -768,9 +768,9 @@ function featuredCard(s){
       <div class="name">${esc(s.name)}</div><div class="hc-sub">${esc(s.term)}</div></div></div>
     <div class="hc-ideo">${esc(REC_SHORT[s.recordType]||'')} · ${esc(s.seat)}</div>
     ${hcHead('$','mi','Dark Money Affiliated Scores','Three A–F grades on money and influence')}
-    ${sixTiles(s,false,MONEY_SCORES)}
+    ${sixTiles(s,true,MONEY_SCORES)}
     ${hcHead('✓','rc','Other Scores','The Ideology lean and two A–F grades from the voting record and promises')}
-    ${sixTiles(s,false,OTHER_SCORES)}
+    ${sixTiles(s,true,OTHER_SCORES)}
     ${hcHead('◆','wl','Wealth','What their own disclosures show they own and trade')}
     <div class="hc-live" data-wealth="${s.id}">${wealthTiles(s,undefined)}</div>
     <div class="hc-ft"><span>Not on the 2026 ballot</span><span class="hc-vs">Open profile →</span></div>
@@ -1102,8 +1102,8 @@ function renderHome(){
   // The Latest updates cards (public/ticker.js): races, grades, super PACs, promises, legal cases, PAC checks, FEC reports and net worth.
   import('./ticker.js').then(t=>t.mountCards($('#home-updates'),{research:window.DATA,log:window.SCOREMIGRATIONS,ratings:window.GROUP_RATINGS,news:window.NEWS,people:t.pagePeople(window),portraits:window.PORTRAITS})).catch(()=>{});
   for(const host of [cards,$('.hero-side')].filter(Boolean)){
-    host.addEventListener('click',e=>{const c=e.target.closest('.sen-card');if(c)location.hash=c.dataset.id;});
-    host.addEventListener('keydown',e=>{const c=e.target.closest('.sen-card');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();location.hash=c.dataset.id;}});
+    host.addEventListener('click',e=>{if(e.target.closest('.hc-gt[href]'))return;const c=e.target.closest('.sen-card');if(c)location.hash=c.dataset.id;});
+    host.addEventListener('keydown',e=>{if(e.target.closest('.hc-gt[href]'))return;const c=e.target.closest('.sen-card');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();location.hash=c.dataset.id;}});
   }
 }
 
@@ -1300,7 +1300,7 @@ function bindProfileActions(s,pane){
       lists:u?[{title:'Independence Bonuses',items:bonusBadges(u.bonusItems||[])},{title:'Reform Pledges',items:(u.pledgeItems||[]).map(p=>({...p,emoji:ISSUE_ICON[PLEDGE_CATEGORY[p.kind]]||null})),empty:'No pledges or bills on file'}]:null,
       funding:c?fundingParts(c,d?.sizes):null,
       trackers:inp?lookouts(inp).map(x=>({key:x.key,name:x.name,card:TRACKER[x.key].card||null,emoji:TRACKER[x.key].emoji||null,status:x.status,total:x.total,superPac:TRACKER[x.key].superPacLine?inp.superPac?.[x.key]||null:null})):null};
-    openScorecard({id:s.id,name:s.name,party:s.party,office:s.office?'President':CH[s.chamber].name,state:s.stateName||s.state||'United States',portrait:PORTRAITS[s.id]?.file?'/'+PORTRAITS[s.id].file:'',raised:c?.receipts,cash:c?.cash,...extras,period:c?.end?period(c.start,c.end):'No reviewed campaign period available',reviewedAt:s.basic?'Research not reviewed':DATA.asof,matchConfigured:true,grades:(()=>{const x=sixOf(s),tile=k=>document.querySelector(`[data-six-tile="${k}"] .hc-gv span`)?.textContent;const u=parseFloat(tile('unbought'));return [{label:'Trustworthy',value:x.word.pct,detail:x.word.why||`${x.word.score.clear} counted checks`},{label:'Effectiveness',value:x.showsup.pct,detail:x.showsup.why||x.showsup.parts[0].note},{label:'Big Money Independence',value:Number.isFinite(u)?u:null,detail:Number.isFinite(u)?'IntegrityIndex.us formula':'See the profile'},{label:'Ethics Record',value:x.aboveboard.pct,detail:x.aboveboard.why||''},{label:'Working Families First',value:x.peoplefirst.pct,detail:x.peoplefirst.why||`${x.peoplefirst.v?.n||0} scored actions`}];})()});
+    openScorecard({id:s.id,name:s.name,party:s.party,office:s.office?'President':CH[s.chamber].name,state:s.stateName||s.state||'United States',portrait:PORTRAITS[s.id]?.file?'/'+PORTRAITS[s.id].file:'',raised:c?.receipts,cash:c?.cash,...extras,period:c?.end?period(c.start,c.end):'No reviewed campaign period available',reviewedAt:s.basic?'Research not reviewed':DATA.asof,matchConfigured:true,grades:(()=>{const x=sixOf(s);return [{label:'Trustworthy',value:x.word.pct,detail:x.word.why||`${x.word.score.clear} counted checks`},{label:'Effectiveness',value:x.showsup.pct,detail:x.showsup.why||x.showsup.parts[0].note},{label:'Big Money Independence',value:Number.isFinite(u?.pct)?u.pct:null,detail:Number.isFinite(u?.pct)?'IntegrityIndex.us formula':'See the profile'},{label:'Ethics Record',value:x.aboveboard.pct,detail:x.aboveboard.why||''},{label:'Working Families First',value:x.peoplefirst.pct,detail:x.peoplefirst.why||`${x.peoplefirst.v?.n||0} scored actions`}];})()});
   });
   pane.querySelectorAll('.profile-subnav [data-section]').forEach(b=>{
     if(!pane.querySelector('#'+b.dataset.section)){b.hidden=true;return;}
@@ -3391,9 +3391,9 @@ function basicCard(s){
       <div class="name">${esc(s.name)}</div><div class="hc-sub">${esc(s.elect?[s.how||'Elected Nov. 3, 2026',`takes office ${fmtDate(s.takesOffice||'2027-01-03')}`].join(' · '):`In the ${s.chamber==='H'?'House':'Senate'} since ${String(s.since).slice(0,4)} · ${electionNote(s)||`Next election ${s.nextElection}`}`)}</div></div></div>
     <div class="hc-ideo">${esc(s.ideo?ideoText(s).short:'No voting score yet')}</div>
     ${hcHead('$','mi','Dark Money Affiliated Scores','Three A–F grades on money and influence')}
-    ${sixTiles(s,false,MONEY_SCORES)}
+    ${sixTiles(s,true,MONEY_SCORES)}
     ${hcHead('✓','rc','Other Scores','The Ideology lean and two A–F grades from the voting record and promises')}
-    ${sixTiles(s,false,OTHER_SCORES)}
+    ${sixTiles(s,true,OTHER_SCORES)}
     ${hcHead('◆','wl','Wealth','What their own disclosures show they own and trade')}
     <div class="hc-live" data-wealth="${s.id}">${wealthTiles(s,undefined)}</div>
     <div class="hc-ft"><span>${esc(ballotLine(s))}</span><span class="hc-vs">Basic profile →</span></div>

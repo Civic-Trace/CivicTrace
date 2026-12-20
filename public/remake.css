@@ -224,6 +224,9 @@ input, select { font-family: inherit; }
 .hc-sh p { font-size: .74rem; line-height: 1.5; margin-top: 4px; }
 .hc-rc { gap: 8px; }
 .hc-gt { background: #181c23; border-color: var(--line); border-radius: 9px; padding: 10px 8px; }
+.hc .hc-gt[href] { color: inherit; text-decoration: none; cursor: pointer; }
+.hc .hc-gt[href]:hover, .hc .hc-gt[href]:focus-visible { background: var(--person-soft); border-color: var(--person); }
+.hc .hc-gt[href]:focus-visible { outline: 2px solid var(--person); outline-offset: 2px; }
 .hc-gl { font-size: .62rem; letter-spacing: .05em; color: var(--ink-2); }
 .hc-gv { gap: 5px; margin-block: 7px 4px; flex-wrap: wrap; }
 .hc-gv b { font-size: 2rem; }
