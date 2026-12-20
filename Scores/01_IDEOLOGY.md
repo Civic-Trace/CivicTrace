@@ -17,7 +17,7 @@
 1. **Each question gets a stance.** Their actions count toward a side:
    - **Votes and cosponsorships:** 1 point each.
    - **Sponsoring a bill or an official act:** 1.5.
-   - **A group rating:** up to 3.
+   - **A group rating:** up to 3. Groups tied to a question (public/questions.json "groups"): abortion (SBA, RFA, Planned Parenthood, NRLC and Students for Life Action since Dec. 19, 2026), donation limits (End Citizens United), school vouchers (NEA, which counts on one question only); the owner approved these ties on Dec. 19, 2026. Groups on no question count only in the ratings lean below.
    - **A statement:** 3 when they have no record on the question, 1 when they do.
    - **Limits:** each bill counts once. A statement is cancelled by a later vote the other way.
    - **State legislators** (since Dec. 2, 2026): bills from their state legislature count the same way once tagged by hand to the question they decide. Only votes that decide a bill count (passage, third reading, enactment, concurring, a veto override); a "no" on a motion to table or postpone, amendments and committee votes don't. Their state record is listed on the profile, with each bill that counts marked. A sitting member's state legislature record from before Congress (the 229 members added by `npm run state:service`, Dec. 6, 2026) counts in Ideology the same way since Dec. 18, 2026 (approved), once its bills are tagged. It still counts in no other score; Working Families First doesn't use it.
@@ -45,7 +45,7 @@ Shown in the Summary section of the Overview tab (it was on this tab until Dec. 
 ## THINGS STILL NOT ADDED, UPDATED, OR CALCULATED YET
 
 - **Statements for most people:** 61 people have tagged statements. The 500-plus basic profiles are placed from their votes, sponsorships, group ratings and DW-NOMINATE, without what they've said.
-- **38 of the 58 rating groups aren't read yet:**
+- **25 of the 59 rating groups have no members loaded yet** (as of Dec. 19, 2026; the weekly ratings watch, data/ratings-watch.md, lists them):
   - 9 need a reader built (among them NTU, CWA, Common Cause and ADA).
   - 6 sites turn automated reading away (among them NFIB, the AFL-CIO and NRDC).
   - 4 post their scorecards only as images, and 3 are out of date.
