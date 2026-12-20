@@ -22888,7 +22888,10 @@
       "elect": true,
       "light": true,
       "stateLeg": "CA",
-      "stateLegYears": null,
+      "stateLegYears": [
+        2010,
+        2022
+      ],
       "openstates": null,
       "legiscan": null
     },

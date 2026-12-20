@@ -105,6 +105,20 @@ test('the step: each member-elect who served gets their service and its source; 
   assert.deepEqual(electConfig({people:[]},members),{added:['example'],dropped:[]});
 });
 
+test('an article that can\'t be read keeps the service the last run found (Richard Pan, Dec. 20, 2026)',async()=>{
+  const rows=[{first:'Richard',last:'Pan',page:'Richard Pan'}];
+  const service={stateLeg:['California Senate, 2014–2022','California Assembly, 2010–2014'],stateLegYears:[2010,2022],stateLegSrc:{t:'Wikipedia: Richard Pan',u:'https://en.wikipedia.org/wiki/Richard_Pan'}};
+  const pan=()=>({id:'pan',name:'Richard Pan',state:'CA',stateName:'California',seat:'CA-6',background:'California State Senate ; California State Assembly'});
+  const fail=async()=>{throw new Error('Wikipedia: Richard_Pan (HTTP 503)');};
+  const fresh=[pan()];
+  assert.equal((await addStateLeg(fresh,rows,{read:fail,previous:[{id:'pan',...service}]})).length,1);
+  assert.deepEqual([fresh[0].stateLeg,fresh[0].stateLegYears,fresh[0].stateLegSrc],[service.stateLeg,service.stateLegYears,service.stateLegSrc],'from the last file');
+  const own=[{...pan(),...service}];await addStateLeg(own,rows,{read:fail});
+  assert.deepEqual(own[0].stateLegYears,[2010,2022],'--state-only: their own entry');
+  const first=[pan()];await addStateLeg(first,rows,{read:fail});
+  assert.deepEqual([first[0].stateLeg,first[0].stateLegYears],[['California State Senate','California State Assembly'],null],'never read: the chambers their background names');
+});
+
 test('the files: every member-elect who served has their entry, with the same state and years; nobody else is marked elect',()=>{
   const served=electFile.members.filter(m=>m.stateLeg?.length),elect=configFile.people.filter(p=>p.elect);
   assert.ok(served.length>=25,`${served.length} members-elect served in a state legislature`);
