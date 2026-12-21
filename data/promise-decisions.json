@@ -1771,6 +1771,43 @@
    }
   }
  },
+ "beyer|119-hr-2347|oppose": {
+  "decision": "unclear",
+  "at": "2026-12-21",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "beyer",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"While I believe that permitting reform is sorely needed, the legislation before the House today had major flaws that I could not support and which my constituents overwhelmingly oppose.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Bluesky post (@beyer.house.gov)",
+     "u": "https://bsky.app/profile/beyer.house.gov/post/3n3nhahltf22z"
+    }
+   },
+   "did": {
+    "text": "Voted Not voting on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "unclear",
+   "note": "They didn't vote: Not voting (motion to concur in the senate amendment, Dec 1, 2026).",
+   "promise": true,
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "bluesky",
+    "link": "subject",
+    "reviewed": "2026-12-21",
+    "auto": true
+   }
+  }
+ },
  "blackburn|115-hr-1695|support": {
   "decision": "consistent",
   "at": "2026-12-20",
@@ -2199,6 +2236,42 @@
     "source": "floor",
     "link": "named",
     "reviewed": "2026-12-20",
+    "auto": true
+   }
+  }
+ },
+ "blumenthal|115-sjres-34|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-21",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "blumenthal",
+  "statement": {
+   "topic": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Communications Commission relating to \"Protecting the Privacy of Customers of Broadband and Other Telecommunications Services\". (S.J.Res. 34)",
+   "said": {
+    "text": "\"I urge my colleagues to reject it and to help preserve American privacy.\"",
+    "date": "2017-03-23",
+    "src": {
+     "t": "Congressional Record, March 23, 2017: Providing for Congressional Disapproval of a Rule Submitted by the Federal Communications Commission",
+     "u": "https://www.govinfo.gov/app/details/CREC-2017-03-23/CREC-2017-03-23-pt1-PgS1942-4"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on joint resolution of S.J.Res. 34, A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Communications Commission relating to \"Protecting the Privacy of Customers of Broadband and Other Telecommunications Services\". (Mar 23, 2017).",
+    "date": "2017-03-23",
+    "src": {
+     "t": "Senate roll call 115-1-94",
+     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00094.htm"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Nay (joint resolution, Mar 23, 2017), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "subject",
+    "reviewed": "2026-12-21",
     "auto": true
    }
   }
@@ -6163,6 +6236,42 @@
     "link": "named",
     "reviewed": "2026-12-18",
     "reviewer": "Claude"
+   }
+  }
+ },
+ "cornyn|115-sjres-34|support": {
+  "decision": "consistent",
+  "at": "2026-12-21",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "cornyn",
+  "statement": {
+   "topic": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Communications Commission relating to \"Protecting the Privacy of Customers of Broadband and Other Telecommunications Services\". (S.J.Res. 34)",
+   "said": {
+    "text": "\"I urge all of my colleagues to support this resolution of disapproval.\"",
+    "date": "2017-03-23",
+    "src": {
+     "t": "Congressional Record, March 23, 2017: Providing for Congressional Disapproval of a Rule Submitted by the Federal Communications Commission",
+     "u": "https://www.govinfo.gov/app/details/CREC-2017-03-23/CREC-2017-03-23-pt1-PgS1942-4"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on joint resolution of S.J.Res. 34, A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Communications Commission relating to \"Protecting the Privacy of Customers of Broadband and Other Telecommunications Services\". (Mar 23, 2017).",
+    "date": "2017-03-23",
+    "src": {
+     "t": "Senate roll call 115-1-94",
+     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00094.htm"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (joint resolution, Mar 23, 2017), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "subject",
+    "reviewed": "2026-12-21",
+    "auto": true
    }
   }
  },
@@ -11705,6 +11814,43 @@
    }
   }
  },
+ "garamendi|119-hres-1655|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-21",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "garamendi",
+  "statement": {
+   "topic": "(H.Res. 1655)",
+   "said": {
+    "text": "\"I will vote to impeach Defense Secretary Pete Hegseth and against any GOP effort to kill Massie’s resolution.\"",
+    "date": "2026-11-10",
+    "src": {
+     "t": "Bluesky post (@repgaramendi.bsky.social)",
+     "u": "https://bsky.app/profile/repgaramendi.bsky.social/post/3mzyfcub4g223"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on motion to refer of H.Res. 1655 (Nov 10, 2026).",
+    "date": "2026-11-10",
+    "src": {
+     "t": "House roll call 317, 2026",
+     "u": "https://clerk.house.gov/Votes/2026317"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Nay (motion to refer, Nov 10, 2026), as the statement said they would.",
+   "promise": true,
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "bluesky",
+    "link": "subject",
+    "reviewed": "2026-12-21",
+    "auto": true
+   }
+  }
+ },
  "gillibrand|115-hr-2|support": {
   "decision": "consistent",
   "at": "2026-12-18",
@@ -11886,6 +12032,41 @@
     "source": "floor",
     "link": "subject",
     "reviewed": "2026-12-20",
+    "auto": true
+   }
+  }
+ },
+ "golden|119-hr-2550|support": {
+  "decision": "consistent",
+  "at": "2026-12-21",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "golden",
+  "statement": {
+   "topic": "Protect America's Workforce Act (H.R. 2550)",
+   "said": {
+    "text": "\"So I introduced the Protect America's Workforce Act to reverse the executive order stripping collective bargaining rights from 700,000 federal workers.\"",
+    "date": "2025-05-15",
+    "src": {
+     "t": "Bluesky post (@golden.house.gov)",
+     "u": "https://bsky.app/profile/golden.house.gov/post/3lpa6gqrim22u"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on passage of H.R. 2550, Protect America's Workforce Act (Dec 11, 2025).",
+    "date": "2025-12-11",
+    "src": {
+     "t": "House roll call 332, 2025",
+     "u": "https://clerk.house.gov/Votes/2025332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (passage, Dec 11, 2025), as the statement said they would.",
+   "found": {
+    "by": "promise finder",
+    "source": "bluesky",
+    "link": "named",
+    "reviewed": "2026-12-21",
     "auto": true
    }
   }
@@ -14649,6 +14830,42 @@
   "decision": "consistent",
   "at": "2026-12-17",
   "auto": true
+ },
+ "keating|119-hjres-72|support": {
+  "decision": "consistent",
+  "at": "2026-12-21",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "keating",
+  "statement": {
+   "topic": "Ending the Canada tariff emergency (H.J.Res. 72)",
+   "said": {
+    "text": "\"I urge my Senate colleagues to take up the bill & send it to the President's desk.\"",
+    "date": "2026-02-11",
+    "src": {
+     "t": "Bluesky post (@keating.house.gov)",
+     "u": "https://bsky.app/profile/keating.house.gov/post/3mempbjlf272d"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on passage of H.J.Res. 72, Ending the Canada tariff emergency (Feb 11, 2026).",
+    "date": "2026-02-11",
+    "src": {
+     "t": "House roll call 65, 2026",
+     "u": "https://clerk.house.gov/Votes/202665"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (passage, Feb 11, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "bluesky",
+    "link": "subject",
+    "reviewed": "2026-12-21",
+    "auto": true
+   }
+  }
  },
  "kennedy|116-hr-6172|support": {
   "decision": "consistent",
@@ -18156,6 +18373,78 @@
    }
   }
  },
+ "moran|119-s-2882|support": {
+  "decision": "unclear",
+  "at": "2026-12-21",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "moran",
+  "statement": {
+   "topic": "(S. 2882)",
+   "said": {
+    "text": "\"Sen. Moran Urges Colleagues to Pass Continuing Resolution, Alleviate Pressure on Aviation System\"",
+    "date": "2025-10-09",
+    "src": {
+     "t": "YouTube video: Sen. Moran Urges Colleagues to Pass Continuing Resolution, Alleviate Pressure on Aviation System",
+     "u": "https://www.youtube.com/watch?v=IQOHML8iRp4"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on cloture on the motion to proceed of S. 2882 (Oct 9, 2025).",
+    "date": "2025-10-09",
+    "src": {
+     "t": "Senate roll call 119-1-557",
+     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00557.htm"
+    }
+   },
+   "assessment": "unclear",
+   "note": "A procedural vote went the other way: Nay (cloture on the motion to proceed, Oct 9, 2025).",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "youtube",
+    "link": "subject",
+    "reviewed": "2026-12-21",
+    "auto": true
+   }
+  }
+ },
+ "morelle|119-hr-2102|support": {
+  "decision": "consistent",
+  "at": "2026-12-21",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "morelle",
+  "statement": {
+   "topic": "Major Richard Star Act (H.R. 2102)",
+   "said": {
+    "text": "\"I proudly voted for the bipartisan Major Richard Star Act, legislation I cosponsored to end unfair reductions in retirement pay for combat-injured veterans.\"",
+    "date": "2026-11-12",
+    "src": {
+     "t": "Bluesky post (@morelle.house.gov)",
+     "u": "https://bsky.app/profile/morelle.house.gov/post/3n24xakkpqe2y"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on passage of H.R. 2102, Major Richard Star Act (Nov 12, 2026).",
+    "date": "2026-11-12",
+    "src": {
+     "t": "House roll call 323, 2026",
+     "u": "https://clerk.house.gov/Votes/2026323"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (passage, Nov 12, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "bluesky",
+    "link": "named",
+    "reviewed": "2026-12-21",
+    "auto": true
+   }
+  }
+ },
  "moreno|119-hr-3633|support": {
   "decision": "partial",
   "at": "2026-12-20",
@@ -18587,6 +18876,42 @@
     "source": "floor",
     "link": "subject",
     "reviewed": "2026-12-20",
+    "auto": true
+   }
+  }
+ },
+ "murray|115-sjres-34|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-21",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "murray",
+  "statement": {
+   "topic": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Communications Commission relating to \"Protecting the Privacy of Customers of Broadband and Other Telecommunications Services\". (S.J.Res. 34)",
+   "said": {
+    "text": "\"I oppose this bill in the strongest terms.\"",
+    "date": "2017-03-23",
+    "src": {
+     "t": "Congressional Record, March 23, 2017: Providing for Congressional Disapproval of a Rule Submitted by the Federal Communications Commission",
+     "u": "https://www.govinfo.gov/app/details/CREC-2017-03-23/CREC-2017-03-23-pt1-PgS1942-4"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on joint resolution of S.J.Res. 34, A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Communications Commission relating to \"Protecting the Privacy of Customers of Broadband and Other Telecommunications Services\". (Mar 23, 2017).",
+    "date": "2017-03-23",
+    "src": {
+     "t": "Senate roll call 115-1-94",
+     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00094.htm"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Nay (joint resolution, Mar 23, 2017), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "subject",
+    "reviewed": "2026-12-21",
     "auto": true
    }
   }
@@ -20312,6 +20637,42 @@
    }
   }
  },
+ "ramirez|119-hr-2347|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-21",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "ramirez",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"That’s why today I am voting no on BAAJA.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Bluesky post (@ramirez.house.gov)",
+     "u": "https://bsky.app/profile/ramirez.house.gov/post/3n3n3bozuzc2s"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Nay (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "bluesky",
+    "link": "subject",
+    "reviewed": "2026-12-21",
+    "auto": true
+   }
+  }
+ },
  "raskin|119-hr-9600|support": {
   "decision": "consistent",
   "at": "2026-12-20",
@@ -21025,6 +21386,42 @@
     "link": "named",
     "reviewed": "2026-12-18",
     "reviewer": "Claude"
+   }
+  }
+ },
+ "reed|119-hr-2913|oppose": {
+  "decision": "partial",
+  "at": "2026-12-21",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "reed",
+  "statement": {
+   "topic": "Ukraine Support Act (H.R. 2913)",
+   "said": {
+    "text": "\"Reed Urges Colleagues to Block Trump Admin’s Saudi Nuclear Cooperation Agreement\"",
+    "date": "2026-12-09",
+    "src": {
+     "t": "YouTube video: Reed Urges Colleagues to Block Trump Admin’s Saudi Nuclear Cooperation Agreement",
+     "u": "https://www.youtube.com/watch?v=n-rcDgLnXSo"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on cloture on the motion to proceed of H.R. 2913, Ukraine Support Act (Dec 9, 2026).",
+    "date": "2026-12-09",
+    "src": {
+     "t": "Senate roll call 119-2-300",
+     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00300.htm"
+    }
+   },
+   "assessment": "partial",
+   "note": "Only a procedural vote so far, and it matches: Nay (cloture on the motion to proceed, Dec 9, 2026).",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "youtube",
+    "link": "subject",
+    "reviewed": "2026-12-21",
+    "auto": true
    }
   }
  },
@@ -21767,6 +22164,43 @@
    }
   }
  },
+ "ross|119-hr-2347|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-21",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "ross",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"While I support responsible permitting reform and think this legislation has certain benefits, I cannot support this bill in its current form.\"",
+    "date": "2026-11-30",
+    "src": {
+     "t": "Bluesky post (@ross.house.gov)",
+     "u": "https://bsky.app/profile/ross.house.gov/post/3n3ksrlhuss2r"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Nay (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "promise": true,
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "bluesky",
+    "link": "subject",
+    "reviewed": "2026-12-21",
+    "auto": true
+   }
+  }
+ },
  "rounds|115-hr-2|support": {
   "decision": "consistent",
   "at": "2026-12-20",
@@ -22342,6 +22776,43 @@
    }
   }
  },
+ "sanders|118-sjres-111|oppose": {
+  "decision": "unclear",
+  "at": "2026-12-21",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "sanders",
+  "statement": {
+   "topic": "A joint resolution providing for congressional disapproval of the proposed foreign military sale to the Government of Israel of certain defense articles and services. (S.J.Res. 111)",
+   "said": {
+    "text": "\"Tomorrow I will bring a series of votes to block the sale of offensive weapons to Israel:\"",
+    "date": "2024-11-20",
+    "src": {
+     "t": "YouTube video: Tomorrow I will bring a series of votes to block the sale of offensive weapons to Israel:",
+     "u": "https://www.youtube.com/watch?v=304bllMiEEg"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on motion to discharge of S.J.Res. 111, A joint resolution providing for congressional disapproval of the proposed foreign military sale to the Government of Israel of certain defense articles and services. (Nov 20, 2024).",
+    "date": "2024-11-20",
+    "src": {
+     "t": "Senate roll call 118-2-292",
+     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00292.htm"
+    }
+   },
+   "assessment": "unclear",
+   "note": "A procedural vote went the other way: Yea (motion to discharge, Nov 20, 2024).",
+   "promise": true,
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "youtube",
+    "link": "subject",
+    "reviewed": "2026-12-21",
+    "auto": true
+   }
+  }
+ },
  "sanders|119-sjres-196|support": {
   "decision": "partial",
   "at": "2026-12-20",
@@ -22482,6 +22953,43 @@
     "source": "floor",
     "link": "subject",
     "reviewed": "2026-12-20",
+    "auto": true
+   }
+  }
+ },
+ "schatz|115-sjres-34|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-21",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "schatz",
+  "statement": {
+   "topic": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Communications Commission relating to \"Protecting the Privacy of Customers of Broadband and Other Telecommunications Services\". (S.J.Res. 34)",
+   "said": {
+    "text": "\"That is why I will vote no, and I will urge my colleagues to vote no on this resolution.\"",
+    "date": "2017-03-22",
+    "src": {
+     "t": "Congressional Record, March 22, 2017: Providing for Congressional Disapproval of a Rule Submitted by the Federal Communications Commission",
+     "u": "https://www.govinfo.gov/app/details/CREC-2017-03-22/CREC-2017-03-22-pt1-PgS1935-4"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on joint resolution of S.J.Res. 34, A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Communications Commission relating to \"Protecting the Privacy of Customers of Broadband and Other Telecommunications Services\". (Mar 23, 2017).",
+    "date": "2017-03-23",
+    "src": {
+     "t": "Senate roll call 115-1-94",
+     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00094.htm"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Nay (joint resolution, Mar 23, 2017), as the statement said they would.",
+   "promise": true,
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "subject",
+    "reviewed": "2026-12-21",
     "auto": true
    }
   }
@@ -23533,6 +24041,42 @@
    }
   }
  },
+ "schumer|115-sjres-34|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-21",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "schumer",
+  "statement": {
+   "topic": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Communications Commission relating to \"Protecting the Privacy of Customers of Broadband and Other Telecommunications Services\". (S.J.Res. 34)",
+   "said": {
+    "text": "\"I am voting no on Gorsuch for Alphonse Maddin and workers across the country, for the Hwang family and others who do not want to choose between their health and providing for their children, and for the Perkins family, who loves their children just as they are and wants for them no fewer than the opportunities afforded to every other child in America.\"",
+    "date": "2017-03-23",
+    "src": {
+     "t": "Congressional Record, March 23, 2017: Providing for Congressional Disapproval of a Rule Submitted by the Federal Communications Commission",
+     "u": "https://www.govinfo.gov/app/details/CREC-2017-03-23/CREC-2017-03-23-pt1-PgS1942-4"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on joint resolution of S.J.Res. 34, A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Communications Commission relating to \"Protecting the Privacy of Customers of Broadband and Other Telecommunications Services\". (Mar 23, 2017).",
+    "date": "2017-03-23",
+    "src": {
+     "t": "Senate roll call 115-1-94",
+     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00094.htm"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Nay (joint resolution, Mar 23, 2017), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "subject",
+    "reviewed": "2026-12-21",
+    "auto": true
+   }
+  }
+ },
  "schumer|116-hr-2740|oppose": {
   "decision": "partial",
   "at": "2026-12-20",
@@ -24434,6 +24978,43 @@
     "source": "floor",
     "link": "named",
     "reviewed": "2026-12-20",
+    "auto": true
+   }
+  }
+ },
+ "sgarcia|119-hconres-14|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-21",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "sgarcia",
+  "statement": {
+   "topic": "Fiscal year 2025 budget resolution (H.Con.Res. 14)",
+   "said": {
+    "text": "\"I refuse to support the sham Republican budget that prioritizes the wealthy over our seniors and vulnerable children who rely on Medicaid.\"",
+    "date": "2025-02-25",
+    "src": {
+     "t": "Bluesky post (@sylviagarcia.house.gov)",
+     "u": "https://bsky.app/profile/sylviagarcia.house.gov/post/3lizqf757sc2w"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on agreeing to the resolution, as amended of H.Con.Res. 14, Fiscal year 2025 budget resolution (Feb 25, 2025).",
+    "date": "2025-02-25",
+    "src": {
+     "t": "House roll call 50, 2025",
+     "u": "https://clerk.house.gov/Votes/202550"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Nay (agreeing to the resolution, as amended, Feb 25, 2025), as the statement said they would.",
+   "promise": true,
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "bluesky",
+    "link": "subject",
+    "reviewed": "2026-12-21",
     "auto": true
    }
   }
@@ -25841,6 +26422,43 @@
    }
   }
  },
+ "tcarter|119-hr-2347|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-21",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "tcarter",
+  "statement": {
+   "topic": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347)",
+   "said": {
+    "text": "\"I strongly support permitting reform, but I cannot in good conscience vote for the Bipartisan American Affordability and Jobs Act.\"",
+    "date": "2026-12-01",
+    "src": {
+     "t": "Bluesky post (@reptroycarter.bsky.social)",
+     "u": "https://bsky.app/profile/reptroycarter.bsky.social/post/3n3n67i5xcs2g"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on motion to concur in the senate amendment of H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026 (Dec 1, 2026).",
+    "date": "2026-12-01",
+    "src": {
+     "t": "House roll call 332, 2026",
+     "u": "https://clerk.house.gov/Votes/2026332"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Nay (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would.",
+   "promise": true,
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "bluesky",
+    "link": "named",
+    "reviewed": "2026-12-21",
+    "auto": true
+   }
+  }
+ },
  "thune|115-hr-1865|support": {
   "decision": "consistent",
   "at": "2026-12-20",
@@ -26452,6 +27070,42 @@
    }
   }
  },
+ "underwood|119-hr-1834|support": {
+  "decision": "consistent",
+  "at": "2026-12-21",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "underwood",
+  "statement": {
+   "topic": "Breaking the Gridlock Act (used as the vehicle for a three-year extension of enhanced ACA premium tax credits) (H.R. 1834)",
+   "said": {
+    "text": "\"I urge my colleagues to vote YES, save our health care, and extend these incredibly popular tax credits for 3 more years.\"",
+    "date": "2026-01-08",
+    "src": {
+     "t": "Bluesky post (@underwood.house.gov)",
+     "u": "https://bsky.app/profile/underwood.house.gov/post/3mbwyjvm3422b"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on passage of H.R. 1834, Breaking the Gridlock Act (used as the vehicle for a three-year extension of enhanced ACA premium tax credits) (Jan 8, 2026).",
+    "date": "2026-01-08",
+    "src": {
+     "t": "House roll call 11, 2026",
+     "u": "https://clerk.house.gov/Votes/202611"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (passage, Jan 8, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "bluesky",
+    "link": "subject",
+    "reviewed": "2026-12-21",
+    "auto": true
+   }
+  }
+ },
  "vanduyne|119-hr-5267|support": {
   "decision": "consistent",
   "at": "2026-12-20",
@@ -26845,6 +27499,42 @@
     "source": "floor",
     "link": "subject",
     "reviewed": "2026-12-20",
+    "auto": true
+   }
+  }
+ },
+ "vanhollen|115-sjres-34|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-21",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "vanhollen",
+  "statement": {
+   "topic": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Communications Commission relating to \"Protecting the Privacy of Customers of Broadband and Other Telecommunications Services\". (S.J.Res. 34)",
+   "said": {
+    "text": "\"Mr. President, I oppose the resolution to repeal the Federal Communications Commission's rule to protect consumers from having their data sold by internet service providers, or ISPs, without their permission.\"",
+    "date": "2017-03-23",
+    "src": {
+     "t": "Congressional Record, March 23, 2017: Providing for Congressional Disapproval of a Rule Submitted by the Federal Communications Commission",
+     "u": "https://www.govinfo.gov/app/details/CREC-2017-03-23/CREC-2017-03-23-pt1-PgS1942-4"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on joint resolution of S.J.Res. 34, A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Communications Commission relating to \"Protecting the Privacy of Customers of Broadband and Other Telecommunications Services\". (Mar 23, 2017).",
+    "date": "2017-03-23",
+    "src": {
+     "t": "Senate roll call 115-1-94",
+     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00094.htm"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Nay (joint resolution, Mar 23, 2017), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "subject",
+    "reviewed": "2026-12-21",
     "auto": true
    }
   }
@@ -27640,6 +28330,43 @@
     "source": "floor",
     "link": "subject",
     "reviewed": "2026-12-20",
+    "auto": true
+   }
+  }
+ },
+ "velazquez|119-hr-1|oppose": {
+  "decision": "consistent",
+  "at": "2026-12-21",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "velazquez",
+  "statement": {
+   "topic": "One Big Beautiful Bill Act (H.R. 1)",
+   "said": {
+    "text": "\"This bill is a disgrace, & I will keep working to stop it.\"",
+    "date": "2025-05-22",
+    "src": {
+     "t": "Bluesky post (@velazquez.house.gov)",
+     "u": "https://bsky.app/profile/velazquez.house.gov/post/3lpqz5636u22g"
+    }
+   },
+   "did": {
+    "text": "Voted Nay on passage of H.R. 1, One Big Beautiful Bill Act (May 22, 2025). Also voted Yea on motion to recommit (May 22, 2025).",
+    "date": "2025-05-22",
+    "src": {
+     "t": "House roll call 145, 2025",
+     "u": "https://clerk.house.gov/Votes/2025145"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Nay (passage, May 22, 2025), as the statement said they would.",
+   "promise": true,
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "bluesky",
+    "link": "subject",
+    "reviewed": "2026-12-21",
     "auto": true
    }
   }
