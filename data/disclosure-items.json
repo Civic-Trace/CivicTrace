@@ -1,6 +1,6 @@
 {
  "about": "Every sitting member's (and each full profile's) latest annual financial disclosures as the refresh read them (src/schedules.mjs): earned income, positions held outside government, agreements, gifts and paid travel, from the newest two reports read. Written by npm run disclosures:export; matched by scripts/match-conflicts.mjs.",
- "built": "2026-12-20",
+ "built": "2026-12-21",
  "people": {
   "ossoff": {
    "name": "Jon Ossoff",
@@ -14837,6 +14837,84 @@
     }
    ]
   },
+  "hill": {
+   "name": "J. French Hill",
+   "chamber": "H",
+   "reports": [
+    {
+     "year": 2025,
+     "filed": "2026-08-13",
+     "type": "O",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076109.pdf",
+     "income": [
+      {
+       "source": "Mitchell Williams Law Firm",
+       "type": "Spouse salary",
+       "amounts": [
+        null
+       ],
+       "text": "Mitchell Williams Law Firm Spouse salary N/A"
+      }
+     ],
+     "positions": [
+      {
+       "position": "Board Member",
+       "org": "Natural State Council - Boy Scouts of America, Little Rock, AR",
+       "text": "Board Member Natural State Council - Boy Scouts of America, Little Rock, AR"
+      },
+      {
+       "position": "Board Member",
+       "org": "Theodore Roosevelt Association, Oyster Bay, NY",
+       "text": "Board Member Theodore Roosevelt Association, Oyster Bay, NY"
+      },
+      {
+       "position": "President/Managing",
+       "org": "Member New Gascony Co. LLC",
+       "text": "President/Managing Member New Gascony Co. LLC"
+      }
+     ],
+     "agreements": [],
+     "gifts": [],
+     "travel": []
+    },
+    {
+     "year": 2024,
+     "filed": "2025-05-15",
+     "type": "O",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10067037.pdf",
+     "income": [
+      {
+       "source": "Mitchell Williams Law Firm",
+       "type": "Spouse salary",
+       "amounts": [
+        null
+       ],
+       "text": "Mitchell Williams Law Firm Spouse salary N/A"
+      }
+     ],
+     "positions": [
+      {
+       "position": "President/Managing",
+       "org": "Member New Gascony Co. LLC",
+       "text": "President/Managing Member New Gascony Co. LLC"
+      },
+      {
+       "position": "Board Member",
+       "org": "Natural State Council - Boy Scouts of America, Little Rock, AR",
+       "text": "Board Member Natural State Council - Boy Scouts of America, Little Rock, AR"
+      },
+      {
+       "position": "Board Member",
+       "org": "Theodore Roosevelt Association, Oyster Bay, NY",
+       "text": "Board Member Theodore Roosevelt Association, Oyster Bay, NY"
+      }
+     ],
+     "agreements": [],
+     "gifts": [],
+     "travel": []
+    }
+   ]
+  },
   "womack": {
    "name": "Steve Womack",
    "chamber": "H",
@@ -18735,6 +18813,98 @@
     }
    ]
   },
+  "correa": {
+   "name": "J. Luis Correa",
+   "chamber": "H",
+   "reports": [
+    {
+     "year": 2025,
+     "filed": "2026-05-15",
+     "type": "O",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077252.pdf",
+     "income": [
+      {
+       "source": "Southern California Permanente Group",
+       "type": "Spouse Salary",
+       "amounts": [
+        null
+       ],
+       "text": "Southern California Permanente Group Spouse Salary N/A"
+      },
+      {
+       "source": "Southern California Permanente Group",
+       "type": "Pension",
+       "amounts": [
+        null
+       ],
+       "text": "Southern California Permanente Group Pension Distribution N/A"
+      }
+     ],
+     "positions": [],
+     "agreements": [
+      {
+       "date": "November 2006",
+       "terms": "County of Orange, J. Luis Correa Implied agreement to continue to be part of County of Orange Pension & 401(k) & 457.",
+       "text": "November 2006 County of Orange, J. Luis Correa Implied agreement to continue to be part of County of Orange Pension & 401(k) & 457."
+      },
+      {
+       "date": "November 2014",
+       "terms": "State of California, and J. Luis Correa Implied agreement to continue to be part of state of California Pension 401(k) and & 457.",
+       "text": "November 2014 State of California, and J. Luis Correa Implied agreement to continue to be part of state of California Pension 401(k) and & 457."
+      }
+     ],
+     "gifts": [],
+     "travel": []
+    },
+    {
+     "year": 2024,
+     "filed": "2025-05-15",
+     "type": "O",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10066488.pdf",
+     "income": [
+      {
+       "source": "Southern California Permanente Group",
+       "type": "Spouse Salary",
+       "amounts": [
+        null
+       ],
+       "text": "Southern California Permanente Group Spouse Salary N/A"
+      },
+      {
+       "source": "Southern California Permanente Group",
+       "type": "Pension",
+       "amounts": [
+        null
+       ],
+       "text": "Southern California Permanente Group Pension Distribution N/A"
+      }
+     ],
+     "positions": [],
+     "agreements": [
+      {
+       "date": "November 2006",
+       "terms": "County of Orange, J. Luis Correa Implied agreement to continue to be part of County of Orange Pension & 401(k) & 457.",
+       "text": "November 2006 County of Orange, J. Luis Correa Implied agreement to continue to be part of County of Orange Pension & 401(k) & 457."
+      },
+      {
+       "date": "November 2014",
+       "terms": "State of California, and J. Luis Correa Implied agreement to continue to be part of state of California Pension 401(k) and & 457.",
+       "text": "November 2014 State of California, and J. Luis Correa Implied agreement to continue to be part of state of California Pension 401(k) and & 457."
+      }
+     ],
+     "gifts": [],
+     "travel": [
+      {
+       "source": "Aspen Institute",
+       "from": "02/17/2024",
+       "to": "02/24/2024",
+       "itinerary": "Los Angeles, CA - Cape Town, South Africa - Los Angeles, CA",
+       "text": "Aspen Institute 02/17/2024 02/24/2024 Los Angeles, CA - Cape Town, South Africa - Los Angeles, CA 0"
+      }
+     ]
+    }
+   ]
+  },
   "min": {
    "name": "Dave Min",
    "chamber": "H",
@@ -21618,6 +21788,121 @@
     }
    ]
   },
+  "steube": {
+   "name": "W. Gregory Steube",
+   "chamber": "H",
+   "reports": [
+    {
+     "year": 2025,
+     "filed": "2026-08-12",
+     "type": "O",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075309.pdf",
+     "income": [
+      {
+       "source": "SYNOVUS TRUST COMPANY",
+       "type": "SPOUSE SALARY",
+       "amounts": [
+        null
+       ],
+       "text": "SYNOVUS TRUST COMPANY SPOUSE SALARY N/A"
+      }
+     ],
+     "positions": [
+      {
+       "position": "Manager",
+       "org": "J & G Property Management, LLC",
+       "text": "Manager J & G Property Management, LLC"
+      },
+      {
+       "position": "PARTNER",
+       "org": "Legal Strategies & Consulting, P.L.",
+       "text": "PARTNER Legal Strategies & Consulting, P.L."
+      }
+     ],
+     "agreements": [
+      {
+       "date": "November 2010",
+       "terms": "FLORIDA STATE PENSION AND ME I PARTICIPATE IN A DEFINED BENEFIT PLAN IN THE STATE OF FLORIDA DUE TO MY SERVICE THERE.",
+       "text": "November 2010 FLORIDA STATE PENSION AND ME I PARTICIPATE IN A DEFINED BENEFIT PLAN IN THE STATE OF FLORIDA DUE TO MY SERVICE THERE."
+      },
+      {
+       "date": "August 2017",
+       "terms": "REPRESENTATION AGREEMENT BETWEEN ME AND OTHER BUSINESS PAID COMMISSION BASED ON WORK ENGAGED IN PRIOR TO ENTRING CONGRESS. ANY INCOME ACCOUNTED FOR THROUGH LEGAL STRATEGIES & CONSULTING, P.L. NAME OF BUSINESS PROTECTED BY ATTORNEY CLIENT PRIVILEDGE. (RULES REGULATING THE FLORIDA BAR, 4-1.6)",
+       "text": "August 2017 REPRESENTATION AGREEMENT BETWEEN ME AND OTHER BUSINESS PAID COMMISSION BASED ON WORK ENGAGED IN PRIOR TO ENTRING CONGRESS. ANY INCOME ACCOUNTED FOR THROUGH LEGAL STRATEGIES & CONSULTING, P.L. NAME OF BUSINESS PROTECTED BY ATTORNEY CLIENT PRIVILEDGE. (RULES REGULATING THE FLORIDA BAR, 4-1.6)"
+      },
+      {
+       "date": "October 2018",
+       "terms": "CONTINGENCY FEE AGREEMENT BEWTEEN LEGAL STRATEGIES & CONSULTING, P.L. AND ROMANO LAW GROUP COMPENSATED A PERCENTAGE OF FEES, IF APPLICABLE. FEES ARE UNDETERMINED AND ANY FEES ARE REFLECTED IN INCOME THROUGH LEGAL STRATEGIES & CONSULTING, P.L.",
+       "text": "October 2018 CONTINGENCY FEE AGREEMENT BEWTEEN LEGAL STRATEGIES & CONSULTING, P.L. AND ROMANO LAW GROUP COMPENSATED A PERCENTAGE OF FEES, IF APPLICABLE. FEES ARE UNDETERMINED AND ANY FEES ARE REFLECTED IN INCOME THROUGH LEGAL STRATEGIES & CONSULTING, P.L."
+      }
+     ],
+     "gifts": [],
+     "travel": []
+    },
+    {
+     "year": 2024,
+     "filed": "2025-08-11",
+     "type": "O",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10065961.pdf",
+     "income": [
+      {
+       "source": "SYNOVUS TRUST COMPANY",
+       "type": "SPOUSE SALARY",
+       "amounts": [
+        null
+       ],
+       "text": "SYNOVUS TRUST COMPANY SPOUSE SALARY N/A"
+      }
+     ],
+     "positions": [
+      {
+       "position": "PARTNER",
+       "org": "Legal Strategies & Consulting, P.L.",
+       "text": "PARTNER Legal Strategies & Consulting, P.L."
+      },
+      {
+       "position": "Manager",
+       "org": "J & G Property Management, LLC",
+       "text": "Manager J & G Property Management, LLC"
+      }
+     ],
+     "agreements": [
+      {
+       "date": "November 2010",
+       "terms": "FLORIDA STATE PENSION AND ME I PARTICIPATE IN A DEFINED BENEFIT PLAN IN THE STATE OF FLORIDA DUE TO MY SERVICE THERE.",
+       "text": "November 2010 FLORIDA STATE PENSION AND ME I PARTICIPATE IN A DEFINED BENEFIT PLAN IN THE STATE OF FLORIDA DUE TO MY SERVICE THERE."
+      },
+      {
+       "date": "August 2017",
+       "terms": "REPRESENTATION AGREEMENT BETWEEN ME AND OTHER BUSINESS PAID COMMISSION BASED ON WORK ENGAGED IN PRIOR TO ENTRING CONGRESS. ANY INCOME ACCOUNTED FOR THROUGH LEGAL STRATEGIES & CONSULTING, P.L. NAME OF BUSINESS PROTECTED BY ATTORNEY CLIENT PRIVILEDGE. (RULES REGULATING THE FLORIDA BAR, 4-1.6)",
+       "text": "August 2017 REPRESENTATION AGREEMENT BETWEEN ME AND OTHER BUSINESS PAID COMMISSION BASED ON WORK ENGAGED IN PRIOR TO ENTRING CONGRESS. ANY INCOME ACCOUNTED FOR THROUGH LEGAL STRATEGIES & CONSULTING, P.L. NAME OF BUSINESS PROTECTED BY ATTORNEY CLIENT PRIVILEDGE. (RULES REGULATING THE FLORIDA BAR, 4-1.6)"
+      },
+      {
+       "date": "October 2018",
+       "terms": "CONTINGENCY FEE AGREEMENT BEWTEEN LEGAL STRATEGIES & CONSULTING, P.L. AND ROMANO LAW GROUP COMPENSATED A PERCENTAGE OF FEES, IF APPLICABLE. FEES ARE UNDETERMINED AND ANY FEES ARE REFLECTED IN INCOME THROUGH LEGAL STRATEGIES & CONSULTING, P.L.",
+       "text": "October 2018 CONTINGENCY FEE AGREEMENT BEWTEEN LEGAL STRATEGIES & CONSULTING, P.L. AND ROMANO LAW GROUP COMPENSATED A PERCENTAGE OF FEES, IF APPLICABLE. FEES ARE UNDETERMINED AND ANY FEES ARE REFLECTED IN INCOME THROUGH LEGAL STRATEGIES & CONSULTING, P.L."
+      }
+     ],
+     "gifts": [],
+     "travel": [
+      {
+       "source": "Guatemala Prospera",
+       "from": "08/22/2024",
+       "to": "08/27/2024",
+       "itinerary": "Miami, FL - Guatemala City - Tampa, FL",
+       "text": "Guatemala Prospera 08/22/2024 08/27/2024 Miami, FL - Guatemala City - Tampa, FL 0"
+      },
+      {
+       "source": "Club for Growth",
+       "from": "02/29/2024",
+       "to": "03/02/2024",
+       "itinerary": "Washington, DC - Palm Beach, FL - Sarasota, FL",
+       "text": "Club for Growth 02/29/2024 03/02/2024 Washington, DC - Palm Beach, FL - Sarasota, FL 0"
+      }
+     ]
+    }
+   ]
+  },
   "franklin": {
    "name": "Scott Franklin",
    "chamber": "H",
@@ -22978,6 +23263,89 @@
     }
    ]
   },
+  "mcbath": {
+   "name": "Lucy McBath",
+   "chamber": "H",
+   "reports": [
+    {
+     "year": 2025,
+     "filed": "2026-09-11",
+     "type": "O",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074842.pdf",
+     "income": [
+      {
+       "source": "Delta Airlines",
+       "type": "Spouse Salary",
+       "amounts": [
+        null
+       ],
+       "text": "Delta Airlines Spouse Salary N/A"
+      }
+     ],
+     "positions": [
+      {
+       "position": "Founder",
+       "org": "Champion in the Making Legacy Foundation",
+       "text": "Founder Champion in the Making Legacy Foundation"
+      },
+      {
+       "position": "Founder",
+       "org": "Jordan's Hope",
+       "text": "Founder Jordan's Hope"
+      }
+     ],
+     "agreements": [],
+     "gifts": [],
+     "travel": []
+    },
+    {
+     "year": 2024,
+     "filed": "2025-08-12",
+     "type": "O",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10067071.pdf",
+     "income": [
+      {
+       "source": "Delta Airlines",
+       "type": "Spouse salary",
+       "amounts": [
+        null
+       ],
+       "text": "Delta Airlines Spouse salary N/A"
+      }
+     ],
+     "positions": [
+      {
+       "position": "Founder",
+       "org": "Champion in the Making Legacy Foundation",
+       "text": "Founder Champion in the Making Legacy Foundation"
+      },
+      {
+       "position": "Founder",
+       "org": "Jordan's Hope",
+       "text": "Founder Jordan's Hope"
+      }
+     ],
+     "agreements": [],
+     "gifts": [],
+     "travel": [
+      {
+       "source": "Aspen Institute",
+       "from": "02/17/2024",
+       "to": "02/24/2024",
+       "itinerary": "Atlanta - Cape Town, South Africa - Atlanta",
+       "text": "Aspen Institute 02/17/2024 02/24/2024 Atlanta - Cape Town, South Africa - Atlanta 0"
+      },
+      {
+       "source": "AIEF-American Israel Education Foundation",
+       "from": "06/15/2024",
+       "to": "06/21/2024",
+       "itinerary": "Atlanta, Georgia - Tel Aviv, Israel - Atlanta, Georgia",
+       "text": "AIEF-American Israel Education Foundation 06/15/2024 06/21/2024 Atlanta, Georgia - Tel Aviv, Israel - Atlanta, Georgia 0"
+      }
+     ]
+    }
+   ]
+  },
   "rmccormick": {
    "name": "Richard McCormick",
    "chamber": "H",
@@ -23736,6 +24104,86 @@
        "to": "08/15/2024",
        "itinerary": "Honolulu - Taipei - Honolulu",
        "text": "Ministry of Foreign Affairs of the Republic of China -Taiwan 08/11/2024 08/15/2024 Honolulu - Taipei - Honolulu 0"
+      }
+     ]
+    }
+   ]
+  },
+  "feenstra": {
+   "name": "Randy Feenstra",
+   "chamber": "H",
+   "reports": [
+    {
+     "year": 2025,
+     "filed": "2026-08-03",
+     "type": "O",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076528.pdf",
+     "income": [
+      {
+       "source": "Mid Sioux Opportunities",
+       "type": "Spouse Salary",
+       "amounts": [
+        null
+       ],
+       "text": "Mid Sioux Opportunities Spouse Salary N/A"
+      }
+     ],
+     "positions": [],
+     "agreements": [
+      {
+       "date": "November 1999",
+       "terms": "Iowa State Government and Randy Feenstra Pension from service in the State Senate, City Administration and County Treasurer",
+       "text": "November 1999 Iowa State Government and Randy Feenstra Pension from service in the State Senate, City Administration and County Treasurer"
+      }
+     ],
+     "gifts": [],
+     "travel": []
+    },
+    {
+     "year": 2024,
+     "filed": "2026-01-16",
+     "type": "A",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10073219.pdf",
+     "income": [
+      {
+       "source": "Mid Sioux Opportunities",
+       "type": "Spouse Salary",
+       "amounts": [
+        null
+       ],
+       "text": "Mid Sioux Opportunities Spouse Salary N/A"
+      },
+      {
+       "source": "Dordt University Adjunct Professor",
+       "amounts": [
+        4612
+       ],
+       "text": "Dordt University Adjunct Professor $4,612.00"
+      }
+     ],
+     "positions": [],
+     "agreements": [
+      {
+       "date": "November 1999",
+       "terms": "Iowa State Government and Randy Feenstra Pension from service in the State Senate, City Administration and County Treasurer",
+       "text": "November 1999 Iowa State Government and Randy Feenstra Pension from service in the State Senate, City Administration and County Treasurer"
+      }
+     ],
+     "gifts": [],
+     "travel": [
+      {
+       "source": "American Israel Education Foundation",
+       "from": "06/15/2024",
+       "to": "06/21/2024",
+       "itinerary": "Washington DC - Israel - Omaha",
+       "text": "American Israel Education Foundation 06/15/2024 06/21/2024 Washington DC - Israel - Omaha 0"
+      },
+      {
+       "source": "The Ripono Society and the Franklin Center for Global Policy",
+       "from": "11/07/2024",
+       "to": "11/12/2024",
+       "itinerary": "Sioux Falls - Vienna - Washington DC",
+       "text": "The Ripono Society and the Franklin Center for Global Policy 11/07/2024 11/12/2024 Sioux Falls - Vienna - Washington DC 0"
       }
      ]
     }
@@ -33835,6 +34283,117 @@
     }
    ]
   },
+  "pou": {
+   "name": "Nellie Pou",
+   "chamber": "H",
+   "reports": [
+    {
+     "year": 2025,
+     "filed": "2026-05-15",
+     "type": "O",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077198.pdf",
+     "income": [
+      {
+       "source": "NJ Division of Pensions Spouse",
+       "type": "Pension",
+       "amounts": [
+        null
+       ],
+       "text": "NJ Division of Pensions Spouse Pension N/A"
+      },
+      {
+       "source": "NJ Division of Pensions",
+       "type": "Pension",
+       "amounts": [
+        143260.81
+       ],
+       "text": "NJ Division of Pensions Pension $143,260.81"
+      }
+     ],
+     "positions": [
+      {
+       "position": "Partner",
+       "org": "7 Marshall LLC",
+       "text": "Partner 7 Marshall LLC"
+      }
+     ],
+     "agreements": [
+      {
+       "date": "January 2025",
+       "terms": "Filer and New Jersey Division of Pensions & Benefits Continued participation in New Jersey pension plan.",
+       "text": "January 2025 Filer and New Jersey Division of Pensions & Benefits Continued participation in New Jersey pension plan."
+      },
+      {
+       "date": "January 2025",
+       "terms": "Filer and NJ State Employees Deferred Compensation Continued participation in New Jersey Deferred Compensation Plan.",
+       "text": "January 2025 Filer and NJ State Employees Deferred Compensation Continued participation in New Jersey Deferred Compensation Plan."
+      }
+     ],
+     "gifts": [],
+     "travel": [
+      {
+       "source": "American Israel Education Fund",
+       "from": "08/06/2025",
+       "to": "08/14/2025",
+       "itinerary": "Newark, NJ - Tel Aviv, Israel - Newark, NJ",
+       "text": "American Israel Education Fund 08/06/2025 08/14/2025 Newark, NJ - Tel Aviv, Israel - Newark, NJ 0"
+      }
+     ]
+    },
+    {
+     "year": 2024,
+     "filed": "2025-05-15",
+     "type": "A",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10068928.pdf",
+     "income": [
+      {
+       "source": "State of New Jersey",
+       "type": "salary",
+       "amounts": [
+        36750,
+        40078
+       ],
+       "text": "State of New Jersey salary $36,750.00 $40,078.00"
+      },
+      {
+       "source": "State of New Jersey spouse",
+       "amounts": [
+        null,
+        null
+       ],
+       "text": "State of New Jersey spouse N/A N/A"
+      },
+      {
+       "source": "Paterson Parking Authority",
+       "type": "salary",
+       "amounts": [
+        58928,
+        78269
+       ],
+       "text": "Paterson Parking Authority salary $58,928.00 $78,269.00"
+      },
+      {
+       "source": "NJ Division of Pensions spouse",
+       "amounts": [
+        null,
+        null
+       ],
+       "text": "NJ Division of Pensions spouse N/A N/A"
+      }
+     ],
+     "positions": [
+      {
+       "position": "Partner",
+       "org": "7 Marshall LLC",
+       "text": "Partner 7 Marshall LLC"
+      }
+     ],
+     "agreements": [],
+     "gifts": [],
+     "travel": []
+    }
+   ]
+  },
   "mciver": {
    "name": "LaMonica McIver",
    "chamber": "H",
@@ -40805,6 +41364,165 @@
     }
    ]
   },
+  "ellzey": {
+   "name": "Jake Ellzey",
+   "chamber": "H",
+   "reports": [
+    {
+     "year": 2025,
+     "filed": "2026-08-13",
+     "type": "O",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075218.pdf",
+     "income": [
+      {
+       "source": "Ellis Family Trust Distribution",
+       "amounts": [
+        161042.67
+       ],
+       "text": "Ellis Family Trust Distribution $161,042.67"
+      },
+      {
+       "source": "John K. Ellzey Beneficiary IRA IRA distributions",
+       "amounts": [
+        60000
+       ],
+       "text": "John K. Ellzey Beneficiary IRA IRA distributions $60,000.00"
+      },
+      {
+       "source": "Southwest Airlines Co. Inactive status payment",
+       "amounts": [
+        3870
+       ],
+       "text": "Southwest Airlines Co. Inactive status payment $3,870.00"
+      }
+     ],
+     "positions": [
+      {
+       "org": "Pilot Southwest Airlines Company",
+       "text": "Pilot Southwest Airlines Company",
+       "comment": "O n l ea v e"
+      }
+     ],
+     "agreements": [
+      {
+       "date": "July 2021",
+       "terms": "Southwest Airlines Co. and Jake Ellzey The Congressman receives payment from Southwest Airlines Co. for being on inactive status as a pilot.",
+       "text": "July 2021 Southwest Airlines Co. and Jake Ellzey The Congressman receives payment from Southwest Airlines Co. for being on inactive status as a pilot."
+      }
+     ],
+     "gifts": [],
+     "travel": []
+    },
+    {
+     "year": 2024,
+     "filed": "2026-08-13",
+     "type": "A",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10081523.pdf",
+     "income": [
+      {
+       "source": "Ellis Family Trust Distribution",
+       "amounts": [
+        665823.71
+       ],
+       "text": "Ellis Family Trust Distribution $665,823.71"
+      },
+      {
+       "source": "Southwest Airlines Co. Inactive status payment",
+       "amounts": [
+        8760.65
+       ],
+       "text": "Southwest Airlines Co. Inactive status payment $8,760.65"
+      },
+      {
+       "source": "John K. Ellzey Beneficiary IRA IRA distributions",
+       "amounts": [
+        35000
+       ],
+       "text": "John K. Ellzey Beneficiary IRA IRA distributions $35,000.00"
+      }
+     ],
+     "positions": [
+      {
+       "position": "Trustee",
+       "org": "Courtney E. Jordan Trust",
+       "text": "Trustee Courtney E. Jordan Trust",
+       "comment": "O n l ea v e"
+      }
+     ],
+     "agreements": [
+      {
+       "date": "July 2021",
+       "terms": "Southwest Airlines Co. and Jake Ellzey The Congressman receives payment from Southwest Airlines Co. for being on inactive status as a pilot.",
+       "text": "July 2021 Southwest Airlines Co. and Jake Ellzey The Congressman receives payment from Southwest Airlines Co. for being on inactive status as a pilot."
+      }
+     ],
+     "gifts": [],
+     "travel": [
+      {
+       "source": "American Israel Education Foundation",
+       "from": "06/15/2024",
+       "to": "06/21/2024",
+       "itinerary": "Dallas, TX - Tel Aviv, Israel - Dallas, TX",
+       "text": "American Israel Education Foundation 06/15/2024 06/21/2024 Dallas, TX - Tel Aviv, Israel - Dallas, TX 0"
+      }
+     ]
+    }
+   ]
+  },
+  "fletcher": {
+   "name": "Lizzie Fletcher",
+   "chamber": "H",
+   "reports": [
+    {
+     "year": 2025,
+     "filed": "2026-08-09",
+     "type": "O",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076222.pdf",
+     "income": [
+      {
+       "source": "Fletcher Held, PLLC",
+       "type": "Spouse salary",
+       "amounts": [
+        null
+       ],
+       "text": "Fletcher Held, PLLC Spouse salary N/A"
+      }
+     ],
+     "positions": [],
+     "agreements": [],
+     "gifts": [],
+     "travel": []
+    },
+    {
+     "year": 2024,
+     "filed": "2025-08-11",
+     "type": "O",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10067427.pdf",
+     "income": [
+      {
+       "source": "Fletcher Held, PLLC",
+       "type": "Spouse salary",
+       "amounts": [
+        null
+       ],
+       "text": "Fletcher Held, PLLC Spouse salary N/A"
+      }
+     ],
+     "positions": [],
+     "agreements": [],
+     "gifts": [],
+     "travel": [
+      {
+       "source": "Ripon Society and the Franklin Center for Global Policy",
+       "from": "11/07/2024",
+       "to": "11/12/2024",
+       "itinerary": "Houston - Vienna, Austria - Washington, DC",
+       "text": "Ripon Society and the Franklin Center for Global Policy 11/07/2024 11/12/2024 Houston - Vienna, Austria - Washington, DC 0"
+      }
+     ]
+    }
+   ]
+  },
   "luttrell": {
    "name": "Morgan Luttrell",
    "chamber": "H",
@@ -43819,6 +44537,132 @@
     }
    ]
   },
+  "vindman": {
+   "name": "Eugene Simon Vindman",
+   "chamber": "H",
+   "reports": [
+    {
+     "year": 2025,
+     "filed": "2026-08-13",
+     "type": "O",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074947.pdf",
+     "income": [
+      {
+       "source": "Rosendin Inc. dependent child",
+       "type": "salary",
+       "amounts": [
+        null
+       ],
+       "text": "Rosendin Inc. dependent child salary N/A"
+      },
+      {
+       "source": "DFAS Department of the Army",
+       "type": "spouse salary",
+       "amounts": [
+        null
+       ],
+       "text": "DFAS Department of the Army spouse salary N/A"
+      },
+      {
+       "source": "DFAS U.S. Army Reserve",
+       "type": "spouse salary",
+       "amounts": [
+        null
+       ],
+       "text": "DFAS U.S. Army Reserve spouse salary N/A"
+      }
+     ],
+     "positions": [],
+     "agreements": [],
+     "gifts": [],
+     "travel": [
+      {
+       "source": "American Israel Education Foundation, Inc.",
+       "from": "08/07/2025",
+       "to": "08/14/2025",
+       "itinerary": "Washington, DC - Tel Aviv, Israel - Jerusalem, Israel - Tiberias, Israel - Washington, DC",
+       "text": "American Israel Education Foundation, Inc. 08/07/2025 08/14/2025 Washington, DC - Tel Aviv, Israel - Jerusalem, Israel - Tiberias, Israel - Washington, DC 0"
+      }
+     ]
+    },
+    {
+     "year": 2024,
+     "filed": "2026-08-13",
+     "type": "A",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10081454.pdf",
+     "income": [
+      {
+       "source": "DFAS Department of the Army",
+       "type": "spouse salary",
+       "amounts": [
+        null,
+        null
+       ],
+       "text": "DFAS Department of the Army spouse salary N/A N/A"
+      },
+      {
+       "source": "DFAS U.S. Army Reserve",
+       "type": "spouse salary",
+       "amounts": [
+        null,
+        null
+       ],
+       "text": "DFAS U.S. Army Reserve spouse salary N/A N/A"
+      },
+      {
+       "source": "Trident Support LLC",
+       "type": "salary",
+       "amounts": [
+        null,
+        76995
+       ],
+       "text": "Trident Support LLC salary N/A $76,995.00"
+      },
+      {
+       "source": "IAQmedics dependent child",
+       "type": "salary",
+       "amounts": [
+        null,
+        null
+       ],
+       "text": "IAQmedics dependent child salary N/A N/A"
+      },
+      {
+       "source": "U.S. Army",
+       "type": "retirement",
+       "amounts": [
+        null,
+        61691
+       ],
+       "text": "U.S. Army retirement pay N/A $61,691.00"
+      }
+     ],
+     "positions": [
+      {
+       "position": "Board Member",
+       "org": "Integrity Initiatives International",
+       "text": "Board Member Integrity Initiatives International",
+       "comment": "R esig ned in 2 0 2 4"
+      },
+      {
+       "position": "Member/Manager",
+       "org": "Trident Support LLC",
+       "text": "Member/Manager Trident Support LLC",
+       "comment": "R esig ned in 2 0 2 4"
+      },
+      {
+       "position": "Secretary/Treasurer",
+       "org": "and Director Here, Right Matters Foundation",
+       "text": "Secretary/Treasurer and Director Here, Right Matters Foundation",
+       "comment": "R esig ned in 2 0 2 4"
+      }
+     ],
+     "agreements": [],
+     "gifts": [],
+     "travel": []
+    }
+   ]
+  },
   "beyer": {
    "name": "Donald S. Beyer, Jr.",
    "chamber": "H",
@@ -43956,6 +44800,111 @@
      "agreements": [],
      "gifts": [],
      "travel": []
+    }
+   ]
+  },
+  "griffith": {
+   "name": "H. Morgan Griffith",
+   "chamber": "H",
+   "reports": [
+    {
+     "year": 2025,
+     "filed": "2026-08-05",
+     "type": "A",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081460.pdf",
+     "income": [
+      {
+       "source": "VRS vrs",
+       "type": "retirement",
+       "amounts": [
+        6000
+       ],
+       "text": "VRS vrs retirement $6,000.00"
+      },
+      {
+       "source": "Supreme Court of Virginia",
+       "type": "spouse salary",
+       "amounts": [
+        null
+       ],
+       "text": "Supreme Court of Virginia spouse salary N/A"
+      },
+      {
+       "source": "Social security ss",
+       "type": "retirement",
+       "amounts": [
+        36000
+       ],
+       "text": "Social security ss retirement payment $36,000.00"
+      }
+     ],
+     "positions": [],
+     "agreements": [
+      {
+       "date": "January 2010",
+       "terms": "congressman and Virginia continue participation in the defined benefit plan",
+       "text": "January 2010 congressman and Virginia continue participation in the defined benefit plan"
+      }
+     ],
+     "gifts": [],
+     "travel": [
+      {
+       "source": "The Aspen Institute Inc.",
+       "from": "08/08/2025",
+       "to": "08/17/2025",
+       "itinerary": "Baltimore, md - Livingstone, zambia - Baltimore, MD",
+       "text": "The Aspen Institute Inc. 08/08/2025 08/17/2025 Baltimore, md - Livingstone, zambia - Baltimore, MD 0"
+      },
+      {
+       "source": "Conservative Partnership Institute",
+       "from": "02/07/2025",
+       "to": "02/09/2026",
+       "itinerary": "Arlington, VA - Orlando, FL - arlington, va",
+       "text": "Conservative Partnership Institute 02/07/2025 02/09/2026 Arlington, VA - Orlando, FL - arlington, va 0"
+      }
+     ]
+    },
+    {
+     "year": 2024,
+     "filed": "2026-08-05",
+     "type": "A",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2024/10081466.pdf",
+     "income": [
+      {
+       "source": "VRS vrs",
+       "type": "retirement",
+       "amounts": [
+        6000
+       ],
+       "text": "VRS vrs retirement $6,000.00"
+      },
+      {
+       "source": "Supreme Court of Virginia",
+       "type": "spouse salary",
+       "amounts": [
+        null
+       ],
+       "text": "Supreme Court of Virginia spouse salary N/A"
+      }
+     ],
+     "positions": [],
+     "agreements": [
+      {
+       "date": "January 2010",
+       "terms": "congressman and Virginia continue participation in the defined benefit plan",
+       "text": "January 2010 congressman and Virginia continue participation in the defined benefit plan"
+      }
+     ],
+     "gifts": [],
+     "travel": [
+      {
+       "source": "US Israel Education Association (USIEA)",
+       "from": "04/28/2024",
+       "to": "05/05/2025",
+       "itinerary": "Roanoke, va - Tel aviv, israel - Roanoke, va",
+       "text": "US Israel Education Association (USIEA) 04/28/2024 05/05/2025 Roanoke, va - Tel aviv, israel - Roanoke, va 0"
+      }
+     ]
     }
    ]
   },

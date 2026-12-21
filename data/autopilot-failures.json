@@ -1,24 +1,51 @@
 {
  "note": "Autopilot jobs failing on the computer that runs npm start, written by scripts/autopilot.mjs. Empty when every job is working.",
  "jobs": {
-  "outside": {
-   "what": "outside spending on the profiles",
+  "exec-actions": {
+   "what": "President: laws signed, vetoes and executive orders",
    "failures": 1,
-   "since": "2026-12-20T15:29:47.687Z",
-   "lastFailedAt": "2026-12-20T15:29:47.687Z",
-   "error": "TypeError: terminated (read ETIMEDOUT)",
-   "step": "scripts/build-outside-spending.mjs",
-   "log": "Downloading https://www.fec.gov/files/bulk-downloads/2026/independent_expenditure_2026.csv…\nnode:internal/deps/undici/undici:14538\n            fetchParams.controller.controller.error(new TypeError(\"terminated\", {\n                                                    ^\nTypeError: terminated\n    at Fetch.onAborted (node:internal/deps/undici/undici:14538:53)\n    at Fetch.emit (node:events:514:20)\n    at Fetch.terminate (node:internal/deps/undici/undici:13654:14)\n    at Object.onResponseError (node:internal/deps/undici/undici:14674:40)\n    at Request.onResponseError (node:internal/deps/undici/undici:3070:48)\n    at Object.errorRequest (node:internal/deps/undici/undici:2356:17)\n    at TLSSocket.onHttpSocketClose (node:internal/deps/undici/undici:7832:14)\n    at TLSSocket.emit (node:events:526:24)\n    at node:net:362:12\n    at TCP.done (node:internal/tls/wrap:769:7) {\n  [cause]: Error: read ETIMEDOUT\n      at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20) {\n    errno: -60,\n    code: 'ETIMEDOUT',\n    syscall: 'read'\n  }\n}\nNode.js v26.7.0"
+   "since": "2026-12-20T23:10:51.623Z",
+   "lastFailedAt": "2026-12-20T23:10:51.623Z",
+   "error": "fetch failed",
+   "step": "scripts/build-bill-index.mjs --from 113 --to 119",
+   "log": "114 s: up to date\n114 hjres: up to date\n114 sjres: up to date\n114 hconres: up to date\n114 sconres: up to date\n114 hres: up to date\n114 sres: up to date\n115 hr: up to date\n115 s: up to date\n115 hjres: up to date\n115 sjres: up to date\n115 hconres: up to date\n115 sconres: up to date\n115 hres: up to date\n115 sres: up to date\n116 hr: up to date\n116 s: up to date\n116 hjres: up to date\n116 sjres: up to date\n116 hconres: up to date\n116 sconres: up to date\n116 hres: up to date\n116 sres: up to date\n117 hr: up to date\n117 s: up to date\n117 hjres: up to date\n117 sjres: up to date\n117 hconres: up to date\n117 sconres: up to date\n117 hres: up to date\n117 sres: up to date\n118 hr: up to date\n118 s: up to date\n118 hjres: up to date\n118 sjres: up to date\n118 hconres: up to date\n118 sconres: up to date\n118 hres: up to date\n118 sres: up to date\nfetch failed"
+  },
+  "exec-trades": {
+   "what": "President: stock trades from OGE reports",
+   "failures": 1,
+   "since": "2026-12-20T23:10:51.690Z",
+   "lastFailedAt": "2026-12-20T23:10:51.690Z",
+   "error": "TypeError: fetch failed (getaddrinfo ENOTFOUND raw.githubusercontent.com)",
+   "step": "scripts/build-exec-trades.mjs",
+   "log": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n[TypeError: fetch failed] {\n  [cause]: Error: getaddrinfo ENOTFOUND raw.githubusercontent.com\n      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {\n    errno: -3008,\n    code: 'ENOTFOUND',\n    syscall: 'getaddrinfo',\n    hostname: 'raw.githubusercontent.com'\n  }\n}\nNode.js v26.7.0"
+  },
+  "trackers": {
+   "what": "Trustworthy: the president's PolitiFact promise-tracker counts",
+   "failures": 1,
+   "since": "2026-12-20T23:10:51.778Z",
+   "lastFailedAt": "2026-12-20T23:10:51.778Z",
+   "error": "TypeError: fetch failed (getaddrinfo ENOTFOUND www.politifact.com)",
+   "step": "scripts/refresh-trackers.mjs",
+   "log": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n[TypeError: fetch failed] {\n  [cause]: Error: getaddrinfo ENOTFOUND www.politifact.com\n      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {\n    errno: -3008,\n    code: 'ENOTFOUND',\n    syscall: 'getaddrinfo',\n    hostname: 'www.politifact.com'\n  }\n}\nNode.js v26.7.0"
+  },
+  "president-legal": {
+   "what": "President: new court dockets and OGE reports, saved for review",
+   "failures": 1,
+   "since": "2026-12-20T23:10:51.847Z",
+   "lastFailedAt": "2026-12-20T23:10:51.847Z",
+   "error": "TypeError: fetch failed (getaddrinfo ENOTFOUND www.courtlistener.com)",
+   "step": "scripts/president-legal.mjs",
+   "log": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n[TypeError: fetch failed] {\n  [cause]: Error: getaddrinfo ENOTFOUND www.courtlistener.com\n      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {\n    errno: -3008,\n    code: 'ENOTFOUND',\n    syscall: 'getaddrinfo',\n    hostname: 'www.courtlistener.com'\n  }\n}\nNode.js v26.7.0"
   },
   "deploy-saved": {
    "what": "the hosted copy of the site on Cloudflare (tests, saved answers, upload)",
-   "failures": 1,
+   "failures": 2,
    "since": "2026-12-20T16:36:35.498Z",
-   "lastFailedAt": "2026-12-20T16:36:35.498Z",
-   "error": "Stopped: npm test --silent did not finish. Nothing was deployed.",
+   "lastFailedAt": "2026-12-21T01:17:08.964Z",
+   "error": "stopped after 2 hours, its time limit (it was still working: 2. Saving the site's answers (needs npm start running))",
    "step": "scripts/deploy-saved.mjs",
-   "log": "    operator: 'strictEqual',\n    diff: 'simple'\n  }\ntest at test/remove-people.test.mjs:63:1\n✖ the home filters: the Senate and the House as they sit from Jan. 3, 2027, races not called yet apart, and who leaves then (24.702042ms)\n  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n  420 !== 435\n      at TestContext.<anonymous> (file://~/Documents/GitHub/CivicTrace/test/remove-people.test.mjs:82:10)\n      at Test.runInAsyncScope (node:async_hooks:226:14)\n      at Test.run (node:internal/test_runner/test:1397:25)\n      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)\n      at Test.postRun (node:internal/test_runner/test:1537:19)\n      at Test.run (node:internal/test_runner/test:1462:12)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {\n    generatedMessage: true,\n    code: 'ERR_ASSERTION',\n    actual: 420,\n    expected: 435,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\ntest at test/seat-maps.test.mjs:33:1\n✖ seat maps: House, every district once, with its member, the not-called ones striped (3.873416ms)\n  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n  420 !== 435\n      at TestContext.<anonymous> (file://~/Documents/GitHub/CivicTrace/test/seat-maps.test.mjs:37:10)\n      at Test.runInAsyncScope (node:async_hooks:226:14)\n      at Test.run (node:internal/test_runner/test:1397:25)\n      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)\n      at Test.postRun (node:internal/test_runner/test:1537:19)\n      at Test.run (node:internal/test_runner/test:1462:12)\n      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {\n    generatedMessage: true,\n    code: 'ERR_ASSERTION',\n    actual: 420,\n    expected: 435,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\nStopped: npm test --silent did not finish. Nothing was deployed."
+   "log": "✔ each Truthful Statements row lists its claims (0.211666ms)\n✔ the long lists under the breakdown are gone, with a pointer up to it (4.552375ms)\n✔ cards keep their spacing inside a row; only an open row's own arrow turns (0.424834ms)\n✔ the formula: 70% promises and 30% truthful statements; a part without enough drops out (4.877708ms)\n✔ fact-check ratings: the scale, Pinocchios, and nothing off it (25.490083ms)\n✔ the export keeps only claims the person made (1.128042ms)\n✔ implied promises: all three parts with sources, a verdict and a review, then they count like stated ones (1.620625ms)\n✔ vote claims: what they say about how they voted, and the roll calls on the bill (6.127125ms)\n✔ the tab, Rankings and the monthly job (4.303875ms)\n✔ profiles open on the Overview and a tab for each of the six scores; old links land on the tab that holds their content (2.493959ms)\n✔ Integrity view contains component sections and explicit unavailable-data language (1.664917ms)\n✔ historical published grade values are read from their stored percentages, never recomputed (0.767667ms)\n✔ presentation migration is dated separately from monthly comparison data (0.162709ms)\n✔ every key a source in use reads is on the API updates tab, and no turned-off source's key is (1.804709ms)\n✔ each saved vote maps to its official roll-call file (8.871792ms)\n✔ CSV rows are read by their header, with quoted commas and quotes (0.370208ms)\n✔ a saved result's yeas and nays check the party totals, allowing one for the Vice President (0.424459ms)\n✔ Voteview rows give party totals by the official session and roll number, and a mismatch is left out (0.823958ms)\n✔ senators' positions from Voteview fill only the missing ones, by Bioguide ID, and a listed one that differs is reported (0.534167ms)\n✔ House positions come from the Clerk's file by Bioguide ID; someone not on it wasn't a member then (0.311875ms)\n✔ cosponsors: profiled people only, the sponsor marked, a withdrawn cosponsorship left out, identical bills followed (15.576459ms)\n✔ a Voteview roll call has the official record's shape, matched by Bioguide ID (3.429625ms)\n✔ when Senate.gov refuses, the refresh reads the roll call from Voteview and asks Senate.gov no more for a while (221.147125ms)\n✔ the Senate's list of new votes comes from Voteview too, and adds a check for each (43.342167ms)\n✔ other Senate.gov errors are not sent to Voteview (41.201709ms)\n✔ a Voteview file download waits longer than 20 seconds and tries again after a timeout or a 5xx, but not after a 403 (3.36975ms)\n✔ a trade's range, size, side and delay, from the official reports' fields or a reviewed row's (2.57ms)\n✔ stocks held: the middle of the added-up ranges; none when a report read in full lists none; unknown otherwise (0.652459ms)\n✔ the timeline: one entry a year from the first report or trade to the last, with buys and sells added up (12.946208ms)\n✔ the charts draw every year, a paper report as a dashed box, open-ended tops with an arrow, and late trades ringed (15.54725ms)\n✔ the profile header's Net worth, Stocks held and Stock trades: the timeline's own figures, never a guess (19.314042ms)\nℹ tests 1288\nℹ suites 0\nℹ pass 1288\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1029227.867542\n2. Saving the site's answers (needs npm start running)"
   }
  },
- "updated": "2026-12-20T18:14:45.444Z"
+ "updated": "2026-12-21T01:17:08.966Z"
 }

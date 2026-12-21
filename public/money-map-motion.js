@@ -32,8 +32,8 @@ export const MOTION={
   threshold:.25,
   tile:550,tileStep:70,tileSteps:8,  // PACs by kind: each box's growth, the wait between boxes (largest first), the most waits
   settle:350,       // a grade card waits this long, then plays if it's still on screen
-  grade:1100,       // a score page's grade card: its number's count and its bar's fill
-  letter:[900,450], // the grade letter's pop: when it starts (just before the number lands) and its length
+  grade:200,        // a score page's grade card: its number's count and its bar's fill
+  letter:[150,100], // the grade letter's pop: when it starts (just before the number lands) and its length
   pie:1100,         // the itemized-gifts pie's sweep
   seen:160
 };
