@@ -129,6 +129,10 @@ button, a, summary { transition: background-color .15s ease, border-color .15s e
 .section { padding-block: 30px 44px; }
 .section > .intro { margin-block: 8px 22px; color: var(--muted); }
 .toolbar { gap: 12px; margin-top: 25px; align-items: center; }
+.home-search { position: relative; flex: 1; min-width: 220px; }
+.home-search > input { width: 100%; }
+.home-search-options { right: 0; min-width: 0; max-height: min(60vh, 420px); overflow-y: auto; }
+.home-search-opt[aria-selected="true"] { background: var(--surface-2); }
 input, select { font-family: inherit; }
 .search input, select, .live-filter input, .live-filter select { background: #181c23; color: var(--ink); border: 1px solid var(--line-2); border-radius: 9px; padding: 11px 13px; min-height: 44px; }
 .search input:focus, select:focus { border-color: var(--accent); }

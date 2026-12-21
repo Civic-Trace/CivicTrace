@@ -1,51 +1,24 @@
 {
  "note": "Autopilot jobs failing on the computer that runs npm start, written by scripts/autopilot.mjs. Empty when every job is working.",
  "jobs": {
-  "exec-actions": {
-   "what": "President: laws signed, vetoes and executive orders",
-   "failures": 1,
-   "since": "2026-12-20T23:10:51.623Z",
-   "lastFailedAt": "2026-12-20T23:10:51.623Z",
-   "error": "fetch failed",
-   "step": "scripts/build-bill-index.mjs --from 113 --to 119",
-   "log": "114 s: up to date\n114 hjres: up to date\n114 sjres: up to date\n114 hconres: up to date\n114 sconres: up to date\n114 hres: up to date\n114 sres: up to date\n115 hr: up to date\n115 s: up to date\n115 hjres: up to date\n115 sjres: up to date\n115 hconres: up to date\n115 sconres: up to date\n115 hres: up to date\n115 sres: up to date\n116 hr: up to date\n116 s: up to date\n116 hjres: up to date\n116 sjres: up to date\n116 hconres: up to date\n116 sconres: up to date\n116 hres: up to date\n116 sres: up to date\n117 hr: up to date\n117 s: up to date\n117 hjres: up to date\n117 sjres: up to date\n117 hconres: up to date\n117 sconres: up to date\n117 hres: up to date\n117 sres: up to date\n118 hr: up to date\n118 s: up to date\n118 hjres: up to date\n118 sjres: up to date\n118 hconres: up to date\n118 sconres: up to date\n118 hres: up to date\n118 sres: up to date\nfetch failed"
-  },
-  "exec-trades": {
-   "what": "President: stock trades from OGE reports",
-   "failures": 1,
-   "since": "2026-12-20T23:10:51.690Z",
-   "lastFailedAt": "2026-12-20T23:10:51.690Z",
-   "error": "TypeError: fetch failed (getaddrinfo ENOTFOUND raw.githubusercontent.com)",
-   "step": "scripts/build-exec-trades.mjs",
-   "log": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n[TypeError: fetch failed] {\n  [cause]: Error: getaddrinfo ENOTFOUND raw.githubusercontent.com\n      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {\n    errno: -3008,\n    code: 'ENOTFOUND',\n    syscall: 'getaddrinfo',\n    hostname: 'raw.githubusercontent.com'\n  }\n}\nNode.js v26.7.0"
-  },
-  "trackers": {
-   "what": "Trustworthy: the president's PolitiFact promise-tracker counts",
-   "failures": 1,
-   "since": "2026-12-20T23:10:51.778Z",
-   "lastFailedAt": "2026-12-20T23:10:51.778Z",
-   "error": "TypeError: fetch failed (getaddrinfo ENOTFOUND www.politifact.com)",
-   "step": "scripts/refresh-trackers.mjs",
-   "log": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n[TypeError: fetch failed] {\n  [cause]: Error: getaddrinfo ENOTFOUND www.politifact.com\n      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {\n    errno: -3008,\n    code: 'ENOTFOUND',\n    syscall: 'getaddrinfo',\n    hostname: 'www.politifact.com'\n  }\n}\nNode.js v26.7.0"
-  },
   "president-legal": {
    "what": "President: new court dockets and OGE reports, saved for review",
-   "failures": 1,
+   "failures": 2,
    "since": "2026-12-20T23:10:51.847Z",
-   "lastFailedAt": "2026-12-20T23:10:51.847Z",
-   "error": "TypeError: fetch failed (getaddrinfo ENOTFOUND www.courtlistener.com)",
+   "lastFailedAt": "2026-12-21T02:49:52.013Z",
+   "error": "Error: CourtListener answered 429",
    "step": "scripts/president-legal.mjs",
-   "log": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n[TypeError: fetch failed] {\n  [cause]: Error: getaddrinfo ENOTFOUND www.courtlistener.com\n      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:121:26) {\n    errno: -3008,\n    code: 'ENOTFOUND',\n    syscall: 'getaddrinfo',\n    hostname: 'www.courtlistener.com'\n  }\n}\nNode.js v26.7.0"
+   "log": "Donald J. Trump: 0 new dockets (0 with the full name), 108 leads saved for review\nfile://~/Documents/GitHub/CivicTrace/scripts/president-legal.mjs:83\n  if(problems.length)throw new Error(problems.join(' · '));\n                           ^\nError: CourtListener answered 429\n    at run (file://~/Documents/GitHub/CivicTrace/scripts/president-legal.mjs:83:28)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file://~/Documents/GitHub/CivicTrace/scripts/president-legal.mjs:86:75\nNode.js v26.7.0"
   },
   "deploy-saved": {
    "what": "the hosted copy of the site on Cloudflare (tests, saved answers, upload)",
-   "failures": 2,
+   "failures": 3,
    "since": "2026-12-20T16:36:35.498Z",
-   "lastFailedAt": "2026-12-21T01:17:08.964Z",
-   "error": "stopped after 2 hours, its time limit (it was still working: 2. Saving the site's answers (needs npm start running))",
+   "lastFailedAt": "2026-12-21T03:01:47.730Z",
+   "error": "~/Documents/GitHub/CivicTrace/.build/saved-site/_api/finance-overview.json",
    "step": "scripts/deploy-saved.mjs",
-   "log": "✔ each Truthful Statements row lists its claims (0.211666ms)\n✔ the long lists under the breakdown are gone, with a pointer up to it (4.552375ms)\n✔ cards keep their spacing inside a row; only an open row's own arrow turns (0.424834ms)\n✔ the formula: 70% promises and 30% truthful statements; a part without enough drops out (4.877708ms)\n✔ fact-check ratings: the scale, Pinocchios, and nothing off it (25.490083ms)\n✔ the export keeps only claims the person made (1.128042ms)\n✔ implied promises: all three parts with sources, a verdict and a review, then they count like stated ones (1.620625ms)\n✔ vote claims: what they say about how they voted, and the roll calls on the bill (6.127125ms)\n✔ the tab, Rankings and the monthly job (4.303875ms)\n✔ profiles open on the Overview and a tab for each of the six scores; old links land on the tab that holds their content (2.493959ms)\n✔ Integrity view contains component sections and explicit unavailable-data language (1.664917ms)\n✔ historical published grade values are read from their stored percentages, never recomputed (0.767667ms)\n✔ presentation migration is dated separately from monthly comparison data (0.162709ms)\n✔ every key a source in use reads is on the API updates tab, and no turned-off source's key is (1.804709ms)\n✔ each saved vote maps to its official roll-call file (8.871792ms)\n✔ CSV rows are read by their header, with quoted commas and quotes (0.370208ms)\n✔ a saved result's yeas and nays check the party totals, allowing one for the Vice President (0.424459ms)\n✔ Voteview rows give party totals by the official session and roll number, and a mismatch is left out (0.823958ms)\n✔ senators' positions from Voteview fill only the missing ones, by Bioguide ID, and a listed one that differs is reported (0.534167ms)\n✔ House positions come from the Clerk's file by Bioguide ID; someone not on it wasn't a member then (0.311875ms)\n✔ cosponsors: profiled people only, the sponsor marked, a withdrawn cosponsorship left out, identical bills followed (15.576459ms)\n✔ a Voteview roll call has the official record's shape, matched by Bioguide ID (3.429625ms)\n✔ when Senate.gov refuses, the refresh reads the roll call from Voteview and asks Senate.gov no more for a while (221.147125ms)\n✔ the Senate's list of new votes comes from Voteview too, and adds a check for each (43.342167ms)\n✔ other Senate.gov errors are not sent to Voteview (41.201709ms)\n✔ a Voteview file download waits longer than 20 seconds and tries again after a timeout or a 5xx, but not after a 403 (3.36975ms)\n✔ a trade's range, size, side and delay, from the official reports' fields or a reviewed row's (2.57ms)\n✔ stocks held: the middle of the added-up ranges; none when a report read in full lists none; unknown otherwise (0.652459ms)\n✔ the timeline: one entry a year from the first report or trade to the last, with buys and sells added up (12.946208ms)\n✔ the charts draw every year, a paper report as a dashed box, open-ended tops with an arrow, and late trades ringed (15.54725ms)\n✔ the profile header's Net worth, Stocks held and Stock trades: the timeline's own figures, never a guess (19.314042ms)\nℹ tests 1288\nℹ suites 0\nℹ pass 1288\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1029227.867542\n2. Saving the site's answers (needs npm start running)"
+   "log": "✔ each saved vote maps to its official roll-call file (1.338708ms)\n✔ CSV rows are read by their header, with quoted commas and quotes (0.288708ms)\n✔ a saved result's yeas and nays check the party totals, allowing one for the Vice President (0.324875ms)\n✔ Voteview rows give party totals by the official session and roll number, and a mismatch is left out (0.78825ms)\n✔ senators' positions from Voteview fill only the missing ones, by Bioguide ID, and a listed one that differs is reported (0.450958ms)\n✔ House positions come from the Clerk's file by Bioguide ID; someone not on it wasn't a member then (0.391333ms)\n✔ cosponsors: profiled people only, the sponsor marked, a withdrawn cosponsorship left out, identical bills followed (6.099167ms)\n✔ a Voteview roll call has the official record's shape, matched by Bioguide ID (1.98775ms)\n✔ when Senate.gov refuses, the refresh reads the roll call from Voteview and asks Senate.gov no more for a while (60.375125ms)\n✔ the Senate's list of new votes comes from Voteview too, and adds a check for each (20.80175ms)\n✔ other Senate.gov errors are not sent to Voteview (19.958459ms)\n✔ a Voteview file download waits longer than 20 seconds and tries again after a timeout or a 5xx, but not after a 403 (0.668792ms)\n✔ a trade's range, size, side and delay, from the official reports' fields or a reviewed row's (3.721791ms)\n✔ stocks held: the middle of the added-up ranges; none when a report read in full lists none; unknown otherwise (0.562875ms)\n✔ the timeline: one entry a year from the first report or trade to the last, with buys and sells added up (8.386583ms)\n✔ the charts draw every year, a paper report as a dashed box, open-ended tops with an arrow, and late trades ringed (5.944959ms)\n✔ the profile header's Net worth, Stocks held and Stock trades: the timeline's own figures, never a guess (5.768208ms)\nℹ tests 1288\nℹ suites 0\nℹ pass 1288\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 19319.91225\n2. Saving the site's answers (needs npm start running)\n616 people. Saved 1174 files (750.4 MB, 89.8 MB compressed) to .local/api-saved\n  status               1 files   24.3 MB  largest 24,283,954 bytes\n  cards                1 files    1.2 MB  largest 1,248,635 bytes\n  superpacs            1 files    0.0 MB  largest 18 bytes\n  ticker               1 files    0.0 MB  largest 23,314 bytes\n  finance-overview     1 files   26.3 MB  largest 26,251,369 bytes\n  bills                1 files    0.2 MB  largest 175,506 bytes\n  profile            554 files  694.7 MB  largest 3,002,746 bytes\n  consistency        614 files    3.8 MB  largest 726,139 bytes\nLargest files: finance-overview.json 26.3 MB, status.json 24.3 MB, profile/tuberville.json 3.0 MB, profile/barr.json 2.7 MB, profile/whitehouse.json 2.4 MB\n64 answers were not saved (listed in .local/api-saved/missing.json): profile/alfonso.json (404), profile/allred.json (404), consistency/armstrong.json (fetch failed), profile/armstrong.json (fetch failed), consistency/ansari.json (fetch failed) …\n3. Building the upload\nToo big for Cloudflare (over 25 MiB):\n~/Documents/GitHub/CivicTrace/.build/saved-site/_api/finance-overview.json"
   }
  },
- "updated": "2026-12-21T01:17:08.966Z"
+ "updated": "2026-12-21T03:01:47.732Z"
 }

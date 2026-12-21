@@ -1068,7 +1068,7 @@ function renderHome(){
     </div>
     ${FEATURED.length?`<aside class="hero-side" aria-label="Featured profile">${FEATURED.map(featuredCard).join('')}</aside>`:''}
     <div class="toolbar">
-      <div class="search"><input id="q" type="search" placeholder="Search by name, state or district" aria-label="Search members"></div>
+      <div class="search home-search"><input id="q" type="search" placeholder="Search by name, state or district" aria-label="Search members" autocomplete="off" role="combobox" aria-autocomplete="list" aria-haspopup="listbox" aria-expanded="false" aria-controls="home-search-options"><div class="hdd-menu home-search-options" id="home-search-options" role="listbox" aria-label="Available politicians" hidden></div></div>
       <label class="small muted">Sort <select id="hsort" aria-label="Sort candidates"><option value="">Default</option><option value="out">Most outside money</option><option value="camp">Most campaign money</option><option value="name">Name</option></select></label>
     </div>
   </section>
@@ -1084,18 +1084,50 @@ function renderHome(){
       <div class="card"><h3>How the numbers work</h3><p class="small" style="margin-top:6px">Every rule, every source and every known gap, in one place.</p><a class="cta" href="#method">Read the methodology</a></div>
     </div>
   </section>`;
-  const cards=$('#cards');
+  const cards=$('#cards'),input=$('#q'),search=$('.home-search'),suggestions=$('#home-search-options');let activeSuggestion=-1;
+  const eligible=()=>ALL.concat(BASIC_LIST).filter(s=>inPosition(s,homeCh,homeStatus)&&(!homeParty||s.party===homeParty)&&inStatus(s,homeStatus));
+  const searchText=s=>[s.name,s.state,s.stateName,s.district||'',s.cand?(s.openSeat?`${s.chamber==='S'?'senate':'house'} candidate open seat`:'challenger '+(s.chamber==='S'?'senate':'house')):s.chamber==='S'?'senate senator':'house representative',partyName(s.party)].join(' ').toLowerCase();
+  const suggestionOptions=()=>[...suggestions.querySelectorAll('.home-search-opt')];
+  const closeSuggestions=()=>{suggestions.hidden=true;activeSuggestion=-1;input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant');};
+  const updateSuggestions=value=>{
+    const q=String(value||'').trim().toLowerCase();if(!q){closeSuggestions();return;}
+    const found=eligible().filter(s=>[s.name,s.short||'',s.state||'',s.stateName||'',s.district||''].join(' ').toLowerCase().includes(q)).sort((a,b)=>{
+      const rank=s=>{const names=[s.name,s.short||''].map(x=>x.toLowerCase()),places=[s.state||'',s.stateName||'',s.district||''].map(x=>x.toLowerCase());
+        return names.includes(q)?0:names.some(x=>x.startsWith(q))?1:places.some(x=>x===q||x.startsWith(q))?2:3;};
+      return rank(a)-rank(b)||a.name.localeCompare(b.name);
+    });
+    if(!found.length){closeSuggestions();return;}
+    suggestions.innerHTML=found.map(s=>{
+      const place=s.office?'President':s.chamber==='H'?`House · ${s.district||s.seat||s.state||''}`:`Senate · ${s.stateName||s.state||''}`;
+      return `<button type="button" role="option" tabindex="-1" class="hdd-opt home-search-opt" id="home-search-option-${esc(s.id)}" data-person="${esc(s.id)}" aria-selected="false"><span class="hdd-ck" aria-hidden="true">↗</span><span>${esc(s.name)}<small>${esc(`${partyName(s.party)} · ${place}`)}</small></span><span class="hdd-n">Open profile</span></button>`;
+    }).join('');
+    activeSuggestion=-1;suggestions.hidden=false;input.setAttribute('aria-expanded','true');input.removeAttribute('aria-activedescendant');
+  };
+  const selectSuggestion=id=>{if(!id)return;closeSuggestions();location.hash=id;};
+  suggestions.addEventListener('click',e=>{const option=e.target.closest('.home-search-opt');if(option)selectSuggestion(option.dataset.person);});
+  input.addEventListener('keydown',e=>{
+    if(e.key==='Escape'&&!suggestions.hidden){e.preventDefault();closeSuggestions();return;}
+    if(suggestions.hidden)return;const options=suggestionOptions();if(!options.length)return;
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+      e.preventDefault();activeSuggestion=activeSuggestion<0?(e.key==='ArrowDown'?0:options.length-1):(activeSuggestion+(e.key==='ArrowDown'?1:-1)+options.length)%options.length;
+      options.forEach((option,i)=>option.setAttribute('aria-selected',String(i===activeSuggestion)));
+      input.setAttribute('aria-activedescendant',options[activeSuggestion].id);
+    }else if(e.key==='Enter'&&activeSuggestion>=0){e.preventDefault();selectSuggestion(options[activeSuggestion].dataset.person);}
+  });
+  input.addEventListener('blur',()=>setTimeout(closeSuggestions,100));
+  document.addEventListener('click',e=>{if(search.isConnected&&!search.contains(e.target))closeSuggestions();});
   const draw=q=>{
     q=(q||'').trim().toLowerCase();
-    const list=ALL.concat(BASIC_LIST).filter(s=>inPosition(s,homeCh,homeStatus)&&(!homeParty||s.party===homeParty)&&inStatus(s,homeStatus)&&(!q||[s.name,s.state,s.stateName,s.district||'',s.cand?(s.openSeat?`${s.chamber==='S'?'senate':'house'} candidate open seat`:'challenger '+(s.chamber==='S'?'senate':'house')):s.chamber==='S'?'senate senator':'house representative',partyName(s.party)].join(' ').toLowerCase().includes(q)));
+    const list=eligible().filter(s=>!q||searchText(s).includes(q));
     // Basic profiles have no reviewed money, so they sort after everyone with it.
     const key={out:s=>s.basic?1:-(s.out.for.total+s.out.against.total),camp:s=>s.basic||s.camp.missing?1:-s.camp.receipts,name:s=>s.short+' '+s.name}[homeSort];
     if(key)list.sort((x,y)=>{const a=key(x),b=key(y);return typeof a==='number'?a-b:String(a).localeCompare(String(b))});
     $('#profile-count').textContent=`${list.length} profiles · reviewed and basic coverage labeled`;
     homeCards(cards,list);
+    updateSuggestions(q);
   };
   draw('');
-  $('#q').addEventListener('input',e=>draw(e.target.value));
+  input.addEventListener('input',e=>draw(e.target.value));
   const hs=$('#hsort');hs.value=homeSort;hs.addEventListener('change',e=>{homeSort=e.target.value;draw($('#q').value);});
   bindDropdowns($('#hfilters'),(k,v)=>{if(k==='c')homeCh=v;else if(k==='p')homeParty=v;else homeStatus=v;$('#hfilters').innerHTML=homeDropdowns();draw($('#q').value);});
   fillFeatured();const side=$('.hero-side');if(side)fillWealth(side);
