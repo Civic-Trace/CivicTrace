@@ -740,9 +740,9 @@ export const FEEDS={
   // Net worth from each member's annual financial disclosures, every year since historyFrom (for each year, an amendment
   // over the original): a range, since every value on the form is one, so it can be followed over time. House reports are
   // PDFs from the disclosure index, each read once (later runs read only a new or amended report); senators' are eFD pages
-  // (report type 7). Read weekly; a report filed on paper is listed for checking by hand. rereadOnUpgrade: when the
+  // (report type 7). Read daily; a report filed on paper is still listed for checking by hand. rereadOnUpgrade: when the
   // version changes (here, to keep every year's asset list), read again at once.
-  'net-worth-house':{host:'disclosures-clerk.house.gov',label:'Net worth (House annual disclosures)',tab:'ethics',every:WEEK,rereadOnUpgrade:true,
+  'net-worth-house':{host:'disclosures-clerk.house.gov',label:'Net worth (House annual disclosures)',tab:'ethics',every:DAY,rereadOnUpgrade:true,
     // House members, and the profiled House candidates, whose candidate reports ("C") the House Clerk keeps too.
     jobs:c=>profiled(c).filter(p=>p.chamber==='H').map(p=>({id:`net-worth-house:${p.id}`,subject:p.id,args:{}})),
     async page(job,a,env){
@@ -771,7 +771,7 @@ export const FEEDS={
         next:c.i+1<c.todo.length?JSON.stringify({...c,i:c.i+1}):null};
     },
     summarize:annualSummary},
-  'net-worth-senate':{host:'efdsearch.senate.gov',label:'Net worth (Senate annual disclosures)',tab:'ethics',every:WEEK,
+  'net-worth-senate':{host:'efdsearch.senate.gov',label:'Net worth (Senate annual disclosures)',tab:'ethics',every:DAY,rereadOnUpgrade:true,
     jobs:c=>profiled(c).filter(p=>p.inOffice&&p.chamber==='S').map(p=>({id:`net-worth-senate:${p.id}`,subject:p.id,args:{last:surname(p),first:[firstName(p),...(p.nicknames||[])]}})),
     async page(job,a,env,config){
       const session=await efdSession(env),reports=await efdReports(env,session,{...a,from:new Date().getUTCFullYear()-2,reportTypes:'[7]'});
@@ -829,7 +829,7 @@ export const FEEDS={
     },
     summarize:rows=>({count:rows.length,byTicker:Object.fromEntries(rows.map(r=>[r.id,r]))})},
 
-  courts:{host:'www.courtlistener.com',label:'Court records',tab:'ethics',every:WEEK,
+  courts:{host:'www.courtlistener.com',label:'Court records',tab:'ethics',every:DAY,rereadOnUpgrade:true,
     jobs:c=>profiled(c).map(p=>({id:`courts:${p.id}`,subject:p.id,args:{name:p.name}})),
     // Up to three pages (60 results) of dockets and three of opinions, newest first, with no start date.
     async page(job,a,env){
@@ -843,7 +843,7 @@ export const FEEDS={
       return {rows,next:more&&JSON.stringify(more)};
     },
     summarize:rows=>history(rows,15)},
-  'fec-legal':{host:'api.open.fec.gov',label:'FEC enforcement records',tab:'ethics',every:WEEK,
+  'fec-legal':{host:'api.open.fec.gov',label:'FEC enforcement records',tab:'ethics',every:DAY,rereadOnUpgrade:true,
     jobs:c=>profiled(c).filter(p=>p.fecCand).map(p=>({id:`fec-legal:${p.id}`,subject:p.id,args:{name:p.name,committee:p.fecCmte||null}})),
     async page(job,a,env,config){
       const p=config.people.find(x=>x.id===job.subject);
@@ -1119,7 +1119,7 @@ export const FEEDS={
   // primary or 60 of a general election, paid for by a group that isn't a political committee. They needn't say "vote
   // for", so they aren't independent expenditures, and the group reports only the donors who gave for these ads, so most
   // of its money's sources aren't public. Each candidate's, from historyFrom on, newest first, up to 10 pages of 100.
-  electioneering:{host:'api.open.fec.gov',label:'Ads that named them near an election (FEC electioneering communications)',tab:'finance',every:WEEK,
+  electioneering:{host:'api.open.fec.gov',label:'Ads that named them near an election (FEC electioneering communications)',tab:'finance',every:DAY,rereadOnUpgrade:true,
     jobs:c=>profiled(c).filter(p=>p.fecCand).map(p=>({id:`electioneering:${p.id}`,subject:p.id,args:{cand:p.fecCand}})),
     async page(job,a,env,config){
       const n=Number(job.cursor||1);
@@ -1132,7 +1132,7 @@ export const FEEDS={
   // Communication costs (FEC Form 7): what a corporation or union spent telling its own members, executives or
   // shareholders to vote for or against a candidate, reported once it passes $2,000 an election. Each candidate's, from
   // historyFrom on, newest first, up to 10 pages of 100.
-  'communication-costs':{host:'api.open.fec.gov',label:'Corporations and unions telling their members how to vote (FEC communication costs)',tab:'finance',every:WEEK,
+  'communication-costs':{host:'api.open.fec.gov',label:'Corporations and unions telling their members how to vote (FEC communication costs)',tab:'finance',every:DAY,rereadOnUpgrade:true,
     jobs:c=>profiled(c).filter(p=>p.fecCand).map(p=>({id:`communication-costs:${p.id}`,subject:p.id,args:{cand:p.fecCand}})),
     async page(job,a,env,config){
       const n=Number(job.cursor||1);
@@ -1670,5 +1670,6 @@ export const FEED_KINDS=Object.keys(FEEDS).filter(k=>!RETIRED_FEEDS.includes(k))
 // years and names, and House members matched by legal first names; 3 = House candidates in the House disclosure index
 // and its net-worth check; 4 = every year's annual report kept with each member's net worth (read once each); 7 = the House
 // Clerk's newer annual reports (2025 on: encrypted, with their own fonts) read again for their assets, debts and other parts;
-// 8 = the same, with full profiles historically given a head start over basic profiles in the refresh queue.
-export const FEEDS_VERSION=8;
+// 8 = the same, with full profiles historically given a head start over basic profiles in the refresh queue;
+// 9 = daily checks for current court, FEC enforcement, disclosure, electioneering and communication-cost records.
+export const FEEDS_VERSION=9;
