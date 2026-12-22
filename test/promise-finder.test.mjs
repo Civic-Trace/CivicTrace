@@ -295,18 +295,18 @@ test('npm run promises:review: people without a profile wait, and their verdicts
     said:{text:'I am supporting this legislation.',date:'2026-09-23',source:'floor',src:{t:'Congressional Record',u:'https://www.govinfo.gov/x'}},link:{how:'named',via:'title'},
     did:[{kind:'vote',vote:'Yea',question:'On Passage of the Bill',date:'2026-09-28',chamber:'S',congress:119,session:2,number:250,url:'https://www.senate.gov/v'}],
     draft:{assessment:'consistent',label:'kept',why:'Voted Yea.'},flags:[],confidence:'high',also:[]});
-  fs.writeFileSync(path.join(dir,'queue.json'),JSON.stringify({built:'2026-11-06',items:[item('husted','Jon Husted'),item('young','Todd Young')]}));
+  fs.writeFileSync(path.join(dir,'queue.json'),JSON.stringify({built:'2026-11-06',items:[item('husted','Jon Husted'),item('zz-no-such-person','Zed Nosuchperson')]}));
   const research={members:[{id:'husted',statements:[]}],cands:[]};fs.writeFileSync(path.join(dir,'research.json'),JSON.stringify(research,null,2));
   const run=(answers,...extra)=>execFileSync(process.execPath,['scripts/review-promises.mjs','--queue',path.join(dir,'queue.json'),'--decisions',path.join(dir,'decisions.json'),'--research',path.join(dir,'research.json'),...extra],{cwd:new URL('.',root),encoding:'utf8',input:answers});
-  // Only Husted has a profile, so Young's item waits.
+  // Only Husted has a profile (the other name is made up, so no real profile can ever match it), so the other's item waits.
   assert.match(run('\n\n'),/1 of 2 items .* 1 more are for people without a profile/s);
-  // With --all, Young's verdict is kept for later rather than lost.
-  assert.match(run('\n\n','--all'),/Todd Young has no profile on the site yet/);
+  // With --all, the other's verdict is kept for later rather than lost.
+  assert.match(run('\n\n','--all'),/Zed Nosuchperson has no profile on the site yet/);
   const decisions=JSON.parse(fs.readFileSync(path.join(dir,'decisions.json'),'utf8'));
-  assert.deepEqual([decisions['husted|119-s-4668|support'].decision,decisions['young|119-s-4668|support'].waiting],['consistent','no profile']);
-  // Once Young has a profile, the kept verdict is added.
-  const r=JSON.parse(fs.readFileSync(path.join(dir,'research.json'),'utf8'));r.members.push({id:'young',statements:[]});
-  assert.equal(addWaiting(r,decisions),1);assert.equal(r.members[1].statements[0].assessment,'consistent');assert.equal(decisions['young|119-s-4668|support'].waiting,undefined);
-  assert.deepEqual([...profiledIds(r)],['husted','young']);
+  assert.deepEqual([decisions['husted|119-s-4668|support'].decision,decisions['zz-no-such-person|119-s-4668|support'].waiting],['consistent','no profile']);
+  // Once the other has a profile, the kept verdict is added.
+  const r=JSON.parse(fs.readFileSync(path.join(dir,'research.json'),'utf8'));r.members.push({id:'zz-no-such-person',statements:[]});
+  assert.equal(addWaiting(r,decisions),1);assert.equal(r.members[1].statements[0].assessment,'consistent');assert.equal(decisions['zz-no-such-person|119-s-4668|support'].waiting,undefined);
+  assert.deepEqual([...profiledIds(r)],['husted','zz-no-such-person']);
   fs.rmSync(dir,{recursive:true,force:true});
 });
