@@ -10,7 +10,7 @@ const app=read('../public/app.js'),css=read('../public/remake.css');
 
 test('every part has a meaning and a why, in plain words',()=>{
   const keys={showsup:showsUp({id:'x'},{}).parts.map(p=>p.key),aboveboard:aboveBoard({id:'x',statements:[]},{}).parts.map(p=>p.key),
-    peoplefirst:peopleFirst({},{index:null,why:'none'}).parts.map(p=>p.key),word:['kept','partly','broken','alleged','waiting'],trust:['promises','truth']};
+    peoplefirst:peopleFirst({},{index:null,why:'none'},{n:0,scored:[]}).parts.map(p=>p.key),word:['kept','partly','broken','alleged','waiting'],trust:['promises','truth']};
   assert.deepEqual(Object.keys(PART_MEANING),['trust','word','showsup','aboveboard','peoplefirst'],'Ideology has none yet; Trustworthy\'s two parts, then its promise verdicts');
   for(const [score,list] of Object.entries(keys)){
     assert.deepEqual(Object.keys(PART_MEANING[score]),list,`${score}: none missing, none extra`);
