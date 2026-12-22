@@ -7,9 +7,10 @@ import {billAction,lawActions,orderRows,waiting,inTerm,billUrl,TERMS,fetchOrders
 import {billsIn,positionOf,congressOn,listRows} from '../scripts/exec-statements.mjs';
 import {trackerCounts,checkCounts} from '../scripts/refresh-trackers.mjs';
 import {namesPresident,leadRows,ogeLinks} from '../scripts/president-legal.mjs';
-import {executiveActions,attachExecActions} from '../public/scoring.js';
+import {executiveActions,attachExecActions,lawActionsOf,orderActionsOf} from '../public/scoring.js';
 import {execItems,personStances,QPOINTS} from '../public/question-scores.js';
-import {agendaEnacted,showsUp} from '../public/six-scores.js';
+import {agendaEnacted,showsUp,peopleFirst} from '../public/six-scores.js';
+import {pvpScore} from '../public/grades.js';
 import {JOBS} from '../scripts/autopilot.mjs';
 
 const terms=TERMS.trump.terms;
@@ -266,4 +267,17 @@ test('president gifts: every Part 9 line is read with its value, and Gifts & Tra
   const P=JSON.parse(fs.readFileSync(new URL('../public/research.json',import.meta.url))).featured[0];
   const r=aboveBoard({...P,execTradeCounts:{n:6491,late:4654},execGifts:JSON.parse(fs.readFileSync(new URL('../public/exec-gifts.json',import.meta.url)))});
   assert.equal(r.pct,0);assert.ok(r.parts.find(p=>p.key==='gifts').index>90);
+});
+
+test('Executive Action: orders split from laws, so no order is counted twice; the two halves share the action weight',()=>{
+  const s={id:'trump',record:[{bill:'119-hr-1',position:'Signed into law'},{bill:'eo-14251',position:'Signed'},{bill:'119-s-9',position:'Vetoed'}]};
+  assert.deepEqual(lawActionsOf(s).map(a=>a.bill),['119-hr-1','119-s-9']);
+  assert.deepEqual(orderActionsOf(s).map(a=>a.bill),['eo-14251']);
+  const act=(n,mark)=>Array.from({length:n},(_,i)=>({bill:`${mark}${i}`,credit:`${mark}${i}`,mark,weight:1,kind:'signed'}));
+  const leg=pvpScore(act(10,'profit')),ex=pvpScore(act(3,'people'));
+  const none=peopleFirst(leg,{index:null,why:'waiting'});assert.equal(none.pct,0,'without orders nothing changes');
+  const r=peopleFirst(leg,{index:null,why:'waiting'},ex);
+  assert.equal(r.raw,50,'0% laws and 100% orders, equal split');
+  assert.deepEqual(r.parts.filter(p=>p.key!=='cci').map(p=>[p.key,p.value,p.weight]),[['action',0,0.5],['exec',100,0.5]]);
+  const few=peopleFirst(leg,{index:null,why:'waiting'},pvpScore(act(2,'people')));assert.equal(few.raw,0,'under 3 scored orders the part drops out');
 });

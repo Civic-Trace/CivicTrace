@@ -632,17 +632,26 @@ export function behaviorCci({businessVotes=null,lobbied=null}={}){
   return {index:round1(used.reduce((t,k)=>t+W[k]*parts[k],0)/w),parts,used,lobbied,why:null};
 }
 // v: pvpScore() of their actions on scored bills ({pct, nPeople, nProfit, n, people, profit}); cci: behaviorCci().
-export function peopleFirst(v,cci){
-  const bills=v?.pct??null,on=bills!=null&&cci?.index!=null;
+// ex: pvpScore() of a president's scored executive orders (Executive Action, proposed Dec. 22, 2026), null for everyone else.
+// With it, Legislative Action (laws) and Executive Action (orders) split the action share equally; either one alone when the
+// other has under MIN_PVP_ACTIONS scored actions. Without ex nothing changes.
+export const EXECUTIVE_SPLIT=0.5;
+export function peopleFirst(v,cci,ex=null){
+  const leg=v?.pct??null,exe=ex?.pct??null;
+  const bills=leg!=null&&exe!=null?(1-EXECUTIVE_SPLIT)*leg+EXECUTIVE_SPLIT*exe:leg??exe;
+  const on=bills!=null&&cci?.index!=null;
   const raw=bills==null?null:on?PEOPLE_FIRST.action*bills+PEOPLE_FIRST.cci*(100-cci.index):bills;
-  const nBills=new Set((v?.scored||[]).map(x=>x.credit||x.bill)).size,F=PEOPLE_FIRST.firm;
-  const firm=(v?.n||0)>=F.actions&&nBills>=F.bills,provisional=raw!=null&&!firm?{pct:round1(raw),n:v.n,bills:nBills}:null;
+  const all=[...(v?.scored||[]),...(ex?.scored||[])],nAll=all.length;
+  const nBills=new Set(all.map(x=>x.credit||x.bill)).size,F=PEOPLE_FIRST.firm;
+  const firm=nAll>=F.actions&&nBills>=F.bills,provisional=raw!=null&&!firm?{pct:round1(raw),n:nAll,bills:nBills}:null;
   const shown=provisional?null:raw;
-  return {...graded(shown),pct:shown==null?null:round1(shown),raw,bills,cci,blended:on,v,provisional,
-    parts:[{key:'action',label:'Legislative Action',value:bills,weight:on?PEOPLE_FIRST.action:1,note:v?.n?`${v.nPeople} for working people, ${v.nProfit} for profit, of ${v.n} scored actions`:'No scored actions yet'},
-      {key:'cci',label:'Corporation Compromised',value:cci?.index??null,weight:on?PEOPLE_FIRST.cci:0,note:cci?.why||`100 − ${ix1(cci.index)} = ${ix1(100-cci.index)} counts`}],
-    why:raw==null?`Needs at least ${MIN_PVP_ACTIONS} scored actions (${v?.n||0} so far)`:provisional?`Provisional: based on only ${provisional.n} scored action${provisional.n===1?'':'s'} on ${provisional.bills} bill${provisional.bills===1?'':'s'}; a grade needs ${F.actions} actions on at least ${F.bills} bills`:null,
-    needs:[['Votes and bills, each scored by who gains and which groups took sides',!!v?.n],[`At least ${F.actions} scored actions on ${F.bills} different bills`,firm],['Business funders\' positions and the bills they lobbied on',cci?.index!=null],['How they voted against their own party on those votes (counted when available)',cci?.parts?.businessVotes!=null]]};
+  const both=leg!=null&&exe!=null,wA=on?PEOPLE_FIRST.action:1;
+  const parts=[{key:'action',label:'Legislative Action',value:leg,weight:both?round1(wA*(1-EXECUTIVE_SPLIT)*1000)/1000:wA,note:v?.n?`${v.nPeople} for working people, ${v.nProfit} for profit, of ${v.n} scored actions`:'No scored actions yet'},
+      {key:'cci',label:'Corporation Compromised',value:cci?.index??null,weight:on?PEOPLE_FIRST.cci:0,note:cci?.why||`100 − ${ix1(cci.index)} = ${ix1(100-cci.index)} counts`}];
+  if(ex)parts.push({key:'exec',label:'Executive Action',value:exe,weight:both?round1(wA*EXECUTIVE_SPLIT*1000)/1000:(exe!=null?wA:0),note:ex.n?`${ex.nPeople} for working people, ${ex.nProfit} for profit, of ${ex.n} scored executive orders`:'No scored executive orders yet'});
+  return {...graded(shown),pct:shown==null?null:round1(shown),raw,bills,cci,blended:on,v,ex:ex||null,provisional,parts,
+    why:raw==null?`Needs at least ${MIN_PVP_ACTIONS} scored actions (${nAll} so far)`:provisional?`Provisional: based on only ${provisional.n} scored action${provisional.n===1?'':'s'} on ${provisional.bills} bill${provisional.bills===1?'':'s'}; a grade needs ${F.actions} actions on at least ${F.bills} bills`:null,
+    needs:[['Votes and bills, each scored by who gains and which groups took sides',!!nAll],[`At least ${F.actions} scored actions on ${F.bills} different bills`,firm],['Business funders\' positions and the bills they lobbied on',cci?.index!=null],['How they voted against their own party on those votes (counted when available)',cci?.parts?.businessVotes!=null]]};
 }
 
 // The short line under a provisional score tile (Dec. 8, 2026): what the number rests on and what a grade needs, in each
