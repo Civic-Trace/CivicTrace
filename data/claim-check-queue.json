@@ -1,6 +1,6 @@
 {
  "about": "Vote claims Claude linked to one federal bill and the record decided (scripts/claim-check.mjs), waiting for a person to approve them in the review desk (npm run review:desk); \"read\" lists the sentences already read, so none is read twice. Nothing here counts on the site until it is approved into data/record-claims.json.",
- "built": "2026-12-06",
+ "built": "2026-12-22",
  "items": [
   {
    "person": "adams",
@@ -81,6 +81,280 @@
    "why": "Their final votes match what they said.",
    "linkedBy": "claude",
    "found": "2026-12-06"
+  },
+  {
+   "person": "blackburn",
+   "claim": "In Congress, Marsha voted for the United States-Mexico-Canada Agreement, which will cut red tape and grant our farmers and small businesses easier access to markets in Canada and Mexico.",
+   "date": "2024-11-05",
+   "url": "https://web.archive.org/web/20241105193937/https://www.marshablackburn.com/issues/",
+   "where": "Campaign website, 2024: Issues : Marsha Blackburn for U.S. Senate",
+   "bill": "116-hr-5430",
+   "named": "the United States-Mexico-Canada Agreement",
+   "titles": [
+    "United States-Mexico-Canada Agreement Implementation Act",
+    "United States-Mexico-Canada Agreement Implementation Act",
+    "USMCA Supplemental Appropriations Act, 2019"
+   ],
+   "said": "Yea",
+   "record": {
+    "text": "Voted yes on passage of the bill of H.R. 5430 (116th Congress; Senate, January 16, 2020).",
+    "url": "https://voteview.com/rollcall/RS1160442",
+    "votes": [
+     {
+      "bill": "116-hr-5430",
+      "chamber": "S",
+      "roll": 442,
+      "date": "2020-01-16",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RS1160442"
+     }
+    ]
+   },
+   "matches": true,
+   "why": "Their final votes match what they said.",
+   "linkedBy": "claude",
+   "found": "2026-12-22"
+  },
+  {
+   "person": "bost",
+   "claim": "Mike voted for Tax Reform legislation, which gives an average tax cut of over $2,200 to Southern Illinois families.",
+   "date": "2026-11-03",
+   "url": "https://web.archive.org/web/20261103231541/https://bostforcongress.com/issues/",
+   "where": "Campaign website, 2026: Issues – Bost for Congress",
+   "bill": "115-hr-1",
+   "named": "Tax Reform legislation",
+   "titles": [
+    "An Act to provide for reconciliation pursuant to titles II and V of the concurrent resolution on the budget for fiscal year 2018.",
+    "Tax Cuts and Jobs Act"
+   ],
+   "said": "Yea",
+   "record": {
+    "text": "Voted yes on passage of H.R. 1 (115th Congress; House, November 16, 2017), and 2 more final votes on it the same way.",
+    "url": "https://voteview.com/rollcall/RH1150636",
+    "votes": [
+     {
+      "bill": "115-hr-1",
+      "chamber": "H",
+      "roll": 636,
+      "date": "2017-11-16",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1150636"
+     },
+     {
+      "bill": "115-hr-1",
+      "chamber": "H",
+      "roll": 691,
+      "date": "2017-12-19",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1150691"
+     },
+     {
+      "bill": "115-hr-1",
+      "chamber": "H",
+      "roll": 698,
+      "date": "2017-12-20",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1150698"
+     }
+    ]
+   },
+   "matches": true,
+   "why": "Their final votes match what they said.",
+   "linkedBy": "claude",
+   "found": "2026-12-22"
+  },
+  {
+   "person": "asmith",
+   "claim": "Adrian voted for the most sweeping federal tax reform since Ronald Reagan was President.",
+   "date": "2020-10-27",
+   "url": "https://web.archive.org/web/20201027111455/http://www.joinadrian.com/issues/",
+   "where": "Campaign website, 2020: Issues – Adrian Smith for U.S. Congress",
+   "bill": "115-hr-1",
+   "named": "federal tax reform",
+   "titles": [
+    "An Act to provide for reconciliation pursuant to titles II and V of the concurrent resolution on the budget for fiscal year 2018.",
+    "Tax Cuts and Jobs Act"
+   ],
+   "said": "Yea",
+   "record": {
+    "text": "Voted yes on passage of H.R. 1 (115th Congress; House, November 16, 2017), and 2 more final votes on it the same way.",
+    "url": "https://voteview.com/rollcall/RH1150636",
+    "votes": [
+     {
+      "bill": "115-hr-1",
+      "chamber": "H",
+      "roll": 636,
+      "date": "2017-11-16",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1150636"
+     },
+     {
+      "bill": "115-hr-1",
+      "chamber": "H",
+      "roll": 691,
+      "date": "2017-12-19",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1150691"
+     },
+     {
+      "bill": "115-hr-1",
+      "chamber": "H",
+      "roll": 698,
+      "date": "2017-12-20",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1150698"
+     }
+    ]
+   },
+   "matches": true,
+   "why": "Their final votes match what they said.",
+   "linkedBy": "claude",
+   "found": "2026-12-22"
+  },
+  {
+   "person": "bennet",
+   "claim": "But I voted in the end for the Affordable Care Act even though the public option was left out of it because it did some really important things for the healthcare system in America.",
+   "date": "2025-11-10",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2025-11-10/html/CREC-2025-11-10-pt1-PgS8113-10.htm",
+   "where": "Floor speech, Congressional Record: CONTINUING APPROPRIATIONS AND EXTENSIONS ACT, 2026--Motion to Proceed",
+   "bill": "111-hr-3590",
+   "named": "the Affordable Care Act",
+   "titles": [
+    "Patient Protection and Affordable Care Act",
+    "Young Women's Breast Health Education and Awareness Requires Learning Young Act of 2009",
+    "Establishing a Network of Health-Advancing National Centers of Excellence for Depression Act of 2009"
+   ],
+   "said": "Yea",
+   "record": {
+    "text": "Voted yes on passage of the bill of H.R. 3590 (111th Congress; Senate, December 24, 2009).",
+    "url": "https://voteview.com/rollcall/RS1110396",
+    "votes": [
+     {
+      "bill": "111-hr-3590",
+      "chamber": "S",
+      "roll": 396,
+      "date": "2009-12-24",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RS1110396"
+     }
+    ]
+   },
+   "matches": true,
+   "why": "Their final votes match what they said.",
+   "linkedBy": "claude",
+   "found": "2026-12-22"
+  },
+  {
+   "person": "bost",
+   "claim": "Mike voted for Tax Reform legislation, which gives an average tax cut of over $2,2000 to Southern Illinois families.",
+   "date": "2018-10-21",
+   "url": "https://web.archive.org/web/20181021003159/http://bostforcongress.com:80/issues/",
+   "where": "Campaign website, 2018: Bost for Congress Issues - Bost for Congress",
+   "bill": "115-hr-1",
+   "named": "Tax Reform legislation",
+   "titles": [
+    "An Act to provide for reconciliation pursuant to titles II and V of the concurrent resolution on the budget for fiscal year 2018.",
+    "Tax Cuts and Jobs Act"
+   ],
+   "said": "Yea",
+   "record": {
+    "text": "Voted yes on passage of H.R. 1 (115th Congress; House, November 16, 2017), and 2 more final votes on it the same way.",
+    "url": "https://voteview.com/rollcall/RH1150636",
+    "votes": [
+     {
+      "bill": "115-hr-1",
+      "chamber": "H",
+      "roll": 636,
+      "date": "2017-11-16",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1150636"
+     },
+     {
+      "bill": "115-hr-1",
+      "chamber": "H",
+      "roll": 691,
+      "date": "2017-12-19",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1150691"
+     },
+     {
+      "bill": "115-hr-1",
+      "chamber": "H",
+      "roll": 698,
+      "date": "2017-12-20",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1150698"
+     }
+    ]
+   },
+   "matches": true,
+   "why": "Their final votes match what they said.",
+   "linkedBy": "claude",
+   "found": "2026-12-22"
+  },
+  {
+   "person": "carbajal",
+   "claim": "During my first term in Congress, I voted against the Republican repeal of the Affordable Care Act (ACA) and fought for legislation to improve and expand our health care system.",
+   "date": "2020-09-28",
+   "url": "https://web.archive.org/web/20200928172949/https://saludcarbajal.com/issues/making-health-care-more-affordable",
+   "where": "Campaign website, 2020: Issue | Issues | Salud Carbajal for Congress",
+   "bill": "115-hr-1628",
+   "named": "the Republican repeal of the Affordable Care Act",
+   "titles": [
+    "American Health Care Act of 2017",
+    "American Health Care Act of 2017"
+   ],
+   "said": "Nay",
+   "record": {
+    "text": "Voted no on passage of H.R. 1628 (115th Congress; House, May 4, 2017).",
+    "url": "https://voteview.com/rollcall/RH1150255",
+    "votes": [
+     {
+      "bill": "115-hr-1628",
+      "chamber": "H",
+      "roll": 255,
+      "date": "2017-05-04",
+      "cast": "Nay",
+      "url": "https://voteview.com/rollcall/RH1150255"
+     }
+    ]
+   },
+   "matches": true,
+   "why": "Their final votes match what they said.",
+   "linkedBy": "claude",
+   "found": "2026-12-22"
+  },
+  {
+   "person": "cole",
+   "claim": "Tom voted in favor of the Secure Fence Act of 2006 and supported President Trump’s efforts to […]",
+   "date": "2022-11-04",
+   "url": "https://web.archive.org/web/20221104214811/https://tomcoleforcongress.com/issues/",
+   "where": "Campaign website, 2022: Issues Archive - Tom Cole",
+   "bill": "109-hr-6061",
+   "named": "the Secure Fence Act of 2006",
+   "titles": [
+    "Secure Fence Act of 2006",
+    "Secure Fence Act of 2006"
+   ],
+   "said": "Yea",
+   "record": {
+    "text": "Voted yes on passage of H.R. 6061 (109th Congress; House, September 14, 2006).",
+    "url": "https://voteview.com/rollcall/RH1091114",
+    "votes": [
+     {
+      "bill": "109-hr-6061",
+      "chamber": "H",
+      "roll": 1114,
+      "date": "2006-09-14",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1091114"
+     }
+    ]
+   },
+   "matches": true,
+   "why": "Their final votes match what they said.",
+   "linkedBy": "claude",
+   "found": "2026-12-22"
   }
  ],
  "read": {
@@ -131,6 +405,246 @@
   "benitezthompson|https://web.archive.org/web/20261103232345/https://electteresa.com/policy/|I have been fighting for quality health care for a long time: I voted to create public-option healthcare program, which covers 10,000 people through the Battle Born State Plan; made sure you can’t be charged out of pocket cost for contraception and extended the period of time you can get a prescription for contraception; voted for measures to address Nevada’s high maternal mortality rates; and voted for a package of legislation to create transparency in drug pricing.": {
    "at": "2026-12-06",
    "why": "not a claim about their own vote on one bill in Congress: state legislature votes"
+  },
+  "aharris|https://web.archive.org/web/20181023203758/https://www.andyharris.com/issues|I have also voted to ensure a more than $1 billion increase in federal funds to combat opioids nationally, and will continue to fight for more funds for education, prevention, and treatment programs.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: no bill named; funding increase is not one identifiable bill"
+  },
+  "asmith|https://web.archive.org/web/20241105051908/https://joinadrian.com/issues/|Adrian voted to build the wall and give the U.S. Border Patrol the resources needed to secure the border and stop the inflow of drugs and criminals.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: cannot tell which bill 'build the wall' means"
+  },
+  "auchincloss|https://web.archive.org/web/20201103101559/https://www.jakeforma.com/|On the city council, Jake has voted in line with Green Newton’s priorities 100% of the time, ranging from municipal solar panels to mixed-use developments that lower our carbon footprints.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: city council vote"
+  },
+  "babin|https://web.archive.org/web/20181105164029/http://babinforcongress.com/|Reining In Burdensome Regulations: I have voted for over a dozen new laws that repeal many of Obama’s last minute, job-killing regulations.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: a pattern of many votes"
+  },
+  "balderson|https://web.archive.org/web/20181017145620/https://baldersonforcongress.com/issues/|In the legislature, Troy voted to ban abortions after a fetal heartbeat is detected.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: state legislature vote"
+  },
+  "barr|https://web.archive.org/web/20261101021839/https://barrforsenate.com/issues/law-enforcement/|- Enhancing Criminal Penalties for Criminals who Target Cops: I voted for the Thin Blue Line Act and the Protect and Serve Act — legislation to strengthen penalties for anyone who assaults or targets police officers.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: two bills in one sentence"
+  },
+  "bennet|https://bsky.app/profile/bennet.senate.gov/post/3mvluzqcr2c2x|I voted NO to advance the Clarity Act because it fails to rein in the President's rampant corruption, letting him and his family continue amassing billions from unethical crypto ventures.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: vote to advance (procedural)"
+  },
+  "bera|https://web.archive.org/web/20261030145724/https://www.beraforcongress.com/issues/veterans|Bera voted for a pay raise for the men and women who serve our country.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: cannot tell which bill"
+  },
+  "bergman|https://web.archive.org/web/20261103191915/https://www.bergmanforcongress.com/issues|In 2026, Congressman Bergman voted to pass the Farm, Food, and National Security Act, strengthening the farm safety net, specialty crop programs, crop insurance, agricultural trade promotion, and voluntary conservation programs.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: cannot confirm the bill number"
+  },
+  "beyer|https://www.govinfo.gov/content/pkg/CREC-2026-01-14/html/CREC-2026-01-14-pt1-PgH804.htm|While I have you here, today I voted against a funding measure that would enshrine the Trump administration's illegal destruction of the United States Agency for International Development, USAID.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: a funding measure, cannot tell which bill"
+  },
+  "bice|https://web.archive.org/web/20201101000247/https://www.biceforcongress.com/issues/|In the Oklahoma State Senate, Stephanie has consistently voted to support your second amendment rights.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: state senate vote, pattern"
+  },
+  "bilirakis|https://web.archive.org/web/20201028204101/http://bilirakisforcongress.com/issues/|Gus voted for the CARES Act to ensure families and small businesses received relief when they needed it most.": {
+   "at": "2026-12-22",
+   "why": "the record can't decide it: No final vote of theirs on that bill before they said it."
+  },
+  "blackburn|https://web.archive.org/web/20241105193937/https://www.marshablackburn.com/issues/|In Congress, Marsha voted for the United States-Mexico-Canada Agreement, which will cut red tape and grant our farmers and small businesses easier access to markets in Canada and Mexico.": {
+   "at": "2026-12-22",
+   "why": "queued for review"
+  },
+  "bmoore|https://web.archive.org/web/20221104215830/https://electmoore.com/issues|I voted to restrict the Biden administration from sending checks to people who violated U.S. immigration laws and I defended the use of Title 42, which gives our Border Patrol more tools to manage our border.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: cannot tell which bill"
+  },
+  "bonamici|https://web.archive.org/web/20241105130915/https://www.bonamiciforcongress.com/priorities/small-businesses/|I voted for immediate assistance and grants through pandemic relief packages, but there is more that we can and must do to support small businesses and their employees as our economy continues to recover and pandemic aid ends.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: several relief packages"
+  },
+  "booker|https://www.govinfo.gov/app/details/CREC-2019-02-13/CREC-2019-02-13-pt1-PgS1304-2|I voted against his nomination because of some very serious concerns I have with his record on everything from criminal justice to environmental justice, to defending the economic rights of Americans, the rights of immigrants, LGBTQ rights, and women's rights.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: a nomination"
+  },
+  "boozman|https://web.archive.org/web/20221107235706/https://www.boozmanforarkansas.com/issues|That is why I have voted to prohibit taxpayer funding of abortion and to defund Planned Parenthood – the largest abortion provider in America.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: several bills"
+  },
+  "bost|https://web.archive.org/web/20261103231541/https://bostforcongress.com/issues/|Mike voted for Tax Reform legislation, which gives an average tax cut of over $2,200 to Southern Illinois families.": {
+   "at": "2026-12-22",
+   "why": "queued for review"
+  },
+  "boyle|https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgH6590.htm|While Congress sought to expand retirement savings opportunities through the SECURE 2.0 Act, which I voted for, the law's automatic enrollment requirements did not adequately account for how these plans operate for these kind of workers.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: SECURE 2.0 was part of a larger 2022 spending bill; cannot be sure which vote"
+  },
+  "brecheen|https://web.archive.org/web/20241105051741/https://joshbrecheen.com/issues/|I voted for him in the past and I will vote for him again.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: not a claim about a bill vote"
+  },
+  "aharris|https://web.archive.org/web/20161107021135/http://andyharris.com:80/issues/|In the Maryland Senate, I voted against the Dream Act, a policy that gives discounted and taxpayer subsidized in-state college tuition rates to students who are not here legally.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: state legislature vote"
+  },
+  "asmith|https://web.archive.org/web/20201027111455/http://www.joinadrian.com/issues/|Adrian voted for the most sweeping federal tax reform since Ronald Reagan was President.": {
+   "at": "2026-12-22",
+   "why": "queued for review"
+  },
+  "auchincloss|https://web.archive.org/web/20201103101559/https://www.jakeforma.com/|Jake has continued to advocate for education — when the Newton City Council debated a pay raise for elected officials, Jake voted No (one of only two out of 24), because Newton teachers hadn’t secured a pay raise yet, too.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: city council vote"
+  },
+  "balderson|https://web.archive.org/web/20181017145620/https://baldersonforcongress.com/issues/|Troy Balderson voted for Donald Trump and is a strong supporter of his administration.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: voted for a person, not a bill"
+  },
+  "bennet|https://www.govinfo.gov/content/pkg/CREC-2025-11-10/html/CREC-2025-11-10-pt1-PgS8113-10.htm|But I voted in the end for the Affordable Care Act even though the public option was left out of it because it did some really important things for the healthcare system in America.": {
+   "at": "2026-12-22",
+   "why": "queued for review"
+  },
+  "bera|https://web.archive.org/web/20200819201339/https://beraforcongress.com/issues/veterans/|- Bera voted for a pay raise for the men and women who serve our country.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: cannot tell which bill"
+  },
+  "bergman|https://web.archive.org/web/20261103191915/https://www.bergmanforcongress.com/issues|In 2025, Congressman Bergman voted for the Born-Alive Abortion Survivors Protection Act, requiring appropriate medical care for children born alive following an attempted abortion.": {
+   "at": "2026-12-22",
+   "why": "\"the Born-Alive Abortion Survivors Protection Act\" doesn't share a word with 119-hr-722's titles (Life at Conception Act; Life at Conception Act): the link may be wrong"
+  },
+  "beyer|https://web.archive.org/web/20221108013638/https://friendsofdonbeyer.com/issues/gun-violence-prevention/|I proudly voted for the Bipartisan Background Checks Act, which would expand background checks to cover nearly every gun sale.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: same-named bill voted on in two Congresses, cannot tell which"
+  },
+  "bilirakis|https://web.archive.org/web/20201028204101/http://bilirakisforcongress.com/issues/|Congressman Bilirakis also has voted to improve the Head Start program to help close the learning gap between children from disadvantaged families and their more well-off peers.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: cannot tell which bill (several Head Start bills)"
+  },
+  "blackburn|https://web.archive.org/web/20161029034038/https://www.marshablackburn.com/issues/spending/|Marsha also voted, “NO” on increasing our nation’s debt ceiling because she firmly believes that any increase in the limit without serious constraints on spending is as irresponsible as allowing a default; Possibly, more so.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: no bill named; debt ceiling votes are several"
+  },
+  "bmoore|https://web.archive.org/web/20221104215834/https://electmoore.com/setting-the-record-straight|My opponents continue to mislead voters into believing that I voted for the January 6th select committee that is currently holding hearings, and I want to again set the record straight and ensure every voter understands the truth about my vote and commitment to election integrity.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: about a committee resolution; sentence disputes a vote, cannot tell"
+  },
+  "bonamici|https://web.archive.org/web/20241105130916/https://www.bonamiciforcongress.com/priorities/reproductive-rights/|I have always fought for reproductive rights, and I voted to make Roe v. Wade the law of the land.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: cannot tell which bill or Congress"
+  },
+  "boozman|https://web.archive.org/web/20210802125101/http://www.boozmanforarkansas.com/2013/3/where-i-stand-on-the-un-arms-trade-treaty|That's why I voted for you.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: not a bill vote"
+  },
+  "bost|https://web.archive.org/web/20181021003159/http://bostforcongress.com:80/issues/|Mike voted for Tax Reform legislation, which gives an average tax cut of over $2,2000 to Southern Illinois families.": {
+   "at": "2026-12-22",
+   "why": "queued for review"
+  },
+  "boyle|https://web.archive.org/web/20181017172905/https://voteboyle.com/2018/08/30/philadelphia-inquirer-trump-weakens-america-by-overlooking-north-korean-human-rights-issues/|In 2015, I voted against the Iran nuclear agreement because I disagreed with the strategy of decoupling Iran’s nuclear threat from its other malign activities.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: several votes on the Iran deal, cannot tell which"
+  },
+  "brown|https://www.govinfo.gov/app/details/CREC-2021-08-05/CREC-2021-08-05-pt1-PgS5894-3|I voted against every single trade agreement that came in front of me until 2 years ago, and that is because Rich Trumka played a major role in changing NAFTA, in changing the USMCA, the United States-Mexico- Canada Agreement, and put in language that Senator Wyden and I worked on that will put workers at the center.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: not a claim about their own vote on one bill"
+  },
+  "budd|https://web.archive.org/web/20201031041834/https://tedbudd.com/2020/10/01/my-record-safely-reopening-from-covid-19/|I voted for the CARES Act, a bill that saved millions of businesses, schools, and localities from COVID-19.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: cannot tell; skipped"
+  },
+  "budzinski|https://web.archive.org/web/20261103094329/https://nikkiforcongress.com/issues/improving-health-care-access/|I voted NO on the largest cut to Medicaid in history, pushed by President Trump and House Republicans.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: bill not named; cannot confirm which bill"
+  },
+  "calvert|https://web.archive.org/web/20181017144945/https://www.calvertforcongress.com/issues/|I also voted to eliminate job-killing red-tape so American businesses can better compete in the global economy.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: no bill named"
+  },
+  "cammack|https://web.archive.org/web/20261031013623/https://katforcongress.com/accomplishments/|- Rep. Cammack voted for the Ratepayer Protection Act to protect families from paying higher electric bills for the power data centers need.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: cannot confirm the bill number"
+  },
+  "asmith|https://web.archive.org/web/20161029004619/http://www.joinadrian.com/smith-outlines-priorities-to-journal-star/|For example, I voted against the Wall Street bailouts in 2008 against the urging of party leadership and President Bush.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: state/city vote, nomination, pattern, several bills, or cannot tell which bill"
+  },
+  "auchincloss|https://web.archive.org/web/20200616221948/https://www.jakeforma.com/issues|When the Newton City Council debated a pay raise for elected officials, Jake voted No (one of only two out of 24) because Newton teachers were not guaranteed a pay raise, too.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: state/city vote, nomination, pattern, several bills, or cannot tell which bill"
+  },
+  "bergman|https://web.archive.org/web/20221104220825/https://www.bergmanforcongress.com/issues|Congressman Bergman has voted to provide billions of dollars for broadband infrastructure reserved for rural and remote areas in Michigan’s First Congressional District.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: state/city vote, nomination, pattern, several bills, or cannot tell which bill"
+  },
+  "beyer|https://web.archive.org/web/20221108013638/https://friendsofdonbeyer.com/issues/gun-violence-prevention/|I also voted for legislation to close the Charleston loophole, which allowed prohibited persons to acquire firearms if their background check is not completed within three days, and the Violence Against Women Reauthorization Act, which closed the “boyfriend loophole” on gun sales to abusive partners or stalkers.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: state/city vote, nomination, pattern, several bills, or cannot tell which bill"
+  },
+  "bmoore|https://web.archive.org/web/20221104215834/https://electmoore.com/setting-the-record-straight|I voted for a completely separate bipartisan commission, initially recommended by House GOP Leadership in the wake of January 6th, that would have reported on the facts and causes of the January 6th riots and recommended corrective security measures to ensure a Capitol breach could never happen again.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: state/city vote, nomination, pattern, several bills, or cannot tell which bill"
+  },
+  "boozman|https://web.archive.org/web/20161028235913/http://www.boozmanforarkansas.com/issues|Obamacare is not the answer, which is why I voted against it and support efforts to replace and repeal this damaging law.": {
+   "at": "2026-12-22",
+   "why": "\"Obamacare\" doesn't share a word with 111-hr-3590's titles (Patient Protection and Affordable Care Act; Young Women's Breast Health Education and Awareness Requires Learning Young Act of 2009): the link may be wrong"
+  },
+  "bost|https://web.archive.org/web/20181017161329/http://bostforcongress.com/correcting-record-brendan-kelly/|Reality: Mike Bost has voted over a dozen times in Congress to freeze his own pay.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: state/city vote, nomination, pattern, several bills, or cannot tell which bill"
+  },
+  "brown|https://www.govinfo.gov/app/details/CREC-2020-01-09/CREC-2020-01-09-pt1-PgS116-3|I voted against NAFTA, and I voted against the Central American Free Trade Agreement.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: state/city vote, nomination, pattern, several bills, or cannot tell which bill"
+  },
+  "calvert|https://web.archive.org/web/20161019175056/http://calvertforcongress.com/issue/health-care/|I voted against ObamaCare and believe it should be repealed.": {
+   "at": "2026-12-22",
+   "why": "\"ObamaCare\" doesn't share a word with 111-hr-3590's titles (Patient Protection and Affordable Care Act; Young Women's Breast Health Education and Awareness Requires Learning Young Act of 2009): the link may be wrong"
+  },
+  "cammack|https://web.archive.org/web/20261031013623/https://katforcongress.com/accomplishments/|- Rep. Cammack voted for the largest investment in border enforcement in a generation, paying for new technology and more agents on the ground.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: state/city vote, nomination, pattern, several bills, or cannot tell which bill"
+  },
+  "cantwell|https://web.archive.org/web/20170606141956/http://www.cantwell.com/issues/civil-liberties|That’s why Maria has repeatedly voted against extending the Patriot Act, most recently in May 2011, when she voted against extending provisions to allow the government to continue the practice of roving wiretaps and confiscation of business records and library documents.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: state/city vote, nomination, pattern, several bills, or cannot tell which bill"
+  },
+  "carbajal|https://web.archive.org/web/20200928172949/https://saludcarbajal.com/issues/making-health-care-more-affordable|During my first term in Congress, I voted against the Republican repeal of the Affordable Care Act (ACA) and fought for legislation to improve and expand our health care system.": {
+   "at": "2026-12-22",
+   "why": "queued for review"
+  },
+  "carl|https://web.archive.org/web/20261103084733/https://jerrycarlforcongress.com/issues/|As a fiscal conservative who believes government spending is out-of-control, Jerry has consistently voted against wasteful spending in Congress and he supported the largest deficit reduction and spending cuts ever voted on by Congress.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: state/city vote, nomination, pattern, several bills, or cannot tell which bill"
+  },
+  "cassidy|https://web.archive.org/web/20201022095452/https://billcassidy.com/issues/|I voted to confirm Supreme Court Justices Neil Gorsuch and Brett Kavanaugh.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: state/city vote, nomination, pattern, several bills, or cannot tell which bill"
+  },
+  "castro|https://www.govinfo.gov/content/pkg/CREC-2026-04-16/html/CREC-2026-04-16-pt1-PgH2929-2.htm|I will tell them that I voted to stop the war.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: state/city vote, nomination, pattern, several bills, or cannot tell which bill"
+  },
+  "cgoldman|https://web.archive.org/web/20261103075630/https://www.craiggoldman.org/issues/|● Craig voted to make permanent the Trump 2017 tax cuts, preventing the largest tax increase in American history.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: state/city vote, nomination, pattern, several bills, or cannot tell which bill"
+  },
+  "chu|https://web.archive.org/web/20161001232928/http://www.judychu.org/issues.php|Rep. Chu voted to promote U.S. investment, innovation and competitiveness in clean energy with tax breaks for California companies creating the green tech jobs of the future.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: state/city vote, nomination, pattern, several bills, or cannot tell which bill"
+  },
+  "cole|https://web.archive.org/web/20221104214811/https://tomcoleforcongress.com/issues/|Tom voted in favor of the Secure Fence Act of 2006 and supported President Trump’s efforts to […]": {
+   "at": "2026-12-22",
+   "why": "queued for review"
+  },
+  "collins|https://www.govinfo.gov/app/details/CREC-2022-04-07/CREC-2022-04-07-pt1-PgS2063-4|Indeed, that statement applies to all six Justices, nominated by both Republican and Democratic Presidents, whom I have voted to confirm.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: state/city vote, nomination, pattern, several bills, or cannot tell which bill"
+  },
+  "comer|https://web.archive.org/web/20161029001422/http://jamescomer.com/issues/|During my time in the Kentucky General Assembly, I voted unfailingly to support gun rights and protect the 2 nd Amendment.": {
+   "at": "2026-12-22",
+   "why": "not a claim about their own vote on one bill in Congress: state/city vote, nomination, pattern, several bills, or cannot tell which bill"
   }
  }
 }
