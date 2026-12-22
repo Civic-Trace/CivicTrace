@@ -273,3 +273,17 @@ test('--finish: only unfinished campaigns are read again, and one is given up on
   assert.equal(unfinished({...base,error:'boom',pages:[]},30),false,'errors are the normal run\'s');
   assert.equal(FINISH_TRIES,4);
 });
+
+test('a campaign read again keeps the pages saved before when the Wayback Machine fails or finds less',async()=>{
+  const {keepRead}=await import('../scripts/collect-campaign-text.mjs');
+  const pg=u=>({original:u,text:'t '+u}),prev={year:2022,site:'https://a.com/',saved:true,pages:[pg('https://a.com/'),pg('https://a.com/issues'),pg('https://a.com/jobs')]};
+  assert.equal(keepRead(prev,null),prev,'a failed read');
+  assert.equal(keepRead(prev,{year:2022,site:'https://a.com/',saved:false,pages:[]}),prev,'nothing saved this time');
+  const some={year:2022,site:'https://a.com/',saved:true,pages:[pg('https://a.com/')],unread:['https://a.com/issues','https://a.com/health']};
+  const m=keepRead(prev,some);
+  assert.deepEqual(m.pages.map(p=>p.original).sort(),['https://a.com/','https://a.com/issues','https://a.com/jobs']);
+  assert.deepEqual(m.unread,['https://a.com/health'],'a page that is back is no longer unread');
+  assert.equal(keepRead(null,some),some,'nothing before');
+  const more={...some,pages:[...some.pages,pg('https://a.com/new')],unread:undefined};
+  assert.equal(keepRead(prev,more).pages.length,4,'new pages added, old ones kept');
+});
