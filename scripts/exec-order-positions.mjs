@@ -15,17 +15,17 @@ import {fileURLToPath,pathToFileURL} from 'node:url';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 export const OUT='data/exec-order-positions.json',QUEUE='data/exec-order-positions-queue.json',SEEN='data/exec-order-positions-seen.json';
-const UA='Mozilla/5.0 (compatible; CivicTrace research reader)';
+const UA='CivicTraceResearchReader/1.0 (+https://github.com/Civic-Trace/CivicTrace)'; // says plainly what it is
 
 // Groups read from their own news pages. list(p): the p-th page of the group's newest-first list; link: finds article links on it.
 export const SOURCES=[
-  {key:'aflcio',org:'AFL-CIO',side:'worker',list:p=>`https://aflcio.org/press/releases?page=${p}`,link:/href="(\/press\/releases\/[^"#?]+)"/g,base:'https://aflcio.org'},
   {key:'teamsters',org:'Teamsters',side:'worker',list:p=>p?`https://teamster.org/newsroom/page/${p+1}/`:'https://teamster.org/newsroom/',link:/href="(https:\/\/teamster\.org\/20\d\d\/\d\d\/[^"#?]+)"/g,base:''},
   {key:'cwa',org:'Communications Workers of America',side:'worker',list:p=>`https://cwa-union.org/news/releases?page=${p}`,link:/href="(\/(?:index%2Ephp\/)?news\/releases\/[^"#?]+)"/g,base:'https://cwa-union.org',fix:u=>u.replace('/index%2Ephp',''),skip:/^\/(?:index%2Ephp\/)?news\/releases\/?$/},
   {key:'nam',org:'National Association of Manufacturers',side:'business',list:p=>p?`https://nam.org/series/news/page/${p+1}/`:'https://nam.org/series/news/',link:/href="(https:\/\/nam\.org\/[a-z0-9][a-z0-9-]{25,}\/)"/g,base:''},
 ];
 // Their pages refuse automated readers from the cloud (403 on Dec. 22, 2026), or have no list a script can read yet.
 export const NOT_READ=[
+  {org:'AFL-CIO',side:'worker',why:'its terms of use (section 2e) bar automated readers, and its site answered an automated reader with 403, so it is read by hand only'},
   {org:'Economic Policy Institute',side:'worker',why:'its site refused automated readers (403)'},
   {org:'U.S. Chamber of Commerce',side:'business',why:'its site refused automated readers (403)'},
   {org:'NFIB',side:'business',why:'its site refused automated readers (403)'},
@@ -81,26 +81,47 @@ export function bothSides(found,orders){
   return out.sort((a,b)=>String(a.signed).localeCompare(String(b.signed)));
 }
 
-export async function readSource(src,{fetchImpl,pages,maxNew,seen,orders,since='2025-01-20',log=()=>{},wait=250}){
+// What a site's robots.txt asks of "*": its Crawl-delay (seconds) and the paths it disallows.
+export function robotsRules(txt){
+  const out={delay:0,disallow:[]};let mine=false;
+  for(const raw of String(txt||'').split(/\r?\n/)){
+    const line=raw.replace(/#.*$/,'').trim();if(!line)continue;
+    const [k,...v]=line.split(':'),key=k.trim().toLowerCase(),val=v.join(':').trim();
+    if(key==='user-agent')mine=val==='*';
+    else if(mine&&key==='crawl-delay')out.delay=Math.max(out.delay,+val||0);
+    else if(mine&&key==='disallow'&&val)out.disallow.push(val);
+  }
+  return out;
+}
+// A robots.txt rule is a path prefix, where * matches anything and a trailing $ ends the path.
+const ruleRegex=d=>new RegExp('^'+d.replace(/[.+?^{}()|[\]\\]/g,'\\$&').replace(/\*/g,'.*').replace(/\$$/,'$'));
+export const allowedBy=(rules,url)=>{const u=new URL(url),p=u.pathname+u.search;return !rules.disallow.some(d=>ruleRegex(d).test(p));};
+// resume: the last full read of this group was cut off, so keep going through pages already read; otherwise a page that
+// is all known means the rest is too, and the weekly run stops there.
+export async function readSource(src,{fetchImpl,pages,maxNew,seen,orders,since='2025-01-20',log=()=>{},wait=1000,resume=false,rules={delay:0,disallow:[]}}){
+  wait=Math.max(wait,rules.delay*1000);
   let fresh=0,known=0,pagesRead=0,failed=null;const listed=new Set();
   for(let p=0;p<pages;p++){
     let html;
+    if(p>0&&wait)await new Promise(r=>setTimeout(r,wait));
     try{const r=await fetchImpl(src.list(p),{headers:{'user-agent':UA}});if(!r.ok){failed=`list page ${p} answered ${r.status}`;break;}html=await r.text();}catch(e){failed=e.message;break;}
-    const links=articleLinks(html,src);if(!links.length)break;
+    const links=articleLinks(html,src).filter(u=>allowedBy(rules,u));if(!links.length)break;
     if(links.every(u=>listed.has(u)))break; // a site that ignores the page number, or the end of its list
     pagesRead++;
     links.forEach(u=>listed.add(u));
+    const caughtUp=links.every(u=>seen[u]); // judged before this page's new statements are added
     for(const u of links){
       if(seen[u]){known++;continue;}
-      if(fresh>=maxNew){failed=`stopped at ${maxNew} new pages; the next run continues`;return {fresh,known,pagesRead,failed};}
+      if(fresh>=maxNew){failed=`stopped at ${maxNew} new pages; the next run continues`;return {fresh,known,pagesRead,failed,complete:false};}
       try{const r=await fetchImpl(u,{headers:{'user-agent':UA}});if(!r.ok)continue;const h=await r.text();
         const title=titleOf(h),date=dateOf(h),text=textOf(h);seen[u]={org:src.org,side:src.side,title,date,orders:ordersNamed(text,orders),possible:possibleOrders(title,text,date,orders)};fresh++;}catch{}
       if(wait)await new Promise(r=>setTimeout(r,wait));
     }
     log(`${src.org}: page ${p+1}, ${fresh} new statements`);
+    if(!resume&&caughtUp)break; // caught up: everything from here on was read by an earlier run
     const dated=links.map(u=>seen[u]?.date).filter(Boolean);if(since&&dated.length*2>=links.length&&dated.filter(d=>d<since).length>=dated.length*0.8)break; // 80%: one pinned newer item can't keep a page of old ones going // the whole page is older than the term
   }
-  return {fresh,known,pagesRead,failed};
+  return {fresh,known,pagesRead,failed,complete:!failed};
 }
 
 // One line per group at the end of its reading, so none is ever skipped silently: read, up to date, or not read and why.
@@ -130,10 +151,14 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const orders=Object.values(all).flatMap(p=>(p.orders||[]).filter(o=>o.type==='executive_order').map(o=>({id:o.id,number:o.number,title:o.title,signed:o.signed,type:o.type})));
   const seen=read(SEEN)||{},today=new Date().toISOString().slice(0,10),status=[];
   const pages=+arg('--pages',300),maxNew=+arg('--max-new',500),since=arg('--since','2025-01-20');
+  const before=Object.fromEntries((read(OUT)?.sources||[]).map(x=>[x.org,x]));
+  // The group's saved statements from a source no longer read (its terms bar automated readers) are dropped.
+  const keep=new Set(SOURCES.map(x=>x.org));for(const [u,x] of Object.entries(seen))if(!keep.has(x.org))delete seen[u];
   for(const src of SOURCES){
-    const r=await readSource(src,{fetchImpl:fetch,pages,maxNew,seen,orders,since,log:console.log});
+    let rules;try{const rr=await fetch(new URL('/robots.txt',src.list(0)),{headers:{'user-agent':UA}});rules=robotsRules(rr.ok?await rr.text():'');}catch{rules=robotsRules('');}
+    const r=await readSource(src,{fetchImpl:fetch,pages,maxNew,seen,orders,since,log:console.log,resume:!before[src.org]?.complete,rules});
     console.log(sourceLine(src,r));
-    status.push({org:src.org,side:src.side,pagesRead:r.pagesRead,newStatements:r.fresh,note:r.failed});
+    status.push({org:src.org,side:src.side,pagesRead:r.pagesRead,newStatements:r.fresh,complete:!!r.complete,note:r.failed});
     fs.writeFileSync(path.join(ROOT,SEEN),JSON.stringify(seen)+'\n');
   }
   const {out,queue}=buildOutputs(seen,orders,status,today);

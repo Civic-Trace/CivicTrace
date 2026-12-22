@@ -3,17 +3,11 @@
  "built": "2026-12-22",
  "sources": [
   {
-   "org": "AFL-CIO",
-   "side": "worker",
-   "pagesRead": 3,
-   "newStatements": 0,
-   "note": null
-  },
-  {
    "org": "Teamsters",
    "side": "worker",
-   "pagesRead": 3,
+   "pagesRead": 1,
    "newStatements": 0,
+   "complete": true,
    "note": null
   },
   {
@@ -21,17 +15,24 @@
    "side": "worker",
    "pagesRead": 1,
    "newStatements": 0,
+   "complete": true,
    "note": null
   },
   {
    "org": "National Association of Manufacturers",
    "side": "business",
-   "pagesRead": 3,
+   "pagesRead": 1,
    "newStatements": 0,
+   "complete": true,
    "note": null
   }
  ],
  "notRead": [
+  {
+   "org": "AFL-CIO",
+   "side": "worker",
+   "why": "its terms of use (section 2e) bar automated readers, and its site answered an automated reader with 403, so it is read by hand only"
+  },
   {
    "org": "Economic Policy Institute",
    "side": "worker",
@@ -59,15 +60,6 @@
   }
  ],
  "orders": {
-  "eo-14171": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/public-service-organizations-and-unions-file-updated-legal-challenge-trump-vance",
-    "title": "Public Service Organizations and Unions File Updated Legal Challenge to Trump–Vance Administration Effort that Seeks to Make It Easier to Fire Civil Servants | AFL-CIO",
-    "date": "2026-03-04"
-   }
-  ],
   "eo-14257": [
    {
     "org": "National Association of Manufacturers",
@@ -181,256 +173,6 @@
   ]
  },
  "possibleByDate": {
-  "eo-14409": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-condemns-executive-order-replace-federal-workers-political-loyalists",
-    "title": "AFL-CIO Condemns Executive Order to Replace Federal Workers with Political Loyalists | AFL-CIO",
-    "date": "2026-06-04"
-   }
-  ],
-  "eo-14410": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-condemns-executive-order-replace-federal-workers-political-loyalists",
-    "title": "AFL-CIO Condemns Executive Order to Replace Federal Workers with Political Loyalists | AFL-CIO",
-    "date": "2026-06-04"
-   }
-  ],
-  "eo-14397": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-one-year-trumps-union-busting-executive-order",
-    "title": "AFL-CIO on One Year Since Trump’s Union-Busting Executive Order | AFL-CIO",
-    "date": "2026-03-27"
-   }
-  ],
-  "eo-14398": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-one-year-trumps-union-busting-executive-order",
-    "title": "AFL-CIO on One Year Since Trump’s Union-Busting Executive Order | AFL-CIO",
-    "date": "2026-03-27"
-   }
-  ],
-  "eo-14365": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-trumps-big-tech-power-grab-dangerous-unpopular-and-illegal",
-    "title": "AFL-CIO: Trump’s Big Tech Power Grab Is Dangerous, Unpopular and Illegal | AFL-CIO",
-    "date": "2025-12-11"
-   }
-  ],
-  "eo-14366": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/labor-movement-delivers-bipartisan-victory-house-passes-bill-restore-federal-workers",
-    "title": "Labor Movement Delivers Bipartisan Victory as House Passes Bill to Restore Federal Workers’ Union Rights | AFL-CIO",
-    "date": "2025-12-11"
-   }
-  ],
-  "eo-14349": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/labor-movement-applauds-senate-introduction-protect-americas-workforce-act",
-    "title": "Labor Movement Applauds Senate Introduction of Protect America’s Workforce Act | AFL-CIO",
-    "date": "2025-09-17"
-   }
-  ],
-  "eo-14341": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-blasts-new-trump-administration-union-busting-executive-order-issued-ahead",
-    "title": "AFL-CIO Blasts New Trump Administration Union-Busting Executive Order Issued Ahead of Labor Day | AFL-CIO",
-    "date": "2025-08-28"
-   }
-  ],
-  "eo-14343": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-blasts-new-trump-administration-union-busting-executive-order-issued-ahead",
-    "title": "AFL-CIO Blasts New Trump Administration Union-Busting Executive Order Issued Ahead of Labor Day | AFL-CIO",
-    "date": "2025-08-28"
-   }
-  ],
-  "eo-14344": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-blasts-new-trump-administration-union-busting-executive-order-issued-ahead",
-    "title": "AFL-CIO Blasts New Trump Administration Union-Busting Executive Order Issued Ahead of Labor Day | AFL-CIO",
-    "date": "2025-08-28"
-   }
-  ],
-  "eo-14287": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-president-trumps-first-100-days-labor-movement-does-not-fall-line-autocrats",
-    "title": "AFL-CIO President on Trump’s First 100 Days: ‘The Labor Movement Does Not Fall in Line for Autocrats’ | AFL-CIO",
-    "date": "2025-04-29"
-   }
-  ],
-  "eo-14288": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-president-trumps-first-100-days-labor-movement-does-not-fall-line-autocrats",
-    "title": "AFL-CIO President on Trump’s First 100 Days: ‘The Labor Movement Does Not Fall in Line for Autocrats’ | AFL-CIO",
-    "date": "2025-04-29"
-   }
-  ],
-  "eo-14286": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-president-trumps-first-100-days-labor-movement-does-not-fall-line-autocrats",
-    "title": "AFL-CIO President on Trump’s First 100 Days: ‘The Labor Movement Does Not Fall in Line for Autocrats’ | AFL-CIO",
-    "date": "2025-04-29"
-   }
-  ],
-  "eo-14277": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-president-applauds-ruling-restore-federal-workers-collective-bargaining",
-    "title": "AFL-CIO President Applauds Ruling to Restore Federal Workers’ Collective Bargaining Rights | AFL-CIO",
-    "date": "2025-04-25"
-   }
-  ],
-  "eo-14279": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-president-applauds-ruling-restore-federal-workers-collective-bargaining",
-    "title": "AFL-CIO President Applauds Ruling to Restore Federal Workers’ Collective Bargaining Rights | AFL-CIO",
-    "date": "2025-04-25"
-   }
-  ],
-  "eo-14281": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-president-applauds-ruling-restore-federal-workers-collective-bargaining",
-    "title": "AFL-CIO President Applauds Ruling to Restore Federal Workers’ Collective Bargaining Rights | AFL-CIO",
-    "date": "2025-04-25"
-   }
-  ],
-  "eo-14251": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-president-federal-collective-bargaining-executive-order-very-definition",
-    "title": "AFL-CIO President on Federal Collective Bargaining Executive Order: “Very Definition of Union-Busting” | AFL-CIO",
-    "date": "2025-03-27"
-   }
-  ],
-  "eo-14253": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-president-federal-collective-bargaining-executive-order-very-definition",
-    "title": "AFL-CIO President on Federal Collective Bargaining Executive Order: “Very Definition of Union-Busting” | AFL-CIO",
-    "date": "2025-03-27"
-   }
-  ],
-  "eo-14248": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-president-federal-collective-bargaining-executive-order-very-definition",
-    "title": "AFL-CIO President on Federal Collective Bargaining Executive Order: “Very Definition of Union-Busting” | AFL-CIO",
-    "date": "2025-03-27"
-   },
-   {
-    "org": "National Association of Manufacturers",
-    "side": "business",
-    "url": "https://nam.org/critical-minerals-executive-order-strengthens-u-s-manufacturing/",
-    "title": "Critical Minerals Executive Order Strengthens U.S. Manufacturing - NAM",
-    "date": "2025-03-25"
-   }
-  ],
-  "eo-14242": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-president-responds-executive-order-dismantling-department-education",
-    "title": "AFL-CIO President Responds to Executive Order Dismantling the Department of Education | AFL-CIO",
-    "date": "2025-03-20"
-   }
-  ],
-  "eo-14189": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-statement-us-withdrawal-paris-climate-agreement",
-    "title": "AFL-CIO Statement on the U.S. Withdrawal from the Paris Climate Agreement | AFL-CIO",
-    "date": "2025-01-31"
-   }
-  ],
-  "eo-14171": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-president-trumps-unprecedented-attack-immigrant-workers-and-their-families",
-    "title": "AFL-CIO President: ‘Trump’s Unprecedented Attack on Immigrant Workers and Their Families Weaken America’ | AFL-CIO",
-    "date": "2025-01-21"
-   }
-  ],
-  "eo-14148": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-president-trumps-unprecedented-attack-immigrant-workers-and-their-families",
-    "title": "AFL-CIO President: ‘Trump’s Unprecedented Attack on Immigrant Workers and Their Families Weaken America’ | AFL-CIO",
-    "date": "2025-01-21"
-   }
-  ],
-  "eo-14150": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/afl-cio-president-trumps-unprecedented-attack-immigrant-workers-and-their-families",
-    "title": "AFL-CIO President: ‘Trump’s Unprecedented Attack on Immigrant Workers and Their Families Weaken America’ | AFL-CIO",
-    "date": "2025-01-21"
-   }
-  ],
-  "eo-13984": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/bidens-executive-order-emergency-safety-protections-will-save-lives",
-    "title": "Biden’s Executive Order on Emergency Safety Protections Will Save Lives | AFL-CIO",
-    "date": "2021-01-21"
-   }
-  ],
-  "eo-13978": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/bidens-executive-order-emergency-safety-protections-will-save-lives",
-    "title": "Biden’s Executive Order on Emergency Safety Protections Will Save Lives | AFL-CIO",
-    "date": "2021-01-21"
-   }
-  ],
-  "eo-13979": [
-   {
-    "org": "AFL-CIO",
-    "side": "worker",
-    "url": "https://aflcio.org/press/releases/bidens-executive-order-emergency-safety-protections-will-save-lives",
-    "title": "Biden’s Executive Order on Emergency Safety Protections Will Save Lives | AFL-CIO",
-    "date": "2021-01-21"
-   }
-  ],
   "eo-14246": [
    {
     "org": "National Association of Manufacturers",
@@ -441,6 +183,15 @@
    }
   ],
   "eo-14247": [
+   {
+    "org": "National Association of Manufacturers",
+    "side": "business",
+    "url": "https://nam.org/critical-minerals-executive-order-strengthens-u-s-manufacturing/",
+    "title": "Critical Minerals Executive Order Strengthens U.S. Manufacturing - NAM",
+    "date": "2025-03-25"
+   }
+  ],
+  "eo-14248": [
    {
     "org": "National Association of Manufacturers",
     "side": "business",
