@@ -8,3 +8,4 @@ node_modules/
 __pycache__/
 # Senate eFD report pages saved by hand (npm run efd:import); public records, kept on your computer only.
 efd-downloads/
+.DS_Store

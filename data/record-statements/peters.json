@@ -2,12 +2,26 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "peters",
  "name": "Gary C. Peters",
- "built": "2026-12-19",
+ "built": "2026-12-21",
  "counts": {
-  "speeches": 35,
-  "sentences": 306
+  "speeches": 36,
+  "sentences": 311
  },
  "statements": [
+  {
+   "date": "2026-12-19",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: STRONG COMMUNITIES ACT OF 2025",
+   "title": "STRONG COMMUNITIES ACT OF 2025",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6793.htm",
+   "sentences": [
+    "As we know, many communities across the country are facing two equally pressing challenges when it comes to public safety: recruiting and retaining law enforcement officers, as well as strengthening the trust between those officers and the communities that they serve.",
+    "The Strong Communities Act, which I am proud to lead with my colleague Senator John Cornyn from Texas, would foster community- oriented policing across the country through incentives for law enforcement officers and recruits who choose to work in the places they call home.",
+    "These grants would support law enforcement training for individuals who agree to serve as a full-time public safety officer in their home community for at least 4 years following their training, and the law enforcement agency must be located within 7 to 20 miles of where they live.",
+    "By encouraging community-oriented policing, this bipartisan bill would strengthen relationships between local law enforcement agencies and the neighborhoods they serve.",
+    "And with that, Mr. President, as in legislative session and notwithstanding rule XXII, I ask unanimous consent that the Senate proceed to the immediate consideration of Calendar No. 82, S. 1316."
+   ]
+  },
   {
    "date": "2026-12-17",
    "source": "floor",

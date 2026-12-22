@@ -2,12 +2,50 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "durbin",
  "name": "Richard J. Durbin",
- "built": "2026-12-20",
+ "built": "2026-12-21",
  "counts": {
-  "speeches": 391,
-  "sentences": 3821
+  "speeches": 395,
+  "sentences": 3833
  },
  "statements": [
+  {
+   "date": "2026-12-19",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Nomination of James P. Sullivan (Executive Session)",
+   "title": "Nomination of James P. Sullivan (Executive Session)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6765-9.htm",
+   "sentences": [
+    "On November 3, Texas voters soundly rejected Justice Sullivan's bid to be reelected to the Texas Supreme Court."
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SAM GRAVES WATER RESOURCES DEVELOPMENT ACT OF 2026",
+   "title": "SAM GRAVES WATER RESOURCES DEVELOPMENT ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6806-2.htm",
+   "sentences": [
+    "Calendar Number 963: Timothy Westlake, of Wisconsin, to be Assistant Secretary for Mental Health and Substance Use, Department of Health and Human Services.",
+    "Calendar Number 1001: Marc Dillard, of Virginia, a Career Member of the Senior Foreign Service, Class of Minister-Counselor, to be Ambassador Extraordinary and Plenipotentiary of the United States of America to the Republic of Madagascar, and to serve concurrently and without additional compensation as Ambassador Extraordinary and Plenipotentiary of the United States of America to the Union of the Comoros.",
+    "Calendar Number 1019: Michael Tierney, of Pennsylvania, to be an Assistant Secretary of Veterans Affairs (Office of Accountability and Whistleblower Protection).",
+    "Calendar Number 1033: Austin Holmes, of Florida, to be Ambassador Extraordinary and Plenipotentiary of the United States of America to the Republic of Haiti.",
+    "Calendar Number 1056: Mark Aesch, of Florida, to be Federal Transit Administrator."
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Nomination of Gregory Todd Butler (Executive Calendar)",
+   "title": "Nomination of Gregory Todd Butler (Executive Calendar)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6813-2.htm",
+   "sentences": [
+    "A substantial portion of Mr. Butler's legal practice has involved the defense of law enforcement officers engaged in egregious misconduct, including the excessive use of force and malicious prosecution.",
+    "In another case, Mr. Butler defended police officers who forced a mentally disabled teenager to engage in a boxing match with a police officer and to forcibly ingest a large amount of cinnamon, which was recorded for a social media challenge.",
+    "However, Mr. Butler has advised law enforcement officials to avoid consent decrees, calling them ``dangerous.'' How can litigants advocating for consent decrees have faith that Mr. Butler will review them without bias or favoritism towards correctional institutions or law enforcement agencies?",
+    "A group of civil rights organizations, including the NAACP, have joined her call to oppose Mr. Butler's nomination, as has the National Organization of Black Law Enforcement Executives.",
+    "For these reasons, I will oppose Mr. Butler's nomination."
+   ]
+  },
   {
    "date": "2026-12-18",
    "source": "floor",
@@ -26,6 +64,16 @@
    "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6721-3.htm",
    "sentences": [
     "I urge my colleagues to oppose it."
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Nomination of Bradford J. Kelley (Executive Calendar)",
+   "title": "Nomination of Bradford J. Kelley (Executive Calendar)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6730-6.htm",
+   "sentences": [
+    "I urge my colleagues to oppose his nomination."
    ]
   },
   {

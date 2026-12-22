@@ -1,0 +1,16 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "lofgren",
+ "name": "Zoe Lofgren",
+ "built": "2026-12-22",
+ "claims": [
+  {
+   "claim": "\"The 2020 election was the most secure election conducted in modern history.\"",
+   "claimant": "Zoe Lofgren",
+   "date": "2021-01-07",
+   "publisher": "PolitiFact",
+   "rating": "This is accurate.",
+   "url": "https://politifact.com/article/2021/jan/06/day-crisis-us-capitol-fact-checked/"
+  }
+ ]
+}

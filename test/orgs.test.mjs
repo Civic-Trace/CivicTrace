@@ -49,7 +49,7 @@ test('hover cards: a header line, then titled bullets; a trade is named only whe
   assert.match(orgs.pac(data.pacNames.length-1),/• Type: /);
 });
 test('Heritage Action\'s card uses the owner\'s wording',()=>{
-  assert.match(orgs.rating('heritage'),/• Who: Conservative advocacy group, the lobbying arm of the Heritage Foundation$/);
+  assert.match(orgs.rating('heritage'),/• Who: Conservative advocacy group, the lobbying arm of the Heritage Foundation(\n|$)/);
 });
 
 test('a name the caller knows is a PAC or spender always gets the same card; an unknown plain name still gets none',()=>{

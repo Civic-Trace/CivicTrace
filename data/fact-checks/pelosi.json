@@ -1,0 +1,80 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "pelosi",
+ "name": "Nancy Pelosi",
+ "built": "2026-12-22",
+ "claims": [
+  {
+   "claim": "Former President Donald Trump “has the worst record of job loss of any president.”",
+   "claimant": "Nancy Pelosi",
+   "date": "2024-04-29",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2024/may/02/nancy-pelosi/nancy-pelosi-omits-pandemic-in-singling-out-job-lo/"
+  },
+  {
+   "claim": "The Republican tax bill passed in 2017 \"gave 83% of the benefits to the top 1%.\"",
+   "claimant": "Nancy Pelosi",
+   "date": "2021-03-14",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2021/mar/16/nancy-pelosi/nancy-pelosi-repeats-incomplete-talking-point-2017/"
+  },
+  {
+   "claim": "HEROES Act would eliminate state requirements for voter IDs in federal elections",
+   "claimant": "Nancy Pelosi",
+   "date": "2020-05-23",
+   "publisher": "USA Today",
+   "rating": "True",
+   "url": "https://www.usatoday.com/story/news/factcheck/2020/05/23/fact-check-houses-heroes-act-changes-state-voter-id-requirements/5203381002/"
+  },
+  {
+   "claim": "“Even President Trump’s own EPA has admitted that this rule (on air pollutants) threatens to cause serious health problems including brain damage and death and to inflict billions of dollars of economic damage on our struggling economy.”",
+   "claimant": "Nancy Pelosi",
+   "date": "2020-04-16",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2020/apr/23/nancy-pelosi/nancy-pelosi-right-epa-said-its-own-new-rule-air-p/"
+  },
+  {
+   "claim": "\"There’s bipartisan consensus that (Matthew Whitaker’s) appointment violates the Appointments Clause of the Constitution.\"",
+   "claimant": "Nancy Pelosi, D-Calif.",
+   "date": "2018-11-29",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2018/nov/29/nancy-pelosi/nancy-pelosi-wrong-legal-debate-over-attorney-gene/"
+  },
+  {
+   "claim": "\"Between the first and second quarters of 2018 — after the tax cuts were enacted — real wages fell by 1.8 percent.\"",
+   "claimant": "Nancy Pelosi",
+   "date": "2018-08-01",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2018/aug/01/nancy-pelosi/did-wages-fall-18-percent-after-donald-trumps-tax/"
+  },
+  {
+   "claim": "Reauthorizing the Children’s Health Insurance Program \"for six years saves $1 billion\" and doing it for 10 years saves $6 billion.",
+   "claimant": "Nancy Pelosi",
+   "date": "2018-01-24",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2018/jan/24/nancy-pelosi/nancy-pelosi-correct-renewing-kids-health-program/"
+  },
+  {
+   "claim": "The GOP tax plan \"Sabotages the health care of 13 MILLION Americans.\"",
+   "claimant": "Nancy Pelosi",
+   "date": "2017-11-29",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2017/nov/29/nancy-pelosi/pelosis-problematic-claim-gop-tax-plan-sabotages-h/"
+  },
+  {
+   "claim": "Says the GOP plan raises “middle class” taxes by $470 billion.",
+   "claimant": "Nancy Pelosi",
+   "date": "2017-10-12",
+   "publisher": "FactCheck.org",
+   "rating": "Spins the Facts",
+   "url": "https://www.factcheck.org/2017/10/tax-hike-benefit-middle-class/"
+  }
+ ]
+}

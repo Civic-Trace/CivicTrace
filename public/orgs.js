@@ -6,6 +6,7 @@
 import {categoryAlign,spenderSector,ALIGN_LABEL,SECTOR_LABEL_EXTRA} from './influence.js';
 import {employerIndustry} from './employer-type.js';
 import {pacTypeOf,pacKind,PAC_KINDS} from './pac-types.js';
+import {RATING_STANCES} from './rating-stances.js';
 
 // The groups whose scorecards and key-vote letters are collected (research.json groupPos), by key.
 export const GROUP_ABOUT={
@@ -113,11 +114,11 @@ export const RATING_ABOUT={
   iaff:'Union of professional fire fighters and emergency medical workers. It grades members of Congress A to F on votes and bills that affect them.',
   afa:'Nonprofit behind the America First Scorecard. It gives members of Congress a letter grade on stand-alone bills about immigration, trade and foreign policy.',
   lugar:'Nonpartisan group founded by former Sen. Richard Lugar that promotes bipartisan governance. Its Bipartisan Index scores members on how often they work across the aisle.',
-  centeraction:'Center Action Fund is the political arm of Center for Biological Diversity, which focuses on environmental protection and wildlife conservation. Its 119th scorecard reports current and lifetime alignment with its environmental positions; absences count against members.',
+  centeraction:'Center Action Fund is the political arm of Center for Biological Diversity, which focuses on environmental protection and wildlife conservation. Its 119th Congress scorecard reports current and lifetime alignment with its positions; absences count against members.',
   defendthevote:'Defend the Vote Action Fund is a voting-rights and democracy advocacy organization. Its 2025–26 scorecard grades support for voting-rights and election-integrity measures and opposition to bills it says weaken democracy, transparency or accountability.',
-  ila:'The Institute for Legislative Analysis is a limited-government research and advocacy organization. Its 2025 Limited Government Index measures the weighted share of scored votes matching its positions; members with too few votes go ungraded.',
+  ila:'The Institute for Legislative Analysis is a limited-government research and advocacy organization. Its 2025 Limited Government Index measures the weighted share of scored votes matching its positions; members with too few rated votes are left ungraded.',
   monroesociety:'The Monroe Society describes itself as an American nationalist organization. Its 119th Congress scorecard compares weighted roll-call votes with its positions on immigration, foreign policy, trade, workers and integrity; members with insufficient votes are marked incomplete.',
-  mfaaction:'Moms for America Action is a conservative advocacy group focused on parental rights, education and family policy. Its 2025 scorecard reports the share of weighted votes matching its positions across policy categories, with a vote minimum.',
+  mfaaction:'Moms for America Action is a conservative advocacy group focused on parental rights, education and family policy. Its 2025 scorecard reports the share of weighted votes matching its positions across several categories, with a minimum-vote threshold.',
 };
 // Well-known committees by name (compared without case or punctuation).
 const NAMED_ABOUT={
@@ -221,7 +222,10 @@ export function leanLine(x,years=[],verb='backs'){
 // lean: the header line or null for none. rows: [title, value] pairs, empty ones skipped.
 // kind: the small line under the name ("PAC", "Rating group · conservative scorecard"), shown in brackets for the renderer.
 function card(lean,rows,kind){
-  const b=rows.map(([t,v])=>`• ${t}: ${v?cut(v):'Not read yet'}`);
+  const b=rows.map(([t,v])=>{
+    const text=typeof v==='string'?v:v?.text,items=Array.isArray(v?.bullets)?v.bullets:[];
+    return `• ${t}: ${text?cut(text):'Not read yet'}${items.length?'\n'+items.map(x=>`  - ${x}`).join('\n'):''}`;
+  });
   return `\n${kind?`[${kind}]\n`:''}${lean?lean+'\n':''}${b.join('\n')}`;
 }
 // A hand-written description as rows: the first sentence is Who, the others are titled by what they say.
@@ -298,7 +302,8 @@ export function makeOrgs(data,extra=null){
     const t=RATING_ABOUT[key]||GROUP_ABOUT[key];if(!t)return null;
     const l=L(),x=l.groupLean?.ratings?.[key]||l.groupLean?.groups?.[key],r=l.ratings?.groups?.[key],ov=RATING_CARD[key];
     const by=Object.fromEntries(rowsOf(t));
-    return card(leanLine(x,l.groupLean?.cycles),[['Who',x?.why?`${cut(ov?.who||by.Who)}. ${x.why}`:ov?.who||by.Who]],`Rating group${r?.lean==='conservative'?' · conservative scorecard':r?.lean==='liberal'?' · liberal scorecard':''}`);
+    const who=x?.why?`${cut(ov?.who||by.Who)}. ${x.why}`:ov?.who||by.Who;
+    return card(leanLine(x,l.groupLean?.cycles),[['Who',{text:who,bullets:RATING_STANCES[key]}]],`Rating group${r?.lean==='conservative'?' · conservative scorecard':r?.lean==='liberal'?' · liberal scorecard':''}`);
   }
   // kind narrows the lookup when the caller knows what the name is: 'pac', 'spender', 'employer' or 'group'.
   // fallback: the caller knows the name is a PAC or spender, so a name we have nothing on still gets the same card, saying so.

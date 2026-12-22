@@ -1,0 +1,16 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "mcbath",
+ "name": "Lucy McBath",
+ "built": "2026-12-22",
+ "claims": [
+  {
+   "claim": "Says Karen Handel \"slashed the Centers for Disease Control's ability to fight diseases, cutting millions in research funding.\"",
+   "claimant": "Lucy McBath",
+   "date": "2020-09-28",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2020/oct/23/lucy-mcbath/georgia-rep-lucy-mcbath-cherry-picks-attack-karen/"
+  }
+ ]
+}

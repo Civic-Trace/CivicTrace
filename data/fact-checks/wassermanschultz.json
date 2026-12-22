@@ -1,0 +1,24 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "wassermanschultz",
+ "name": "Debbie Wasserman Schultz",
+ "built": "2026-12-22",
+ "claims": [
+  {
+   "claim": "“Syria and Nicaragua are the only nations that didn’t sign the Paris Agreement. Nicaragua said it wasn’t tough enough.”",
+   "claimant": "Debbie Wasserman Schultz",
+   "date": "2017-06-01",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2017/jun/01/debbie-wasserman-schultz/are-nicaragua-and-syria-only-countries-not-sign-pa/"
+  },
+  {
+   "claim": "Superdelegates \"have never been a determining factor in who our nominee is since they've been in place since 1984.\"",
+   "claimant": "Debbie Wasserman Schultz",
+   "date": "2016-05-11",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2016/mar/22/debbie-wasserman-schultz/debbie-wasserman-schultz-says-superdelegates-never/"
+  }
+ ]
+}
