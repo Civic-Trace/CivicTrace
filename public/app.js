@@ -2079,7 +2079,7 @@ function panePushes(s,pane,x){
     notes:[['Pending isn\'t failed.','A bill in a Congress that is still sitting has no outcome yet. The score waits until it ends rather than counting only the wins so far.'],['Unknown is not zero.','Anything not read yet makes the score wait.']],
     evidenceTitle:'Evidence: pushes on Congress',
     evidence:'<p class="small">Each push with its dated letters and outcome is in <code>data/president-pushes.json</code>.</p>',
-    calc:`${stF('Weight = 1 + min(2, months from the first to the last letter ÷ 6)')}${stF('Push success = Σ weight × credit ÷ Σ weight   (credit 1 law, 0 died, 0.5 sourced partial win)')}${stF('Effectiveness = 100% × min(1, push success ÷ median of the three completed terms)')}`,
+    calc:scoreCalc('pushes',{mine:calcMine(s,[...(s.execEffectiveness?.terms||[]).map(t=>`${esc(t.label)}: ${t.resolved} of ${t.pushes} pushes decided${t.pending?`, ${t.pending} pending`:''}${t.rate!=null?`, weighted success ${pc(t.rate)}${t.pending?" with the pending left out":""}`:''}`),e.median!=null?`Median of the three completed terms: ${pc(e.median)}`:'',e.low!=null?`Range while pending: ${e.low}% if none of the ${e.pending} pending pushes pass, ${e.high}% leaving them out`:'',x.pct!=null?`Effectiveness: ${pct1(x.pct)}`:`Not graded yet`].filter(Boolean))}),
     assumptions:['Only bills and joint resolutions count: a simple or concurrent resolution can\'t become law.','One letter makes a push of weight 1, for wins and failures alike.','Speeches and executive orders are not counted until they are read for every term.'],
     method:'showsup'});
 }

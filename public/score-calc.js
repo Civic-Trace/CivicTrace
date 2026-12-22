@@ -4,7 +4,7 @@
 // Every number comes from the same constants the scores use, so a page can't drift from what's counted.
 // scoreCalc(key, {pres, mine, graceMonths}) returns the HTML. pres is true on a president's tab, where a formula can differ;
 // mine is the "This person's score" box (HTML), built by the caller from that person's own result.
-import {TRUSTWORTHY,TRUTH_POINTS,PEOPLE_FIRST,EXECUTIVE_SPLIT,IDEOLOGY_FIRM,EFFECTIVENESS,ACROSS_MIN,ABOVE_BOARD,TRADE_CONFLICTS,leanLabel} from './six-scores.js';
+import {TRUSTWORTHY,TRUTH_POINTS,PEOPLE_FIRST,EXECUTIVE_SPLIT,IDEOLOGY_FIRM,EFFECTIVENESS,ACROSS_MIN,PUSHES,ABOVE_BOARD,TRADE_CONFLICTS,leanLabel} from './six-scores.js';
 import {HILL_POWER,CONFLICT_WEIGHTS,SHOWING_UP_PER_POINT,SHOWING_UP_MIN_VOTES,GET_IT_DONE_MIN_BILLS} from './integrity.js';
 import {QPOINTS,MIN_POINTS,IDEOLOGY_MIN_CATEGORIES} from './question-scores.js';
 import {ETHICS_COST,CASE_KIND,CASE_AGE,LATE_DAYS,MIN_PVP_ACTIONS,CORP_COMPROMISED,PROMISE_WEIGHT} from './grades.js';
@@ -86,6 +86,20 @@ function effectiveness({mine}){
   return wrap(formula,rest,mine,'Roll calls: Voteview. Sponsored bills: Congress.gov. Cosponsors: GovInfo\'s bill status files. The Center for Effective Lawmaking\'s scores (Volden and Wiseman, thelawmakers.org) wait for its permission.');
 }
 
+// ---------- 3b. A president's Effectiveness: pushes on Congress (approved Dec. 22, 2026) ----------
+function pushes({mine}){
+  const formula=f('Effectiveness (president)','100% × min(1, push success ÷ the median of the three completed terms)','Obama 2013–2017, Trump 2017–2021, Biden 2021–2025')+hr
+    +f('Push success','Σ (weight × credit) ÷ Σ weight','over the pushes with an outcome')
+    +f('Weight','1 + min(2, months from the first to the last call ÷ 6)','one call weighs 1; a year or more weighs 3')
+    +f('Credit','law 1 · sourced partial win ½ · died 0','pending: no credit yet')
+    +f('A push','a bill, or a family of bills that are the same push, the White House formally supported','each letter is a dated call');
+  const rest=`<h4>What goes in</h4>${ul(['The White House\'s formal positions on bills (Statements of Administration Policy), from the American Presidency Project, back to 2013','What became of each bill, from GovInfo\'s bill status files: law, partly enacted, died or still pending','The same record for the completed terms before, as the comparison','Not counted yet: speeches and executive orders, until they are read for every term. An order will count only when its own text asks Congress for a named bill or goal.'])}
+  <h4>Weights</h4>${grid(card('Weight of a push','Longer pushes count more',rows([['One call, or under a month','1'],['Pressed for 6 months','2'],['Pressed for a year or more','3']])),card('Credit for a push','Wins and failures found the same way',rows([['Became law in the term','1'],['A law passed part of the specific ask','½'],['Every bill died, its Congress ended','0'],['Its Congress is still sitting','pending']],true)))}
+  <h4>What it takes to get a grade</h4>${card(null,null,rows([['Pushes with an outcome, in each of 4 terms',`at least ${PUSHES.minResolved}`,true],['A push still pending in the current term','the score waits and shows a range'],['A term not fully read','unknown, never zero'],['Days at personal properties','not scored']],true))}
+  <h4>Notes</h4>${ul(['Effective isn\'t the same as good: a push for a bill you dislike counts the same as one you like. Working Families First and Trustworthy cover what the bills do.','Only bills and joint resolutions count: a simple or concurrent resolution can\'t become law.','Pending isn\'t failed: a bill in a Congress still sitting has no outcome. The score waits until it ends rather than counting only the wins so far.','Unknown is not zero. The same record is read for every term.'])}`;
+  return wrap(formula,rest,mine,'Dated calls: Statements of Administration Policy, American Presidency Project. What became of each bill: GovInfo\'s bill status files, 113th Congress on. Each push with its letters is in data/president-pushes.json.');
+}
+
 // ---------- 5. Ethics Record ----------
 function ethics({pres,mine}){
   const W=ABOVE_BOARD.weights,C=CONFLICT_WEIGHTS,T=TRADE_CONFLICTS.weights;
@@ -125,5 +139,5 @@ function families({pres,mine}){
   return wrap(formula,rest,mine,'Votes and bills: Congress.gov and Voteview. Positions: each worker and business group\'s published key votes, letters and scorecards, and the nonpartisan studies cited on each bill. Funders: the FEC. Lobbying: LDA.gov reports. State bills: Iowa\'s lobbyist declarations and Maryland\'s committee testimony.');
 }
 
-const BUILD={ideology,word:trustworthy,showsup:effectiveness,aboveboard:ethics,peoplefirst:families};
+const BUILD={pushes,ideology,word:trustworthy,showsup:effectiveness,aboveboard:ethics,peoplefirst:families};
 export const scoreCalc=(key,opts={})=>BUILD[key]?.(opts)||'';
