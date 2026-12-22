@@ -5,7 +5,10 @@
 //   - A statement names an order only by its exact number ("Executive Order 14251", "EO 14251") or its exact full title
 //     (four or more words), never by topic, so one group's statement on a different order can't be pinned to this one.
 //   - A group whose site refuses automated readers is listed as "not read", never as "no position" (unknown is not none).
-//   node scripts/exec-order-positions.mjs [--pages 40] [--max-new 300]
+//   node scripts/exec-order-positions.mjs [--pages 300] [--max-new 500] [--since 2025-01-20]
+// Each source is read newest first until a whole page is older than --since (the start of the term), its list repeats
+// (a site that ignores the page number), or the list ends. Pages already read are skipped without a fetch, so a run that
+// was cut off by --max-new continues where it stopped.
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
@@ -18,7 +21,7 @@ const UA='Mozilla/5.0 (compatible; CivicTrace research reader)';
 export const SOURCES=[
   {key:'aflcio',org:'AFL-CIO',side:'worker',list:p=>`https://aflcio.org/press/releases?page=${p}`,link:/href="(\/press\/releases\/[^"#?]+)"/g,base:'https://aflcio.org'},
   {key:'teamsters',org:'Teamsters',side:'worker',list:p=>p?`https://teamster.org/newsroom/page/${p+1}/`:'https://teamster.org/newsroom/',link:/href="(https:\/\/teamster\.org\/20\d\d\/\d\d\/[^"#?]+)"/g,base:''},
-  {key:'cwa',org:'Communications Workers of America',side:'worker',list:p=>`https://cwa-union.org/news?page=${p}`,link:/href="(\/news\/[a-z0-9][^"#?]*)"/g,base:'https://cwa-union.org',skip:/^\/news\/(all|e-newsletter|get-involved)/},
+  {key:'cwa',org:'Communications Workers of America',side:'worker',list:p=>`https://cwa-union.org/news/releases?page=${p}`,link:/href="(\/(?:index%2Ephp\/)?news\/releases\/[^"#?]+)"/g,base:'https://cwa-union.org',fix:u=>u.replace('/index%2Ephp',''),skip:/^\/(?:index%2Ephp\/)?news\/releases\/?$/},
   {key:'nam',org:'National Association of Manufacturers',side:'business',list:p=>p?`https://nam.org/series/news/page/${p+1}/`:'https://nam.org/series/news/',link:/href="(https:\/\/nam\.org\/[a-z0-9][a-z0-9-]{25,}\/)"/g,base:''},
 ];
 // Their pages refuse automated readers from the cloud (403 on Dec. 22, 2026), or have no list a script can read yet.
@@ -63,7 +66,7 @@ export function articleLinks(html,src){
   const seen=new Set(),out=[];
   for(const m of String(html).matchAll(src.link)){
     if(src.skip?.test(m[1]))continue;
-    const u=m[1].startsWith('http')?m[1]:src.base+m[1];if(!seen.has(u)){seen.add(u);out.push(u);}
+    const u=(m[1].startsWith('http')?m[1]:src.base+m[1]).replace('/index%2Ephp','');if(!seen.has(u)){seen.add(u);out.push(u);}
   }
   return out;
 }
@@ -78,13 +81,15 @@ export function bothSides(found,orders){
   return out.sort((a,b)=>String(a.signed).localeCompare(String(b.signed)));
 }
 
-export async function readSource(src,{fetchImpl,pages,maxNew,seen,orders,log=()=>{},wait=250}){
-  let fresh=0,known=0,pagesRead=0,failed=null;
+export async function readSource(src,{fetchImpl,pages,maxNew,seen,orders,since='2025-01-20',log=()=>{},wait=250}){
+  let fresh=0,known=0,pagesRead=0,failed=null;const listed=new Set();
   for(let p=0;p<pages;p++){
     let html;
     try{const r=await fetchImpl(src.list(p),{headers:{'user-agent':UA}});if(!r.ok){failed=`list page ${p} answered ${r.status}`;break;}html=await r.text();}catch(e){failed=e.message;break;}
     pagesRead++;
     const links=articleLinks(html,src);if(!links.length)break;
+    if(links.every(u=>listed.has(u)))break; // a site that ignores the page number, or the end of its list
+    links.forEach(u=>listed.add(u));
     for(const u of links){
       if(seen[u]){known++;continue;}
       if(fresh>=maxNew){failed=`stopped at ${maxNew} new pages; the next run continues`;return {fresh,known,pagesRead,failed};}
@@ -93,6 +98,7 @@ export async function readSource(src,{fetchImpl,pages,maxNew,seen,orders,log=()=
       if(wait)await new Promise(r=>setTimeout(r,wait));
     }
     log(`${src.org}: page ${p+1}, ${fresh} new statements`);
+    const dated=links.map(u=>seen[u]?.date).filter(Boolean);if(since&&dated.length*2>=links.length&&dated.filter(d=>d<since).length>=dated.length*0.8)break; // 80%: one pinned newer item can't keep a page of old ones going // the whole page is older than the term
   }
   return {fresh,known,pagesRead,failed};
 }
@@ -116,9 +122,9 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const all=read('data/exec-actions.json')?.people||{};
   const orders=Object.values(all).flatMap(p=>(p.orders||[]).filter(o=>o.type==='executive_order').map(o=>({id:o.id,number:o.number,title:o.title,signed:o.signed,type:o.type})));
   const seen=read(SEEN)||{},today=new Date().toISOString().slice(0,10),status=[];
-  const pages=+arg('--pages',40),maxNew=+arg('--max-new',300);
+  const pages=+arg('--pages',300),maxNew=+arg('--max-new',500),since=arg('--since','2025-01-20');
   for(const src of SOURCES){
-    const r=await readSource(src,{fetchImpl:fetch,pages,maxNew,seen,orders,log:console.log});
+    const r=await readSource(src,{fetchImpl:fetch,pages,maxNew,seen,orders,since,log:console.log});
     status.push({org:src.org,side:src.side,pagesRead:r.pagesRead,newStatements:r.fresh,note:r.failed});
     fs.writeFileSync(path.join(ROOT,SEEN),JSON.stringify(seen)+'\n');
   }
