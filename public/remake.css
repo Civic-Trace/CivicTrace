@@ -1238,6 +1238,7 @@ input, select { accent-color: var(--accent); }
 .st-calc-rows .h { font-size: .72rem; color: var(--muted); text-align: right; text-transform: uppercase; letter-spacing: .06em; }
 .st-calc-rows .h.me { color: var(--ink); font-weight: 700; }
 .st-calc-rows .ours { color: var(--warn); }
+@media (max-width: 640px) { .st-calc-rows.two.wide { grid-template-columns: 1fr !important; gap: 0; } .st-calc-rows.wide > span:nth-child(odd) { margin-top: 8px; color: var(--ink); } .st-calc-rows.wide .n { text-align: left; color: var(--ink-2); } }
 .st-calc-mine { background: var(--accent-soft); border: 1px solid var(--line-2); border-radius: 12px; padding: 14px 16px; }
 .st-calc-mine .eq { font-family: var(--font-mono); font-size: .84rem; margin-top: 6px; line-height: 1.7; overflow-wrap: anywhere; }
 .st-calc .key { font-size: .78rem; color: var(--muted); margin-top: 8px; }
