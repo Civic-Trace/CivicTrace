@@ -21,10 +21,10 @@ const UA='CivicTraceResearchReader/1.0 (+https://github.com/Civic-Trace/CivicTra
 export const SOURCES=[
   {key:'teamsters',org:'Teamsters',side:'worker',list:p=>p?`https://teamster.org/newsroom/page/${p+1}/`:'https://teamster.org/newsroom/',link:/href="(https:\/\/teamster\.org\/20\d\d\/\d\d\/[^"#?]+)"/g,base:''},
   {key:'cwa',org:'Communications Workers of America',side:'worker',list:p=>`https://cwa-union.org/news/releases?page=${p}`,link:/href="(\/(?:index%2Ephp\/)?news\/releases\/[^"#?]+)"/g,base:'https://cwa-union.org',fix:u=>u.replace('/index%2Ephp',''),skip:/^\/(?:index%2Ephp\/)?news\/releases\/?$/},
-  {key:'nam',org:'National Association of Manufacturers',side:'business',list:p=>p?`https://nam.org/series/news/page/${p+1}/`:'https://nam.org/series/news/',link:/href="(https:\/\/nam\.org\/[a-z0-9][a-z0-9-]{25,}\/)"/g,base:''},
 ];
 // Their pages refuse automated readers from the cloud (403 on Dec. 22, 2026), or have no list a script can read yet.
 export const NOT_READ=[
+  {org:'National Association of Manufacturers',side:'business',why:'its terms of use bar "data mining, robots, or similar data gathering and extraction tools" without written consent'},
   {org:'AFL-CIO',side:'worker',why:'its terms of use (section 2e) bar automated readers, and its site answered an automated reader with 403, so it is read by hand only'},
   {org:'Economic Policy Institute',side:'worker',why:'its site refused automated readers (403)'},
   {org:'U.S. Chamber of Commerce',side:'business',why:'its site refused automated readers (403)'},

@@ -90,7 +90,7 @@ test('robots.txt: its crawl delay and disallowed paths are honored',()=>{
   assert.equal(allowedBy(r,'https://a.test/admin/x'),false);assert.equal(allowedBy(r,'https://a.test/press/1'),true);
 });
 test('a group whose terms bar automated readers is not read',()=>{
-  assert.ok(!SOURCES.some(s=>s.org==='AFL-CIO'));assert.ok(NOT_READ.some(n=>n.org==='AFL-CIO'&&/terms/.test(n.why)));
+  for(const org of ['AFL-CIO','National Association of Manufacturers']){assert.ok(!SOURCES.some(s=>s.org===org),org);assert.ok(NOT_READ.some(n=>n.org===org&&/terms/.test(n.why)),org);}
 });
 test('groups that could not be read are listed as not read, not as silent; the job runs weekly',()=>{
   const {out}=buildOutputs({}, orders,[],'2026-12-22');
