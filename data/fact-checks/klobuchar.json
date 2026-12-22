@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "klobuchar",
  "name": "Amy Klobuchar",
- "built": "2026-12-19",
+ "built": "2026-12-20",
  "claims": [
   {
    "claim": "People with insurance through the Affordable Care Act will see a “75% increase in premiums starting Nov. 1” if enhanced subsidies are not extended, including “twice as much in the rural areas.”",
@@ -77,11 +77,11 @@
    "url": "https://politifact.com/factchecks/2020/feb/20/amy-klobuchar/amy-klobuchar-says-majority-trump-voters-hunters-w/"
   },
   {
-   "claim": "To bring in less expensive drugs from other countries, \"you don't need Congress to get this done. The president can do this herself.",
+   "claim": "\"(Trump) said he would bring pharmaceutical costs down. He hasn't done that.\"",
    "claimant": "Amy Klobuchar",
    "date": "2020-01-23",
    "publisher": "PolitiFact",
-   "rating": "Correct, for Canada",
+   "rating": "Correct",
    "url": "https://politifact.com/article/2020/jan/23/stump-speech-analyzer-amy-klobuchar/"
   },
   {

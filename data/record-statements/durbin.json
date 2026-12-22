@@ -2,12 +2,32 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "durbin",
  "name": "Richard J. Durbin",
- "built": "2026-12-19",
+ "built": "2026-12-20",
  "counts": {
-  "speeches": 389,
-  "sentences": 3819
+  "speeches": 391,
+  "sentences": 3821
  },
  "statements": [
+  {
+   "date": "2026-12-18",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Nomination of Joseph Patrick Falvey (Executive Session)",
+   "title": "Nomination of Joseph Patrick Falvey (Executive Session)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6709.htm",
+   "sentences": [
+    "I cannot support his nomination, and I urge my colleagues to join me in opposing him."
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Nomination of Philip Lawrence Aubart (Executive Calendar)",
+   "title": "Nomination of Philip Lawrence Aubart (Executive Calendar)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6721-3.htm",
+   "sentences": [
+    "I urge my colleagues to oppose it."
+   ]
+  },
   {
    "date": "2026-12-17",
    "source": "floor",

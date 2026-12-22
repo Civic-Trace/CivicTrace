@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "kaine",
  "name": "Tim Kaine",
- "built": "2026-12-19",
+ "built": "2026-12-20",
  "claims": [
   {
    "claim": "“New Haven, Conn., had to issue bonds for a bridge after using funds for that bridge to pay for a police misconduct settlement.\"",
@@ -93,11 +93,11 @@
    "url": "https://politifact.com/factchecks/2016/oct/05/tim-kaine/tim-kaine-mostly-false-donald-trumps-social-securi/"
   },
   {
-   "claim": "Quoted Mike Pence as saying, “I don’t want to get into the name-calling business,” when asked if David Duke is “deplorable.”",
+   "claim": "Claims Donald Trump was “dissing 2 million young men and women” soldiers when he called the U.S. military \"a disaster.\"",
    "claimant": "Tim Kaine",
    "date": "2016-09-17",
    "publisher": "FactCheck.org",
-   "rating": "Not the Whole Story",
+   "rating": "Cherry Picks",
    "url": "https://www.factcheck.org/2016/09/kaine-twists-words-of-gop-rivals/"
   },
   {

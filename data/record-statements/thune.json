@@ -2,12 +2,35 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "thune",
  "name": "John Thune",
- "built": "2026-12-19",
+ "built": "2026-12-20",
  "counts": {
-  "speeches": 329,
-  "sentences": 2280
+  "speeches": 331,
+  "sentences": 2285
  },
  "statements": [
+  {
+   "date": "2026-12-18",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Farm Bill (Executive Session)",
+   "title": "Farm Bill (Executive Session)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6702-3.htm",
+   "sentences": [
+    "Our efforts began with the Working Families Tax Cuts last year, which updated a number of programs on which producers depend.",
+    "It will improve access to grazing, maximize enrollment options for producers, and expedite emergency haying in response to weather-related disasters.",
+    "Notably, in the Working Families Tax Cuts, Republicans made a generational investment in rural healthcare, putting rural providers on a more sustainable footing to be able to provide care in the future."
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Vote on Falvey Nomination (Executive Session)",
+   "title": "Vote on Falvey Nomination (Executive Session)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6709-2.htm",
+   "sentences": [
+    "Our rules call for 15-minute votes; we are going to do 15-minute votes.",
+    "So just everybody on notice that we are going to adhere to the rule."
+   ]
+  },
   {
    "date": "2026-12-17",
    "source": "floor",

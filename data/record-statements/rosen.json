@@ -2,12 +2,26 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "rosen",
  "name": "Jacky Rosen",
- "built": "2026-12-13",
+ "built": "2026-12-20",
  "counts": {
-  "speeches": 44,
-  "sentences": 431
+  "speeches": 45,
+  "sentences": 436
  },
  "statements": [
+  {
+   "date": "2026-12-18",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: NORTHERN NEVADA ECONOMIC DEVELOPMENT AND CONSERVATION ACT OF 2026",
+   "title": "NORTHERN NEVADA ECONOMIC DEVELOPMENT AND CONSERVATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6720-2.htm",
+   "sentences": [
+    "As if in legislative session and notwithstanding rule XXII, I ask unanimous consent that the Chair lay before the body the House message to accompany H.R. 2317.",
+    "Decisions like where to build a school, expand a neighborhood, construct a fire or police station, or set aside land for affordable residential housing.",
+    "Housing supply simply cannot meet the rapid influx of Nevadans.",
+    "It will make additional land available to build more housing; and it will protect more than half a million acres of land, while also conveying additional land to three Tribes in Northern Nevada: the Reno-Sparks Indian Colony, the Pyramid Lake Paiute Tribe, and the Washoe Tribe.",
+    "We are going to miss him, as he retires from public service, but this couldn't be a more fitting way to cement his long and consequential legacy."
+   ]
+  },
   {
    "date": "2026-12-11",
    "source": "floor",

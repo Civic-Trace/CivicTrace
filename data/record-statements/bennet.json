@@ -2,12 +2,22 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "bennet",
  "name": "Michael F. Bennet",
- "built": "2026-12-19",
+ "built": "2026-12-20",
  "counts": {
-  "speeches": 48,
-  "sentences": 662
+  "speeches": 49,
+  "sentences": 663
  },
  "statements": [
+  {
+   "date": "2026-12-18",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: DOLORES RIVER NATIONAL CONSERVATION AREA AND SPECIAL MANAGEMENT AREA ACT",
+   "title": "DOLORES RIVER NATIONAL CONSERVATION AREA AND SPECIAL MANAGEMENT AREA ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6734-2.htm",
+   "sentences": [
+    "I urge my colleagues in the House to pass this bill and send it to the President's desk for his signature."
+   ]
+  },
   {
    "date": "2026-12-17",
    "source": "floor",

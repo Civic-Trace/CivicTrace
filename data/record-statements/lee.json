@@ -2,12 +2,38 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "lee",
  "name": "Mike Lee",
- "built": "2026-12-13",
+ "built": "2026-12-20",
  "counts": {
-  "speeches": 37,
-  "sentences": 824
+  "speeches": 39,
+  "sentences": 832
  },
  "statements": [
+  {
+   "date": "2026-12-18",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: KAYLEIGH'S LAW ACT OF 2026",
+   "title": "KAYLEIGH'S LAW ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6727-2.htm",
+   "sentences": [
+    "Short of that, there are certain types of crimes that should disqualify the perpetrator from interacting with the victim.",
+    "We passed some great laws, including the FIRST STEP Act a few years ago.",
+    "As if in legislative session and notwithstanding rule XXII, I ask unanimous consent that the Committee on the Judiciary be discharged and the Senate proceed to the immediate consideration of H.R. 8481.",
+    "And I will let him speak for himself here in a moment, but I think we found a way forward that we can get this law passed, and we are doing so with the understanding that he and I are going to agree to work, as we have done on so many other issues.",
+    "We are going to try to get this thing passed tonight.",
+    "And if we are able to do that, then in the coming weeks and months and in the new Congress, he and I will continue to work to identify areas in which we might be able to tighten up this language because we share the same goal of protecting victims from unnecessary, unwanted, and very harmful contact with their perpetrators of the specified offenses.",
+    "So we are going to go through this thing and identify areas where unintended consequences might be possible; and, where necessary, where we can agree, we will get those tightened."
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: COUNT THE CRIMES TO CUT ACT",
+   "title": "COUNT THE CRIMES TO CUT ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6728.htm",
+   "sentences": [
+    "Mr. President, as if in legislative session and notwithstanding rule XXII, I ask unanimous consent that the Senate proceed to the immediate consideration of Calendar No. 370, H.R. 2159."
+   ]
+  },
   {
    "date": "2026-12-11",
    "source": "floor",

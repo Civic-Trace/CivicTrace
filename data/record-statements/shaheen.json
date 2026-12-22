@@ -2,12 +2,34 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "shaheen",
  "name": "Jeanne Shaheen",
- "built": "2026-12-17",
+ "built": "2026-12-20",
  "counts": {
-  "speeches": 44,
-  "sentences": 550
+  "speeches": 45,
+  "sentences": 563
  },
  "statements": [
+  {
+   "date": "2026-12-18",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: National Defense Authorization Act (Executive Calendar)",
+   "title": "National Defense Authorization Act (Executive Calendar)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6716.htm",
+   "sentences": [
+    "I know there are some in this Chamber who view their vote on this year's Defense policy bill to be a vote in favor of the President's war of choice in Iran.",
+    "And I have been very clear about my opposition for the war in Iran.",
+    "That is why, for the last month, a group of Democrats and Republicans worked to negotiate language that would stop funding for offensive operations in Iran, and it would bring costs down for Americans.",
+    "It extends prohibitions on the President's withdrawal of troops from NATO without consulting Congress.",
+    "Congress would let this lapse while the President cozies up to Vladimir Putin at Mar-a-Lago.",
+    "The bill would reauthorize security assistance for Ukraine with important guardrails to prevent the administration from diverting that assistance or forcing foreign partners to fund it.",
+    "This Defense bill reauthorizes intelligence sharing with the Ukrainian Armed Forces.",
+    "That doesn't sound to me like Vladimir Putin has any interest at all in negotiating a peace deal despite what the President says.",
+    "This bill also would put first-ever statutory guardrails on operational use of artificial intelligence.",
+    "It fences funds to Secretary Hegseth until he provides a full accounting to the American public about his execute orders regarding the boat strike campaign in the Caribbean and the tragic strikes in Minab, Iran, and Port Shuaiba in Kuwait.",
+    "It requires the Pentagon to share its full accounting with Congress on damaged U.S. infrastructure and bases in the Iran war.",
+    "So failing to pass fiscal year 2027 NDAA will not stop the war in Iran.",
+    "So I am particularly disappointed that it looks like I am going to end my term without taking a final vote on my final NDAA."
+   ]
+  },
   {
    "date": "2026-12-15",
    "source": "floor",

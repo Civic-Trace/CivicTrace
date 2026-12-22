@@ -2,12 +2,48 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "cruz",
  "name": "Ted Cruz",
- "built": "2026-12-19",
+ "built": "2026-12-20",
  "counts": {
-  "speeches": 34,
-  "sentences": 197
+  "speeches": 36,
+  "sentences": 215
  },
  "statements": [
+  {
+   "date": "2026-12-18",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: NASA REAUTHORIZATION ACT OF 2026",
+   "title": "NASA REAUTHORIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6724.htm",
+   "sentences": [
+    "Mr. President, as if in legislative session and notwithstanding rule XXII, I ask unanimous consent that the Senate proceed to the immediate consideration of H.R. 7273, which was received from the House and is at the desk.",
+    "Mr. President, today is an auspicious day for American space exploration, Texas, and the Nation's leadership in space.",
+    "More than six decades ago at Rice University, President John F. Kennedy reaffirmed this country's commitment to space exploration and challenged the Nation to complete what few thought was possible.",
+    "Earlier this year, millions watched as the Artemis II crew launched into space, circled the Earth and Moon, and went farther than anyone in human history had ever gone before.",
+    "The success of the Artemis II mission is a testament to American ingenuity, determination, and leadership.",
+    "Today, we find ourselves at yet another defining moment in the history of space exploration--maintaining leadership against our Chinese adversaries in the final frontier.",
+    "The NASA Authorization Act of 2026 authorizes the establishment of a Moon base, a critical outpost on the surface of the Moon that will have an enormous geopolitical advantage.",
+    "And now, the Senate has the opportunity to renew that commitment and lay the foundation for America's return to the Moon and send humans to Mars.",
+    "The NASA Authorization Act of 2026 gives the Agency the direction it needs to pursue that objective.",
+    "This legislation directs NASA to establish a permanent American Moon base, advance the Artemis program, provide programmatic certainty for the spacesuit program, solidify Johnson Space Center's role as the center for human spaceflight, and lay the groundwork for future missions to Mars.",
+    "America's space industry has fundamentally transformed what is possible in space exploration.",
+    "Space exploration embodies the American spirit.",
+    "I would like to thank my colleagues, Ranking Member Cantwell, House Science, Space, and Technology Committee Chairman Babin and Ranking Member Lofgren for their partnership and tireless work in crafting a bill that meets the demands of this pivotal moment in our Nation's space exploration efforts.",
+    "I also want to recognize the current and former staff on both my team and Ranking Member Cantwell's team who have devoted countless hours over many months to ensuring NASA has the tools, resources, and clear congressional direction it needs to usher in the next great era of American space exploration.",
+    "America must lead the world back to the Moon, onward to Mars, and beyond.",
+    "Last night the House passed this authorization bill by an overwhelming bipartisan margin--413 to 10--sending a strong message to our allies and adversaries that we are committed to continued American leadership in space."
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SAVE OUR SHRIMPERS ACT",
+   "title": "SAVE OUR SHRIMPERS ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6730-3.htm",
+   "sentences": [
+    "Mr. President, as if in legislative session and notwithstanding rule XXII, I ask unanimous consent that the Committee on Foreign Relations be discharged from further consideration of H.R. 2071 and the Senate proceed to its immediate consideration.",
+    "In June, I introduced the Save Our Shrimpers Act with Senators Warnock, Kennedy, and Cassidy to prevent funds distributed through international financial institutions from being used to support foreign shrimp farming, processing, or export projects."
+   ]
+  },
   {
    "date": "2026-12-17",
    "source": "floor",
