@@ -72,7 +72,7 @@ function billFromParsed(b){
   // introduced as the Survivor Justice Tax Prevention Act and enacted as the Bipartisan American Affordability and Jobs Act.
   const nameSeen=new Set(),names=[];
   for(const x of titles){const title=String(x.title||'').replace(/\s+/g,' ').trim(),type=String(x.titleType||'').trim(),k=`${type}|${title}`;if(!title||nameSeen.has(k))continue;nameSeen.add(k);names.push({type,title});}
-  return {id:`${c}-${t}-${n}`,c,t,n,title:String(b.title||'').trim(),short,names,steps:floorSteps(items(b.actions)),intro:day(b.introducedDate),area:b.policyArea?.name||null,
+  return {id:`${c}-${t}-${n}`,c,t,n,title:String(b.title||'').trim(),short,names,steps:floorSteps(items(b.actions)).map(x=>x.what==='law'&&!x.law&&items(b.laws)[0]?.number?{...x,law:String(items(b.laws)[0].number)}:x),intro:day(b.introducedDate),area:b.policyArea?.name||null,
     subjects:items(b.subjects?.legislativeSubjects).map(x=>String(x.name||'').trim()).filter(Boolean),
     summary:summary&&summary.length>SUMMARY_MAX?summary.slice(0,SUMMARY_MAX).replace(/\s+\S*$/,'')+' …':summary,
     sponsor:sp?.bioguideId?{id:String(sp.bioguideId),party:sp.party||null,state:sp.state||null}:null,
@@ -97,6 +97,9 @@ export function floorSteps(actions){
       &&!/disagree|insist|conference|with an amendment|not agreed|\bfailed\b/i.test(text))step={ch:m[1][0].toUpperCase(),what:'agreed'};
     else if(/^Vetoed by President/i.test(text))step={ch:null,what:'vetoed'};
     else if((m=/^Became Public Law No:? ?(\d+-\d+)/i.exec(text)))step={ch:null,what:'law',law:m[1]};
+    // The Library of Congress's older files (the 115th Congress's 2017 laws, e.g. the Tax Cuts and Jobs Act) record a signing
+    // as "Signed by President." with the action type BecameLaw, not "Became Public Law No: …" (found Dec. 22, 2026: 19 laws missed).
+    else if(String(a.type||'')==='BecameLaw'&&/^(Signed by President|Became (Public )?Law)/i.test(text))step={ch:null,what:'law'};
     if(!step)continue;
     const k=`${date}|${step.ch}|${step.what}`;if(seen.has(k))continue;seen.add(k);
     out.push({date,ch:step.ch,what:step.what,roll:step.what==='law'||step.what==='vetoed'?null:roll,...(step.law?{law:step.law}:{}),text:text.slice(0,240)});

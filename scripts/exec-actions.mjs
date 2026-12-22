@@ -36,7 +36,7 @@ import {fileURLToPath,pathToFileURL} from 'node:url';
 import {billScore} from '../public/grades.js';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-export const OUT='public/exec-actions.json',ALL='data/exec-actions.json',QUEUE='data/exec-order-queue.json',CODES='data/exec-order-codes.json';
+export const OUT='public/exec-actions.json',ALL='data/exec-actions.json',QUEUE='data/exec-order-queue.json',CODES='data/exec-order-codes.json',PUSHES_FILE='data/president-pushes.json';
 // Each president's terms, from inauguration to the end of the term (the day the next one is sworn in, at noon: a bill
 // signed on that day before noon is rare enough that the day goes to the incoming president).
 // The presidents whose terms Effectiveness compares a profiled president with, who have no profile of their own: the two
@@ -145,9 +145,9 @@ export async function run({root=ROOT,fetchOrdersImpl=fetchOrders,noFetch=false,l
   const pub={about:'What a president\'s signatures, vetoes and the White House\'s formal positions add to the scores (approved rules, Dec. 15, 2026): "scored" the signed or vetoed bills Working Families First scores, "statements" the White House\'s positions on those bills, "ideology" the items on the bills coded to alignment questions. From the bill index (GovInfo) and scripts/exec-statements.mjs. Written by scripts/exec-actions.mjs every day.',built:today,people:{}};
   const all={about:'Every law signed, bill vetoed and order issued in each president\'s terms (scripts/exec-actions.mjs). "coded" lists the signed or vetoed bills coded to an Ideology question (they count, public/exec-actions.json "ideology").',built:today,people:{}};
   const queue={about:'Executive orders, proclamations and memoranda not coded yet, oldest first, for the executive-order coding skill. A code is saved in data/exec-order-codes.json only after a reviewer approves it.',built:today,people:{}};
-  const lawDate=new Map(),stFile=readIf('data/exec-statements.json')||{statements:[]};
+  const lawDate=new Map(),known=new Set(),stFile=readIf('data/exec-statements.json')||{statements:[]};
   for(const [id,p] of Object.entries(TERMS)){
-    const bills=tap(indexBills(index),b=>{const d=(b.steps||[]).find(x=>x.what==='law')?.date;if(d)lawDate.set(b.id,d);});
+    const bills=tap(indexBills(index),b=>{known.add(b.id);const d=(b.steps||[]).find(x=>x.what==='law')?.date;if(d)lawDate.set(b.id,d);});
     const {acts,scored,coded:codedActs}=lawActions(bills,p.terms,{marks,coded});
     // A term's Congress with no bill files here says nothing about its laws: unknown, not none (Dec. 15, 2026: the first term's
     // 0 laws were just the 115th and 116th Congress files not being read). The weekly job now reads them all.
@@ -161,25 +161,67 @@ export async function run({root=ROOT,fetchOrdersImpl=fetchOrders,noFetch=false,l
     all.people[id]={name:p.name,terms:p.terms,unreadCongresses:unread,counts:{signed:n('signed'),vetoed:n('vetoed'),unsigned:n('unsigned'),orders:orders.length},laws:acts,coded:codedActs,orders};
     queue.people[id]=waiting(orders,codes).map(o=>({id:o.id,type:o.type,title:o.title,signed:o.signed,url:o.url}));
   }
-  pub.effectiveness=agendaStats(stFile.statements,lawDate,indexCongresses(index),{from:stFile.readFrom||null,today});
+  pub.effectiveness=pushStats(stFile.statements,lawDate,known,indexCongresses(index),{from:stFile.readFrom||null,today,families:readIf('data/president-push-families.json')});
+  // The full list of pushes (each with its calls, weight and outcome) is for review and stays out of the public file.
+  writeJSON(PUSHES_FILE,{about:'Every push on Congress behind a president\'s Effectiveness (pushStats in scripts/exec-actions.mjs): the bills, the dated White House letters (urls), weight and outcome. Built '+today+'.',built:today,terms:pub.effectiveness.terms.map(t=>({id:t.id,label:t.label,rate:t.rate,rateIfPendingFailed:t.rateIfPendingFailed,list:t.list}))});
+  pub.effectiveness={...pub.effectiveness,terms:pub.effectiveness.terms.map(({list,...t})=>t)};
   writeJSON(OUT,pub);writeJSON(ALL,all);writeJSON(QUEUE,queue);
   return {pub,all,queue};
 }
 
-// Agenda Enacted's counts (public/six-scores.js agendaEnacted): for each of the four terms, the bills the White House formally
-// supported (a statement with the position "support") in it, and how many of those became law in it. statements: the saved
-// statements; lawDate: Map bill -> the date it became law (from the bill index); have: the Congresses with bill files here;
-// from: the date the statements have been read back to (null: not all the way, so a term before it is unknown).
+// A president's pushes on Congress (approved Dec. 22, 2026; replaces Agenda Enacted, the share of supported bills that became law).
+// A push is one bill the White House formally supported (a Statement of Administration Policy with the position "support"), or one
+// family of bills that are the same push (data/president-push-families.json: the SAVE Act in 2025 and the SAVE America Act in
+// 2026). Its dated calls are those statements. Weight = 1 + min(2, months from the first to the last call ÷ 6), so a push with one
+// call weighs 1 and one held a year or more weighs 3. Credit: 1 when any of its bills became law in the term, 0 when every bill
+// is dead (its Congress ended with no law, so a pending bill is never called failed early), a partial credit from the families
+// file when a sourced law passed part of the ask, and no credit yet (pending) while a Congress is still sitting.
+// Only bills and joint resolutions count (a simple or concurrent resolution can't become law).
+// statements: saved statements; lawDate: Map bill -> the date it became law; known: Set of bills in the bill index; have: the
+// Congresses with bill files; from: how far back the statements have been read; families: data/president-push-families.json.
 export const AGENDA_TERMS=[{id:'obama2',person:'obama',label:'Obama 2013–2017',range:BENCHMARKS.obama.terms[0],benchmark:true},
   {id:'trump1',person:'trump',label:'Trump 2017–2021',range:TERMS.trump.terms[0],benchmark:true},
   {id:'biden',person:'biden',label:'Biden 2021–2025',range:BENCHMARKS.biden.terms[0],benchmark:true},
   {id:'trump2',person:'trump',label:'Trump 2025–',range:TERMS.trump.terms[1]}];
-export function agendaStats(statements,lawDate,have,{from=null,today}){
+export const PUSH={minResolved:10};
+export const congressEnds=c=>`${1789+2*c}-01-03`;
+const LAW_TYPES=new Set(['hr','s','hjres','sjres']);
+const DAYS=864e5;
+export const pushWeight=(first,last)=>1+Math.min(2,(Date.parse(last)-Date.parse(first))/DAYS/30.44/6);
+export function pushStats(statements,lawDate,known,have,{from=null,today,families=null}){
+  const fam=new Map();
+  for(const f of families?.families||[])for(const b of f.bills||[])fam.set(b,f);
   return {current:'trump2',terms:AGENDA_TERMS.map(t=>{
-    const bills=new Set();
-    for(const st of statements||[])if(st.person===t.person&&st.pos==='support'&&inTerm(st.date,[t.range]))for(const b of st.bills||[])bills.add(b);
-    const enacted=[...bills].filter(b=>{const d=lawDate.get(b);return d&&inTerm(d,[t.range]);}).length;
-    return {id:t.id,label:t.label,benchmark:!!t.benchmark,supported:bills.size,enacted,unread:unreadCongresses([t.range],have,today),statementsUnread:!(from&&from<=t.range[0])};
+    const groups=new Map();
+    for(const st of statements||[]){
+      if(st.person!==t.person||st.pos!=='support'||!inTerm(st.date,[t.range]))continue;
+      for(const b of st.bills||[]){
+        if(!LAW_TYPES.has(b.split('-')[1]))continue;
+        const f=fam.get(b),key=f?f.id:b;
+        const g=groups.get(key)||groups.set(key,{id:key,title:f?.title||st.title.replace(/^Statement of Administration Policy:\s*/,''),bills:new Set(),calls:new Map(),family:f||null}).get(key);
+        g.bills.add(b);g.calls.set(`${st.date}|${st.url}`,{date:st.date,url:st.url});
+      }
+    }
+    const list=[];let unknown=0;
+    for(const g of groups.values()){
+      const bills=[...g.bills].sort(),calls=[...g.calls.values()].sort((x,y)=>x.date.localeCompare(y.date));
+      if(!bills.every(b=>known.has(b))){unknown++;continue;}
+      const laws=bills.map(b=>lawDate.get(b)).filter(d=>d&&inTerm(d,[t.range])).sort();
+      const dead=bills.every(b=>congressEnds(Number(b.split('-')[0]))<=today);
+      const first=calls[0].date,last=calls.at(-1).date;
+      let credit=null,why;
+      if(laws.length){credit=1;why=`Became law ${laws[0]}`;}
+      else if(g.family?.partial&&dead){credit=g.family.partial.credit;why=`Partly enacted: ${g.family.partial.why}`;}
+      else if(dead){credit=0;why='Died: no law before its Congress ended';}
+      else why='Pending: its Congress is still sitting';
+      list.push({id:g.id,title:g.title,bills,first,last,calls:calls.length,weight:Math.round(pushWeight(first,last)*100)/100,credit,why,urls:calls.map(c=>c.url)});
+    }
+    list.sort((x,y)=>x.first.localeCompare(y.first)||x.id.localeCompare(y.id));
+    const done=list.filter(p=>p.credit!=null),sum=(l,f)=>l.reduce((a,p)=>a+p.weight*f(p),0);
+    const W=sum(done,()=>1),rate=W?sum(done,p=>p.credit)/W:null;
+    const all=sum(list,()=>1),rateIfFailed=all?sum(list,p=>p.credit||0)/all:null;
+    return {id:t.id,label:t.label,benchmark:!!t.benchmark,pushes:list.length,resolved:done.length,pending:list.length-done.length,unknownBills:unknown,
+      rate,rateIfPendingFailed:rateIfFailed,unread:unreadCongresses([t.range],have,today),statementsUnread:!(from&&from<=t.range[0]),list};
   })};
 }
 // The Ideology items from a president's laws and vetoes (acts: [{bill, kind, date, title, law}]) and the White House's

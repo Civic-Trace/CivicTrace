@@ -2067,7 +2067,27 @@ function paneWord(s,pane){
 const efBar=(label,mine,k,n,typ,who,score)=>`<div class="ef-cmp"><div class="ef-cmp-h"><b>${label}</b><span class="ef-score">${pct1(score)}</span></div>
   <div class="ef-track" role="img" aria-label="${esc(`${(mine*100).toFixed(1)}% against a typical ${(typ*100).toFixed(1)}%`)}"><i style="width:${Math.min(100,mine*100)}%"></i><span class="ef-typ" style="left:${Math.min(100,typ*100)}%"></span></div>
   <p class="small"><b>${k.toLocaleString('en-US')} of ${n.toLocaleString('en-US')}</b> (${(mine*100).toFixed(1)}%) · the typical ${who}: ${(typ*100).toFixed(1)}%</p></div>`;
+// A president's Effectiveness tab: their pushes on Congress (approved Dec. 22, 2026), one part instead of a member's three.
+function panePushes(s,pane,x){
+  const e=x.pushes||{},pc=v=>`${(v*100).toFixed(1)}%`,cur=(s.execEffectiveness?.terms||[]).find(t=>t.id===s.execEffectiveness.current),p=x.parts[0];
+  const termRow=t=>`<li><b>${esc(t.label)}:</b> ${t.resolved} of ${t.pushes} pushes decided${t.pending?` (${t.pending} still pending)`:''}${t.pending?`; weighted success is ${pc(t.rateIfPendingFailed)} if none of them pass`:t.rate!=null?`; weighted success ${pc(t.rate)}`:''}${t.benchmark?'':' (the term being scored)'}</li>`;
+  pane.innerHTML=stFrame(s,'showsup',{
+    res:x,formula:'Pushes on Congress = 100% × min(1, their weighted success ÷ the median of Obama 2013–2017, Trump 2017–2021 and Biden 2021–2025)',
+    breakdownNote:'A push is a bill the White House formally supported. It weighs 1 to 3 by how many months it was pressed, and earns 1 if it became law, 0 if it died, 0.5 for a sourced partial win. A push in a Congress still sitting is pending, never failed early.',
+    breakdown:partRows([{label:p.label,tip:['How often they win what they press Congress for, counting how long they pressed for what they lost.','A president who keeps pushing for something Congress won\'t pass isn\'t getting their agenda done.'],value:p.value==null?'waiting':pct1(p.value),cls:gradeCls(p.value),
+      body:`<p>${esc(p.note||'')}.</p>${e.low!=null?`<p class="small muted">Range while pending: <b>${e.low}%</b> if none of the ${e.pending} pending pushes pass, <b>${e.high}%</b> leaving them out.</p>`:''}`}]),
+    under:stCardBox('⚖','Every term, the same rule','Pushes with an outcome, and how often they won',`<ul class="st-items">${(s.execEffectiveness?.terms||[]).map(termRow).join('')}</ul><p class="small muted">The median of the three completed terms is the comparison; ${cur?`${esc(cur.label)} is the term being scored`:'the current term is being scored'}.</p>`,'','ef-card'),
+    sources:['<b>The White House\'s formal positions:</b> Statements of Administration Policy, from the American Presidency Project, back to 2013.','<b>What happened to each bill:</b> Congress\'s own bill status files from GovInfo, 113th Congress on.'],
+    needs:x.needs,
+    notes:[['Pending isn\'t failed.','A bill in a Congress that is still sitting has no outcome yet. The score waits until it ends rather than counting only the wins so far.'],['Unknown is not zero.','Anything not read yet makes the score wait.']],
+    evidenceTitle:'Evidence: pushes on Congress',
+    evidence:'<p class="small">Each push with its dated letters and outcome is in <code>data/president-pushes.json</code>.</p>',
+    calc:`${stF('Weight = 1 + min(2, months from the first to the last letter ÷ 6)')}${stF('Push success = Σ weight × credit ÷ Σ weight   (credit 1 law, 0 died, 0.5 sourced partial win)')}${stF('Effectiveness = 100% × min(1, push success ÷ median of the three completed terms)')}`,
+    assumptions:['Only bills and joint resolutions count: a simple or concurrent resolution can\'t become law.','One letter makes a push of weight 1, for wins and failures alike.','Speeches and executive orders are not counted until they are read for every term.'],
+    method:'showsup'});
+}
 function paneShowsUp(s,pane){
+  if(sixOf(s).showsup.pushes)return panePushes(s,pane,sixOf(s).showsup);
   const x=sixOf(s).showsup,[a,l,c]=x.parts,d=x.law?.getItDone||{},ax=x.across||{},who=s.chamber==='S'?'senator':'House member';
   const EM=PART_MEANING.showsup,wt=p=>p.weight?` <small>× ${p.weight.toFixed(2)}</small>`:'';
   const counts=p=>p.value!=null&&p.weight&&x.pct!=null?`<p class="small muted">Counts ${pct1(p.value*p.weight)} of the ${pct1(x.pct)}.</p>`:'';
