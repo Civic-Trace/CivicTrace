@@ -265,6 +265,8 @@ test('--finish: only unfinished campaigns are read again, and one is given up on
   assert.equal(unfinished({...base,pages:pages(5)},30),false,'read in full');
   assert.equal(unfinished({...base,pages:pages(5),unread:['https://a.com/issues']},30),true,'a page timed out');
   assert.equal(unfinished({...base,pages:pages(13)},30),true,'old file that hit the cap of 12');
+  assert.equal(unfinished({...base,pages:pages(9)},30),true,'old file that hit autopilot\'s cap of 8');
+  assert.equal(unfinished({...base,pages:pages(7)},30),false,'old file under the cap');
   assert.equal(unfinished({...base,pages:pages(13),cap:12,more:false},30),false,'cap hit but nothing left');
   assert.equal(unfinished({...base,pages:pages(31),cap:30,more:true},30),false,'already read up to 30');
   assert.equal(unfinished({...base,pages:pages(5),unread:['x'],gaveUp:true},30),false,'given up on');

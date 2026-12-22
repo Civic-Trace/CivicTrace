@@ -262,12 +262,14 @@ export async function readCampaign(wb,site,year,{pages:max=12}={}){
 // (the Wayback Machine too slow) or more pages waiting than the cap allowed. Whatever is read is kept, so only new pages
 // cost a request. A campaign is tried FINISH_TRIES times, then given up on: it stays as it is, its unread pages listed as
 // "not read" (gaveUp), and is not asked for again. `more` and `cap` are written by readCampaign; older files without them
-// count as capped when they hold more pages than the cap of 12 allowed (13 with the homepage).
+// count as capped when they hold 8 or more pages.
 export const FINISH_TRIES=4;
 export function unfinished(c,max){
   if(!c||!c.site||c.error||c.gaveUp)return false;
   if(c.unread?.length)return true;
-  const cap=c.cap??12;return max>cap&&(c.more??(c.pages?.length>cap));
+  // Files from before `cap` was written: the Dec. 1 autopilot run used 8 (up to 9 pages with the homepage, fewer once repeated
+  // lines are dropped), a run by hand 12 (13), so 8 or more pages may mean cut off.
+  const cap=c.cap??8;return max>cap&&(c.more??(c.pages?.length>=8));
 }
 // Their Bluesky and Threads posts from July 1 to election day, from the local database (what the refresh collected).
 export function campaignPosts(db,person,year){
