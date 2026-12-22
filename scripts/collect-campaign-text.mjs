@@ -271,6 +271,19 @@ export function unfinished(c,max){
   // lines are dropped), a run by hand 12 (13), so 8 or more pages may mean cut off.
   const cap=c.cap??8;return max>cap&&(c.more??(c.pages?.length>=8));
 }
+// A campaign read again never loses what was saved before (since Dec. 22, 2026): when the Wayback Machine fails or finds
+// less this time (a timeout, an error, nothing saved), the pages read before stay, and a page read now replaces its old copy
+// only by being listed first. `prev` is the campaign as saved, `next` what this run read (null: the read failed).
+export function keepRead(prev,next){
+  if(!prev?.saved||!(prev.pages||[]).length)return next;
+  if(!next||!next.saved)return prev;
+  const have=new Set(next.pages.map(p=>pageKey(p.original))),extra=prev.pages.filter(p=>!have.has(pageKey(p.original)));
+  if(!extra.length)return next;
+  const pages=[...next.pages,...extra],has=new Set(pages.map(p=>pageKey(p.original))),open=u=>!has.has(pageKey(u));
+  const unread=(next.unread||[]).filter(open),notSaved=(next.notSaved||[]).filter(open);
+  const {unread:_u,notSaved:_n,...rest}=next;
+  return {...rest,pages,...(unread.length?{unread}:{}),...(notSaved.length?{notSaved}:{})};
+}
 // Their Bluesky and Threads posts from July 1 to election day, from the local database (what the refresh collected).
 export function campaignPosts(db,person,year){
   if(!db)return [];
@@ -409,11 +422,13 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     for(const year of years)for(const site of sites.values()){
       const was=done.get(`${year} ${site.root}`);
       if(was){campaigns.push({...was,posts:posts(year,was.posts)});tally.kept++;continue;}
-      try{const prev=(before?.campaigns||[]).find(k=>k.year===year&&k.site===site.root),c=await readCampaign(wb,site,year,{pages:max});
+      try{const prev=(before?.campaigns||[]).find(k=>k.year===year&&k.site===site.root),read=await readCampaign(wb,site,year,{pages:max}),c=keepRead(prev,read);
         if(finish&&prev){c.tries=(prev.tries||0)+1;if(c.unread&&c.tries>=FINISH_TRIES){c.gaveUp=true;c.note=`${c.unread.length} page${c.unread.length===1?'':'s'} not read after ${c.tries} tries`;}}
-        if(c.saved||sites.size===1){c.posts=posts(year);campaigns.push(c);}tally.read++;if(c.unread){tally.partial++;failed.push(`${p.id} ${year} (${c.unread.length} page${c.unread.length===1?'':'s'})`);}}
+        if(c.saved||sites.size===1){c.posts=posts(year,c.posts);campaigns.push(c);}tally.read++;if(c.unread){tally.partial++;failed.push(`${p.id} ${year} (${c.unread.length} page${c.unread.length===1?'':'s'})`);}}
       catch(e){if(e.name==='WaybackDown'){down=e;break people;}
-        campaigns.push({year,electionDay:electionDay(year),site:site.root,saved:false,error:e.message,pages:[],posts:posts(year)});tally.failed++;failed.push(`${p.id} ${year}`);}
+        const prev=(before?.campaigns||[]).find(k=>k.year===year&&k.site===site.root);
+        // A failed read keeps what was saved before.
+        campaigns.push(prev?.saved?{...prev,posts:posts(year,prev.posts)}:{year,electionDay:electionDay(year),site:site.root,saved:false,error:e.message,pages:[],posts:posts(year)});tally.failed++;failed.push(`${p.id} ${year}`);}
     }
     const kept=keepEarlier(before,{from,to,years,sites:[...sites.values()].map(s=>s.root),campaigns,not});
     if(!kept.campaigns.length)continue;
