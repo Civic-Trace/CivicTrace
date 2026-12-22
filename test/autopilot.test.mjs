@@ -99,7 +99,7 @@ test('a reminder is shown at most once a day unless it changes',()=>{
 test('npm start runs it every hour, and prints what\'s waiting when it starts',()=>{
   const local=fs.readFileSync(new URL('../scripts/local.mjs',import.meta.url),'utf8');
   assert.ok(local.includes("import {runDue,liveSite,REMINDERS,retryAfterRestart,clearReminder,dropStaleBranchReminder} from './autopilot.mjs';"));
-  assert.ok(local.includes('updateConflicts();updatePromises();autopilot();},60*60_000);')&&local.includes('setTimeout(autopilot,30*60_000);'));
+  assert.ok(local.includes('updateConflicts();updatePromises();autopilot();},60*60_000);')&&local.includes('setTimeout(autopilot,(n?3:30)*60_000)')&&local.includes('printReminders().catch(()=>0)'));
   assert.ok(local.includes('`Waiting on you: ${r.text}`')&&local.includes('retryAfterRestart(root)'),'a failing job is tried again after a restart, and says so');
 });
 
