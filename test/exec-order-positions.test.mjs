@@ -2,7 +2,7 @@
 // title, queued only when a worker group and a business group are both on record, nothing scored.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {ordersNamed,possibleOrders,bothSides,articleLinks,readSource,buildOutputs,SOURCES,NOT_READ} from '../scripts/exec-order-positions.mjs';
+import {ordersNamed,possibleOrders,bothSides,articleLinks,readSource,buildOutputs,sourceLine,SOURCES,NOT_READ} from '../scripts/exec-order-positions.mjs';
 import {JOBS} from '../scripts/autopilot.mjs';
 
 const orders=[
@@ -57,6 +57,16 @@ test('one pinned newer item does not keep a page of old statements going',async(
   const f=async u=>pages[u]?{ok:true,status:200,text:async()=>pages[u]}:{ok:false,status:404,text:async()=>''};
   const r=await readSource(src,{fetchImpl:f,pages:9,maxNew:50,seen:{},orders,since:'2025-01-20',wait:0});
   assert.equal(r.pagesRead,1);
+});
+test('every group prints a line: read, up to date, or not read and why',async()=>{
+  const src={...SOURCES[0],list:()=>'https://q.test/l',link:/href="(\/a\/[^"]+)"/g,base:'https://q.test'};
+  const refused=await readSource(src,{fetchImpl:async()=>({ok:false,status:403,text:async()=>''}),pages:5,maxNew:5,seen:{},orders,wait:0});
+  assert.match(sourceLine(src,refused),/AFL-CIO: NOT READ, list page 0 answered 403/);
+  const seen={'https://q.test/a/1':{date:'2025-03-01',orders:[]}};
+  const page=async u=>u==='https://q.test/l'?{ok:true,status:200,text:async()=>'<a href="/a/1"></a>'}:{ok:false,status:404,text:async()=>''};
+  const upToDate=await readSource(src,{fetchImpl:page,pages:5,maxNew:5,seen,orders,since:null,wait:0});
+  assert.match(sourceLine(src,upToDate),/AFL-CIO: up to date, nothing new \(1 pages, 1 already read\)/);
+  assert.match(sourceLine(src,{fresh:3,pagesRead:2,known:0,failed:null}),/read 3 new statements/);
 });
 test('groups that could not be read are listed as not read, not as silent; the job runs weekly',()=>{
   const {out}=buildOutputs({}, orders,[],'2026-12-22');

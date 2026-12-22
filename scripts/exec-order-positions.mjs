@@ -86,9 +86,9 @@ export async function readSource(src,{fetchImpl,pages,maxNew,seen,orders,since='
   for(let p=0;p<pages;p++){
     let html;
     try{const r=await fetchImpl(src.list(p),{headers:{'user-agent':UA}});if(!r.ok){failed=`list page ${p} answered ${r.status}`;break;}html=await r.text();}catch(e){failed=e.message;break;}
-    pagesRead++;
     const links=articleLinks(html,src);if(!links.length)break;
     if(links.every(u=>listed.has(u)))break; // a site that ignores the page number, or the end of its list
+    pagesRead++;
     links.forEach(u=>listed.add(u));
     for(const u of links){
       if(seen[u]){known++;continue;}
@@ -103,6 +103,13 @@ export async function readSource(src,{fetchImpl,pages,maxNew,seen,orders,since='
   return {fresh,known,pagesRead,failed};
 }
 
+// One line per group at the end of its reading, so none is ever skipped silently: read, up to date, or not read and why.
+export function sourceLine(src,r){
+  if(r.failed&&!r.pagesRead)return `${src.org}: NOT READ, ${r.failed}`;
+  if(r.failed&&/^stopped at/.test(r.failed))return `${src.org}: read ${r.fresh} new statements, then ${r.failed}`;
+  if(r.failed)return `${src.org}: read ${r.fresh} new statements from ${r.pagesRead} pages, then stopped: ${r.failed}`;
+  return r.fresh?`${src.org}: read ${r.fresh} new statements (${r.pagesRead} pages)`:`${src.org}: up to date, nothing new (${r.pagesRead} pages, ${r.known} already read)`;
+}
 export function buildOutputs(seen,orders,sourceStatus,today){
   const found={},possible={};
   for(const [url,s] of Object.entries(seen)){
@@ -125,6 +132,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const pages=+arg('--pages',300),maxNew=+arg('--max-new',500),since=arg('--since','2025-01-20');
   for(const src of SOURCES){
     const r=await readSource(src,{fetchImpl:fetch,pages,maxNew,seen,orders,since,log:console.log});
+    console.log(sourceLine(src,r));
     status.push({org:src.org,side:src.side,pagesRead:r.pagesRead,newStatements:r.fresh,note:r.failed});
     fs.writeFileSync(path.join(ROOT,SEEN),JSON.stringify(seen)+'\n');
   }
