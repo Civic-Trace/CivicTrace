@@ -10527,132 +10527,6 @@
     "t": "Wikipedia: Chuck Gray (Wyoming politician)",
     "u": "https://en.wikipedia.org/wiki/Chuck_Gray_(Wyoming_politician)"
    }
-  },
-  {
-   "id": "tedford",
-   "name": "Mark Tedford",
-   "short": "Tedford",
-   "party": "R",
-   "state": "OK",
-   "stateName": "Oklahoma",
-   "district": 1,
-   "seat": "OK-1",
-   "elect": true,
-   "takesOffice": "2027-01-03",
-   "how": "Open seat; replacing Kevin Hern (R)",
-   "switched": false,
-   "background": "Oklahoma House of Representatives",
-   "born": "1969",
-   "fecCand": "H6OK01235",
-   "fecCmte": "C00943175",
-   "cmteName": "Tedford For U.S. Congress",
-   "camp": {
-    "receipts": 2490273.7,
-    "indiv": 594882.82,
-    "itemized": 587357.82,
-    "unitemized": 7525,
-    "party": 0,
-    "pac": 290500,
-    "transfers": 54522.2,
-    "candidate": 0,
-    "loans": 1550368.68,
-    "disbursements": 2332928.63,
-    "cash": 157345.07,
-    "debts": 1200368.68,
-    "cmte": "Tedford For U.S. Congress",
-    "cmteId": "C00943175",
-    "start": "2026-01-01",
-    "end": "2026-10-14",
-    "missing": false,
-    "src": "https://www.fec.gov/data/committee/C00943175/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-10-14.",
-    "other": 0,
-    "loansKnown": true,
-    "self": 1550368.68,
-    "selfShare": 62.3
-   },
-   "cycleLabel": "Jan 2026 – Oct 2026",
-   "out": {
-    "start": "2025-01-01",
-    "end": "2026-12-20",
-    "multi": false,
-    "incomplete": [],
-    "for": {
-     "super_pac": 34112,
-     "other": 0,
-     "party": 0,
-     "total": 34112
-    },
-    "against": {
-     "super_pac": 0,
-     "other": 0,
-     "party": 0,
-     "total": 0
-    },
-    "parts": {
-     "S": {
-      "super_pac": 34112,
-      "other": 0,
-      "party": 0
-     },
-     "O": {
-      "super_pac": 0,
-      "other": 0,
-      "party": 0
-     },
-     "OO": {
-      "super_pac": 0,
-      "other": 0,
-      "party": 0
-     },
-     "SO": {
-      "super_pac": 0,
-      "other": 0,
-      "party": 0
-     },
-     "X": {
-      "super_pac": 0,
-      "other": 0,
-      "party": 0
-     }
-    },
-    "rivals": [],
-    "others": [],
-    "excludedPre": {
-     "n": 0,
-     "amount": 0
-    },
-    "n": 1,
-    "uncertain": 0,
-    "cms": [],
-    "same": null,
-    "dupRemoved": {
-     "n": 0,
-     "amount": 0
-    },
-    "possibleRepeat": 0,
-    "pinned": 0
-   },
-   "call": {
-    "t": "Tedford wins Oklahoma election to replace House's Hern, The Hill (newspaper), November 3, 2026",
-    "u": "https://thehill.com/homenews/campaign/6146027-mark-tedford-oklahoma-1st-congressional-district/"
-   },
-   "list": {
-    "t": "Wikipedia: List of new members of the 120th United States Congress",
-    "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
-   },
-   "race": "H-OK-01",
-   "stateLeg": [
-    "Oklahoma House of Representatives, 2022–2026"
-   ],
-   "stateLegYears": [
-    2022,
-    2026
-   ],
-   "stateLegSrc": {
-    "t": "Wikipedia: Mark Tedford",
-    "u": "https://en.wikipedia.org/wiki/Mark_Tedford"
-   }
   }
  ],
  "races": [
@@ -15269,7 +15143,7 @@
    "elect": true,
    "nominees": [
     {
-     "id": "tedford",
+     "profile": "tedford",
      "name": "Mark Tedford",
      "party": "R",
      "fecCand": "H6OK01235"
@@ -15281,7 +15155,7 @@
     }
    ],
    "result": {
-    "winner": "tedford",
+    "winner": "H6OK01235",
     "date": "2026-11-03",
     "how": "Open seat; replacing Kevin Hern (R)",
     "src": {
@@ -15290,11 +15164,11 @@
     },
     "tally": {
      "shares": {
-      "tedford": 52.3,
+      "H6OK01235": 52.3,
       "H6OK01201": 47.7
      },
      "votes": {
-      "tedford": 121397,
+      "H6OK01235": 121397,
       "H6OK01201": 110707
      },
      "others": [],

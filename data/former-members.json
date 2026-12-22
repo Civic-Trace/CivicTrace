@@ -1,4 +1,11 @@
 {
- "about": "Candidates and members-elect who served in Congress before, with the Bioguide ID of their earlier service ({site id: Bioguide ID}), so scripts/build-attendance.mjs reads their old roll calls from Voteview (Effectiveness: Attendance). Added Dec. 18, 2026. Bioguide IDs from Voteview's member lists, matched by name and state.",
- "people": {"luria": "L000591", "carl": "C001054", "allred": "A000376", "mcadams": "M001209"}
+ "about": "Candidates and members-elect who served in Congress before, with the Bioguide ID of their earlier service ({site id: Bioguide ID}), so scripts/build-attendance.mjs reads their old roll calls from Voteview (Effectiveness: Attendance). Added Dec. 18, 2026. Bioguide IDs from Voteview's member lists, matched by name and state. Dec. 22, 2026: added solis (S001153, Hilda Solis, CA, House 2001-2009) and beanil (B001253, Melissa Bean, IL, House 2005-2011), checked against unitedstates/congress-legislators' legislators-historical file by full name, state and years.",
+ "people": {
+  "luria": "L000591",
+  "carl": "C001054",
+  "allred": "A000376",
+  "mcadams": "M001209",
+  "solis": "S001153",
+  "beanil": "B001253"
+ }
 }

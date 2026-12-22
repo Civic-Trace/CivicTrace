@@ -122,7 +122,7 @@ export const promiseStatus=(p,today)=>{const st=p?.status==='no-action'&&p.deadl
 // A reviewed check's status: an unacted contradiction is allegedly broken.
 export const checkStatus=x=>x?.assessment==='contradiction'&&x.unacted?'alleged':CHECK_STATUS[x?.assessment];
 export function promiseScore(statements,trackers,promises=[],today=null){
-  const list=(statements||[]).filter(x=>!x.vague&&!x.debate), n={kept:0,partly:0,broken:0,alleged:0};
+  const list=(statements||[]).filter(x=>!x.vague&&!x.debate&&!(x.found?.auto&&x.assessment==='contradiction')), n={kept:0,partly:0,broken:0,alleged:0};
   for(const x of list){const k=checkStatus(x);if(k)n[k]++;}
   let waiting=0,rated=0;
   for(const t of trackers||[]){const c=t.counts||{};n.kept+=c.kept||0;n.partly+=c.compromise||0;n.broken+=c.broken||0;

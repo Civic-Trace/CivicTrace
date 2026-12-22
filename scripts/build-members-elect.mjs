@@ -391,6 +391,12 @@ async function main(){
   const profiled=new Map();
   for(const r of [...D.races,...D.liteRaces])if(r.chamber==='H')profiled.set(r.id.slice(2),{covered:true});
   for(const c of D.cands)if(c.chamber==='H'&&c.district){const k=c.district.replace(/^([A-Z]{2})-(\d)$/,'$1-0$2');if(!profiled.has(k))profiled.set(k,{id:c.id,fecCand:c.fecCand,race:true});}
+  // A member-elect already sworn in (Mark Tedford, Nov. 30, 2026, after Kevin Hern joined the Senate) sits in public/house.json: their race
+  // stays, but they're no longer listed as a member-elect.
+  for(const r of rows)if(!profiled.has(r.district)){
+    const m=house.find(x=>`${x.state}-${x.district?String(x.district).padStart(2,'0'):'AL'}`===r.district&&fitsName(x.name,`${r.first} ${r.last}`));
+    if(m)profiled.set(r.district,{id:m.id,fecCand:m.fecCand,race:true});
+  }
   const wanted=rows.filter(r=>!profiled.get(r.district)?.covered);
   const pages={},unread=new Set();
   for(const r of wanted){const [st,d]=r.district.split('-');if(skip[r.district])continue;const t=statePage(st,d);
