@@ -11,9 +11,12 @@
 // No match, a mix, or too little evidence: no inference ("unknown", never a guess). Evidence never crosses
 // organizations: only G's own positions count (Chamber and Club for Growth agree on 3 of 7 shared bills).
 //   node scripts/infer-positions.mjs            print the leave-one-bill-out accuracy and the coverage
+//   node scripts/infer-positions.mjs --write    rewrite research.json groupPos[].inferred for the business funders
+//                                               (then run node scripts/build-funders.mjs); weekly, in autopilot
 import fs from 'node:fs';
 import {pathToFileURL} from 'node:url';
 import {voteBill} from '../public/scoring.js';
+import {BUSINESS_FUNDERS} from '../public/influence.js';
 
 export const MIN_BILLS=2;           // different bills on the same issue
 export const familyOf=v=>v.measureKey||v.id; // the same bill, however many votes it had
@@ -80,19 +83,11 @@ export function leaveOneBillOut(research,{k=MIN_BILLS}={}){
 // The lower end of a 95% interval for a share (Wilson), so 36 of 36 isn't read as "always right".
 export function wilsonLow(right,n){if(!n)return null;const z=1.96,p=right/n,d=1+z*z/n;return (p+z*z/(2*n)-z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n)))/d;}
 
-if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
-  const research=JSON.parse(fs.readFileSync(new URL('../public/research.json',import.meta.url),'utf8'));
-  for(const k of [1,2,3]){
-    const {per,total}=leaveOneBillOut(research,{k});
-    console.log(`\nK=${k} different bills on the issue: of ${total.stated} stated positions hidden, ${total.inferred} inferred, ${total.right} right`+(total.inferred?` (95% lower bound ${(wilsonLow(total.right,total.inferred)*100).toFixed(0)}%)`:'')+`, ${total.unknown} left unknown`);
-    for(const [g,o] of Object.entries(per))if(o.inferred)console.log(`  ${g.padEnd(10)} stated ${o.stated}, inferred ${o.inferred}, right ${o.right}${o.wrong.length?`, WRONG on ${o.wrong.join(', ')}`:''}`);
-  }
-}
 
 // ---- Rule I-2: the same idea on the finer alignment questions (public/question-meta.json), and with documented views ----
 // A vote's questions: [[question, side the bill takes]] from its bill's coding. A group's side on a question comes from
 // its stated positions on bills about that question alone (a package, coded to several, is never evidence) and from
-// its documented views (data/proposed/group-evidence.json "views"), all on one side.
+// its documented views (data/group-views.json "views"), all on one side.
 export function questionIndex(meta){
   const bq={};
   for(const [q,m] of Object.entries(meta.questions))for(const [b,v] of Object.entries(m))if(Array.isArray(v))(bq[b]||=[]).push([q,v[0]]);
@@ -141,4 +136,25 @@ export function leaveOneBillOutByQuestion(research,meta,{views=[],extra=[]}={}){
   }
   const total=Object.values(per).reduce((t,o)=>({stated:t.stated+o.stated,inferred:t.inferred+o.inferred,right:t.right+o.right,unknown:t.unknown+o.unknown}),{stated:0,inferred:0,right:0,unknown:0});
   return {per,total};
+}
+
+// The inferred sides for the business funders, from research.json and the documented views.
+export function inferredFor(research,meta,views){
+  const out=inferAllByQuestion(research,meta,{views,groups:BUSINESS_FUNDERS}),by={};
+  for(const i of out)(by[i.key]||=[]).push({voteId:i.voteId,wanted:i.wanted,questions:i.questions});
+  return by;
+}
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
+  const file=new URL('../public/research.json',import.meta.url),read=f=>JSON.parse(fs.readFileSync(new URL(f,import.meta.url),'utf8'));
+  const research=JSON.parse(fs.readFileSync(file,'utf8')),meta=read('../public/question-meta.json'),views=read('../data/group-views.json').views;
+  if(process.argv.includes('--write')){
+    const by=inferredFor(research,meta,views);let n=0;
+    for(const g of research.groupPos){if(!BUSINESS_FUNDERS.includes(g.key))continue;const list=by[g.key]||[];if(list.length)g.inferred=list;else delete g.inferred;n+=list.length;}
+    fs.writeFileSync(file,JSON.stringify(research,null,2));
+    console.log(`Wrote ${n} inferred sides for ${Object.keys(by).length} business funders. Now run node scripts/build-funders.mjs.`);
+  }else{
+    const t=leaveOneBillOutByQuestion(research,meta,{views});
+    console.log(`Hidden-position test: ${t.total.stated} stated positions hidden, ${t.total.inferred} inferred, ${t.total.right} right`+(t.total.inferred?` (95% lower bound ${(wilsonLow(t.total.right,t.total.inferred)*100).toFixed(0)}%)`:''));
+    for(const [g,o] of Object.entries(t.per))if(o.inferred)console.log(`  ${g.padEnd(10)} stated ${o.stated}, inferred ${o.inferred}, right ${o.right}${o.wrong.length?`, WRONG on ${o.wrong.join(', ')}`:''}`);
+  }
 }

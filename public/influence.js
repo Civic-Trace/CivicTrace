@@ -56,7 +56,7 @@ export function topDonors(pacRows,names,smallDollar,n=TOP_DONORS){
 // Vote Donor Alignment: of the votes on bills a donor took a public position on (scorecards, key-vote letters), the
 // share that went the donor's way. Only groups that gave to the campaign count; missed votes count for nothing.
 export function voteDonorAlignment(funders){
-  const rows=(funders||[]).filter(f=>f.pac>0||f.routed>0).map(f=>{const c=(f.compared||[]).filter(x=>x.match===true||x.match===false);return {org:f.org,key:f.key,n:c.length,same:c.filter(x=>x.match).length};}).filter(r=>r.n);
+  const rows=(funders||[]).filter(f=>f.pac>0||f.routed>0).map(f=>{const c=(f.compared||[]).filter(x=>!x.inferred&&(x.match===true||x.match===false));return {org:f.org,key:f.key,n:c.length,same:c.filter(x=>x.match).length};}).filter(r=>r.n);
   const n=rows.reduce((t,r)=>t+r.n,0),same=rows.reduce((t,r)=>t+r.same,0);
   return {pct:n?Math.round(same/n*100):null,n,same,rows};
 }
@@ -69,7 +69,11 @@ export function voteDonorAlignment(funders){
 // most half the weight), so one big funder with a vote or two can't decide the index on its own.
 // Only the part above the party average counts, up to the ceiling. An independent is compared with the party they caucus
 // with (both sitting independents caucus with the Democrats). tallies: {voteId: {R:{Yea,Nay}, D:{...}, I:{...}}}.
-export const DONOR_LOYALTY={ceiling:25,minVotes:5}; // (placeholder) 25 points above the party average scores 100
+// Approved Dec. 22, 2026: a vote where the group's side is inferred (public/research.json groupPos[].inferred, from its own
+// sourced record on the same question, scripts/infer-positions.mjs) counts half (inferWeight) toward the rate and toward the
+// minimum of 5 votes, and at least minStated of the votes must be stated ones.
+export const DONOR_LOYALTY={ceiling:25,minVotes:5,inferWeight:0.5,minStated:3}; // (placeholder) 25 points above the party average scores 100
+const inferredOf=(v,f)=>v.w<1;
 const yesNo=v=>({yea:'Yea',aye:'Yea',yes:'Yea',guilty:'Yea',nay:'Nay',no:'Nay','not guilty':'Nay'})[String(v??'').trim().toLowerCase()]||null;
 export function donorLoyalty(funders,party,tallies){
   const P=party==='I'?'D':party,rows=[];let positions=0;
@@ -81,20 +85,20 @@ export function donorLoyalty(funders,party,tallies){
       const t=tallies?.[c.voteId]?.[P],wanted=yesNo(c.wanted);if(!t||!wanted)continue;
       const other=wanted==='Yea'?'Nay':'Yea',own=party===P?yesNo(c.cast):null;
       const w=(t[wanted]||0)-(own===wanted?1:0),o=(t[other]||0)-(own===other?1:0);
-      if(w+o>0)votes.push({voteId:c.voteId,match:c.match,party:w/(w+o)});
+      if(w+o>0)votes.push({voteId:c.voteId,match:c.match,party:w/(w+o),w:c.inferred?DONOR_LOYALTY.inferWeight:1});
     }
     if(!votes.length)continue;
-    const same=votes.filter(v=>v.match).length,rate=same/votes.length,partyRate=votes.reduce((t,v)=>t+v.party,0)/votes.length;
-    rows.push({org:f.org,key:f.key,money,n:votes.length,same,rate:Math.round(rate*100),partyRate:Math.round(partyRate*100),diff:Math.round((rate-partyRate)*1000)/10});
+    const W=votes.reduce((t,v)=>t+v.w,0),same=votes.filter(v=>v.match).length,rate=votes.reduce((t,v)=>t+(v.match?v.w:0),0)/W,partyRate=votes.reduce((t,v)=>t+v.w*v.party,0)/W;
+    rows.push({org:f.org,key:f.key,money,n:votes.length,nw:W,stated:votes.filter(v=>!inferredOf(v,f)).length,inferred:votes.filter(v=>inferredOf(v,f)).length,same,rate:Math.round(rate*100),partyRate:Math.round(partyRate*100),diff:Math.round((rate-partyRate)*1000)/10});
   }
   rows.sort((a,b)=>b.money-a.money);
-  const n=rows.reduce((t,r)=>t+r.n,0),total=rows.reduce((t,r)=>t+r.money,0);
+  const n=rows.reduce((t,r)=>t+r.n,0),nw=rows.reduce((t,r)=>t+r.nw,0),nStated=rows.reduce((t,r)=>t+r.stated,0),total=rows.reduce((t,r)=>t+r.money,0);
   for(const r of rows)r.weight=rows.length>1?Math.min(r.money,total-r.money):r.money;
   const wsum=rows.reduce((t,r)=>t+r.weight,0);for(const r of rows)r.share=Math.round(r.weight/wsum*100);
   if(!rows.length)return {index:null,why:!positions?'No funder took a position on their votes':!tallies?'Party totals not loaded':'No party totals for these votes',n:0,diff:null,rows};
   const diff=Math.round(rows.reduce((t,r)=>t+r.diff*r.weight,0)/wsum*10)/10;
-  if(n<DONOR_LOYALTY.minVotes)return {index:null,why:'Not enough data',n,diff,rows};
-  return {index:Math.round(Math.min(100,Math.max(0,diff)/DONOR_LOYALTY.ceiling*100)*10)/10,why:null,n,diff,rows};
+  if(nw<DONOR_LOYALTY.minVotes||nStated<DONOR_LOYALTY.minStated)return {index:null,why:'Not enough data',n,nw,stated:nStated,diff,rows};
+  return {index:Math.round(Math.min(100,Math.max(0,diff)/DONOR_LOYALTY.ceiling*100)*10)/10,why:null,n,nw,stated:nStated,diff,rows};
 }
 
 // The business funders for the Corporation Compromised Index 🏢 (public/grades.js): business lobbies, industries' trade
@@ -120,6 +124,10 @@ export function bulkFunders(id,entry,groups,votes){
     const compared=[];
     for(const q of g.positions||[]){const v=byId.get(q.voteId),cast=v?.pos?.[id];if(!cast||cast==='Not in office')continue;
       compared.push({voteId:q.voteId,short:v.short,date:v.date,wanted:q.wanted,cast,match:CAST_YES.test(cast)?q.wanted==='Yea':CAST_NO.test(cast)?q.wanted==='Nay':null});}
+    // Inferred sides (a stated position on the same vote always wins).
+    const have=new Set(compared.map(c=>c.voteId));
+    for(const q of g.inferred||[]){const v=byId.get(q.voteId),cast=v?.pos?.[id];if(!cast||cast==='Not in office'||have.has(q.voteId))continue;
+      compared.push({voteId:q.voteId,short:v.short,date:v.date,wanted:q.wanted,cast,match:CAST_YES.test(cast)?q.wanted==='Yea':CAST_NO.test(cast)?q.wanted==='Nay':null,inferred:true,questions:q.questions});}
     out.push({key:g.key,org:g.org,pac:m[0]||0,pacN:m[1]||0,...(m[2]?{routed:m[2]}:{}),compared,bulk:true});
   }
   return out;
