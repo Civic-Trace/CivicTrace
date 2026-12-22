@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import {JOBS,periodStart,isDue,seed,dueJobs,runDue,remind,errorLine,STATE,REMINDERS,TIMES} from '../scripts/autopilot.mjs';
+import {JOBS,periodStart,isDue,seed,dueJobs,runDue,remind,errorLine,STATE,REMINDERS,TIMES,dropStaleBranchReminder} from '../scripts/autopilot.mjs';
 import {summarize} from '../scripts/job-times.mjs';
 
 const d=s=>new Date(s+'T12:00:00');
@@ -98,7 +98,7 @@ test('a reminder is shown at most once a day unless it changes',()=>{
 
 test('npm start runs it every hour, and prints what\'s waiting when it starts',()=>{
   const local=fs.readFileSync(new URL('../scripts/local.mjs',import.meta.url),'utf8');
-  assert.ok(local.includes("import {runDue,liveSite,REMINDERS,retryAfterRestart,clearReminder} from './autopilot.mjs';"));
+  assert.ok(local.includes("import {runDue,liveSite,REMINDERS,retryAfterRestart,clearReminder,dropStaleBranchReminder} from './autopilot.mjs';"));
   assert.ok(local.includes('updateConflicts();updatePromises();autopilot();},60*60_000);')&&local.includes('setTimeout(autopilot,30*60_000);'));
   assert.ok(local.includes('`Waiting on you: ${r.text}`')&&local.includes('retryAfterRestart(root)'),'a failing job is tried again after a restart, and says so');
 });
@@ -338,4 +338,17 @@ test('playwright is a real devDependency, so npm install keeps it',()=>{
 test('the setup reminder goes away on npm start once the browser is ready',()=>{
   const src=fs.readFileSync(new URL('../scripts/local.mjs',import.meta.url),'utf8');
   assert.match(src,/playwrightReady\(\)\)\.ok\)clearReminder\(root,'setup:playwright'\)/);
+});
+
+test('a saved "this copy is on <branch>" reminder is dropped at startup once the copy is on main (Dec. 22, 2026)',async()=>{
+  const {execFileSync}=await import('node:child_process');
+  const root=tmp(),g=(...a)=>execFileSync('git',a,{cwd:root,stdio:'ignore'});
+  g('init','-q','-b','codex/x');g('-c','user.name=t','-c','user.email=t@t','commit','-q','--allow-empty','-m','x');
+  remind(root,'live-site','Automatic pushes only happen on the main branch; this copy is on codex/x.',{notify:false});
+  remind(root,'job:a','failed 2 times',{notify:false});
+  assert.equal(await dropStaleBranchReminder(root),false,'still on the other branch: kept');
+  g('checkout','-q','-b','main');
+  assert.equal(await dropStaleBranchReminder(root),true);
+  const left=JSON.parse(fs.readFileSync(path.join(root,REMINDERS),'utf8'));
+  assert.deepEqual(Object.keys(left),['job:a'],'only that reminder goes; a failing job\'s stays');
 });

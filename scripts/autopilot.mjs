@@ -280,6 +280,14 @@ export function retryAfterRestart(root){
   if(keys.length){for(const k of keys){const {failedAt,...rest}=state[k];state[k]={...rest,lastFailedAt:failedAt};}writeJSON(file,state);}
   return keys;
 }
+// The "this copy is on <branch>" reminder is saved, so it was printed again after switching back to main (Dec. 22, 2026).
+// At startup it's dropped when this copy is on main now. Returns true if it was dropped.
+export async function dropStaleBranchReminder(root){
+  const file=path.join(root,REMINDERS),r=readJSON(file,{})['live-site'];
+  if(!r||!/^Automatic pushes only happen on the main branch/.test(r.text||''))return false;
+  if((await git(root,['rev-parse','--abbrev-ref','HEAD'])).out!=='main')return false;
+  clearReminder(root,'live-site');return true;
+}
 export function clearReminder(root,key){const file=path.join(root,REMINDERS),all=readJSON(file,{});if(all[key]){delete all[key];writeJSON(file,all);}}
 
 // One run: every job that's due, in order. run(step, hours) is runStep unless a test gives its own.
