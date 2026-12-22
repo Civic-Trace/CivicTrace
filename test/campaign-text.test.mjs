@@ -287,3 +287,9 @@ test('a campaign read again keeps the pages saved before when the Wayback Machin
   const more={...some,pages:[...some.pages,pg('https://a.com/new')],unread:undefined};
   assert.equal(keepRead(prev,more).pages.length,4,'new pages added, old ones kept');
 });
+
+test('--finish: people tried before and failed go after the ones nobody has tried, otherwise in order',async()=>{
+  const {triedLast}=await import('../scripts/collect-campaign-text.mjs');
+  const tries={a:2,b:0,c:1,d:0,e:0};
+  assert.deepEqual(triedLast(['a','b','c','d','e'].map(id=>({id})),p=>tries[p.id]).map(p=>p.id),['b','d','e','c','a']);
+});
