@@ -38,6 +38,26 @@ test('a source is read newest first, each statement once, and known ones are ski
   assert.equal(again.fresh,0);
   assert.deepEqual(articleLinks('<a href="/a/1"></a><a href="/a/1"></a>',src),['https://x.test/a/1']);
 });
+test('reading stops at a page older than the term, and at a list that repeats',async()=>{
+  const src={...SOURCES[0],list:p=>`https://y.test/l?page=${p}`,link:/href="(\/a\/[^"]+)"/g,base:'https://y.test'};
+  const p={'https://y.test/l?page=0':'<a href="/a/new"></a>','https://y.test/l?page=1':'<a href="/a/old"></a>','https://y.test/l?page=2':'<a href="/a/never"></a>',
+    'https://y.test/a/new':'<meta property="article:published_time" content="2025-03-01T10:00:00Z"><title>N</title>','https://y.test/a/old':'<meta property="article:published_time" content="2024-12-01T10:00:00Z"><title>O</title>'};
+  const asked=[],f=async u=>{asked.push(u);return p[u]?{ok:true,status:200,text:async()=>p[u]}:{ok:false,status:404,text:async()=>''};};
+  const r=await readSource(src,{fetchImpl:f,pages:50,maxNew:10,seen:{},orders,since:'2025-01-20',wait:0});
+  assert.equal(r.pagesRead,2,'page 3 is never asked for');assert.ok(!asked.some(u=>u.includes('page=2')));
+  const same={...SOURCES[0],list:()=>'https://y.test/l?page=0',link:src.link,base:src.base},a2=[];
+  const r2=await readSource(same,{fetchImpl:async u=>{a2.push(u);return f(u);},pages:50,maxNew:10,seen:{},orders,since:null,wait:0});
+  assert.equal(r2.pagesRead,2,'a site that ignores the page number is read once, then stopped');
+});
+test('one pinned newer item does not keep a page of old statements going',async()=>{
+  const src={...SOURCES[0],list:p=>`https://z.test/l?page=${p}`,link:/href="(\/a\/[^"]+)"/g,base:'https://z.test'};
+  const art=d=>`<meta property="article:published_time" content="${d}T10:00:00Z"><title>t</title>`;
+  const pages={'https://z.test/l?page=0':[1,2,3,4,5].map(i=>`<a href="/a/o${i}"></a>`).join('')+'<a href="/a/pinned"></a>','https://z.test/l?page=1':'<a href="/a/never"></a>'};
+  for(let i=1;i<=5;i++)pages[`https://z.test/a/o${i}`]=art('2024-05-01');pages['https://z.test/a/pinned']=art('2025-06-01');
+  const f=async u=>pages[u]?{ok:true,status:200,text:async()=>pages[u]}:{ok:false,status:404,text:async()=>''};
+  const r=await readSource(src,{fetchImpl:f,pages:9,maxNew:50,seen:{},orders,since:'2025-01-20',wait:0});
+  assert.equal(r.pagesRead,1);
+});
 test('groups that could not be read are listed as not read, not as silent; the job runs weekly',()=>{
   const {out}=buildOutputs({}, orders,[],'2026-12-22');
   assert.ok(out.notRead.some(n=>/Chamber/.test(n.org)),'unknown is not none');
