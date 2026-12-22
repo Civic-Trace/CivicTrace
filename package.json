@@ -26,6 +26,7 @@
     "exec:build": "node scripts/build-exec-trades.mjs",
     "exec:actions": "node --env-file-if-exists=.dev.vars scripts/exec-actions.mjs",
     "exec:statements": "node scripts/exec-statements.mjs",
+    "exec:positions": "node scripts/exec-order-positions.mjs",
     "trackers:refresh": "node scripts/refresh-trackers.mjs",
     "legal:president": "node --env-file-if-exists=.dev.vars scripts/president-legal.mjs",
     "trades:watch": "node scripts/trade-watch.mjs",
