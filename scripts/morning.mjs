@@ -96,7 +96,7 @@ export async function prepare(root,{branch,remote='origin',base='main',from=`${r
 }
 
 export async function morning(root,{from,push=true,sources=true,branch,today=new Date().toISOString().slice(0,10),
-    run=(step,hours,cwd=root)=>runStep(cwd,step,hours),test=npmTest,checkSources,log=console.log,now=()=>new Date(),notify}={}){
+    run=(step,hours,cwd=root)=>runStep(cwd,step,hours),test=npmTest,checkSources,log=console.log,now=()=>new Date(),notify,running}={}){
   branch=branch||`data/morning-${today}`;
   const R={today,branch,status:'ok',jobs:[],failed:[],shrank:[],derived:null,dateOnly:0,keys:{set:[],missing:[]},sources:null,baseline:null,final:null,pushed:false,link:null,notes:[]};
   const p=await prepare(root,{branch,...(from?{from}:{})});
@@ -124,7 +124,7 @@ export async function morning(root,{from,push=true,sources=true,branch,today=new
   for(const item of plan){
     const t0=now();log(`Morning: ${item.key}…`);let failure=null;
     if(item.job){
-      await runDue(wt,{only:item.key,run:(step,hours)=>run(step,hours,wt),log});
+      await runDue(wt,{only:item.key,run:(step,hours)=>run(step,hours,wt),log,...(running?{running}:{})});
       const st=JSON.parse(fs.readFileSync(path.join(wt,STATE),'utf8'))[item.key]||{};
       if(st.failedAt&&new Date(st.failedAt)>=t0)failure=st.error||'it failed';
     }else{for(const step of item.steps){const r=await run(step,2,wt);if(r.error){failure=String(r.err||r.error.message).trim().split('\n').filter(Boolean).pop();break;}}}
