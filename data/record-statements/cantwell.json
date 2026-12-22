@@ -2,12 +2,33 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "cantwell",
  "name": "Maria Cantwell",
- "built": "2026-11-25",
+ "built": "2026-12-21",
  "counts": {
-  "speeches": 58,
-  "sentences": 667
+  "speeches": 60,
+  "sentences": 670
  },
  "statements": [
+  {
+   "date": "2026-12-19",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SAM GRAVES WATER RESOURCES DEVELOPMENT ACT OF 2026",
+   "title": "SAM GRAVES WATER RESOURCES DEVELOPMENT ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6806-2.htm",
+   "sentences": [
+    "Mr. President, I urge my colleagues to vote, again, in favor of the Protect College Sports Act.",
+    "I urge my colleagues to vote yes."
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Nomination of Christopher Mufarrige (Executive Session)",
+   "title": "Nomination of Christopher Mufarrige (Executive Session)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6811-2.htm",
+   "sentences": [
+    "I am concerned, when it comes to enforcing the antitrust laws, that he will throw the door wide open and decrease competition."
+   ]
+  },
   {
    "date": "2026-11-18",
    "source": "floor",

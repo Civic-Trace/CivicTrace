@@ -1,0 +1,16 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "balderson",
+ "name": "Troy Balderson",
+ "built": "2026-12-22",
+ "claims": [
+  {
+   "claim": "A lot of people are still dealing with lack of access to health care. There are counties out there, in my former Senate district, that didn’t have doctors and providers.\"",
+   "claimant": "Troy Balderson",
+   "date": "2018-10-30",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2018/oct/30/troy-balderson/ohio-troy-balderson-brings-seldom-mentioned-health/"
+  }
+ ]
+}

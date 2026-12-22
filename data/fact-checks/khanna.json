@@ -1,0 +1,48 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "khanna",
+ "name": "Ro Khanna",
+ "built": "2026-12-22",
+ "claims": [
+  {
+   "claim": "When Donald Trump was president, \"I disagreed with a lot of his policies, but I voted to raise the debt ceiling. I voted to pay our bills.\"",
+   "claimant": "Rep. Ro Khanna",
+   "date": "2023-05-02",
+   "publisher": "FactCheck.org",
+   "rating": "Spins the Facts",
+   "url": "https://www.factcheck.org/2023/05/khanna-voted-for-and-against-raising-debt-limit-during-trump-era/"
+  },
+  {
+   "claim": "The U.S. \"trade deficit with China has gone from about $80 billion a year in the 1990s to $400 billion a year.”",
+   "claimant": "Ro Khanna",
+   "date": "2022-12-12",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2022/dec/19/ro-khanna/us-trade-deficit-china-now-400-billion-year-much-h/"
+  },
+  {
+   "claim": "Says the California congressional district he represents \"has a higher GDP than Russia.\"",
+   "claimant": "Ro Khanna",
+   "date": "2019-12-20",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2019/dec/20/ro-khanna/does-ro-khannas-district-have-bigger-gdp-russia-no/"
+  },
+  {
+   "claim": "\"Most Americans don’t own stocks.\"",
+   "claimant": "Ro Khanna",
+   "date": "2018-09-18",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2018/sep/18/ro-khanna/what-percentage-americans-own-stocks/"
+  },
+  {
+   "claim": "\"Most of our taxes are spent on the so-called ‘War on Terror.’\"",
+   "claimant": "Ro Khanna",
+   "date": "2018-04-24",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2018/apr/24/ro-khanna/are-most-our-taxes-spent-war-terror-no/"
+  }
+ ]
+}

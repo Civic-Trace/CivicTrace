@@ -1,0 +1,32 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "lieu",
+ "name": "Ted Lieu",
+ "built": "2026-12-22",
+ "claims": [
+  {
+   "claim": "“Multiple Supreme Court Justices lied during their confirmation process about their view of #RoeVWade and stare decisis. Those are the facts.”",
+   "claimant": "Rep. Ted Lieu",
+   "date": "2022-05-07",
+   "publisher": "FactCheck.org",
+   "rating": "We Review The Facts",
+   "url": "https://www.factcheck.org/2022/05/what-gorsuch-kavanaugh-and-barrett-said-about-roe-at-confirmation-hearings/"
+  },
+  {
+   "claim": "\"Every day over 450,000 Americans sit in jail not because they've been convicted of anything, but because they are too poor to pay bail & don't have high powered attorneys.\"",
+   "claimant": "Ted Lieu",
+   "date": "2018-06-29",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2018/jun/29/ted-lieu/do-more-450000-americans-sit-jail-because-they-are/"
+  },
+  {
+   "claim": "“Right now one person can launch thousands of nuclear weapons, and that's the president. No one can stop him.\"",
+   "claimant": "Ted Lieu",
+   "date": "2017-08-10",
+   "publisher": "PolitiFact",
+   "rating": "Follows 1946 law",
+   "url": "https://politifact.com/article/2017/aug/10/nuclear-strike-against-north-korea-constitutional/"
+  }
+ ]
+}

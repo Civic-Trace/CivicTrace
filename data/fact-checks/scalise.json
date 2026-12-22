@@ -1,0 +1,80 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "scalise",
+ "name": "Steve Scalise",
+ "built": "2026-12-22",
+ "claims": [
+  {
+   "claim": "Joe Biden removed White House press credentials from over 400 journalists",
+   "claimant": "Steve Scalise",
+   "date": "2026-09-29",
+   "publisher": "AFP Fact Check",
+   "rating": "False",
+   "url": "https://factcheck.afp.com/doc.afp.com.C9BH89E"
+  },
+  {
+   "claim": "Border Emergency Authority Bill allows 5,000 migrants a day",
+   "claimant": "Steve Scalise",
+   "date": "2024-02-08",
+   "publisher": "AFP Fact Check",
+   "rating": "False",
+   "url": "https://factcheck.afp.com/doc.afp.com.34HR7HK"
+  },
+  {
+   "claim": "The Emergency National Security Supplemental Appropriations Act “accepts 5,000 illegal immigrants a day.”",
+   "claimant": "Steve Scalise",
+   "date": "2024-02-08",
+   "publisher": "FactCheck.org",
+   "rating": "Misleading",
+   "url": "https://www.factcheck.org/2024/02/unraveling-misinformation-about-bipartisan-immigration-bill/"
+  },
+  {
+   "claim": "The Senate border bill would have allowed 5,000 migrants in per day",
+   "claimant": "Rep. Steve Scalise",
+   "date": "2024-02-07",
+   "publisher": "WUSA9",
+   "rating": "False",
+   "url": "https://www.wusa9.com/article/news/verify/no-senate-border-bill-would-not-have-allowed-5000-migrants-per-day-verify/65-ad109cd1-6671-4d0c-8239-b5e4b4d4d951"
+  },
+  {
+   "claim": "“There's over a trillion dollars of money unspent from previous (coronavirus) relief bills ... still sitting in a bank account.”",
+   "claimant": "Steve Scalise",
+   "date": "2021-02-21",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2021/feb/23/steve-scalise/has-1-trillion-covid-19-relief-gone-unspent/"
+  },
+  {
+   "claim": "Says Ady Barkan asked Joe Biden, “Do we agree that we can redirect some of the funding for police?”",
+   "claimant": "Steve Scalise",
+   "date": "2020-08-30",
+   "publisher": "PolitiFact",
+   "rating": "Pants on Fire",
+   "url": "https://politifact.com/factchecks/2020/aug/31/steve-scalise/house-republicans-video-manipulates-activists-comp/"
+  },
+  {
+   "claim": "\"Wages (are) rising the fastest for lower income levels.\"",
+   "claimant": "Steve Scalise",
+   "date": "2020-08-25",
+   "publisher": "PolitiFact",
+   "rating": "No evidence",
+   "url": "https://politifact.com/article/2020/aug/25/fact-checking-night-1-2020-rnc/"
+  },
+  {
+   "claim": "“The law required that before any taxpayer money go to Ukraine, the president had to ensure that they are rooting out corruption, which ultimately they did.”",
+   "claimant": "Steve Scalise",
+   "date": "2019-11-17",
+   "publisher": "FactCheck.org",
+   "rating": "DoD Certified Per Law",
+   "url": "https://www.factcheck.org/2019/11/scalise-spins-facts-on-security-aid/"
+  },
+  {
+   "claim": "\"We had legislation on the floor to prevent people that are here illegally from voting. And you saw Democrats vote against that. In essence, voting to allow people here illegally to vote in elections.\"",
+   "claimant": "Rep. Steve Scalise",
+   "date": "2019-03-13",
+   "publisher": "FactCheck.org",
+   "rating": "Misleading",
+   "url": "https://www.factcheck.org/2019/03/misinformation-follows-house-approval-of-h-r-1/"
+  }
+ ]
+}
