@@ -3,6 +3,7 @@
 Each dated line below becomes a "Site update" card on the home page and the Latest updates page, its bold title as the headline (`scripts/build-news.mjs`, through `public/news.json`, rebuilt daily while `npm start` runs). Write the title as a headline. A maintenance-only line ends with `<!-- not news -->` and is left out. Newest first, under a heading for its month (`## November 2026`).
 
 ## December 2026
+- **Dec. 22: 8 more of the president's orders coded.** All eight touch no alignment question; seven more tariff orders wait for review. <!-- not news -->
 
 - **Dec. 19: 13 more of the president's orders coded.** Twelve touch no alignment question, and the $100,000 H-1B entry fee is coded against more high-skilled worker visas. <!-- not news -->
 - **Dec. 18: Glenn Ivey's Pro-Israel Lobby career total now includes the $4.26M spent against his 2022 primary opponent.** The FEC's 2022 candidate file has no line for the ID Ivey used that year, so the race the ads were aimed at couldn't be found and his total read $2.2M; it now matches TrackAIPAC's order of magnitude ($7.3M there). The same fix covers any member whose old ID is missing from the FEC's file, and a retired member who is still listed there is never counted as a rival. <!-- not news -->
