@@ -257,3 +257,19 @@ test('a site listed as not theirs (another candidate with the same name) is neve
   assert.deepEqual(people.find(p=>p.id==='allen').notCampaignSites,['https://rickallenforcongress.com/'],'a Georgia 2nd District candidate, not Rep. Rick W. Allen (12th)');
   for(const id of ['scholten','salinas'])assert.deepEqual(people.find(p=>p.id===id).notCampaignSites,['https://jasonminnicozzi.com/'],'a North Carolina state senate candidate');
 });
+
+test('--finish: only unfinished campaigns are read again, and one is given up on after 4 tries', async()=>{
+  const {unfinished,FINISH_TRIES}=await import('../scripts/collect-campaign-text.mjs');
+  const pages=n=>Array.from({length:n},()=>({text:'x'}));
+  const base={site:'https://a.com/',saved:true};
+  assert.equal(unfinished({...base,pages:pages(5)},30),false,'read in full');
+  assert.equal(unfinished({...base,pages:pages(5),unread:['https://a.com/issues']},30),true,'a page timed out');
+  assert.equal(unfinished({...base,pages:pages(13)},30),true,'old file that hit the cap of 12');
+  assert.equal(unfinished({...base,pages:pages(9)},30),true,'old file that hit autopilot\'s cap of 8');
+  assert.equal(unfinished({...base,pages:pages(7)},30),false,'old file under the cap');
+  assert.equal(unfinished({...base,pages:pages(13),cap:12,more:false},30),false,'cap hit but nothing left');
+  assert.equal(unfinished({...base,pages:pages(31),cap:30,more:true},30),false,'already read up to 30');
+  assert.equal(unfinished({...base,pages:pages(5),unread:['x'],gaveUp:true},30),false,'given up on');
+  assert.equal(unfinished({...base,error:'boom',pages:[]},30),false,'errors are the normal run\'s');
+  assert.equal(FINISH_TRIES,4);
+});
