@@ -155,35 +155,48 @@ export function acrossComponent(person,across){
   if(!have.length)return {...none(`Fewer than ${ACROSS_MIN.bills} sponsored bills and ${ACROSS_MIN.cosponsored} cosponsorships this Congress`),bills,cross};
   return {complete:true,value:have.reduce((t,x)=>t+x.value,0)/have.length,bills,cross,congress:across.congress,chamber:r.chamber,why:null};
 }
-// A president's Effectiveness (approved Dec. 15, 2026): Agenda Enacted, the share of the bills the White House formally
-// supported (a Statement of Administration Policy that supports the bill) that became law in the term, against the
-// median share of the three completed terms before it (Obama's second, Trump's first and Biden's).
-//   Agenda Enacted = 100% × min(1, their term's share ÷ the median of those three shares); minimum 10 supported bills in
-//   each of the four terms. A term whose bill files or statements aren't read yet is unknown, and waits the whole score.
-// stats: public/exec-actions.json "effectiveness": {current: 'trump2', terms: [{id, label, benchmark, supported, enacted, unread: [congresses]}]}.
-export const AGENDA={minSupported:10};
-export function agendaEnacted(stats){
+// A president's Effectiveness (approved Dec. 22, 2026; replaces Agenda Enacted of Dec. 15): their pushes on Congress. A push is a bill
+// (or a family of bills that are the same push) the White House formally supported in a Statement of Administration Policy; each push
+// weighs 1 to 3 by how many months it was pressed (1 + min(2, months ÷ 6)) and earns credit 1 when it became law in the term, 0 when
+// it died, and a sourced partial credit (0.5) when a law passed part of the ask. A push whose Congress is still sitting is pending,
+// never failed early.
+//   Push success = Σ weight × credit ÷ Σ weight, over the pushes with an outcome
+//   Effectiveness = 100% × min(1, their term's success ÷ the median of the three completed terms before: Obama 2013–2017, Trump
+//   2017–2021, Biden 2021–2025); minimum 10 pushes with an outcome in each of the four terms.
+// A term whose bill files or statements aren't read yet is unknown, and waits the whole score. A term with pending pushes waits too (a
+// score with a third of the pushes unresolved would be only the wins so far): it shows the range between "none of the pending ones
+// pass" and "pending ones left out", and becomes final when its Congress ends.
+// stats: public/exec-actions.json "effectiveness": {current: 'trump2', terms: [{id, label, benchmark, pushes, resolved, pending, rate,
+// rateIfPendingFailed, unread: [congresses], statementsUnread, unknownBills, list}]}.
+export const PUSHES={minResolved:10};
+export function pushesScore(stats){
   const terms=stats?.terms||[],cur=terms.find(t=>t.id===stats?.current),bench=terms.filter(t=>t.benchmark);
-  const share=t=>t.supported>0?t.enacted/t.supported:null;
+  const pc=v=>`${(v*100).toFixed(1)}%`;
   const waits=[];
   const check=t=>{if(!t)return 'not read yet';if(t.statementsUnread)return 'the White House statements back to its start aren\'t read yet';if(t.unread?.length)return `the ${t.unread.join(', ')} Congress bill files aren't read yet`;
-    if(!(t.supported>=AGENDA.minSupported))return `only ${t.supported||0} supported bills read (it takes ${AGENDA.minSupported})`;return null;};
+    if(t.unknownBills)return `${t.unknownBills} supported bills aren't in the bill files yet`;
+    if(!(t.resolved>=PUSHES.minResolved))return `only ${t.resolved||0} pushes with an outcome (it takes ${PUSHES.minResolved})`;return null;};
   const why=check(cur);if(why)waits.push(`${cur?.label||'This term'}: ${why}`);
   if(bench.length<3)waits.push('the three comparison terms (Obama 2013–2017, Trump 2017–2021, Biden 2021–2025) aren\'t all read yet');
-  for(const t of bench){const w=check(t);if(w)waits.push(`${t.label}: ${w}`);}
-  const sh=bench.map(share).filter(x=>x!=null).sort((a,b)=>a-b),median=sh.length===3?sh[1]:null;
-  if(waits.length||!median)return {pct:null,share:cur?share(cur):null,median,why:`Waiting: ${waits.join('; ')||'no comparison yet'}`,terms};
-  const v=100*Math.min(1,share(cur)/median);
-  return {pct:round1(v),share:share(cur),median,why:null,terms};
+  for(const t of bench){const w=check(t);if(w)waits.push(`${t.label}: ${w}`);if(t.pending)waits.push(`${t.label}: ${t.pending} pushes still pending`);}
+  const sh=bench.map(t=>t.rate).filter(x=>x!=null).sort((a,b)=>a-b),median=sh.length===3?sh[1]:null;
+  const rel=r=>median&&r!=null?round1(100*Math.min(1,r/median)):null;
+  if(!waits.length&&median&&cur.pending>0){
+    const low=rel(cur.rateIfPendingFailed),high=rel(cur.rate);
+    return {pct:null,rate:cur.rate,median,low,high,pending:cur.pending,why:`Waiting: ${cur.pending} of ${cur.pushes} pushes are still pending in a Congress that hasn't ended. If none of them pass the score is ${low}%; leaving them out it is ${high}%. It is final when the Congress ends`,terms};
+  }
+  if(waits.length||!median)return {pct:null,rate:cur?.rate??null,median,why:`Waiting: ${waits.join('; ')||'no comparison yet'}`,terms};
+  return {pct:rel(cur.rate),rate:cur.rate,median,why:null,terms};
 }
 export function showsUp(person,{attendance=null,getItDone=null,across=null,asOfYear=null}={}){
   const r=showsUpMembers(person,{attendance,getItDone,across,asOfYear});
   if(!person?.office)return r;
-  const e=agendaEnacted(person.execEffectiveness),g=e.pct!=null?graded(e.pct):null,pc=v=>`${(v*100).toFixed(1)}%`;
-  const note=e.pct!=null?`${e.terms.find(t=>t.id===person.execEffectiveness.current).enacted} of ${e.terms.find(t=>t.id===person.execEffectiveness.current).supported} bills the White House supported became law (${pc(e.share)}); the median of the three terms before is ${pc(e.median)}`:e.why;
-  return {...r,...g,pct:g?.pct??null,basis:g?'agenda':null,agenda:e,
-    parts:[{key:'agenda',label:'Agenda Enacted',value:e.pct,weight:e.pct!=null?1:0,base:1,note}],
-    why:g?null:e.why,needs:[['The White House\'s formal positions on bills, four terms back to 2013 (American Presidency Project)',!!person.execEffectiveness?.terms?.length],['Which of those bills became law (GovInfo bill files, 113th Congress on)',e.pct!=null]]};
+  const e=pushesScore(person.execEffectiveness),g=e.pct!=null?graded(e.pct):null,pc=v=>`${(v*100).toFixed(1)}%`;
+  const cur=person.execEffectiveness?.terms?.find(t=>t.id===person.execEffectiveness.current);
+  const note=e.pct!=null?`Weighted success of ${cur.resolved} pushes on Congress is ${pc(e.rate)}; the median of the three completed terms before is ${pc(e.median)}`:e.why;
+  return {...r,...g,pct:g?.pct??null,basis:g?'pushes':null,pushes:e,
+    parts:[{key:'pushes',label:'Pushes on Congress',value:e.pct,weight:e.pct!=null?1:0,base:1,note}],
+    why:g?null:e.why,needs:[['The White House\'s formal positions on bills, four terms back to 2013 (American Presidency Project)',!!person.execEffectiveness?.terms?.length],['Which of those bills became law (GovInfo bill files, 113th Congress on)',!!person.execEffectiveness?.terms?.length&&!e.why?.includes('bill files')],['Every push decided (the 119th Congress ends Jan. 3, 2027)',e.pct!=null]]};
 }
 function showsUpMembers(person,{attendance=null,getItDone=null,across=null,asOfYear=null}={}){
   const a=showingUpComponent(person,attendance,{asOfYear}),d=getItDoneComponent(person,getItDone),x=acrossComponent(person,across);

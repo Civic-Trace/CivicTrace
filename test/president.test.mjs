@@ -3,13 +3,13 @@
 // leads and OGE links (scripts/president-legal.mjs), and the daily schedule.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {billAction,lawActions,orderRows,waiting,inTerm,billUrl,TERMS,fetchOrders,congressOf,congressesFor,unreadCongresses,ideologyItems,scoredPositions,agendaStats} from '../scripts/exec-actions.mjs';
+import {billAction,lawActions,orderRows,waiting,inTerm,billUrl,TERMS,fetchOrders,congressOf,congressesFor,unreadCongresses,ideologyItems,scoredPositions,pushStats} from '../scripts/exec-actions.mjs';
 import {billsIn,positionOf,congressOn,listRows} from '../scripts/exec-statements.mjs';
 import {trackerCounts,checkCounts} from '../scripts/refresh-trackers.mjs';
 import {namesPresident,leadRows,ogeLinks} from '../scripts/president-legal.mjs';
 import {executiveActions,attachExecActions,lawActionsOf,orderActionsOf} from '../public/scoring.js';
 import {execItems,personStances,QPOINTS} from '../public/question-scores.js';
-import {agendaEnacted,showsUp,peopleFirst} from '../public/six-scores.js';
+import {pushesScore,showsUp,peopleFirst} from '../public/six-scores.js';
 import {pvpScore} from '../public/grades.js';
 import {JOBS} from '../scripts/autopilot.mjs';
 
@@ -163,23 +163,37 @@ test('the White House\'s position on a scored bill counts as a statement for Wor
   assert.deepEqual(p.execStatements,[{bill:'119-hr-1',pos:'support',ref:'trump:wh:119-hr-1'}]);
 });
 
-test('Agenda Enacted: the share of supported bills that became law against the median of the three terms before (Dec. 15, 2026)',()=>{
-  const lawDate=new Map([['113-hr-1','2014-01-01'],['113-hr-2','2014-01-01'],['115-hr-1','2018-01-01'],['117-hr-1','2022-01-01'],['119-hr-1','2025-07-04'],['119-hr-2','2025-07-04'],['119-hr-3','2025-07-04']]);
-  const mk=(person,date,n,pre)=>Array.from({length:n},(_,i)=>({person,date,pos:'support',bills:[`${pre}-hr-${i+1}`]}));
-  const statements=[...mk('obama','2014-01-01',10,113),...mk('trump','2018-01-01',10,115),...mk('biden','2022-01-01',10,117),...mk('trump','2025-07-01',10,119)];
-  const st=agendaStats(statements,lawDate,new Set([113,114,115,116,117,118,119]),{from:'2013-01-20',today:'2026-12-15'});
-  assert.deepEqual(st.terms.map(t=>[t.id,t.supported,t.enacted]),[['obama2',10,2],['trump1',10,1],['biden',10,1],['trump2',10,3]]);
-  const e=agendaEnacted(st);
-  assert.equal(e.median,0.1,'the median of 0.2, 0.1 and 0.1');assert.equal(e.share,0.3);assert.equal(e.pct,100,'capped at 100%');
-  const weak=agendaEnacted({...st,terms:st.terms.map(t=>t.id==='trump2'?{...t,enacted:1}:t)});assert.equal(weak.pct,100);
-  const half=agendaEnacted({...st,terms:st.terms.map(t=>t.id==='trump2'?{...t,supported:20,enacted:1}:t)});assert.equal(half.pct,50,'0.05 ÷ 0.1');
+test('Pushes on Congress: weighted success against the median of the three completed terms (Dec. 22, 2026)',()=>{
+  // 12 pushes a term, each a bill with one letter; the first n of them become law
+  const lawDate=new Map(),known=new Set();
+  const mk=(person,date,pre,n)=>Array.from({length:12},(_,i)=>{const id=`${pre}-hr-${i+1}`;known.add(id);if(i<n)lawDate.set(id,date);return {person,date,pos:'support',bills:[id],title:`Statement of Administration Policy: H.R. ${i+1} - A`,url:`u${pre}${i}`};});
+  const statements=[...mk('obama','2014-01-01',113,6),...mk('trump','2018-01-01',115,3),...mk('biden','2022-01-01',117,3),...mk('trump','2025-07-01',119,12)];
+  const have=new Set([113,114,115,116,117,118,119,120]),opt={from:'2013-01-20',today:'2027-01-04'};
+  const st=pushStats(statements,lawDate,known,have,opt);
+  assert.deepEqual(st.terms.map(t=>[t.id,t.pushes,t.resolved,t.pending,t.rate]),[['obama2',12,12,0,0.5],['trump1',12,12,0,0.25],['biden',12,12,0,0.25],['trump2',12,12,0,1]]);
+  const e=pushesScore(st);assert.equal(e.median,0.25,'the median of 0.5, 0.25 and 0.25');assert.equal(e.pct,100,'capped at 100%');
+  // a failed push counts, and a push held longer weighs more: one letter weighs 1, letters 12 months apart weigh 3
+  const two=pushStats([{person:'trump',date:'2025-02-01',pos:'support',bills:['119-hr-1'],title:'t',url:'a'},{person:'trump',date:'2026-02-01',pos:'support',bills:['119-hr-1'],title:'t',url:'b'},
+    {person:'trump',date:'2025-03-01',pos:'support',bills:['119-hr-2'],title:'t',url:'c'}],new Map([['119-hr-2','2025-04-01']]),new Set(['119-hr-1','119-hr-2']),have,opt).terms[3];
+  assert.deepEqual(two.list.map(p=>[p.id,p.calls,p.weight,p.credit]),[['119-hr-1',2,3,0],['119-hr-2',1,1,1]]);assert.equal(two.rate,0.25,'1 × 1 ÷ (3 + 1)');
+  // simple resolutions can't become law and aren't pushes
+  assert.equal(pushStats([{person:'trump',date:'2025-03-01',pos:'support',bills:['119-hres-5'],title:'t',url:'c'}],new Map(),new Set(),have,opt).terms[3].pushes,0);
+  // a family joins bills that are one push, and a sourced partial credit counts once every bill in it is dead
+  const families={families:[{id:'wall',title:'Wall',bills:['115-hr-6136','116-hr-268'],partial:{credit:0.5,why:'some fencing'}}]};
+  const fam=pushStats([{person:'trump',date:'2018-06-27',pos:'support',bills:['115-hr-6136'],title:'t',url:'a'},{person:'trump',date:'2019-01-23',pos:'support',bills:['116-hr-268'],title:'t',url:'b'}],new Map(),new Set(['115-hr-6136','116-hr-268']),have,{...opt,families}).terms[1];
+  assert.deepEqual(fam.list.map(p=>[p.id,p.bills.length,p.calls,p.credit]),[['wall',2,2,0.5]]);
+  // a bill whose Congress is still sitting is pending, never failed early; the score waits and gives the range
+  const more=Array.from({length:12},(_,i)=>{const id=`119-hr-${i+101}`;known.add(id);return {person:'trump',date:'2025-07-01',pos:'support',bills:[id],title:'t',url:`m${i}`};});
+  const pend=pushStats([...statements,...more],lawDate,known,have,{...opt,today:'2026-12-22'});
+  assert.deepEqual([pend.terms[3].pushes,pend.terms[3].resolved,pend.terms[3].pending],[24,12,12],'a bill in a Congress still sitting is pending, not failed');
+  const w=pushesScore(pend);assert.equal(w.pct,null);assert.match(w.why,/12 of 24 pushes are still pending.*If none of them pass the score is 100%.*leaving them out it is 100%/);
   // unread is unknown, never zero
-  assert.match(agendaEnacted(agendaStats(statements,lawDate,new Set([119]),{from:'2013-01-20',today:'2026-12-15'})).why,/Waiting.*Congress bill files/);
-  assert.match(agendaEnacted(agendaStats(statements,lawDate,new Set([113,115,116,117,118,119]),{from:'2025-01-20',today:'2026-12-15'})).why,/statements back to its start/);
-  assert.equal(agendaEnacted(agendaStats(statements.slice(0,25),lawDate,new Set([113,115,116,117,118,119]),{from:'2013-01-20',today:'2026-12-15'})).pct,null,'fewer than 10 supported bills in a term');
+  assert.match(pushesScore(pushStats(statements,lawDate,known,new Set([119]),opt)).why,/Waiting.*Congress bill files/);
+  assert.match(pushesScore(pushStats(statements,lawDate,known,have,{...opt,from:'2025-01-20'})).why,/statements back to its start/);
+  assert.equal(pushesScore(pushStats(statements.filter(x=>x.person!=='obama'||x.bills[0]<'113-hr-5'),lawDate,known,have,opt)).pct,null,'fewer than 10 pushes with an outcome in a term');
   // the president's Effectiveness on the profile
   const pres={id:'trump',office:'president',execEffectiveness:st};
-  const r=showsUp(pres,{});assert.equal(r.pct,100);assert.equal(r.parts[0].key,'agenda');
+  const r=showsUp(pres,{});assert.equal(r.pct,100);assert.equal(r.parts[0].key,'pushes');
   assert.equal(showsUp({id:'trump',office:'president'},{}).pct,null);
 });
 
