@@ -213,6 +213,176 @@
     "status": "read-by-claude",
     "read": "2026-12-18"
    }
+  },
+  "wahab": {
+   "9115881": {
+    "doc": "9115881",
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026/9115881.pdf",
+    "pages": 7,
+    "notes": "Form B (new member/candidate). Page 1: only question C (earned income) is Yes; A, D, E, F, J and the trust/exemption questions are No. Schedules A, D, E and F are blank, which agrees. Schedule C's current-year column is blank; only the preceding-year amount is filled in. Form B has no transaction, gift or travel schedules, so those stay unread (null). Filer note: salary as a California State Senator.",
+    "assets": {
+     "none": true,
+     "page": 2
+    },
+    "income": {
+     "items": [
+      {
+       "source": "State of California",
+       "type": "Salary",
+       "amount": "$132,000 (preceding year column; current year blank)",
+       "page": 4,
+       "quote": "State of California | Salary | (blank) | $132,000"
+      }
+     ]
+    },
+    "positions": {
+     "none": true,
+     "page": 5
+    },
+    "agreements": {
+     "none": true,
+     "page": 6
+    },
+    "liabilities": {
+     "none": true,
+     "page": 5
+    },
+    "status": "read-by-claude",
+    "read": "2026-12-22"
+   }
+  },
+  "titus": {
+   "9116309": {
+    "doc": "9116309",
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116309.pdf",
+    "pages": 10,
+    "notes": "Handwritten. Page 1 answers: A, B, C and F Yes; D, E, G, H, I No. Schedules agree (assets, transaction, earned income and agreements listed; liabilities, positions, gifts, travel and charity honoraria written 'NONE'). Asset names are as handwritten and a few are hard to read; value ranges are given only where the ticked column was clear, otherwise left out. Owners are given only where the SP/JT mark was clear. Filer note on page 10 says she does not control the Morgan Stanley fiduciary account's investments.",
+    "assets": {
+     "items": [
+      {
+       "name": "TIAA CREF RET QUAL",
+       "value": "$250,001 - $500,000",
+       "page": 2,
+       "quote": "TIAA CREF RET QUAL"
+      },
+      {
+       "name": "TIAA CREF RET QUAL (second line, ditto)",
+       "owner": "SP",
+       "page": 2,
+       "quote": "SP  \" \" (ditto of line above), RMD noted",
+       "valueNote": "range not clear"
+      },
+      {
+       "name": "Prudential Whole Life",
+       "value": "$1,001 - $15,000",
+       "page": 2,
+       "quote": "PRUDENTIAL WHOLE LIFE"
+      },
+      {
+       "name": "Amer Mem (IRA)",
+       "page": 2,
+       "quote": "AMER MEM ... IRA",
+       "valueNote": "name and range partly unclear"
+      },
+      {
+       "name": "Equity Whole Life",
+       "owner": "SP",
+       "value": "$1,001 - $15,000",
+       "page": 2,
+       "quote": "SP EQUITY WHOLE LIFE"
+      },
+      {
+       "name": "Morgan Stanley Fiduciary Account",
+       "value": "$500,001 - $1,000,000",
+       "page": 3,
+       "quote": "MORGAN STANLEY FIDUCIARY ACCT"
+      },
+      {
+       "name": "Morgan Stanley Fiduciary Account (second line, ditto)",
+       "owner": "SP",
+       "page": 3,
+       "quote": "SP \" (ditto)",
+       "valueNote": "range not clear"
+      },
+      {
+       "name": "Leases",
+       "page": 3,
+       "quote": "LEASES",
+       "valueNote": "owner and range not clear"
+      },
+      {
+       "name": "MCRIT Energy",
+       "value": "$1,001 - $15,000",
+       "page": 3,
+       "quote": "MCRIT ENERGY"
+      },
+      {
+       "name": "JHA Energy",
+       "value": "$1,001 - $15,000",
+       "page": 3,
+       "quote": "JHA ENERGY"
+      }
+     ]
+    },
+    "transactions": {
+     "items": [
+      {
+       "name": "Kaiser Francis",
+       "owner": "SP",
+       "date": "2/26",
+       "page": 4,
+       "quote": "SP KAISER FRANCIS | graduation gift to nephew (handwritten) | 2/26"
+      }
+     ]
+    },
+    "income": {
+     "items": [
+      {
+       "source": "Nevada Legislature Retirement",
+       "type": "Pension",
+       "amount": "$510 monthly",
+       "page": 5,
+       "quote": "NEVADA LEGISLATURE RETIREMENT | PENSION | $510 MONTHLY"
+      }
+     ]
+    },
+    "positions": {
+     "none": true,
+     "page": 6
+    },
+    "liabilities": {
+     "none": true,
+     "page": 6
+    },
+    "agreements": {
+     "items": [
+      {
+       "name": "Univ of NV Press, Reno, NV",
+       "date": "1996-",
+       "terms": "Book royalties",
+       "page": 7,
+       "quote": "1996- UNIV OF NV PRESS, RENO, NV | BOOK ROYALTIES"
+      },
+      {
+       "name": "NV Legis, Carson City, NV",
+       "date": "1989-",
+       "terms": "Pension",
+       "page": 7,
+       "quote": "1989- NV LEGIS, CARSON CITY, NV | PENSION"
+      }
+     ]
+    },
+    "gifts": {
+     "none": true,
+     "page": 7
+    },
+    "travel": {
+     "none": true,
+     "page": 8
+    },
+    "status": "read-by-claude",
+    "read": "2026-12-22"
+   }
   }
  }
 }
