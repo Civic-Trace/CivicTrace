@@ -2862,6 +2862,8 @@ function paneAboveBoard(s,pane){
 }
 
 // ----- Working Families First -----
+// The one-line caveat shown beside the donor-lobbied figure: a lobbying report names a bill, not the side the client took.
+const LOBBIED_CAVEAT='<b>An inference, not a finding:</b> a lobbying report names a bill but does not say which side the donor took. This counts how often they took the profit side on bills their donors lobbied on; it does not show what any donor wanted.';
 // The scored bills their top business donors lobbied on (public/lobbied.js), with the side they took and who lobbied.
 function lobbiedHTML(s,lob){
   if(s.office)return '';
@@ -2869,7 +2871,7 @@ function lobbiedHTML(s,lob){
   if(!lob.n)return '<p class="small muted"><b>Donor-lobbied bills:</b> none of their top business donors is on the lobbying reports read for the bills they acted on.</p>';
   const title=id=>SCORER.bills.find(b=>b.id===id)?.title||billLabel(id);
   const who=b=>b.by.map(x=>`${esc(x.donor)}${x.via?` <span class="muted">(through ${esc(x.via)})</span>`:x.client.toLowerCase()!==x.donor.toLowerCase()?` <span class="muted">(reported as ${esc(x.client)})</span>`:''}`).join('; ');
-  return `<h4 class="st-sub">Bills their business donors lobbied on</h4><p class="small">${lob.n} bill${lob.n===1?'':'s'}; they took the profit side on ${lob.profit}${lob.n<PEOPLE_FIRST.minLobbied?` (it takes ${PEOPLE_FIRST.minLobbied} to count)`:''}.</p>
+  return `<h4 class="st-sub">Bills their business donors lobbied on</h4><p class="small">${lob.n} bill${lob.n===1?'':'s'}; they took the profit side on ${lob.profit}${lob.n<PEOPLE_FIRST.minLobbied?` (it takes ${PEOPLE_FIRST.minLobbied} to count)`:''}.</p><p class="small muted lob-caveat">${LOBBIED_CAVEAT}</p>
     <div class="tablewrap"><table><thead><tr><th>Bill</th><th>${esc(s.short)}</th><th>Donors that lobbied on it</th></tr></thead><tbody>${lob.bills.map(b=>`<tr><td>${esc(title(b.bill))}<div class="small muted">${esc(billLabel(b.bill))}</div></td><td>${b.took==='profit'?'Profit side':'Worker side'}</td><td class="small">${who(b)}</td></tr>`).join('')}</tbody></table></div>`;
 }
 // Corporation Compromised's two parts inside its breakdown row: each one's number, or what it still needs, and where a basic
@@ -2879,7 +2881,7 @@ function cciPartsHTML(s,c){
   const W=PEOPLE_FIRST.cciWeights,used=c.used||[],w=k=>used.length>1?` <span class="muted">(${Math.round(W[k]*100)}%)</span>`:used.includes(k)?' <span class="muted">(the only part so far)</span>':'';
   const lob=c.lobbied,bv=c.parts?.businessVotes,lb=c.parts?.lobbiedBills;
   const rows=[`<li><b>Voting with business funders beyond their party:</b> ${bv!=null?`${ix1(bv)} of 100${w('businessVotes')}`:'<span class="muted">not counted: under 5 votes where a business funder that gave to them took a side</span>'}</li>`,
-    `<li><b>Donor-lobbied bills on the profit side:</b> ${lb!=null?`${pct1(lb)} of ${lob.n} bills${w('lobbiedBills')}`:`<span class="muted">not counted: ${lob?.n||0} bill${lob?.n===1?'':'s'}, under the ${PEOPLE_FIRST.minLobbied} it takes</span>`}</li>`];
+    `<li><b>Donor-lobbied bills on the profit side:</b> ${lb!=null?`${pct1(lb)} of ${lob.n} bills${w('lobbiedBills')}`:`<span class="muted">not counted: ${lob?.n||0} bill${lob?.n===1?'':'s'}, under the ${PEOPLE_FIRST.minLobbied} it takes</span>`}<div class="small muted lob-caveat">${LOBBIED_CAVEAT}</div></li>`];
   const bd=window.BUSINESS_DONORS;
   const src=s.basic&&bd?`<p class="small muted">Business donors: the FEC's ${bd.cycle-1}–${bd.cycle} PAC records through ${esc(bd.through)} (business PACs and the business groups on the list), not reviewed by hand.</p>`:'';
   return `<ul class="small">${rows.join('')}</ul>${src}`;
