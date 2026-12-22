@@ -102,6 +102,9 @@ export const JOBS=[
   // ones are read by the disclosure-reader plugin; this only keeps the list and the reasons current.
   {key:'disclosure-gaps',when:'days:7',what:'Ethics: which disclosures are unread and why',hours:1,steps:[['scripts/disclosure-gaps.mjs']]},
   {key:'corporate-pacs',when:'days:7',what:'PAC checks, trackers and seating charts (FEC bulk files)',hours:10,steps:[['scripts/build-corporate-pacs.mjs'],['scripts/build-business-donors.mjs'],['scripts/build-lobbied-bills.mjs','--offline']]},
+  // Since Dec. 22, 2026: the sides business funders are inferred to take on votes with no stated position (from their own sourced
+  // record on the same question), written into research.json, then every profile's funders rebuilt from them.
+  {key:'infer-positions',when:'days:7',what:'Corporation Compromised: inferred funder positions',hours:1,steps:[['scripts/infer-positions.mjs','--write'],['scripts/build-funders.mjs']]},
   // Since Dec. 16, 2026: where each member's individual donors work, from the FEC's itemized gifts file (no key; streamed).
   {key:'employers',when:'days:7',what:'Top 3 donors: where each campaign\'s individual donors work (FEC bulk file)',hours:4,steps:[['scripts/build-employers.mjs']]},
   {key:'employer-industries',when:'days:30',needs:'SEC_CONTACT',what:'Hover cards: the industry of donors\' employers that file with the SEC',hours:1,steps:[['scripts/employer-industries.mjs']]},
