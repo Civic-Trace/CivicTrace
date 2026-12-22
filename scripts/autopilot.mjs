@@ -279,8 +279,11 @@ export function writeFailures(root,state,logs={},{now=new Date()}={}){
 // failures stays, so a job that still fails reminds again at once. Returns the keys of the jobs that will be tried again.
 export function retryAfterRestart(root){
   const file=path.join(root,STATE),state=readJSON(file,null);if(!state)return [];
-  const keys=Object.keys(state).filter(k=>state[k]?.failedAt);
-  if(keys.length){for(const k of keys){const {failedAt,...rest}=state[k];state[k]={...rest,lastFailedAt:failedAt};}writeJSON(file,state);}
+  // A job counts while it still has failures: a second restart before its retry (within 30 minutes) found no failedAt left
+  // and printed "Waiting on you" for a job that was about to run again (fixed Dec. 22, 2026).
+  const keys=Object.keys(state).filter(k=>state[k]?.failedAt||(state[k]?.failures>0&&state[k]?.lastFailedAt));
+  const lift=keys.filter(k=>state[k].failedAt);
+  if(lift.length){for(const k of lift){const {failedAt,...rest}=state[k];state[k]={...rest,lastFailedAt:failedAt};}writeJSON(file,state);}
   return keys;
 }
 // The "this copy is on <branch>" reminder is saved, so it was printed again after switching back to main (Dec. 22, 2026).

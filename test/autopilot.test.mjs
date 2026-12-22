@@ -278,6 +278,23 @@ test('a restart lifts the 6-hour wait, so a job fixed by a pull runs at the firs
   assert.deepEqual(retryAfterRestart(root),[],'nothing failing, nothing to retry');
 });
 
+test('a second restart before the retry still says it is trying again (Dec. 22, 2026)',async()=>{
+  const {retryAfterRestart}=await import('../scripts/autopilot.mjs');
+  const root=tmp(),failedAt=d('2026-12-10');
+  fs.mkdirSync(path.join(root,'.local'),{recursive:true});
+  const st=seed(d('2026-12-01'));st['deploy-saved']={at:d('2026-12-01').toISOString(),failedAt:failedAt.toISOString(),failures:4,error:'x'};
+  fs.writeFileSync(path.join(root,STATE),JSON.stringify(st));
+  assert.deepEqual(retryAfterRestart(root),['deploy-saved']);
+  assert.deepEqual(retryAfterRestart(root),['deploy-saved'],'restarted again before it ran');
+  assert.equal(JSON.parse(fs.readFileSync(path.join(root,STATE),'utf8'))['deploy-saved'].failures,4);
+});
+
+test('the upload says whether the tests failed or were stopped, not "did not finish" (Dec. 22, 2026)',()=>{
+  const src=fs.readFileSync(new URL('../scripts/deploy-saved.mjs',import.meta.url),'utf8');
+  assert.ok(!/did not finish/.test(src));
+  assert.ok(/failed \(exit code \$\{r\.status\}/.test(src)&&/was stopped/.test(src));
+});
+
 test('the hosted copy is uploaded each day, after every other daily job (Dec. 16, 2026)',()=>{
   assert.equal(job('deploy-saved').when,'day');
   assert.deepEqual(job('deploy-saved').steps,[['scripts/deploy-saved.mjs']]);

@@ -9,7 +9,7 @@ import {spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const has=f=>process.argv.includes(f),saved=path.join(root,'.local/api-saved'),site=path.join(root,'.build/saved-site');
-const run=(cmd,args)=>{const r=spawnSync(cmd,args,{cwd:root,stdio:'inherit'});if(r.status!==0){console.error(`\nStopped: ${cmd} ${args.join(' ')} did not finish. Nothing was deployed.`);process.exit(1);}};
+const run=(cmd,args)=>{const r=spawnSync(cmd,args,{cwd:root,stdio:'inherit'});if(r.status!==0){console.error(`\nStopped: ${cmd} ${args.join(' ')} ${r.status===null?`was stopped (${r.signal||r.error?.code||'no exit code'})`:`failed (exit code ${r.status}; the lines above say what)`}. Nothing was deployed.`);process.exit(1);}};
 if(!has('--stage')){console.log('1. Running the tests');run('npm',['test','--silent']);}
 if(!has('--skip-export')&&!has('--stage')){console.log('2. Saving the site\'s answers (needs npm start running)');run('node',['scripts/export-api.mjs']);}
 if(!fs.existsSync(path.join(saved,'profile'))){console.error('No saved answers in .local/api-saved. Run npm run api:export first.');process.exit(1);}
