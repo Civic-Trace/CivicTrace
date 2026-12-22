@@ -5243,6 +5243,42 @@
    "wff": null,
    "none": "Directs agencies to identify Canadian items to remove from federal procurement; not a tariff or listed question (Sec. 2)",
    "coded": "2026-12-22"
+  },
+  "proc-11055": {
+   "questions": [
+    {
+     "question": "tariffs",
+     "side": 0,
+     "why": "Imposes Section 232 duties of 100 percent and 25 percent on drones and drone components (clauses 1, 2)"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-22"
+  },
+  "eo-14423": {
+   "questions": [],
+   "wff": null,
+   "none": "Creates a commission that reports in 120 days; it funds nothing itself, a study (Sec. 2, 3)",
+   "coded": "2026-12-22"
+  },
+  "eo-14422": {
+   "questions": [],
+   "wff": null,
+   "none": "Renames Lake Ontario as Lake America; touches no question (Sec. 2)",
+   "coded": "2026-12-22"
+  },
+  "eo-14421": {
+   "questions": [],
+   "wff": null,
+   "none": "Bans foreign-made bulk-power equipment on security grounds; no question covers it (Sec. 2)",
+   "coded": "2026-12-22"
+  },
+  "proc-11057": {
+   "questions": [],
+   "wff": null,
+   "none": "Tribute and half-staff order for Dolly Parton (Rule 1)",
+   "coded": "2026-12-22"
   }
  }
 }
