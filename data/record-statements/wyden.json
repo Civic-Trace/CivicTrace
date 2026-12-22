@@ -2,12 +2,25 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "wyden",
  "name": "Ron Wyden",
- "built": "2026-12-13",
+ "built": "2026-12-21",
  "counts": {
-  "speeches": 84,
-  "sentences": 885
+  "speeches": 85,
+  "sentences": 889
  },
  "statements": [
+  {
+   "date": "2026-12-19",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EXECUTIVE RESOLUTION",
+   "title": "EXECUTIVE RESOLUTION",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6794.htm",
+   "sentences": [
+    "These Americans could be journalists like my dad, foreign aid workers, people with family members overseas, even Americans trying to get medication from a provider.",
+    "Government Agencies have searched 702 data to find Black Lives Matter protesters, political campaign donors, elected officials, and even a State judge who complained about police abuses.",
+    "And I will add that in March of this year, the Foreign Intelligence Surveillance Court issued a ruling that found serious violations affecting the rights of Americans.",
+    "So I am going to turn now to the expiration of the law."
+   ]
+  },
   {
    "date": "2026-12-11",
    "source": "floor",

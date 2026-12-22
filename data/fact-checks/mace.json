@@ -1,0 +1,32 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "mace",
+ "name": "Nancy Mace",
+ "built": "2026-12-22",
+ "claims": [
+  {
+   "claim": "New York City Mayor-elect Zohran Mamdani “is bringing Sharia law to America.”",
+   "claimant": "Nancy Mace",
+   "date": "2025-11-07",
+   "publisher": "PolitiFact",
+   "rating": "Pants on Fire",
+   "url": "https://politifact.com/factchecks/2025/nov/07/nancy-mace/mamdani-mayor-new-york-shariah-law/"
+  },
+  {
+   "claim": "“Since Joe Biden took office, crime has skyrocketed across our country.”",
+   "claimant": "Nancy Mace",
+   "date": "2024-03-30",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2024/apr/03/nancy-mace/has-crime-skyrocketed-under-joe-biden-not-exactly/"
+  },
+  {
+   "claim": "Says Kamala Harris “advocated for restoring voting rights for the Boston bomber.”",
+   "claimant": "Nancy Mace",
+   "date": "2020-08-11",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2020/aug/14/nancy-mace/kamala-harris-open-letting-boston-bomber-vote-didn/"
+  }
+ ]
+}

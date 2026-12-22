@@ -1,0 +1,16 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "emmer",
+ "name": "Tom Emmer",
+ "built": "2026-12-22",
+ "claims": [
+  {
+   "claim": "\"One criminal Kamala Harris freed in Minneapolis went on to murder a man in St. Paul, Minnesota.\"",
+   "claimant": "Tom Emmer",
+   "date": "2024-07-16",
+   "publisher": "FactCheck.org",
+   "rating": "Distorts the Facts",
+   "url": "https://www.factcheck.org/2024/07/emmers-misleading-republican-convention-claim-about-harris/"
+  }
+ ]
+}

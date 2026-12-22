@@ -1,0 +1,32 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "escobar",
+ "name": "Veronica Escobar",
+ "built": "2026-12-22",
+ "claims": [
+  {
+   "claim": "\"We saw the increases (of unaccompanied minors at the southern U.S. border) dating back almost a year.\"",
+   "claimant": "Veronica Escobar",
+   "date": "2021-03-14",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2021/mar/17/veronica-escobar/did-increase-children-arriving-border-start-under/"
+  },
+  {
+   "claim": "“The president has exploded the debt by more than $3 trillion — all to give billion-dollar tax cuts to the wealthiest few.”",
+   "claimant": "Veronica Escobar",
+   "date": "2020-02-04",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2020/feb/05/veronica-escobar/state-union-rebuttal-texas-rep-overstates-debt-cla/"
+  },
+  {
+   "claim": "“House Democrats have passed more than 275 bipartisan bills this Congress.\"",
+   "claimant": "Veronica Escobar",
+   "date": "2020-02-04",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2020/feb/12/veronica-escobar/what-acceptable-measure-bipartisanship/"
+  }
+ ]
+}

@@ -2,12 +2,24 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "capito",
  "name": "Shelley Moore Capito",
- "built": "2026-11-25",
+ "built": "2026-12-21",
  "counts": {
-  "speeches": 23,
-  "sentences": 192
+  "speeches": 24,
+  "sentences": 195
  },
  "statements": [
+  {
+   "date": "2026-12-19",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SAM GRAVES WATER RESOURCES DEVELOPMENT ACT OF 2026",
+   "title": "SAM GRAVES WATER RESOURCES DEVELOPMENT ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6806-2.htm",
+   "sentences": [
+    "Also attached to that is our clean water and drinking water provisions, a 5-year, $14 billion program, our State revolving funds to clean up our drinking water, to redo WIFIA, to do our safe water for small and disadvantaged communities, and reducing lead in drinking water.",
+    "Mr. President, as if in legislative session and notwithstanding rule XXII, I ask unanimous consent that the Senate proceed to the immediate consideration of H.R. 11424, which was received from the House and is at the desk.",
+    "Mr. President, I rise today in strong support of the Sam Graves Water Resources Development Act of 2026 with my ranking member from EPW."
+   ]
+  },
   {
    "date": "2026-11-20",
    "source": "floor",

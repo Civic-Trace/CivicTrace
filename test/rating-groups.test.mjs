@@ -72,7 +72,7 @@ test('By grade: within a column A+ comes before A before A-, and the "Who they a
 import {RATING_ABOUT,makeOrgs} from '../public/orgs.js';
 test('a group description is not cut at a middle initial (Susan B. Anthony List)', () => {
   const o=makeOrgs({},()=>({groupLean:{},ratings:{}}));
-  assert.match(o.rating('sba')||'',/Who: National anti-abortion group, formerly the Susan B\. Anthony List, that backs anti-abortion candidates\s*$/);
+  assert.match(o.rating('sba')||'',/Who: National anti-abortion group, formerly the Susan B\. Anthony List, that backs anti-abortion candidates\s*(\n|$)/);
   assert.ok(RATING_ABOUT.sba.includes('Susan B. Anthony'));
 });
 
