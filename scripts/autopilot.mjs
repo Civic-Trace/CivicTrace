@@ -182,6 +182,11 @@ export const JOBS=[
   {key:'pac-lines',when:'election-december',day:15,what:'PAC lines from the post-election reports',hours:4,steps:[['scripts/fill-pac-lines.mjs']]},
   {key:'campaign-sites',when:'election-december',day:1,what:'campaign websites from the Wayback Machine',hours:48,
     steps:now=>[['scripts/collect-campaign-text.mjs','--everyone','--from',String(now.getFullYear()-4),'--pages','8']]},
+  // Weekly (since Dec. 22, 2026): campaign pages the Wayback Machine was too slow for (--finish: only campaigns with pages "not read" or
+  // more pages than the cap, up to 30 pages each; given up on after 4 tries and shown as not read; nothing to do once caught up).
+  // It can't run beside a hand-started collect-campaign-text run (autopilot waits while one is running).
+  {key:'campaign-sites-retry',when:'week',day:0,hour:3,what:'campaign websites: pages the Wayback Machine was too slow for',hours:6,
+    steps:now=>[['scripts/collect-campaign-text.mjs','--everyone','--from',String(now.getFullYear()-4),'--pages','30','--finish']]},
   {key:'new-congress',when:'new-congress',what:'the House and the Senate as the new Congress sits',steps:[['scripts/build-house.mjs'],['scripts/build-senate.mjs']]},
 ];
 

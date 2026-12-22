@@ -6,6 +6,7 @@
 //   npm run campaign:collect -- --only collins  one person (or several: --only collins,huffman; with --everyone for a
 //                                               House member or senator without a full profile)
 //   npm run campaign:collect -- --pages 20      issue pages read for each campaign (default 12)
+//   npm run campaign:collect -- --finish        only campaigns with pages not read or more pages than the cap (weekly, autopilot)
 //   npm run campaign:collect -- --redo          read every campaign again (otherwise only the ones that failed)
 //   npm run campaign:collect -- --everyone      since Nov. 26, 2026: every sitting senator and House member and every
 //                                               member-elect too, not just the full profiles; whoever has no campaign
@@ -255,7 +256,18 @@ export async function readCampaign(wb,site,year,{pages:max=12}={}){
     pages.push({url:`https://web.archive.org/web/${cap.ts}/${cap.original}`,original:cap.original,date:captured(cap.ts),...pageText(h)});
     const under=indexPath(url);if(under)queue.unshift(...issueLinks(h,cap.original,{under}).filter(l=>!seen.has(pageKey(l.url))));
   }
-  return {year,electionDay:day,site:site.root,saved:true,capture:{date:captured(home.ts),url:pages[0].url},pages:dropRepeated(pages).filter(p=>p.text),...(missing.length?{notSaved:missing}:{}),...(unread.length?{unread}:{})};
+  return {year,electionDay:day,site:site.root,saved:true,capture:{date:captured(home.ts),url:pages[0].url},pages:dropRepeated(pages).filter(p=>p.text),...(missing.length?{notSaved:missing}:{}),...(unread.length?{unread}:{}),cap:max,...(queue.length?{more:true}:{})};
+}
+// --finish (since Dec. 22, 2026, the weekly autopilot job): go back only to campaigns that are unfinished: pages not read
+// (the Wayback Machine too slow) or more pages waiting than the cap allowed. Whatever is read is kept, so only new pages
+// cost a request. A campaign is tried FINISH_TRIES times, then given up on: it stays as it is, its unread pages listed as
+// "not read" (gaveUp), and is not asked for again. `more` and `cap` are written by readCampaign; older files without them
+// count as capped when they hold more pages than the cap of 12 allowed (13 with the homepage).
+export const FINISH_TRIES=4;
+export function unfinished(c,max){
+  if(!c||!c.site||c.error||c.gaveUp)return false;
+  if(c.unread?.length)return true;
+  const cap=c.cap??12;return max>cap&&(c.more??(c.pages?.length>cap));
 }
 // Their Bluesky and Threads posts from July 1 to election day, from the local database (what the refresh collected).
 export function campaignPosts(db,person,year){
@@ -365,7 +377,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   console.log(`Reading the campaign websites of ${people.length} people from the Wayback Machine (about one page a second; pages read before are kept)…`);
   // A campaign read before (homepage and pages, or a sure answer that nothing was saved) is kept as it is; one that
   // failed or left pages unread is read again. --redo reads everything again.
-  const redo=process.argv.includes('--redo'),tally={read:0,kept:0,failed:0,partial:0},failed=[];
+  const redo=process.argv.includes('--redo'),finish=process.argv.includes('--finish'),tally={read:0,kept:0,failed:0,partial:0},failed=[];
   let down=null;
   let n=0;
   people: for(const p of people){
@@ -380,7 +392,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     for(const u of given)if(!campaignSite(u))skipped.push(`${p.id}: ${u}`);
     const fecYears=fecBusy?[...new Set([...(fec?.years||[]),...(before?.years||[])])]:fec?.years;
     const years=campaignYears({fecYears,chamber:p.chamber,seat:p.seat,inOffice:p.inOffice,cycle:config.cycle,since:p.since,stateLegYears:p.stateLegYears,stateLeg:p.stateLeg},from,to),campaigns=[];
-    const done=new Map((redo?[]:before?.campaigns||[]).filter(c=>c.site&&!c.error&&!c.unread).map(c=>[`${c.year} ${c.site}`,c]));
+    const done=new Map((redo?[]:before?.campaigns||[]).filter(c=>c.site&&!c.error&&(finish?!unfinished(c,max):!c.unread||c.gaveUp)).map(c=>[`${c.year} ${c.site}`,c]));
     const posts=(year,had)=>db?campaignPosts(db,p.id,year):(had||[]);
     // Without the FEC's answer and no site on file, nothing is known yet: their file stays as it is, to try again.
     if(!sites.size&&fecBusy)continue;
@@ -395,7 +407,9 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     for(const year of years)for(const site of sites.values()){
       const was=done.get(`${year} ${site.root}`);
       if(was){campaigns.push({...was,posts:posts(year,was.posts)});tally.kept++;continue;}
-      try{const c=await readCampaign(wb,site,year,{pages:max});if(c.saved||sites.size===1){c.posts=posts(year);campaigns.push(c);}tally.read++;if(c.unread){tally.partial++;failed.push(`${p.id} ${year} (${c.unread.length} page${c.unread.length===1?'':'s'})`);}}
+      try{const prev=(before?.campaigns||[]).find(k=>k.year===year&&k.site===site.root),c=await readCampaign(wb,site,year,{pages:max});
+        if(finish&&prev){c.tries=(prev.tries||0)+1;if(c.unread&&c.tries>=FINISH_TRIES){c.gaveUp=true;c.note=`${c.unread.length} page${c.unread.length===1?'':'s'} not read after ${c.tries} tries`;}}
+        if(c.saved||sites.size===1){c.posts=posts(year);campaigns.push(c);}tally.read++;if(c.unread){tally.partial++;failed.push(`${p.id} ${year} (${c.unread.length} page${c.unread.length===1?'':'s'})`);}}
       catch(e){if(e.name==='WaybackDown'){down=e;break people;}
         campaigns.push({year,electionDay:electionDay(year),site:site.root,saved:false,error:e.message,pages:[],posts:posts(year)});tally.failed++;failed.push(`${p.id} ${year}`);}
     }
