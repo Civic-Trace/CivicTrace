@@ -47,7 +47,7 @@ test('reading stops at a page older than the term, and at a list that repeats',a
   assert.equal(r.pagesRead,2,'page 3 is never asked for');assert.ok(!asked.some(u=>u.includes('page=2')));
   const same={...SOURCES[0],list:()=>'https://y.test/l?page=0',link:src.link,base:src.base},a2=[];
   const r2=await readSource(same,{fetchImpl:async u=>{a2.push(u);return f(u);},pages:50,maxNew:10,seen:{},orders,since:null,wait:0});
-  assert.equal(r2.pagesRead,2,'a site that ignores the page number is read once, then stopped');
+  assert.equal(r2.pagesRead,1,'a site that ignores the page number is read once, then stopped');
 });
 test('one pinned newer item does not keep a page of old statements going',async()=>{
   const src={...SOURCES[0],list:p=>`https://z.test/l?page=${p}`,link:/href="(\/a\/[^"]+)"/g,base:'https://z.test'};
