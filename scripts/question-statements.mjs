@@ -125,7 +125,9 @@ function main(){
   const Q=read('public/questions.json').questions,R=read('public/research.json');
   // The full profiles, since Nov. 25, 2026 every sitting senator and House member (their floor speeches), and since
   // Nov. 26 every member-elect (their campaign sites).
-  const people=new Set([...R.members,...(R.cands||[]),...(R.featured||[]),...(read('public/senate.json').senators||[]),...(read('public/house.json').members||[]),...(read('public/members-elect.json').members||[])].map(p=>p.id));
+  const people=new Set([...R.members,...(R.cands||[]),...(R.featured||[]),...(read('public/senate.json').senators||[]),...(read('public/house.json').members||[]),...(read('public/members-elect.json').members||[]),
+    // a senator who left office stays in data/config.json (scripts/build-senate.mjs) with the records collected while they sat
+    ...(read('data/config.json').people||[])].map(p=>p.id));
   if(find){
     const searches=read('data/question-search.json');delete searches.about;
     const dir=path.join(ROOT,'.local','statement-candidates');fs.mkdirSync(dir,{recursive:true});

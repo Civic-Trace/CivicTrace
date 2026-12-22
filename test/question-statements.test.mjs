@@ -1,6 +1,7 @@
 // What politicians said, tagged to the alignment questions (scripts/question-statements.mjs), and how it counts
 // (public/question-scores.js personStances).
 import test from 'node:test';
+import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {campaignDocs,statementCandidates,checkStatements} from '../scripts/question-statements.mjs';
 import {personStances,taggedStatements} from '../public/question-scores.js';
@@ -42,6 +43,6 @@ test('a tagged statement counts toward its side (1 beside a record), falls under
 
 test('the coded statements on file pass the checks',()=>{
   // the full profiles, and since Nov. 25, 2026 every sitting senator and House member
-  const people=new Set([...R.members,...(R.cands||[]),...(R.featured||[]),...SENATE.senators,...HOUSE.members,...ELECT.members].map(p=>p.id));
+  const people=new Set([...R.members,...(R.cands||[]),...(R.featured||[]),...SENATE.senators,...HOUSE.members,...ELECT.members,...JSON.parse(fs.readFileSync(new URL('../data/config.json',import.meta.url),'utf8')).people].map(p=>p.id));
   assert.deepEqual(checkStatements(CODED,{people,questions:Q.questions}).problems,[]);
 });

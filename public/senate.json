@@ -1,8 +1,8 @@
 {
  "congress": 119,
- "checked": "2026-10-28",
+ "checked": "2026-12-22",
  "source": "https://github.com/unitedstates/congress-legislators",
- "note": "Every sitting senator. Those with a reviewed profile link to it; the rest have a basic profile with their records from the daily refresh.",
+ "note": "Every sitting senator. Those with a reviewed profile link to it; the rest have a basic profile with their records from the daily refresh. lostSeats: the seats of senators who lost in 2026 and were taken off the site (data/removed.json), who serve until their term ends.",
  "senators": [
   {
    "id": "murkowski",
@@ -271,8 +271,8 @@
    "lis": "S439",
    "class": 3,
    "since": "2025-01-21",
-   "termEnd": "2026-11-03",
-   "nextElection": 2026,
+   "termEnd": "2029-01-03",
+   "nextElection": 2028,
    "site": "https://www.moody.senate.gov",
    "fecCand": "S6FL00640"
   },
@@ -579,7 +579,7 @@
    "since": "2017-01-03",
    "termEnd": "2029-01-03",
    "nextElection": 2028,
-   "site": "https://www.kennedy.senate.gov/public",
+   "site": "https://www.kennedy.senate.gov",
    "fecCand": "S4LA00065"
   },
   {
@@ -630,7 +630,7 @@
    "since": "2025-01-03",
    "termEnd": "2031-01-03",
    "nextElection": 2030,
-   "site": "https://www.alsobrooks.senate.gov",
+   "site": "https://alsobrooks.senate.gov",
    "fecCand": "S4MD00327"
   },
   {
@@ -1093,6 +1093,23 @@
    "fecCand": "S8NY00082"
   },
   {
+   "id": "brown",
+   "profiled": true,
+   "name": "Sherrod Brown",
+   "short": "Brown",
+   "party": "D",
+   "state": "OH",
+   "stateName": "Ohio",
+   "bioguide": "B000944",
+   "lis": "S307",
+   "class": 3,
+   "since": "2007-01-04",
+   "termEnd": "2029-01-03",
+   "nextElection": 2028,
+   "site": null,
+   "fecCand": "S6OH00163"
+  },
+  {
    "id": "moreno",
    "profiled": false,
    "name": "Bernie Moreno",
@@ -1110,21 +1127,21 @@
    "fecCand": "S4OH00192"
   },
   {
-   "id": "armstrong",
-   "profiled": false,
-   "name": "Alan Armstrong",
-   "short": "Armstrong",
+   "id": "hern",
+   "profiled": true,
+   "name": "Kevin Hern",
+   "short": "Hern",
    "party": "R",
    "state": "OK",
    "stateName": "Oklahoma",
-   "bioguide": "A000383",
-   "lis": "S440",
+   "bioguide": "H001082",
+   "lis": "S442",
    "class": 2,
-   "since": "2026-03-24",
+   "since": "2026-11-30",
    "termEnd": "2027-01-03",
    "nextElection": 2026,
-   "site": "https://www.armstrong.senate.gov",
-   "fecCand": null
+   "site": "https://www.hern.senate.gov",
+   "fecCand": "S6OK04247"
   },
   {
    "id": "lankford",
@@ -1208,7 +1225,7 @@
    "since": "2025-01-03",
    "termEnd": "2031-01-03",
    "nextElection": 2030,
-   "site": "https://www.mccormick.senate.gov",
+   "site": "https://mccormick.senate.gov",
    "fecCand": "S2PA00661"
   },
   {
@@ -1607,32 +1624,37 @@
   {
    "state": "AK",
    "party": "R",
-   "until": "2027-01-03"
+   "until": "2027-01-03",
+   "name": "Dan Sullivan",
+   "bioguide": "S001198"
   },
   {
    "state": "KS",
    "party": "R",
-   "until": "2027-01-03"
+   "until": "2027-01-03",
+   "name": "Roger Marshall",
+   "bioguide": "M001198"
   },
   {
    "state": "ME",
    "party": "R",
-   "until": "2027-01-03"
+   "until": "2027-01-03",
+   "name": "Susan M. Collins",
+   "bioguide": "C001035"
   },
   {
    "state": "MS",
    "party": "R",
-   "until": "2027-01-03"
-  },
-  {
-   "state": "OH",
-   "party": "R",
-   "until": null
+   "until": "2027-01-03",
+   "name": "Cindy Hyde-Smith",
+   "bioguide": "H001079"
   },
   {
    "state": "SC",
    "party": "R",
-   "until": "2027-01-03"
+   "until": "2027-01-03",
+   "name": "Darline Graham",
+   "bioguide": "G000608"
   }
  ]
 }

@@ -21,6 +21,7 @@
     "social:bluesky": "node scripts/find-bluesky.mjs",
     "senate:build": "node scripts/build-senate.mjs",
     "house:build": "node scripts/build-house.mjs",
+    "roster:check": "node scripts/roster-changes.mjs",
     "house:elect": "node scripts/build-members-elect.mjs",
     "house:seats": "node scripts/build-house-seats.mjs",
     "exec:build": "node scripts/build-exec-trades.mjs",

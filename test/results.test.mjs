@@ -5,6 +5,7 @@ import {withRemovedResearch,withRemovedSenate} from './fixtures/with-removed.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {nextElectionOf} from '../scripts/build-senate.mjs';
 import {OUTCOME,raceResult,outcomeOf,seatNote,resultCounts,termAfter,tallyOf,sharePct,nomineeKey,seatChange} from '../public/results.js';
 // Alaska's race as the site had it on Nov. 11, still counting (called Nov. 17), for the rules on a race not called yet.
 import akCountingFile from './fixtures/alaska-counting-2026-11-11.json' with {type:'json'};
@@ -112,7 +113,8 @@ test('every 2026 Senate seat has its race on file: profiled, or results only wit
     assert.ok(!D.races.some(x=>x.chamber==='S'&&x.state===r.state),`${r.state} is not also a profiled race`);
     for(const n of r.nominees){assert.ok(nomineeKey(n),r.id);if(n.incumbent)assert.ok(S.some(x=>x.id===n.id),`${n.name} is a sitting senator, known by their directory ID`);else assert.match(n.id,/^[a-z]{2}-[a-z]+$/,n.name);}
   }
-  assert.equal(S.find(x=>x.id==='moody').nextElection,2026,'an appointed senator\'s special election counts as their next election');
+  assert.equal(nextElectionOf('2026-11-03'),2026,'an appointed senator\'s special election counts as their next election');
+  assert.equal(S.find(x=>x.id==='moody').nextElection,2028,'and once they have won it, their next one is the regular election');
   const app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
   assert.match(app,/The rest of the 2026 Senate races/);assert.match(app,/function seatRace\(s\)/);
 });
@@ -123,7 +125,7 @@ test('flip or hold: the winner against the party that held the seat before the e
     assert.ok(['D','R','I'].includes(r.held?.party)&&r.held.by,`${r.id}: who held the seat`);
     const inc=r.inc?people.find(p=>p.id===r.inc):r.nominees?.find(n=>n.incumbent);
     if(inc)assert.deepEqual([r.held.party,r.held.by],[inc.party,inc.name],`${r.id}: the incumbent who ran holds it`);
-    else if(r.chamber==='S'){const out=S.find(x=>x.state===r.state&&x.nextElection===2026);assert.equal(r.held.by,out.name,`${r.id}: the outgoing senator`);}
+    else if(r.chamber==='S'){const out=S.find(x=>x.state===r.state&&x.nextElection===2026&&x.id!==r.result?.winner);if(out)assert.equal(r.held.by,out.name,`${r.id}: the outgoing senator`);}
   }
   assert.deepEqual(seatChange(race('S-ME'),'D'),{flip:true,from:'R',to:'D',label:'Flip +1',detail:'Democrats take the seat from Republicans'});
   assert.equal(seatChange(race('S-GA'),'D').label,'Remains Blue');assert.equal(seatChange(race('S-AL'),'R').label,'Remains Red');

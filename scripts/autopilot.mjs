@@ -67,6 +67,9 @@ export const JOBS=[
   // The members-elect and the House's 435 seats (Wikipedia and the FEC's bulk files, no key), daily until the new House
   // sits on Jan. 3, 2027, when the new-congress job takes over. A race on data/members-elect-skip.json still waits there.
   {key:'members-elect',when:'day',until:'2027-01-03',what:'House members-elect and who won each seat',steps:[['scripts/build-members-elect.mjs'],['scripts/build-house-seats.mjs']]},
+  // Since Dec. 22, 2026: the House and Senate lists against the official roster, daily. It only lists what is out of date (data/roster-changes.json,
+  // printed in the job's log) for the owner to look over; add '--apply' to its steps to have the lists rebuilt automatically.
+  {key:'roster',when:'day',what:'House and Senate lists: members who joined, moved or left mid-term (list only)',steps:[['scripts/roster-changes.mjs']]},
   // Who sponsored and cosponsored the bills on file (Congress.gov, CONGRESS_API_KEY): members sign on every week.
   {key:'cosponsors',when:'week',day:1,hour:7,what:'Working Families First: sponsors and cosponsors of the bills on file',steps:[['scripts/fill-bill-cosponsors.mjs']]},
   // New 2028 launches, exploratory committees, retirements and challengers (since Dec. 9, 2026): Claude searches the news
