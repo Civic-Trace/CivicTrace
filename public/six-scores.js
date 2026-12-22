@@ -268,7 +268,8 @@ export const PART_MEANING={
     legal:['Points off for cases against them: findings, open investigations and allegations, with old closed cases counting less.','Lawmakers should follow the laws they write.']},
   peoplefirst:{
     action:['How often their votes and bills favor working people over the wealthy and corporations.','It shows whose side they take when the two want different things.'],
-    cci:['How closely their votes follow their business funders\' positions and the bills those funders lobbied on.','Siding with your funders over your voters is the warning sign this looks for.']},
+    cci:['How closely their votes follow their business funders\' positions and the bills those funders lobbied on.','Siding with your funders over your voters is the warning sign this looks for.'],
+    exec:['How often a president\'s executive orders favor working people over the wealthy and corporations.','Much of a president\'s power is used by order, not by signing bills.']},
 };
 // One plain example of what each part is (Dec. 18, 2026), the third row of its hover card: no calculation, just what the
 // thing looks like, with made-up cases. Added to the [what, why] pairs above, so each entry is [what, why, example].
@@ -303,7 +304,8 @@ const MEANING_EXAMPLE={
     legal:'An FEC fine for filing campaign paperwork late is a confirmed finding. A complaint no one has decided yet is an allegation, which counts less.'},
   peoplefirst:{
     action:'A vote to raise the minimum wage favors working people. A vote for a tax break aimed at big corporations favors the other side.',
-    cci:'A member whose biggest funders are pharma companies, and who votes their way on drug pricing more than others in their party do.'},
+    cci:'A member whose biggest funders are pharma companies, and who votes their way on drug pricing more than others in their party do.',
+    exec:'An order ending federal workers\' bargaining rights favors the other side. An order raising pay for federal contractors favors working people.'},
 };
 for(const [k,v] of Object.entries(MEANING_EXAMPLE.big))UNBOUGHT_MEANING[k].push(v);
 for(const [score,m] of Object.entries(MEANING_EXAMPLE))if(score!=='big')for(const [k,v] of Object.entries(m))PART_MEANING[score][k].push(v);
