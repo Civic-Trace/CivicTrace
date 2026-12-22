@@ -90,8 +90,14 @@ const CONDITION=/\b(?:if|unless|as long as|so long as|only if|provided that|unti
 
 // Which side a clause takes: the first "for" or "against" word after the commitment, turned around after "won't".
 // A "not" just before the word turns it around ("we should not pass it"); "not just pass it" is neither side.
+// Wording the first-cue-wins reading gets backwards (checked against the Dec. 22, 2026 audit of the finder's auto verdicts):
+// a clause that has a for-word and an against-word ("vote against the motion to table... vote for the resolution"), "prevent",
+// "concerns", "problems with", "can't fathom", "whether we pass it", "support no legislation that", "oppose its inclusion",
+// or a past position ("why I opposed it in March") doesn't say one side, so it isn't read as one.
+const HEDGED=/\b(?:prevent\w*|concerns?|problems? with|fathom|whether|inclusion|support no|why (?:I|we) (?:opposed|supported))\b/i;
 function sideOf(clause,negative){
   const o=OPPOSE.exec(clause),s=SUPPORT.exec(clause),hit=o&&(!s||o.index<=s.index)?o:s;
+  if(o&&s||HEDGED.test(clause))return 'unclear';
   let side=hit===o&&o?'oppose':s?'support':'unclear';if(side==='unclear')return side;
   const before=clause.slice(Math.max(0,hit.index-30),hit.index);
   // "I support this bill's provisions on housing", "some parts of it": parts of a bill, not the bill.
@@ -120,6 +126,7 @@ export function commitmentIn(sentence,name){
       const keepOn=negative&&/^\s*(?:ever\s+)?(?:stop|quit|rest|give up|back down|let up|relent)\b/i.test(rest);
       // From the commitment on: its verb ("I rise in support", "won't vote for") and what follows.
       let side=sideOf(keepOn?rest.replace(/^\s*(?:ever\s+)?\w+(?:\s+(?:up|down))?/,''):s.slice(m.index),negative&&!keepOn);
+      if(HEDGED.test(s))side='unclear';// the hedge can come before the commitment ("can't fathom a circumstance in which I will vote for it")
       const verb=m[0].trim().split(/\s+/).at(-1);
       if(third&&SLAM.test(verb)&&/^\s*(?:\S+\s+){1,4}?(?:on|over|about|for)\s/i.test(rest))side='unclear';
       if(/\bfor$/i.test(m[0].trim())&&CALL_AGAINST.test(rest))side='unclear';
@@ -416,6 +423,14 @@ export function groupFindings(found){
     const k=reviewKey(x),o=by.get(k);
     if(!o){by.set(k,{id:k,...x,also:[]});continue;}
     if(o.also.length<5&&!o.also.some(s=>s.src.u===x.said.src.u)&&o.said.src.u!==x.said.src.u)o.also.push({text:x.said.text,date:x.said.date,src:x.said.src});
+  }
+  // Statements that take both sides of one bill (a person who says they oppose it in one place and support it in another)
+  // can't both be a promise made and broken: neither decides on its own, both wait for a person.
+  const sides=new Map();
+  for(const x of by.values()){const b=`${x.person}|${x.bill}`;(sides.get(b)||sides.set(b,new Set()).get(b)).add(x.side);}
+  for(const x of by.values())if(sides.get(`${x.person}|${x.bill}`).size>1){
+    x.flags=[...new Set([...(x.flags||[]),'side'])];x.confidence='low';
+    if(x.draft)x.draft={...x.draft,assessment:'unclear',label:verdictLabel('unclear'),why:'Their statements on this bill point both ways, so which one they meant is unclear.'};
   }
   return [...by.values()];
 }
