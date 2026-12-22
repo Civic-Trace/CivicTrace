@@ -2,12 +2,33 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "cruz",
  "name": "Ted Cruz",
- "built": "2026-12-20",
+ "built": "2026-12-21",
  "counts": {
-  "speeches": 36,
-  "sentences": 215
+  "speeches": 38,
+  "sentences": 218
  },
  "statements": [
+  {
+   "date": "2026-12-19",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: LEGISLATIVE SESSION",
+   "title": "LEGISLATIVE SESSION",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6810.htm",
+   "sentences": [
+    "The truth is, we represent our constituents, not foreign nationals, and we need to protect America's Olympic pipeline."
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: S. 3923",
+   "title": "S. 3923",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6815-4.htm",
+   "sentences": [
+    "Artificial Intelligence for Weather Forecasting.",
+    "Those activities include a partnership program managed by the National Environmental Satellite, Data, and Information Service; research and forecasting under the National Integrated Drought Information System and the National Integrated Heat Health Information System; a project to improve forecasts of coastal marine fog; the development of national standards for flood warning systems; and efforts to combat illegal, unreported, and unregulated fishing."
+   ]
+  },
   {
    "date": "2026-12-18",
    "source": "floor",

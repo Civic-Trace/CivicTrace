@@ -1,0 +1,16 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "burchett",
+ "name": "Tim Burchett",
+ "built": "2026-12-22",
+ "claims": [
+  {
+   "claim": "A video shows musician Jack White denouncing Trump supporters",
+   "claimant": "Tim Burchett",
+   "date": "2026-01-02",
+   "publisher": "AFP Fact Check",
+   "rating": "AI-generated",
+   "url": "https://factcheck.afp.com/doc.afp.com.89DC9NW"
+  }
+ ]
+}

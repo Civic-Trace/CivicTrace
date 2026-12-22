@@ -605,7 +605,7 @@ export const PROBED={
   centeraction:['Center Action Fund','liberal','Environment','to-build','https://centeractionfund.org/119th-scorecards/'],
   defendthevote:['Defend the Vote Action Fund','liberal','Democracy','to-build','https://wedefendthevote.org/2026-scorecard/'],
   ila:['Institute for Legislative Analysis (Limited Government Index)','conservative','Overall','to-build','https://www.limitedgov.org/scorecard'],
-  monroesociety:['The Monroe Society','none','Overall','to-build','https://monroesociety.org/report-cards/congress'],
+  monroesociety:['The Monroe Society','conservative','Overall','to-build','https://monroesociety.org/report-cards/congress'],
   mfaaction:['Moms for America Action','conservative','Overall','to-build','https://momsforamerica.reportcard.limitedgov.org/lawmakers?state=US&year=2025'],
 };
 // The statuses not shown on profiles.

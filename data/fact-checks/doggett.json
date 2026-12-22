@@ -1,0 +1,24 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "doggett",
+ "name": "Lloyd Doggett",
+ "built": "2026-12-22",
+ "claims": [
+  {
+   "claim": "Under the Republican tax bill, President Donald Trump \"and his family would walk off with more than a billion dollars personally.\"",
+   "claimant": "Lloyd Doggett",
+   "date": "2017-11-27",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/article/2017/nov/28/house-and-senate-tax-bills-overview/"
+  },
+  {
+   "claim": "\"Our university campuses by federal law do not check the immigration status of their students just as our public schools don’t.\"",
+   "claimant": "Lloyd Doggett",
+   "date": "2016-12-28",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2016/dec/28/lloyd-doggett/lloyd-doggett-says-federal-law-universities-dont-c/"
+  }
+ ]
+}

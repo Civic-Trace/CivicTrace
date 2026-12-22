@@ -1,0 +1,24 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "fitzgerald",
+ "name": "Scott Fitzgerald",
+ "built": "2026-12-22",
+ "claims": [
+  {
+   "claim": "Wisconsin has “no tracing program going on that we can speak of.\"",
+   "claimant": "Scott Fitzgerald",
+   "date": "2020-04-26",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2020/may/04/scott-fitzgerald/scott-fitzgerald-says-wisconsin-has-no-contact-tra/"
+  },
+  {
+   "claim": "Universal background checks involve asking people \"to submit the serial numbers to their guns to a state or federal official,\" and that violates the Second Amendment.",
+   "claimant": "Scott Fitzgerald",
+   "date": "2019-09-22",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2019/oct/04/scott-fitzgerald/wisconsin-lawmaker-takes-aim-and-misses-claim-gun/"
+  }
+ ]
+}
