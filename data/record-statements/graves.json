@@ -2,12 +2,37 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "graves",
  "name": "Sam Graves",
- "built": "2026-12-11",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 18,
-  "sentences": 58
+  "speeches": 20,
+  "sentences": 65
  },
  "statements": [
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: AIRSPACE LOCATION AND ENHANCED RISK TRANSPARENCY ACT OF 2026",
+   "title": "AIRSPACE LOCATION AND ENHANCED RISK TRANSPARENCY ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7308.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today in support of the Senate amendment to H.R. 7613, the Rotorcraft Operations Transparency and Oversight Reform Act, or the ROTOR Act.",
+    "Mr. Speaker, I urge support for this bill so we can send it to the President's desk and address the underlying causes that led to one of the largest aviation tragedies of the 21st century."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SAM GRAVES WATER RESOURCES DEVELOPMENT ACT OF 2026",
+   "title": "SAM GRAVES WATER RESOURCES DEVELOPMENT ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7327-2.htm",
+   "sentences": [
+    "This authorization will help advance long-awaited flood control projects, strengthen the region's resilience, and better protect communities, homes, businesses, farmland, and critical infrastructure along the river.",
+    "WRDA 2026 also includes meaningful policy changes and reauthorizations to several EPA water infrastructure and geographic programs, like the Clean Water State Revolving Fund, to help communities everywhere address their significant wastewater infrastructure needs.",
+    "Mr. Speaker, I rise today in support of H.R. 11424, which is called the Sam Graves Water Resources Development Act of 2026, or WRDA 2026.",
+    "In closing, Mr. Speaker, I urge support of this bill.",
+    "Again, the name of it is very humbling, I might say, but I urge support."
+   ]
+  },
   {
    "date": "2026-12-09",
    "source": "floor",

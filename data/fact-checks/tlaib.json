@@ -1,0 +1,16 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "tlaib",
+ "name": "Rashida Tlaib",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "“Detroit spent $294 million on police last year, and $9 million on health.”",
+   "claimant": "Rashida Tlaib",
+   "date": "2020-06-04",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2020/jun/16/rashida-tlaib/fact-checking-rep-tlaibs-claim-detroits-police-hea/"
+  }
+ ]
+}

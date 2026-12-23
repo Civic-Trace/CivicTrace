@@ -9,7 +9,9 @@ import {openDatabase} from './sqlite.mjs';
 import {execFile} from 'node:child_process';
 import {newestNews} from './news-file.mjs';
 import {applyFixes,REPORT as LINK_REPORT} from './check-links.mjs';
-import {runDue,liveSite,REMINDERS,retryAfterRestart} from './autopilot.mjs';
+import {runDue,liveSite,REMINDERS,retryAfterRestart,clearReminder,dropStaleBranchReminder} from './autopilot.mjs';
+import {playwrightReady} from './playwright-check.mjs';
+import {readSeed} from './seed-files.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 await fs.mkdir(path.join(root,'.local'),{recursive:true});
 const db=openDatabase(path.join(root,'.local','records.sqlite'));
@@ -36,9 +38,10 @@ const env={DB:db,LOCAL_MODE:true,SCRIPT_KEYS_SET,...keys,ASSETS:{async fetch(req
     return page?new Response(page,{status:404,headers:{'Content-Type':mime['.html'],'Cache-Control':'no-cache','X-Content-Type-Options':'nosniff'}}):new Response('Not found',{status:404});
   }
 }}};
-// The bundled seed is only read when this computer's database is new.
-const seed=await fs.readFile(path.join(root,'data','seed.json'),'utf8').then(JSON.parse,()=>null);
-await initialize(db,seed);
+// The bundled snapshot (data/seed/, scripts/seed-files.mjs): on every start, whatever this computer hasn't read yet, or
+// read before the snapshot's copy, is taken from it, so the site opens with its records; the refresh reads what's newer.
+const seeded=await initialize(db,readSeed(root));
+if(seeded)console.log(`Loaded ${seeded.toLocaleString('en-US')} records from the bundled snapshot (data/seed/).`);
 const port=Number(process.env.PORT||8787);
 if(!Number.isInteger(port)||port<1024||port>65535)throw new Error('PORT must be an integer from 1024 to 65535');
 const server=http.createServer(async(req,res)=>{
@@ -144,16 +147,20 @@ async function autopilot(){
   catch(e){console.error('Autopilot failed:',e.message);}
   finally{autoRunning=false;}
 }
-// A failing job is tried again at the first upkeep check after a restart (retryAfterRestart), so its reminder says so
+// A failing job is tried again 3 minutes after a restart (30 when nothing is failing), so restarting often can't keep pushing an overdue job back (retryAfterRestart), so its reminder says so
 // instead of "Waiting on you"; it goes away when the job works.
 async function printReminders(){
+  // A setup reminder for the browser goes away once the browser is there, without waiting for the next Senate run.
+  if((await playwrightReady()).ok)clearReminder(root,'setup:playwright');
+  await dropStaleBranchReminder(root);
   const retry=new Set(retryAfterRestart(root).map(k=>`job:${k}`));
   try{const all=JSON.parse(await fs.readFile(path.join(root,REMINDERS),'utf8'));
-    for(const [k,r] of Object.entries(all))console.log(retry.has(k)?`Trying again within 30 minutes (after the restart): ${r.text}`:`Waiting on you: ${r.text}`);}catch{}
+    for(const [k,r] of Object.entries(all))console.log(retry.has(k)?`Trying again within 5 minutes (after the restart): ${r.text}`:`Waiting on you: ${r.text}`);}catch{}
+  return retry.size;
 }
 server.on('error',error=>{console.error(error.code==='EADDRINUSE'?`Port ${port} is already in use. If CivicTrace is already running, open http://127.0.0.1:${port}. Otherwise choose another PORT in .dev.vars.`:error.message);db.close();process.exit(1);});
 server.listen(port,'127.0.0.1',()=>{
   console.log(`CivicTrace is ready at http://127.0.0.1:${port}\nOfficial records refresh while this process is running. Stop with Ctrl+C.`);
-  if(process.env.LOCAL_AUTORUN!=='false'){void tick();timer=setInterval(tick,60_000);buildNews();newsTimer=setInterval(()=>{buildNews();checkLinks();updateConflicts();updatePromises();autopilot();},60*60_000);setTimeout(checkLinks,5*60_000);setTimeout(updateConflicts,10*60_000);setTimeout(updatePromises,20*60_000);void printReminders();setTimeout(autopilot,30*60_000);}
+  if(process.env.LOCAL_AUTORUN!=='false'){void tick();timer=setInterval(tick,60_000);buildNews();newsTimer=setInterval(()=>{buildNews();checkLinks();updateConflicts();updatePromises();autopilot();},60*60_000);setTimeout(checkLinks,5*60_000);setTimeout(updateConflicts,10*60_000);setTimeout(updatePromises,20*60_000);void printReminders().catch(()=>0).then(n=>setTimeout(autopilot,(n?3:30)*60_000));}
 });
 process.on('SIGINT',()=>{clearInterval(timer);clearInterval(newsTimer);server.close(()=>{db.close();process.exit(0);});});

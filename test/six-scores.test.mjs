@@ -228,7 +228,8 @@ test('the Ideology number is in the color of its place on the bar, wherever it s
 });
 
 test('each score asks its question in everyday words, with what it\'s built from underneath (Dec. 2, 2026)',()=>{
-  for(const x of SIX){assert.match(x.q,/\?$/,`${x.key} asks a question`);assert.match(x.q2,/[.?]$/,`${x.key} says what it\'s built from`);}
+  // A question somewhere in it; it may end on a statement (Ideology's ends "…where their campaign ads say they do.", Dec. 20, 2026).
+  for(const x of SIX){assert.match(x.q,/\?/,`${x.key} asks a question`);assert.match(x.q,/[.?]$/,`${x.key} ends a sentence`);assert.match(x.q2,/[.?]$/,`${x.key} says what it\'s built from`);}
   const by=Object.fromEntries(SIX.map(x=>[x.key,x]));
   assert.match(by.unbought.q,/^Are they bought and paid for by special interests/);
   assert.match(by.aboveboard.q,/^Part of the swamp\?/);assert.match(by.aboveboard.q2,/Red flags, not proof of wrongdoing\.$/);
@@ -267,4 +268,19 @@ test('Big Money Independence leaves Stocks Owned out when the annual report was 
   assert.equal(Math.round((u.raw-full.raw)*10)/10,7.5,'only the Stocks Owned penalty is left out');
   // not read at all is still waited for
   assert.equal(unbought(member,{sizes,pacRows:[{kind:'corporate',amount:300_000}],snapshot:null,trades,pledges:[]}).pct,null);
+});
+
+test('Ethics Record: trade parts with no trades read say why, and waiting stays for unread reports',()=>{
+  const base={id:'p',ethicsSearched:'Searched court records, 2026-11-01',ethics:[]};
+  const st=(person,trades)=>aboveBoard(person,{trades}).parts.filter(p=>['tradeConflicts','dodger'].includes(p.key)).map(p=>[p.state,p.note,p.points]);
+  const trust={...base,holdings:{status:'blind-trust'}};
+  const doesnt='Doesn\'t apply: stocks are in a blind trust, and no trades were reported';
+  assert.deepEqual(st(trust,{rows:[],covered:true}),[['blind-trust',doesnt,null],['blind-trust',doesnt,null]]);
+  assert.deepEqual(st(base,{rows:[],covered:true}),[['no-trades','No trades to report',null],['no-trades','No trades to report',null]]);
+  for(const person of [trust,base]){
+    assert.deepEqual(st(person,{rows:[],covered:false,why:'Their stock trade reports haven\'t been read yet'}).map(x=>x[0]),[null,null],'not read: still waiting');
+    assert.deepEqual(st(person,{rows:[],covered:false,why:'1 trade report was filed on paper'}).map(x=>x[0]),[null,null],'paper: still waiting');
+  }
+  const few=Array.from({length:3},()=>({traded:'2025-03-01',filed:'2025-03-20',asset:'stock',amount:'$1,001 - $15,000'}));
+  assert.deepEqual(st(base,{rows:few,covered:true}).map(x=>x[0]),[null,null],'1 to 4 trades keep their own wording');
 });

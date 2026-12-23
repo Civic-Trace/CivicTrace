@@ -1,6 +1,6 @@
 {
  "about": "What a president's signatures, vetoes and the White House's formal positions add to the scores (approved rules, Dec. 15, 2026): \"scored\" the signed or vetoed bills Working Families First scores, \"statements\" the White House's positions on those bills, \"ideology\" the items on the bills coded to alignment questions. From the bill index (GovInfo) and scripts/exec-statements.mjs. Written by scripts/exec-actions.mjs every day.",
- "built": "2026-12-19",
+ "built": "2026-12-23",
  "people": {
   "trump": {
    "scored": [
@@ -80,6 +80,19 @@
      "src": {
       "t": "Congress.gov: Full-Year Continuing Appropriations and Extensions Act, 2025 (Public Law 119-4)",
       "u": "https://www.congress.gov/bill/119th-congress/house-bill/1968"
+     }
+    },
+    {
+     "bill": "115-hr-1",
+     "credit": "115-hr-1",
+     "kind": "signed",
+     "date": "2017-12-22",
+     "law": "115-97",
+     "title": "Tax Cuts and Jobs Act",
+     "side": "profit",
+     "src": {
+      "t": "Congress.gov: Tax Cuts and Jobs Act (Public Law 115-97)",
+      "u": "https://www.congress.gov/bill/115th-congress/house-bill/1"
      }
     }
    ],
@@ -269,6 +282,26 @@
      "title": "Statement of Administration Policy: H. Con. Res. 93 - Directing the President to Remove United States Armed Forces from Hostilities with Iran",
      "law": null,
      "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-h-con-res-93-directing-the-president-remove-united-states"
+    },
+    {
+     "question": "tariffs",
+     "bill": "proc-11055",
+     "kind": "signed",
+     "date": "2026-08-13",
+     "side": 0,
+     "title": "Adjusting Imports of Unmanned Aircraft Systems and Unmanned Aircraft Systems Components Into the United States",
+     "law": null,
+     "url": "https://www.federalregister.gov/documents/2026/08/19/2026-16979/adjusting-imports-of-unmanned-aircraft-systems-and-unmanned-aircraft-systems-components-into-the"
+    },
+    {
+     "question": "birthright-citizenship",
+     "bill": "eo-14418",
+     "kind": "signed",
+     "date": "2026-08-06",
+     "side": 1,
+     "title": "Continuing To Protect the Meaning and Value of American Citizenship",
+     "law": null,
+     "url": "https://www.federalregister.gov/documents/2026/08/11/2026-16403/continuing-to-protect-the-meaning-and-value-of-american-citizenship"
     },
     {
      "question": "war-powers",
@@ -2883,6 +2916,26 @@
     {
      "question": "corporate-tax",
      "bill": "115-hr-1",
+     "kind": "signed",
+     "date": "2017-12-22",
+     "side": 1,
+     "title": "Tax Cuts and Jobs Act",
+     "law": "115-97",
+     "url": "https://www.congress.gov/bill/115th-congress/house-bill/1"
+    },
+    {
+     "question": "tax-the-rich",
+     "bill": "115-hr-1",
+     "kind": "signed",
+     "date": "2017-12-22",
+     "side": 1,
+     "title": "Tax Cuts and Jobs Act",
+     "law": "115-97",
+     "url": "https://www.congress.gov/bill/115th-congress/house-bill/1"
+    },
+    {
+     "question": "corporate-tax",
+     "bill": "115-hr-1",
      "kind": "wh",
      "date": "2017-12-18",
      "side": 1,
@@ -2949,6 +3002,16 @@
      "title": "Statement of Administration Policy: H.R. 1 - Tax Cuts and Jobs Act",
      "law": null,
      "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-1-tax-cuts-and-jobs-act"
+    },
+    {
+     "question": "whistleblowers",
+     "bill": "115-s-585",
+     "kind": "signed",
+     "date": "2017-10-26",
+     "side": 0,
+     "title": "Dr. Chris Kirkpatrick Whistleblower Protection Act of 2017",
+     "law": "115-73",
+     "url": "https://www.congress.gov/bill/115th-congress/senate-bill/585"
     },
     {
      "question": "affordable-care-act",
@@ -3043,6 +3106,16 @@
     {
      "question": "fire-civil-servants",
      "bill": "115-s-1094",
+     "kind": "signed",
+     "date": "2017-06-23",
+     "side": 0,
+     "title": "Department of Veterans Affairs Accountability and Whistleblower Protection Act of 2017",
+     "law": "115-41",
+     "url": "https://www.congress.gov/bill/115th-congress/senate-bill/1094"
+    },
+    {
+     "question": "fire-civil-servants",
+     "bill": "115-s-1094",
      "kind": "wh",
      "date": "2017-06-13",
      "side": 0,
@@ -3059,6 +3132,46 @@
      "title": "Enforcing Statutory Prohibitions on Federal Control of Education",
      "law": null,
      "url": "https://www.federalregister.gov/documents/2017/05/01/2017-08905/enforcing-statutory-prohibitions-on-federal-control-of-education"
+    },
+    {
+     "question": "va-privatization",
+     "bill": "115-s-544",
+     "kind": "signed",
+     "date": "2017-04-19",
+     "side": 0,
+     "title": "A bill to amend the Veterans Access, Choice, and Accountability Act of 2014 to modify the termination date for the Veterans Choice Program, and for other purposes.",
+     "law": "115-26",
+     "url": "https://www.congress.gov/bill/115th-congress/senate-bill/544"
+    },
+    {
+     "question": "planned-parenthood",
+     "bill": "115-hjres-43",
+     "kind": "signed",
+     "date": "2017-04-13",
+     "side": 1,
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule submitted by Secretary of Health and Human Services relating to compliance with title X requirements by project recipients in selecting subrecipients.",
+     "law": "115-23",
+     "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/43"
+    },
+    {
+     "question": "data-privacy",
+     "bill": "115-sjres-34",
+     "kind": "signed",
+     "date": "2017-04-03",
+     "side": 1,
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Communications Commission relating to \"Protecting the Privacy of Customers of Broadband and Other Telecommunications Services\".",
+     "law": "115-22",
+     "url": "https://www.congress.gov/bill/115th-congress/senate-joint-resolution/34"
+    },
+    {
+     "question": "welfare-restrictions",
+     "bill": "115-hjres-42",
+     "kind": "signed",
+     "date": "2017-03-31",
+     "side": 0,
+     "title": "Disapproving the rule submitted by the Department of Labor relating to drug testing of unemployment compensation applicants.",
+     "law": "115-17",
+     "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/42"
     },
     {
      "question": "climate-regulations",
@@ -3119,6 +3232,16 @@
      "title": "Protecting the Nation From Foreign Terrorist Entry Into the United States",
      "law": null,
      "url": "https://www.federalregister.gov/documents/2017/03/09/2017-04837/protecting-the-nation-from-foreign-terrorist-entry-into-the-united-states"
+    },
+    {
+     "question": "gun-purchase-limits",
+     "bill": "115-hjres-40",
+     "kind": "signed",
+     "date": "2017-02-28",
+     "side": 1,
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Social Security Administration relating to Implementation of the NICS Improvement Amendments Act of 2007.",
+     "law": "115-8",
+     "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/40"
     },
     {
      "question": "welfare-restrictions",
@@ -3230,8 +3353,12 @@
     "id": "obama2",
     "label": "Obama 2013–2017",
     "benchmark": true,
-    "supported": 71,
-    "enacted": 26,
+    "pushes": 71,
+    "resolved": 71,
+    "pending": 0,
+    "unknownBills": 0,
+    "rate": 0.3788819875776398,
+    "rateIfPendingFailed": 0.3788819875776398,
     "unread": [],
     "statementsUnread": false
    },
@@ -3239,8 +3366,12 @@
     "id": "trump1",
     "label": "Trump 2017–2021",
     "benchmark": true,
-    "supported": 84,
-    "enacted": 15,
+    "pushes": 80,
+    "resolved": 80,
+    "pending": 0,
+    "unknownBills": 0,
+    "rate": 0.4309640522875818,
+    "rateIfPendingFailed": 0.4309640522875818,
     "unread": [],
     "statementsUnread": false
    },
@@ -3248,8 +3379,12 @@
     "id": "biden",
     "label": "Biden 2021–2025",
     "benchmark": true,
-    "supported": 129,
-    "enacted": 30,
+    "pushes": 129,
+    "resolved": 129,
+    "pending": 0,
+    "unknownBills": 0,
+    "rate": 0.2555160669332148,
+    "rateIfPendingFailed": 0.2555160669332148,
     "unread": [],
     "statementsUnread": false
    },
@@ -3257,8 +3392,12 @@
     "id": "trump2",
     "label": "Trump 2025–",
     "benchmark": false,
-    "supported": 133,
-    "enacted": 34,
+    "pushes": 128,
+    "resolved": 34,
+    "pending": 94,
+    "unknownBills": 0,
+    "rate": 1,
+    "rateIfPendingFailed": 0.2621909209216872,
     "unread": [],
     "statementsUnread": false
    }

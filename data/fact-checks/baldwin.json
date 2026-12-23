@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "baldwin",
  "name": "Tammy Baldwin",
- "built": "2026-12-17",
+ "built": "2026-12-23",
  "claims": [
   {
    "claim": "“When I worked on the Affordable Care Act, I wrote the amendment that allows all young people to stay on their parents’ health insurance until they turn 26. Overnight, millions of young Americans got health care.”",
@@ -133,20 +133,12 @@
    "url": "https://politifact.com/factchecks/2018/nov/21/tammy-baldwin/us-sen-tammy-baldwin-strikes-out-marijuana-researc/"
   },
   {
-   "claim": "Says the Trump administration \"has banned the CDC even using the word ‘transgender.’ \"",
+   "claim": "Says the Trump administration “has banned the CDC even using the word ‘transgender.’ “",
    "claimant": "Tammy Baldwin",
    "date": "2018-08-17",
    "publisher": "PolitiFact",
    "rating": "False",
    "url": "https://politifact.com/factchecks/2018/aug/17/tammy-baldwin/sen-tammy-baldwins-claim-about-trump-administratio/"
-  },
-  {
-   "claim": "\"New reports show Kevin Nicholson made over $1 million advising companies that shut down Wisconsin plants and laid off 1,900 people.\"",
-   "claimant": "Tammy Baldwin",
-   "date": "2018-08-07",
-   "publisher": "PolitiFact",
-   "rating": "Mostly False",
-   "url": "https://politifact.com/factchecks/2018/aug/07/tammy-baldwin/tammy-baldwin-ad-claiming-kevin-nicholson-made-1-m/"
   },
   {
    "claim": "Says that \"when federal bureaucrats wanted to prohibit the use of wooden cheese boards, which help make tens of millions of pounds of cheese a year\" she \"stepped in, helped eliminate the regulations.\"",
@@ -165,11 +157,11 @@
    "url": "https://politifact.com/factchecks/2018/mar/02/tammy-baldwin/mostly-target-claim-97-percent-gun-owners-support/"
   },
   {
-   "claim": "\"My Buy America reform passed the Senate with bipartisan support. But when it got to the House, the foreign steel companies bought Washington lobbyists to kill it. [House Speaker] Paul Ryan and [Senate Majority Leader] Mitch McConnell gave them what they wanted, and American workers were left behind again.\"",
+   "claim": "“My Buy America reform passed the Senate with bipartisan support. But when it got to the House, the foreign steel companies bought Washington lobbyists to kill it. [House Speaker] Paul Ryan and [Senate Majority Leader] Mitch McConnell gave them what they wanted, and American workers were left behind again.”",
    "claimant": "Tammy Baldwin",
    "date": "2017-08-08",
    "publisher": "FactCheck.org",
-   "rating": "Spins the Facts",
+   "rating": "Spins",
    "url": "https://www.factcheck.org/2017/08/buy-america-spin/"
   },
   {

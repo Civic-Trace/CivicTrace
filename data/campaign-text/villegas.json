@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "villegas",
  "name": "Randy Villegas",
- "built": "2026-12-03",
+ "built": "2026-12-22",
  "sites": [
   "https://villegasforcongress.com/"
  ],
@@ -84,12 +84,40 @@
      "text": "## 🚰 Water\nFight to update our water infrastructure\nIn the Central Valley we know that water is life. From clean drinking water for our kids, to ensuring that our farmers have enough water for their crops to feed not just our district, but the rest of the country and the world. Right now, we’re using pipes and infrastructure that was built decades ago for half the population we have now. Updating and protecting our water resources will require investments to our infrastructure. In Congress, I’ll cut red tape to make environmental reviews faster, bring resources for infrastructure for more water storage, and investments in water treatment processes"
     }
    ],
+   "unread": [
+    "https://www.villegasforcongress.com/issues/fight-political-corruption",
+    "https://www.villegasforcongress.com/issues/education-training",
+    "https://www.villegasforcongress.com/issues/environment",
+    "https://www.villegasforcongress.com/issues/artificial-intelligence",
+    "https://www.villegasforcongress.com/issues/issue-1",
+    "https://www.villegasforcongress.com/issues/issue-2"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": [
+    {
+     "date": "2026-08-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/villegas4congress.bsky.social/post/3mtcf7m563m2h",
+     "text": "Bakersfield, I want to hear from you. Join me this Thursday for a town hall focused on the impact of healthcare cuts in our district. RSVP here: mobilize.us/s/Rf3J81"
+    },
+    {
+     "date": "2026-08-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/villegas4congress.bsky.social/post/3mtcfd4ldu52e",
+     "text": "Bakersfield, quiero escucharles. Acompáñenme este jueves en una conversación comunitaria centrada en el impacto de los recortes en el cuidado de salud en nuestro distrito. Confirmen su asistencia aquí: mobilize.us/s/Rf3J81"
+    },
     {
      "date": "2026-08-18",
      "source": "bluesky",
      "url": "https://bsky.app/profile/villegas4congress.bsky.social/post/3mtevbsyuyw23",
      "text": "Big news! We're excited to announce that staunch champion for universal healthcare, Rep. @rokhanna.bsky.social will be joining us at our Guaranteed Healthcare Town Hall in Bakersfield this Thursday. We can't wait to hear form you Bakersfield. RSVP here: mobilize.us/s/Rf3J81"
+    },
+    {
+     "date": "2026-08-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/villegas4congress.bsky.social/post/3mtepm2cmos2u",
+     "text": "I'm running as a corporate-free candidate because I'm tired of sell-out politicians. Our campaign is completely funded by people like you. If you're tired too, chip in to help get us Congress. randy.vote \n\nyoutube.com/shorts/DmRd5..."
     },
     {
      "date": "2026-08-19",

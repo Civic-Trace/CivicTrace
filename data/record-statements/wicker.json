@@ -2,12 +2,43 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "wicker",
  "name": "Roger F. Wicker",
- "built": "2026-12-10",
+ "built": "2026-12-21",
  "counts": {
-  "speeches": 34,
-  "sentences": 465
+  "speeches": 36,
+  "sentences": 478
  },
  "statements": [
+  {
+   "date": "2026-12-19",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SAM GRAVES WATER RESOURCES DEVELOPMENT ACT OF 2026",
+   "title": "SAM GRAVES WATER RESOURCES DEVELOPMENT ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6806-2.htm",
+   "sentences": [
+    "Mr. President, just to clarify, after discussion with Senator Reed, the ranking member, and with leadership from both sides, it seems that the only way forward is for the unanimous consent request that was already made by the majority leader to be agreed to; and so if it is made again, I shall not object."
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: National Defense Authorization Act (Executive Calendar)",
+   "title": "National Defense Authorization Act (Executive Calendar)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6710-3.htm",
+   "sentences": [
+    "Without an extension of these authorities, the Department would lose the ability to compensate servicemembers currently deployed in hostile and dangerous environments, including those conducting and supporting military operations against Iran.",
+    "We are learning lessons from Ukraine, and the autonomous warfare lesson is one of the biggest.",
+    "It has the first real law governing the right to repair--the military's ability to fix its own equipment.",
+    "It has years' worth of work to improve childcare for our moms and dads in the military.",
+    "It contains a historic new security assistance authority for the Philippines.",
+    "Many are used for artificial intelligence.",
+    "Vladimir Putin, one of the most murderous dictators and war criminals who is walking the face of the Earth at this time, is hoping we will delay this bill, I can assure you.",
+    "Some colleagues want this bill to restrict funding for the war against Iran.",
+    "The use of forces in Iran raises serious debate.",
+    "I will continue to discuss Iran language with Democrats and the White House, but in my view, it will end up, if it is enacted, on an appropriations bill, where it belongs.",
+    "Surely, we will not make the decision to delay this to the next calendar year.",
+    "I have every confidence that the Senators' caucus will send us quite a number of positive votes, and we will do the same on this side of the aisle and produce a bipartisan product to send a signal of strength and deterrence to the rest of the world."
+   ]
+  },
   {
    "date": "2026-12-07",
    "source": "floor",

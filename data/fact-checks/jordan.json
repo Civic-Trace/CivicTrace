@@ -1,0 +1,56 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "jordan",
+ "name": "Jim Jordan",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "Dr. Anthony Fauci pressured virologists to change their minds on the origin of COVID-19 in exchange for a $9 million grant.",
+   "claimant": "Rep. Jim Jordan",
+   "date": "2023-03-09",
+   "publisher": "FactCheck.org",
+   "rating": "No Evidence",
+   "url": "https://www.factcheck.org/2023/03/scicheck-no-evidence-scientists-received-grant-for-changing-opinion-on-pandemic-origins-contrary-to-claims/"
+  },
+  {
+   "claim": "The House will be investigating “threats to the First Amendment,” like “the idea that the FBI was paying Twitter $3.4 million to help them suppress information.”",
+   "claimant": "Jim Jordan",
+   "date": "2023-01-29",
+   "publisher": "FactCheck.org",
+   "rating": "Distorts the Facts",
+   "url": "https://www.factcheck.org/2023/02/fbi-reimbursed-twitter-for-providing-user-information/"
+  },
+  {
+   "claim": "In “two years’ time” the Democrats were responsible for “record inflation.”",
+   "claimant": "Jim Jordan",
+   "date": "2023-01-05",
+   "publisher": "FactCheck.org",
+   "rating": "False",
+   "url": "https://www.factcheck.org/2023/01/factchecking-the-house-speaker-election/"
+  },
+  {
+   "claim": "\"The Jan. 6 committee has altered evidence and lied to the American people about that information.”",
+   "claimant": "Jim Jordan",
+   "date": "2022-01-04",
+   "publisher": "FactCheck.org",
+   "rating": "Spins the Facts",
+   "url": "https://www.factcheck.org/2022/01/jim-jordans-beef-with-jan-6-committee/"
+  },
+  {
+   "claim": "80 million Americans, half the electorate, have doubts about the election.",
+   "claimant": "Jim Jordan",
+   "date": "2021-01-14",
+   "publisher": "PolitiFact",
+   "rating": "Close, unclear meaning",
+   "url": "https://politifact.com/article/2021/jan/13/fact-checking-house-impeachment-debate-about-trump/"
+  },
+  {
+   "claim": "\"The Ukrainians, third, didn’t know the aid was held up at the time of the phone call.\"",
+   "claimant": "Jim Jordan",
+   "date": "2019-12-05",
+   "publisher": "FactCheck.org",
+   "rating": "Unclear When They Knew",
+   "url": "https://www.factcheck.org/2019/12/republicans-cherry-pick-facts-on-impeachment/"
+  }
+ ]
+}

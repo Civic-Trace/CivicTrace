@@ -2,12 +2,25 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "foster",
  "name": "Bill Foster",
- "built": "2026-11-25",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 20,
-  "sentences": 103
+  "speeches": 21,
+  "sentences": 107
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "title": "EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm",
+   "sentences": [
+    "This is the first step in making sure that when we send chips abroad, they cannot be smuggled or diverted into China, Russia, North Korea, or Iran by other bad actors.",
+    "AI chips are the backbone of the cutting-edge artificial intelligence race.",
+    "For a chip where you have to know a little more precisely, a handheld satellite downlink with a packet timing dongle can pin down the locations of thousands of GPUs in a modern data center within a mile or two.",
+    "I urge my colleagues to support the package."
+   ]
+  },
   {
    "date": "2026-09-14",
    "source": "floor",

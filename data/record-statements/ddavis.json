@@ -2,12 +2,48 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "ddavis",
  "name": "Danny K. Davis",
- "built": "2026-12-11",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 28,
-  "sentences": 159
+  "speeches": 30,
+  "sentences": 177
  },
  "statements": [
+  {
+   "date": "2026-12-17",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FAREWELL TO CONGRESS",
+   "title": "FAREWELL TO CONGRESS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-17/html/CREC-2026-12-17-pt1-PgH8044-4.htm",
+   "sentences": [
+    "Just recently, we celebrated our 57th wedding anniversary, and she is looking forward to me being home.",
+    "On the Chicago City Council, under Mayor Washington's leadership, I served as chairman of the committee on zoning and championed the mayor's agenda for fair and open government, ensuring that the people's voices were heard.",
+    "Under Mayor Eugene Sawyer, I served as president pro tempore of the city council while continuing my zoning work.",
+    "I have always believed that the individuals who have paid their debt to society deserve a meaningful opportunity to rebuild their lives, reunite with their families, and become productive members of their community.",
+    "My service on the House Committee on Ways and Means afforded me the opportunity to help secure passage of the Affordable Care Act and to advance public policy that affects the health, economic security, and well-being of millions of American families.",
+    "I am super proud of my work with children and people with disabilities, homeless children, foster children, and children who need the assistance of government to help improve the quality of their lives.",
+    "I shall always remember Mr. Carl Dean, a Caucasian gentleman.",
+    "I had that opportunity because of him, and I will always appreciate his thoughtfulness.",
+    "I will always appreciate my sisters and their husbands who lived in the same three-flat building.",
+    "Among my proudest legislative accomplishments is the Second Chance Act, bipartisan legislation which I introduced and helped guide through Congress.",
+    "I will always love and be thankful to Senator Rob Portman, who was the Republican lead on the other side of the aisle who was a great supporter and champion of that legislation.",
+    "As I prepare to walk out the door, I expect that I am going to see the brightness of a new day, and I think of a wonderful song: O beautiful for spacious skies, For amber waves of grain, For purple mountain majesties, Above the fruited plain!"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FAREWELL TO CONGRESS",
+   "title": "FAREWELL TO CONGRESS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgE1418-2.htm",
+   "sentences": [
+    "On the Chicago City Council, under Mayor Washington's leadership, I served as Chairman of the Committee on Zoning and championed the Mayor's agenda for fair and open government, ensuring the people's voices were heard.",
+    "I have always believed that individuals who have paid their debt to society deserve a meaningful opportunity to rebuild their lives, reunite with their families, and become productive members of their communities.",
+    "My service on the House Committee on Ways and Means afforded me the opportunity to help secure passage of the Affordable Care Act and to advance public policies that affect the health, economic security, and well-being of millions of American families.",
+    "I shall always remember Mr. Carl Dean Miller, who saved his newspapers for me each week--the Arkansas Democrat and the Arkansas Gazette.",
+    "He knew how much I loved to read, and I shall always be grateful for his thoughtfulness.",
+    "Among my proudest legislative accomplishments is the Second Chance Act, bipartisan legislation I introduced and helped guide through Congress."
+   ]
+  },
   {
    "date": "2026-12-09",
    "source": "floor",

@@ -1,5 +1,7 @@
 // The stock-trade watcher (since Dec. 5, 2026): new congressional stock trades found through the Disclosed connector,
-// matched to people in data/config.json and queued for a person to review. Nothing here changes a score or any other file.
+// matched to people in data/config.json and kept in a queue file. Nothing here changes a score or any other file.
+// Since Dec. 23, 2026 the owner accepts every trade that passes the rules below, so none waits for review: its status is
+// "accepted" (nobody read the filing), kept apart from "checked" (a person did) and "wrong" (the filing doesn't show it).
 //   npm run trades:watch -- <file>   read the trades Claude saved from the connector (default .local/disclosed-trades.json)
 //   npm run trades:watch -- --dry-run   print the report, save nothing
 // The connector only works inside a Claude session, so the plugin (plugins/stock-trade-watch) fetches the trades and saves
@@ -37,6 +39,10 @@ export function whoIs(politician,people=config.people){
     const f=fold(words[0]);
     hits=people.filter(p=>{const w=p.name.replace(SUFFIX,'').trim().split(/\s+/);return fold(w.at(-1))===fold(last)&&fold(w[0])===f;});
   }
+  // Two records with the same FEC candidate ID, chamber, state and name are one person (a candidate record and the
+  // member's own record). Use the established one, whose id is not the FEC ID.
+  if(hits.length>1&&hits.every(h=>h.fecCand&&h.fecCand===hits[0].fecCand&&h.chamber===hits[0].chamber&&h.state===hits[0].state&&fold(h.name)===fold(hits[0].name)))
+    return {person:hits.find(h=>h.id!==h.fecCand)||hits[0]};
   if(hits.length===1)return {person:hits[0]};
   return {why:hits.length?`more than one person fits (${hits.map(p=>p.id).join(', ')})`:'no one in the data fits'};
 }
@@ -71,8 +77,10 @@ export function watch(input,queue,{people=config.people,today=new Date().toISOSt
     const w=whoIs(t.politician,people);
     if(!w.person){left.push({trade:t,why:w.why,name:t.politician?.name});continue;}
     const base=tradeId(t,link);seen[base]=(seen[base]||0)+1;const id=`${base}#${seen[base]}`;
-    if(have.has(id)){already++;continue;}
-    const row={id,status:'new',found:today,person:w.person.id,name:w.person.name,chamber:w.person.chamber,
+    // Disclosed sometimes adds a ticker to a trade it first sent without one; the older, name-based id is the same trade.
+    const alt=t.ticker&&t.asset?tradeId({...t,ticker:null},link):null;if(alt){seen['~'+alt]=(seen['~'+alt]||0)+1;}
+    if(have.has(id)||(alt&&have.has(`${alt}#${seen['~'+alt]}`))){already++;continue;}
+    const row={id,status:'accepted',found:today,person:w.person.id,name:w.person.name,chamber:w.person.chamber,
       owner:ownerOf(t.owner),ownerAsFiled:t.owner||null,asset:t.asset||null,ticker:t.ticker?String(t.ticker).replace(/^\$/,''):null,kind:assetKind(t),
       side:sideOf(t.side),traded:t.traded||null,disclosed:t.disclosed||null,daysToDisclose:daysBetween(t.traded,t.disclosed),
       amount:t.amount||null,filing:link,foundBy:'Disclosed'};
@@ -84,8 +92,7 @@ const money=t=>t.amount||'amount not read';
 export function report(r,{days}={}){
   const out=['# Stock-trade watch',''];
   if(!r.checked){out.push('**Not checked.** The connector\'s trades were missing or unreadable, so this says nothing about whether there are new trades.');return out.join('\n')+'\n';}
-  const open=r.queue.trades.filter(t=>t.status==='new');
-  out.push(`${r.added.length} new trade${r.added.length===1?'':'s'} queued${days?` from the last ${days} days`:''}; ${r.already} already in the queue; ${r.left.length} left out. ${open.length} waiting for review in all.`,'',
+  out.push(`${r.added.length} new trade${r.added.length===1?'':'s'} queued${days?` from the last ${days} days`:''}; ${r.already} already in the queue; ${r.left.length} left out. All are accepted automatically; none wait for review.`,'',
     'These are trades the officials reported, as listed by Disclosed. A disclosure does not imply wrongdoing, nothing here changes any score, and the official filing (linked) is the record.','');
   const by={};for(const t of r.added)(by[`${t.name} (${t.chamber==='S'?'Senate':'House'})`]||=[]).push(t);
   for(const [who,rows] of Object.entries(by)){
@@ -116,7 +123,7 @@ export function main(argv=process.argv.slice(2)){
   const dry=argv.includes('--dry-run'),file=argv.find(a=>!a.startsWith('--'))||INPUT;
   const path=p=>new URL(p,'file://'+root).pathname;
   let input=null;try{input=JSON.parse(fs.readFileSync(path(file),'utf8'));}catch{}
-  let queue={about:'Trades found through Disclosed and waiting for review. Official filings are the record; nothing here is scored.',trades:[]};
+  let queue={about:'Trades found through Disclosed, accepted automatically. Official filings are the record; nothing here is scored.',trades:[]};
   try{queue=JSON.parse(fs.readFileSync(path(QUEUE),'utf8'));}catch{}
   const r=watch(input,queue),text=report(r,{days:input?.days});
   console.log(text);

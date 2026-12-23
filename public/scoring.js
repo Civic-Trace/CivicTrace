@@ -19,6 +19,11 @@ export function executiveActions(s){
   for(const a of s.execActions||[])if(a?.bill&&(a.kind==='signed'||a.kind==='vetoed')&&!have.has(a.bill)){have.add(a.bill);out.push({bill:a.bill,kind:a.kind,ref:`${s.id}:exec:${a.bill}`});}
   return out;
 }
+// Executive Action (proposed Dec. 22, 2026): a president's executive orders, kept apart from their signatures and vetoes
+// on bills so an order is never counted twice. Legislative Action takes the laws, Executive Action takes the orders.
+export const isOrder=a=>a.kind==='order'||/^eo-/.test(a.bill||'');
+export const lawActionsOf=s=>executiveActions(s).filter(a=>!isOrder(a));
+export const orderActionsOf=s=>executiveActions(s).filter(isOrder);
 // Puts each president's daily-found actions (public/exec-actions.json) on their profile: execActions (the scored bills
 // signed or vetoed), execStatements (the White House's positions on scored bills, for Working Families First, counted as
 // statements) and execIdeology (items on the bills coded to questions, for Ideology). The reviewed record's official acts
@@ -127,9 +132,11 @@ export function makeScorer(data,committees={committees:{},people:{}},sectors={},
     const v=votes.filter(v=>v.pos&&s.id in v.pos).sort((x,y)=>String(y.date).localeCompare(String(x.date))).map(v=>({bill:voteBill(v),pos:v.pos[s.id],ref:v.id}));
     const spons=(s.bills||[]).map((b,i)=>({bill:billKey(b.congress,b.num),kind:'sponsored',ref:`${s.id}:bill:${i}`}))
       .concat((s.cosponsored||[]).map(b=>({bill:b.bill||billKey(b.congress,b.num),kind:'cosponsored'})))
-      .concat(executiveActions(s)).concat(billSpons.get(s.id)||[]);
+      .concat(lawActionsOf(s)).concat(billSpons.get(s.id)||[]);
     return pvpActions(marks,v,spons,(billStated.get(s.id)||[]).concat(s.execStatements||[]));
   };
+  // A president's executive orders that are scored on file (research.json bills, keyed eo-<number>), one credit per order.
+  const orderActionsScored=s=>s.office?pvpActions(marks,[],orderActionsOf(s),[]):[];
   // The reviewed trades in the research (with their sectors and near-vote flags), when someone reviewed them.
   const reviewedTrades=s=>{
     if(!coveredBy(s))return {rows:[],covered:false,why:s.office?'Not scored for a president':'These reports cover members of Congress only'};
@@ -138,7 +145,7 @@ export function makeScorer(data,committees={committees:{},people:{}},sectors={},
     return {rows:markDonorTrades(s.trades,donorsOf(s)).rows,covered:true,overseen:overseen(s),inDonors:trading(s).inDonors};
   };
   return {
-    bills,marks,committeesOf,fullCommittee,overseen,trading,asOfYear,cci,actionsOf,businessDonors,ccInputs,
+    bills,marks,orderActionsScored,committeesOf,fullCommittee,overseen,trading,asOfYear,cci,actionsOf,businessDonors,ccInputs,
     promises:(s,today=null)=>promiseScore(s.statements,s.promiseTrackers,s.promises||[],today),
     ethics:s=>ethicsScore(s.ethics,trading(s),{asOfYear}),
     pvp(s){
@@ -157,7 +164,7 @@ export function makeScorer(data,committees={committees:{},people:{}},sectors={},
         word:trustworthy(s,{promises:ctx.promises?.[s.id]||null,today:ctx.today||null,truth:ctx.truth?.[s.id]||null}),
         showsup:showsUp(s,{attendance:ctx.attendance,getItDone:ctx.getItDone,across:ctx.across,asOfYear}),
         aboveboard:aboveBoard(s,{trades:ctx.trades||reviewedTrades(s),conflicts:ctx.conflicts,asOfYear}),
-        peoplefirst:peopleFirst(v,cc.unread?{index:null,parts:{businessVotes:null,lobbiedBills:null},used:[],lobbied:null,unread:true,why:cc.unread}:behaviorCci({businessVotes:votes,lobbied})),
+        peoplefirst:peopleFirst(v,cc.unread?{index:null,parts:{businessVotes:null,lobbiedBills:null},used:[],lobbied:null,unread:true,why:cc.unread}:behaviorCci({businessVotes:votes,lobbied}),s.office?pvpScore(orderActionsScored(s)):null),
       };
     },
     reviewedTrades:s=>reviewedTrades(s),

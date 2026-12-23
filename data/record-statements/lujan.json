@@ -2,12 +2,24 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "lujan",
  "name": "Ben Ray Luján",
- "built": "2026-12-13",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 18,
-  "sentences": 149
+  "speeches": 19,
+  "sentences": 152
  },
  "statements": [
+  {
+   "date": "2026-12-17",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EPSTEIN FILES TRANSPARENCY ACT II--Veto",
+   "title": "EPSTEIN FILES TRANSPARENCY ACT II--Veto",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-17/html/CREC-2026-12-17-pt1-PgS6641.htm",
+   "sentences": [
+    "What the White House did is they invoked the very victims of Jeffrey Epstein's heinous crimes to justify vetoing the legislation that the victims fought so courageously to pass.",
+    "Jeffrey Epstein abused women and girls at Zorro Ranch in New Mexico, and survivors are still waiting for answers.",
+    "And I will remind everyone at the White House that was behind this veto and the coverup at the Department of Justice: They were just children, young girls--children."
+   ]
+  },
   {
    "date": "2026-12-11",
    "source": "floor",

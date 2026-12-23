@@ -2,12 +2,47 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "meeks",
  "name": "Gregory W. Meeks",
- "built": "2026-12-12",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 37,
-  "sentences": 334
+  "speeches": 40,
+  "sentences": 342
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "title": "EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm",
+   "sentences": [
+    "For the past year, we have been told by this administration and tech billionaires that we cannot regulate the development of artificial intelligence because of China.",
+    "Mr. Speaker, I rise today in support of S. 6088, the Export Controls Modernization Act of 2026.",
+    "I pledge to do the same as we make sure that we secure America's national security."
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: MEMORIALIZING PEACE CORPS SERVICE ACT",
+   "title": "MEMORIALIZING PEACE CORPS SERVICE ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8134.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today in support of S. 5691, the Memorializing Peace Corps Service Act."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: MICHAEL D. ROGERS NATIONAL DEFENSE AUTHORIZATION ACT FOR FISCAL YEAR 2027",
+   "title": "MICHAEL D. ROGERS NATIONAL DEFENSE AUTHORIZATION ACT FOR FISCAL YEAR 2027",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7266-6.htm",
+   "sentences": [
+    "Since we passed the last NDAA, the President started an illegal and unplanned war against Iran.",
+    "They have refused to include language ending or even phasing out the Iran war in this NDAA.",
+    "Mr. Speaker, I rise to oppose this year's House NDAA.",
+    "I cannot support this bill without it, and I urge my colleagues to do the same."
+   ]
+  },
   {
    "date": "2026-12-10",
    "source": "floor",

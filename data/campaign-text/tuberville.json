@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "tuberville",
  "name": "Tommy Tuberville",
- "built": "2026-11-29",
+ "built": "2026-12-23",
  "sites": [
   "https://tommyforsenate.com/"
  ],
@@ -30,8 +30,33 @@
     }
    ],
    "unread": [
-    "the list of tommyforsenate.com's saved pages"
+    "https://www.tommyforsenate.com/issues",
+    "https://tommyforsenate.com/issues-sitemap.xml",
+    "https://action.tommyforsenate.com/stand-with-trump-mg",
+    "https://tommyforsenate.com/issues/core-values",
+    "https://www.tommyforsenate.com/issues/economy",
+    "https://www.tommyforsenate.com/issues/gun-rights",
+    "https://tommyforsenate.com/issues/health-care",
+    "https://tommyforsenate.com/issues/immigration-border-security",
+    "https://tommyforsenate.com/issues/improving-education",
+    "https://tommyforsenate.com/issues/investigate-the-investigators",
+    "https://tommyforsenate.com/issues/protecting-life",
+    "https://www.tommyforsenate.com/issues/security",
+    "https://tommyforsenate.com/issues/serving-those-who-served",
+    "https://tommyforsenate.com/issues/core-values/embed",
+    "https://tommyforsenate.com/issues/economy/embed",
+    "https://tommyforsenate.com/issues/gun-rights/embed",
+    "https://tommyforsenate.com/issues/health-care/embed",
+    "https://tommyforsenate.com/issues/immigration-border-security/embed",
+    "https://tommyforsenate.com/issues/improving-education/embed",
+    "https://tommyforsenate.com/issues/investigate-the-investigators/embed",
+    "https://tommyforsenate.com/issues/page/2",
+    "https://tommyforsenate.com/issues/protecting-life/embed",
+    "https://tommyforsenate.com/issues/security/embed",
+    "https://tommyforsenate.com/issues/serving-those-who-served/embed"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {

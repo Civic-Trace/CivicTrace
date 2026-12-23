@@ -1,0 +1,16 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "rtorres",
+ "name": "Ritchie Torres",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "“Since Donald Trump's inauguration, we have seen an 11% decline in the value of the dollar, the steepest decline in more than a half a century.”",
+   "claimant": "Ritchie Torres",
+   "date": "2025-07-25",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2025/jul/25/ritchie-torres/dollar-decline-currency-foreign-exchange/"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "moulton",
+ "name": "Seth Moulton",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "Says Joe Biden hasn’t admitted he was wrong on the Iraq War.",
+   "claimant": "Seth Moulton",
+   "date": "2019-06-07",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2019/jun/20/seth-moulton/seth-moulton-partly-right-biden-not-admitting-he-w/"
+  },
+  {
+   "claim": "\"The VA negotiates prescription drug prices. Medicare doesn't do that.\"",
+   "claimant": "Seth Moulton",
+   "date": "2019-06-02",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2019/jun/07/seth-moulton/seth-moulton-correct-prescription-drug-prices-can/"
+  },
+  {
+   "claim": "\"Background checks have been unequivocally shown to reduce gun violence.\"",
+   "claimant": "Seth Moulton",
+   "date": "2017-10-11",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2017/oct/11/seth-moulton/have-background-checks-been-unequivocally-shown-re/"
+  }
+ ]
+}

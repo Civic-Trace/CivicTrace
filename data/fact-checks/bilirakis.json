@@ -1,0 +1,16 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "bilirakis",
+ "name": "Gus M. Bilirakis",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "A study by the National Economics Research Association showed that the deal could cost 2.7 million lost jobs in the U.S. by 2025 should our country adhere to the commitments made by the Obama Administration.",
+   "claimant": "Gus Bilirakis",
+   "date": "2017-06-21",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2017/jun/21/gus-bilirakis/gus-bilirakis-cites-flawed-study-defend-us-wit/"
+  }
+ ]
+}

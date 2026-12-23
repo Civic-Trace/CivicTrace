@@ -562,6 +562,46 @@
    "lean": "bipartisan",
    "why": "It rates how often members work with the other party.",
    "basis": "set"
+  },
+  "afa": {
+   "lean": "bipartisan",
+   "why": "Its scorecard grades members of both parties on immigration, trade and foreign policy; no side is set for it here.",
+   "basis": "set"
+  },
+  "fp4a": {
+   "lean": "bipartisan",
+   "why": "Its scorecard grades members of both parties on foreign policy votes; no side is set for it here.",
+   "basis": "set"
+  },
+  "iaff": {
+   "lean": "bipartisan",
+   "why": "Its scorecard scores votes on firefighter and EMS bills, and members of both parties top it; no side is set for it here.",
+   "basis": "set"
+  },
+  "centeraction": {
+   "lean": "democrat",
+   "basis": "scorecard",
+   "side": "liberal"
+  },
+  "defendthevote": {
+   "lean": "democrat",
+   "basis": "scorecard",
+   "side": "liberal"
+  },
+  "ila": {
+   "lean": "republican",
+   "basis": "scorecard",
+   "side": "conservative"
+  },
+  "monroesociety": {
+   "lean": "republican",
+   "basis": "scorecard",
+   "side": "conservative"
+  },
+  "mfaaction": {
+   "lean": "republican",
+   "basis": "scorecard",
+   "side": "conservative"
   }
  }
 }

@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "kaine",
  "name": "Tim Kaine",
- "built": "2026-12-17",
+ "built": "2026-12-23",
  "claims": [
   {
    "claim": "“New Haven, Conn., had to issue bonds for a bridge after using funds for that bridge to pay for a police misconduct settlement.\"",
@@ -37,14 +37,6 @@
    "url": "https://politifact.com/factchecks/2018/jul/24/tim-kaine/kaine-correct-stewart-skipped-board-meeting-campai/"
   },
   {
-   "claim": "Repeatedly said \"the campaign is over,\" when asked if Clinton-Kaine campaign should return Harvey Weinstein's contributions.",
-   "claimant": "Tim Kaine",
-   "date": "2017-10-10",
-   "publisher": "FactCheck.org",
-   "rating": "Misleading",
-   "url": "https://www.factcheck.org/2017/10/kaine-misleads-weinsteins-donations/"
-  },
-  {
    "claim": "\"Spanish was the first European language spoken in this country.\"",
    "claimant": "Tim Kaine",
    "date": "2016-11-07",
@@ -77,6 +69,14 @@
    "url": "https://politifact.com/factchecks/2016/oct/04/tim-kaine/tim-kaine-says-donald-trump-mike-pence-want-elimin/"
   },
   {
+   "claim": "Says Philando Castile \"had been stopped by police 40 or 50 times before that fatal incident.\"",
+   "claimant": "Tim Kaine",
+   "date": "2016-10-05",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2016/oct/05/tim-kaine/kaine-police-stopped-slain-minnesota-driver-over-4/"
+  },
+  {
    "claim": "\"Richard Nixon released tax returns when he was under audit.\"",
    "claimant": "Tim Kaine",
    "date": "2016-10-05",
@@ -107,6 +107,14 @@
    "publisher": "PolitiFact",
    "rating": "True",
    "url": "https://politifact.com/factchecks/2016/sep/15/tim-kaine/kaine-accurately-recalls-time-gadhafi-had-tent-put/"
+  },
+  {
+   "claim": "\"Candidates for 40 years, both parties, this is not a partisan statement, have released their tax returns. Richard Nixon released his tax returns.\"",
+   "claimant": "Tim Kaine",
+   "date": "2016-09-02",
+   "publisher": "FactCheck.org",
+   "rating": "False",
+   "url": "https://www.factcheck.org/2016/09/groundhog-friday-13/"
   },
   {
    "claim": "\"I haven't switched my position\" on the Trans-Pacific Partnership trade deal.",

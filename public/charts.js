@@ -23,15 +23,25 @@ export function leanBar(line){
 }
 // Sets the pop-up text. A card text (public/orgs.js) is drawn as a card: name, kind, a party bar, then titled rows.
 // Anything else is plain text, with the name in bold when it has data-tip-name.
+// A card row's heading color key: the same heading has the same color on every card.
+export const TC_KEY={'What it measures':'m','What it means':'m','What it rates':'m','Why it matters':'w','Example':'e','Who':'who','Type':'type'};
+const keyRow=(row,k)=>{if(TC_KEY[k])row.dataset.k=TC_KEY[k];return row;};
 export function fillTip(tip,el){
-  const t=el.dataset.tip,n=el.dataset.tipName,rest=n&&t.startsWith(n)?t.slice(n.length):null,body=rest??t;
+  if(el.dataset.tipLines){
+    // A hover card with colored parts (the over-the-years chart): [[ [text, color?], ... ], ...], one line each.
+    tip.classList.remove('tip-card');tip.replaceChildren();
+    JSON.parse(el.dataset.tipLines).forEach((line,i)=>{const d=document.createElement('div');if(i===0)d.style.fontWeight='700';else{d.style.paddingLeft='1em';d.style.textIndent='-1em';d.append('• ');}
+      for(const [t,c] of line){const sp=document.createElement('span');sp.textContent=t;if(c){sp.style.color=c;sp.style.fontWeight='700';}d.append(sp);}tip.append(d);});
+    return;
+  }
+  const t=el.dataset.tip,n=el.dataset.tipName||(/^([^\n]+?):[ \t]*(?=\n\[)/.exec(el.dataset.tip)||[])[1],rest=n&&t.startsWith(n)?t.slice(n.length):null,body=rest??t;
   const isCard=rest!==null&&/\n• Who: /.test(body);
   if(el.dataset.tipFact!==undefined){
     // A plain definition (the profile's money boxes) in the same card: bold name, the note under it, then a labeled row.
     const mk=(tag,cls,x)=>{const e=document.createElement(tag);e.className=cls;e.textContent=x;return e;};
     const head=mk('div','tc-hd',''),rows=mk('div','tc-rows',''),row=mk('div','tc-row',''),v=mk('div','tc-v',body.replace(/^:\s*/,''));
     head.append(mk('div','tc-nm',n));if(el.dataset.tipNote)head.append(mk('div','tc-kind',`(${el.dataset.tipNote})`));
-    row.append(mk('div','tc-k','What it means'),v);rows.append(row);
+    row.append(mk('div','tc-k','What it means'),v);keyRow(row,'What it means');rows.append(row);
     tip.classList.add('tip-card');tip.replaceChildren(head,rows);return;
   }
   tip.classList.toggle('tip-card',isCard);
@@ -55,9 +65,12 @@ export function fillTip(tip,el){
     head.append(box);
   }
   const rows=h('div','tc-rows');
-  for(const l of lines){const m=/^• ([^:]+): (.*)$/.exec(l);if(!m)continue;
-    const row=h('div','tc-row'),v=h('div','tc-v');row.append(h('div','tc-k',m[1]),v);
-    if(m[1]==='Type'&&m[2].includes(' · '))for(const x of m[2].split(' · '))v.append(h('span','tc-pill',x[0].toUpperCase()+x.slice(1)));else v.textContent=m[2];
+  for(let i=0;i<lines.length;i++){const l=lines[i],m=/^• ([^:]+): (.*)$/.exec(l);if(!m)continue;
+    const row=h('div','tc-row'),v=h('div','tc-v');keyRow(row,m[1]);row.append(h('div','tc-k',m[1]),v);
+    if(m[1]==='Type'&&m[2]!=='Not read yet')for(const x of m[2].split(' · '))v.append(h('span','tc-pill',x[0].toUpperCase()+x.slice(1)));else v.textContent=m[2];
+    const bullets=[];
+    while(i+1<lines.length){const item=/^\s+- (.*)$/.exec(lines[i+1]);if(!item)break;bullets.push(item[1]);i++;}
+    if(bullets.length){const ul=h('ul','tc-bullets');for(const text of bullets)ul.append(h('li','',text));v.append(ul);}
     rows.append(row);}
   tip.replaceChildren(head,rows);
 }
@@ -340,10 +353,11 @@ export function pieSVG(slices,{size=200,label='Pie chart',tip=s=>`${s.label}: ${
   return `<svg viewBox="0 0 ${size} ${size}" width="${size}" height="${size}" role="img" aria-label="${esc(label)}">${g}</svg>`;
 }
 
-// Big Money Independence over time (Nov. 27, 2026): one point a two-year cycle, that cycle alone, 0 to 100%. The dots
-// wear the grade's color (the letter is in each tip and the table view); the line joins cycles in a row that have a
-// score. A cycle without one is an empty ring on the baseline. The cycles in the period picked above sit on a lighter
-// band, and each cycle's column is a button that picks it. pts: [{cycle, pct, grade, provisional, why}], oldest first.
+// Big Money Independence over time (Nov. 27, 2026; bars since Dec. 23, 2026): one bar a two-year cycle, that cycle alone, 0 to
+// 100%. Each bar wears the grade's color (the letter is in each tip and the table view), with a slim gap between bars. A
+// provisional cycle is an open bar outlined in its grade's color; a cycle without a score is a dashed stub on the baseline.
+// The cycles in the period picked above sit on a lighter band, and each cycle's column is a button that picks it.
+// pts: [{cycle, pct, grade, provisional, why}], oldest first. (public/money-map-motion.js grows the bars in.)
 // A grade step's color by its key (Ap, A, Am … F: GRADE_COLOR in public/grades.js).
 export const gradeFill=g=>(GRADE_COLOR[g]||'var(--muted)');
 export function drawScoreCycles(el,pts,{selected=[],name='Score'}={}){
@@ -354,15 +368,13 @@ export function drawScoreCycles(el,pts,{selected=[],name='Score'}={}){
   let g='';
   pts.forEach((p,i)=>{if(selected.includes(p.cycle))g+=`<rect class="cx-sel" x="${(cx(i)-band/2).toFixed(1)}" y="${top-8}" width="${band.toFixed(1)}" height="${bot-top+8}" rx="6"></rect>`;});
   for(const v of [0,20,40,60,80,100])g+=`<line class="${v?'cx-grid':'cx-axis'}" x1="${mL}" x2="${W-mR}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}"></line><text class="cx-tick" x="${mL-7}" y="${(Y(v)+4).toFixed(1)}" text-anchor="end">${v}%</text>`;
-  // The line, broken where a cycle has no score.
-  let seg=[];const segs=[];pts.forEach((p,i)=>{if(p.pct==null){if(seg.length)segs.push(seg);seg=[];return;}seg.push([cx(i),Y(p.pct)]);});if(seg.length)segs.push(seg);
-  for(const s of segs)if(s.length>1)g+=`<polyline class="cx-line sc-line" points="${s.map(q=>q.map(n=>n.toFixed(1)).join(',')).join(' ')}"></polyline>`;
-  const lastScored=pts.map(p=>p.pct!=null).lastIndexOf(true);
-  pts.forEach((p,i)=>{const x=cx(i).toFixed(1);
-    if(p.pct==null){g+=`<circle class="sc-none" cx="${x}" cy="${Y(0).toFixed(1)}" r="4.5"></circle>`;return;}
-    g+=p.provisional?`<circle class="sc-dot sc-prov" cx="${x}" cy="${Y(p.pct).toFixed(1)}" r="5" style="stroke:${gradeFill(p.grade)}"></circle>`
-      :`<circle class="sc-dot" cx="${x}" cy="${Y(p.pct).toFixed(1)}" r="5.5" style="fill:${gradeFill(p.grade)}"></circle>`;
-    if(i===lastScored||(selected.length===1&&selected[0]===p.cycle))g+=`<text class="cx-lab" x="${x}" y="${(Y(p.pct)-11).toFixed(1)}" text-anchor="middle">${p.pct.toFixed(1)}%</text>`;
+  const gap=Math.max(10,Math.min(20,band*.14)),bw=Math.max(4,band-gap),lastScored=pts.map(p=>p.pct!=null).lastIndexOf(true);
+  pts.forEach((p,i)=>{const x=(cx(i)-bw/2).toFixed(1);
+    if(p.pct==null){g+=`<rect class="sc-none-bar" x="${x}" y="${bot-4}" width="${bw.toFixed(1)}" height="4" rx="2"></rect>`;return;}
+    const y=Y(p.pct),h=Math.max(1,bot-y).toFixed(1);
+    g+=p.provisional?`<rect class="sc-bar sc-bar-prov" x="${x}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h}" rx="4" style="stroke:${gradeFill(p.grade)}"></rect>`
+      :`<rect class="sc-bar" x="${x}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h}" rx="4" style="fill:${gradeFill(p.grade)}"></rect>`;
+    if(i===lastScored||(selected.length===1&&selected[0]===p.cycle))g+=`<text class="cx-lab" x="${cx(i).toFixed(1)}" y="${(y-7).toFixed(1)}" text-anchor="middle">${p.pct.toFixed(1)}%</text>`;
   });
   pts.forEach((p,i)=>{const tip=p.pct==null?`${p.cycle-1}–${p.cycle}: not graded yet${p.why?` (${p.why})`:''}`:`${p.cycle-1}–${p.cycle}: ${name} ${p.pct.toFixed(1)}%${p.provisional?', provisional, no grade':` · Grade ${p.grade}`}`;
     g+=`<rect class="cx-hit sc-hit" x="${(cx(i)-band/2).toFixed(1)}" y="${top-8}" width="${band.toFixed(1)}" height="${bot-top+8}" data-tip="${esc(tip+' · Show this cycle')}" data-cycle="${p.cycle}" role="button" tabindex="0" aria-label="${esc(tip)}. Show this cycle"></rect>`;

@@ -93,3 +93,6 @@ LOCAL_AUTORUN=true
 LOCAL_STEPS=40
 # Optional: change the local port.
 PORT=8787
+
+# Your email, sent to the SEC with each request (the SEC refuses requests that name no contact): used by npm run employers:industries
+SEC_CONTACT=

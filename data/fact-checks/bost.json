@@ -1,0 +1,16 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "bost",
+ "name": "Mike Bost",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "Says Brendan Kelly \"allowed half of the criminals he faced to walk free\" and \"failed to protect women who were violently assaulted,\" allowing \"those guilty of sexual assault to cut inexcusable plea deals.\"",
+   "claimant": "Mike Bost",
+   "date": "2018-11-05",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2018/nov/05/poladmin/illinois-mike-bost-attacks-brendan-kellys-record-p/"
+  }
+ ]
+}

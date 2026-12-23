@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "whitehouse",
  "name": "Sheldon Whitehouse",
- "built": "2026-11-29",
+ "built": "2026-12-23",
  "sites": [
   "https://www.whitehouseforsenate.com/"
  ],
@@ -96,7 +96,8 @@
    "unread": [
     "the list of whitehouseforsenate.com's saved pages"
    ],
-   "posts": []
+   "posts": [],
+   "tries": 1
   },
   {
    "year": 2024,
@@ -249,6 +250,12 @@
     }
    ],
    "posts": [
+    {
+     "date": "2026-10-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/whitehouse.senate.gov/post/3mxzhpynrcs2m",
+     "text": "More on the creepy billionaires desperately grabbing at power over our beloved country.\nwww.politico.com/news/2026/10..."
+    },
     {
      "date": "2026-10-17",
      "source": "bluesky",

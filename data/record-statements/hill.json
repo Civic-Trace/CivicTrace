@@ -2,12 +2,49 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "hill",
  "name": "J. French Hill",
- "built": "2026-12-17",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 78,
-  "sentences": 386
+  "speeches": 81,
+  "sentences": 396
  },
  "statements": [
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EXTENDING AUTHORITY OF THE EXPORT-IMPORT BANK OF THE UNITED STATES, AND FOR OTHER PURPOSES",
+   "title": "EXTENDING AUTHORITY OF THE EXPORT-IMPORT BANK OF THE UNITED STATES, AND FOR OTHER PURPOSES",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7400.htm",
+   "sentences": [
+    "This means exerting pressure together through forums such as the International Monetary Fund, the Organization for Economic Co-operation and Development in Europe or OECD, and the Paris Club on debt restructuring.",
+    "In addition to its strong support for the CTEP program, Republicans can be particularly proud that the bill provides the Bank a strong mandate to back nuclear-energy-related exports, strengthens the Bank's support for small businesses, provides the Bank additional hiring flexibility to recruit and retain key talent, and improves the board's quorum procedures.",
+    "Mr. Speaker, I rise today in support of S. 5985, which will reauthorize the Export-Import Bank of the United States."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: NASA AUTHORIZATION ACT OF 2026",
+   "title": "NASA AUTHORIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7407.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of H.R. 7273, the NASA Authorization Act of 2026, particularly the inclusion of my legislation, sponsored with Representative Amo, H.R. 5626, the Taiwan and American Space Assistance (TASA) Act.",
+    "The TASA Act directs NASA, NOAA, and the Department of State to purse opportunities for mutually beneficial civilian space cooperation, including satellite programs, space exploration, and atmospheric and weather research."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EXTENDING AUTHORITY FOR MODIFICATIONS TO THE SECOND DIVISION MEMORIAL IN THE DISTRICT OF COLUMBIA",
+   "title": "EXTENDING AUTHORITY FOR MODIFICATIONS TO THE SECOND DIVISION MEMORIAL IN THE DISTRICT OF COLUMBIA",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7500.htm",
+   "sentences": [
+    "Section 702 sets the very specific boundaries and process for the United States Government to collect the electronic communications of foreign nationals outside the United States.",
+    "There has been a lot of misinformation about Section 702 that I want to address.",
+    "First, it is used to surveil foreign nationals abroad.",
+    "It targets foreign nationals outside of the United States.",
+    "Mr. Speaker, I rise in support of H.R. 11245, the Foreign Intelligence Accountability Act."
+   ]
+  },
   {
    "date": "2026-12-15",
    "source": "floor",

@@ -1,0 +1,64 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "tenney",
+ "name": "Claudia Tenney",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "Said she has led the House effort to build a large Micron semiconductor facility near Syracuse.",
+   "claimant": "Claudia Tenney",
+   "date": "2026-02-13",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2026/feb/13/claudia-tenney/chips-science-act-micron-semiconductor-new-york/"
+  },
+  {
+   "claim": "Biden Executive Order 14019 “requires our taxpayer-funded federal agencies to violate the Hatch Act and engage in illegal vote harvesting.”",
+   "claimant": "Claudia Tenney",
+   "date": "2024-07-03",
+   "publisher": "PolitiFact",
+   "rating": "Pants on Fire",
+   "url": "https://politifact.com/factchecks/2024/aug/02/claudia-tenney/executive-order-to-expand-voter-registration-calls/"
+  },
+  {
+   "claim": "In 2021, “11,201 pounds of fentanyl were seized by Customs and Border Protection, which is enough to kill every American nearly seven times over.”",
+   "claimant": "Claudia Tenney",
+   "date": "2022-04-01",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2022/apr/27/claudia-tenney/can-fentanyl-seized-border-kill-every-american-sev/"
+  },
+  {
+   "claim": "\"Dead people also voted.\"",
+   "claimant": "Claudia Tenney",
+   "date": "2020-12-08",
+   "publisher": "PolitiFact",
+   "rating": "Pants on Fire",
+   "url": "https://politifact.com/factchecks/2020/dec/22/claudia-tenney/ny-22-some-voters-cast-ballots-mail-and-died-elect/"
+  },
+  {
+   "claim": "\"So many of these people that commit the mass murders end up being Democrats.\"",
+   "claimant": "Claudia Tenney",
+   "date": "2018-02-23",
+   "publisher": "PolitiFact",
+   "rating": "Pants on Fire",
+   "url": "https://politifact.com/factchecks/2018/feb/23/claudia-tenney/do-many-mass-shooters-end-being-democrats-rep-tenn/"
+  },
+  {
+   "claim": "On the Republican tax plan: \"Unfortunately, the wealthy are, again, not going to do well in this bill\"",
+   "claimant": "Claudia Tenney",
+   "date": "2017-12-21",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2017/dec/21/claudia-tenney/wealthy-would-do-well-under-tax-plan-contrary-tenn/"
+  },
+  {
+   "claim": "Kim Myers \"voted repeatedly to raise taxes on the people of Broome County, but made millions off of tax savings when her family business relocated its headquarters.\"",
+   "claimant": "Claudia Tenney",
+   "date": "2016-08-17",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2016/aug/17/claudia-tenney/myers-raised-taxes-dicks-moved-aiport/"
+  }
+ ]
+}

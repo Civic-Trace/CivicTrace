@@ -2,12 +2,46 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "jwilson",
  "name": "Joe Wilson",
- "built": "2026-12-17",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 162,
-  "sentences": 529
+  "speeches": 165,
+  "sentences": 536
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: APPRECIATION FOR SINGAPORE",
+   "title": "APPRECIATION FOR SINGAPORE",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgE1447-3.htm",
+   "sentences": [
+    "Singapore has invested more than $8.3 billion in American military equipment, and it is the only Indo-Pacific country to hold biannual, unilateral training exercises with the United States.",
+    "The United States and Singapore share a mutual commitment to cybersecurity, civil nuclear energy, and other critical technologies, and I am grateful for our collective efforts to spread rule of law around the world."
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FREE TUNISIA",
+   "title": "FREE TUNISIA",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-17/html/CREC-2026-12-17-pt1-PgE1431-2.htm",
+   "sentences": [
+    "Like other dictators, Saied works directly with the terrorist, extremist regime in Iran, as well as war criminal Putin.",
+    "I stand with the people of Tunisia and for the fall of this dictatorial brutal and corrupt regime."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: REPUBLICANS SUPPORT FARMERS",
+   "title": "REPUBLICANS SUPPORT FARMERS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7262-5.htm",
+   "sentences": [
+    "With 22,600 farms and 5 million acres of farmland, South Carolina appreciates agriculture.",
+    "Mr. Speaker, I am grateful for the opportunity for the next 2 years to be supporting the policies of President Donald Trump and Governor Alan Wilson at home, while also abroad, promoting fair and free elections in Iran, the Republic of Georgia, Albania, and Belarus as has been achieved by the citizens of Serbia and Syria.",
+    "Trump is reinstituting Peace Through Strength, revealing war criminal Putin lies, insulting Trump and mocking Trump, with war criminal Putin attacking Poland and sabotaging Serbia."
+   ]
+  },
   {
    "date": "2026-12-15",
    "source": "floor",

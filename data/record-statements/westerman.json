@@ -2,12 +2,156 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "westerman",
  "name": "Bruce Westerman",
- "built": "2026-12-17",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 156,
-  "sentences": 515
+  "speeches": 168,
+  "sentences": 551
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FINISH THE ARKANSAS VALLEY CONDUIT ACT",
+   "title": "FINISH THE ARKANSAS VALLEY CONDUIT ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8135.htm",
+   "sentences": [
+    "Unfortunately, today there is one bill we are not going to get to vote on.",
+    "Now we are going to lose habitat.",
+    "Now we are going to see air quality that is 20 times above the amount that the EPA says is safe to breathe when we have these wildfires.",
+    "We are going to lose endangered species habitat, and nothing is going to change to combat that because of one Senator.",
+    "Mr. Speaker, right now I rise in support of S. 296, the Finish the Arkansas Valley Conduit Act sponsored by Senator Bennet and championed in the House by Representative Boebert, both from Colorado."
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: VETERINARY SERVICES TO IMPROVE PUBLIC HEALTH IN RURAL COMMUNITIES ACT",
+   "title": "VETERINARY SERVICES TO IMPROVE PUBLIC HEALTH IN RURAL COMMUNITIES ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8137.htm",
+   "sentences": [
+    "Mr. Speaker, I move to suspend the rules and pass the bill (S. 620) to provide public health veterinary services to Indian Tribes and Tribal organizations for rabies prevention, and for other purposes.",
+    "Rural residents, especially those in Indian Country, experience higher rates of exposure to rabies and other animal-transmitted diseases.",
+    "Mr. Speaker, I support this legislation."
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: KATAHDIN WOODS AND WATERS NATIONAL MONUMENT ACCESS ACT",
+   "title": "KATAHDIN WOODS AND WATERS NATIONAL MONUMENT ACCESS ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8138.htm",
+   "sentences": [
+    "Visitors from around the world enjoy camping, hiking, skiing, and snowshoeing activities, as well as limited hunting and snowboarding opportunities, in this northern Maine monument.",
+    "Mr. Speaker, S. 282 would improve access in northern Maine while limiting land acquisition.",
+    "Mr. Speaker, I rise today in strong support of S. 282, the Katahdin Woods and Waters National Monument Access Act, led by Senator Angus King.",
+    "Mr. Speaker, I urge my colleagues to join me in supporting S. 282 for various reasons."
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: QUINAULT INDIAN NATION LAND TRANSFER ACT",
+   "title": "QUINAULT INDIAN NATION LAND TRANSFER ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8140.htm",
+   "sentences": [
+    "Mr. Speaker, I move to suspend the rules and pass the bill (S. 1514) to take certain land in the State of Washington into trust for the benefit of the Quinault Indian Nation, and for other purposes.",
+    "Mr. Speaker, I rise in support of S. 1514, the Quinault Indian Nation Land Transfer Act, sponsored by Senator Cantwell and championed by Congresswoman Randall here in the House.",
+    "S. 1514 would place approximately 72 acres of U.S. Forest Service land, known as allotment 1157, into trust for the Quinault Indian Nation.",
+    "The Quinault Indian Nation is located on the western coast of Washington State and the southwestern corner of the Olympic Peninsula.",
+    "In the treaty of Olympia, or the Quinault Treaty, the Quinault Indian Tribe ceded their lands and in return received tracts that became the Quinault Indian Reservation.",
+    "The Quinault Indian Nation has attempted to acquire ownership of the land, which sits on the reservation, for the benefit of their Tribe.",
+    "Gaming on these lands, pursuant to the Indian Gaming Regulatory Act, would be prohibited.",
+    "Mr. Speaker, I yield 2 minutes to the gentleman from Colorado (Mr. Hurd), the chairman of the Natural Resources Subcommittee on Indian and Insular Affairs.",
+    "Mr. Speaker, in closing, S. 1514 takes approximately 72 acres of U.S. Forest Service Land into trust for the Quinault Indian Nation and adds the 72 acres to the Quinault Indian Nation's contiguous land."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: NATIONAL PARK SYSTEM LONG-TERM LEASE INVESTMENT ACT",
+   "title": "NATIONAL PARK SYSTEM LONG-TERM LEASE INVESTMENT ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7296.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of the Senate amendment to H.R. 4931, the National Park System Long-Term Lease Investment Act, introduced by Representative Murphy of North Carolina."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: ALBUQUERQUE INDIAN SCHOOL ACT OF 2026",
+   "title": "ALBUQUERQUE INDIAN SCHOOL ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7298.htm",
+   "sentences": [
+    "Mr. Speaker, I move to suspend the rules and pass the bill (S. 3219) to transfer certain Federal land into trust for certain Indian Pueblos in the State of New Mexico, and for other purposes.",
+    "Mr. Speaker, S. 3219, the Albuquerque Indian School Act of 2026, introduced by Senator Heinrich and by Congresswoman Stansbury here in the House, would convey approximately 9.89 acres of Federal land in Albuquerque, New Mexico, from the General Services Administration to the Department of the Interior for the 19 Pueblos of New Mexico.",
+    "The land transfer contains three tracts formerly used by the Albuquerque Indian School, which operated for a century from 1881 to 1981.",
+    "It furthers the 19 Pueblos' efforts to consolidate parcels of land related to the former Albuquerque Indian School, which hold significant cultural and historical value."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: WYOMING EDUCATION TRUST MODERNIZATION ACT",
+   "title": "WYOMING EDUCATION TRUST MODERNIZATION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7299.htm",
+   "sentences": [
+    "When Wyoming entered the Union in 1890, Congress granted the State parcels of land to support public education and establish permanent trust funds to ensure revenue generated from those lands would benefit future generations.",
+    "Mr. Speaker, I rise today in support of S. 2273, the Wyoming Education Trust Modernization Act, introduced by Senator Cynthia Lummis of Wyoming and led in the House by Senator-elect and current chair of the Subcommittee on Water, Wildlife and Fisheries on the Natural Resources Committee, my friend, Ms. Hageman.",
+    "We will miss her in this Chamber, and we are glad to send her off with a win for her State by sending this bill to the President's desk."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SNOW WATER SUPPLY FORECASTING PROGRAM REAUTHORIZATION ACT OF 2026",
+   "title": "SNOW WATER SUPPLY FORECASTING PROGRAM REAUTHORIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7300.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of S. 2437, the Snow Water Supply Forecasting Program Reauthorization Act of 2026, introduced by Senator Hickenlooper and championed in the House by Representative Jeff Hurd of Colorado."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: ADAMS MEMORIAL-GREAT AMERICAN HEROES ACT",
+   "title": "ADAMS MEMORIAL-GREAT AMERICAN HEROES ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7302-2.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today in strong support of H.R. 2306, the Adams Memorial-Great American Heroes Act, led by my colleague Representative Moolenaar of Michigan."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: HEARTS OF GOLD PLAYGROUND: IN HONOR OF WEST VIRGINIA CHILDREN AND FAMILIES IMPACTED BY CHILDHOOD CANCER",
+   "title": "HEARTS OF GOLD PLAYGROUND: IN HONOR OF WEST VIRGINIA CHILDREN AND FAMILIES IMPACTED BY CHILDHOOD CANCER",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7302.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of S. 2933, introduced by Senator Justice and led in the House by Representative Carol Miller of West Virginia, which redesignates a playground in the New River Gorge National Park and Preserve in honor of the children and families affected by childhood cancer."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: BONNEVILLE SHORELINE TRAIL FEASIBILITY STUDY",
+   "title": "BONNEVILLE SHORELINE TRAIL FEASIBILITY STUDY",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7304.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of S. 1135, which was introduced by Senator Curtis and is being led in the House by Congressman Kennedy, both of Utah."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING FOR THE CONCURRENCE BY THE HOUSE IN THE SENATE AMENDMENT TO H.R. 6703, WITH AMENDMENTS",
+   "title": "PROVIDING FOR THE CONCURRENCE BY THE HOUSE IN THE SENATE AMENDMENT TO H.R. 6703, WITH AMENDMENTS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7494.htm",
+   "sentences": [
+    "This vital legislation reauthorizes President Trump's Great American Outdoors Act for 2 more years, providing $3.6 billion to address deferred maintenance across our national parks, national forests, wildlife refuges, Bureau of Land Management lands, and Bureau of Indian Education schools.",
+    "Mr. Speaker, I rise today in strong support of the bipartisan, bicameral America the Beautiful Act.",
+    "Mr. Speaker, I, again, thank Ranking Member Huffman, soon to be Chairman Huffman, and I will say that there are many issues that I wish him well on, but there will be many issues that I will feel like the way my friend felt about some of the bills we passed."
+   ]
+  },
   {
    "date": "2026-12-15",
    "source": "floor",

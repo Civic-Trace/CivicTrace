@@ -1,0 +1,56 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "donalds",
+ "name": "Byron Donalds",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "\"The reason why we have seen a measles outbreak in certain parts of the country is because of rampant illegal immigration into the United States from the previous administration.”",
+   "claimant": "Byron Donalds",
+   "date": "2026-09-01",
+   "publisher": "FactCheck.org",
+   "rating": "Unsupported",
+   "url": "https://www.factcheck.org/2026/09/rising-measles-cases-driven-by-falling-vaccination-not-illegal-immigration/"
+  },
+  {
+   "claim": "The U.S. Navy was created \"to free international waters from the Barbary pirates.\"",
+   "claimant": "Byron Donalds",
+   "date": "2026-04-14",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2026/apr/14/byron-donalds/iran-blockade-trump-strait-hormuz-barbary/"
+  },
+  {
+   "claim": "Under the SAVE Act, “as long as you have a Real ID … it should be easy for you to register to vote.”",
+   "claimant": "Byron Donalds",
+   "date": "2025-04-18",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2025/apr/18/byron-donalds/can-voters-use-real-id-to-vote-under-save-act/"
+  },
+  {
+   "claim": "“Wages adjusted for inflation were massively up under Donald Trump for Black men. … The (Black-white) wage gap in 2019 was actually shrinking under Donald Trump's administration.”",
+   "claimant": "Byron Donalds",
+   "date": "2024-10-13",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2024/oct/15/byron-donalds/fact-checking-misleading-claims-about-black-wage-g/"
+  },
+  {
+   "claim": "\"Tim Walz signed into law driver's licenses for illegal immigrants in Minnesota.\"",
+   "claimant": "Byron Donalds",
+   "date": "2024-08-06",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2024/aug/09/byron-donalds/yes-tim-walz-signed-a-law-letting-immigrants-illeg/"
+  },
+  {
+   "claim": "Kamala Harris \"co-sponsored, fully sponsored\" the Green New Deal.",
+   "claimant": "Byron Donalds",
+   "date": "2024-07-07",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2024/jul/10/byron-donalds/its-true-kamala-harris-was-an-original-backer-of-t/"
+  }
+ ]
+}

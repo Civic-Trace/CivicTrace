@@ -1,0 +1,32 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "zinke",
+ "name": "Ryan K. Zinke",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "The Navajo people who “live close” to Bears Ears National Monument “were all in support” of President Trump’s decision to shrink the protected land.",
+   "claimant": "Ryan Zinke",
+   "date": "2018-06-01",
+   "publisher": "FactCheck.org",
+   "rating": "False",
+   "url": "https://www.factcheck.org/2018/06/navajo-didnt-support-shrinking-bears-ears/"
+  },
+  {
+   "claim": "\"The carbon footprint on wind [energy] is significant.\"",
+   "claimant": "Ryan Zinke",
+   "date": "2018-03-14",
+   "publisher": "FactCheck.org",
+   "rating": "Misleading",
+   "url": "https://www.factcheck.org/2018/03/wind-energys-carbon-footprint/"
+  },
+  {
+   "claim": "\"Under the previous administration it was … $100 to fill a car. American energy has delivered. Now it's $60. That’s $40 you have in your pocket … that you wouldn’t have.\"",
+   "claimant": "Ryan Zinke",
+   "date": "2018-02-26",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2018/feb/26/ryan-zinke/ryan-zinke-wrong-gas-prices-are-down-40-under-trum/"
+  }
+ ]
+}

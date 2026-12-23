@@ -2,12 +2,30 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "levin",
  "name": "Mike Levin",
- "built": "2026-12-10",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 11,
-  "sentences": 79
+  "speeches": 12,
+  "sentences": 88
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: DISCOURAGING EXPLOITATIVE ASSASSINATION, TRAGEDY, AND HARM BETTING IN EVENT TRADING SYSTEMS ACT",
+   "title": "DISCOURAGING EXPLOITATIVE ASSASSINATION, TRAGEDY, AND HARM BETTING IN EVENT TRADING SYSTEMS ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8142.htm",
+   "sentences": [
+    "This past January, a U.S. Army soldier made more than $400,000 betting on the operation to capture Venezuela's former leader Nicolas Maduro.",
+    "A month later, prediction market platforms facilitated tens of millions of dollars in bets on whether the Iranian Supreme Leader would be killed and whether the U.S. would strike Iran.",
+    "Then, in April, users were allowed to place bets on the fate of American pilots downed over Iran.",
+    "Users have also been able to bet on the devastation caused by wildfires, the outcome of the Artemis II mission, and whether a nuclear detonation will happen.",
+    "They open the door to insider trading, and they put our very national security at risk.",
+    "No. Nothing in this bill alters, supersedes, limits, or otherwise affects the application of the Indian Gaming Regulatory Act or any Tribal-State gaming compact.",
+    "Tribes retain their full authority under IGRA to enjoin unauthorized class III gaming on their Indian lands.",
+    "In my view, sports event contracts offered on Indian lands without Tribal authorization are unauthorized class III gaming, and nothing in this bill changes that.",
+    "Mr. Speaker, I rise in support of S. 4035, the DEATH BETS Act, which I am proud to lead with Senator Adam Schiff."
+   ]
+  },
   {
    "date": "2026-12-01",
    "source": "floor",

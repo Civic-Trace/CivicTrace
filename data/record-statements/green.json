@@ -2,12 +2,33 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "green",
  "name": "Al Green",
- "built": "2026-12-17",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 67,
-  "sentences": 662
+  "speeches": 69,
+  "sentences": 665
  },
  "statements": [
+  {
+   "date": "2026-12-17",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FAREWELL TO CONGRESS",
+   "title": "FAREWELL TO CONGRESS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-17/html/CREC-2026-12-17-pt1-PgH8053.htm",
+   "sentences": [
+    "I am also thankful to many others that I shall reference today, none, of course, as preeminent as the creator of all of creation, but I am grateful to say that I rise as an unbought, unbossed, unafraid, unelected, and liberated Democrat.",
+    "He and I had a relationship such that I received a call one day indicating that they wanted to help me with flood control in my congressional district, for which I will be eternally grateful."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: CALLING FOR VETO OVERRIDE",
+   "title": "CALLING FOR VETO OVERRIDE",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7519-2.htm",
+   "sentences": [
+    "Mr. Speaker, it is after midnight, and I would like to announce that tomorrow, I will vote, and I will proudly vote to overturn the veto of the President of the United States as it relates to the Epstein files."
+   ]
+  },
   {
    "date": "2026-12-15",
    "source": "floor",

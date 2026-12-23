@@ -1,0 +1,16 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "jcarter",
+ "name": "John R. Carter",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "\"This is not a joke: the president wants to house illegal aliens on our nation’s military installations.\"",
+   "claimant": "John Carter",
+   "date": "2016-05-04",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2016/may/04/john-carter/john-carter-says-barack-obama-wants-house-illegal/"
+  }
+ ]
+}

@@ -4,7 +4,9 @@
 // spender already carries; otherwise a description built from what the app knows about the committee (its type, the
 // sector this app assigned from its name, and its stated orientation). Nothing here is used in a grade.
 import {categoryAlign,spenderSector,ALIGN_LABEL,SECTOR_LABEL_EXTRA} from './influence.js';
+import {employerIndustry} from './employer-type.js';
 import {pacTypeOf,pacKind,PAC_KINDS} from './pac-types.js';
+import {RATING_STANCES} from './rating-stances.js';
 
 // The groups whose scorecards and key-vote letters are collected (research.json groupPos), by key.
 export const GROUP_ABOUT={
@@ -108,7 +110,15 @@ export const RATING_ABOUT={
   niac:'NIAC Action, the lobbying arm of the National Iranian American Council, which advocates diplomacy with Iran. It scores members of Congress on votes about Iran and Middle East policy.',
   napo:'Association of police unions and organizations. It rates members of Congress on votes about law enforcement.',
   norml:'Group that campaigns to legalize marijuana. It grades members of Congress on their votes and positions on marijuana laws.',
+  fp4a:'Nonpartisan group that works on U.S. foreign policy. It scores members of Congress on votes and cosponsorships across 20 foreign policy issues.',
+  iaff:'Union of professional fire fighters and emergency medical workers. It grades members of Congress A to F on votes and bills that affect them.',
+  afa:'Nonprofit behind the America First Scorecard. It gives members of Congress a letter grade on stand-alone bills about immigration, trade and foreign policy.',
   lugar:'Nonpartisan group founded by former Sen. Richard Lugar that promotes bipartisan governance. Its Bipartisan Index scores members on how often they work across the aisle.',
+  centeraction:'Center Action Fund is the political arm of Center for Biological Diversity, which focuses on environmental protection and wildlife conservation. Its 119th Congress scorecard reports current and lifetime alignment with its positions; absences count against members.',
+  defendthevote:'Defend the Vote Action Fund is a voting-rights and democracy advocacy organization. Its 2025–26 scorecard grades support for voting-rights and election-integrity measures and opposition to bills it says weaken democracy, transparency or accountability.',
+  ila:'The Institute for Legislative Analysis is a limited-government research and advocacy organization. Its 2025 Limited Government Index measures the weighted share of scored votes matching its positions; members with too few rated votes are left ungraded.',
+  monroesociety:'The Monroe Society describes itself as an American nationalist organization. Its 119th Congress scorecard compares weighted roll-call votes with its positions on immigration, foreign policy, trade, workers and integrity; members with insufficient votes are marked incomplete.',
+  mfaaction:'Moms for America Action is a conservative advocacy group focused on parental rights, education and family policy. Its 2025 scorecard reports the share of weighted votes matching its positions across several categories, with a minimum-vote threshold.',
 };
 // Well-known committees by name (compared without case or punctuation).
 const NAMED_ABOUT={
@@ -142,7 +152,9 @@ const NAMED_ABOUT={
   'actblue':'Online fundraising platform that processes donations for Democratic candidates and groups.',
   'winred':'Online fundraising platform that processes donations for Republican candidates and groups.',
 };
-export const EMPLOYER_ABOUT='\n[Employer of individual donors]\n• Who: Employer named by individual donors; the employees\' own gifts, not company money\n• Type: Itemized FEC gifts over $200';
+// An employer's card: who gave (itemized gifts over $200, the employees' own, not company money) and its industry, read from the name
+// by public/employer-type.js. An industry nothing settles says "Not read yet", never a guess.
+export const employerAbout=name=>`\n[Employer of individual donors]\n• Who: Employer named by individual donors; the employees' own itemized gifts over $200, not company money\n• Type: ${employerIndustry(name)?.label||'Not read yet'}`;
 export const SMALL_DOLLAR_ABOUT='\n[Small donors]\n• Who: People who gave $200 or less in total; the FEC does not list them by name, so they appear as one total\n• Type: FEC totals, not itemized';
 const SPENDER_KIND={
   super_pac:'Super PAC: can raise and spend unlimited sums, but may not coordinate with campaigns.',
@@ -161,7 +173,7 @@ const norm=v=>String(v||'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-
 // ---- The hover card: a header line in parentheses (who the group mainly backs), then titled bullets. Every text starts
 // with a newline so it reads under the name ("Google:" then the lines). The hand-written descriptions above stay as they
 // are; they are split into their sentences here: the first is "Who", the rest are titled by what they say.
-const SENT=/(?<!\b(?:Sen|Rep|Gov|Inc|Jr|Sr|Dr|Mr|Ms|St|Co|Corp|Assoc|Int'l|U\.S|No)\.)(?<=[.!?])\s+(?=[A-Z])/;
+const SENT=/(?<!\b(?:[A-Z]|Sen|Rep|Gov|Inc|Jr|Sr|Dr|Mr|Ms|St|Co|Corp|Assoc|Int'l|U\.S|No)\.)(?<=[.!?])\s+(?=[A-Z])/;
 const sentences=t=>String(t||'').trim().split(SENT).map(x=>x.trim()).filter(Boolean);
 const cut=t=>String(t||'').replace(/\.$/,'');
 const up=t=>t?t[0].toUpperCase()+t.slice(1):t;
@@ -187,6 +199,10 @@ const TRADES=[[/rail labor attorneys/i,'attorneys who represent railroad workers
   [/building trades/i,'building trades workers'],[/plasterers|cement masons/i,'plasterers and cement masons'],[/bricklayers/i,'bricklayers and allied craftworkers'],[/painters and all/i,'painters and allied trades workers'],
   [/longshore/i,'longshore and dock workers'],[/mine workers/i,'coal miners'],[/railroad|rail labor|locomotive|train dispatchers/i,'railroad workers'],[/maritime|marine engineers|seafarers/i,'merchant mariners'],
   [/\bUAW\b/i,'autoworkers'],[/international alliance of th/i,'stage and film workers'],[/actors' equity/i,'stage actors and stage managers']];
+// The industry chip on a PAC card (Dec. 19, 2026): what a union's members do, or the short name of the sector this app assigned from
+// the PAC's name. Not for party, leadership, ideological, tribal or unclassified PACs, which have no industry.
+const PAC_INDUSTRY={health:'Health care',pharma:'Drugs and biotech',insur:'Insurance',finance:'Finance',oil:'Oil, gas and mining',utility:'Energy: utilities',defense:'Defense and aerospace',ag:'Agriculture and food',tech:'Technology, telecom and media',transport:'Transportation',realestate:'Real estate and construction',retail:'Retail and hospitality',law:'Law and lobbying',prof:'Professional services',manuf:'Manufacturing',biz:'Cross-industry business'};
+export const pacIndustry=(name,cat)=>{if(cat==='labor'){const t=tradeOf(name);return t?t[0].toUpperCase()+t.slice(1):null;}return PAC_INDUSTRY[cat]||null;};
 const tradeOf=name=>(TRADES.find(([re])=>re.test(name))||[])[1]||null;
 const money$=n=>n>=1e6?`$${(n/1e6).toFixed(1)}M`:n>=1e3?`$${Math.round(n/1e3)}K`:`$${Math.round(n)}`;
 // The header line from a lean entry (group-lean.json or pac-lean.json); x undefined means not read.
@@ -206,7 +222,10 @@ export function leanLine(x,years=[],verb='backs'){
 // lean: the header line or null for none. rows: [title, value] pairs, empty ones skipped.
 // kind: the small line under the name ("PAC", "Rating group · conservative scorecard"), shown in brackets for the renderer.
 function card(lean,rows,kind){
-  const b=rows.map(([t,v])=>`• ${t}: ${v?cut(v):'Not read yet'}`);
+  const b=rows.map(([t,v])=>{
+    const text=typeof v==='string'?v:v?.text,items=Array.isArray(v?.bullets)?v.bullets:[];
+    return `• ${t}: ${text?cut(text):'Not read yet'}${items.length?'\n'+items.map(x=>`  - ${x}`).join('\n'):''}`;
+  });
   return `\n${kind?`[${kind}]\n`:''}${lean?lean+'\n':''}${b.join('\n')}`;
 }
 // A hand-written description as rows: the first sentence is Who, the others are titled by what they say.
@@ -225,33 +244,44 @@ export function makeOrgs(data,extra=null){
   // A PAC's sector is the same on every profile, so the first one seen is kept.
   const pacCat=new Map();
   for(const s of [...(data.members||[]),...(data.cands||[]),...(data.featured||[])])for(const [ni,,cat] of s.pac?.rows||[])if(!pacCat.has(ni))pacCat.set(ni,cat);
+  // A long committee name is cut by the FEC's records and restored when the data loads (expandPacNames), so each PAC is
+  // also findable by the cut spelling that older lists and hand-written entries are keyed to.
   const pacByName=new Map((data.pacNames||[]).map((n,i)=>[norm(n),i]));
+  (data.pacNamesCut||[]).forEach((n,i)=>{const k=norm(n);if(!pacByName.has(k))pacByName.set(k,i);});
+  // "American Association for Justice Political Action Committee" is the same committee as the entry "american association for justice".
+  const stripPac=k=>k.replace(/ (?:political action committee|political committee|federal pac|pac|fund)(?: inc)?$/,'').trim();
+  const keysOfPac=i=>[...new Set([norm((data.pacNames||[])[i]),norm((data.pacNamesCut||[])[i]),stripPac(norm((data.pacNames||[])[i]))].filter(Boolean))];
+  const namedOfPac=i=>{for(const k of keysOfPac(i))if(NAMED_ABOUT[k])return NAMED_ABOUT[k];return null;};
+  const groupOfPac=i=>{for(const k of keysOfPac(i))if(groupByName.has(k))return groupByName.get(k);return undefined;};
   const cmByName=new Map((data.ie?.cm||[]).map(c=>[norm(c[1]),c]));
   const groupByName=new Map();
   for(const g of data.groupPos||[])for(const n of [g.org,...(g.committees||[])])groupByName.set(norm(n),g.key);
   const groupLine=(key,verb='backs')=>{const l=L(),x=l.groupLean?.groups?.[key];return {line:leanLine(x,l.groupLean?.cycles),note:x?.why};};
 
   // Every card has the same bullets (the owner's call, Dec. 18, 2026): PACs, groups, spenders and employers: Who and Type;
-  // rating groups: Who, What it does and Type. A bullet with nothing read says "Not read yet", never drops out.
+  // rating groups: Who only ("What it does" removed at the owner's request, Dec. 19, 2026). A bullet with nothing read says "Not read yet", never drops out.
   // A hand-written description as one "Who" line: the first sentence, then the others after semicolons.
   const whoLine=text=>{const [f,...r]=sentences(text);return [cut(f),...r.map(x=>{const y=cut(x);return y[0].toLowerCase()+y.slice(1);})].filter(Boolean).join('; ');};
   const typeOfCmte=id=>{const c=id&&(data.pacCommittees||{})[id];if(!c)return null;const k=pacKind(c);if(k==='other')return null;
     return `${PAC_KINDS[k].label}${String(c[2]||'').toUpperCase()==='B'&&k!=='lobbyist'?' · registered lobbyist PAC':''}`;};
   function pac(i){
-    const name=(data.pacNames||[])[i],cat=pacCat.get(i),orient=(data.pacOrient||{})[i],gk=groupByName.get(norm(name));
-    const named=NAMED_ABOUT[norm(name)]||GROUP_ABOUT[gk];
+    const name=(data.pacNames||[])[i],cat=pacCat.get(i),orient=(data.pacOrient||{})[i],gk=groupOfPac(i);
+    const named=namedOfPac(i)||GROUP_ABOUT[gk];
     const id=(data.pacIds||[])[i],l=L();
     // A PAC that belongs to a researched group takes the group's lean (its money counts the group's spending too).
     let lean,note;
     if(gk&&l.groupLean?.groups?.[gk]){({line:lean,note}=groupLine(gk));}
     else lean=leanLine(id?l.pacLean?.pacs?.[id]:null,l.pacLean?.cycles,'gives to');
-    const t=pacTypeOf(data,i),type=t?`${t.label}${t.lobbyist?' · registered lobbyist PAC':''}`:null;
+    const t=pacTypeOf(data,i),ind=pacIndustry(name,cat),type=[t&&`${t.label}${t.lobbyist?' · registered lobbyist PAC':''}`,ind].filter(Boolean).join(' · ')||null;
     let who;
     if(named)who=whoLine(named);
     else if((cat==='labor'||(!cat&&t?.kind==='labor')||(!cat&&/\bapwu\b/i.test(name)))&&!(t&&(t.kind==='trade'||t.kind==='corporate'))){const trade=tradeOf(name);who=`PAC of a labor union or employee association${trade?` for ${trade}`:''}`;}
     else if(cat==='labor')who='Political action committee; sponsor and sector not identified';
     else if(PAC_KIND[cat])who=PAC_KIND[cat].replace(/: /,', ');
-    else if(cat)who=`${t?.kind==='corporate'?'Company PAC':t?.kind==='trade'?'Trade association PAC':'PAC of a company or a trade or professional group'} in ${label(cat).toLowerCase()} (sector assigned by this app from its name)`;
+    else if(cat){
+      const sector=label(cat).toLowerCase(),kindName=t?.kind==='corporate'?'Company PAC':t?.kind==='trade'?'Trade association PAC':t?.kind==='membership'?'Professional or membership association PAC':null;
+      who=`${kindName||'PAC of a company or a trade or professional group'} in ${sector} (sector assigned by this app from its name)`;
+    }
     else who='Political action committee; sponsor and sector not identified';
     if(orient)who=`${cut(who)}; orientation: ${orient}`;
     if(note)who=`${cut(who)}. ${note}`;
@@ -272,8 +302,8 @@ export function makeOrgs(data,extra=null){
     const t=RATING_ABOUT[key]||GROUP_ABOUT[key];if(!t)return null;
     const l=L(),x=l.groupLean?.ratings?.[key]||l.groupLean?.groups?.[key],r=l.ratings?.groups?.[key],ov=RATING_CARD[key];
     const by=Object.fromEntries(rowsOf(t));
-    const does=[ov?.rates||by['What it rates'],ov?.also||by['How it spends'],by.Also].filter(Boolean).map((x,i)=>{const y=cut(x);return i?y[0].toLowerCase()+y.slice(1):y;}).join('; ');
-    return card(leanLine(x,l.groupLean?.cycles),[['Who',x?.why?`${cut(ov?.who||by.Who)}. ${x.why}`:ov?.who||by.Who],['What it does',does]],`Rating group${r?.lean==='conservative'?' · conservative scorecard':r?.lean==='liberal'?' · liberal scorecard':''}`);
+    const who=x?.why?`${cut(ov?.who||by.Who)}. ${x.why}`:ov?.who||by.Who;
+    return card(leanLine(x,l.groupLean?.cycles),[['Who',{text:who,bullets:RATING_STANCES[key]}]],`Rating group${r?.lean==='conservative'?' · conservative scorecard':r?.lean==='liberal'?' · liberal scorecard':''}`);
   }
   // kind narrows the lookup when the caller knows what the name is: 'pac', 'spender', 'employer' or 'group'.
   // fallback: the caller knows the name is a PAC or spender, so a name we have nothing on still gets the same card, saying so.
@@ -282,9 +312,9 @@ export function makeOrgs(data,extra=null){
     return r||(fallback&&(kind==='pac'||kind==='spender'||kind==='group')?card('(Who they back: not read yet)',[['Who',null],['Type',null]],kind==='spender'?'Outside spender':kind==='group'?'Group that passes on gifts':'PAC'):null);
   }
   function about1(name,kind){
-    if(kind==='employer')return EMPLOYER_ABOUT;
+    if(kind==='employer')return employerAbout(name);
     if(kind==='small')return SMALL_DOLLAR_ABOUT;
-    const k=norm(name),g=groupByName.get(k);
+    const k=norm(name),pi=pacByName.get(k),g=groupByName.get(k)||(pi!=null&&kind!=='spender'?groupOfPac(pi):undefined);
     if(g&&(kind==='group'||!kind))return groupCard(g);
     if(kind!=='pac'&&cmByName.has(k))return spender(cmByName.get(k));
     if(kind!=='spender'&&pacByName.has(k))return pac(pacByName.get(k));

@@ -1,0 +1,16 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "larson",
+ "name": "John B. Larson",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "Democrats on the House Ways and Means Committee weren’t \"even entitled to bring an expert witness on any aspect of the tax code that affects 100 percent of our economy.\"",
+   "claimant": "John Larson",
+   "date": "2017-11-22",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2017/nov/22/john-larson/did-house-committee-bar-democratic-witnesses-gop-t/"
+  }
+ ]
+}

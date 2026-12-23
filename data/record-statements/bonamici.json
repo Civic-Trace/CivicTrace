@@ -2,12 +2,27 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "bonamici",
  "name": "Suzanne Bonamici",
- "built": "2026-12-17",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 44,
-  "sentences": 257
+  "speeches": 45,
+  "sentences": 263
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: WEATHER RESEARCH AND FORECASTING INNOVATION REAUTHORIZATION ACT OF 2026",
+   "title": "WEATHER RESEARCH AND FORECASTING INNOVATION REAUTHORIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8072.htm",
+   "sentences": [
+    "We are entrusted by our constituents to constantly strengthen our Nation's weather enterprise and equip the National Oceanic and Atmospheric Administration with the tools, capabilities, and workforce it needs to protect lives and property and to safeguard our national economy from dangerous weather and climate-related disasters.",
+    "How well and accurately the United States can protect lives, property, and national security depends on the uninterrupted flow of weather, climate, and ocean observations from NOAA's satellite system.",
+    "Improving public communication about weather and climate risk is essential to providing clear, timely, and actionable warnings.",
+    "It is already driving intense climate and weather hazards, including severe flooding, droughts, and wildfires.",
+    "Mr. Speaker, I rise in strong support of S. 3923, the Weather Research and Forecasting Innovation Reauthorization Act.",
+    "Mr. Speaker, I urge all of my colleagues to vote ``yes'' on S. 3923."
+   ]
+  },
   {
    "date": "2026-12-15",
    "source": "floor",

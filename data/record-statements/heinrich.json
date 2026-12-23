@@ -2,12 +2,22 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "heinrich",
  "name": "Martin Heinrich",
- "built": "2026-12-10",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 24,
-  "sentences": 234
+  "speeches": 25,
+  "sentences": 235
  },
  "statements": [
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FORT ONTARIO HOLOCAUST REFUGEE SHELTER NATIONAL HISTORICAL PARK ESTABLISHMENT ACT",
+   "title": "FORT ONTARIO HOLOCAUST REFUGEE SHELTER NATIONAL HISTORICAL PARK ESTABLISHMENT ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgS6610-2.htm",
+   "sentences": [
+    "Mr. President, as if in legislative session and notwithstanding rule XXII, I ask unanimous consent that the Chair lay before the body the House message to accompany S. 432."
+   ]
+  },
   {
    "date": "2026-12-08",
    "source": "floor",

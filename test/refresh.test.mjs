@@ -70,7 +70,7 @@ test('a published vote is never scheduled again and does not go stale',async()=>
   await statement(db,"UPDATE jobs SET last_success='2020-01-01T00:00:00.000Z'").run();await runRefresh(env,{steps:1});assert.equal(requests,1);
   const job=(await getStatus(env)).jobs.find(j=>j.id==='vote:H:2026:1');assert.equal(job.status,'ready');assert.equal(job.stale,false);db.close();
 });
-test('a new database starts from the bundled seed; a mismatched seed or an existing database is left alone',async()=>{
+test('a new database starts from the bundled seed; the same export isn\'t loaded again, and one for another cycle gives only what still holds',async()=>{
   const config=withRemovedConfig(JSON.parse(await fs.readFile(new URL('../data/config.json',import.meta.url),'utf8')));
   const checked='2026-10-01T12:00:00.000Z',vote={chamber:'S',congress:117,session:1,number:1};
   const seed={version:1,exportedAt:checked,scope:seedScope(config),voters:voterHashes(),jobs:[
@@ -84,8 +84,180 @@ test('a new database starts from the bundled seed; a mismatched seed or an exist
   assert.equal(jobs['vote:S:117:1:1'].next_due,Number.MAX_SAFE_INTEGER);assert.equal(jobs['pac:ossoff'].status,'pending');
   await initialize(db,{...seed,jobs:[{...seed.jobs[0],snapshot:normalizeCampaign(campaign(1),args.committee,2026)}]});
   assert.equal((await getProfile(env,'ossoff')).sections.campaign.receipts,4321);db.close();
+  // Exported for another cycle: this campaign record names a committee that isn't the one the config gives Ossoff.
   db=fresh();await initialize(db,{...seed,scope:{...seed.scope,cycle:2028}});
   assert.equal((await getProfile({DB:db},'ossoff')).sections.campaign,undefined);db.close();
+});
+test('a seed exported for an earlier Congress gives the records that still hold under this config (Dec. 20, 2026)',async()=>{
+  const fresh=()=>{const db=openDatabase(':memory:');db.exec(migration);return db;};
+  // The checks this config sets up, as a new database starts with them.
+  const plain=fresh();await initialize(plain);
+  const planned=(await statement(plain,'SELECT id,kind,subject,args FROM jobs').all()).results.map(j=>({...j,args:JSON.parse(j.args)}));plain.close();
+  const has=new Set(planned.map(j=>j.id)),cfg=JSON.parse(await fs.readFile(new URL('../data/config.json',import.meta.url),'utf8'));
+  const now=seedScope(cfg),old={cycle:now.cycle-2,congress:now.congress-1,session:now.session,year:now.year-2};
+  const bluesky=planned.find(j=>j.kind==='bluesky'),legislation=planned.find(j=>j.kind==='legislation');
+  const months=planned.find(j=>j.kind==='donor-months'&&Array.isArray(j.args.orgs)&&!j.args.orgs.length);
+  // Someone whose campaign totals come once the FEC check finds their committee.
+  const chained=cfg.people.find(p=>p.fecCand&&!p.fecCmte&&has.has(`committee:${p.id}`)&&!has.has(`campaign:${p.id}`));
+  assert.ok(bluesky&&legislation&&months&&chained,'the config has each kind of check this test needs');
+  const at='2026-12-01T12:00:00.000Z',rec=(id,kind,subject,args)=>({id,kind,subject,args,lastSuccess:at,checkedThrough:null,run:'r-'+id,snapshot:{from:'seed'}});
+  const taken=[
+    rec(bluesky.id,'bluesky',bluesky.subject,bluesky.args),                                  // the settings this config gives it
+    rec(months.id,'donor-months',months.subject,{...months.args,orgs:['EXAMPLE CORP']}),     // plus what another check filled in
+    rec(`campaign:${chained.id}`,'campaign',chained.id,{committee:'C00000001',cycle:now.cycle}), // found through the committee, this cycle
+    rec('hearing:CHRG-118hhrg00001','hearing','CHRG-118hhrg00001',{pkg:'CHRG-118hhrg00001'})],   // a fixed record a check found
+    left=[
+    rec(legislation.id,'legislation',legislation.subject,{...legislation.args,congress:old.congress}), // the earlier Congress's bills
+    rec(`pac:${chained.id}`,'pac',chained.id,{committee:'C00000001',cycle:old.cycle}),            // the earlier cycle's PAC money
+    rec('campaign:nobody-configured','campaign','nobody-configured',{committee:'C00000002',cycle:now.cycle})]; // no longer configured
+  const seed={version:1,exportedAt:'2026-12-02T00:00:00.000Z',scope:old,voters:voterHashes(),jobs:[...taken,...left]};
+  const seededIds=async db=>new Set((await statement(db,"SELECT job_id FROM snapshots WHERE run_id LIKE 'r-%'").all()).results.map(r=>r.job_id));
+  for(const existing of [false,true]){
+    const db=fresh();if(existing)await initialize(db);
+    assert.equal(await initialize(db,seed),taken.length,existing?'an existing database':'a new database');
+    const ids=await seededIds(db);
+    for(const j of taken)assert.ok(ids.has(j.id),`${j.id} is taken`);
+    for(const j of left)assert.ok(!ids.has(j.id),`${j.id} is left out`);
+    const job=async id=>{const r=await statement(db,'SELECT args,status,next_due FROM jobs WHERE id=?',id).first();return r&&{...r,args:JSON.parse(r.args)};};
+    assert.deepEqual((await job(months.id)).args.orgs,['EXAMPLE CORP']);
+    // The earlier Congress's check keeps this config's settings and is read as soon as the refresh runs.
+    assert.deepEqual(await job(legislation.id),{args:legislation.args,status:'pending',next_due:0});
+    db.close();
+  }
+});
+test('an existing database takes the seed\'s newer records and keeps its own newer ones (Dec. 20, 2026)',async()=>{
+  const config=withRemovedConfig(JSON.parse(await fs.readFile(new URL('../data/config.json',import.meta.url),'utf8')));
+  const vote={chamber:'S',congress:117,session:1,number:1},snap=n=>normalizeCampaign(campaign(n),args.committee,2026);
+  const camp=(at,n)=>({id:'campaign:ossoff',kind:'campaign',subject:'ossoff',args:{committee:args.committee,cycle:2026},lastSuccess:at,checkedThrough:'2026-06-30',run:'r'+n,snapshot:snap(n)});
+  const seedOf=(exportedAt,jobs,voters=voterHashes())=>({version:1,exportedAt,scope:seedScope(config),voters,jobs});
+  const db=openDatabase(':memory:');db.exec(migration);const env={DB:db};
+  // A database that already exists (started before there was a seed) and has read nothing yet.
+  assert.equal(await initialize(db),0);assert.equal((await getProfile(env,'ossoff')).sections.campaign,undefined);
+  // The seed fills what it hasn't read.
+  assert.equal(await initialize(db,seedOf('2026-10-02T00:00:00.000Z',[camp('2026-10-01T12:00:00.000Z',4321)])),1);
+  assert.equal((await getProfile(env,'ossoff')).sections.campaign.receipts,4321);
+  // The same export isn't read again, even with different contents.
+  assert.equal(await initialize(db,seedOf('2026-10-02T00:00:00.000Z',[camp('2026-12-01T12:00:00.000Z',1)])),0);
+  // This computer reads something newer; an older copy in the next export doesn't replace it.
+  await statement(db,"UPDATE jobs SET last_success='2026-11-01T12:00:00.000Z' WHERE id='campaign:ossoff'").run();
+  await statement(db,"INSERT OR REPLACE INTO snapshots(job_id,run_id,payload,updated_at) VALUES('campaign:ossoff','local',?,'2026-11-01T12:00:00.000Z')",JSON.stringify(snap(5555))).run();
+  // A roll call the seed read with other voters is taken, and read again once.
+  const roll={id:'vote:S:117:1:1',kind:'vote',subject:'117-1-1',args:vote,lastSuccess:'2026-10-01T12:00:00.000Z',checkedThrough:null,run:'v1',snapshot:{id:'117-1-1',chamber:'S',number:1,date:'2021-01-06',positions:{ossoff:'Yea'}}};
+  assert.equal(await initialize(db,seedOf('2026-11-15T00:00:00.000Z',[camp('2026-10-15T12:00:00.000Z',1),roll],{...voterHashes(),S:'other'})),1);
+  const profile=await getProfile(env,'ossoff');assert.equal(profile.sections.campaign.receipts,5555);assert.equal(profile.votes[0].position,'Yea');
+  assert.equal((await statement(db,"SELECT next_due FROM jobs WHERE id='vote:S:117:1:1'").first()).next_due,0);
+  // A newer copy in the seed replaces this computer's older one, and clears its error.
+  await statement(db,"UPDATE jobs SET error='Timed out',failures=2 WHERE id='campaign:ossoff'").run();
+  assert.equal(await initialize(db,seedOf('2026-12-02T00:00:00.000Z',[camp('2026-12-01T12:00:00.000Z',7777)])),1);
+  assert.equal((await getProfile(env,'ossoff')).sections.campaign.receipts,7777);
+  const job=await statement(db,"SELECT status,error,failures,next_due FROM jobs WHERE id='campaign:ossoff'").first();
+  assert.deepEqual({...job},{status:'ready',error:null,failures:0,next_due:Date.parse('2026-12-01T12:00:00.000Z')+86400000});
+  // A job in the middle of a run is left to finish.
+  await statement(db,"UPDATE jobs SET cursor='page-2',status='pending' WHERE id='campaign:ossoff'").run();
+  assert.equal(await initialize(db,seedOf('2026-12-10T00:00:00.000Z',[camp('2026-12-09T12:00:00.000Z',8888)])),0);
+  assert.equal((await getProfile(env,'ossoff')).sections.campaign.receipts,7777);db.close();
+});
+test('an existing database moves its checks to the new Congress when data/config.json does (Dec. 20, 2026)',async()=>{
+  const db=openDatabase(':memory:');db.exec(migration);await initialize(db);
+  const {default:config}=await import('../data/config.json',{with:{type:'json'}});
+  const was=seedScope(config),next={cycle:was.cycle+2,congress:was.congress+1,session:1,year:was.year+1};
+  const read='2026-12-01T12:00:00.000Z',later=Date.now()+864e5;
+  const job=async id=>{const r=await statement(db,'SELECT args,status,next_due,cursor,page,run_id,last_success FROM jobs WHERE id=?',id).first();return r&&{...r,args:JSON.parse(r.args)};};
+  const scope=async()=>(await statement(db,"SELECT value FROM metadata WHERE key='scope'").first())?.value;
+  assert.equal(await scope(),JSON.stringify(was),'a new database keeps the config\'s scope');
+  // McClellan's campaign totals and PAC money were found through her committee check, for this cycle.
+  const mcclellan=config.people.find(p=>p.id==='mcclellan');
+  assert.ok(mcclellan&&mcclellan.fecCand&&!mcclellan.fecCmte&&mcclellan.bioguide,'the config has McClellan as this test needs her');
+  for(const kind of ['campaign','pac'])await addJob(db,`${kind}:mcclellan`,kind,'mcclellan',{committee:'C00000001',cycle:was.cycle});
+  // Fixed records other checks found: a roll call, a hearing, a committee meeting, a Congressional Record day.
+  await addJob(db,'vote:S:119:2:5','vote','s-119-2-5',{chamber:'S',congress:119,session:2,number:5});
+  await addJob(db,'hearing:CHRG-119hhrg00001','hearing','CHRG-119hhrg00001',{pkg:'CHRG-119hhrg00001'});
+  await addJob(db,'meeting:house:118000','meeting','118000',{chamber:'house',congress:119,event:'118000'});
+  await addJob(db,'crec-day:CREC-2026-12-01','crec-day','CREC-2026-12-01',{pkg:'CREC-2026-12-01'});
+  // Everything has been read once.
+  await statement(db,"UPDATE jobs SET status='ready',last_success=?,next_due=?",read,later).run();
+  // PAC money on its second page, its first page's records not yet published; a person's top donor organizations,
+  // filled in by another check; the House's list read on to roll call 281; the Senate's list reading a page right now.
+  await statement(db,"UPDATE jobs SET status='pending',cursor='page-2',page=1,run_id='half' WHERE id='pac:mcclellan'").run();
+  await statement(db,"INSERT INTO records(run_id,id,payload) VALUES('half','1','{}')").run();
+  const months=(await statement(db,"SELECT id FROM jobs WHERE kind='donor-months' LIMIT 1").first()).id;
+  await statement(db,'UPDATE jobs SET args=? WHERE id=?',JSON.stringify({...(await job(months)).args,orgs:['EXAMPLE CORP']}),months).run();
+  await statement(db,"UPDATE jobs SET args=? WHERE id='house-next'",JSON.stringify({year:was.year,number:281})).run();
+  await statement(db,"UPDATE jobs SET status='running' WHERE id='senate-index'").run();
+  const trades=(await statement(db,"SELECT id FROM jobs WHERE kind='trades-senate' LIMIT 1").first()).id;
+  const FIXED="SELECT id,args,next_due,last_success FROM jobs WHERE kind IN ('vote','hearing','meeting','crec-day','bill') ORDER BY id";
+  const fixed=(await statement(db,FIXED).all()).results;
+  assert.ok(fixed.some(j=>j.id.startsWith('bill:'))&&fixed.length>=5,'the config has key bills');
+  Object.assign(config,next);
+  try{
+    await initialize(db);
+    // Each check the config sets up has its settings and is read again from the start; one for the old cycle or
+    // Congress counts as unread (so the bundled-snapshot export leaves its record out until then).
+    const moved={status:'pending',next_due:0,cursor:null,page:0,run_id:null,last_success:null};
+    assert.deepEqual(await job('legislation:mcclellan'),{...moved,args:{bioguide:mcclellan.bioguide,congress:next.congress,cycle:next.cycle}});
+    assert.deepEqual(await job('committee:mcclellan'),{...moved,args:{candidate:mcclellan.fecCand,cycle:next.cycle}});
+    assert.deepEqual((await job(months)).args.orgs,['EXAMPLE CORP'],'what another check filled in stays');
+    assert.equal((await job(months)).args.cycle,next.cycle);
+    const first=Math.max(0,...config.selectedVotes.filter(v=>v.chamber==='H'&&v.year===next.year).map(v=>v.number))+1;
+    assert.deepEqual(await job('house-next'),{...moved,args:{year:next.year,number:first}},'the House\'s list starts over in the new year');
+    // A senator's trade reports, now read from another year on, count as read until then.
+    assert.deepEqual(await job(trades),{...moved,last_success:read,args:{...(await job(trades)).args,from:next.year-1}});
+    // The campaign totals and PAC money found through the committee move to the new cycle; the unfinished run's
+    // records go.
+    for(const kind of ['campaign','pac'])assert.deepEqual(await job(`${kind}:mcclellan`),{...moved,args:{committee:'C00000001',cycle:next.cycle}});
+    assert.equal((await statement(db,"SELECT COUNT(*) n FROM records WHERE run_id='half'").first()).n,0);
+    // Roll calls, hearings, committee meetings, Congressional Record days and bills stay as they are.
+    assert.deepEqual((await statement(db,FIXED).all()).results,fixed);
+    // The check reading a page is left to finish, and the old scope stays until it has moved too.
+    assert.deepEqual((await job('senate-index')).args,{congress:was.congress,session:was.session});
+    assert.equal(await scope(),JSON.stringify(was));
+    await statement(db,"UPDATE jobs SET status='ready' WHERE id='senate-index'").run();await initialize(db);
+    assert.deepEqual(await job('senate-index'),{...moved,args:{congress:next.congress,session:next.session}});
+    assert.equal(await scope(),JSON.stringify(seedScope(config)));
+    // Once moved, nothing is read again on the next start.
+    await statement(db,'UPDATE jobs SET next_due=?',later).run();await initialize(db);
+    assert.equal((await statement(db,'SELECT COUNT(*) n FROM jobs WHERE next_due<?',later).first()).n,0);
+    // The committee check, read for the new cycle, names another principal committee: the campaign totals and PAC
+    // money move to it.
+    await statement(db,"UPDATE jobs SET next_due=0 WHERE id='committee:mcclellan'").run();
+    let asked=null;
+    const env={DB:db,FEC_API_KEY:'test',fetch:async url=>{asked=new URL(url);return response({results:[{committee_id:'C00000009',name:'Friends of McClellan'}],pagination:{pages:1,page:1}});}};
+    assert.equal((await runRefresh(env,{steps:1})).processed,1);
+    assert.equal(asked.pathname,`/v1/candidate/${mcclellan.fecCand}/committees/`);assert.equal(asked.searchParams.get('cycle'),String(next.cycle));
+    for(const kind of ['campaign','pac'])assert.deepEqual(await job(`${kind}:mcclellan`),{...moved,args:{committee:'C00000009',cycle:next.cycle}});
+  }finally{Object.assign(config,was);}
+  db.close();
+});
+test('a database with no scope saved, first started on this code after data/config.json moved on, still moves (Dec. 20, 2026)',async()=>{
+  const db=openDatabase(':memory:');db.exec(migration);await initialize(db);
+  const {default:config}=await import('../data/config.json',{with:{type:'json'}});
+  const was=seedScope(config),next={cycle:was.cycle+2,congress:was.congress+1,session:1,year:was.year+1},later=Date.now()+864e5;
+  const job=async id=>{const r=await statement(db,'SELECT args FROM jobs WHERE id=?',id).first();return r&&JSON.parse(r.args);};
+  const scope=async()=>(await statement(db,"SELECT value FROM metadata WHERE key='scope'").first())?.value;
+  const unsave=()=>statement(db,"DELETE FROM metadata WHERE key='scope'").run();
+  const mcclellan=config.people.find(p=>p.id==='mcclellan');
+  await statement(db,"UPDATE jobs SET status='ready',last_success='2026-12-01T12:00:00.000Z',next_due=?",later).run();
+  // Made before scopes were saved, with the config where it was: nothing is read again, and the scope is saved.
+  await unsave();await initialize(db);
+  assert.equal(await scope(),JSON.stringify(was));
+  assert.equal((await statement(db,'SELECT COUNT(*) n FROM jobs WHERE next_due<?',later).first()).n,0);
+  // The config moves on before its first start on this code: the checks show the scope they're set up for.
+  await unsave();
+  await statement(db,"UPDATE jobs SET status='running' WHERE id='legislation:mcclellan'").run();
+  Object.assign(config,next);
+  try{
+    await initialize(db);
+    assert.deepEqual(await job('senate-index'),{congress:next.congress,session:next.session});
+    assert.equal((await job('committee:mcclellan')).cycle,next.cycle);
+    // The check reading a page is left to finish, and the scope the checks showed is saved, so the next start moves it
+    // rather than reading the scope from checks that have mostly moved.
+    assert.equal((await job('legislation:mcclellan')).congress,was.congress);
+    assert.equal(await scope(),JSON.stringify(was));
+    await statement(db,"UPDATE jobs SET status='ready' WHERE id='legislation:mcclellan'").run();await initialize(db);
+    assert.deepEqual(await job('legislation:mcclellan'),{bioguide:mcclellan.bioguide,congress:next.congress,cycle:next.cycle});
+    assert.equal(await scope(),JSON.stringify(seedScope(config)));
+  }finally{Object.assign(config,was);}
+  db.close();
 });
 test('concurrent refreshers respect the lock',async()=>{
   const db=database();await addJob(db,'campaign:ossoff','campaign','ossoff',args);

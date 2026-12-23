@@ -2,12 +2,43 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "baumgartner",
  "name": "Michael Baumgartner",
- "built": "2026-12-17",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 27,
-  "sentences": 124
+  "speeches": 29,
+  "sentences": 137
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROTECT COLLEGE SPORTS ACT OF 2026",
+   "title": "PROTECT COLLEGE SPORTS ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgE1452-3.htm",
+   "sentences": [
+    "Schools face a threat of enormous antitrust liability just for agreeing on basic rules about who can play, for how long, and where they can play.",
+    "The most important provision in this bill is the limited antitrust protection.",
+    "Section 118 gives schools, conferences, and athletic associations limited antitrust protection to implement and enforce the specific rules Congress has established in this legislation.",
+    "Mr. Speaker, if you think we are selling college football short, Title II lets schools pool their TV rights and negotiate together for a better deal.",
+    "For this bill to work, the reach of covered media under Title II needs to be broad, consistent with how fans watch sports today.",
+    "It estimated that the number of student-athletes above the proposed limit would have represented 2 percent of Division I student-athletes, 1 percent of Division II student-athletes, and 0.4 percent of Division III student-athletes.",
+    "I'm concerned about the growing influence of private equity in college sports.",
+    "This bill puts some limits on certain acquisitions and mergers (Section 205), but I'd go further and put geography and time in the classroom back into decisions about how conferences schedule their sports.",
+    "Mr. Speaker, I rise in support of the Protect College Sports Act of 2026.",
+    "I introduced the PROTECT Act because decisions about a university's athletics program should stay with the university, accountable to the students and communities it serves.",
+    "That is how I will judge the success of this legislation.",
+    "I urge my colleagues to vote yes. ____________________"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "title": "EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm",
+   "sentences": [
+    "Mr. Speaker, I stand in strong support of the Export Controls Modernization Act, and specifically my bill that is contained within it, the MATCH Act, which would harmonize export controls with our NATO and non-NATO allies to restrict China's access to the advanced semiconductor manufacturing it needs to produce cutting-edge chips."
+   ]
+  },
   {
    "date": "2026-12-15",
    "source": "floor",

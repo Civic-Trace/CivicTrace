@@ -2,12 +2,23 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "estes",
  "name": "Ron Estes",
- "built": "2026-12-17",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 12,
-  "sentences": 40
+  "speeches": 13,
+  "sentences": 42
  },
  "statements": [
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: AIRSPACE LOCATION AND ENHANCED RISK TRANSPARENCY ACT OF 2026",
+   "title": "AIRSPACE LOCATION AND ENHANCED RISK TRANSPARENCY ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7308.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today in strong support of the new ROTOR Act.",
+    "I urge my colleagues to vote ``yes'' on this bill."
+   ]
+  },
   {
    "date": "2026-12-14",
    "source": "floor",

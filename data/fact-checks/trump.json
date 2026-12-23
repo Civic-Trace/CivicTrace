@@ -2,8 +2,16 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "trump",
  "name": "Donald J. Trump",
- "built": "2026-12-17",
+ "built": "2026-12-23",
  "claims": [
+  {
+   "claim": "\"There is no Inflation.\"",
+   "claimant": "Donald Trump",
+   "date": "2026-12-14",
+   "publisher": "FactCheck.org",
+   "rating": "False",
+   "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/"
+  },
   {
    "claim": "The U.S. Bureau of Economic Analysis' late October estimate of 3.4% GDP growth in the third quarter of 2026 was “fake” and a “massive, and purposeful, error.”",
    "claimant": "Donald Trump",
@@ -43,6 +51,38 @@
    "publisher": "AFP Fact Check",
    "rating": "False",
    "url": "https://factcheck.afp.com/doc.afp.com.D36H4ZQ"
+  },
+  {
+   "claim": "Canada's unemployment rate is at 10 percent and rapidly rising",
+   "claimant": "Donald Trump",
+   "date": "2026-08-26",
+   "publisher": "AFP Fact Check",
+   "rating": "False",
+   "url": "https://factcheck.afp.com/doc.afp.com.C6GK9ZQ"
+  },
+  {
+   "claim": "“This past filing season, 440,000 tipped workers right here in Nevada saved an average of $10,000 on their taxes\" because of the \"no tax on tips\" policy.",
+   "claimant": "Donald Trump",
+   "date": "2026-08-25",
+   "publisher": "FactCheck.org",
+   "rating": "Unsupported",
+   "url": "https://www.factcheck.org/2026/08/trumps-no-tax-on-tips-claim-doesnt-add-up/"
+  },
+  {
+   "claim": "US Census Bureau analysis proves 24,000 noncitizens voted illegally",
+   "claimant": "Donald Trump",
+   "date": "2026-08-21",
+   "publisher": "AFP Fact Check",
+   "rating": "False",
+   "url": "https://factcheck.afp.com/doc.afp.com.C66V6T4"
+  },
+  {
+   "claim": "James Talarico is a vegan",
+   "claimant": "Donald Trump",
+   "date": "2026-05-27",
+   "publisher": "AFP Fact Check",
+   "rating": "False",
+   "url": "https://factcheck.afp.com/doc.afp.com.B4427KG"
   }
  ]
 }

@@ -1,0 +1,9 @@
+{
+ "about": "Bills that are the same push on Congress, for a president's Effectiveness (scripts/exec-actions.mjs, pushStats). The White House's letters on any bill of a family are the calls of one push. Only same-term bills are joined. 'partial' gives a sourced partial credit when a law passed part of the ask (credit 0.5, the rule approved Dec. 22, 2026); it counts only once every bill in the family is dead.",
+ "families": [
+  {"id":"save-act","title":"SAVE Act / SAVE America Act (proof of citizenship to vote)","bills":["119-hr-22","119-s-1383"],"note":"H.R. 22 (2025) and the House's SAVE America Act text on S. 1383 (Feb. 11, 2026)."},
+  {"id":"abortion-limits-2017-2020","title":"Abortion limits: no taxpayer funding, Born-Alive, pain-capable","bills":["115-hr-7","116-s-109","116-s-311","116-s-3275"]},
+  {"id":"border-wall-2018-2019","title":"Border wall funding and immigration package","bills":["115-hr-6136","116-hr-268"],
+   "partial":{"credit":0.5,"why":"the White House asked for $5.7 billion for a steel barrier (its Jan. 23, 2019 letter on H.R. 268); Public Law 116-6 section 230(a)(1) gave $1.375 billion for primary pedestrian fencing in the Rio Grande Valley Sector","source":"https://www.govinfo.gov/content/pkg/PLAW-116publ6/html/PLAW-116publ6.htm"}}
+ ]
+}

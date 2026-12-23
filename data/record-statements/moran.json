@@ -2,12 +2,23 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "moran",
  "name": "Jerry Moran",
- "built": "2026-12-13",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 48,
-  "sentences": 260
+  "speeches": 49,
+  "sentences": 262
  },
  "statements": [
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SPENDING AVIATION FEES FOR EQUIPMENT, GUARANTEEING UPGRADED AND ADVANCED RISK DETECTION AND SAFETY ACT OF 2026",
+   "title": "SPENDING AVIATION FEES FOR EQUIPMENT, GUARANTEEING UPGRADED AND ADVANCED RISK DETECTION AND SAFETY ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgS6605-2.htm",
+   "sentences": [
+    "And, therefore, as if in legislative session and notwithstanding rule XXII, I ask unanimous consent that the Committee on Commerce, Science, and Transportation be discharged from further consideration of H.R. 8770 and the Senate proceed to its immediate consideration.",
+    "Mr. President, this evening I am, in a sense, back on the Senate floor--and I will tell folks why that is--asking the Senate to pass the bipartisan SAFEGUARDS Act by unanimous consent."
+   ]
+  },
   {
    "date": "2026-12-11",
    "source": "floor",

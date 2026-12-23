@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "warren",
  "name": "Elizabeth Warren",
- "built": "2026-12-17",
+ "built": "2026-12-23",
  "claims": [
   {
    "claim": "“If every one of the 340 million people in America paid a new $35 copay to visit the doctor, that still wouldn’t be enough to cover how much Meta would get from just one tax break in Donald Trump's ‘Big Beautiful Bill.’\"",
@@ -77,11 +77,11 @@
    "url": "https://politifact.com/factchecks/2020/jan/29/elizabeth-warren/warren-right-presidents-have-power-address-drug-pr/"
   },
   {
-   "claim": "The Warren wealth tax would fall on \"the top 1/10 of 1%.\"",
+   "claim": "Wealth tax will cover \"Universal child care ... Universal pre-K ... $800 billion in our public K-12 schools ... Universal tuition-free technical school, 2-year college, 4-year college.\"",
    "claimant": "Elizabeth Warren",
    "date": "2020-01-23",
    "publisher": "PolitiFact",
-   "rating": "Largely correct",
+   "rating": "Revenues might fall short",
    "url": "https://politifact.com/article/2020/jan/23/stump-speech-analyzer-elizabeth-warren/"
   },
   {
@@ -205,11 +205,11 @@
    "url": "https://www.factcheck.org/2019/08/harris-warren-wrong-about-brown-shooting/"
   },
   {
-   "claim": "“So, the problem is that right now the criminalization statute is what gives Donald Trump the ability to take children away from their parents.\"",
+   "claim": "Says her wealth tax will provide “universal child care,” “universal pre-K,” “raise the wages of every child care worker and preschool teacher in the country,” “universal tuition free college,” support historically black colleges and universities, and “cancel student loan debt for 95% of the people who have it.”",
    "claimant": "Elizabeth Warren",
    "date": "2019-07-31",
    "publisher": "PolitiFact",
-   "rating": "Can have that outcome",
+   "rating": "Wealth taxes are tricky",
    "url": "https://politifact.com/article/2019/jul/31/fact-checking-night-one-2020-democratic-debates-de/"
   },
   {
@@ -283,14 +283,6 @@
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2019/apr/04/elizabeth-warren/why-do-farmers-get-so-little-our-food-dollars-us/"
-  },
-  {
-   "claim": "The Boeing 737 Max 8, the type of plane that crashed in Ethiopia, continues to fly in the United States, despite the FAA saying \"software updates are likely coming.\"",
-   "claimant": "Elizabeth Warren",
-   "date": "2019-03-12",
-   "publisher": "PolitiFact",
-   "rating": "True",
-   "url": "https://politifact.com/factchecks/2019/mar/12/elizabeth-warren/warren-faa-leans-boeing-fix-737-max-8-software/"
   },
   {
    "claim": "\"The high cost of child care is the No. 1 reason people give for having fewer children than they’d like.\"",

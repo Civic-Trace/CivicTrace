@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "cassidy",
  "name": "Bill Cassidy",
- "built": "2026-12-17",
+ "built": "2026-12-23",
  "claims": [
   {
    "claim": "“The White House Gift Shop is putting out a commemorative coin for Donald Trump's indictment.”",
@@ -45,7 +45,7 @@
    "url": "https://www.factcheck.org/2017/11/cassidys-health-care-premium-spin/"
   },
   {
-   "claim": "Under the Graham-Cassidy health insurance bill, in “states like Maine, Virginia, Florida, Missouri, there will be billions more dollars to provide health insurance coverage for those in those states who have been passed by by Obamacare.”",
+   "claim": "Under the Graham-Cassidy health insurance bill, in \"states like Maine, Virginia, Florida, Missouri, there will be billions more dollars to provide health insurance coverage for those in those states who have been passed by by Obamacare.\"",
    "claimant": "Bill Cassidy",
    "date": "2017-09-20",
    "publisher": "PolitiFact",

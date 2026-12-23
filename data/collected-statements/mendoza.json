@@ -2,15 +2,24 @@
  "about": "What this person said that the local refresh collected (floor speeches in their own words, press releases, Bluesky and Threads posts), keeping only the sentences that name an alignment question's search phrases, for tagging to the questions (data/question-statements.json). From scripts/export-statements.mjs.",
  "person": "mendoza",
  "name": "JoAnna Mendoza",
- "built": "2026-12-17",
+ "built": "2026-12-20",
  "since": 2016,
  "counts": {
   "floor": 0,
   "press": 0,
-  "bluesky": 14,
+  "bluesky": 15,
   "threads": 0
  },
  "statements": [
+  {
+   "date": "2026-12-17",
+   "source": "bluesky",
+   "where": "Bluesky post",
+   "url": "https://bsky.app/profile/joannamendoza.com/post/3n4vbwut2dp2g",
+   "sentences": [
+    "Today, Congress has overwhelmingly voted to override Trump’s veto to release the Epstein files."
+   ]
+  },
   {
    "date": "2026-12-12",
    "source": "bluesky",

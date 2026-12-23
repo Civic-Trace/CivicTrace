@@ -1,0 +1,72 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "omar",
+ "name": "Ilhan Omar",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "\"Have we ever had an impeached President, deliver the State of the Union address while he is on trial in the Senate? Given the audience in the room will be both his prosecutors and jurors on said trial.\"",
+   "claimant": "Rep. Ilhan Omar",
+   "date": "2020-02-02",
+   "publisher": "FactCheck.org",
+   "rating": "Answer: Yes, Clinton",
+   "url": "https://www.factcheck.org/2020/02/omars-state-of-the-union-trivia-tweet/"
+  },
+  {
+   "claim": "The U.S. spends \"57 cents on the dollar on defense.\"",
+   "claimant": "Ilhan Omar",
+   "date": "2019-12-01",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2019/dec/13/ilhan-omar/rep-ilhan-omars-claim-us-spends-57-federal-budget/"
+  },
+  {
+   "claim": "\"The 1% is paying less in taxes than everyone else.\"",
+   "claimant": "Ilhan Omar",
+   "date": "2019-10-12",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2019/oct/16/ilhan-omar/does-1-pay-less-taxes-everyone-else/"
+  },
+  {
+   "claim": "\"Every day on average 500 people die from gun violence.\"",
+   "claimant": "Ilhan Omar",
+   "date": "2019-06-05",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2019/jun/12/ilhan-omar/rep-ilhan-omars-claim-high-there-arent-500-gun-dea/"
+  },
+  {
+   "claim": "Says that CAIR was founded after 9/11.",
+   "claimant": "Ilhan Omar",
+   "date": "2019-04-15",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2019/apr/15/ilhan-omar/ilhan-omar-misstates-facts-about-cairs-founding/"
+  },
+  {
+   "claim": "CAIR \"recognized that some people did something and that all of us were starting to lose access to our civil liberties.\"",
+   "claimant": "Ilhan Omar",
+   "date": "2019-04-14",
+   "publisher": "PolitiFact",
+   "rating": "Needs full context",
+   "url": "https://politifact.com/article/2019/apr/14/context-some-people-did-something/"
+  },
+  {
+   "claim": "\"#MichaelCohen: Convicted of lying to Congress re: Russia investigation … #ElliottAbrams: Convicted of lying to Congress re: arming Contra death squads\"",
+   "claimant": "Ilhan Omar",
+   "date": "2019-03-01",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2019/mar/01/ilhan-omar/cohen-and-abrams-double-standard-lying-congress/"
+  },
+  {
+   "claim": "\"In 2017, the CEO of McDonalds got paid $21.8 million. The median pay for a McDonald's worker that year was $7,000. This is a moral outrage. We need a $15 minimum wage so that no one is paid a poverty wage.\"",
+   "claimant": "Ilhan Omar",
+   "date": "2019-02-12",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2019/feb/12/ilhan-omar/omar-trips-details-mcdonalds-ceo-and-typical-worke/"
+  }
+ ]
+}

@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "duckworth",
  "name": "Tammy Duckworth",
- "built": "2026-11-29",
+ "built": "2026-12-23",
  "sites": [
   "https://www.tammyduckworth.com/",
   "https://www.duckworthforcongress.com/"
@@ -32,9 +32,9 @@
      "text": "Sorry, but we failed to add you to the list. Please try again or contact 1.888.780.6763\nGet the latest news and updates\nThanks for signing up!\nThe Chicago Sun-Times and Chicago Tribune endorse Tammy Duckworth for Senate\nA special message to Illinois voters\nTammy's speech at the Democratic National Convention"
     }
    ],
-   "unread": [
-    "the list of tammyduckworth.com's saved pages"
-   ],
+   "cap": null,
+   "more": true,
+   "tries": 1,
    "posts": []
   },
   {
@@ -55,9 +55,8 @@
      "text": "Sorry, but we failed to add you to the list. Please try again or contact 1.888.780.6763\nGet the latest news and updates\nThanks for signing up!\nHelp Tammy protect the Affordable Care Act\nTake Action Now to Counteract Trump's Discriminatory Policy\nAre You Committed To Protecting Social Security?\nTell President Trump: Release Your Infrastructure Plan"
     }
    ],
-   "unread": [
-    "the list of tammyduckworth.com's saved pages"
-   ],
+   "cap": null,
+   "tries": 1,
    "posts": []
   },
   {
@@ -134,6 +133,24 @@
     }
    ],
    "posts": [
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/duckworth.senate.gov/post/3mvlidjjaik2j",
+     "text": "Trump tried to stop Americans from doing what he’s already done twice this year: vote by mail. He failed.\n\nVoting by mail is safe, secure and here to stay 🇺🇸"
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/duckworth.senate.gov/post/3mvlmpuanbs2h",
+     "text": "I pushed for independent oversight. Now, for the first time, we have an official glimpse at the damage—and it’s still an underestimate.\n\nResources drained. Munitions depleted. Diplomacy wrecked. Troops exhausted.\n\nThe American people deserve the full truth.\n\nwww.washingtonpost.com/politics/202..."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/duckworth.senate.gov/post/3mvlrh6e3nc23",
+     "text": "It’s National Voter Registration Day, Illinois!\n \nTake a moment to make sure you are registered and have a plan to vote.\n\nVote.gov"
+    },
     {
      "date": "2026-09-16",
      "source": "bluesky",

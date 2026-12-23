@@ -1,0 +1,168 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "ocasiocortez",
+ "name": "Alexandria Ocasio-Cortez",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "\"Just a few weeks ago, every single House Republican voted to cut Medicaid in this country. ...They voted to cut $880 billion from the committee that governs Medicaid.\"",
+   "claimant": "U.S. Rep. Alexandria Ocasio-Cortez, D-N.Y.",
+   "date": "2025-03-21",
+   "publisher": "PolitiFact",
+   "rating": "This requires context. The House Republican budget plan adopted Feb. 25 opens the door to slashing Medicaid, even though it doesn’t name the program. But it would require Senate buy-in.",
+   "url": "https://politifact.com/article/2025/mar/21/fact-check-bernie-sanders-and-ocasio-cortezs-fight/"
+  },
+  {
+   "claim": "“The largest contributor to the debt ceiling, or to our deficit, has been the Trump tax cuts.”",
+   "claimant": "Alexandria Ocasio-Cortez",
+   "date": "2023-02-01",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2023/feb/01/alexandria-ocasio-cortez/alexandria-ocasio-cortez-wrong-that-trump-tax-cuts/"
+  },
+  {
+   "claim": "\"40% of Uvalde's city budget goes to police.\"",
+   "claimant": "Alexandria Ocasio-Cortez",
+   "date": "2022-05-26",
+   "publisher": "FactCheck.org",
+   "rating": "Not the Whole Story",
+   "url": "https://www.factcheck.org/2022/06/examining-uvaldes-police-spending/"
+  },
+  {
+   "claim": "“I represent more, or just as many or more, people than Joe Manchin does.”",
+   "claimant": "Alexandria Ocasio-Cortez",
+   "date": "2021-12-20",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2021/dec/22/alexandria-ocasio-cortez/alexandria-ocasio-cortez-wrong-about-representing/"
+  },
+  {
+   "claim": "The Capitol riot on Jan. 6 was “a terror attack” that resulted in “almost 10 dead.”",
+   "claimant": "Alexandria Ocasio-Cortez",
+   "date": "2021-10-24",
+   "publisher": "FactCheck.org",
+   "rating": "We Explain Her Tally",
+   "url": "https://www.factcheck.org/2021/11/how-many-died-as-a-result-of-capitol-riot/"
+  },
+  {
+   "claim": "“Every single swing-seat House Democrat who endorsed #MedicareForAll won re-election or is on track to win re-election. Every. Single. One.”",
+   "claimant": "Alexandria Ocasio-Cortez",
+   "date": "2020-11-07",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2020/nov/17/alexandria-ocasio-cortez/medicare-all-supporters-win-swing-districts/"
+  },
+  {
+   "claim": "Bernie Sanders has “never taken corporate lobbyist money in his *entire political career.*\"",
+   "claimant": "Alexandria Ocasio-Cortez",
+   "date": "2020-02-21",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2020/mar/09/alexandria-ocasio-cortez/bernie-sanders-has-taken-corporate-lobbyist-money/"
+  },
+  {
+   "claim": "A $4.6 billion border bill that she opposed “wasn’t humanitarian at all.”",
+   "claimant": "Rep. Alexandria Ocasio-Cortez",
+   "date": "2019-07-03",
+   "publisher": "FactCheck.org",
+   "rating": "Spins the Facts",
+   "url": "https://www.factcheck.org/2019/07/confusion-at-the-border/"
+  },
+  {
+   "claim": "Says Amazon is \"paying full-time employees so little that they require gov food assistance.\"",
+   "claimant": "Alexandria Ocasio-Cortez",
+   "date": "2019-06-17",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2019/jun/21/alexandria-ocasio-cortez/fact-checking-alexandria-ocasio-cortez-amazon-star/"
+  },
+  {
+   "claim": "\"They had to amend the Constitution of the United States to make sure Roosevelt did not get reelected.”",
+   "claimant": "Alexandria Ocasio-Cortez",
+   "date": "2019-04-02",
+   "publisher": "FactCheck.org",
+   "rating": "False",
+   "url": "https://www.factcheck.org/2019/04/ocasio-cortez-gets-fdr-history-lesson-wrong/"
+  },
+  {
+   "claim": "\"70 percent of Americans believe in improved and expanded Medicare for All.\"",
+   "claimant": "Alexandria Ocasio-Cortez",
+   "date": "2019-02-06",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2019/feb/06/alexandria-ocasio-cortez/ocasio-cortez-70-support-medicare-all/"
+  },
+  {
+   "claim": "$21 trillion in \"Pentagon accounting errors\" could finance two-thirds of Medicare for All.",
+   "claimant": "Alexandria Ocasio-Cortez",
+   "date": "2018-12-04",
+   "publisher": "FactCheck.org",
+   "rating": "False",
+   "url": "https://www.factcheck.org/2018/12/ocasio-cortezs-misguided-tweet/"
+  },
+  {
+   "claim": "\"$21T in Pentagon accounting errors. Medicare for All costs ~$32T. That means 66% of Medicare for All could have been funded already by the Pentagon.\"",
+   "claimant": "Alexandria Ocasio-Cortez",
+   "date": "2018-12-03",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2018/dec/03/alexandria-ocasio-cortez/alexandria-ocasio-cortez-wrong-scale-pentagon-acco/"
+  },
+  {
+   "claim": "In her defeat of Republican Rep. Karen Handel, Democratic challenger Lucy McBath \"was outspent 5-1.\"",
+   "claimant": "Alexandria Ocasio-Cortez",
+   "date": "2018-11-28",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2018/nov/28/alexandria-ocasio-cortez/alexandria-ocasio-cortez-wrong-about-spending-geor/"
+  },
+  {
+   "claim": "\"A Koch brothers-funded study ... shows that Medicare-for-all is actually much cheaper than the current system that we pay right now.”",
+   "claimant": "Alexandria Ocasio-Cortez",
+   "date": "2018-08-10",
+   "publisher": "FactCheck.org",
+   "rating": "Not What Study Says",
+   "url": "https://www.factcheck.org/2018/08/the-cost-of-medicare-for-all/"
+  },
+  {
+   "claim": "\"Just last year we gave the military a $700 billion budget increase, which they didn’t even ask for.\"",
+   "claimant": "Alexandria Ocasio-Cortez",
+   "date": "2018-08-01",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2018/aug/01/alexandria-ocasio-cortez/alexandria-ocasio-cortez-defense-budget/"
+  },
+  {
+   "claim": "In New York City, \"for every one person experiencing homelessness here, there are about three vacant apartments.\"",
+   "claimant": "Alexandria Ocasio-Cortez",
+   "date": "2018-07-25",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2018/jul/25/alexandria-ocasio-cortez/ocasio-cortez-new-york-city-there-are-3-vacant-apa/"
+  },
+  {
+   "claim": "\"Unemployment is low because everyone has two jobs. Unemployment is low because people are working 60, 70, 80 hours a week and can barely feed their family.\"",
+   "claimant": "Alexandria Ocasio-Cortez",
+   "date": "2018-07-18",
+   "publisher": "PolitiFact",
+   "rating": "Pants on Fire",
+   "url": "https://politifact.com/factchecks/2018/jul/18/alexandria-ocasio-cortez/alexandria-ocasio-cortez-wrong-several-counts-abou/"
+  },
+  {
+   "claim": "\"Unemployment is low because everyone has two jobs.\"",
+   "claimant": "Alexandria Ocasio-Cortez",
+   "date": "2018-07-18",
+   "publisher": "FactCheck.org",
+   "rating": "False",
+   "url": "https://www.factcheck.org/2018/07/ocasio-cortez-wrong-on-cause-of-low-unemployment/"
+  },
+  {
+   "claim": "“ICE is required to fill 34,000 beds with detainees every single night and that number has only been increasing since 2009.”",
+   "claimant": "Alexandria Ocasio-Cortez",
+   "date": "2018-07-06",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2018/jul/06/alexandria-ocasio-cortez/alexandria-ocasio-cortez-misrepresents-ices-detent/"
+  }
+ ]
+}

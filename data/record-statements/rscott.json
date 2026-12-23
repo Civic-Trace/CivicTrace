@@ -2,12 +2,29 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "rscott",
  "name": "Rick Scott",
- "built": "2026-12-17",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 26,
-  "sentences": 217
+  "speeches": 27,
+  "sentences": 225
  },
  "statements": [
+  {
+   "date": "2026-12-17",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026--Continued",
+   "title": "FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026--Continued",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-17/html/CREC-2026-12-17-pt1-PgS6652-3.htm",
+   "sentences": [
+    "Of those drugs, almost 94 percent use active pharmaceutical ingredients produced and processed overseas in factories--predominantly in communist China and India--that have little to no FDA oversight.",
+    "Our committee heard from a former FDA inspector who talked about animals and rodents in supposedly ``clean rooms.'' We heard from researchers who investigated FDA adverse-event records who found that the number of severe adverse events for generic drugs made in India were 54 percent higher than the equivalent matched generic drugs made in the USA.",
+    "Notwithstanding rule XXII, I ask unanimous consent that the Senate proceed to the immediate consideration of Calendar No. 523, S. 3788; further, that the committee-reported substitute amendment be agreed to; that the bill, as amended, be considered read a third time and passed; and that the motion to reconsider be considered made and laid upon the table.",
+    "Under the Tariff Act, patients are viewed as the ultimate purchaser of imported drugs.",
+    "I am asking for something real simple: Let's make sure patients have clear labels and easy access to the facts about where their medicines come from.",
+    "So I am asking for something very simple.",
+    "Look, I am disappointed my colleague objected, but I am not going to give up.",
+    "And until we get this bill passed, I am going to keep working until the end of this session of Congress to get it done."
+   ]
+  },
   {
    "date": "2026-12-15",
    "source": "floor",

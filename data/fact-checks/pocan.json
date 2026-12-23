@@ -1,0 +1,152 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "pocan",
+ "name": "Mark Pocan",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "“We passed 27 bills last year, which is the fewest since the Depression.”",
+   "claimant": "Mark Pocan",
+   "date": "2024-03-27",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2024/apr/17/mark-pocan/yes-in-2023-congress-passed-the-fewest-number-of-b/"
+  },
+  {
+   "claim": "“The annual Pentagon budget hovers over $750 billion annually, twice that of the much debated Build Back Better Act that costs about $350 billion annually as currently proposed.\"",
+   "claimant": "Mark Pocan",
+   "date": "2021-10-03",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2021/oct/14/mark-pocan/yes-pentagons-annual-budget-twice-spending-propose/"
+  },
+  {
+   "claim": "End of eviction moratorium means “millions of Americans” could lose their housing in the middle of a pandemic.",
+   "claimant": "Mark Pocan",
+   "date": "2021-08-28",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2021/sep/03/mark-pocan/yes-millions-americans-could-lose-their-housing-mi/"
+  },
+  {
+   "claim": "Says withdrawing troops from Afghanistan could save the U.S. $50 billion.",
+   "claimant": "Mark Pocan",
+   "date": "2021-05-21",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2021/jun/08/mark-pocan/wisconsin-us-rep-misses-mark-claim-removing-troops/"
+  },
+  {
+   "claim": "During the pandemic, “I’ve been in D.C. voting regularly.”",
+   "claimant": "Mark Pocan",
+   "date": "2021-05-20",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2021/jun/15/mark-pocan/pocan-has-voted-dc-regularly-getting-vaccinated-he/"
+  },
+  {
+   "claim": "Ron Johnson didn’t “show up” for a day of impeachment hearings.",
+   "claimant": "Mark Pocan",
+   "date": "2021-02-12",
+   "publisher": "PolitiFact",
+   "rating": "Pants on Fire",
+   "url": "https://politifact.com/factchecks/2021/feb/16/mark-pocan/yes-ron-johnson-attended-impeachment-hearings/"
+  },
+  {
+   "claim": "“There’s an Amazon distribution center that was advertising, last time I was there, up to $12.75 an hour. Your parents made that three decades ago.”",
+   "claimant": "Mark Pocan",
+   "date": "2020-01-16",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2020/feb/28/mark-pocan/pocan-money-lagging-wages-claim/"
+  },
+  {
+   "claim": "Says President Donald Trump is \"waging a trade war against WI farmers -- forcing > 1600 dairy farms to close.\"",
+   "claimant": "Mark Pocan",
+   "date": "2019-12-02",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2019/dec/11/mark-pocan/are-president-trumps-trade-wars-blame-all-wisconsi/"
+  },
+  {
+   "claim": "\"In WI, over 79% of Title X patients rely on Planned Parenthood for their basic health care.\"",
+   "claimant": "Mark Pocan",
+   "date": "2019-08-19",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2019/nov/08/mark-pocan/wisconsin-democrats-claim-about-reliance-planned-p/"
+  },
+  {
+   "claim": "Says Donald Trump's claim that \"there was insufficient evidence and therefore, in our country, a person is innocent\" directly contradicts Special Counsel Robert Mueller’s statement.",
+   "claimant": "Mark Pocan",
+   "date": "2019-05-30",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2019/may/30/mark-pocan/pocan-says-trump-tweet-contradicted-mueller/"
+  },
+  {
+   "claim": "\"The United States is the ONLY industrialized country without universal healthcare.\"",
+   "claimant": "Mark Pocan,",
+   "date": "2019-04-30",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2019/jun/21/mark-pocan/universal-health-care-diagnosis-mark/"
+  },
+  {
+   "claim": "What Republicans call the “death tax” is the estate tax “on the ultra wealthy” which, in 2016, was paid by only “two out of every 1,000 people.”",
+   "claimant": "Mark Pocan",
+   "date": "2017-10-27",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2017/oct/27/mark-pocan/death-tax-republicans-want-repeal-paid-only-2-1000/"
+  },
+  {
+   "claim": "Says U.S. Treasury Secretary Steven Mnuchin \"wants to use a government jet that costs $25,000 per hour for his honeymoon.\"",
+   "claimant": "Mark Pocan",
+   "date": "2017-09-18",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2017/sep/18/mark-pocan/did-us-treasury-secretary-steve-mnuchin-want-25000/"
+  },
+  {
+   "claim": "“More than 15,000 transgender Americans” are “serving in the military today.”",
+   "claimant": "Mark Pocan",
+   "date": "2017-07-26",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2017/jul/26/mark-pocan/how-many-people-military-are-transgender/"
+  },
+  {
+   "claim": "\"Seven years later, (Scott Walker) has not hit his first campaign promise of creating 250,000 jobs.\"",
+   "claimant": "Mark Pocan",
+   "date": "2017-06-23",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2017/jun/23/mark-pocan/mark-pocan-claim-seven-years-later-scott-walker-ha/"
+  },
+  {
+   "claim": "In Congress, \"on the Democratic side of the room, you’ve got men and women of all different races; on the other side, you’ve got a bunch of white men in dark suits, all over 55 or so.\"",
+   "claimant": "Mark Pocan",
+   "date": "2017-04-28",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2017/apr/28/mark-pocan/congress-democrats-have-women-and-minorities-repub/"
+  },
+  {
+   "claim": "Under \"Trumpcare,\" the Republican replacement for Obamacare, \"$600 billion worth of tax breaks will go to the wealthiest in this country.\"",
+   "claimant": "Mark Pocan",
+   "date": "2017-03-21",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2017/mar/21/mark-pocan/americas-wealthiest-get-600-billion-tax-breaks-rep/"
+  },
+  {
+   "claim": "Says Donald Trump's first 17 Cabinet appointments \"have a net worth of more than a third of America.\"",
+   "claimant": "Mark Pocan",
+   "date": "2016-12-30",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2016/dec/30/mark-pocan/do-17-picks-donald-trumps-cabinet-have-higher-net/"
+  }
+ ]
+}

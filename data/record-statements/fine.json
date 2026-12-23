@@ -2,12 +2,22 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "fine",
  "name": "Randy Fine",
- "built": "2026-11-25",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 29,
-  "sentences": 143
+  "speeches": 30,
+  "sentences": 144
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "title": "EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm",
+   "sentences": [
+    "That is why I am proud to stand up and support the Export Controls Modernization Act so we can make sure that what is in the interest of the United States reigns supreme."
+   ]
+  },
   {
    "date": "2026-07-15",
    "source": "floor",

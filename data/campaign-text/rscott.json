@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "rscott",
  "name": "Rick Scott",
- "built": "2026-11-29",
+ "built": "2026-12-23",
  "sites": [
   "https://www.rickscottforflorida.com/"
  ],
@@ -38,8 +38,39 @@
     }
    ],
    "unread": [
-    "the list of rickscottforflorida.com's saved pages"
+    "https://www.rickscottforflorida.com/stand-with-scott-against-medicare-cuts",
+    "https://rickscottforflorida.com/debates/el-plan-del-gobernador-scott-para-luchar-por-libertad-y-democracia-en-cuba-y-america-latina",
+    "https://rickscottforflorida.com/debates/governor-scotts-plan-to-fight-for-freedom-and-democracy-in-cuba-and-latin-america",
+    "https://rickscottforflorida.com/debates/senator-nelson-confused-by-the-reality-of-floridas-education-accomplishments",
+    "https://rickscottforflorida.com/debates/senator-nelsons-flip-flopping-on-cuba-policy",
+    "https://rickscottforflorida.com/issues/60f1af84-1ed7-4556-b414-625801451c6f",
+    "https://rickscottforflorida.com/issues/embed",
+    "https://rickscottforflorida.com/issues/heathcare_sm-2",
+    "https://rickscottforflorida.com/issues/infrastructure_sm-2",
+    "https://rickscottforflorida.com/issues/israel_sm-2",
+    "https://rickscottforflorida.com/issues/jobs_sm-2",
+    "https://rickscottforflorida.com/issues/latin-america_sm-2",
+    "https://rickscottforflorida.com/issues/latin-america_sm-3",
+    "https://rickscottforflorida.com/issues/mww_sm",
+    "https://rickscottforflorida.com/issues/mww_sm-2",
+    "https://rickscottforflorida.com/issues/veterans_sm",
+    "https://rickscottforflorida.com/debates/el-plan-del-gobernador-scott-para-luchar-por-libertad-y-democracia-en-cuba-y-america-latina/embed",
+    "https://rickscottforflorida.com/debates/governor-scotts-plan-to-fight-for-freedom-and-democracy-in-cuba-and-latin-america/embed",
+    "https://rickscottforflorida.com/debates/senator-nelson-confused-by-the-reality-of-floridas-education-accomplishments/embed",
+    "https://rickscottforflorida.com/debates/senator-nelsons-flip-flopping-on-cuba-policy/embed",
+    "https://rickscottforflorida.com/issues/60f1af84-1ed7-4556-b414-625801451c6f/embed",
+    "https://rickscottforflorida.com/issues/heathcare_sm-2/embed",
+    "https://rickscottforflorida.com/issues/infrastructure_sm-2/embed",
+    "https://rickscottforflorida.com/issues/israel_sm-2/embed",
+    "https://rickscottforflorida.com/issues/jobs_sm-2/embed",
+    "https://rickscottforflorida.com/issues/latin-america_sm-2/embed",
+    "https://rickscottforflorida.com/issues/latin-america_sm-3/embed",
+    "https://rickscottforflorida.com/issues/mww_sm-2/embed",
+    "https://rickscottforflorida.com/issues/mww_sm/embed",
+    "https://rickscottforflorida.com/issues/veterans_sm/embed"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {

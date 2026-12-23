@@ -2,12 +2,31 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "reed",
  "name": "Jack Reed",
- "built": "2026-12-17",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 124,
-  "sentences": 1328
+  "speeches": 125,
+  "sentences": 1338
  },
  "statements": [
+  {
+   "date": "2026-12-17",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: AMENDING THE INTERNAL REVENUE CODE OF 1986 TO ESTABLISH AN EXCEPTION FOR MULTIEMPLOYER PLAN PARTICIPANTS TO THE REQUIREMENTS FOR AUTOMATIC ENROLLMENT",
+   "title": "AMENDING THE INTERNAL REVENUE CODE OF 1986 TO ESTABLISH AN EXCEPTION FOR MULTIEMPLOYER PLAN PARTICIPANTS TO THE REQUIREMENTS FOR AUTOMATIC ENROLLMENT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-17/html/CREC-2026-12-17-pt1-PgS6648.htm",
+   "sentences": [
+    "I have been proud to team up with him to fight corporations that were moving their headquarters offshore to avoid paying their fair share of taxes.",
+    "We have worked together to protect students from being exploited by predatory lenders and for-profit colleges that leave students with little education but a mountain of debt.",
+    "Inspired by that very dream, Senator Durbin first introduced the DREAM Act more than 25 years ago to provide deportation protection and a path to citizenship for undocumented immigrants brought into the country as children.",
+    "Senator Durbin has been the conscience of the Senate on this issue, and our Dreamers could not have had a better advocate.",
+    "Senator Durbin rightly recognized that the Dreamers--who have really known only one home, the United States--share the same aspirations as all Americans.",
+    "Typical of his efforts, Senator Durbin built a bipartisan coalition to support the DREAM Act, and so many times it has come agonizingly close to becoming law.",
+    "When we served as chair and ranking member of the Transportation-HUD Appropriations Subcommittee--T-HUD, as we call it--Susan and I worked together, with a very constrained budget, to make critical investments in roads, bridges, transit, and railways.",
+    "We partnered to fund lead remediation in low-income housing, to help homeless and runaway kids, and to make smart investments in community economic development.",
+    "I am going to miss my friend immensely, but I join all my colleagues in wishing him and Loretta continued happiness, with more time for each other and their children and grandchildren.",
+    "I am going to miss working with Susan."
+   ]
+  },
   {
    "date": "2026-12-15",
    "source": "floor",

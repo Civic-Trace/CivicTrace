@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
-import {makeOrgs,GROUP_ABOUT,EMPLOYER_ABOUT,tipSpan} from '../public/orgs.js';
+import {makeOrgs,GROUP_ABOUT,employerAbout,tipSpan} from '../public/orgs.js';
 const data=JSON.parse(await fs.readFile(new URL('../public/research.json',import.meta.url),'utf8'));
 const orgs=makeOrgs(data);
 
@@ -21,7 +21,7 @@ test('PACs: built from the assigned sector and stated orientation; employers say
   assert.match(orgs.pac(i),new RegExp(`orientation: ${data.pacOrient[i].replace(/[()]/g,'\\$&')}`));
   const labor=data.members.flatMap(s=>s.pac.rows).find(r=>r[2]==='labor');
   assert.match(orgs.pac(labor[0]),/Who: PAC of a labor union or employee association/);
-  assert.equal(orgs.about('Anything Inc','employer'),EMPLOYER_ABOUT);
+  assert.equal(orgs.about('Anything Inc','employer'),employerAbout('Anything Inc'));
   assert.equal(orgs.about('A name found nowhere'),null,'no description is made up for an unknown name');
 });
 
@@ -32,20 +32,24 @@ test('hover cards: a header line, then titled bullets; a trade is named only whe
   lean.pacLean.pacs[id]={R:100000,D:400000,lean:'democrat',rShare:20};
   const o=makeOrgs(data,lean),c=o.pac(fire);
   assert.match(c,/^\n\[PAC\]\n\(Mainly gives to Democrats: 80% of \$500K, 2022–2026\)\n• Who: PAC of a labor union or employee association for firefighters\n/);
-  assert.match(c,/• Type: Labor union PAC · registered lobbyist PAC\n?$/);
+  assert.match(c,/• Type: Labor union PAC · registered lobbyist PAC · Firefighters\n?$/);
   // A PAC not in the lean file says "not read yet", never a side; too few gifts says so; no gifts says none.
   assert.match(makeOrgs(data,{pacLean:{pacs:{}}}).pac(fire),/^\n\[PAC\]\n\(Who they back: not read yet\)/);
   lean.pacLean.pacs[id]={R:300,D:200,lean:null,rShare:60};assert.match(o.pac(fire),/Too few gifts to say: \$500/);
   lean.pacLean.pacs[id]={R:0,D:0,lean:null,rShare:null};assert.match(o.pac(fire),/No gifts to candidates found/);
-  assert.match(orgs.about('Anything Inc','employer'),/^\n\[Employer of individual donors\]\n• Who: Employer named by individual donors[^\n]*\n• Type: Itemized FEC gifts over \$200$/);
-  // Every PAC card has exactly two bullets, every rating card three; nothing read says so.
+  assert.match(orgs.about('Anything Inc','employer'),/^\n\[Employer of individual donors\]\n• Who: Employer named by individual donors[^\n]*\n• Type: Not read yet$/);
+  assert.match(orgs.about('Google','employer'),/• Type: Technology$/);
+  assert.match(orgs.about('Kirkland and Ellis','employer'),/• Type: Law firm$/);
+  assert.match(orgs.about('National Diaper Bank Network','employer'),/• Type: Not read yet$/);
+  
+  // Every PAC card has exactly two bullets, every rating card one; nothing read says so.
   const bullets=t=>(t.match(/^• /gm)||[]).length;
   for(let i=0;i<data.pacNames.length;i+=37)assert.equal(bullets(orgs.pac(i)),2,data.pacNames[i]);
-  for(const g of data.groupPos)assert.equal(bullets(orgs.rating(g.key)),2,g.key);
+  for(const g of data.groupPos)assert.equal(bullets(orgs.rating(g.key)),1,g.key);
   assert.match(orgs.pac(data.pacNames.length-1),/• Type: /);
 });
 test('Heritage Action\'s card uses the owner\'s wording',()=>{
-  assert.match(orgs.rating('heritage'),/• Who: Conservative advocacy group, the lobbying arm of the Heritage Foundation\n• What it does: Rates votes on spending, taxes, regulation, immigration and judges; spends in elections through the Sentinel Action Fund, a super PAC$/);
+  assert.match(orgs.rating('heritage'),/• Who: Conservative advocacy group, the lobbying arm of the Heritage Foundation(\n|$)/);
 });
 
 test('a name the caller knows is a PAC or spender always gets the same card; an unknown plain name still gets none',()=>{
@@ -72,4 +76,24 @@ test('a union PAC names who it represents when its name says so; a credit union 
   assert.match(who('American Federation of Government Employees PAC'),/for federal government employees/);
   assert.match(who('Brotherhood of Locomotive Engineers'),/for railroad workers/);
   assert.match(who('America\'s Credit Unions PAC'),/Who: Political action committee; sponsor and sector not identified/);
+});
+
+test('an employer that files with the SEC takes its SEC industry; a name list entry still wins',async()=>{
+  const {setEmployerIndustries,employerIndustry}=await import('../public/employer-type.js');
+  const {labelOfSic,matchSec}=await import('../scripts/employer-industries.mjs');
+  setEmployerIndustries({names:{'KROGER':{label:'Retail: Grocery Stores'}}});
+  assert.deepEqual(employerIndustry('Kroger Co'),{label:'Retail: Grocery Stores',source:'SEC filing code'});
+  assert.equal(employerIndustry('Google').source,'name list');
+  const {pacIndustry}=await import('../public/orgs.js');
+  assert.equal(pacIndustry('National Rural Letter Carriers Assoc PAC','labor'),'Rural letter carriers'.replace('Rural letter carriers','Rural letter carriers'));
+  assert.equal(pacIndustry('X PAC','finance'),'Finance');assert.equal(pacIndustry('X PAC','ideo'),null);assert.equal(pacIndustry('X PAC','labor'),null);
+  setEmployerIndustries(null);
+  assert.equal(employerIndustry('Kroger Co'),null);
+  assert.equal(labelOfSic('7372','Services-Prepackaged Software'),'Technology');
+  assert.equal(labelOfSic('4953','Refuse Systems'),'Waste and environmental services');
+  assert.equal(labelOfSic('5411','Retail-Grocery Stores'),'Retail: Grocery Stores');
+  const rows=[{name:'Apollo Inc.',cik:1},{name:'Apollo Corp',cik:2},{name:'Kroger Co',cik:3}];
+  const m=matchSec(['Apollo','Kroger','Kroger Fan Club'],rows);
+  assert.equal(m.has('APOLLO'),false,'two companies share the name: not matched');
+  assert.equal(m.get('KROGER'),3);assert.equal(m.has('KROGER FAN CLUB'),false,'no looser match');
 });

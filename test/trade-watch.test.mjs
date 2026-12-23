@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {watch,whoIs,officialLink,assetKind,ownerOf,sideOf,report,tradesIn} from '../scripts/trade-watch.mjs';
+import {watch,whoIs,officialLink,assetKind,ownerOf,sideOf,report,tradesIn,publicView} from '../scripts/trade-watch.mjs';
+import {counts} from '../scripts/review-desk.mjs';
 
 const T=(o={})=>({politician:{name:'Harriet M. Hageman',state:'WY',chamber:'House'},ticker:'$CSCO',asset:'Cisco Systems, Inc. - Common Stock',side:'partial sell',
   traded:'2026-11-24',disclosed:'2026-12-03',owner:'spouse',amount:'$1K–$15K',filing:'https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf',...o});
@@ -10,7 +11,7 @@ test('a real trade is matched to the member, with the spouse kept apart from the
   const r=watch({trades:[T(),T({owner:'self',ticker:'$TGT',asset:'Target'})]},empty,{today:'2026-12-05'});
   assert.equal(r.added.length,2);
   assert.deepEqual(r.added.map(t=>[t.person,t.owner,t.kind]),[['hageman','spouse','stock'],['hageman','member','stock']]);
-  assert.equal(r.added[0].daysToDisclose,9);assert.equal(r.added[0].ticker,'CSCO');assert.equal(r.added[0].status,'new');
+  assert.equal(r.added[0].daysToDisclose,9);assert.equal(r.added[0].ticker,'CSCO');assert.equal(r.added[0].status,'accepted');
 });
 test('a link that is not an official filing leaves the trade out, and says why',()=>{
   const r=watch({trades:[T({filing:'https://example.com/x.pdf'}),T({filing:null}),T({filing:'http://disclosures-clerk.house.gov/a.pdf'})]},empty);
@@ -58,4 +59,28 @@ test('the report is neutral, separates accounts and links the filing',()=>{
   const text=report(watch({trades:[T(),T({owner:'self',ticker:null,asset:'US Treasury Bill'})]},empty,{today:'2026-12-05'}));
   assert.match(text,/does not imply wrongdoing/);assert.match(text,/Spouse's account/);assert.match(text,/Their own account/);assert.match(text,/\[Filing\]\(https:\/\/disclosures-clerk/);
   assert.match(text,/nothing here changes any score/);
+});
+test('a trade first sent without a ticker is not queued again when a ticker is added later',()=>{
+  const before=watch({trades:[T({ticker:null,asset:'AIRBNB INC CLASS CLASS A'}),T({ticker:null,asset:'AIRBNB INC CLASS CLASS A'})]},empty);
+  assert.equal(before.added.length,2);
+  const after=watch({trades:[T({ticker:'$ABNB',asset:'AIRBNB INC CLASS CLASS A'}),T({ticker:'$ABNB',asset:'AIRBNB INC CLASS CLASS A'}),T({ticker:'$ABNB',asset:'AIRBNB INC CLASS CLASS A'})]},before.queue);
+  assert.equal(after.already,2);assert.equal(after.added.length,1);
+  const other=watch({trades:[T({ticker:'$ABNB',asset:'AIRBNB INC CLASS CLASS A',amount:'$15K–$50K'})]},before.queue);
+  assert.equal(other.added.length,1);
+});
+test('one person with two records sharing an FEC candidate ID is matched once; real namesakes still are not',()=>{
+  const ppl=[
+    {id:'H2FL22171',name:'Jared Moskowitz',chamber:'H',state:'FL',fecCand:'H2FL22171'},
+    {id:'moskowitz',name:'Jared Moskowitz',chamber:'H',state:'FL',fecCand:'H2FL22171'}];
+  assert.equal(whoIs({name:'Jared Moskowitz',state:'FL',chamber:'House'},ppl).person?.id,'moskowitz');
+  const twins=[{id:'a',name:'Jim Smith',chamber:'H',state:'OH',fecCand:'H1'},{id:'b',name:'Jim Smith',chamber:'H',state:'OH',fecCand:'H2'}];
+  assert.match(whoIs({name:'Jim Smith',state:'OH',chamber:'House'},twins).why,/more than one/);
+  const noIds=[{id:'a',name:'Jim Smith',chamber:'H',state:'OH'},{id:'b',name:'Jim Smith',chamber:'H',state:'OH'}];
+  assert.match(whoIs({name:'Jim Smith',state:'OH',chamber:'House'},noIds).why,/more than one/);
+});
+test('a new trade is accepted on its own: it never waits in the review desk, and is not called checked',()=>{
+  const r=watch({trades:[T()]},empty,{today:'2026-12-23'});
+  assert.equal(r.added[0].status,'accepted');assert.equal(counts({trade:r.queue}).trade,0);
+  const shown=Object.values(publicView(r.queue).people).flat();
+  assert.equal(shown.length,1);assert.equal(shown[0].checked,false);
 });

@@ -1,0 +1,16 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "rjackson",
+ "name": "Ronny Jackson",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "\"Biden and Democrats want to BAN gas stoves in EVERY home!\"",
+   "claimant": "Ronny Jackson",
+   "date": "2023-01-11",
+   "publisher": "FactCheck.org",
+   "rating": "False",
+   "url": "https://www.factcheck.org/2023/01/hot-air-over-gas-stoves/"
+  }
+ ]
+}

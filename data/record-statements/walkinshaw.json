@@ -2,12 +2,56 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "walkinshaw",
  "name": "James R. Walkinshaw",
- "built": "2026-12-17",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 34,
-  "sentences": 132
+  "speeches": 38,
+  "sentences": 140
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: THE FIRST 100 DAYS",
+   "title": "THE FIRST 100 DAYS",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8069-4.htm",
+   "sentences": [
+    "In the first 100 hours, we will pass legislation to repeal the Republican Medicaid cuts, to end the war in Iran, and to repeal President Trump's tariffs.",
+    "In the first month, we will pass legislation to ban congressional stock trading and to extend the ACA middle-class tax credits.",
+    "In the first 100 days, we will raise the minimum wage, expand the child tax credit, pass the American Dream and Promise Act and end Citizens United.",
+    "We will demand the full release of the Epstein files and investigate the corruption that has taken hold in this Trump administration."
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SPENDING AVIATION FEES FOR EQUIPMENT, GUARANTEEING UPGRADED AND ADVANCED RISK DETECTION AND SAFETY ACT OF 2026",
+   "title": "SPENDING AVIATION FEES FOR EQUIPMENT, GUARANTEEING UPGRADED AND ADVANCED RISK DETECTION AND SAFETY ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8071-2.htm",
+   "sentences": [
+    "Though I support--and I think we all support--speeding up the deployment of the newest technology to TSA checkpoints, I continue to have some reservations about the bill.",
+    "House Democrats have long been supportive of investments in new and innovative security technologies, but we also must make sure we are supporting the workforce that operates those technologies."
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "title": "EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm",
+   "sentences": [
+    "Mr. Speaker, I urge my colleagues to support it."
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: OVERRIDE EPSTEIN VETO",
+   "title": "OVERRIDE EPSTEIN VETO",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-17/html/CREC-2026-12-17-pt1-PgH8032-6.htm",
+   "sentences": [
+    "Mr. Speaker, President Trump wouldn't sign the bill to release the full Epstein files, but he did sign Jeffrey Epstein's birthday card: ``We have certain things in common, Jeffrey,'' and ``may every day be another wonderful secret.'' After campaigning to release the files, he changed course after learning that he was in the files."
+   ]
+  },
   {
    "date": "2026-12-14",
    "source": "floor",

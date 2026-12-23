@@ -2,12 +2,23 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "wassermanschultz",
  "name": "Debbie Wasserman Schultz",
- "built": "2026-12-11",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 28,
-  "sentences": 169
+  "speeches": 29,
+  "sentences": 171
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: VIRGINIA GRAEME BAKER POOL AND SPA SAFETY REAUTHORIZATION ACT",
+   "title": "VIRGINIA GRAEME BAKER POOL AND SPA SAFETY REAUTHORIZATION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8114.htm",
+   "sentences": [
+    "Mr. Speaker, I am thankful and proud to stand in support of my bill, the Virginia Graeme Baker Pool and Spa Safety Reauthorization Act, because with this critical vote, we will step up our efforts to combat the number one killer by accidental death of children under 5 years old: drowning in residential pools.",
+    "I urge my colleagues to support this legislation, and I thank my colleagues that helped me bring it to the floor today."
+   ]
+  },
   {
    "date": "2026-12-09",
    "source": "floor",

@@ -10,7 +10,7 @@ const app=read('../public/app.js'),css=read('../public/remake.css');
 
 test('every part has a meaning and a why, in plain words',()=>{
   const keys={showsup:showsUp({id:'x'},{}).parts.map(p=>p.key),aboveboard:aboveBoard({id:'x',statements:[]},{}).parts.map(p=>p.key),
-    peoplefirst:peopleFirst({},{index:null,why:'none'}).parts.map(p=>p.key),word:['kept','partly','broken','alleged','waiting'],trust:['promises','truth']};
+    peoplefirst:peopleFirst({},{index:null,why:'none'},{n:0,scored:[]}).parts.map(p=>p.key),word:['kept','partly','broken','alleged','waiting'],trust:['promises','truth']};
   assert.deepEqual(Object.keys(PART_MEANING),['trust','word','showsup','aboveboard','peoplefirst'],'Ideology has none yet; Trustworthy\'s two parts, then its promise verdicts');
   for(const [score,list] of Object.entries(keys)){
     assert.deepEqual(Object.keys(PART_MEANING[score]),list,`${score}: none missing, none extra`);
@@ -34,7 +34,7 @@ test('Keeps Their Word, Effectiveness, Ethics Record and Working Families First 
   assert.ok(app.includes("const kwGrid=partRows([vRow('kept','Kept','pos'),vRow('partly','Partially kept','warnc'),vRow('broken','Broken','neg'),vRow('alleged','Allegedly broken','neg'),"));
   assert.match(app,/<div class="kw-bar" aria-hidden="true">\$\{bar\}<\/div><p class="small muted tw-evkey">[^`]*<\/p>\$\{kwGrid\}`/,'the promise bar stays above the rows, with the evidence key between them');
   assert.ok(app.includes('    breakdown:effGrid+'));
-  assert.ok(app.includes("  return partRows(x.parts.map(p=>({label:p.label,tip:M[p.key],value:p.points==null?'waiting':ptsText(p.points),"),'points taken off, as on Big Money Independence');
+  assert.ok(app.includes("  return partRows(x.parts.map(p=>({label:p.label,tip:M[p.key],value:p.points==null?(p.state==='blind-trust'?'doesn\\'t apply':p.state==='no-trades'?'no trades':'waiting'):ptsText(p.points),"),'points taken off, as on Big Money Independence');
   assert.ok(app.includes('    breakdown:pfGrid+'));
   assert.ok(app.includes("breakdown:measures,needsTitle:'What we need to place them',"),'Ideology unchanged');
   assert.doesNotMatch(app,/PART_MEANING\.ideology/);

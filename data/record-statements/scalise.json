@@ -2,12 +2,31 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "scalise",
  "name": "Steve Scalise",
- "built": "2026-12-10",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 20,
-  "sentences": 232
+  "speeches": 21,
+  "sentences": 242
  },
  "statements": [
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: REFLECTIONS ON LEADERSHIP",
+   "title": "REFLECTIONS ON LEADERSHIP",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7249-3.htm",
+   "sentences": [
+    "We put together the first true alternative to ObamaCare.",
+    "During that period, we were able to put together a coalition to pass USMCA.",
+    "USMCA was a major trade deal with President Trump, who wanted to get it done while we were in the minority, which was not an easy task, and yet, we were able to do that to open up more trade agreements with our neighbors to the north and south.",
+    "We had a border crisis in this country.",
+    "We were able to put the Laken Riley Act on President Trump's desk in his first week in office because our committees were focused, ready to get it done.",
+    "The HALT Fentanyl Act 2025--that was one of the major crises in this country.",
+    "We passed the HALT Fentanyl Act.",
+    "Last year, we had the first rescissions bill in over 30 years.",
+    "We put pen to paper, $9 billion, the first-ever rescissions bill in 30 years.",
+    "We went around the room, and after a few hours of good conversation-- I won't repeat some of it here; maybe I will write a book one day--at the end of that conversation everybody in that room that was originally a ``no'' vote said that they would switch to ``yes'' if we got that major, major policy in the bill."
+   ]
+  },
   {
    "date": "2026-12-01",
    "source": "floor",

@@ -1,0 +1,96 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "stefanik",
+ "name": "Elise M. Stefanik",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "\"We know the #CCP (the Chinese Communist Party) has set up sleeper cells in our communities.",
+   "claimant": "Elise Stefanik",
+   "date": "2024-03-17",
+   "publisher": "PolitiFact",
+   "rating": "Depends on your definition",
+   "url": "https://politifact.com/article/2024/apr/29/are-there-really-chinese-sleeper-cells-operating-i/"
+  },
+  {
+   "claim": "Special counsel Robert Hur concluded that President Joe Biden \"is mentally unfit to stand trial.\"",
+   "claimant": "Elise Stefanik",
+   "date": "2024-02-14",
+   "publisher": "FactCheck.org",
+   "rating": "False",
+   "url": "https://www.factcheck.org/2024/02/republicans-distort-facts-on-special-counsel-decision-not-to-charge-biden/"
+  },
+  {
+   "claim": "“We’ve seen an 800% increase in the Swanton sector, which is the part of the northern border that I represent, in illegal crossings.”",
+   "claimant": "Rep. Elise Stefanik",
+   "date": "2024-01-28",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2024/feb/23/elise-stefanik/illegal-crossings-at-the-us-canada-border-increase/"
+  },
+  {
+   "claim": "Hunter Biden was \"laundering money\" and \"accepting bribes.\"",
+   "claimant": "Elise Stefanik",
+   "date": "2023-06-20",
+   "publisher": "FactCheck.org",
+   "rating": "Unsupported",
+   "url": "https://www.factcheck.org/2023/06/republican-claims-about-hunter-biden-offenses/"
+  },
+  {
+   "claim": "53% of Americans made aware of the Hunter Biden laptop story would have changed their vote in 2020.",
+   "claimant": "Rep. Elise Stefanik",
+   "date": "2023-02-09",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2023/feb/25/elise-stefanik/poll-on-voters-opinion-of-biden-laptop-story-needs/"
+  },
+  {
+   "claim": "New York City Mayor Eric Adams proposes to “ban chocolate milk.”",
+   "claimant": "Elise Stefanik",
+   "date": "2023-02-04",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2023/mar/08/elise-stefanik/does-eric-adams-want-ban-chocolate-milk-nyc-school/"
+  },
+  {
+   "claim": "\"Joe Biden continues to put America LAST by shipping pallets of baby formula to the southern border as American families face empty shelves.\"",
+   "claimant": "Elise Stefanik",
+   "date": "2022-05-13",
+   "publisher": "FactCheck.org",
+   "rating": "Spins the Facts",
+   "url": "https://www.factcheck.org/2022/05/border-patrol-required-to-provide-formula-to-detained-infants/"
+  },
+  {
+   "claim": "\"Over 800 pounds of fentanyl were seized at our Southern Border in October. This is Biden’s Border Crisis.\"",
+   "claimant": "Elise Stefanik",
+   "date": "2021-11-29",
+   "publisher": "FactCheck.org",
+   "rating": "Misleading",
+   "url": "https://www.factcheck.org/2021/12/analyzing-republican-attacks-on-biden-for-increase-in-fentanyl-seized/"
+  },
+  {
+   "claim": "“It is a fact that in December of 2020, Nancy Pelosi was made aware of potential security threats to the Capitol, and she failed to act.\"",
+   "claimant": "Elise Stefanik",
+   "date": "2021-07-29",
+   "publisher": "FactCheck.org",
+   "rating": "No Evidence",
+   "url": "https://www.factcheck.org/2021/07/republicans-shaky-no-evidence-attempt-to-cast-blame-on-pelosi-for-jan-6/"
+  },
+  {
+   "claim": "Every time outgoing New York Gov. Andrew Cuomo “says the firearm industry ‘is immune from lawsuits,’ it's false.”",
+   "claimant": "Elise Stefanik",
+   "date": "2021-07-06",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2021/aug/13/elise-stefanik/refereeing-andrew-cuomo-elise-stefanik-firearm-ind/"
+  },
+  {
+   "claim": "H.R. 1 would “prevent removal of ineligible voters from registration rolls.”",
+   "claimant": "Elise Stefanik",
+   "date": "2021-03-03",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2021/mar/04/elise-stefanik/gop-lawmaker-misleads-about-hr-1-and-removal-ineli/"
+  }
+ ]
+}

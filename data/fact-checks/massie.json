@@ -1,0 +1,24 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "massie",
+ "name": "Thomas Massie",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "Photos show an \"IRS recruiting program\" involving firearm training",
+   "claimant": "Thomas Massie",
+   "date": "2022-08-18",
+   "publisher": "AFP Fact Check",
+   "rating": "Misleading",
+   "url": "https://factcheck.afp.com/doc.afp.com.32GP3DN"
+  },
+  {
+   "claim": "Says Voltaire said, “To learn who rules over you, simply find out who you are not allowed to criticize.”",
+   "claimant": "Thomas Massie",
+   "date": "2022-01-30",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2022/jan/31/thomas-massie/gop-rep-thomas-massie-wrongly-credits-neo-nazis-qu/"
+  }
+ ]
+}

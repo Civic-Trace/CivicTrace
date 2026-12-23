@@ -2,12 +2,60 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "hurd",
  "name": "Jeff Hurd",
- "built": "2026-12-11",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 16,
-  "sentences": 32
+  "speeches": 20,
+  "sentences": 44
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FINISH THE ARKANSAS VALLEY CONDUIT ACT",
+   "title": "FINISH THE ARKANSAS VALLEY CONDUIT ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8135.htm",
+   "sentences": [
+    "I rise today in support of S. 296, the Finish the Arkansas Valley Conduit Act.",
+    "Mr. Speaker, let's finish what we started, and I urge my colleagues to support S. 296."
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: QUINAULT INDIAN NATION LAND TRANSFER ACT",
+   "title": "QUINAULT INDIAN NATION LAND TRANSFER ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8140.htm",
+   "sentences": [
+    "I rise today in support of S. 1514, the Quinault Indian Nation Land Transfer Act, introduced by Senator Maria Cantwell, and the companion to legislation introduced by my friend and colleague Congresswoman Emily Randall.",
+    "As chairman of the Subcommittee on Indian and Insular Affairs, one of the privileges of my service this Congress has been hearing directly from Tribal leaders about the issues that matter most to their communities.",
+    "Today, we have an opportunity to restore this land to the reservation by placing it into trust for the Quinault Indian Nation.",
+    "I urge my colleagues to support S. 1514."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SNOW WATER SUPPLY FORECASTING PROGRAM REAUTHORIZATION ACT OF 2026",
+   "title": "SNOW WATER SUPPLY FORECASTING PROGRAM REAUTHORIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7300.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today in support of S. 2437, the Snow Water Supply Forecasting Program Reauthorization Act of 2026.",
+    "This is the Senate companion to legislation that I introduced with my Colorado colleague Congressman Joe Neguse, which passed the House last December.",
+    "Mr. Speaker, I urge my colleagues to support S. 2437."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SAM GRAVES WATER RESOURCES DEVELOPMENT ACT OF 2026",
+   "title": "SAM GRAVES WATER RESOURCES DEVELOPMENT ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7327-2.htm",
+   "sentences": [
+    "As the chairman of the Subcommittee on Indian and Insular Affairs, this is something that is particularly important to me also as the Representative of Colorado's only federally recognized Tribes, the Ute Mountain Ute Tribe and the Southern Ute Indian Tribe.",
+    "Mr. Speaker, I rise today in support of H.R. 11424, the Sam Graves Water Resources Development Act.",
+    "I thank Chairman Graves, Ranking Member Larsen, and the Committee on Transportation and Infrastructure staff for their hard work to advance Colorado's priorities in this legislation, and I urge my colleagues to vote ``yes.''"
+   ]
+  },
   {
    "date": "2026-12-09",
    "source": "floor",

@@ -1,0 +1,16 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "raskin",
+ "name": "Jamie Raskin",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "\"There have been more massacres than days in 2022.\"",
+   "claimant": "Rep. Jamie Raskin",
+   "date": "2022-06-12",
+   "publisher": "FactCheck.org",
+   "rating": "Exaggerates",
+   "url": "https://www.factcheck.org/2022/06/democratic-congressman-exaggerates-number-of-gun-massacres/"
+  }
+ ]
+}

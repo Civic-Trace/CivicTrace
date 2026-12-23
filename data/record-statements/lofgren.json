@@ -2,12 +2,67 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "lofgren",
  "name": "Zoe Lofgren",
- "built": "2026-12-17",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 21,
-  "sentences": 78
+  "speeches": 24,
+  "sentences": 106
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: WEATHER RESEARCH AND FORECASTING INNOVATION REAUTHORIZATION ACT OF 2026",
+   "title": "WEATHER RESEARCH AND FORECASTING INNOVATION REAUTHORIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8072.htm",
+   "sentences": [
+    "We must ensure that NOAA has access to every available tool to improve the accuracy and timeliness of weather and climate information to effectively meet its mission in protecting people, property, and commerce.",
+    "Specifically, the bill modifies and extends key weather and climate research programs for hurricanes, tornadoes, tsunamis, drought, and harmful algal blooms.",
+    "The Nation's ability to protect lives, property, and national security depends on the uninterrupted flow of weather, climate, and ocean observations provided by NOAA's satellite system.",
+    "House Democrats opposed the removal of the term ``climate'' from this bill due to these timeline definitions.",
+    "Subseasonal to seasonal forecasting is considered climate prediction but climate prediction research beyond two years is essential for the improvement of all forecasting, including weather.",
+    "Additionally, in the FY2026 President's Budget Request for NOAA, the Administration's Office of Management and Budget proposed removing NASA as the acquisition agent for satellite systems.",
+    "However, NOAA lacks the requisite authorities, and NASA holds the federal government's expertise and capabilities in the development and acquisition of civil space systems.",
+    "Importantly, the success of the NOAA-NASA partnership exists only after disastrous previous acquisition and management efforts.",
+    "During the Science Committee's September 2025 markup of H.R. 5089, I offered and withdrew an amendment that would have explicitly affirmed NOAA's successful partnership with NASA on the acquisition of future operational environmental satellites, coordinated through the integrated NOAA-NASA program office under the Joint Agency Satellite Division of NASA's Goddard Space Flight Center.",
+    "Furthermore, in a hearing on January 13, 2026, NOAA confirmed the agency did not have the same procurement authorities as NASA and that NOAA retained NASA as the primary acquisition agent for satellite programs and projects.",
+    "S. 3923 does not authorize a change in NOAA's satellite acquisition strategy.",
+    "Mr. Speaker, I rise to support passage of S.3923, the Weather Act Reauthorization of 2026.",
+    "While I strongly support passage of the Weather Act Reauthorization Act, there are additional clarifications, context, and specific emphasis that I would like to note today to accurately convey legislative intent.",
+    "I strongly urge the President to sign this bill into law without delay."
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "title": "EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm",
+   "sentences": [
+    "The United States remains the world leader in advanced semiconductor design and fabrication.",
+    "I proudly supported the effort to re-shore semiconductor manufacturing with the passage of the CHIPS and Science Act in 2022.",
+    "And I strongly support efforts to prevent China from acquiring advanced semiconductor and AI-related manufacturing capabilities.",
+    "If silicon is the iron ore of our modern area, then semiconductor manufacturing equipment (SME) is the modern-day forge.",
+    "For that reason, I support much of S. 6088."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: NASA AUTHORIZATION ACT OF 2026",
+   "title": "NASA AUTHORIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7407.htm",
+   "sentences": [
+    "I am pleased to join Chairman Babin as the original cosponsor of this bill, the NASA Authorization Act of 2026, as Congress continues the long history of bipartisanship in supporting NASA.",
+    "This legislation underscores Congress' role in providing constancy of purpose for NASA's space exploration programs and the return of U.S. astronauts to the Moon.",
+    "In these efforts, the bill reaffirms NASA's lunar efforts to advance our next giant leap: human exploration of Mars.",
+    "As we saw just last week with the jaw-dropping first images released from the Nancy Grace Roman Space Telescope, NASA does much more than human spaceflight.",
+    "For example, it directs a mission to return Mars samples to Earth, authorizes a program to mature the technologies and concepts that will enable our next great astronomical observatories, and directs that NASA continue to leverage Earth science research for applications that benefit society.",
+    "Consider the powerful the response there was to last spring's successful Artemis II mission.",
+    "I am sad at what they have had to endure over the last 2 years with efforts to push them out the door through the Deferred Resignation Program, robbing them of their collective bargaining rights, gutting of equal opportunity programs, and now the attempt to chill Federal workers' speech and rights by requiring nondisclosure agreements.",
+    "I am going to urge my colleagues to vote ``yes'' on this bill, the NASA Authorization Act of 2026, so that we can send it immediately for Senate action and on to the President to sign into law.",
+    "I am committed to rebuilding our Nation's scientific enterprise, including the people who comprise it."
+   ]
+  },
   {
    "date": "2026-12-14",
    "source": "floor",

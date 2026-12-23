@@ -1,0 +1,24 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "crenshaw",
+ "name": "Dan Crenshaw",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "Says about 80% to 90% of people seeking asylum do not have a valid claim.",
+   "claimant": "Dan Crenshaw",
+   "date": "2019-05-17",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2019/may/17/dan-crenshaw/are-vast-majority-asylum-claims-without-merit/"
+  },
+  {
+   "claim": "Says HR 1 would \"legalize\" the kind of fraud found in North Carolina",
+   "claimant": "Dan Crenshaw",
+   "date": "2019-03-13",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2019/mar/13/dan-crenshaw/crenshaw-falsely-says-hr1-would-legalize-type-elec/"
+  }
+ ]
+}

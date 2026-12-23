@@ -1,0 +1,152 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "grothman",
+ "name": "Glenn Grothman",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "“Our government, wrongly, is saying if you’re born in this country you’re automatically an American citizen.”",
+   "claimant": "Glenn Grothman",
+   "date": "2023-12-01",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2024/jan/12/glenn-grothman/grothman-falsely-claims-birthright-citizenship-doe/"
+  },
+  {
+   "claim": "\"With three months remaining in the Fiscal Year, (the border patrol) has already encountered more illegal immigrants along the Southwest border\" than in any previous fiscal year.",
+   "claimant": "Glenn Grothman",
+   "date": "2022-07-18",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2022/aug/18/glenn-grothman/border-apprehensions-outpace-previous-years-analys/"
+  },
+  {
+   "claim": "\"Nearly 60% of all student loan debt is held by the rich and upper-middle class,\" so forgiveness would give the wealthy a \"financial windfall\" but not really help low-income people.",
+   "claimant": "Glenn Grothman",
+   "date": "2022-05-21",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2022/jun/10/glenn-grothman/grothman-mostly-right-who-would-benefit-student-lo/"
+  },
+  {
+   "claim": "Says President Joe Biden \"is trying to send taxpayer dollars to manufacturers overseas that do not abide by the same (carbon emission) standards we do at home.\"",
+   "claimant": "Glenn Grothman",
+   "date": "2022-02-03",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2022/mar/11/glenn-grothman/despite-made-america-goals-us-tax-dollars-would-go/"
+  },
+  {
+   "claim": "\"The US has made strides in reducing carbon emissions that other parts of the world have not.\"",
+   "claimant": "Glenn Grothman",
+   "date": "2022-02-03",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2022/mar/11/glenn-grothman/us-making-progress-cutting-greenhouse-gas-emission/"
+  },
+  {
+   "claim": "Says Joe Biden “shut down travel from 8 countries in response to the Omicron variant, but he refuses to require a #COVID19 test for illegal immigrants crossing our Southern border.”",
+   "claimant": "Glenn Grothman",
+   "date": "2021-11-30",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2021/dec/14/glenn-grothman/some-migrants-being-tested-covid-southern-border-o/"
+  },
+  {
+   "claim": "Says the U.S. National Archives put a ‘harmful content’ warning on our nation’s Founding documents.",
+   "claimant": "Glenn Grothman",
+   "date": "2021-09-22",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2021/sep/30/glenn-grothman/grothman-right-claim-harmful-content-warnings-plac/"
+  },
+  {
+   "claim": "“We have a record 9.3 million job openings in the U.S.”",
+   "claimant": "Glenn Grothman",
+   "date": "2021-06-08",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2021/jun/18/glenn-grothman/grothman-right-claim-93-million-jobs-are-open-us/"
+  },
+  {
+   "claim": "“We have encountered the largest surge of migrants (at the southern border) in the last 20 years.”",
+   "claimant": "Glenn Grothman",
+   "date": "2021-03-24",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2021/apr/12/glenn-grothman/grothman-miscalculates-claim-largest-surge-migrant/"
+  },
+  {
+   "claim": "A majority of Americans have voted for a party that … wants a world in which you cannot call your parents mom and dad.\"",
+   "claimant": "Glenn Grothman",
+   "date": "2021-01-05",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2021/jan/25/glenn-grothman/no-democrats-are-not-eliminating-right-americans-c/"
+  },
+  {
+   "claim": "Says the U.S. House’s COVID-19 relief bill, advanced by Democrats, “strips states of their right to administer elections.”",
+   "claimant": "Glenn Grothman",
+   "date": "2020-10-04",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2020/oct/09/glenn-grothman/us-rep-grothman-base-claim-covid-bill-strips-state/"
+  },
+  {
+   "claim": "Says a bill he sponsored would have made “it easier to get rid of bad cops”",
+   "claimant": "Glenn Grothman",
+   "date": "2020-06-16",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2020/jun/26/glenn-grothman/wisconsin-congressman-grothmans-bad-cop-bill-didnt/"
+  },
+  {
+   "claim": "“Research illustrates a clear correlation between vitamin D deficiencies and (higher) COVID-19 mortality rates.”",
+   "claimant": "Glenn Grothman",
+   "date": "2020-05-21",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2020/jun/08/glenn-grothman/glenn-grothman-target-about-tie-between-vitamin-d/"
+  },
+  {
+   "claim": "\"In #WI, over 44,000 jobs depend on trade with Mexico and Canada.\"",
+   "claimant": "Glenn Grothman",
+   "date": "2020-01-16",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2020/feb/26/glenn-grothman/wisconsin-lawmakers-jobs-claim-comes-short-one-wor/"
+  },
+  {
+   "claim": "Millionaires are eligible for food stamps, but \"Donald Trump came along and decided to put a stop to it.\"",
+   "claimant": "Glenn Grothman",
+   "date": "2019-10-02",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2019/oct/11/glenn-grothman/wisconsin-lawmakers-claim-millionaires-are-eligibl/"
+  },
+  {
+   "claim": "A provision in the first bill passed in by House Democrats would “allow the billions of dollars of aid we send to other countries to be used for abortions.”",
+   "claimant": "Glenn Grothman",
+   "date": "2019-02-20",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2019/feb/19/glenn-grothman/grothman-base-claim-us-tax-dollars-funding-abortio/"
+  },
+  {
+   "claim": "\"The past president (Barack Obama) brought Al Sharpton into the White House something like 80 times.\"",
+   "claimant": "Glenn Grothman",
+   "date": "2018-02-09",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2018/feb/09/glenn-grothman/gop-wisconsin-house-member-sharpton-visits-obama-w/"
+  },
+  {
+   "claim": "\"Planned Parenthood is the biggest abortion provider in the country.\"",
+   "claimant": "Glenn Grothman",
+   "date": "2017-05-15",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2017/may/15/glenn-grothman/glenn-grothman-says-planned-parenthood-leading-abo/"
+  }
+ ]
+}

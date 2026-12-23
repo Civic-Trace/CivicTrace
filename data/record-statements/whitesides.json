@@ -2,12 +2,25 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "whitesides",
  "name": "George Whitesides",
- "built": "2026-11-25",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 12,
-  "sentences": 27
+  "speeches": 13,
+  "sentences": 31
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "title": "EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm",
+   "sentences": [
+    "Third, it puts teeth behind those rules, verifying where exported chips end up, quadrupling maximum civil fines, stationing at least 30 enforcement officers abroad, and cracking down on large-scale theft of American AI models.",
+    "Cutting off smuggling and remote access alone could stretch America's AI lead from roughly 6 to 9 months today up to 24 months in the future.",
+    "We are at a critical moment for frontier AI, and we can't get safety right if China is racing right behind us.",
+    "Mr. Speaker, I urge a ``yes'' vote."
+   ]
+  },
   {
    "date": "2026-09-03",
    "source": "floor",

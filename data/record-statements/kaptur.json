@@ -2,12 +2,47 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "kaptur",
  "name": "Marcy Kaptur",
- "built": "2026-12-17",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 109,
-  "sentences": 777
+  "speeches": 112,
+  "sentences": 785
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: 119TH CONGRESS DYSFUNCTION",
+   "title": "119TH CONGRESS DYSFUNCTION",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8156-4.htm",
+   "sentences": [
+    "Our Constitution reads: We the People of the United States, in order to form a more perfect Union."
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SPOTTED LANTERNFLIES",
+   "title": "SPOTTED LANTERNFLIES",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-17/html/CREC-2026-12-17-pt1-PgH8043-4.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today to address a threat quietly gnawing at the heart of America's orchards, vineyards, and backyard trees: the invasive spotted lanternfly."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SAM GRAVES WATER RESOURCES DEVELOPMENT ACT OF 2026",
+   "title": "SAM GRAVES WATER RESOURCES DEVELOPMENT ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7327-2.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in strong support of H.R. 11424, the Water Resources Development Act of 2026, and urge my colleagues to vote in favor of its passage.",
+    "Specifically, this legislation incorporates seven standalone bills I introduced earlier this year, in addition to other provisions I formally requested be added to the legislation.",
+    "This provision matches H.R. 10383, which I introduced for the same purpose.",
+    "Therefore, I introduced H.R. 10383 to provide the Army Corps of Engineers streamlined authority to work with local governments and nonprofit organizations in the State of Ohio to create sites for beneficially reusing material dredged by the Corps from Federally maintained harbors in Ohio, including at the Port of Toledo in Lucas County and the Port of Sandusky in Erie County in my Congressional district.",
+    "This provision matches H.R. 10384, which I introduced for the same purpose.",
+    "This provision aligns with H.R. 10385, which I introduced earlier this year."
+   ]
+  },
   {
    "date": "2026-12-14",
    "source": "floor",

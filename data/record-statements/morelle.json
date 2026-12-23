@@ -2,12 +2,29 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "morelle",
  "name": "Joseph D. Morelle",
- "built": "2026-12-11",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 27,
-  "sentences": 278
+  "speeches": 28,
+  "sentences": 286
  },
  "statements": [
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: USCP EMPOWERMENT ACT OF 2026",
+   "title": "USCP EMPOWERMENT ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7395.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in support of H.R. 3334, the United States Capitol Police Empowerment Act of 2026.",
+    "Last year alone, the Capitol Police investigated nearly 15,000 threats and directions of interest against Members, their families, staff, and the Capitol grounds, which, of course, includes all of the visitors who come and spend time here in their Capitol.",
+    "While post-January 6 reforms have significantly strengthened the security here at the Capitol, the threat environment continues to evolve, and our response must evolve with it.",
+    "While right now the Capitol Police can and do identify and disable drones flown near the Capitol, the department lacks the clear, unambiguous statutory authority that other Federal agencies possess.",
+    "This bill would fix that and expressly authorize Capitol Police to detect, track, and, when necessary, disable a drone that poses a threat.",
+    "This bill is a measured but meaningful step toward ensuring the Capitol Police have the tools and authorities they need to protect Congress Members, staff, and visitors to the Capitol.",
+    "At the same time, as Capitol Police take on more and more as the threat environment evolves, the department must stay focused on its core mission: screening at our doors, interdicting vehicles, and assessing threats in time to act on them.",
+    "I encourage the department to work closely with its law enforcement partners as they further develop their own counterdrone capabilities."
+   ]
+  },
   {
    "date": "2026-12-09",
    "source": "floor",

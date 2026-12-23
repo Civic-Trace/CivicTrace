@@ -31,10 +31,11 @@ export const prevElection=(d,year)=>{const all=Object.keys(d?.years||{}).map(Num
 // The arrow's color (approved 2026-11-26): greener the more the share went up, redder the more it went down, from a
 // light tint at 1 point to the full color at TREND_FULL points or more. A CSS color for the arrow and its label.
 export const TREND_FULL=30;
-export function trendColor(delta){
+export function trendColor(delta,vars={}){
   if(!delta)return null;
+  const {good='--good',crit='--crit',mid='--ink-2'}=vars;
   const k=Math.round(35+65*Math.min(1,Math.abs(delta)/TREND_FULL));
-  return `color-mix(in oklab, var(${delta>0?'--good':'--crit'}) ${k}%, var(--ink-2))`;
+  return `color-mix(in oklab, var(${delta>0?good:crit}) ${k}%, var(${mid}))`;
 }
 // Points as the label under the arrow shows them: "+12 pts", "−35 pts".
 export const trendPoints=delta=>`${delta>0?'+':'−'}${Math.abs(delta)} pt${Math.abs(delta)===1?'':'s'}`;
@@ -60,3 +61,44 @@ export const SUPER_PAC_NAMES={C00571703:'Senate Leadership Fund',C00504530:'Cong
   C00484642:'Senate Majority PAC',C00865444:'WinSenate',C00892471:'MAGA Inc.',C00825851:'Make America Great Again Inc.',
   C00687103:'Americans for Prosperity Action',C00799031:'United Democracy Project',C00669259:'Future Forward PAC',C00492140:'American Bridge 21st Century',
   C00710848:'DMFI PAC',C00528554:'RJC Victory Fund',C00936724:'Elect Chicago Women',C00935049:'Affordable Chicago Now'};
+
+// ---------- A tracker over the years (approved 2026-12-23, Option D of the mockup) ----------
+// The share of the candidates a tracker's super PACs opposed who lost, of those whose race is called: {pct, n, lost, open, few},
+// or null when none is (or the file has no list yet). The list is x.opposed: [[name, profile, party, seat, dollars, elections, won]].
+export function lossShare(x,min=MIN_CANDIDATES){
+  const o=x?.opposed;if(!Array.isArray(o))return null;
+  const open=o.filter(c=>c[6]==null).length,n=o.length-open,lost=o.filter(c=>c[6]===0).length;
+  return n>0?{pct:Math.round(100*lost/n),n,lost,open,few:n<min}:null;
+}
+// One tracker in every election in the file, oldest first: [{year, results, through, money, backed (winShare), opposed (lossShare)}].
+// backed and opposed are null when nobody was backed or opposed with a race called; few: under MIN_CANDIDATES, never drawn as a share.
+export function trackerSeries(d,key){
+  return Object.keys(d?.years||{}).map(Number).sort((a,b)=>a-b).map(year=>{
+    const Y=d.years[year],x=Y.trackers?.[key];
+    return {year,results:Y.results||null,through:Y.through||null,money:hadMoney(x),gave:x?.kind==='funded'?x.gave||0:null,backed:winShare(x)&&{...winShare(x),won:x.supported.won},opposed:lossShare(x)};});
+}
+// How one side's share compares with the election before, as the cards say it (versus): {dir,delta,text} or null.
+export function seriesChange(series,i,side){
+  const now=series[i]?.[side],before=i>0?series[i-1]?.[side]:null,prev=series[i-1];
+  if(!prev)return null;
+  return versus(now,before,prev.year,prev.money);
+}
+// A gift total as the page says it: $80.5K, $1.2M.
+const gaveText=v=>v>=1e6?'$'+(v/1e6).toFixed(1).replace(/\.0$/,'')+'M':v>=1e3?'$'+(v/1e3).toFixed(1).replace(/\.0$/,'')+'K':'$'+Math.round(v);
+export {gaveText};
+// The lines of a year's hover card, each a list of [text, delta]: both shares, each with its change from the election before.
+// delta (points) is set on the arrow and its points only, so the page can color them (trendColor).
+export function yearTipLines(series,i){
+  const r=series[i],part=(side,label)=>{const w=r[side];
+    if(!r.money)return [[`${label}: no super PAC money that year`]];
+    if(!w)return [[side==='backed'&&r.gave>0?`${label}: none (it gave ${gaveText(r.gave)} to super PACs, but none got ${gaveText(FUNDED_CUTOFF)} or more)`:`${label}: none with a race called`]];
+    if(w.few)return [[`${label}: too few candidates to say (${w.n})`]];
+    const head=`${w.pct}% ${label} (${side==='backed'?w.won:w.lost} of ${w.n})`;
+    const v=seriesChange(series,i,side);
+    if(!v)return [[head]];
+    if(v.dir==='up'||v.dir==='down')return [[head+' · '],[`${v.dir==='up'?'▲ +':'▼ −'}${Math.abs(v.delta)} pt${Math.abs(v.delta)===1?'':'s'}`,v.delta],[` from ${series[i-1][side].pct}% in ${series[i-1].year}`]];
+    return [[head+' · '+(v.dir==='same'?`same as ${series[i-1].year}`:v.text.charAt(0).toLowerCase()+v.text.slice(1))]];};
+  return [[[`${r.year}${r.results==='site'?' (race calls, not official)':''}`]],part('backed','Backed won'),part('opposed','Opposed lost')];
+}
+// The same as plain text, one line each.
+export const yearTip=(series,i)=>yearTipLines(series,i).map(l=>l.map(x=>x[0]).join('')).join('\n');

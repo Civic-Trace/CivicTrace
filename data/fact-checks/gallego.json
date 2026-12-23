@@ -2,16 +2,8 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "gallego",
  "name": "Ruben Gallego",
- "built": "2026-12-17",
+ "built": "2026-12-23",
  "claims": [
-  {
-   "claim": "Kari Lake is \"currently suing to be reinstated as governor.\"",
-   "claimant": "Ruben Gallego",
-   "date": "2024-10-11",
-   "publisher": "PolitiFact",
-   "rating": "Mostly accurate",
-   "url": "https://politifact.com/article/2024/oct/10/fact-checking-the-arizona-senate-debate-between-ru/"
-  },
   {
    "claim": "“MAGA Republicans like Kari Lake support Project 2025, which would raise the retirement age for 73% of Arizonans.”",
    "claimant": "Ruben Gallego",

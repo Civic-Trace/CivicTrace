@@ -155,35 +155,48 @@ export function acrossComponent(person,across){
   if(!have.length)return {...none(`Fewer than ${ACROSS_MIN.bills} sponsored bills and ${ACROSS_MIN.cosponsored} cosponsorships this Congress`),bills,cross};
   return {complete:true,value:have.reduce((t,x)=>t+x.value,0)/have.length,bills,cross,congress:across.congress,chamber:r.chamber,why:null};
 }
-// A president's Effectiveness (approved Dec. 15, 2026): Agenda Enacted, the share of the bills the White House formally
-// supported (a Statement of Administration Policy that supports the bill) that became law in the term, against the
-// median share of the three completed terms before it (Obama's second, Trump's first and Biden's).
-//   Agenda Enacted = 100% × min(1, their term's share ÷ the median of those three shares); minimum 10 supported bills in
-//   each of the four terms. A term whose bill files or statements aren't read yet is unknown, and waits the whole score.
-// stats: public/exec-actions.json "effectiveness": {current: 'trump2', terms: [{id, label, benchmark, supported, enacted, unread: [congresses]}]}.
-export const AGENDA={minSupported:10};
-export function agendaEnacted(stats){
+// A president's Effectiveness (approved Dec. 22, 2026; replaces Agenda Enacted of Dec. 15): their pushes on Congress. A push is a bill
+// (or a family of bills that are the same push) the White House formally supported in a Statement of Administration Policy; each push
+// weighs 1 to 3 by how many months it was pressed (1 + min(2, months ÷ 6)) and earns credit 1 when it became law in the term, 0 when
+// it died, and a sourced partial credit (0.5) when a law passed part of the ask. A push whose Congress is still sitting is pending,
+// never failed early.
+//   Push success = Σ weight × credit ÷ Σ weight, over the pushes with an outcome
+//   Effectiveness = 100% × min(1, their term's success ÷ the median of the three completed terms before: Obama 2013–2017, Trump
+//   2017–2021, Biden 2021–2025); minimum 10 pushes with an outcome in each of the four terms.
+// A term whose bill files or statements aren't read yet is unknown, and waits the whole score. A term with pending pushes waits too (a
+// score with a third of the pushes unresolved would be only the wins so far): it shows the range between "none of the pending ones
+// pass" and "pending ones left out", and becomes final when its Congress ends.
+// stats: public/exec-actions.json "effectiveness": {current: 'trump2', terms: [{id, label, benchmark, pushes, resolved, pending, rate,
+// rateIfPendingFailed, unread: [congresses], statementsUnread, unknownBills, list}]}.
+export const PUSHES={minResolved:10};
+export function pushesScore(stats){
   const terms=stats?.terms||[],cur=terms.find(t=>t.id===stats?.current),bench=terms.filter(t=>t.benchmark);
-  const share=t=>t.supported>0?t.enacted/t.supported:null;
+  const pc=v=>`${(v*100).toFixed(1)}%`;
   const waits=[];
   const check=t=>{if(!t)return 'not read yet';if(t.statementsUnread)return 'the White House statements back to its start aren\'t read yet';if(t.unread?.length)return `the ${t.unread.join(', ')} Congress bill files aren't read yet`;
-    if(!(t.supported>=AGENDA.minSupported))return `only ${t.supported||0} supported bills read (it takes ${AGENDA.minSupported})`;return null;};
+    if(t.unknownBills)return `${t.unknownBills} supported bills aren't in the bill files yet`;
+    if(!(t.resolved>=PUSHES.minResolved))return `only ${t.resolved||0} pushes with an outcome (it takes ${PUSHES.minResolved})`;return null;};
   const why=check(cur);if(why)waits.push(`${cur?.label||'This term'}: ${why}`);
   if(bench.length<3)waits.push('the three comparison terms (Obama 2013–2017, Trump 2017–2021, Biden 2021–2025) aren\'t all read yet');
-  for(const t of bench){const w=check(t);if(w)waits.push(`${t.label}: ${w}`);}
-  const sh=bench.map(share).filter(x=>x!=null).sort((a,b)=>a-b),median=sh.length===3?sh[1]:null;
-  if(waits.length||!median)return {pct:null,share:cur?share(cur):null,median,why:`Waiting: ${waits.join('; ')||'no comparison yet'}`,terms};
-  const v=100*Math.min(1,share(cur)/median);
-  return {pct:round1(v),share:share(cur),median,why:null,terms};
+  for(const t of bench){const w=check(t);if(w)waits.push(`${t.label}: ${w}`);if(t.pending)waits.push(`${t.label}: ${t.pending} pushes still pending`);}
+  const sh=bench.map(t=>t.rate).filter(x=>x!=null).sort((a,b)=>a-b),median=sh.length===3?sh[1]:null;
+  const rel=r=>median&&r!=null?round1(100*Math.min(1,r/median)):null;
+  if(!waits.length&&median&&cur.pending>0){
+    const low=rel(cur.rateIfPendingFailed),high=rel(cur.rate);
+    return {pct:null,rate:cur.rate,median,low,high,pending:cur.pending,why:`Waiting: ${cur.pending} of ${cur.pushes} pushes are still pending in a Congress that hasn't ended. If none of them pass the score is ${low}%; leaving them out it is ${high}%. It is final when the Congress ends`,terms};
+  }
+  if(waits.length||!median)return {pct:null,rate:cur?.rate??null,median,why:`Waiting: ${waits.join('; ')||'no comparison yet'}`,terms};
+  return {pct:rel(cur.rate),rate:cur.rate,median,why:null,terms};
 }
 export function showsUp(person,{attendance=null,getItDone=null,across=null,asOfYear=null}={}){
   const r=showsUpMembers(person,{attendance,getItDone,across,asOfYear});
   if(!person?.office)return r;
-  const e=agendaEnacted(person.execEffectiveness),g=e.pct!=null?graded(e.pct):null,pc=v=>`${(v*100).toFixed(1)}%`;
-  const note=e.pct!=null?`${e.terms.find(t=>t.id===person.execEffectiveness.current).enacted} of ${e.terms.find(t=>t.id===person.execEffectiveness.current).supported} bills the White House supported became law (${pc(e.share)}); the median of the three terms before is ${pc(e.median)}`:e.why;
-  return {...r,...g,pct:g?.pct??null,basis:g?'agenda':null,agenda:e,
-    parts:[{key:'agenda',label:'Agenda Enacted',value:e.pct,weight:e.pct!=null?1:0,base:1,note}],
-    why:g?null:e.why,needs:[['The White House\'s formal positions on bills, four terms back to 2013 (American Presidency Project)',!!person.execEffectiveness?.terms?.length],['Which of those bills became law (GovInfo bill files, 113th Congress on)',e.pct!=null]]};
+  const e=pushesScore(person.execEffectiveness),g=e.pct!=null?graded(e.pct):null,pc=v=>`${(v*100).toFixed(1)}%`;
+  const cur=person.execEffectiveness?.terms?.find(t=>t.id===person.execEffectiveness.current);
+  const note=e.pct!=null?`Weighted success of ${cur.resolved} pushes on Congress is ${pc(e.rate)}; the median of the three completed terms before is ${pc(e.median)}`:e.why;
+  return {...r,...g,pct:g?.pct??null,basis:g?'pushes':null,pushes:e,
+    parts:[{key:'pushes',label:'Pushes on Congress',value:e.pct,weight:e.pct!=null?1:0,base:1,note}],
+    why:g?null:e.why,needs:[['The White House\'s formal positions on bills, four terms back to 2013 (American Presidency Project)',!!person.execEffectiveness?.terms?.length],['Which of those bills became law (GovInfo bill files, 113th Congress on)',!!person.execEffectiveness?.terms?.length&&!e.why?.includes('bill files')],['Every push decided (the 119th Congress ends Jan. 3, 2027)',e.pct!=null]]};
 }
 function showsUpMembers(person,{attendance=null,getItDone=null,across=null,asOfYear=null}={}){
   const a=showingUpComponent(person,attendance,{asOfYear}),d=getItDoneComponent(person,getItDone),x=acrossComponent(person,across);
@@ -226,84 +239,86 @@ export const UNBOUGHT={
 };
 // Each part in plain words, and why it's good or bad (Nov. 29, 2026; shown when the part's name is hovered), by part key.
 export const UNBOUGHT_MEANING={
-  donor:['Points for how much of their money comes from regular people giving small amounts, like $200 or less. Checks of $2,000 or more count for little.',
-    'When most of the money comes from lots of everyday voters, those voters are who they answer to, not a few wealthy donors.'],
-  pac:['Points off for money from PACs (political action committees), groups that pool money to back candidates. Corporate and lobbyist PACs cost the most, union and issue PACs the least.',
-    'PACs give to win access and influence, so their money can pull a politician toward what those groups want.'],
-  reliance:['Points off for how much of their money comes from PACs of any kind. The bigger the share, the more off.',
-    'A politician whose campaign depends on PAC money has a harder time voting against those PACs.'],
-  earmarks:['Points off for donations a group collected from its members and handed over together, like checks gathered by AIPAC or Club for Growth. Donation sites like ActBlue and WinRed don\'t count.',
-    'Each gift may be small, but the group gets credit for the whole pile, and it can expect a say in return.'],
-  stocks:['Points off for owning stock in individual companies, based on what it\'s worth. Mutual funds and blind trusts don\'t count.',
-    'When they own part of a company, their votes on laws that affect it can help their own wallet, which may not be what\'s best for the public.'],
-  trades:['Points off for how often, and for how much, they bought or sold stocks while in office. It isn\'t proof of insider trading: a formal accusation would show under Ethics Record.',
-    'Lawmakers get inside information, like closed-door briefings, before the public. Trading in office lets them profit from it, which would be insider trading, even when no one has shown they did.'],
-  bonuses:['Extra points for three things: no corporate PAC money (+5); no money from tracked lobbies like Big Pharma or Big Oil (+5); owning no individual stocks (+1).',
-    'With no money ties to those interests, there\'s less pulling on their votes.'],
-  pledges:['One extra point for each of four reforms they back by signing a pledge or (co)sponsoring a bill: no corporate PAC money, a ban on former members lobbying, a ban on stock trading in Congress, and overturning Citizens United. Broken pledges don\'t count.',
-    'It shows they\'re willing to limit money\'s influence on everyone, themselves included.'],
+  donor:['Points for money from small gifts ($200 or less). Checks of $2,000+ count for little.',
+    'Mostly-small-donor campaigns answer to everyday voters, not a few rich donors.'],
+  pac:['Points off for PAC money. Corporate and lobbyist PACs cost the most; union and issue PACs the least.',
+    'PACs give to win access and influence.'],
+  reliance:['Points off for the share of their money that comes from PACs of any kind.',
+    'Depending on PAC money makes it harder to vote against those PACs.'],
+  earmarks:['Points off for donations a group collects from its members and hands over together, like AIPAC or Club for Growth. ActBlue and WinRed don\'t count.',
+    'Each gift is small, but the group gets credit for the whole pile.'],
+  stocks:['Points off for owning individual stocks, by value. Mutual funds and blind trusts don\'t count.',
+    'Their votes on laws that affect a company can help their own wallet.'],
+  trades:['Points off for how often and how much they traded stocks in office. It isn\'t proof of insider trading; a formal accusation shows under Ethics Record.',
+    'Lawmakers get inside information first. Trading in office could profit from it, which would be insider trading, even when no one has shown they did.'],
+  bonuses:['Extra points for three things: no corporate PAC money (+5), no tracked-lobby money like Big Pharma or Big Oil (+5), no individual stocks (+1).',
+    'Fewer money ties means less pull on their votes.'],
+  pledges:['One extra point for each of four reforms they back by pledge or bill: no corporate PAC money, a ban on ex-member lobbying, a stock-trading ban, overturning Citizens United. Broken pledges don\'t count.',
+    'Shows they\'ll limit money\'s influence, themselves included.'],
 };
 // The other graded scores' parts in plain words, and why each is good or bad (Nov. 29, 2026; shown when a part's name is
 // hovered), by score and part key. Big Money Independence's are UNBOUGHT_MEANING; Ideology, a position, has none yet.
 export const PART_MEANING={
   // Trustworthy's two parts (Dec. 2, 2026); the promise verdicts are under word.
   trust:{
-    promises:['Their promises to voters, in their own words or implied by the backing they ran on, checked against what they did afterward.','Voters choose people on what they say they will do.'],
-    truth:['Their claims as rated by independent fact-checkers, and what they say about how they voted checked against the roll calls.','You can only judge someone by what they say if what they say is true.']},
+    promises:['Their promises to voters, stated or implied, checked against what they later did.','Voters choose on what candidates say they\'ll do.'],
+    truth:['Their claims as rated by fact-checkers, and what they say about their votes checked against the roll calls.','What they say only helps you judge them if it\'s true.']},
   word:{
-    kept:['Promises they followed through on with their votes or bills.','Doing what you told voters is the whole point of a promise.'],
-    partly:['Promises they acted on only in part; each counts half.','Getting part of the way still means something, but less than keeping it.'],
+    kept:['Promises they followed through on with votes or bills.','Doing what you told voters is the point of a promise.'],
+    partly:['Promises acted on in part; each counts half.','Partway still means something, but less.'],
     broken:['Promises their own votes went against.','Voters were told one thing and got the opposite.'],
-    alleged:['Promises to act where they did nothing for a long time while others acted; counted the same as broken.','Doing nothing on a promise can break it as surely as voting against it.'],
-    waiting:['Promises a reviewer still has to decide, ones with no action or test yet, and vague ones.','A promise only counts once the record settles it.']},
+    alleged:['Promises where they did nothing for a long time while others acted. Counted like broken.','Doing nothing can break a promise as surely as a vote against it.'],
+    waiting:['Promises a reviewer still has to decide: no action or test yet, or too vague.','A promise only counts once the record settles it.']},
   showsup:{
     attendance:['How many of their roll-call votes they actually cast.','You can\'t represent anyone on a vote you skip.'],
-    lawmaking:['How far the bills they sponsor get, compared with others in their party.','Writing a bill is easy; getting it through committee and passed is the job.'],
-    across:['How often their bills win cosponsors from the other party, and how often they back the other party\'s bills.','Most laws need votes from both parties to pass.']},
+    lawmaking:['How far their bills get compared with others in their party.','Writing a bill is easy; passing it is the job.'],
+    across:['How often their bills win cross-party cosponsors, and how often they back the other party\'s bills.','Most laws need both parties.']},
   aboveboard:{
-    outside:['Points off for outside pay, board seats or job deals from groups with business before their committees.','Money from those groups can pull their votes away from the public.'],
-    gifts:['Points off for gifts and paid trips from groups with business before them.','Gifts buy goodwill, which is why the rules limit them.'],
-    tradeConflicts:['Points off for stock trades in industries their committees oversee, near related votes, or in donors\' companies.','Those are the trades where inside knowledge could pay off.'],
-    dodger:['Points off for filing their stock trade and annual reports late or not at all.','Late reports keep trades hidden until it\'s too late to ask about them.'],
-    legal:['Points off for cases against them: findings, open investigations and allegations, with old closed cases counting less.','Lawmakers should follow the laws they write.']},
+    outside:['Points off for outside pay, board seats or job deals from groups with business before their committees.','That money can pull votes away from the public.'],
+    gifts:['Points off for gifts and paid trips from groups with business before them.','Gifts buy goodwill, which is why rules limit them.'],
+    tradeConflicts:['Points off for trades in industries their committees oversee, near related votes, or in donors\' companies.','Inside knowledge could pay off there.'],
+    dodger:['Points off for filing stock trade and annual reports late or not at all.','Late reports hide trades until it\'s too late to ask.'],
+    legal:['Points off for cases against them: findings, open investigations and allegations. Old closed cases count less.','Lawmakers should follow the laws they write.']},
   peoplefirst:{
-    action:['How often their votes and bills favor working people over the wealthy and corporations.','It shows whose side they take when the two want different things.'],
-    cci:['How closely their votes follow their business funders\' positions and the bills those funders lobbied on.','Siding with your funders over your voters is the warning sign this looks for.']},
+    action:['How often their votes and bills favor working people over the wealthy and corporations.','Shows whose side they take when the two conflict.'],
+    cci:['How closely their votes follow their business funders\' positions and the bills those funders lobbied on.','Siding with funders over voters is the warning sign.'],
+    exec:['How often a president\'s executive orders favor working people over the wealthy and corporations.','Much presidential power is used by order, not by signing bills.']},
 };
 // One plain example of what each part is (Dec. 18, 2026), the third row of its hover card: no calculation, just what the
 // thing looks like, with made-up cases. Added to the [what, why] pairs above, so each entry is [what, why, example].
 const MEANING_EXAMPLE={
   big:{
-    donor:'A campaign funded mostly by thousands of $25 and $50 online gifts scores high here. One funded mostly by $2,900 checks from a few hundred wealthy donors scores low.',
-    pac:'A campaign that takes checks from a big company\'s PAC and a lobbyist\'s PAC loses more than one that takes a check from a union\'s PAC.',
-    reliance:'If most of a campaign\'s money arrives in PAC checks, it loses far more than one where PACs gave a small slice.',
-    earmarks:'A group collects $2,900 checks from its members, bundles them and hands the pile to the campaign. The group gets the credit for all of it.',
-    stocks:'Owning shares of an oil company and a bank counts. A mutual fund or a blind trust the member doesn\'t control does not.',
-    trades:'A member who buys and sells shares of companies several times a year while in office. A member who owns stock but never trades it has no trading penalty.',
-    bonuses:'A campaign that took no corporate PAC money and none from a tracked lobby earns the bonus. One that took a single check from a drug company\'s PAC does not.',
-    pledges:'A member who signed the pledge to take no corporate PAC money, or who cosponsored a bill to ban stock trading in Congress, earns a point for it.'},
+    donor:'Thousands of $25 gifts score high. A few hundred $2,900 checks score low.',
+    pac:'A check from a big company\'s PAC costs more than one from a union\'s PAC.',
+    reliance:'Mostly PAC checks loses far more than a small PAC slice.',
+    earmarks:'A group bundles $2,900 checks from members and delivers them together.',
+    stocks:'Shares of an oil company count. A mutual fund does not.',
+    trades:'Trading shares several times a year costs points. Owning stock and never trading costs none here.',
+    bonuses:'No corporate PAC money earns the bonus. One drug-company PAC check loses it.',
+    pledges:'Cosponsoring a bill to ban stock trading in Congress earns a point.'},
   trust:{
-    promises:'They promised voters to cap insulin prices, and later voted for a bill that does it. That promise is checked against the vote.',
-    truth:'They say a bill "cut taxes for everyone" and a fact-checker rates that False. Or they say "I voted against the bill" and the roll call shows they did.'},
+    promises:'Promised an insulin price cap, then voted for one: checked against the vote.',
+    truth:'Says a bill \'cut taxes for everyone\' and a fact-checker rates it False.'},
   word:{
-    kept:'They promised to back a cap on insulin prices and then voted for it.',
-    partly:'They promised to lower prescription drug costs, and backed a bill that lowers the price of only one kind of drug.',
-    broken:'They promised to back a cap on insulin prices and then voted against it.',
-    alleged:'They promised to act on childcare costs, then for a year introduced and voted on nothing about it while others in their chamber did.',
-    waiting:'A promise about a bill that hasn\'t come to a vote yet, or one too vague to test, like "I will fight for families".'},
+    kept:'Promised to back an insulin cap, then voted for it.',
+    partly:'Promised lower drug costs, backed a bill that lowers one kind of drug.',
+    broken:'Promised to back an insulin cap, then voted against it.',
+    alleged:'Promised to act on childcare costs, then a year of nothing while others acted.',
+    waiting:'A vague promise like "I will fight for families" can\'t be tested.'},
   showsup:{
-    attendance:'A senator who skips the vote on a bill because of a campaign trip has a missed vote. One who votes on nearly every bill has none.',
-    lawmaking:'A member whose bills often get out of committee and pass does well here. One whose bills never leave the committee does not.',
-    across:'A Republican whose bill draws a Democratic cosponsor, or who cosponsors a Democrat\'s bill, is working across the aisle.'},
+    attendance:'Skipping a vote for a campaign trip is a missed vote.',
+    lawmaking:'Bills that pass score well. Bills stuck in committee don\'t.',
+    across:'A Republican who cosponsors a Democrat\'s bill is reaching across.'},
   aboveboard:{
-    outside:'A member who sits on a banking committee and takes a board seat at a bank, or a consulting fee from one, loses points here.',
-    gifts:'A paid trip to a resort conference from a trade group that lobbies their committee counts. Coffee with a constituent does not.',
-    tradeConflicts:'A member on the energy committee who buys oil company shares just before a vote on drilling rules.',
-    dodger:'A stock trade reported eight months after the 45-day deadline, or an annual report never filed.',
-    legal:'An FEC fine for filing campaign paperwork late is a confirmed finding. A complaint no one has decided yet is an allegation, which counts less.'},
+    outside:'A banking-committee member who takes a bank board seat loses points.',
+    gifts:'A paid resort trip from a lobbying trade group counts. Coffee with a constituent doesn\'t.',
+    tradeConflicts:'An energy-committee member buys oil shares just before a drilling vote.',
+    dodger:'A trade reported eight months past the 45-day deadline.',
+    legal:'A late-filing FEC fine is a confirmed finding. An undecided complaint is an allegation and counts less.'},
   peoplefirst:{
-    action:'A vote to raise the minimum wage favors working people. A vote for a tax break aimed at big corporations favors the other side.',
-    cci:'A member whose biggest funders are pharma companies, and who votes their way on drug pricing more than others in their party do.'},
+    action:'Voting to raise the minimum wage favors workers. A big-corporation tax break favors the other side.',
+    cci:'Top funders are pharma companies, and they vote the pharma way on drug pricing more than their party.',
+    exec:'An order ending federal workers\' bargaining rights favors the other side.'},
 };
 for(const [k,v] of Object.entries(MEANING_EXAMPLE.big))UNBOUGHT_MEANING[k].push(v);
 for(const [score,m] of Object.entries(MEANING_EXAMPLE))if(score!=='big')for(const [k,v] of Object.entries(m))PART_MEANING[score][k].push(v);
@@ -594,6 +609,11 @@ export function aboveBoard(person,{trades=null,conflicts=null,asOfYear=null}={})
   const pc=person?.office&&person.execTradeCounts?.n>0?person.execTradeCounts:null;
   const dodger=pc?disclosureDodger([],person?.annualDisclosures||[],{counts:pc}):disclosureDodger(checked.rows,person?.annualDisclosures||[],{covered,why:trades?.why});
   if(!pc&&covered&&!checked.rows.length){dodger.index=null;dodger.why='No trades to report';}
+  // Read and no trades reported (a label only; no score, weight or minimum changes): in a blind trust the part doesn't apply,
+  // otherwise there is just nothing to report. 'waiting' stays for reports not read, filed on paper, or 1 to 4 trades.
+  const noTrades=!pc&&covered&&!checked.rows.length,trust=noTrades&&person?.holdings?.status==='blind-trust';
+  const noTradeNote=trust?'Doesn\'t apply: stocks are in a blind trust, and no trades were reported':'No trades to report';
+  const noTradeState=trust?'blind-trust':noTrades?'no-trades':null;
   const coi=conflictsComponent(person,conflicts);
   // A president's gifts are every gift on his OGE report's Part 9 (approved Dec. 18, 2026): he has no committee to decide whose
   // gifts count, and the members' Gifts & Travel formula applies to all of them.
@@ -605,8 +625,8 @@ export function aboveBoard(person,{trades=null,conflicts=null,asOfYear=null}={})
   const parts=[
     {key:'outside',label:'Outside Income & Conflicts',index:idx.outside,points:idx.outside==null?null:-round1(W.outside/wsum*idx.outside),note:coi.complete?null:coi.why},
     {key:'gifts',label:'Gifts & Travel',index:idx.gifts,points:idx.gifts==null?null:-round1(W.gifts/wsum*idx.gifts),note:coi.complete?null:eg?`${eg.count} gifts worth $${Math.round(eg.total).toLocaleString('en-US')} on his OGE report, every one counted`:coi.why},
-    {key:'tradeConflicts',label:'Trade Conflicts',index:tc.index,points:tc.index==null?null:-round1(W.tradeConflicts/wsum*tc.index),note:tc.why||(tc.none?'No trades in the reports read':`${tc.n} trades`)},
-    {key:'dodger',label:'Stock Disclosure Dodger',index:dodger.index,points:dodger.index==null?null:-round1(W.dodger/wsum*dodger.index),note:dodger.why||`${dodger.late||0} late or missing of ${pc?pc.n:checked.rows.length} trade reports (due within ${LATE_DAYS} days)`},
+    {key:'tradeConflicts',label:'Trade Conflicts',index:tc.index,points:tc.index==null?null:-round1(W.tradeConflicts/wsum*tc.index),note:noTrades?noTradeNote:tc.why||(tc.none?'No trades in the reports read':`${tc.n} trades`),state:noTradeState},
+    {key:'dodger',label:'Stock Disclosure Dodger',index:dodger.index,points:dodger.index==null?null:-round1(W.dodger/wsum*dodger.index),note:noTrades?noTradeNote:dodger.why||`${dodger.late||0} late or missing of ${pc?pc.n:checked.rows.length} trade reports (due within ${LATE_DAYS} days)`,state:noTradeState},
     {key:'legal',label:'Legal Trouble',index:reviewed?legal.index:null,points:reviewed?-round1(legal.index):null,note:reviewed?`${legal.finding} confirmed, ${legal.open} open, ${legal.allegation} unresolved allegation${legal.allegation===1?'':'s'}, ${legal.closed} closed without a finding`:'Not reviewed yet'},
   ];
   const needs=[['Financial disclosures read (income, gifts, trips, trades and filing dates)',covered||coi.complete],['Connections checked (lobbying, contracts, foreign-agent filings, committees, votes)',coi.complete],['Legal records reviewed (court, ethics and enforcement cases)',reviewed]];
@@ -632,17 +652,26 @@ export function behaviorCci({businessVotes=null,lobbied=null}={}){
   return {index:round1(used.reduce((t,k)=>t+W[k]*parts[k],0)/w),parts,used,lobbied,why:null};
 }
 // v: pvpScore() of their actions on scored bills ({pct, nPeople, nProfit, n, people, profit}); cci: behaviorCci().
-export function peopleFirst(v,cci){
-  const bills=v?.pct??null,on=bills!=null&&cci?.index!=null;
+// ex: pvpScore() of a president's scored executive orders (Executive Action, proposed Dec. 22, 2026), null for everyone else.
+// With it, Legislative Action (laws) and Executive Action (orders) split the action share equally; either one alone when the
+// other has under MIN_PVP_ACTIONS scored actions. Without ex nothing changes.
+export const EXECUTIVE_SPLIT=0.5;
+export function peopleFirst(v,cci,ex=null){
+  const leg=v?.pct??null,exe=ex?.pct??null;
+  const bills=leg!=null&&exe!=null?(1-EXECUTIVE_SPLIT)*leg+EXECUTIVE_SPLIT*exe:leg??exe;
+  const on=bills!=null&&cci?.index!=null;
   const raw=bills==null?null:on?PEOPLE_FIRST.action*bills+PEOPLE_FIRST.cci*(100-cci.index):bills;
-  const nBills=new Set((v?.scored||[]).map(x=>x.credit||x.bill)).size,F=PEOPLE_FIRST.firm;
-  const firm=(v?.n||0)>=F.actions&&nBills>=F.bills,provisional=raw!=null&&!firm?{pct:round1(raw),n:v.n,bills:nBills}:null;
+  const all=[...(v?.scored||[]),...(ex?.scored||[])],nAll=all.length;
+  const nBills=new Set(all.map(x=>x.credit||x.bill)).size,F=PEOPLE_FIRST.firm;
+  const firm=nAll>=F.actions&&nBills>=F.bills,provisional=raw!=null&&!firm?{pct:round1(raw),n:nAll,bills:nBills}:null;
   const shown=provisional?null:raw;
-  return {...graded(shown),pct:shown==null?null:round1(shown),raw,bills,cci,blended:on,v,provisional,
-    parts:[{key:'action',label:'Legislative Action',value:bills,weight:on?PEOPLE_FIRST.action:1,note:v?.n?`${v.nPeople} for working people, ${v.nProfit} for profit, of ${v.n} scored actions`:'No scored actions yet'},
-      {key:'cci',label:'Corporation Compromised',value:cci?.index??null,weight:on?PEOPLE_FIRST.cci:0,note:cci?.why||`100 − ${ix1(cci.index)} = ${ix1(100-cci.index)} counts`}],
-    why:raw==null?`Needs at least ${MIN_PVP_ACTIONS} scored actions (${v?.n||0} so far)`:provisional?`Provisional: based on only ${provisional.n} scored action${provisional.n===1?'':'s'} on ${provisional.bills} bill${provisional.bills===1?'':'s'}; a grade needs ${F.actions} actions on at least ${F.bills} bills`:null,
-    needs:[['Votes and bills, each scored by who gains and which groups took sides',!!v?.n],[`At least ${F.actions} scored actions on ${F.bills} different bills`,firm],['Business funders\' positions and the bills they lobbied on',cci?.index!=null],['How they voted against their own party on those votes (counted when available)',cci?.parts?.businessVotes!=null]]};
+  const both=leg!=null&&exe!=null,wA=on?PEOPLE_FIRST.action:1;
+  const parts=[{key:'action',label:'Legislative Action',value:leg,weight:both?round1(wA*(1-EXECUTIVE_SPLIT)*1000)/1000:wA,note:v?.n?`${v.nPeople} for working people, ${v.nProfit} for profit, of ${v.n} scored actions`:'No scored actions yet'},
+      {key:'cci',label:'Corporation Compromised',value:cci?.index??null,weight:on?PEOPLE_FIRST.cci:0,note:cci?.why||`100 − ${ix1(cci.index)} = ${ix1(100-cci.index)} counts`}];
+  if(ex)parts.push({key:'exec',label:'Executive Action',value:exe,weight:both?round1(wA*EXECUTIVE_SPLIT*1000)/1000:(exe!=null?wA:0),note:ex.n?`${ex.nPeople} for working people, ${ex.nProfit} for profit, of ${ex.n} scored executive orders`:'No scored executive orders yet'});
+  return {...graded(shown),pct:shown==null?null:round1(shown),raw,bills,cci,blended:on,v,ex:ex||null,provisional,parts,
+    why:raw==null?`Needs at least ${MIN_PVP_ACTIONS} scored actions (${nAll} so far)`:provisional?`Provisional: based on only ${provisional.n} scored action${provisional.n===1?'':'s'} on ${provisional.bills} bill${provisional.bills===1?'':'s'}; a grade needs ${F.actions} actions on at least ${F.bills} bills`:null,
+    needs:[['Votes and bills, each scored by who gains and which groups took sides',!!nAll],[`At least ${F.actions} scored actions on ${F.bills} different bills`,firm],['Business funders\' positions and the bills they lobbied on',cci?.index!=null],['How they voted against their own party on those votes (counted when available)',cci?.parts?.businessVotes!=null]]};
 }
 
 // The short line under a provisional score tile (Dec. 8, 2026): what the number rests on and what a grade needs, in each
@@ -664,7 +693,23 @@ export function provisionalDetail(key,prov){
 // the score's own minimum (the same constants the grades use), shown on hover, tap and keyboard focus. key: a SIX key;
 // prov: that score's .provisional.
 const UNRANKED=' It isn\'t ranked until then.';
+// The hover card's rows, one per count: what they have now, and in parentheses how many a grade needs (Dec. 19, 2026).
+// Keyed by the explain text, which provisionalExplain returns, so the card needs no second lookup.
+const CARD_ROWS=new Map();
+function cardRows(key,prov){
+  const num=v=>Number.isFinite(v)?v:0;
+  if(key==='word'){const F=TRUSTWORTHY.firm;
+    return [[num(prov.promises),'decided promises',F.promises],[num(prov.claims),'checked claims',F.claims,'or '],[num(prov.factChecked),'from fact-checkers',F.factChecks,'of those ']];}
+  if(key==='peoplefirst'){const F=PEOPLE_FIRST.firm;
+    return [[num(prov.n),'scored actions',F.actions],[num(prov.bills),'different bills',F.bills]];}
+  if(key==='ideology'){const F=IDEOLOGY_FIRM;
+    return [[num(prov.questions),'questions with a stance',F.questions],[num(prov.categories),`categories with ${F.perCategory} or more`,F.categories]];}
+  return null;
+}
 export function provisionalExplain(key,prov){
+  const t=provisionalExplainText(key,prov);if(t){const r=cardRows(key,prov);if(r)CARD_ROWS.set(t,r);}return t;
+}
+function provisionalExplainText(key,prov){
   if(!prov)return '';
   const num=v=>Number.isFinite(v)?v:0;
   if(key==='word'){const F=TRUSTWORTHY.firm,c=num(prov.claims);
@@ -677,6 +722,23 @@ export function provisionalExplain(key,prov){
     return `Provisional: the letter grade isn't decided yet. A stock on their financial disclosure is reported only as open-ended (like "Over $1,000,000"), so the score is somewhere from ${prov.low}% to ${prov.pct}%, and those fall under different letters.${UNRANKED}`;
   return `Provisional: not enough evidence for a letter grade yet.${UNRANKED}`;
 }
+// The same text as labeled rows for the hover card (Dec. 19, 2026), like the Score breakdown cards: a title, then
+// Why no letter / What it's based on / What a grade needs / Ranking. Returns {title, rows:[[label,text]]}; the words
+// are the provisionalExplain text split apart, so the two can't disagree.
+export function provisionalCard(text){
+  const known=CARD_ROWS.get(text);
+  if(known)return {title:'Provisional',sub:/stance/.test(known[0][1])?'Not enough information yet to place them on the scale or rank them':'Not enough information yet to input a grade or ranking',lines:known.map(([n,what,need,lead])=>({lead:lead||'',n,what,need}))};
+  const t=String(text||'').replace(/^Provisional:\s*/,''),cap=x=>x.charAt(0).toUpperCase()+x.slice(1);
+  const sent=t.split(/\.\s+(?=[A-Z])/).map(x=>x.replace(/\.$/,'')).filter(Boolean);
+  const rows=[],ranked=sent.length>1&&/isn't ranked/.test(sent[sent.length-1])?sent.pop():null,[lead,...mid]=sent;
+  rows.push(['Why no letter',cap(lead)+'.']);
+  for(const m of mid){
+    const x=/^This is based on (.*?),? and ((?:a grade|placing them) needs .*)$/.exec(m);
+    if(x){rows.push(['What it\'s based on',cap(x[1])+'.']);rows.push(['What a grade needs',cap(x[2].replace(/^(?:a grade|placing them) needs /,'').replace(/^(\d+) \(or /,'$1 decided promises (or '))+'.']);}
+    else rows.push(['Why',cap(m)+'.']);}
+  if(ranked)rows.push(['Ranking','Not ranked until then.']);
+  return {title:'Provisional',rows};
+}
 // The same for one Trustworthy part marked provisional in the Score breakdown. part: 'promises' or 'truth';
 // clear: decided promises; n: checked claims; factChecked: those from fact-checkers.
 export function provisionalPartExplain(part,{clear=0,n=0,factChecked=0}={}){
@@ -687,7 +749,7 @@ export function provisionalPartExplain(part,{clear=0,n=0,factChecked=0}={}){
 
 // q: the question each score answers, in everyday words (Dec. 2, 2026); q2: what it's built from, in plain fact.
 export const SIX=[
-  {key:'ideology',name:'Ideology',tag:'POLITICAL POSITION',q:'Left, right, or somewhere in between? Where do they actually stand, not just where their campaign ads say they do?',q2:'Overall and issue by issue, from how they vote, what they sponsor and what they say.',grade:false},
+  {key:'ideology',name:'Ideology',tag:'POLITICAL POSITION',q:'Left, right, or somewhere in between? Where do they actually stand, not just where their campaign ads say they do.',q2:'Overall and issue by issue, from how they vote, what they sponsor and what they say.',grade:false},
   {key:'word',name:'Trustworthy',tag:'TRUST',q:'Do they really plan to do what they say, and do they speak the truth? Can you trust their takes?',q2:'Every promise checked against how they voted afterward, plus their claims rated by independent fact-checkers.',grade:true},
   {key:'showsup',name:'Effectiveness',tag:'JOB PERFORMANCE',q:'All talk, no action? Do they actually do their job, or are they too busy campaigning, fundraising and going on TV to show up?',q2:'Do they show up to vote, move their bills forward and work across the aisle?',grade:true},
   {key:'unbought',name:'Big Money Independence',tag:'MONEY & INDEPENDENCE',q:'Are they bought and paid for by special interests, or funded by everyday people like you?',q2:'Follow the money: small donors vs. PACs and bundled checks, plus the stocks they own and trade. It\'s about the money, not how they vote.',grade:true},

@@ -36,4 +36,15 @@ Some groups' scorecards can't be collected by `npm run ratings:collect` (no read
 - **NTU** (`ntu.org/ratecongress/`): the search form's results page pages 10 at a time: `/ratecongress/legislator/SearchResult/?name=&house=Senate|House&state=&page=N`. Rows hold name (legal first name), chamber, state, year, score. Many years are mixed in; keep only the newest year. Use the link's slug (`barry-moore`) as `name` and the table's name as `alt`. No district. Members with no score (new members) are left out.
 - **AFL-CIO** (`aflcio.org/scorecard/legislators`): table of each member's year score and lifetime score, `?page=N` paging, House/Senate tabs, a year dropdown; also `/scorecard/export/<year>/house?_format=xlsx`.
 - **CCAGW** (`ccagwratings.org/legislator-rating/`): one 533-row table with first name, last name, chamber, party, rating; no state column, so filter by the state dropdown to learn each state.
+- **AEA** (`americanenergyalliance.org/american-energy-scorecard/`): the Senate and House tables are server-side DataTables; call `$('table').DataTable().page.len(600).draw()` and wait for more than 60 rows. Columns: state, district or class, name, party, score, lifetime. Rows marked N/A are former members (Rubio, Vance): leave out. Former members such as Grijalva, Waltz and S. Turner are left out too.
+- **CWA** (`scorecard.cwa-union.org/legislators?years_target_id=2025&chamber=1|2&page=N`): each row links to a bioguide id; set `bioguide` on the row so matching is exact. Rows with no score are left out.
+- **Common Cause** (`democracyscorecard.org/by-party/`): served an unrelated gambling spam page on December 9, 2026. Not used. Try Vote Smart or the group's own PDF.
+- **Climate Hawks Vote**: endorsements only, no per-member rating.
 - **National Right to Life**: Cloudflare check. Leave unread.
+
+## Groups whose scorecard is a PDF or a picture (added Dec. 19, 2026)
+`npm run ratings:pictures` saves each group's file in `.local/ratings-pictures/<key>/` and lists it in `queue.json`. A PDF with real text
+(NSSF, NETWORK) is read with `pdftotext -layout` (needs poppler: `brew install poppler`) by `scripts/ratings-pdf.mjs`, which writes
+`.local/ratings-pulled/<key>.json` with `source:"pdf"`; `npm run ratings:import` keeps those without a `confirmed` flag because it is
+the group's own text. A real picture is read by a session (or `npm run ratings:ai`) and stays `source:"image"` until confirmed.
+A page that answers with HTML (Defenders) is recorded `not-a-file` and never worked around. AAUW publishes check marks and no score, so it is "none".

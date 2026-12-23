@@ -42,7 +42,7 @@ export const JOBS=[
   {key:'across',when:'day',what:'Effectiveness: working across the aisle',hours:2,
     steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/build-across.mjs','--congress',c]];}},
   // and since Dec. 3, 2026 the statements the rules make sure are tagged with no one reviewing (npm run statements:auto).
-  {key:'statements-export',when:'day',what:'press releases and posts, and the campaign promises tagged automatically',steps:[['scripts/export-statements.mjs'],['scripts/auto-statements.mjs'],['scripts/question-statements.mjs'],['scripts/build-promises.mjs']]},
+  {key:'statements-export',when:'day',what:'press releases and posts, and the campaign promises tagged automatically',steps:[['scripts/export-statements.mjs'],['scripts/auto-statements.mjs'],['scripts/apply-interviews.mjs'],['scripts/question-statements.mjs'],['scripts/build-promises.mjs']]},
   // The Trustworthy tab's Top 3 issues they talk about, from what the refresh read of their speeches and posts (since Dec. 8, 2026).
   // Since Dec. 8, 2026: members' press releases and newsletters from America's Political Pulse (needs PULSE_KEY in .dev.vars),
   // saved as issue counts for the Top 3 just below. Its own job, so the Top 3 is still rebuilt when this one can't run.
@@ -67,6 +67,9 @@ export const JOBS=[
   // The members-elect and the House's 435 seats (Wikipedia and the FEC's bulk files, no key), daily until the new House
   // sits on Jan. 3, 2027, when the new-congress job takes over. A race on data/members-elect-skip.json still waits there.
   {key:'members-elect',when:'day',until:'2027-01-03',what:'House members-elect and who won each seat',steps:[['scripts/build-members-elect.mjs'],['scripts/build-house-seats.mjs']]},
+  // Since Dec. 22, 2026: the House and Senate lists against the official roster, daily. It only lists what is out of date (data/roster-changes.json,
+  // printed in the job's log) for the owner to look over; add '--apply' to its steps to have the lists rebuilt automatically.
+  {key:'roster',when:'day',what:'House and Senate lists: members who joined, moved or left mid-term (list only)',steps:[['scripts/roster-changes.mjs']]},
   // Who sponsored and cosponsored the bills on file (Congress.gov, CONGRESS_API_KEY): members sign on every week.
   {key:'cosponsors',when:'week',day:1,hour:7,what:'Working Families First: sponsors and cosponsors of the bills on file',steps:[['scripts/fill-bill-cosponsors.mjs']]},
   // New 2028 launches, exploratory committees, retirements and challengers (since Dec. 9, 2026): Claude searches the news
@@ -102,8 +105,12 @@ export const JOBS=[
   // ones are read by the disclosure-reader plugin; this only keeps the list and the reasons current.
   {key:'disclosure-gaps',when:'days:7',what:'Ethics: which disclosures are unread and why',hours:1,steps:[['scripts/disclosure-gaps.mjs']]},
   {key:'corporate-pacs',when:'days:7',what:'PAC checks, trackers and seating charts (FEC bulk files)',hours:10,steps:[['scripts/build-corporate-pacs.mjs'],['scripts/build-business-donors.mjs'],['scripts/build-lobbied-bills.mjs','--offline']]},
+  // Since Dec. 22, 2026: the sides business funders are inferred to take on votes with no stated position (from their own sourced
+  // record on the same question), written into research.json, then every profile's funders rebuilt from them.
+  {key:'infer-positions',when:'days:7',what:'Corporation Compromised: inferred funder positions',hours:1,steps:[['scripts/infer-positions.mjs','--write'],['scripts/build-funders.mjs']]},
   // Since Dec. 16, 2026: where each member's individual donors work, from the FEC's itemized gifts file (no key; streamed).
   {key:'employers',when:'days:7',what:'Top 3 donors: where each campaign\'s individual donors work (FEC bulk file)',hours:4,steps:[['scripts/build-employers.mjs']]},
+  {key:'employer-industries',when:'days:30',needs:'SEC_CONTACT',what:'Hover cards: the industry of donors\' employers that file with the SEC',hours:1,steps:[['scripts/employer-industries.mjs']]},
   // Since Dec. 18, 2026: every PAC's checks over the last 5 years and the career, for Top 3 donors' time switch (FEC bulk files, no key).
   {key:'donor-periods',when:'days:7',what:'Top 3 donors: the last 5 years and career totals (FEC bulk files)',hours:1,steps:[['scripts/build-donor-periods.mjs']]},
   // Since Dec. 18, 2026: the money map's time switch (the last 5 years and the career), from the FEC's candidate summary files (small, no key).
@@ -133,6 +140,12 @@ export const JOBS=[
   // Since Dec. 18, 2026 (the owner's call): the interview answers' review queue is checked every day (npm run interviews:check): a bad
   // entry fails the job, so it shows as a reminder and in data/autopilot-failures.json instead of sitting there unseen.
   {key:'interviews-check',when:'day',what:'Ideology: the interview answers queue checked for bad entries',steps:[['scripts/interview-queue.mjs']]},
+  // Since Dec. 20, 2026: the bundled snapshot every install loads on start (data/seed/, scripts/export-seed.mjs), so a copy
+  // opened for the first time shows its records at once instead of filling over a day. After the daily jobs above, and only
+  // on the computer that publishes the site (AUTO_PUSH=true); the live-site push takes it to GitHub with the rest of data/.
+  {key:'seed',when:'day',what:'the bundled snapshot new copies of the site open with (data/seed/)',steps:[['scripts/export-seed.mjs','--publishing']]},
+  // Since Dec. 23, 2026: which numbers pages show changed with the day's new records, for the red dots (public/changes.js). After the seed job, which saves the campaign totals it reads.
+  {key:'changes',when:'day',hours:1,what:'red dots: which shown numbers changed (scores, campaign totals, ratings, trades, trackers)',steps:[['scripts/build-changes.mjs']]},
   // Since Dec. 16, 2026 (the owner's call): the hosted copy on Cloudflare is only as fresh as its last upload, so each day, after
   // the daily jobs above, the tests run, every /api answer is saved again and the site is uploaded (npm run deploy:saved). Needs
   // `npx wrangler login` done once on this computer. A failed test stops the upload, and the site keeps yesterday's copy.
@@ -154,6 +167,8 @@ export const JOBS=[
   {key:'ratings',when:'month',what:'Ideology: interest-group scorecards',hours:4,steps:[['scripts/collect-ratings.mjs']]},
   // What each group's scorecard pages serve, plain and in a headless browser (since Dec. 10, 2026), so a reader can be
   // written or fixed when a page changes. Nothing is scored from these; the browser needs Playwright, as the Senate reports do.
+  // Fetches the scorecard files that are PDFs or pictures (NSSF, NETWORK, Defenders) and reads the ones with real text; then keeps those read from their own text (source:pdf). A real picture read by `npm run ratings:ai` is never kept by itself: it waits for you to set confirmed:true.
+  {key:'ratings-pictures',when:'month',what:'Ideology: scorecard files that are pictures or PDFs, fetched and read',hours:2,steps:[['scripts/ratings-pictures.mjs'],['scripts/ratings-lugar.mjs'],['scripts/ratings-afa.mjs'],['scripts/ratings-import.mjs','.local/ratings-pulled/nssf.json','.local/ratings-pulled/network.json','.local/ratings-pulled/lugar.json','.local/ratings-pulled/ncpssm.json','.local/ratings-pulled/nfib.json','.local/ratings-pulled/afa.json']]},
   {key:'ratings-pages',when:'month',what:'Ideology: what the scorecard pages serve, for writing their readers',hours:3,steps:[['scripts/ratings-probe.mjs'],['scripts/ratings-browse.mjs']]},
   // Statement–action consistency (since Dec. 10, 2026): the next 20 statement and action pairs read by the model, at the
   // confidence and margin already set (scripts/consistency/cli.py), then the profiles' file. Uses the owner's OpenAI key,
@@ -166,10 +181,18 @@ export const JOBS=[
   // current cycle is rebuilt weekly inside corporate-pacs; the past ones change only as the FEC finishes processing and
   // publishes official results, so once each January (and once now, when this job is first seen). Several GB.
   {key:'superpacs-history',when:'year',what:'the Super PACs page\'s tracker cards for every election since 2018',hours:8,steps:[['scripts/build-midterm-trackers.mjs','--refresh']]},
+  // The gap check (Dec. 23, 2026): filers of independent expenditures since 2018 on no tracker's list of super PACs, flagged by a
+  // name that points to a tracker or by size. Writes data/superpac-gaps.json for the owner to look at; nothing is counted from it.
+  {key:'superpac-gaps',when:'month',what:'super PACs that are on no tracker\'s list (the gap check)',wait:30,hours:2,steps:[['scripts/superpac-gaps.mjs']]},
   {key:'labor-pacs',when:'year',what:'the union committees for Pro-Union',steps:[['scripts/build-labor-pacs.mjs']]},
   {key:'pac-lines',when:'election-december',day:15,what:'PAC lines from the post-election reports',hours:4,steps:[['scripts/fill-pac-lines.mjs']]},
   {key:'campaign-sites',when:'election-december',day:1,what:'campaign websites from the Wayback Machine',hours:48,
     steps:now=>[['scripts/collect-campaign-text.mjs','--everyone','--from',String(now.getFullYear()-4),'--pages','8']]},
+  // Weekly (since Dec. 22, 2026): campaign pages the Wayback Machine was too slow for (--finish: only campaigns with pages "not read" or
+  // more pages than the cap, up to 30 pages each; given up on after 4 tries and shown as not read; nothing to do once caught up).
+  // It can't run beside a hand-started collect-campaign-text run (autopilot waits while one is running).
+  {key:'campaign-sites-retry',when:'week',day:0,hour:3,what:'campaign websites: pages the Wayback Machine was too slow for',hours:6,
+    steps:now=>[['scripts/collect-campaign-text.mjs','--everyone','--from',String(now.getFullYear()-4),'--pages','30','--finish']]},
   {key:'new-congress',when:'new-congress',what:'the House and the Senate as the new Congress sits',steps:[['scripts/build-house.mjs'],['scripts/build-senate.mjs']]},
 ];
 
@@ -269,9 +292,20 @@ export function writeFailures(root,state,logs={},{now=new Date()}={}){
 // failures stays, so a job that still fails reminds again at once. Returns the keys of the jobs that will be tried again.
 export function retryAfterRestart(root){
   const file=path.join(root,STATE),state=readJSON(file,null);if(!state)return [];
-  const keys=Object.keys(state).filter(k=>state[k]?.failedAt);
-  if(keys.length){for(const k of keys){const {failedAt,...rest}=state[k];state[k]={...rest,lastFailedAt:failedAt};}writeJSON(file,state);}
+  // A job counts while it still has failures: a second restart before its retry (within 30 minutes) found no failedAt left
+  // and printed "Waiting on you" for a job that was about to run again (fixed Dec. 22, 2026).
+  const keys=Object.keys(state).filter(k=>state[k]?.failedAt||(state[k]?.failures>0&&state[k]?.lastFailedAt));
+  const lift=keys.filter(k=>state[k].failedAt);
+  if(lift.length){for(const k of lift){const {failedAt,...rest}=state[k];state[k]={...rest,lastFailedAt:failedAt};}writeJSON(file,state);}
   return keys;
+}
+// The "this copy is on <branch>" reminder is saved, so it was printed again after switching back to main (Dec. 22, 2026).
+// At startup it's dropped when this copy is on main now. Returns true if it was dropped.
+export async function dropStaleBranchReminder(root){
+  const file=path.join(root,REMINDERS),r=readJSON(file,{})['live-site'];
+  if(!r||!/^Automatic pushes only happen on the main branch/.test(r.text||''))return false;
+  if((await git(root,['rev-parse','--abbrev-ref','HEAD'])).out!=='main')return false;
+  clearReminder(root,'live-site');return true;
 }
 export function clearReminder(root,key){const file=path.join(root,REMINDERS),all=readJSON(file,{});if(all[key]){delete all[key];writeJSON(file,all);}}
 
@@ -303,8 +337,8 @@ export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(
       state[job.key]={...st,since:st.since||(st.failures?st.failedAt:now().toISOString()),failedAt:now().toISOString(),failures:(st.failures||0)+1,error:failed.slice(0,300)};
       log(`Autopilot: ${job.key} failed (tried again in 6 hours): ${failed.slice(0,200)}`);
       if(state[job.key].failures>=2)remind(root,`job:${job.key}`,`${job.what} (${job.key}) failed ${state[job.key].failures} times in a row: ${failed.slice(0,160)}`,{notify});
-      if(job.key==='senate-reports'&&/Playwright isn't installed|Cannot find (package|module) 'playwright'|Executable doesn't exist|browserType\.launch/i.test(`${failed}\n${logs[job.key]?.log||''}`))
-        remind(root,'setup:playwright','The Senate reports need a browser once: in Terminal, npm install --no-save playwright && npx playwright install chromium',{notify});
+      if(job.key==='senate-reports'&&/Playwright isn't installed|Playwright is installed but its Chromium|Cannot find (package|module) 'playwright'|Executable doesn't exist|browserType\.launch/i.test(`${failed}\n${logs[job.key]?.log||''}`))
+        remind(root,'setup:playwright','The Senate reports need a browser once: in Terminal, npm install && npx playwright install chromium',{notify});
     }else{
       state[job.key]={at:now().toISOString()};clearReminder(root,`job:${job.key}`);if(job.key==='senate-reports')clearReminder(root,'setup:playwright');
       log(`Autopilot: ${job.key} done in ${took(now()-t0)}.`);

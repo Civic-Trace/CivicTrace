@@ -2,12 +2,38 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "paul",
  "name": "Rand Paul",
- "built": "2026-12-17",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 34,
-  "sentences": 723
+  "speeches": 36,
+  "sentences": 731
  },
  "statements": [
+  {
+   "date": "2026-12-17",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026--Continued",
+   "title": "FARM, FOOD, AND NATIONAL SECURITY ACT OF 2026--Continued",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-17/html/CREC-2026-12-17-pt1-PgS6652-3.htm",
+   "sentences": [
+    "Under this bill, if someone receives medicine that says ``Made in India'' on it, it is not as if there will always be an option ``Made in America.'' Often, there will be no good option."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EXPORT-IMPORT BANK REAUTHORIZATION ACT OF 2027",
+   "title": "EXPORT-IMPORT BANK REAUTHORIZATION ACT OF 2027",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgS6575-3.htm",
+   "sentences": [
+    "The bill would impose an unprecedented duty of care on internet platforms to mitigate certain harms associated with mental health, anxiety, depression, and eating disorders, all things that we have great sympathy for parents who have children who are subjected to these disorders.",
+    "Many organizations have expressed concern relating to this bill's effective censorship mandate.",
+    "During the last effort to pass this bill, the pro-life organization Students for Life Action stated: Once again, a piece of federal legislation with broad powers and vague definitions threatens Pro-Life free speech.",
+    "[T]hose targeted by a weaponized federal government will almost always include Pro-Life Americans, defending mothers and their children--born and preborn.",
+    "Students for Life Action concluded its statement by stating: Already the Pro-Life Generation faces discrimination, de- platforming, and short-and-long term bans from social media based on the whims of others.",
+    "If KOSA can silence pro-life speech because online messages encouraging adoption and discouraging abortion might cause a teen mom anxiety, then KOSA is the kind of censorship all those who believe in the sanctity of life should oppose.",
+    "Government mandates and censorship will not protect children online."
+   ]
+  },
   {
    "date": "2026-12-15",
    "source": "floor",

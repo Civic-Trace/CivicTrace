@@ -2,12 +2,46 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "cassidy",
  "name": "Bill Cassidy",
- "built": "2026-12-17",
+ "built": "2026-12-20",
  "counts": {
-  "speeches": 53,
-  "sentences": 525
+  "speeches": 56,
+  "sentences": 532
  },
  "statements": [
+  {
+   "date": "2026-12-18",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Accountability (Executive Calendar)",
+   "title": "Accountability (Executive Calendar)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6720.htm",
+   "sentences": [
+    "In New York, 42-year-old Jacky Liang, a Chinese man living and working in the United States legally, was brutally beaten to death on the subway by two teenagers and a 12-year-old--a child."
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: Healthcare (Executive Calendar)",
+   "title": "Healthcare (Executive Calendar)",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6730-2.htm",
+   "sentences": [
+    "It is not intended to discourage good-faith petitions, limit meaningful judicial review of FDA decisions, or prevent individuals and organizations from raising legitimate safety concerns, including those related to abortion drugs.",
+    "Efforts to improve pharmaceutical competition should not come at the expense of patient safety, legitimate citizen petitions, or judicial accountability.",
+    "As chairman of the HELP Committee, I strongly support preserving this process and ensuring that FDA remains accountable to the American people."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: COLLEGE TRANSPARENCY ACT",
+   "title": "COLLEGE TRANSPARENCY ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgS6588-3.htm",
+   "sentences": [
+    "It modernizes the college reporting system for postsecondary data by providing accurate reporting on student outcomes such as enrollment, completion, and post- college earnings across colleges and majors, while ensuring the privacy of individual students is securely protected.",
+    "Senate Republicans have already enacted reforms to bring down the cost of college in the Working Families Tax Cuts Act.",
+    "As if in legislative session and notwithstanding rule XXII, I ask unanimous consent that the Senate proceed to the immediate consideration of Calendar No. 537, S. 2511."
+   ]
+  },
   {
    "date": "2026-12-15",
    "source": "floor",

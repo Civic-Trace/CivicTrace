@@ -1,0 +1,64 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "mrogers",
+ "name": "Mike Rogers",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "After El-Sayed secured the Democratic nomination, his Republican opponent, Mike Rogers, posted a statement on X, calling him \"someone who believes America deserved 9/11.\"",
+   "claimant": "Mike Rogers",
+   "date": "2026-08-14",
+   "publisher": "DW.com",
+   "rating": "DW Fact check: False. The allegation has come up repeatedly but conflates previous remarks made by El-Sayed supporter Hasan Piker with El-Sayed's own views.",
+   "url": "https://www.dw.com/en/fact-check-false-claims-target-us-senate-candidate-abdul-el-sayed/a-78340951"
+  },
+  {
+   "claim": "Abdul El-Sayed \"believes America deserved 9/11.”",
+   "claimant": "Mike Rogers",
+   "date": "2026-08-10",
+   "publisher": "FactCheck.org",
+   "rating": "False",
+   "url": "https://www.factcheck.org/2026/08/rogers-makes-false-9-11-claim-about-el-sayed/"
+  },
+  {
+   "claim": "“About 400,000 manufacturing jobs in the state of Michigan will go away with EV mandates.”",
+   "claimant": "Mike Rogers",
+   "date": "2024-10-14",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2024/oct/18/mike-rogers/michigan-senate-candidate-mike-rogers-uses-faulty/"
+  },
+  {
+   "claim": "Rep. Elissa Slotkin “voted recently to let illegals vote in U.S. elections.”",
+   "claimant": "Mike Rogers",
+   "date": "2024-08-27",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2024/sep/03/mike-rogers/michigan-republican-surfaces-inaccurate-claim-abou/"
+  },
+  {
+   "claim": "Rep. Elissa Slotkin’s vote for the 2022 Inflation Reduction Act was a vote to “cut Medicare benefits for seniors.”",
+   "claimant": "Mike Rogers",
+   "date": "2024-08-16",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2024/aug/28/mike-rogers/elissa-slotkins-vote-for-inflation-reduction-act-w/"
+  },
+  {
+   "claim": "\"I think the general officers here, and secretary, have made it very clear that they gave the president advice that he wouldn’t listen to. The last president, they gave him advice and he did listen to it.\"",
+   "claimant": "Mike Rogers",
+   "date": "2021-09-29",
+   "publisher": "FactCheck.org",
+   "rating": "Spins the Facts",
+   "url": "https://www.factcheck.org/2021/09/trump-rejected-generals-advice-too/"
+  },
+  {
+   "claim": "\"In 2014, Mexico alone received over $24 billion in remittances sent from the U.S., while other South and Central American countries received over 15 percent of their (gross domestic product) in the form of remittances.\"",
+   "claimant": "Mike Rogers",
+   "date": "2017-04-11",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2017/apr/11/mike-rogers-2/alabama-lawmaker-makes-half-true-claim-about-remit/"
+  }
+ ]
+}

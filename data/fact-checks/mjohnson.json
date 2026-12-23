@@ -1,0 +1,104 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "mjohnson",
+ "name": "Mike Johnson",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "\"We are not cutting SNAP. We're working in the elements of fraud, waste and abuse.\"",
+   "claimant": "Mike Johnson",
+   "date": "2025-06-11",
+   "publisher": "FactCheck.org",
+   "rating": "Misleading",
+   "url": "https://www.factcheck.org/2025/06/walz-and-johnson-make-misleading-claims-about-bills-impact-on-snap/"
+  },
+  {
+   "claim": "“There are no Medicaid cuts in the Big Beautiful Bill. ... We’re reducing fraud, waste and abuse that is rampant in Medicaid to ensure that that program is essential for so many people, ensure that it’s available for the most vulnerable.”",
+   "claimant": "Mike Johnson",
+   "date": "2025-06-06",
+   "publisher": "FactCheck.org",
+   "rating": "Misleading",
+   "url": "https://www.factcheck.org/2025/06/assessing-medicaid-coverage-losses-under-house-reconciliation-bill/"
+  },
+  {
+   "claim": "“We are not cutting” the Supplemental Nutrition Assistance Program.",
+   "claimant": "Mike Johnson",
+   "date": "2025-05-29",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2025/may/29/mike-johnson/snap-reconciliation-bill-tax-cuts-food/"
+  },
+  {
+   "claim": "It is “unlawful” for Democrats to “simply just switch out a candidate who has been chosen through the … democratic process.”",
+   "claimant": "Mike Johnson",
+   "date": "2024-07-21",
+   "publisher": "FactCheck.org",
+   "rating": "Experts Say That's Wrong",
+   "url": "https://www.factcheck.org/2024/07/experts-delegates-free-to-pick-democratic-nominee/"
+  },
+  {
+   "claim": "“The millions (of immigrants) that have been paroled can simply go to their local welfare office or the DMV and register to vote.\"",
+   "claimant": "Mike Johnson",
+   "date": "2024-05-08",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2024/may/20/mike-johnson/mike-johnsons-false-claim-that-immigrants-paroled/"
+  },
+  {
+   "claim": "Said Columbia University has told students, “Well, if you’re Jewish, maybe you do want to stay home.”",
+   "claimant": "Mike Johnson",
+   "date": "2024-04-25",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2024/apr/29/mike-johnson/amid-columbia-protests-safety-concerns-speaker/"
+  },
+  {
+   "claim": "\"Biden Proclaims Easter Sunday 'Transgender Day of Visibility.'\"",
+   "claimant": "Mike Johnson",
+   "date": "2024-03-30",
+   "publisher": "FactCheck.org",
+   "rating": "Missing context",
+   "url": "https://www.factcheck.org/2024/04/partisan-controversy-over-easter-and-transgender-day-of-visibility/"
+  },
+  {
+   "claim": "“Only in Washington can you cut funding, add a pay-for to a new spending measure, and they say it's terrible for the deficit.”",
+   "claimant": "Mike Johnson",
+   "date": "2023-11-05",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2023/nov/07/mike-johnson/can-the-federal-government-spend-less-yet-still-se/"
+  },
+  {
+   "claim": "The House GOP Israel aid bill will have \"pay-fors in it. We're not just going to print money and send it overseas, because the other concern we have that is overriding this is our own strength as a nation, which is tied to our fiscal stability.\"",
+   "claimant": "Mike Johnson",
+   "date": "2023-10-30",
+   "publisher": "FactCheck.org",
+   "rating": "Distorts the Facts",
+   "url": "https://www.factcheck.org/2023/11/irs-funding-cut-doesnt-offset-israel-aid-in-gop-bill/"
+  },
+  {
+   "claim": "“In the time it’s going to take me to deliver this speech, we’ll go up another $20 million in debt.”",
+   "claimant": "Mike Johnson",
+   "date": "2023-10-26",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2023/oct/26/mike-johnson/have-prices-increased-by-over-17-in-two-years/"
+  },
+  {
+   "claim": "“President Trump cooperated fully with the [special counsel] investigation.”",
+   "claimant": "Mike Johnson",
+   "date": "2019-07-25",
+   "publisher": "FactCheck.org",
+   "rating": "Mueller Report Refutes That",
+   "url": "https://www.factcheck.org/2019/07/factchecking-the-mueller-hearings/"
+  },
+  {
+   "claim": "\"President Trump cooperated fully with the investigation.\"",
+   "claimant": "Mike Johnson",
+   "date": "2019-07-24",
+   "publisher": "PolitiFact",
+   "rating": "No he didn't",
+   "url": "https://politifact.com/article/2019/jul/24/house-members-exaggerated-facts-questioning-robert/"
+  }
+ ]
+}

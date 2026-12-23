@@ -2,12 +2,28 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "legerfernandez",
  "name": "Teresa Leger Fernandez",
- "built": "2026-12-11",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 36,
-  "sentences": 376
+  "speeches": 37,
+  "sentences": 383
  },
  "statements": [
+  {
+   "date": "2026-12-17",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EPSTEIN FILES TRANSPARENCY ACT II--VETO MESSAGE FROM THE PRESIDENT OF THE UNITED STATES",
+   "title": "EPSTEIN FILES TRANSPARENCY ACT II--VETO MESSAGE FROM THE PRESIDENT OF THE UNITED STATES",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-17/html/CREC-2026-12-17-pt1-PgH8032-7.htm",
+   "sentences": [
+    "Mr. Speaker, I represent the district in New Mexico where Epstein built Zorro Ranch, a luxurious place with servants, groundskeepers, and, now we know, isolation.",
+    "It was a hellhole and a prison where Epstein abused more than 30 individuals.",
+    "Trump's Department of Justice and his former private attorney, Todd Blanche, are engaged in a coverup that has protected predators and harmed the Epstein survivors who fought for the release of the files.",
+    "The Epstein Files Transparency Act II, which Congressman Massie, Congressman Khanna, and I introduced, will become law.",
+    "We will force Trump's Department of Justice to release them or face criminal consequences if they continue to destroy, hide, or prevent the release of the files.",
+    "We will give survivors the ability to view their own files.",
+    "We will give New Mexico's and other State attorneys general, who have the courage that Todd Blanche lacks, the ability to pursue those criminal investigations."
+   ]
+  },
   {
    "date": "2026-12-09",
    "source": "floor",

@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "hern",
  "name": "Kevin Hern",
- "built": "2026-12-03",
+ "built": "2026-12-22",
  "sites": [
   "https://hernforsenate.com/",
   "https://hernforcongress.com/"
@@ -129,6 +129,12 @@
      "text": "Kevin prides himself on maintaining and fighting to maintain fundamental freedoms of the American citizen, which includes gun rights. Kevin believes in the Second Amendment, that every American has the right to own, carry and use a firearm. The freedom to bear arms and the right for an individual to protect his or herself, family, … Continue reading Second Amendment\n## HTML Embed\nCopy and paste this URL into your WordPress site to embed\nCopy and paste this code into your site to embed"
     }
    ],
+   "unread": [
+    "https://www.hernforcongress.com/issue/shake-up-washington/embed",
+    "https://www.hernforcongress.com/issue/standing-up-for-conservative-values/embed"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -205,6 +211,8 @@
      "text": "## Standing Up For Conservative Values\nKevin will always fight to defend and protect our conservative principles. With many unique business opportunities, Kevin could have moved his family nearly anywhere in the country but he is very passionate about Oklahoma. As a proud resident of Oklahoma, Kevin understands what it means to fight for conservative family values. Kevin believes that all life is sacred and begins at conception, and will lead the way in Washington on pro-life issues and give voice to the voiceless.\nKevin also believes that marriage is a sacrament between one man and one woman. The sacrament of marriage has strengthened societies for many generations, and we must uphold the truth of marriage in order to better ourselves as a nation.\n## Support Kevin"
     }
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -362,6 +370,16 @@
      "text": "## HTML Embed\nCopy and paste this URL into your WordPress site to embed\nCopy and paste this code into your site to embed"
     }
    ],
+   "unread": [
+    "https://hernforcongress.com/issue/economy-and-jobs/embed",
+    "https://hernforcongress.com/issue/healthcare-reform/embed",
+    "https://hernforcongress.com/issue/immigration/embed",
+    "https://hernforcongress.com/issue/second-amendment/embed",
+    "https://hernforcongress.com/issue/shake-up-washington/embed",
+    "https://hernforcongress.com/issue/standing-up-for-conservative-values/embed"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -459,6 +477,13 @@
      "text": "## Put Americans Back to Work\nI am working in the Small Business committee to make sure that businesses have the capital access they need to start and grow companies for American workers, and I am pushing back against the Left’s harmful policies that would inhibit free-enterprise and encourage government dependency."
     }
    ],
+   "unread": [
+    "https://hernforsenate.com/issue/secure-the-border",
+    "https://hernforsenate.com/issue/support-a-balanced-budget",
+    "https://hernforsenate.com/issue/support-our-veterans"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -556,7 +581,8 @@
      "text": "Conservative for Congress\n## Healthcare Reform\nKevin supports repealing Obamacare, and favors replacing it with a health care reform that lowers costs and improves services for patients.\nHe believes that health care decisions should be made between patients and their doctors, not by government bureaucrats. Health care policy must be focused on solutions that actually make care more affordable and accessible instead of expanding the size of the federal government.\nKevin believes Obamacare will ultimately result in higher cost of care, less access to care, and he believes it reduces the choice of care. The best quality and choice of care is given through a free-market driven healthcare system. It is that type of free-market system Americans appreciate about our options in healthcare, not federal government over-regulation. Kevin has lived this out by creating self-insured programs in his company and he will take those innovative solutions to Congress.\n## Support Kevin\n\" * \" indicates required fields\nThis field is for validation purposes and should be left unchanged.\nBy providing your phone number, you are opting in to receive fundraising solicitations via text from House Conservatives Victory Fund and Kevin Hern for Congress. Text HELP for help, STOP to end. Message & data rates may apply. Message frequency varies.\nHern for Congress\n9521-B Riverside Pkwy, #350\nTulsa, OK 74137"
     }
    ],
-   "posts": []
+   "posts": [],
+   "tries": 1
   }
  ]
 }

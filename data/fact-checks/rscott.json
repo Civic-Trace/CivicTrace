@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "rscott",
  "name": "Rick Scott",
- "built": "2026-12-17",
+ "built": "2026-12-23",
  "claims": [
   {
    "claim": "“Well, first off, Donald Trump walked in with a crappy economy. The number of full-time jobs has been dropping almost the entire Biden administration.\"",
@@ -35,14 +35,6 @@
    "publisher": "FactCheck.org",
    "rating": "False",
    "url": "https://www.factcheck.org/2024/07/republican-rhetoric-on-harris-position-on-israel-goes-too-far/"
-  },
-  {
-   "claim": "Under Donald Trump, we weren’t at war",
-   "claimant": "Rick Scott",
-   "date": "2024-07-16",
-   "publisher": "PolitiFact",
-   "rating": "False",
-   "url": "https://politifact.com/article/2024/jul/17/fact-checking-rnc-day-2-gop-focuses-on-biden-and-h/"
   },
   {
    "claim": "“Joe Biden flew hundreds of thousands of illegals into Florida last year.”",
@@ -213,6 +205,14 @@
    "url": "https://politifact.com/factchecks/2019/sep/20/rick-scott/florida-sen-rick-scott-misleads-about-record-fundi/"
   },
   {
+   "claim": "Says \"Nicolás Maduro is carrying out a genocide on his people.\"",
+   "claimant": "Rick Scott",
+   "date": "2019-05-16",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2019/may/16/rick-scott/problem-using-word-genocide-describe-venezuela/"
+  },
+  {
    "claim": "\"Want to know why hundreds of thousands of people have left New York and moved to Florida? I’ll be joining @SquawkCNBC at 7:45AM to talk about it. (Hint: lower taxes).\"",
    "claimant": "Rick Scott",
    "date": "2019-03-29",
@@ -221,12 +221,12 @@
    "url": "https://politifact.com/article/2019/mar/29/are-new-yorkers-really-fleeing-florida-over-taxes/"
   },
   {
-   "claim": "The Democrats’ Green New Deal includes \"working towards ending air travel.\"",
+   "claim": "\"Every Floridian should be concerned there may be rampant fraud happening in Palm Beach and Broward Counties.\"",
    "claimant": "Rick Scott",
-   "date": "2019-02-28",
+   "date": "2018-11-13",
    "publisher": "PolitiFact",
-   "rating": "False",
-   "url": "https://politifact.com/factchecks/2019/feb/28/rick-scott/no-green-new-deal-doesnt-ban-air-travel-florida-se/"
+   "rating": "No proof of fraud",
+   "url": "https://politifact.com/article/2018/nov/13/trump-rick-scott-allege-fraud-broward-no-evidence/"
   },
   {
    "claim": "“Sen. Nelson’s lawyer said that a noncitizen should have the right to vote.”",
@@ -235,14 +235,6 @@
    "publisher": "FactCheck.org",
    "rating": "Spins the Facts",
    "url": "https://www.factcheck.org/2018/11/bogus-voter-fraud-claims/"
-  },
-  {
-   "claim": "says Bill Nelson voted against legislation to \"help our state use the national background check.\"",
-   "claimant": "Rick Scott",
-   "date": "2018-10-03",
-   "publisher": "PolitiFact",
-   "rating": "Distorts a vote",
-   "url": "https://politifact.com/article/2018/oct/02/fact-checking-first-florida-senate-debate-between/"
   },
   {
    "claim": "Says Bill Nelson \"skipped 45 percent of the hearings on national security.\"",

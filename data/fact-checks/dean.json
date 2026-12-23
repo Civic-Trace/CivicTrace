@@ -1,0 +1,16 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "dean",
+ "name": "Madeleine Dean",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "\"Your report on Page 208 says that Mr. Biden couldn't come up with the date, the year, of his son Beau Biden's death, when in fact in the transcript it shows that you asked him the month. And you know what he said Mr. Hur? He said, ‘Oh, God, May 30.’ Would you like to correct the record? His memory was pretty firm on the month and the day.\"",
+   "claimant": "Madeleine Dean",
+   "date": "2024-03-12",
+   "publisher": "PolitiFact",
+   "rating": "Misleading",
+   "url": "https://politifact.com/article/2024/mar/12/fact-checking-the-robert-hur-hearing-about-bidens/"
+  }
+ ]
+}

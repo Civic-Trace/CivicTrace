@@ -2,12 +2,23 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "delauro",
  "name": "Rosa L. DeLauro",
- "built": "2026-12-11",
+ "built": "2026-12-19",
  "counts": {
-  "speeches": 40,
-  "sentences": 287
+  "speeches": 41,
+  "sentences": 289
  },
  "statements": [
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: UNACCOMPANIED CHILDREN PROTECTION AND ACCOUNTABILITY ACT",
+   "title": "UNACCOMPANIED CHILDREN PROTECTION AND ACCOUNTABILITY ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7275.htm",
+   "sentences": [
+    "Mr. Speaker, I rise in strong opposition to H.R. 11158, the so- called Unaccompanied Children Protection and Accountability Act.",
+    "Mr. Speaker, I urge my colleagues to vote ``no.''"
+   ]
+  },
   {
    "date": "2026-12-09",
    "source": "floor",

@@ -2,12 +2,123 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "mast",
  "name": "Brian J. Mast",
- "built": "2026-12-12",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 52,
-  "sentences": 629
+  "speeches": 59,
+  "sentences": 677
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "title": "EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm",
+   "sentences": [
+    "Every single technology that has existed up until this point in history is now connected to artificial intelligence.",
+    "Mr. Speaker, I rise today in support of S. 6088, the Export Controls Modernization Act of 2026.",
+    "These export controls make sure that China can't buy the best chips, that they can't steal or smuggle them--because we know where they go-- and that they can't remotely access chips that we won't sell them through fraudulent companies like Megaspeed.",
+    "Mr. Speaker, I will do everything I can to work with Mr. Guthrie on that."
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: MEMORIALIZING PEACE CORPS SERVICE ACT",
+   "title": "MEMORIALIZING PEACE CORPS SERVICE ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8134.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today in support of S. 5691, the Memorializing Peace Corps Service Act.",
+    "Mr. Speaker, I support this bill, and I urge my colleagues to do the same."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: MICHAEL D. ROGERS NATIONAL DEFENSE AUTHORIZATION ACT FOR FISCAL YEAR 2027",
+   "title": "MICHAEL D. ROGERS NATIONAL DEFENSE AUTHORIZATION ACT FOR FISCAL YEAR 2027",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7266-6.htm",
+   "sentences": [
+    "We stop China from stealing the best AI models from companies like Anthropic and OpenAI and using them against us.",
+    "To all of my colleagues saying no, every last one of them that I have heard speak voted on this floor to say Iran is the largest state sponsor of terror and to use any and all means necessary to prevent them from obtaining a nuclear weapon.",
+    "Because they all know what an imminent threat Iran is."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FREDERICK DOUGLASS TRAFFICKING VICTIMS PREVENTION AND PROTECTION REAUTHORIZATION ACT OF 2025",
+   "title": "FREDERICK DOUGLASS TRAFFICKING VICTIMS PREVENTION AND PROTECTION REAUTHORIZATION ACT OF 2025",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7283.htm",
+   "sentences": [
+    "This law not only made human trafficking a Federal crime within the United States, it also prohibited foreign assistance from going to countries that practice human trafficking or are doing nothing to stop it.",
+    "It reauthorizes lapsed appropriations for domestic and foreign counter-trafficking programs, it improves congressional oversight over key foreign assistance programs to combat human trafficking and ensure that grants are awarded on a competitive basis, and it clarifies the scope of foreign assistance that is exempted from mandatory sanctions on countries that do not combat human trafficking.",
+    "Mr. Speaker, I yield such time as he may consume to the gentleman from New Jersey (Mr. Smith), the most staunch advocate for human rights, both those born and unborn, and the chairman of the Africa Subcommittee.",
+    "Perhaps in the next Congress we can work on capital punishment for those sex traffickers, hanging them from the Capitol lawn or something else like that.",
+    "Mr. Speaker, I rise in support of H.R. 1144, the Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act.",
+    "Mr. Speaker, I urge my colleagues to support this measure, and once this passes the House, I call upon the Senate to take it up and pass this bipartisan bill under unanimous consent before the 119th Congress ends."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EASTERN MEDITERRANEAN GATEWAY ACT",
+   "title": "EASTERN MEDITERRANEAN GATEWAY ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7287.htm",
+   "sentences": [
+    "This bill will position Greece, Cyprus, Israel, and Egypt as the strategic gateway connecting India and the Middle East and Europe through the India-Middle East-Europe economic corridor.",
+    "To that end, it supports the 3+1 diplomatic framework between the United States, Cyprus, Greece, and Israel, and the East Mediterranean Gas Forum.",
+    "These initiatives will help Europe continue to divest from Russian energy sources by facilitating ease of alternative sources of energy into their market.",
+    "Iran's weaponization of the Strait of Hormuz, Russia's use of energy as a geopolitical weapon, and China's debt-trap diplomacy all demonstrate the stakes of failure.",
+    "We have amazing partners in Greece, Cyprus, Israel, and Egypt.",
+    "Mr. Speaker, again I rise in support of H.R. 3307, the Eastern Mediterranean Gateway Act.",
+    "Mr. Speaker, again, I urge support of H.R. 3307, the Eastern Mediterranean Gateway Act.",
+    "Every single day, we wake up in this country under 50 stars, 13 red and white stripes, and we go out there and decide that we are going to do it better than the day before.",
+    "No matter what yesterday was, we are going to run harder, hit harder, go faster than everybody else every single day.",
+    "That is why we are going to win in this fight."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: PROVIDING OUR REGIONAL COMPANIONS UPGRADED PROTECTION IN NEFARIOUS ENVIRONMENTS ACT",
+   "title": "PROVIDING OUR REGIONAL COMPANIONS UPGRADED PROTECTION IN NEFARIOUS ENVIRONMENTS ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7290.htm",
+   "sentences": [
+    "Mr. Speaker, I move to suspend the rules and pass the bill (S. 1744) to amend the Arms Export Control Act to include Taiwan among the list of recipient countries with respect to which shorter certification and reporting periods apply and to expedite licensing for allies transferring military equipment to Taiwan, and for other purposes.",
+    "This bill will help Taiwan defend itself against the Chinese Communist Party.",
+    "Just this year, it increased defense spending, unleashed drone acquisition and manufacturing, reformed its military training and reserves, and deepened military cooperation with the United States, but more has to be done.",
+    "It cuts red tape, places Taiwan alongside America's most trusted defense partners, including NATO, Japan, Australia, South Korea, Israel, and New Zealand.",
+    "This bill cuts the congressional review period for major arms sales to Taiwan from 30 days down to 15 days.",
+    "It is because this bill will help Taiwan defend itself against the Chinese Communist Party.",
+    "So if the United States of America is attacked year after year after year by Iran, as people are voting on this, they should think about whether we should defend ourselves.",
+    "People can come down on different opinions, whether we should or whether we shouldn't, but nobody should be confused about whether Iran has been attacking us week in, week out.",
+    "In that 30 months, we lost three U.S. servicemembers, Staff Sergeant Rivers, Sergeant Sanders, and Sergeant Moffett, because we were attacked by Iran.",
+    "As I mentioned already, they fly ballistic missiles at anybody that they can, any opportunity that they see, and we are being attacked week in and week out by Iran.",
+    "As people vote on the PORCUPINE Act and think about whether we should give Taiwan the tools to defend themselves, as we have an upcoming vote on this floor for something known as the National Defense Authorization Act, where we have all of our colleagues on the other side saying that they are not going to come down here and vote for the National Defense Authorization Act because it doesn't do something to limit the efforts against Iran, who has been attacking us over and over, my colleagues should think about their vote to give Taiwan the tools that they want to defend themselves, to use in case of conflict.",
+    "When we look at that conflict, when we look at how frequently Iran has been attacking the United States of America, you have to call it a forever war.",
+    "Iran, the Islamic revolution, has been waging war against the United States of America every opportunity that they get since their inception.",
+    "People in this body need to see that parallel when it comes to Iran and the United States of America.",
+    "The vast majority of this body, Republicans and Democrats, voted in one breath to say to use any and all means necessary to prevent Iran from obtaining a nuclear weapon.",
+    "Why did they do it about Iran?",
+    "It was because of the imminent threat that Iran poses day in and day out to the United States.",
+    "In a different breath, the vast majority of this body, Democrats and Republicans, voted to say that Iran is the largest state sponsor of terror.",
+    "Mr. Speaker, I rise today in support of the PORCUPINE Act.",
+    "We are going to make sure that they get the weapons, the arms, that they want, get more of them, and get them faster."
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: FALUN GONG AND VICTIMS OF FORCED ORGAN HARVESTING PROTECTION ACT",
+   "title": "FALUN GONG AND VICTIMS OF FORCED ORGAN HARVESTING PROTECTION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7292.htm",
+   "sentences": [
+    "Mr. Speaker, again I rise in support of S. 4009, the Falun Gong and Victims of Forced Organ Harvesting Protection Act.",
+    "I support sending this bill to President Trump's desk.",
+    "Mr. Speaker, again, I urge support for S. 4009, the Falun Gong and Victims of Forced Organ Harvesting Protection Act."
+   ]
+  },
   {
    "date": "2026-12-10",
    "source": "floor",

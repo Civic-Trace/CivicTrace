@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "coons",
  "name": "Christopher A. Coons",
- "built": "2026-11-29",
+ "built": "2026-12-23",
  "sites": [
   "https://www.chriscoons.com/"
  ],
@@ -37,8 +37,26 @@
     }
    ],
    "unread": [
-    "the list of chriscoons.com's saved pages"
+    "https://www.chriscoons.com/issue/civil-rights",
+    "https://www.chriscoons.com/issue/climate-crisis",
+    "https://www.chriscoons.com/issue/criminal-justice-reform",
+    "https://www.chriscoons.com/issue/gun-violence",
+    "https://www.chriscoons.com/issue/health-care",
+    "https://www.chriscoons.com/issue/immigration",
+    "https://www.chriscoons.com/issue/jobs-and-the-economy",
+    "https://www.chriscoons.com/issue/womens-rights",
+    "https://www.chriscoons.com/issues/embed",
+    "https://www.chriscoons.com/issue/civil-rights/embed",
+    "https://www.chriscoons.com/issue/climate-crisis/embed",
+    "https://www.chriscoons.com/issue/criminal-justice-reform/embed",
+    "https://www.chriscoons.com/issue/gun-violence/embed",
+    "https://www.chriscoons.com/issue/health-care/embed",
+    "https://www.chriscoons.com/issue/immigration/embed",
+    "https://www.chriscoons.com/issue/jobs-and-the-economy/embed",
+    "https://www.chriscoons.com/issue/womens-rights/embed"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -108,12 +126,25 @@
      "text": "## Health care\nChris believes that access to quality, affordable health care is a right, not a privilege, and he’s fighting harder than ever to make this a reality for all of us.\nChris helped to introduce and pass multiple significant relief packages during COVID-19 to benefit all Americans. These bills have included:\n- Billions of dollars to increase our domestic testing capacity;\n- Funding for resources — such as a Personal Protective Equipment — to benefit our health care heroes who are on the frontlines of this crisis;\n- Grants to support doctors offices and hospitals and expand telehealth services during the COVID-19 pandemic;\n- Plan to coordinate with AmeriCorps to implement a contact tracing program.\nChris has been a leader in the Senate to protect and expand the Affordable Care Act.\nFrom bogus lawsuits and executive actions to dangerous bills that would cause Americans with pre-existing conditions to lose their coverage, Chris pushed back time and again on Republicans who wanted to put Americans’ health care back in the hands of insurance companies.\nChris has supported legislation to reduce the out-of-control costs of prescription drugs and hold pharmaceutical companies accountable.\nIn the Senate, Chris has also:\n- Protected women’s access to health care by fighting to protect Planned Parenthood and blocking right-wing efforts to deny women the care they deserve.\n- Voted to pass $3.7 billion in federal funding to help Delaware and other states take on the opioid crisis.\n- Led an all-hands-on-deck approach to stop Delaware’s opioid abuse epidemic by bringing together federal, state, and local officials; law enforcement; community leaders; and more.\n- Fought tooth and nail against Republican attempts to gut Medicare and Medicaid."
     }
    ],
+   "unread": [
+    "https://www.chriscoons.com/issue/immigration",
+    "https://www.chriscoons.com/issue/jobs-and-the-economy",
+    "https://chriscoons.com/issue/womens-rights"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": [
     {
      "date": "2026-10-08",
      "source": "bluesky",
      "url": "https://bsky.app/profile/coons.senate.gov/post/3mxfb5vbz5k26",
      "text": "Our elections are safe, and state and local election officials are more than capable of ensuring everyone's vote is counted fairly. They don't need the federal government stoking fear."
+    },
+    {
+     "date": "2026-10-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/coons.senate.gov/post/3mxevmmm5x22i",
+     "text": "Trump used YOUR tax dollars to promote himself.\n\nThat’s right. You paid for Trump’s political advertising.\n\nNow he’s reversing course – not because he cares it's illegal, but only because he got caught."
     },
     {
      "date": "2026-10-09",
@@ -334,24 +365,6 @@
     {
      "date": "2026-10-27",
      "source": "bluesky",
-     "url": "https://bsky.app/profile/coons.senate.gov/post/3myuiq2ibmk26",
-     "text": "Strong turnout at the polls has secured wins for democracy in several recent elections. In Hungary, despite sixteen years of Viktor Orban’s heavy-handed rule, he was defeated in elections last April."
-    },
-    {
-     "date": "2026-10-27",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/coons.senate.gov/post/3myum7ddi622z",
-     "text": "Did you get your DOGE check yet? Did you get your tariff refund check yet? Don’t wait by your mailbox, because Trump’s promised payoffs aren’t coming. And neither is that $1 million voter fraud reward. \n\nIt’s a distraction from his failed policies and a way to blame someone else if Republicans lose."
-    },
-    {
-     "date": "2026-10-27",
-     "source": "bluesky",
-     "url": "https://bsky.app/profile/coons.senate.gov/post/3myusphykss2m",
-     "text": "We must hold ICE accountable."
-    },
-    {
-     "date": "2026-10-27",
-     "source": "bluesky",
      "url": "https://bsky.app/profile/coons.senate.gov/post/3myuwj5upt22s",
      "text": "Trump wants to punish reporters for stories he doesn’t like. Grateful that @knightcolumbia.org & @yalelawschool-yls.bsky.social's Media Freedom & Information Access Clinic are fighting back, because the president doesn’t get to decide what the press can report or what the public has a right to know."
     },
@@ -366,6 +379,24 @@
      "source": "bluesky",
      "url": "https://bsky.app/profile/coons.senate.gov/post/3myv6z7bkus2q",
      "text": "Any negotiations over Ukraine's future must include Ukraine.\n\nAfter years of fighting for their freedom, the Ukrainian people deserve a say in their country's future. A deal that rewards Putin's aggression isn't a lasting peace."
+    },
+    {
+     "date": "2026-10-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/coons.senate.gov/post/3myuiq2ibmk26",
+     "text": "Strong turnout at the polls has secured wins for democracy in several recent elections. In Hungary, despite sixteen years of Viktor Orban’s heavy-handed rule, he was defeated in elections last April."
+    },
+    {
+     "date": "2026-10-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/coons.senate.gov/post/3myum7ddi622z",
+     "text": "Did you get your DOGE check yet? Did you get your tariff refund check yet? Don’t wait by your mailbox, because Trump’s promised payoffs aren’t coming. And neither is that $1 million voter fraud reward. \n\nIt’s a distraction from his failed policies and a way to blame someone else if Republicans lose."
+    },
+    {
+     "date": "2026-10-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/coons.senate.gov/post/3myusphykss2m",
+     "text": "We must hold ICE accountable."
     },
     {
      "date": "2026-10-28",

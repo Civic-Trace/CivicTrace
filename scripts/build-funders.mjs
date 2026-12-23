@@ -42,9 +42,16 @@ export function personFunders(data,p){
       if(!hit||!cast||cast==='Not in office')continue;
       compared.push({voteId:q.voteId,short:hit.v.short,date:hit.v.date,chamber:hit.chamber,wanted:q.wanted,cast,match:matchOf(cast,q.wanted),basis:q.basis,scoredAs:q.scoredAs,src:q.src});
     }
+    // Inferred sides (scripts/infer-positions.mjs): only where the group has no stated position on that vote.
+    const have=new Set(compared.map(c=>c.voteId));
+    for(const q of g.inferred||[]){
+      const hit=votes.get(q.voteId),cast=hit?.v.pos?.[p.id];
+      if(!hit||!cast||cast==='Not in office'||have.has(q.voteId))continue;
+      compared.push({voteId:q.voteId,short:hit.v.short,date:hit.v.date,chamber:hit.chamber,wanted:q.wanted,cast,match:matchOf(cast,q.wanted),basis:'inferred',inferred:true,questions:q.questions});
+    }
     compared.sort((a,b)=>b.date.localeCompare(a.date));
     out.push({key:g.key,org:g.org,status:g.status||'done',pac:cents(pac),pacN,...(routed?{routed:cents(routed),routedN:b?.n||0,...(b?{}:{routedBy:'hand',routedPeriod:hand.map(r=>r.period).join('; ')})}:{}),for:cents(fr),against:cents(ag),spenders,compared,
-      agree:compared.filter(c=>c.match===true).length,n:compared.filter(c=>c.match!==null).length});
+      agree:compared.filter(c=>!c.inferred&&c.match===true).length,n:compared.filter(c=>!c.inferred&&c.match!==null).length});
   }
   const order=new Map((data.groupPos||[]).map((g,i)=>[g.key,i]));
   const money=f=>f.pac+(f.routed||0)+f.for+f.against;

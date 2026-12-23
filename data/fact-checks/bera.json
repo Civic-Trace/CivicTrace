@@ -1,0 +1,24 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "bera",
+ "name": "Ami Bera",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "Says the U.S. Attorney’s Office said \"that neither I nor my campaign had any idea what was going on\" regarding my father's illegal campaign contributions. \"And that’s why they closed this case.\"",
+   "claimant": "Ami Bera",
+   "date": "2016-10-20",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2016/oct/19/ami-bera/ami-beras-mostly-true-claim-feds-cleared-me-electi/"
+  },
+  {
+   "claim": "Says GOP Congressional candidate Scott Jones “wants to build a wall. He wants to round people up and deport folks.”",
+   "claimant": "Ami Bera",
+   "date": "2016-10-05",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2016/oct/05/ami-bera/does-calif-republican-scott-jones-want-build-wall/"
+  }
+ ]
+}

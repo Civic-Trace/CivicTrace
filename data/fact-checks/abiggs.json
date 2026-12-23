@@ -1,0 +1,24 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "abiggs",
+ "name": "Andy Biggs",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "The Democrats are pushing “to take in a million Palestinian refugees”",
+   "claimant": "Andy Biggs",
+   "date": "2023-10-16",
+   "publisher": "PolitiFact",
+   "rating": "Pants on Fire",
+   "url": "https://politifact.com/factchecks/2023/oct/18/andy-biggs/no-evidence-democrats-want-to-accept-1-million-gaz/"
+  },
+  {
+   "claim": "\"States like New York, Illinois and California have been vocal in their demands for funding to bail out their pension systems, which were failing long before the COVID-19 outbreak, and other programs that aren’t related to this crisis.\"",
+   "claimant": "Andy Biggs",
+   "date": "2020-05-07",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2020/may/19/andy-biggs/new-york-pension-fund-does-not-need-federal-bailou/"
+  }
+ ]
+}

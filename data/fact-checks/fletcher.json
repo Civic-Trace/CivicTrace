@@ -1,0 +1,24 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "fletcher",
+ "name": "Lizzie Fletcher",
+ "built": "2026-12-23",
+ "claims": [
+  {
+   "claim": "\"In Texas, Latinas make less than $0.45 for every dollar a man makes. That makes us 49th in the nation.\"",
+   "claimant": "Lizzie Pannill Fletcher",
+   "date": "2019-11-20",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2019/nov/27/lizzie-pannill-fletcher/texas-among-states-widest-pay-gap-latinas/"
+  },
+  {
+   "claim": "\"Texas U.S. Rep John Culberson voted to let insurance companies charge people 50 and over five times more than younger people.\"",
+   "claimant": "Lizzie Pannill Fletcher",
+   "date": "2018-09-24",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2018/sep/24/lizzie-pannill-fletcher/texass-fletcher-tries-hit-culberson-obamacare/"
+  }
+ ]
+}

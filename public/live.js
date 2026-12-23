@@ -1,6 +1,6 @@
 import {drawDelay,categoryBars,hoverTips,legend} from './charts.js';
 import {LATE_DAYS} from './grades.js';
-import {makeOrgs,EMPLOYER_ABOUT} from './orgs.js';
+import {makeOrgs,employerAbout} from './orgs.js';
 import {sizeParts,sizeShare} from './donor-sizes.js';
 import {rangeText} from './net-worth.js';
 import {holdingsLead,officialDisclosureCoverage} from './holdings.js';
@@ -172,8 +172,8 @@ const SECTIONS={
   courts:{title:'Court records (leads)',body:x=>yearly(x.rows,r=>li(r.url,r.title,`${esc(r.kind)} · ${esc(r.court||'')}${r.docket?' · '+esc(r.docket):''} · ${date(r.date)}`),'No court records found.')},
   'fec-legal':{title:'FEC enforcement records (leads)',body:x=>yearly(x.rows,r=>li(r.url,r.title,`${esc(r.kind)}${r.opened?' · opened '+date(r.opened):''}${r.closed?' · closed '+date(r.closed):''}`),'No enforcement records found.')},
   doj:{title:'DOJ press releases (leads)',body:x=>yearly(x.rows,r=>li(r.url,r.title,date(r.date)),'No press releases name them.')},
-  donors:{title:'Top donor organizations (by employer)',body:x=>`<p class="live-footnote">Itemized gifts from individuals, grouped by the donor's employer. Donors' names are never shown.${x.notOrgs?` Retired, self-employed and similar entries are left out.`:''}</p>${x.orgs.length?`<div class="tablewrap"><table><thead><tr><th>Organization</th><th>Total</th><th>Contributions</th></tr></thead><tbody>${x.orgs.slice(0,20).map(o=>`<tr><td>${org(o.employer,EMPLOYER_ABOUT)}</td><td>${cash(o.total)}</td><td>${o.count}</td></tr>`).join('')}</tbody></table></div>`:'<div class="live-empty">No employer totals returned.</div>'}
-    ${Object.keys(x.cycles||{}).length?`<details><summary>Earlier election cycles, back to 2016</summary><div class="tablewrap"><table><thead><tr><th>Cycle</th><th>Top organizations (employees' itemized gifts)</th></tr></thead><tbody>${Object.entries(x.cycles).sort((a,b)=>b[0]-a[0]).map(([c,l])=>`<tr><td>${esc(c)}</td><td>${l.length?l.slice(0,5).map(o=>`${org(o.employer,EMPLOYER_ABOUT)} ${cash(o.total)}`).join(' · '):'None itemized'}</td></tr>`).join('')}</tbody></table></div></details>`:''}`},
+  donors:{title:'Top donor organizations (by employer)',body:x=>`<p class="live-footnote">Itemized gifts from individuals, grouped by the donor's employer. Donors' names are never shown.${x.notOrgs?` Retired, self-employed and similar entries are left out.`:''}</p>${x.orgs.length?`<div class="tablewrap"><table><thead><tr><th>Organization</th><th>Total</th><th>Contributions</th></tr></thead><tbody>${x.orgs.slice(0,20).map(o=>`<tr><td>${org(o.employer,employerAbout(o.employer))}</td><td>${cash(o.total)}</td><td>${o.count}</td></tr>`).join('')}</tbody></table></div>`:'<div class="live-empty">No employer totals returned.</div>'}
+    ${Object.keys(x.cycles||{}).length?`<details><summary>Earlier election cycles, back to 2016</summary><div class="tablewrap"><table><thead><tr><th>Cycle</th><th>Top organizations (employees' itemized gifts)</th></tr></thead><tbody>${Object.entries(x.cycles).sort((a,b)=>b[0]-a[0]).map(([c,l])=>`<tr><td>${esc(c)}</td><td>${l.length?l.slice(0,5).map(o=>`${org(o.employer,employerAbout(o.employer))} ${cash(o.total)}`).join(' · '):'None itemized'}</td></tr>`).join('')}</tbody></table></div></details>`:''}`},
   'donor-sizes':{title:'Individual donors by gift size',body:x=>{const parts=sizeParts(x);
     return `${pts([['Source',`the FEC's totals by gift size for the campaign committee, ${esc(x.cycle-1)}–${esc(x.cycle)} cycle${x.start?`, ${date(x.start)} to ${date(x.end)}`:''}. ${link(x.source,'FEC page')}`],
       ['Gift size','each contribution counts by its own amount, not the donor\'s total for the cycle'],
@@ -204,7 +204,7 @@ const SECTIONS={
   donorOrgs:{title:'Top donor organizations across sources',merged:true,sources:[['donors','FEC donors'],['lobbying','LDA.gov'],['fara','FARA'],['regulations','Regulations.gov'],['sam','SAM.gov'],['contracts','USAspending']],
     body:(x,p,person)=>{const nc='<span class="muted">Not checked yet</span>',none='—',n=(v,one,many)=>`${v} ${v===1?one:many}`;
       return `<p class="live-footnote">The ${x.rows.length} organizations whose employees gave the most (itemized gifts grouped by employer; donors' names are never shown), with what each other source found for the same organization. <b>Context only:</b> not proof of influence.</p>
-      <div class="tablewrap"><table class="keep"><thead><tr><th>Organization</th><th class="r">Employees gave</th><th>Lobbying</th><th>Foreign agent</th><th>Rule comments</th><th>Federal contracts</th></tr></thead><tbody>${x.rows.map(r=>`<tr><td>${org(r.org,EMPLOYER_ABOUT)}</td><td class="r">${cash(r.given)}</td>
+      <div class="tablewrap"><table class="keep"><thead><tr><th>Organization</th><th class="r">Employees gave</th><th>Lobbying</th><th>Foreign agent</th><th>Rule comments</th><th>Federal contracts</th></tr></thead><tbody>${x.rows.map(r=>`<tr><td>${org(r.org,employerAbout(r.org))}</td><td class="r">${cash(r.given)}</td>
         <td>${!x.checked.lobbying?nc:r.lobbying.n?`${link(r.lobbying.url,n(r.lobbying.n,'filing','filings'))}${r.lobbying.amount?` · ${cash(r.lobbying.amount)}`:''}${r.lobbying.issues.length?`<div class="live-meta">${esc(r.lobbying.issues.join(', '))}</div>`:''}`:none}</td>
         <td>${!x.checked.fara?nc:r.fara.length?r.fara.map(f=>link(f.url,'Registration '+f.id)).join(', '):none}</td>
         <td>${!x.checked.regulations?nc:r.comments.n?`${link(r.comments.latest?.url,n(r.comments.n,'comment','comments'))}`:none}</td>

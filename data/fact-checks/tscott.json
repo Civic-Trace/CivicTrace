@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "tscott",
  "name": "Tim Scott",
- "built": "2026-12-17",
+ "built": "2026-12-23",
  "claims": [
   {
    "claim": "“Secret Service remains unpaid” during the partial government shutdown.",
@@ -24,7 +24,7 @@
    "claim": "\"Biden is destroying law and order, and our economy is in a free fall.\"",
    "claimant": "Tim Scott",
    "date": "2024-04-06",
-   "publisher": "DW.com",
+   "publisher": "DW News",
    "rating": "Misleading",
    "url": "https://www.dw.com/en/fact-check-is-biden-or-trump-better-for-the-us-economy/a-68755181"
   },
@@ -93,11 +93,11 @@
    "url": "https://politifact.com/factchecks/2023/may/19/tim-scott/sen-tim-scott-said-black-homeownership-has-been-st/"
   },
   {
-   "claim": "\"Just before COVID, we had … the lowest unemployment ever recorded for African Americans, Hispanics, and Asian Americans. The lowest for women in nearly 70 years.\"",
+   "claim": "Under President Donald Trump, \"wages were growing faster for the bottom 25% than the top 25%.\"",
    "claimant": "Tim Scott",
    "date": "2021-04-29",
    "publisher": "PolitiFact",
-   "rating": "Exaggerated",
+   "rating": "Needs context",
    "url": "https://politifact.com/article/2021/apr/29/fact-checking-sen-tim-scotts-gop-response-presiden/"
   },
   {
@@ -125,11 +125,11 @@
    "url": "https://politifact.com/factchecks/2021/apr/07/tim-scott/tim-scott-overlooks-colorados-massive-vote-mail-sy/"
   },
   {
-   "claim": "\"In 1994, Biden led the charge on a crime bill that put millions of Black Americans behind bars.\"",
+   "claim": "\"We actually saw revenues to the Treasury increase after we lowered taxes in 2017. Rest assured the Democrats do not want you to know that.\"",
    "claimant": "Tim Scott",
    "date": "2020-08-25",
    "publisher": "PolitiFact",
-   "rating": "This needs context",
+   "rating": "Misleading",
    "url": "https://politifact.com/article/2020/aug/25/fact-checking-night-1-2020-rnc/"
   },
   {

@@ -239,7 +239,136 @@
    "query": "congressman ethics investigation",
    "status": "new",
    "queued": "legal"
+  },
+  {
+   "run": "2026-12-19-daily",
+   "found": "2026-12-19",
+   "url": "https://pbs.org/newshour/politics/rep-andy-ogles-referred-for-possible-prosecution-by-house-ethics-panel",
+   "title": "Rep. Andy Ogles referred for possible prosecution by House ethics panel",
+   "publisher": "PBS NewsHour (AP)",
+   "published": "2026-12-17",
+   "source_type": "news",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "The House Ethics Committee sent Rep. Andy Ogles of Tennessee to the Justice Department after saying its investigation found substantial evidence of possible federal crimes. Per the coverage, it says he overstated his 2022 campaign fundraising, including a reported $320,000 loan of which only $20,000 was put in, and steered donors to an unregistered committee. He invoked the Fifth Amendment and his office called the claims old.",
+   "people": [
+    {
+     "id": "ogles",
+     "name": "Andrew Ogles",
+     "as_written": "Rep. Andy Ogles",
+     "state": "TN"
+    }
+   ],
+   "topics": [
+    "ethics",
+    "fec",
+    "legal"
+   ],
+   "scores": [
+    "ethics",
+    "bmi"
+   ],
+   "touches": [
+    {
+     "id": "ogles",
+     "score": "ethics",
+     "grade": "not graded"
+    },
+    {
+     "id": "ogles",
+     "score": "bmi",
+     "grade": "not graded"
+    }
+   ],
+   "significance": "medium",
+   "rationale": "An official committee referral about a member with a tracked record on Ethics Record and Big Money Independence; it is a referral, not a charge or finding of guilt.",
+   "action": "Find the committee's report on ethics.house.gov and decide it in the legal review queue; check whether Ogles has an FEC case on the same facts. Primary record not yet located.",
+   "query": "House Ethics Committee statement December 2026",
+   "status": "new"
+  },
+  {
+   "run": "2026-12-22-daily",
+   "found": "2026-12-22",
+   "url": "https://wlrn.org/national-politics/2026-12-18/house-ethics-panel-refers-rep-cory-mills-for-criminal-investigation",
+   "primary_url": "https://ethics.house.gov/press-releases",
+   "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+   "publisher": "NPR (via WLRN)",
+   "author": "Matthew Brown",
+   "published": "2026-12-18",
+   "source_type": "news",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "The House Ethics Committee sent Rep. Cory Mills of Florida to the Justice Department over more than $450,000 in cash from an unknown source, citing bank records of frequent ATM deposits just under $10,000. It also told him to repay about $11,000 for improper gifts and fix disclosure errors, after finding three Syria trips broke the gift rules. Mills disputes the findings. This is a referral and committee findings, not charges.",
+   "people": [
+    {
+     "id": "mills",
+     "name": "Cory Mills",
+     "as_written": "Rep. Cory Mills (R-Fla.)",
+     "state": "FL"
+    }
+   ],
+   "topics": [
+    "ethics"
+   ],
+   "scores": [
+    "ethics"
+   ],
+   "touches": [
+    {
+     "id": "mills",
+     "score": "ethics",
+     "grade": "graded"
+    }
+   ],
+   "significance": "high",
+   "rationale": "A committee referral and gift-rule findings against a sitting member bear directly on the legal and disclosure parts of his Ethics Record.",
+   "action": "Open the committee's Dec. 18 statement and investigative report on ethics.house.gov, then decide the record in the legal review queue (findings, repayment, and the DOJ referral are separate things).",
+   "legal_source": "house-ethics",
+   "query": "House Ethics Committee December 19 2026",
+   "status": "new",
+   "queued": "legal"
+  },
+  {
+   "run": "2026-12-22-daily",
+   "found": "2026-12-22",
+   "url": "https://kttc.com/2026/12/17/house-ethics-committee-continues-review-rep-ilhan-omars-financial-disclosures",
+   "primary_url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-ilhan-omar",
+   "title": "House Ethics Committee continues review of Rep. Ilhan Omar's financial disclosures",
+   "publisher": "KTTC",
+   "author": "Addie McCabe",
+   "published": "2026-12-17",
+   "source_type": "news",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "The House Ethics Committee said it is still reviewing an Office of Congressional Conduct referral about whether Rep. Ilhan Omar reported false or incomplete information on her disclosures. The OCC board voted 5-1 to recommend dismissal, though it noted she acknowledged inaccuracies in her 2023 and 2024 filings and amended them. No final committee decision has been announced.",
+   "people": [
+    {
+     "id": "omar",
+     "name": "Ilhan Omar",
+     "as_written": "Rep. Ilhan Omar (D-Minn.)",
+     "state": "MN"
+    }
+   ],
+   "topics": [
+    "ethics"
+   ],
+   "scores": [
+    "ethics"
+   ],
+   "touches": [
+    {
+     "id": "omar",
+     "score": "ethics",
+     "grade": "not graded"
+    }
+   ],
+   "significance": "medium",
+   "rationale": "An open committee review of her disclosures; the OCC recommended dismissal but the committee has not decided.",
+   "action": "Read the OCC report on ethics.house.gov and record her case as still open until the committee decides.",
+   "legal_source": "house-ethics",
+   "query": "Ilhan Omar House Ethics Committee statement December 17",
+   "status": "new"
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-22"
 }
