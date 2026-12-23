@@ -2914,3 +2914,20 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 /* The House and Senate pages: members who lost in 2026 and serve until Jan. 3 (no profile, so no link) */
 tr.lost-row td { color: var(--muted, #98a4b3); }
 tr.lost-head td { padding-top: 14px; }
+
+/* Red dots for updated numbers (Dec. 23, 2026; public/change-dots.js, public/changes.js). The dot is the new-grades dot. */
+.chg-dot { position: relative; display: inline-block; }
+#tabs .chg-dot .nav-dot { right: -12px; }
+.hc-gt.chg { position: relative; }
+.hc-gt.chg::after { content: ""; position: absolute; top: 12px; right: 12px; width: 10px; height: 10px; border-radius: 50%; background: var(--new-dot); box-shadow: 0 0 0 2px var(--bg); }
+.chg-card { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; margin-top: 8px; }
+.chg-pill { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; flex: none; font-size: .72rem; font-weight: 800; letter-spacing: .02em; color: var(--new-ink); border: 1px solid currentColor; border-radius: 999px; padding: 1px 10px 1px 8px; line-height: 1.5; }
+.chg-pill::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--new-dot); flex: none; }
+.chg-was { font-size: .76rem; color: var(--muted); }
+.chg-strip { display: grid; gap: 6px; border: 1px solid var(--line-2); border-left: 3px solid var(--new-dot); background: var(--surface); border-radius: 10px; padding: 10px 14px; margin: 0 0 12px; font-size: .9rem; color: var(--ink-2); }
+.chg-strip > div { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.chg-strip b { color: var(--ink); }
+.chg-strip s { color: var(--muted); }
+.st2-part.chg-part { position: relative; }
+.st2-part.chg-part::after { content: ""; position: absolute; top: -4px; right: -4px; width: 10px; height: 10px; border-radius: 50%; background: var(--new-dot); box-shadow: 0 0 0 2px var(--bg); }
+.chg-note { margin-bottom: 16px; }
