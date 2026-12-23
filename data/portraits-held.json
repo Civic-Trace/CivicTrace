@@ -1058,5 +1058,187 @@
     "credit": "Photo supplied by the site's editor for use on this site; background removed"
    }
   }
+ },
+ "poorCrop": {
+  "hamilton": {
+   "extra": {
+    "file": "data/portraits/hamilton.jpg",
+    "credit": "Photo: Leoniceno, CC0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Adam_Hamilton_campaign_rally,_Newton,_Kansas,_30_Oct_2026_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/hamilton.webp",
+    "credit": "Photo: Leoniceno, CC0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Adam_Hamilton_campaign_rally,_Newton,_Kansas,_30_Oct_2026_(cropped).jpg"
+   }
+  },
+  "irwin": {
+   "extra": {
+    "file": "data/portraits/irwin.jpg",
+    "credit": "Photo: California National Guard, CC BY 2.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Jacqui_Irwin_(cropped)_150302-Z-WQ610-_(16698067641).jpg"
+   },
+   "index": {
+    "file": "portraits/irwin.webp",
+    "credit": "Photo: California National Guard, CC BY 2.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Jacqui_Irwin_(cropped)_150302-Z-WQ610-_(16698067641).jpg"
+   }
+  },
+  "rogersfl": {
+   "extra": {
+    "file": "data/portraits/rogersfl.png",
+    "credit": "Photo: The 850 Podcast, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Austin_Rogers_FL.png"
+   },
+   "index": {
+    "file": "portraits/rogersfl.webp",
+    "credit": "Photo: The 850 Podcast, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Austin_Rogers_FL.png"
+   }
+  },
+  "gonzalestorres": {
+   "extra": {
+    "file": "data/portraits/gonzalestorres.png",
+    "credit": "Photo: LA Progressive, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Angela_Gonzales-Torres_LAP.png"
+   },
+   "index": {
+    "file": "portraits/gonzalestorres.webp",
+    "credit": "Photo: LA Progressive, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Angela_Gonzales-Torres_LAP.png"
+   }
+  },
+  "steinmann": {
+   "extra": {
+    "file": "data/portraits/steinmann.png",
+    "credit": "Photo: America First Policy Institute, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Jessica_Hart_Steinmann.png"
+   },
+   "index": {
+    "file": "portraits/steinmann.webp",
+    "credit": "Photo: America First Policy Institute, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Jessica_Hart_Steinmann.png"
+   }
+  },
+  "yarbrough": {
+   "extra": {
+    "file": "data/portraits/yarbrough.jpg",
+    "credit": "Photo: Lt.Cmdr. Jim Remington, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Joint_Base_Commander_visits_the_US_Air_Force_Honor_Guard_-_Jace_Yarbrough_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/yarbrough.webp",
+    "credit": "Photo: Lt.Cmdr. Jim Remington, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Joint_Base_Commander_visits_the_US_Air_Force_Honor_Guard_-_Jace_Yarbrough_(cropped).jpg"
+   }
+  },
+  "teixeira": {
+   "extra": {
+    "file": "data/portraits/teixeira.jpg",
+    "credit": "Photo: Keith Allison, CC BY-SA 2.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Mark_Teixeira_basepaths_2011.jpg"
+   },
+   "index": {
+    "file": "portraits/teixeira.webp",
+    "credit": "Photo: Keith Allison, CC BY-SA 2.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Mark_Teixeira_basepaths_2011.jpg"
+   }
+  },
+  "valdez": {
+   "extra": {
+    "file": "data/portraits/valdez.jpg",
+    "credit": "Photo: Metropolitan Transportation Authority, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Queens_Bus_Network_Redesign_Claire_Valdez_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/valdez.webp",
+    "credit": "Photo: Metropolitan Transportation Authority, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Queens_Bus_Network_Redesign_Claire_Valdez_(cropped).jpg"
+   }
+  },
+  "taylorva": {
+   "extra": {
+    "file": "data/portraits/taylorva.jpg",
+    "credit": "Photo: Nate Payne, House Creative Services, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Shannon_Taylor_Nov_2026.jpg"
+   },
+   "index": {
+    "file": "portraits/taylorva.webp",
+    "credit": "Photo: Nate Payne, House Creative Services, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Shannon_Taylor_Nov_2026.jpg"
+   }
+  },
+  "barringer": {
+   "extra": {
+    "file": "data/portraits/barringer.jpg",
+    "credit": "Photo: Office of Rep. Deborah Ross (D-NC), public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:NC_Democratic_House_Delegation_Nov_2026_(Barringer-cropped).jpeg"
+   },
+   "index": {
+    "file": "portraits/barringer.webp",
+    "credit": "Photo: Office of Rep. Deborah Ross (D-NC), public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:NC_Democratic_House_Delegation_Nov_2026_(Barringer-cropped).jpeg"
+   }
+  },
+  "broderick": {
+   "extra": {
+    "file": "data/portraits/broderick.jpg",
+    "credit": "Photo: House Creative Services, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Victoria_Broderick_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/broderick.webp",
+    "credit": "Photo: House Creative Services, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Victoria_Broderick_(cropped).jpg"
+   }
+  },
+  "rabb": {
+   "extra": {
+    "file": "data/portraits/rabb.jpg",
+    "credit": "Photo: Yolanda Cheers, CC0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Rep._Chris_Rabb_speaks_at_a_fundraiser.jpg"
+   },
+   "index": {
+    "file": "portraits/rabb.webp",
+    "credit": "Photo: Yolanda Cheers, CC0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Rep._Chris_Rabb_speaks_at_a_fundraiser.jpg"
+   }
+  },
+  "powell": {
+   "extra": {
+    "file": "data/portraits/powell.jpg",
+    "credit": "Photo: Anthonymigueldildine, CC0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Denise_Powell_talking_at_Campaign_Rally_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/powell.webp",
+    "credit": "Photo: Anthonymigueldildine, CC0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Denise_Powell_talking_at_Campaign_Rally_(cropped).jpg"
+   }
+  },
+  "bronin": {
+   "extra": {
+    "file": "data/portraits/bronin.jpg",
+    "credit": "Photo: Dannel Malloy, CC BY 2.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Luke_Bronin_(42831415392).jpg"
+   },
+   "index": {
+    "file": "portraits/bronin.webp",
+    "credit": "Photo: Dannel Malloy, CC BY 2.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Luke_Bronin_(42831415392).jpg"
+   }
+  },
+  "garciatx": {
+   "extra": {
+    "file": "data/portraits/garciatx.png",
+    "credit": "Photo: The Contrarian, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Johnny_Garcia_TX.png"
+   },
+   "index": {
+    "file": "portraits/garciatx.webp",
+    "credit": "Photo: The Contrarian, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Johnny_Garcia_TX.png"
+   }
+  }
  }
 }
