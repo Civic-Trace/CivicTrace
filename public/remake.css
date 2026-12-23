@@ -225,7 +225,7 @@ input, select { font-family: inherit; }
 .hc-sub { font-size: .78rem; line-height: 1.4; }
 .hc-ideo { font-size: .76rem; padding: 6px 9px; border-radius: 6px; background: #252930; }
 .hc-sh { padding-top: 15px; }
-.hc-sh h4 { font-size: .95rem; }
+.hc-sh h3, .hc-sh h4 { font-size: .95rem; }
 .hc-sh p { font-size: .74rem; line-height: 1.5; margin-top: 4px; }
 .hc-rc { gap: 8px; }
 .hc-gt { background: #181c23; border-color: var(--line); border-radius: 9px; padding: 10px 8px; }
@@ -720,7 +720,7 @@ body[data-page="profile"] .profile-identity h1 { font-size: clamp(1.75rem, 3vw, 
 .hc { gap: 12px; border-top-width: 1px; padding: 18px; }
 .hc .hc-ideo { background: none; padding: 0; }
 .hc .hc-sh { border: 0; padding-top: 4px; }
-.hc .hc-sh h4 { font-size: .82rem; }
+.hc .hc-sh h3, .hc .hc-sh h4 { font-size: .82rem; }
 .hc .hc-sh p { display: none; }
 .hc .hc-gt { background: #191d24; }
 .hc .hc-gd { white-space: normal; overflow: visible; }
@@ -2938,3 +2938,8 @@ tr.lost-head td { padding-top: 14px; }
 .profile-fact.chg-fact::after { content: ""; position: absolute; top: 8px; right: 8px; width: 9px; height: 9px; border-radius: 50%; background: var(--new-dot); box-shadow: 0 0 0 2px var(--bg); }
 .profile-fact .chg-was { display: block; margin-top: 4px; }
 .profile-fact > span.chg-was { font-size: .72rem; font-weight: 400; margin: 6px 0 0; color: var(--new-ink); }
+
+/* Accessibility: links inside sentences are underlined, not told apart by color alone (WCAG 1.4.1) */
+.profile-period a, .profile-wealth-note a, .profile-coverage a, .profile-details a, .explore-notice a { text-decoration: underline; }
+/* Accessibility: "Show more" button text meets 4.5:1 on its background (WCAG 1.4.3) */
+.hc-more .hero-secondary { color: var(--ink); }
