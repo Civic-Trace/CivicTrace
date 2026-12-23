@@ -67,3 +67,13 @@ test('a trade first sent without a ticker is not queued again when a ticker is a
   const other=watch({trades:[T({ticker:'$ABNB',asset:'AIRBNB INC CLASS CLASS A',amount:'$15K–$50K'})]},before.queue);
   assert.equal(other.added.length,1);
 });
+test('one person with two records sharing an FEC candidate ID is matched once; real namesakes still are not',()=>{
+  const ppl=[
+    {id:'H2FL22171',name:'Jared Moskowitz',chamber:'H',state:'FL',fecCand:'H2FL22171'},
+    {id:'moskowitz',name:'Jared Moskowitz',chamber:'H',state:'FL',fecCand:'H2FL22171'}];
+  assert.equal(whoIs({name:'Jared Moskowitz',state:'FL',chamber:'House'},ppl).person?.id,'moskowitz');
+  const twins=[{id:'a',name:'Jim Smith',chamber:'H',state:'OH',fecCand:'H1'},{id:'b',name:'Jim Smith',chamber:'H',state:'OH',fecCand:'H2'}];
+  assert.match(whoIs({name:'Jim Smith',state:'OH',chamber:'House'},twins).why,/more than one/);
+  const noIds=[{id:'a',name:'Jim Smith',chamber:'H',state:'OH'},{id:'b',name:'Jim Smith',chamber:'H',state:'OH'}];
+  assert.match(whoIs({name:'Jim Smith',state:'OH',chamber:'House'},noIds).why,/more than one/);
+});

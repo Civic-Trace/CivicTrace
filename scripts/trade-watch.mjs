@@ -37,6 +37,10 @@ export function whoIs(politician,people=config.people){
     const f=fold(words[0]);
     hits=people.filter(p=>{const w=p.name.replace(SUFFIX,'').trim().split(/\s+/);return fold(w.at(-1))===fold(last)&&fold(w[0])===f;});
   }
+  // Two records with the same FEC candidate ID, chamber, state and name are one person (a candidate record and the
+  // member's own record). Use the established one, whose id is not the FEC ID.
+  if(hits.length>1&&hits.every(h=>h.fecCand&&h.fecCand===hits[0].fecCand&&h.chamber===hits[0].chamber&&h.state===hits[0].state&&fold(h.name)===fold(hits[0].name)))
+    return {person:hits.find(h=>h.id!==h.fecCand)||hits[0]};
   if(hits.length===1)return {person:hits[0]};
   return {why:hits.length?`more than one person fits (${hits.map(p=>p.id).join(', ')})`:'no one in the data fits'};
 }
