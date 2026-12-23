@@ -30,7 +30,7 @@ import {sizeParts,sizeShare} from './donor-sizes.js';
 import {pacTypeOf,pacKindTotals,pacKind} from './pac-types.js';
 import {periodCycles,periodLabel,periodOptions,combinePeriod,statePie} from './fec-money.js';
 import {COMPANIES,EXECUTIVES,SUPER_PACS} from './industries.js';
-import {winShare,lossShare,trackerSeries,yearTip,versus,electionYears,prevElection,orderTrackers,SORTS,hadMoney,SUPER_PAC_NAMES,FUNDED_CUTOFF,MIN_CANDIDATES,trendColor,trendPoints} from './midterm-trackers.js';
+import {winShare,lossShare,trackerSeries,yearTip,yearTipLines,versus,electionYears,prevElection,orderTrackers,SORTS,hadMoney,SUPER_PAC_NAMES,FUNDED_CUTOFF,MIN_CANDIDATES,trendColor,trendPoints} from './midterm-trackers.js';
 import {ISSUE_ICON,PLEDGE_CATEGORY,topicCategory} from './issue-icons.js';
 import {CLUB_KEYS,CLUB_LABEL,CLUB_RANGE,chamberCareer,routedStatus,careerAmount,periodHistory,splitCycles,PERIODS,PERIOD_WORDS} from './career.js';
 import {trackerAboutHTML,trackerPanel as aboutPanel} from './tracker-about.js';
@@ -3283,6 +3283,7 @@ function midtermCardsHTML(d,year,list=TRACKERS){
 // The picked tracker over the years (approved 2026-12-23, Option D): bars are the share of the candidates it backed who won, the
 // line the share of those it opposed who lost. A year with too few candidates (or none) is a dashed box, never a 0. Tapping a
 // year picks it (the cards below show that election too); its hover card gives the change from the election before.
+const TIP_TREND={good:'--tip-good',crit:'--tip-crit',mid:'--tip-mid'};
 function mtOverYearsHTML(d,key,year){
   const t=TRACKERS.find(x=>x.key===key)||TRACKERS[0],S=trackerSeries(d,t.key),n=S.length;
   if(n<2)return '';
@@ -3299,7 +3300,7 @@ function mtOverYearsHTML(d,key,year){
     if(p!=null)g+=`<circle class="mt-dot${site?' site':''}" cx="${X(i)}" cy="${y(p)}" r="5"/><text class="mt-val line" x="${X(i)}" y="${y(p)-9}" text-anchor="middle">${p}</text>`;
     else if(shown(r.backed)==null)g+=`<text class="mt-ax" x="${X(i)}" y="${y(0)-20}" text-anchor="middle" style="font-size:9px">${!r.money?'no money':(r.backed||r.opposed)?'too few':'none'}</text>`;
     g+=`<text class="mt-ax mt-yr${r.year===year?' on':''}" x="${X(i)}" y="${H-8}" text-anchor="middle">${r.year}</text>
-      <rect class="mt-hit" data-y="${r.year}" data-tip="${esc(yearTip(S,i))}" role="button" aria-pressed="${r.year===year}" aria-label="${esc(yearTip(S,i).replace(/\n/g,'. '))}" x="${X(i)-cw/2}" y="0" width="${cw}" height="${H}"/>`;});
+      <rect class="mt-hit" data-y="${r.year}" data-tip="${esc(yearTip(S,i))}" data-tip-lines="${esc(JSON.stringify(yearTipLines(S,i).map(l=>l.map(([t,dl])=>dl?[t,trendColor(dl,TIP_TREND)]:[t]))))}" role="button" aria-pressed="${r.year===year}" aria-label="${esc(yearTip(S,i).replace(/\n/g,'. '))}" x="${X(i)-cw/2}" y="0" width="${cw}" height="${H}"/>`;});
   return `<div class="mt-yrs"><div class="mt-yrs-h"><div><h3>${t.emoji} ${esc(t.name)} over the years</h3><p class="small muted">Bars: backed candidates who won. Line: opposed candidates who lost. Tap a year to open it.</p></div>
     <label class="small muted mt-sort">Tracker <select id="mt-tracker" aria-label="Pick a tracker">${[...LOBBIES,...CAUSES].map(x=>`<option value="${x.key}" ${x.key===t.key?'selected':''}>${esc(x.name)}</option>`).join('')}</select></label></div>
     <svg viewBox="0 0 ${W} ${H}" role="group" aria-label="${esc(t.name)}: share of backed candidates who won and opposed candidates who lost, by election">${g}</svg>

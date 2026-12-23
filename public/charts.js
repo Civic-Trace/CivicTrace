@@ -27,6 +27,13 @@ export function leanBar(line){
 export const TC_KEY={'What it measures':'m','What it means':'m','What it rates':'m','Why it matters':'w','Example':'e','Who':'who','Type':'type'};
 const keyRow=(row,k)=>{if(TC_KEY[k])row.dataset.k=TC_KEY[k];return row;};
 export function fillTip(tip,el){
+  if(el.dataset.tipLines){
+    // A hover card with colored parts (the over-the-years chart): [[ [text, color?], ... ], ...], one line each.
+    tip.classList.remove('tip-card');tip.replaceChildren();
+    JSON.parse(el.dataset.tipLines).forEach((line,i)=>{const d=document.createElement('div');if(i===0)d.style.fontWeight='700';
+      for(const [t,c] of line){const sp=document.createElement('span');sp.textContent=t;if(c){sp.style.color=c;sp.style.fontWeight='700';}d.append(sp);}tip.append(d);});
+    return;
+  }
   const t=el.dataset.tip,n=el.dataset.tipName||(/^([^\n]+?):[ \t]*(?=\n\[)/.exec(el.dataset.tip)||[])[1],rest=n&&t.startsWith(n)?t.slice(n.length):null,body=rest??t;
   const isCard=rest!==null&&/\n• Who: /.test(body);
   if(el.dataset.tipFact!==undefined){
