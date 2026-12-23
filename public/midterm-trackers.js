@@ -31,10 +31,11 @@ export const prevElection=(d,year)=>{const all=Object.keys(d?.years||{}).map(Num
 // The arrow's color (approved 2026-11-26): greener the more the share went up, redder the more it went down, from a
 // light tint at 1 point to the full color at TREND_FULL points or more. A CSS color for the arrow and its label.
 export const TREND_FULL=30;
-export function trendColor(delta){
+export function trendColor(delta,vars={}){
   if(!delta)return null;
+  const {good='--good',crit='--crit',mid='--ink-2'}=vars;
   const k=Math.round(35+65*Math.min(1,Math.abs(delta)/TREND_FULL));
-  return `color-mix(in oklab, var(${delta>0?'--good':'--crit'}) ${k}%, var(--ink-2))`;
+  return `color-mix(in oklab, var(${delta>0?good:crit}) ${k}%, var(${mid}))`;
 }
 // Points as the label under the arrow shows them: "+12 pts", "−35 pts".
 export const trendPoints=delta=>`${delta>0?'+':'−'}${Math.abs(delta)} pt${Math.abs(delta)===1?'':'s'}`;
@@ -82,15 +83,19 @@ export function seriesChange(series,i,side){
   if(!prev)return null;
   return versus(now,before,prev.year,prev.money);
 }
-// The text of a year's hover card: both shares, each with its change from the election before.
-export function yearTip(series,i){
+// The lines of a year's hover card, each a list of [text, delta]: both shares, each with its change from the election before.
+// delta (points) is set on the arrow and its points only, so the page can color them (trendColor).
+export function yearTipLines(series,i){
   const r=series[i],part=(side,label)=>{const w=r[side];
-    if(!r.money)return `${label}: no super PAC money that year`;
-    if(!w)return `${label}: none with a race called`;
-    if(w.few)return `${label}: too few candidates to say (${w.n})`;
-    const of=`(${side==='backed'?w.won:w.lost} of ${w.n})`;
+    if(!r.money)return [[`${label}: no super PAC money that year`]];
+    if(!w)return [[`${label}: none with a race called`]];
+    if(w.few)return [[`${label}: too few candidates to say (${w.n})`]];
+    const head=`${w.pct}% ${label} (${side==='backed'?w.won:w.lost} of ${w.n})`;
     const v=seriesChange(series,i,side);
-    const ch=!v?'':v.dir==='up'||v.dir==='down'?` ${v.dir==='up'?'▲ +':'▼ −'}${Math.abs(v.delta)} pt${Math.abs(v.delta)===1?'':'s'} from ${series[i-1][side].pct}% in ${series[i-1].year}`:v.dir==='same'?` same as ${series[i-1].year}`:` ${v.text.charAt(0).toLowerCase()+v.text.slice(1)}`;
-    return `${label} ${w.pct}% ${of}${ch?' ·'+ch:''}`;};
-  return `${r.year}${r.results==='site'?' (race calls, not official)':''}\n${part('backed','Backed won')}\n${part('opposed','Opposed lost')}`;
+    if(!v)return [[head]];
+    if(v.dir==='up'||v.dir==='down')return [[head+' · '],[`${v.dir==='up'?'▲ +':'▼ −'}${Math.abs(v.delta)} pt${Math.abs(v.delta)===1?'':'s'}`,v.delta],[` from ${series[i-1][side].pct}% in ${series[i-1].year}`]];
+    return [[head+' · '+(v.dir==='same'?`same as ${series[i-1].year}`:v.text.charAt(0).toLowerCase()+v.text.slice(1))]];};
+  return [[[`${r.year}${r.results==='site'?' (race calls, not official)':''}`]],part('backed','Backed won'),part('opposed','Opposed lost')];
 }
+// The same as plain text, one line each.
+export const yearTip=(series,i)=>yearTipLines(series,i).map(l=>l.map(x=>x[0]).join('')).join('\n');
