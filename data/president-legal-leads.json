@@ -2,8 +2,44 @@
  "about": "Court dockets naming a president, from CourtListener, for review. Nothing here counts until a reviewer adds a case to the legal record (scripts/president-legal.mjs).",
  "people": {
   "trump": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "leads": [
+    {
+     "docket": "1:26-cv-00883",
+     "caseName": "Seoane v. Trump",
+     "court": "District Court, D. Idaho",
+     "filed": "2026-12-22",
+     "nature": null,
+     "url": "https://www.courtlistener.com/docket/75558005/seoane-v-trump/",
+     "named": "other"
+    },
+    {
+     "docket": "2:26-cv-06453",
+     "caseName": "Rutledge v. Trump",
+     "court": "District Court, D. South Carolina",
+     "filed": "2026-12-21",
+     "nature": "550 Prisoner: Civil Rights",
+     "url": "https://www.courtlistener.com/docket/75554462/rutledge-v-trump/",
+     "named": "other"
+    },
+    {
+     "docket": "1:26-cv-00211",
+     "caseName": "SEOANE v. TRUMP",
+     "court": "District Court, M.D. Georgia",
+     "filed": "2026-12-21",
+     "nature": null,
+     "url": "https://www.courtlistener.com/docket/75554408/seoane-v-trump/",
+     "named": "other"
+    },
+    {
+     "docket": "1:26-cv-00340",
+     "caseName": "Seoane v. Trump",
+     "court": "District Court, S.D. Georgia",
+     "filed": "2026-12-21",
+     "nature": null,
+     "url": "https://www.courtlistener.com/docket/75554034/seoane-v-trump/",
+     "named": "other"
+    },
     {
      "docket": "6:26-cv-07359",
      "caseName": "City of Rochester v. President Donald J. Trump, in his Official Capacity as President of the United States",
