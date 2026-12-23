@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "rscott",
  "name": "Rick Scott",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "claims": [
   {
    "claim": "“Well, first off, Donald Trump walked in with a crappy economy. The number of full-time jobs has been dropping almost the entire Biden administration.\"",
@@ -27,6 +27,14 @@
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2024/aug/29/rick-scott/sen-rick-scott-said-3-states-removed-thousands-of/"
+  },
+  {
+   "claim": "Vice President Kamala Harris “supports Hamas.\"",
+   "claimant": "Rick Scott",
+   "date": "2024-07-25",
+   "publisher": "FactCheck.org",
+   "rating": "False",
+   "url": "https://www.factcheck.org/2024/07/republican-rhetoric-on-harris-position-on-israel-goes-too-far/"
   },
   {
    "claim": "“Joe Biden flew hundreds of thousands of illegals into Florida last year.”",
@@ -181,6 +189,14 @@
    "url": "https://politifact.com/factchecks/2020/dec/04/rick-scott/scotts-claims-about-schumer-lack-evidence/"
   },
   {
+   "claim": "Says “Joe Biden supported the Castro regime and meeting with Maduro.”",
+   "claimant": "Rick Scott",
+   "date": "2020-06-28",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2020/jul/01/rick-scott/scotts-misleading-attack-biden-about-castro-maduro/"
+  },
+  {
    "claim": "When Rick Scott was governor, Florida \"invested record funding in HIV/AIDS prevention.\"",
    "claimant": "Rick Scott",
    "date": "2019-09-11",
@@ -189,20 +205,20 @@
    "url": "https://politifact.com/factchecks/2019/sep/20/rick-scott/florida-sen-rick-scott-misleads-about-record-fundi/"
   },
   {
+   "claim": "Says \"Nicolás Maduro is carrying out a genocide on his people.\"",
+   "claimant": "Rick Scott",
+   "date": "2019-05-16",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2019/may/16/rick-scott/problem-using-word-genocide-describe-venezuela/"
+  },
+  {
    "claim": "\"Want to know why hundreds of thousands of people have left New York and moved to Florida? I’ll be joining @SquawkCNBC at 7:45AM to talk about it. (Hint: lower taxes).\"",
    "claimant": "Rick Scott",
    "date": "2019-03-29",
    "publisher": "PolitiFact",
    "rating": "Family, weather top reasons",
    "url": "https://politifact.com/article/2019/mar/29/are-new-yorkers-really-fleeing-florida-over-taxes/"
-  },
-  {
-   "claim": "The Democrats’ Green New Deal includes \"working towards ending air travel.\"",
-   "claimant": "Rick Scott",
-   "date": "2019-02-28",
-   "publisher": "PolitiFact",
-   "rating": "False",
-   "url": "https://politifact.com/factchecks/2019/feb/28/rick-scott/no-green-new-deal-doesnt-ban-air-travel-florida-se/"
   },
   {
    "claim": "\"Every Floridian should be concerned there may be rampant fraud happening in Palm Beach and Broward Counties.\"",

@@ -2,12 +2,34 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "guthrie",
  "name": "Brett Guthrie",
- "built": "2026-12-19",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 70,
-  "sentences": 337
+  "speeches": 72,
+  "sentences": 341
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: VIRGINIA GRAEME BAKER POOL AND SPA SAFETY REAUTHORIZATION ACT",
+   "title": "VIRGINIA GRAEME BAKER POOL AND SPA SAFETY REAUTHORIZATION ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8114.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today in support of S. 3467, the Virginia Graeme Baker Pool and Spa Safety Reauthorization Act."
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "title": "EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm",
+   "sentences": [
+    "China is engaged in an industrial-scale effort to copy America's leading frontier AI models through a process known as distillation.",
+    "Congress' efforts to legislate on artificial intelligence cuts across numerous committees.",
+    "I assume we are going to stay separate committees."
+   ]
+  },
   {
    "date": "2026-12-16",
    "source": "floor",

@@ -2,12 +2,23 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "lucas",
  "name": "Frank D. Lucas",
- "built": "2026-12-13",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 14,
-  "sentences": 30
+  "speeches": 15,
+  "sentences": 32
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: WEATHER RESEARCH AND FORECASTING INNOVATION REAUTHORIZATION ACT OF 2026",
+   "title": "WEATHER RESEARCH AND FORECASTING INNOVATION REAUTHORIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8072.htm",
+   "sentences": [
+    "That is why, in 2023, I introduced the first bill to reauthorize the Weather Act.",
+    "Mr. Speaker, I urge my colleagues to support this legislation."
+   ]
+  },
   {
    "date": "2026-12-11",
    "source": "floor",

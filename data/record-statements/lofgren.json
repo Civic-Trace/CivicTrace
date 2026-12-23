@@ -2,12 +2,49 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "lofgren",
  "name": "Zoe Lofgren",
- "built": "2026-12-19",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 22,
-  "sentences": 87
+  "speeches": 24,
+  "sentences": 106
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: WEATHER RESEARCH AND FORECASTING INNOVATION REAUTHORIZATION ACT OF 2026",
+   "title": "WEATHER RESEARCH AND FORECASTING INNOVATION REAUTHORIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8072.htm",
+   "sentences": [
+    "We must ensure that NOAA has access to every available tool to improve the accuracy and timeliness of weather and climate information to effectively meet its mission in protecting people, property, and commerce.",
+    "Specifically, the bill modifies and extends key weather and climate research programs for hurricanes, tornadoes, tsunamis, drought, and harmful algal blooms.",
+    "The Nation's ability to protect lives, property, and national security depends on the uninterrupted flow of weather, climate, and ocean observations provided by NOAA's satellite system.",
+    "House Democrats opposed the removal of the term ``climate'' from this bill due to these timeline definitions.",
+    "Subseasonal to seasonal forecasting is considered climate prediction but climate prediction research beyond two years is essential for the improvement of all forecasting, including weather.",
+    "Additionally, in the FY2026 President's Budget Request for NOAA, the Administration's Office of Management and Budget proposed removing NASA as the acquisition agent for satellite systems.",
+    "However, NOAA lacks the requisite authorities, and NASA holds the federal government's expertise and capabilities in the development and acquisition of civil space systems.",
+    "Importantly, the success of the NOAA-NASA partnership exists only after disastrous previous acquisition and management efforts.",
+    "During the Science Committee's September 2025 markup of H.R. 5089, I offered and withdrew an amendment that would have explicitly affirmed NOAA's successful partnership with NASA on the acquisition of future operational environmental satellites, coordinated through the integrated NOAA-NASA program office under the Joint Agency Satellite Division of NASA's Goddard Space Flight Center.",
+    "Furthermore, in a hearing on January 13, 2026, NOAA confirmed the agency did not have the same procurement authorities as NASA and that NOAA retained NASA as the primary acquisition agent for satellite programs and projects.",
+    "S. 3923 does not authorize a change in NOAA's satellite acquisition strategy.",
+    "Mr. Speaker, I rise to support passage of S.3923, the Weather Act Reauthorization of 2026.",
+    "While I strongly support passage of the Weather Act Reauthorization Act, there are additional clarifications, context, and specific emphasis that I would like to note today to accurately convey legislative intent.",
+    "I strongly urge the President to sign this bill into law without delay."
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "title": "EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm",
+   "sentences": [
+    "The United States remains the world leader in advanced semiconductor design and fabrication.",
+    "I proudly supported the effort to re-shore semiconductor manufacturing with the passage of the CHIPS and Science Act in 2022.",
+    "And I strongly support efforts to prevent China from acquiring advanced semiconductor and AI-related manufacturing capabilities.",
+    "If silicon is the iron ore of our modern area, then semiconductor manufacturing equipment (SME) is the modern-day forge.",
+    "For that reason, I support much of S. 6088."
+   ]
+  },
   {
    "date": "2026-12-16",
    "source": "floor",

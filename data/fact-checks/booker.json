@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "booker",
  "name": "Cory A. Booker",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "claims": [
   {
    "claim": "\"The consumer confidence in this country has gone way down.\"",
@@ -123,14 +123,6 @@
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2018/mar/16/cory-booker/are-1-percent-gun-retailers-responsible-more-half/"
-  },
-  {
-   "claim": "“In American history since 9/11, we've had 85 major attacks in our country, 73 percent of them have been by white nationalist hate groups.”",
-   "claimant": "Cory Booker",
-   "date": "2018-01-18",
-   "publisher": "PolitiFact",
-   "rating": "Half True",
-   "url": "https://politifact.com/factchecks/2018/jan/18/cory-booker/fact-checking-cory-bookers-statistic-attacks-white/"
   },
   {
    "claim": "\"Al-Qaida operatives, have said, 'Hey, we want you to use this loophole (for purchasing guns despite being on a watch list) to attack and kill Americans.'\"",

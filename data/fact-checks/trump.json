@@ -2,14 +2,14 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "trump",
  "name": "Donald J. Trump",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "claims": [
   {
-   "claim": "\"We should have a GDP of 20, and even 25%, and low Interest Rates will let us do that.\"",
+   "claim": "\"There is no Inflation.\"",
    "claimant": "Donald Trump",
    "date": "2026-12-14",
    "publisher": "FactCheck.org",
-   "rating": "Unsupported",
+   "rating": "False",
    "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/"
   },
   {
@@ -75,14 +75,6 @@
    "publisher": "AFP Fact Check",
    "rating": "False",
    "url": "https://factcheck.afp.com/doc.afp.com.C66V6T4"
-  },
-  {
-   "claim": "US President Donald Trump has repeatedly described Abdul El-Sayed as a communist, most recently in a Truth Social post published shortly after El-Sayed's primary victory.",
-   "claimant": "Donald Trump",
-   "date": "2026-08-14",
-   "publisher": "DW News",
-   "rating": "DW Fact check: False  El-Sayed's campaign has focused on government-sponsored health insurance, taxing billionaires and reducing the influence of corporate money in politics.  In the past, he has rejected claims that he is a socialist or a communist by stating he is a capitalist. \"I'm not a socialist. I'm just a capitalist who understands how capitalism works,\" he said.",
-   "url": "https://www.dw.com/en/fact-check-false-claims-target-us-senate-candidate-abdul-el-sayed/a-78340951"
   },
   {
    "claim": "James Talarico is a vegan",

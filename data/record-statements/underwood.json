@@ -2,12 +2,29 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "underwood",
  "name": "Lauren Underwood",
- "built": "2026-11-25",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 8,
-  "sentences": 25
+  "speeches": 9,
+  "sentences": 33
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: S. 71",
+   "title": "S. 71",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8117-2.htm",
+   "sentences": [
+    "Parents still need a clean place to change their baby's diaper that doesn't force them to lay or crouch on the bathroom floor, and babies will still use their diaper when they need to go.",
+    "The Senate's changes to this bill ensures that every new Amtrak rail car includes a baby changing table in at least one restroom per car, including ADA-compliant restrooms.",
+    "Let's be honest, what would you do if you took your kids and all your belongings to the restroom only to find out that there was nowhere to change your little one?",
+    "Babies don't wait for layovers to use the bathroom, so why should we wait to give them the basic dignity they need to get their diaper changed.",
+    "Mr. Speaker, I rise today in support of the Senate's version of my bipartisan bill, the Baby Changing on Board Act.",
+    "However, the Senate's version improves on what we passed in the House, and I wholeheartedly support it.",
+    "This bill would create a more family friendly future, and I urge my colleagues to support it.",
+    "Mr. Speaker, I urge everyone in the Chamber to vote ``yes.''"
+   ]
+  },
   {
    "date": "2026-07-20",
    "source": "floor",

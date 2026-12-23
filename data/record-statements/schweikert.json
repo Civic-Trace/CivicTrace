@@ -2,12 +2,22 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "schweikert",
  "name": "David Schweikert",
- "built": "2026-12-17",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 53,
-  "sentences": 2103
+  "speeches": 54,
+  "sentences": 2104
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: DISCOURAGING EXPLOITATIVE ASSASSINATION, TRAGEDY, AND HARM BETTING IN EVENT TRADING SYSTEMS ACT",
+   "title": "DISCOURAGING EXPLOITATIVE ASSASSINATION, TRAGEDY, AND HARM BETTING IN EVENT TRADING SYSTEMS ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8142.htm",
+   "sentences": [
+    "For future Congress, I won't be here, but Congress will have to basically bait and build a model that affirms that this is what Federal law will be, because I have been an IGRA negotiator, which is tribal compacts and all these others."
+   ]
+  },
   {
    "date": "2026-12-14",
    "source": "floor",

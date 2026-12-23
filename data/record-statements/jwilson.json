@@ -2,12 +2,23 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "jwilson",
  "name": "Joe Wilson",
- "built": "2026-12-19",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 164,
-  "sentences": 534
+  "speeches": 165,
+  "sentences": 536
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: APPRECIATION FOR SINGAPORE",
+   "title": "APPRECIATION FOR SINGAPORE",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgE1447-3.htm",
+   "sentences": [
+    "Singapore has invested more than $8.3 billion in American military equipment, and it is the only Indo-Pacific country to hold biannual, unilateral training exercises with the United States.",
+    "The United States and Singapore share a mutual commitment to cybersecurity, civil nuclear energy, and other critical technologies, and I am grateful for our collective efforts to spread rule of law around the world."
+   ]
+  },
   {
    "date": "2026-12-17",
    "source": "floor",

@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "gillibrand",
  "name": "Kirsten E. Gillibrand",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "claims": [
   {
    "claim": "“President Trump’s tariffs are costing New York households an estimated $4,200 annually.”",
@@ -195,6 +195,14 @@
    "publisher": "FactCheck.org",
    "rating": "Out of Context",
    "url": "https://www.factcheck.org/2016/08/groundhog-friday-5/"
+  },
+  {
+   "claim": "“Donald Trump actually stood on a debate stage and said that wages are ‘too high.’”",
+   "claimant": "Kirsten Gillibrand",
+   "date": "2016-08-12",
+   "publisher": "FactCheck.org",
+   "rating": "Out of Context",
+   "url": "https://www.factcheck.org/2016/09/groundhog-friday-13/"
   }
  ]
 }

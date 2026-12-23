@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "warren",
  "name": "Elizabeth Warren",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "claims": [
   {
    "claim": "“If every one of the 340 million people in America paid a new $35 copay to visit the doctor, that still wouldn’t be enough to cover how much Meta would get from just one tax break in Donald Trump's ‘Big Beautiful Bill.’\"",
@@ -37,11 +37,11 @@
    "url": "https://politifact.com/factchecks/2020/feb/21/elizabeth-warren/elizabeth-warren-wrong-say-amy-klobuchars-health-p/"
   },
   {
-   "claim": "\"A billionaire who calls women ‘fat broads’ and ‘horse-faced lesbians’ — and no, I’m not talking about Donald Trump. I’m talking about Mayor Bloomberg.\"",
+   "claim": "\"Amy, I looked online at your (health care) plan. It’s two paragraphs.\" — Sen. Elizabeth Warren, D-Mass.",
    "claimant": "Elizabeth Warren",
    "date": "2020-02-20",
    "publisher": "PolitiFact",
-   "rating": "Words are in booklet",
+   "rating": "Lots more than that",
    "url": "https://politifact.com/article/2020/feb/20/fact-checking-las-vegas-democratic-debate-bloomber/"
   },
   {
@@ -283,14 +283,6 @@
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2019/apr/04/elizabeth-warren/why-do-farmers-get-so-little-our-food-dollars-us/"
-  },
-  {
-   "claim": "The Boeing 737 Max 8, the type of plane that crashed in Ethiopia, continues to fly in the United States, despite the FAA saying \"software updates are likely coming.\"",
-   "claimant": "Elizabeth Warren",
-   "date": "2019-03-12",
-   "publisher": "PolitiFact",
-   "rating": "True",
-   "url": "https://politifact.com/factchecks/2019/mar/12/elizabeth-warren/warren-faa-leans-boeing-fix-737-max-8-software/"
   },
   {
    "claim": "\"The high cost of child care is the No. 1 reason people give for having fewer children than they’d like.\"",

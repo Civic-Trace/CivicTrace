@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "fetterman",
  "name": "John Fetterman",
- "built": "2026-11-29",
+ "built": "2026-12-23",
  "sites": [
   "https://www.johnfetterman.com/"
  ],
@@ -30,12 +30,12 @@
      "text": "## I'm in!\nPeople wrote off this campaign just like they wrote off my community of Braddock. Despite extraordinary odds and the entire establishment machine working against us, we ran an extraordinary campaign.\n\"John Fetterman [is] the best choice for Democratic voters in search of an aggressive advocate who will not only safeguard their interests, but pose a credible challenge to Toomey.\"\nBraddock Mayor John Fetterman and Montgomery County Register of Wills D. Bruce Hanes held a rally for LGBT rights on the steps of the Montgomery County Courthouse today, where Hanes also endorsed Fetterman’s campaign for the U.S. Senate.\n## Watch Our New Ad: \"Heroin\"\n- title: Heroin | Fetterman for Senate"
     }
    ],
-   "notSaved": [
-    "https://johnfetterman.com/issues"
-   ],
    "unread": [
     "the list of johnfetterman.com's saved pages"
    ],
+   "cap": null,
+   "more": true,
+   "tries": 1,
    "posts": []
   },
   {
@@ -154,7 +154,8 @@
      "url": "https://bsky.app/profile/fetterman.senate.gov/post/3mzbfg7bvnc2p",
      "text": "I’ve just heard the news about Senator Murphy.\n\nAs someone who survived a near-fatal stroke, I understand all too well how much this impacts your life.\n\nMy family is rooting for Chris and his family for a full and speedy recovery."
     }
-   ]
+   ],
+   "tries": 1
   }
  ]
 }
