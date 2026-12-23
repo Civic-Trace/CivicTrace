@@ -295,6 +295,11 @@ export const PAUSES_PER_CAMPAIGN=2,STOP_AFTER=3;
 // With --finish, the people whose campaigns have been tried before and failed go after the ones nobody has tried, so a
 // stubborn site doesn't hold up the rest. Stable otherwise. triesOf(person): the most tries among their unfinished campaigns.
 export const triedLast=(people,triesOf)=>people.map((p,i)=>({p,i,t:triesOf(p)||0})).sort((a,b)=>a.t-b.t||a.i-b.i).map(x=>x.p);
+// Posts from two lists as one, by link: whichever list has a post, it is kept (the second list's copy wins for the same link).
+export function mergePosts(saved=[],fresh=[]){
+  const by=new Map();for(const x of [...saved,...fresh])if(x?.url)by.set(x.url,x);
+  return [...by.values()].sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+}
 // Their Bluesky and Threads posts from July 1 to election day, from the local database (what the refresh collected).
 export function campaignPosts(db,person,year){
   if(!db)return [];
@@ -435,7 +440,10 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     const fecYears=fecBusy?[...new Set([...(fec?.years||[]),...(before?.years||[])])]:fec?.years;
     const years=campaignYears({fecYears,chamber:p.chamber,seat:p.seat,inOffice:p.inOffice,cycle:config.cycle,since:p.since,stateLegYears:p.stateLegYears,stateLeg:p.stateLeg},from,to),campaigns=[];
     const done=new Map((redo?[]:before?.campaigns||[]).filter(c=>c.site&&!c.error&&(finish?!unfinished(c,max):!c.unread||c.gaveUp)).map(c=>[`${c.year} ${c.site}`,c]));
-    const posts=(year,had)=>db?campaignPosts(db,p.id,year):(had||[]);
+    // Posts saved before are never dropped (since Dec. 23, 2026): what the database holds now is added to them, by link. (Before, a
+    // database that no longer held someone's posts replaced the saved ones with none.)
+    const savedPosts=year=>(before?.campaigns||[]).filter(c=>c.year===year).flatMap(c=>c.posts||[]);
+    const posts=(year,had)=>mergePosts([...(had||[]),...savedPosts(year)],db?campaignPosts(db,p.id,year):[]);
     // Without the FEC's answer and no site on file, nothing is known yet: their file stays as it is, to try again.
     if(!sites.size&&fecBusy)continue;
     if(!sites.size){
