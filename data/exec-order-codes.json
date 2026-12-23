@@ -5305,15 +5305,29 @@
    "coded": "2026-12-23"
   },
   "eo-14436": {
-   "questions": [],
+   "questions": [
+    {
+     "question": "tariffs",
+     "side": 0,
+     "why": "Sec. 2 sets duties of 500 percent on Russia and 100 percent on top oil buyers and evaders, then Sec. 4(a) waives them all",
+     "lean": true
+    }
+   ],
    "wff": null,
-   "none": "Sec. 2 sets duties on Russia and top oil buyers, but Sec. 4(a) waives all duties under sections 112 and 113 of the Graham Act and this order",
+   "none": null,
    "coded": "2026-12-23"
   },
   "eo-14420": {
-   "questions": [],
+   "questions": [
+    {
+     "question": "child-vaccines",
+     "side": 1,
+     "why": "Declares a smaller recommended childhood vaccine schedule and tells agencies to advance it (Sec. 2, 3); no vaccine is banned or required",
+     "lean": true
+    }
+   ],
    "wff": null,
-   "none": "Declares a recommended childhood vaccine schedule and asks HHS for plans; bans or requires no vaccine itself (Sec. 2, 3)",
+   "none": null,
    "coded": "2026-12-23"
   }
  }

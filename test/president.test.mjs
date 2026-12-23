@@ -217,6 +217,16 @@ test('a coded executive order counts as a signature on its question; a none code
   assert.equal(it.length,1);assert.equal(it[0].question,'border-wall');assert.equal(it[0].side,0);assert.equal(it[0].kind,'signed');
 });
 
+test('an order coded as a lean counts half a point, not a full signature (Dec. 23, 2026)',async()=>{
+  const {ideologyItems}=await import('../scripts/exec-actions.mjs');
+  const orders=[{id:'eo-1',title:'Duties then waived',signed:'2026-10-16',url:'u'}];
+  const codes={'eo-1':{questions:[{question:'tariffs',side:0,lean:true}]}};
+  const it=ideologyItems([],[],{},orders,codes);
+  assert.equal(it[0].kind,'lean');assert.equal(QPOINTS.lean,0.5);
+  assert.equal(execItems(it).tariffs[0].kind,'lean');
+  const s=personStances(null,{},{exec:it});assert.equal(s.tariffs.a,0.5);assert.equal(s.tariffs.b,0);
+});
+
 test('president-money builds a cycle block: sizes, PAC lines without memos, transfers with memos marked',async()=>{
   const {cycleBlock}=await import('../scripts/president-money.mjs');
   const b=cycleBlock({cycle:2020,committee:'C1',today:'2026-12-18',

@@ -73,7 +73,7 @@ Groups that `npm run ratings:collect` can't read (no reader yet, or the site tur
 
 - A signature on a bill with an alignment code counts like a Yea; a veto counts like a Nay (1 point each, one per bill).
 - A White House formal position (statement of administration policy) counts at half weight, one credit per question, side and Congress (the latest), so repeated statements do not stack.
-- Executive orders count once their codes are approved (code-executive-orders skill).
+- Executive orders count once their codes are approved (code-executive-orders skill). An order that takes a side but does not make it binding (duties set and then waived, a declared policy with no requirement) is coded as a lean and counts half a point, like a White House statement; a binding order counts 1 point like a signature (approved by the owner Dec. 23, 2026; first uses: eo-14436 tariffs Yes, eo-14420 childhood vaccines No).
 - The usual minimum applies: 3 points to place a question, 15 questions across 5 categories to grade.
 
 
