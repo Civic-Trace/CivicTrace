@@ -1,0 +1,24 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "waters",
+ "name": "Maxine Waters",
+ "built": "2026-12-22",
+ "claims": [
+  {
+   "claim": "“I have not called for impeachment” of President Donald Trump.",
+   "claimant": "Maxine Waters",
+   "date": "2017-04-20",
+   "publisher": "PolitiFact",
+   "rating": "Pants on Fire",
+   "url": "https://politifact.com/factchecks/2017/apr/19/maxine-waters/maxine-waters-wrong-say-she-has-not-called-trumps/"
+  },
+  {
+   "claim": "Claimed allegations of “sex actions” made against President Donald Trump in a dossier on alleged ties between Trump and Russia are “absolutely true.”",
+   "claimant": "Maxine Waters",
+   "date": "2017-03-10",
+   "publisher": "FactCheck.org",
+   "rating": "Unsupported",
+   "url": "https://www.factcheck.org/2017/03/maxine-waters-on-alleged-sex-actions/"
+  }
+ ]
+}

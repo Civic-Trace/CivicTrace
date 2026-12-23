@@ -2707,19 +2707,19 @@
    },
    {
     "id": "SSEV08",
-    "rank": 8,
+    "rank": 9,
     "party": "majority",
     "title": "Ex Officio"
    },
    {
     "id": "SSEV09",
-    "rank": 5,
+    "rank": 6,
     "party": "majority",
     "title": "Ex Officio"
    },
    {
     "id": "SSEV10",
-    "rank": 8,
+    "rank": 9,
     "party": "majority",
     "title": "Ex Officio"
    },
@@ -7245,13 +7245,13 @@
    },
    {
     "id": "SSHR11",
-    "rank": 8,
+    "rank": 7,
     "party": "majority",
     "title": "Ex Officio"
    },
    {
     "id": "SSHR12",
-    "rank": 10,
+    "rank": 9,
     "party": "majority",
     "title": "Ex Officio"
    },
@@ -7987,28 +7987,6 @@
    {
     "id": "SSSB",
     "rank": 6,
-    "party": "majority"
-   }
-  ],
-  "armstrong": [
-   {
-    "id": "SLIA",
-    "rank": 6,
-    "party": "majority"
-   },
-   {
-    "id": "SSHR",
-    "rank": 12,
-    "party": "majority"
-   },
-   {
-    "id": "SSHR11",
-    "rank": 7,
-    "party": "majority"
-   },
-   {
-    "id": "SSHR12",
-    "rank": 9,
     "party": "majority"
    }
   ],
@@ -10323,7 +10301,7 @@
    },
    {
     "id": "HSFA07",
-    "rank": 2,
+    "rank": 3,
     "party": "minority"
    },
    {
@@ -10658,7 +10636,7 @@
    },
    {
     "id": "HSFA07",
-    "rank": 4,
+    "rank": 2,
     "party": "minority"
    },
    {
@@ -13303,6 +13281,12 @@
     "id": "HSFA16",
     "rank": 2,
     "party": "minority"
+   },
+   {
+    "id": "HSFA17",
+    "rank": 1,
+    "party": "minority",
+    "title": "Ranking Member"
    }
   ],
   "moore": [
@@ -14319,7 +14303,7 @@
     "party": "minority"
    },
    {
-    "id": "HSFA17",
+    "id": "HSFA13",
     "rank": 1,
     "party": "minority",
     "title": "Ranking Member"
@@ -14916,7 +14900,7 @@
    },
    {
     "id": "HSFA13",
-    "rank": 2,
+    "rank": 5,
     "party": "minority"
    },
    {
@@ -15054,7 +15038,7 @@
    },
    {
     "id": "HSFA07",
-    "rank": 3,
+    "rank": 4,
     "party": "minority"
    },
    {
@@ -15409,6 +15393,16 @@
     "id": "HSVR",
     "rank": 11,
     "party": "minority"
+   },
+   {
+    "id": "HSVR03",
+    "rank": 5,
+    "party": "minority"
+   },
+   {
+    "id": "HSVR11",
+    "rank": 2,
+    "party": "minority"
    }
   ],
   "higgins": [
@@ -15538,6 +15532,11 @@
    {
     "id": "HSFA",
     "rank": 25,
+    "party": "minority"
+   },
+   {
+    "id": "HSFA07",
+    "rank": 7,
     "party": "minority"
    },
    {
@@ -15917,6 +15916,11 @@
     "id": "HSFA",
     "rank": 23,
     "party": "minority"
+   },
+   {
+    "id": "HSFA17",
+    "rank": 4,
+    "party": "minority"
    }
   ],
   "womack": [
@@ -16096,6 +16100,11 @@
    {
     "id": "HSFA",
     "rank": 24,
+    "party": "minority"
+   },
+   {
+    "id": "HSFA16",
+    "rank": 5,
     "party": "minority"
    }
   ],
@@ -16529,7 +16538,7 @@
    },
    {
     "id": "HSFA17",
-    "rank": 4,
+    "rank": 3,
     "party": "minority"
    }
   ],
@@ -18995,8 +19004,8 @@
     "party": "minority"
    },
    {
-    "id": "HSFA17",
-    "rank": 3,
+    "id": "HSFA13",
+    "rank": 6,
     "party": "minority"
    },
    {
@@ -19530,9 +19539,8 @@
    },
    {
     "id": "HSFA13",
-    "rank": 1,
-    "party": "minority",
-    "title": "Ranking Member"
+    "rank": 2,
+    "party": "minority"
    }
   ],
   "meeks": [
@@ -20061,6 +20069,13 @@
     "party": "minority"
    }
   ],
+  "blair": [
+   {
+    "id": "HSBA",
+    "rank": 24,
+    "party": "minority"
+   }
+  ],
   "mcclain": [
    {
     "id": "HSBA",
@@ -20386,5 +20401,5 @@
    }
   ]
  },
- "checked": "2026-11-08"
+ "checked": "2026-12-22"
 }

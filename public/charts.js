@@ -55,9 +55,12 @@ export function fillTip(tip,el){
     head.append(box);
   }
   const rows=h('div','tc-rows');
-  for(const l of lines){const m=/^• ([^:]+): (.*)$/.exec(l);if(!m)continue;
+  for(let i=0;i<lines.length;i++){const l=lines[i],m=/^• ([^:]+): (.*)$/.exec(l);if(!m)continue;
     const row=h('div','tc-row'),v=h('div','tc-v');row.append(h('div','tc-k',m[1]),v);
     if(m[1]==='Type'&&m[2]!=='Not read yet')for(const x of m[2].split(' · '))v.append(h('span','tc-pill',x[0].toUpperCase()+x.slice(1)));else v.textContent=m[2];
+    const bullets=[];
+    while(i+1<lines.length){const item=/^\s+- (.*)$/.exec(lines[i+1]);if(!item)break;bullets.push(item[1]);i++;}
+    if(bullets.length){const ul=h('ul','tc-bullets');for(const text of bullets)ul.append(h('li','',text));v.append(ul);}
     rows.append(row);}
   tip.replaceChildren(head,rows);
 }

@@ -1,6 +1,6 @@
 {
  "about": "Senators, House members and members-elect whose legal record was checked automatically (scripts/legal-check.mjs, since Dec. 3, 2026): the day, when no case was found, or {checked, cases} with their cases, FEC cases decided by their recorded outcome and records read and decided individually (data/legal-reviews.json); {checked, cases: [], cleared} when the records naming them were read and weren't about them. Searched: the House Ethics Committee's statements and reports, the Office of Congressional Conduct's referrals, the Senate Ethics Committee's letters and press releases, and the FEC's enforcement cases. Court records and news coverage aren't searched.",
- "built": "2026-12-20",
+ "built": "2026-12-22",
  "searched": "the House Ethics Committee's statements and reports, the Office of Congressional Conduct's referrals, the Senate Ethics Committee's letters and press releases, and the FEC's enforcement cases",
  "sources": [
   {
@@ -21,10 +21,10 @@
   }
  ],
  "people": {
-  "abiggs": "2026-12-20",
-  "adams": "2026-12-20",
+  "abiggs": "2026-12-22",
+  "adams": "2026-12-22",
   "aderholt": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Excess per diem on foreign travel",
@@ -46,7 +46,7 @@
    ]
   },
   "aguilar": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Pete Aguilar for Congress)",
@@ -61,14 +61,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
   "aharris": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 5963: ANDY HARRIS FOR CONGRESS & CLUB FOR GROWTH PAC",
@@ -83,18 +83,18 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5963/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5963/"
       }
      ]
     }
    ]
   },
-  "alfonso": "2026-12-20",
-  "alford": "2026-12-20",
-  "allen": "2026-12-20",
-  "allred": "2026-12-20",
+  "alfonso": "2026-12-22",
+  "alford": "2026-12-22",
+  "allen": "2026-12-22",
+  "allred": "2026-12-22",
   "alsobrooks": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8332: Angela Alsobrooks for Senate",
@@ -109,7 +109,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8332/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8332/"
       }
      ]
     },
@@ -126,18 +126,18 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8189/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8189/"
       }
      ]
     }
    ]
   },
-  "amo": "2026-12-20",
-  "amodei": "2026-12-20",
-  "ansari": "2026-12-20",
-  "armstrong": "2026-12-20",
+  "amo": "2026-12-22",
+  "amodei": "2026-12-22",
+  "ansari": "2026-12-22",
+  "armstrong": "2026-12-22",
   "arrington": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7044: JODEY COOK ARRINGTON (Arrington, Jodey Cook)",
@@ -152,15 +152,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7044/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7044/"
       }
      ]
     }
    ]
   },
-  "ascott": "2026-12-20",
+  "ascott": "2026-12-22",
   "asmith": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6247: www.examiner.com, et al (Smith, David Adrian)",
@@ -175,16 +175,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6247/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6247/"
       }
      ]
     }
    ]
   },
-  "auchincloss": "2026-12-20",
-  "avilachevalier": "2026-12-20",
+  "auchincloss": "2026-12-22",
+  "avilachevalier": "2026-12-22",
   "babin": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 5294: CITIZENS FOR REFORM (Babin, Brian)",
@@ -198,7 +198,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5294/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5294/"
       }
      ]
     },
@@ -214,7 +214,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4783/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4783/"
       }
      ]
     },
@@ -230,15 +230,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4736/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4736/"
       }
      ]
     }
    ]
   },
-  "bacon": "2026-12-20",
+  "bacon": "2026-12-22",
   "baird": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Fine under House Resolution 73 (security screening at the House chamber)",
@@ -273,14 +273,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/1187/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/1187/"
       }
      ]
     }
    ]
   },
   "balderson": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7627: NRCC (Balderson for Congress)",
@@ -295,7 +295,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7627/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7627/"
       }
      ]
     },
@@ -312,7 +312,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7594/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7594/"
       }
      ]
     },
@@ -329,14 +329,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7530/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7530/"
       }
      ]
     }
    ]
   },
   "baldwin": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 4965: TAMMY BALDWIN FOR CONGRESS",
@@ -350,7 +350,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4965/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4965/"
       }
      ]
     },
@@ -390,9 +390,9 @@
     }
    ]
   },
-  "balint": "2026-12-20",
+  "balint": "2026-12-22",
   "banks": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8035: Jim Banks for Congress, Inc.",
@@ -407,7 +407,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8035/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8035/"
       }
      ]
     },
@@ -424,15 +424,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7925/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7925/"
       }
      ]
     }
    ]
   },
-  "barragan": "2026-12-20",
+  "barragan": "2026-12-22",
   "barrasso": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (Friends of John Barrasso)",
@@ -447,17 +447,17 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7594/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7594/"
       }
      ]
     }
    ]
   },
-  "barringer": "2026-12-20",
-  "baumgartner": "2026-12-20",
-  "bean": "2026-12-20",
+  "barringer": "2026-12-22",
+  "baumgartner": "2026-12-22",
+  "bean": "2026-12-22",
   "beanil": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Alternative dispute resolution 289: Melissa Bean for Congress",
@@ -472,14 +472,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/289/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/289/"
       }
      ]
     }
    ]
   },
   "beatty": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Arrest: a 2021 voting-rights protest",
@@ -511,7 +511,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7154/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7154/"
       }
      ]
     },
@@ -528,20 +528,20 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "begich": "2026-12-20",
-  "bell": "2026-12-20",
-  "benitezthompson": "2026-12-20",
-  "bennet": "2026-12-20",
-  "bennett": "2026-12-20",
-  "bentz": "2026-12-20",
+  "begich": "2026-12-22",
+  "bell": "2026-12-22",
+  "benitezthompson": "2026-12-22",
+  "bennet": "2026-12-22",
+  "bennett": "2026-12-22",
+  "bentz": "2026-12-22",
   "bera": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7121: EGGMAN FOR CONGRESS (Ami Bera for Congress)",
@@ -556,7 +556,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7121/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7121/"
       }
      ]
     },
@@ -573,7 +573,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7079/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7079/"
       }
      ]
     },
@@ -590,7 +590,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7072/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7072/"
       }
      ]
     },
@@ -607,7 +607,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6990/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6990/"
       }
      ]
     },
@@ -624,7 +624,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -641,16 +641,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6723/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6723/"
       }
      ]
     }
    ]
   },
-  "bergman": "2026-12-20",
-  "berman": "2026-12-20",
+  "bergman": "2026-12-22",
+  "berman": "2026-12-22",
   "beyer": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7691: FRIENDS OF DON BEYER",
@@ -665,7 +665,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7691/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7691/"
       }
      ]
     },
@@ -682,15 +682,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "bice": "2026-12-20",
+  "bice": "2026-12-22",
   "bilirakis": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6672: BILIRAKIS FOR CONGRESS",
@@ -705,14 +705,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6672/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6672/"
       }
      ]
     }
    ]
   },
   "bishop": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Office and campaign spending",
@@ -752,15 +752,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "biss": "2026-12-20",
+  "biss": "2026-12-22",
   "blackburn": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6025: MARSHA BLACKBURN FOR CONGRESS INC (Marsha Blackburn for Congress, Inc.)",
@@ -775,7 +775,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6025/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6025/"
       }
      ]
     },
@@ -791,15 +791,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/287/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/287/"
       }
      ]
     }
    ]
   },
-  "blair": "2026-12-20",
+  "blair": "2026-12-22",
   "blumenthal": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6412: BLUMENTHAL FOR SENATE",
@@ -814,7 +814,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6412/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6412/"
       }
      ]
     },
@@ -831,17 +831,17 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6410/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6410/"
       }
      ]
     }
    ]
   },
-  "bluntrochester": "2026-12-20",
-  "bmoore": "2026-12-20",
-  "boafo": "2026-12-20",
+  "bluntrochester": "2026-12-22",
+  "bmoore": "2026-12-22",
+  "boafo": "2026-12-22",
   "bonamici": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Bonamici for Congress)",
@@ -856,16 +856,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "boozman": "2026-12-20",
-  "bost": "2026-12-20",
+  "boozman": "2026-12-22",
+  "bost": "2026-12-22",
   "boyle": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7192: CITIZENS FOR BOYLE",
@@ -880,7 +880,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7192/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7192/"
       }
      ]
     },
@@ -897,7 +897,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -914,7 +914,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6886/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6886/"
       }
      ]
     },
@@ -931,18 +931,18 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6885/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6885/"
       }
      ]
     }
    ]
   },
-  "brecheen": "2026-12-20",
-  "britt": "2026-12-20",
-  "broderick": "2026-12-20",
-  "bronin": "2026-12-20",
+  "brecheen": "2026-12-22",
+  "britt": "2026-12-22",
+  "broderick": "2026-12-22",
+  "bronin": "2026-12-22",
   "brownley": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Julia Brownley for Congress)",
@@ -957,14 +957,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
   "bthompson": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Alternative dispute resolution 116: Friends of Bennie Thompson",
@@ -979,14 +979,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/116/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/116/"
       }
      ]
     }
    ]
   },
   "buchanan": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Omissions from financial disclosure reports",
@@ -1034,7 +1034,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6054/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6054/"
       }
      ]
     },
@@ -1047,7 +1047,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/575/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/575/"
       }
      ],
      "decided": 2011,
@@ -1056,10 +1056,10 @@
     }
    ]
   },
-  "budd": "2026-12-20",
-  "budzinski": "2026-12-20",
+  "budd": "2026-12-22",
+  "budzinski": "2026-12-22",
   "burchett": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7326: BURCHETT FOR CONGRESS",
@@ -1074,16 +1074,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7326/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7326/"
       }
      ]
     }
    ]
   },
-  "burlison": "2026-12-20",
-  "bynum": "2026-12-20",
+  "burlison": "2026-12-22",
+  "bynum": "2026-12-22",
   "calvert": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 4880: KHOURY FOR CONGRESS CAMPAIGN COMMITTEE (Ken Calvert For Congress)",
@@ -1098,7 +1098,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4880/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4880/"
       }
      ]
     },
@@ -1115,7 +1115,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4816/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4816/"
       }
      ]
     },
@@ -1138,9 +1138,9 @@
     }
    ]
   },
-  "cammack": "2026-12-20",
+  "cammack": "2026-12-22",
   "cantwell": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 5198: CANTWELL 2000 COMMITTEE (Cantwell 2006)",
@@ -1154,14 +1154,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5198/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5198/"
       }
      ]
     }
    ]
   },
   "capito": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 5355: VIEW PAC & PRYCE PROJECT (Shelley Moore Capito for Congress)",
@@ -1176,16 +1176,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5355/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5355/"
       }
      ]
     }
    ]
   },
-  "carbajal": "2026-12-20",
-  "carl": "2026-12-20",
+  "carbajal": "2026-12-22",
+  "carl": "2026-12-22",
   "carson": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7404: ANDRE CARSON FOR CONGRESS",
@@ -1200,7 +1200,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7404/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7404/"
       }
      ]
     },
@@ -1217,15 +1217,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "casar": "2026-12-20",
+  "casar": "2026-12-22",
   "case": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 5560: CASE FOR CONGRESS",
@@ -1240,7 +1240,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5560/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5560/"
       }
      ]
     },
@@ -1256,7 +1256,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/218/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/218/"
       }
      ]
     },
@@ -1272,7 +1272,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/217/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/217/"
       }
      ]
     },
@@ -1289,14 +1289,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/190/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/190/"
       }
      ]
     }
    ]
   },
   "cassidy": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (Bill Cassidy for US Senate)",
@@ -1311,7 +1311,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7594/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7594/"
       }
      ]
     },
@@ -1327,14 +1327,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/746/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/746/"
       }
      ]
     }
    ]
   },
   "casten": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7960: Casten for Congress",
@@ -1349,14 +1349,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7960/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7960/"
       }
      ]
     }
    ]
   },
   "castro": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7635: JOAQUIN CASTRO (Castro, Joaquin)",
@@ -1371,7 +1371,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7635/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7635/"
       }
      ]
     },
@@ -1388,15 +1388,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "cgoldman": "2026-12-20",
+  "cgoldman": "2026-12-22",
   "chu": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Interference with an ethics investigation; staff campaign work on official time",
@@ -1415,14 +1415,14 @@
      ]
     },
     {
-     "title": "Arrest: a 2022 protest in front of the Supreme Court",
+     "title": "Arrest: a June 30, 2022 protest outside the Capitol Building",
      "type": "House Ethics Committee",
      "date": "2022-07-22",
      "decided": 2022,
      "status": "investigation",
      "stage": "closed",
      "kind": "ethics",
-     "summary": "The Ethics Committee reviewed their arrest (a 2022 protest in front of the Supreme Court). She paid a $50 fine, and the proceedings were expected to end with no further action.",
+     "summary": "The Ethics Committee reviewed the June 30, 2022 arrest of Chu for crowding, obstructing or incommoding during a protest outside the Capitol Building. Chu told the committee they intended to pay a $50 fine, and the report says the legal proceedings were expected to end with no further action. The committee voted against forming an investigative subcommittee.",
      "outcome": "Closed with no further action (2022).",
      "sources": [
       {
@@ -1433,9 +1433,9 @@
     }
    ]
   },
-  "cisneros": "2026-12-20",
+  "cisneros": "2026-12-22",
   "clark": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Katherine Clark for Congress)",
@@ -1450,14 +1450,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
   "clarke": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "2013 trip to Azerbaijan paid for by prohibited sources",
@@ -1482,9 +1482,9 @@
     }
    ]
   },
-  "clarkga": "2026-12-20",
+  "clarkga": "2026-12-22",
   "cleaver": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 5492: CLEAVER FOR CONGRESS",
@@ -1499,17 +1499,17 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5492/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5492/"
       }
      ]
     }
    ]
   },
-  "climer": "2026-12-20",
-  "cline": "2026-12-20",
-  "cloud": "2026-12-20",
+  "climer": "2026-12-22",
+  "cline": "2026-12-22",
+  "cloud": "2026-12-22",
   "clyburn": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Fine under House Resolution 73 (security screening at the House chamber)",
@@ -1561,7 +1561,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/1107/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/1107/"
       }
      ]
     },
@@ -1577,14 +1577,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/674/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/674/"
       }
      ]
     }
    ]
   },
   "clyde": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "2 fines under House Resolution 73 (security screening at the House chamber)",
@@ -1632,9 +1632,9 @@
     }
    ]
   },
-  "cmiller": "2026-12-20",
+  "cmiller": "2026-12-22",
   "cmurphy": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (Friends of Chris Murphy)",
@@ -1649,14 +1649,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7594/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7594/"
       }
      ]
     }
    ]
   },
   "cohen": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Steve Cohen for Congress)",
@@ -1671,7 +1671,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -1688,18 +1688,18 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6854/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6854/"
       }
      ]
     }
    ]
   },
-  "cole": "2026-12-20",
-  "comer": "2026-12-20",
-  "conaway": "2026-12-20",
-  "constantino": "2026-12-20",
+  "cole": "2026-12-22",
+  "comer": "2026-12-22",
+  "conaway": "2026-12-22",
+  "constantino": "2026-12-22",
   "coons": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Chris Coons for Delaware)",
@@ -1714,14 +1714,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
   "cornyn": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7696: TEXANS FOR SENATOR JOHN CORNYN, INC.",
@@ -1736,15 +1736,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7696/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7696/"
       }
      ]
     }
    ]
   },
-  "correa": "2026-12-20",
+  "correa": "2026-12-22",
   "cortezmasto": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7863: Dream Big Nevada (Catherine Cortez Masto for Senate)",
@@ -1759,7 +1759,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7863/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7863/"
       }
      ]
     },
@@ -1776,7 +1776,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7168/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7168/"
       }
      ]
     },
@@ -1792,15 +1792,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/1193/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/1193/"
       }
      ]
     }
    ]
   },
-  "costa": "2026-12-20",
+  "costa": "2026-12-22",
   "cotton": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7975: Frank Fertitta, III (Cotton for Senate, Inc.)",
@@ -1815,7 +1815,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7975/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7975/"
       }
      ]
     },
@@ -1832,7 +1832,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7758/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7758/"
       }
      ]
     },
@@ -1849,7 +1849,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7524/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7524/"
       }
      ]
     },
@@ -1866,7 +1866,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7497/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7497/"
       }
      ]
     },
@@ -1883,7 +1883,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7427/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7427/"
       }
      ]
     },
@@ -1900,7 +1900,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6888/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6888/"
       }
      ]
     },
@@ -1916,17 +1916,17 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/798/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/798/"
       }
      ]
     }
    ]
   },
-  "courtney": "2026-12-20",
-  "cowan": "2026-12-20",
-  "craig": "2026-12-20",
+  "courtney": "2026-12-22",
+  "cowan": "2026-12-22",
+  "craig": "2026-12-22",
   "cramer": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7421: CRAMER FOR SENATE",
@@ -1941,15 +1941,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7421/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7421/"
       }
      ]
     }
    ]
   },
-  "crane": "2026-12-20",
+  "crane": "2026-12-22",
   "crapo": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7052: FREEDOM FUND (Mike Crapo for U.S. Senate)",
@@ -1960,7 +1960,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7052/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7052/"
       }
      ],
      "decided": 2016,
@@ -1977,7 +1977,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/883/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/883/"
       }
      ],
      "decided": 2018,
@@ -1998,15 +1998,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/725/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/725/"
       }
      ]
     }
    ]
   },
-  "crawford": "2026-12-20",
+  "crawford": "2026-12-22",
   "crenshaw": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Fine under House Resolution 73 (security screening at the House chamber)",
@@ -2041,15 +2041,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8030/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8030/"
       }
      ]
     }
    ]
   },
-  "crockett": "2026-12-20",
+  "crockett": "2026-12-22",
   "crow": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7391: JASON CROW FOR CONGRESS",
@@ -2064,14 +2064,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7391/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7391/"
       }
      ]
     }
    ]
   },
   "cruz": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8238: Truth and Courage PAC (Cruz, Rafael Edward \"Ted\")",
@@ -2086,7 +2086,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8238/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8238/"
       }
      ]
     },
@@ -2103,7 +2103,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7897/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7897/"
       }
      ]
     },
@@ -2120,7 +2120,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7594/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7594/"
       }
      ]
     },
@@ -2136,7 +2136,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7455/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7455/"
       }
      ]
     },
@@ -2153,7 +2153,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7201/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7201/"
       }
      ]
     },
@@ -2170,7 +2170,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7048/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7048/"
       }
      ]
     },
@@ -2186,7 +2186,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7009/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7009/"
       }
      ]
     },
@@ -2202,7 +2202,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7003/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7003/"
       }
      ]
     },
@@ -2218,7 +2218,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7002/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7002/"
       }
      ]
     },
@@ -2234,7 +2234,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7001/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7001/"
       }
      ]
     },
@@ -2251,14 +2251,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6888/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6888/"
       }
      ]
     }
    ]
   },
   "csmith": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 1588 (Chris Smith for Cong Cmte)",
@@ -2297,7 +2297,7 @@
    ]
   },
   "cuellar": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Foreign-gifts and bribery investigation (investigative subcommittee)",
@@ -2344,7 +2344,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -2360,7 +2360,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5680/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5680/"
       }
      ]
     },
@@ -2376,7 +2376,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5422/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5422/"
       }
      ]
     },
@@ -2392,7 +2392,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5401/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5401/"
       }
      ]
     },
@@ -2408,15 +2408,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/462/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/462/"
       }
      ]
     }
    ]
   },
-  "curtis": "2026-12-20",
+  "curtis": "2026-12-22",
   "daines": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7975: Frank Fertitta, III (Steve Daines for Montana)",
@@ -2431,7 +2431,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7975/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7975/"
       }
      ]
     },
@@ -2448,7 +2448,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6888/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6888/"
       }
      ]
     },
@@ -2465,7 +2465,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6430/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6430/"
       }
      ]
     },
@@ -2481,17 +2481,17 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/1150/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/1150/"
       }
      ]
     }
    ]
   },
-  "davids": "2026-12-20",
-  "davidson": "2026-12-20",
-  "davisnc": "2026-12-20",
+  "davids": "2026-12-22",
+  "davidson": "2026-12-22",
+  "davisnc": "2026-12-22",
   "ddavis": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "2013 trip to Azerbaijan paid for by prohibited sources",
@@ -2539,7 +2539,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/1093/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/1093/"
       }
      ],
      "decided": 2022,
@@ -2549,7 +2549,7 @@
    ]
   },
   "dean": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7720: MAD 4 PA PAC",
@@ -2564,14 +2564,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7720/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7720/"
       }
      ]
     }
    ]
   },
   "degette": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Diana Degette for Congress)",
@@ -2586,14 +2586,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
   "delauro": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Friends of Rosa Delauro)",
@@ -2608,14 +2608,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
   "delbene": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7079: AMI BERA FOR CONGRESS (Delbene for Congress)",
@@ -2630,7 +2630,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7079/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7079/"
       }
      ]
     },
@@ -2647,16 +2647,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "deluzio": "2026-12-20",
-  "dembo": "2026-12-20",
+  "deluzio": "2026-12-22",
+  "dembo": "2026-12-22",
   "desaulnier": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6207: DESAULNIER FOR CONGRESS",
@@ -2671,17 +2671,17 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6207/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6207/"
       }
      ]
     }
    ]
   },
-  "devans": "2026-12-20",
-  "dexter": "2026-12-20",
-  "dgoldman": "2026-12-20",
+  "devans": "2026-12-22",
+  "dexter": "2026-12-22",
+  "dgoldman": "2026-12-22",
   "diazbalart": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6039: LINCOLN DIAZ-BALART FOR CONGRESS COMMITTEE, ET AL (Mario Diaz-Balart for Congress)",
@@ -2696,14 +2696,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6039/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6039/"
       }
      ]
     }
    ]
   },
   "dingell": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Debbie Dingell for Congress)",
@@ -2718,14 +2718,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
   "djohnson": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7317: FRIENDS OF DUSTY JOHNSON",
@@ -2740,14 +2740,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7317/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7317/"
       }
      ]
     }
    ]
   },
   "djoyce": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Alternative dispute resolution 990: Friends of Dave Joyce",
@@ -2761,14 +2761,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/990/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/990/"
       }
      ]
     }
    ]
   },
   "doggett": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Doggett for US Congress)",
@@ -2783,7 +2783,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -2799,14 +2799,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5811/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5811/"
       }
      ]
     }
    ]
   },
   "donalds": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7783: Byron Donalds for Congress",
@@ -2821,15 +2821,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7783/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7783/"
       }
      ]
     }
    ]
   },
-  "downing": "2026-12-20",
+  "downing": "2026-12-22",
   "duckworth": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Duckworth for Congress)",
@@ -2844,7 +2844,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -2861,7 +2861,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6669/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6669/"
       }
      ]
     },
@@ -2877,15 +2877,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/796/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/796/"
       }
      ]
     }
    ]
   },
-  "dunn": "2026-12-20",
+  "dunn": "2026-12-22",
   "durbin": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Friends of Dick Durbin)",
@@ -2900,7 +2900,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -2951,7 +2951,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4516/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4516/"
       }
      ]
     },
@@ -2975,7 +2975,7 @@
    ]
   },
   "ecarter": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7921: Buddy Carter for Congress",
@@ -2990,7 +2990,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7921/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7921/"
       }
      ]
     },
@@ -3007,7 +3007,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7251/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7251/"
       }
      ]
     },
@@ -3024,7 +3024,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7246/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7246/"
       }
      ]
     },
@@ -3041,14 +3041,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6820/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6820/"
       }
      ]
     }
    ]
   },
   "edwards": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Sexual harassment and a hostile workplace",
@@ -3072,11 +3072,11 @@
     }
    ]
   },
-  "elfreth": "2026-12-20",
-  "elijah": "2026-12-20",
-  "ellzey": "2026-12-20",
+  "elfreth": "2026-12-22",
+  "elijah": "2026-12-22",
+  "ellzey": "2026-12-22",
   "emmer": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (Emmer for Congress)",
@@ -3091,7 +3091,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7594/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7594/"
       }
      ]
     },
@@ -3108,14 +3108,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6794/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6794/"
       }
      ]
     }
    ]
   },
   "ernst": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7732: Joni for Iowa",
@@ -3130,7 +3130,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7732/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7732/"
       }
      ]
     },
@@ -3147,15 +3147,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7672/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7672/"
       }
      ]
     }
    ]
   },
-  "escobar": "2026-12-20",
+  "escobar": "2026-12-22",
   "espaillat": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6956: ESPAILLAT FOR CONGRESS",
@@ -3169,7 +3169,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6956/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6956/"
       }
      ]
     },
@@ -3186,16 +3186,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "estes": "2026-12-20",
-  "ezell": "2026-12-20",
+  "estes": "2026-12-22",
+  "ezell": "2026-12-22",
   "fallon": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Late periodic transaction reports",
@@ -3220,9 +3220,9 @@
     }
    ]
   },
-  "fedorchak": "2026-12-20",
+  "fedorchak": "2026-12-22",
   "feenstra": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Alternative dispute resolution 1190: Feenstra for Congress",
@@ -3236,14 +3236,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/1190/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/1190/"
       }
      ]
     }
    ]
   },
   "fetterman": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8132: ActBlue (Fetterman for PA)",
@@ -3258,18 +3258,18 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8132/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8132/"
       }
      ]
     }
    ]
   },
-  "fields": "2026-12-20",
-  "figures": "2026-12-20",
-  "fine": "2026-12-20",
-  "finstad": "2026-12-20",
+  "fields": "2026-12-22",
+  "figures": "2026-12-22",
+  "fine": "2026-12-22",
+  "finstad": "2026-12-22",
   "fischbach": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7731: Fischbach for Congress",
@@ -3284,7 +3284,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7731/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7731/"
       }
      ]
     },
@@ -3301,14 +3301,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7676/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7676/"
       }
      ]
     }
    ]
   },
   "fischer": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (Deb Fischer for US Senate)",
@@ -3323,15 +3323,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7594/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7594/"
       }
      ]
     }
    ]
   },
-  "fitzgerald": "2026-12-20",
+  "fitzgerald": "2026-12-22",
   "fleischmann": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6909: CHUCK FLEISCHMANN FOR CONGRESS COMMITTEE, INC (Chuck Fleischmann for Congress, Inc.)",
@@ -3346,20 +3346,20 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6909/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6909/"
       }
      ]
     }
    ]
   },
-  "fletcher": "2026-12-20",
-  "flood": "2026-12-20",
-  "fong": "2026-12-20",
-  "ford": "2026-12-20",
-  "fordin": "2026-12-20",
-  "forstag": "2026-12-20",
+  "fletcher": "2026-12-22",
+  "flood": "2026-12-22",
+  "fong": "2026-12-22",
+  "ford": "2026-12-22",
+  "fordin": "2026-12-22",
+  "forstag": "2026-12-22",
   "foster": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Bill Foster For Congress Committee)",
@@ -3374,7 +3374,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -3391,15 +3391,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6688/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6688/"
       }
      ]
     }
    ]
   },
-  "foushee": "2026-12-20",
+  "foushee": "2026-12-22",
   "foxx": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Fine under House Resolution 73 (security screening at the House chamber)",
@@ -3434,7 +3434,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5647/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5647/"
       }
      ]
     },
@@ -3450,14 +3450,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5424/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5424/"
       }
      ]
     }
    ]
   },
   "frankel": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Lois Frankel for Congress)",
@@ -3472,7 +3472,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -3485,7 +3485,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6911/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6911/"
       }
      ],
      "decided": 2016,
@@ -3506,16 +3506,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6476/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6476/"
       }
      ]
     }
    ]
   },
-  "franklin": "2026-12-20",
-  "friedman": "2026-12-20",
+  "franklin": "2026-12-22",
+  "friedman": "2026-12-22",
   "frost": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8326: Maxwell Alejandro Frost for Congress",
@@ -3530,14 +3530,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8326/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8326/"
       }
      ]
     }
    ]
   },
   "fry": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8006: Fry for Congress",
@@ -3552,16 +3552,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8006/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8006/"
       }
      ]
     }
    ]
   },
-  "fulcher": "2026-12-20",
-  "fuller": "2026-12-20",
+  "fulcher": "2026-12-22",
+  "fuller": "2026-12-22",
   "fwilson": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Frederica S. Wilson for Congress)",
@@ -3576,15 +3576,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "gaines": "2026-12-20",
+  "gaines": "2026-12-22",
   "gallego": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8172: Antonio Valdovinos (Gallego for Arizona)",
@@ -3599,7 +3599,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8172/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8172/"
       }
      ]
     },
@@ -3616,7 +3616,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -3632,15 +3632,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/754/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/754/"
       }
      ]
     }
    ]
   },
-  "gallrein": "2026-12-20",
+  "gallrein": "2026-12-22",
   "garamendi": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Garamendi For Congress)",
@@ -3655,7 +3655,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -3672,14 +3672,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6226/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6226/"
       }
      ]
     }
    ]
   },
   "garbarino": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8062: Garbarino for Congress, et al.",
@@ -3694,19 +3694,19 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8062/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8062/"
       }
      ]
     }
    ]
   },
-  "garcia": "2026-12-20",
-  "garciatx": "2026-12-20",
-  "garrett": "2026-12-20",
-  "gilbert": "2026-12-20",
-  "gill": "2026-12-20",
+  "garcia": "2026-12-22",
+  "garciatx": "2026-12-22",
+  "garrett": "2026-12-22",
+  "gilbert": "2026-12-22",
+  "gill": "2026-12-22",
   "gillen": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8230: Our American Future Foundation (Gillen for NY)",
@@ -3721,14 +3721,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8230/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8230/"
       }
      ]
     }
    ]
   },
   "gillibrand": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7352: GILLIBRAND FOR SENATE",
@@ -3743,7 +3743,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7352/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7352/"
       }
      ]
     },
@@ -3759,7 +3759,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6757/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6757/"
       }
      ]
     },
@@ -3776,15 +3776,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5935/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5935/"
       }
      ]
     }
    ]
   },
-  "gimenez": "2026-12-20",
+  "gimenez": "2026-12-22",
   "gmoore": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Arrest: a 2014 protest in West Milwaukee, Wisconsin, for disorderly conduct",
@@ -3816,7 +3816,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8284/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8284/"
       }
      ]
     },
@@ -3833,17 +3833,17 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8164/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8164/"
       }
      ]
     }
    ]
   },
-  "gober": "2026-12-20",
-  "golden": "2026-12-20",
-  "gonzalestorres": "2026-12-20",
+  "gober": "2026-12-22",
+  "golden": "2026-12-22",
+  "gonzalestorres": "2026-12-22",
   "gooden": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Travel reimbursements and campaign disbursements",
@@ -3883,15 +3883,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7693/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7693/"
       }
      ]
     }
    ]
   },
-  "goodlander": "2026-12-20",
+  "goodlander": "2026-12-22",
   "gosar": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Alternative dispute resolution 1103: Gosar for Congress",
@@ -3905,15 +3905,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/1103/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/1103/"
       }
      ]
     }
    ]
   },
-  "gottheimer": "2026-12-20",
+  "gottheimer": "2026-12-22",
   "grassley": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 253 (Grassley For Congress Committee)",
@@ -3935,7 +3935,7 @@
    ]
   },
   "graves": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Witness at a hearing with a business tie to his wife",
@@ -3956,9 +3956,9 @@
     }
    ]
   },
-  "gray": "2026-12-20",
+  "gray": "2026-12-22",
   "graywy": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8047: Charles Gray (Gray, Charles)",
@@ -3973,14 +3973,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8047/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8047/"
       }
      ]
     }
    ]
   },
   "green": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Arrest: a 2021 voting-rights protest",
@@ -4002,7 +4002,7 @@
    ]
   },
   "griffith": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6888: REPUBLICAN NATIONAL COMMITTEE, ETAL (Griffith, Morgan)",
@@ -4017,25 +4017,25 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6888/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6888/"
       }
      ]
     }
    ]
   },
-  "grijalva": "2026-12-20",
-  "grothman": "2026-12-20",
-  "gruters": "2026-12-20",
-  "gthompson": "2026-12-20",
-  "guest": "2026-12-20",
-  "guthrie": "2026-12-20",
-  "gutierrez": "2026-12-20",
-  "hagerty": "2026-12-20",
-  "hamadeh": "2026-12-20",
-  "hamawy": "2026-12-20",
-  "harder": "2026-12-20",
+  "grijalva": "2026-12-22",
+  "grothman": "2026-12-22",
+  "gruters": "2026-12-22",
+  "gthompson": "2026-12-22",
+  "guest": "2026-12-22",
+  "guthrie": "2026-12-22",
+  "gutierrez": "2026-12-22",
+  "hagerty": "2026-12-22",
+  "hamadeh": "2026-12-22",
+  "hamawy": "2026-12-22",
+  "harder": "2026-12-22",
   "haridopolos": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 5195: STATE REP. MIKE HARIDOPOLOS (Haridopolos, Mike)",
@@ -4050,19 +4050,19 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5195/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5195/"
       }
      ]
     }
    ]
   },
-  "harrigan": "2026-12-20",
-  "harshbarger": "2026-12-20",
-  "harvie": "2026-12-20",
-  "hassan": "2026-12-20",
-  "hatcher": "2026-12-20",
+  "harrigan": "2026-12-22",
+  "harshbarger": "2026-12-22",
+  "harvie": "2026-12-22",
+  "hassan": "2026-12-22",
+  "hatcher": "2026-12-22",
   "hawley": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7654: AMERICA FIRST ACTION, INC. (Josh Hawley for Senate)",
@@ -4077,7 +4077,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7654/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7654/"
       }
      ]
     },
@@ -4094,7 +4094,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7594/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7594/"
       }
      ]
     },
@@ -4111,7 +4111,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7560/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7560/"
       }
      ]
     },
@@ -4128,7 +4128,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7524/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7524/"
       }
      ]
     },
@@ -4145,19 +4145,19 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7267/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7267/"
       }
      ]
     }
    ]
   },
-  "hayes": "2026-12-20",
-  "haynesiii": "2026-12-20",
-  "heinrich": "2026-12-20",
-  "hernandezrivera": "2026-12-20",
-  "higgins": "2026-12-20",
+  "hayes": "2026-12-22",
+  "haynesiii": "2026-12-22",
+  "heinrich": "2026-12-22",
+  "hernandezrivera": "2026-12-22",
+  "higgins": "2026-12-22",
   "hill": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (French Hill for Arkansas)",
@@ -4172,14 +4172,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7594/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7594/"
       }
      ]
     }
    ]
   },
   "himes": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Himes for Congress)",
@@ -4194,14 +4194,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
   "hirono": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6924: ANDREW WINER, ETAL (Friends of Mazie Hirono)",
@@ -4216,14 +4216,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6924/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6924/"
       }
      ]
     }
    ]
   },
   "hjohnson": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Arrest: a 2021 voting-rights protest",
@@ -4255,15 +4255,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "hoeven": "2026-12-20",
+  "hoeven": "2026-12-22",
   "horsford": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Horsford for Congress)",
@@ -4278,7 +4278,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -4291,7 +4291,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6685/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6685/"
       }
      ],
      "decided": 2015,
@@ -4301,10 +4301,10 @@
     }
    ]
   },
-  "houchin": "2026-12-20",
-  "houlahan": "2026-12-20",
+  "houchin": "2026-12-22",
+  "houlahan": "2026-12-22",
   "hoyer": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Hoyer for Congress)",
@@ -4319,7 +4319,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -4359,7 +4359,7 @@
    ]
   },
   "hoyle": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8159: Val Hoyle for Congress",
@@ -4374,7 +4374,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8159/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8159/"
       }
      ]
     },
@@ -4391,14 +4391,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7512/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7512/"
       }
      ]
     }
    ]
   },
   "hrogers": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Fine under House Resolution 73 (security screening at the House chamber)",
@@ -4441,7 +4441,7 @@
    ]
   },
   "huffman": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Huffman for Congress 2014)",
@@ -4456,14 +4456,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
   "hunt": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Campaign spending",
@@ -4503,16 +4503,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7710/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7710/"
       }
      ]
     }
    ]
   },
-  "hurd": "2026-12-20",
-  "irwin": "2026-12-20",
+  "hurd": "2026-12-22",
+  "irwin": "2026-12-22",
   "issa": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7815: Darrell Issa for Congress",
@@ -4527,7 +4527,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7815/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7815/"
       }
      ]
     },
@@ -4543,7 +4543,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5367/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5367/"
       }
      ]
     },
@@ -4560,7 +4560,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4983/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4983/"
       }
      ]
     },
@@ -4577,18 +4577,18 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4972/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4972/"
       }
      ]
     }
    ]
   },
-  "ivey": "2026-12-20",
-  "jack": "2026-12-20",
-  "jackley": "2026-12-20",
-  "jacobs": "2026-12-20",
+  "ivey": "2026-12-22",
+  "jack": "2026-12-22",
+  "jackley": "2026-12-22",
+  "jacobs": "2026-12-22",
   "james": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8195: John James for Senate, Inc.",
@@ -4602,7 +4602,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8195/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8195/"
       }
      ]
     },
@@ -4618,7 +4618,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7976/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7976/"
       }
      ]
     },
@@ -4635,7 +4635,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7808/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7808/"
       }
      ]
     },
@@ -4652,7 +4652,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7790/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7790/"
       }
      ]
     },
@@ -4669,7 +4669,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7716/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7716/"
       }
      ]
     },
@@ -4686,7 +4686,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7714/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7714/"
       }
      ]
     },
@@ -4703,7 +4703,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7686/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7686/"
       }
      ]
     },
@@ -4720,15 +4720,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7432/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7432/"
       }
      ]
     }
    ]
   },
-  "jamesia": "2026-12-20",
+  "jamesia": "2026-12-22",
   "jayapal": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Arrest: a 2018 immigration protest in a Senate office building",
@@ -4750,7 +4750,7 @@
    ]
   },
   "jcarter": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8275: Hamilton County Republican Party (John Carter for Congress)",
@@ -4765,15 +4765,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8275/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8275/"
       }
      ]
     }
    ]
   },
-  "jefferson": "2026-12-20",
+  "jefferson": "2026-12-22",
   "jeffries": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Jeffries for Congress)",
@@ -4788,17 +4788,17 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "jgarcia": "2026-12-20",
-  "jjackson": "2026-12-20",
-  "jjohnson": "2026-12-20",
+  "jgarcia": "2026-12-22",
+  "jjackson": "2026-12-22",
+  "jjohnson": "2026-12-22",
   "jjoyce": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7441: DEFENDING MAIN STREET SUPERPAC INC. (Dr. John Joyce for Congress)",
@@ -4813,7 +4813,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7441/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7441/"
       }
      ]
     },
@@ -4830,14 +4830,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7403/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7403/"
       }
      ]
     }
    ]
   },
   "johnson": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7524: NRA (Ron Johnson for Senate Inc)",
@@ -4852,7 +4852,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7524/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7524/"
       }
      ]
     },
@@ -4869,7 +4869,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7497/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7497/"
       }
      ]
     },
@@ -4886,7 +4886,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7427/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7427/"
       }
      ]
     },
@@ -4903,7 +4903,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7198/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7198/"
       }
      ]
     },
@@ -4920,15 +4920,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6829/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6829/"
       }
      ]
     }
    ]
   },
-  "jones": "2026-12-20",
+  "jones": "2026-12-22",
   "jordan": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8000: Jim Jordan for Congress",
@@ -4942,7 +4942,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8000/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8000/"
       }
      ]
     },
@@ -4959,15 +4959,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5440/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5440/"
       }
      ]
     }
    ]
   },
-  "jsmith": "2026-12-20",
+  "jsmith": "2026-12-22",
   "justice": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Public Letter of Admonition: late annual financial disclosure",
@@ -4988,7 +4988,7 @@
    ]
   },
   "jwilson": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Excess per diem on foreign travel",
@@ -5023,16 +5023,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/422/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/422/"
       }
      ]
     }
    ]
   },
-  "kaine": "2026-12-20",
-  "kamlagerdove": "2026-12-20",
+  "kaine": "2026-12-22",
+  "kamlagerdove": "2026-12-22",
   "keating": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (The Bill Keating Committee)",
@@ -5047,7 +5047,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7594/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7594/"
       }
      ]
     },
@@ -5064,14 +5064,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
   "kelly": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Alternative dispute resolution 1184: Mark Kelly for Senate",
@@ -5085,14 +5085,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/1184/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/1184/"
       }
      ]
     }
    ]
   },
   "kennedy": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6084: JOHN KENNEDY FOR US SENATE INC",
@@ -5107,7 +5107,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6084/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6084/"
       }
      ]
     },
@@ -5123,14 +5123,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/609/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/609/"
       }
      ]
     }
    ]
   },
   "khanna": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7062: RO FOR CONGRESS, INC.",
@@ -5144,7 +5144,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7062/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7062/"
       }
      ]
     },
@@ -5161,16 +5161,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6998/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6998/"
       }
      ]
     }
    ]
   },
-  "killin": "2026-12-20",
-  "kim": "2026-12-20",
+  "killin": "2026-12-22",
+  "kim": "2026-12-22",
   "king": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (Angus King for U.S. Senate Campaign)",
@@ -5185,7 +5185,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7594/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7594/"
       }
      ]
     },
@@ -5202,24 +5202,24 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6660/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6660/"
       }
      ]
     }
    ]
   },
-  "kinghinds": "2026-12-20",
-  "kingston": "2026-12-20",
-  "kiros": "2026-12-20",
-  "klobuchar": "2026-12-20",
-  "knickerbocker": "2026-12-20",
-  "koh": "2026-12-20",
-  "krishnamoorthi": "2026-12-20",
-  "kustoff": "2026-12-20",
-  "lacore": "2026-12-20",
-  "lahood": "2026-12-20",
+  "kinghinds": "2026-12-22",
+  "kingston": "2026-12-22",
+  "kiros": "2026-12-22",
+  "klobuchar": "2026-12-22",
+  "knickerbocker": "2026-12-22",
+  "koh": "2026-12-22",
+  "krishnamoorthi": "2026-12-22",
+  "kustoff": "2026-12-22",
+  "lacore": "2026-12-22",
+  "lahood": "2026-12-22",
   "lalota": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8127: LaLota for Congress",
@@ -5234,19 +5234,19 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8127/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8127/"
       }
      ]
     }
    ]
   },
-  "lamb": "2026-12-20",
-  "lander": "2026-12-20",
-  "landsman": "2026-12-20",
-  "langworthy": "2026-12-20",
-  "lankford": "2026-12-20",
+  "lamb": "2026-12-22",
+  "lander": "2026-12-22",
+  "landsman": "2026-12-22",
+  "langworthy": "2026-12-22",
+  "lankford": "2026-12-22",
   "larsen": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (Citizens to Elect Rick Larsen)",
@@ -5261,7 +5261,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7594/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7594/"
       }
      ]
     },
@@ -5278,7 +5278,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5121/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5121/"
       }
      ]
     },
@@ -5294,14 +5294,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/078/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/078/"
       }
      ]
     }
    ]
   },
   "larson": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Larson for Congress)",
@@ -5316,7 +5316,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -5333,18 +5333,18 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6411/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6411/"
       }
      ]
     }
    ]
   },
-  "lasher": "2026-12-20",
-  "latimer": "2026-12-20",
-  "latta": "2026-12-20",
-  "laubacher": "2026-12-20",
+  "lasher": "2026-12-22",
+  "latimer": "2026-12-22",
+  "latta": "2026-12-22",
+  "laubacher": "2026-12-22",
   "lee": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7025: FRIENDS OF MIKE LEE, ET AL. (Friends of Mike Lee Inc)",
@@ -5359,7 +5359,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7025/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7025/"
       }
      ]
     },
@@ -5376,24 +5376,24 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6850/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6850/"
       }
      ]
     }
    ]
   },
-  "leepa": "2026-12-20",
-  "legerfernandez": "2026-12-20",
-  "leonard": "2026-12-20",
-  "lepage": "2026-12-20",
-  "levin": "2026-12-20",
-  "liccardo": "2026-12-20",
-  "lieu": "2026-12-20",
-  "little": "2026-12-20",
-  "llee": "2026-12-20",
-  "lofgren": "2026-12-20",
+  "leepa": "2026-12-22",
+  "legerfernandez": "2026-12-22",
+  "leonard": "2026-12-22",
+  "lepage": "2026-12-22",
+  "levin": "2026-12-22",
+  "liccardo": "2026-12-22",
+  "lieu": "2026-12-22",
+  "little": "2026-12-22",
+  "llee": "2026-12-22",
+  "lofgren": "2026-12-22",
   "loudermilk": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7251: LOUDERMILK FOR CONGRESS",
@@ -5408,7 +5408,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7251/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7251/"
       }
      ]
     },
@@ -5425,14 +5425,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7246/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7246/"
       }
      ]
     }
    ]
   },
   "lucas": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8255: Lucas for Congress",
@@ -5447,14 +5447,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8255/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8255/"
       }
      ]
     }
    ]
   },
   "lujan": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Campaign solicitation from the House floor",
@@ -5490,15 +5490,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "lummis": "2026-12-20",
+  "lummis": "2026-12-22",
   "luna": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Alternative dispute resolution 1011: Anna Paulina Luna for Congress",
@@ -5512,15 +5512,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/1011/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/1011/"
       }
      ]
     }
    ]
   },
-  "luttrell": "2026-12-20",
+  "luttrell": "2026-12-22",
   "lynch": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Stephen Lynch for Congress)",
@@ -5535,7 +5535,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -5552,14 +5552,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5224/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5224/"
       }
      ]
     }
    ]
   },
   "mace": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "House reimbursement claims",
@@ -5593,15 +5593,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/1070/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/1070/"
       }
      ]
     }
    ]
   },
-  "magaziner": "2026-12-20",
+  "magaziner": "2026-12-22",
   "malliotakis": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7802: Nicole for New York",
@@ -5616,17 +5616,17 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7802/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7802/"
       }
      ]
     }
    ]
   },
-  "maloy": "2026-12-20",
-  "mann": "2026-12-20",
-  "mannion": "2026-12-20",
+  "maloy": "2026-12-22",
+  "mann": "2026-12-22",
+  "mannion": "2026-12-22",
   "markey": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (The Markey Committee)",
@@ -5641,7 +5641,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -5657,14 +5657,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/038/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/038/"
       }
      ]
     }
    ]
   },
   "massie": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Fine under House Resolution 38 (masks on the House floor)",
@@ -5685,7 +5685,7 @@
    ]
   },
   "mast": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Fine under House Resolution 38 (masks on the House floor)",
@@ -5716,14 +5716,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7517/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7517/"
       }
      ]
     }
    ]
   },
   "matsui": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Matsui for Congress)",
@@ -5738,14 +5738,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
   "mcadams": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7492: FRIENDS OF BEN MCADAMS",
@@ -5760,14 +5760,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7492/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7492/"
       }
      ]
     }
    ]
   },
   "mcbath": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8179: Friends of Lucy McBath",
@@ -5782,7 +5782,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8179/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8179/"
       }
      ]
     },
@@ -5799,16 +5799,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7753/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7753/"
       }
      ]
     }
    ]
   },
-  "mcbride": "2026-12-20",
-  "mccann": "2026-12-20",
+  "mcbride": "2026-12-22",
+  "mccann": "2026-12-22",
   "mccaul": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Misdemeanor public-intoxication charge",
@@ -5829,9 +5829,9 @@
     }
    ]
   },
-  "mcclain": "2026-12-20",
+  "mcclain": "2026-12-22",
   "mcclaindelaney": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (McClain-Delaney, April)",
@@ -5846,14 +5846,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
   "mcclellan": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Alternative dispute resolution 1143: McClellan for Congress",
@@ -5867,14 +5867,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/1143/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/1143/"
       }
      ]
     }
    ]
   },
   "mcclintock": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7278: MCCLINTOCK FOR CONGRESS",
@@ -5889,7 +5889,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7278/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7278/"
       }
      ]
     },
@@ -5906,7 +5906,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6125/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6125/"
       }
      ]
     },
@@ -5923,14 +5923,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6010/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6010/"
       }
      ]
     }
    ]
   },
   "mccollum": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (McCollum for Congress)",
@@ -5945,14 +5945,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
   "mcconnell": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7975: Frank Fertitta, III (McConnell Senate Committee)",
@@ -5967,7 +5967,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7975/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7975/"
       }
      ]
     },
@@ -5984,7 +5984,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7758/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7758/"
       }
      ]
     },
@@ -6001,7 +6001,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4766/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4766/"
       }
      ]
     },
@@ -6051,17 +6051,17 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/784/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/784/"
       }
      ]
     }
    ]
   },
-  "mccormick": "2026-12-20",
-  "mcdonaldrivet": "2026-12-20",
-  "mcgarvey": "2026-12-20",
+  "mccormick": "2026-12-22",
+  "mcdonaldrivet": "2026-12-22",
+  "mcgarvey": "2026-12-22",
   "mcgovern": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Re-Elect McGovern Committee)",
@@ -6076,15 +6076,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "mcgowan": "2026-12-20",
+  "mcgowan": "2026-12-22",
   "mcguire": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8257: McGuire for Virginia",
@@ -6099,15 +6099,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8257/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8257/"
       }
      ]
     }
    ]
   },
-  "mcguireca": "2026-12-20",
+  "mcguireca": "2026-12-22",
   "mciver": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Federal charges of assaulting or impeding immigration officers",
@@ -6131,10 +6131,10 @@
     }
    ]
   },
-  "mckinney": "2026-12-20",
-  "mckinneywa": "2026-12-20",
+  "mckinney": "2026-12-22",
+  "mckinneywa": "2026-12-22",
   "meeks": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Undisclosed loan and an alleged improper loan",
@@ -6187,7 +6187,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -6204,7 +6204,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6506/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6506/"
       }
      ]
     },
@@ -6220,7 +6220,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5895/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5895/"
       }
      ]
     },
@@ -6237,7 +6237,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5163/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5163/"
       }
      ]
     },
@@ -6253,16 +6253,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/070/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/070/"
       }
      ]
     }
    ]
   },
-  "mejia": "2026-12-20",
-  "menefee": "2026-12-20",
+  "mejia": "2026-12-22",
+  "menefee": "2026-12-22",
   "menendez": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8192: Menendez for Senate (Menendez, Robert)",
@@ -6277,15 +6277,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8192/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8192/"
       }
      ]
     }
    ]
   },
-  "meng": "2026-12-20",
+  "meng": "2026-12-22",
   "merkley": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Jeff Merkley for Oregon)",
@@ -6300,7 +6300,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -6317,17 +6317,17 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6037/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6037/"
       }
      ]
     }
    ]
   },
-  "messmer": "2026-12-20",
-  "meuser": "2026-12-20",
-  "mfume": "2026-12-20",
+  "messmer": "2026-12-22",
+  "meuser": "2026-12-22",
+  "mfume": "2026-12-22",
   "mharris": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7259: MARK HARRIS (Harris, Mark E.)",
@@ -6342,15 +6342,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7259/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7259/"
       }
      ]
     }
    ]
   },
-  "miller": "2026-12-20",
+  "miller": "2026-12-22",
   "min": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8205: Dave Min for Congress",
@@ -6365,14 +6365,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8205/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8205/"
       }
      ]
     }
    ]
   },
   "mjohnson": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7491: AMERICAN ETHANE CO., LLC (Mike Johnson for Louisiana)",
@@ -6383,7 +6383,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7491/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7491/"
       }
      ],
      "decided": 2022,
@@ -6404,14 +6404,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7250/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7250/"
       }
      ]
     }
    ]
   },
   "mkelly": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Official action on a company in which his wife held stock",
@@ -6442,15 +6442,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7514/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7514/"
       }
      ]
     }
    ]
   },
-  "mkennedy": "2026-12-20",
+  "mkennedy": "2026-12-22",
   "mmiller": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Fine under House Resolution 38 (masks on the House floor)",
@@ -6470,9 +6470,9 @@
     }
    ]
   },
-  "moody": "2026-12-20",
+  "moody": "2026-12-22",
   "moolenaar": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6859: MOOLENAAR FOR CONGRESS, ET AL",
@@ -6487,14 +6487,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6859/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6859/"
       }
      ]
     }
    ]
   },
   "moran": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6972: MORAN FOR KANSAS",
@@ -6509,7 +6509,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6972/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6972/"
       }
      ]
     },
@@ -6525,15 +6525,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/602/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/602/"
       }
      ]
     }
    ]
   },
-  "morelle": "2026-12-20",
+  "morelle": "2026-12-22",
   "moreno": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8287: The Joshua Super PAC (Bernie Moreno for Senate)",
@@ -6548,17 +6548,17 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8287/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8287/"
       }
      ]
     }
    ]
   },
-  "morrison": "2026-12-20",
-  "moskowitz": "2026-12-20",
-  "moss": "2026-12-20",
+  "morrison": "2026-12-22",
+  "moskowitz": "2026-12-22",
+  "moss": "2026-12-22",
   "moulton": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Moulton for Congress)",
@@ -6573,17 +6573,17 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "moylan": "2026-12-20",
-  "mrogers": "2026-12-20",
-  "mrvan": "2026-12-20",
+  "moylan": "2026-12-22",
+  "mrogers": "2026-12-22",
+  "mrvan": "2026-12-22",
   "mullin": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7954: Kevin Mullin for Congress",
@@ -6598,15 +6598,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7954/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7954/"
       }
      ]
     }
    ]
   },
-  "mullock": "2026-12-20",
+  "mullock": "2026-12-22",
   "murkowski": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7208: ALASKA REPUBLICAN PARTY, ET AL. (Lisa Murkowski for US Senate)",
@@ -6621,7 +6621,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7208/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7208/"
       }
      ]
     },
@@ -6638,7 +6638,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7190/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7190/"
       }
      ]
     },
@@ -6655,7 +6655,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7032/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7032/"
       }
      ]
     },
@@ -6672,7 +6672,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6888/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6888/"
       }
      ]
     },
@@ -6689,14 +6689,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6403/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6403/"
       }
      ]
     }
    ]
   },
   "murray": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8075: The Seattle Times (People for Patty Murray)",
@@ -6711,7 +6711,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8075/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8075/"
       }
      ]
     },
@@ -6727,7 +6727,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5008/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5008/"
       }
      ]
     },
@@ -6751,7 +6751,7 @@
    ]
   },
   "nadler": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Nadler for Congress, Inc.)",
@@ -6766,14 +6766,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
   "neal": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (Richard E. Neal for Congress Committee)",
@@ -6788,7 +6788,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7594/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7594/"
       }
      ]
     },
@@ -6805,7 +6805,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7541/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7541/"
       }
      ]
     },
@@ -6854,15 +6854,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/038/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/038/"
       }
      ]
     }
    ]
   },
-  "neguse": "2026-12-20",
+  "neguse": "2026-12-22",
   "nehls": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Campaign funds through a company he owned",
@@ -6897,7 +6897,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7651/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7651/"
       }
      ]
     },
@@ -6914,7 +6914,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7648/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7648/"
       }
      ]
     },
@@ -6930,7 +6930,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/1110/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/1110/"
       }
      ]
     },
@@ -6946,18 +6946,18 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/1069/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/1069/"
       }
      ]
     }
    ]
   },
-  "nehlstx": "2026-12-20",
-  "newhouse": "2026-12-20",
-  "nmoran": "2026-12-20",
-  "norcross": "2026-12-20",
+  "nehlstx": "2026-12-22",
+  "newhouse": "2026-12-22",
+  "nmoran": "2026-12-22",
+  "norcross": "2026-12-22",
   "norman": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Fine under House Resolution 38 (masks on the House floor)",
@@ -6978,7 +6978,7 @@
    ]
   },
   "norton": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 3378 (Citizens for Eleanor Holmes Norton)",
@@ -6998,11 +6998,11 @@
     }
    ]
   },
-  "ntorres": "2026-12-20",
-  "nwilliams": "2026-12-20",
-  "obernolte": "2026-12-20",
+  "ntorres": "2026-12-22",
+  "nwilliams": "2026-12-22",
+  "obernolte": "2026-12-22",
   "ocasiocortez": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Gifts connected to the 2021 Met Gala",
@@ -7037,7 +7037,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7926/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7926/"
       }
      ]
     },
@@ -7054,7 +7054,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7592/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7592/"
       }
      ]
     },
@@ -7071,7 +7071,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7580/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7580/"
       }
      ]
     },
@@ -7088,7 +7088,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7575/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7575/"
       }
      ]
     },
@@ -7105,19 +7105,19 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7573/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7573/"
       }
      ]
     }
    ]
   },
-  "olszewski": "2026-12-20",
-  "onder": "2026-12-20",
-  "owens": "2026-12-20",
-  "padilla": "2026-12-20",
-  "padillastout": "2026-12-20",
+  "olszewski": "2026-12-22",
+  "onder": "2026-12-22",
+  "owens": "2026-12-22",
+  "padilla": "2026-12-22",
+  "padillastout": "2026-12-22",
   "pallone": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (Pallone For Congress)",
@@ -7132,7 +7132,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7594/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7594/"
       }
      ]
     },
@@ -7149,7 +7149,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -7172,12 +7172,12 @@
     }
    ]
   },
-  "palmer": "2026-12-20",
-  "pan": "2026-12-20",
-  "panetta": "2026-12-20",
-  "patronis": "2026-12-20",
+  "palmer": "2026-12-22",
+  "pan": "2026-12-22",
+  "panetta": "2026-12-22",
+  "patronis": "2026-12-22",
   "paul": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7191: FREEDOM FOR ALL AMERICANS (F/K/A RAND PAUL FOR PRESIDENT, INC.)",
@@ -7191,7 +7191,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7191/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7191/"
       }
      ]
     },
@@ -7208,7 +7208,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6938/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6938/"
       }
      ]
     },
@@ -7225,7 +7225,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6270/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6270/"
       }
      ]
     },
@@ -7241,14 +7241,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/705/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/705/"
       }
      ]
     }
    ]
   },
   "pelosi": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Nancy Pelosi for Congress)",
@@ -7263,7 +7263,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -7280,7 +7280,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6411/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6411/"
       }
      ]
     },
@@ -7297,7 +7297,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6020/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6020/"
       }
      ]
     },
@@ -7314,7 +7314,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5711/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5711/"
       }
      ]
     },
@@ -7327,7 +7327,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5585/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5585/"
       }
      ],
      "decided": 2006,
@@ -7347,7 +7347,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5328/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5328/"
       }
      ]
     },
@@ -7363,7 +7363,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5205/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5205/"
       }
      ]
     },
@@ -7379,14 +7379,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5017/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5017/"
       }
      ]
     }
    ]
   },
   "peters": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7675: PETERS FOR MICHIGAN",
@@ -7401,7 +7401,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7675/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7675/"
       }
      ]
     },
@@ -7418,7 +7418,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7666/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7666/"
       }
      ]
     },
@@ -7435,16 +7435,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "pettersen": "2026-12-20",
-  "pfluger": "2026-12-20",
+  "pettersen": "2026-12-22",
+  "pfluger": "2026-12-22",
   "pingree": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Pingree for Congress)",
@@ -7459,7 +7459,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -7475,7 +7475,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6394/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6394/"
       }
      ]
     },
@@ -7492,15 +7492,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5328/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5328/"
       }
      ]
     }
    ]
   },
-  "plaskett": "2026-12-20",
+  "plaskett": "2026-12-22",
   "pocan": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Mark Pocan for Congress)",
@@ -7515,17 +7515,17 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "pou": "2026-12-20",
-  "powell": "2026-12-20",
-  "pressley": "2026-12-20",
+  "pou": "2026-12-22",
+  "powell": "2026-12-22",
+  "pressley": "2026-12-22",
   "quigley": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Quigley for Congress)",
@@ -7540,19 +7540,19 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "rabb": "2026-12-20",
-  "radewagen": "2026-12-20",
-  "ramirez": "2026-12-20",
-  "randall": "2026-12-20",
-  "raskin": "2026-12-20",
+  "rabb": "2026-12-22",
+  "radewagen": "2026-12-22",
+  "ramirez": "2026-12-22",
+  "randall": "2026-12-22",
+  "raskin": "2026-12-22",
   "reed": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 4490 (Reed, Jack)",
@@ -7573,10 +7573,10 @@
     }
    ]
   },
-  "reschenthaler": "2026-12-20",
-  "rgarcia": "2026-12-20",
+  "reschenthaler": "2026-12-22",
+  "rgarcia": "2026-12-22",
   "riley": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8230: Our American Future Foundation (Josh Riley for Congress)",
@@ -7591,14 +7591,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8230/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8230/"
       }
      ]
     }
    ]
   },
   "risch": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7272: PARTY OF REGIONS (Jim Risch for U.S. Senate Committee)",
@@ -7613,7 +7613,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7272/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7272/"
       }
      ]
     },
@@ -7630,7 +7630,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6087/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6087/"
       }
      ]
     },
@@ -7647,7 +7647,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6086/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6086/"
       }
      ]
     },
@@ -7664,7 +7664,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6012/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6012/"
       }
      ]
     },
@@ -7680,15 +7680,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/1102/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/1102/"
       }
      ]
     }
    ]
   },
-  "rivas": "2026-12-20",
+  "rivas": "2026-12-22",
   "rjackson": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Campaign spending (2021 referral)",
@@ -7743,7 +7743,7 @@
    ]
   },
   "rkelly": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Robin Kelly for Congress)",
@@ -7758,18 +7758,18 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "rmccormick": "2026-12-20",
-  "rmoore": "2026-12-20",
-  "rogersfl": "2026-12-20",
-  "rose": "2026-12-20",
+  "rmccormick": "2026-12-22",
+  "rmoore": "2026-12-22",
+  "rogersfl": "2026-12-22",
+  "rose": "2026-12-22",
   "rosen": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7358: ROSEN FOR NEVADA",
@@ -7784,17 +7784,17 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7358/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7358/"
       }
      ]
     }
    ]
   },
-  "ross": "2026-12-20",
-  "rounds": "2026-12-20",
-  "rouzer": "2026-12-20",
+  "ross": "2026-12-22",
+  "rounds": "2026-12-22",
+  "rouzer": "2026-12-22",
   "roy": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Fine under House Resolution 38 (masks on the House floor)",
@@ -7815,7 +7815,7 @@
    ]
   },
   "rscott": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8146: ECN Capital Corp. (Rick Scott for Florida)",
@@ -7830,7 +7830,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8146/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8146/"
       }
      ]
     },
@@ -7847,7 +7847,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7594/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7594/"
       }
      ]
     },
@@ -7864,7 +7864,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7496/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7496/"
       }
      ]
     },
@@ -7881,7 +7881,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7381/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7381/"
       }
      ]
     },
@@ -7898,15 +7898,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7370/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7370/"
       }
      ]
     }
    ]
   },
-  "rtorres": "2026-12-20",
+  "rtorres": "2026-12-22",
   "ruiz": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7079: AMI BERA FOR CONGRESS (Dr. Raul Ruiz for Congress)",
@@ -7921,7 +7921,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7079/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7079/"
       }
      ]
     },
@@ -7938,7 +7938,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -7955,15 +7955,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6722/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6722/"
       }
      ]
     }
    ]
   },
-  "rulli": "2026-12-20",
+  "rulli": "2026-12-22",
   "rutherford": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Late periodic transaction reports",
@@ -7989,7 +7989,7 @@
    ]
   },
   "rwilliams": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Amendment affecting his own business interests",
@@ -8032,7 +8032,7 @@
    ]
   },
   "ryan": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8020: Pat Ryan for Congress",
@@ -8047,14 +8047,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8020/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8020/"
       }
      ]
     }
    ]
   },
   "salazar": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7814: Salazar for Congress",
@@ -8069,14 +8069,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7814/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7814/"
       }
      ]
     }
    ]
   },
   "salinas": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8210: Andrea Salinas for Oregon",
@@ -8091,14 +8091,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8210/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8210/"
       }
      ]
     }
    ]
   },
   "sanchez": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Committee to Re-Elect Linda Sanchez)",
@@ -8113,7 +8113,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -8129,7 +8129,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/691/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/691/"
       }
      ]
     },
@@ -8145,14 +8145,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/689/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/689/"
       }
      ]
     }
    ]
   },
   "sanders": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8132: ActBlue (Sanders, Bernard)",
@@ -8167,7 +8167,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8132/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8132/"
       }
      ]
     },
@@ -8184,7 +8184,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7683/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7683/"
       }
      ]
     },
@@ -8200,7 +8200,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7587/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7587/"
       }
      ]
     },
@@ -8217,7 +8217,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7039/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7039/"
       }
      ]
     },
@@ -8234,7 +8234,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7038/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7038/"
       }
      ]
     },
@@ -8251,7 +8251,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4578/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4578/"
       }
      ]
     },
@@ -8268,7 +8268,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4573/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4573/"
       }
      ]
     },
@@ -8285,7 +8285,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4555/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4555/"
       }
      ]
     },
@@ -8302,7 +8302,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4513/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4513/"
       }
      ]
     },
@@ -8319,7 +8319,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4501/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4501/"
       }
      ]
     },
@@ -8336,7 +8336,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4500/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4500/"
       }
      ]
     },
@@ -8353,7 +8353,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4463/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4463/"
       }
      ]
     },
@@ -8370,7 +8370,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4338/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4338/"
       }
      ]
     },
@@ -8387,7 +8387,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4328/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4328/"
       }
      ]
     },
@@ -8404,7 +8404,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4307/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4307/"
       }
      ]
     },
@@ -8420,16 +8420,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4291/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4291/"
       }
      ]
     }
    ]
   },
-  "sbiggs": "2026-12-20",
-  "sbrown": "2026-12-20",
+  "sbiggs": "2026-12-22",
+  "sbrown": "2026-12-22",
   "scalise": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7758: Donald J. Trump for President, Inc. (Scalise for Congress)",
@@ -8444,7 +8444,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7758/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7758/"
       }
      ]
     },
@@ -8461,7 +8461,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6623/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6623/"
       }
      ]
     },
@@ -8477,15 +8477,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/921/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/921/"
       }
      ]
     }
    ]
   },
-  "scanlon": "2026-12-20",
+  "scanlon": "2026-12-22",
   "schakowsky": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 4696 (Schakowsky for Congress)",
@@ -8602,14 +8602,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/364/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/364/"
       }
      ]
     }
    ]
   },
   "schatz": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Schatz for Senate)",
@@ -8624,14 +8624,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
   "schiff": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8197: Schiff for Senate",
@@ -8646,7 +8646,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8197/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8197/"
       }
      ]
     },
@@ -8663,7 +8663,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -8680,15 +8680,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5121/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5121/"
       }
      ]
     }
    ]
   },
-  "schmidt": "2026-12-20",
+  "schmidt": "2026-12-22",
   "schmitt": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8027: Schmitt for Senate",
@@ -8703,15 +8703,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8027/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8027/"
       }
      ]
     }
    ]
   },
-  "schneider": "2026-12-20",
+  "schneider": "2026-12-22",
   "scholten": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Alternative dispute resolution 999: Scholten for Congress",
@@ -8726,14 +8726,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/999/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/999/"
       }
      ]
     }
    ]
   },
   "schrier": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7417: INDIVISIBLE WASHINGTON'S 8TH DISTRICT (Dr. Kim Schrier for Congress)",
@@ -8748,14 +8748,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7417/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7417/"
       }
      ]
     }
    ]
   },
   "schumer": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 5238: SCHUMER '98",
@@ -8769,7 +8769,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5238/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5238/"
       }
      ]
     },
@@ -8786,7 +8786,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4856/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4856/"
       }
      ]
     },
@@ -8820,15 +8820,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/221/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/221/"
       }
      ]
     }
    ]
   },
-  "schwartzel": "2026-12-20",
+  "schwartzel": "2026-12-22",
   "schweikert": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Misuse of official funds and campaign-finance violations",
@@ -8862,7 +8862,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7923/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7923/"
       }
      ]
     },
@@ -8879,7 +8879,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6348/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6348/"
       }
      ]
     },
@@ -8903,7 +8903,7 @@
    ]
   },
   "scottva": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 4158 (Senator Bobby Scott for Congress)",
@@ -8934,16 +8934,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/384/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/384/"
       }
      ]
     }
    ]
   },
-  "self": "2026-12-20",
-  "sell": "2026-12-20",
+  "self": "2026-12-22",
+  "sell": "2026-12-22",
   "sessions": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7654: AMERICA FIRST ACTION, INC. (Pete Sessions for Congress)",
@@ -8958,7 +8958,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7654/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7654/"
       }
      ]
     },
@@ -8975,7 +8975,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5160/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5160/"
       }
      ]
     },
@@ -8992,14 +8992,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4899/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4899/"
       }
      ]
     }
    ]
   },
   "sewell": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8316: Terri Sewell for Congress",
@@ -9014,7 +9014,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8316/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8316/"
       }
      ]
     },
@@ -9031,16 +9031,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "sgarcia": "2026-12-20",
-  "shah": "2026-12-20",
+  "sgarcia": "2026-12-22",
+  "shah": "2026-12-22",
   "shaheen": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Shaheen for Senate)",
@@ -9055,7 +9055,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -9072,15 +9072,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6821/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6821/"
       }
      ]
     }
    ]
   },
-  "shaheennh": "2026-12-20",
+  "shaheennh": "2026-12-22",
   "sheehy": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8149: Tim Sheehy for Montana",
@@ -9095,14 +9095,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8149/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8149/"
       }
      ]
     }
    ]
   },
   "sherman": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Sherman For Congress)",
@@ -9117,7 +9117,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -9134,7 +9134,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4846/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4846/"
       }
      ]
     },
@@ -9167,16 +9167,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/627/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/627/"
       }
      ]
     }
    ]
   },
-  "shreve": "2026-12-20",
-  "simon": "2026-12-20",
+  "shreve": "2026-12-22",
+  "simon": "2026-12-22",
   "simpson": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6752: SIMPSON FOR CONGRESS",
@@ -9191,18 +9191,18 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6752/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6752/"
       }
      ]
     }
    ]
   },
-  "slee": "2026-12-20",
-  "slotkin": "2026-12-20",
-  "smith": "2026-12-20",
-  "smithjr": "2026-12-20",
+  "slee": "2026-12-22",
+  "slotkin": "2026-12-22",
+  "smith": "2026-12-22",
+  "smithjr": "2026-12-22",
   "smithwa": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Adam Smith for Congress Committee)",
@@ -9217,7 +9217,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -9234,14 +9234,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5121/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5121/"
       }
      ]
     }
    ]
   },
   "smucker": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Fine under House Resolution 73 (security screening at the House chamber)",
@@ -9265,11 +9265,11 @@
     }
    ]
   },
-  "solis": "2026-12-20",
-  "sorensen": "2026-12-20",
-  "soto": "2026-12-20",
+  "solis": "2026-12-22",
+  "sorensen": "2026-12-22",
+  "soto": "2026-12-22",
   "speters": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7079: AMI BERA FOR CONGRESS (Peters, Scott)",
@@ -9284,7 +9284,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7079/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7079/"
       }
      ]
     },
@@ -9301,16 +9301,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "stansbury": "2026-12-20",
-  "stanton": "2026-12-20",
+  "stansbury": "2026-12-22",
+  "stanton": "2026-12-22",
   "stauber": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (Pete Stauber for Congress)",
@@ -9325,14 +9325,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7594/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7594/"
       }
      ]
     }
    ]
   },
   "stefanik": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6888: REPUBLICAN NATIONAL COMMITTEE, ETAL (Elise for Congress)",
@@ -9347,21 +9347,21 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6888/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6888/"
       }
      ]
     }
    ]
   },
-  "steinmann": "2026-12-20",
-  "steube": "2026-12-20",
-  "stevens": "2026-12-20",
-  "stigall": "2026-12-20",
-  "strada": "2026-12-20",
-  "strickland": "2026-12-20",
-  "strong": "2026-12-20",
+  "steinmann": "2026-12-22",
+  "steube": "2026-12-22",
+  "stevens": "2026-12-22",
+  "stigall": "2026-12-22",
+  "strada": "2026-12-22",
+  "strickland": "2026-12-22",
+  "strong": "2026-12-22",
   "stutzman": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Campaign funds for a family trip",
@@ -9397,7 +9397,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6404/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6404/"
       }
      ]
     },
@@ -9413,15 +9413,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/838/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/838/"
       }
      ]
     }
    ]
   },
-  "subramanyam": "2026-12-20",
+  "subramanyam": "2026-12-22",
   "suozzi": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Late periodic transaction reports",
@@ -9456,15 +9456,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/1172/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/1172/"
       }
      ]
     }
    ]
   },
-  "sykes": "2026-12-20",
+  "sykes": "2026-12-22",
   "takano": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Mark Takano for Congress)",
@@ -9479,20 +9479,20 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "taylor": "2026-12-20",
-  "taylortn": "2026-12-20",
-  "taylorva": "2026-12-20",
-  "tcarter": "2026-12-20",
-  "tedford": "2026-12-20",
-  "teixeira": "2026-12-20",
+  "taylor": "2026-12-22",
+  "taylortn": "2026-12-22",
+  "taylorva": "2026-12-22",
+  "tcarter": "2026-12-22",
+  "tedford": "2026-12-22",
+  "teixeira": "2026-12-22",
   "tenney": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7627: NRCC (Claudia Tenney for Congress)",
@@ -9507,7 +9507,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7627/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7627/"
       }
      ]
     },
@@ -9524,16 +9524,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7290/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7290/"
       }
      ]
     }
    ]
   },
-  "thanedar": "2026-12-20",
-  "thune": "2026-12-20",
+  "thanedar": "2026-12-22",
+  "thune": "2026-12-22",
   "tiffany": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7704: Tiffany for Wisconsin, Inc.",
@@ -9548,14 +9548,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7704/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7704/"
       }
      ]
     }
    ]
   },
   "tillis": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7975: Frank Fertitta, III (Thom Tillis Committee)",
@@ -9570,7 +9570,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7975/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7975/"
       }
      ]
     },
@@ -9587,7 +9587,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7793/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7793/"
       }
      ]
     },
@@ -9600,7 +9600,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7780/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7780/"
       }
      ],
      "decided": 2022,
@@ -9621,7 +9621,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7524/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7524/"
       }
      ]
     },
@@ -9638,7 +9638,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7497/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7497/"
       }
      ]
     },
@@ -9655,7 +9655,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7427/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7427/"
       }
      ]
     },
@@ -9672,7 +9672,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7382/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7382/"
       }
      ]
     },
@@ -9689,7 +9689,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7357/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7357/"
       }
      ]
     },
@@ -9706,7 +9706,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7351/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7351/"
       }
      ]
     },
@@ -9723,14 +9723,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6870/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6870/"
       }
      ]
     }
    ]
   },
   "timmons": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8241: William Timmons for Congress",
@@ -9745,14 +9745,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8241/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8241/"
       }
      ]
     }
    ]
   },
   "titus": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7079: AMI BERA FOR CONGRESS (Titus for Congress)",
@@ -9767,7 +9767,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7079/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7079/"
       }
      ]
     },
@@ -9784,14 +9784,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
   "tkelly": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Alternative dispute resolution 886: Kelly for Congress",
@@ -9805,15 +9805,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/886/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/886/"
       }
      ]
     }
    ]
   },
-  "tkennedy": "2026-12-20",
+  "tkennedy": "2026-12-22",
   "tlaib": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Campaign salary paid after she was no longer a candidate",
@@ -9848,15 +9848,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7579/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7579/"
       }
      ]
     }
    ]
   },
-  "tokuda": "2026-12-20",
+  "tokuda": "2026-12-22",
   "tonko": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Paul Tonko for Congess)",
@@ -9871,15 +9871,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "toth": "2026-12-20",
+  "toth": "2026-12-22",
   "trahan": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Personal loans to her campaign and disclosure omissions",
@@ -9915,7 +9915,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7588/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7588/"
       }
      ]
     },
@@ -9932,15 +9932,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7585/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7585/"
       }
      ]
     }
    ]
   },
-  "tran": "2026-12-20",
+  "tran": "2026-12-22",
   "tscott": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8142: Timothy Scott (Scott, Timothy E.)",
@@ -9955,17 +9955,17 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8142/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8142/"
       }
      ]
     }
    ]
   },
-  "tuberville": "2026-12-20",
-  "underwood": "2026-12-20",
-  "valdez": "2026-12-20",
+  "tuberville": "2026-12-22",
+  "underwood": "2026-12-22",
+  "valdez": "2026-12-22",
   "vanduyne": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Fine under House Resolution 38 (masks on the House floor)",
@@ -9985,9 +9985,9 @@
     }
    ]
   },
-  "vanepps": "2026-12-20",
+  "vanepps": "2026-12-22",
   "vanhollen": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7024: VAN HOLLEN FOR SENATE",
@@ -10002,7 +10002,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7024/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7024/"
       }
      ]
     },
@@ -10018,7 +10018,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6993/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6993/"
       }
      ]
     },
@@ -10035,7 +10035,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -10051,7 +10051,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5328/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5328/"
       }
      ]
     },
@@ -10068,14 +10068,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/229/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/229/"
       }
      ]
     }
    ]
   },
   "vargas": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6865: JOSE SUSUMO AZANO MATSURA (Vargas for Congress (Juan-CA))",
@@ -10090,7 +10090,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6865/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6865/"
       }
      ]
     },
@@ -10106,7 +10106,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4742/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4742/"
       }
      ]
     },
@@ -10146,9 +10146,9 @@
     }
    ]
   },
-  "vasquez": "2026-12-20",
+  "vasquez": "2026-12-22",
   "veasey": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Marc Veasey Congressional Campaign Committee)",
@@ -10163,7 +10163,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -10176,7 +10176,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4788/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4788/"
       }
      ],
      "decided": 2003,
@@ -10187,7 +10187,7 @@
    ]
   },
   "velazquez": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Committee to Re-Elect Nydia M. Velazquez)",
@@ -10202,7 +10202,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -10219,17 +10219,17 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5210/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5210/"
       }
      ]
     }
    ]
   },
-  "vindman": "2026-12-20",
-  "vonwilpert": "2026-12-20",
-  "wahab": "2026-12-20",
+  "vindman": "2026-12-22",
+  "vonwilpert": "2026-12-22",
+  "wahab": "2026-12-22",
   "walberg": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 5881: WALBERG FOR CONGRESS",
@@ -10244,7 +10244,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5881/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5881/"
       }
      ]
     },
@@ -10261,15 +10261,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/5823/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/5823/"
       }
      ]
     }
    ]
   },
-  "walkinshaw": "2026-12-20",
+  "walkinshaw": "2026-12-22",
   "warner": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Friends of Mark Warner)",
@@ -10284,7 +10284,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -10359,7 +10359,7 @@
    ]
   },
   "warnock": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8132: ActBlue (Warnock for Georgia)",
@@ -10374,7 +10374,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8132/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8132/"
       }
      ]
     },
@@ -10391,7 +10391,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8033/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8033/"
       }
      ]
     },
@@ -10407,15 +10407,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/1165/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/1165/"
       }
      ]
     }
    ]
   },
-  "warren": "2026-12-20",
+  "warren": "2026-12-22",
   "wassermanschultz": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7125: DEBBIE WASSERMAN SCHULTZ FOR CONGRESS",
@@ -10430,7 +10430,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7125/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7125/"
       }
      ]
     },
@@ -10447,7 +10447,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     },
@@ -10464,14 +10464,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6079/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6079/"
       }
      ]
     }
    ]
   },
   "waters": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "OneUnited Bank conflict of interest",
@@ -10506,7 +10506,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8270/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8270/"
       }
      ]
     },
@@ -10523,7 +10523,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7522/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7522/"
       }
      ]
     },
@@ -10540,14 +10540,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7448/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7448/"
       }
      ]
     }
    ]
   },
   "watsoncoleman": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Bonnie Watson Coleman for Congress)",
@@ -10562,14 +10562,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
   "weber": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Fine under House Resolution 38 (masks on the House floor)",
@@ -10600,7 +10600,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6671/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6671/"
       }
      ]
     },
@@ -10616,15 +10616,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/1087/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/1087/"
       }
      ]
     }
    ]
   },
-  "webster": "2026-12-20",
+  "webster": "2026-12-22",
   "welch": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8065: VTDigger (Welch for Vermont)",
@@ -10639,7 +10639,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8065/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8065/"
       }
      ]
     },
@@ -10656,16 +10656,16 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6916/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6916/"
       }
      ]
     }
    ]
   },
-  "wellman": "2026-12-20",
-  "westerman": "2026-12-20",
+  "wellman": "2026-12-22",
+  "westerman": "2026-12-22",
   "whitehouse": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 7893: William B. Wachtel (Whitehouse for Senate)",
@@ -10680,15 +10680,15 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7893/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7893/"
       }
      ]
     }
    ]
   },
-  "whitesides": "2026-12-20",
+  "whitesides": "2026-12-22",
   "wicker": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Alternative dispute resolution 501: Wicker Mississippi Victory Committee",
@@ -10702,7 +10702,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/501/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/501/"
       }
      ]
     },
@@ -10718,14 +10718,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/500/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/500/"
       }
      ]
     }
    ]
   },
   "wied": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8324: Tony Wied for Congress",
@@ -10740,17 +10740,17 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8324/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8324/"
       }
      ]
     }
    ]
   },
-  "wiener": "2026-12-20",
-  "womack": "2026-12-20",
-  "womacknc": "2026-12-20",
+  "wiener": "2026-12-22",
+  "womack": "2026-12-22",
+  "womacknc": "2026-12-22",
   "wyden": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8145: Ronald Wyden (Wyden, Ron)",
@@ -10765,7 +10765,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8145/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8145/"
       }
      ]
     },
@@ -10782,7 +10782,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/4649/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/4649/"
       }
      ]
     },
@@ -10805,11 +10805,11 @@
     }
    ]
   },
-  "yakym": "2026-12-20",
-  "yarbrough": "2026-12-20",
-  "ykim": "2026-12-20",
+  "yakym": "2026-12-22",
+  "yarbrough": "2026-12-22",
+  "ykim": "2026-12-22",
   "young": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Alternative dispute resolution 622: Friends of Todd Young",
@@ -10823,14 +10823,14 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/622/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/622/"
       }
      ]
     }
    ]
   },
   "zinke": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "cases": [
     {
      "title": "Matter Under Review 8320: Zinke for Congress",
@@ -10845,7 +10845,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/8320/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/8320/"
       }
      ]
     },
@@ -10862,7 +10862,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/7293/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/7293/"
       }
      ]
     },
@@ -10879,7 +10879,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6852/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6852/"
       }
      ]
     },
@@ -10896,7 +10896,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/matter-under-review/6789/"
+       "u": "https://www.fec.gov/data/legal/matter-under-review/6789/"
       }
      ]
     },
@@ -10912,7 +10912,7 @@
      "sources": [
       {
        "t": "FEC case file",
-       "u": "https://www.fec.gov/legal/alternative-dispute-resolution/1188/"
+       "u": "https://www.fec.gov/data/legal/alternative-dispute-resolution/1188/"
       }
      ]
     }

@@ -59,3 +59,19 @@ test('on the data on file, the PAC share is applied to the cycle and the grade b
   // Without the party totals the vote part drops out instead of guessing.
   assert.equal(makeScorer(D).cci(ppl.find(p=>p.id==='sullivan')).parts.businessVotes,null);
 });
+
+test('an inferred vote counts half, and the part needs 3 stated votes (approved Dec. 22, 2026)',()=>{
+  const tallies=Object.fromEntries(['v1','v2','v3','v4','v5','v6'].map(id=>[id,{R:{Yea:50,Nay:50}}]));
+  const c=(id,match,inferred)=>({voteId:id,wanted:'Yea',cast:match?'Yea':'Nay',match,...(inferred?{inferred:true}:{})});
+  const money={key:'chamber',org:'Chamber',pac:1000,routed:0,for:0};
+  // 3 stated + 4 inferred: 5 weighted votes, 3 stated: counted
+  const ok=businessLoyalty([{...money,compared:[c('v1',true),c('v2',true),c('v3',true),c('v4',false,true),c('v5',false,true),c('v6',false,true),c('v1',true,true)]}],'R',tallies);
+  assert.notEqual(ok.index,null);assert.equal(ok.stated,3);
+  // 2 stated + 6 inferred: 5 weighted votes but only 2 stated: not enough
+  const few=businessLoyalty([{...money,compared:[c('v1',true),c('v2',true),c('v3',false,true),c('v4',false,true),c('v5',false,true),c('v6',false,true)]}],'R',tallies);
+  assert.equal(few.index,null);
+  // the half weight moves the rate half as far as a stated vote
+  const a=businessLoyalty([{...money,compared:[c('v1',true),c('v2',true),c('v3',true),c('v4',true),c('v5',true),c('v6',false)]}],'R',tallies);
+  const b=businessLoyalty([{...money,compared:[c('v1',true),c('v2',true),c('v3',true),c('v4',true),c('v5',true),c('v6',false,true)]}],'R',tallies);
+  assert.ok(b.diff>a.diff);
+});

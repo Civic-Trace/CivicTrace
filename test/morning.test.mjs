@@ -4,10 +4,13 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
-import {morning,parseTests,maskBuilt,shrunk,link,renderReport} from '../scripts/morning.mjs';
+import {morning as morningRun,parseTests,maskBuilt,shrunk,link,renderReport} from '../scripts/morning.mjs';
 import {JOBS,STATE} from '../scripts/autopilot.mjs';
 
 const sh=(cwd,...a)=>execFileSync('git',a,{cwd,encoding:'utf8'}).trim();
+// The jobs wait while the same script runs anywhere on the computer (pgrep -f). A test mustn't depend on that: running
+// score-coverage.mjs in another window, or in the shell command that started the tests, made "a normal morning" fail.
+const morning=(root,o)=>morningRun(root,{running:async()=>false,...o});
 const GREEN={ran:true,tests:10,pass:10,fail:0,failing:[]};
 const big=n=>JSON.stringify({rows:Array.from({length:n},(_,i)=>({i,name:'row '+i}))});
 

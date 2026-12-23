@@ -155,35 +155,48 @@ export function acrossComponent(person,across){
   if(!have.length)return {...none(`Fewer than ${ACROSS_MIN.bills} sponsored bills and ${ACROSS_MIN.cosponsored} cosponsorships this Congress`),bills,cross};
   return {complete:true,value:have.reduce((t,x)=>t+x.value,0)/have.length,bills,cross,congress:across.congress,chamber:r.chamber,why:null};
 }
-// A president's Effectiveness (approved Dec. 15, 2026): Agenda Enacted, the share of the bills the White House formally
-// supported (a Statement of Administration Policy that supports the bill) that became law in the term, against the
-// median share of the three completed terms before it (Obama's second, Trump's first and Biden's).
-//   Agenda Enacted = 100% × min(1, their term's share ÷ the median of those three shares); minimum 10 supported bills in
-//   each of the four terms. A term whose bill files or statements aren't read yet is unknown, and waits the whole score.
-// stats: public/exec-actions.json "effectiveness": {current: 'trump2', terms: [{id, label, benchmark, supported, enacted, unread: [congresses]}]}.
-export const AGENDA={minSupported:10};
-export function agendaEnacted(stats){
+// A president's Effectiveness (approved Dec. 22, 2026; replaces Agenda Enacted of Dec. 15): their pushes on Congress. A push is a bill
+// (or a family of bills that are the same push) the White House formally supported in a Statement of Administration Policy; each push
+// weighs 1 to 3 by how many months it was pressed (1 + min(2, months ÷ 6)) and earns credit 1 when it became law in the term, 0 when
+// it died, and a sourced partial credit (0.5) when a law passed part of the ask. A push whose Congress is still sitting is pending,
+// never failed early.
+//   Push success = Σ weight × credit ÷ Σ weight, over the pushes with an outcome
+//   Effectiveness = 100% × min(1, their term's success ÷ the median of the three completed terms before: Obama 2013–2017, Trump
+//   2017–2021, Biden 2021–2025); minimum 10 pushes with an outcome in each of the four terms.
+// A term whose bill files or statements aren't read yet is unknown, and waits the whole score. A term with pending pushes waits too (a
+// score with a third of the pushes unresolved would be only the wins so far): it shows the range between "none of the pending ones
+// pass" and "pending ones left out", and becomes final when its Congress ends.
+// stats: public/exec-actions.json "effectiveness": {current: 'trump2', terms: [{id, label, benchmark, pushes, resolved, pending, rate,
+// rateIfPendingFailed, unread: [congresses], statementsUnread, unknownBills, list}]}.
+export const PUSHES={minResolved:10};
+export function pushesScore(stats){
   const terms=stats?.terms||[],cur=terms.find(t=>t.id===stats?.current),bench=terms.filter(t=>t.benchmark);
-  const share=t=>t.supported>0?t.enacted/t.supported:null;
+  const pc=v=>`${(v*100).toFixed(1)}%`;
   const waits=[];
   const check=t=>{if(!t)return 'not read yet';if(t.statementsUnread)return 'the White House statements back to its start aren\'t read yet';if(t.unread?.length)return `the ${t.unread.join(', ')} Congress bill files aren't read yet`;
-    if(!(t.supported>=AGENDA.minSupported))return `only ${t.supported||0} supported bills read (it takes ${AGENDA.minSupported})`;return null;};
+    if(t.unknownBills)return `${t.unknownBills} supported bills aren't in the bill files yet`;
+    if(!(t.resolved>=PUSHES.minResolved))return `only ${t.resolved||0} pushes with an outcome (it takes ${PUSHES.minResolved})`;return null;};
   const why=check(cur);if(why)waits.push(`${cur?.label||'This term'}: ${why}`);
   if(bench.length<3)waits.push('the three comparison terms (Obama 2013–2017, Trump 2017–2021, Biden 2021–2025) aren\'t all read yet');
-  for(const t of bench){const w=check(t);if(w)waits.push(`${t.label}: ${w}`);}
-  const sh=bench.map(share).filter(x=>x!=null).sort((a,b)=>a-b),median=sh.length===3?sh[1]:null;
-  if(waits.length||!median)return {pct:null,share:cur?share(cur):null,median,why:`Waiting: ${waits.join('; ')||'no comparison yet'}`,terms};
-  const v=100*Math.min(1,share(cur)/median);
-  return {pct:round1(v),share:share(cur),median,why:null,terms};
+  for(const t of bench){const w=check(t);if(w)waits.push(`${t.label}: ${w}`);if(t.pending)waits.push(`${t.label}: ${t.pending} pushes still pending`);}
+  const sh=bench.map(t=>t.rate).filter(x=>x!=null).sort((a,b)=>a-b),median=sh.length===3?sh[1]:null;
+  const rel=r=>median&&r!=null?round1(100*Math.min(1,r/median)):null;
+  if(!waits.length&&median&&cur.pending>0){
+    const low=rel(cur.rateIfPendingFailed),high=rel(cur.rate);
+    return {pct:null,rate:cur.rate,median,low,high,pending:cur.pending,why:`Waiting: ${cur.pending} of ${cur.pushes} pushes are still pending in a Congress that hasn't ended. If none of them pass the score is ${low}%; leaving them out it is ${high}%. It is final when the Congress ends`,terms};
+  }
+  if(waits.length||!median)return {pct:null,rate:cur?.rate??null,median,why:`Waiting: ${waits.join('; ')||'no comparison yet'}`,terms};
+  return {pct:rel(cur.rate),rate:cur.rate,median,why:null,terms};
 }
 export function showsUp(person,{attendance=null,getItDone=null,across=null,asOfYear=null}={}){
   const r=showsUpMembers(person,{attendance,getItDone,across,asOfYear});
   if(!person?.office)return r;
-  const e=agendaEnacted(person.execEffectiveness),g=e.pct!=null?graded(e.pct):null,pc=v=>`${(v*100).toFixed(1)}%`;
-  const note=e.pct!=null?`${e.terms.find(t=>t.id===person.execEffectiveness.current).enacted} of ${e.terms.find(t=>t.id===person.execEffectiveness.current).supported} bills the White House supported became law (${pc(e.share)}); the median of the three terms before is ${pc(e.median)}`:e.why;
-  return {...r,...g,pct:g?.pct??null,basis:g?'agenda':null,agenda:e,
-    parts:[{key:'agenda',label:'Agenda Enacted',value:e.pct,weight:e.pct!=null?1:0,base:1,note}],
-    why:g?null:e.why,needs:[['The White House\'s formal positions on bills, four terms back to 2013 (American Presidency Project)',!!person.execEffectiveness?.terms?.length],['Which of those bills became law (GovInfo bill files, 113th Congress on)',e.pct!=null]]};
+  const e=pushesScore(person.execEffectiveness),g=e.pct!=null?graded(e.pct):null,pc=v=>`${(v*100).toFixed(1)}%`;
+  const cur=person.execEffectiveness?.terms?.find(t=>t.id===person.execEffectiveness.current);
+  const note=e.pct!=null?`Weighted success of ${cur.resolved} pushes on Congress is ${pc(e.rate)}; the median of the three completed terms before is ${pc(e.median)}`:e.why;
+  return {...r,...g,pct:g?.pct??null,basis:g?'pushes':null,pushes:e,
+    parts:[{key:'pushes',label:'Pushes on Congress',value:e.pct,weight:e.pct!=null?1:0,base:1,note}],
+    why:g?null:e.why,needs:[['The White House\'s formal positions on bills, four terms back to 2013 (American Presidency Project)',!!person.execEffectiveness?.terms?.length],['Which of those bills became law (GovInfo bill files, 113th Congress on)',!!person.execEffectiveness?.terms?.length&&!e.why?.includes('bill files')],['Every push decided (the 119th Congress ends Jan. 3, 2027)',e.pct!=null]]};
 }
 function showsUpMembers(person,{attendance=null,getItDone=null,across=null,asOfYear=null}={}){
   const a=showingUpComponent(person,attendance,{asOfYear}),d=getItDoneComponent(person,getItDone),x=acrossComponent(person,across);
@@ -268,7 +281,8 @@ export const PART_MEANING={
     legal:['Points off for cases against them: findings, open investigations and allegations, with old closed cases counting less.','Lawmakers should follow the laws they write.']},
   peoplefirst:{
     action:['How often their votes and bills favor working people over the wealthy and corporations.','It shows whose side they take when the two want different things.'],
-    cci:['How closely their votes follow their business funders\' positions and the bills those funders lobbied on.','Siding with your funders over your voters is the warning sign this looks for.']},
+    cci:['How closely their votes follow their business funders\' positions and the bills those funders lobbied on.','Siding with your funders over your voters is the warning sign this looks for.'],
+    exec:['How often a president\'s executive orders favor working people over the wealthy and corporations.','Much of a president\'s power is used by order, not by signing bills.']},
 };
 // One plain example of what each part is (Dec. 18, 2026), the third row of its hover card: no calculation, just what the
 // thing looks like, with made-up cases. Added to the [what, why] pairs above, so each entry is [what, why, example].
@@ -303,7 +317,8 @@ const MEANING_EXAMPLE={
     legal:'An FEC fine for filing campaign paperwork late is a confirmed finding. A complaint no one has decided yet is an allegation, which counts less.'},
   peoplefirst:{
     action:'A vote to raise the minimum wage favors working people. A vote for a tax break aimed at big corporations favors the other side.',
-    cci:'A member whose biggest funders are pharma companies, and who votes their way on drug pricing more than others in their party do.'},
+    cci:'A member whose biggest funders are pharma companies, and who votes their way on drug pricing more than others in their party do.',
+    exec:'An order ending federal workers\' bargaining rights favors the other side. An order raising pay for federal contractors favors working people.'},
 };
 for(const [k,v] of Object.entries(MEANING_EXAMPLE.big))UNBOUGHT_MEANING[k].push(v);
 for(const [score,m] of Object.entries(MEANING_EXAMPLE))if(score!=='big')for(const [k,v] of Object.entries(m))PART_MEANING[score][k].push(v);
@@ -632,17 +647,26 @@ export function behaviorCci({businessVotes=null,lobbied=null}={}){
   return {index:round1(used.reduce((t,k)=>t+W[k]*parts[k],0)/w),parts,used,lobbied,why:null};
 }
 // v: pvpScore() of their actions on scored bills ({pct, nPeople, nProfit, n, people, profit}); cci: behaviorCci().
-export function peopleFirst(v,cci){
-  const bills=v?.pct??null,on=bills!=null&&cci?.index!=null;
+// ex: pvpScore() of a president's scored executive orders (Executive Action, proposed Dec. 22, 2026), null for everyone else.
+// With it, Legislative Action (laws) and Executive Action (orders) split the action share equally; either one alone when the
+// other has under MIN_PVP_ACTIONS scored actions. Without ex nothing changes.
+export const EXECUTIVE_SPLIT=0.5;
+export function peopleFirst(v,cci,ex=null){
+  const leg=v?.pct??null,exe=ex?.pct??null;
+  const bills=leg!=null&&exe!=null?(1-EXECUTIVE_SPLIT)*leg+EXECUTIVE_SPLIT*exe:leg??exe;
+  const on=bills!=null&&cci?.index!=null;
   const raw=bills==null?null:on?PEOPLE_FIRST.action*bills+PEOPLE_FIRST.cci*(100-cci.index):bills;
-  const nBills=new Set((v?.scored||[]).map(x=>x.credit||x.bill)).size,F=PEOPLE_FIRST.firm;
-  const firm=(v?.n||0)>=F.actions&&nBills>=F.bills,provisional=raw!=null&&!firm?{pct:round1(raw),n:v.n,bills:nBills}:null;
+  const all=[...(v?.scored||[]),...(ex?.scored||[])],nAll=all.length;
+  const nBills=new Set(all.map(x=>x.credit||x.bill)).size,F=PEOPLE_FIRST.firm;
+  const firm=nAll>=F.actions&&nBills>=F.bills,provisional=raw!=null&&!firm?{pct:round1(raw),n:nAll,bills:nBills}:null;
   const shown=provisional?null:raw;
-  return {...graded(shown),pct:shown==null?null:round1(shown),raw,bills,cci,blended:on,v,provisional,
-    parts:[{key:'action',label:'Legislative Action',value:bills,weight:on?PEOPLE_FIRST.action:1,note:v?.n?`${v.nPeople} for working people, ${v.nProfit} for profit, of ${v.n} scored actions`:'No scored actions yet'},
-      {key:'cci',label:'Corporation Compromised',value:cci?.index??null,weight:on?PEOPLE_FIRST.cci:0,note:cci?.why||`100 − ${ix1(cci.index)} = ${ix1(100-cci.index)} counts`}],
-    why:raw==null?`Needs at least ${MIN_PVP_ACTIONS} scored actions (${v?.n||0} so far)`:provisional?`Provisional: based on only ${provisional.n} scored action${provisional.n===1?'':'s'} on ${provisional.bills} bill${provisional.bills===1?'':'s'}; a grade needs ${F.actions} actions on at least ${F.bills} bills`:null,
-    needs:[['Votes and bills, each scored by who gains and which groups took sides',!!v?.n],[`At least ${F.actions} scored actions on ${F.bills} different bills`,firm],['Business funders\' positions and the bills they lobbied on',cci?.index!=null],['How they voted against their own party on those votes (counted when available)',cci?.parts?.businessVotes!=null]]};
+  const both=leg!=null&&exe!=null,wA=on?PEOPLE_FIRST.action:1;
+  const parts=[{key:'action',label:'Legislative Action',value:leg,weight:both?round1(wA*(1-EXECUTIVE_SPLIT)*1000)/1000:wA,note:v?.n?`${v.nPeople} for working people, ${v.nProfit} for profit, of ${v.n} scored actions`:'No scored actions yet'},
+      {key:'cci',label:'Corporation Compromised',value:cci?.index??null,weight:on?PEOPLE_FIRST.cci:0,note:cci?.why||`100 − ${ix1(cci.index)} = ${ix1(100-cci.index)} counts`}];
+  if(ex)parts.push({key:'exec',label:'Executive Action',value:exe,weight:both?round1(wA*EXECUTIVE_SPLIT*1000)/1000:(exe!=null?wA:0),note:ex.n?`${ex.nPeople} for working people, ${ex.nProfit} for profit, of ${ex.n} scored executive orders`:'No scored executive orders yet'});
+  return {...graded(shown),pct:shown==null?null:round1(shown),raw,bills,cci,blended:on,v,ex:ex||null,provisional,parts,
+    why:raw==null?`Needs at least ${MIN_PVP_ACTIONS} scored actions (${nAll} so far)`:provisional?`Provisional: based on only ${provisional.n} scored action${provisional.n===1?'':'s'} on ${provisional.bills} bill${provisional.bills===1?'':'s'}; a grade needs ${F.actions} actions on at least ${F.bills} bills`:null,
+    needs:[['Votes and bills, each scored by who gains and which groups took sides',!!nAll],[`At least ${F.actions} scored actions on ${F.bills} different bills`,firm],['Business funders\' positions and the bills they lobbied on',cci?.index!=null],['How they voted against their own party on those votes (counted when available)',cci?.parts?.businessVotes!=null]]};
 }
 
 // The short line under a provisional score tile (Dec. 8, 2026): what the number rests on and what a grade needs, in each

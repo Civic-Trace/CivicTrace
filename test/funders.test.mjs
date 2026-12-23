@@ -55,10 +55,13 @@ test('each funder entry: money adds up, votes are the group\'s positions next to
     assert.ok(f.pac+(f.routed||0)+f.for+f.against>0,`${p.id} ${f.key} has no money`);
     const g=G(f.key);assert.ok(g,f.key);
     for(const c of f.compared){
-      const q=g.positions.find(x=>x.voteId===c.voteId);assert.ok(q,`${p.id} ${f.key} ${c.voteId}`);
+      const q=(c.inferred?g.inferred||[]:g.positions).find(x=>x.voteId===c.voteId);assert.ok(q,`${p.id} ${f.key} ${c.voteId}`);
       assert.equal(c.wanted,q.wanted);assert.equal(c.cast,byVote.get(c.voteId).pos[p.id]);
     }
-    assert.equal(f.n,f.compared.filter(c=>c.match!==null).length);assert.equal(f.agree,f.compared.filter(c=>c.match).length);
+    const stated=f.compared.filter(c=>!c.inferred);
+    assert.equal(f.n,stated.filter(c=>c.match!==null).length);assert.equal(f.agree,stated.filter(c=>c.match).length);
+    // an inferred side never replaces a stated one on the same vote
+    for(const c of f.compared.filter(c=>c.inferred))assert.equal(g.positions.some(x=>x.voteId===c.voteId),false,`${p.id} ${f.key} ${c.voteId}`);
   }
   // Heritage Action's money is its super PAC's outside spending.
   assert.ok(people(D).some(p=>(p.funderPos||[]).some(f=>f.key==='heritage'&&f.for+f.against>0&&f.spenders.includes('The Sentinel Action Fund'))));

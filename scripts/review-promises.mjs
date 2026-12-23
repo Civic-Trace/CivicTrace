@@ -70,7 +70,9 @@ export function addWaiting(research,decisions){
 export function autoVerdict(item){
   const v=item?.draft?.assessment;
   if(item?.debate&&['consistent','partial','pending','unclear'].includes(v))return v;
-  return item?.confidence==='high'&&!item.debate&&['consistent','partial','contradiction','changed'].includes(v)?v:null;
+  // Since Dec. 22, 2026 a "broken" or "changed" draft never decides itself, whatever the confidence: the finder's reading of the
+  // side had put 7 wrong "broken" verdicts on the site, and a person reads each one first.
+  return item?.confidence==='high'&&!item.debate&&['consistent','partial'].includes(v)?v:null;
 }
 export function card(item,i,n){
   const lines=[`\n[${i+1} of ${n}]${item.confidence?` (${item.confidence}${item.debate?', said in debate: shown, not scored':''})`:''} ${item.name} · ${item.kind==='promise'?'promise':'stance'}, ${item.side==='oppose'?'against':item.side==='support'?'for':'side unclear'}`,

@@ -1,0 +1,16 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "schmidt",
+ "name": "Derek Schmidt",
+ "built": "2026-12-22",
+ "claims": [
+  {
+   "claim": "Kansas Gov. Laura Kelly is \"supporting and funding drag shows for children.”",
+   "claimant": "Derek Schmidt",
+   "date": "2022-10-24",
+   "publisher": "FactCheck.org",
+   "rating": "No Evidence",
+   "url": "https://www.factcheck.org/2022/10/kansas-state-art-funding-distorted-as-drag-shows-for-children-in-governors-race/"
+  }
+ ]
+}

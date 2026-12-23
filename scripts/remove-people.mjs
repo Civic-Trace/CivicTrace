@@ -35,11 +35,14 @@ export function removeFromResearch(D,{ids,bioguides}){
 }
 
 // Every other file: [file, what to remove from it].
-// A removed member still in office keeps their seat on the seating charts, without a name or a link: their state,
+// A removed member still in office keeps their seat on the seating charts, without a link: their state,
 // district (House), party and the end of their term (when the seat stops showing). Regular terms end on Jan. 3; any
 // other end in the roster is a placeholder (an appointed senator's is the special election's day, but they serve until
 // the winner is sworn in), so it's left open. The directory builders write the same from the roster.
-export const lostSeatOf=m=>({state:m.state,...(m.district!=null?{district:Number(m.district)||0}:{}),party:m.party||null,until:/-01-03$/.test(m.termEnd||'')?m.termEnd:null});
+// Since Dec. 22, 2026 the member's name and Bioguide ID stay too (no profile, no link): the House and Senate pages list them
+// as "serving until Jan. 3" instead of leaving them out while they still hold the seat.
+export const lostSeatOf=m=>({state:m.state,...(m.district!=null?{district:Number(m.district)||0}:{}),party:m.party||null,until:/-01-03$/.test(m.termEnd||'')?m.termEnd:null,
+  ...(m.name?{name:m.name}:{}),...(m.bioguide?{bioguide:m.bioguide}:{})});
 const seatKey=s=>`${s.state}-${s.district??''}`;
 export function moveToLost(d,list,R){
   const out=d[list].filter(m=>R.ids.has(m.id)||R.bioguides.has(m.bioguide));

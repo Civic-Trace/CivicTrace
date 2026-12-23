@@ -1,0 +1,16 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "gmoore",
+ "name": "Gwen Moore",
+ "built": "2026-12-22",
+ "claims": [
+  {
+   "claim": "Says President Donald “Trump promised 13,000 new jobs to the people of #Wisconsin. 3 years later, we’re still waiting…”",
+   "claimant": "Gwen Moore",
+   "date": "2020-02-14",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2020/mar/11/gwen-moore/foxconn-progress-slow-gwen-moore-wrong-expecting-1/"
+  }
+ ]
+}

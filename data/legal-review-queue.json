@@ -1,10 +1,10 @@
 {
  "about": "Records that name someone whose legal record is checked automatically (scripts/legal-check.mjs): each waits to be read and decided individually (data/legal-reviews.json), as for a full profile. A name match can be someone else with the same name.",
- "built": "2026-12-20",
+ "built": "2026-12-22",
  "people": {
   "mills": {
    "name": "Cory Mills",
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "found": [
     {
      "source": "house-ethics",
@@ -17,13 +17,21 @@
      "title": "In the Matter of Allegations Relating to Representative Cory Mills",
      "url": "https://ethics.house.gov/committee-reports/in-the-matter-of-allegations-relating-to-representative-cory-mills/",
      "date": "2026-12-18"
+    },
+    {
+     "source": "house-ethics",
+     "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+     "url": "https://ethics.house.gov/press-releases",
+     "date": "2026-12-18",
+     "via": "research-scan",
+     "lead": "https://wlrn.org/national-politics/2026-12-18/house-ethics-panel-refers-rep-cory-mills-for-criminal-investigation"
     }
    ],
    "decided": 3
   },
   "ogles": {
    "name": "Andrew Ogles",
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "found": [
     {
      "source": "house-ethics",
@@ -42,7 +50,7 @@
   },
   "omar": {
    "name": "Ilhan Omar",
-   "checked": "2026-12-20",
+   "checked": "2026-12-22",
    "found": [
     {
      "source": "house-ethics",

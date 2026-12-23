@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import {electionDay,campaignSite,campaignYears,pageText,dropRepeated,issueLinks,indexPath,wayback,readCampaign,fecFacts,scriptText,savedIssuePages,retryable,WaybackDown} from '../scripts/collect-campaign-text.mjs';
+import {electionDay,campaignSite,campaignYears,pageText,dropRepeated,issueLinks,indexPath,wayback,readCampaign,fecFacts,scriptText,savedIssuePages,retryable,WaybackDown,campaignPeople} from '../scripts/collect-campaign-text.mjs';
 
 test('election days and the years someone was on the ballot',()=>{
   assert.deepEqual([2016,2018,2020,2022,2024,2026].map(electionDay),['2016-11-08','2018-11-06','2020-11-03','2022-11-08','2024-11-05','2026-11-03']);
@@ -178,11 +178,11 @@ test('--everyone adds every senator, House member and member-elect once, whoever
   const {campaignPeople}=await import('../scripts/collect-campaign-text.mjs');
   const files={research:{members:[{id:'ossoff',name:'Jon Ossoff',chamber:'S'}],cands:[{id:'cand',name:'A Candidate'}]},
     senate:{senators:[{id:'ossoff',name:'Jon Ossoff',class:2},{id:'warren',name:'Elizabeth Warren',class:1,since:'2013-01-03'}]},
-    house:{members:[{id:'quigley',name:'Mike Quigley',seat:'IL-5',since:'2009-04-07'}]},elect:{members:[{id:'carl',name:'Jerry Carl',seat:'AL-1',district:1,elect:true}]},
-    config:{people:[{id:'warren',campaignSite:'elizabethwarren.com'}]}};
+    house:{members:[{id:'quigley',name:'Mike Quigley',seat:'IL-5',since:'2009-04-07'}]},elect:{members:[{id:'carl',name:'Jerry Carl',seat:'AL-1',district:1,elect:true},{id:'newbie',name:'New Person',seat:'TX-9',district:9,elect:true}]},
+    config:{people:[{id:'warren',campaignSite:'elizabethwarren.com'}]},former:new Set(['carl'])};
   assert.deepEqual(campaignPeople(files).map(p=>p.id),['ossoff','cand'],'the full profiles only, as before');
   const all=campaignPeople(files,{everyone:true,has:id=>id==='ossoff'});
-  assert.deepEqual(all.map(p=>p.id),['cand','warren','quigley','carl','ossoff']);
+  assert.deepEqual(all.map(p=>p.id),['cand','warren','quigley','carl','ossoff'],'a member-elect who never served (newbie) is left out; one who served before (carl) is read');
   const by=Object.fromEntries(all.map(p=>[p.id,p]));
   assert.deepEqual([by.warren.chamber,by.warren.seat,by.warren.inOffice,by.warren.campaignSite],['S','Class 1',true,'elizabethwarren.com']);
   assert.deepEqual([by.quigley.chamber,by.quigley.inOffice],['H',true]);
@@ -257,3 +257,40 @@ test('a site listed as not theirs (another candidate with the same name) is neve
   assert.deepEqual(people.find(p=>p.id==='allen').notCampaignSites,['https://rickallenforcongress.com/'],'a Georgia 2nd District candidate, not Rep. Rick W. Allen (12th)');
   for(const id of ['scholten','salinas'])assert.deepEqual(people.find(p=>p.id===id).notCampaignSites,['https://jasonminnicozzi.com/'],'a North Carolina state senate candidate');
 });
+
+test('--finish: only unfinished campaigns are read again, and one is given up on after 4 tries', async()=>{
+  const {unfinished,FINISH_TRIES}=await import('../scripts/collect-campaign-text.mjs');
+  const pages=n=>Array.from({length:n},()=>({text:'x'}));
+  const base={site:'https://a.com/',saved:true};
+  assert.equal(unfinished({...base,pages:pages(5)},30),false,'read in full');
+  assert.equal(unfinished({...base,pages:pages(5),unread:['https://a.com/issues']},30),true,'a page timed out');
+  assert.equal(unfinished({...base,pages:pages(13)},30),true,'old file that hit the cap of 12');
+  assert.equal(unfinished({...base,pages:pages(9)},30),true,'old file that hit autopilot\'s cap of 8');
+  assert.equal(unfinished({...base,pages:pages(7)},30),false,'old file under the cap');
+  assert.equal(unfinished({...base,pages:pages(13),cap:12,more:false},30),false,'cap hit but nothing left');
+  assert.equal(unfinished({...base,pages:pages(31),cap:30,more:true},30),false,'already read up to 30');
+  assert.equal(unfinished({...base,pages:pages(5),unread:['x'],gaveUp:true},30),false,'given up on');
+  assert.equal(unfinished({...base,error:'boom',pages:[]},30),false,'errors are the normal run\'s');
+  assert.equal(FINISH_TRIES,4);
+});
+
+test('a campaign read again keeps the pages saved before when the Wayback Machine fails or finds less',async()=>{
+  const {keepRead}=await import('../scripts/collect-campaign-text.mjs');
+  const pg=u=>({original:u,text:'t '+u}),prev={year:2022,site:'https://a.com/',saved:true,pages:[pg('https://a.com/'),pg('https://a.com/issues'),pg('https://a.com/jobs')]};
+  assert.equal(keepRead(prev,null),prev,'a failed read');
+  assert.equal(keepRead(prev,{year:2022,site:'https://a.com/',saved:false,pages:[]}),prev,'nothing saved this time');
+  const some={year:2022,site:'https://a.com/',saved:true,pages:[pg('https://a.com/')],unread:['https://a.com/issues','https://a.com/health']};
+  const m=keepRead(prev,some);
+  assert.deepEqual(m.pages.map(p=>p.original).sort(),['https://a.com/','https://a.com/issues','https://a.com/jobs']);
+  assert.deepEqual(m.unread,['https://a.com/health'],'a page that is back is no longer unread');
+  assert.equal(keepRead(null,some),some,'nothing before');
+  const more={...some,pages:[...some.pages,pg('https://a.com/new')],unread:undefined};
+  assert.equal(keepRead(prev,more).pages.length,4,'new pages added, old ones kept');
+});
+
+test('--finish: people tried before and failed go after the ones nobody has tried, otherwise in order',async()=>{
+  const {triedLast}=await import('../scripts/collect-campaign-text.mjs');
+  const tries={a:2,b:0,c:1,d:0,e:0};
+  assert.deepEqual(triedLast(['a','b','c','d','e'].map(id=>({id})),p=>tries[p.id]).map(p=>p.id),['b','d','e','c','a']);
+});
+
