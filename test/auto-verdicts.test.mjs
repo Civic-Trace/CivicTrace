@@ -9,7 +9,7 @@ const item=(o={})=>({confidence:'high',debate:false,draft:{assessment:'consisten
 
 test('a sure item takes the draft verdict; anything less sure waits, not counted',()=>{
   assert.equal(autoVerdict(item()),'consistent');
-  assert.equal(autoVerdict(item({draft:{assessment:'contradiction'}})),'contradiction');
+  assert.equal(autoVerdict(item({draft:{assessment:'contradiction'}})),null,'a person reads a broken one first (Dec. 22, 2026)');
   assert.equal(autoVerdict(item({confidence:'medium'})),null);
   // Rule 1 (Dec. 16, 2026): said in debate, shown and not scored, takes the draft, except a "broken" or "changed" one
   assert.equal(autoVerdict(item({debate:true})),'consistent','said in debate: shown, not scored');
@@ -28,4 +28,11 @@ test('npm start runs the finder, the automatic verdicts and the rebuild once a d
   assert.ok(local.includes("const build=await runScript([path.join(root,'scripts','build-promises.mjs')],15*60_000);"));
   assert.ok(local.includes(".at).toDateString()===new Date().toDateString())return;")&&local.includes('setTimeout(updatePromises,20*60_000);'));
   assert.ok(rev.includes("decisions[item.id]={decision:v,at:today,auto:true};")&&rev.includes('st.found.auto=true;'),'marked as decided automatically');
+});
+
+// Dec. 22, 2026: the finder read the wrong side of 7 statements and put them on the site as "broken".
+test('a finder "broken" or "changed" never decides itself, whatever the confidence',()=>{
+  assert.equal(autoVerdict(item({draft:{assessment:'contradiction'}})),null);
+  assert.equal(autoVerdict(item({draft:{assessment:'changed'}})),null);
+  assert.equal(autoVerdict(item()),'consistent');
 });

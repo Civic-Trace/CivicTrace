@@ -61,5 +61,5 @@ test("A candidate or member-elect who served before is read from data/former-mem
   const ids=trackedIds({people:[{id:'ossoff',bioguide:'O000174'}]},{members:[],cands:[]},{about:'x',luria:'L000591',dupe:'O000174'});
   assert.deepEqual([...ids],[['O000174','ossoff'],['L000591','luria']]);
   const real=JSON.parse(fs.readFileSync(new URL('../data/former-members.json',import.meta.url),'utf8')).people;
-  assert.deepEqual(Object.keys(real).sort(),['allred','carl','luria','mcadams']);
+  assert.deepEqual(Object.keys(real).sort(),['allred','beanil','carl','luria','mcadams','solis']);
 });

@@ -961,6 +961,17 @@ function seatStatus(m,by){
 // The seats still held by members taken off the site (they lost in 2026), until their term ends (a seat with no end
 // date, like an appointed senator's, stays until the directory is rebuilt without them).
 const lostSeats=info=>{const today=new Date().toISOString().slice(0,10);return (info?.lost||[]).filter(s=>!TERRITORIES.has(s.state)&&(!s.until||s.until>today));};
+// The House and Senate pages list them too (Dec. 22, 2026), by name and without a profile: "Serving until Jan. 3, 2027". The
+// directory files keep their names (scripts/remove-people.mjs lostSeatOf); an older file without names lists none. cols: the table's width.
+const lostRows=(info,{party='',q='',cols,seatOf=s=>s.state})=>{
+  const L=lostSeats(info).filter(s=>s.name&&(!party||s.party===party)&&(!q||`${s.name} ${s.state} ${stateNameOf(s.state)}`.toLowerCase().includes(q.toLowerCase())))
+    .sort((a,b)=>a.state.localeCompare(b.state)||(a.district||0)-(b.district||0));
+  if(!L.length)return '';
+  const until=s=>s.until?`Serving until ${['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'][+s.until.slice(5,7)-1]} ${+s.until.slice(8)}, ${s.until.slice(0,4)}`:'Serving until the winner takes office';
+  return `<tr class="lost-head"><td colspan="${cols}" class="small muted"><b>Lost on Nov. 3, 2026 (${L.length})</b> · still in office, with no profile on the site</td></tr>`+
+    L.map(s=>`<tr class="lost-row"><td>${esc(s.name)}</td><td>${esc(seatOf(s))}<div class="small muted">${esc(stateNameOf(s.state))}</div></td><td><span class="chip ${esc(s.party)}">${partyName(s.party)}</span></td>${'<td></td>'.repeat(cols-4)}<td><span class="chip ghost">${until(s)}</span></td></tr>`).join('');
+};
+const stateNameOf=c=>STATE_NAMES[c]||c;
 // The chambers as they sit from Jan. 3, 2027 (Nov. 19, 2026): the newly elected in their seats, the members leaving then
 // out, and the House seats not called yet marked as such. Without the seats file (public/house-seats.json), the
 // chambers as they sit now, with the seats of members who lost.
@@ -2862,6 +2873,8 @@ function paneAboveBoard(s,pane){
 }
 
 // ----- Working Families First -----
+// The one-line caveat shown beside the donor-lobbied figure: a lobbying report names a bill, not the side the client took.
+const LOBBIED_CAVEAT='<b>An inference, not a finding:</b> a lobbying report names a bill but does not say which side the donor took. This counts how often they took the profit side on bills their donors lobbied on; it does not show what any donor wanted.';
 // The scored bills their top business donors lobbied on (public/lobbied.js), with the side they took and who lobbied.
 function lobbiedHTML(s,lob){
   if(s.office)return '';
@@ -2869,7 +2882,7 @@ function lobbiedHTML(s,lob){
   if(!lob.n)return '<p class="small muted"><b>Donor-lobbied bills:</b> none of their top business donors is on the lobbying reports read for the bills they acted on.</p>';
   const title=id=>SCORER.bills.find(b=>b.id===id)?.title||billLabel(id);
   const who=b=>b.by.map(x=>`${esc(x.donor)}${x.via?` <span class="muted">(through ${esc(x.via)})</span>`:x.client.toLowerCase()!==x.donor.toLowerCase()?` <span class="muted">(reported as ${esc(x.client)})</span>`:''}`).join('; ');
-  return `<h4 class="st-sub">Bills their business donors lobbied on</h4><p class="small">${lob.n} bill${lob.n===1?'':'s'}; they took the profit side on ${lob.profit}${lob.n<PEOPLE_FIRST.minLobbied?` (it takes ${PEOPLE_FIRST.minLobbied} to count)`:''}.</p>
+  return `<h4 class="st-sub">Bills their business donors lobbied on</h4><p class="small">${lob.n} bill${lob.n===1?'':'s'}; they took the profit side on ${lob.profit}${lob.n<PEOPLE_FIRST.minLobbied?` (it takes ${PEOPLE_FIRST.minLobbied} to count)`:''}.</p><p class="small muted lob-caveat">${LOBBIED_CAVEAT}</p>
     <div class="tablewrap"><table><thead><tr><th>Bill</th><th>${esc(s.short)}</th><th>Donors that lobbied on it</th></tr></thead><tbody>${lob.bills.map(b=>`<tr><td>${esc(title(b.bill))}<div class="small muted">${esc(billLabel(b.bill))}</div></td><td>${b.took==='profit'?'Profit side':'Worker side'}</td><td class="small">${who(b)}</td></tr>`).join('')}</tbody></table></div>`;
 }
 // Corporation Compromised's two parts inside its breakdown row: each one's number, or what it still needs, and where a basic
@@ -2879,7 +2892,7 @@ function cciPartsHTML(s,c){
   const W=PEOPLE_FIRST.cciWeights,used=c.used||[],w=k=>used.length>1?` <span class="muted">(${Math.round(W[k]*100)}%)</span>`:used.includes(k)?' <span class="muted">(the only part so far)</span>':'';
   const lob=c.lobbied,bv=c.parts?.businessVotes,lb=c.parts?.lobbiedBills;
   const rows=[`<li><b>Voting with business funders beyond their party:</b> ${bv!=null?`${ix1(bv)} of 100${w('businessVotes')}`:'<span class="muted">not counted: under 5 votes where a business funder that gave to them took a side</span>'}</li>`,
-    `<li><b>Donor-lobbied bills on the profit side:</b> ${lb!=null?`${pct1(lb)} of ${lob.n} bills${w('lobbiedBills')}`:`<span class="muted">not counted: ${lob?.n||0} bill${lob?.n===1?'':'s'}, under the ${PEOPLE_FIRST.minLobbied} it takes</span>`}</li>`];
+    `<li><b>Donor-lobbied bills on the profit side:</b> ${lb!=null?`${pct1(lb)} of ${lob.n} bills${w('lobbiedBills')}`:`<span class="muted">not counted: ${lob?.n||0} bill${lob?.n===1?'':'s'}, under the ${PEOPLE_FIRST.minLobbied} it takes</span>`}<div class="small muted lob-caveat">${LOBBIED_CAVEAT}</div></li>`];
   const bd=window.BUSINESS_DONORS;
   const src=s.basic&&bd?`<p class="small muted">Business donors: the FEC's ${bd.cycle-1}–${bd.cycle} PAC records through ${esc(bd.through)} (business PACs and the business groups on the list), not reviewed by hand.</p>`:'';
   return `<ul class="small">${rows.join('')}</ul>${src}`;
@@ -3042,7 +3055,7 @@ function renderSenate(){
   const years=[...new Set(SENATE.map(x=>x.nextElection))].sort();
   app.innerHTML=`<section class="section">
     <div class="kicker">${info.congress?info.congress+'th Congress':'U.S. Senate'}</div><h1>The Senate</h1>
-    <p class="intro">The ${SENATE.length} sitting senators who didn't lose in 2026. Those who lost the Nov. 3 general election were taken off the site; the winners' profiles show each result.</p>
+    <p class="intro">The ${SENATE.length} sitting senators who didn't lose in 2026. Those who lost the Nov. 3 general election have no profile on the site; they're listed at the bottom as serving until their terms end, and the winners' profiles show each result.</p>
     ${points([['Full profiles',`${full} senators on the 2026 ballot in the races this site covers: grades, campaign money, outside spending and statement checks.`],
       ['Basic profiles',`The other ${SENATE.length-full}: their place in the Senate, their committees, and the records the daily refresh collects (votes, bills, statements, stock trades and campaign money). Ideology, Effectiveness and Working Families First come from official records alone; Trustworthy, Big Money Independence and Ethics Record wait on reviewed research.`],
       ['Ideology','Voteview DW-NOMINATE, from every roll call they have cast, the same as on the full profiles.'],
@@ -3063,11 +3076,12 @@ function renderSenate(){
     const by={state:(a,b)=>a.stateName.localeCompare(b.stateName)||a.short.localeCompare(b.short),name:(a,b)=>a.short.localeCompare(b.short)||a.name.localeCompare(b.name),
       lib:(a,b)=>(score(a)??9)-(score(b)??9),con:(a,b)=>(score(b)??-9)-(score(a)??-9)}[senSort];
     L.sort(by);
-    $('#sen-n').innerHTML=`<b class="num">${L.length}</b> of ${SENATE.length} senators`;
+    const lostHtml=lostRows(info,{party:senParty,q:senQ,cols:6,seatOf:x=>x.state});
+    $('#sen-n').innerHTML=`<b class="num">${L.length}</b> of ${SENATE.length} senators`+(!senYear&&lostHtml?` · plus ${lostSeats(info).filter(x=>x.name).length} who lost in 2026 and serve until Jan. 3`:'');
     $('#sen-rows').innerHTML=L.map(x=>`<tr><td><a href="#${esc(x.id)}">${esc(x.name)}</a></td><td>${esc(x.stateName)}</td><td><span class="chip ${esc(x.party)}">${partyName(x.party)}</span></td>
       <td>${x.nextElection}${(o=>o?' '+resultChip(o):x.nextElection===2026?' <span class="chip ghost">Not running</span>':'')(senatorOutcome(x))}</td>
       <td>${x.ideo?`<span class="mono">${x.ideo.dim1>0?'+':''}${x.ideo.dim1.toFixed(2)}</span><div class="small muted">${esc(ideoText(x).short)}</div>`:'<span class="small muted">No score yet</span>'}</td>
-      <td>${byId[x.id]?'<span class="chip good">Full</span>':'<span class="chip ghost">Basic</span>'}</td></tr>`).join('')||'<tr><td colspan="6">No senators match.</td></tr>';
+      <td>${byId[x.id]?'<span class="chip good">Full</span>':'<span class="chip ghost">Basic</span>'}</td></tr>`).join('')+(senYear?'':lostHtml)||'<tr><td colspan="6">No senators match.</td></tr>';
   };
   $('#sen-party').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;senParty=b.dataset.p;$('#sen-party .active').classList.remove('active');b.classList.add('active');draw();});
   $('#sen-q').addEventListener('input',e=>{senQ=e.target.value;draw();});
@@ -3362,7 +3376,7 @@ function renderHouse(){
   const full=HOUSE.filter(x=>byId[x.id]).length,info=window.HOUSE_INFO||{},dels=HOUSE.filter(x=>x.delegate).length;
   app.innerHTML=`<section class="section">
     <div class="kicker">${info.congress?info.congress+'th Congress':'U.S. House'}</div><h1>The House</h1>
-    <p class="intro">The ${HOUSE.length-dels} members of the House who didn't lose in 2026${dels?`, and its ${dels} non-voting delegates`:''}. Those who lost the Nov. 3 general election were taken off the site; their races show the result, and the winners are here as members-elect.</p>
+    <p class="intro">The ${HOUSE.length-dels} members of the House who didn't lose in 2026${dels?`, and its ${dels} non-voting delegates`:''}. Those who lost the Nov. 3 general election have no profile on the site; they're listed at the bottom as serving until Jan. 3, 2027, their races show the result, and the winners are here as members-elect.</p>
     ${points([['Full profiles',`${full} members in the races this site covers: every score, campaign money, outside spending and statement checks.`],
       ['Basic profiles',`The other ${HOUSE.length-full}: their seat, their committees, and the records the refresh collects for them (their bills, their stock trades and annual disclosures, and their campaign money). Ideology, Effectiveness and Working Families First come from official records alone; Trustworthy, Big Money Independence and Ethics Record wait on reviewed research.`],
       ['Ideology','Voteview DW-NOMINATE, from every roll call they have cast, the same as on the full profiles.'],
@@ -3385,10 +3399,11 @@ function renderHouse(){
     const by={state:(a,b)=>a.stateName.localeCompare(b.stateName)||a.district-b.district,name:(a,b)=>a.short.localeCompare(b.short)||a.name.localeCompare(b.name),
       lib:(a,b)=>(score(a)??9)-(score(b)??9),con:(a,b)=>(score(b)??-9)-(score(a)??-9)}[houseSort];
     L.sort(by);
-    $('#house-n').innerHTML=`<b class="num">${L.length}</b> of ${HOUSE.length} members`;
+    const lostHtml=lostRows(info,{party:houseParty,q:houseQ,cols:5,seatOf:x=>`${x.state}-${x.district||'AL'}`});
+    $('#house-n').innerHTML=`<b class="num">${L.length}</b> of ${HOUSE.length} members`+(lostHtml?` · plus ${lostSeats(info).filter(x=>x.name).length} who lost in 2026 and serve until Jan. 3`:'');
     $('#house-rows').innerHTML=L.map(x=>`<tr><td><a href="#${esc(x.id)}">${esc(x.name)}</a></td><td>${esc(x.seat)}${x.delegate?' <span class="chip ghost">Delegate</span>':''}<div class="small muted">${esc(x.stateName)}</div></td><td><span class="chip ${esc(x.party)}">${partyName(x.party)}</span></td>
       <td>${x.ideo?`<span class="mono">${x.ideo.dim1>0?'+':''}${x.ideo.dim1.toFixed(2)}</span><div class="small muted">${esc(ideoText(x).short)}</div>`:'<span class="small muted">No score yet</span>'}</td>
-      <td>${byId[x.id]?'<span class="chip good">Full</span>':'<span class="chip ghost">Basic</span>'}</td></tr>`).join('')||'<tr><td colspan="5">No members match.</td></tr>';
+      <td>${byId[x.id]?'<span class="chip good">Full</span>':'<span class="chip ghost">Basic</span>'}</td></tr>`).join('')+lostHtml||'<tr><td colspan="5">No members match.</td></tr>';
   };
   $('#house-party').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;houseParty=b.dataset.p;$('#house-party .active').classList.remove('active');b.classList.add('active');draw();});
   $('#house-q').addEventListener('input',e=>{houseQ=e.target.value;draw();});

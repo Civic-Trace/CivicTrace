@@ -54,7 +54,7 @@ test('the members-elect file: each a basic profile with its race, none already o
     const keys=r.nominees.map(n=>n.id||n.fecCand);assert.ok(keys.includes(r.result.winner),r.id);
     for(const k of Object.keys(r.result.tally?.shares||{}))assert.ok(keys.includes(k),`${r.id}: ${k}`);
     if(r.held)assert.ok(['D','R','I'].includes(r.held.party),r.id);
-    const w=r.nominees.find(n=>(n.id||n.fecCand)===r.result.winner);assert.ok(w.id?ids.has(w.id):D.cands.some(c=>c.id===w.profile),r.id+': the winner has a profile');
+    const w=r.nominees.find(n=>(n.id||n.fecCand)===r.result.winner);assert.ok(w.id?ids.has(w.id):D.cands.some(c=>c.id===w.profile)||house.some(m=>m.id===w.profile),r.id+': the winner has a profile (or already sits in the House)');
   }
   const skip=read('data/members-elect-skip.json').skip;for(const d of Object.keys(skip))assert.ok(!E.races.some(r=>r.district===d),d+' is left out');
 });

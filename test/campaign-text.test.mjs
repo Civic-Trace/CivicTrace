@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import {electionDay,campaignSite,campaignYears,pageText,dropRepeated,issueLinks,indexPath,wayback,readCampaign,fecFacts,scriptText,savedIssuePages,retryable,WaybackDown} from '../scripts/collect-campaign-text.mjs';
+import {electionDay,campaignSite,campaignYears,pageText,dropRepeated,issueLinks,indexPath,wayback,readCampaign,fecFacts,scriptText,savedIssuePages,retryable,WaybackDown,campaignPeople} from '../scripts/collect-campaign-text.mjs';
 
 test('election days and the years someone was on the ballot',()=>{
   assert.deepEqual([2016,2018,2020,2022,2024,2026].map(electionDay),['2016-11-08','2018-11-06','2020-11-03','2022-11-08','2024-11-05','2026-11-03']);
@@ -178,11 +178,11 @@ test('--everyone adds every senator, House member and member-elect once, whoever
   const {campaignPeople}=await import('../scripts/collect-campaign-text.mjs');
   const files={research:{members:[{id:'ossoff',name:'Jon Ossoff',chamber:'S'}],cands:[{id:'cand',name:'A Candidate'}]},
     senate:{senators:[{id:'ossoff',name:'Jon Ossoff',class:2},{id:'warren',name:'Elizabeth Warren',class:1,since:'2013-01-03'}]},
-    house:{members:[{id:'quigley',name:'Mike Quigley',seat:'IL-5',since:'2009-04-07'}]},elect:{members:[{id:'carl',name:'Jerry Carl',seat:'AL-1',district:1,elect:true}]},
-    config:{people:[{id:'warren',campaignSite:'elizabethwarren.com'}]}};
+    house:{members:[{id:'quigley',name:'Mike Quigley',seat:'IL-5',since:'2009-04-07'}]},elect:{members:[{id:'carl',name:'Jerry Carl',seat:'AL-1',district:1,elect:true},{id:'newbie',name:'New Person',seat:'TX-9',district:9,elect:true}]},
+    config:{people:[{id:'warren',campaignSite:'elizabethwarren.com'}]},former:new Set(['carl'])};
   assert.deepEqual(campaignPeople(files).map(p=>p.id),['ossoff','cand'],'the full profiles only, as before');
   const all=campaignPeople(files,{everyone:true,has:id=>id==='ossoff'});
-  assert.deepEqual(all.map(p=>p.id),['cand','warren','quigley','carl','ossoff']);
+  assert.deepEqual(all.map(p=>p.id),['cand','warren','quigley','carl','ossoff'],'a member-elect who never served (newbie) is left out; one who served before (carl) is read');
   const by=Object.fromEntries(all.map(p=>[p.id,p]));
   assert.deepEqual([by.warren.chamber,by.warren.seat,by.warren.inOffice,by.warren.campaignSite],['S','Class 1',true,'elizabethwarren.com']);
   assert.deepEqual([by.quigley.chamber,by.quigley.inOffice],['H',true]);
@@ -293,3 +293,4 @@ test('--finish: people tried before and failed go after the ones nobody has trie
   const tries={a:2,b:0,c:1,d:0,e:0};
   assert.deepEqual(triedLast(['a','b','c','d','e'].map(id=>({id})),p=>tries[p.id]).map(p=>p.id),['b','d','e','c','a']);
 });
+

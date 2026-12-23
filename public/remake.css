@@ -2871,3 +2871,7 @@ b.cg-D { color: var(--cg-D); } b.cg-R { color: var(--cg-R); }
 .gb-group-name.liberal, .gb-picker-current.liberal, .gb-picker-option.liberal { color: #6aa0ff; }
 .gb-group-name.conservative, .gb-picker-current.conservative, .gb-picker-option.conservative { color: #ff7a70; }
 .gb-group-name.none, .gb-picker-current.none, .gb-picker-option.none { color: var(--muted); }
+
+/* The House and Senate pages: members who lost in 2026 and serve until Jan. 3 (no profile, so no link) */
+tr.lost-row td { color: var(--muted, #98a4b3); }
+tr.lost-head td { padding-top: 14px; }
