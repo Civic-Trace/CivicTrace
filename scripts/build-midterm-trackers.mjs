@@ -125,9 +125,14 @@ const count=m=>{const v=[...m.values()].filter(x=>x.amt>0);return {n:v.length,wo
 // [name, profile, party, seat, dollars, elections, won]. cands: Map(candidate key -> {name, id, party, seat, for,
 // against, ele: Set, res}); people: Map(FEC candidate ID -> site profile ID).
 const titleName=n=>{const [last,first]=String(n||'').split(',').map(x=>x.trim());const tc=x=>x.toLowerCase().replace(/(^|[\s'-])([a-z])/g,(m,a,b)=>a+b.toUpperCase());return first?`${tc(first)} ${tc(last)}`:tc(last);};
-export function candidateList(cands,so,people=new Map(),names=new Map()){
+// A candidate whose IE records give no party takes the one the FEC's candidate master file (cn<yy>.zip) lists for that exact
+// FEC candidate ID (never by name), as 'D', 'R', 'I' or the code's first letter; null when the file has none or says none.
+export const masterParty=code=>{const c=String(code||'').trim().toUpperCase();return !c||['NNE','NON','UNK','OTH'].includes(c)?null:c==='DEM'?'D':c==='REP'?'R':c==='IND'?'I':c[0];};
+// congress-legislators' party names as the lists show them.
+export const legislatorParty=p=>/^Democrat/i.test(p||'')?'D':/^Republican/i.test(p||'')?'R':/^Independent/i.test(p||'')?'I':null;
+export function candidateList(cands,so,people=new Map(),names=new Map(),parties=new Map()){
   return [...cands.values()].filter(c=>c[so]>0).sort((a,b)=>b[so]-a[so]).map(c=>{const pid=c.id&&people.get(c.id)||null;
-    return [pid&&names.get(pid)||titleName(c.name),pid,c.party||null,c.seat||null,Math.round(c[so]),[...c.ele].sort((a,b)=>a==='P'?-1:b==='P'?1:0).join('')||null,c.res===true?1:c.res===false?0:null];});
+    return [pid&&names.get(pid)||titleName(c.name),pid,c.party||(c.id&&parties.get(c.id))||null,c.seat||null,Math.round(c[so]),[...c.ele].sort((a,b)=>a==='P'?-1:b==='P'?1:0).join('')||null,c.res===true?1:c.res===false?0:null];});
 }
 const candEntry=(m,c,r,res)=>m.get(c.key)||m.set(c.key,{name:String(r.cand_name||'').trim(),id:c.id,party:partyOf(r.cand_pty_aff),seat:c.seat,for:0,against:0,ele:new Set(),res}).get(c.key);
 const noteEle=(e,r)=>{const t=String(r.ele_type||'').toUpperCase()[0];if(t==='P'||t==='G')e.ele.add(t);if(!e.party)e.party=partyOf(r.cand_pty_aff);};
@@ -142,7 +147,7 @@ function candidateOf(recs,{seats=new Map(),nominees=[]}){
   return r=>{const seat=seatOf(r.can_office,r.can_office_state,r.can_office_dis);if(!seat)return null;const last=lastName(r.cand_name);
     const id=r.cand_id||fileIds.get(`${seat}|${last}`)||(seats.get(seat)||[]).find(x=>x.last===last)?.id||null;return {seat,last,id,key:id||`${seat}|${last}`};};
 }
-export function midtermTrackers(records,{won,open=new Set(),seats=new Map(),nominees=[],people=new Map(),names=new Map()}){
+export function midtermTrackers(records,{won,open=new Set(),seats=new Map(),nominees=[],people=new Map(),names=new Map(),parties=new Map()}){
   const recs=latestVersions(records),cand=candidateOf(recs,{seats,nominees});let through='';
   const by={};
   for(const r of recs){
@@ -161,7 +166,7 @@ export function midtermTrackers(records,{won,open=new Set(),seats=new Map(),nomi
   const trackers=Object.fromEntries(Object.entries(by).map(([k,T])=>[k,{kind:'own',for:cents(T.for),against:cents(T.against),forWon:cents(T.forWon),forLost:cents(T.forLost),
     againstWon:cents(T.againstWon),againstLost:cents(T.againstLost),supported:count(T.sup),
     pacs:[...T.pacs.values()].map(P=>({id:P.id,name:P.name,for:cents(P.for),against:cents(P.against),supported:count(P.sup)})).sort((a,b)=>(b.for+b.against)-(a.for+a.against)),
-    backed:candidateList(T.cands,'for',people,names),opposed:candidateList(T.cands,'against',people,names)}]));
+    backed:candidateList(T.cands,'for',people,names,parties),opposed:candidateList(T.cands,'against',people,names,parties)}]));
   return {through:through||null,trackers};
 }
 
@@ -200,7 +205,7 @@ export const fundedMatchers=(trackers=TRACKERS.filter(t=>!t.superPacs.length))=>
 // Each funded tracker's card: its gifts (matched gifts, {cmte, amount, key, counted}) to the super PACs in spend, its
 // share of each one's spending (gift ÷ receipts.get(cmte), at most all of it), and the candidates backed by super PACs
 // it gave cutoff or more.
-export function fundedTrackers(spend,{gifts,receipts,keys,cutoff=FUNDED_CUTOFF,people=new Map(),names=new Map()}){
+export function fundedTrackers(spend,{gifts,receipts,keys,cutoff=FUNDED_CUTOFF,people=new Map(),names=new Map(),parties=new Map()}){
   const out={};
   for(const key of keys){
     const byPac=new Map();let employees=0;
@@ -220,7 +225,7 @@ export function fundedTrackers(spend,{gifts,receipts,keys,cutoff=FUNDED_CUTOFF,p
     for(const k of ['gave','for','against','forWon','forLost','againstWon','againstLost'])T[k]=cents(T[k]);
     out[key]={...T,supported:count(sup),funded:pacs.filter(p=>p.gave>=cutoff).length,
       pacs:pacs.sort((a,b)=>b.gave-a.gave).slice(0,12).map(p=>({id:p.id,name:p.name,gave:p.gave,share:p.share,for:cents(p.for),against:cents(p.against),supported:count(p.sup)})),
-      backed:candidateList(new Map([...cands].filter(([k])=>sup.has(k))),'for',people,names),opposed:candidateList(cands,'against',people,names)};
+      backed:candidateList(new Map([...cands].filter(([k])=>sup.has(k))),'for',people,names,parties),opposed:candidateList(cands,'against',people,names,parties)};
   }
   return out;
 }
@@ -259,7 +264,7 @@ async function buildFunded(year,records,results,{dir,refresh,log}){
       const g=giftOf(line);if(!g)continue;const m=giftTracker(g,matchers);if(m)gifts.push({cmte:g.cmte,amount:g.amount,...m});
     }
   }
-  return fundedTrackers(spend,{gifts,receipts,keys:matchers.map(m=>m.t.key),people:results.people,names:results.names});
+  return fundedTrackers(spend,{gifts,receipts,keys:matchers.map(m=>m.t.key),people:results.people,names:results.names,parties:results.parties});
 }
 
 const readJson=f=>{try{return JSON.parse(fs.readFileSync(path.join(ROOT,f),'utf8'));}catch{return null;}};
@@ -284,12 +289,22 @@ export async function buildMidterm(year,{dir,refresh=false,log=console.log,own=f
   const people=new Map(),names=new Map();
   for(const f of ['public/research.json','public/house.json','public/senate.json','public/members-elect.json']){const d=readJson(f)||{};
     for(const p of [...(d.members||[]),...(d.cands||[]),...(d.senators||[])])if(p?.fecCand&&p.id&&!people.has(p.fecCand)){people.set(p.fecCand,p.id);names.set(p.id,p.name);}}
-  const records=await readIeRecords(ie),out=midtermTrackers(records,{...results,people,names});
+  // each candidate's party by FEC ID, from the candidate master file (small), for those the IE records leave blank
+  const parties=new Map();
+  try{const yy=String(year).slice(2);for(const l of zipText(await download(path.join(dir,`cn${yy}.zip`),`${BASE}/${year}/cn${yy}.zip`,refresh)).split('\n')){const v=l.split('|'),pty=masterParty(v[2]);if(v[0]&&pty)parties.set(v[0],pty);}}
+  catch(e){log(`  ${year}: no candidate master file (${e.message}); a blank party stays blank.`);}
+  // then, for one the master lacks, the party of the member congress-legislators lists under that exact FEC ID (their latest term)
+  try{for(const f of ['legislators-current.json','legislators-historical.json']){
+    const file=await download(path.join(dir,f),`${LEGISLATORS_BASE}/${f}`,refresh);
+    for(const p of JSON.parse(fs.readFileSync(file,'utf8'))){const term=(p.terms||[]).at(-1),pty=legislatorParty(term?.party);
+      for(const id of p.id?.fec||[])if(pty&&!parties.has(id))parties.set(id,pty);}}}
+  catch(e){log(`  ${year}: no congress-legislators file (${e.message}).`);}
+  const records=await readIeRecords(ie),out=midtermTrackers(records,{...results,people,names,parties});
   log(`  ${year}: ${Object.keys(out.trackers).length} trackers with their own super PAC spending, results from ${results.kind==='fec'?'the FEC':results.kind==='legislators'?'congress-legislators':'the site\'s race calls'}, through ${out.through||'—'}.`);
   // The five without their own: from the donor files, or the last file's when skipped or when a download fails.
   const kept=Object.fromEntries(Object.entries(last?.trackers||{}).filter(([,x])=>x.kind==='funded'));
   if(own)Object.assign(out.trackers,kept);
-  else try{const funded=await buildFunded(year,records,{...results,people,names},{dir,refresh,log});Object.assign(out.trackers,funded);
+  else try{const funded=await buildFunded(year,records,{...results,people,names,parties},{dir,refresh,log});Object.assign(out.trackers,funded);
     log(`  ${year}: ${Object.entries(funded).map(([k,x])=>`${k} gave ${Math.round(x.gave).toLocaleString('en-US')}`).join(', ')}.`);}
   catch(e){log(`  ${year}: couldn't read the donor files (${e.message}); the last file's cards for the five lobbies without their own super PACs are kept.`);Object.assign(out.trackers,kept);}
   return {results:results.kind,...out};

@@ -2407,7 +2407,10 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .mt-cand:hover { background: var(--surface-2); }
 .mt-res { width: 20px; height: 20px; border-radius: 50%; display: inline-grid; place-items: center; font-size: .72rem; font-weight: 800; }
 .mt-res.won { background: var(--good); color: #0b1a12; }
-.mt-res.lost { border: 1.5px solid var(--crit); color: var(--crit); background: color-mix(in oklab, var(--crit) 10%, transparent); }
+.mt-res.lost { box-sizing: border-box; padding-top: 1px; border: 1.5px solid var(--crit); color: var(--crit); background: color-mix(in oklab, var(--crit) 10%, transparent); }
+.mt-mini { display: block; height: 6px; border-radius: 3px; margin: 3px 0 2px; max-width: 260px; background: color-mix(in oklab, var(--ink) 8%, transparent); overflow: hidden; }
+.mt-mini i { display: block; height: 100%; border-radius: 3px; }
+.mt-mini i.f { background: var(--for-ink); } .mt-mini i.a { background: var(--against-ink); }
 .mt-no { font: 700 .78rem var(--font-mono); color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
 .mt-res.open { border: 1.5px dashed var(--ink-2); color: var(--ink-2); }
 .mt-cn { display: flex; flex-direction: column; min-width: 0; color: var(--ink); font-weight: 600; font-size: .88rem; }
