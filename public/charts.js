@@ -30,7 +30,7 @@ export function fillTip(tip,el){
   if(el.dataset.tipLines){
     // A hover card with colored parts (the over-the-years chart): [[ [text, color?], ... ], ...], one line each.
     tip.classList.remove('tip-card');tip.replaceChildren();
-    JSON.parse(el.dataset.tipLines).forEach((line,i)=>{const d=document.createElement('div');if(i===0)d.style.fontWeight='700';
+    JSON.parse(el.dataset.tipLines).forEach((line,i)=>{const d=document.createElement('div');if(i===0)d.style.fontWeight='700';else{d.style.paddingLeft='1em';d.style.textIndent='-1em';d.append('• ');}
       for(const [t,c] of line){const sp=document.createElement('span');sp.textContent=t;if(c){sp.style.color=c;sp.style.fontWeight='700';}d.append(sp);}tip.append(d);});
     return;
   }

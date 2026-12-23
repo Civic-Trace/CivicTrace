@@ -230,9 +230,9 @@ test('the hover card says the change from the election before, and "too few" ins
   const d={years:{2018:{results:'fec',trackers:{t:mk(2018,0,0,2,2)}},2020:{results:'fec',trackers:{t:mk(2020,6,13,5,11)}},2022:{results:'fec',trackers:{t:mk(2022,12,22,16,24)}},2024:{results:'site',trackers:{t:mk(2024,6,10,2,5)}}}};
   const S=trackerSeries(d,'t');
   assert.deepEqual(S.map(r=>r.year),[2018,2020,2022,2024]);
-  assert.match(yearTip(S,1),/Backed won 46% \(6 of 13\) · too few candidates in 2018 to compare/);
-  assert.match(yearTip(S,2),/Backed won 55% \(12 of 22\) · ▲ \+9 pts from 46% in 2020/);
-  assert.match(yearTip(S,2),/Opposed lost 67% \(16 of 24\) · ▲ \+22 pts from 45% in 2020/);
+  assert.match(yearTip(S,1),/46% Backed won \(6 of 13\) · too few candidates in 2018 to compare/);
+  assert.match(yearTip(S,2),/55% Backed won \(12 of 22\) · ▲ \+9 pts from 46% in 2020/);
+  assert.match(yearTip(S,2),/67% Opposed lost \(16 of 24\) · ▲ \+22 pts from 45% in 2020/);
   assert.match(yearTip(S,3),/2024 \(race calls, not official\)/);
   assert.match(yearTip(S,0),/Backed won: none with a race called/);
 });

@@ -90,7 +90,7 @@ export function yearTipLines(series,i){
     if(!r.money)return [[`${label}: no super PAC money that year`]];
     if(!w)return [[`${label}: none with a race called`]];
     if(w.few)return [[`${label}: too few candidates to say (${w.n})`]];
-    const head=`${label} ${w.pct}% (${side==='backed'?w.won:w.lost} of ${w.n})`;
+    const head=`${w.pct}% ${label} (${side==='backed'?w.won:w.lost} of ${w.n})`;
     const v=seriesChange(series,i,side);
     if(!v)return [[head]];
     if(v.dir==='up'||v.dir==='down')return [[head+' · '],[`${v.dir==='up'?'▲ +':'▼ −'}${Math.abs(v.delta)} pt${Math.abs(v.delta)===1?'':'s'}`,v.delta],[` from ${series[i-1][side].pct}% in ${series[i-1].year}`]];
