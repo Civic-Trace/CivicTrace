@@ -2931,3 +2931,7 @@ tr.lost-head td { padding-top: 14px; }
 .st2-part.chg-part { position: relative; }
 .st2-part.chg-part::after { content: ""; position: absolute; top: -4px; right: -4px; width: 10px; height: 10px; border-radius: 50%; background: var(--new-dot); box-shadow: 0 0 0 2px var(--bg); }
 .chg-note { margin-bottom: 16px; }
+.profile-fact.chg-fact { position: relative; }
+.profile-fact.chg-fact::after { content: ""; position: absolute; top: 8px; right: 8px; width: 9px; height: 9px; border-radius: 50%; background: var(--new-dot); box-shadow: 0 0 0 2px var(--bg); }
+.profile-fact .chg-was { display: block; margin-top: 4px; }
+.profile-fact > span.chg-was { font-size: .72rem; font-weight: 400; margin: 6px 0 0; color: var(--new-ink); }
