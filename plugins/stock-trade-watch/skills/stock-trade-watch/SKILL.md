@@ -1,6 +1,6 @@
 ---
 name: stock-trade-watch
-description: Find new congressional stock trades through the Disclosed connector and queue them for review in CivicTrace. Use when asked to run or check the stock-trade watch, or for new member or spouse trades.
+description: Find new congressional stock trades through the Disclosed connector and add them to CivicTrace. Use when asked to run or check the stock-trade watch, or for new member or spouse trades.
 ---
 
 # Stock-trade watch
@@ -14,7 +14,7 @@ Disclosed's connector only works inside a Claude session, so this skill fetches 
 3. Save the replies, combined, as `.local/disclosed-trades.json` in the form `{"days":7,"trades":[ ...every trade object exactly as returned... ]}`. Do not edit, add or fill in any field. If a call failed, do not save a file for it, and say that chamber was not checked.
 4. Run `npm run trades:watch`. It writes `data/trade-watch-queue.json`, `public/new-trades.json` (what profiles show under "Newly reported trades", the queue's trades minus any a reviewer marked wrong) and `.local/trade-watch-report.md`.
 5. Before you commit and push, fetch and merge origin/main again. Other runs add to `data/trade-watch-queue.json` and `public/new-trades.json` on main while this branch waits, so a stale branch conflicts. If those two files conflict, take main's copy, then run `npm run trades:watch` again on the same `.local/disclosed-trades.json`: it only adds trades the queue doesn't already have, so the result is main's queue plus this run's new trades. Never hand-edit the queue.
-6. Pass on the report in plain English, then say what the owner needs to do (review the queue; push the queue file if they want it kept).
+6. Pass on the report in plain English, then say what the owner needs to do (push the queue file if they want it kept). Trades are accepted automatically (the owner's decision, Dec. 23, 2026): never ask the owner to review them, and never say a person checked them.
 
 ## Rules
 
