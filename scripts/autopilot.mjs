@@ -179,6 +179,9 @@ export const JOBS=[
   // current cycle is rebuilt weekly inside corporate-pacs; the past ones change only as the FEC finishes processing and
   // publishes official results, so once each January (and once now, when this job is first seen). Several GB.
   {key:'superpacs-history',when:'year',what:'the Super PACs page\'s tracker cards for every election since 2018',hours:8,steps:[['scripts/build-midterm-trackers.mjs','--refresh']]},
+  // The gap check (Dec. 23, 2026): filers of independent expenditures since 2018 on no tracker's list of super PACs, flagged by a
+  // name that points to a tracker or by size. Writes data/superpac-gaps.json for the owner to look at; nothing is counted from it.
+  {key:'superpac-gaps',when:'month',what:'super PACs that are on no tracker\'s list (the gap check)',wait:30,hours:2,steps:[['scripts/superpac-gaps.mjs']]},
   {key:'labor-pacs',when:'year',what:'the union committees for Pro-Union',steps:[['scripts/build-labor-pacs.mjs']]},
   {key:'pac-lines',when:'election-december',day:15,what:'PAC lines from the post-election reports',hours:4,steps:[['scripts/fill-pac-lines.mjs']]},
   {key:'campaign-sites',when:'election-december',day:1,what:'campaign websites from the Wayback Machine',hours:48,
