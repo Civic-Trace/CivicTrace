@@ -740,7 +740,7 @@ function miniOutside(s,bare,live){
     <div class="hc-mx" aria-hidden="true">${months.map(m=>`<span>${MON[+m.slice(5,7)-1]}</span>`).join('')}</div>
     <div class="hc-ms"><span><i class="sw" style="background:var(--s3)"></i>${fw}</span><span><i class="sw" style="background:var(--s2)"></i>${aw}</span><span><i class="hc-ln"></i>ratio, right scale</span><span>tallest bar ${fmt$(max)}</span></div></div>`;
 }
-// A titled section of a home card: the money scores with what their disclosures show ("Dark Money Affiliated Scores"),
+// A titled section of a home card: the money scores with what their disclosures show ("Special Interest Affiliated"),
 // then the others ("Other Scores").
 const hcHead=(icon,cls,title,sub)=>`<div class="hc-sh"><h3><i class="${cls}" aria-hidden="true">${icon}</i>${title}</h3><p>${sub}</p></div>`;
 function homeCard(s){
@@ -752,7 +752,7 @@ function homeCard(s){
       <div class="row" style="gap:5px"><span class="chip ${s.party}">${s.party} · ${esc(seatLabel(s))}</span><span class="${chipCls(s)}">${chipCh(s)}</span>${res?`<span title="${esc(res.text)}">${resultChip(res.o)}</span>`:''}</div>
       <div class="name">${esc(s.name)}</div><div class="hc-sub">${esc(sub)}</div></div></div>
     <div class="hc-ideo">${esc(ideo)}</div>
-    ${hcHead('$','mi','Dark Money Affiliated Scores','Three A–F grades on money and influence')}
+    ${hcHead('$','mi','Special Interest Affiliated','Three A–F grades on money and influence')}
     ${sixTiles(s,true,MONEY_SCORES)}
     ${hcHead('✓','rc','Other Scores','The Ideology lean and two A–F grades from the voting record and promises')}
     ${sixTiles(s,true,OTHER_SCORES)}
@@ -761,7 +761,7 @@ function homeCard(s){
     <div class="hc-ft"><span>${race?esc(race.label):''}</span><span class="hc-vs">${riv.length?'vs. '+esc(riv.map(x=>x.short).join(', ')):'No profiled opponent'}</span></div>
   </article>`;
 }
-// The featured card (the president): the same Dark Money Affiliated Scores, Other Scores and Wealth as the others. Not being on the
+// The featured card (the president): the same Special Interest Affiliated, Other Scores and Wealth as the others. Not being on the
 // 2026 ballot, there is no reviewed race money, so the money comes from the daily FEC refresh of the committee that
 // still files (filled in by fillFeatured).
 function featuredCard(s){
@@ -770,7 +770,7 @@ function featuredCard(s){
       <div class="row" style="gap:5px"><span class="chip ${s.party}">${s.party} · ${esc(seatLabel(s))}</span><span class="${chipCls(s)}">${chipCh(s)}</span></div>
       <div class="name">${esc(s.name)}</div><div class="hc-sub">${esc(s.term)}</div></div></div>
     <div class="hc-ideo">${esc(REC_SHORT[s.recordType]||'')} · ${esc(s.seat)}</div>
-    ${hcHead('$','mi','Dark Money Affiliated Scores','Three A–F grades on money and influence')}
+    ${hcHead('$','mi','Special Interest Affiliated','Three A–F grades on money and influence')}
     ${sixTiles(s,true,MONEY_SCORES)}
     ${hcHead('✓','rc','Other Scores','The Ideology lean and two A–F grades from the voting record and promises')}
     ${sixTiles(s,true,OTHER_SCORES)}
@@ -3527,7 +3527,7 @@ function basicCard(s){
       <div class="row" style="gap:5px"><span class="chip ${s.party}">${s.party} · ${esc(s.chamber==='H'?s.seat:s.state)}</span>${s.elect?`<span class="chip ch elect">${electLabel('H')}</span>${(r=>r?`<span title="${esc(r.text)}">${resultChip(r.o)}</span>`:'')(personResult(s))}`:`<span class="chip ch">${s.chamber==='H'?'House':'Senate'}</span>`}</div>
       <div class="name">${esc(s.name)}</div><div class="hc-sub">${esc(s.elect?[s.how||'Elected Nov. 3, 2026',`takes office ${fmtDate(s.takesOffice||'2027-01-03')}`].join(' · '):`In the ${s.chamber==='H'?'House':'Senate'} since ${String(s.since).slice(0,4)} · ${electionNote(s)||`Next election ${s.nextElection}`}`)}</div></div></div>
     <div class="hc-ideo">${esc(s.ideo?ideoText(s).short:'No voting score yet')}</div>
-    ${hcHead('$','mi','Dark Money Affiliated Scores','Three A–F grades on money and influence')}
+    ${hcHead('$','mi','Special Interest Affiliated','Three A–F grades on money and influence')}
     ${sixTiles(s,true,MONEY_SCORES)}
     ${hcHead('✓','rc','Other Scores','The Ideology lean and two A–F grades from the voting record and promises')}
     ${sixTiles(s,true,OTHER_SCORES)}
