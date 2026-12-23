@@ -131,7 +131,7 @@ No key is needed for the Senate and House roll calls, the Senate and House commi
 - **Threads posts:** each person's Threads account (`social.threads`, or else their Instagram username, which a Threads profile always uses) is searched for each issue's keyword, so only posts that mention an issue are collected. Needs `THREADS_ACCESS_TOKEN`.
 - **Campaign websites:** every distinct Wayback Machine capture of each candidate's campaign site since 2016, read a year at a time (an ended year once), so a promise can be compared with earlier versions after it is edited or deleted.
 - **Fact-checks:** published fact-checks of each politician's claims since 2016 (up to 200), from Google's Fact Check Tools, as leads for statement checks.
-- **News coverage:** articles naming each politician, from GDELT (the last three months, the most its API serves) and the New York Times (the newest 10 of each year back to 2016) together, merged by link, as leads for statements and ethics cases.
+- **News coverage:** articles naming each politician, from GDELT (the last three months, the most its API serves) and the New York Times (the newest 10 of each year back to 2016) together, merged by link, as leads for statements and ethics cases. Only the headline, date and link of each Times article are kept, never its abstract (the Times' terms bar storing its content); the Times has said its API keys stop working on Jan. 4, 2027, so that feed will end then.
 
 **Ethics leads**
 

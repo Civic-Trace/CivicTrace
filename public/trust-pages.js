@@ -9,6 +9,7 @@ const TABS=[['about','About'],['disclaimer','What the grades are not'],['correct
 const mail=(subject)=>`<a href="mailto:${CONTACT_EMAIL}${subject?`?subject=${encodeURIComponent(subject)}`:''}">${CONTACT_EMAIL}</a>`;
 const head=(on,eyebrow,title,lede)=>`<section class="hero tp-hero"><div class="asof">${eyebrow}</div><h1>${title}</h1><p class="lede">${lede}</p>
   <nav class="tp-nav" aria-label="About CivicTrace">${TABS.map(([k,t])=>`<a href="#${k}"${k===on?' class="on" aria-current="page"':''}>${t}</a>`).join('')}</nav></section>`;
+const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const draft='<p class="small muted">This page is a plain-language draft, not legal advice.</p>';
 const PAGES={
 about:()=>({title:'About',html:head('about','About','About CivicTrace','What this site is, where every number comes from, and what it will not claim.')+`
@@ -48,12 +49,28 @@ privacy:()=>({title:'Privacy',html:head('privacy','Privacy','Privacy','What the 
 <p class="small muted">Checked against the site's code on Dec. 15, 2026.</p>${draft}</section>`}),
 terms:()=>({title:'Terms of use',html:head('terms','Terms','Terms of use','Plain-language rules for using the site and its data.')+`
 <section class="section prose tp-body"><ol>
-<li><b>Free to use with credit and a link.</b> You may quote and share the scores, charts and data, free of charge, if you credit CivicTrace and link to the page you used.</li>
+<li><b>Free to use with credit and a link.</b> You may quote and share CivicTrace's grades, scores, charts and written analysis, free of charge, if you credit CivicTrace and link to the page you used.</li>
+<li><b>Records from other sources keep their own rules.</b> The grades sit on public records that other people publish, and some carry legal limits that stay with you if you copy them out of the site. Information about individual donors taken from FEC reports may not be sold or used to solicit money or for any commercial purpose (52 U.S.C. §30111(a)(4)). Members' financial disclosure reports, including their stock trades, may not be used for any commercial purpose other than by news and communications media, for credit ratings, or to solicit money (5 U.S.C. §13107(c)). Each linked source has its own terms; check them before you reuse its records.</li>
 <li><b>No warranty.</b> The site is provided as is. Records can be incomplete, late or wrong.</li>
 <li><b>Not advice.</b> See <a href="#disclaimer">what the grades are not</a>.</li>
 <li><b>Be kind to the site.</b> No automated requests that slow it down for others.</li>
 <li><b>Changes.</b> These terms may change, and the date below will change with them.</li></ol>
-<p>Last updated ${LAST_UPDATED}. Questions: ${mail()}.</p>${draft}</section>`}),
+<h2 id="credits">Credits</h2>
+<ul class="list">
+<li><b>LegiScan</b> state bill data, licensed <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Source: <a href="https://legiscan.com/" target="_blank" rel="noopener">LegiScan</a>.</li>
+<li><b>Open States</b> state legislators and votes (public-domain data), from <a href="https://openstates.org/" target="_blank" rel="noopener">Open States</a>.</li>
+<li><b>GDELT Project</b> news links, from <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">the GDELT Project</a>.</li>
+<li><b>Lobbying filings</b> from <a href="https://lda.gov/" target="_blank" rel="noopener">LDA.gov</a>, read on the dates shown on each figure. The Senate Office of Public Records cannot vouch for the data or for any analysis made from it after it was retrieved from LDA.gov.</li>
+<li><b>President's stock trades:</b> Data: Disclosed Capitol, <a href="https://github.com/disclosedcapitol/executive-branch-trades" target="_blank" rel="noopener">executive-branch-trades</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>; changes are described on the Ethics tab.</li>
+<li><b>Nonprofit filings</b> from <a href="https://projects.propublica.org/nonprofits/" target="_blank" rel="noopener">ProPublica's Nonprofit Explorer</a> and the IRS.</li>
+<li><b>Member IDs and committees</b> from <a href="https://github.com/unitedstates/congress-legislators" target="_blank" rel="noopener">congress-legislators</a>; official portraits from <a href="https://github.com/unitedstates/images" target="_blank" rel="noopener">unitedstates/images</a>.</li>
+<li><b>Also read from</b> the FEC, Congress.gov, GovInfo, the House Clerk, the Senate, SEC EDGAR, USAspending, SAM.gov, the Federal Register and court records via CourtListener.</li></ul>
+<div id="tp-photos"></div>
+<p>Last updated ${LAST_UPDATED}. Questions: ${mail()}.</p>${draft}</section>`,after:async el=>{try{
+  const d=(await fetch('/portraits/index.json').then(r=>r.json())).people||{};
+  const names=window.PORTRAIT_NAMES||(()=>id=>id);
+  const rows=Object.entries(d).filter(([,v])=>v&&v.credit&&!/^Official (congressional|presidential) portrait \(public domain/.test(v.credit)&&!/^Photo supplied by the site's editor/.test(v.credit)).map(([id,v])=>`<li><b>${esc(names(id))}</b>: ${esc(v.credit)}</li>`);
+  el.innerHTML=`<h2 id="photo-credits">Photo credits</h2><p>Official congressional portraits are in the public domain (via <a href="https://github.com/unitedstates/images" target="_blank" rel="noopener">unitedstates/images</a>). Other photos, with background removed for this site:</p><ul class="list">${rows.join('')}</ul><p class="small">Photos supplied by the site's editor are used with the editor's permission. Cut-out versions of Creative Commons photos are shared under the same license as the original.</p>`;}catch{el.remove();}},afterSel:'#tp-photos'}),
 contact:()=>({title:'Contact',html:head('contact','Contact','Contact','One address for corrections, press and everything else.')+`
 <section class="section prose tp-body"><div class="tp-grid"><div class="card"><h3>Corrections</h3><p>${mail('Correction')}</p><p class="small">Put the person's name in the subject. You will hear back within ${REPLY_DAYS} business days. <a href="#corrections">How it works</a></p></div>
 <div class="card"><h3>Press and everything else</h3><p>${mail()}</p></div></div></section>`})};
