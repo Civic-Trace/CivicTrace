@@ -39,3 +39,11 @@ test('a member\'s top employers: employers added up across spellings, refunds ne
   assert.equal(summarize(t,2).top.length,2);
   assert.deepEqual(summarize(newTally()),{total:0,gifts:0,none:0,top:[]});
 });
+
+test('an employer that is a street address behind one or two gifts is not ranked',async()=>{
+  const {identifiesDonor}=await import('../scripts/employers.mjs');
+  assert.equal(identifiesDonor('5 Perry Street',1),true);
+  assert.equal(identifiesDonor('1635 Chestnut St',2),true);
+  assert.equal(identifiesDonor('5 Perry Street',3),false,'three gifts: not one donor');
+  for(const n of ['Google','Quinn Emanuel','Y Combinator','3M','Route 66 Diner','Hess Corp'])assert.equal(identifiesDonor(n,1),false,n);
+});

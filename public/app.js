@@ -603,7 +603,7 @@ function route(){
   else if(m[1]==='compare'){if(m[2])cmpCh=m[2]==='house'?'H':'S';renderCompare();}
   else if(m[1]==='method'){renderMethod();if(m[2]){const t=document.getElementById('method-'+m[2]);if(t){openTo(t);setTimeout(()=>t.scrollIntoView({block:'start'}),0);}}}
   // The trust pages (public/trust-pages.js, since Dec. 16, 2026).
-  else if(!m[2]&&['about','disclaimer','corrections','privacy','terms','contact'].includes(m[1])){import('./trust-pages.js').then(t=>t.renderTrust(app,m[1]));}
+  else if(!m[2]&&['about','disclaimer','corrections','privacy','terms','contact'].includes(m[1])){window.PORTRAIT_NAMES=id=>byId[id]?.name||BASIC[id]?.name||id;import('./trust-pages.js').then(t=>t.renderTrust(app,m[1]));}
   else if(m[1]==='scores'){renderScores(m[2]||'match');}
   else if(m[1]==='align'){renderAlign();}
   else if(byId[m[1]]){const [tb,foc]=TAB_ALIAS[m[2]]||[m[2]||'overview'];renderProfile(byId[m[1]],tb,foc||null);}

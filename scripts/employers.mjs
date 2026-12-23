@@ -30,3 +30,11 @@ export function employerOf(raw){
   const a2=ALIASES[base];if(a2)return {key:a2.toUpperCase(),label:a2};
   return {key:base,label:titleCase(base).split(' ').map((w,i)=>/^[A-Za-z]{2,4}$/.test(w)&&!/[aeiouyAEIOUY]/.test(w)?w.toUpperCase():w).join(' ')};
 }
+
+// Privacy rule (data-source terms review, Dec. 23, 2026): the employer is free text the donor typed, and the FEC bars using
+// contributor names and addresses for solicitation or any commercial purpose (52 U.S.C. 30111(a)(4)). An employer with only
+// one or two gifts behind it that is a street address would point to one donor's home, so it is not shown. Those dollars stay
+// in the member's total (unknown is not none). Employers that read like a person's name are NOT hidden by this rule: a
+// name check can't tell "Quinn Emanuel" (a law firm) from a person, and hid hundreds of real firms when tried.
+const STREET=/\b\d{1,5}\s+[A-Za-z0-9.]+(\s+[A-Za-z0-9.]+){0,2}\s+(ST|STREET|AVE|AVENUE|RD|ROAD|BLVD|BOULEVARD|DR|DRIVE|LN|LANE|WAY|CT|COURT|PL|PLACE|HWY|HIGHWAY|CIR|CIRCLE|TER|TERRACE)\b/i;
+export const identifiesDonor=(label,gifts)=>gifts<=2&&STREET.test(String(label||''));
