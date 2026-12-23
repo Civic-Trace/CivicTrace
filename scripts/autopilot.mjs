@@ -140,12 +140,12 @@ export const JOBS=[
   // Since Dec. 18, 2026 (the owner's call): the interview answers' review queue is checked every day (npm run interviews:check): a bad
   // entry fails the job, so it shows as a reminder and in data/autopilot-failures.json instead of sitting there unseen.
   {key:'interviews-check',when:'day',what:'Ideology: the interview answers queue checked for bad entries',steps:[['scripts/interview-queue.mjs']]},
-  // Since Dec. 23, 2026: which numbers on profiles changed with the day's new records, for the red dots (public/changes.js). After the jobs that rewrite them.
-  {key:'changes',when:'day',wait:30,what:'red dots: which shown numbers changed (missed votes, bills advanced)',steps:[['scripts/build-changes.mjs']]},
   // Since Dec. 20, 2026: the bundled snapshot every install loads on start (data/seed/, scripts/export-seed.mjs), so a copy
   // opened for the first time shows its records at once instead of filling over a day. After the daily jobs above, and only
   // on the computer that publishes the site (AUTO_PUSH=true); the live-site push takes it to GitHub with the rest of data/.
   {key:'seed',when:'day',what:'the bundled snapshot new copies of the site open with (data/seed/)',steps:[['scripts/export-seed.mjs','--publishing']]},
+  // Since Dec. 23, 2026: which numbers pages show changed with the day's new records, for the red dots (public/changes.js). After the seed job, which saves the campaign totals it reads.
+  {key:'changes',when:'day',hours:1,what:'red dots: which shown numbers changed (scores, campaign totals, ratings, trades, trackers)',steps:[['scripts/build-changes.mjs']]},
   // Since Dec. 16, 2026 (the owner's call): the hosted copy on Cloudflare is only as fresh as its last upload, so each day, after
   // the daily jobs above, the tests run, every /api answer is saved again and the site is uploaded (npm run deploy:saved). Needs
   // `npx wrangler login` done once on this computer. A failed test stops the upload, and the site keeps yesterday's copy.
