@@ -609,6 +609,11 @@ export function aboveBoard(person,{trades=null,conflicts=null,asOfYear=null}={})
   const pc=person?.office&&person.execTradeCounts?.n>0?person.execTradeCounts:null;
   const dodger=pc?disclosureDodger([],person?.annualDisclosures||[],{counts:pc}):disclosureDodger(checked.rows,person?.annualDisclosures||[],{covered,why:trades?.why});
   if(!pc&&covered&&!checked.rows.length){dodger.index=null;dodger.why='No trades to report';}
+  // Read and no trades reported (a label only; no score, weight or minimum changes): in a blind trust the part doesn't apply,
+  // otherwise there is just nothing to report. 'waiting' stays for reports not read, filed on paper, or 1 to 4 trades.
+  const noTrades=!pc&&covered&&!checked.rows.length,trust=noTrades&&person?.holdings?.status==='blind-trust';
+  const noTradeNote=trust?'Doesn\'t apply: stocks are in a blind trust, and no trades were reported':'No trades to report';
+  const noTradeState=trust?'blind-trust':noTrades?'no-trades':null;
   const coi=conflictsComponent(person,conflicts);
   // A president's gifts are every gift on his OGE report's Part 9 (approved Dec. 18, 2026): he has no committee to decide whose
   // gifts count, and the members' Gifts & Travel formula applies to all of them.
@@ -620,8 +625,8 @@ export function aboveBoard(person,{trades=null,conflicts=null,asOfYear=null}={})
   const parts=[
     {key:'outside',label:'Outside Income & Conflicts',index:idx.outside,points:idx.outside==null?null:-round1(W.outside/wsum*idx.outside),note:coi.complete?null:coi.why},
     {key:'gifts',label:'Gifts & Travel',index:idx.gifts,points:idx.gifts==null?null:-round1(W.gifts/wsum*idx.gifts),note:coi.complete?null:eg?`${eg.count} gifts worth $${Math.round(eg.total).toLocaleString('en-US')} on his OGE report, every one counted`:coi.why},
-    {key:'tradeConflicts',label:'Trade Conflicts',index:tc.index,points:tc.index==null?null:-round1(W.tradeConflicts/wsum*tc.index),note:tc.why||(tc.none?'No trades in the reports read':`${tc.n} trades`)},
-    {key:'dodger',label:'Stock Disclosure Dodger',index:dodger.index,points:dodger.index==null?null:-round1(W.dodger/wsum*dodger.index),note:dodger.why||`${dodger.late||0} late or missing of ${pc?pc.n:checked.rows.length} trade reports (due within ${LATE_DAYS} days)`},
+    {key:'tradeConflicts',label:'Trade Conflicts',index:tc.index,points:tc.index==null?null:-round1(W.tradeConflicts/wsum*tc.index),note:noTrades?noTradeNote:tc.why||(tc.none?'No trades in the reports read':`${tc.n} trades`),state:noTradeState},
+    {key:'dodger',label:'Stock Disclosure Dodger',index:dodger.index,points:dodger.index==null?null:-round1(W.dodger/wsum*dodger.index),note:noTrades?noTradeNote:dodger.why||`${dodger.late||0} late or missing of ${pc?pc.n:checked.rows.length} trade reports (due within ${LATE_DAYS} days)`,state:noTradeState},
     {key:'legal',label:'Legal Trouble',index:reviewed?legal.index:null,points:reviewed?-round1(legal.index):null,note:reviewed?`${legal.finding} confirmed, ${legal.open} open, ${legal.allegation} unresolved allegation${legal.allegation===1?'':'s'}, ${legal.closed} closed without a finding`:'Not reviewed yet'},
   ];
   const needs=[['Financial disclosures read (income, gifts, trips, trades and filing dates)',covered||coi.complete],['Connections checked (lobbying, contracts, foreign-agent filings, committees, votes)',coi.complete],['Legal records reviewed (court, ethics and enforcement cases)',reviewed]];

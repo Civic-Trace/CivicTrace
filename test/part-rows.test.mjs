@@ -34,7 +34,7 @@ test('Keeps Their Word, Effectiveness, Ethics Record and Working Families First 
   assert.ok(app.includes("const kwGrid=partRows([vRow('kept','Kept','pos'),vRow('partly','Partially kept','warnc'),vRow('broken','Broken','neg'),vRow('alleged','Allegedly broken','neg'),"));
   assert.match(app,/<div class="kw-bar" aria-hidden="true">\$\{bar\}<\/div><p class="small muted tw-evkey">[^`]*<\/p>\$\{kwGrid\}`/,'the promise bar stays above the rows, with the evidence key between them');
   assert.ok(app.includes('    breakdown:effGrid+'));
-  assert.ok(app.includes("  return partRows(x.parts.map(p=>({label:p.label,tip:M[p.key],value:p.points==null?'waiting':ptsText(p.points),"),'points taken off, as on Big Money Independence');
+  assert.ok(app.includes("  return partRows(x.parts.map(p=>({label:p.label,tip:M[p.key],value:p.points==null?(p.state==='blind-trust'?'doesn\\'t apply':p.state==='no-trades'?'no trades':'waiting'):ptsText(p.points),"),'points taken off, as on Big Money Independence');
   assert.ok(app.includes('    breakdown:pfGrid+'));
   assert.ok(app.includes("breakdown:measures,needsTitle:'What we need to place them',"),'Ideology unchanged');
   assert.doesNotMatch(app,/PART_MEANING\.ideology/);
