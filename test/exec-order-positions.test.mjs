@@ -92,9 +92,9 @@ test('robots.txt: its crawl delay and disallowed paths are honored',()=>{
 test('a group whose terms bar automated readers is not read',()=>{
   for(const org of ['AFL-CIO','National Association of Manufacturers']){assert.ok(!SOURCES.some(s=>s.org===org),org);assert.ok(NOT_READ.some(n=>n.org===org&&/terms/.test(n.why)),org);}
 });
-test('groups that could not be read are listed as not read, not as silent; the job runs weekly',()=>{
+test('groups that could not be read are listed as not read, not as silent; the job is not on autopilot',()=>{
   const {out}=buildOutputs({}, orders,[],'2026-12-22');
   assert.ok(out.notRead.some(n=>/Chamber/.test(n.org)),'unknown is not none');
-  assert.equal(JOBS.find(j=>j.key==='exec-order-positions')?.when,'days:7');
+  assert.equal(JOBS.find(j=>j.key==='exec-order-positions'),undefined,'not on autopilot: no business group can be read, so it can never find a pair (Dec. 22, 2026)');
   assert.ok(NOT_READ.every(n=>n.why));
 });

@@ -11611,6 +11611,20 @@
           "spenders": [],
           "compared": [
             {
+              "voteId": "119-1-598",
+              "short": "End the national emergency behind tariffs on Canada",
+              "date": "2025-10-29",
+              "chamber": "Senate",
+              "wanted": "Yea",
+              "cast": "Yea",
+              "match": true,
+              "basis": "inferred",
+              "inferred": true,
+              "questions": [
+                "tariffs"
+              ]
+            },
+            {
               "voteId": "119-1-372",
               "short": "One Big Beautiful Bill Act (taxes, Medicaid, border)",
               "date": "2025-07-01",
@@ -11699,6 +11713,20 @@
                 "t": "U.S. Chamber Key Vote Alert! Letter on the Infrastructure Investment and Jobs Act (Senate, Aug. 5, 2021)",
                 "u": "https://www.uschamber.com/improving-government/us-chamber-key-vote-alert-letter-the-infrastructure-investment-and-jobs-act"
               }
+            },
+            {
+              "voteId": "117-1-74",
+              "short": "$15 minimum wage (Sanders amendment to the American Rescue Plan)",
+              "date": "2021-03-05",
+              "chamber": "Senate",
+              "wanted": "Nay",
+              "cast": "Yea",
+              "match": false,
+              "basis": "inferred",
+              "inferred": true,
+              "questions": [
+                "minimum-wage"
+              ]
             }
           ],
           "agree": 4,
@@ -12120,34 +12148,6 @@
             "source": "floor",
             "link": "named",
             "reviewed": "2026-11-28",
-            "auto": true
-          }
-        },
-        {
-          "topic": "America’s Conservation Enhancement Act (H.R. 925)",
-          "said": {
-            "text": "\"Because of the grievous harm the GROW Act imposes on workers, retirees, the PBGC, and the entire multiemployer plan system, I strongly oppose its inclusion in the HEROES Act. ____________________\"",
-            "date": "2020-06-04",
-            "src": {
-              "t": "Congressional Record, June 4, 2020: Opposing the Grow Act'S Inclusion in the Heroes Act",
-              "u": "https://www.govinfo.gov/app/details/CREC-2020-06-04/CREC-2020-06-04-pt1-PgE519"
-            }
-          },
-          "did": {
-            "text": "Voted Yea on motion to concur in the senate amendments with an amendment of H.R. 925, America’s Conservation Enhancement Act (Oct 1, 2020).",
-            "date": "2020-10-01",
-            "src": {
-              "t": "House roll call 214, 2020",
-              "u": "https://clerk.house.gov/Votes/2020214"
-            }
-          },
-          "assessment": "contradiction",
-          "note": "Voted Yea (motion to concur in the senate amendments with an amendment, Oct 1, 2020), the opposite of the statement.",
-          "found": {
-            "by": "promise finder",
-            "source": "floor",
-            "link": "named",
-            "reviewed": "2026-12-05",
             "auto": true
           }
         },
@@ -24812,6 +24812,20 @@
           "spenders": [],
           "compared": [
             {
+              "voteId": "h-119-2-216",
+              "short": "Faster Labor Contracts Act",
+              "date": "2026-06-09",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Yea",
+              "match": false,
+              "basis": "inferred",
+              "inferred": true,
+              "questions": [
+                "union-rights"
+              ]
+            },
+            {
               "voteId": "h-119-1-349",
               "short": "Lower Health Care Premiums for All Americans Act",
               "date": "2025-12-17",
@@ -24825,6 +24839,20 @@
                 "t": "NFIB How Congress Voted, 119th Congress Pre-Election Report: House key vote H.R. 6703",
                 "u": "https://www.nfib.com/wp-content/uploads/2026/09/HCV-119-Pre-Election-Digital.pdf"
               }
+            },
+            {
+              "voteId": "h-119-1-332",
+              "short": "Protect America's Workforce Act",
+              "date": "2025-12-11",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Yea",
+              "match": false,
+              "basis": "inferred",
+              "inferred": true,
+              "questions": [
+                "union-rights"
+              ]
             },
             {
               "voteId": "h-119-1-190",
@@ -32569,34 +32597,6 @@
           "found": {
             "by": "promise finder",
             "source": "youtube",
-            "link": "named",
-            "reviewed": "2026-11-28",
-            "auto": true
-          }
-        },
-        {
-          "topic": "Bipartisan Safer Communities Act (S. 2938)",
-          "said": {
-            "text": "\"Madam Speaker, I rise in strong support of S. 2938 to name the Federal courthouse in Tallahassee, Florida, for Judge Joseph Woodrow Hatchett.\"",
-            "date": "2022-05-17",
-            "src": {
-              "t": "Congressional Record, May 17, 2022: Joseph Woodrow Hatchett United States Courthouse and Federal Building",
-              "u": "https://www.govinfo.gov/app/details/CREC-2022-05-17/CREC-2022-05-17-pt1-PgH5089"
-            }
-          },
-          "did": {
-            "text": "Voted Yea on concurring in the senate amendments to the house amendment of S. 2938, Bipartisan Safer Communities Act (Jun 24, 2022). Also voted Yea on passage (May 18, 2022).",
-            "date": "2022-06-24",
-            "src": {
-              "t": "House roll call 299, 2022",
-              "u": "https://clerk.house.gov/Votes/2022299"
-            }
-          },
-          "assessment": "consistent",
-          "note": "Voted Yea (concurring in the senate amendments to the house amendment, Jun 24, 2022), as the statement said they would.",
-          "found": {
-            "by": "promise finder",
-            "source": "floor",
             "link": "named",
             "reviewed": "2026-11-28",
             "auto": true
@@ -91199,6 +91199,35 @@
           "spenders": [],
           "compared": [
             {
+              "voteId": "h-119-2-216",
+              "short": "Faster Labor Contracts Act",
+              "date": "2026-06-09",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "key_vote_alert",
+              "scoredAs": "U.S. Chamber Key Vote Letter opposing H.R. 5408, the Faster Labor Contracts Act (published June 9, 2026): \"The U.S. Chamber strongly opposes the Faster Labor Contracts Act (H.R. 5408).\"",
+              "src": {
+                "t": "U.S. Chamber Key Vote Letter opposing H.R. 5408, the Faster Labor Contracts Act (published June 9, 2026)",
+                "u": "https://www.uschamber.com/employment-law/key-vote-letter-opposing-h-r-5408-the-faster-labor-contracts-act"
+              }
+            },
+            {
+              "voteId": "h-119-2-207",
+              "short": "Ukraine Support Act",
+              "date": "2026-06-04",
+              "chamber": "House",
+              "wanted": "Yea",
+              "cast": "Nay",
+              "match": false,
+              "basis": "inferred",
+              "inferred": true,
+              "questions": [
+                "ukraine-aid"
+              ]
+            },
+            {
               "voteId": "h-119-2-065",
               "short": "Ending the Canada tariff emergency",
               "date": "2026-02-11",
@@ -91212,6 +91241,20 @@
                 "t": "U.S. Chamber Letter to the House on Congressional Tariff Authority (Feb. 11, 2026)",
                 "u": "https://www.uschamber.com/international/letter-to-the-house-on-congressional-tariff-authority"
               }
+            },
+            {
+              "voteId": "h-119-1-332",
+              "short": "Protect America's Workforce Act",
+              "date": "2025-12-11",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "inferred",
+              "inferred": true,
+              "questions": [
+                "union-rights"
+              ]
             },
             {
               "voteId": "h-119-1-190",
@@ -91272,10 +91315,55 @@
                 "t": "U.S. Chamber Key Vote Letter on the Fiscal Responsibility Act of 2023 (Congress)",
                 "u": "https://uschamber.com/economy/u-s-chamber-key-vote-letter-on-the-fiscal-responsibility-act-of-2023"
               }
+            },
+            {
+              "voteId": "h-117-1-070",
+              "short": "PRO Act (2021 House passage)",
+              "date": "2021-03-09",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "key_vote_alert",
+              "scoredAs": "U.S. Chamber Key Vote Letter: H.R. 842, the PRO Act (Mar. 8, 2021): \"The U.S. Chamber of Commerce strongly opposes H.R. 842, the \"Protecting the Right to Organize (PRO) Act.\" The Chamber will include votes on this legislation in our annual How They Voted scorecard.\"",
+              "src": {
+                "t": "U.S. Chamber Key Vote Letter: H.R. 842, the PRO Act (Mar. 8, 2021)",
+                "u": "https://www.uschamber.com/employment-law/us-chamber-key-vote-letter-hr-842-the-pro-act"
+              }
+            },
+            {
+              "voteId": "h-116-2-050",
+              "short": "PRO Act (2020 House passage)",
+              "date": "2020-02-06",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "key_vote_alert",
+              "scoredAs": "U.S. Chamber Key Vote Alert: H.R. 2474, the PRO Act (Feb. 3, 2020): \"The Chamber strongly opposes H.R. 2474, the \"Protecting the Right to Organize (PRO) Act.\"\"",
+              "src": {
+                "t": "U.S. Chamber Key Vote Alert: H.R. 2474, the PRO Act (Feb. 3, 2020)",
+                "u": "https://www.uschamber.com/employment-law/us-chamber-key-vote-alert-letter-hr-2474-the-protecting-the-right-organize-pro-act"
+              }
+            },
+            {
+              "voteId": "h-116-1-496",
+              "short": "Raise the Wage Act (2019 House passage)",
+              "date": "2019-07-18",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "key_vote_alert",
+              "scoredAs": "U.S. Chamber Key Vote Alert: H.R. 582, the Raise the Wage Act (July 16, 2019): \"The Chamber strongly opposes this legislation and will consider including votes on this bill in our How They Voted scorecard.\"",
+              "src": {
+                "t": "U.S. Chamber Key Vote Alert: H.R. 582, the Raise the Wage Act (July 16, 2019)",
+                "u": "https://www.uschamber.com/employment-law/us-chamber-key-vote-alert-hr-582-raise-the-wage-act"
+              }
             }
           ],
-          "agree": 4,
-          "n": 5
+          "agree": 8,
+          "n": 9
         },
         {
           "key": "nfib",
@@ -91287,6 +91375,20 @@
           "against": 0,
           "spenders": [],
           "compared": [
+            {
+              "voteId": "h-119-2-216",
+              "short": "Faster Labor Contracts Act",
+              "date": "2026-06-09",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "inferred",
+              "inferred": true,
+              "questions": [
+                "union-rights"
+              ]
+            },
             {
               "voteId": "h-119-1-349",
               "short": "Lower Health Care Premiums for All Americans Act",
@@ -91301,6 +91403,20 @@
                 "t": "NFIB How Congress Voted, 119th Congress Pre-Election Report: House key vote H.R. 6703",
                 "u": "https://www.nfib.com/wp-content/uploads/2026/09/HCV-119-Pre-Election-Digital.pdf"
               }
+            },
+            {
+              "voteId": "h-119-1-332",
+              "short": "Protect America's Workforce Act",
+              "date": "2025-12-11",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "inferred",
+              "inferred": true,
+              "questions": [
+                "union-rights"
+              ]
             },
             {
               "voteId": "h-119-1-190",
@@ -91331,10 +91447,39 @@
                 "t": "NFIB How Congress Voted, 119th Congress Pre-Election Report: House key vote H.R. 1",
                 "u": "https://www.nfib.com/wp-content/uploads/2026/09/HCV-119-Pre-Election-Digital.pdf"
               }
+            },
+            {
+              "voteId": "h-117-1-070",
+              "short": "PRO Act (2021 House passage)",
+              "date": "2021-03-09",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "key_vote_alert",
+              "scoredAs": "NFIB Key Vote letter in opposition to the PRO Act of 2021 (Mar. 9, 2021): \"NFIB strongly opposes H.R. 842, the PRO Act of 2021. NFIB will consider the legislation an NFIB Key Vote for the 117th Congress.\"",
+              "src": {
+                "t": "NFIB Key Vote letter in opposition to the PRO Act of 2021 (Mar. 9, 2021)",
+                "u": "https://assets.nfib.com/nfibcom/03-09-21-NFIB-Key-Vote-letter-in-opposition-to-the-PRO-Act-of-2021.pdf"
+              }
+            },
+            {
+              "voteId": "h-116-2-050",
+              "short": "PRO Act (2020 House passage)",
+              "date": "2020-02-06",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "inferred",
+              "inferred": true,
+              "questions": [
+                "union-rights"
+              ]
             }
           ],
-          "agree": 3,
-          "n": 3
+          "agree": 4,
+          "n": 4
         },
         {
           "key": "phrma",
@@ -100416,6 +100561,35 @@
           "spenders": [],
           "compared": [
             {
+              "voteId": "h-119-2-216",
+              "short": "Faster Labor Contracts Act",
+              "date": "2026-06-09",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "key_vote_alert",
+              "scoredAs": "U.S. Chamber Key Vote Letter opposing H.R. 5408, the Faster Labor Contracts Act (published June 9, 2026): \"The U.S. Chamber strongly opposes the Faster Labor Contracts Act (H.R. 5408).\"",
+              "src": {
+                "t": "U.S. Chamber Key Vote Letter opposing H.R. 5408, the Faster Labor Contracts Act (published June 9, 2026)",
+                "u": "https://www.uschamber.com/employment-law/key-vote-letter-opposing-h-r-5408-the-faster-labor-contracts-act"
+              }
+            },
+            {
+              "voteId": "h-119-2-207",
+              "short": "Ukraine Support Act",
+              "date": "2026-06-04",
+              "chamber": "House",
+              "wanted": "Yea",
+              "cast": "Nay",
+              "match": false,
+              "basis": "inferred",
+              "inferred": true,
+              "questions": [
+                "ukraine-aid"
+              ]
+            },
+            {
               "voteId": "h-119-2-065",
               "short": "Ending the Canada tariff emergency",
               "date": "2026-02-11",
@@ -100429,6 +100603,20 @@
                 "t": "U.S. Chamber Letter to the House on Congressional Tariff Authority (Feb. 11, 2026)",
                 "u": "https://www.uschamber.com/international/letter-to-the-house-on-congressional-tariff-authority"
               }
+            },
+            {
+              "voteId": "h-119-1-332",
+              "short": "Protect America's Workforce Act",
+              "date": "2025-12-11",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "inferred",
+              "inferred": true,
+              "questions": [
+                "union-rights"
+              ]
             },
             {
               "voteId": "h-119-1-190",
@@ -100491,8 +100679,8 @@
               }
             }
           ],
-          "agree": 2,
-          "n": 5
+          "agree": 3,
+          "n": 6
         },
         {
           "key": "nfib",
@@ -100504,6 +100692,20 @@
           "against": 0,
           "spenders": [],
           "compared": [
+            {
+              "voteId": "h-119-2-216",
+              "short": "Faster Labor Contracts Act",
+              "date": "2026-06-09",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "inferred",
+              "inferred": true,
+              "questions": [
+                "union-rights"
+              ]
+            },
             {
               "voteId": "h-119-1-349",
               "short": "Lower Health Care Premiums for All Americans Act",
@@ -100518,6 +100720,20 @@
                 "t": "NFIB How Congress Voted, 119th Congress Pre-Election Report: House key vote H.R. 6703",
                 "u": "https://www.nfib.com/wp-content/uploads/2026/09/HCV-119-Pre-Election-Digital.pdf"
               }
+            },
+            {
+              "voteId": "h-119-1-332",
+              "short": "Protect America's Workforce Act",
+              "date": "2025-12-11",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "inferred",
+              "inferred": true,
+              "questions": [
+                "union-rights"
+              ]
             },
             {
               "voteId": "h-119-1-190",
@@ -104620,6 +104836,20 @@
           "spenders": [],
           "compared": [
             {
+              "voteId": "h-119-2-216",
+              "short": "Faster Labor Contracts Act",
+              "date": "2026-06-09",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "inferred",
+              "inferred": true,
+              "questions": [
+                "union-rights"
+              ]
+            },
+            {
               "voteId": "h-119-1-349",
               "short": "Lower Health Care Premiums for All Americans Act",
               "date": "2025-12-17",
@@ -104633,6 +104863,20 @@
                 "t": "NFIB How Congress Voted, 119th Congress Pre-Election Report: House key vote H.R. 6703",
                 "u": "https://www.nfib.com/wp-content/uploads/2026/09/HCV-119-Pre-Election-Digital.pdf"
               }
+            },
+            {
+              "voteId": "h-119-1-332",
+              "short": "Protect America's Workforce Act",
+              "date": "2025-12-11",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "inferred",
+              "inferred": true,
+              "questions": [
+                "union-rights"
+              ]
             },
             {
               "voteId": "h-119-1-190",
@@ -104663,10 +104907,39 @@
                 "t": "NFIB How Congress Voted, 119th Congress Pre-Election Report: House key vote H.R. 1",
                 "u": "https://www.nfib.com/wp-content/uploads/2026/09/HCV-119-Pre-Election-Digital.pdf"
               }
+            },
+            {
+              "voteId": "h-117-1-070",
+              "short": "PRO Act (2021 House passage)",
+              "date": "2021-03-09",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "key_vote_alert",
+              "scoredAs": "NFIB Key Vote letter in opposition to the PRO Act of 2021 (Mar. 9, 2021): \"NFIB strongly opposes H.R. 842, the PRO Act of 2021. NFIB will consider the legislation an NFIB Key Vote for the 117th Congress.\"",
+              "src": {
+                "t": "NFIB Key Vote letter in opposition to the PRO Act of 2021 (Mar. 9, 2021)",
+                "u": "https://assets.nfib.com/nfibcom/03-09-21-NFIB-Key-Vote-letter-in-opposition-to-the-PRO-Act-of-2021.pdf"
+              }
+            },
+            {
+              "voteId": "h-116-2-050",
+              "short": "PRO Act (2020 House passage)",
+              "date": "2020-02-06",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "inferred",
+              "inferred": true,
+              "questions": [
+                "union-rights"
+              ]
             }
           ],
-          "agree": 3,
-          "n": 3
+          "agree": 4,
+          "n": 4
         }
       ],
       "fecCandPast": [
@@ -108295,35 +108568,6 @@
           },
           "assessment": "consistent",
           "note": "Voted Nay (passage of the bill, Mar 14, 2018), as the statement said they would.",
-          "found": {
-            "by": "promise finder",
-            "source": "floor",
-            "link": "named",
-            "reviewed": "2026-11-28",
-            "auto": true
-          }
-        },
-        {
-          "topic": "Economic Growth, Regulatory Relief, and Consumer Protection Act (S. 2155)",
-          "said": {
-            "text": "\"My colleagues, when we vote today and tomorrow and Thursday on whether we are going to pass this giveaway bill to Wall Street, just think about that.\"",
-            "date": "2018-03-06",
-            "src": {
-              "t": "Congressional Record, March 6, 2018: Economic Growth, Regulatory Relief, and Consumer Protection Act--Motion to Proceed--Continued",
-              "u": "https://www.govinfo.gov/app/details/CREC-2018-03-06/CREC-2018-03-06-pt1-PgS1350-2"
-            }
-          },
-          "did": {
-            "text": "Voted Nay on passage of the bill of S. 2155, Economic Growth, Regulatory Relief, and Consumer Protection Act (Mar 14, 2018). Also voted Nay on amendment (Mar 14, 2018); voted Nay on cloture motion (Mar 14, 2018); voted Nay on motion (Mar 14, 2018).",
-            "date": "2018-03-14",
-            "src": {
-              "t": "Senate roll call 115-2-54",
-              "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00054.htm"
-            }
-          },
-          "assessment": "contradiction",
-          "note": "Voted Nay (passage of the bill, Mar 14, 2018), the opposite of the statement.",
-          "promise": true,
           "found": {
             "by": "promise finder",
             "source": "floor",
@@ -118681,6 +118925,20 @@
           "against": 0,
           "spenders": [],
           "compared": [
+            {
+              "voteId": "119-1-598",
+              "short": "End the national emergency behind tariffs on Canada",
+              "date": "2025-10-29",
+              "chamber": "Senate",
+              "wanted": "Yea",
+              "cast": "Nay",
+              "match": false,
+              "basis": "inferred",
+              "inferred": true,
+              "questions": [
+                "tariffs"
+              ]
+            },
             {
               "voteId": "119-1-372",
               "short": "One Big Beautiful Bill Act (taxes, Medicaid, border)",
@@ -408210,7 +408468,7 @@
       "status": "done",
       "notFound": "No year-specific How They Voted scorecard (2021-2026) could be read: uschamber.com/htv and the methodology page are landing pages with no vote lists. All positions therefore come from letters and statements. No Chamber letter or statement was found for the other 39 votes. These include ARPA, the 2024 border-package cloture, all nominations, the electoral-vote objections, the impeachment votes, WHPA, BSCA, the Respect for Marriage Act, the Right to Contraception Act, the Laken Riley Act, the GENIUS Act (Senate and House), both rescissions votes, the CRs (H.R. 1968 and H.R. 5371), S.J.Res. 77, the Venezuela war-powers votes, PAWA (H.R. 2550), H.R. 6703, H.R. 1834, H.R. 7148, H.R. 2913, H.R. 7008, H.R. 4405 and the SAVE Act. Most of these were not searched one by one because of the call budget.",
       "dropped": [],
-      "nPositions": 11,
+      "nPositions": 15,
       "fecIds": [
         {
           "id": "C00082040",
@@ -408331,9 +408589,79 @@
             "t": "U.S. Chamber Key Vote Alert! Letter on the Infrastructure Investment and Jobs Act (Senate, Aug. 5, 2021)",
             "u": "https://www.uschamber.com/improving-government/us-chamber-key-vote-alert-letter-the-infrastructure-investment-and-jobs-act"
           }
+        },
+        {
+          "voteId": "h-116-1-496",
+          "wanted": "Nay",
+          "basis": "key_vote_alert",
+          "scoredAs": "U.S. Chamber Key Vote Alert: H.R. 582, the Raise the Wage Act (July 16, 2019): \"The Chamber strongly opposes this legislation and will consider including votes on this bill in our How They Voted scorecard.\"",
+          "src": {
+            "t": "U.S. Chamber Key Vote Alert: H.R. 582, the Raise the Wage Act (July 16, 2019)",
+            "u": "https://www.uschamber.com/employment-law/us-chamber-key-vote-alert-hr-582-raise-the-wage-act"
+          }
+        },
+        {
+          "voteId": "h-116-2-050",
+          "wanted": "Nay",
+          "basis": "key_vote_alert",
+          "scoredAs": "U.S. Chamber Key Vote Alert: H.R. 2474, the PRO Act (Feb. 3, 2020): \"The Chamber strongly opposes H.R. 2474, the \"Protecting the Right to Organize (PRO) Act.\"\"",
+          "src": {
+            "t": "U.S. Chamber Key Vote Alert: H.R. 2474, the PRO Act (Feb. 3, 2020)",
+            "u": "https://www.uschamber.com/employment-law/us-chamber-key-vote-alert-letter-hr-2474-the-protecting-the-right-organize-pro-act"
+          }
+        },
+        {
+          "voteId": "h-117-1-070",
+          "wanted": "Nay",
+          "basis": "key_vote_alert",
+          "scoredAs": "U.S. Chamber Key Vote Letter: H.R. 842, the PRO Act (Mar. 8, 2021): \"The U.S. Chamber of Commerce strongly opposes H.R. 842, the \"Protecting the Right to Organize (PRO) Act.\" The Chamber will include votes on this legislation in our annual How They Voted scorecard.\"",
+          "src": {
+            "t": "U.S. Chamber Key Vote Letter: H.R. 842, the PRO Act (Mar. 8, 2021)",
+            "u": "https://www.uschamber.com/employment-law/us-chamber-key-vote-letter-hr-842-the-pro-act"
+          }
+        },
+        {
+          "voteId": "h-119-2-216",
+          "wanted": "Nay",
+          "basis": "key_vote_alert",
+          "scoredAs": "U.S. Chamber Key Vote Letter opposing H.R. 5408, the Faster Labor Contracts Act (published June 9, 2026): \"The U.S. Chamber strongly opposes the Faster Labor Contracts Act (H.R. 5408).\"",
+          "src": {
+            "t": "U.S. Chamber Key Vote Letter opposing H.R. 5408, the Faster Labor Contracts Act (published June 9, 2026)",
+            "u": "https://www.uschamber.com/employment-law/key-vote-letter-opposing-h-r-5408-the-faster-labor-contracts-act"
+          }
         }
       ],
-      "pacMatch": []
+      "pacMatch": [],
+      "inferred": [
+        {
+          "voteId": "117-1-74",
+          "wanted": "Nay",
+          "questions": [
+            "minimum-wage"
+          ]
+        },
+        {
+          "voteId": "119-1-598",
+          "wanted": "Yea",
+          "questions": [
+            "tariffs"
+          ]
+        },
+        {
+          "voteId": "h-119-1-332",
+          "wanted": "Nay",
+          "questions": [
+            "union-rights"
+          ]
+        },
+        {
+          "voteId": "h-119-2-207",
+          "wanted": "Yea",
+          "questions": [
+            "ukraine-aid"
+          ]
+        }
+      ]
     },
     {
       "key": "giffords",
@@ -408674,7 +409002,7 @@
           "why": "NFIB scored a vote on the Graham substitute amendment, which may not be the final-passage roll call"
         }
       ],
-      "nPositions": 3,
+      "nPositions": 4,
       "fecIds": [
         {
           "id": "C00101105",
@@ -408711,9 +409039,42 @@
             "t": "NFIB How Congress Voted, 119th Congress Pre-Election Report: House key vote H.R. 1",
             "u": "https://www.nfib.com/wp-content/uploads/2026/09/HCV-119-Pre-Election-Digital.pdf"
           }
+        },
+        {
+          "voteId": "h-117-1-070",
+          "wanted": "Nay",
+          "basis": "key_vote_alert",
+          "scoredAs": "NFIB Key Vote letter in opposition to the PRO Act of 2021 (Mar. 9, 2021): \"NFIB strongly opposes H.R. 842, the PRO Act of 2021. NFIB will consider the legislation an NFIB Key Vote for the 117th Congress.\"",
+          "src": {
+            "t": "NFIB Key Vote letter in opposition to the PRO Act of 2021 (Mar. 9, 2021)",
+            "u": "https://assets.nfib.com/nfibcom/03-09-21-NFIB-Key-Vote-letter-in-opposition-to-the-PRO-Act-of-2021.pdf"
+          }
         }
       ],
-      "pacMatch": []
+      "pacMatch": [],
+      "inferred": [
+        {
+          "voteId": "h-119-1-332",
+          "wanted": "Nay",
+          "questions": [
+            "union-rights"
+          ]
+        },
+        {
+          "voteId": "h-119-2-216",
+          "wanted": "Nay",
+          "questions": [
+            "union-rights"
+          ]
+        },
+        {
+          "voteId": "h-116-2-050",
+          "wanted": "Nay",
+          "questions": [
+            "union-rights"
+          ]
+        }
+      ]
     },
     {
       "key": "nra",
@@ -413508,7 +413869,7 @@
     }
   ],
   "bundled": {
-    "asOf": "2026-12-19",
+    "asOf": "2026-12-22",
     "conduits": {
       "cfg": [
         "C00432260"

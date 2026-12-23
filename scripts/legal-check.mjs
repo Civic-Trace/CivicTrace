@@ -305,12 +305,14 @@ export async function senateEthics(){
   }
   return items;
 }
+// The FEC's search answers with www.fec.gov/legal/... addresses, which now give 404; the case pages are under /data/legal/.
+export const fecPageUrl=u=>String(u||'').replace('://www.fec.gov/legal/','://www.fec.gov/data/legal/');
 // FEC enforcement: the cases with a respondent of their last name (one search each), and whether every case came back.
 export function fecCases(res){
   const out=[];let complete=true;
   for(const [kind,label,path] of [['murs','Matter Under Review','matter-under-review'],['adrs','Alternative dispute resolution','alternative-dispute-resolution'],['admin_fines','Administrative fine','administrative-fine']]){
     const hits=res?.[kind]||[];if((res?.[`total_${kind}`]||0)>hits.length)complete=false;
-    for(const h of hits)out.push({kind:label,no:h.no||h.case_serial,title:`${label} ${h.no||h.case_serial}: ${h.name||''}`.trim(),url:h.url?`https://www.fec.gov${h.url}`:`https://www.fec.gov/data/legal/${path}/${h.no}/`,
+    for(const h of hits)out.push({kind:label,no:h.no||h.case_serial,title:`${label} ${h.no||h.case_serial}: ${h.name||''}`.trim(),url:fecPageUrl(h.url?`https://www.fec.gov${h.url}`:`https://www.fec.gov/data/legal/${path}/${h.no}/`),
       date:String(h.close_date||h.open_date||h.final_determination_date||'').slice(0,10)||null,respondents:[...(h.respondents||[]),...(h.non_monetary_terms_respondents||[]),h.name].filter(Boolean),
       status:h.case_status||null,closed:!!(h.close_date||h.final_determination_date),dispositions:(h.dispositions||[]).map(d=>({respondent:d.respondent||null,disposition:d.disposition||null,penalty:d.penalty??null}))});
   }

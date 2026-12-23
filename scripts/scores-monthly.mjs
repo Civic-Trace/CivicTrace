@@ -34,7 +34,7 @@ export function personScores(s,scorer,history,ctx={}){
   let flags=0;
   if(history){const h=history.people[s.id]||{},through=history.contribThrough.slice(0,7);
     for(const g of s.funderPos||[]){const series={};for(const [m,v] of (h[g.key]||{}).c||[])series[m]=(series[m]||0)+v;
-      flags+=timingFlags(g.org,series,(g.compared||[]).map(c=>({date:c.date,match:c.match})),through).length;}}
+      flags+=timingFlags(g.org,series,(g.compared||[]).filter(c=>!c.inferred).map(c=>({date:c.date,match:c.match})),through).length;}}
   return {
     // (a provisional Trustworthy, under 7 decided promises since Dec. 6, 2026, logs its number, marked, as Working Families First's)
     word:{pct:x.word.pct??x.word.provisional?.pct??null,...(x.word.provisional?{provisional:true}:{}),kept:w.kept,half:w.half,broken:w.broken+(w.alleged||0),counted:w.clear,claims:x.word.truth?.n||0,truth:x.word.truth?.pct??null},

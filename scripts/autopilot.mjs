@@ -67,6 +67,9 @@ export const JOBS=[
   // The members-elect and the House's 435 seats (Wikipedia and the FEC's bulk files, no key), daily until the new House
   // sits on Jan. 3, 2027, when the new-congress job takes over. A race on data/members-elect-skip.json still waits there.
   {key:'members-elect',when:'day',until:'2027-01-03',what:'House members-elect and who won each seat',steps:[['scripts/build-members-elect.mjs'],['scripts/build-house-seats.mjs']]},
+  // Since Dec. 22, 2026: the House and Senate lists against the official roster, daily. It only lists what is out of date (data/roster-changes.json,
+  // printed in the job's log) for the owner to look over; add '--apply' to its steps to have the lists rebuilt automatically.
+  {key:'roster',when:'day',what:'House and Senate lists: members who joined, moved or left mid-term (list only)',steps:[['scripts/roster-changes.mjs']]},
   // Who sponsored and cosponsored the bills on file (Congress.gov, CONGRESS_API_KEY): members sign on every week.
   {key:'cosponsors',when:'week',day:1,hour:7,what:'Working Families First: sponsors and cosponsors of the bills on file',steps:[['scripts/fill-bill-cosponsors.mjs']]},
   // New 2028 launches, exploratory committees, retirements and challengers (since Dec. 9, 2026): Claude searches the news
@@ -83,8 +86,6 @@ export const JOBS=[
     // From the 113th (the comparison terms for Effectiveness, from Jan. 2013) on: older Congresses are read once and kept, only the current one again.
     steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from','113','--to',c],['scripts/exec-actions.mjs']];}},
   // The White House's formal positions on bills (Statements of Administration Policy), saved only until their weight is approved.
-  // Worker and business groups' statements that name a president's executive order; queues orders with both sides on record (nothing is scored).
-  {key:'exec-order-positions',when:'days:7',what:'President: groups\' statements on executive orders',hours:2,steps:[['scripts/exec-order-positions.mjs']]},
   {key:'exec-statements',when:'days:1',what:'President: the White House\'s formal positions on bills',hours:4,steps:[['scripts/exec-statements.mjs'],['scripts/exec-actions.mjs','--rebuild-public']]},
   // The president's trades: Disclosed Capitol's dataset of OGE reports is rebuilt nightly.
   {key:'exec-trades',when:'days:1',what:'President: stock trades from OGE reports',steps:[['scripts/build-exec-trades.mjs']]},
@@ -104,6 +105,9 @@ export const JOBS=[
   // ones are read by the disclosure-reader plugin; this only keeps the list and the reasons current.
   {key:'disclosure-gaps',when:'days:7',what:'Ethics: which disclosures are unread and why',hours:1,steps:[['scripts/disclosure-gaps.mjs']]},
   {key:'corporate-pacs',when:'days:7',what:'PAC checks, trackers and seating charts (FEC bulk files)',hours:10,steps:[['scripts/build-corporate-pacs.mjs'],['scripts/build-business-donors.mjs'],['scripts/build-lobbied-bills.mjs','--offline']]},
+  // Since Dec. 22, 2026: the sides business funders are inferred to take on votes with no stated position (from their own sourced
+  // record on the same question), written into research.json, then every profile's funders rebuilt from them.
+  {key:'infer-positions',when:'days:7',what:'Corporation Compromised: inferred funder positions',hours:1,steps:[['scripts/infer-positions.mjs','--write'],['scripts/build-funders.mjs']]},
   // Since Dec. 16, 2026: where each member's individual donors work, from the FEC's itemized gifts file (no key; streamed).
   {key:'employers',when:'days:7',what:'Top 3 donors: where each campaign\'s individual donors work (FEC bulk file)',hours:4,steps:[['scripts/build-employers.mjs']]},
   {key:'employer-industries',when:'days:30',needs:'SEC_CONTACT',what:'Hover cards: the industry of donors\' employers that file with the SEC',hours:1,steps:[['scripts/employer-industries.mjs']]},
@@ -179,6 +183,11 @@ export const JOBS=[
   {key:'pac-lines',when:'election-december',day:15,what:'PAC lines from the post-election reports',hours:4,steps:[['scripts/fill-pac-lines.mjs']]},
   {key:'campaign-sites',when:'election-december',day:1,what:'campaign websites from the Wayback Machine',hours:48,
     steps:now=>[['scripts/collect-campaign-text.mjs','--everyone','--from',String(now.getFullYear()-4),'--pages','8']]},
+  // Weekly (since Dec. 22, 2026): campaign pages the Wayback Machine was too slow for (--finish: only campaigns with pages "not read" or
+  // more pages than the cap, up to 30 pages each; given up on after 4 tries and shown as not read; nothing to do once caught up).
+  // It can't run beside a hand-started collect-campaign-text run (autopilot waits while one is running).
+  {key:'campaign-sites-retry',when:'week',day:0,hour:3,what:'campaign websites: pages the Wayback Machine was too slow for',hours:6,
+    steps:now=>[['scripts/collect-campaign-text.mjs','--everyone','--from',String(now.getFullYear()-4),'--pages','30','--finish']]},
   {key:'new-congress',when:'new-congress',what:'the House and the Senate as the new Congress sits',steps:[['scripts/build-house.mjs'],['scripts/build-senate.mjs']]},
 ];
 
@@ -278,9 +287,20 @@ export function writeFailures(root,state,logs={},{now=new Date()}={}){
 // failures stays, so a job that still fails reminds again at once. Returns the keys of the jobs that will be tried again.
 export function retryAfterRestart(root){
   const file=path.join(root,STATE),state=readJSON(file,null);if(!state)return [];
-  const keys=Object.keys(state).filter(k=>state[k]?.failedAt);
-  if(keys.length){for(const k of keys){const {failedAt,...rest}=state[k];state[k]={...rest,lastFailedAt:failedAt};}writeJSON(file,state);}
+  // A job counts while it still has failures: a second restart before its retry (within 30 minutes) found no failedAt left
+  // and printed "Waiting on you" for a job that was about to run again (fixed Dec. 22, 2026).
+  const keys=Object.keys(state).filter(k=>state[k]?.failedAt||(state[k]?.failures>0&&state[k]?.lastFailedAt));
+  const lift=keys.filter(k=>state[k].failedAt);
+  if(lift.length){for(const k of lift){const {failedAt,...rest}=state[k];state[k]={...rest,lastFailedAt:failedAt};}writeJSON(file,state);}
   return keys;
+}
+// The "this copy is on <branch>" reminder is saved, so it was printed again after switching back to main (Dec. 22, 2026).
+// At startup it's dropped when this copy is on main now. Returns true if it was dropped.
+export async function dropStaleBranchReminder(root){
+  const file=path.join(root,REMINDERS),r=readJSON(file,{})['live-site'];
+  if(!r||!/^Automatic pushes only happen on the main branch/.test(r.text||''))return false;
+  if((await git(root,['rev-parse','--abbrev-ref','HEAD'])).out!=='main')return false;
+  clearReminder(root,'live-site');return true;
 }
 export function clearReminder(root,key){const file=path.join(root,REMINDERS),all=readJSON(file,{});if(all[key]){delete all[key];writeJSON(file,all);}}
 

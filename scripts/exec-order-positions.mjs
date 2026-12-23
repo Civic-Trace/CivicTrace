@@ -1,3 +1,4 @@
+// NOT ON AUTOPILOT (Dec. 22, 2026): the groups whose terms allow automated reading are worker-side only, so it cannot queue an order with both sides on record. Kept in case a business group becomes readable.
 // Who has spoken on each of a president's executive orders (since Dec. 22, 2026). Reads the news pages of the worker and
 // business groups whose positions Working Families First counts, finds statements that name an order, and queues the
 // orders where BOTH a worker group and a business group are on record, for the owner to approve. It never scores

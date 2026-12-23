@@ -32,6 +32,7 @@ test('legal check: reads the committees\' lists and the FEC\'s cases, and finds 
   assert.deepEqual(he,[{title:'Statement Regarding Representative Troy Nehls',url:'https://ethics.house.gov/press-releases/x/',date:'2026-11-23'}]);
   assert.equal(conductList('<a href="/reports/investigations/occ-referral-regarding-rep-lance-gooden" hreflang="en">OCC Referral Regarding Rep. Lance Gooden</a>')[0].title,'OCC Referral Regarding Rep. Lance Gooden');
   const res={murs:[],admin_fines:[],adrs:[{no:'1142',name:'Jon Ossoff for Senate',respondents:['Jon Ossoff for Senate'],close_date:'2024-02-07T00:00:00',url:'/legal/alternative-dispute-resolution/1142/'}],total_adrs:1,total_murs:0,total_admin_fines:0};
+  assert.equal(fecCases(res).cases[0].url,'https://www.fec.gov/data/legal/alternative-dispute-resolution/1142/','FEC case pages are under /data/legal/ (the /legal/ address the search returns gives 404)');
   assert.equal(fecCases(res).complete,true);assert.equal(fecCases({...res,total_murs:300}).complete,false,'more cases than came back: not complete');
   const hits=found(P('Jon Ossoff','Ossoff','ossoff'),{items:{'senate-ethics':[{title:'Senator Jon Ossoff – Letter',url:'u',date:'2025-01-01',text:''}]},fecRes:res});
   assert.deepEqual(hits.map(h=>[h.source,h.date]),[['senate-ethics','2025-01-01'],['fec','2024-02-07']]);

@@ -9,7 +9,7 @@ import {openDatabase} from './sqlite.mjs';
 import {execFile} from 'node:child_process';
 import {newestNews} from './news-file.mjs';
 import {applyFixes,REPORT as LINK_REPORT} from './check-links.mjs';
-import {runDue,liveSite,REMINDERS,retryAfterRestart,clearReminder} from './autopilot.mjs';
+import {runDue,liveSite,REMINDERS,retryAfterRestart,clearReminder,dropStaleBranchReminder} from './autopilot.mjs';
 import {playwrightReady} from './playwright-check.mjs';
 import {readSeed} from './seed-files.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -147,18 +147,20 @@ async function autopilot(){
   catch(e){console.error('Autopilot failed:',e.message);}
   finally{autoRunning=false;}
 }
-// A failing job is tried again at the first upkeep check after a restart (retryAfterRestart), so its reminder says so
+// A failing job is tried again 3 minutes after a restart (30 when nothing is failing), so restarting often can't keep pushing an overdue job back (retryAfterRestart), so its reminder says so
 // instead of "Waiting on you"; it goes away when the job works.
 async function printReminders(){
   // A setup reminder for the browser goes away once the browser is there, without waiting for the next Senate run.
   if((await playwrightReady()).ok)clearReminder(root,'setup:playwright');
+  await dropStaleBranchReminder(root);
   const retry=new Set(retryAfterRestart(root).map(k=>`job:${k}`));
   try{const all=JSON.parse(await fs.readFile(path.join(root,REMINDERS),'utf8'));
-    for(const [k,r] of Object.entries(all))console.log(retry.has(k)?`Trying again within 30 minutes (after the restart): ${r.text}`:`Waiting on you: ${r.text}`);}catch{}
+    for(const [k,r] of Object.entries(all))console.log(retry.has(k)?`Trying again within 5 minutes (after the restart): ${r.text}`:`Waiting on you: ${r.text}`);}catch{}
+  return retry.size;
 }
 server.on('error',error=>{console.error(error.code==='EADDRINUSE'?`Port ${port} is already in use. If CivicTrace is already running, open http://127.0.0.1:${port}. Otherwise choose another PORT in .dev.vars.`:error.message);db.close();process.exit(1);});
 server.listen(port,'127.0.0.1',()=>{
   console.log(`CivicTrace is ready at http://127.0.0.1:${port}\nOfficial records refresh while this process is running. Stop with Ctrl+C.`);
-  if(process.env.LOCAL_AUTORUN!=='false'){void tick();timer=setInterval(tick,60_000);buildNews();newsTimer=setInterval(()=>{buildNews();checkLinks();updateConflicts();updatePromises();autopilot();},60*60_000);setTimeout(checkLinks,5*60_000);setTimeout(updateConflicts,10*60_000);setTimeout(updatePromises,20*60_000);void printReminders();setTimeout(autopilot,30*60_000);}
+  if(process.env.LOCAL_AUTORUN!=='false'){void tick();timer=setInterval(tick,60_000);buildNews();newsTimer=setInterval(()=>{buildNews();checkLinks();updateConflicts();updatePromises();autopilot();},60*60_000);setTimeout(checkLinks,5*60_000);setTimeout(updateConflicts,10*60_000);setTimeout(updatePromises,20*60_000);void printReminders().catch(()=>0).then(n=>setTimeout(autopilot,(n?3:30)*60_000));}
 });
 process.on('SIGINT',()=>{clearInterval(timer);clearInterval(newsTimer);server.close(()=>{db.close();process.exit(0);});});

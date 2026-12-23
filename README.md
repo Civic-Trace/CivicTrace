@@ -1,3 +1,6 @@
+#### How to run currently:
+Requires Node.js 22.13 or later. On a Mac (or Linux), open Terminal in this folder, run **npm ci** the first time, then **npm start**, and visit http://127.0.0.1:8787. On Windows, open Start CivicTrace.cmd instead; it installs dependencies if needed. Python 3 is needed only for the by-hand import scripts listed under "Not refreshed automatically".
+
 # CivicTrace
 ### Follow the money. Follow the records.
 

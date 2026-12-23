@@ -36,7 +36,7 @@ test('a chamber\'s chart: a dot for each seat, linked to the profile, colored by
   const c=seatChart(sen,{total:100,rows:5,r0:44,r1:100,dot:5.6,label:'Senate',statusOf:st});
   assert.equal((c.svg.match(/<circle/g)||[]).length,100);assert.equal((c.svg.match(/<a href="#/g)||[]).length,100);
   assert.deepEqual(c.counts,{took:1,none:1,waiting:98,vacant:0});
-  assert.deepEqual(c.parties,[['D',45],['I',2],['R',53]]);
+  assert.deepEqual(c.parties,[['D',46],['I',2],['R',52]],'Sherrod Brown (D) holds the seat Jon Husted (R) held, since Dec. 15');
   assert.match(c.svg,new RegExp(`<a href="#collins" tabindex="-1"[^>]*><circle[^>]*fill="${SEAT_COLORS.took}"><title>Susan M\\. Collins \\(R-ME\\): took corporate PAC money this cycle</title>`));
   assert.match(c.svg,/stroke-dasharray="3 3"/);assert.match(c.svg,/>100<\/text>/);
   // The House: 435 seats for the voting members (delegates left off), the rest hollow.
@@ -63,10 +63,10 @@ test('a seat held until Jan. 3 by a member who lost in 2026: in their party\'s p
   // (this file's other tests put the removed members back into the directories: they're left out here)
   const gone=removedList().bioguides,voting=houseFile.members.filter(x=>!TERRITORIES.has(x.state)&&!gone.has(x.bioguide)),hl=houseFile.lostSeats.filter(s=>!TERRITORIES.has(s.state));
   const h=seatChart(voting,{total:435,rows:12,r0:66,r1:168,dot:4.3,label:'House',statusOf:()=>'waiting',lost:hl});
-  assert.equal(h.counts.lost,38,'34, and four whose races were called after Nov. 12');assert.equal(h.counts.vacant,435-voting.length-38);assert.ok(h.counts.vacant<=3,`${h.counts.vacant} vacant`);
+  assert.equal(h.counts.lost,36,'34, and four whose races were called after Nov. 12, less Jimmy Gomez (left Dec. 3) and Lauren Boebert (left Dec. 21), whose seats are vacant now');assert.equal(h.counts.vacant,435-voting.length-36);assert.ok(h.counts.vacant<=4,`${h.counts.vacant} vacant`);
   const s=seatChart(senateFile.senators.filter(x=>!gone.has(x.bioguide)),{total:100,rows:5,r0:44,r1:100,dot:5.6,label:'Senate',statusOf:()=>'waiting',lost:senateFile.lostSeats});
-  assert.deepEqual([s.counts.lost,s.counts.vacant],[6,0],'Alaska\'s too, since Nov. 19');
-  for(const x of [...houseFile.lostSeats,...senateFile.lostSeats])assert.deepEqual(Object.keys(x).filter(k=>!['state','district','party','until'].includes(k)),[],'no name or ID kept');
+  assert.deepEqual([s.counts.lost,s.counts.vacant],[5,0],'Alaska\'s too, since Nov. 19; not Ohio\'s, now Sherrod Brown\'s (Dec. 15)');
+  for(const x of [...houseFile.lostSeats,...senateFile.lostSeats])assert.deepEqual(Object.keys(x).filter(k=>!['state','district','party','until','name','bioguide'].includes(k)),[],'a lost seat keeps its name and Bioguide ID only: no profile ID');
 });
 
 test('the charts show each chamber from Jan. 3, 2027: the newly elected in their seats, a seat not called yet as a dashed ring between the parties',()=>{

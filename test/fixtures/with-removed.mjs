@@ -23,8 +23,9 @@ export function withRemovedHouse(H=read('public/house.json')){
   return H;
 }
 export function withRemovedSenate(S=read('public/senate.json')){
-  const have=new Set(S.senators.map(m=>m.bioguide));
-  S.senators=[...S.senators,...F.senate.senators.filter(m=>!have.has(m.bioguide))].sort((a,b)=>String(a.state).localeCompare(String(b.state))||String(a.name).localeCompare(String(b.name)));
+  // A removed senator whose seat now has someone else in it (Jon Husted's, Dec. 15, 2026: Sherrod Brown won it) stays out.
+  const have=new Set(S.senators.map(m=>m.bioguide)),seat=new Set(S.senators.map(m=>`${m.state}|${m.class}`));
+  S.senators=[...S.senators,...F.senate.senators.filter(m=>!have.has(m.bioguide)&&!seat.has(`${m.state}|${m.class}`))].sort((a,b)=>String(a.state).localeCompare(String(b.state))||String(a.name).localeCompare(String(b.name)));
   return S;
 }
 export function withRemovedCommittees(C=read('public/committees.json')){C.people={...C.people,...F.committees.people};return C;}

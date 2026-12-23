@@ -108,7 +108,7 @@
       "social": {
         "twitter": "SenatorHick",
         "facebook": "SenatorHick",
-        "youtube": "UCU6pcq-AZA9wnmIPBj6ePwQ",
+        "youtube_id": "UCU6pcq-AZA9wnmIPBj6ePwQ",
         "instagram": "senatorhick",
         "bluesky": [],
         "threads": []
@@ -148,7 +148,7 @@
       },
       "social": {
         "twitter": "RepMarcyKaptur",
-        "facebook": "RepresentativeMarcyKaptur",
+        "facebook": "repmarcykaptur",
         "youtube": "USRepMarcyKaptur",
         "youtube_id": "UCIJUNf22o09nO02oQPLKQ6w",
         "instagram": "repmarcykaptur",
@@ -190,7 +190,7 @@
       "social": {
         "twitter": "RepMGP",
         "facebook": "RepMGP",
-        "youtube": "@repmgp",
+        "youtube": "repmgp",
         "instagram": "repmgp",
         "bluesky": [],
         "threads": []
@@ -229,9 +229,9 @@
       },
       "social": {
         "twitter": "RepGonzalez",
-        "facebook": "USCongressmanVicenteGonzalez",
+        "facebook": "repvicentegonzalez",
         "youtube_id": "UC5H6oYLKQ_xIXO5CG7fh4hw",
-        "instagram": "repvicentegonzaleztx",
+        "instagram": "repvicentegonzalez",
         "bluesky": [],
         "threads": []
       },
@@ -301,7 +301,9 @@
       "chamber": "S",
       "state": "TX",
       "race": "S-TX",
-      "ids": {},
+      "ids": {
+        "wikidata": "Q100742942"
+      },
       "social": {
         "bluesky": [
           "jamestalarico.bsky.social"
@@ -330,7 +332,9 @@
       "chamber": "S",
       "state": "MI",
       "race": "S-MI",
-      "ids": {},
+      "ids": {
+        "wikidata": "Q25752879"
+      },
       "social": {
         "bluesky": [
           "abdulelsayed.bsky.social"
@@ -356,7 +360,9 @@
       "chamber": "S",
       "state": "NC",
       "race": "S-NC",
-      "ids": {},
+      "ids": {
+        "wikidata": "Q7372694"
+      },
       "social": {
         "bluesky": [
           "roycoopernc.bsky.social"
@@ -385,7 +391,9 @@
       "chamber": "S",
       "state": "IA",
       "race": "S-IA",
-      "ids": {},
+      "ids": {
+        "wikidata": "Q108470940"
+      },
       "social": {
         "bluesky": [
           "joshturek4iowa.bsky.social"
@@ -456,7 +464,9 @@
       "chamber": "S",
       "state": "MN",
       "race": "S-MN",
-      "ids": {},
+      "ids": {
+        "wikidata": "Q21662866"
+      },
       "social": {
         "bluesky": [
           "peggyflanagan.bsky.social",
@@ -486,7 +496,9 @@
       "chamber": "S",
       "state": "IL",
       "race": "S-IL",
-      "ids": {},
+      "ids": {
+        "wikidata": "Q27787878"
+      },
       "social": {
         "bluesky": [
           "julianastratton.bsky.social",
@@ -637,7 +649,7 @@
       },
       "social": {
         "twitter": "RepHageman",
-        "youtube": "@rephageman",
+        "youtube": "rephageman",
         "bluesky": [],
         "threads": []
       },
@@ -657,7 +669,7 @@
       "name": "Kevin Hern",
       "short": "Hern",
       "bioguide": "H001082",
-      "lis": null,
+      "lis": "S442",
       "fecCand": "S6OK04247",
       "fecCmte": "C00943142",
       "chamber": "H",
@@ -675,7 +687,7 @@
       "social": {
         "twitter": "repkevinhern",
         "facebook": "repkevinhern",
-        "youtube": "UC9XRRGCgGOEtEOwUAo1rYZg",
+        "youtube_id": "UC9XRRGCgGOEtEOwUAo1rYZg",
         "bluesky": [],
         "threads": []
       },
@@ -685,7 +697,7 @@
       "inOffice": true,
       "stateLeg": null,
       "official": {
-        "site": "https://hern.house.gov",
+        "site": "https://www.hern.senate.gov",
         "feed": null
       },
       "stateLegYears": null
@@ -757,7 +769,7 @@
       "campaignSite": null,
       "openstates": null,
       "legiscan": null,
-      "inOffice": false,
+      "inOffice": true,
       "stateLeg": "OH",
       "official": null,
       "stateLegYears": [
@@ -788,7 +800,7 @@
       "social": {
         "twitter": "SenatorRicketts",
         "facebook": "SenatorRicketts",
-        "youtube": "@SenatorRicketts",
+        "youtube": "SenatorRicketts",
         "instagram": "SenatorRicketts",
         "bluesky": [],
         "threads": []
@@ -815,7 +827,9 @@
       "chamber": "S",
       "state": "ME",
       "race": "S-ME",
-      "ids": {},
+      "ids": {
+        "wikidata": "Q7846807"
+      },
       "social": {
         "bluesky": [
           "troyjackson207.bsky.social"
@@ -878,7 +892,9 @@
       "chamber": "S",
       "state": "KS",
       "race": "S-KS",
-      "ids": {},
+      "ids": {
+        "wikidata": "Q4679181"
+      },
       "social": {
         "bluesky": [],
         "threads": []
@@ -1374,7 +1390,7 @@
       "social": {
         "twitter": "SenKatieBritt",
         "facebook": "senkatiebritt",
-        "youtube": "UCbrYQF8n5ftTPqn8ZNo5vYw",
+        "youtube_id": "UCbrYQF8n5ftTPqn8ZNo5vYw",
         "instagram": "senkatiebritt",
         "bluesky": [],
         "threads": []
@@ -2679,14 +2695,14 @@
       "social": {
         "twitter": "SenJohnKennedy",
         "facebook": "JohnKennedyLouisiana",
-        "youtube": "UCDgjkA5Y_npoxeUiSW18JZQ",
+        "youtube_id": "UCDgjkA5Y_npoxeUiSW18JZQ",
         "instagram": "SenJohnKennedy",
         "bluesky": [],
         "threads": []
       },
       "inOffice": true,
       "official": {
-        "site": "https://www.kennedy.senate.gov/public",
+        "site": "https://www.kennedy.senate.gov",
         "feed": null
       },
       "stateLeg": null,
@@ -2815,7 +2831,7 @@
       },
       "inOffice": true,
       "official": {
-        "site": "https://www.alsobrooks.senate.gov",
+        "site": "https://alsobrooks.senate.gov",
         "feed": null
       },
       "stateLeg": null,
@@ -3106,7 +3122,7 @@
       "social": {
         "twitter": "SenHawleyPress",
         "facebook": "SenatorHawley",
-        "youtube": "UCMzt8xq6qQ3XQ_DlNfJx0-w",
+        "youtube_id": "UCMzt8xq6qQ3XQ_DlNfJx0-w",
         "instagram": "senatorhawley",
         "bluesky": [],
         "threads": []
@@ -3145,7 +3161,7 @@
       "social": {
         "twitter": "SenEricSchmitt",
         "facebook": "116059838031776",
-        "youtube": "@senericschmitt",
+        "youtube": "senericschmitt",
         "instagram": "senericschmitt",
         "bluesky": [],
         "threads": []
@@ -3315,7 +3331,7 @@
       "social": {
         "twitter": "RepTedBudd",
         "facebook": "RepTedBudd",
-        "youtube": "@sentedbudd",
+        "youtube": "sentedbudd",
         "instagram": "sentedbudd",
         "bluesky": [],
         "threads": []
@@ -3954,11 +3970,8 @@
         "bluesky": [],
         "threads": []
       },
-      "inOffice": true,
-      "official": {
-        "site": "https://www.armstrong.senate.gov",
-        "feed": null
-      },
+      "inOffice": false,
+      "official": null,
       "stateLeg": null,
       "campaignSite": null,
       "openstates": null,
@@ -4160,14 +4173,14 @@
       },
       "social": {
         "facebook": "SenMcCormickPA",
-        "youtube": "@SenMcCormickPA",
+        "youtube": "SenMcCormickPA",
         "instagram": "senmccormickpa",
         "bluesky": [],
         "threads": []
       },
       "inOffice": true,
       "official": {
-        "site": "https://www.mccormick.senate.gov",
+        "site": "https://mccormick.senate.gov",
         "feed": null
       },
       "stateLeg": null,
@@ -4471,7 +4484,7 @@
       "social": {
         "twitter": "SenatorHagerty",
         "facebook": "SenatorBillHagerty",
-        "youtube": "UCqLlLx05ScUwxVHvevyaDFg",
+        "youtube_id": "UCqLlLx05ScUwxVHvevyaDFg",
         "instagram": "senatorhagerty",
         "bluesky": [],
         "threads": []
@@ -4726,6 +4739,7 @@
         "youtube": "SenatorMarkWarner",
         "youtube_id": "UCwyivNlEGf4sGd1oDLfY5jw",
         "instagram": "senatorwarner",
+        "mastodon": "@markwarner@mastodon.world",
         "bluesky": [
           "markwarner.bsky.social"
         ],
@@ -5247,7 +5261,7 @@
       },
       "social": {
         "twitter": "repscfigures",
-        "facebook": "congressman.shomari.figures",
+        "facebook": "61571773900898",
         "instagram": "repscfigures",
         "bluesky": [
           "repscfigures.bsky.social"
@@ -5379,7 +5393,7 @@
       },
       "social": {
         "twitter": "RepDaleStrong",
-        "facebook": "repdalestrong",
+        "facebook": "dalestrongal",
         "instagram": "repdalestrong",
         "bluesky": [],
         "threads": []
@@ -5688,6 +5702,7 @@
       "social": {
         "twitter": "RepAmata",
         "facebook": "aumuaamata",
+        "youtube": "congresswomanaumuaamata2861",
         "youtube_id": "UCGdrLQbt1PYDTPsampx4t1A",
         "bluesky": [],
         "threads": []
@@ -5733,7 +5748,6 @@
       "social": {
         "twitter": "RepDavid",
         "facebook": "repdavidschweikert",
-        "youtube": "RepDavidSchweikert",
         "youtube_id": "UCVvuNVzkOUp7p_Pzkc6Zuvw",
         "instagram": "repdavid",
         "bluesky": [],
@@ -5778,7 +5792,7 @@
       "social": {
         "twitter": "RepEliCrane",
         "facebook": "100088851021670",
-        "youtube": "@rep.elicrane",
+        "youtube": "rep.elicrane",
         "bluesky": [],
         "threads": []
       },
@@ -5943,6 +5957,11 @@
         "wikipedia": "Adelita Grijalva"
       },
       "social": {
+        "twitter": "rep_grijalva",
+        "facebook": "repadelitasgrijalva",
+        "youtube": "RepGrijalva",
+        "youtube_id": "UC5y_iAH0m-eMMYiZjdZKfeA",
+        "instagram": "repgrijalva",
         "bluesky": [],
         "threads": []
       },
@@ -5979,6 +5998,9 @@
         "wikipedia": "Abraham Hamadeh"
       },
       "social": {
+        "twitter": "RepAbeHamadeh",
+        "facebook": "RepAbeHamadeh",
+        "instagram": "repabehamadeh",
         "bluesky": [],
         "threads": []
       },
@@ -6553,7 +6575,7 @@
       "social": {
         "twitter": "RepKevinMullin",
         "facebook": "CongressmanKevinMullin",
-        "youtube": "UCAenuXjUZagZyD4HQL7_2ZA",
+        "youtube_id": "UCAenuXjUZagZyD4HQL7_2ZA",
         "instagram": "repkevinmullin",
         "bluesky": [],
         "threads": []
@@ -6943,7 +6965,7 @@
       },
       "social": {
         "twitter": "RepRaulRuizMD",
-        "facebook": "CongressmanRaulRuizMD",
+        "facebook": "repraulruizmd",
         "youtube": "repraulruiz",
         "youtube_id": "UCSDk-cyNPCo1iy6rweSPmBw",
         "bluesky": [
@@ -6988,8 +7010,8 @@
       },
       "social": {
         "twitter": "RepBrownley",
-        "facebook": "RepJuliaBrownley",
-        "youtube": "RepJuliaBrownley",
+        "facebook": "repbrownley",
+        "youtube": "RepBrownley",
         "youtube_id": "UCFrC4Ouk5R6xQztS9PZin_A",
         "instagram": "RepBrownley",
         "bluesky": [],
@@ -7248,8 +7270,8 @@
       },
       "social": {
         "twitter": "BradSherman",
-        "facebook": "63158229861",
-        "youtube": "shermanca27",
+        "facebook": "congressmanbradsherman",
+        "youtube": "CongressmanBradShermanCA",
         "youtube_id": "UCPisrz6-SLwVy2l9Mcy8kug",
         "instagram": "congressmansherman",
         "bluesky": [
@@ -7387,6 +7409,7 @@
         "facebook": "RepTedLieu",
         "youtube_id": "UC9qcJxTqfDNBnVul1IojlFg",
         "instagram": "RepTedLieu",
+        "mastodon": "@tedlieu@fosstodon.org",
         "bluesky": [],
         "threads": []
       },
@@ -7474,8 +7497,8 @@
       },
       "social": {
         "twitter": "RepLindaSanchez",
-        "facebook": "CongresswomanLindaSanchez",
-        "youtube": "LindaTSanchez",
+        "facebook": "replindasanchez",
+        "youtube": "RepLindaSanchez",
         "youtube_id": "UCu1K6uHxjMgj2mvzM7O9-ow",
         "instagram": "replindasanchez",
         "bluesky": [
@@ -7564,7 +7587,7 @@
       "social": {
         "twitter": "RepYoungKim",
         "facebook": "RepYoungKim",
-        "youtube": "@RepYoungKim",
+        "youtube": "RepYoungKim",
         "instagram": "repyoungkim",
         "bluesky": [],
         "threads": []
@@ -7610,7 +7633,7 @@
       },
       "social": {
         "twitter": "KenCalvert",
-        "facebook": "70063393423",
+        "facebook": "repkencalvert",
         "youtube": "RepKenCalvert",
         "youtube_id": "UC5MEj7YOX_QdKoqD_HRxP3A",
         "instagram": "repkencalvert",
@@ -7742,6 +7765,7 @@
         "twitter": "RepBarragan",
         "facebook": "CongresswomanBarragan",
         "instagram": "repbarragan",
+        "mastodon": "@RepBarragan@mastodon.world",
         "bluesky": [
           "repbarragan.bsky.social"
         ],
@@ -7780,6 +7804,9 @@
         "wikipedia": "Derek Tran"
       },
       "social": {
+        "twitter": "RepDerekTranCA",
+        "facebook": "CongressmanTran",
+        "instagram": "repderektran",
         "bluesky": [],
         "threads": []
       },
@@ -7865,6 +7892,9 @@
         "wikipedia": "Dave Min"
       },
       "social": {
+        "twitter": "CongressMin",
+        "facebook": "thecongressmin",
+        "instagram": "repdavemin",
         "bluesky": [
           "congressmin.bsky.social"
         ],
@@ -7951,7 +7981,7 @@
       "social": {
         "twitter": "RepMikeLevin",
         "facebook": "RepMikeLevin",
-        "youtube": "UCYFDRohyZgoPy5rXOaVZO-A",
+        "youtube_id": "UCYFDRohyZgoPy5rXOaVZO-A",
         "instagram": "RepMikeLevin",
         "bluesky": [],
         "threads": []
@@ -7994,6 +8024,7 @@
       "social": {
         "twitter": "RepScottPeters",
         "facebook": "RepScottPeters",
+        "youtube": "repscottpeters",
         "youtube_id": "UCQK77QJxW7Xr-S3zqeMd-0g",
         "instagram": "repscottpeters",
         "bluesky": [
@@ -8037,6 +8068,7 @@
         "twitter": "RepSaraJacobs",
         "facebook": "RepSaraJacobs",
         "instagram": "repsarajacobs",
+        "mastodon": "@RepSaraJacobs@mastodon.social",
         "bluesky": [],
         "threads": []
       },
@@ -8128,7 +8160,7 @@
       },
       "social": {
         "twitter": "RepDianaDeGette",
-        "facebook": "DianaDeGette",
+        "facebook": "repdianadegette",
         "youtube": "RepDianaDeGette",
         "youtube_id": "UCWFQCRTHwsHg9P1Hf-EQtew",
         "bluesky": [],
@@ -8212,7 +8244,8 @@
       "social": {
         "twitter": "RepJeffHurd",
         "facebook": "61571570223582",
-        "youtube": "@RepJeffHurd03",
+        "youtube": "RepJeffHurd",
+        "youtube_id": "UCl3D5lROZVY4-ZAKqomTX9Q",
         "instagram": "repjeffhurd",
         "bluesky": [],
         "threads": []
@@ -8384,8 +8417,8 @@
       },
       "social": {
         "twitter": "RepJoeCourtney",
-        "facebook": "joecourtney",
-        "youtube": "repcourtney",
+        "facebook": "repjoecourtney",
+        "youtube": "RepCourtneyCT2",
         "youtube_id": "UCGVIfe1T2hO1Lx7ap5Wkv1w",
         "instagram": "repjoecourtney",
         "bluesky": [
@@ -8477,8 +8510,8 @@
       },
       "social": {
         "twitter": "jahimes",
-        "facebook": "CongressmanJimHimes",
-        "youtube": "congressmanhimes",
+        "facebook": "repjimhimes",
+        "youtube": "RepJimHimes",
         "youtube_id": "UCCeB6czh6nhCHxOMCk_V4yA",
         "instagram": "repjimhimes",
         "mastodon": "@RepJimHimes@mastodon.social",
@@ -8521,7 +8554,7 @@
       "social": {
         "twitter": "RepJahanaHayes",
         "facebook": "RepJahanaHayes",
-        "youtube": "UCXngpVME5LZjcdXxZQxSDQA",
+        "youtube_id": "UCXngpVME5LZjcdXxZQxSDQA",
         "instagram": "repjahanahayes",
         "bluesky": [
           "repjahanahayes.bsky.social"
@@ -8647,6 +8680,9 @@
         "cspan": 135015
       },
       "social": {
+        "twitter": "PatronisFL",
+        "facebook": "61577293801543",
+        "instagram": "patronisfl",
         "bluesky": [],
         "threads": []
       },
@@ -8851,6 +8887,11 @@
         "wikipedia": "Randy Fine"
       },
       "social": {
+        "twitter": "RepFine",
+        "facebook": "CongressmanRandyFine",
+        "youtube": "RepFine",
+        "youtube_id": "UCEInpAi7hRegTWY-K66-h6w",
+        "instagram": "repfine",
         "bluesky": [],
         "threads": []
       },
@@ -9152,7 +9193,7 @@
       },
       "social": {
         "twitter": "RepLuna",
-        "youtube": "@RepLuna",
+        "youtube": "RepLuna",
         "instagram": "repluna",
         "bluesky": [],
         "threads": []
@@ -9276,7 +9317,7 @@
       "social": {
         "twitter": "RepGregSteube",
         "facebook": "RepGregSteube",
-        "youtube": "@RepGregSteube",
+        "youtube": "RepGregSteube",
         "instagram": "repgregsteube",
         "bluesky": [],
         "threads": []
@@ -9324,7 +9365,7 @@
       "social": {
         "twitter": "RepFranklin",
         "facebook": "RepFranklin",
-        "youtube": "@RepFranklin",
+        "youtube": "RepFranklin",
         "instagram": "RepFranklin",
         "bluesky": [],
         "threads": []
@@ -9363,8 +9404,8 @@
       },
       "social": {
         "twitter": "RepDonaldsPress",
-        "youtube": "UCjy0W7sksMz37IYY27tAZNQ",
-        "instagram": "byrondonalds",
+        "youtube_id": "UCjy0W7sksMz37IYY27tAZNQ",
+        "instagram": "repdonaldspress",
         "bluesky": [],
         "threads": []
       },
@@ -9497,7 +9538,7 @@
       "social": {
         "twitter": "RepMoskowitz",
         "facebook": "RepMoskowitz",
-        "youtube": "@RepMoskowitz",
+        "youtube": "RepMoskowitz",
         "instagram": "repmoskowitz",
         "bluesky": [],
         "threads": []
@@ -9596,7 +9637,7 @@
         "facebook": "RepDWS",
         "youtube": "RepWassermanSchultz",
         "youtube_id": "UCfHQiJVvMlYbVAxrMSLdO4w",
-        "instagram": "RepDWSTweets",
+        "instagram": "repdws",
         "bluesky": [],
         "threads": []
       },
@@ -9900,7 +9941,7 @@
       },
       "social": {
         "twitter": "RepHankJohnson",
-        "facebook": "115356957005",
+        "facebook": "rephankjohnson",
         "youtube": "RepHankJohnson",
         "youtube_id": "UCqMici9I7nz_i-PN7eSYjwQ",
         "instagram": "rephankjohnson",
@@ -10116,7 +10157,7 @@
       "social": {
         "twitter": "Rep_Clyde",
         "facebook": "RepresentativeClyde",
-        "youtube": "UC-o-UOnLuu8pZxZpShG4s7A",
+        "youtube_id": "UC-o-UOnLuu8pZxZpShG4s7A",
         "instagram": "repclyde",
         "bluesky": [],
         "threads": []
@@ -10159,6 +10200,7 @@
       "social": {
         "twitter": "RepLoudermilk",
         "facebook": "reploudermilk",
+        "youtube": "rep.barryloudermilk2718",
         "youtube_id": "UC2Kfw8fjca8k3w3KpzL5tNg",
         "instagram": "RepLoudermilk",
         "bluesky": [],
@@ -10245,6 +10287,8 @@
         "wikipedia": "Everton Blair"
       },
       "social": {
+        "twitter": "repevertonblair",
+        "instagram": "congressmanblair",
         "bluesky": [
           "congressmanblair.bsky.social",
           "evertonblair.bsky.social"
@@ -10283,6 +10327,9 @@
         "wikipedia": "Clay Fuller"
       },
       "social": {
+        "twitter": "RepClayFuller",
+        "facebook": "61570681866170",
+        "instagram": "repclayfuller",
         "bluesky": [],
         "threads": []
       },
@@ -10409,7 +10456,7 @@
       "social": {
         "twitter": "RepJillTokuda",
         "facebook": "RepJillTokuda",
-        "youtube": "UCBXwZrEZWQiSXebInVuYuvw",
+        "youtube_id": "UCBXwZrEZWQiSXebInVuYuvw",
         "instagram": "repjilltokuda",
         "bluesky": [],
         "threads": []
@@ -10496,7 +10543,8 @@
       "social": {
         "twitter": "RepRussFulcher",
         "facebook": "RepRussFulcher",
-        "youtube": "UCx2AS0O5frzPB8D6TqJ3Mqg",
+        "youtube": "RepRussFulcher",
+        "youtube_id": "UCx2AS0O5frzPB8D6TqJ3Mqg",
         "instagram": "RepRussFulcher",
         "bluesky": [],
         "threads": []
@@ -10846,9 +10894,8 @@
       },
       "social": {
         "twitter": "RepDannyDavis",
-        "facebook": "CongressmanDKDavis",
-        "youtube": "dannykdavis07",
-        "youtube_id": "UCdhrT09_XMr31tuI8OcKsjQ",
+        "facebook": "officialrepdannydavis",
+        "youtube_id": "UCj7w8NnoxbCuB1VYKjjod_g",
         "bluesky": [],
         "threads": []
       },
@@ -11067,7 +11114,7 @@
       "social": {
         "twitter": "RepBost",
         "facebook": "RepBost",
-        "youtube_id": "UCYA1psY06vSf3QadHuCrmjQ",
+        "youtube_id": "UCxgLCZzKuY7g_8-Iu1PSlPQ",
         "bluesky": [],
         "threads": []
       },
@@ -11110,7 +11157,7 @@
       "social": {
         "twitter": "RepNikkiB",
         "facebook": "RepNikkiBudzinski",
-        "youtube": "UCp0Ykb-qUGx3ekTH9MIEK-w",
+        "youtube_id": "UCp0Ykb-qUGx3ekTH9MIEK-w",
         "instagram": "repnikki",
         "bluesky": [],
         "threads": []
@@ -11435,7 +11482,7 @@
       "social": {
         "twitter": "RepJimBaird",
         "facebook": "RepJimBaird",
-        "youtube": "UCAe6fGhotC9J9tR_QONYzFA",
+        "youtube_id": "UCAe6fGhotC9J9tR_QONYzFA",
         "bluesky": [],
         "threads": []
       },
@@ -12080,6 +12127,7 @@
       "social": {
         "twitter": "RepTroyCarter",
         "facebook": "RepTroyCarter",
+        "mastodon": "@reptroycarter@mastodon.social",
         "bluesky": [
           "reptroycarter.bsky.social"
         ],
@@ -12209,7 +12257,7 @@
       },
       "social": {
         "twitter": "repfields",
-        "facebook": "Congressman-Cleo-Fields",
+        "facebook": "61569937980769",
         "instagram": "repcleofields_",
         "bluesky": [
           "repfields.bsky.social"
@@ -12345,7 +12393,7 @@
       "social": {
         "twitter": "RepLoriTrahan",
         "facebook": "reploritrahan",
-        "youtube": "UCsRXg0BmoS4Rkjz-pqX1PmQ",
+        "youtube_id": "UCsRXg0BmoS4Rkjz-pqX1PmQ",
         "instagram": "reploritrahan",
         "mastodon": "@RepLoriTrahan@mastodon.social",
         "bluesky": [],
@@ -12429,7 +12477,7 @@
       },
       "social": {
         "twitter": "RepKClark",
-        "facebook": "CongresswomanClark",
+        "facebook": "repkclark",
         "youtube_id": "UCgaI52w7QKI8LtkSeCCmSuw",
         "instagram": "repkclark",
         "bluesky": [
@@ -12478,7 +12526,7 @@
       },
       "social": {
         "twitter": "RepMoulton",
-        "facebook": "CongressmanSethMoulton",
+        "facebook": "repmoulton",
         "youtube_id": "UC5w5qn7nj5Ljy69LTV7a_fQ",
         "instagram": "repmoulton",
         "bluesky": [],
@@ -12520,7 +12568,7 @@
       "social": {
         "twitter": "RepPressley",
         "facebook": "RepAyannaPressley",
-        "youtube": "UCkhjut8oXdxN7HGg5eRT9Fw",
+        "youtube_id": "UCkhjut8oXdxN7HGg5eRT9Fw",
         "instagram": "RepAyannaPressley",
         "bluesky": [],
         "threads": []
@@ -12563,7 +12611,7 @@
       "social": {
         "twitter": "RepStephenLynch",
         "facebook": "repstephenlynch",
-        "youtube": "RepLynch",
+        "youtube": "CongressmanStephenLynch",
         "youtube_id": "UCxL4zG0YWqC5XTO4af_FOgw",
         "instagram": "repstephenlynch",
         "bluesky": [],
@@ -12610,7 +12658,7 @@
       },
       "social": {
         "twitter": "USRepKeating",
-        "facebook": "Congressman.Keating",
+        "facebook": "usrepkeating",
         "youtube": "RepBillKeating",
         "youtube_id": "UC7KPV4xdxO2dms9vl6tETmg",
         "bluesky": [],
@@ -12919,7 +12967,7 @@
       "social": {
         "twitter": "RepKweisiMfume",
         "facebook": "RepKweisiMfume",
-        "youtube": "UCbE6PJy-4U0DxosEW2TBQRA",
+        "youtube_id": "UCbE6PJy-4U0DxosEW2TBQRA",
         "instagram": "repkweisimfume",
         "bluesky": [
           "repkweisimfume.bsky.social"
@@ -12963,6 +13011,7 @@
       "social": {
         "twitter": "RepRaskin",
         "facebook": "repraskin",
+        "youtube": "RepRaskin",
         "youtube_id": "UChxDE6vho5BfBTOqiBsDmKg",
         "instagram": "repraskin",
         "bluesky": [],
@@ -13012,7 +13061,7 @@
       },
       "social": {
         "twitter": "ChelliePingree",
-        "facebook": "ChelliePingree",
+        "facebook": "91529332807",
         "youtube": "congresswomanpingree",
         "youtube_id": "UCLKaWFM7I84WcreDRhhhkVg",
         "instagram": "chelliepingree",
@@ -13103,7 +13152,8 @@
       "social": {
         "twitter": "RepJackBergman",
         "facebook": "RepJackBergman",
-        "youtube": "RepJackBergman",
+        "youtube": "RepBergman",
+        "youtube_id": "UCEGDaO6kZAVxnf77jOkVbnw",
         "instagram": "RepJackBergman",
         "bluesky": [],
         "threads": []
@@ -13405,7 +13455,7 @@
       "social": {
         "twitter": "RepJames",
         "facebook": "RepJohnJames",
-        "youtube": "@RepJohnJames",
+        "youtube": "RepJohnJames",
         "instagram": "RepJohnJames",
         "bluesky": [],
         "threads": []
@@ -13485,8 +13535,9 @@
       "social": {
         "twitter": "RepRashida",
         "facebook": "RepRashida",
-        "youtube": "UCl5GK07sD5TZIhKcsDNSExA",
+        "youtube_id": "UCl5GK07sD5TZIhKcsDNSExA",
         "instagram": "reprashida",
+        "mastodon": "@RepRashida@mastodon.social",
         "bluesky": [],
         "threads": []
       },
@@ -13572,7 +13623,7 @@
       "social": {
         "twitter": "RepFinstad",
         "facebook": "RepFinstad",
-        "youtube": "@repfinstad",
+        "youtube": "repfinstad",
         "instagram": "repfinstad",
         "bluesky": [],
         "threads": []
@@ -13658,7 +13709,7 @@
       "social": {
         "twitter": "kellymorrisonmn",
         "facebook": "repkellymorrison",
-        "instagram": "kellymorrisonmn",
+        "instagram": "repkellymorrison",
         "bluesky": [
           "kellymorrisonmn.bsky.social"
         ],
@@ -13840,7 +13891,7 @@
       "social": {
         "twitter": "RepFischbach",
         "facebook": "repfischbach",
-        "youtube": "UCAxs5zhFdAkGbkRnuC3osDw",
+        "youtube_id": "UCAxs5zhFdAkGbkRnuC3osDw",
         "instagram": "repfischbach",
         "bluesky": [],
         "threads": []
@@ -14006,8 +14057,8 @@
       },
       "social": {
         "twitter": "RepMarkAlford",
-        "facebook": "100089595940547",
-        "youtube": "@RepAlford",
+        "facebook": "repmarkalford",
+        "youtube": "RepAlford",
         "instagram": "RepMarkAlford",
         "bluesky": [],
         "threads": []
@@ -14096,7 +14147,7 @@
       },
       "social": {
         "twitter": "RepSamGraves",
-        "facebook": "118514606128",
+        "facebook": "repsamgraves",
         "youtube_id": "UCdg2ybvoHsSW6t7iJnKHlNg",
         "instagram": "repsamgraves",
         "bluesky": [],
@@ -14141,7 +14192,7 @@
       "social": {
         "twitter": "RepEricBurlison",
         "facebook": "100089208900263",
-        "youtube": "UCuJFygzYhGiXMZHjhTQy20w",
+        "youtube_id": "UCuJFygzYhGiXMZHjhTQy20w",
         "instagram": "RepEricBurlison",
         "bluesky": [],
         "threads": []
@@ -14317,8 +14368,8 @@
       "social": {
         "twitter": "BennieGThompson",
         "facebook": "CongressmanBennieGThompson",
-        "youtube": "RepBennieThompson",
-        "youtube_id": "UCzt2pBxh0dI24kYrWretXRw",
+        "youtube": "RepBennieG.ThompsonMS02",
+        "youtube_id": "UCMNkCRTAs9F9wN3rMbQfwPg",
         "instagram": "benniegthompson",
         "bluesky": [],
         "threads": []
@@ -14397,7 +14448,7 @@
       "social": {
         "twitter": "RepEzell",
         "facebook": "repezell",
-        "youtube": "UCseRXy2_n4j97lndfkQ_hAw",
+        "youtube_id": "UCseRXy2_n4j97lndfkQ_hAw",
         "instagram": "repmikeezell",
         "bluesky": [],
         "threads": []
@@ -14606,7 +14657,7 @@
       "social": {
         "twitter": "ValerieFoushee",
         "facebook": "RepValerieFoushee",
-        "youtube": "@RepValerieFoushee",
+        "youtube": "RepValerieFoushee",
         "instagram": "repvaleriefoushee",
         "bluesky": [],
         "threads": []
@@ -14821,7 +14872,7 @@
         "wikipedia": "Chuck Edwards"
       },
       "social": {
-        "twitter": "RepEdwards",
+        "twitter": "RepChuckEdwards",
         "facebook": "RepChuckEdwards",
         "instagram": "repchuckedwards",
         "bluesky": [],
@@ -15085,7 +15136,7 @@
       },
       "social": {
         "twitter": "RepGoodlander",
-        "facebook": "61571606604866",
+        "facebook": "repgoodlander",
         "instagram": "repgoodlander",
         "bluesky": [],
         "threads": []
@@ -15128,8 +15179,9 @@
       "social": {
         "twitter": "DonaldNorcross",
         "facebook": "DonaldNorcrossNJ",
+        "youtube": "donaldnorcross",
         "youtube_id": "UC7kXK_PyDiOT8YrdP0jYZHw",
-        "instagram": "donald_norcross",
+        "instagram": "donaldnorcross",
         "bluesky": [],
         "threads": []
       },
@@ -15214,7 +15266,7 @@
         "thomas": "01071"
       },
       "social": {
-        "facebook": "RepChrisSmith",
+        "facebook": "371621772908416",
         "youtube": "USRepChrisSmith",
         "youtube_id": "UCtCNUDo3-I1gsd_03ppDfZg",
         "instagram": "repchrissmith",
@@ -15382,9 +15434,9 @@
         "wikipedia": "Nellie Pou"
       },
       "social": {
-        "twitter": "caohouse",
-        "facebook": "CAOHouseofReps",
-        "instagram": "housecreativeservices",
+        "twitter": "RepNellie",
+        "facebook": "congresswomannelliepou",
+        "instagram": "RepNellie",
         "bluesky": [],
         "threads": []
       },
@@ -15465,6 +15517,9 @@
         "wikipedia": "Analilia Mejia"
       },
       "social": {
+        "twitter": "RepAnalilia",
+        "facebook": "repanalilia",
+        "instagram": "repanalilia",
         "bluesky": [],
         "threads": []
       },
@@ -15508,6 +15563,7 @@
         "facebook": "RepBonnie",
         "youtube_id": "UCrxEaX0VKZKwg3930du2D5A",
         "instagram": "repbonnie",
+        "mastodon": "@RepBonnie@mastodon.social",
         "bluesky": [],
         "threads": []
       },
@@ -15634,7 +15690,7 @@
       "social": {
         "twitter": "RepTeresaLF",
         "facebook": "RepTeresaLF",
-        "youtube": "@rep.teresalegerfernandez8059",
+        "youtube": "rep.teresalegerfernandez8059",
         "instagram": "repteresalf",
         "mastodon": "@RepTeresaLF@mastodon.social",
         "bluesky": [],
@@ -15813,7 +15869,7 @@
       },
       "social": {
         "twitter": "RepHorsford",
-        "youtube": "UCNEpy5bPXiyAavRzYnPlhDQ",
+        "youtube_id": "UCNEpy5bPXiyAavRzYnPlhDQ",
         "instagram": "rephorsford",
         "bluesky": [],
         "threads": []
@@ -16019,9 +16075,9 @@
       },
       "social": {
         "twitter": "RepGregoryMeeks",
-        "facebook": "gregorymeeksny05",
-        "youtube": "gwmeeks",
-        "youtube_id": "UCljJnwgQS6Z6-NypDyqKJZQ",
+        "facebook": "repgregorymeeks",
+        "youtube": "repgregorymeeks",
+        "youtube_id": "UCEBfDBHghdR-O5dRQgbQIDQ",
         "instagram": "repgregorymeeks",
         "bluesky": [],
         "threads": []
@@ -16113,7 +16169,7 @@
       },
       "social": {
         "twitter": "NydiaVelazquez",
-        "facebook": "8037068318",
+        "facebook": "repnydiavelazquez",
         "youtube": "nydiavelazquez",
         "youtube_id": "UCqMKPkKeeHFOOiZ9vxhXGVg",
         "bluesky": [],
@@ -16156,7 +16212,7 @@
       },
       "social": {
         "twitter": "RepJeffries",
-        "facebook": "RepHakeemJeffries",
+        "facebook": "repjeffries",
         "youtube_id": "UCYVmbsjoNbQ4j-PCQIYgpWQ",
         "instagram": "repjeffries",
         "bluesky": [],
@@ -16203,10 +16259,10 @@
       },
       "social": {
         "twitter": "RepYvetteClarke",
-        "facebook": "repyvettedclarke",
-        "youtube": "repyvetteclarke",
-        "youtube_id": "UC8SuQiuL2P9fUHAxuRoTdUQ",
-        "instagram": "repyvettedclarke",
+        "facebook": "repyvetteclarke",
+        "youtube": "RepYvetteDClarke",
+        "youtube_id": "UCuz1ofl3ZqdkjRahPzTKGDQ",
+        "instagram": "repyvetteclarke",
         "bluesky": [],
         "threads": []
       },
@@ -16282,7 +16338,7 @@
         "wikipedia": "Nicole Malliotakis"
       },
       "social": {
-        "twitter": "RepMalliotakis",
+        "twitter": "RepNicole",
         "facebook": "RepNicole",
         "bluesky": [],
         "threads": []
@@ -16376,7 +16432,7 @@
         "twitter": "RepEspaillat",
         "facebook": "RepEspaillat",
         "youtube_id": "UCi0niBYFhEY70Dz8InbX5OQ",
-        "instagram": "repadrianoespaillat",
+        "instagram": "repespaillat",
         "bluesky": [],
         "threads": []
       },
@@ -16458,8 +16514,9 @@
       "social": {
         "twitter": "RepRitchie",
         "facebook": "RepRitchie",
-        "youtube": "@RepRitchie",
+        "youtube": "RepRitchie",
         "instagram": "repritchie",
+        "mastodon": "@RitchieTorres@universeodon.com",
         "bluesky": [],
         "threads": []
       },
@@ -16667,6 +16724,7 @@
       "social": {
         "twitter": "RepStefanik",
         "facebook": "RepEliseStefanik",
+        "youtube": "repelisestefanik",
         "youtube_id": "UCHvf42C8Vw6QnjwO2L2ukKA",
         "instagram": "repstefanik",
         "bluesky": [],
@@ -16877,7 +16935,7 @@
       "social": {
         "twitter": "reptimkennedy",
         "facebook": "reptimkennedy",
-        "youtube": "@reptimkennedy",
+        "youtube": "reptimkennedy",
         "instagram": "reptimkennedy",
         "bluesky": [],
         "threads": []
@@ -17001,7 +17059,8 @@
       },
       "social": {
         "twitter": "RepBeatty",
-        "facebook": "RepJoyceBeatty",
+        "facebook": "656884781042633",
+        "youtube": "RepBeatty",
         "youtube_id": "UCtVl3kb7Xvt3pY7l6x-M6LA",
         "instagram": "repbeatty",
         "bluesky": [],
@@ -17139,6 +17198,9 @@
         "wikipedia": "Michael Rulli"
       },
       "social": {
+        "twitter": "repmichaelrulli",
+        "facebook": "RepMikeRulli",
+        "instagram": "repmikerulli",
         "bluesky": [],
         "threads": []
       },
@@ -17182,10 +17244,10 @@
         "thomas": "02296"
       },
       "social": {
-        "twitter": "WarrenDavidson",
+        "twitter": "Rep_Davidson",
         "facebook": "CongressmanWarrenDavidson",
         "youtube_id": "UCMzuyZWzk44YRNesFzPTeUw",
-        "instagram": "instawarrendavidson",
+        "instagram": "repwarrendavidson",
         "bluesky": [],
         "threads": []
       },
@@ -17264,7 +17326,7 @@
       "social": {
         "twitter": "RepBalderson",
         "facebook": "RepTroyBalderson",
-        "youtube": "UCm6vJzx-mu4Xr56FnQKRz0w",
+        "youtube_id": "UCm6vJzx-mu4Xr56FnQKRz0w",
         "bluesky": [],
         "threads": []
       },
@@ -17304,7 +17366,7 @@
       "social": {
         "twitter": "RepEmiliaSykes",
         "facebook": "repemiliasykes",
-        "youtube": "@repemiliasykes",
+        "youtube": "repemiliasykes",
         "instagram": "RepEmiliaSykes",
         "bluesky": [],
         "threads": []
@@ -17392,7 +17454,7 @@
       "social": {
         "twitter": "repbrecheen",
         "facebook": "100089040632497",
-        "youtube": "UCSX3nV53o-1-e0nFA6pPs2w",
+        "youtube_id": "UCSX3nV53o-1-e0nFA6pPs2w",
         "instagram": "repbrecheen",
         "bluesky": [],
         "threads": []
@@ -17487,7 +17549,7 @@
       "social": {
         "twitter": "TomColeOK04",
         "facebook": "TomColeOK04",
-        "youtube": "reptomcole",
+        "youtube": "TomColeOK04",
         "youtube_id": "UCvqzPm_YnNkfEHpm3SEMJMQ",
         "instagram": "TomColeOK04",
         "bluesky": [],
@@ -17840,7 +17902,9 @@
       "social": {
         "twitter": "CongBoyle",
         "facebook": "CongressmanBoyle",
+        "youtube": "congressmanboyle",
         "youtube_id": "UCMP_Anj7lz4eZuSh8GwFqQQ",
+        "mastodon": "@CongBoyle@mastodon.world",
         "bluesky": [],
         "threads": []
       },
@@ -17886,6 +17950,7 @@
         "twitter": "RepDwightEvans",
         "facebook": "RepDwightEvans",
         "instagram": "repdwightevans",
+        "mastodon": "@repdwightevans@mastodon.world",
         "bluesky": [],
         "threads": []
       },
@@ -17929,7 +17994,7 @@
       "social": {
         "twitter": "RepDean",
         "facebook": "RepMadeleineDean",
-        "youtube": "UCHj4veUyhPzzOW-Jvn7MqUg",
+        "youtube_id": "UCHj4veUyhPzzOW-Jvn7MqUg",
         "instagram": "repmadeleinedean",
         "bluesky": [],
         "threads": []
@@ -18014,7 +18079,7 @@
       "social": {
         "twitter": "RepHoulahan",
         "facebook": "RepChrissyHoulahan",
-        "youtube": "UCGydnnhsUZqFBscmcWcT-zQ",
+        "youtube_id": "UCGydnnhsUZqFBscmcWcT-zQ",
         "instagram": "repchrissyhoulahan",
         "bluesky": [],
         "threads": []
@@ -18141,7 +18206,7 @@
       "social": {
         "twitter": "RepSummerLee",
         "facebook": "RepSummerLee",
-        "youtube": "UCqQJ44qlkVxWV5N12YeacyA",
+        "youtube_id": "UCqQJ44qlkVxWV5N12YeacyA",
         "instagram": "repsummerlee",
         "bluesky": [],
         "threads": []
@@ -18314,7 +18379,7 @@
       },
       "social": {
         "twitter": "MikeKellyPA",
-        "facebook": "191056827594903",
+        "facebook": "mikekellypa",
         "youtube": "repmikekelly",
         "youtube_id": "UCoz6u3ooQxoijsWvhoQ0D-A",
         "bluesky": [],
@@ -18688,7 +18753,7 @@
       "social": {
         "twitter": "RepRalphNorman",
         "facebook": "RepRalphNorman",
-        "youtube": "UCVVIZjUpGRB1pgQGDBVBU8Q",
+        "youtube_id": "UCVVIZjUpGRB1pgQGDBVBU8Q",
         "instagram": "repralphnorman",
         "bluesky": [],
         "threads": []
@@ -18734,7 +18799,7 @@
       },
       "social": {
         "twitter": "RepJamesClyburn",
-        "facebook": "jameseclyburn",
+        "facebook": "repjamesclyburn",
         "youtube": "repjamesclyburn",
         "youtube_id": "UCIyU_UA_JEa14gvAwhquKqg",
         "instagram": "repjamesclyburn",
@@ -18775,7 +18840,7 @@
       "social": {
         "twitter": "RepRussellFry",
         "facebook": "reprussellfry",
-        "youtube": "@reprussellfry",
+        "youtube": "reprussellfry",
         "instagram": "reprussellfry",
         "bluesky": [],
         "threads": []
@@ -19054,6 +19119,10 @@
         "wikipedia": "Matt Van Epps"
       },
       "social": {
+        "twitter": "repvanepps",
+        "facebook": "RepVanEpps",
+        "youtube_id": "UChI1UwZkFRh_Fctl9Ah5z8A",
+        "instagram": "repvaneppstn",
         "bluesky": [],
         "threads": []
       },
@@ -19185,7 +19254,7 @@
       "social": {
         "twitter": "RepNateMoran",
         "facebook": "RepNateMoran",
-        "youtube": "@RepNateMoran",
+        "youtube": "RepNateMoran",
         "instagram": "RepNateMoran",
         "bluesky": [],
         "threads": []
@@ -19226,7 +19295,7 @@
       "social": {
         "twitter": "RepDanCrenshaw",
         "facebook": "RepDanCrenshaw",
-        "youtube": "UC2XDiCjAHtJqnSEzrHAY5IQ",
+        "youtube_id": "UC2XDiCjAHtJqnSEzrHAY5IQ",
         "instagram": "dancrenshawtx",
         "bluesky": [],
         "threads": []
@@ -19346,7 +19415,7 @@
         "icpsr": 21925
       },
       "social": {
-        "youtube": "UCaEs0pYlL_1cLlPBHfl0RIg",
+        "youtube_id": "UCaEs0pYlL_1cLlPBHfl0RIg",
         "bluesky": [],
         "threads": []
       },
@@ -19434,7 +19503,7 @@
       "social": {
         "twitter": "RepFletcher",
         "facebook": "RepFletcher",
-        "youtube": "UCIWDLoDPvawP118TNWi-9rg",
+        "youtube_id": "UCIWDLoDPvawP118TNWi-9rg",
         "instagram": "repfletcher",
         "bluesky": [],
         "threads": []
@@ -19603,7 +19672,7 @@
       "social": {
         "twitter": "RepPfluger",
         "facebook": "RepAugustPfluger",
-        "youtube": "UC8bJT16wpa7co50ELvpMTTg",
+        "youtube_id": "UC8bJT16wpa7co50ELvpMTTg",
         "instagram": "repaugustpfluger",
         "bluesky": [],
         "threads": []
@@ -19772,7 +19841,7 @@
       "social": {
         "twitter": "RepEscobar",
         "facebook": "RepEscobar",
-        "youtube": "UC46TX2P8K0CA_4gZv8_R2Og",
+        "youtube_id": "UC46TX2P8K0CA_4gZv8_R2Og",
         "instagram": "repescobar",
         "bluesky": [],
         "threads": []
@@ -19815,7 +19884,7 @@
       "social": {
         "twitter": "PeteSessions",
         "facebook": "petesessions",
-        "youtube": "@congressmanpetesessions",
+        "youtube": "congressmanpetesessions",
         "instagram": "congressmanpetesessions",
         "bluesky": [],
         "threads": []
@@ -19851,6 +19920,9 @@
         "wikipedia": "Christian Menefee"
       },
       "social": {
+        "twitter": "RepCDMenefee",
+        "facebook": "repcdmenefee",
+        "instagram": "repcdmenefee",
         "bluesky": [],
         "threads": []
       },
@@ -19890,8 +19962,8 @@
       },
       "social": {
         "twitter": "RepArrington",
-        "facebook": "JodeyArrington",
-        "youtube": "UC3lif8TFPOe-tJ2-pE4Rp7Q",
+        "facebook": "repjodeyarrington",
+        "youtube_id": "UC3lif8TFPOe-tJ2-pE4Rp7Q",
         "instagram": "repjodeyarrington",
         "bluesky": [],
         "threads": []
@@ -19933,7 +20005,7 @@
       },
       "social": {
         "twitter": "JoaquinCastrotx",
-        "facebook": "326420614138023",
+        "facebook": "joaquincastrotx",
         "youtube": "JoaquinCastroTX",
         "youtube_id": "UCsRxWnFdRiV2od1O5v5nEeQ",
         "instagram": "joaquincastrotx",
@@ -20179,10 +20251,10 @@
         "cspan": 10322
       },
       "social": {
-        "twitter": "RepCloudTX",
-        "facebook": "RepCloudTX",
+        "twitter": "RepMichaelCloud",
+        "facebook": "repmichaelcloud",
         "youtube": "RepCloudTX",
-        "instagram": "repcloudtx",
+        "instagram": "repmichaelcloud",
         "bluesky": [],
         "threads": []
       },
@@ -20223,7 +20295,7 @@
       },
       "social": {
         "twitter": "RepCuellar",
-        "facebook": "152569121550",
+        "facebook": "repcuellar",
         "youtube": "henrycuellar",
         "youtube_id": "UCVgEOdJx3tyILO9EjZ-heEQ",
         "instagram": "RepCuellar",
@@ -20576,7 +20648,7 @@
       },
       "social": {
         "twitter": "RepLloydDoggett",
-        "facebook": "lloyddoggett",
+        "facebook": "replloyddoggett",
         "youtube": "doggett",
         "youtube_id": "UCN-kiLKyHPcfRVZ28sAHS_g",
         "instagram": "replloyddoggett",
@@ -20620,7 +20692,7 @@
         "wikipedia": "Wesley Hunt"
       },
       "social": {
-        "twitter": "RepWesleyHunt",
+        "twitter": "RepWPH",
         "facebook": "RepWesleyHunt",
         "instagram": "repwph",
         "bluesky": [],
@@ -20659,7 +20731,7 @@
       "social": {
         "twitter": "RepBlakeMoore",
         "facebook": "RepBlakeMoore",
-        "youtube": "@RepBlakeMoore",
+        "youtube": "RepBlakeMoore",
         "instagram": "repblakemoore",
         "bluesky": [],
         "threads": []
@@ -20699,7 +20771,7 @@
       "social": {
         "twitter": "RepMaloyUtah",
         "facebook": "61555755717517",
-        "youtube": "@RepCelesteMaloy",
+        "youtube": "RepCelesteMaloy",
         "instagram": "RepCelesteMaloy",
         "bluesky": [],
         "threads": []
@@ -20781,7 +20853,7 @@
       "social": {
         "twitter": "RepBurgessOwens",
         "facebook": "CongressmanBurgessOwens",
-        "youtube": "UCxeB7xjbLDJM9Yw6brXsX6Q",
+        "youtube_id": "UCxeB7xjbLDJM9Yw6brXsX6Q",
         "instagram": "repburgessowens",
         "bluesky": [],
         "threads": []
@@ -20955,7 +21027,7 @@
       "social": {
         "twitter": "RepBenCline",
         "facebook": "RepBenCline",
-        "youtube": "@congressmanbencline8000",
+        "youtube": "congressmanbencline8000",
         "instagram": "repbencline",
         "bluesky": [],
         "threads": []
@@ -21046,6 +21118,7 @@
       "social": {
         "twitter": "RepDonBeyer",
         "facebook": "RepDonBeyer",
+        "youtube": "RepDonBeyer",
         "youtube_id": "UCPJGVbOVcAVGiBwq8qr_T9w",
         "instagram": "repdonbeyer",
         "mastodon": "@RepDonBeyer@mas.to",
@@ -21180,6 +21253,11 @@
         "wikipedia": "James Walkinshaw"
       },
       "social": {
+        "twitter": "Rep_Walkinshaw",
+        "facebook": "RepJamesWalkinshaw",
+        "youtube": "repwalkinshaw",
+        "youtube_id": "UCvpzwNyuu1xsJNpbrfB9Zrw",
+        "instagram": "rep_walkinshaw",
         "bluesky": [
           "repwalkinshaw.bsky.social"
         ],
@@ -21262,7 +21340,8 @@
       "social": {
         "twitter": "RepBeccaB",
         "facebook": "repbeccab",
-        "youtube": "YouTubeChannelID",
+        "youtube": "repbeccab",
+        "youtube_id": "UCMC34yudOdRW3VNzocAlhtw",
         "instagram": "repbeccab",
         "bluesky": [],
         "threads": []
@@ -21485,6 +21564,10 @@
         "wikipedia": "Emily Randall"
       },
       "social": {
+        "facebook": "RepEmilyRandall",
+        "youtube": "CongresswomanEmilyRandall",
+        "youtube_id": "UCXN0DLTU3Xg2nQxw3rZqhvA",
+        "instagram": "repemilyrandall",
         "bluesky": [
           "repemilyrandall.bsky.social"
         ],
@@ -21531,6 +21614,7 @@
       "social": {
         "twitter": "RepJayapal",
         "facebook": "RepJayapal",
+        "youtube": "repjayapal",
         "youtube_id": "UCmyD0_-2Oowkfwc_Raghclw",
         "instagram": "repjayapal",
         "mastodon": "@RepJayapal@mastodon.social",
@@ -21620,7 +21704,7 @@
       "social": {
         "twitter": "RepAdamSmith",
         "facebook": "RepAdamSmith",
-        "youtube": "CongressmanAdamSmith",
+        "youtube": "repadamsmith",
         "youtube_id": "UCcrHso483LOfC6WwDnzAh-g",
         "instagram": "repadamsmith",
         "bluesky": [],
@@ -21666,6 +21750,7 @@
         "twitter": "RepStricklandWA",
         "facebook": "RepStricklandWA",
         "instagram": "repstricklandwa",
+        "mastodon": "@RepStricklandWA@mastodon.social",
         "bluesky": [],
         "threads": []
       },
@@ -22067,7 +22152,9 @@
       "chamber": "S",
       "state": "SC",
       "race": "S-SC",
-      "ids": {},
+      "ids": {
+        "wikidata": "Q90094834"
+      },
       "social": {
         "bluesky": [],
         "threads": []
@@ -22143,7 +22230,9 @@
       "chamber": "H",
       "state": "FL",
       "race": "H-FL-22",
-      "ids": {},
+      "ids": {
+        "wikidata": "Q136163054"
+      },
       "social": {
         "bluesky": [],
         "threads": []
@@ -22880,27 +22969,6 @@
       "legiscan": null
     },
     {
-      "id": "tedford",
-      "name": "Mark Tedford",
-      "short": "Tedford",
-      "bioguide": null,
-      "lis": null,
-      "fecCand": null,
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "OK",
-      "district": 1,
-      "race": null,
-      "elect": true,
-      "stateLeg": "OK",
-      "stateLegYears": [
-        2022,
-        2026
-      ],
-      "openstates": null,
-      "legiscan": null
-    },
-    {
       "id": "rabb",
       "name": "Chris Rabb",
       "short": "Rabb",
@@ -23046,6 +23114,40 @@
       ],
       "openstates": null,
       "legiscan": null
+    },
+    {
+      "id": "tedford",
+      "name": "Mark Tedford",
+      "short": "Tedford",
+      "bioguide": "T000493",
+      "lis": null,
+      "fecCand": "H6OK01235",
+      "fecCmte": null,
+      "chamber": "H",
+      "state": "OK",
+      "district": 1,
+      "race": null,
+      "basic": true,
+      "stateLeg": "OK",
+      "stateLegYears": [
+        2022,
+        2026
+      ],
+      "openstates": null,
+      "legiscan": null,
+      "ids": {
+        "govtrack": 456789,
+        "wikidata": "Q111709692",
+        "ballotpedia": "Mark Tedford",
+        "wikipedia": "Mark Tedford"
+      },
+      "social": {
+        "bluesky": [],
+        "threads": []
+      },
+      "inOffice": true,
+      "official": null,
+      "campaignSite": null
     }
   ],
   "selectedVotes": [
@@ -23544,6 +23646,7 @@
     "119-hr-1834",
     "119-hr-1968",
     "119-hr-22",
+    "119-hr-2347",
     "119-hr-2550",
     "119-hr-2913",
     "119-hr-3633",

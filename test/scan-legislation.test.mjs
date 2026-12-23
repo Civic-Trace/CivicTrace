@@ -63,6 +63,8 @@ test('the index keeps every name and the steps that move a bill',()=>{
   assert.deepEqual(floorSteps([{actionDate:'2020-01-01',text:'Resolving differences -- House actions: On motion that the House disagree to the Senate amendment, and request a conference Agreed to without objection.'}]),[],'asking for a conference doesn\'t clear a bill');
   assert.equal(floorSteps([{actionDate:'2020-01-01',text:'Resolving differences -- Senate actions: Senate agreed to the House amendment to the Senate amendment by Unanimous Consent.'}])[0].what,'agreed');
   assert.equal(floorSteps([{actionDate:'2020-01-01',text:'Vetoed by President.'}])[0].what,'vetoed');
+  assert.equal(floorSteps([{actionDate:'2017-12-22',type:'BecameLaw',text:'Signed by President.'}])[0].what,'law','2017 laws read "Signed by President." (the Tax Cuts and Jobs Act)');
+  assert.deepEqual(floorSteps([{actionDate:'2017-12-22',type:'President',text:'Signed by President.'}]),[],'only the BecameLaw action is the signing');
 });
 
 test('BAAJA is caught: renamed, the Senate bill it carries, its old name kept, and the suggested short form',()=>{

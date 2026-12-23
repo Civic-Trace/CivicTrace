@@ -211,6 +211,7 @@ const cleanQuote=s=>String(s||'').replace(/^\s*["“]+|["”]+\s*$/g,'').trim();
 // as a scored promise/check with both source links in that person's full promise file.
 export function reviewedFinderCheck(id,decision){
   const s=decision?.statement,status=FINDER_STATUS[s?.assessment],said=s?.said,did=s?.did;
+  if(decision?.auto&&s?.assessment==='contradiction')return null;// a finder "broken" counts only after a person has reviewed it (Dec. 22, 2026)
   if(!s?.promise||s.debate||!status||!validDay(said?.date)||!validUrl(said?.src?.u)||!did?.text||!validUrl(did?.src?.u))return null;
   return {key:`finder:${id}`,qs:[],quote:cleanQuote(said.text),date:said.date,url:said.src.u,where:said.src.t||'Reviewed public statement',kind:'check',
     status,rule:'reviewed',why:s.note||`Reviewed as ${status}.`,reviewed:validDay(decision.at)?decision.at:null,acts:[],before:[],beforeN:0,

@@ -43,13 +43,13 @@ test('the directory builders leave out the removed members though the official r
   const config={people:[]},research={members:[],cands:[],featured:[]};
   const h=addMembers([rep('F000466','Fitzpatrick'),rep('X000001','Keeps')],config,research,R.bioguides);
   assert.deepEqual(h.members.map(m=>m.bioguide),['X000001']);assert.ok(!config.people.some(p=>p.bioguide==='F000466'));
-  assert.deepEqual(h.lostSeats,[{state:'PA',district:1,party:null,until:'2027-01-03'}],'their seat stays on the seating chart until the term ends, with no name');
+  assert.deepEqual(h.lostSeats,[{state:'PA',district:1,party:null,until:'2027-01-03',name:'A Fitzpatrick',bioguide:'F000466'}],'their seat stays on the seating chart and the House page until the term ends, with their name but no profile');
   const sen=(bioguide,last)=>({id:{bioguide,fec:[],lis:'S1'},name:{first:'A',last},terms:term('sen','ME')});
   const s=addSenators([sen('C001035','Collins'),sen('K000383','King')],{people:[]},research,R.bioguides);
-  assert.deepEqual(s.senators.map(m=>m.bioguide),['K000383']);assert.deepEqual(s.lostSeats,[{state:'ME',party:null,until:'2027-01-03'}]);
+  assert.deepEqual(s.senators.map(m=>m.bioguide),['K000383']);assert.deepEqual(s.lostSeats,[{state:'ME',party:null,until:'2027-01-03',name:'A Collins',bioguide:'C001035'}]);
   // Taking someone out of a directory file moves their seat to lostSeats, once.
   const d={members:[{id:'fitzpatrick',bioguide:'F000466',name:'Brian Fitzpatrick',state:'PA',district:1,party:'R',termEnd:'2027-01-03'},{id:'keeps',bioguide:'X000001',state:'PA',district:2,party:'D'}]};
-  assert.equal(moveToLost(d,'members',R),1);assert.deepEqual(d.lostSeats,[{state:'PA',district:1,party:'R',until:'2027-01-03'}]);assert.deepEqual(d.members.map(m=>m.id),['keeps']);
+  assert.equal(moveToLost(d,'members',R),1);assert.deepEqual(d.lostSeats,[{state:'PA',district:1,party:'R',until:'2027-01-03',name:'Brian Fitzpatrick',bioguide:'F000466'}]);assert.deepEqual(d.members.map(m=>m.id),['keeps']);
   d.members.push({id:'fitzpatrick',bioguide:'F000466',state:'PA',district:1,party:'R',termEnd:'2027-01-03'});moveToLost(d,'members',R);assert.equal(d.lostSeats.length,1,'not twice');
   assert.equal(lostSeatOf({state:'OH',party:'R',termEnd:'2026-11-03'}).until,null,'an appointed senator\'s term "ends" on the special election\'s day, but they serve until the winner is sworn in');
 });
@@ -73,10 +73,11 @@ test('the home filters: the Senate and the House as they sit from Jan. 3, 2027, 
   assert.match(fs.readFileSync(new URL('../public/remake.css',import.meta.url),'utf8'),/\.chip\.ch\.elect \{ background: #f2c94c;/);
   assert.match(app,/if\(won&&won!==now\)return `Won /,'a member who won a new district says so');
   assert.match(fs.readFileSync(new URL('../public/boot.js',import.meta.url),'utf8'),/fetch\('\/house-seats\.json'/);
-  // The data behind it: the next Senate is the 65 senators not up in 2026 and the 35 winners of 2026's races.
+  // The data behind it: the next Senate is the senators not up in 2026 and the 35 winners of 2026's races. 67 senators have a term past 2026:
+  // the 65 from before, and Ashley Moody (her special election's term began Nov. 4) and Sherrod Brown (sworn in Dec. 15), both also winners of a 2026 race.
   const D=read('public/research.json'),S=read('public/senate.json');
   const up=S.senators.filter(m=>Number(m.nextElection)>2026).length,senateRaces=[...D.races,...D.liteRaces].filter(r=>r.chamber==='S');
-  assert.equal(up,65);assert.equal(senateRaces.length,35);assert.ok(senateRaces.every(r=>r.result?.winner),'every 2026 Senate race called (Alaska on Nov. 17)');
+  assert.equal(up,67);assert.equal(senateRaces.length,35);assert.ok(senateRaces.every(r=>r.result?.winner),'every 2026 Senate race called (Alaska on Nov. 17)');
   // The House: every seat's winner is someone on the site, once, or the seat waits.
   const seats=read('public/house-seats.json').seats,ids=Object.values(seats).map(x=>x.id).filter(Boolean);
   assert.equal(Object.keys(seats).length,435);assert.equal(new Set(ids).size,ids.length,'nobody holds two seats');

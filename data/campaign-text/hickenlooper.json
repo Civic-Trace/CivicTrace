@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "hickenlooper",
  "name": "John W. Hickenlooper",
- "built": "2026-12-20",
+ "built": "2026-12-22",
  "sites": [
   "https://hickenlooper.com/"
  ],
@@ -114,8 +114,23 @@
     }
    ],
    "notSaved": [
-    "https://hickenlooper.com/issues/voting-rights"
+    "https://hickenlooper.com/issues/voting-rights",
+    "https://hickenlooper.com/issues/veterans"
    ],
+   "unread": [
+    "https://hickenlooper.com/issues/lgbtq",
+    "https://hickenlooper.com/issues/education",
+    "https://hickenlooper.com/as-gardner-lies-on-health-care-hickenlooper-launches-website-exposing-gardners-long-record-of-gutting-coverage-for-people-with-pre-existing-conditions",
+    "https://hickenlooper.com/fact-check-mitch-mcconnells-super-pac-tries-to-distract-from-senator-gardners-awful-health-care-record",
+    "https://hickenlooper.com/fact-check-secret-money-republican-group-launches-misleading-attack-ad-to-distract-from-gardners-record",
+    "https://hickenlooper.com/hickenlooper-calls-on-gardner-to-stop-supporting-plan-to-slash-unemployment-insurance-for-330k-coloradans",
+    "https://hickenlooper.com/hickenlooper-unveils-covid-19-economic-recovery-plan-during-roundtable-with-women-business-leaders",
+    "https://hickenlooper.com/new-spanish-ad-former-senator-ken-salazar-says-hickenlooper-always-stands-with-colorado",
+    "https://hickenlooper.com/issues/national-security-veterans",
+    "https://hickenlooper.com/issues/protecting-our-democracy"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -213,6 +228,16 @@
      "text": "October 14, 2020\n## “Es mi orgullo andar con John porque él siempre andará con nosotros”\nToday, Hickenlooper for Colorado released a new Spanish-language TV ad, “Andar,” in which former Senator Ken Salazar recognizes John Hickenlooper’s loyalty to all Coloradans on expanding health care coverage, growing the economy, and creating jobs, while dismissing the false Republican attacks against Hickenlooper.\nSALAZAR: Mi Padre me enseñó, “Dime con quién andas y te diré quien eres”.\nJohn Hickenlooper anda con los que necesitan seguro de salud.\nÉl siempre anda con los trabajadores. Colorado tuvo la mejor economía en la nación.\nYo he visto los ataques contra John. ¡Son mentiras! Yo conozco a John como mi hermano. Él es hombre honorable.\nEs mi orgullo andar con John porque él siempre andará con nosotros.\nHICKENLOOPER: Soy John Hickenlooper. Yo apruebo este mensaje.\nSALAZAR: My dad taught me, “tell me who you’re with and I’ll tell you who you are.”\nJohn Hickenlooper stands with those who need health care.\nHe always stands with workers. Colorado had the best economy in the country.\nI’ve seen the attacks against John. They are lies! I know John as if he were my brother. He is an honorable man.\nI’m proud to stand with him because I know he’ll always stand with us. HICKENLOOPER: I’m John Hickenlooper. I approve this message.\nBy providing your cell phone number you consent to receive 10 or more recurring updates or donation asks each month from Hickenlooper for Colorado by automated text message. Txt HELP for help, STOP to end. Msg&Data rates may apply. Privacy Policy. Terms of Service.\n## If you've saved your information with ActBlue Express, your donation will go through immediately."
     }
    ],
+   "unread": [
+    "https://hickenlooper.com/issue-type/economy",
+    "https://hickenlooper.com/issue-type/environment",
+    "https://hickenlooper.com/issue-type/healthcare",
+    "https://hickenlooper.com/issue-type/safety",
+    "https://hickenlooper.com/issue-type/trump",
+    "https://action.hickenlooper.com/a/no-more-spending-for-the-maga-agenda"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": [
     {
      "date": "2026-10-30",

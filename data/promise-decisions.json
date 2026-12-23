@@ -3936,41 +3936,6 @@
    }
   }
  },
- "boozman|115-sjres-54|support": {
-  "decision": "contradiction",
-  "at": "2026-12-20",
-  "auto": true,
-  "waiting": "basic profile",
-  "person": "boozman",
-  "statement": {
-   "topic": "A joint resolution to direct the removal of United States Armed Forces from hostilities in the Republic of Yemen that have not been authorized by Congress. (S.J.Res. 54)",
-   "said": {
-    "text": "\"That is why I support this bill.\"",
-    "date": "2018-03-20",
-    "src": {
-     "t": "Congressional Record, March 20, 2018: S.J. Res. 54--Motion to Discharge--Continued",
-     "u": "https://www.govinfo.gov/app/details/CREC-2018-03-20/CREC-2018-03-20-pt1-PgS1813-2"
-    }
-   },
-   "did": {
-    "text": "Voted Nay on joint resolution of S.J.Res. 54, A joint resolution to direct the removal of United States Armed Forces from hostilities in the Republic of Yemen that have not been authorized by Congress. (Dec 13, 2018). Also voted Nay on amendment (Dec 13, 2018); voted Yea on amendment (Dec 13, 2018); voted Yea on amendment (Dec 13, 2018).",
-    "date": "2018-12-13",
-    "src": {
-     "t": "Senate roll call 115-2-266",
-     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00266.htm"
-    }
-   },
-   "assessment": "contradiction",
-   "note": "Voted Nay (joint resolution, Dec 13, 2018), the opposite of the statement.",
-   "found": {
-    "by": "promise finder",
-    "source": "floor",
-    "link": "named",
-    "reviewed": "2026-12-20",
-    "auto": true
-   }
-  }
- },
  "boozman|116-hr-748|support": {
   "decision": "consistent",
   "at": "2026-12-20",
@@ -3998,41 +3963,6 @@
    "assessment": "consistent",
    "note": "Voted Yea (passage of the bill, Mar 25, 2020), as the statement said they would.",
    "debate": true,
-   "found": {
-    "by": "promise finder",
-    "source": "youtube",
-    "link": "named",
-    "reviewed": "2026-12-20",
-    "auto": true
-   }
-  }
- },
- "boozman|117-hr-3684|support": {
-  "decision": "contradiction",
-  "at": "2026-12-20",
-  "auto": true,
-  "waiting": "basic profile",
-  "person": "boozman",
-  "statement": {
-   "topic": "Infrastructure Investment and Jobs Act (H.R. 3684)",
-   "said": {
-    "text": "\"Boozman Calls for Bipartisan Infrastructure Package\"",
-    "date": "2021-04-21",
-    "src": {
-     "t": "YouTube video: Boozman Calls for Bipartisan Infrastructure Package",
-     "u": "https://www.youtube.com/watch?v=sbmUHBD8kSQ"
-    }
-   },
-   "did": {
-    "text": "Voted Nay on passage of H.R. 3684, Infrastructure Investment and Jobs Act (Aug 10, 2021). Also voted Nay on motion (Aug 8, 2021); voted Nay on amendment (Aug 8, 2021); voted Nay on cloture motion (Aug 8, 2021).",
-    "date": "2021-08-10",
-    "src": {
-     "t": "Senate roll call 117-1-314",
-     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00314.htm"
-    }
-   },
-   "assessment": "contradiction",
-   "note": "Voted Nay (passage, Aug 10, 2021), the opposite of the statement.",
    "found": {
     "by": "promise finder",
     "source": "youtube",
@@ -4157,11 +4087,6 @@
  },
  "brown|115-s-2155|oppose": {
   "decision": "consistent",
-  "at": "2026-11-28",
-  "auto": true
- },
- "brown|115-s-2155|support": {
-  "decision": "contradiction",
   "at": "2026-11-28",
   "auto": true
  },
@@ -6036,9 +5961,10 @@
   "auto": true
  },
  "castor|117-s-2938|support": {
-  "decision": "consistent",
-  "at": "2026-11-28",
-  "auto": true
+  "decision": "left out",
+  "why": "Reviewed Dec. 22, 2026: the statement is about a courthouse-naming bill; S. 2938 was later used for the Bipartisan Safer Communities Act, a different measure.",
+  "at": "2026-12-22",
+  "by": "Claude"
  },
  "castor|118-hr-1|oppose": {
   "decision": "unclear",
@@ -6406,41 +6332,6 @@
    },
    "assessment": "consistent",
    "note": "Voted Yea (joint resolution, Dec 13, 2018), as the statement said they would.",
-   "found": {
-    "by": "promise finder",
-    "source": "floor",
-    "link": "named",
-    "reviewed": "2026-12-20",
-    "auto": true
-   }
-  }
- },
- "cmurphy|116-s-47|oppose": {
-  "decision": "contradiction",
-  "at": "2026-12-20",
-  "auto": true,
-  "waiting": "basic profile",
-  "person": "cmurphy",
-  "statement": {
-   "topic": "Natural Resources Management Act (S. 47)",
-   "said": {
-    "text": "\"I opposed it then, as I oppose it now.\"",
-    "date": "2019-01-31",
-    "src": {
-     "t": "Congressional Record, January 31, 2019: Natural Resources Management Act--Motion to Proceed",
-     "u": "https://www.govinfo.gov/app/details/CREC-2019-01-31/CREC-2019-01-31-pt1-PgS777"
-    }
-   },
-   "did": {
-    "text": "Voted Yea on passage of the bill of S. 47, Natural Resources Management Act (Feb 12, 2019). Also voted Yea on motion to table (Feb 7, 2019); voted Yea on motion to table (Feb 11, 2019); voted Yea on cloture motion (Feb 11, 2019).",
-    "date": "2019-02-12",
-    "src": {
-     "t": "Senate roll call 116-1-22",
-     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00022.htm"
-    }
-   },
-   "assessment": "contradiction",
-   "note": "Voted Yea (passage of the bill, Feb 12, 2019), the opposite of the statement.",
    "found": {
     "by": "promise finder",
     "source": "floor",
@@ -7241,42 +7132,6 @@
     "source": "floor",
     "link": "subject",
     "reviewed": "2026-12-21",
-    "auto": true
-   }
-  }
- },
- "cornyn|115-sjres-54|support": {
-  "decision": "contradiction",
-  "at": "2026-12-20",
-  "auto": true,
-  "waiting": "basic profile",
-  "person": "cornyn",
-  "statement": {
-   "topic": "A joint resolution to direct the removal of United States Armed Forces from hostilities in the Republic of Yemen that have not been authorized by Congress. (S.J.Res. 54)",
-   "said": {
-    "text": "\"We will be better informed, we will be better prepared, and we will be better able to prevent unintended consequences from taking a rash action like voting for the resolution today.\"",
-    "date": "2018-03-20",
-    "src": {
-     "t": "Congressional Record, March 20, 2018: S.J. Res. 54--Motion to Discharge",
-     "u": "https://www.govinfo.gov/app/details/CREC-2018-03-20/CREC-2018-03-20-pt1-PgS1801-4"
-    }
-   },
-   "did": {
-    "text": "Voted Nay on joint resolution of S.J.Res. 54, A joint resolution to direct the removal of United States Armed Forces from hostilities in the Republic of Yemen that have not been authorized by Congress. (Dec 13, 2018). Also voted Nay on amendment (Dec 13, 2018); voted Yea on amendment (Dec 13, 2018); voted Yea on amendment (Dec 13, 2018).",
-    "date": "2018-12-13",
-    "src": {
-     "t": "Senate roll call 115-2-266",
-     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00266.htm"
-    }
-   },
-   "assessment": "contradiction",
-   "note": "Voted Nay (joint resolution, Dec 13, 2018), the opposite of the statement.",
-   "promise": true,
-   "found": {
-    "by": "promise finder",
-    "source": "floor",
-    "link": "named",
-    "reviewed": "2026-12-20",
     "auto": true
    }
   }
@@ -15063,41 +14918,6 @@
    }
   }
  },
- "hassan|119-hr-1|support": {
-  "decision": "contradiction",
-  "at": "2026-12-20",
-  "auto": true,
-  "waiting": "basic profile",
-  "person": "hassan",
-  "statement": {
-   "topic": "One Big Beautiful Bill Act (H.R. 1)",
-   "said": {
-    "text": "\"I support a bill with real tax cuts for the middle class and small businesses, unlike the token measures included in this bill.\"",
-    "date": "2025-06-28",
-    "src": {
-     "t": "Congressional Record, June 28, 2025: H.R. 1",
-     "u": "https://www.govinfo.gov/app/details/CREC-2025-06-28/CREC-2025-06-28-pt1-PgS3663-3"
-    }
-   },
-   "did": {
-    "text": "Voted Nay on amendment of H.R. 1, One Big Beautiful Bill Act (Jul 1, 2025). Also voted Yea on amendment (Jul 1, 2025); voted Yea on amendment (Jul 1, 2025); voted Nay on amendment (Jul 1, 2025).",
-    "date": "2025-07-01",
-    "src": {
-     "t": "Senate roll call 119-1-371",
-     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00371.htm"
-    }
-   },
-   "assessment": "contradiction",
-   "note": "Voted Nay (passage, Jul 1, 2025), the opposite of the statement.",
-   "found": {
-    "by": "promise finder",
-    "source": "floor",
-    "link": "named",
-    "reviewed": "2026-12-20",
-    "auto": true
-   }
-  }
- },
  "hawley|117-pn-220|oppose": {
   "decision": "consistent",
   "at": "2026-12-20",
@@ -17066,11 +16886,6 @@
   "at": "2026-12-17",
   "auto": true
  },
- "kaptur|116-hr-925|oppose": {
-  "decision": "contradiction",
-  "at": "2026-12-05",
-  "auto": true
- },
  "kaptur|116-hres-1129|support": {
   "decision": "consistent",
   "at": "2026-12-17",
@@ -18772,42 +18587,6 @@
    },
    "assessment": "consistent",
    "note": "Voted Nay (passage, Aug 10, 2021), as the statement said they would.",
-   "promise": true,
-   "found": {
-    "by": "promise finder",
-    "source": "floor",
-    "link": "named",
-    "reviewed": "2026-12-20",
-    "auto": true
-   }
-  }
- },
- "lee|117-hr-3684|support": {
-  "decision": "contradiction",
-  "at": "2026-12-20",
-  "auto": true,
-  "waiting": "basic profile",
-  "person": "lee",
-  "statement": {
-   "topic": "Infrastructure Investment and Jobs Act (H.R. 3684)",
-   "said": {
-    "text": "\"It has taken them 4 months to come up with it, and even though I have got grave concerns with the legislation and can't fathom a circumstance in which I will vote for it--although that said, that remains to be seen, depending on what we are able to change about it.\"",
-    "date": "2021-08-01",
-    "src": {
-     "t": "Congressional Record, August 1, 2021: Invest in America Act",
-     "u": "https://www.govinfo.gov/app/details/CREC-2021-08-01/CREC-2021-08-01-pt1-PgS5240-4"
-    }
-   },
-   "did": {
-    "text": "Voted Nay on passage of H.R. 3684, Infrastructure Investment and Jobs Act (Aug 10, 2021). Also voted Nay on motion (Aug 8, 2021); voted Nay on amendment (Aug 8, 2021); voted Nay on cloture motion (Aug 8, 2021).",
-    "date": "2021-08-10",
-    "src": {
-     "t": "Senate roll call 117-1-314",
-     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00314.htm"
-    }
-   },
-   "assessment": "contradiction",
-   "note": "Voted Nay (passage, Aug 10, 2021), the opposite of the statement.",
    "promise": true,
    "found": {
     "by": "promise finder",
@@ -25968,42 +25747,6 @@
    }
   }
  },
- "sanders|115-sjres-54|oppose": {
-  "decision": "contradiction",
-  "at": "2026-12-20",
-  "auto": true,
-  "waiting": "basic profile",
-  "person": "sanders",
-  "statement": {
-   "topic": "A joint resolution to direct the removal of United States Armed Forces from hostilities in the Republic of Yemen that have not been authorized by Congress. (S.J.Res. 54)",
-   "said": {
-    "text": "\"I hope very much we will vote against Senator Corker's motion to table, and I hope that after we do that, we will vote for the resolution that says it is time for the United States to get out of Yemen.\"",
-    "date": "2018-03-20",
-    "src": {
-     "t": "Congressional Record, March 20, 2018: S.J. Res. 54--Motion to Discharge--Continued",
-     "u": "https://www.govinfo.gov/app/details/CREC-2018-03-20/CREC-2018-03-20-pt1-PgS1813-2"
-    }
-   },
-   "did": {
-    "text": "Voted Yea on joint resolution of S.J.Res. 54, A joint resolution to direct the removal of United States Armed Forces from hostilities in the Republic of Yemen that have not been authorized by Congress. (Dec 13, 2018). Also voted Yea on amendment (Dec 13, 2018); voted Yea on amendment (Dec 13, 2018); voted Nay on amendment (Dec 13, 2018).",
-    "date": "2018-12-13",
-    "src": {
-     "t": "Senate roll call 115-2-266",
-     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00266.htm"
-    }
-   },
-   "assessment": "contradiction",
-   "note": "Voted Yea (joint resolution, Dec 13, 2018), the opposite of the statement.",
-   "promise": true,
-   "found": {
-    "by": "promise finder",
-    "source": "floor",
-    "link": "named",
-    "reviewed": "2026-12-20",
-    "auto": true
-   }
-  }
- },
  "sanders|117-hr-3076|support": {
   "decision": "consistent",
   "at": "2026-12-20",
@@ -26361,41 +26104,6 @@
     "by": "promise finder",
     "source": "floor",
     "link": "subject",
-    "reviewed": "2026-12-20",
-    "auto": true
-   }
-  }
- },
- "schiff|115-hr-695|support": {
-  "decision": "contradiction",
-  "at": "2026-12-20",
-  "auto": true,
-  "waiting": "basic profile",
-  "person": "schiff",
-  "statement": {
-   "topic": "Child Protection Improvements Act of 2017 (H.R. 695)",
-   "said": {
-    "text": "\"Mr. Speaker, I rise today in support of the Child Protection Improvements Act.\"",
-    "date": "2017-05-22",
-    "src": {
-     "t": "Congressional Record, May 22, 2017: Child Protection Improvements Act of 2017",
-     "u": "https://www.govinfo.gov/app/details/CREC-2017-05-22/CREC-2017-05-22-pt1-PgH4409"
-    }
-   },
-   "did": {
-    "text": "Voted Nay on motion to concur in the senate adt to the house adt to the senate adt with adt of H.R. 695, Child Protection Improvements Act of 2017 (Dec 20, 2018). Also voted Nay on motion to concur in the senate amendments with an amendment (Jan 30, 2018).",
-    "date": "2018-12-20",
-    "src": {
-     "t": "House roll call 472, 2018",
-     "u": "https://clerk.house.gov/Votes/2018472"
-    }
-   },
-   "assessment": "contradiction",
-   "note": "Voted Nay (motion to concur in the senate adt to the house adt to the senate adt with adt, Dec 20, 2018), the opposite of the statement.",
-   "found": {
-    "by": "promise finder",
-    "source": "floor",
-    "link": "named",
     "reviewed": "2026-12-20",
     "auto": true
    }
@@ -31888,40 +31596,10 @@
   }
  },
  "warner|115-s-2155|support": {
-  "decision": "consistent",
-  "at": "2026-12-20",
-  "auto": true,
-  "waiting": "basic profile",
-  "person": "warner",
-  "statement": {
-   "topic": "Economic Growth, Regulatory Relief, and Consumer Protection Act (S. 2155)",
-   "said": {
-    "text": "\"Let me be clear that I will do nothing and support no legislation that seriously undermines or cuts back on the provisions and the systemic protections that were put in place by title I and title II and, for that matter, for all of Dodd-Frank, but 8 years later--2 years it took us to do the bill--there is widespread agreement that some of the standards we set in Dodd-Frank needed time for review.\"",
-    "date": "2018-03-06",
-    "src": {
-     "t": "Congressional Record, March 6, 2018: Economic Growth, Regulatory Relief, and Consumer Protection Act--Motion to Proceed--Continued",
-     "u": "https://www.govinfo.gov/app/details/CREC-2018-03-06/CREC-2018-03-06-pt1-PgS1350-2"
-    }
-   },
-   "did": {
-    "text": "Voted Yea on passage of the bill of S. 2155, Economic Growth, Regulatory Relief, and Consumer Protection Act (Mar 14, 2018). Also voted Yea on amendment (Mar 14, 2018); voted Yea on cloture motion (Mar 14, 2018); voted Yea on motion (Mar 14, 2018).",
-    "date": "2018-03-14",
-    "src": {
-     "t": "Senate roll call 115-2-54",
-     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00054.htm"
-    }
-   },
-   "assessment": "consistent",
-   "note": "Voted Yea (passage of the bill, Mar 14, 2018), as the statement said they would.",
-   "promise": true,
-   "found": {
-    "by": "promise finder",
-    "source": "floor",
-    "link": "named",
-    "reviewed": "2026-12-20",
-    "auto": true
-   }
-  }
+  "decision": "left out",
+  "why": "Reviewed Dec. 22, 2026: \"support no legislation that undermines\" is a condition, not a promise to back S. 2155.",
+  "at": "2026-12-22",
+  "by": "Claude"
  },
  "warner|116-hr-1957|unclear": {
   "decision": "unclear",
@@ -32209,42 +31887,6 @@
     "by": "promise finder",
     "source": "floor",
     "link": "subject",
-    "reviewed": "2026-12-20",
-    "auto": true
-   }
-  }
- },
- "warren|115-s-2155|support": {
-  "decision": "contradiction",
-  "at": "2026-12-20",
-  "auto": true,
-  "waiting": "basic profile",
-  "person": "warren",
-  "statement": {
-   "topic": "Economic Growth, Regulatory Relief, and Consumer Protection Act (S. 2155)",
-   "said": {
-    "text": "\"Over the course of this week, I am going to be spending a lot of time on the Senate floor talking about the problems with this bill and how it threatens working families and American taxpayers, but I want to start by looking back to 2008 and the reason we have these rules in the first place.\"",
-    "date": "2018-03-06",
-    "src": {
-     "t": "Congressional Record, March 6, 2018: Economic Growth, Regulatory Relief, and Consumer Protection Act--Motion to Proceed--Continued",
-     "u": "https://www.govinfo.gov/app/details/CREC-2018-03-06/CREC-2018-03-06-pt1-PgS1350-2"
-    }
-   },
-   "did": {
-    "text": "Voted Nay on passage of the bill of S. 2155, Economic Growth, Regulatory Relief, and Consumer Protection Act (Mar 14, 2018). Also voted Nay on amendment (Mar 14, 2018); voted Nay on cloture motion (Mar 14, 2018); voted Nay on motion (Mar 14, 2018).",
-    "date": "2018-03-14",
-    "src": {
-     "t": "Senate roll call 115-2-54",
-     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00054.htm"
-    }
-   },
-   "assessment": "contradiction",
-   "note": "Voted Nay (passage of the bill, Mar 14, 2018), the opposite of the statement.",
-   "promise": true,
-   "found": {
-    "by": "promise finder",
-    "source": "floor",
-    "link": "named",
     "reviewed": "2026-12-20",
     "auto": true
    }
@@ -35101,42 +34743,6 @@
    "note": "Only a procedural vote so far, and it matches: Yea (motion to discharge, Jun 13, 2017).",
    "promise": true,
    "debate": true,
-   "found": {
-    "by": "promise finder",
-    "source": "floor",
-    "link": "named",
-    "reviewed": "2026-12-20",
-    "auto": true
-   }
-  }
- },
- "young|115-sjres-54|oppose": {
-  "decision": "contradiction",
-  "at": "2026-12-20",
-  "auto": true,
-  "waiting": "basic profile",
-  "person": "young",
-  "statement": {
-   "topic": "A joint resolution to direct the removal of United States Armed Forces from hostilities in the Republic of Yemen that have not been authorized by Congress. (S.J.Res. 54)",
-   "said": {
-    "text": "\"Before saying where I am going to come down on today's vote, I wish to discuss why I opposed S.J. Res. 54 in March, what has happened since then, and why I plan to vote the way I do today.\"",
-    "date": "2018-11-28",
-    "src": {
-     "t": "Congressional Record, November 28, 2018: Motion to Discharge--S.J. Res. 54",
-     "u": "https://www.govinfo.gov/app/details/CREC-2018-11-28/CREC-2018-11-28-pt1-PgS7155-4"
-    }
-   },
-   "did": {
-    "text": "Voted Yea on joint resolution of S.J.Res. 54, A joint resolution to direct the removal of United States Armed Forces from hostilities in the Republic of Yemen that have not been authorized by Congress. (Dec 13, 2018). Also voted Yea on amendment (Dec 13, 2018); voted Yea on amendment (Dec 13, 2018); voted Nay on amendment (Dec 13, 2018).",
-    "date": "2018-12-13",
-    "src": {
-     "t": "Senate roll call 115-2-266",
-     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00266.htm"
-    }
-   },
-   "assessment": "contradiction",
-   "note": "Voted Yea (joint resolution, Dec 13, 2018), the opposite of the statement.",
-   "promise": true,
    "found": {
     "by": "promise finder",
     "source": "floor",

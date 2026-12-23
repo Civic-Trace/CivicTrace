@@ -51,7 +51,19 @@ Working Across the Aisle = ½ × 100% × min(1, their share of bills with an oth
 - **Older votes:** roll calls are read from 2018 on. Earlier years can be added with `npm run attendance:build -- --from 2016`.
 - **Committee hearing attendance** isn't counted: there's no complete public record of it. Neither is help for people back home.
 
-## A president: Agenda Enacted (approved Dec. 15, 2026)
+## A president: Pushes on Congress (approved Dec. 22, 2026; replaces Agenda Enacted of Dec. 15, 2026)
 
-- 100% × min(1, the share of White House-supported bills that became law in the term ÷ the median share of the 3 completed terms: Obama 2013–2017, Trump 2017–2021, Biden 2021–2025). Minimum 10 supported bills.
-- Waits (never zero) until every Congress in each term and the statements are read. Days at personal properties are not scored.
+**What it measures:** how often the president wins what they press Congress for, and how hard and how long they pressed for what they lost. It uses only formal, dated, sourced records and works the same for any president.
+
+- **A push** is one bill or joint resolution the White House formally supported (a Statement of Administration Policy that supports it, from the American Presidency Project), or a family of bills that are the same push (`data/president-push-families.json`: the SAVE Act of 2025 and the SAVE America Act of 2026, the 2017-2020 abortion bills, the 2018 and 2019 border-wall bills). Each letter is a dated call. A simple or concurrent resolution can't become law, so it isn't a push. A push with one call counts, for wins and failures alike.
+- **Weight** = 1 + min(2, months from its first to its last call ÷ 6): a push with one call weighs 1, one pressed for six months weighs 2, one pressed for a year or more weighs 3.
+- **Credit:** 1 when any of its bills became law in the term; 0 when every bill is dead (its Congress ended with no law); 0.5 when a law passed part of the specific ask and the families file cites it (the border wall: the White House asked for $5.7 billion on Jan. 23, 2019, and Public Law 116-6 section 230(a)(1) gave $1.375 billion for fencing). A push whose Congress is still sitting is **pending**: it isn't called failed early and has no credit yet.
+- **Push success** = Σ weight × credit ÷ Σ weight over the pushes with an outcome.
+- **Effectiveness** = 100% × min(1, the term's push success ÷ the median of the three completed terms: Obama 2013-2017, Trump 2017-2021, Biden 2021-2025). Minimum 10 pushes with an outcome in each of the four terms.
+- **Waits (never zero):** until every Congress in each term and the statements back to 2013 are read; while any push in the current term is pending (the 119th Congress ends Jan. 3, 2027, and then the pending ones are dead or law). While it waits, the tab shows the range: the score if none of the pending pushes pass, and the score leaving them out.
+- **Evidence kept apart:** executive orders count as a call only if their own text asks Congress to enact a named bill or goal, and none is read in yet. Speeches (State of the Union addresses and joint sessions) are not counted until they are read for all four terms, so every term is held to the same evidence; they are listed in the review file `data/president-pushes.json` only through the letters that name each bill.
+- **Same record for every term:** push success was 37.9% for Obama 2013-2017 (71 pushes), 43.1% for Trump 2017-2021 (80), 25.6% for Biden 2021-2025 (129); median 37.9%.
+- **Days at personal properties are not scored.**
+
+**Bill files and the first-term count (fixed Dec. 22, 2026):** the 2017 laws in Congress's own files record the signing as "Signed by President." (action type BecameLaw) with no "Became Public Law No." line, so 19 of them were not read as laws (13 congressional disapproval resolutions, the Tax Cuts and Jobs Act, the 2017 spending laws and others). `floorSteps` in `scripts/build-bill-index.mjs` now reads that action. Trump's first term went from 15 to 34 enacted of 84 supported bills, which also adds those laws to his Working Families First and Ideology records (`npm run bills:index -- --reparse`).
+

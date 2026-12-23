@@ -16,7 +16,7 @@
    ],
    "unreadCongresses": [],
    "counts": {
-    "signed": 836,
+    "signed": 951,
     "vetoed": 13,
     "unsigned": 0,
     "orders": 1461
@@ -602,6 +602,20 @@
      "date": "2026-04-13",
      "law": "119-83",
      "title": "Small Business Innovation and Economic Security Act"
+    },
+    {
+     "bill": "119-hr-3377",
+     "kind": "signed",
+     "date": "2026-03-26",
+     "law": "119-1",
+     "title": "To authorize the President to award the Medal of Honor to James Capers, Jr., for acts of valor as a member of the Marine Corps during the Vietnam War."
+    },
+    {
+     "bill": "119-hr-7194",
+     "kind": "signed",
+     "date": "2026-03-26",
+     "law": "119-2",
+     "title": "Nicholas Dockery Medal of Honor Act"
     },
     {
      "bill": "119-hr-7211",
@@ -5903,6 +5917,13 @@
      "title": "Alex Diekmann Peak Designation Act of 2017"
     },
     {
+     "bill": "115-hr-4641",
+     "kind": "signed",
+     "date": "2018-01-29",
+     "law": "115-1",
+     "title": "To authorize the President to award the Medal of Honor to John L. Canley for acts of valor during the Vietnam War while a member of the Marine Corps."
+    },
+    {
      "bill": "115-hr-984",
      "kind": "signed",
      "date": "2018-01-29",
@@ -5931,11 +5952,340 @@
      "title": "Rapid DNA Act of 2017"
     },
     {
+     "bill": "115-hr-2611",
+     "kind": "signed",
+     "date": "2018-01-12",
+     "law": "115-117",
+     "title": "Little Rock Central High School National Historic Site Boundary Modification Act"
+    },
+    {
+     "bill": "115-hr-518",
+     "kind": "signed",
+     "date": "2018-01-12",
+     "law": "115-115",
+     "title": "EPS Improvement Act of 2017"
+    },
+    {
+     "bill": "115-hr-954",
+     "kind": "signed",
+     "date": "2018-01-12",
+     "law": "115-116",
+     "title": "To remove the use restrictions on certain land transferred to Rockingham County, Virginia, and for other purposes."
+    },
+    {
+     "bill": "115-hr-2142",
+     "kind": "signed",
+     "date": "2018-01-10",
+     "law": "115-112",
+     "title": "International Narcotics Trafficking Emergency Response by Detecting Incoming Contraband with Technology Act"
+    },
+    {
+     "bill": "115-hr-2228",
+     "kind": "signed",
+     "date": "2018-01-10",
+     "law": "115-113",
+     "title": "Law Enforcement Mental Health and Wellness Act of 2017"
+    },
+    {
+     "bill": "115-hr-2331",
+     "kind": "signed",
+     "date": "2018-01-10",
+     "law": "115-114",
+     "title": "Connected Government Act"
+    },
+    {
+     "bill": "115-hr-381",
+     "kind": "signed",
+     "date": "2018-01-10",
+     "law": "115-109",
+     "title": "To designate a mountain in the John Muir Wilderness of the Sierra National Forest as \"Sky Point\"."
+    },
+    {
+     "bill": "115-hr-699",
+     "kind": "signed",
+     "date": "2018-01-10",
+     "law": "115-110",
+     "title": "Mount Hood Cooper Spur Land Exchange Clarification Act"
+    },
+    {
+     "bill": "115-hr-863",
+     "kind": "signed",
+     "date": "2018-01-10",
+     "law": "115-111",
+     "title": "To facilitate the addition of park administration at the Coltsville National Historical Park, and for other purposes."
+    },
+    {
+     "bill": "115-hr-1242",
+     "kind": "signed",
+     "date": "2018-01-08",
+     "law": "115-102",
+     "title": "400 Years of African-American History Commission Act"
+    },
+    {
+     "bill": "115-hr-1306",
+     "kind": "signed",
+     "date": "2018-01-08",
+     "law": "115-103",
+     "title": "Western Oregon Tribal Fairness Act"
+    },
+    {
+     "bill": "115-hr-1927",
+     "kind": "signed",
+     "date": "2018-01-08",
+     "law": "115-104",
+     "title": "African American Civil Rights Network Act of 2017"
+    },
+    {
+     "bill": "115-hr-267",
+     "kind": "signed",
+     "date": "2018-01-08",
+     "law": "115-108",
+     "title": "Martin Luther King, Jr. National Historical Park Act of 2017"
+    },
+    {
+     "bill": "115-hr-560",
+     "kind": "signed",
+     "date": "2018-01-08",
+     "law": "115-101",
+     "title": "To amend the Delaware Water Gap National Recreation Area Improvement Act to provide access to certain vehicles serving residents of municipalities adjacent to the Delaware Water Gap National Recreation Area, and for other purposes."
+    },
+    {
+     "bill": "115-s-1393",
+     "kind": "signed",
+     "date": "2018-01-08",
+     "law": "115-105",
+     "title": "Jobs for Our Heroes Act"
+    },
+    {
+     "bill": "115-s-1532",
+     "kind": "signed",
+     "date": "2018-01-08",
+     "law": "115-106",
+     "title": "No Human Trafficking on Our Roads Act"
+    },
+    {
+     "bill": "115-s-1766",
+     "kind": "signed",
+     "date": "2018-01-08",
+     "law": "115-107",
+     "title": "Sexual Assault Forensic Evidence Reporting Act of 2017"
+    },
+    {
+     "bill": "115-hr-4661",
+     "kind": "signed",
+     "date": "2018-01-03",
+     "law": "115-98",
+     "title": "United States Fire Administration, AFG, and SAFER Program Reauthorization Act of 2017"
+    },
+    {
+     "bill": "115-s-1536",
+     "kind": "signed",
+     "date": "2018-01-03",
+     "law": "115-99",
+     "title": "Combating Human Trafficking in Commercial Vehicles Act"
+    },
+    {
      "bill": "115-s-2273",
      "kind": "signed",
      "date": "2018-01-03",
      "law": "115-100",
      "title": "A bill to extend the period during which vessels that are shorter than 79 feet in length and fishing vessels are not required to have a permit for discharges incidental to the normal operation of the vessel."
+    },
+    {
+     "bill": "115-hr-1",
+     "kind": "signed",
+     "date": "2017-12-22",
+     "law": "115-97",
+     "title": "Tax Cuts and Jobs Act"
+    },
+    {
+     "bill": "115-hr-1370",
+     "kind": "signed",
+     "date": "2017-12-22",
+     "law": "115-96",
+     "title": "Department of Homeland Security Blue Campaign Authorization Act of 2017"
+    },
+    {
+     "bill": "115-s-1266",
+     "kind": "signed",
+     "date": "2017-12-20",
+     "law": "115-95",
+     "title": "Enhancing Veteran Care Act"
+    },
+    {
+     "bill": "115-hr-228",
+     "kind": "signed",
+     "date": "2017-12-18",
+     "law": "115-93",
+     "title": "Indian Employment, Training and Related Services Consolidation Act of 2017"
+    },
+    {
+     "bill": "115-s-371",
+     "kind": "signed",
+     "date": "2017-12-18",
+     "law": "115-94",
+     "title": "Department of State Authorities Act, Fiscal Year 2017, Improvements Act"
+    },
+    {
+     "bill": "115-hr-2810",
+     "kind": "signed",
+     "date": "2017-12-12",
+     "law": "115-91",
+     "title": "Foreign Spill Protection Act of 2017"
+    },
+    {
+     "bill": "115-hr-4374",
+     "kind": "signed",
+     "date": "2017-12-12",
+     "law": "115-92",
+     "title": "To amend the Federal Food, Drug, and Cosmetic Act to authorize additional emergency uses for medical products to reduce deaths and severity of injuries caused by agents of war, and for other purposes."
+    },
+    {
+     "bill": "115-hjres-123",
+     "kind": "signed",
+     "date": "2017-12-08",
+     "law": "115-90",
+     "title": "Further Continuing Appropriations Act, 2018"
+    },
+    {
+     "bill": "115-hr-1545",
+     "kind": "signed",
+     "date": "2017-11-21",
+     "law": "115-86",
+     "title": "VA Prescription Data Accountability Act 2017"
+    },
+    {
+     "bill": "115-hr-1679",
+     "kind": "signed",
+     "date": "2017-11-21",
+     "law": "115-87",
+     "title": "FEMA Accountability, Modernization and Transparency Act of 2017"
+    },
+    {
+     "bill": "115-hr-194",
+     "kind": "signed",
+     "date": "2017-11-21",
+     "law": "115-85",
+     "title": "Federal Agency Mail Management Act of 2017"
+    },
+    {
+     "bill": "115-hr-3243",
+     "kind": "signed",
+     "date": "2017-11-21",
+     "law": "115-88",
+     "title": "FITARA Enhancement Act of 2017"
+    },
+    {
+     "bill": "115-hr-3949",
+     "kind": "signed",
+     "date": "2017-11-21",
+     "law": "115-89",
+     "title": "Veterans Apprenticeship and Labor Opportunity Reform Act"
+    },
+    {
+     "bill": "115-hr-3031",
+     "kind": "signed",
+     "date": "2017-11-17",
+     "law": "115-84",
+     "title": "TSP Modernization Act of 2017"
+    },
+    {
+     "bill": "115-hr-304",
+     "kind": "signed",
+     "date": "2017-11-17",
+     "law": "115-83",
+     "title": "Protecting Patient Access to Emergency Medications Act of 2017"
+    },
+    {
+     "bill": "115-hr-1329",
+     "kind": "signed",
+     "date": "2017-11-02",
+     "law": "115-75",
+     "title": "Veterans' Compensation Cost-of-Living Adjustment Act of 2017"
+    },
+    {
+     "bill": "115-hr-1616",
+     "kind": "signed",
+     "date": "2017-11-02",
+     "law": "115-76",
+     "title": "Strengthening State and Local Cyber Crime Fighting Act of 2017"
+    },
+    {
+     "bill": "115-hr-2989",
+     "kind": "signed",
+     "date": "2017-11-02",
+     "law": "115-77",
+     "title": "Frederick Douglass Bicentennial Commission Act"
+    },
+    {
+     "bill": "115-s-1617",
+     "kind": "signed",
+     "date": "2017-11-02",
+     "law": "115-81",
+     "title": "Javier Vega, Jr. Memorial Act of 2017"
+    },
+    {
+     "bill": "115-s-190",
+     "kind": "signed",
+     "date": "2017-11-02",
+     "law": "115-78",
+     "title": "Power And Security Systems (PASS) Act"
+    },
+    {
+     "bill": "115-s-504",
+     "kind": "signed",
+     "date": "2017-11-02",
+     "law": "115-79",
+     "title": "Asia-Pacific Economic Cooperation Business Travel Cards Act of 2017"
+    },
+    {
+     "bill": "115-s-782",
+     "kind": "signed",
+     "date": "2017-11-02",
+     "law": "115-82",
+     "title": "PROTECT Our Children Act of 2017"
+    },
+    {
+     "bill": "115-s-920",
+     "kind": "signed",
+     "date": "2017-11-02",
+     "law": "115-80",
+     "title": "National Clinical Care Commission Act"
+    },
+    {
+     "bill": "115-hjres-111",
+     "kind": "signed",
+     "date": "2017-11-01",
+     "law": "115-74",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by Bureau of Consumer Financial Protection relating to \"Arbitration Agreements\"."
+    },
+    {
+     "bill": "115-hr-2266",
+     "kind": "signed",
+     "date": "2017-10-26",
+     "law": "115-72",
+     "title": "Bankruptcy Judgeship Act of 2017"
+    },
+    {
+     "bill": "115-s-585",
+     "kind": "signed",
+     "date": "2017-10-26",
+     "law": "115-73",
+     "title": "Dr. Chris Kirkpatrick Whistleblower Protection Act of 2017"
+    },
+    {
+     "bill": "115-hr-1117",
+     "kind": "signed",
+     "date": "2017-10-18",
+     "law": "115-69",
+     "title": "To require the Administrator of the Federal Emergency Management Agency to submit a report regarding certain plans regarding assistance to applicants and grantees during the response to an emergency or disaster."
+    },
+    {
+     "bill": "115-s-178",
+     "kind": "signed",
+     "date": "2017-10-18",
+     "law": "115-70",
+     "title": "Robert Matava Elder Abuse Prosecution Act of 2017"
     },
     {
      "bill": "115-s-652",
@@ -5945,11 +6295,368 @@
      "title": "Early Hearing Detection and Intervention Act of 2017"
     },
     {
+     "bill": "115-hr-2519",
+     "kind": "signed",
+     "date": "2017-10-06",
+     "law": "115-65",
+     "title": "The American Legion 100th Anniversary Commemorative Coin Act"
+    },
+    {
+     "bill": "115-s-1141",
+     "kind": "signed",
+     "date": "2017-10-06",
+     "law": "115-68",
+     "title": "Women, Peace, and Security Act of 2017"
+    },
+    {
+     "bill": "115-s-327",
+     "kind": "signed",
+     "date": "2017-10-06",
+     "law": "115-66",
+     "title": "Fair Access to Investment Research Act of 2017"
+    },
+    {
+     "bill": "115-s-810",
+     "kind": "signed",
+     "date": "2017-10-06",
+     "law": "115-67",
+     "title": "A bill to facilitate construction of a bridge on certain property in Christian County, Missouri, and for other purposes."
+    },
+    {
+     "bill": "115-hr-3819",
+     "kind": "signed",
+     "date": "2017-09-29",
+     "law": "115-62",
+     "title": "Department of Veterans Affairs Expiring Authorities Act of 2017"
+    },
+    {
+     "bill": "115-hr-3823",
+     "kind": "signed",
+     "date": "2017-09-29",
+     "law": "115-63",
+     "title": "Disaster Tax Relief and Airport and Airway Extension Act of 2017"
+    },
+    {
+     "bill": "115-s-1866",
+     "kind": "signed",
+     "date": "2017-09-29",
+     "law": "115-64",
+     "title": "Hurricanes Harvey, Irma, and Maria Education Relief Act of 2017"
+    },
+    {
+     "bill": "115-hr-3110",
+     "kind": "signed",
+     "date": "2017-09-27",
+     "law": "115-61",
+     "title": "Financial Stability Oversight Council Insurance Member Continuity Act"
+    },
+    {
+     "bill": "115-hr-624",
+     "kind": "signed",
+     "date": "2017-09-15",
+     "law": "115-59",
+     "title": "Social Security Number Fraud Prevention Act of 2017"
+    },
+    {
+     "bill": "115-s-1616",
+     "kind": "signed",
+     "date": "2017-09-15",
+     "law": "115-60",
+     "title": "Bob Dole Congressional Gold Medal Act"
+    },
+    {
+     "bill": "115-sjres-49",
+     "kind": "signed",
+     "date": "2017-09-14",
+     "law": "115-58",
+     "title": "A joint resolution condemning the violence and domestic terrorist attack that took place during events between August 11 and August 12, 2017, in Charlottesville, Virginia, recognizing the first responders who lost their lives while monitoring the events, offering deepest condolences to the families and friends of those individuals who were killed and deepest sympathies and support to those individuals who were injured by the violence, expressing support for the Charlottesville community, rejecting White nationalists, White supremacists, the Ku Klux Klan, neo-Nazis, and other hate groups, and urging the President and the President's Cabinet to use all available resources to address the threats posed by those groups."
+    },
+    {
+     "bill": "115-hr-3732",
+     "kind": "signed",
+     "date": "2017-09-12",
+     "law": "115-57",
+     "title": "Emergency Aid to American Survivors of Hurricanes Irma and Jose Overseas Act"
+    },
+    {
+     "bill": "115-hr-601",
+     "kind": "signed",
+     "date": "2017-09-08",
+     "law": "115-56",
+     "title": "Supplemental Appropriations for Disaster Relief Requirements, 2017"
+    },
+    {
+     "bill": "115-hr-2288",
+     "kind": "signed",
+     "date": "2017-08-23",
+     "law": "115-55",
+     "title": "Veterans Appeals Improvement and Modernization Act of 2017"
+    },
+    {
+     "bill": "115-hjres-76",
+     "kind": "signed",
+     "date": "2017-08-22",
+     "law": "115-54",
+     "title": "Granting the consent and approval of Congress for the Commonwealth of Virginia, the State of Maryland, and the District of Columbia to enter into a compact relating to the establishment of the Washington Metrorail Safety Commission."
+    },
+    {
      "bill": "115-hr-339",
      "kind": "signed",
      "date": "2017-08-22",
      "law": "115-53",
      "title": "Northern Mariana Islands Economic Expansion Act"
+    },
+    {
+     "bill": "115-hr-2430",
+     "kind": "signed",
+     "date": "2017-08-18",
+     "law": "115-52",
+     "title": "Biosimilar User Fee Amendments of 2017"
+    },
+    {
+     "bill": "115-hr-374",
+     "kind": "signed",
+     "date": "2017-08-18",
+     "law": "115-49",
+     "title": "To remove the sunset provision of section 203 of Public Law 105-384, and for other purposes."
+    },
+    {
+     "bill": "115-hr-510",
+     "kind": "signed",
+     "date": "2017-08-18",
+     "law": "115-50",
+     "title": "Rapid DNA Act of 2017"
+    },
+    {
+     "bill": "115-hr-873",
+     "kind": "signed",
+     "date": "2017-08-18",
+     "law": "115-51",
+     "title": "Global War on Terrorism War Memorial Act"
+    },
+    {
+     "bill": "115-hr-2210",
+     "kind": "signed",
+     "date": "2017-08-16",
+     "law": "115-47",
+     "title": "To designate the community living center of the Department of Veterans Affairs in Butler Township, Butler County, Pennsylvania, as the \"Sergeant Joseph George Kusick VA Community Living Center\"."
+    },
+    {
+     "bill": "115-hr-3218",
+     "kind": "signed",
+     "date": "2017-08-16",
+     "law": "115-48",
+     "title": "Harry W. Colmery Veterans Educational Assistance Act of 2017"
+    },
+    {
+     "bill": "115-s-114",
+     "kind": "signed",
+     "date": "2017-08-12",
+     "law": "115-46",
+     "title": "Department of Veterans Affairs Bonus Transparency Act"
+    },
+    {
+     "bill": "115-hr-3298",
+     "kind": "signed",
+     "date": "2017-08-04",
+     "law": "115-45",
+     "title": "Wounded Officers Recovery Act of 2017"
+    },
+    {
+     "bill": "115-hr-3364",
+     "kind": "signed",
+     "date": "2017-08-02",
+     "law": "115-44",
+     "title": "Russia Sanctions Review Act of 2017"
+    },
+    {
+     "bill": "115-hr-1238",
+     "kind": "signed",
+     "date": "2017-06-30",
+     "law": "115-43",
+     "title": "Securing our Agriculture and Food Act"
+    },
+    {
+     "bill": "115-s-1083",
+     "kind": "signed",
+     "date": "2017-06-27",
+     "law": "115-42",
+     "title": "A bill to amend section 1214 of title 5, United States Code, to provide for stays during a period that the Merit Systems Protection Board lacks a quorum."
+    },
+    {
+     "bill": "115-s-1094",
+     "kind": "signed",
+     "date": "2017-06-23",
+     "law": "115-41",
+     "title": "Department of Veterans Affairs Accountability and Whistleblower Protection Act of 2017"
+    },
+    {
+     "bill": "115-hr-657",
+     "kind": "signed",
+     "date": "2017-06-14",
+     "law": "115-40",
+     "title": "Follow the Rules Act"
+    },
+    {
+     "bill": "115-hr-366",
+     "kind": "signed",
+     "date": "2017-06-06",
+     "law": "115-38",
+     "title": "DHS SAVE Act"
+    },
+    {
+     "bill": "115-hr-375",
+     "kind": "signed",
+     "date": "2017-06-06",
+     "law": "115-39",
+     "title": "To designate the Federal building and United States courthouse located at 719 Church Street in Nashville, Tennessee, as the \"Fred D. Thompson Federal Building and United States Courthouse\"."
+    },
+    {
+     "bill": "115-s-419",
+     "kind": "signed",
+     "date": "2017-06-02",
+     "law": "115-36",
+     "title": "Public Safety Officers' Benefits Improvement Act of 2017"
+    },
+    {
+     "bill": "115-s-583",
+     "kind": "signed",
+     "date": "2017-06-02",
+     "law": "115-37",
+     "title": "American Law Enforcement Heroes Act of 2017"
+    },
+    {
+     "bill": "115-hjres-66",
+     "kind": "signed",
+     "date": "2017-05-17",
+     "law": "115-35",
+     "title": "Disapproving the rule submitted by the Department of Labor relating to savings arrangements established by States for non-governmental employees."
+    },
+    {
+     "bill": "115-hr-274",
+     "kind": "signed",
+     "date": "2017-05-16",
+     "law": "115-34",
+     "title": "Modernizing Government Travel Act"
+    },
+    {
+     "bill": "115-s-496",
+     "kind": "signed",
+     "date": "2017-05-12",
+     "law": "115-33",
+     "title": "A bill to repeal the rule issued by the Federal Highway Administration and the Federal Transit Administration entitled \"Metropolitan Planning Organization Coordination and Planning Area Reform\"."
+    },
+    {
+     "bill": "115-hr-534",
+     "kind": "signed",
+     "date": "2017-05-08",
+     "law": "115-32",
+     "title": "U.S. Wants to Compete for a World Expo Act"
+    },
+    {
+     "bill": "115-hr-244",
+     "kind": "signed",
+     "date": "2017-05-05",
+     "law": "115-31",
+     "title": "Department of State, Foreign Operations, and Related Programs Appropriations Act, 2017"
+    },
+    {
+     "bill": "115-hjres-99",
+     "kind": "signed",
+     "date": "2017-04-28",
+     "law": "115-30",
+     "title": "Making further continuing appropriations for fiscal year 2017, and for other purposes."
+    },
+    {
+     "bill": "115-s-544",
+     "kind": "signed",
+     "date": "2017-04-19",
+     "law": "115-26",
+     "title": "A bill to amend the Veterans Access, Choice, and Accountability Act of 2014 to modify the termination date for the Veterans Choice Program, and for other purposes."
+    },
+    {
+     "bill": "115-sjres-30",
+     "kind": "signed",
+     "date": "2017-04-19",
+     "law": "115-27",
+     "title": "A joint resolution providing for the reappointment of Steve Case as a citizen regent of the Board of Regents of the Smithsonian Institution."
+    },
+    {
+     "bill": "115-sjres-35",
+     "kind": "signed",
+     "date": "2017-04-19",
+     "law": "115-28",
+     "title": "A joint resolution providing for the appointment of Michael Govan as a citizen regent of the Board of Regents of the Smithsonian Institution."
+    },
+    {
+     "bill": "115-sjres-36",
+     "kind": "signed",
+     "date": "2017-04-19",
+     "law": "115-29",
+     "title": "A joint resolution providing for the appointment of Roger W. Ferguson as a citizen regent of the Board of Regents of the Smithsonian Institution."
+    },
+    {
+     "bill": "115-hr-353",
+     "kind": "signed",
+     "date": "2017-04-18",
+     "law": "115-25",
+     "title": "Weather Research and Forecasting Innovation Act of 2017"
+    },
+    {
+     "bill": "115-hjres-43",
+     "kind": "signed",
+     "date": "2017-04-13",
+     "law": "115-23",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule submitted by Secretary of Health and Human Services relating to compliance with title X requirements by project recipients in selecting subrecipients."
+    },
+    {
+     "bill": "115-hjres-67",
+     "kind": "signed",
+     "date": "2017-04-13",
+     "law": "115-24",
+     "title": "Disapproving the rule submitted by the Department of Labor relating to savings arrangements established by qualified State political subdivisions for non-governmental employees."
+    },
+    {
+     "bill": "115-hjres-69",
+     "kind": "signed",
+     "date": "2017-04-03",
+     "law": "115-20",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Department of the Interior relating to \"Non-Subsistence Take of Wildlife, and Public Participation and Closure Procedures, on National Wildlife Refuges in Alaska\"."
+    },
+    {
+     "bill": "115-hjres-83",
+     "kind": "signed",
+     "date": "2017-04-03",
+     "law": "115-21",
+     "title": "Disapproving the rule submitted by the Department of Labor relating to \"Clarification of Employer's Continuing Obligation to Make and Maintain an Accurate Record of Each Recordable Injury and Illness\"."
+    },
+    {
+     "bill": "115-hr-1228",
+     "kind": "signed",
+     "date": "2017-04-03",
+     "law": "115-19",
+     "title": "To provide for the appointment of members of the Board of Directors of the Office of Compliance to replace members whose terms expire during 2017, and for other purposes."
+    },
+    {
+     "bill": "115-sjres-34",
+     "kind": "signed",
+     "date": "2017-04-03",
+     "law": "115-22",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Communications Commission relating to \"Protecting the Privacy of Customers of Broadband and Other Telecommunications Services\"."
+    },
+    {
+     "bill": "115-hjres-42",
+     "kind": "signed",
+     "date": "2017-03-31",
+     "law": "115-17",
+     "title": "Disapproving the rule submitted by the Department of Labor relating to drug testing of unemployment compensation applicants."
+    },
+    {
+     "bill": "115-hr-1362",
+     "kind": "signed",
+     "date": "2017-03-31",
+     "law": "115-16",
+     "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Pago Pago, American Samoa, the Faleomavaega Eni Fa'aua'a Hunkin VA Clinic."
     },
     {
      "bill": "115-sjres-1",
@@ -5959,11 +6666,109 @@
      "title": "A joint resolution approving the location of a memorial to commemorate and honor the members of the Armed Forces who served on active duty in support of Operation Desert Storm or Operation Desert Shield."
     },
     {
+     "bill": "115-s-305",
+     "kind": "signed",
+     "date": "2017-03-28",
+     "law": "115-15",
+     "title": "Vietnam War Veterans Recognition Act of 2017"
+    },
+    {
+     "bill": "115-hjres-37",
+     "kind": "signed",
+     "date": "2017-03-27",
+     "law": "115-11",
+     "title": "Disapproving the rule submitted by the Department of Defense, the General Services Administration, and the National Aeronautics and Space Administration relating to the Federal Acquisition Regulation."
+    },
+    {
+     "bill": "115-hjres-44",
+     "kind": "signed",
+     "date": "2017-03-27",
+     "law": "115-12",
+     "title": "Disapproving the rule submitted by the Department of the Interior relating to Bureau of Land Management regulations that establish the procedures used to prepare, revise, or amend land use plans pursuant to the Federal Land Policy and Management Act of 1976."
+    },
+    {
+     "bill": "115-hjres-57",
+     "kind": "signed",
+     "date": "2017-03-27",
+     "law": "115-13",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to accountability and State plans under the Elementary and Secondary Education Act of 1965."
+    },
+    {
+     "bill": "115-hjres-58",
+     "kind": "signed",
+     "date": "2017-03-27",
+     "law": "115-14",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to teacher preparation issues."
+    },
+    {
      "bill": "115-s-442",
      "kind": "signed",
      "date": "2017-03-21",
      "law": "115-10",
      "title": "To Research, Evaluate, Assess, and Treat Astronauts Act"
+    },
+    {
+     "bill": "115-hr-609",
+     "kind": "signed",
+     "date": "2017-03-13",
+     "law": "115-9",
+     "title": "To designate the Department of Veterans Affairs health care center in Center Township, Butler County, Pennsylvania, as the \"Abie Abraham VA Clinic\"."
+    },
+    {
+     "bill": "115-hjres-40",
+     "kind": "signed",
+     "date": "2017-02-28",
+     "law": "115-8",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Social Security Administration relating to Implementation of the NICS Improvement Amendments Act of 2007."
+    },
+    {
+     "bill": "115-hr-255",
+     "kind": "signed",
+     "date": "2017-02-28",
+     "law": "115-6",
+     "title": "Promoting Women in Entrepreneurship Act"
+    },
+    {
+     "bill": "115-hr-321",
+     "kind": "signed",
+     "date": "2017-02-28",
+     "law": "115-7",
+     "title": "Inspiring the Next Space Pioneers, Innovators, Researchers, and Explorers (INSPIRE) Women Act"
+    },
+    {
+     "bill": "115-hjres-38",
+     "kind": "signed",
+     "date": "2017-02-16",
+     "law": "115-5",
+     "title": "Disapproving the rule submitted by the Department of the Interior known as the Stream Protection Rule."
+    },
+    {
+     "bill": "115-hjres-41",
+     "kind": "signed",
+     "date": "2017-02-14",
+     "law": "115-4",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of a rule submitted by the Securities and Exchange Commission relating to \"Disclosure of Payments by Resource Extraction Issuers\"."
+    },
+    {
+     "bill": "115-hr-72",
+     "kind": "signed",
+     "date": "2017-01-31",
+     "law": "115-3",
+     "title": "GAO Access and Oversight Act of 2017"
+    },
+    {
+     "bill": "115-hr-39",
+     "kind": "signed",
+     "date": "2017-01-20",
+     "law": "115-1",
+     "title": "TALENT Act of 2017"
+    },
+    {
+     "bill": "115-s-84",
+     "kind": "signed",
+     "date": "2017-01-20",
+     "law": "115-2",
+     "title": "A bill to provide for an exception to a limitation against appointment of persons as Secretary of Defense within seven years of relief from active duty as a regular commissioned officer of the Armed Forces."
     }
    ],
    "coded": [
@@ -6272,12 +7077,84 @@
      "title": "John S. McCain III, Daniel K. Akaka, and Samuel R. Johnson VA Maintaining Internal Systems and Strengthening Integrated Outside Networks Act of 2018"
     },
     {
+     "question": "tax-the-rich",
+     "side": 1,
+     "bill": "115-hr-1",
+     "kind": "signed",
+     "date": "2017-12-22",
+     "title": "Tax Cuts and Jobs Act"
+    },
+    {
+     "question": "corporate-tax",
+     "side": 1,
+     "bill": "115-hr-1",
+     "kind": "signed",
+     "date": "2017-12-22",
+     "title": "Tax Cuts and Jobs Act"
+    },
+    {
+     "question": "whistleblowers",
+     "side": 0,
+     "bill": "115-s-585",
+     "kind": "signed",
+     "date": "2017-10-26",
+     "title": "Dr. Chris Kirkpatrick Whistleblower Protection Act of 2017"
+    },
+    {
+     "question": "fire-civil-servants",
+     "side": 0,
+     "bill": "115-s-1094",
+     "kind": "signed",
+     "date": "2017-06-23",
+     "title": "Department of Veterans Affairs Accountability and Whistleblower Protection Act of 2017"
+    },
+    {
+     "question": "va-privatization",
+     "side": 0,
+     "bill": "115-s-544",
+     "kind": "signed",
+     "date": "2017-04-19",
+     "title": "A bill to amend the Veterans Access, Choice, and Accountability Act of 2014 to modify the termination date for the Veterans Choice Program, and for other purposes."
+    },
+    {
+     "question": "planned-parenthood",
+     "side": 1,
+     "bill": "115-hjres-43",
+     "kind": "signed",
+     "date": "2017-04-13",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule submitted by Secretary of Health and Human Services relating to compliance with title X requirements by project recipients in selecting subrecipients."
+    },
+    {
+     "question": "data-privacy",
+     "side": 1,
+     "bill": "115-sjres-34",
+     "kind": "signed",
+     "date": "2017-04-03",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Communications Commission relating to \"Protecting the Privacy of Customers of Broadband and Other Telecommunications Services\"."
+    },
+    {
+     "question": "welfare-restrictions",
+     "side": 0,
+     "bill": "115-hjres-42",
+     "kind": "signed",
+     "date": "2017-03-31",
+     "title": "Disapproving the rule submitted by the Department of Labor relating to drug testing of unemployment compensation applicants."
+    },
+    {
      "question": "space-funding",
      "side": 0,
      "bill": "115-s-442",
      "kind": "signed",
      "date": "2017-03-21",
      "title": "To Research, Evaluate, Assess, and Treat Astronauts Act"
+    },
+    {
+     "question": "gun-purchase-limits",
+     "side": 1,
+     "bill": "115-hjres-40",
+     "kind": "signed",
+     "date": "2017-02-28",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Social Security Administration relating to Implementation of the NICS Improvement Amendments Act of 2007."
     }
    ],
    "orders": [

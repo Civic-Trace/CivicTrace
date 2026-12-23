@@ -1,0 +1,55 @@
+{
+ "about": "Documented views of business funders, each a group's stance on an alignment question (public/question-meta.json) with the side index the question uses, a quote, a link and a date. scripts/infer-positions.mjs reads them with the groups' stated positions to infer sides (public/research.json groupPos[].inferred). 'notFound' says what was looked for and not found. Collected Dec. 22, 2026.",
+ "views": [
+  {
+   "group": "aba",
+   "question": "tax-the-rich",
+   "side": 1,
+   "date": "2025-06-29",
+   "quote": "strongly supports many provisions contained in the Senate Budget Committee's text for H.R. 1 (permanent Section 199A deduction, permanent higher estate-tax exemption, permanent 100 percent expensing)",
+   "src": {
+    "t": "ABA and state bankers associations letter of support for tax-related provisions in the reconciliation bill (June 29, 2025)",
+    "u": "https://www.majoritywhip.gov/uploadedfiles/aba_letter_of_support_re_taxrelated_provisions_proposed_for_inclusion_in_the_reconciliation_bill.pdf"
+   }
+  },
+  {
+   "group": "icba",
+   "question": "tax-the-rich",
+   "side": 1,
+   "date": "2025-07-03",
+   "quote": "applaud[s] Congress for including pro-community bank policies in the One Big Beautiful Bill Act (Section 199A made permanent; lower individual rates, higher estate-tax and AMT exemptions made permanent)",
+   "src": {
+    "t": "ICBA Thanks Congress for Passing Community Bank Legislative Priorities in One Big Beautiful Bill Act (July 3, 2025)",
+    "u": "https://icba.org/w/icba-thanks-congress-for-passing-community-bank-legislative-priorities-in-one-big-beautiful-bill-act"
+   }
+  },
+  {
+   "group": "nar",
+   "question": "tax-the-rich",
+   "side": 1,
+   "date": "2025-07-07",
+   "quote": "The bill's real estate provisions \"form the backbone of the real estate economy\" (permanent individual rates, permanent 199A deduction, higher SALT cap, mortgage interest deduction)",
+   "src": {
+    "t": "NAR: Landmark tax reform brings major wins for real estate (July 7, 2025)",
+    "u": "https://www.nar.realtor/news/real-estate-news/landmark-tax-reform-brings-major-wins-for-real-estate"
+   }
+  },
+  {
+   "group": "aha",
+   "question": "medicaid-funding",
+   "side": 0,
+   "date": "2025-07-03",
+   "quote": "Congress has enacted cuts of nearly a trillion dollars to the Medicaid program.",
+   "src": {
+    "t": "AHA Statement on House Passage of One Big Beautiful Bill Act (July 3, 2025)",
+    "u": "https://www.aha.org/press-releases/2025-07-03-aha-statement-house-passage-one-big-beautiful-bill-act"
+   }
+  }
+ ],
+ "notFound": {
+  "fairshake": "No Fairshake statement on any saved roll call, or on any alignment question, was found. It is a set of super PACs that publishes no bill positions. Stays unknown.",
+  "mba": "MBA's July 1, 2025 statement on Senate passage of H.R. 1 was found but its text could not be read, so nothing is counted.",
+  "acu": "America's Credit Unions (July 1, 2025) thanked the Senate for keeping the credit union tax status: about its own tax exemption, no alignment question covers it.",
+  "phrma": "Only law-firm summaries turned up, no PhRMA statement. Nothing counted."
+ }
+}
