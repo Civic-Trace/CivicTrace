@@ -17,6 +17,10 @@ export const SUPER_PACS=[
   {name:'Defend American Jobs',industry:'crypto',network:'Fairshake',id:'C00836221'},
   {name:'Protect Progress',industry:'crypto',network:'Fairshake'},
   {name:'Fellowship PAC',industry:'crypto',network:'Fellowship PAC'},
+  // Web3 Forward and Crypto Innovation (2022, added Dec. 23, 2026): the FEC's records show GMI PAC, Inc. gave them their money (Web3 Forward $5.85M);
+  // GMI PAC's donors are crypto firms and executives (Bankman-Fried, Salame, Payward/Kraken, Circle, FTX US, Framework Labs).
+  {name:'Web3 Forward',industry:'crypto',network:'GMI PAC',id:'C00804187'},
+  {name:'Crypto Innovation',industry:'crypto',network:'GMI PAC',id:'C00804732'},
   {name:'Leading the Future',industry:'ai',network:'Leading the Future'},
   {name:'Think Big',industry:'ai',network:'Leading the Future'},
   {name:'American Mission',industry:'ai',network:'Leading the Future',id:'C00916692'},
