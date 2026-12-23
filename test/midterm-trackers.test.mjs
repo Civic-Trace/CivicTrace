@@ -242,3 +242,11 @@ test('a funded lobby\'s empty year says what it gave and why nobody counts (Dec.
   const S=trackerSeries(d,'p');
   assert.match(yearTip(S,0),/Backed won: none \(it gave \$80\.5K to super PACs, but none got \$100K or more\)/);
 });
+
+test('the candidate lists number each politician and mark a loss with a red ✕ in a circle (Dec. 23, 2026)',()=>{
+  const app=read('public/app.js'),css=read('public/remake.css');
+  assert.ok(app.includes('<span class="mt-no" aria-hidden="true">${i+1}</span>${mark(c)}'),'a number at the start of every row, past "Show all" too');
+  assert.ok(app.includes('class="mt-res lost" title="Lost" aria-label="Lost">✕</span>'));
+  assert.match(css,/\.mt-res\.lost \{[^}]*var\(--crit\)/);
+  assert.match(app,/✓ won, ✕ lost\./);
+});
