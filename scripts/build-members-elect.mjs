@@ -105,6 +105,8 @@ export function nameFits(fecName,name){
   return !!last&&(words===last||words.endsWith(' '+last)||last.split(' ').includes(words.split(' ').at(-1)));
 }
 const fitsName=(a,b)=>nameFits(`${String(a).split(' ').slice(-1)[0]}, x`,b)||nameFits(`${String(b).split(' ').slice(-1)[0]}, x`,a);
+// Same first name (or one the other's start: Rob, Robert), so a twin or relative of a sitting member (Trever for Troy Nehls) isn't taken for them.
+export const sameFirst=(name,first)=>{const a=norm(name).split(' ')[0],b=norm(first).split(' ')[0];return !!a&&!!b&&(a===b||a.startsWith(b)||b.startsWith(a));};
 function parseCSV(line){const out=[];let cur='',q=false;for(let i=0;i<line.length;i++){const c=line[i];if(q){if(c==='"'){if(line[i+1]==='"'){cur+='"';i++;}else q=false;}else cur+=c;}else if(c==='"')q=true;else if(c===','){out.push(cur);cur='';}else cur+=c;}out.push(cur);return out;}
 const MON={JAN:'01',FEB:'02',MAR:'03',APR:'04',MAY:'05',JUN:'06',JUL:'07',AUG:'08',SEP:'09',OCT:'10',NOV:'11',DEC:'12'};
 const dmy=d=>{const m=/^(\d{2})-([A-Z]{3})-(\d{2})$/.exec(d||'');return m?`20${m[3]}-${MON[m[2]]}-${m[1]}`:'';};
@@ -394,7 +396,7 @@ async function main(){
   // A member-elect already sworn in (Mark Tedford, Nov. 30, 2026, after Kevin Hern joined the Senate) sits in public/house.json: their race
   // stays, but they're no longer listed as a member-elect.
   for(const r of rows)if(!profiled.has(r.district)){
-    const m=house.find(x=>`${x.state}-${x.district?String(x.district).padStart(2,'0'):'AL'}`===r.district&&fitsName(x.name,`${r.first} ${r.last}`));
+    const m=house.find(x=>`${x.state}-${x.district?String(x.district).padStart(2,'0'):'AL'}`===r.district&&fitsName(x.name,`${r.first} ${r.last}`)&&sameFirst(x.name,r.first));
     if(m)profiled.set(r.district,{id:m.id,fecCand:m.fecCand,race:true});
   }
   const wanted=rows.filter(r=>!profiled.get(r.district)?.covered);
