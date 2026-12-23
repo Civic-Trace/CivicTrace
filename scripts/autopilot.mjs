@@ -158,6 +158,9 @@ export const JOBS=[
   // Since Dec. 18, 2026 (the owner's call): a free-licensed Wikipedia photo for whoever still shows initials (npm run portraits:fetch; no key).
   // It saves the photo and its credit only; the cut-out the site shows still comes from scripts/build-portraits.py (the Mac's .local/pv).
   {key:'portraits-fetch',when:'month',what:'portraits: free-licensed photos for people still on initials (Wikipedia and Wikimedia Commons)',hours:2,steps:[['scripts/fetch-portrait-photos.mjs']]},
+  // Since Dec. 23, 2026 (the owner's call): the cut-out portraits are rebuilt each Monday, so a new official portrait (the House
+  // members-elect once they sit on Jan. 3, 2027) shows within a week of unitedstates/images adding it. Needs the Mac's .local/pv Python.
+  {key:'portraits-build',when:'week',day:1,hour:8,what:'portraits: cut-outs rebuilt, so new official portraits and fetched free photos show',hours:2,steps:[['scripts/build-portraits.mjs']]},
   {key:'bmi-why',when:'month',what:'Big Money Independence: what each member\'s grade waits on',steps:[['scripts/bmi-coverage.mjs','--save']]},
   {key:'scores-monthly',when:'month',what:'the monthly grade log, and who has each grade yet',steps:[['scripts/scores-monthly.mjs'],['scripts/integrity-preview-monthly.mjs'],['scripts/score-coverage.mjs']]},
   // Quarterly, after the lobbying deadlines; 990s monthly, as the IRS posts them.
