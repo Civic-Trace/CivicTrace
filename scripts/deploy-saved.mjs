@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
+import {packBig} from './pack-big-saved.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const has=f=>process.argv.includes(f),saved=path.join(root,'.local/api-saved'),site=path.join(root,'.build/saved-site');
 const run=(cmd,args)=>{const r=spawnSync(cmd,args,{cwd:root,stdio:'inherit'});if(r.status!==0){console.error(`\nStopped: ${cmd} ${args.join(' ')} ${r.status===null?`was stopped (${r.signal||r.error?.code||'no exit code'})`:`failed (exit code ${r.status}; the lines above say what)`}. Nothing was deployed.`);process.exit(1);}};
@@ -20,8 +21,9 @@ fs.cpSync(saved,path.join(site,'_api'),{recursive:true});
 fs.rmSync(path.join(site,'_api/missing.json'),{force:true});
 // The date the site shows as "Data last updated" (public/data-stamp.js); the local site has no such file.
 fs.writeFileSync(path.join(site,'data-updated.json'),JSON.stringify({updatedAt:new Date().toISOString()}));
-// Cloudflare takes up to 25 MiB per file.
-const big=[];(function walk(d){for(const e of fs.readdirSync(d,{withFileTypes:true})){const p=path.join(d,e.name);if(e.isDirectory())walk(p);else if(fs.statSync(p).size>25*1024*1024)big.push(p);}})(site);
-if(big.length){console.error('Too big for Cloudflare (over 25 MiB):\n'+big.join('\n'));process.exit(1);}
+// Cloudflare takes up to 25 MiB per file: a bigger saved answer is gzipped (nothing left out; the worker unpacks it).
+const {packed,tooBig}=packBig(site);
+for(const f of packed)console.log(`Stored gzipped (over 25 MiB): ${path.relative(site,f)}`);
+if(tooBig.length){console.error('Too big for Cloudflare (over 25 MiB, even gzipped):\n'+tooBig.join('\n'));process.exit(1);}
 if(has('--stage')){console.log('Built .build/saved-site. Not deployed.');process.exit(0);}
 console.log('4. Deploying');run('npx',['wrangler','deploy','-c','wrangler.saved.jsonc']);
