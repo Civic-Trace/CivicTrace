@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "schiff",
  "name": "Adam B. Schiff",
- "built": "2026-11-29",
+ "built": "2026-12-23",
  "sites": [
   "https://adamschiff.com/"
  ],
@@ -25,9 +25,8 @@
     "url": "https://web.archive.org/web/20160307225602/http://adamschiff.com/"
    },
    "pages": [],
-   "unread": [
-    "the list of adamschiff.com's saved pages"
-   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -61,6 +60,8 @@
    "unread": [
     "the list of adamschiff.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -94,6 +95,8 @@
    "unread": [
     "the list of adamschiff.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -166,7 +169,8 @@
    "notSaved": [
     "https://www.adamschiff.com/issues/youtube.com/channel/UCxbGmJ-0p7hWRwD3MIs2Xtw"
    ],
-   "posts": []
+   "posts": [],
+   "tries": 1
   },
   {
    "year": 2024,
@@ -231,6 +235,8 @@
    "unread": [
     "the list of adamschiff.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -296,12 +302,44 @@
    "unread": [
     "the list of adamschiff.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": [
+    {
+     "date": "2026-10-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/schiff.senate.gov/post/3my3mnr7t2s2h",
+     "text": "Someone should tell these hacks at DOJ that seeking to deprive citizens of the right to vote under color of law is a violation of the law.\napnews.com/article/cali..."
+    },
+    {
+     "date": "2026-10-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/schiff.senate.gov/post/3my3uszlnmk2c",
+     "text": "Today, we join together to say No Kings.\n\nNot now, not ever.\n\nWith an election less than three weeks away, we reaffirm the vision of our founders that we do not need to be ruled by a despot. \n\nVOTE EARLY and make sure your voice is heard. \n\nvote.gov"
+    },
+    {
+     "date": "2026-10-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/schiff.senate.gov/post/3my3xrsdlsc2m",
+     "text": "Giving Russia a free pass is in our “national interest”? \n\nTrump signed this law less than 30 days ago, and has now exempted every single new sanction meant to stop Putin’s war machine. \n\nEvery. Single. One. 🧵"
+    },
+    {
+     "date": "2026-10-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/schiff.senate.gov/post/3my4bgms2ns2g",
+     "text": "⁨⁨Trump just fired his new Press Secretary after five days even though she was… well, obsessed."
+    },
     {
      "date": "2026-10-18",
      "source": "bluesky",
      "url": "https://bsky.app/profile/schiff.senate.gov/post/3my6ikucyfc2v",
      "text": "U.S. Capitol Police and the Sergeant at Arms confirmed they intercepted at least one envelope with a suspicious substance mailed to my California offices, fitting a disturbing pattern of lawmakers being targeted across party and geography. 🧵"
+    },
+    {
+     "date": "2026-10-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/schiff.senate.gov/post/3my5vy76hl223",
+     "text": "Vote early.\n\nThis administration may try to create disruptions on Election Day. Voting early is your best defense."
     },
     {
      "date": "2026-10-19",
