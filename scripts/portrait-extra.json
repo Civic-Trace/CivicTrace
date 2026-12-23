@@ -479,8 +479,7 @@
  },
  "mccann": {
   "file": "data/portraits/mccann.jpg",
-  "credit": "Photo: Office of Sen. Elissa Slotkin, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:New_Democrat_members_of_Congress_from_Michigan_2026_(McCann-cropped).jpeg"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "moss": {
   "file": "data/portraits/moss.jpg",
@@ -666,7 +665,8 @@
   "url": "https://commons.wikimedia.org/wiki/File:Ben_McAdams,_official_portrait,_116th_Congress.jpg"
  },
  "mckinneywa": {
-  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
+  "file": "data/portraits/mckinneywa.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "alfonso": {
   "file": "data/portraits/alfonso.jpg",
@@ -676,7 +676,8 @@
   "state": "Wisconsin"
  },
  "graywy": {
-  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
+  "file": "data/portraits/graywy.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "tronegarriott": {
   "file": "data/portraits/tronegarriott.jpg",
@@ -729,37 +730,31 @@
  },
  "elijah": {
   "file": "data/portraits/elijah.jpg",
-  "credit": "Photo: House Creative Services, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Ryan_elijah_120th_(cropped).jpg"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "gruters": {
   "file": "data/portraits/gruters.jpg",
-  "credit": "Photo: Rep. Debbie Wasserman Schultz, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Sydney_Gruters_119th-120th_Congress_Veterans_Day_tribute_(cropped).jpg"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "schwartzel": {
   "file": "data/portraits/schwartzel.jpg",
-  "credit": "Photo: House Creative Services, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Jim_Schwartzel_120th_(cropped).jpg"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "kingston": {
   "file": "data/portraits/kingston.jpg",
-  "credit": "Photo: House Creative Services, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Jim_Kingston_120th_(cropped)_(cropped).jpg"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "cowan": {
   "file": "data/portraits/cowan.jpg",
-  "credit": "Photo: House Creative Services, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:John_Cowan_120th_(cropped).jpg"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "mcgowan": {
   "file": "data/portraits/mcgowan.jpg",
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "lepage": {
-  "file": "data/portraits/lepage.png",
-  "credit": "Photo: House Creative Services, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Paul_LePage,_November_2026.png"
+  "file": "data/portraits/lepage.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "smithjr": {
   "file": "data/portraits/smithjr.jpg",
@@ -777,8 +772,7 @@
  },
  "climer": {
   "file": "data/portraits/climer.jpg",
-  "credit": "Photo: House Creative Services, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Wes_Climer_120th_(cropped).jpg"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "broderick": {
   "file": "data/portraits/broderick.jpg",
@@ -786,8 +780,7 @@
  },
  "garrett": {
   "file": "data/portraits/garrett.jpg",
-  "credit": "Photo: House Creative Services, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Johnny_Garrett_120th_(cropped).jpg"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "steinmann": {
   "file": "data/portraits/steinmann.jpg",
@@ -800,17 +793,15 @@
  },
  "sell": {
   "file": "data/portraits/sell.jpg",
-  "credit": "Photo: Rep. Debbie Wasserman Schultz, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Tom_Sell_119th-120th_Congress_Veterans_Day_tribute_(cropped).jpg"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "taylorva": {
   "file": "data/portraits/taylorva.jpg",
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "berman": {
-  "file": "data/portraits/berman.png",
-  "credit": "Photo: House Creative Services, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Mitchell_Berman.png"
+  "file": "data/portraits/berman.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "trump": {
   "skip": "photo of unknown origin taken off Dec. 23, 2026; add the official presidential portrait (a U.S. government work) when it is on file",
@@ -911,6 +902,18 @@
  },
  "jamesia": {
   "file": "data/portraits/jamesia.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+ },
+ "nehlstx": {
+  "file": "data/portraits/nehlstx.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+ },
+ "sd-bengs": {
+  "file": "data/portraits/sd-bengs.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+ },
+ "H6FL22248": {
+  "file": "data/portraits/H6FL22248.jpg",
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  }
 }
