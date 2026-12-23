@@ -41,3 +41,9 @@ the site until the owner approves it (sets `status` to `approved`), and the site
 4. Append passing items to `data/interview-queue.json`, run `npm run interviews:check` and `npm test` (must show `# fail 0`).
 5. Commit and push the data file. If nothing was found, do not commit; just report the week's search and what was rejected and why.
 6. Report: how many were found, each with person, issue, answer, quote and link, and what was rejected.
+
+## After approval (since Dec. 23, 2026)
+`npm run interviews:apply` (daily on autopilot, before `statements:record`) copies each approved answer into `data/question-statements.json`
+as a statement on the issue's question, marked "Interview, <outlet>". It skips an issue narrower than its question, a `reported` answer unless the
+item has `"quoted": true` (the story prints their own words; the finder sets it), and a question where the person already has a statement in the same
+campaign year. Rules: `Scores/01_IDEOLOGY.md`.

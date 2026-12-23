@@ -34,6 +34,7 @@ export function problems(it,people=knownPeople(),today=new Date().toISOString().
   if(!/^https:\/\/[^\s/]+\.[^\s/]+\//.test(String(it.url||'')))p.push('url must be an https link to the interview or story');
   if(!isDate(it.date||''))p.push('date must be YYYY-MM-DD, the day of the interview');
   else if(it.date>today)p.push('date is in the future');
+  if(it.quoted!==undefined&&typeof it.quoted!=='boolean')p.push('quoted must be true or false');
   if(!it.outlet)p.push('outlet is required');
   if(!isDate(it.found||''))p.push('found must be YYYY-MM-DD');
   return p;

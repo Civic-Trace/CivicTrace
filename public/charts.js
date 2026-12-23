@@ -343,10 +343,11 @@ export function pieSVG(slices,{size=200,label='Pie chart',tip=s=>`${s.label}: ${
   return `<svg viewBox="0 0 ${size} ${size}" width="${size}" height="${size}" role="img" aria-label="${esc(label)}">${g}</svg>`;
 }
 
-// Big Money Independence over time (Nov. 27, 2026): one point a two-year cycle, that cycle alone, 0 to 100%. The dots
-// wear the grade's color (the letter is in each tip and the table view); the line joins cycles in a row that have a
-// score. A cycle without one is an empty ring on the baseline. The cycles in the period picked above sit on a lighter
-// band, and each cycle's column is a button that picks it. pts: [{cycle, pct, grade, provisional, why}], oldest first.
+// Big Money Independence over time (Nov. 27, 2026; bars since Dec. 23, 2026): one bar a two-year cycle, that cycle alone, 0 to
+// 100%. Each bar wears the grade's color (the letter is in each tip and the table view), with a slim gap between bars. A
+// provisional cycle is an open bar outlined in its grade's color; a cycle without a score is a dashed stub on the baseline.
+// The cycles in the period picked above sit on a lighter band, and each cycle's column is a button that picks it.
+// pts: [{cycle, pct, grade, provisional, why}], oldest first. (public/money-map-motion.js grows the bars in.)
 // A grade step's color by its key (Ap, A, Am … F: GRADE_COLOR in public/grades.js).
 export const gradeFill=g=>(GRADE_COLOR[g]||'var(--muted)');
 export function drawScoreCycles(el,pts,{selected=[],name='Score'}={}){
@@ -357,15 +358,13 @@ export function drawScoreCycles(el,pts,{selected=[],name='Score'}={}){
   let g='';
   pts.forEach((p,i)=>{if(selected.includes(p.cycle))g+=`<rect class="cx-sel" x="${(cx(i)-band/2).toFixed(1)}" y="${top-8}" width="${band.toFixed(1)}" height="${bot-top+8}" rx="6"></rect>`;});
   for(const v of [0,20,40,60,80,100])g+=`<line class="${v?'cx-grid':'cx-axis'}" x1="${mL}" x2="${W-mR}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}"></line><text class="cx-tick" x="${mL-7}" y="${(Y(v)+4).toFixed(1)}" text-anchor="end">${v}%</text>`;
-  // The line, broken where a cycle has no score.
-  let seg=[];const segs=[];pts.forEach((p,i)=>{if(p.pct==null){if(seg.length)segs.push(seg);seg=[];return;}seg.push([cx(i),Y(p.pct)]);});if(seg.length)segs.push(seg);
-  for(const s of segs)if(s.length>1)g+=`<polyline class="cx-line sc-line" points="${s.map(q=>q.map(n=>n.toFixed(1)).join(',')).join(' ')}"></polyline>`;
-  const lastScored=pts.map(p=>p.pct!=null).lastIndexOf(true);
-  pts.forEach((p,i)=>{const x=cx(i).toFixed(1);
-    if(p.pct==null){g+=`<circle class="sc-none" cx="${x}" cy="${Y(0).toFixed(1)}" r="4.5"></circle>`;return;}
-    g+=p.provisional?`<circle class="sc-dot sc-prov" cx="${x}" cy="${Y(p.pct).toFixed(1)}" r="5" style="stroke:${gradeFill(p.grade)}"></circle>`
-      :`<circle class="sc-dot" cx="${x}" cy="${Y(p.pct).toFixed(1)}" r="5.5" style="fill:${gradeFill(p.grade)}"></circle>`;
-    if(i===lastScored||(selected.length===1&&selected[0]===p.cycle))g+=`<text class="cx-lab" x="${x}" y="${(Y(p.pct)-11).toFixed(1)}" text-anchor="middle">${p.pct.toFixed(1)}%</text>`;
+  const gap=Math.max(10,Math.min(20,band*.14)),bw=Math.max(4,band-gap),lastScored=pts.map(p=>p.pct!=null).lastIndexOf(true);
+  pts.forEach((p,i)=>{const x=(cx(i)-bw/2).toFixed(1);
+    if(p.pct==null){g+=`<rect class="sc-none-bar" x="${x}" y="${bot-4}" width="${bw.toFixed(1)}" height="4" rx="2"></rect>`;return;}
+    const y=Y(p.pct),h=Math.max(1,bot-y).toFixed(1);
+    g+=p.provisional?`<rect class="sc-bar sc-bar-prov" x="${x}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h}" rx="4" style="stroke:${gradeFill(p.grade)}"></rect>`
+      :`<rect class="sc-bar" x="${x}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h}" rx="4" style="fill:${gradeFill(p.grade)}"></rect>`;
+    if(i===lastScored||(selected.length===1&&selected[0]===p.cycle))g+=`<text class="cx-lab" x="${cx(i).toFixed(1)}" y="${(y-7).toFixed(1)}" text-anchor="middle">${p.pct.toFixed(1)}%</text>`;
   });
   pts.forEach((p,i)=>{const tip=p.pct==null?`${p.cycle-1}–${p.cycle}: not graded yet${p.why?` (${p.why})`:''}`:`${p.cycle-1}–${p.cycle}: ${name} ${p.pct.toFixed(1)}%${p.provisional?', provisional, no grade':` · Grade ${p.grade}`}`;
     g+=`<rect class="cx-hit sc-hit" x="${(cx(i)-band/2).toFixed(1)}" y="${top-8}" width="${band.toFixed(1)}" height="${bot-top+8}" data-tip="${esc(tip+' · Show this cycle')}" data-cycle="${p.cycle}" role="button" tabindex="0" aria-label="${esc(tip)}. Show this cycle"></rect>`;

@@ -2001,16 +2001,14 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .st-maincol > .mm-panel { border-radius: 14px; }
 .sc-trend > .small { margin: 2px 0 8px; }
 .sc-trend .cx-sel { fill: color-mix(in oklab, var(--ink) 6%, transparent); }
-.sc-trend .sc-line { stroke: color-mix(in oklab, var(--ink-2) 55%, transparent); stroke-width: 2; }
-.sc-trend .sc-dot { stroke: var(--surface); stroke-width: 2; }
-.sc-trend .sc-prov { fill: var(--surface); stroke-width: 2; }
-.sc-trend .sc-none { fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 2 2; }
+.sc-trend .sc-bar-prov { fill: var(--surface); stroke-width: 2; }
+.sc-trend .sc-none-bar { fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 3 3; }
 .sc-trend .sc-hit { cursor: pointer; }
 .sc-key { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin: 6px 0 0 !important; }
 .sc-ki { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
 .sc-k { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -2px; }
 .sc-sel-k { background: color-mix(in oklab, var(--ink) 14%, transparent); }
-.sc-none-k { border: 1.5px dashed var(--muted); border-radius: 50%; width: 10px; height: 10px; }
+.sc-none-k { border: 1.5px dashed var(--muted); border-radius: 3px; width: 12px; height: 6px; }
 
 /* The score tabs in the card design (.st2, since Nov. 28, 2026): the hero with the grade card, the formula, the breakdown
    card and the checklist card. */

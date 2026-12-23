@@ -11,9 +11,9 @@ const plot=(w=600)=>({clientWidth:w,innerHTML:'',querySelectorAll:()=>[]});
 const count=(html,re)=>(html.match(re)||[]).length;
 const PTS=[{cycle:2016,pct:null,why:'not read'},{cycle:2018,pct:71.4,grade:'C'},{cycle:2020,pct:64,grade:'D'},{cycle:2022,pct:79.3,grade:'C'},{cycle:2024,pct:83.6,grade:'B'},{cycle:2026,pct:88.1,grade:'B'}];
 
-test('a dot a graded cycle in its grade\'s color, an empty ring for one not graded, the latest labeled',()=>{
+test('a bar a graded cycle in its grade\'s color, a dashed stub for one not graded, the latest labeled',()=>{
   const el=plot();drawScoreCycles(el,PTS,{selected:[2026],name:'Big Money Independence'});const h=el.innerHTML;
-  assert.equal(count(h,/class="sc-dot"/g),5);assert.equal(count(h,/class="sc-none"/g),1);
+  assert.equal(count(h,/class="sc-bar"/g),5);assert.equal(count(h,/class="sc-none-bar"/g),1);
   assert.ok(h.includes(`fill:${gradeFill('B')}`)&&h.includes(`fill:${gradeFill('D')}`));
   assert.deepEqual([gradeFill('A'),gradeFill('C'),gradeFill('D'),gradeFill('F'),gradeFill(null)],['var(--good)','var(--warn)','var(--grade-d)','var(--g-f)','var(--muted)']);
   assert.equal(count(h,/class="cx-lab"[^>]*>[\d.]+%</g),1,'only the latest is labeled');assert.match(h,/>88\.1%</);
@@ -24,14 +24,14 @@ test('a dot a graded cycle in its grade\'s color, an empty ring for one not grad
   assert.match(h,/role="img" aria-label="Big Money Independence by two-year cycle, 2015 to 2026"/);
 });
 
-test('the line breaks where a cycle has no score; a period over several cycles shades each; a lone cycle picked is labeled',()=>{
+test('a period over several cycles shades each; a lone cycle picked is labeled',()=>{
   const gap=[...PTS.slice(1,3),{cycle:2022,pct:null},...PTS.slice(4)],el=plot();
   drawScoreCycles(el,gap,{selected:[2020,2022,2024,2026]});
-  assert.equal(count(el.innerHTML,/<polyline/g),2);assert.equal(count(el.innerHTML,/class="cx-sel"/g),4);
+  assert.equal(count(el.innerHTML,/class="sc-none-bar"/g),1);assert.ok(!el.innerHTML.includes('<polyline')&&!el.innerHTML.includes('<circle'));assert.equal(count(el.innerHTML,/class="cx-sel"/g),4);
   const one=plot();drawScoreCycles(one,PTS,{selected:[2020]});assert.match(one.innerHTML,/>64\.0%</);assert.match(one.innerHTML,/>88\.1%</);
-  // provisional: an open ring in its grade's color, no grade in the tip
+  // provisional: an open bar outlined in its grade's color, no grade in the tip
   const pv=plot();drawScoreCycles(pv,[{cycle:2024,pct:70,grade:'C',provisional:true},{cycle:2026,pct:80,grade:'B'}]);
-  assert.match(pv.innerHTML,/class="sc-dot sc-prov"[^>]*style="stroke:var\(--warn\)"/);assert.match(pv.innerHTML,/70\.0%, provisional, no grade/);
+  assert.match(pv.innerHTML,/class="sc-bar sc-bar-prov"[^>]*style="stroke:var\(--warn\)"/);assert.match(pv.innerHTML,/70\.0%, provisional, no grade/);
   const empty=plot();drawScoreCycles(empty,[]);assert.equal(empty.innerHTML,'');
 });
 
