@@ -60,3 +60,35 @@ export const SUPER_PAC_NAMES={C00571703:'Senate Leadership Fund',C00504530:'Cong
   C00484642:'Senate Majority PAC',C00865444:'WinSenate',C00892471:'MAGA Inc.',C00825851:'Make America Great Again Inc.',
   C00687103:'Americans for Prosperity Action',C00799031:'United Democracy Project',C00669259:'Future Forward PAC',C00492140:'American Bridge 21st Century',
   C00710848:'DMFI PAC',C00528554:'RJC Victory Fund',C00936724:'Elect Chicago Women',C00935049:'Affordable Chicago Now'};
+
+// ---------- A tracker over the years (approved 2026-12-23, Option D of the mockup) ----------
+// The share of the candidates a tracker's super PACs opposed who lost, of those whose race is called: {pct, n, lost, open, few},
+// or null when none is (or the file has no list yet). The list is x.opposed: [[name, profile, party, seat, dollars, elections, won]].
+export function lossShare(x,min=MIN_CANDIDATES){
+  const o=x?.opposed;if(!Array.isArray(o))return null;
+  const open=o.filter(c=>c[6]==null).length,n=o.length-open,lost=o.filter(c=>c[6]===0).length;
+  return n>0?{pct:Math.round(100*lost/n),n,lost,open,few:n<min}:null;
+}
+// One tracker in every election in the file, oldest first: [{year, results, through, money, backed (winShare), opposed (lossShare)}].
+// backed and opposed are null when nobody was backed or opposed with a race called; few: under MIN_CANDIDATES, never drawn as a share.
+export function trackerSeries(d,key){
+  return Object.keys(d?.years||{}).map(Number).sort((a,b)=>a-b).map(year=>{
+    const Y=d.years[year],x=Y.trackers?.[key];
+    return {year,results:Y.results||null,through:Y.through||null,money:hadMoney(x),backed:winShare(x),opposed:lossShare(x)};});
+}
+// How one side's share compares with the election before, as the cards say it (versus): {dir,delta,text} or null.
+export function seriesChange(series,i,side){
+  const now=series[i]?.[side],before=i>0?series[i-1]?.[side]:null,prev=series[i-1];
+  if(!prev)return null;
+  return versus(now,before,prev.year,prev.money);
+}
+// The text of a year's hover card: both shares, each with its change from the election before.
+export function yearTip(series,i){
+  const r=series[i],part=(side,label)=>{const w=r[side];
+    if(!w)return `${label}: none with a race called`;
+    if(w.few)return `${label}: too few candidates to say (${w.n})`;
+    const v=seriesChange(series,i,side);
+    const ch=!v?'':v.dir==='up'||v.dir==='down'?` ${v.dir==='up'?'▲ +':'▼ −'}${Math.abs(v.delta)} pt${Math.abs(v.delta)===1?'':'s'} from ${series[i-1][side].pct}% in ${series[i-1].year}`:v.dir==='same'?` same as ${series[i-1].year}`:` ${v.text.charAt(0).toLowerCase()+v.text.slice(1)}`;
+    return `${label} ${w.pct}%${ch}`;};
+  return `${r.year}${r.results==='site'?' (race calls, not official)':''}\n${part('backed','Backed won')}\n${part('opposed','Opposed lost')}`;
+}
