@@ -3235,9 +3235,9 @@ function mtSeat(seat){const m=/^([HS])-([A-Z]{2})(?:-(\d+))?$/.exec(seat||'');re
 function mtCands(list,kind,funded){
   const won=list.filter(c=>c[6]===1).length,open=list.filter(c=>c[6]==null).length,done=list.length-open;
   const stage=s=>!s?'':s.length>1?'Primary and general':s==='P'?'Primary':'General';
-  const mark=c=>c[6]===1?'<span class="mt-res won" title="Won" aria-label="Won">✓</span>':c[6]==null?'<span class="mt-res open" title="Not called yet" aria-label="Not called yet">…</span>':'<span class="mt-res lost" title="Lost" aria-label="Lost"></span>';
-  const row=(c,i)=>`<li class="mt-cand${i>=MT_SHOW?' mt-extra':''}"${i>=MT_SHOW?' hidden':''}>${mark(c)}<span class="mt-cn">${c[1]?`<a href="#${esc(c[1])}">${esc(c[0])}</a>`:esc(c[0])}<small>${esc([c[2],mtSeat(c[3]),stage(c[5])].filter(Boolean).join(' · '))}</small></span><span class="mt-ca ${kind==='backed'?'mt-for':'mt-against'}">${kind==='backed'?'+':'−'}${shortMoney(c[4])}</span></li>`;
-  return `<p class="mt-psum"><b>${won} of ${done}</b> ${kind==='backed'?(funded?'those super PACs':'they')+' backed won':(funded?'those super PACs':'they')+' opposed won anyway'}${open?`, ${open} not called yet`:''}. <span class="muted">${funded?'Its share of the spending, l':'L'}argest first; ✓ won.</span></p>
+  const mark=c=>c[6]===1?'<span class="mt-res won" title="Won" aria-label="Won">✓</span>':c[6]==null?'<span class="mt-res open" title="Not called yet" aria-label="Not called yet">…</span>':'<span class="mt-res lost" title="Lost" aria-label="Lost">✕</span>';
+  const row=(c,i)=>`<li class="mt-cand${i>=MT_SHOW?' mt-extra':''}"${i>=MT_SHOW?' hidden':''}><span class="mt-no" aria-hidden="true">${i+1}</span>${mark(c)}<span class="mt-cn">${c[1]?`<a href="#${esc(c[1])}">${esc(c[0])}</a>`:esc(c[0])}<small>${esc([c[2],mtSeat(c[3]),stage(c[5])].filter(Boolean).join(' · '))}</small></span><span class="mt-ca ${kind==='backed'?'mt-for':'mt-against'}">${kind==='backed'?'+':'−'}${shortMoney(c[4])}</span></li>`;
+  return `<p class="mt-psum"><b>${won} of ${done}</b> ${kind==='backed'?(funded?'those super PACs':'they')+' backed won':(funded?'those super PACs':'they')+' opposed won anyway'}${open?`, ${open} not called yet`:''}. <span class="muted">${funded?'Its share of the spending, l':'L'}argest first; ✓ won, ✕ lost.</span></p>
     <ol class="mt-cands">${list.map(row).join('')}</ol>${list.length>MT_SHOW?`<button type="button" class="mt-all" data-all>Show all ${list.length}</button>`:''}`;
 }
 function mtOpens(x,pacs,funded){
