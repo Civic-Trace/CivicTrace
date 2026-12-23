@@ -291,7 +291,7 @@ export function personStances(rec,evidence,{ratings=null,questions=null,said=nul
 // ---------- Showing the record items ----------
 const TYPE_LABEL={hr:'H.R.',s:'S.',hjres:'H.J.Res.',sjres:'S.J.Res.',hres:'H.Res.',sres:'S.Res.',hconres:'H.Con.Res.',sconres:'S.Con.Res.',hamdt:'H.Amdt.',samdt:'S.Amdt.'};
 const TYPE_PATH={hr:'house-bill',s:'senate-bill',hjres:'house-joint-resolution',sjres:'senate-joint-resolution',hres:'house-resolution',sres:'senate-resolution',hconres:'house-concurrent-resolution',sconres:'senate-concurrent-resolution',hamdt:'house-amendment',samdt:'senate-amendment'};
-const KIND_LABEL={s:'Sponsored',c:'Cosponsored',y:'Voted Yea',n:'Voted Nay',vote:'Voted',state:'State vote',act:'Official act',signed:'Signed into law',vetoed:'Vetoed',wh:'White House position',lean:'Order leaning this way'};
+const KIND_LABEL={s:'Sponsored',c:'Cosponsored',y:'Voted Yea',n:'Voted Nay',vote:'Voted',state:'State vote',act:'Official act',signed:'Signed into law',vetoed:'Vetoed',wh:'White House position',lean:'Leans this way (half weight)'};
 // "H117-123" -> Voteview's page for that roll call.
 export const rollUrl=k=>{const m=/^([HS])(\d+)-(\d+)$/.exec(String(k||''));return m?`https://voteview.com/rollcall/R${m[1]}${m[2]}${m[3].padStart(4,'0')}`:null;};
 // A bill or amendment id -> its label and Congress.gov page; "vote:H117-9" -> the roll call.
