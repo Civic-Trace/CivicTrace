@@ -20,7 +20,15 @@ export default {
     const file=savedPath(url.pathname,url.searchParams.get('id'));
     if(!file)return json({error:'Not found'},404);
     const r=await env.ASSETS.fetch(new Request(new URL(file,url),{method:'GET',headers:{'Accept-Encoding':request.headers.get('Accept-Encoding')||''}}));
-    if(!r.ok)return json({error:url.pathname==='/api/profile'?'Profile not found':'Not found'},404);
+    if(!r.ok){
+      // An answer over Cloudflare's 25 MiB file limit is stored gzipped (scripts/pack-big-saved.mjs).
+      const z=await env.ASSETS.fetch(new Request(new URL(file+'.gz',url),{method:'GET'}));
+      if(!z.ok)return json({error:url.pathname==='/api/profile'?'Profile not found':'Not found'},404);
+      const out=new Headers(headers);
+      if(/\bgzip\b/i.test(request.headers.get('Accept-Encoding')||''))out.set('Content-Encoding','gzip');
+      const body=request.method==='HEAD'?null:out.has('Content-Encoding')?z.body:z.body.pipeThrough(new DecompressionStream('gzip'));
+      return new Response(body,{status:200,headers:out});
+    }
     const out=new Headers(headers);const enc=r.headers.get('Content-Encoding');if(enc)out.set('Content-Encoding',enc);
     return new Response(request.method==='HEAD'?null:r.body,{status:200,headers:out});
   }
