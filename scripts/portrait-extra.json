@@ -802,8 +802,8 @@
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "trump": {
-  "file": "data/portraits/trump.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "skip": "The supplied photo has a near-black background that merges with his dark suit, so the cut-out keeps a dark block and a band at the bottom; initials until a photo on a lighter background is supplied",
+  "lookup": false
  },
  "talarico": {
   "file": "data/portraits/talarico.jpg",
@@ -944,10 +944,6 @@
  },
  "H6FL23188": {
   "file": "data/portraits/H6FL23188.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
- },
- "armstrong": {
-  "file": "data/portraits/armstrong.jpg",
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  }
 }
