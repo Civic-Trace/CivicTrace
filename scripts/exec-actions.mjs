@@ -27,6 +27,8 @@
 //   npm run exec:actions -- --code eo-14251 --question union-rights --side 1 --why "Removes bargaining rights…"
 //                                      saves a reviewer-approved code in data/exec-order-codes.json (repeat --question/--side
 //                                      for more questions; --wff people|profit --why-wff "…" for Working Families First;
+//                                      --lean <question> marks that question's code as a lean (half weight: the order takes a
+//                                      side but does not make it binding, e.g. duties set and then waived);
 //                                      --none "why" when the order is about none of the questions). Codes are saved only:
 //                                      a president's orders count for Ideology once the owner approves that rule, and for
 //                                      Working Families First once the order is scored as a bill on file.
@@ -226,7 +228,7 @@ export function pushStats(statements,lawDate,known,have,{from=null,today,familie
 }
 // The Ideology items from a president's laws and vetoes (acts: [{bill, kind, date, title, law}]) and the White House's
 // formal positions (statements: [{date, title, bills: ["119-hr-1"], pos: 'support'|'oppose'|null, url}]), on the bills coded
-// to a question (coded: data/question-bills.json): [{question, bill, kind: 'signed'|'vetoed'|'wh', date, side: the
+// to a question (coded: data/question-bills.json): [{question, bill, kind: 'signed'|'vetoed'|'wh'|'lean' (an order that leans a side without binding it, half weight), date, side: the
 // question's side the item points to, title, law, url}]. A veto, and a position against a bill, point to the other side.
 export function ideologyItems(acts,statements,coded,orders=[],codes={}){
   const byBill=new Map();
@@ -245,7 +247,7 @@ export function ideologyItems(acts,statements,coded,orders=[],codes={}){
   }
   // An executive order a reviewer coded to a question: signing it takes that side (saved codes only; --none is no item).
   for(const o of orders||[]){
-    for(const c of codes?.[o.id]?.questions||[])if(c&&(c.side===0||c.side===1))out.push({question:c.question,bill:o.id,kind:'signed',date:o.signed,side:c.side,title:o.title,law:null,url:o.url});
+    for(const c of codes?.[o.id]?.questions||[])if(c&&(c.side===0||c.side===1))out.push({question:c.question,bill:o.id,kind:c.lean?'lean':'signed',date:o.signed,side:c.side,title:o.title,law:null,url:o.url});
   }
   const by=(x,y)=>String(y.date).localeCompare(String(x.date))||x.question.localeCompare(y.question);
   return out.sort(by);
@@ -296,7 +298,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   else if(one('--code')){
     const qs=all('--question'),sides=all('--side').map(Number),whys=all('--why');
     const file=readIf(CODES)||{about:'Reviewer-approved codes for a president\'s orders: the alignment questions each takes a side on, and its Working Families First side. Saved only, not counted yet (scripts/exec-actions.mjs --code).',codes:{}};
-    file.codes=addCode(file.codes,one('--code'),{questions:qs.map((q,i)=>({question:q,side:sides[i],why:whys[i]})),wff:one('--wff')?{side:one('--wff'),why:one('--why-wff')}:null,none:one('--none'),today:new Date().toISOString().slice(0,10)});
+    file.codes=addCode(file.codes,one('--code'),{questions:qs.map((q,i)=>({question:q,side:sides[i],why:whys[i],...(all('--lean').includes(q)?{lean:true}:{})})),wff:one('--wff')?{side:one('--wff'),why:one('--why-wff')}:null,none:one('--none'),today:new Date().toISOString().slice(0,10)});
     writeJSON(CODES,file);console.log(`Saved the code for ${one('--code')} in ${CODES}.`);
   }else if(process.argv.includes('--list')){
     const q=readIf(QUEUE)?.people||{};

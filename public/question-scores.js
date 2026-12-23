@@ -22,7 +22,7 @@
 export const QFORMULA='questions-3';
 // A president's signature counts like a Yea and a veto like a Nay (1 point each, on the side the veto points to), and the
 // White House's formal position on a bill half as much (0.5), a signature or veto on the same bill winning (approved Dec. 15, 2026).
-export const QPOINTS={statement:3,statementWithRecord:1,ratingMax:3,s:1.5,act:1.5,c:1,y:1,n:1,vote:1,state:1,signed:1,vetoed:1,wh:0.5};
+export const QPOINTS={statement:3,statementWithRecord:1,ratingMax:3,s:1.5,act:1.5,c:1,y:1,n:1,vote:1,state:1,signed:1,vetoed:1,wh:0.5,lean:0.5};
 export const MIN_POINTS=3;
 export const IDEOLOGY_MIN_CATEGORIES=3;
 export const IMPORTANCE=[[1,'Least'],[2,'Less'],[3,'Somewhat'],[4,'More'],[5,'Most']];
@@ -253,10 +253,10 @@ export function execItems(list){
     if(x?.kind==='wh'){const k=`${x.question}|${x.side}|${/^(\d+)-/.exec(x.bill||'')?.[1]||''}`,o=wh.get(k);if(!o||String(x.date||'')>String(o.date||''))wh.set(k,x);}
   }
   for(const x of (list||[]).filter(x=>x?.kind!=='wh').concat([...wh.values()])){
-    if(!x?.question||!x.bill||!['signed','vetoed','wh'].includes(x.kind)||(x.side!==0&&x.side!==1))continue;
+    if(!x?.question||!x.bill||!['signed','vetoed','wh','lean'].includes(x.kind)||(x.side!==0&&x.side!==1))continue;
     (out[x.question]||(out[x.question]=[])).push({bill:x.bill,kind:x.kind,date:x.date||null,side:x.side,title:x.title,
-      why:x.kind==='signed'?`Signed into law${x.law?` (Public Law ${x.law})`:''}`:x.kind==='vetoed'?'Vetoed':'The White House\'s formal position on the bill (Statement of Administration Policy)',
-      src:x.url?{u:x.url,t:x.kind==='wh'?'The statement':'The bill'}:null});
+      why:x.kind==='signed'?`Signed into law${x.law?` (Public Law ${x.law})`:''}`:x.kind==='vetoed'?'Vetoed':x.kind==='lean'?'An order that leans this way without making it binding (half weight)':'The White House\'s formal position on the bill (Statement of Administration Policy)',
+      src:x.url?{u:x.url,t:x.kind==='wh'?'The statement':x.kind==='lean'?'The order':'The bill'}:null});
   }
   return out;
 }
@@ -291,7 +291,7 @@ export function personStances(rec,evidence,{ratings=null,questions=null,said=nul
 // ---------- Showing the record items ----------
 const TYPE_LABEL={hr:'H.R.',s:'S.',hjres:'H.J.Res.',sjres:'S.J.Res.',hres:'H.Res.',sres:'S.Res.',hconres:'H.Con.Res.',sconres:'S.Con.Res.',hamdt:'H.Amdt.',samdt:'S.Amdt.'};
 const TYPE_PATH={hr:'house-bill',s:'senate-bill',hjres:'house-joint-resolution',sjres:'senate-joint-resolution',hres:'house-resolution',sres:'senate-resolution',hconres:'house-concurrent-resolution',sconres:'senate-concurrent-resolution',hamdt:'house-amendment',samdt:'senate-amendment'};
-const KIND_LABEL={s:'Sponsored',c:'Cosponsored',y:'Voted Yea',n:'Voted Nay',vote:'Voted',state:'State vote',act:'Official act',signed:'Signed into law',vetoed:'Vetoed',wh:'White House position'};
+const KIND_LABEL={s:'Sponsored',c:'Cosponsored',y:'Voted Yea',n:'Voted Nay',vote:'Voted',state:'State vote',act:'Official act',signed:'Signed into law',vetoed:'Vetoed',wh:'White House position',lean:'Order leaning this way'};
 // "H117-123" -> Voteview's page for that roll call.
 export const rollUrl=k=>{const m=/^([HS])(\d+)-(\d+)$/.exec(String(k||''));return m?`https://voteview.com/rollcall/R${m[1]}${m[2]}${m[3].padStart(4,'0')}`:null;};
 // A bill or amendment id -> its label and Congress.gov page; "vote:H117-9" -> the roll call.
