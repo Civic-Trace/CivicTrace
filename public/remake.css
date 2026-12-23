@@ -1977,6 +1977,44 @@ input, select { accent-color: var(--accent); }
   .mt-more li .mt-for, .mt-more li .mt-against { display: none; }
   .mt-more .mt-funded li { grid-template-columns: 18px minmax(0, 1fr) auto auto; }
 }
+
+/* A tracker over the years (Dec. 23, 2026, Option D of the mockup): bars for the backed who won, a line for the opposed who lost. */
+.mt-yrs { margin: 4px 0 6px; }
+.mt-yrs-h { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px 16px; flex-wrap: wrap; }
+.mt-yrs-h h3 { margin: 0 0 2px; font-size: 1.1rem; }
+.mt-yrs-h p { margin: 0 0 8px; }
+.mt-yrs svg { width: 100%; height: auto; display: block; overflow: visible; max-width: 640px; }
+.mt-gl { stroke: var(--line); stroke-width: 1; }
+.mt-ax { font: 10px var(--font-mono); fill: var(--muted); }
+.mt-yr.on { fill: var(--ink); font-weight: 800; }
+.mt-selband { fill: color-mix(in oklab, var(--ink) 8%, transparent); }
+.mt-bar-b { fill: var(--for-ink); opacity: .85; }
+.mt-bar-b.site { fill: var(--surface); stroke: var(--for-ink); stroke-width: 2; opacity: 1; }
+.mt-nob { fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.mt-ln { fill: none; stroke: var(--against-ink); stroke-width: 2.5; stroke-linejoin: round; }
+.mt-dot { fill: var(--against-ink); stroke: var(--against-ink); stroke-width: 2.5; }
+.mt-dot.site { fill: var(--surface); }
+.mt-val { font: 700 11px var(--font-mono); }
+.mt-val.bar { fill: #0b1f17; } .mt-val.site { fill: var(--for-ink); } .mt-val.line { fill: var(--against-ink); }
+.mt-hit { fill: transparent; cursor: pointer; }
+.mt-hit:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.mt-sw.bk { background: var(--for-ink); } .mt-sw.op { background: var(--against-ink); }
+.mt-sw.hollow { border: 2px solid var(--for-ink); } .mt-sw.dash { border: 1.5px dashed var(--muted); }
+.mt-allh { display: flex; justify-content: space-between; align-items: center; gap: 8px 14px; flex-wrap: wrap; margin-top: 22px; }
+.mt-allh .mt-group { margin: 0; }
+.mt-yd { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 12px; }
+.mt-yd h3 { margin: 0 0 8px; font-size: 1.05rem; }
+.mt-yd-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 12px; }
+.mt-yd-c { background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+.mt-yd-l { font-size: .75rem; color: var(--muted); margin-bottom: 4px; }
+.mt-yd-c .mt-pct { justify-content: flex-start; font-size: 1.8rem; }
+.mt-fold { border-top: 1px solid var(--line); margin-top: 10px; padding-top: 4px; }
+.mt-fold > summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; padding: 8px 2px; font-weight: 700; font-size: .92rem; color: var(--ink); }
+.mt-fold > summary::-webkit-details-marker { display: none; }
+.mt-fold > summary::after { content: "⌄"; color: var(--muted); font-size: 1.2rem; line-height: 1; }
+.mt-fold[open] > summary::after { content: "⌃"; }
+.mt-fold > summary b { color: var(--muted); font-variant-numeric: tabular-nums; margin-left: 4px; }
+@media (max-width: 720px) { .mt-yd-2 { grid-template-columns: 1fr 1fr; gap: 8px; } .mt-yd-c .mt-pct { font-size: 1.5rem; } }
 /* "How to read this" in Tracking Lobby Money opens and closes (Nov. 27, 2026). */
 .lk-key > summary, .lk-causes-d > summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
 .lk-key > summary::-webkit-details-marker, .lk-causes-d > summary::-webkit-details-marker { display: none; }

@@ -177,7 +177,7 @@ test('where the cards show: the top of the Super PACs page, before the cycle\'s 
   const app=read('public/app.js'),css=read('public/remake.css'),pkg=JSON.parse(read('package.json'));
   assert.match(app,/<div id="sp-midterms"><\/div><div id="sp-body">/);
   assert.match(app,/renderMidtermTrackers\(\);/);
-  assert.ok(app.includes('role="group" aria-label="Election">${[...years].reverse().map('),'oldest on the left, 2026 on the right (the page opens on the newest)');assert.match(app,/How the trackers' super PACs did in \$\{mtYear\}/);
+  assert.ok(!app.includes('aria-label="Election">${[...years]'),'the year buttons are gone (Dec. 23, 2026): the over-the-years chart picks the year');assert.ok(app.includes('mtOverYearsHTML(d,mtTracker,mtYear)')&&app.includes('class="mt-fold" data-k="${k}"'),'bars and line, oldest on the left, with Largest backed and Largest opposed each opening and closing');assert.match(app,/How the trackers' super PACs did in \$\{mtYear\}/);
   assert.match(app,/const order=orderTrackers\(list,Y,P,mtSort\);/,'in the order picked, A to Z by default');
   assert.ok(app.includes('<div class="mt-grid">${midtermCardsHTML(d,mtYear,LOBBIES)}</div>')&&app.includes('<h3 class="mt-group">Cause groups</h3>')&&app.includes('${midtermCardsHTML(d,mtYear,CAUSES)}'),'the lobbies, then the cause groups (Nov. 28, 2026)');assert.match(app,/<select id="mt-sort"/);
   assert.match(app,/from '\.\/midterm-trackers\.js'/);
@@ -214,4 +214,25 @@ test('the file\'s candidate lists match its cards: as many backed as each card c
     assert.equal(x.backed.filter(c=>c[6]===1).length,x.supported.won,`${y} ${k}: the checks`);
     for(const L of [x.backed,x.opposed])assert.ok(L.every((c,i)=>i===0||L[i-1][4]>=c[4]),`${y} ${k}: most money first`);
   }
+});
+
+// A tracker over the years (Dec. 23, 2026, Option D): the opposed share, the series and the hover card.
+import {lossShare,trackerSeries,yearTip} from '../public/midterm-trackers.js';
+test('the share of opposed candidates who lost, and never a share from too few or from none called',()=>{
+  const o=(...f)=>({opposed:f.map((w,i)=>['C'+i,null,'D','H-NY-01',1000,'G',w])});
+  assert.deepEqual(lossShare(o(0,0,0,1,null,0)),{pct:80,n:5,lost:4,open:1,few:false});
+  assert.equal(lossShare(o(0,0)).few,true);
+  assert.equal(lossShare(o(null,null)),null);
+  assert.equal(lossShare({}),null);
+});
+test('the hover card says the change from the election before, and "too few" instead of a made-up number',()=>{
+  const mk=(y,won,n,lost,m,results='fec')=>({supported:{n,won,open:0},for:1,against:1,opposed:Array.from({length:m},(_,i)=>['C'+i,null,'D','H-NY-01',1,'G',i<lost?0:1])});
+  const d={years:{2018:{results:'fec',trackers:{t:mk(2018,0,0,2,2)}},2020:{results:'fec',trackers:{t:mk(2020,6,13,5,11)}},2022:{results:'fec',trackers:{t:mk(2022,12,22,16,24)}},2024:{results:'site',trackers:{t:mk(2024,6,10,2,5)}}}};
+  const S=trackerSeries(d,'t');
+  assert.deepEqual(S.map(r=>r.year),[2018,2020,2022,2024]);
+  assert.match(yearTip(S,1),/Backed won 46% \(6 of 13\) · too few candidates in 2018 to compare/);
+  assert.match(yearTip(S,2),/Backed won 55% \(12 of 22\) · ▲ \+9 pts from 46% in 2020/);
+  assert.match(yearTip(S,2),/Opposed lost 67% \(16 of 24\) · ▲ \+22 pts from 45% in 2020/);
+  assert.match(yearTip(S,3),/2024 \(race calls, not official\)/);
+  assert.match(yearTip(S,0),/Backed won: none with a race called/);
 });
