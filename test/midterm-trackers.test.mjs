@@ -250,3 +250,21 @@ test('the candidate lists number each politician and mark a loss with a red ✕ 
   assert.match(css,/\.mt-res\.lost \{[^}]*var\(--crit\)/);
   assert.match(app,/✓ won, ✕ lost\./);
 });
+
+test('each candidate has a small bar of the money next to the biggest in the list (Dec. 23, 2026)',()=>{
+  const app=read('public/app.js'),css=read('public/remake.css');
+  assert.ok(app.includes('const top=Math.max(1,...list.map(c=>c[4]||0))'));
+  assert.ok(app.includes('class="mt-mini" aria-hidden="true"><i class="${kind===\'backed\'?\'f\':\'a\'}" style="width:${Math.max(2,100*c[4]/top).toFixed(1)}%">'));
+  assert.match(css,/\.mt-mini i\.f \{ background: var\(--for-ink\)/);
+});
+
+import {candidateList,masterParty} from '../scripts/build-midterm-trackers.mjs';
+test('a blank party comes from the FEC candidate master by exact candidate ID, never by name (Dec. 23, 2026)',()=>{
+  assert.deepEqual(['DEM','REP','IND','LIB','NNE','',undefined].map(masterParty),['D','R','I','L',null,null,null]);
+  const c=(id,party)=>({name:'IVEY, GLENN',id,party,seat:'H-MD-04',for:10,against:0,ele:new Set(['P']),res:true});
+  const parties=new Map([['H2MD04001','D']]);
+  assert.equal(candidateList(new Map([['a',c('H2MD04001','')]]),'for',new Map(),new Map(),parties)[0][2],'D');
+  assert.equal(candidateList(new Map([['a',c('H2MD04001','R')]]),'for',new Map(),new Map(),parties)[0][2],'R','the IE record wins when it has one');
+  assert.equal(candidateList(new Map([['a',c('H2XX99999','')]]),'for',new Map(),new Map(),parties)[0][2],null,'another ID, same name: blank');
+  assert.equal(candidateList(new Map([['a',c(null,'')]]),'for',new Map(),new Map(),parties)[0][2],null,'no ID: blank');
+});
