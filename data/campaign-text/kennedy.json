@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "kennedy",
  "name": "John Kennedy",
- "built": "2026-11-29",
+ "built": "2026-12-23",
  "sites": [
   "https://johnkennedy.com/"
  ],
@@ -37,9 +37,9 @@
      "text": "The web site you are accessing has experienced an unexpected error.\nPlease contact the website administrator.\nThe following information is meant for the website developer for debugging purposes.\nError Occurred While Processing Request\nError Executing Database Query.\n[Macromedia][SQLServer JDBC Driver][SQLServer]Incorrect syntax near '='.\nThe error occurred in C:/inetpub/wwwroot/content_kennedy/content.cfm: line 17\n15 : SELECT *\n16 : FROM dbo.tbl_Content\n17 : WHERE ContentID = #getinfo.ParentID#\n18 : </CFQUERY>\nWHERE ContentID =\n- Check the ColdFusion documentation to verify that you are using the correct syntax.\n25-Oct-16 01:06 PM\njava.sql.SQLException: [Macromedia][SQLServer JDBC Driver][SQLServer]Incorrect syntax near '='.\nat macromedia.jdbc.sqlserverbase.ddcw.b(Unknown Source)\nat macromedia.jdbc.sqlserverbase.ddcw.a(Unknown Source)\nat macromedia.jdbc.sqlserverbase.ddcv.b(Unknown Source)\nat macromedia.jdbc.sqlserverbase.ddcv.a(Unknown Source)\nat macromedia.jdbc.sqlserver.tds.ddr.v(Unknown Source)\nat macromedia.jdbc.sqlserver.tds.ddr.a(Unknown Source)\nat macromedia.jdbc.sqlserver.dda3.m(Unknown Source)\nat macromedia.jdbc.sqlserverbase.dde7.e(Unknown Source)\nat macromedia.jdbc.sqlserverbase.dde7.a(Unknown Source)\nat macromedia.jdbc.sqlserverbase.dde7.v(Unknown Source)\nat macromedia.jdbc.sqlserverbase.dde7.r(Unknown Source)\nat macromedia.jdbc.sqlserverbase.dde7.execute(Unknown Source)"
     }
    ],
-   "unread": [
-    "the list of johnkennedy.com's saved pages"
-   ],
+   "cap": null,
+   "more": true,
+   "tries": 1,
    "posts": []
   },
   {

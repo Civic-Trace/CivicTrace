@@ -2,12 +2,27 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "hoyer",
  "name": "Steny H. Hoyer",
- "built": "2026-12-11",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 34,
-  "sentences": 266
+  "speeches": 35,
+  "sentences": 272
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: ADVOCACY FOR UKRAINE AND ISRAEL",
+   "title": "ADVOCACY FOR UKRAINE AND ISRAEL",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8155-4.htm",
+   "sentences": [
+    "They are, of course, Ukraine and Israel.",
+    "Ukraine, freed from Soviet domination in 1991, has worked to build a democracy for its people, culminating in the 2014 Maidan Revolution.",
+    "Since then, it has confronted the tyranny of Vladimir Putin whose criminal and illegal full-scale invasion in 2022 aimed to end democracy in Ukraine and seize its territory by force.",
+    "Modern Israel, Mr. Speaker, was established by the U.N. to ensure a safe and sovereign state for the Jewish people in their ancestral home.",
+    "Today, Israel continues to face existential threats to its security.",
+    "Mr. Speaker, I will not be here next Congress to use my voice or vote on the floor for America's commitment to Israel, Ukraine, and other democracies under assault, but I will certainly do so as a private citizen."
+   ]
+  },
   {
    "date": "2026-12-09",
    "source": "floor",

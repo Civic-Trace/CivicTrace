@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "banks",
  "name": "Jim Banks",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "claims": [
   {
    "claim": "Says he is the ‘ranking member’ of the House select committee investigating the Jan. 6 attack on the U.S. Capitol.",

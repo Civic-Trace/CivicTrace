@@ -2,12 +2,25 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "strong",
  "name": "Dale W. Strong",
- "built": "2026-12-19",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 11,
-  "sentences": 42
+  "speeches": 12,
+  "sentences": 46
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: SPENDING AVIATION FEES FOR EQUIPMENT, GUARANTEEING UPGRADED AND ADVANCED RISK DETECTION AND SAFETY ACT OF 2026",
+   "title": "SPENDING AVIATION FEES FOR EQUIPMENT, GUARANTEEING UPGRADED AND ADVANCED RISK DETECTION AND SAFETY ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8071-2.htm",
+   "sentences": [
+    "Over the past decade, an estimated $15 billion in fee revenue has been diverted.",
+    "That is $15 billion that could have been used to better secure our aviation sector but was not.",
+    "Mr. Speaker, I rise today in support of my bill, H.R. 8770, the SAFEGUARDS Act, as amended.",
+    "Mr. Speaker, I urge my colleagues to support the SAFEGUARDS Act today and send this bill to President Trump's desk."
+   ]
+  },
   {
    "date": "2026-12-16",
    "source": "floor",

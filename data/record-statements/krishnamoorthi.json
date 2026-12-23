@@ -2,12 +2,52 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "krishnamoorthi",
  "name": "Raja Krishnamoorthi",
- "built": "2026-11-25",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 12,
-  "sentences": 35
+  "speeches": 14,
+  "sentences": 57
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: CALLING ON ELECTED OFFICIALS AND CIVIL SOCIETY LEADERS TO EDUCATE THE PUBLIC ON THE CONTRIBUTIONS OF THE INDIAN-AMERICAN COMMUNITY",
+   "title": "CALLING ON ELECTED OFFICIALS AND CIVIL SOCIETY LEADERS TO EDUCATE THE PUBLIC ON THE CONTRIBUTIONS OF THE INDIAN-AMERICAN COMMUNITY",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8118.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today in support of H. Res. 1705, honoring the contributions that generations of Indian Americans have made to our country.",
+    "As this resolution recognizes, a bipartisan majority of this House also supported designating July as Indian American Heritage Month.",
+    "July holds particular significance for our community because it was on July 2, 1946, that President Truman signed the Luce-Celler Act, enabling Indian immigrants to America to become naturalized citizens for the first time in our history.",
+    "Eighty years later, almost 6 million Indian Americans call this country home.",
+    "It is an Indian-American story, but it is an American story.",
+    "I also thank the 274 colleagues of mine from both parties who have cosponsored the Indian American Heritage Month resolution, including my fellow Indian-American Members of Congress.",
+    "First, Indian Americans have helped build a stronger, more prosperous America.",
+    "From family-owned businesses to some of our Nation's most successful companies, Indian Americans have turned their ideas into enterprises, enterprises into jobs, and jobs into opportunities for our fellow Americans.",
+    "Second, Indian Americans have a proud tradition of service to our country.",
+    "From John Johnson and Antonio Gomez, who served in the American Civil War; to Corporal Gurpreet Singh who died with valor in Afghanistan; to Dr. Kalpana Chawla, who bravely served and perished in the Space Shuttle Columbia, Indian Americans have served and died for the flag.",
+    "Finally, the Indian-American experience reflects what makes America exceptional.",
+    "Like millions of Indian Americans, my family was drawn to this country by the American Dream.",
+    "My parents brought me to this country when I was 3 months old from India.",
+    "That sense of gratitude and responsibility has inspired generations of Indian Americans to give back to the country we proudly call home.",
+    "I want them to see the history of Indian Americans as a part of their own history, the same way that I have always seen the history of America as part of my own.",
+    "As I prepare to leave this House, I declare, once again, that it has been the honor of my lifetime to serve the American people in this beautiful, distinguished body, and I can think of no more fitting way to conclude my time here than by honoring the generations of Indian Americans who paved the way for my public service and contributed to the country I love.",
+    "Mr. Speaker, I urge my colleagues to please support this resolution, and I thank them for their consideration."
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "title": "EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm",
+   "sentences": [
+    "Last week, Secretary Howard Lutnick confirmed before the Senate that the Chinese Communist Party and its controlled entities were receiving those smuggled chips.",
+    "The package before us includes the AI OVERWATCH Act, which restricts exports of advanced chips to China and other countries of concern while also addressing the remote access loophole.",
+    "We should not do that with regard to advanced semiconductor chips either.",
+    "Mr. Speaker, I rise in support of S. 6088 the Export Controls Modernization Act.",
+    "Mr. Speaker, for the sake of American security and prosperity, I urge a ``yes'' vote."
+   ]
+  },
   {
    "date": "2026-08-31",
    "source": "floor",

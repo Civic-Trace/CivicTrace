@@ -2,12 +2,36 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "mast",
  "name": "Brian J. Mast",
- "built": "2026-12-19",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 57,
-  "sentences": 671
+  "speeches": 59,
+  "sentences": 677
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "title": "EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm",
+   "sentences": [
+    "Every single technology that has existed up until this point in history is now connected to artificial intelligence.",
+    "Mr. Speaker, I rise today in support of S. 6088, the Export Controls Modernization Act of 2026.",
+    "These export controls make sure that China can't buy the best chips, that they can't steal or smuggle them--because we know where they go-- and that they can't remotely access chips that we won't sell them through fraudulent companies like Megaspeed.",
+    "Mr. Speaker, I will do everything I can to work with Mr. Guthrie on that."
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: MEMORIALIZING PEACE CORPS SERVICE ACT",
+   "title": "MEMORIALIZING PEACE CORPS SERVICE ACT",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8134.htm",
+   "sentences": [
+    "Mr. Speaker, I rise today in support of S. 5691, the Memorializing Peace Corps Service Act.",
+    "Mr. Speaker, I support this bill, and I urge my colleagues to do the same."
+   ]
+  },
   {
    "date": "2026-12-16",
    "source": "floor",

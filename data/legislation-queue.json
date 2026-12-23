@@ -1,6 +1,6 @@
 {
  "note": "Bills that moved in Congress and aren't on the Legislation tab, and new roll calls on the ones that are, waiting for review (npm run bills:scan -- --list). Nothing here is on the site.",
- "checked": "2026-12-22",
+ "checked": "2026-12-23",
  "items": [
   {
    "kind": "new",
@@ -2452,14 +2452,168 @@
    },
    "found": "2026-12-19",
    "n": 41
+  },
+  {
+   "kind": "new",
+   "id": "119-hr-6504",
+   "num": "H.R. 6504",
+   "congress": 119,
+   "title": "Haiti Economic Lift Program Extension Act",
+   "aka": [],
+   "acronym": "HELPEA",
+   "companions": [
+    "119-hr-1625",
+    "119-s-742"
+   ],
+   "substitute": [
+    {
+     "id": "119-samdt-7078",
+     "purpose": "In the nature of a substitute.",
+     "sponsor": "C001098",
+     "date": "2026-12-11"
+    }
+   ],
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-12-11",
+     "ch": "S",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in Senate: Passed Senate with an amendment and an amendment to the Title by Unanimous Consent."
+    }
+   ],
+   "last": {
+    "date": "2026-12-11",
+    "text": "Passed/agreed to in Senate: Passed Senate with an amendment and an amendment to the Title by Unanimous Consent."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 383,
+     "date": "2026-12-21",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026383"
+    }
+   ],
+   "area": "Foreign Trade and International Finance",
+   "summary": "Haiti Economic Lift Program Extension Act This bill extends through December 31, 2028, the special duty-free rules for various apparel products imported from Haiti, including the duty-free treatment provided for a limited amount (referred to as tariff preference levels) of certain apparel products assembled in and imported from Haiti. The bill directs the President to proclaim such modifications to the Harmonized Tariff Schedule of the United States (HTS) that may be necessary to restore preferential treatment to articles that became ineligible for such treatment due to prior revisions to the  …",
+   "sponsor": {
+    "id": "M001210",
+    "party": "R",
+    "state": "NC"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/6504",
+    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/6504/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6504.xml"
+   },
+   "found": "2026-12-23",
+   "n": 42
+  },
+  {
+   "kind": "new",
+   "id": "119-s-2440",
+   "num": "S. 2440",
+   "congress": 119,
+   "title": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes.",
+   "aka": [],
+   "status": "passed",
+   "steps": [
+    {
+     "date": "2026-12-17",
+     "ch": "S",
+     "what": "passed",
+     "roll": null,
+     "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent."
+    },
+    {
+     "date": "2026-12-21",
+     "ch": "H",
+     "what": "failed",
+     "roll": 381,
+     "text": "Failed of passage/not agreed to in House On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 159 - 173 (Roll no. 381)."
+    }
+   ],
+   "last": {
+    "date": "2026-12-21",
+    "text": "Failed of passage/not agreed to in House On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 159 - 173 (Roll no. 381)."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 381,
+     "date": "2026-12-21",
+     "session": 2,
+     "c": 119,
+     "what": "Failed of passage/not agreed to in House On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 159 - 173 (Roll no. 381).",
+     "url": "https://clerk.house.gov/Votes/2026381"
+    }
+   ],
+   "area": "Public Lands and Natural Resources",
+   "summary": "This bill directs the Forest Service to convey approximately 310.7 acres of land within the Homochitto National Forest in Franklin County, Mississippi, to the Scenic Rivers Development Alliance, an instrumentality of the State of Mississippi. The alliance must use the land for public recreation and fish and wildlife habitat. The alliance must pay for the land in cash in an amount equal to the fair market value of the land. The alliance must also pay at closing any reasonable appraisal, survey, and closing costs. The alliance may not subsequently convey the land to a nonpublic entity, nor subdi …",
+   "sponsor": {
+    "id": "H001079",
+    "party": "R",
+    "state": "MS"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/senate-bill/2440",
+    "actions": "https://www.congress.gov/bill/119th-congress/senate-bill/2440/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2440.xml"
+   },
+   "found": "2026-12-23",
+   "n": 43
+  },
+  {
+   "kind": "new",
+   "id": "119-s-6088",
+   "num": "S. 6088",
+   "congress": 119,
+   "title": "Export Controls Modernization Act of 2026",
+   "aka": [],
+   "acronym": "ECMA",
+   "status": "voted",
+   "steps": [],
+   "last": {
+    "date": "2026-12-21",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+   },
+   "rolls": [
+    {
+     "ch": "H",
+     "roll": 382,
+     "date": "2026-12-21",
+     "session": 2,
+     "c": 119,
+     "what": null,
+     "url": "https://clerk.house.gov/Votes/2026382"
+    }
+   ],
+   "area": "Foreign Trade and International Finance",
+   "summary": null,
+   "sponsor": {
+    "id": "C001095",
+    "party": "R",
+    "state": "AR"
+   },
+   "links": {
+    "congress": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+    "actions": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions",
+    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml"
+   },
+   "found": "2026-12-23",
+   "n": 44
   }
  ],
  "ruleOne": [],
  "voiceOnly": [
   {
-   "id": "119-hr-2290",
-   "num": "H.R. 2290",
-   "title": "World War II Women's Memorial Location Act"
+   "id": "119-hr-8770",
+   "num": "H.R. 8770",
+   "title": "SAFEGUARDS Act of 2026"
   }
  ]
 }

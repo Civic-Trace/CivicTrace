@@ -1,5 +1,1203 @@
 {
  "about": "Numbers pages show that changed in the last 14 days because new outside data came in, for the red dots (public/changes.js). Written by scripts/build-changes.mjs.",
- "built": "2026-12-23T07:25:04.505Z",
- "entries": []
+ "built": "2026-12-23T07:28:12.217Z",
+ "entries": [
+  {
+   "id": "alford",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "18 of 1,975 (0.9%)",
+   "to": "21 of 1,978 (1.1%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "allen",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "20.4% of bills advanced",
+   "to": "18.5% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "amodei",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "92 of 4,421 (2.1%)",
+   "to": "95 of 4,424 (2.1%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "ansari",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "13 of 740 (1.8%)",
+   "to": "13 of 743 (1.7%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "banks",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "5.7% of bills advanced",
+   "to": "6.1% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "barr",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "156 of 4,421 (3.5%)",
+   "to": "159 of 4,424 (3.6%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "bergman",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "70 of 4,421 (1.6%)",
+   "to": "73 of 4,424 (1.7%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "bergman",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "15.8% of bills advanced",
+   "to": "15.6% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "beyer",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "126 of 4,421 (2.9%)",
+   "to": "126 of 4,424 (2.8%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "bice",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "55 of 2,971 (1.9%)",
+   "to": "58 of 2,974 (2.0%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "blair",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "1 of 95 (1.1%)",
+   "to": "1 of 98 (1.0%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "bluntrochester",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "5.3% of bills advanced",
+   "to": "5.2% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "brownley",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "92 of 4,421 (2.1%)",
+   "to": "95 of 4,424 (2.1%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "buchanan",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "250 of 4,421 (5.7%)",
+   "to": "253 of 4,424 (5.7%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "calvert",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "54 of 4,421 (1.2%)",
+   "to": "57 of 4,424 (1.3%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "cammack",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "75 of 2,971 (2.5%)",
+   "to": "78 of 2,974 (2.6%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "carson",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "4.6% of bills advanced",
+   "to": "4.3% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "castor",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "7.2% of bills advanced",
+   "to": "7.1% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "cgoldman",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "3 of 740 (0.4%)",
+   "to": "6 of 743 (0.8%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "clyburn",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "157 of 4,421 (3.6%)",
+   "to": "157 of 4,424 (3.5%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "cmiller",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "103 of 3,923 (2.6%)",
+   "to": "106 of 3,926 (2.7%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "cohen",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "131 of 4,421 (3.0%)",
+   "to": "134 of 4,424 (3.0%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "comer",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "59 of 4,421 (1.3%)",
+   "to": "62 of 4,424 (1.4%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "comer",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "46.5% of bills advanced",
+   "to": "48.8% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "correa",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "163 of 4,421 (3.7%)",
+   "to": "166 of 4,424 (3.8%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "costa",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "218 of 4,421 (4.9%)",
+   "to": "221 of 4,424 (5.0%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "craig",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "79 of 3,923 (2.0%)",
+   "to": "82 of 3,926 (2.1%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "crenshaw",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "252 of 3,923 (6.4%)",
+   "to": "255 of 3,926 (6.5%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "crockett",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "88 of 1,975 (4.5%)",
+   "to": "88 of 1,978 (4.4%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "ddavis",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "5.4% of bills advanced",
+   "to": "5.3% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "degette",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "67 of 4,421 (1.5%)",
+   "to": "70 of 4,424 (1.6%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "delauro",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "7.9% of bills advanced",
+   "to": "7.8% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "delbene",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "21 of 4,421 (0.5%)",
+   "to": "24 of 4,424 (0.5%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "desaulnier",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "68 of 4,421 (1.5%)",
+   "to": "71 of 4,424 (1.6%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "devans",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "449 of 4,421 (10.2%)",
+   "to": "449 of 4,424 (10.1%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "dgoldman",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "161 of 1,975 (8.2%)",
+   "to": "164 of 1,978 (8.3%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "dingell",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "130 of 4,421 (2.9%)",
+   "to": "133 of 4,424 (3.0%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "dingell",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "5.7% of bills advanced",
+   "to": "6.0% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "doggett",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "120 of 4,421 (2.7%)",
+   "to": "123 of 4,424 (2.8%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "donalds",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "249 of 2,971 (8.4%)",
+   "to": "252 of 2,974 (8.5%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "downing",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "4 of 740 (0.5%)",
+   "to": "5 of 743 (0.7%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "dunn",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "339 of 4,421 (7.7%)",
+   "to": "342 of 4,424 (7.7%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "edwards",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "38 of 1,975 (1.9%)",
+   "to": "39 of 1,978 (2.0%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "escobar",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "76 of 3,923 (1.9%)",
+   "to": "79 of 3,926 (2.0%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "ezell",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "59 of 1,975 (3.0%)",
+   "to": "62 of 1,978 (3.1%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "fields",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "21 of 740 (2.8%)",
+   "to": "24 of 743 (3.2%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "figures",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "13 of 740 (1.8%)",
+   "to": "13 of 743 (1.7%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "flood",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "20 of 2,224 (0.9%)",
+   "to": "21 of 2,227 (0.9%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "frankel",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "178 of 4,421 (4.0%)",
+   "to": "181 of 4,424 (4.1%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "frankel",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "13.0% of bills advanced",
+   "to": "12.8% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "fry",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "11 of 1,975 (0.6%)",
+   "to": "14 of 1,978 (0.7%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "garamendi",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "293 of 4,421 (6.6%)",
+   "to": "296 of 4,424 (6.7%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "gillen",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "20 of 740 (2.7%)",
+   "to": "21 of 743 (2.8%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "gray",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "42 of 740 (5.7%)",
+   "to": "45 of 743 (6.1%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "hamadeh",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "9 of 740 (1.2%)",
+   "to": "10 of 743 (1.3%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "hayes",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "62 of 3,923 (1.6%)",
+   "to": "65 of 3,926 (1.7%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "higgins",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "315 of 4,421 (7.1%)",
+   "to": "318 of 4,424 (7.2%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "himes",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "56 of 4,421 (1.3%)",
+   "to": "57 of 4,424 (1.3%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "himes",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "19.6% of bills advanced",
+   "to": "19.1% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "hjohnson",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "101 of 4,421 (2.3%)",
+   "to": "104 of 4,424 (2.4%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "hjohnson",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "6.6% of bills advanced",
+   "to": "6.5% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "hrogers",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "186 of 4,421 (4.2%)",
+   "to": "189 of 4,424 (4.3%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "huffman",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "123 of 4,421 (2.8%)",
+   "to": "126 of 4,424 (2.8%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "issa",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "172 of 3,469 (5.0%)",
+   "to": "175 of 3,472 (5.0%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "jacobs",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "47 of 2,971 (1.6%)",
+   "to": "50 of 2,974 (1.7%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "james",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "107 of 1,975 (5.4%)",
+   "to": "110 of 1,978 (5.6%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "jayapal",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "120 of 4,421 (2.7%)",
+   "to": "123 of 4,424 (2.8%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "jjackson",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "80 of 1,975 (4.1%)",
+   "to": "80 of 1,978 (4.0%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "jjohnson",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "33 of 740 (4.5%)",
+   "to": "36 of 743 (4.8%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "khanna",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "56 of 4,421 (1.3%)",
+   "to": "59 of 4,424 (1.3%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "lahood",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "15.9% of bills advanced",
+   "to": "15.7% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "landsman",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "58 of 1,975 (2.9%)",
+   "to": "61 of 1,978 (3.1%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "langworthy",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "68 of 1,975 (3.4%)",
+   "to": "71 of 1,978 (3.6%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "latimer",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "13 of 740 (1.8%)",
+   "to": "13 of 743 (1.7%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "lofgren",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "124 of 4,421 (2.8%)",
+   "to": "127 of 4,424 (2.9%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "lofgren",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "13.0% of bills advanced",
+   "to": "14.0% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "luna",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "280 of 1,975 (14.2%)",
+   "to": "283 of 1,978 (14.3%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "lynch",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "13.4% of bills advanced",
+   "to": "13.1% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mace",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "186 of 2,971 (6.3%)",
+   "to": "189 of 2,974 (6.4%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "massie",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "226 of 4,421 (5.1%)",
+   "to": "229 of 4,424 (5.2%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "matsui",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "54 of 4,421 (1.2%)",
+   "to": "57 of 4,424 (1.3%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mcclain",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "64 of 2,971 (2.2%)",
+   "to": "67 of 2,974 (2.3%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mcclintock",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "102 of 4,421 (2.3%)",
+   "to": "105 of 4,424 (2.4%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mcguire",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "13 of 740 (1.8%)",
+   "to": "13 of 743 (1.7%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "messmer",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "13 of 740 (1.8%)",
+   "to": "13 of 743 (1.7%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mfume",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "114 of 3,120 (3.7%)",
+   "to": "117 of 3,123 (3.7%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "moolenaar",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "11.6% of bills advanced",
+   "to": "8.9% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "moskowitz",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "88 of 1,975 (4.5%)",
+   "to": "88 of 1,978 (4.4%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "moulton",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "8.6% of bills advanced",
+   "to": "8.5% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mullin",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "118 of 1,975 (6.0%)",
+   "to": "121 of 1,978 (6.1%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "newhouse",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "143 of 4,421 (3.2%)",
+   "to": "146 of 4,424 (3.3%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "norcross",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "215 of 4,421 (4.9%)",
+   "to": "218 of 4,424 (4.9%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "norman",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "208 of 4,421 (4.7%)",
+   "to": "211 of 4,424 (4.8%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "obernolte",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "36 of 2,971 (1.2%)",
+   "to": "39 of 2,974 (1.3%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "onder",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "21 of 740 (2.8%)",
+   "to": "24 of 743 (3.2%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "pelosi",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "233 of 2,692 (8.7%)",
+   "to": "236 of 2,695 (8.8%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "pfluger",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "38 of 2,971 (1.3%)",
+   "to": "41 of 2,974 (1.4%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "ramirez",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "60 of 1,975 (3.0%)",
+   "to": "63 of 1,978 (3.2%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "randall",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "20 of 740 (2.7%)",
+   "to": "23 of 743 (3.1%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "reschenthaler",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "88 of 3,923 (2.2%)",
+   "to": "91 of 3,926 (2.3%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rgarcia",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "102 of 1,975 (5.2%)",
+   "to": "105 of 1,978 (5.3%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rkelly",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "10.4% of bills advanced",
+   "to": "10.3% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rmccormick",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "24 of 1,975 (1.2%)",
+   "to": "25 of 1,978 (1.3%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "roy",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "119 of 3,923 (3.0%)",
+   "to": "122 of 3,926 (3.1%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rtorres",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "81 of 2,971 (2.7%)",
+   "to": "82 of 2,974 (2.8%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "ruiz",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "23 of 4,421 (0.5%)",
+   "to": "26 of 4,424 (0.6%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "salazar",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "228 of 2,963 (7.7%)",
+   "to": "231 of 2,966 (7.8%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "schakowsky",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "128 of 4,421 (2.9%)",
+   "to": "131 of 4,424 (3.0%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "schakowsky",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "3.9% of bills advanced",
+   "to": "3.8% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "schneider",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "5.8% of bills advanced",
+   "to": "5.7% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "schrier",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "30 of 3,923 (0.8%)",
+   "to": "33 of 3,926 (0.8%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "sessions",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "87 of 3,469 (2.5%)",
+   "to": "88 of 3,472 (2.5%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "sewell",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "182 of 4,421 (4.1%)",
+   "to": "185 of 4,424 (4.2%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "sherman",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "18.3% of bills advanced",
+   "to": "17.5% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "shreve",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "13 of 740 (1.8%)",
+   "to": "13 of 743 (1.7%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "smithwa",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "114 of 4,421 (2.6%)",
+   "to": "117 of 4,424 (2.6%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "stefanik",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "146 of 4,421 (3.3%)",
+   "to": "149 of 4,424 (3.4%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "steube",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "224 of 3,923 (5.7%)",
+   "to": "227 of 3,926 (5.8%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "stevens",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "16 of 3,923 (0.4%)",
+   "to": "19 of 3,926 (0.5%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "strickland",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "64 of 2,971 (2.2%)",
+   "to": "67 of 2,974 (2.3%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "suozzi",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "69 of 3,648 (1.9%)",
+   "to": "70 of 3,651 (1.9%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "sykes",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "56 of 1,975 (2.8%)",
+   "to": "59 of 1,978 (3.0%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "timmons",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "172 of 3,923 (4.4%)",
+   "to": "175 of 3,926 (4.5%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "tlaib",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "64 of 3,923 (1.6%)",
+   "to": "67 of 3,926 (1.7%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "vargas",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "112 of 4,421 (2.5%)",
+   "to": "115 of 4,424 (2.6%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "veasey",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "62 of 4,421 (1.4%)",
+   "to": "65 of 4,424 (1.5%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "velazquez",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "157 of 4,421 (3.6%)",
+   "to": "160 of 4,424 (3.6%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "walberg",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "29.2% of bills advanced",
+   "to": "30.0% of bills advanced",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "waters",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "156 of 4,421 (3.5%)",
+   "to": "159 of 4,424 (3.6%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "watsoncoleman",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "170 of 4,421 (3.8%)",
+   "to": "173 of 4,424 (3.9%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "webster",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "248 of 4,421 (5.6%)",
+   "to": "251 of 4,424 (5.7%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "wied",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "12 of 801 (1.5%)",
+   "to": "15 of 804 (1.9%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "zinke",
+   "key": "attendance",
+   "tab": "showsup",
+   "from": "50 of 1,975 (2.5%)",
+   "to": "53 of 1,978 (2.7%)",
+   "at": "2026-12-23T07:22:04.206Z",
+   "date": "2026-12-23"
+  }
+ ]
 }

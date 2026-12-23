@@ -2,12 +2,22 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "kaptur",
  "name": "Marcy Kaptur",
- "built": "2026-12-19",
+ "built": "2026-12-23",
  "counts": {
-  "speeches": 111,
-  "sentences": 784
+  "speeches": 112,
+  "sentences": 785
  },
  "statements": [
+  {
+   "date": "2026-12-21",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: 119TH CONGRESS DYSFUNCTION",
+   "title": "119TH CONGRESS DYSFUNCTION",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8156-4.htm",
+   "sentences": [
+    "Our Constitution reads: We the People of the United States, in order to form a more perfect Union."
+   ]
+  },
   {
    "date": "2026-12-17",
    "source": "floor",

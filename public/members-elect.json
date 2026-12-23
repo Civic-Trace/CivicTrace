@@ -1,6 +1,6 @@
 {
  "about": "The House members-elect of the November 3, 2026 election with no profile on the site yet, each with a basic profile and the race they won, and the races of winners profiled after the election. From scripts/build-members-elect.mjs (npm run house:elect): who won from Wikipedia's list of new members of the 120th Congress and the news report of each win it cites, the count from Wikipedia's state pages, and the money from the FEC's bulk files. Unofficial until each state certifies.",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "source": {
   "list": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress",
   "fec": "https://www.fec.gov/data/browse-data/?tab=bulk-data"
@@ -52,7 +52,7 @@
    "cycleLabel": "Jan 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -167,7 +167,7 @@
    "cycleLabel": "Jan 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -293,7 +293,7 @@
    "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -408,7 +408,7 @@
    "cycleLabel": "Nov 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -534,7 +534,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -649,7 +649,7 @@
    "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -776,7 +776,7 @@
    "cycleLabel": "Jan 2023 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -902,7 +902,7 @@
    "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -1028,7 +1028,7 @@
    "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -1143,7 +1143,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -1270,7 +1270,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -1385,7 +1385,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -1500,7 +1500,7 @@
    "cycleLabel": "May 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -1615,7 +1615,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -1730,7 +1730,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -1845,7 +1845,7 @@
    "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -1960,7 +1960,7 @@
    "cycleLabel": "Apr 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2075,7 +2075,7 @@
    "cycleLabel": "Apr 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2190,7 +2190,7 @@
    "cycleLabel": "Apr 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2305,7 +2305,7 @@
    "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2420,7 +2420,7 @@
    "cycleLabel": "Apr 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2535,7 +2535,7 @@
    "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2650,7 +2650,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2776,7 +2776,7 @@
    "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -2891,7 +2891,7 @@
    "cycleLabel": "Jun 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -3017,7 +3017,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -3087,121 +3087,6 @@
    "race": "H-IL-02"
   },
   {
-   "id": "garcia",
-   "name": "Patty García",
-   "short": "García",
-   "party": "D",
-   "state": "IL",
-   "stateName": "Illinois",
-   "district": 4,
-   "seat": "IL-4",
-   "elect": true,
-   "takesOffice": "2027-01-03",
-   "how": "Open seat; replacing Chuy García (D)",
-   "switched": false,
-   "background": "Chief of Staff for Chuy García",
-   "born": "1984/1985",
-   "fecCand": "H6IL04153",
-   "fecCmte": "C00925495",
-   "cmteName": "Patty Garcia For Congress",
-   "camp": {
-    "receipts": 613332.09,
-    "indiv": 288163.27,
-    "itemized": 251979.68,
-    "unitemized": 36183.59,
-    "party": 0,
-    "pac": 307876.01,
-    "transfers": 0,
-    "candidate": 0,
-    "loans": 0,
-    "disbursements": 495019.18,
-    "cash": 118312.91,
-    "debts": 0,
-    "cmte": "Patty Garcia For Congress",
-    "cmteId": "C00925495",
-    "start": "2025-10-01",
-    "end": "2026-11-23",
-    "missing": false,
-    "src": "https://www.fec.gov/data/committee/C00925495/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
-    "other": 17292.81,
-    "loansKnown": true,
-    "self": 0,
-    "selfShare": 0
-   },
-   "cycleLabel": "Oct 2025 – Nov 2026",
-   "out": {
-    "start": "2025-01-01",
-    "end": "2026-12-20",
-    "multi": false,
-    "incomplete": [],
-    "for": {
-     "super_pac": 0,
-     "other": 0,
-     "party": 0,
-     "total": 0
-    },
-    "against": {
-     "super_pac": 0,
-     "other": 0,
-     "party": 0,
-     "total": 0
-    },
-    "parts": {
-     "S": {
-      "super_pac": 0,
-      "other": 0,
-      "party": 0
-     },
-     "O": {
-      "super_pac": 0,
-      "other": 0,
-      "party": 0
-     },
-     "OO": {
-      "super_pac": 0,
-      "other": 0,
-      "party": 0
-     },
-     "SO": {
-      "super_pac": 0,
-      "other": 0,
-      "party": 0
-     },
-     "X": {
-      "super_pac": 0,
-      "other": 0,
-      "party": 0
-     }
-    },
-    "rivals": [],
-    "others": [],
-    "excludedPre": {
-     "n": 0,
-     "amount": 0
-    },
-    "n": 0,
-    "uncertain": 0,
-    "cms": [],
-    "same": null,
-    "dupRemoved": {
-     "n": 0,
-     "amount": 0
-    },
-    "possibleRepeat": 0,
-    "pinned": 0
-   },
-   "call": {
-    "t": "Illinois 4th District race: Democrat Patty García wins race to replace Rep. Jesús 'Chuy' García, Chicago Tribune, November 3, 2026",
-    "u": "https://www.chicagotribune.com/2026/11/03/illinois-election-4th-district-results/"
-   },
-   "list": {
-    "t": "Wikipedia: List of new members of the 120th United States Congress",
-    "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
-   },
-   "race": "H-IL-04"
-  },
-  {
    "id": "ford",
    "name": "La Shawn Ford",
    "short": "Ford",
@@ -3247,7 +3132,7 @@
    "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -3373,7 +3258,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -3488,7 +3373,7 @@
    "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -3615,7 +3500,7 @@
    "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -3741,7 +3626,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -3867,7 +3752,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -3982,7 +3867,7 @@
    "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -4097,7 +3982,7 @@
    "cycleLabel": "Jun 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -4212,7 +4097,7 @@
    "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -4327,7 +4212,7 @@
    "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -4453,7 +4338,7 @@
    "cycleLabel": "Jan 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -4568,7 +4453,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -4695,7 +4580,7 @@
    "cycleLabel": "May 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -4822,7 +4707,7 @@
    "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -4948,7 +4833,7 @@
    "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -5074,7 +4959,7 @@
    "cycleLabel": "Sep 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -5189,7 +5074,7 @@
    "cycleLabel": "Apr 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -5304,7 +5189,7 @@
    "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -5419,7 +5304,7 @@
    "cycleLabel": "May 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -5534,7 +5419,7 @@
    "cycleLabel": "Feb 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -5660,7 +5545,7 @@
    "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -5775,7 +5660,7 @@
    "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -5890,7 +5775,7 @@
    "cycleLabel": "Jan 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6005,7 +5890,7 @@
    "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6120,7 +6005,7 @@
    "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6246,7 +6131,7 @@
    "cycleLabel": "Dec 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6361,7 +6246,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6487,7 +6372,7 @@
    "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6602,7 +6487,7 @@
    "cycleLabel": "Jan 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6717,7 +6602,7 @@
    "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6843,7 +6728,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -6958,7 +6843,7 @@
    "cycleLabel": "May 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -7073,7 +6958,7 @@
    "cycleLabel": "Dec 2025 – Oct 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -7188,7 +7073,7 @@
    "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -7303,7 +7188,7 @@
    "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -7418,7 +7303,7 @@
    "cycleLabel": "Apr 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -7533,7 +7418,7 @@
    "cycleLabel": "Oct 2023 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -7659,7 +7544,7 @@
    "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -7774,7 +7659,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -7900,7 +7785,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -7989,7 +7874,7 @@
    "cmteName": null,
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -8104,7 +7989,7 @@
    "cycleLabel": "Aug 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -8219,7 +8104,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -8345,7 +8230,7 @@
    "cycleLabel": "Apr 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -8471,7 +8356,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -8597,7 +8482,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -8712,7 +8597,7 @@
    "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -8827,7 +8712,7 @@
    "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -8942,7 +8827,7 @@
    "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -9057,7 +8942,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -9127,121 +9012,6 @@
    "race": "H-TX-21"
   },
   {
-   "id": "nehlstx",
-   "name": "Trever Nehls",
-   "short": "Nehls",
-   "party": "R",
-   "state": "TX",
-   "stateName": "Texas",
-   "district": 22,
-   "seat": "TX-22",
-   "elect": true,
-   "takesOffice": "2027-01-03",
-   "how": "Open seat; replacing Troy Nehls (R)",
-   "switched": false,
-   "background": "Fort Bend County constable ; United States Army Reserve",
-   "born": "1968",
-   "fecCand": "H6TX22283",
-   "fecCmte": "C00930065",
-   "cmteName": "Trever Nehls For Congress",
-   "camp": {
-    "receipts": 448111.9,
-    "indiv": 211832.89,
-    "itemized": 208074.62,
-    "unitemized": 3758.27,
-    "party": 0,
-    "pac": 224050,
-    "transfers": 11157.86,
-    "candidate": 0,
-    "loans": 0,
-    "disbursements": 307296.5,
-    "cash": 140815.4,
-    "debts": 0,
-    "cmte": "Trever Nehls For Congress",
-    "cmteId": "C00930065",
-    "start": "2025-10-01",
-    "end": "2026-11-23",
-    "missing": false,
-    "src": "https://www.fec.gov/data/committee/C00930065/?cycle=2026",
-    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
-    "other": 1071.15,
-    "loansKnown": true,
-    "self": 0,
-    "selfShare": 0
-   },
-   "cycleLabel": "Oct 2025 – Nov 2026",
-   "out": {
-    "start": "2025-01-01",
-    "end": "2026-12-20",
-    "multi": false,
-    "incomplete": [],
-    "for": {
-     "super_pac": 4856.46,
-     "other": 0,
-     "party": 0,
-     "total": 4856.46
-    },
-    "against": {
-     "super_pac": 0,
-     "other": 0,
-     "party": 0,
-     "total": 0
-    },
-    "parts": {
-     "S": {
-      "super_pac": 4856.46,
-      "other": 0,
-      "party": 0
-     },
-     "O": {
-      "super_pac": 0,
-      "other": 0,
-      "party": 0
-     },
-     "OO": {
-      "super_pac": 0,
-      "other": 0,
-      "party": 0
-     },
-     "SO": {
-      "super_pac": 0,
-      "other": 0,
-      "party": 0
-     },
-     "X": {
-      "super_pac": 0,
-      "other": 0,
-      "party": 0
-     }
-    },
-    "rivals": [],
-    "others": [],
-    "excludedPre": {
-     "n": 0,
-     "amount": 0
-    },
-    "n": 1,
-    "uncertain": 0,
-    "cms": [],
-    "same": null,
-    "dupRemoved": {
-     "n": 0,
-     "amount": 0
-    },
-    "possibleRepeat": 0,
-    "pinned": 0
-   },
-   "call": {
-    "t": "Wikipedia: 2026 United States House of Representatives elections in Texas",
-    "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Texas#District_22"
-   },
-   "list": {
-    "t": "Wikipedia: List of new members of the 120th United States Congress",
-    "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
-   },
-   "race": "H-TX-22"
-  },
-  {
    "id": "padillastout",
    "name": "Katy Padilla Stout",
    "short": "Padilla Stout",
@@ -9287,7 +9057,7 @@
    "cycleLabel": "Nov 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -9402,7 +9172,7 @@
    "cycleLabel": "Dec 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -9517,7 +9287,7 @@
    "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -9632,7 +9402,7 @@
    "cycleLabel": "Dec 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -9747,7 +9517,7 @@
    "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -9862,7 +9632,7 @@
    "cycleLabel": "Jan 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -9988,7 +9758,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -10103,7 +9873,7 @@
    "cycleLabel": "Jan 2026 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -10218,7 +9988,7 @@
    "cycleLabel": "Jul 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -10333,7 +10103,7 @@
    "cycleLabel": "Oct 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -10448,7 +10218,7 @@
    "cycleLabel": "Dec 2025 – Nov 2026",
    "out": {
     "start": "2025-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "multi": false,
     "incomplete": [],
     "for": {
@@ -11867,7 +11637,7 @@
    "elect": true,
    "nominees": [
     {
-     "id": "garcia",
+     "profile": "jgarcia",
      "name": "Patty García",
      "party": "D",
      "fecCand": "H6IL04153"
@@ -11880,7 +11650,7 @@
     }
    ],
    "result": {
-    "winner": "garcia",
+    "winner": "H6IL04153",
     "date": "2026-11-03",
     "how": "Open seat; replacing Chuy García (D)",
     "src": {
@@ -11889,11 +11659,11 @@
     },
     "tally": {
      "shares": {
-      "garcia": 71.39,
+      "H6IL04153": 71.39,
       "il04-castillo": 15.79
      },
      "votes": {
-      "garcia": 117293,
+      "H6IL04153": 117293,
       "il04-castillo": 25940
      },
      "others": [
@@ -14523,7 +14293,7 @@
    "elect": true,
    "nominees": [
     {
-     "id": "nehlstx",
+     "profile": "nehls",
      "name": "Trever Nehls",
      "party": "R",
      "fecCand": "H6TX22283"
@@ -14535,7 +14305,7 @@
     }
    ],
    "result": {
-    "winner": "nehlstx",
+    "winner": "H6TX22283",
     "date": null,
     "how": "Open seat; replacing Troy Nehls (R)",
     "src": {
@@ -14544,11 +14314,11 @@
     },
     "tally": {
      "shares": {
-      "nehlstx": 51.79,
+      "H6TX22283": 51.79,
       "H4TX22197": 48.21
      },
      "votes": {
-      "nehlstx": 150579,
+      "H6TX22283": 150579,
       "H4TX22197": 140154
      },
      "others": [],
@@ -15132,57 +14902,6 @@
    "held": {
     "party": "R",
     "by": "Harriet Hageman"
-   }
-  },
-  {
-   "id": "H-OK-01",
-   "chamber": "H",
-   "state": "Oklahoma",
-   "district": "OK-01",
-   "label": "Oklahoma OK-01",
-   "elect": true,
-   "nominees": [
-    {
-     "profile": "tedford",
-     "name": "Mark Tedford",
-     "party": "R",
-     "fecCand": "H6OK01235"
-    },
-    {
-     "name": "John Croisant",
-     "party": "D",
-     "fecCand": "H6OK01201"
-    }
-   ],
-   "result": {
-    "winner": "H6OK01235",
-    "date": "2026-11-03",
-    "how": "Open seat; replacing Kevin Hern (R)",
-    "src": {
-     "t": "Tedford wins Oklahoma election to replace House's Hern, The Hill (newspaper), November 3, 2026",
-     "u": "https://thehill.com/homenews/campaign/6146027-mark-tedford-oklahoma-1st-congressional-district/"
-    },
-    "tally": {
-     "shares": {
-      "H6OK01235": 52.3,
-      "H6OK01201": 47.7
-     },
-     "votes": {
-      "H6OK01235": 121397,
-      "H6OK01201": 110707
-     },
-     "others": [],
-     "counted": "",
-     "src": {
-      "t": "Wikipedia: 2026 United States House of Representatives elections in Oklahoma, Oklahoma OK-01",
-      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oklahoma#District_1"
-     },
-     "asof": null
-    }
-   },
-   "held": {
-    "party": "R",
-    "by": "Kevin Hern"
    }
   }
  ]

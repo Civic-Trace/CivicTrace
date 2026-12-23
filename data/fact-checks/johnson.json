@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "johnson",
  "name": "Ron Johnson",
- "built": "2026-12-22",
+ "built": "2026-12-23",
  "claims": [
   {
    "claim": "Says in his three election campaigns, the early polls were \"wildly incorrect, all three times.\"",
@@ -315,14 +315,6 @@
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2018/feb/02/ron-johnson/how-legal-immigrants-us-break-down-chain-migration/"
-  },
-  {
-   "claim": "\"In the ‘40s, 68 cents of every health care dollar was actually paid for by the patient, today it’s only 11 cents.\"",
-   "claimant": "Ron Johnson",
-   "date": "2017-07-19",
-   "publisher": "PolitiFact",
-   "rating": "Mostly True",
-   "url": "https://politifact.com/factchecks/2017/jul/19/ron-johnson/johnson-mostly-target-claim-out-pocket-health-cost/"
   },
   {
    "claim": "“We are $20 trillion in debt. The Congressional Budget Office projects an additional $129 trillion of accumulated deficits over the next 30 years.”",
