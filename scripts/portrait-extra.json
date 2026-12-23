@@ -311,9 +311,7 @@
   "url": "https://commons.wikimedia.org/wiki/File:NC_Democratic_House_Delegation_Nov_2026_(Ager-cropped).jpeg"
  },
  "poindexter": {
-  "file": "data/portraits/poindexter.jpg",
-  "credit": "Photo: KJohnNR, CC BY 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Brian_Poindexter_delivering_remarks_after_victory.jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "brooks": {
   "file": "data/portraits/brooks.jpg",
@@ -321,9 +319,7 @@
   "url": "https://commons.wikimedia.org/wiki/File:Pennsylvania_new_Democrat_house_members_2026_(Brooks-cropped).jpeg"
  },
  "ojeda": {
-  "file": "data/portraits/ojeda.jpg",
-  "credit": "Photo: Richard Ojeda , campaign Flickr account, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Richard_Ojeda_shirt.jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "carl": {
   "file": "data/portraits/carl.jpg",
@@ -331,9 +327,7 @@
   "url": "https://commons.wikimedia.org/wiki/File:Rep._Jerry_Carl_official_photo.jpg"
  },
  "shah": {
-  "file": "data/portraits/shah.jpg",
-  "credit": "Photo: Gage Skidmore, CC BY-SA 3.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Amish_Shah_by_Gage_Skidmore_2.jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "lamb": {
   "file": "data/portraits/lamb.jpg",
@@ -364,19 +358,13 @@
   "lookup": false
  },
  "solis": {
-  "file": "data/portraits/solis.jpg",
-  "credit": "Photo: Los Angeles County Board of Supervisors, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Hilda_Solis,_2025.jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "vonwilpert": {
-  "file": "data/portraits/vonwilpert.jpg",
-  "credit": "Photo: City of San Diego, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Marni_von_Wilpert.jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "kiros": {
-  "file": "data/portraits/kiros.jpg",
-  "credit": "Photo: Andra Turner, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Melat_Kiros_Portrait.jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "bronin": {
   "skip": "free photo found, but the crop is poor (tight, blurred, a video screenshot or another person in frame); reviewed Dec. 23, 2026. Original entry in data/portraits-held.json",
@@ -392,9 +380,7 @@
   "url": "https://commons.wikimedia.org/wiki/File:Joe_Strada_group_photo_(cropped).jpg"
  },
  "gilbert": {
-  "file": "data/portraits/gilbert.jpg",
-  "credit": "Photo: DeveryR7, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:OG3_High_Res_headshot.jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "gaines": {
   "file": "data/portraits/gaines.jpg",
@@ -412,14 +398,10 @@
   "url": "https://commons.wikimedia.org/wiki/File:Donna_Miller_in_front_of_Christmas_Tree.jpg"
  },
  "garcia": {
-  "file": "data/portraits/garcia.jpg",
-  "credit": "Photo: Paul Goyette, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Patty_Garcia_with_Alderman_Andre_Vasquez_at_Fundraiser_Cropped.jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "ford": {
-  "file": "data/portraits/ford.jpg",
-  "credit": "Photo: US Department of Education, CC BY 2.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:La_Shawn_K._Ford_on_11_December_2023_-_8_(cropped).jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "beanil": {
   "file": "data/portraits/beanil.jpg",
@@ -427,9 +409,7 @@
   "url": "https://commons.wikimedia.org/wiki/File:Melissa_Bean_Official.jpg"
  },
  "biss": {
-  "file": "data/portraits/biss.jpg",
-  "credit": "Photo: Paul Goyette, CC BY 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Biss_2026.jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "fordin": {
   "file": "data/portraits/fordin.jpg",
@@ -437,14 +417,10 @@
   "url": "https://commons.wikimedia.org/wiki/File:JD_Ford,_Indy_Pride_Parade_2023_(2)_(cropped).jpg"
  },
  "gallrein": {
-  "file": "data/portraits/gallrein.jpg",
-  "credit": "Photo: Gage Skidmore, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Ed_Gallrein_(55505179851)_(cropped).jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "dembo": {
-  "file": "data/portraits/dembo.jpg",
-  "credit": "Photo: U.S. Navy, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Zach_Dembo.jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "boafo": {
   "file": "data/portraits/boafo.jpg",
@@ -472,19 +448,13 @@
   "url": "https://commons.wikimedia.org/wiki/File:State_Rep_Donavan_McKinney_Swearing_In_12.12.22_(52565631658)_(cropped).jpg"
  },
  "little": {
-  "file": "data/portraits/little.jpg",
-  "credit": "Photo: Travellers & Tinkers, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:MattLittleGOTV.jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "wellman": {
-  "file": "data/portraits/wellman.png",
-  "credit": "Photo: Frederic Poag, CC BY 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Fred_Wellman,_August_2025.png"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "stigall": {
-  "file": "data/portraits/stigall.jpg",
-  "credit": "Photo: Jared Hart, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Chris_Stigall_2017_(cropped).jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "forstag": {
   "file": "data/portraits/forstag.png",
@@ -501,9 +471,7 @@
   "url": "https://commons.wikimedia.org/wiki/File:Teresa_Benitez-Thompson_(cropped).jpeg"
  },
  "shaheennh": {
-  "file": "data/portraits/shaheennh.jpg",
-  "credit": "Photo: Jeanne Shaheen, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Stefany_Shaheen,_2015_(cropped).jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "mullock": {
   "file": "data/portraits/mullock.jpg",
@@ -525,19 +493,13 @@
   "lookup": false
  },
  "lander": {
-  "file": "data/portraits/lander.jpg",
-  "credit": "Photo: Tessa Bury, CC BY 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Brad_Lander.jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "lasher": {
-  "file": "data/portraits/lasher.jpg",
-  "credit": "Photo: Lance Cpl. Steven Wells, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:FWNY25;_U.S._Marines_and_Sailors_hold_wreath_laying_ceremony_Micah_Lasher_(cropped).jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "avilachevalier": {
-  "file": "data/portraits/avilachevalier.jpg",
-  "credit": "Photo: A LO CLARO and Indhira Baez, CC BY 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Darializa_Avila_Chevalier_during_interview_on_Secretos_CEO.jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "constantino": {
   "file": "data/portraits/constantino.jpg",
@@ -573,9 +535,7 @@
   "lookup": false
  },
  "lacore": {
-  "file": "data/portraits/lacore.jpg",
-  "credit": "Photo: U.S. Navy, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:VADM_Nancy_S._Lacore_(2).jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "jackley": {
   "file": "data/portraits/jackley.png",
@@ -588,28 +548,20 @@
   "url": "https://commons.wikimedia.org/wiki/File:Brent_Taylor_(Tennessee_politician).jpg"
  },
  "toth": {
-  "file": "data/portraits/toth.jpg",
-  "credit": "Photo: Jonmallard, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Steve_Toth_at_Alamo_Cenotaph_(cropped).jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "gutierrez": {
-  "file": "data/portraits/gutierrez.jpg",
-  "credit": "Photo: Mecpapctb, CC0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Leticia_Gutierrez_(cropped2).jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "teixeira": {
   "skip": "free photo found, but the crop is poor (tight, blurred, a video screenshot or another person in frame); reviewed Dec. 23, 2026. Original entry in data/portraits-held.json",
   "lookup": false
  },
  "padillastout": {
-  "file": "data/portraits/padillastout.jpg",
-  "credit": "Photo: KatyPadillaStoutPress, CC0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Katypadillastoutofficialcampaign.jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "haynesiii": {
-  "file": "data/portraits/haynesiii.png",
-  "credit": "Photo: Calvary Baptist Church Jamaica, NY, CC BY 3.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Frederick_Haynes_III_at_Calvary_Baptist_Church.png"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "yarbrough": {
   "skip": "free photo found, but the crop is poor (tight, blurred, a video screenshot or another person in frame); reviewed Dec. 23, 2026. Original entry in data/portraits-held.json",
@@ -630,19 +582,13 @@
   "url": "https://commons.wikimedia.org/wiki/File:Ben_McAdams,_official_portrait,_116th_Congress.jpg"
  },
  "mckinneywa": {
-  "file": "data/portraits/mckinneywa.jpg",
-  "credit": "Photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Amanda_McKinney_(55022651563)_(cropped).jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "alfonso": {
-  "file": "data/portraits/alfonso.jpg",
-  "credit": "Photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Michael_Alfonso_2025.jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "graywy": {
-  "file": "data/portraits/graywy.jpg",
-  "credit": "Photo: Gage Skidmore, CC BY-SA 2.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Chuck_Gray_in_2025_(cropped).jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "tronegarriott": {
   "file": "data/portraits/tronegarriott.jpg",
@@ -665,9 +611,7 @@
   "url": "https://commons.wikimedia.org/wiki/File:NC_Democratic_House_Delegation_Nov_2026_(Ager-cropped).jpeg"
  },
  "H6OH07168": {
-  "file": "data/portraits/H6OH07168.jpg",
-  "credit": "Photo: KJohnNR, CC BY 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Brian_Poindexter_delivering_remarks_after_victory.jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "H6PA07188": {
   "file": "data/portraits/H6PA07188.jpg",
@@ -680,9 +624,7 @@
   "url": "https://commons.wikimedia.org/wiki/File:Rep-elect_Eric_Jones,_New_Member_Orientation_(2026).jpg"
  },
  "laubacher": {
-  "file": "data/portraits/laubacher.jpg",
-  "credit": "Photo: U.S. Navy, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Eileen_H._Laubacher_(3).jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "killin": {
   "file": "data/portraits/killin.jpg",
@@ -786,29 +728,19 @@
   "url": "https://commons.wikimedia.org/wiki/File:Senator-elect_James_Talarico_meets_Senator_John_Cornyn_(cropped).jpg"
  },
  "elsayed": {
-  "file": "data/portraits/elsayed.jpg",
-  "credit": "Photo: Conlan Houston, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_5_(cropped).jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "cooper": {
-  "file": "data/portraits/cooper.jpg",
-  "credit": "Photo: NetwonsBucket, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Roy_Cooper_at_Roy_Cooper_Rally_April_2026-2_(cropped).jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "flanagan": {
-  "file": "data/portraits/flanagan.jpg",
-  "credit": "Photo: Office of Governor Tim Walz & Lt. Governor Peggy Flanagan, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Peggy_Flanagan_and_Premier_Kinew_(cropped).jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "stratton": {
-  "file": "data/portraits/stratton.jpg",
-  "credit": "Photo: University of Chicago Institute of Politics, CC BY 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Juliana_Stratton_2026.jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "alme": {
-  "file": "data/portraits/alme.jpg",
-  "credit": "Photo: United States Department of Justice, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Kurt_G._Alme_official_photo.jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "jackson": {
   "file": "data/portraits/jackson.jpg",
@@ -825,9 +757,7 @@
   "url": "https://commons.wikimedia.org/wiki/File:Rep._Janelle_Stelson,_120th_Congress_portrait.jpg"
  },
  "conley": {
-  "file": "data/portraits/conley.jpg",
-  "credit": "Photo: Cybersecurity and Infrastructure Security Agency, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Cait_Conley.jpg"
+  "skip": "photo saved from Wikipedia, but its record shows only a name match, not the state or office; taken off Dec. 23, 2026 until npm run portraits:fetch re-checks it and saves the article and state"
  },
  "rutinel": {
   "file": "data/portraits/rutinel.jpg",

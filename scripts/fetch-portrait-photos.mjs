@@ -90,7 +90,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     try{
       const res=await fetch(f.download,{headers:{'User-Agent':AGENT},signal:AbortSignal.timeout(60000)});if(!res.ok)throw new Error(`HTTP ${res.status}`);
       const file=`data/portraits/${p.id}.${f.ext}`;fs.writeFileSync(new URL(file,root),new Uint8Array(await res.arrayBuffer()));
-      extra[p.id]={file,credit:creditOf(f.artist,f.license),url:f.page};saved++;
+      extra[p.id]={file,credit:creditOf(f.artist,f.license),url:f.page,article:f.article,state:p.state};saved++;  // article and state: the evidence that this is the right person (its title fit their name and its opening named their state)
     }catch(e){console.log(`      couldn't download the photo (${e.cause?.code||e.message})`);}
     await new Promise(r=>setTimeout(r,500));
   }
