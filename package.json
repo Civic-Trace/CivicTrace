@@ -102,6 +102,7 @@
     "interviews:check": "node scripts/interview-queue.mjs",
     "statements:record": "node scripts/question-statements.mjs && node scripts/build-promises.mjs",
     "statements:auto": "node scripts/auto-statements.mjs",
+    "interviews:apply": "node scripts/apply-interviews.mjs",
     "trackaipac:check": "node scripts/check-trackaipac.mjs",
     "epstein:count": "node scripts/epstein-count.mjs",
     "legal:check": "node --env-file-if-exists=.dev.vars scripts/legal-check.mjs",
