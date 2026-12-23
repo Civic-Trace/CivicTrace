@@ -2,6 +2,7 @@ import {mountRankings,mountStocks,officialData} from './explore-finance.js';
 import {rankingsHTML} from './rankings.js';
 import {coverageRow,coverageHTML} from './coverage.js';
 import {newlyGraded,showDot} from './first-graded.js';
+import {changeDots,decorate as decorateChanges} from './change-dots.js';
 import {mountConsistency} from './consistency.js';
 import {moneyMapBlock,bundledBox,moneyMap,pacKindsInner} from './money-map.js';
 import {topDonorsCard} from './top-donors.js';
@@ -575,6 +576,7 @@ function route(){
   document.querySelectorAll('.nav-more[open]').forEach(el=>el.open=false);
   document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('active',a.dataset.route===m[1]||(a.dataset.route==='ratinggroups'&&m[1]==='ratinggroups')||(a.dataset.route==='trackers'&&(m[1]==='superpacs'||m[1]==='career'||m[1]==='tiers'))||(a.dataset.route==='rankings'&&m[1]==='graded')||(a.dataset.route==='race2028'&&m[1]==='race2028congress')||(a.dataset.route==='latest'&&m[1]==='latest')||(a.dataset.route==='home'&&!!byId[m[1]])||(a.dataset.route==='senate'&&BASIC[m[1]]?.chamber==='S')||(a.dataset.route==='house'&&BASIC[m[1]]?.chamber==='H')));
   newGradeDots(m[1]);
+  changeDots(m[1],document.body.dataset.tab,!!current);
   if(!h||m[1]==='home'){homeCh=m[2]==='senate'?'S':m[2]==='house'?'H':m[2]==='candidates'?'C':homeCh;renderHome();}
   else if(m[1]==='updates'){window.RecordLive.dashboard(app);}
   else if(m[1]==='websites'){window.RecordLive.sites(app);}
@@ -1569,6 +1571,8 @@ function jumpPaint(){
 }
 let jumpFrame=0;const jumpSoon=()=>{if(!jumpFrame)jumpFrame=requestAnimationFrame(()=>{jumpFrame=0;jumpPaint();});};
 document.addEventListener('scroll',jumpSoon,{passive:true,capture:true});addEventListener('resize',jumpSoon);
+// Red dots for updated numbers (public/change-dots.js): drawn again as the page fills in.
+let dotFrame=0;new MutationObserver(()=>{if(dotFrame)return;dotFrame=requestAnimationFrame(()=>{dotFrame=0;decorateChanges();});}).observe(document.getElementById('app'),{childList:true,subtree:true});
 let jumpTimer=0;
 new MutationObserver(()=>{
   // A tab drawn again (a period picked, the refresh's records) gets its bar back at once, so nothing jumps.
