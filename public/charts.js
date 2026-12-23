@@ -23,6 +23,9 @@ export function leanBar(line){
 }
 // Sets the pop-up text. A card text (public/orgs.js) is drawn as a card: name, kind, a party bar, then titled rows.
 // Anything else is plain text, with the name in bold when it has data-tip-name.
+// A card row's heading color key: the same heading has the same color on every card.
+export const TC_KEY={'What it measures':'m','What it means':'m','What it rates':'m','Why it matters':'w','Example':'e','Who':'who','Type':'type'};
+const keyRow=(row,k)=>{if(TC_KEY[k])row.dataset.k=TC_KEY[k];return row;};
 export function fillTip(tip,el){
   const t=el.dataset.tip,n=el.dataset.tipName,rest=n&&t.startsWith(n)?t.slice(n.length):null,body=rest??t;
   const isCard=rest!==null&&/\n• Who: /.test(body);
@@ -31,7 +34,7 @@ export function fillTip(tip,el){
     const mk=(tag,cls,x)=>{const e=document.createElement(tag);e.className=cls;e.textContent=x;return e;};
     const head=mk('div','tc-hd',''),rows=mk('div','tc-rows',''),row=mk('div','tc-row',''),v=mk('div','tc-v',body.replace(/^:\s*/,''));
     head.append(mk('div','tc-nm',n));if(el.dataset.tipNote)head.append(mk('div','tc-kind',`(${el.dataset.tipNote})`));
-    row.append(mk('div','tc-k','What it means'),v);rows.append(row);
+    row.append(mk('div','tc-k','What it means'),v);keyRow(row,'What it means');rows.append(row);
     tip.classList.add('tip-card');tip.replaceChildren(head,rows);return;
   }
   tip.classList.toggle('tip-card',isCard);
@@ -56,7 +59,7 @@ export function fillTip(tip,el){
   }
   const rows=h('div','tc-rows');
   for(let i=0;i<lines.length;i++){const l=lines[i],m=/^• ([^:]+): (.*)$/.exec(l);if(!m)continue;
-    const row=h('div','tc-row'),v=h('div','tc-v');row.append(h('div','tc-k',m[1]),v);
+    const row=h('div','tc-row'),v=h('div','tc-v');keyRow(row,m[1]);row.append(h('div','tc-k',m[1]),v);
     if(m[1]==='Type'&&m[2]!=='Not read yet')for(const x of m[2].split(' · '))v.append(h('span','tc-pill',x[0].toUpperCase()+x.slice(1)));else v.textContent=m[2];
     const bullets=[];
     while(i+1<lines.length){const item=/^\s+- (.*)$/.exec(lines[i+1]);if(!item)break;bullets.push(item[1]);i++;}

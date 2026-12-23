@@ -18,7 +18,7 @@ test('every part of the score has a meaning and a why, each one short sentence o
     assert.match(why,/^[A-Z].+\.$/,k);
     assert.ok(what.length<=260&&why.length<=200,`${k} stays short enough for the box`);
   }
-  assert.equal(UNBOUGHT_MEANING.donor[0],'Points for how much of their money comes from regular people giving small amounts, like $200 or less. Checks of $2,000 or more count for little.');
+  assert.equal(UNBOUGHT_MEANING.donor[0],'Points for money from small gifts ($200 or less). Checks of $2,000+ count for little.');
   assert.ok(UNBOUGHT_MEANING.trades[1].endsWith('even when no one has shown they did.'),'a chance to use inside information, not a charge of insider trading');
   assert.match(UNBOUGHT_MEANING.trades[1],/inside information.*insider trading/,'names insider information and insider trading (Dec. 2, 2026)');
   assert.match(UNBOUGHT_MEANING.trades[0],/isn\'t proof of insider trading/);
