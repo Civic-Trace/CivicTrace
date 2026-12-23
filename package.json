@@ -48,6 +48,7 @@
     "corporate:pacs": "node --env-file-if-exists=.dev.vars scripts/build-corporate-pacs.mjs",
     "superpacs:races": "node scripts/build-super-pac-races.mjs",
     "superpacs:midterms": "node scripts/build-midterm-trackers.mjs",
+    "superpacs:gaps": "node scripts/superpac-gaps.mjs",
     "race:2028": "node --env-file-if-exists=.dev.vars scripts/build-race-2028.mjs",
     "race:2028:scan": "node --env-file-if-exists=.dev.vars scripts/scan-2028.mjs",
     "bills:scan": "node scripts/scan-legislation.mjs",

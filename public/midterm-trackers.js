@@ -75,7 +75,7 @@ export function lossShare(x,min=MIN_CANDIDATES){
 export function trackerSeries(d,key){
   return Object.keys(d?.years||{}).map(Number).sort((a,b)=>a-b).map(year=>{
     const Y=d.years[year],x=Y.trackers?.[key];
-    return {year,results:Y.results||null,through:Y.through||null,money:hadMoney(x),backed:winShare(x)&&{...winShare(x),won:x.supported.won},opposed:lossShare(x)};});
+    return {year,results:Y.results||null,through:Y.through||null,money:hadMoney(x),gave:x?.kind==='funded'?x.gave||0:null,backed:winShare(x)&&{...winShare(x),won:x.supported.won},opposed:lossShare(x)};});
 }
 // How one side's share compares with the election before, as the cards say it (versus): {dir,delta,text} or null.
 export function seriesChange(series,i,side){
@@ -83,12 +83,15 @@ export function seriesChange(series,i,side){
   if(!prev)return null;
   return versus(now,before,prev.year,prev.money);
 }
+// A gift total as the page says it: $80.5K, $1.2M.
+const gaveText=v=>v>=1e6?'$'+(v/1e6).toFixed(1).replace(/\.0$/,'')+'M':v>=1e3?'$'+(v/1e3).toFixed(1).replace(/\.0$/,'')+'K':'$'+Math.round(v);
+export {gaveText};
 // The lines of a year's hover card, each a list of [text, delta]: both shares, each with its change from the election before.
 // delta (points) is set on the arrow and its points only, so the page can color them (trendColor).
 export function yearTipLines(series,i){
   const r=series[i],part=(side,label)=>{const w=r[side];
     if(!r.money)return [[`${label}: no super PAC money that year`]];
-    if(!w)return [[`${label}: none with a race called`]];
+    if(!w)return [[side==='backed'&&r.gave>0?`${label}: none (it gave ${gaveText(r.gave)} to super PACs, but none got ${gaveText(FUNDED_CUTOFF)} or more)`:`${label}: none with a race called`]];
     if(w.few)return [[`${label}: too few candidates to say (${w.n})`]];
     const head=`${w.pct}% ${label} (${side==='backed'?w.won:w.lost} of ${w.n})`;
     const v=seriesChange(series,i,side);

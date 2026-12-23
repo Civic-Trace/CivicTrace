@@ -236,3 +236,9 @@ test('the hover card says the change from the election before, and "too few" ins
   assert.match(yearTip(S,3),/2024 \(race calls, not official\)/);
   assert.match(yearTip(S,0),/Backed won: none with a race called/);
 });
+
+test('a funded lobby\'s empty year says what it gave and why nobody counts (Dec. 23, 2026)',()=>{
+  const d={years:{2022:{results:'fec',trackers:{p:{kind:'funded',gave:80500,funded:0,for:26111,against:13227,supported:{n:0,won:0,open:0},opposed:[]}}}}};
+  const S=trackerSeries(d,'p');
+  assert.match(yearTip(S,0),/Backed won: none \(it gave \$80\.5K to super PACs, but none got \$100K or more\)/);
+});
