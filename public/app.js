@@ -603,7 +603,7 @@ function route(){
   else if(m[1]==='compare'){if(m[2])cmpCh=m[2]==='house'?'H':'S';renderCompare();}
   else if(m[1]==='method'){renderMethod();if(m[2]){const t=document.getElementById('method-'+m[2]);if(t){openTo(t);setTimeout(()=>t.scrollIntoView({block:'start'}),0);}}}
   // The trust pages (public/trust-pages.js, since Dec. 16, 2026).
-  else if(!m[2]&&['about','disclaimer','corrections','privacy','terms','contact'].includes(m[1])){import('./trust-pages.js').then(t=>t.renderTrust(app,m[1]));}
+  else if(!m[2]&&['about','disclaimer','corrections','privacy','terms','contact'].includes(m[1])){window.PORTRAIT_NAMES=id=>byId[id]?.name||BASIC[id]?.name||id;import('./trust-pages.js').then(t=>t.renderTrust(app,m[1]));}
   else if(m[1]==='scores'){renderScores(m[2]||'match');}
   else if(m[1]==='align'){renderAlign();}
   else if(byId[m[1]]){const [tb,foc]=TAB_ALIAS[m[2]]||[m[2]||'overview'];renderProfile(byId[m[1]],tb,foc||null);}
@@ -742,7 +742,7 @@ function miniOutside(s,bare,live){
 }
 // A titled section of a home card: the money scores with what their disclosures show ("Dark Money Affiliated Scores"),
 // then the others ("Other Scores").
-const hcHead=(icon,cls,title,sub)=>`<div class="hc-sh"><h4><i class="${cls}" aria-hidden="true">${icon}</i>${title}</h4><p>${sub}</p></div>`;
+const hcHead=(icon,cls,title,sub)=>`<div class="hc-sh"><h3><i class="${cls}" aria-hidden="true">${icon}</i>${title}</h3><p>${sub}</p></div>`;
 function homeCard(s){
   const c=s.camp, o=s.out, it=ideoText(s), race=raceOf(s), riv=rivalsOf(s), res=personResult(s);
   const ideo=s.cand&&!s.ideo&&s.ideoKind!=='former_text'&&s.ideoKind!=='state'?`No voting score · ${REC_LABEL[s.recordType]||it.short}`:it.short;
@@ -1080,7 +1080,7 @@ function renderHome(){
       HOUSE.length&&['Every House member',`<a href="#house">The ${HOUSE.length} House members who didn't lose in 2026</a>, the same way.`]],'lede-pts')}</details>
     ${seatsBlock()}
     </div>
-    ${FEATURED.length?`<aside class="hero-side" aria-label="Featured profile">${FEATURED.map(featuredCard).join('')}</aside>`:''}
+    ${FEATURED.length?`<aside class="hero-side" aria-label="Featured profile"><h2 class="sr-only">Featured profile</h2>${FEATURED.map(featuredCard).join('')}</aside>`:''}
     <div class="toolbar">
       <div class="search home-search"><input id="q" type="search" placeholder="Search by name, state or district" aria-label="Search members" autocomplete="off" role="combobox" aria-autocomplete="list" aria-haspopup="listbox" aria-expanded="false" aria-controls="home-search-options"><div class="hdd-menu home-search-options" id="home-search-options" role="listbox" aria-label="Available politicians" hidden></div></div>
     </div>

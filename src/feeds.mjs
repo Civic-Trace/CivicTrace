@@ -652,7 +652,7 @@ export const FEEDS={
     page:(job,a,env,config)=>byPeriod(job,env,{periods:yearsFrom(SINCE(config)),read:async year=>{
       const d=await requestSource(`https://api.nytimes.com/svc/search/v2/articlesearch.json?q=${encodeURIComponent(`"${a.name}"`)}&begin_date=${year}0101&end_date=${year}1231&sort=newest`,env);
       need(d&&d.status==='OK'&&d.response,'New York Times response incomplete');
-      return {rows:list(d.response.docs).filter(x=>https(x.web_url)).map(x=>({id:https(x.web_url),title:cut(x.headline?.main,250),outlet:'New York Times',section:x.section_name||null,summary:cut(x.abstract,300),date:day(x.pub_date),url:https(x.web_url),source:'New York Times'})),next:null};
+      return {rows:list(d.response.docs).filter(x=>https(x.web_url)).map(x=>({id:https(x.web_url),title:cut(x.headline?.main,250),outlet:'New York Times',section:x.section_name||null,date:day(x.pub_date),url:https(x.web_url),source:'New York Times'})),next:null};
     }}),
     summarize:rows=>history(periodRows(rows),10)},
 

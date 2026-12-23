@@ -21,7 +21,7 @@ import {Readable} from 'node:stream';
 import {pipeline} from 'node:stream/promises';
 import {fileURLToPath} from 'node:url';
 import {committeeKind,membersByCandidate,lines} from './build-corporate-pacs.mjs';
-import {employerOf,TOP} from './employers.mjs';
+import {employerOf,TOP,identifiesDonor} from './employers.mjs';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const BASE=process.env.FEC_BULK_BASE||'https://www.fec.gov/files/bulk-downloads';
@@ -67,8 +67,9 @@ export const newTally=()=>({total:0,gifts:0,none:0,by:new Map()});
 // The result for one member: their top employers (largest first), each [label, dollars, gifts], the dollars read, and the
 // part with no employer on the gift.
 export function summarize(t,top=TOP){
-  const rows=[...t.by.values()].filter(o=>o.amount>0).map(o=>{const label=[...o.spell.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]))[0][0];return [label,Math.round(o.amount*100)/100,o.gifts];})
-    .sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,top);
+  const all=[...t.by.values()].filter(o=>o.amount>0).map(o=>{const label=[...o.spell.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]))[0][0];return [label,Math.round(o.amount*100)/100,o.gifts];})
+    .sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
+  const rows=all.filter(r=>!identifiesDonor(r[0],r[2])).slice(0,top);
   return {total:Math.round(t.total*100)/100,gifts:t.gifts,none:Math.round(t.none*100)/100,top:rows};
 }
 
