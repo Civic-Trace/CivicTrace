@@ -3297,7 +3297,7 @@ function mtOverYearsHTML(d,key,year){
   S.forEach((r,i)=>{const p=shown(r.opposed);if(p==null){flush();return;}pts.push(`${X(i)},${y(p)}`);});flush();
   S.forEach((r,i)=>{const p=shown(r.opposed),site=r.results==='site';
     if(p!=null)g+=`<circle class="mt-dot${site?' site':''}" cx="${X(i)}" cy="${y(p)}" r="5"/><text class="mt-val line" x="${X(i)}" y="${y(p)-9}" text-anchor="middle">${p}</text>`;
-    else if(shown(r.backed)==null)g+=`<text class="mt-ax" x="${X(i)}" y="${y(0)-20}" text-anchor="middle" style="font-size:9px">${r.money?'too few':'no money'}</text>`;
+    else if(shown(r.backed)==null)g+=`<text class="mt-ax" x="${X(i)}" y="${y(0)-20}" text-anchor="middle" style="font-size:9px">${!r.money?'no money':(r.backed||r.opposed)?'too few':'none'}</text>`;
     g+=`<text class="mt-ax mt-yr${r.year===year?' on':''}" x="${X(i)}" y="${H-8}" text-anchor="middle">${r.year}</text>
       <rect class="mt-hit" data-y="${r.year}" data-tip="${esc(yearTip(S,i))}" role="button" aria-pressed="${r.year===year}" aria-label="${esc(yearTip(S,i).replace(/\n/g,'. '))}" x="${X(i)-cw/2}" y="0" width="${cw}" height="${H}"/>`;});
   return `<div class="mt-yrs"><div class="mt-yrs-h"><div><h3>${t.emoji} ${esc(t.name)} over the years</h3><p class="small muted">Bars: backed candidates who won. Line: opposed candidates who lost. Tap a year to open it.</p></div>
