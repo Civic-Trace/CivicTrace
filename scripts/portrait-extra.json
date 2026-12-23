@@ -196,12 +196,12 @@
   "url": "https://commons.wikimedia.org/wiki/File:Scott_Colom.jpg"
  },
  "or-smith": {
-  "skip": "His Wikipedia photo is too small to cut out; initials until a larger photo is supplied",
-  "lookup": false
+  "file": "data/portraits/or-smith.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "tn-bradshaw": {
-  "skip": "Her Wikipedia photo is a full-length shot with a face mask, too small to cut out; initials until a portrait is supplied",
-  "lookup": false
+  "file": "data/portraits/tn-bradshaw.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "va-mizusawa": {
   "file": "data/portraits/va-mizusawa.jpg",
@@ -264,8 +264,8 @@
   "url": "https://commons.wikimedia.org/wiki/File:Scott_Colom.jpg"
  },
  "mendoza": {
-  "skip": "Her Wikipedia photo is a distant shot of a Marine training field, too small to cut out; initials until a portrait is supplied",
-  "lookup": false
+  "file": "data/portraits/mendoza.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "villegas": {
   "file": "data/portraits/H6CA22190.jpg",
@@ -273,8 +273,8 @@
   "url": "https://commons.wikimedia.org/wiki/File:Randy_Villegas_at_Vota_Palooza_in_2024_(cropped).jpg"
  },
  "dandiya": {
-  "skip": "Her Wikipedia photo is too small to cut out; initials until a larger photo is supplied",
-  "lookup": false
+  "file": "data/portraits/dandiya.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "lawrence": {
   "file": "data/portraits/H6MI07298.jpg",
@@ -287,8 +287,8 @@
   "url": "https://commons.wikimedia.org/wiki/File:Paige_Cognetti_(52165104986)_(3x4a).jpg"
  },
  "pulido": {
-  "skip": "His Wikipedia photo is a tight close-up with the hat cut off at its edge and his chin behind a microphone, so the cut-out doesn't work; initials until a portrait is supplied",
-  "lookup": false
+  "file": "data/portraits/pulido.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "luria": {
   "file": "data/portraits/H6VA02198.jpg",
@@ -366,8 +366,8 @@
   "lookup": false
  },
  "gonzalestorres": {
-  "skip": "free photo found, but the crop is poor (tight, blurred, a video screenshot or another person in frame); reviewed Dec. 23, 2026. Original entry in data/portraits-held.json",
-  "lookup": false
+  "file": "data/portraits/gonzalestorres.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "solis": {
   "file": "data/portraits/solis.jpg",
@@ -395,8 +395,8 @@
   "lookup": false
  },
  "rogersfl": {
-  "skip": "free photo found, but the crop is poor (tight, blurred, a video screenshot or another person in frame); reviewed Dec. 23, 2026. Original entry in data/portraits-held.json",
-  "lookup": false
+  "file": "data/portraits/rogersfl.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "strada": {
   "file": "data/portraits/strada.jpg",
@@ -518,8 +518,8 @@
   "url": "https://commons.wikimedia.org/wiki/File:Sam_Forstag_2026.png"
  },
  "powell": {
-  "skip": "free photo found, but the crop is poor (tight, blurred, a video screenshot or another person in frame); reviewed Dec. 23, 2026. Original entry in data/portraits-held.json",
-  "lookup": false
+  "file": "data/portraits/powell.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "benitezthompson": {
   "file": "data/portraits/benitezthompson.jpg",
@@ -549,8 +549,8 @@
   "url": "https://commons.wikimedia.org/wiki/File:New_Jersey_House_Democrats_Nov_2026_(Hamawy-cropped).jpeg"
  },
  "valdez": {
-  "skip": "free photo found, but the crop is poor (tight, blurred, a video screenshot or another person in frame); reviewed Dec. 23, 2026. Original entry in data/portraits-held.json",
-  "lookup": false
+  "file": "data/portraits/valdez.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "lander": {
   "file": "data/portraits/lander.jpg",
@@ -603,8 +603,8 @@
   "url": "https://commons.wikimedia.org/wiki/File:Pennsylvania_new_Democrat_house_members_2026_(Harvie-cropped).jpeg"
  },
  "rabb": {
-  "skip": "free photo found, but the crop is poor (tight, blurred, a video screenshot or another person in frame); reviewed Dec. 23, 2026. Original entry in data/portraits-held.json",
-  "lookup": false
+  "file": "data/portraits/rabb.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "lacore": {
   "file": "data/portraits/lacore.jpg",
@@ -653,8 +653,8 @@
   "state": "Texas"
  },
  "yarbrough": {
-  "skip": "free photo found, but the crop is poor (tight, blurred, a video screenshot or another person in frame); reviewed Dec. 23, 2026. Original entry in data/portraits-held.json",
-  "lookup": false
+  "file": "data/portraits/yarbrough.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "allred": {
   "file": "data/portraits/allred.jpg",
@@ -869,8 +869,8 @@
   "url": "https://commons.wikimedia.org/wiki/File:Troy_Jackson_in_the_Senate_Chamber_(cropped).jpg"
  },
  "hamilton": {
-  "skip": "free photo found, but the crop is poor (tight, blurred, a video screenshot or another person in frame); reviewed Dec. 23, 2026. Original entry in data/portraits-held.json",
-  "lookup": false
+  "file": "data/portraits/hamilton.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "stelson": {
   "file": "data/portraits/stelson.jpg",
@@ -903,5 +903,21 @@
   "file": "data/portraits/sc-andrews.jpg",
   "credit": "Photo: U.S. House of Representatives, public domain, via Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Jim_Clyburn_and_Annie_Andrews_in_November_2026_(cropped_2).jpg"
+ },
+ "hatcher": {
+  "file": "data/portraits/hatcher.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+ },
+ "bohannan": {
+  "file": "data/portraits/bohannan.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+ },
+ "turek": {
+  "file": "data/portraits/turek.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+ },
+ "jamesia": {
+  "file": "data/portraits/jamesia.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  }
 }
