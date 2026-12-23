@@ -7,6 +7,8 @@
 // the campaign circle is. Since Dec. 6, 2026 (asked for the same day) the cards beside it too: PACs by kind's boxes grow
 // out, largest first, as their amounts count, and the itemized-gifts pie sweeps round from the top while its shares and
 // amounts count.
+// Since Dec. 23, 2026 (asked for the same day) the bars of a score's over-time chart (Big Money Independence) grow up from the
+// baseline one after another, once, when the chart is first drawn (picking a period redraws it without replaying).
 // Since Dec. 16, 2026 (asked for the same day) the big grade card at the top of each score page plays the same way (armGrade).
 //   - Only a part that's below the screen when it's drawn is set back to its start, and only once this script
 //     runs: with no script, a script that fails or a browser without IntersectionObserver or element animations, the
@@ -223,7 +225,17 @@ export function startMoneyMotion(root=globalThis.document?.getElementById('app')
     if(letter&&!gc.querySelector('.st2-prov'))anim(P,letter,[{transform:'scale(.6)',opacity:0,boxShadow:'0 0 0 currentColor'},{transform:'scale(1.12)',opacity:1,boxShadow:'0 0 18px currentColor',offset:.6},{transform:'scale(1)',opacity:1,boxShadow:'0 0 0 currentColor'}],{delay:MOTION.gradeBar+D+MOTION.letter[0],duration:MOTION.letter[1],easing:'ease-out'});
   });
 
-  const PARTS=[['section.mm',sec=>{armMap(sec);armBars(sec);}],['.pk-tm',armKinds],['.st-pie',armPie],['.st2-gc',armGrade]];
+  // A score's over-time bars (.sc-trend): each grows up from the baseline, left to right (the other bars' easing), and the
+  // label on the latest counts up. Only the first drawing of a chart plays; a redraw for another period is left as drawn.
+  const barsDone=new WeakSet();
+  const armScoreBars=svg=>{const plot=svg.parentElement;if(!plot||barsDone.has(plot))return;barsDone.add(plot);arm(phase=>{
+    const P=phase(svg);
+    [...svg.querySelectorAll('.sc-bar,.sc-none-bar')].forEach((b,i)=>{b.style.transformBox='fill-box';b.style.transformOrigin='center bottom';
+      anim(P,b,[{transform:'scaleY(0)'},{transform:'scaleY(1)'}],{delay:i*MOTION.inStep,duration:MOTION.bar,easing:'cubic-bezier(.3,.7,.2,1)'});});
+    svg.querySelectorAll('.cx-lab').forEach(l=>{const d=MOTION.inStep*3;fade(P,l,d,350);count(P,l,d,MOTION.bar,true);});
+  });};
+
+  const PARTS=[['.sc-trend .cx-plot > svg',armScoreBars],['section.mm',sec=>{armMap(sec);armBars(sec);}],['.pk-tm',armKinds],['.st-pie',armPie],['.st2-gc',armGrade]];
   const SEL=PARTS.map(([s])=>s).join(',');
   const scan=nodes=>{
     for(const P of [...phases])if(!P.trigger.isConnected)finish(P);
