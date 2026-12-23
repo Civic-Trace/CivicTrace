@@ -1,0 +1,1062 @@
+{
+ "about": "Photos taken off the site on Dec. 23, 2026 because nobody could document where they came from or that their use was permitted (Mak approved replacing them). Each entry keeps the old scripts/portrait-extra.json entry and public/portraits/index.json entry so a photo can go back once permission is on file: add the entry back to scripts/portrait-extra.json and rebuild. The image files stay in data/portraits/.",
+ "held": {
+  "booker": {
+   "extra": {
+    "file": "data/portraits/booker.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/booker.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "kaptur": {
+   "extra": {
+    "file": "data/portraits/kaptur.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true,
+    "choke": 1
+   },
+   "index": {
+    "file": "portraits/kaptur.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "mgp": {
+   "extra": {
+    "file": "data/portraits/mgp.jpg",
+    "credit": "Official congressional portrait (public domain), supplied by the site's editor",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/mgp.webp",
+    "credit": "Official congressional portrait (public domain), supplied by the site's editor"
+   }
+  },
+  "gonzalez": {
+   "extra": {
+    "file": "data/portraits/gonzalez.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true,
+    "model": 1
+   },
+   "index": {
+    "file": "portraits/gonzalez.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "castor": {
+   "extra": {
+    "file": "data/portraits/castor.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/castor.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "talarico": {
+   "extra": {
+    "file": "data/portraits/talarico.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/talarico.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "elsayed": {
+   "extra": {
+    "file": "data/portraits/elsayed.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true,
+    "choke": 2
+   },
+   "index": {
+    "file": "portraits/elsayed.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "cooper": {
+   "extra": {
+    "file": "data/portraits/cooper.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/cooper.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "turek": {
+   "extra": {
+    "file": "data/portraits/turek.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/turek.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "flanagan": {
+   "extra": {
+    "file": "data/portraits/flanagan.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/flanagan.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "stratton": {
+   "extra": {
+    "file": "data/portraits/stratton.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/stratton.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "barr": {
+   "extra": {
+    "file": "data/portraits/barr.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/barr.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "alme": {
+   "extra": {
+    "file": "data/portraits/alme.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "choke": 2
+   },
+   "index": {
+    "file": "portraits/alme.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "hageman": {
+   "extra": {
+    "file": "data/portraits/hageman.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/hageman.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "brown": {
+   "extra": {
+    "file": "data/portraits/brown.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/brown.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "ricketts": {
+   "extra": {
+    "file": "data/portraits/ricketts.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/ricketts.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "jackson": {
+   "extra": {
+    "file": "data/portraits/jackson.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true,
+    "choke": 2
+   },
+   "index": {
+    "file": "portraits/jackson.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "peltola": {
+   "extra": {
+    "file": "data/portraits/peltola.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/peltola.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "hamilton": {
+   "extra": {
+    "file": "data/portraits/hamilton.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/hamilton.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "stelson": {
+   "extra": {
+    "file": "data/portraits/stelson.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true,
+    "choke": 2
+   },
+   "index": {
+    "file": "portraits/stelson.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "conley": {
+   "extra": {
+    "file": "data/portraits/conley.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true,
+    "choke": 2
+   },
+   "index": {
+    "file": "portraits/conley.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "rutinel": {
+   "extra": {
+    "file": "data/portraits/rutinel.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/rutinel.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "bohannan": {
+   "extra": {
+    "file": "data/portraits/bohannan.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/bohannan.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "andrews": {
+   "extra": {
+    "file": "data/portraits/andrews-2026.png",
+    "credit": "Photo supplied by the site's editor for use on this site; background removed"
+   },
+   "index": {
+    "file": "portraits/andrews.webp",
+    "credit": "Photo supplied by the site's editor for use on this site; background removed"
+   }
+  },
+  "trump": {
+   "extra": {
+    "file": "data/portraits/trump.jpg",
+    "credit": "Official presidential portrait (public domain, U.S. government work), supplied by the site's editor"
+   },
+   "index": {
+    "file": "portraits/trump.webp",
+    "credit": "Official presidential portrait (public domain, U.S. government work), supplied by the site's editor"
+   }
+  },
+  "murkowski": {
+   "extra": {
+    "file": "data/portraits/murkowski.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/murkowski.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "britt": {
+   "extra": {
+    "file": "data/portraits/britt.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/britt.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "boozman": {
+   "extra": {
+    "file": "data/portraits/boozman.png",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/boozman.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "cotton": {
+   "extra": {
+    "file": "data/portraits/cotton.png",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/cotton.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "gallego": {
+   "extra": {
+    "file": "data/portraits/gallego.png",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/gallego.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "kelly": {
+   "extra": {
+    "file": "data/portraits/kelly.png",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/kelly.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "schiff": {
+   "extra": {
+    "file": "data/portraits/schiff.png",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/schiff.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "bennet": {
+   "extra": {
+    "file": "data/portraits/bennet.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "smooth": true
+   },
+   "index": {
+    "file": "portraits/bennet.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "blumenthal": {
+   "extra": {
+    "file": "data/portraits/blumenthal.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/blumenthal.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "cmurphy": {
+   "extra": {
+    "file": "data/portraits/cmurphy.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/cmurphy.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "bluntrochester": {
+   "extra": {
+    "file": "data/portraits/bluntrochester.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/bluntrochester.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "coons": {
+   "extra": {
+    "file": "data/portraits/coons.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/coons.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "hirono": {
+   "extra": {
+    "file": "data/portraits/hirono.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/hirono.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "schatz": {
+   "extra": {
+    "file": "data/portraits/schatz.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/schatz.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "grassley": {
+   "extra": {
+    "file": "data/portraits/grassley.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/grassley.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "crapo": {
+   "extra": {
+    "file": "data/portraits/crapo.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/crapo.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "risch": {
+   "extra": {
+    "file": "data/portraits/risch.png",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": "right"
+   },
+   "index": {
+    "file": "portraits/risch.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "duckworth": {
+   "extra": {
+    "file": "data/portraits/duckworth.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "choke": 2
+   },
+   "index": {
+    "file": "portraits/duckworth.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "durbin": {
+   "extra": {
+    "file": "data/portraits/durbin.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/durbin.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "banks": {
+   "extra": {
+    "file": "data/portraits/banks.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/banks.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "young": {
+   "extra": {
+    "file": "data/portraits/young.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/young.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "moran": {
+   "extra": {
+    "file": "data/portraits/moran.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/moran.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "mcconnell": {
+   "extra": {
+    "file": "data/portraits/mcconnell.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/mcconnell.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "paul": {
+   "extra": {
+    "file": "data/portraits/paul.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/paul.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "cassidy": {
+   "extra": {
+    "file": "data/portraits/cassidy.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/cassidy.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "markey": {
+   "extra": {
+    "file": "data/portraits/markey.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/markey.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "warren": {
+   "extra": {
+    "file": "data/portraits/warren.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/warren.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "alsobrooks": {
+   "extra": {
+    "file": "data/portraits/alsobrooks.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "choke": 2
+   },
+   "index": {
+    "file": "portraits/alsobrooks.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "vanhollen": {
+   "extra": {
+    "file": "data/portraits/vanhollen.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/vanhollen.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "king": {
+   "extra": {
+    "file": "data/portraits/king.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/king.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "peters": {
+   "extra": {
+    "file": "data/portraits/peters.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/peters.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "slotkin": {
+   "extra": {
+    "file": "data/portraits/slotkin.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true,
+    "choke": 2
+   },
+   "index": {
+    "file": "portraits/slotkin.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "klobuchar": {
+   "extra": {
+    "file": "data/portraits/klobuchar.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/klobuchar.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "smith": {
+   "extra": {
+    "file": "data/portraits/smith.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/smith.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "schmitt": {
+   "extra": {
+    "file": "data/portraits/schmitt.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/schmitt.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "wicker": {
+   "extra": {
+    "file": "data/portraits/wicker.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/wicker.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "daines": {
+   "extra": {
+    "file": "data/portraits/daines.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/daines.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "sheehy": {
+   "extra": {
+    "file": "data/portraits/sheehy.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/sheehy.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "cramer": {
+   "extra": {
+    "file": "data/portraits/cramer.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/cramer.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "hoeven": {
+   "extra": {
+    "file": "data/portraits/hoeven.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/hoeven.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "fischer": {
+   "extra": {
+    "file": "data/portraits/fischer.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/fischer.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "shaheen": {
+   "extra": {
+    "file": "data/portraits/shaheen.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/shaheen.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "heinrich": {
+   "extra": {
+    "file": "data/portraits/heinrich.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/heinrich.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "lujan": {
+   "extra": {
+    "file": "data/portraits/lujan.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/lujan.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "rosen": {
+   "extra": {
+    "file": "data/portraits/rosen.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/rosen.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "gillibrand": {
+   "extra": {
+    "file": "data/portraits/gillibrand.png",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "model": 1
+   },
+   "index": {
+    "file": "portraits/gillibrand.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "schumer": {
+   "extra": {
+    "file": "data/portraits/schumer.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": "right"
+   },
+   "index": {
+    "file": "portraits/schumer.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "moreno": {
+   "extra": {
+    "file": "data/portraits/moreno.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/moreno.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "armstrong": {
+   "extra": {
+    "file": "data/portraits/armstrong.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/armstrong.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "lankford": {
+   "extra": {
+    "file": "data/portraits/lankford.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/lankford.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "merkley": {
+   "extra": {
+    "file": "data/portraits/merkley.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/merkley.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "wyden": {
+   "extra": {
+    "file": "data/portraits/wyden.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/wyden.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "fetterman": {
+   "extra": {
+    "file": "data/portraits/fetterman.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/fetterman.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "mccormick": {
+   "extra": {
+    "file": "data/portraits/mccormick.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/mccormick.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "reed": {
+   "extra": {
+    "file": "data/portraits/reed.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/reed.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "whitehouse": {
+   "extra": {
+    "file": "data/portraits/whitehouse.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/whitehouse.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "grahamnordone": {
+   "extra": {
+    "file": "data/portraits/grahamnordone.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/grahamnordone.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "tscott": {
+   "extra": {
+    "file": "data/portraits/tscott.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/tscott.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "thune": {
+   "extra": {
+    "file": "data/portraits/thune.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/thune.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "blackburn": {
+   "extra": {
+    "file": "data/portraits/blackburn.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/blackburn.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "cornyn": {
+   "extra": {
+    "file": "data/portraits/cornyn.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/cornyn.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "cruz": {
+   "extra": {
+    "file": "data/portraits/cruz.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/cruz.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "curtis": {
+   "extra": {
+    "file": "data/portraits/curtis.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/curtis.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "lee": {
+   "extra": {
+    "file": "data/portraits/lee.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/lee.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "kaine": {
+   "extra": {
+    "file": "data/portraits/kaine.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/kaine.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "warner": {
+   "extra": {
+    "file": "data/portraits/warner.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/warner.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "sanders": {
+   "extra": {
+    "file": "data/portraits/sanders.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/sanders.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "welch": {
+   "extra": {
+    "file": "data/portraits/welch.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/welch.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "cantwell": {
+   "extra": {
+    "file": "data/portraits/cantwell.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true,
+    "choke": 2
+   },
+   "index": {
+    "file": "portraits/cantwell.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "murray": {
+   "extra": {
+    "file": "data/portraits/murray.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/murray.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "baldwin": {
+   "extra": {
+    "file": "data/portraits/baldwin.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/baldwin.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "johnson": {
+   "extra": {
+    "file": "data/portraits/johnson.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/johnson.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "capito": {
+   "extra": {
+    "file": "data/portraits/capito.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/capito.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "justice": {
+   "extra": {
+    "file": "data/portraits/justice.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/justice.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "barrasso": {
+   "extra": {
+    "file": "data/portraits/barrasso.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/barrasso.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "lummis": {
+   "extra": {
+    "file": "data/portraits/lummis.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/lummis.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "sc-andrews": {
+   "extra": {
+    "file": "data/portraits/andrews-2026.png",
+    "credit": "Photo supplied by the site's editor for use on this site; background removed"
+   },
+   "index": {
+    "file": "portraits/sc-andrews.webp",
+    "credit": "Photo supplied by the site's editor for use on this site; background removed"
+   }
+  }
+ }
+}
