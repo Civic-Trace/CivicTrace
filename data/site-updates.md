@@ -3,6 +3,7 @@
 Each dated line below becomes a "Site update" card on the home page and the Latest updates page, its bold title as the headline (`scripts/build-news.mjs`, through `public/news.json`, rebuilt daily while `npm start` runs). Write the title as a headline. A maintenance-only line ends with `<!-- not news -->` and is left out. Newest first, under a heading for its month (`## November 2026`).
 
 ## December 2026
+
 - **Dec. 23: The hosted copy uploads again.** Its largest saved answer (finance overview, 25.2 MiB) passed Cloudflare's 25 MiB file limit; files over it are now stored gzipped, with nothing left out. <!-- not news -->
 
 - **Dec. 22: 5 more of the president's orders coded.** Four touch no alignment question, and the drone import duties are coded for higher tariffs. <!-- not news -->
