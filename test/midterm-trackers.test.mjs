@@ -268,3 +268,12 @@ test('a blank party comes from the FEC candidate master by exact candidate ID, n
   assert.equal(candidateList(new Map([['a',c('H2XX99999','')]]),'for',new Map(),new Map(),parties)[0][2],null,'another ID, same name: blank');
   assert.equal(candidateList(new Map([['a',c(null,'')]]),'for',new Map(),new Map(),parties)[0][2],null,'no ID: blank');
 });
+
+import {TRACKER as TR2} from '../public/trackers.js';
+import {isOwnSuperPac as own2} from '../public/trackers.js';
+test('the super PACs added after the gap check (Dec. 23, 2026) count for their trackers, by ID',()=>{
+  assert.ok(own2(TR2.aipac,{id:'C90012063',name:'Republican Jewish Coalition'}));
+  assert.ok(own2(TR2.environment,{id:'C00547349',name:'NextGen Climate Action Committee'}));
+  assert.ok(own2(TR2.crypto,{id:'C00804187',name:'Web3 Forward'})&&own2(TR2.crypto,{id:'C00804732',name:'Crypto Innovation'}));
+  assert.ok(!own2(TR2.crypto,{id:'C00816892',name:'CRYPTO FREEDOM PAC'}),'funded by Jeff Yass and Club for Growth, not by the crypto industry: left out');
+});

@@ -19,14 +19,16 @@ test('names that point to a tracker, on whole words, and the namesakes that sit 
 const rec=(spe,name,cand,amt,so='O')=>({spe_id:spe,spe_nam:name,cand_id:cand,exp_amo:String(amt),sup_opp:so,file_num:'1',tran_id:`${spe}${cand}${amt}`,image_num:'1',exp_date:'01-JAN-18'});
 test('who is reported: unknown filers by name at any size, others from the floor, never a listed super PAC or a presidential race',()=>{
   const g=gapsFor([
-    rec('C90012063','Republican Jewish Coalition','S2ND00099',866384),
+    rec('C90018284','Jewish Democratic Council of America','S2ND00099',866384),
+    rec('C90012063','Republican Jewish Coalition','S2ND00099',866384), // on the Pro-Israel list since Dec. 23, 2026
     rec('C00999999','Peace Now Action','H8NY01234',23000,'S'),
     rec('C00111111','Some Big PAC','H8NY01234',GAP_FLOOR),
     rec('C00222222','Some Small PAC','H8NY01234',GAP_FLOOR-1),
     rec('C00799031','United Democracy Project','H8NY01234',1e6),
     rec('C00333333','Peace Presidential','P80001571',9e6)]);
-  assert.deepEqual(g.map(x=>[x.id,x.flag]),[['C90012063','name'],['C00111111','big'],['C00999999','name']]);
+  assert.deepEqual(g.map(x=>[x.id,x.flag]),[['C90018284','name'],['C00111111','big'],['C00999999','name']]);
   assert.deepEqual(g[0].leads,['aipac']);
+  assert.ok(!g.some(x=>['C90012063','C00547349','C00804187','C00804732'].includes(x.id)),'the five added on Dec. 23, 2026 are listed now');
 });
 
 test('it runs on its own monthly, is reported only, and counts nothing',()=>{
