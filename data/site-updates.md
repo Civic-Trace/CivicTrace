@@ -4,7 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
-- **Dec. 23: 3 more of the president's orders coded.** The August order limiting citizenship papers for some children of non-citizens is coded against birthright citizenship, and two others touch no alignment question. <!-- not news -->
+- **Dec. 23: 5 more of the president's orders coded.** The August order limiting citizenship papers for some children of non-citizens is coded against birthright citizenship, and four others touch no alignment question. <!-- not news -->
 - **Dec. 22: 5 more of the president's orders coded.** Four touch no alignment question, and the drone import duties are coded for higher tariffs. <!-- not news -->
 - **Dec. 22: 8 more of the president's orders coded.** All eight touch no alignment question; five Canada tariff orders and two unread orders wait for review. <!-- not news -->
 - **Dec. 22: Five newly read rating groups get their colors, and the deploy check passes again.** Center Action Fund, Defend the Vote, the Institute for Legislative Analysis, Moms for America Action and the Monroe Society now have a lean color from their scorecard side, and three group descriptions are trimmed to the length limit. <!-- not news -->
