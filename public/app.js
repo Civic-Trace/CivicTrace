@@ -2181,7 +2181,7 @@ const inCongressNow=s=>!s.office&&!s.elect&&!!s.bioguide&&(SITTING.S.has(s.biogu
 // name, its value, and what's behind it; hovering the name shows what it is and why it matters (PART_MEANING in
 // public/six-scores.js), and on a phone that shows at the top of the row once it's opened.
 // The card (Dec. 18, 2026): a bold title (hover only), then What it measures, Why it matters and Example, like the PAC cards.
-const tipOf=(d,label)=>d?`${label?`<span class="tc-hd"><span class="tc-nm">${esc(label)}</span></span>`:''}<span class="tc-rows">${[['What it measures',d[0]],['Why it matters',d[1]],['Example',d[2]]].filter(r=>r[1]).map(([k,v])=>`<span class="tc-row"><span class="tc-k">${k}</span><span class="tc-v">${esc(v)}</span></span>`).join('')}</span>`:'';
+const tipOf=(d,label)=>d?`${label?`<span class="tc-hd"><span class="tc-nm">${esc(label)}</span></span>`:''}<span class="tc-rows">${[['What it measures',d[0]],['Why it matters',d[1]],['Example',d[2]]].filter(r=>r[1]).map(([k,v])=>`<span class="tc-row" data-k="${{'What it measures':'m','Why it matters':'w','Example':'e'}[k]}"><span class="tc-k">${k}</span><span class="tc-v">${esc(v)}</span></span>`).join('')}</span>`:'';
 const gradeCls=v=>v==null?'muted':`gr-${gradeKey(v)}`;
 // rows: [{label, tip: [what, why], value (HTML), cls, style, body (HTML)}]
 function partRows(rows){
