@@ -2814,8 +2814,8 @@ function aboveBoardBreakdown(x,s){
         abRow('Open investigations',by('open').length,['case','cases'],'15 points each, in full until it\'s decided.',by('open'),'None.'),
         abRow('Unresolved allegations',by('allegation').length,['case','cases'],'15 points each: a complaint no official body has decided yet.',by('allegation'),'None.'),
         abRow('Closed without a finding',by('closed').length,['case','cases'],'5 points each: dismissed, no reason to believe, acquitted or no further action. Technical × ½, halved over 10 years old.',by('closed'),'None.','muted')]):'';}};
-  return partRows(x.parts.map(p=>({label:p.label,tip:M[p.key],value:p.points==null?'waiting':ptsText(p.points),cls:p.points==null?'muted':p.points<0?'neg':'',
-    body:`<p>${p.index==null?'Not worked out yet.':`Scores <b>${ix1(p.index)}</b> of 100 (higher is worse)${p.key==='legal'?', taken off in full':''}.`}</p>${p.note?`<p class="small muted">${esc(p.note)}</p>`:''}${sub[p.key]?.()||''}`})));
+  return partRows(x.parts.map(p=>({label:p.label,tip:M[p.key],value:p.points==null?(p.state==='blind-trust'?'doesn\'t apply':p.state==='no-trades'?'no trades':'waiting'):ptsText(p.points),cls:p.points==null?'muted':p.points<0?'neg':'',
+    body:`<p>${p.index==null?(p.state?'Left out of the grade; nothing to score, so no points are taken off.':'Not worked out yet.'):`Scores <b>${ix1(p.index)}</b> of 100 (higher is worse)${p.key==='legal'?', taken off in full':''}.`}</p>${p.note?`<p class="small muted">${esc(p.note)}</p>`:''}${sub[p.key]?.()||''}`})));
 }
 // What their latest annual report lists besides assets and debts, read automatically by the refresh (src/schedules.mjs):
 // earned income, positions held outside government, agreements, gifts and paid travel. Shown only: whether these
@@ -2849,7 +2849,7 @@ function paneAboveBoard(s,pane){
     evidenceTitle:'Evidence: conflicts, disclosures and legal matters',
     evidence:'<div id="ab-conflicts"></div><div id="ab-ethics"></div>',
     under:epsteinCardHTML(s,window.EPSTEIN,esc),
-    calc:scoreCalc('aboveboard',{pres:!!s.office,mine:calcMine(s,[...x.parts.map(p=>`${esc(p.label)}: ${p.points==null?'waiting':spct1(p.points)}`),x.pct!=null?`Ethics Record: ${pct1(x.pct)}`:`Not graded yet: ${esc(x.why||'')}`])}),
+    calc:scoreCalc('aboveboard',{pres:!!s.office,mine:calcMine(s,[...x.parts.map(p=>`${esc(p.label)}: ${p.points==null?(p.state==='blind-trust'?'doesn\'t apply (blind trust)':p.state==='no-trades'?'no trades to report':'waiting'):spct1(p.points)}`),x.pct!=null?`Ethics Record: ${pct1(x.pct)}`:`Not graded yet: ${esc(x.why||'')}`])}),
     assumptions:['Only an organization with business before them counts: it lobbies their committees, works in a sector their committees oversee, or holds contracts from an agency they oversee.','Trades read automatically from the official reports count; a stock whose company isn\'t matched to an industry is left out of the committee part, and the near-vote part waits for review.','Trade Conflicts needs at least 5 trades; verified reports with no trades score 0. The single-stock activity part is left out because Big Money Independence counts how much they trade.','A trade report is late after 45 days. Missing filing dates are not assumed on time.','Legal Trouble counts each case once at its current status; an unresolved allegation counts like an open investigation, and context items cost nothing.','Legal records alone aren\'t enough for a grade: at least one of the four percentages is needed.'],
     method:'aboveboard'});
   const start=aboveBoard(s,{trades:aboveBoardInputs(s,null),conflicts:SIX_CTX.conflicts,asOfYear:SCORER.asOfYear});
