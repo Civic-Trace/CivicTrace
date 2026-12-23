@@ -2227,8 +2227,8 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 /* What each Big Money Independence part means and why it matters (Nov. 29, 2026), shown when its name is hovered or its row
    is focused from the keyboard; on a phone, which can't hover, at the top of the row once it's tapped open. */
 .st2-part-n { position: relative; }
-.st2-tip { position: absolute; left: -6px; top: calc(100% + 12px); z-index: 30; display: block; width: min(290px, 80vw); padding: 0; border: 1px solid var(--line-2); border-radius: 10px; overflow: hidden;
-  background: var(--surface); color: var(--ink); font: 400 .84rem/1.35 var(--font-body); box-shadow: 0 12px 32px rgba(0,0,0,.45); white-space: normal; text-align: left;
+.st2-tip { position: absolute; left: -6px; top: calc(100% + 12px); z-index: 30; display: block; width: min(326px, 86vw); padding: 0; border: 1px solid var(--line-2); border-radius: 10px; overflow: hidden;
+  background: var(--surface); color: var(--ink); font: 400 .8rem/1.35 var(--font-body); box-shadow: 0 12px 32px rgba(0,0,0,.45); white-space: normal; text-align: left;
   opacity: 0; visibility: hidden; transform: translateY(-4px); transition: opacity .12s ease .15s, transform .12s ease .15s, visibility 0s linear .27s; pointer-events: none; }
 /* The card's rows, the same design as the PAC hover cards: bold title, then labeled rows split by 2px dividers. */
 .st2-tip .tc-hd, .st2-def-touch .tc-hd { display: block; padding: 9px 12px 8px; }
@@ -2238,9 +2238,9 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .st2-tip .tc-row, .st2-def-touch .tc-row { display: block; padding: 6px 12px 7px; border-bottom: 1px solid var(--line-2); }
 .st2-tip .tc-row:last-child, .st2-def-touch .tc-row:last-child { border-bottom: 0; }
 .st2-tip .tc-k, .st2-def-touch .tc-k { display: block; margin-bottom: 1px; font-weight: 700; font-size: .62rem; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
-.st2-tip .tc-v, .st2-def-touch .tc-v { display: block; font-size: .84rem; color: var(--ink); }
+.st2-tip .tc-v, .st2-def-touch .tc-v { display: block; font-size: .8rem; color: var(--ink); }
 .st2-tip .tc-row[data-k], .st2-def-touch .tc-row[data-k] { border-left: 3px solid var(--kc); padding-left: 9px; }
-.st2-tip .tc-row[data-k] .tc-k, .st2-def-touch .tc-row[data-k] .tc-k { color: var(--kc); }
+.st2-tip .tc-row[data-k] .tc-k, .st2-def-touch .tc-row[data-k] .tc-k { color: var(--kc); display: inline-flex; }
 .st2-def-touch { display: none; }
 @media (hover: hover) {
   .st2-part-n { text-decoration: underline dotted var(--line-2); text-underline-offset: 5px; text-decoration-thickness: 1.5px; }
@@ -2248,7 +2248,7 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
   .st2-part-n:hover .st2-tip, .st2-part > summary:focus-visible .st2-tip { opacity: 1; visibility: visible; transform: none; transition: opacity .12s ease .15s, transform .12s ease .15s, visibility 0s linear .15s; }
 }
 @media (hover: none) {
-  .st2-def-touch { display: block; margin: 0 0 10px; padding: 0; border: 1px solid var(--line-2); border-radius: 10px; overflow: hidden; background: var(--surface); color: var(--ink); font-size: .84rem; line-height: 1.35; }
+  .st2-def-touch { display: block; margin: 0 0 10px; padding: 0; border: 1px solid var(--line-2); border-radius: 10px; overflow: hidden; background: var(--surface); color: var(--ink); font-size: .8rem; line-height: 1.35; }
 }
 /* Effectiveness's Lawmaking and Working Across the Aisle cards (Nov. 29, 2026): each rate as a bar, the typical member as a marker. */
 .ef-card .ef-cmp, .ef-card .ef-cel { padding: 12px 0; border-top: 1px solid var(--line); }
