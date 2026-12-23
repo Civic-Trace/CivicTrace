@@ -86,8 +86,6 @@ export const JOBS=[
     // From the 113th (the comparison terms for Effectiveness, from Jan. 2013) on: older Congresses are read once and kept, only the current one again.
     steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from','113','--to',c],['scripts/exec-actions.mjs']];}},
   // The White House's formal positions on bills (Statements of Administration Policy), saved only until their weight is approved.
-  // Worker and business groups' statements that name a president's executive order; queues orders with both sides on record (nothing is scored).
-  {key:'exec-order-positions',when:'days:7',what:'President: groups\' statements on executive orders',hours:2,steps:[['scripts/exec-order-positions.mjs']]},
   {key:'exec-statements',when:'days:1',what:'President: the White House\'s formal positions on bills',hours:4,steps:[['scripts/exec-statements.mjs'],['scripts/exec-actions.mjs','--rebuild-public']]},
   // The president's trades: Disclosed Capitol's dataset of OGE reports is rebuilt nightly.
   {key:'exec-trades',when:'days:1',what:'President: stock trades from OGE reports',steps:[['scripts/build-exec-trades.mjs']]},
