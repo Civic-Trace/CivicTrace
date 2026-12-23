@@ -333,6 +333,8 @@ test('the manual scripts added on Dec. 18, 2026 run on their own',()=>{
   assert.equal(job('question-candidates').when,'week');
   assert.deepEqual(job('portraits-fetch').steps,[['scripts/fetch-portrait-photos.mjs']]);
   assert.equal(job('portraits-fetch').when,'month');
+  assert.deepEqual(job('portraits-build').steps,[['scripts/build-portraits.mjs']]);
+  assert.equal(job('portraits-build').when,'week');
   for(const k of ['interviews-check','question-candidates','portraits-fetch'])assert.ok(!job(k).needs,`${k} needs no key`);
   const order=JOBS.map(j=>j.key);
   assert.ok(order.indexOf('question-candidates')>order.indexOf('bills'),'the candidates read the index the bills job rebuilt');
