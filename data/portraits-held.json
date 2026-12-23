@@ -1240,5 +1240,427 @@
     "src": "https://commons.wikimedia.org/wiki/File:Johnny_Garcia_TX.png"
    }
   }
+ },
+ "identityPending": {
+  "elsayed": {
+   "extra": {
+    "file": "data/portraits/elsayed.jpg",
+    "credit": "Photo: Conlan Houston, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_5_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/elsayed.webp",
+    "credit": "Photo: Conlan Houston, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_5_(cropped).jpg"
+   }
+  },
+  "cooper": {
+   "extra": {
+    "file": "data/portraits/cooper.jpg",
+    "credit": "Photo: NetwonsBucket, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Roy_Cooper_at_Roy_Cooper_Rally_April_2026-2_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/cooper.webp",
+    "credit": "Photo: NetwonsBucket, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Roy_Cooper_at_Roy_Cooper_Rally_April_2026-2_(cropped).jpg"
+   }
+  },
+  "flanagan": {
+   "extra": {
+    "file": "data/portraits/flanagan.jpg",
+    "credit": "Photo: Office of Governor Tim Walz & Lt. Governor Peggy Flanagan, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Peggy_Flanagan_and_Premier_Kinew_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/flanagan.webp",
+    "credit": "Photo: Office of Governor Tim Walz & Lt. Governor Peggy Flanagan, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Peggy_Flanagan_and_Premier_Kinew_(cropped).jpg"
+   }
+  },
+  "stratton": {
+   "extra": {
+    "file": "data/portraits/stratton.jpg",
+    "credit": "Photo: University of Chicago Institute of Politics, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Juliana_Stratton_2026.jpg"
+   },
+   "index": {
+    "file": "portraits/stratton.webp",
+    "credit": "Photo: University of Chicago Institute of Politics, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Juliana_Stratton_2026.jpg"
+   }
+  },
+  "alme": {
+   "extra": {
+    "file": "data/portraits/alme.jpg",
+    "credit": "Photo: United States Department of Justice, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Kurt_G._Alme_official_photo.jpg"
+   },
+   "index": {
+    "file": "portraits/alme.webp",
+    "credit": "Photo: United States Department of Justice, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Kurt_G._Alme_official_photo.jpg"
+   }
+  },
+  "conley": {
+   "extra": {
+    "file": "data/portraits/conley.jpg",
+    "credit": "Photo: Cybersecurity and Infrastructure Security Agency, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Cait_Conley.jpg"
+   },
+   "index": {
+    "file": "portraits/conley.webp",
+    "credit": "Photo: Cybersecurity and Infrastructure Security Agency, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Cait_Conley.jpg"
+   }
+  },
+  "poindexter": {
+   "extra": {
+    "file": "data/portraits/poindexter.jpg",
+    "credit": "Photo: KJohnNR, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Brian_Poindexter_delivering_remarks_after_victory.jpg"
+   },
+   "index": {
+    "file": "portraits/poindexter.webp",
+    "credit": "Photo: KJohnNR, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Brian_Poindexter_delivering_remarks_after_victory.jpg"
+   }
+  },
+  "ojeda": {
+   "extra": {
+    "file": "data/portraits/ojeda.jpg",
+    "credit": "Photo: Richard Ojeda , campaign Flickr account, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Richard_Ojeda_shirt.jpg"
+   },
+   "index": {
+    "file": "portraits/ojeda.webp",
+    "credit": "Photo: Richard Ojeda , campaign Flickr account, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Richard_Ojeda_shirt.jpg"
+   }
+  },
+  "shah": {
+   "extra": {
+    "file": "data/portraits/shah.jpg",
+    "credit": "Photo: Gage Skidmore, CC BY-SA 3.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Amish_Shah_by_Gage_Skidmore_2.jpg"
+   },
+   "index": {
+    "file": "portraits/shah.webp",
+    "credit": "Photo: Gage Skidmore, CC BY-SA 3.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Amish_Shah_by_Gage_Skidmore_2.jpg"
+   }
+  },
+  "solis": {
+   "extra": {
+    "file": "data/portraits/solis.jpg",
+    "credit": "Photo: Los Angeles County Board of Supervisors, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Hilda_Solis,_2025.jpg"
+   },
+   "index": {
+    "file": "portraits/solis.webp",
+    "credit": "Photo: Los Angeles County Board of Supervisors, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Hilda_Solis,_2025.jpg"
+   }
+  },
+  "vonwilpert": {
+   "extra": {
+    "file": "data/portraits/vonwilpert.jpg",
+    "credit": "Photo: City of San Diego, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Marni_von_Wilpert.jpg"
+   },
+   "index": {
+    "file": "portraits/vonwilpert.webp",
+    "credit": "Photo: City of San Diego, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Marni_von_Wilpert.jpg"
+   }
+  },
+  "kiros": {
+   "extra": {
+    "file": "data/portraits/kiros.jpg",
+    "credit": "Photo: Andra Turner, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Melat_Kiros_Portrait.jpg"
+   },
+   "index": {
+    "file": "portraits/kiros.webp",
+    "credit": "Photo: Andra Turner, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Melat_Kiros_Portrait.jpg"
+   }
+  },
+  "laubacher": {
+   "extra": {
+    "file": "data/portraits/laubacher.jpg",
+    "credit": "Photo: U.S. Navy, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Eileen_H._Laubacher_(3).jpg"
+   },
+   "index": {
+    "file": "portraits/laubacher.webp",
+    "credit": "Photo: U.S. Navy, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Eileen_H._Laubacher_(3).jpg"
+   }
+  },
+  "gilbert": {
+   "extra": {
+    "file": "data/portraits/gilbert.jpg",
+    "credit": "Photo: DeveryR7, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:OG3_High_Res_headshot.jpg"
+   },
+   "index": {
+    "file": "portraits/gilbert.webp",
+    "credit": "Photo: DeveryR7, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:OG3_High_Res_headshot.jpg"
+   }
+  },
+  "garcia": {
+   "extra": {
+    "file": "data/portraits/garcia.jpg",
+    "credit": "Photo: Paul Goyette, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Patty_Garcia_with_Alderman_Andre_Vasquez_at_Fundraiser_Cropped.jpg"
+   },
+   "index": {
+    "file": "portraits/garcia.webp",
+    "credit": "Photo: Paul Goyette, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Patty_Garcia_with_Alderman_Andre_Vasquez_at_Fundraiser_Cropped.jpg"
+   }
+  },
+  "ford": {
+   "extra": {
+    "file": "data/portraits/ford.jpg",
+    "credit": "Photo: US Department of Education, CC BY 2.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:La_Shawn_K._Ford_on_11_December_2023_-_8_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/ford.webp",
+    "credit": "Photo: US Department of Education, CC BY 2.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:La_Shawn_K._Ford_on_11_December_2023_-_8_(cropped).jpg"
+   }
+  },
+  "biss": {
+   "extra": {
+    "file": "data/portraits/biss.jpg",
+    "credit": "Photo: Paul Goyette, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Biss_2026.jpg"
+   },
+   "index": {
+    "file": "portraits/biss.webp",
+    "credit": "Photo: Paul Goyette, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Biss_2026.jpg"
+   }
+  },
+  "gallrein": {
+   "extra": {
+    "file": "data/portraits/gallrein.jpg",
+    "credit": "Photo: Gage Skidmore, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Ed_Gallrein_(55505179851)_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/gallrein.webp",
+    "credit": "Photo: Gage Skidmore, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Ed_Gallrein_(55505179851)_(cropped).jpg"
+   }
+  },
+  "dembo": {
+   "extra": {
+    "file": "data/portraits/dembo.jpg",
+    "credit": "Photo: U.S. Navy, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Zach_Dembo.jpg"
+   },
+   "index": {
+    "file": "portraits/dembo.webp",
+    "credit": "Photo: U.S. Navy, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Zach_Dembo.jpg"
+   }
+  },
+  "little": {
+   "extra": {
+    "file": "data/portraits/little.jpg",
+    "credit": "Photo: Travellers & Tinkers, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:MattLittleGOTV.jpg"
+   },
+   "index": {
+    "file": "portraits/little.webp",
+    "credit": "Photo: Travellers & Tinkers, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:MattLittleGOTV.jpg"
+   }
+  },
+  "wellman": {
+   "extra": {
+    "file": "data/portraits/wellman.png",
+    "credit": "Photo: Frederic Poag, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Fred_Wellman,_August_2025.png"
+   },
+   "index": {
+    "file": "portraits/wellman.webp",
+    "credit": "Photo: Frederic Poag, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Fred_Wellman,_August_2025.png"
+   }
+  },
+  "stigall": {
+   "extra": {
+    "file": "data/portraits/stigall.jpg",
+    "credit": "Photo: Jared Hart, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Chris_Stigall_2017_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/stigall.webp",
+    "credit": "Photo: Jared Hart, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Chris_Stigall_2017_(cropped).jpg"
+   }
+  },
+  "shaheennh": {
+   "extra": {
+    "file": "data/portraits/shaheennh.jpg",
+    "credit": "Photo: Jeanne Shaheen, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Stefany_Shaheen,_2015_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/shaheennh.webp",
+    "credit": "Photo: Jeanne Shaheen, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Stefany_Shaheen,_2015_(cropped).jpg"
+   }
+  },
+  "lander": {
+   "extra": {
+    "file": "data/portraits/lander.jpg",
+    "credit": "Photo: Tessa Bury, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Brad_Lander.jpg"
+   },
+   "index": {
+    "file": "portraits/lander.webp",
+    "credit": "Photo: Tessa Bury, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Brad_Lander.jpg"
+   }
+  },
+  "lasher": {
+   "extra": {
+    "file": "data/portraits/lasher.jpg",
+    "credit": "Photo: Lance Cpl. Steven Wells, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:FWNY25;_U.S._Marines_and_Sailors_hold_wreath_laying_ceremony_Micah_Lasher_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/lasher.webp",
+    "credit": "Photo: Lance Cpl. Steven Wells, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:FWNY25;_U.S._Marines_and_Sailors_hold_wreath_laying_ceremony_Micah_Lasher_(cropped).jpg"
+   }
+  },
+  "avilachevalier": {
+   "extra": {
+    "file": "data/portraits/avilachevalier.jpg",
+    "credit": "Photo: A LO CLARO and Indhira Baez, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Darializa_Avila_Chevalier_during_interview_on_Secretos_CEO.jpg"
+   },
+   "index": {
+    "file": "portraits/avilachevalier.webp",
+    "credit": "Photo: A LO CLARO and Indhira Baez, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Darializa_Avila_Chevalier_during_interview_on_Secretos_CEO.jpg"
+   }
+  },
+  "lacore": {
+   "extra": {
+    "file": "data/portraits/lacore.jpg",
+    "credit": "Photo: U.S. Navy, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:VADM_Nancy_S._Lacore_(2).jpg"
+   },
+   "index": {
+    "file": "portraits/lacore.webp",
+    "credit": "Photo: U.S. Navy, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:VADM_Nancy_S._Lacore_(2).jpg"
+   }
+  },
+  "toth": {
+   "extra": {
+    "file": "data/portraits/toth.jpg",
+    "credit": "Photo: Jonmallard, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Steve_Toth_at_Alamo_Cenotaph_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/toth.webp",
+    "credit": "Photo: Jonmallard, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Steve_Toth_at_Alamo_Cenotaph_(cropped).jpg"
+   }
+  },
+  "gutierrez": {
+   "extra": {
+    "file": "data/portraits/gutierrez.jpg",
+    "credit": "Photo: Mecpapctb, CC0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Leticia_Gutierrez_(cropped2).jpg"
+   },
+   "index": {
+    "file": "portraits/gutierrez.webp",
+    "credit": "Photo: Mecpapctb, CC0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Leticia_Gutierrez_(cropped2).jpg"
+   }
+  },
+  "padillastout": {
+   "extra": {
+    "file": "data/portraits/padillastout.jpg",
+    "credit": "Photo: KatyPadillaStoutPress, CC0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Katypadillastoutofficialcampaign.jpg"
+   },
+   "index": {
+    "file": "portraits/padillastout.webp",
+    "credit": "Photo: KatyPadillaStoutPress, CC0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Katypadillastoutofficialcampaign.jpg"
+   }
+  },
+  "haynesiii": {
+   "extra": {
+    "file": "data/portraits/haynesiii.png",
+    "credit": "Photo: Calvary Baptist Church Jamaica, NY, CC BY 3.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Frederick_Haynes_III_at_Calvary_Baptist_Church.png"
+   },
+   "index": {
+    "file": "portraits/haynesiii.webp",
+    "credit": "Photo: Calvary Baptist Church Jamaica, NY, CC BY 3.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Frederick_Haynes_III_at_Calvary_Baptist_Church.png"
+   }
+  },
+  "mckinneywa": {
+   "extra": {
+    "file": "data/portraits/mckinneywa.jpg",
+    "credit": "Photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Amanda_McKinney_(55022651563)_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/mckinneywa.webp",
+    "credit": "Photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Amanda_McKinney_(55022651563)_(cropped).jpg"
+   }
+  },
+  "alfonso": {
+   "extra": {
+    "file": "data/portraits/alfonso.jpg",
+    "credit": "Photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Michael_Alfonso_2025.jpg"
+   },
+   "index": {
+    "file": "portraits/alfonso.webp",
+    "credit": "Photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Michael_Alfonso_2025.jpg"
+   }
+  },
+  "graywy": {
+   "extra": {
+    "file": "data/portraits/graywy.jpg",
+    "credit": "Photo: Gage Skidmore, CC BY-SA 2.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Chuck_Gray_in_2025_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/graywy.webp",
+    "credit": "Photo: Gage Skidmore, CC BY-SA 2.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Chuck_Gray_in_2025_(cropped).jpg"
+   }
+  },
+  "H6OH07168": {
+   "extra": {
+    "file": "data/portraits/H6OH07168.jpg",
+    "credit": "Photo: KJohnNR, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Brian_Poindexter_delivering_remarks_after_victory.jpg"
+   },
+   "index": {
+    "file": "portraits/H6OH07168.webp",
+    "credit": "Photo: KJohnNR, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Brian_Poindexter_delivering_remarks_after_victory.jpg"
+   }
+  }
  }
 }
