@@ -3813,12 +3813,12 @@ function ovOffice(s){
 // PACs by kind's time switch (Dec. 18, 2026): one choice for every profile, like the Top 3 donors card's.
 let pkPeriod='cycle';
 const pkPeriodOpts=()=>{const idn=new Map((DATA.pacIds||[]).map((id,i)=>[id,DATA.pacNames?.[i]]));return {periods:window.DONOR_PERIODS?.kinds?window.DONOR_PERIODS:null,moneyPeriods:window.MONEY_PERIODS||null,period:pkPeriod,idName:id=>idn.get(id)||null};};
-document.addEventListener('click',e=>{const b=e.target.closest?.('[data-pk-period]');if(!b)return;const host=b.closest('[data-pk-id]'),s=host&&byId[host.dataset.pkId];if(!s)return;
+document.addEventListener('click',e=>{const b=e.target.closest?.('[data-pk-period]');if(!b)return;const host=b.closest('[data-pk-id]'),s=host&&(byId[host.dataset.pkId]||BASIC[host.dataset.pkId]);if(!s)return;
   pkPeriod=b.dataset.pkPeriod;const o={...mmFor(s),about:(n,k)=>ORGS.about(n,k,true),...pkPeriodOpts()},m=moneyMap(s,o);if(!m)return;
   host.innerHTML=pacKindsInner(m,s,o);mountPacKinds(host);hoverTips(host);});
 // The shared switch under "Evidence: where the money comes from" (Dec. 18, 2026): draws the whole money block again for the period, which
 // the page's motion (public/money-map-motion.js) plays like a scroll to it. The states pie's slot (filled by the refresh) is carried over.
-document.addEventListener('click',e=>{const b=e.target.closest?.('[data-mm-period]');if(!b)return;const block=b.closest('#mm-block'),s=block&&byId[block.dataset.mmId];if(!s||b.getAttribute('aria-pressed')==='true')return;
+document.addEventListener('click',e=>{const b=e.target.closest?.('[data-mm-period]');if(!b)return;const block=b.closest('#mm-block'),s=block&&(byId[block.dataset.mmId]||BASIC[block.dataset.mmId]);if(!s||b.getAttribute('aria-pressed')==='true')return;
   pkPeriod=b.dataset.mmPeriod;const slot=block.querySelector('#u-states-slot'),tmp=document.createElement('div');
   tmp.innerHTML=moneyMapBlock(s,{...mmFor(s),...pkPeriodOpts(),sharedSwitch:true,v2:true,withBundled:false,under:slot?slot.outerHTML:'<div id="u-states-slot"></div>'});
   const nb=tmp.firstElementChild;nb.dataset.replay='';block.replaceWith(nb);mountPacKinds(nb);hoverTips(nb);setTimeout(()=>nb.removeAttribute('data-replay'),800);});
@@ -3827,7 +3827,7 @@ let tdPeriod='cycle';
 const tdOpts=s=>{const idn=new Map((DATA.pacIds||[]).map((id,i)=>[id,DATA.pacNames?.[i]]));
   return {...mmFor(s),conduits:DATA.bundled?.conduits||{},employers:window.EMPLOYER_DONORS?.people?.[s.id],employerAsOf:window.EMPLOYER_DONORS?.through||'',about:(n,k)=>ORGS.about(n,k,true),
     period:tdPeriod,periods:window.DONOR_PERIODS||null,bundledFrom:Math.min(...(DATA.bundled?.cycles||[2026])),idName:id=>idn.get(id)||null};};
-document.addEventListener('click',e=>{const b=e.target.closest?.('[data-td-period]');if(!b)return;const card=b.closest('#top-donors'),s=card&&byId[card.dataset.tdId];if(!s)return;
+document.addEventListener('click',e=>{const b=e.target.closest?.('[data-td-period]');if(!b)return;const card=b.closest('#top-donors'),s=card&&(byId[card.dataset.tdId]||BASIC[card.dataset.tdId]);if(!s)return;
   tdPeriod=b.dataset.tdPeriod;card.outerHTML=topDonorsCard(s,tdOpts(s));
   // The new card's names need their hover cards bound again (the old card's listeners went with it).
   const nc=document.querySelector('#top-donors');if(nc)hoverTips(nc);});
