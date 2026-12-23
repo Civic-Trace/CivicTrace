@@ -61,6 +61,7 @@ Shown in the Summary section of the Overview tab (it was on this tab until Dec. 
   - a review of the liberal and conservative marks on the key votes;
   - whether the Republican Liberty Caucus counts as libertarian (yellow). No group is yellow yet.
 - **Video and audio** (debates, interviews) aren't read for statements. This is on hold.
+- **Interview answers (since Dec. 23, 2026, the owner's call):** an answer the weekly interview finder queued (`data/interview-queue.json`) counts as a statement only after the owner approves it. `npm run interviews:apply` (daily on autopilot) then copies it into `data/question-statements.json`, tagged to the issue's question and marked "Interview, <outlet>", and it counts like any statement (3 points with no record on the question, 1 with one, cancelled by a later vote the other way). Left out: an issue narrower than its question (End Citizens United, Arms Embargo, Expand the Court and the like), a reported answer without their own quoted words, and one on a question where they already have a statement in the same campaign year. No formula or minimum changed.
 
 **How often new bills are read (since Dec. 6, 2026):** the upkeep re-reads the current Congress's bills, codes reintroduced ones and rebuilds the question record every day (since Dec. 10, 2026; every 7 days from Dec. 6, once a quarter before). No rule or minimum changed.
 
