@@ -1130,6 +1130,8 @@ function renderHome(){
     activeSuggestion=-1;suggestions.hidden=false;input.setAttribute('aria-expanded','true');input.removeAttribute('aria-activedescendant');
   };
   const selectSuggestion=id=>{if(!id)return;clearTimeout(searchRenderTimer);closeSuggestions();location.hash=id;};
+  // Pressing a result must not take focus from the box: the blur below closes the list 100 ms later, and a press held longer than that (or a touch) lost the click.
+  suggestions.addEventListener('mousedown',e=>e.preventDefault());
   suggestions.addEventListener('click',e=>{const option=e.target.closest('.home-search-opt');if(option)selectSuggestion(option.dataset.person);});
   input.addEventListener('keydown',e=>{
     if(e.key==='Escape'&&!suggestions.hidden){e.preventDefault();closeSuggestions();return;}
