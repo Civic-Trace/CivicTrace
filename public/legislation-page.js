@@ -54,6 +54,15 @@ export const ordinal=n=>`${n}${n%100>=11&&n%100<=13?'th':['th','st','nd','rd'][n
 export function billNumber(id){
   const m=/^(\d+)-([a-z]+)-(\d+)$/.exec(id||'');return m?{num:`${TYPE[m[2]]||m[2].toUpperCase()} ${m[3]}`,congress:Number(m[1])}:{num:String(id||''),congress:null};
 }
+// Chambers that passed a bill by voice vote or unanimous consent, so no member's vote was recorded: one sentence each.
+// voice: [{ch: 'H'|'S', date}] (public/law-votes.json "voice"). Unknown is not none: a bill with no entry says nothing here.
+export function voiceLines(voice){
+  const seen=new Set();
+  return (voice||[]).filter(v=>{const k=v.ch+v.date;if(seen.has(k))return false;seen.add(k);return true;})
+    .map(v=>`The ${v.ch==='H'?'House':'Senate'} passed or agreed to it by voice vote or unanimous consent on ${day(v.date)}, so no lawmaker's vote was recorded.`);
+}
+// Roll calls that exist but whose member-by-member votes couldn't be read yet (unknown, not none).
+export const unreadLines=list=>(list||[]).map(u=>`${u.ch==='H'?'House':'Senate'} roll call ${u.roll} (${day(u.date)}) happened, but its member votes couldn't be read yet: the source's totals don't match its own count. See the official roll call.`);
 // Where it stands: became law, passed one chamber, or didn't pass (with the stage's own words for which).
 export function billStatus(e){
   if(e?.status==='law')return {key:'law',label:'Became law'};
@@ -101,17 +110,17 @@ export const moneyTotal=m=>m?m.for+m.against+m.routed+m.pac:0;
 
 // Every bill with what its card and page show. data: research.json; scored: the Working Families First bills with their scores
 // (app.js PVP_BILLS); voteParty: public/vote-party.json "votes"; orgOf(key): a group's name.
-export function legislationModel(data,{scored=data?.bills||[],voteParty=null,orgOf=k=>k,billQuestions={},questions=[],categories=[]}={}){
+export function legislationModel(data,{scored=data?.bills||[],voteParty=null,voice=null,unread=null,orgOf=k=>k,billQuestions={},questions=[],categories=[]}={}){
   const gm=groupMoney(data||{});
   return billFamilies(data||{},scored).map(e=>{
-    const n=billNumber(e.id),st=billStatus(e);
-    const votes=[...e.votes].map(v=>({...v,party:voteParty?.[v.id]||null}));
+    const n=billNumber(e.id),st=billStatus(e),said=voice?.[e.id]||[],cantRead=(unread||[]).filter(u=>u.bill===e.id);
+    const votes=[...e.votes].map(v=>({...v,party:voteParty?.[v.id]||v.party||null}));
     const sides={for:[],against:[]};
     for(const p of e.positions){const m=gm.get(p.group)||null;(p.pos==='support'?sides.for:sides.against).push({...p,org:orgOf(p.group),money:m});}
     const byMoney=(a,b)=>moneyTotal(b.money)-moneyTotal(a.money)||String(a.org).localeCompare(String(b.org));
     sides.for.sort(byMoney);sides.against.sort(byMoney);
     const pf=e.work&&(e.work.status==='scored'||e.work.status==='even')?e.work.score:null;
-    return {...e,num:n.num,congress:n.congress,st,votes,sides,pf,issues:billIssues(e,{billQuestions,questions,categories}),
+    return {...e,num:n.num,congress:n.congress,st,votes,voice:said,unread:cantRead,sides,pf,issues:billIssues(e,{billQuestions,questions,categories}),
       moneyFor:sides.for.reduce((t,g)=>t+moneyTotal(g.money),0),moneyAgainst:sides.against.reduce((t,g)=>t+moneyTotal(g.money),0),
       fewDonors:[...sides.for,...sides.against].filter(g=>g.money?.fewDonors).length};
   });
@@ -149,7 +158,7 @@ export function cardHTML(b){
       <a class="name lg-name" href="#legislation-${esc(b.id)}">${esc(b.title)}</a><div class="hc-sub">${esc([b.area,signed].filter(Boolean).join(' · '))}</div>${issueChips(b)}</div>
     ${b.summary?`<p class="lg-sum">${esc(b.summary)}</p>`:''}
     ${head('🗳','Votes','The roll calls on record, and how each party voted')}
-    <div class="lg-votes">${last.length?last.map(v=>`<div class="lg-v"><b>${esc(v.chamber)} · ${esc(v.result||'')}</b><span>${esc([day(v.date),partySplit(v.party)].filter(Boolean).join(' · '))}</span></div>`).join(''):'<div class="lg-v"><span>No roll call on record</span></div>'}</div>
+    <div class="lg-votes">${last.length?last.map(v=>`<div class="lg-v"><b>${esc(v.chamber)} · ${esc(v.result||'')}</b><span>${esc([day(v.date),partySplit(v.party)].filter(Boolean).join(' · '))}</span></div>`).join(''):(b.unread?.length&&!last.length?`<div class="lg-v"><span>${esc(unreadLines(b.unread)[0])}</span></div>`:b.voice?.length?`<div class="lg-v"><span>${esc(voiceLines(b.voice)[0])}</span></div>`:'<div class="lg-v"><span>No roll call on record</span></div>')}</div>
     ${head('$','Money &amp; Influence','Groups that took a side, and the money they put into the races tracked here')}
     <div class="hc-money">
       <div class="hc-mt"><b>${f} for · ${a} against</b><span>Groups on record</span><small>${f+a?'statements, key-vote letters, scorecards':'none found yet'}</small></div>
