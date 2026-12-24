@@ -3,6 +3,15 @@
  "report": "2025 annual report (278e)",
  "source": "https://www.whitehouse.gov/wp-content/uploads/2026/06/President-Donald-J.-Trump-2025-Annual-Report.pdf",
  "built": "2026-12-24",
+ "netWorthParts": {
+  "assetsLow": 324393775,
+  "assetsOpen": 0,
+  "assetLines": 775,
+  "debtsLow": 316015011,
+  "debtsHigh": 80050000,
+  "debtsOpen": 6,
+  "debtLines": 11
+ },
  "stocks": 425,
  "valueAtLeast": 168788425,
  "funds": 21,

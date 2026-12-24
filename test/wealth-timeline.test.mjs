@@ -88,7 +88,7 @@ test('the profile header\'s Net worth, Stocks held and Stock trades: the timelin
   const tOnly=headerWealth(wealthTimeline(null,trades));assert.deepEqual([tOnly.net,tOnly.trades.trades],[null,3]);
   // On the page: three boxes under the campaign boxes, the same grid, "~" for the stocks' middle value, linked to the timeline.
   const app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8'),css=fs.readFileSync(new URL('../public/remake.css',import.meta.url),'utf8');
-  assert.match(app,/\$\{s\.office\?'':wealthRowHTML\(s,'loading'\)\}/);
+  assert.match(app,/\$\{s\.office\?presidentWealthRow\(s\):wealthRowHTML\(s,'loading'\)\}/,'a president\'s boxes come from his own OGE files, never the member refresh');
   assert.match(app,/if\(overview&&!s\.office\)fillWealthHeader\(s\);/);
   assert.match(app,/headerWealth\(wealthTimeline\(d\.netWorth,timelineTrades\(s,d\)\)/,'from the timeline\'s own records');
   assert.match(app,/box\('Net worth',[\s\S]*box\('Stocks held',[\s\S]*box\('Stock trades',/);
