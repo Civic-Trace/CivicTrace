@@ -21,7 +21,7 @@ test('every portrait belongs to a profiled person, a sitting senator or a House 
   }
 });
 test('no stray portrait files',async()=>{
-  for(const f of await fs.readdir(new URL('portraits/',root)))if(f!=='index.json')assert.ok(index.people[f.replace(/\.webp$/,'')],f+' is not listed in index.json');
+  for(const f of await fs.readdir(new URL('portraits/',root)))if(f!=='index.json')assert.ok(index.people[f.replace(/(@2x)?\.webp$/,'')],f+' is not listed in index.json');
 });
 
 // scripts/fetch-portrait-photos.mjs: a free photo from Wikipedia for each person still showing initials.
