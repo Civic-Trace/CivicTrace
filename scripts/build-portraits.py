@@ -23,6 +23,11 @@
 # npm run portraits:fetch (scripts/fetch-portrait-photos.mjs) doesn't fetch it again.
 # People with neither keep the initials circle.
 #
+# Outlines made elsewhere: data/portraits/masks/<id>.webp is a person's outline from Adobe's background remover (white is
+# the person), and data/portraits/masks/index.json says which photo it was made from (its SHA-1) and where it sits on that
+# photo. It is used only while the photo is still that same file: supply a new photo and the outline is ignored, and the
+# steps below make one. With an outline, "tighten", "model", "smooth" and "clear" do nothing.
+#
 # Each photo's background is removed with MediaPipe selfie segmentation, and the face is found with MediaPipe face
 # detection so every portrait is framed the same way: same eye height, same distance between the eyes.
 #
@@ -30,7 +35,7 @@
 #   .local/pv/bin/python scripts/build-portraits.py            downloads photos into .local/portraits/
 #   .local/pv/bin/python scripts/build-portraits.py --refresh  downloads them again
 #   .local/pv/bin/python scripts/build-portraits.py --only osborn,alme   rebuilds just those, keeping the rest
-import json, os, sys, urllib.request
+import hashlib, json, os, sys, urllib.request
 from datetime import date
 
 import cv2
@@ -41,6 +46,7 @@ from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, '.local', 'portraits')
 OUT = os.path.join(ROOT, 'public', 'portraits')
+MASKS = os.path.join(ROOT, 'data', 'portraits', 'masks')
 BASE = 'https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress'
 SIZES = ('450x550', 'original')  # the full-size original often shows more of the head and shoulders
 OFFICIAL = 'Official congressional portrait (public domain), via the unitedstates/images project'
@@ -134,7 +140,29 @@ def measure(path, detector):
     s = EYE_GAP / max(1.0, gap)
     cy = (ry + ly) / 2
     cover = min(cy * s, EYE_Y - 20) + min((rgb.shape[0] - cy) * s, H - EYE_Y)
-    return {'bgr': bgr, 'rgb': rgb, 'own': own, 'eyes': e, 'gap': gap, 'cover': cover}
+    with open(path, 'rb') as f:
+        sha = hashlib.sha1(f.read()).hexdigest()
+    return {'bgr': bgr, 'rgb': rgb, 'own': own, 'eyes': e, 'gap': gap, 'cover': cover, 'sha': sha}
+
+
+def saved_outline(m, person, masks):
+    """The outline kept for this photo (see "Outlines made elsewhere" above), laid over the measured photo, or None."""
+    entry = masks.get(person)
+    if not entry or m['sha'] != entry['sha1']:
+        return None
+    mask = cv2.imread(os.path.join(MASKS, person + '.webp'), cv2.IMREAD_GRAYSCALE)
+    if mask is None:
+        return None
+    h, w = m['bgr'].shape[:2]
+    # "at" is [scale, x, y]: a point at x of the photo's width is at scale * x + at[1] on the outline. Past the outline's
+    # own edge its last pixels carry on, so clothing below it stays part of the person.
+    scale, x, y = entry['at']
+    alpha = cv2.warpAffine(mask, np.float32([[scale / w, 0, x], [0, scale / w, y]]), (w, h),
+                           flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REPLICATE).astype(np.float32) / 255
+    # The outline goes soft in the last few pixels before the photo's bottom and side edges, which would show as a pale line where the
+    # clothing is carried on (extend): use the outline just inside instead.
+    b = max(2, round(m['gap'] * 0.07))
+    return np.pad(alpha[:h - b, b:w - b], ((0, b), (b, b)), mode='edge')
 
 
 def tighten(bgr, mask, r):
@@ -267,6 +295,8 @@ def main():
     D = json.load(open(os.path.join(ROOT, 'public', 'research.json'), encoding='utf8'))
     extra_path = os.path.join(ROOT, 'scripts', 'portrait-extra.json')
     extra = json.load(open(extra_path, encoding='utf8')) if os.path.exists(extra_path) else {}
+    masks_path = os.path.join(MASKS, 'index.json')
+    masks = json.load(open(masks_path, encoding='utf8'))['people'] if os.path.exists(masks_path) else {}
     os.makedirs(OUT, exist_ok=True)
     old_path = os.path.join(OUT, 'index.json')
     old = json.load(open(old_path, encoding='utf8'))['people'] if os.path.exists(old_path) else {}
@@ -321,6 +351,11 @@ def main():
                 if not best or m['cover'] > best[0]['cover'] + 8 or (m['cover'] > best[0]['cover'] - 8 and m['gap'] > best[0]['gap']):
                     best = (m, url)
         opts = extra.get(s['id'], {})
+        for m, url in measured:
+            outline = saved_outline(m, s['id'], masks)
+            if outline is not None:
+                m['own'], best = outline, (m, url)
+                break
         first, other = (seg_alt, seg) if opts.get('model') == 1 else (seg, seg_alt)
         img = cutout(best[0], first, opts) if best else None
         # Now and then the segmentation loses the person and leaves an empty cut-out: try the other segmentation model,
