@@ -21,7 +21,7 @@ export function topIssuesCard(id,file,catName={}){
     <li><b>Each speech, post or page counts once</b> (the same words printed twice count once), for the issue most of its sentences are about. One spread evenly across three or more issues counts for none.</li>
     <li><b>Issues</b> are the same 17 used for Ideology (Healthcare, Immigration, Economic and so on), found from the words they use ("Medicaid", "the border", "tariffs").</li>
     <li><b>Top 3</b> are the issues with the most speeches and posts; the number beside each is how many (point to it for the kinds). A tie goes to the issue with more sentences about it.</li>
-    <li><b>In small type</b> under Economic, Foreign Policy and Healthcare: what they talk about most within it (taxes, tariffs, Iran, China, Medicaid and so on), each counted once for every speech or post about the issue that names it. Up to 3 are shown, each named in at least ${file.minSubtopic||3}; fewer show when fewer reach that.</li>
+    <li><b>In small type</b> under every issue: what they talk about most within it (taxes, tariffs, Iran, China, Medicaid, veterans, the border and so on), each counted once for every speech or post about the issue that names it. Up to 3 are shown, each named in at least ${file.minSubtopic||3}; fewer show when fewer reach that.</li>
     <li><b>A minimum:</b> at least ${min} speeches or posts with a main issue, and an issue needs at least ${minIssue} to be listed. Below that it shows as not enough yet, not a guess.</li>
     <li>This shows what they talk about, not what they did or which side they took. It isn't part of the Trustworthy grade.</li></ul></details>`;
   let body;

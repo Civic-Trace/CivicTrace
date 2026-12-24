@@ -3,7 +3,7 @@
 // by bioguide ID; members-elect and anyone else by name and state with the legal check's name guards, and only when
 // exactly one Pulse official passes), reads their press releases ("statements") and e-newsletters ("newsletters") since
 // the Top 3 start date, and saves each one's issue counts, not its words:
-//   data/pulse-statements/<id>.json  {id, pulse:{id,name}, match, checked, since, statements:[[date, link, source, words
+//   data/pulse-statements/<id>.json  {id, pulse:{id,name}, match, checked, since, subsV, statements:[[date, link, source, words
 //                                    hash, main issues [[issue, sentences]], subtopics named]]}
 // scripts/top-issues.mjs reads these beside the site's own statements; one with the same link or the same first 400
 // characters of words (the hash) as one the site already read counts once.
@@ -15,7 +15,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
-import {mainIssues,SUBTOPICS,SINCE,hashWords,linkKey} from './top-issues.mjs';
+import {mainIssues,SUBTOPICS,SUBS_VERSION,SINCE,hashWords,linkKey} from './top-issues.mjs';
 import {API,rowsOf,nextOf,dateOf,textOf,officialOf,sameName,wordsKey} from './pulse.mjs';
 import {namesOf} from './legal-check.mjs';
 
@@ -120,7 +120,9 @@ async function main(){
     const m=pickOfficial(p,byBio,hits);
     if(!m.o){tally[m.match==='ambiguous'?'ambiguous':'none']++;console.log(`${p.id.padEnd(18)} not in Pulse (${m.match}${m.candidates?.length?`: ${m.candidates.join('; ')}`:''})`);continue;}
     tally.found++;
-    const from=!fresh&&old?.statements?.length&&old.pulse?.id===m.o.id?shiftDays(old.statements[0][0],-OVERLAP_DAYS):SINCE;
+    // A file saved before the current subtopic list (SUBS_VERSION) is read again from the start, once, so its subtopics are complete.
+    const redo=fresh||old?.subsV!==SUBS_VERSION;
+    const from=!redo&&old?.statements?.length&&old.pulse?.id===m.o.id?shiftDays(old.statements[0][0],-OVERLAP_DAYS):SINCE;
     const add=[];let other=0,future=0,more=false,broke=null;
     for(const source of Object.keys(PULSE_SOURCES)){
       let c=null,pages=0;
@@ -135,9 +137,9 @@ async function main(){
     }
     // Part of their record didn't load: the file stays as it was (not marked checked today), and it's read next run.
     if(broke){failed.push(`${p.id}: ${broke}`);console.log(`${p.id.padEnd(18)} not read: ${broke}`);continue;}
-    const statements=mergeEntries(old?.pulse?.id===m.o.id&&!fresh?old.statements:[],add);
-    tally.added+=statements.length-(old?.pulse?.id===m.o.id&&!fresh?old.statements.length:0);tally.other+=other;tally.future+=future;
-    fs.writeFileSync(file,JSON.stringify({id:p.id,pulse:{id:m.o.id,name:m.o.name},match:m.match,checked:today,since:SINCE,more,statements})+'\n');
+    const statements=mergeEntries(old?.pulse?.id===m.o.id&&!redo?old.statements:[],add);
+    tally.added+=statements.length-(old?.pulse?.id===m.o.id&&!redo?old.statements.length:0);tally.other+=other;tally.future+=future;
+    fs.writeFileSync(file,JSON.stringify({id:p.id,pulse:{id:m.o.id,name:m.o.name},match:m.match,checked:today,since:SINCE,subsV:SUBS_VERSION,more,statements})+'\n');
     console.log(`${p.id.padEnd(18)} ${String(statements.length).padStart(4)} with a main issue (${m.match})${other?`, ${other} rows named someone else, left out`:''}${more?', more than 20 pages, the rest next run':''}`);
   }catch(e){const w=e?.stack?String(e.stack).split('\n').find(l=>/^\s+at /.test(l))?.trim():'';failed.push(`${p.id}: ${why(e)}`);console.log(`${p.id.padEnd(18)} not read: ${why(e)}${w?` (${w})`:''}`);}
   console.log(`\nFound ${tally.found}; ${tally.none} not in Pulse, ${tally.ambiguous} with two or more possible matches (left out). ${tally.added} new statements with a main issue saved in ${DIR}/.`);

@@ -82,6 +82,21 @@ test('subtopics under Economic, Foreign Policy and Healthcare: each needs 3, few
   assert.match(html,/Foreign Policy<span class="ti-n"[^>]*>[^<]*<\/span><\/span><span class="ti-sub">\(Iran\)<\/span>/);
 });
 
+test('every issue has subtopics, and an old Pulse row (no words) does not make them look empty',async()=>{
+  const {SUBTOPICS}=await import('../scripts/top-issues.mjs');
+  for(const [c,l] of Object.entries(SUBTOPICS))assert.ok(l.length>=5,`${c} has several subtopics`);
+  assert.equal(Object.keys(SUBTOPICS).length,17);
+  const st=(text)=>({source:'floor',date:'2026-01-01',text});
+  const ns=[...Array(9)].map(()=>st('Our veterans deserve the benefits they earned at the VA.')),tr=[...Array(3)].map(()=>st('Our troops need the pay raise this year.')),
+    term=[...Array(3)].map(()=>st('Terrorism remains a threat to our national security.'));
+  const r=topIssues([...ns,...tr,...term]);
+  assert.deepEqual(r.subs['national-security'].map(x=>x[0]),['Veterans','Terrorism','Troops and service members']);
+  // Old Pulse rows saved before these subtopics: under National Security the subtopics wait, under Healthcare they still count.
+  const old=(m)=>({source:'press',date:'2026-01-01',text:'',main:[[m,3]],subs:[],oldSubs:true});
+  const r2=topIssues([...Array(15)].map(()=>old('national-security')));
+  assert.equal(r2.subs?.['national-security'],undefined,'unknown, not none');
+});
+
 test('the same words printed under two headings count once',()=>{
   const root=fs.mkdtempSync(path.join(os.tmpdir(),'ti-'));
   fs.mkdirSync(path.join(root,'data/record-statements'),{recursive:true});
