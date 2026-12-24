@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 24: 7 more of the president's orders coded.** Seven Canada trade orders that change which products pay a duty, swap a duty for an import ban, or delay a start date are saved as touching no question. <!-- not news -->
 - **Dec. 24: 3 more of the president's orders coded.** The quartz and polysilicon import duties are coded for higher tariffs, and the beef quota increase is coded against them. <!-- not news -->
 - **Dec. 24: Bill downloads retry when the connection drops.** The nightly bill reader now tries a dropped GovInfo download again instead of stopping. <!-- not news -->
 - **Dec. 23: 5 more of the president's orders coded.** The August order limiting citizenship papers for some children of non-citizens is coded against birthright citizenship, and four others touch no alignment question. <!-- not news -->
