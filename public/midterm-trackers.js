@@ -112,7 +112,7 @@ export function yearTipCard(series,i){
     if(v&&(v.dir==='up'||v.dir==='down'))b.change={dir:v.dir,delta:v.delta,from:series[i-1][side].pct,fromYear:series[i-1].year};
     else if(v)b.change={dir:v.dir,text:v.dir==='same'?`Same as ${series[i-1].year}`:v.text,fromYear:series[i-1].year};
     return b;};
-  return {year:r.year,calls:r.results==='site',blocks:[block('backed','Backed won'),block('opposed','Opposed lost')]};
+  return {year:r.year,calls:r.results==='site'&&!r.allCalled,allCalled:r.results==='site'&&!!r.allCalled,blocks:[block('backed','Backed won'),block('opposed','Opposed lost')]};
 }
 // The same as plain text, one line each.
 export const yearTip=(series,i)=>yearTipLines(series,i).map(l=>l.map(x=>x[0]).join('')).join('\n');

@@ -217,7 +217,7 @@ test('the file\'s candidate lists match its cards: as many backed as each card c
 });
 
 // A tracker over the years (Dec. 23, 2026, Option D): the opposed share, the series and the hover card.
-import {lossShare,trackerSeries,yearTip} from '../public/midterm-trackers.js';
+import {lossShare,trackerSeries,yearTip,yearTipCard} from '../public/midterm-trackers.js';
 test('the share of opposed candidates who lost, and never a share from too few or from none called',()=>{
   const o=(...f)=>({opposed:f.map((w,i)=>['C'+i,null,'D','H-NY-01',1000,'G',w])});
   assert.deepEqual(lossShare(o(0,0,0,1,null,0)),{pct:80,n:5,lost:4,open:1,few:false});
@@ -285,4 +285,25 @@ test('the super PACs added after the gap check (Dec. 23, 2026) count for their t
   assert.ok(own2(TR2.environment,{id:'C00547349',name:'NextGen Climate Action Committee'}));
   assert.ok(own2(TR2.crypto,{id:'C00804187',name:'Web3 Forward'})&&own2(TR2.crypto,{id:'C00804732',name:'Crypto Innovation'}));
   assert.ok(!own2(TR2.crypto,{id:'C00816892',name:'CRYPTO FREEDOM PAC'}),'funded by Jeff Yass and Club for Growth, not by the crypto industry: left out');
+});
+
+test('the structured hover card: tagged as race calls until every race is called, then not',()=>{
+  const t={supported:{n:10,won:6,open:0},for:1,against:1,opposed:[]};
+  const mk=allCalled=>trackerSeries({years:{2026:{results:'site',allCalled,trackers:{t}}}},'t');
+  assert.deepEqual([yearTipCard(mk(false),0).calls,yearTipCard(mk(false),0).allCalled],[true,false]);
+  assert.deepEqual([yearTipCard(mk(true),0).calls,yearTipCard(mk(true),0).allCalled],[false,true]);
+});
+
+import {masterNameIds,nameKey} from '../scripts/build-midterm-trackers.mjs';
+test('a record with no candidate ID is matched by office, state, last and first name, and only when one candidate has them',()=>{
+  const m=masterNameIds([
+    'H6CA05195|MATSUI, DORIS|DEM|2026|CA|H|07|I|C|C1',
+    'H6CA14213|MALDONADO, DENA MARIE|REP|2026|CA|H|14|O|N|C2',
+    'H0TX00001|SMITH, JOHN|REP|2026|TX|H|01|C|C|C3','H0TX00002|SMITH, JOHN A|DEM|2026|TX|H|09|C|C|C4',
+    'S0CA00001|MATSUI, DORIS|DEM|2026|CA|S|00|C|C|C5']);
+  assert.equal(m.get(nameKey('H','CA','Matsui, Doris')),'H6CA05195','the master lists a middle initial or not: first name only');
+  assert.equal(m.get(nameKey('H','CA','Maldonado, Dena')),'H6CA14213');
+  assert.equal(m.get(nameKey('H','TX','Smith, John')),null,'two John Smiths in a state: nobody');
+  assert.equal(m.get(nameKey('H','NY','Matsui, Doris')),undefined,'another state: nobody');
+  assert.notEqual(m.get(nameKey('S','CA','Matsui, Doris')),m.get(nameKey('H','CA','Matsui, Doris')),'the Senate and the House are separate');
 });
