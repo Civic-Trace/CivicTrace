@@ -120,3 +120,21 @@ test('each score box plot has a dotted line at the median of everyone graded in 
   const svg=boxPlots({pts:[['a',10],['b',20]]},{pts:[['c',80],['d',90]]});
   assert.match(svg,/stroke-dasharray="2 5"/);assert.match(svg,/Congress median 50/);
 });
+
+test('chamber filter: House and Senate add up to both chambers, and race stays unknown for one chamber', ()=>{
+  const d=JSON.parse(fs.readFileSync(new URL('../public/party-compare.json',import.meta.url)));
+  for(const g of ['D','R']){
+    const H=d.byChamber.H.parties[g],S=d.byChamber.S.parties[g],B=d.parties[g];
+    assert.equal(H.members+S.members,B.members);assert.equal(H.gender.women+S.gender.women,B.gender.women);assert.equal(H.trades.count+S.trades.count,B.trades.count);
+    assert.equal(H.senate,0);assert.equal(S.house,0);
+  }
+  const house=partiesHTML(d,'H'),senate=partiesHTML(d,'S'),both=partiesHTML(d);
+  assert.match(house,/data-chamber="H" aria-checked="true"/);assert.match(both,/data-chamber="both" aria-checked="true"/);
+  assert.match(house,/216 House members/);assert.match(senate,/48 Senate members/);
+  for(const g of ['D','R']){
+    const w=(c)=>d.byChamber[c].race.parties[g].slices.map(x=>x.count);
+    assert.deepEqual(w('H').map((v,i)=>v+w('S')[i]),d.race.parties[g].slices.map(x=>x.count),'House and Senate race counts add up to the whole Congress');
+  }
+  assert.match(house,/Five House members belong to two groups/);assert.match(senate,/No Senator belongs to two groups/);
+  assert.equal(partiesHTML({...d,byChamber:undefined},'H').includes('data-chamber'),false,'no filter without per-chamber numbers');
+});
