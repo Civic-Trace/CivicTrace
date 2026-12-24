@@ -3095,7 +3095,7 @@ tr.lost-head td { padding-top: 14px; }
 .cb-zone{fill:rgba(255,255,255,.04)}.cb-grid{stroke:var(--line)}.cb-ax{font-size:11px;fill:var(--ink-2)}.cb-ax.cb-note{fill:var(--muted)}
 .cb-name{font-size:13px;font-weight:700}.cb-name.D{fill:var(--dem)}.cb-name.R{fill:var(--rep)}.cb-stat{font-size:12px;fill:var(--ink-2)}
 .cb-wh{stroke-width:2}.cb-wh.D,.cb-box.D{stroke:var(--dem)}.cb-wh.R,.cb-box.R{stroke:var(--rep)}
-.cb-box{stroke-width:2}.cb-box.D{fill:color-mix(in srgb,var(--dem) 14%,transparent)}.cb-box.R{fill:color-mix(in srgb,var(--rep) 14%,transparent)}
+.cb-box{stroke-width:2;pointer-events:stroke}.cb-box.D{fill:color-mix(in srgb,var(--dem) 14%,transparent)}.cb-box.R{fill:color-mix(in srgb,var(--rep) 14%,transparent)}
 .cb-med{stroke:var(--ink);stroke-width:3;pointer-events:none}
 .cb-all{stroke:var(--ink-2);stroke-width:2;stroke-dasharray:2 5;stroke-linecap:round}
 .cb-allt{font-size:11px;fill:var(--ink);stroke:var(--surface);stroke-width:4;paint-order:stroke}
