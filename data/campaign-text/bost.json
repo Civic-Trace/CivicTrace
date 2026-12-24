@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "bost",
  "name": "Mike Bost",
- "built": "2026-11-30",
+ "built": "2026-12-24",
  "sites": [
   "https://bostforcongress.com/"
  ],
@@ -144,6 +144,12 @@
      "text": "## HTML Embed\nCopy and paste this URL into your WordPress site to embed\nCopy and paste this code into your site to embed"
     }
    ],
+   "unread": [
+    "https://bostforcongress.com/issues/oil-rig/embed",
+    "https://bostforcongress.com/police-officers-endorse-mike-bost-re-election/fop-illinoisofficial-625x360/embed"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -291,8 +297,22 @@
     "https://bostforcongress.com/bost-issues-statement-on-joe-biden-ending-his-presidential-campaign/2024/07/21",
     "https://bostforcongress.com/bost-issues-statement-on-president-trumps-historic-victory/2024/11/06",
     "https://bostforcongress.com/bost-issues-victory-statement/2020/11/05",
-    "https://bostforcongress.com/bost-issues-victory-statement-2/2022/11/08"
+    "https://bostforcongress.com/bost-issues-victory-statement-2/2022/11/08",
+    "https://bostforcongress.com/bost-issues-victory-statement-3/2024/11/05"
    ],
+   "unread": [
+    "https://bostforcongress.com/correcting-record-brendan-kelly",
+    "https://bostforcongress.com/illinois-fraternal-order-of-police-endorses-bost",
+    "https://bostforcongress.com/illinois-fraternal-order-of-police-state-lodge-endorses-bost",
+    "https://bostforcongress.com/issue-survey",
+    "https://bostforcongress.com/mike-bost-issues-statement-on-primary-election-victory",
+    "https://bostforcongress.com/police-officers-endorse-mike-bost-re-election",
+    "https://bostforcongress.com/issues/img_3396-2",
+    "https://bostforcongress.com/issues/untitled-design-7-2",
+    "https://bostforcongress.com/police-officers-endorse-mike-bost-re-election/fop-illinoisofficial-625x360"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   }
  ]

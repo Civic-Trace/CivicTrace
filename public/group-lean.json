@@ -1,6 +1,6 @@
 {
  "about": "Each group's lean, from which party its PAC gifts and campaign spending helped (FEC bulk files). See scripts/build-group-lean.mjs.",
- "built": "2026-12-17",
+ "built": "2026-12-24",
  "cycles": [
   "2022",
   "2024",
@@ -65,13 +65,13 @@
   "nfib": {
    "lean": "republican",
    "rShare": 99.3,
-   "R": 1809477,
+   "R": 1912477,
    "D": 13000
   },
   "nra": {
    "lean": "republican",
    "rShare": 100,
-   "R": 24168938,
+   "R": 24292938,
    "D": 470
   },
   "nrlc": {
@@ -84,13 +84,13 @@
    "lean": "democrat",
    "rShare": 0,
    "R": 24,
-   "D": 19019952
+   "D": 19165952
   },
   "rffa": {
    "lean": "democrat",
    "rShare": 0,
    "R": 0,
-   "D": 3859853
+   "D": 4016353
   },
   "scf": {
    "lean": "republican",
@@ -179,9 +179,9 @@
   },
   "icba": {
    "lean": "bipartisan",
-   "rShare": 59.4,
-   "R": 1320000,
-   "D": 904000
+   "rShare": 59.3,
+   "R": 1339000,
+   "D": 918500
   },
   "nar": {
    "lean": "bipartisan",
@@ -203,9 +203,9 @@
   },
   "phrma": {
    "lean": "bipartisan",
-   "rShare": 60.4,
-   "R": 466500,
-   "D": 306026
+   "rShare": 60.7,
+   "R": 478000,
+   "D": 309526
   },
   "sba": {
    "lean": "republican",
@@ -215,9 +215,9 @@
   },
   "everytown": {
    "lean": "democrat",
-   "rShare": 1.1,
-   "R": 3000,
-   "D": 281097
+   "rShare": 1.3,
+   "R": 4000,
+   "D": 298005
   },
   "jstreet": {
    "lean": "democrat",
@@ -258,7 +258,7 @@
   "nra": {
    "lean": "republican",
    "rShare": 100,
-   "R": 24168938,
+   "R": 24292938,
    "D": 470,
    "same": "nra"
   },
@@ -279,7 +279,7 @@
   "nfib": {
    "lean": "republican",
    "rShare": 99.3,
-   "R": 1809477,
+   "R": 1912477,
    "D": 13000,
    "same": "nfib"
   },
@@ -341,16 +341,16 @@
   },
   "everytown": {
    "lean": "democrat",
-   "rShare": 1.1,
-   "R": 3000,
-   "D": 281097,
+   "rShare": 1.3,
+   "R": 4000,
+   "D": 298005,
    "same": "everytown"
   },
   "ppaction": {
    "lean": "democrat",
    "rShare": 0,
    "R": 24,
-   "D": 19019952,
+   "D": 19165952,
    "same": "ppaf"
   },
   "hrc": {
@@ -383,7 +383,7 @@
    "lean": "democrat",
    "rShare": 0,
    "R": 0,
-   "D": 3859853,
+   "D": 4016353,
    "same": "rffa"
   },
   "goa": {
