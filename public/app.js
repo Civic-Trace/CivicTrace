@@ -1381,14 +1381,12 @@ function bindProfileActions(s,pane){
     // read), for their net worth and stocks, and Big Money Independence's bonuses and pledges, each with why.
     const d=s.office?null:await Promise.race([window.RecordLive.disclosure(s.id,filesTradesIn(s)).catch(()=>null),new Promise(r=>setTimeout(()=>r(null),5000))]);
     const u=s.office?unbought(s):unbought(s,{...unboughtInputs(s,d),sizes:d?.sizes||null,snapshot:d?.netWorth||null,trades:d?.trades||null});
-    // The funding overview: where the money came from, and the eight trackers as the profile's Tracking Lobby Money box
-    // shows them this cycle, with their super PACs' spending (the refresh's records, else the file's).
-    const sp=s.office?null:await Promise.race([loadSuperPacs(),new Promise(r=>setTimeout(()=>r(null),3000))]);
-    const inp=s.office?null:lookoutInputs(s,d,'this',sp||undefined);
+    // The funding overview: where the money came from; and the eight trackers, last 5 years, from the career tracker file.
     const extras={spent:c?.disbursements,wealth:s.office?null:wealthCard(d?wealthOf(s,d):'offline'),
-      funding:c?fundingParts(c,d?.sizes):null,
-      trackers:inp?lookouts(inp).map(x=>({key:x.key,name:x.name,card:TRACKER[x.key].card||null,emoji:TRACKER[x.key].emoji||null,...fiveYears(s,x)})):null};
-    openScorecard({id:s.id,name:s.name,party:s.party,office:s.office?'President':CH[s.chamber].name,state:s.stateName||s.state||'United States',portrait:PORTRAITS[s.id]?.file?'/'+PORTRAITS[s.id].file:'',raised:c?.receipts,cash:c?.cash,...extras,period:c?.end?period(c.start,c.end):'No reviewed campaign period available',reviewedAt:s.basic?'Research not reviewed':DATA.asof,matchConfigured:true,grades:(()=>{const x=sixOf(s);return [{label:'Trustworthy',value:x.word.pct,detail:x.word.why||`${x.word.score.clear} counted checks`},{label:'Effectiveness',value:x.showsup.pct,detail:x.showsup.why||x.showsup.parts[0].note},{label:'Big Money Independence',value:Number.isFinite(u?.pct)?u.pct:null,detail:Number.isFinite(u?.pct)?'IntegrityIndex.us formula':'See the profile'},{label:'Ethics Record',value:x.aboveboard.pct,detail:x.aboveboard.why||''},{label:'Working Families First',value:x.peoplefirst.pct,detail:x.peoplefirst.why||`${x.peoplefirst.v?.n||0} scored actions`}];})()});
+      funding:c?fundingParts({...c,indiv:c.indiv??c.individual},d?.sizes):null,
+      trackers:LOBBIES.map(t=>({key:t.key,name:t.name,card:TRACKER[t.key].card||null,...fiveYears(s,t)}))};
+    const ix=sixOf(s).ideology,ideology={lean:ix.lean??null,label:ix.label||'',provisional:ix.lean==null?ix.provisional?.lean??null:null};
+    openScorecard({id:s.id,ideology,name:s.name,party:s.party,office:s.office?'President':CH[s.chamber].name,state:s.stateName||s.state||'United States',portrait:PORTRAITS[s.id]?.file?'/'+PORTRAITS[s.id].file:'',raised:c?.receipts,cash:c?.cash,...extras,period:c?.end?period(c.start,c.end):'No reviewed campaign period available',reviewedAt:s.basic?'Research not reviewed':DATA.asof,matchConfigured:true,grades:(()=>{const x=sixOf(s);return [{label:'Trustworthy',value:x.word.pct,detail:x.word.why||`${x.word.score.clear} counted checks`},{label:'Effectiveness',value:x.showsup.pct,detail:x.showsup.why||x.showsup.parts[0].note},{label:'Big Money Independence',value:Number.isFinite(u?.pct)?u.pct:null,detail:Number.isFinite(u?.pct)?'IntegrityIndex.us formula':'See the profile'},{label:'Ethics Record',value:x.aboveboard.pct,detail:x.aboveboard.why||''},{label:'Working Families First',value:x.peoplefirst.pct,detail:x.peoplefirst.why||`${x.peoplefirst.v?.n||0} scored actions`}];})()});
   });
   pane.querySelectorAll('.profile-subnav [data-section]').forEach(b=>{
     if(!pane.querySelector('#'+b.dataset.section)){b.hidden=true;return;}

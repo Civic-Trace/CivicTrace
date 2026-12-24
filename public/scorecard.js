@@ -38,10 +38,12 @@ export function fundingParts(camp,sizes=null){
   if(!total||!['indiv','pac','transfers','party'].some(k=>camp[k]!=null&&camp[k]!==''))return null;
   const self=camp.self!=null?n(camp.self):n(camp.candidate);
   const parts=[['indiv','Individuals',n(camp.indiv)],['pac','PACs',n(camp.pac)],['transfers','Transfers',n(camp.transfers)],['party','Party',n(camp.party)],['self','Self-funding',self]];
+  // A source the report doesn't give is unread, not 0%: it shows as not read yet, and the remainder is then unread too.
+  const unread=['indiv','pac','transfers','party'].filter(k=>camp[k]==null||camp[k]==='');
   parts.push(['other','Other',Math.max(0,total-parts.reduce((t,p)=>t+p[2],0))]);
   const b=Array.isArray(sizes?.brackets)?sizes.brackets:null,bt=b?b.reduce((t,x)=>t+n(x.total),0)+n(sizes.notSorted):0;
   const BAND=['$200 & under','$200–499','$500–999','$1K–1,999','$2K+'];
-  return {total,parts:parts.map(([key,label,value])=>({key,label,value,share:value/total})),
+  return {total,parts:parts.map(([key,label,value])=>({key,label,value,share:value/total,unread:unread.includes(key)||(key==='other'&&unread.length>0)})),
     sizes:b&&bt>0?[...b.map((x,i)=>({label:BAND[i]||x.short||'',value:n(x.total),share:n(x.total)/bt})),...(n(sizes.notSorted)?[{label:'not sorted yet',value:n(sizes.notSorted),share:n(sizes.notSorted)/bt}]:[])]:null};
 }
 const pct=s=>s>0&&s<0.005?'<1%':Math.round(s*100)+'%';
@@ -101,17 +103,27 @@ export function renderScorecardSvg(model,portraitDataUrl=''){
     ${text(upper,R.x+26,two?126:146,{size:ns,color:PAPER,weight:700,width:nw,max:2,lineHeight:ns*1.08,family:SANS})}
     ${text([model.state,p.party,model.office].filter(Boolean).join(' · ').toUpperCase(),R.x+26,204,{size:14,color:p.accent,weight:700,width:60,max:1,family:MONO})}`;
   const gradeRows=grades.map((g,i)=>{
-    const y=320+i*46,graded=g.value!==null,l=graded?letter(g.value):null,c=graded?GRADE_ON_PAPER[l]:SUB;
+    const y=314+i*36,graded=g.value!==null,l=graded?letter(g.value):null,c=graded?GRADE_ON_PAPER[l]:SUB;
     return `${text(g.label.toUpperCase(),R.x+26,y,{size:15,color:INK,weight:700,width:26,max:1,family:SANS})}
       <rect x="${R.x+250}" y="${y-13}" width="176" height="14" rx="3" fill="#d9d3c6"/>
       ${graded?`<rect x="${R.x+250}" y="${y-13}" width="${Math.max(4,Math.round(176*g.value/100))}" height="14" rx="3" fill="${c}"/>
       ${text(gradeMark(g.value),R.x+440,y+4,{size:30,color:c,weight:700,width:2,max:1,family:SANS})}${text(pct1(g.value),R.x+530,y,{size:13,color:SUB,weight:700,width:6,max:1,family:MONO,anchor:'end'})}`
-        :text('NOT GRADED',R.x+530,y,{size:12,color:SUB,weight:700,width:12,max:1,family:MONO,anchor:'end'})}`;
+        :text('NOT GRADED YET',R.x+530,y,{size:11,color:SUB,weight:700,width:16,max:1,family:MONO,anchor:'end'})}`;
   }).join('');
+  // Ideology: a position on a scale, not a grade (blue = the Democratic side, red = the Republican side), under the five grades.
+  // Placed (a dot), provisional (a dashed dot, and the word), or not placed yet (the bar grayed out).
+  const I=model.ideology,iy=516,bx=R.x+250,bw=176,lean=finite(I?.lean)?Math.max(-100,Math.min(100,I.lean)):null,prov=lean===null&&finite(I?.provisional)?Math.max(-100,Math.min(100,I.provisional)):null,pos=lean!==null?lean:prov;
+  const sg=v=>`${v>0?'+':v<0?'−':''}${Math.abs(Math.round(v))}`,ic=pos===null||pos===0?SUB:pos<0?'#2f6fdd':'#d6404c',mx=pos===null?null:bx+bw*(pos+100)/200;
+  const ideoRow=I?`<path d="M${R.x+26} ${iy-30}H${R.x+R.w-26}" stroke="#d9d3c6" stroke-width="2"/>
+    ${text('IDEOLOGY',R.x+26,iy,{size:15,color:INK,weight:700,width:26,max:1,family:SANS})}
+    <rect x="${bx}" y="${iy-13}" width="${bw}" height="14" rx="3" fill="${pos===null?'#d9d3c6':'url(#lean)'}"/>${pos===null?'':`<path d="M${bx+bw/2} ${iy-17}v22" stroke="${INK}" stroke-width="2"/>`}
+    ${mx===null?'':`<circle cx="${mx}" cy="${iy-6}" r="9" fill="${PAPER}" stroke="${INK}" stroke-width="3"${lean===null?' stroke-dasharray="3 3"':''}/>`}
+    ${pos===null?text('NOT PLACED YET',R.x+530,iy,{size:11,color:SUB,weight:700,width:16,max:1,family:MONO,anchor:'end'}):text(sg(pos),R.x+530,iy+4,{size:30,color:ic,weight:700,width:5,max:1,family:SANS,anchor:'end'})}
+    ${text((pos===null?'':(lean!==null?String(I.label||''):'Provisional')+' · ').toUpperCase()+'A POSITION, NOT A GRADE',R.x+26,iy+24,{size:10,color:SUB,width:70,max:1,family:MONO})}`:'';
   const gradesBox=`${box(R.x,242,R.w,310,PAPER)}
     ${text('FIVE GRADES',R.x+26,282,{size:24,color:INK,weight:700,width:30,family:SANS})}
     ${text('PERCENT · FROM REVIEWED RECORDS',R.x+530,280,{size:11,color:SUB,width:40,family:MONO,anchor:'end'})}
-    ${gradeRows}`;
+    ${gradeRows}${ideoRow}`;
   // Row 2, left: Tracking Lobby Money, last 5 years (the bonuses and pledges checklist moved to the profile's breakdown, Dec. 24, 2026).
   const TKc=Array.isArray(model.trackers)&&model.trackers.length?model.trackers:null;
   // Row 2, right (the whole width without a checklist): the money boxes, a light strip with the label over the number.
@@ -121,7 +133,7 @@ export function renderScorecardSvg(model,portraitDataUrl=''){
   const short=t=>String(t||'').replace(/([A-Z][a-z]{2}) \d{1,2}, (\d{4})/g,'$1 $2'),end=String(model.period||'').split(/\s*–\s*/)[1]||'';
   const camp=[['Raised',model.raised,short(model.period)],['Cash on hand',model.cash,end?`as of ${end}`:''],['Spent',model.spent,short(model.period)]].map(([label,v,sub])=>{const a=amount(v);return {label,value:a,wait:a==='Not available',sub:a==='Not available'?'':sub};});
   const wealth=model.wealth&&Array.isArray(model.wealth.items)?model.wealth.items.slice(0,3):[];
-  const cells=[...camp,...wealth],area=TKc?R:{x:L.x,w:W-56},cw=(area.w-24)/3,ch=TKc?190:155,dy=(ch-155)/2;
+  const cells=[...camp,...wealth],area=TKc?R:{x:L.x,w:W-56},cw=(area.w-24)/3,ch=TKc?(cells.length>3?190:300):155,dy=(ch-155)/2;
   const statsH=Math.ceil(cells.length/3)*(ch+16)-16;
   const stats=cells.map((c,i)=>{
     const x=area.x+(i%3)*(cw+12),y=568+Math.floor(i/3)*(ch+16),wait=!!c.wait||!c.value,{ls,size}=wait?{ls:[String(c.value||'Not read yet')],size:19}:fitLines(c.value,cw-28);
@@ -132,15 +144,15 @@ export function renderScorecardSvg(model,portraitDataUrl=''){
   }).join('');
   const row2=statsH,listBox=TKc?`${box(L.x,568,L.w,row2,INK)}${lookoutColumn(TKc,L.x,568,L.w,row2)}`:'';
   // The evidence note across the card, then the bottom strip.
-  const ny=568+row2+16,F=model.funding&&model.funding.total>0?model.funding:null,TK=Array.isArray(model.trackers)&&model.trackers.length?model.trackers:null,FH=204;
+  const ny=568+row2+16,F=model.funding&&model.funding.total>0?model.funding:null,TK=Array.isArray(model.trackers)&&model.trackers.length?model.trackers:null,FH=Math.max(204,1250-12-54-ny),dyF=(FH-204)/2;
   const H=F?Math.max(1250,ny+FH+12+54):Math.max(1250,ny+196),by=H-54;
   let fund='';
   if(F){
-    const fx=L.x,fw=W-56,body=ny+44,cx=fx+fw-108,cy=body+80,ro=66,ri=42;
+    const fx=L.x,fw=W-56,body=ny+44+dyF,cx=fx+fw-108,cy=body+80,ro=66,ri=42;
     const part=k=>F.parts.find(p=>p.key===k)||{share:0,value:0},indiv=part('indiv');
     // The ring: the individuals' money by gift size (or in one piece), then each other source, from the top clockwise.
     const segs=[...(F.sizes&&indiv.value?F.sizes.map((z,i)=>({value:indiv.value*z.share,color:SIZE_SHADES[i]||SIZE_SHADES[5]})):[{value:indiv.value,color:SOURCE_COLORS.indiv}]),
-      ...F.parts.filter(p=>p.key!=='indiv').map(p=>({value:p.value,color:SOURCE_COLORS[p.key]}))].filter(x=>x.value>0);
+      ...F.parts.filter(p=>p.key!=='indiv').map(p=>({value:p.value,color:p.unread?'#3a4250':SOURCE_COLORS[p.key]}))].filter(x=>x.value>0);
     const sum=segs.reduce((t,x)=>t+x.value,0)||1;let a=0;
     const ring=segs.map(x=>{const a1=a+x.value/sum*Math.PI*2,d=arc(cx,cy,ro,ri,a,a1);a=a1;return `<path d="${d}" fill="${x.color}" stroke="${INK}" stroke-width="2" fill-rule="evenodd"/>`;}).join('');
     let chipX=fx+26;
@@ -149,11 +161,11 @@ export function renderScorecardSvg(model,portraitDataUrl=''){
       :text('GIFT SIZES NOT READ YET',fx+26,body+80,{size:11,color:SUB_DARK,width:40,family:MONO});
     // The other sources on one line, each as wide as its words.
     let ox=fx+26;
-    const others=F.parts.filter(p=>p.key!=='indiv').map(p=>{const t=`${pct(p.share)} ${p.label.toUpperCase()}`,x=ox;ox+=Math.round(t.length*18*.62)+24;return text(t,x,body+126,{size:18,color:SOURCE_COLORS[p.key],weight:700,width:30,max:1,family:SANS});}).join('');
+    const others=F.parts.filter(p=>p.key!=='indiv'&&!(p.unread&&p.key==='other')).map(p=>{const t=p.unread?`${p.label.toUpperCase()} NOT READ`:`${pct(p.share)} ${p.label.toUpperCase()}`,x=ox;ox+=Math.round(t.length*18*.62)+24;return text(t,x,body+126,{size:18,color:p.unread?SUB_DARK:SOURCE_COLORS[p.key],weight:700,width:30,max:1,family:SANS});}).join('');
     fund=`${box(fx,ny,fw,FH,INK)}<path d="M${fx+12} ${ny+1.5}h${fw-24}a10.5 10.5 0 0 1 10.5 10.5v32h-${fw-1}v-32a10.5 10.5 0 0 1 10.5-10.5z" fill="${PAPER}"/><path d="M${fx+1.5} ${ny+44}H${fx+fw-1.5}" stroke="${INK}" stroke-width="3"/>
       ${text('FUNDING OVERVIEW',fx+26,ny+29,{size:14,color:INK,weight:700,width:30,family:MONO})}
       ${text(`WHERE THE ${amount(F.total)} CAME FROM${model.period?' · '+short(model.period):''} · FEC`,fx+fw-24,ny+28,{size:11,color:SUB,width:80,max:1,family:MONO,anchor:'end'})}
-      ${text(`${pct(indiv.share)} INDIVIDUALS`,fx+26,body+48,{size:28,color:SOURCE_COLORS.indiv,weight:700,width:30,max:1,family:SANS})}
+      ${text(indiv.unread?'INDIVIDUALS NOT READ':`${pct(indiv.share)} INDIVIDUALS`,fx+26,body+48,{size:28,color:indiv.unread?SUB_DARK:SOURCE_COLORS.indiv,weight:700,width:30,max:1,family:SANS})}
       ${chips}
       ${others}${ring}
       ${text(amount(F.total),cx,cy+2,{size:15,color:PAPER,weight:700,width:10,max:1,family:SANS,anchor:'middle'})}${text('RAISED',cx,cy+17,{size:9,color:SUB_DARK,width:10,max:1,family:MONO,anchor:'middle'})}`;
@@ -168,11 +180,11 @@ export function renderScorecardSvg(model,portraitDataUrl=''){
       :`${text('CIVICTRACE',28,by+32,{size:13,color:INK,weight:700,width:30,family:MONO})}${text('FOLLOW THE EVIDENCE',972,by+32,{size:13,color:SUB,width:30,family:MONO,anchor:'end'})}`}`;
   const desc=[`Raised ${amount(model.raised)}, cash on hand ${amount(model.cash)}, spent ${amount(model.spent)}`,...(wealth.length?[wealth.map(x=>`${x.label} ${x.value||'Not read yet'}`).join(', ')]:[]),
     ...(TKc?[`Tracking Lobby Money, last 5 years: ${TKc.map(x=>`${x.name} ${x.status==='waiting'?'not read yet':x.status==='took'?money(x.total):'none'}`).join(', ')}`]:[]),
-    ...grades.map(g=>`${g.label}: ${g.value===null?'Not graded yet':gradeMark(g.value)+' '+pct1(g.value)}`)].join('. ');
+    ...(model.ideology?[`Ideology: ${pos===null?'not placed yet':`${sg(pos)}${lean===null?' (provisional)':' '+(I.label||'')}, a position on the scale, not a grade`}`]:[]),...grades.map(g=>`${g.label}: ${g.value===null?'Not graded yet':gradeMark(g.value)+' '+pct1(g.value)}`)].join('. ');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="title desc">
     <title id="title">${xml(name)} — CivicTrace report card</title>
     <desc id="desc">${xml(desc)}. Reporting periods and evidence coverage are shown on the card.</desc>
-    <defs><clipPath id="photo"><rect x="${L.x}" y="76" width="${L.w}" height="476" rx="12"/></clipPath></defs>
+    <defs><linearGradient id="lean" x1="0" x2="1"><stop offset="0" stop-color="#2f6fdd"/><stop offset=".5" stop-color="#d9d3c6"/><stop offset="1" stop-color="#d6404c"/></linearGradient><clipPath id="photo"><rect x="${L.x}" y="76" width="${L.w}" height="476" rx="12"/></clipPath></defs>
     <rect width="${W}" height="${H}" fill="${p.accent}"/>${top}${photo}${who}${gradesBox}${listBox}${stats}${fund}${note}${bottom}
   </svg>`;
 }
