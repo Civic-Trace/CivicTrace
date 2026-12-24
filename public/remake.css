@@ -2960,7 +2960,7 @@ tr.lost-head td { padding-top: 14px; }
 .pt-table thead th{position:sticky;top:0;background:var(--surface);padding:12px;text-align:left;font-family:var(--font-display);font-size:1.05rem;border-bottom:2px solid var(--line-2)}
 .pt-table thead th.pt-d{color:var(--dem)}.pt-table thead th.pt-r{color:var(--rep)}
 .pt-table thead th small{display:block;font-family:var(--font-body);font-weight:600;color:var(--muted);font-size:.78rem}
-.pt-table tr.pt-sec th{text-align:left;padding:26px 12px 10px;font-family:var(--font-display);font-size:1.15rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line-2);background:transparent}
+.pt-table tr.pt-sec th{text-align:left;padding:26px 12px 10px;border-top:4px solid var(--muted);font-family:var(--font-display);font-size:1.15rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line-2);background:transparent}
 .pt-table tbody th[scope=row]{text-align:left;font-weight:600;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top;font-family:var(--font-body)}
 .pt-table tbody th small{display:block;font-weight:400;color:var(--muted);font-size:.76rem;line-height:1.35;margin-top:2px}
 .pt-table td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top;font-variant-numeric:tabular-nums}
@@ -3020,3 +3020,15 @@ tr.lost-head td { padding-top: 14px; }
   .pt-dist td .pt-hcols{gap:10px}.pt-wf2{grid-template-columns:1fr;gap:18px}.pt-dist td .pt-sn{width:78px;font-size:.8rem}.pt-top{margin-left:0}.pt-sg small{display:none}
   .pt-br{grid-template-columns:78px 1fr 28px}.pt-bax{margin-left:88px;margin-right:38px}.pt-pr{grid-template-columns:1fr 50px 1fr}.pt-ring{width:130px;height:130px}.pt-ring::after{inset:28px}.pt-ring b{font-size:1.25rem}
 }
+/* Parties page: a bolder line above each section, and row titles a step below the section names (1.15rem). */
+.pt-table tr.pt-sec th{border-top:4px solid var(--muted)}
+.pt-table tbody th[scope=row]{font-size:1rem;letter-spacing:.06em}
+.pt-table tbody th[scope=row] small{font-size:.76rem;letter-spacing:normal}
+@media (max-width:640px){.pt-table tbody th[scope=row]{font-size:.9rem}.pt-table tbody th[scope=row] small{font-size:.7rem}}
+/* Parties page: hover tooltips on the graphs. */
+.pt-tip{position:fixed;z-index:50;max-width:min(320px,calc(100vw - 16px));padding:8px 11px;border-radius:8px;background:var(--surface-2);border:1px solid var(--line-2);color:var(--ink);font-size:.84rem;line-height:1.35;box-shadow:0 6px 24px rgba(0,0,0,.45);pointer-events:none}
+.pt-tip[hidden]{display:none}
+.pt-hit{fill:transparent}.pt-hit:hover{fill:rgba(255,255,255,.07)}
+[data-tip]{cursor:default}.pt-sg:hover,.pt-bt:hover{filter:brightness(1.15)}.pt-pr[data-tip]:hover{background:rgba(255,255,255,.05)}.pt-wf i:hover{outline:2px solid var(--ink);outline-offset:-1px}
+.pt-pr:focus-visible,.pt-sg:focus-visible,.pt-bt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.pt-ring{cursor:crosshair}

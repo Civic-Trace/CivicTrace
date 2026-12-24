@@ -35,6 +35,9 @@ export function curve(P){
   }
   return d;
 }
+// A hover tooltip: data-tip holds the words (shown by attachTips below); no native title, which is slow and can't be styled.
+const tip=t=>`data-tip="${esc(t)}"`;
+const sh=(n,t)=>t?` (${Math.round(100*n/t)}%)`:'';
 const distRow=(title,body,note)=>`<tr class="pt-dist"><td colspan="3"><details><summary>${esc(title)}</summary>${body}${note?`<p class="pt-hnote">${esc(note)}</p>`:''}</details></td></tr>`;
 const legend=items=>`<div class="pt-leg">${items.map(([c,l])=>`<span><i style="background:${c}"></i>${esc(l)}</span>`).join('')}</div>`;
 // Ideology: both parties as areas on one axis, so the gap between them shows. Medians dashed; the empty middle boxed.
@@ -50,7 +53,9 @@ export function ideologyGraph(D,R){
   const a=D.max,b=R.min;
   if(a!=null&&b!=null&&a<b)o+=`<rect x="${x(a)}" y="${base-110}" width="${x(b)-x(a)}" height="110" fill="none" stroke="var(--ink-2)" stroke-dasharray="3 3"/><text x="${(x(a)+x(b))/2}" y="${base-118}" text-anchor="middle" fill="var(--ink)" font-size="12.5" font-weight="700">nobody between ${fmtS(a)} and ${fmtS(b)}</text>`;
   for(const t of [-100,-50,0,50,100])o+=`<text x="${x(t)}" y="${H-14}" text-anchor="middle" fill="var(--muted)" font-size="12">${fmtS(t)}</text>`;
-  o+=`<line x1="${L}" x2="${W-L}" y1="${base}" y2="${base}" stroke="var(--line-2)"/></svg>`;
+  o+=`<line x1="${L}" x2="${W-L}" y1="${base}" y2="${base}" stroke="var(--line-2)"/>`;
+  const bw=(W-2*L)/D.bins.length;
+  o+=D.bins.map((c,i)=>{const lo=-100+i*10;return `<rect class="pt-hit" x="${(L+i*bw).toFixed(1)}" y="0" width="${bw.toFixed(1)}" height="${H-B}" ${tip(`${fmtS(lo)} to ${fmtS(lo+10)}: Democrats ${c} (${Math.round(100*c/D.n)}%) · Republicans ${R.bins[i]} (${Math.round(100*R.bins[i]/R.n)}%)`)}/>`;}).join('')+'</svg>';
   return o+legend([[VAR.D,`Democrats (${D.n} with a position)`],[VAR.R,`Republicans (${R.n})`]]);
 }
 // Age: a population pyramid, age bands down the middle, Democrats left and Republicans right.
@@ -59,7 +64,8 @@ export function agePyramid(D,R,D2,R2){
   for(let i=D.bins.length-1;i>=0;i--){
     const lo=D.lo+i*D.step;if(lo<30||lo>=95)continue;
     const w=c=>`${Math.round(100*c/mx)}%`;
-    rows+=`<div class="pt-pr"><span class="pt-pl"><b>${D.bins[i]||''}</b><i style="width:${w(D.bins[i])};background:var(--dem)" title="Democrats ${lo}–${lo+4}: ${D.bins[i]}"></i></span><em>${lo}–${lo+4}</em><span class="pt-pl r"><i style="width:${w(R.bins[i])};background:var(--rep)" title="Republicans ${lo}–${lo+4}: ${R.bins[i]}"></i><b>${R.bins[i]||''}</b></span></div>`;
+    const nD=D.bins.reduce((a,b)=>a+b,0),nR=R.bins.reduce((a,b)=>a+b,0);
+    rows+=`<div class="pt-pr" tabindex="0" ${tip(`Ages ${lo}–${lo+4}: Democrats ${D.bins[i]}${sh(D.bins[i],nD)} · Republicans ${R.bins[i]}${sh(R.bins[i],nR)}`)}><span class="pt-pl"><b>${D.bins[i]||''}</b><i style="width:${w(D.bins[i])};background:var(--dem)"></i></span><em>${lo}–${lo+4}</em><span class="pt-pl r"><i style="width:${w(R.bins[i])};background:var(--rep)"></i><b>${R.bins[i]||''}</b></span></div>`;
   }
   return `<div class="pt-pyr"><div class="pt-pr pt-ph"><span style="color:var(--dem)">Democrats · average ${D2.mean}</span><em></em><span style="color:var(--rep)">Republicans · average ${R2.mean}</span></div>${rows}</div>`;
 }
@@ -69,7 +75,7 @@ export function netWorthBars(D,R){
   let o='';
   for(const [g,d] of [['D',D],['R',R]]){
     const t=d.bins.reduce((a,b)=>a+b,0)||1;
-    o+=`<div class="pt-sr"><span class="pt-sn" style="color:${VAR[g]}">${NAME[g]}</span><div class="pt-sbar">${d.bins.map((c,i)=>`<div class="pt-sg" style="width:${(100*c/t).toFixed(1)}%;background:${NWCOL[i]};color:${i>1?'#111':'#fff'}" title="${esc(d.labels[i])}: ${c}"><b>${Math.round(100*c/t)}%</b><small>${c}</small></div>`).join('')}</div></div>`;
+    o+=`<div class="pt-sr"><span class="pt-sn" style="color:${VAR[g]}">${NAME[g]}</span><div class="pt-sbar">${d.bins.map((c,i)=>`<div class="pt-sg" style="width:${(100*c/t).toFixed(1)}%;background:${NWCOL[i]};color:${i>1?'#111':'#fff'}" tabindex="0" ${tip(`${NAME[g]} · ${d.labels[i]}: ${c} of ${d.n} members read${sh(c,d.n)}`)}><b>${Math.round(100*c/t)}%</b><small>${c}</small></div>`).join('')}</div></div>`;
     if(d.top?.length)o+=`<p class="pt-top">Richest: ${esc(d.top.map(x=>`${x.name} (${money(x.mid)})`).join(', '))}</p>`;
   }
   return o+legend(D.labels.map((l,i)=>[NWCOL[i],l]));
@@ -77,7 +83,7 @@ export function netWorthBars(D,R){
 // Stocks held: one square per member, darker for bigger portfolios.
 const SHADE=[.14,.4,.7,1];
 export function stockWaffle(D,R){
-  const one=(g,d)=>`<div><h3 style="color:${VAR[g]}">${NAME[g]} <small>${d.n} members read</small></h3><div class="pt-wf">${d.bins.map((c,i)=>Array.from({length:c},()=>`<i style="background:${VAR[g]};opacity:${SHADE[i]}" title="${esc(d.labels[i])} stocks"></i>`).join('')).join('')}</div></div>`;
+  const one=(g,d)=>`<div><h3 style="color:${VAR[g]}">${NAME[g]} <small>${d.n} members read</small></h3><div class="pt-wf">${d.bins.map((c,i)=>Array.from({length:c},()=>`<i style="background:${VAR[g]};opacity:${SHADE[i]}" ${tip(`${NAME[g]} · ${d.labels[i]==='None'?'no stocks':d.labels[i]+' stocks'}: ${c} of ${d.n} members read${sh(c,d.n)}`)}></i>`).join('')).join('')}</div></div>`;
   return `<div class="pt-wf2">${one('D',D)}${one('R',R)}</div>`+legend(D.labels.map((l,i)=>['var(--ink-2)',l==='None'?'No stocks':l]).map(([c,l],i)=>[`color-mix(in srgb, var(--ink-2) ${Math.round(SHADE[i]*100)}%, transparent)`,l]));
 }
 // Trades by month: both parties on one chart and scale, each average dotted; the current month is partial (dashed segment).
@@ -92,8 +98,10 @@ export function tradesChart(D,R){
     const n=d.bins.length-1,done=d.bins.slice(0,n);
     if(d.avg!=null)o+=`<line x1="${L}" x2="${W-RM}" y1="${y(d.avg)}" y2="${y(d.avg)}" style="stroke:${VAR[g]}" stroke-dasharray="2 5" stroke-width="2" opacity=".9"/><text x="${W-RM+6}" y="${y(d.avg)+4}" style="fill:${VAR[g]}" font-size="12" font-weight="700">avg ${d.avg}</text>`;
     o+=`<path d="${curve(done.map((v,i)=>[x(i),y(v)]))}" fill="none" style="stroke:${VAR[g]}" stroke-width="2.5"/><path d="M${x(n-1)},${y(d.bins[n-1])} L${x(n)},${y(d.bins[n])}" style="stroke:${VAR[g]}" stroke-width="2.5" stroke-dasharray="3 4" fill="none"/>`;
-    o+=d.bins.map((v,i)=>`<circle cx="${x(i)}" cy="${y(v)}" r="3.5" style="stroke:${VAR[g]}" fill="var(--surface)" stroke-width="2"><title>${NAME[g]}, ${MONTHS[i]}: ${v}</title></circle>`).join('');
+    o+=d.bins.map((v,i)=>`<circle cx="${x(i)}" cy="${y(v)}" r="3.5" style="stroke:${VAR[g]}" fill="var(--surface)" stroke-width="2"/>`).join('');
   }
+  const cw=(W-L-RM)/11;
+  for(let i=0;i<12;i++)o+=`<rect class="pt-hit" x="${(x(i)-cw/2).toFixed(1)}" y="0" width="${cw.toFixed(1)}" height="${H-B}" ${tip(`${MONTHS[i]}${i===D.bins.length-1?' (so far)':''}: Democrats ${D.bins[i]} · Republicans ${R.bins[i]} (monthly average ${D.avg??'—'} and ${R.avg??'—'})`)}/>`;
   const pk=D.peak;if(pk&&pk.count>=(R.peak?.count||0))o+=`<text x="${x(pk.month)-8}" y="${y(pk.count)-4}" text-anchor="end" fill="var(--ink)" font-size="12">${MONTHS[pk.month].slice(0,3)}: ${pk.count}</text>`;
   else if(R.peak)o+=`<text x="${x(R.peak.month)-8}" y="${y(R.peak.count)-6}" text-anchor="end" fill="var(--ink)" font-size="12">${MONTHS[R.peak.month].slice(0,3)}: ${R.peak.count}</text>`;
   for(let i=0;i<12;i++)o+=`<text x="${x(i)}" y="${H-14}" text-anchor="middle" fill="var(--muted)" font-size="12">${MON[i]}</text>`;
@@ -104,7 +112,7 @@ export function rangeBars(D,R){
   let o='<div class="pt-bxs">';
   for(const [g,d] of [['D',D],['R',R]]){
     const [p10,p25,med,p75,p90]=d.q||[];
-    o+=`<div class="pt-br"><span class="pt-sn" style="color:${VAR[g]}">${NAME[g]}</span><div class="pt-bt" title="${NAME[g]}: middle 80% ${Math.round(p10)}–${Math.round(p90)}, middle half ${Math.round(p25)}–${Math.round(p75)}, median ${Math.round(med)}"><i class="wh" style="left:${p10}%;width:${p90-p10}%;background:${VAR[g]}"></i><i class="bb" style="left:${p25}%;width:${Math.max(p75-p25,.8)}%;background:${VAR[g]}"></i><i class="bm" style="left:${med}%"></i></div><b>${Math.round(med)}</b></div>`;
+    o+=`<div class="pt-br"><span class="pt-sn" style="color:${VAR[g]}">${NAME[g]}</span><div class="pt-bt" tabindex="0" ${tip(`${NAME[g]}: median ${Math.round(med)} · middle half ${Math.round(p25)}–${Math.round(p75)} · middle 80% ${Math.round(p10)}–${Math.round(p90)} (${d.n} graded)`)}><i class="wh" style="left:${p10}%;width:${p90-p10}%;background:${VAR[g]}"></i><i class="bb" style="left:${p25}%;width:${Math.max(p75-p25,.8)}%;background:${VAR[g]}"></i><i class="bm" style="left:${med}%"></i></div><b>${Math.round(med)}</b></div>`;
   }
   return o+`<div class="pt-bax"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div></div>`;
 }
@@ -114,7 +122,7 @@ export function donutHTML(party,name){
   const tot=party.total;let acc=0;const st=[];
   for(const s of party.slices){st.push(`${COLORS[s.key]||'#888'} ${(acc/tot*360).toFixed(1)}deg ${((acc+s.count)/tot*360).toFixed(1)}deg`);acc+=s.count;}
   const w=party.slices[0];
-  return `<div class="pt-dn"><div class="pt-ring" role="img" aria-label="${esc(name)} racial makeup" style="background:conic-gradient(${st.join(',')})"><div><b>${pct(w.count,tot)}</b><small>${esc(SHORT[w.key]||w.label)}</small></div></div></div>`;
+  return `<div class="pt-dn"><div class="pt-ring" role="img" aria-label="${esc(name)} racial makeup" data-donut="${esc(JSON.stringify(party.slices.map(x=>[`${name} · ${x.label}: ${x.count} of ${tot} (${Math.round(100*x.count/tot)}%)`,x.count/tot])))}" style="background:conic-gradient(${st.join(',')})"><div><b>${pct(w.count,tot)}</b><small>${esc(SHORT[w.key]||w.label)}</small></div></div></div>`;
 }
 const SCORE_NOTE='Thin line: the middle 80% of graded members. Thick bar: the middle half. White tick: the median. Only people with a grade count (the rest are unknown, not zero).';
 export function partiesHTML(d){
@@ -147,12 +155,13 @@ export function partiesHTML(d){
   rows.push(sec('Average scores'));
   for(const [k,label,note] of SCORE_ROWS){
     const cell=s=>{
-      if(!s||s.avg==null)return `<b class="pt-unk">Unknown</b> <span>${s&&s.of?`${s.graded} of ${s.of} graded`:'no one graded yet'}</span>`;
+      if(!s||s.avg==null)return k==='unbought'?`<b class="pt-unk">Unknown</b> <span>not saved to the site's files yet</span>`:`<b class="pt-unk">Unknown</b> <span>${s&&s.of?`${s.graded} of ${s.of} graded`:'no one graded yet'}</span>`;
       const v=k==='ideology'?`${s.avg>0?'+':s.avg<0?'−':''}${Math.abs(Math.round(s.avg))}`:Math.round(s.avg);
       return `<b>${v}</b> <span>${s.graded} of ${s.of} graded</span>${s.graded<FEW?' <em>few graded</em>':''}`;
     };
-    const a=D.scores[k],b=R.scores[k];
-    rows.push(row(label,note,cell(a),cell(b),k!=='ideology'&&a?.avg!=null&&b?.avg!=null?[a.avg,b.avg]:null));
+    const a=D.scores[k],b=R.scores[k],bm=d.sources?.bmi;
+    const note2=k==='unbought'&&bm?`Worked out on the computer that runs the app from its saved disclosures, so it can't be averaged here. ${bm.ready} of ${bm.members} members have what it needs (counted ${esc(bm.built)})`:note;
+    rows.push(row(label,note2,cell(a),cell(b),k!=='ideology'&&a?.avg!=null&&b?.avg!=null?[a.avg,b.avg]:null));
     if(k==='ideology'&&D.dist?.ideology&&R.dist?.ideology)rows.push(distRow('Show how ideology is spread',ideologyGraph(D.dist.ideology,R.dist.ideology),'Both parties on the −100 to +100 scale, counting only members with an Ideology position. Dashed lines are medians. Ideology is a position, not a grade.'));
     else if(D.dist?.[k]&&R.dist?.[k])rows.push(distRow(`Show how ${label} is spread`,rangeBars(D.dist[k],R.dist[k]),SCORE_NOTE));
   }
@@ -165,9 +174,26 @@ export function partiesHTML(d){
   <thead><tr><th></th><th class="pt-d">Democrats<small>${D.members} members · ${D.house} House, ${D.senate} Senate</small></th><th class="pt-r">Republicans<small>${R.members} members · ${R.house} House, ${R.senate} Senate</small></th></tr></thead>
   <tbody>${rows.join('')}</tbody></table></div>
   <div class="pt-note"><b>How to read the blanks.</b> A score average counts only people who have a grade; "34 of 263 graded" means the other ${263-34} are still unknown, not zero. Net worth and stocks come from disclosures read so far (${D.netWorth.unread} Democrats and ${R.netWorth.unread} Republicans are not read yet, and ${D.netWorth.open} and ${R.netWorth.open} more filed ranges with no upper limit). The members who lost in November have no scores or money on the site, so they count only in the demographics.
-  <ul><li><b>Big Money Independence</b> shows as unknown: it is worked out on the computer that runs the app, not here.</li><li>Net worth leaves out a home that earns no income, and each filing is a range, so these are midpoints.</li></ul>
+  <ul><li><b>Big Money Independence</b> shows as unknown: it is worked out on the computer that runs the app, and its scores are not saved to the site's files yet.</li><li>Net worth leaves out a home that earns no income, and each filing is a range, so these are midpoints.</li></ul>
   <span class="pt-asof">Built ${esc(d.built)}. Scores as of ${esc(d.sources?.scores||'')}, corporate PACs through ${esc(d.sources?.corporatePacs||'')}.</span></div>
   </section>`;
+}
+// Hover (and focus, and tap) tooltips for the graphs: any element with data-tip, and a donut by the angle of the pointer.
+export function attachTips(root){
+  const box=document.createElement('div');box.className='pt-tip';box.setAttribute('role','tooltip');box.hidden=true;root.appendChild(box);
+  const put=(t,x,y)=>{box.textContent=t;box.hidden=false;const w=box.offsetWidth,h=box.offsetHeight;box.style.left=`${Math.max(8,Math.min(x+14,innerWidth-w-8))}px`;box.style.top=`${y+18+h>innerHeight?Math.max(8,y-h-12):y+18}px`;};
+  const textAt=(el,e)=>{
+    const d=el.closest?.('[data-donut]');
+    if(d){const r=d.getBoundingClientRect(),a=((Math.atan2(e.clientY-(r.top+r.height/2),e.clientX-(r.left+r.width/2))*180/Math.PI+90)%360+360)%360/360;let acc=0;for(const [t,f] of JSON.parse(d.dataset.donut)){acc+=f;if(a<=acc+1e-9)return t;}return null;}
+    return el.closest?.('[data-tip]')?.dataset.tip||null;
+  };
+  const move=e=>{const t=textAt(e.target,e);if(t)put(t,e.clientX,e.clientY);else box.hidden=true;};
+  root.addEventListener('pointermove',move);root.addEventListener('pointerdown',move);
+  root.addEventListener('pointerleave',()=>{box.hidden=true;});
+  root.addEventListener('focusin',e=>{const el=e.target.closest?.('[data-tip]');if(el){const r=el.getBoundingClientRect();put(el.dataset.tip,r.left+r.width/2,r.top+r.height/2);}});
+  root.addEventListener('focusout',()=>{box.hidden=true;});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')box.hidden=true;});
+  return box;
 }
 export async function renderParties(app){
   document.title='Democrats vs. Republicans · CivicTrace';
@@ -175,4 +201,5 @@ export async function renderParties(app){
   app.innerHTML='<section class="section"><p class="intro">Loading…</p></section>';
   const d=await fetch('/party-compare.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   app.innerHTML=partiesHTML(d);
+  const sec=app.querySelector('.pt');if(sec)attachTips(sec);
 }
