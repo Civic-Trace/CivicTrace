@@ -108,3 +108,9 @@ test('box plot statistics: whiskers stop at the furthest member within 1.5 box-h
   const b=boxStats([1,2,3,4,5,6,7,8,9,100]);
   assert.equal(b.med,5.5);assert.equal(b.hi,9);assert.equal(b.lo,1);assert.equal(boxStats([]),null);
 });
+
+test('each dot in a score box plot is colored by that member\'s own grade', async()=>{
+  const {boxPlots}=await import('../public/parties.js');
+  const svg=boxPlots({pts:[['Ann',98],['Bo',40],['Cy',75]]},{pts:[['Di',85]]});
+  assert.match(svg,/fill="var\(--g-ap\)"/);assert.match(svg,/data-tip="Ann: 98, grade A\+"/);assert.match(svg,/var\(--g-f\)/);
+});
