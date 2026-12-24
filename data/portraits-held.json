@@ -3250,6 +3250,14 @@
     "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/R000619.jpg"
    },
    "note": "Replaced Dec. 24, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "trump": {
+   "extra": {
+    "skip": "The supplied photo has a near-black background that merges with his dark suit, so the cut-out keeps a dark block and a band at the bottom; initials until a photo on a lighter background is supplied",
+    "lookup": false
+   },
+   "index": null,
+   "note": "Added Dec. 24, 2026 from an editor-supplied photo; before that the site showed initials"
   }
  }
 }
