@@ -203,7 +203,7 @@ export function impliedPromise(e){
 // -> how many actions other members took on them (activityIndex).
 // What a grade needs from a promise (public/grades.js promiseScore): its key, questions, status, date and kind, and the
 // deadline and review that can change its status.
-export const compactPromise=p=>({key:p.key,qs:p.qs,status:p.status,date:p.date,kind:p.kind,...(p.deadline?{deadline:p.deadline}:{}),...(p.reviewed?{reviewed:p.reviewed}:{})});
+export const compactPromise=p=>({key:p.key,qs:p.qs,status:p.status,date:p.date,kind:p.kind,...(p.deadline?{deadline:p.deadline}:{}),...(p.reviewed?{reviewed:p.reviewed}:{}),...(p.by?{by:p.by}:{})});
 const FINDER_STATUS={consistent:'kept',partial:'partly',changed:'partly',contradiction:'broken'};
 const validDay=d=>/^\d{4}-\d{2}-\d{2}$/.test(String(d||'')),validUrl=u=>/^https?:\/\//.test(String(u||''));
 const cleanQuote=s=>String(s||'').replace(/^\s*["“]+|["”]+\s*$/g,'').trim();
@@ -214,7 +214,7 @@ export function reviewedFinderCheck(id,decision){
   if(decision?.auto&&s?.assessment==='contradiction')return null;// a finder "broken" counts only after a person has reviewed it (Dec. 22, 2026)
   if(!s?.promise||s.debate||!status||!validDay(said?.date)||!validUrl(said?.src?.u)||!did?.text||!validUrl(did?.src?.u))return null;
   return {key:`finder:${id}`,qs:[],quote:cleanQuote(said.text),date:said.date,url:said.src.u,where:said.src.t||'Reviewed public statement',kind:'check',
-    status,rule:'reviewed',why:s.note||`Reviewed as ${status}.`,reviewed:validDay(decision.at)?decision.at:null,acts:[],before:[],beforeN:0,
+    status,rule:'reviewed',by:decision.auto?'rule':'person',why:s.note||`Reviewed as ${status}.`,reviewed:validDay(decision.at)?decision.at:null,acts:[],before:[],beforeN:0,
     record:{text:did.text,url:did.src.u},found:s.found||{by:'promise finder'}};
 }
 // Apply only saved decisions for basic profiles. Rebuilding from the decision file is repeatable; identical quote/date
@@ -254,7 +254,7 @@ export function buildPromises({statements,people,evidence,campaign,dirs,elect,re
       const spoke=g.qs.flatMap(([q])=>(tags[q]||[]).map(t=>t[2])).filter(d=>d>g.date).sort().at(-1)||null;
       const v=judge({...g,reactive:!!words?.reactive},acts,office,{today,review:review?.status==='promise'?null:review,activity:others,spoke});
       const p={key,qs:g.qs,quote:g.quote,...(sentence?{sentence}:{}),date:g.date,url:g.url,where:g.where,kind:kindOf(g.where),
-        status:v.status,rule:v.rule,why:v.why,...(v.deadline?{deadline:v.deadline}:{}),...(v.starts?{starts:v.starts}:{}),...(v.reviewed?{reviewed:v.reviewed}:{}),
+        status:v.status,rule:v.rule,by:review&&review.status!=='promise'?'person':'rule',why:v.why,...(v.deadline?{deadline:v.deadline}:{}),...(v.starts?{starts:v.starts}:{}),...(v.reviewed?{reviewed:v.reviewed}:{}),
         forN:v.forN,againstN:v.againstN,acts:v.acts,before:v.before.sort((a,b)=>b[3].localeCompare(a[3])).slice(0,3),beforeN:v.before.length};
       mine.push(p);if(v.status==='unclear'&&v.rule!=='reviewed')queue.push(`${person.id} ${key}`);
     }

@@ -124,3 +124,36 @@ export function coverageHTML(rows,state={},{states=[],loading=false,fresh=null}=
       <tbody>${shown.map(row).join('')||`<tr><td colspan="4" class="rk-empty">${loading&&score.disclosure?'Reading their disclosures…':'No one matches.'}</td></tr>`}</tbody></table></div>
     ${list.length>shown.length?`<div class="rk-foot"><button type="button" class="rk-viewall" data-call>Show all ${list.length.toLocaleString('en-US')}</button></div>`:''}`;
 }
+
+// The label on a profile (since Dec. 24, 2026). "Reviewed research" is only for people whose research a person entered and
+// reviewed (public/research.json); nothing hands it out by count. Everyone else is "Graded from records" when at least
+// REVIEW_MIN_GRADES of the five scores counted from files (Big Money Independence is counted elsewhere) have a full
+// grade (provisional doesn't count), else "Limited grades so far". Scores on these profiles come from rules reading
+// official records, so the labels say that rather than "not reviewed".
+export const REVIEW_MIN_GRADES=3;
+const COUNTED=['ideology','word','showsup','aboveboard','peoplefirst'];
+export function reviewLabel(basic,row){
+  if(!basic)return {key:'reviewed',text:'Reviewed research',tip:'A person entered and reviewed this profile\'s research (biography, statements, ethics tags and issue coding).'};
+  const graded=COUNTED.filter(k=>row?.[k]?.graded===true).length;
+  return graded>=REVIEW_MIN_GRADES
+    ?{key:'records',graded,text:'Graded from records',tip:`${graded} of 5 scores have a full grade, worked out by rules from official records. A person has not reviewed this profile's research.`}
+    :{key:'limited',graded,text:'Limited grades so far',tip:`${graded} of 5 scores have a full grade so far (${REVIEW_MIN_GRADES} are needed to call a profile graded from records). A person has not reviewed this profile's research.`};
+}
+
+// How a basic profile's decided promises were decided (public/promises.json, `by` from scripts/build-promises.mjs):
+// "person" when a reviewer settled it, "rule" when the promise rules did. Promises counted: kept, partly kept, broken.
+export function decidedBy(promises){
+  const out={person:0,rule:0};
+  for(const p of promises||[])if(['kept','partly','broken'].includes(p.status))out[p.by==='person'?'person':'rule']++;
+  return out;
+}
+// The line under the label: who decided what. Only scores with a full grade are listed.
+export function sourceLine(row,promises){
+  const names={ideology:'Ideology',showsup:'Effectiveness',aboveboard:'Ethics Record',peoplefirst:'Working Families First'};
+  const rules=Object.keys(names).filter(k=>row?.[k]?.graded===true).map(k=>names[k]);
+  const parts=[];
+  if(row?.word?.graded===true){const d=decidedBy(promises),pl=n=>`${n} ${n===1?'promise':'promises'}`;
+    parts.push(`Trustworthy: ${pl(d.person+d.rule)} decided, ${d.person} by a person and ${d.rule} by a rule`);}
+  if(rules.length)parts.push(`${rules.join(', ')}: by rules from official records`);
+  return parts.join('. ');
+}
