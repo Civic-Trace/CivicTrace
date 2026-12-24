@@ -42,7 +42,7 @@ Working Across the Aisle = ½ × 100% × min(1, their share of bills with an oth
 
 ## THINGS STILL NOT ADDED, UPDATED, OR CALCULATED YET
 
-- **The Center for Effective Lawmaking's scores:** its site says its content "may not be reproduced, modified, or used without CEL's express written permission", so they wait on its permission. Until then Bills Advanced is the Advance Rate alone.
+- **The Center for Effective Lawmaking's scores:** its site says its content "may not be reproduced, modified, or used without CEL's express written permission", so they wait on its permission. Until then Bills Advanced is the Advance Rate alone. The Center's House, Senate and issue-area files and its state-legislature files were received Dec. 24, 2026 and read into `.local/cel/` on the owner's computer only (`scripts/import-cel.py`, `src/cel.mjs`, `npm run cel:effect`); nothing publishes or scores from them. A proposed minimum (10 sponsored bills in the 118th, the same as the Advance Rate's, so a leader who files few bills isn't scored near 0) is waiting for approval with the half-and-half rule.
 - **Excused absences:** none has been reviewed yet for anyone, so every missed vote counts.
 - **Bills Advanced for everyone:** read for all 497 members on Nov. 19, 2026, with typical rates for both parties in every Congress since 2017. Someone with fewer than 10 sponsored bills has no Bills Advanced part. Rerun `npm run getitdone:build` now and then to keep it current.
 - **Working Across the Aisle is this Congress only:** earlier Congresses' cross-party work isn't counted yet.
