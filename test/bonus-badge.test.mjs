@@ -31,12 +31,17 @@ test('the score is the same: each half still counts +5 on its own',()=>{
   assert.equal(bonus.points,items.reduce((t,i)=>t+i.points,0),'the Bonuses part counts every bonus as before');
 });
 
-test('the tab and the report card draw the badge with its halves',()=>{
+test('the tab draws the badge with its halves',()=>{
   const app=read('../public/app.js'),card=read('../public/scorecard.js'),css=read('../public/remake.css');
   assert.ok(app.includes("const items=p=>p.items?`<ul class=\"st-items\">${bonusBadges(p.items).map(b=>b.parts?badge(b):line(b)).join('')}</ul>`"));
   assert.ok(app.includes("const mark=st=>st==='yes'?'✓':st==='partly'?'½':st==='waiting'?'…':'✕';"));
-  assert.ok(app.includes("lists:u?[{title:'Independence Bonuses',items:bonusBadges(u.bonusItems||[])}"),'the report card gets the badge');
-  assert.ok(card.includes("partly:['#c98500','']")&&card.includes("it.status==='partly'?'½':'?'"));
-  assert.ok(card.includes("(it.parts&&it.status==='partly'?` · ${it.parts.filter(p=>p.status==='yes').length} OF ${it.parts.length}`:'')"),'"1 OF 2"');
+  assert.ok(!app.includes("lists:u?[{title:'Independence Bonuses'"),'the report card no longer lists bonuses and pledges (Dec. 24, 2026)');
   assert.match(css,/\.st-items li\.partly > span:first-child \{ color: var\(--warn\); \}/);
+});
+
+test('bonuses and pledges that are both 0.0 fold into one line; anything earned or waiting keeps the full boxes',()=>{
+  const app=read('../public/app.js'),css=read('../public/remake.css');
+  assert.ok(app.includes("fold=bo&&rp&&bo.points===0&&rp.points===0&&![...(bo.items||[]),...(rp.items||[])].some(i=>i.status==='waiting')"),'waiting is not none');
+  assert.ok(app.includes('No bonuses or pledges')&&app.includes('checked, none earned')&&app.includes('checked, none on file'));
+  assert.match(css,/\.st2-fold \{ grid-column: 1 \/ -1;/);
 });
