@@ -413132,7 +413132,8 @@
       "stage": "Passed the House 232–198 on July 22, 2026; in the Senate, the motion to take it up fell short, 53–47 with 60 needed, on Sept. 30, 2026.",
       "reform": [
         "stock-trading"
-      ]
+      ],
+      "area": "Government oversight & accountability"
     },
     {
       "id": "119-hr-2550",
@@ -413157,7 +413158,8 @@
       },
       "versions": [
         "119-s-3385"
-      ]
+      ],
+      "area": "Government oversight & accountability"
     },
     {
       "id": "119-hr-2913",
@@ -414230,7 +414232,2546 @@
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11270.xml"
       },
       "note": "Signed Dec. 23, 2026 (the White House fact sheet is the source). Congress.gov and GovInfo hadn't recorded the signing yet, so its Public Law number isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "lawPending": true
+      "lawPending": true,
+      "area": "Agriculture & food"
+    },
+    {
+      "id": "119-hjres-20",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program: Energy Conservation Standards for Consumer Gas-fired Instantaneous Water Heaters\".",
+      "status": "law",
+      "law": "Public Law 119-6",
+      "date": "2025-05-09",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.J.Res. 20 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/20/all-actions"
+      },
+      "summary": "This joint resolution nullifies the rule titled Energy Conservation Program: Energy Conservation Standards for Consumer Gas-fired Instantaneous Water Heaters and submitted by the Department of Energy (DOE) on December 26, 2024. Under the rule, DOE adopted amended energy conservation standards for gas-fired instantaneous water heaters to achieve the maximum improvement in energy efficiency that DOE determined was technologically feasible and economically justified.",
+      "summarySrc": {
+        "t": "CRS summary of H.J.Res. 20 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres20.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hjres-24",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program: Energy Conservation Standards for Walk-In Coolers and Walk-In Freezers\".",
+      "status": "law",
+      "law": "Public Law 119-7",
+      "date": "2025-05-09",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.J.Res. 24 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/24/all-actions"
+      },
+      "summary": "This joint resolution eliminates new, more stringent energy conservation standards for certain walk-in coolers and freezers, including the new limits on maximum daily energy consumption for walk-in non-display doors. Under the joint resolution, walk-in non-display doors and walk-in refrigeration systems are no longer required to comply with the new standards. Specifically, the joint resolution nullifies the rule titled Energy Conservation Program: Energy Conservation Standards for Walk-In Coolers and Walk-In Freezers and submitted by the Department of Energy (DOE) on December 23, 2024. Under t …",
+      "summarySrc": {
+        "t": "CRS summary of H.J.Res. 24 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres24.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hjres-25",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales\".",
+      "status": "law",
+      "law": "Public Law 119-5",
+      "date": "2025-04-10",
+      "area": "Budget & fiscal policy",
+      "statusSrc": {
+        "t": "Congress.gov: H.J.Res. 25 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/25/all-actions"
+      },
+      "summary": "This joint resolution nullifies requirements for persons effectuating decentralized financial (DeFi) transactions to report certain information regarding digital asset sales to the Internal Revenue Service (IRS). Specifically, the joint resolution nullifies the requirements included in the rule titled Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales and issued by the IRS on December 30, 2024. Decentralized finance refers to the suite of financial activities and services that are facilitated by cryptocurrency and intended to be conducted witho …",
+      "summarySrc": {
+        "t": "CRS summary of H.J.Res. 25 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres25.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hjres-35",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Waste Emissions Charge for Petroleum and Natural Gas Systems: Procedures for Facilitating Compliance, Including Netting and Exemptions\".",
+      "status": "law",
+      "law": "Public Law 119-2",
+      "date": "2025-03-14",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.J.Res. 35 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/35/all-actions"
+      },
+      "summary": "This joint resolution eliminates an annual waste emissions charge on oil or gas facilities under the Methane Emissions Reduction Program. Under the program, the Environmental Protection Agency (EPA) currently collects a waste emissions charge from specific types of oil or gas facilities, such as onshore or offshore facilities that produce oil or gas, for exceeding emission thresholds for greenhouse gas emissions and methane emissions. Specifically, the joint resolution nullifies the rule titled Waste Emissions Charge for Petroleum and Natural Gas Systems: Procedures for Facilitating Compliance …",
+      "summarySrc": {
+        "t": "CRS summary of H.J.Res. 35 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres35.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hjres-42",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program for Appliance Standards: Certification Requirements, Labeling Requirements, and Enforcement Provisions for Certain Consumer Products and Commercial Equipment\".",
+      "status": "law",
+      "law": "Public Law 119-8",
+      "date": "2025-05-09",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.J.Res. 42 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/42/all-actions"
+      },
+      "summary": "This joint resolution eliminates new, more stringent certification, labeling, and enforcement requirements related to energy conservation standards for specific types of appliances. Specifically, the joint resolution nullifies a rule titled the Energy Conservation Program for Appliance Standards: Certification Requirements, Labeling Requirements, and Enforcement Provisions for Certain Consumer Products and Commercial Equipment and published by the Department of Energy (DOE) on October 9, 2024. Under the rule, DOE modified its regulations on the energy efficiency of certain types of consumer pr …",
+      "summarySrc": {
+        "t": "CRS summary of H.J.Res. 42 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres42.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hjres-60",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Park Service relating to \"Glen Canyon National Recreation Area: Motor Vehicles\".",
+      "status": "law",
+      "law": "Public Law 119-13",
+      "date": "2025-05-23",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.J.Res. 60 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/60/all-actions"
+      },
+      "summary": "This joint resolution allows off-road vehicles to be used in certain areas of the Glen Canyon National Recreation Area, which is in northern Arizona and southeastern Utah and contains Lake Powell. Specifically, the joint resolution nullifies the rule issued by the National Park Service (NPS) titled Glen Canyon National Recreation Area; Motor Vehicles and published on January 13, 2025. Under the rule, the NPS limited the use of off-road vehicles, such as off-highway vehicles and all-terrain vehicles, in certain areas. For instance, the rule prohibited the use of off-road vehicles on an 8-mile s …",
+      "summarySrc": {
+        "t": "CRS summary of H.J.Res. 60 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres60.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hjres-61",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"National Emission Standards for Hazardous Air Pollutants: Rubber Tire Manufacturing\".",
+      "status": "law",
+      "law": "Public Law 119-14",
+      "date": "2025-05-23",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.J.Res. 61 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/61/all-actions"
+      },
+      "summary": "This joint resolution removes emission regulations on hazardous air pollutants under the rubber tire manufacturing source category, specifically from the rubber processing subcategory. The joint resolution nullifies the Environmental Protection Agency (EPA) rule titled National Emission Standards for Hazardous Air Pollutants: Rubber Tire Manufacturing , which addresses the decision in Louisiana Environmental Action Network v. EPA (D.C. Cir. 2020) that requires the EPA to address unregulated emissions from a major source category when it conducts the 8-year technology review. The rule implement …",
+      "summarySrc": {
+        "t": "CRS summary of H.J.Res. 61 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres61.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hjres-75",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Office of Energy Efficiency and Renewable Energy, Department of Energy relating to \"Energy Conservation Program: Energy Conservation Standards for Commercial Refrigerators, Freezers, and Refrigerator-Freezers\".",
+      "status": "law",
+      "law": "Public Law 119-9",
+      "date": "2025-05-09",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.J.Res. 75 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/75/all-actions"
+      },
+      "summary": "This joint resolution eliminates new, more stringent energy conservation standards for commercial refrigerators, freezers, and refrigerator-freezers. Under the joint resolution, such equipment is no longer required to comply with the new standards. Specifically, the joint resolution nullifies the rule titled Energy Conservation Program: Energy Conservation Standards for Commercial Refrigerators, Freezers, and Refrigerator-Freezers and published by the Department of Energy's Office of Energy Efficiency and Renewable Energy on January 21, 2025. Under the rule, the office adopted new energy conse …",
+      "summarySrc": {
+        "t": "CRS summary of H.J.Res. 75 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres75.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hjres-87",
+      "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Heavy-Duty Vehicle and Engine Emission Warranty and Maintenance Provisions; Advanced Clean Trucks; Zero Emission Airport Shuttle; Zero-Emission Power Train Certification; Waiver of Preemption; Notice of Decision\".",
+      "status": "law",
+      "law": "Public Law 119-15",
+      "date": "2025-06-12",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.J.Res. 87 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/87/all-actions"
+      },
+      "summary": "This joint resolution revokes waivers granted to the California Air Resources Board regarding several of its regulations, including the Heavy-Duty Vehicle and Engine Emission Warranty Regulations and Maintenance Provisions. (Under the Clean Air Act, California may seek waivers of the preemption prohibiting states from enacting certain emission standards.) Specifically, the joint resolution nullifies the Environmental Protection Agency notice titled California State Motor Vehicle and Engine Pollution Control Standards; Heavy-Duty Vehicle and Engine Emission Warranty and Maintenance Provisions;  …",
+      "summarySrc": {
+        "t": "CRS summary of H.J.Res. 87 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres87.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hjres-88",
+      "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Advanced Clean Cars II; Waiver of Preemption; Notice of Decision\".",
+      "status": "law",
+      "law": "Public Law 119-16",
+      "date": "2025-06-12",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.J.Res. 88 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/88/all-actions"
+      },
+      "summary": "This joint resolution revokes the waiver granted to the California Air Resources Board regarding its Advanced Clean Cars II (ACC II) regulations, which include new requirements for low-emission vehicles and zero-emission vehicles. (Under the Clean Air Act, California may seek waivers of the preemption prohibiting states from enacting certain emission standards.) Specifically, the joint resolution nullifies the Environmental Protection Agency notice titled California State Motor Vehicle and Engine Pollution Control Standards; Advanced Clean Cars II; Waiver of Preemption; Notice of Decision .",
+      "summarySrc": {
+        "t": "CRS summary of H.J.Res. 88 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres88.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hjres-89",
+      "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine and Nonroad Engine Pollution Control Standards; The 'Omnibus' Low NOX Regulation; Waiver of Preemption; Notice of Decision\".",
+      "status": "law",
+      "law": "Public Law 119-17",
+      "date": "2025-06-12",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.J.Res. 89 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/89/all-actions"
+      },
+      "summary": "This joint resolution revokes the waiver granted to the California Air Resources Board regarding new emissions standards for new 2024 and subsequent model year on-road heavy-duty vehicles and engines, off-road diesel engines, and off-road diesel-fueled auxiliary power units. (Under the Clean Air Act, California may seek waivers of the preemption prohibiting states from enacting certain emission standards.) Specifically, the joint resolution nullifies the Environmental Protection Agency notice titled California State Motor Vehicle and Engine and Nonroad Engine Pollution Control Standards; The ‘ …",
+      "summarySrc": {
+        "t": "CRS summary of H.J.Res. 89 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres89.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hjres-104",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"Miles City Field Office Record of Decision and Approved Resource Management Plan Amendment\".",
+      "status": "law",
+      "law": "Public Law 119-48",
+      "date": "2025-12-11",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.J.Res. 104 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104/all-actions"
+      },
+      "summary": "This joint resolution opens certain land administered by the Bureau of Land Management (BLM) in eastern Montana to coal leasing. Specifically, it nullifies the rule issued by the Bureau of Land Management (BLM) relating to the Record of Decision and Approved Resource Management Plan (RMP) Amendment for the Miles City Field Office in Montana. The BLM approved the RMP Amendment on November 20, 2024. The RMP Amendment made no acres available for coal leasing and 1,745,040 acres unavailable for further consideration for coal leasing to reduce greenhouse gas emissions.",
+      "summarySrc": {
+        "t": "CRS summary of H.J.Res. 104 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres104.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hjres-105",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"North Dakota Field Office Record of Decision and Approved Resource Management Plan\".",
+      "status": "law",
+      "law": "Public Law 119-49",
+      "date": "2025-12-11",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.J.Res. 105 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105/all-actions"
+      },
+      "summary": "This joint resolution opens certain Bureau of Land Management (BLM) land in North Dakota for fossil fuel and mineral resources development. Specifically, the joint resolution nullifies the rule submitted by the BLM on January 15, 2025, relating to the Record of Decision and Approved Resource Management Plan ( RMP ) for the North Dakota Field Office. Thus, the BLM must revert to using the 1988 RMP to guide resource management decisions. In general, the BLM uses the RMP for guidance in managing approximately 58,500 acres of land and 4.1 million acres of mineral estates across North Dakota for 15 …",
+      "summarySrc": {
+        "t": "CRS summary of H.J.Res. 105 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres105.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hjres-106",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"Central Yukon Record of Decision and Approved Resource Management Plan\".",
+      "status": "law",
+      "law": "Public Law 119-50",
+      "date": "2025-12-11",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.J.Res. 106 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/106/all-actions"
+      },
+      "summary": "This joint resolution nullifies the rule submitted by the Bureau of Land Management (BLM) relating to the Record of Decision and Approved Resource Management Plan (RMP) for Alaska’s Central Yukon planning area and issued on November 12, 2024. By way of background, an RMP guides the management of lands administered by the BLM. This Central Yukon RMP modified the prior RMP for the area, including by designating 21 areas of critical environmental concern or research natural areas, encompassing approximately 3,611,000 acres.",
+      "summarySrc": {
+        "t": "CRS summary of H.J.Res. 106 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres106.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hjres-130",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Buffalo Field Office Record of Decision and Approved Resource Management Plan Amendment.",
+      "status": "law",
+      "law": "Public Law 119-51",
+      "date": "2025-12-11",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.J.Res. 130 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130/all-actions"
+      },
+      "summary": "This joint resolution nullifies the rule submitted by the Bureau of Land Management (BLM) on November 20, 2024, which amended the 2015 resource management plan (RMP) for the Buffalo Field Office in Wyoming to make no federal coal available for future leasing. Thus, the joint resolution requires the BLM to follow the 2015 RMP as it was before it was amended in 2024 and make coal available for leasing. By way of background, the BLM developed the amendment to the plan in response to Western Organization of Resource Councils v. Bureau of Land Management. In that case, the court held that the BLM m …",
+      "summarySrc": {
+        "t": "CRS summary of H.J.Res. 130 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres130.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hjres-131",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Coastal Plain Oil and Gas Leasing Program Record of Decision.",
+      "status": "law",
+      "law": "Public Law 119-52",
+      "date": "2025-12-11",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.J.Res. 131 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131/all-actions"
+      },
+      "summary": "This joint resolution opens public land for oil and gas leasing in the Arctic National Wildlife Refuge. Specifically, the joint resolution nullifies the record of decision (ROD) issued by the Bureau of Land Management on December 9, 2024, for the program that leases, develops, produces, and transports oil and gas in and from the Coastal Plain program area within the Arctic National Wildlife Refuge. The 2024 ROD that is being nullified by this resolution replaced the 2020 ROD that made all of the approximately 1.6 million acres of the program area available for oil and gas leasing. The 2024 ROD …",
+      "summarySrc": {
+        "t": "CRS summary of H.J.Res. 131 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres131.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hjres-133",
+      "title": "Requesting the Secretary of the Interior to authorize unique and one-time arrangements for displays on the National Mall and the Washington Monument during the period beginning on December 31, 2025, and ending on January 5, 2026.",
+      "status": "law",
+      "law": "Public Law 119-46",
+      "date": "2025-12-02",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.J.Res. 133 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/133/all-actions"
+      },
+      "summary": "This joint resolution requests the Department of the Interior to authorize the display of U.S. semiquincentennial materials and other significant artifacts, digital content, film footage, and associated audio and imagery in and around the vicinity of the National Mall during the period beginning on December 31, 2025, and ending on January 5, 2026.",
+      "summarySrc": {
+        "t": "CRS summary of H.J.Res. 133 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres133.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hjres-140",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Public Land Order No. 7917 for Withdrawal of Federal Lands; Cook, Lake, and Saint Louis Counties, MN.",
+      "status": "law",
+      "law": "Public Law 119-85",
+      "date": "2026-04-27",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.J.Res. 140 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/140/all-actions"
+      },
+      "summary": "This joint resolution opens approximately 225,504 acres of National Forest System lands in Cook, Lake, and Saint Louis Counties in Minnesota to mineral and geothermal leasing. Specifically, the joint resolution nullifies Public Land Order 7917 , which withdrew such land from mineral and geothermal leasing for 20 years beginning in 2023. The Bureau of Land Management issued the order to protect and preserve the Rainy River Watershed, the Boundary Waters Canoe Area Wilderness, the Boundary Waters Canoe Area Wilderness Mining Protection Area, and the 1854 Ceded Territory of the Lake Superior Chip …",
+      "summarySrc": {
+        "t": "CRS summary of H.J.Res. 140 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres140.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hjres-142",
+      "title": "Disapproving the action of the District of Columbia Council in approving the D.C. Income and Franchise Tax Conformity and Revision Temporary Amendment Act of 2025.",
+      "status": "law",
+      "law": "Public Law 119-78",
+      "date": "2026-02-18",
+      "area": "Government oversight & accountability",
+      "statusSrc": {
+        "t": "Congress.gov: H.J.Res. 142 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/142/all-actions"
+      },
+      "summary": "This joint resolution reinstates provisions of District of Columbia (DC) tax law to conform with federal tax law. As background, DC generally automatically adopts changes to federal tax law (known as rolling conformity). Therefore, upon enactment of the 2025 reconciliation act (commonly known as the One Big Beautiful Bill Act), many of its tax provisions became DC law. DC subsequently enacted its own legislation (the DC Income and Franchise Tax Conformity and Revision Temporary Amendment Act of 2025) that decoupled DC tax law from these federal provisions. This joint resolution nullifies the D …",
+      "summarySrc": {
+        "t": "CRS summary of H.J.Res. 142 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres142.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-42",
+      "title": "Alaska Native Settlement Trust Eligibility Act",
+      "status": "law",
+      "law": "Public Law 119-22",
+      "date": "2025-07-07",
+      "area": "Native American affairs",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 42 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/42/all-actions"
+      },
+      "summary": "Alaska Native Settlement Trust Eligibility Act This act excludes certain settlement trust payments to an Alaska Native or descendant of an Alaska Native who is aged, blind, or disabled for purposes of determining the individual's eligibility for certain need-based federal programs (e.g., the Supplemental Nutrition Assistance Program).",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 42 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr42.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-43",
+      "title": "Alaska Native Village Municipal Lands Restoration Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-23",
+      "date": "2025-07-07",
+      "area": "Native American affairs",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 43 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/43/all-actions"
+      },
+      "summary": "Alaska Native Village Municipal Lands Restoration Act of 2025 This act removes the requirement that Alaska Native village corporations must convey lands to Alaska to be held in trust for future municipal governments. The Alaska Native Claims Settlement Act (ANCSA) requires all Alaska Native village corporations that receive land under the ANCSA to convey certain lands to the existing municipality in the village or, if no municipality exists, to Alaska in trust for any municipality that may be established in the future. This act removes the requirement for conveyance. Additionally, the act allo …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 43 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr43.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-165",
+      "title": "Wounded Knee Massacre Memorial and Sacred Site Act",
+      "status": "law",
+      "law": "Public Law 119-61",
+      "date": "2025-12-19",
+      "area": "Native American affairs",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 165 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/165/all-actions"
+      },
+      "summary": "Wounded Knee Massacre Memorial and Sacred Site Act This act directs the Department of the Interior to complete all actions necessary to place approximately 40 acres of land in Oglala Lakota County, South Dakota, into restricted fee status for the Oglala Sioux Tribe and the Cheyenne River Sioux Tribe. Restricted fee status refers to land that is owned by a tribe or tribal member but is subject to restrictions by the United States against alienation (i.e., sale or transfer) or encumbrance (e.g., liens, leases, or rights-of-way) by operation of law. The act requires the land to be held and mainta …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 165 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr165.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-187",
+      "title": "MAPWaters Act of 2025",
+      "aka": [
+        "Modernizing Access to our Public Waters Act of 2025"
+      ],
+      "status": "law",
+      "law": "Public Law 119-62",
+      "date": "2025-12-26",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 187 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/187/all-actions"
+      },
+      "summary": "Modernizing Access to our Public Waters Act or the MAPWaters Act of 2025 or the MAPWaters Act of 2025 This act directs the Forest Service and the Department of the Interior to standardize and publish data relating to the public's access to federal waterways for recreational use. (Sec. 3) The Forest Service and Interior must jointly develop and adopt interagency standards for data collection and dissemination of geospatial data relating to public outdoor recreational access of federal waterways and federal fishing restrictions. The standards must ensure compatibility and interoperability among  …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 187 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr187.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-224",
+      "title": "Disabled Veterans Housing Support Act",
+      "status": "law",
+      "law": "Public Law 119-70",
+      "date": "2026-01-20",
+      "area": "Housing",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 224 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/224/all-actions"
+      },
+      "summary": "Disabled Veterans Housing Support Act This act excludes compensation received for a military service-connected disability from a veteran's income when determining eligibility for assistance under the Community Development Block Grant (CDBG) program. The CDBG program provides grants to urban communities for development activities focused on revitalizing neighborhoods, economic development, and providing improved community facilities and services. Additionally, the Government Accountability Office must report on how service-connected disability compensation is treated when determining eligibilit …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 224 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr224.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-227",
+      "title": "Clergy Act",
+      "status": "law",
+      "law": "Public Law 119-125",
+      "date": "2026-10-20",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 227 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/227/all-actions"
+      },
+      "summary": "Clergy Act This act establishes a two-year window for members of the clergy who have opted out of Social Security and Medicare taxes (and are thus ineligible for benefits under those programs) to opt back in. Under current law, certain ministers, members of religious orders, and Christian Science practitioners who object to participation in public insurance programs on religious or conscientious grounds may apply to the Internal Revenue Service (IRS) for an exemption from Social Security and Medicare taxes on ministerial earnings. Individuals who are approved for the exemption do not receive S …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 227 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr227.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "area": "Social welfare"
+    },
+    {
+      "id": "119-hr-410",
+      "title": "Alaska Native Vietnam Era Veterans Land Allotment Extension Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-63",
+      "date": "2025-12-26",
+      "area": "Native American affairs",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 410 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/410/all-actions"
+      },
+      "summary": "Alaska Native Vietnam Era Veterans Land Allotment Extension Act of 2025 This act extends for an additional five years the time period during which an eligible Alaska Native veteran may apply for a land allotment under the Alaska Native Vietnam Era Veterans Land Allotment Program. The program makes Alaska Native veterans who served in the Armed Forces in Vietnam between August 5, 1964, and December 31, 1971, or their heirs eligible to receive up to 160 acres of federal land in Alaska. Under the current program, the Department of the Interior's Bureau of Land Management may accept applications t …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 410 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr410.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-517",
+      "title": "Filing Relief for Natural Disasters Act",
+      "status": "law",
+      "law": "Public Law 119-29",
+      "date": "2025-07-24",
+      "area": "Budget & fiscal policy",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 517 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/517/all-actions"
+      },
+      "summary": "Filing Relief for Natural Disasters Act This act authorizes the Internal Revenue Service (IRS) to postpone federal tax deadlines for taxpayers affected by a qualified state declared disaster, upon written request by the state governor. The act also increases the automatic extension of federal tax deadlines for certain taxpayers. Under current law, the IRS may postpone federal tax deadlines for taxpayers affected by a federally declared disaster, including (but not limited to) deadlines for (1) filing federal tax returns, (2) paying federal taxes, (3) making retirement plan contributions, and ( …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 517 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr517.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-618",
+      "title": "Apex Area Technical Corrections Act",
+      "status": "law",
+      "law": "Public Law 119-24",
+      "date": "2025-07-15",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 618 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/618/all-actions"
+      },
+      "summary": "Apex Area Technical Corrections Act This act directs the Department of the Interior to grant certain rights-of-way related to the Apex Project (an industrial park) to Clark County in Nevada, the city of North Las Vegas, and the Apex Industrial Park Owners Association. Thus, the act expedites the federal permitting process for expanding the industrial park's infrastructure. Specifically, the act directs Interior to grant utility and transportation rights-of-way to the city of North Las Vegas and the Apex Industrial Park Owners Association for the connection of existing electric power, water, na …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 618 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr618.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-695",
+      "title": "Medal of Honor Act",
+      "status": "law",
+      "law": "Public Law 119-43",
+      "date": "2025-12-01",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 695 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/695/all-actions"
+      },
+      "summary": "Medal of Honor Act This act increases the monthly special pension for living Medal of Honor recipients. The act also prohibits the Department of Veterans Affairs from increasing the amount of the pension for inflation if the amount was already increased during such year. Additionally, the act extends a limitation on the pension paid to veterans who reside in Medicaid nursing homes and have no spouse or child. Currently, such pensions are limited to $90 per month through November 30, 2031. The act extends this limitation through January 31, 2033.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 695 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr695.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-837",
+      "title": "To require the Secretary of Agriculture to convey the Pleasant Valley Ranger District Administrative Site to Gila County, Arizona.",
+      "status": "law",
+      "law": "Public Law 119-126",
+      "date": "2026-10-20",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 837 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/837/all-actions"
+      },
+      "summary": "This act directs the Forest Service to convey specified property to Gila County, Arizona, upon the county's submission of a written request for such conveyance. The property, identified as the Gila County Area, consists of approximately 232.9 acres of National Forest System land located in the Tonto National Forest in Arizona. The county must use the land for the purposes of serving and supporting veterans. If any land conveyed under this act ceases to be used for such purpose, all right, title, and interest in and to the land shall revert to the United States, at the discretion of the Forest  …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 837 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr837.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-952",
+      "title": "Reversionary Interest Conveyance Act",
+      "status": "law",
+      "law": "Public Law 119-135",
+      "date": "2026-10-22",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 952 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/952/all-actions"
+      },
+      "summary": "Reversionary Interest Conveyance Act This act directs the Bureau of Land Management (BLM) to offer to sell the reversionary interest of the United States in approximately 8.43 acres of land in Sacramento, California, as generally depicted on a specified map dated November 7, 2022. Within two years of receiving a request from the owner of the land, the BLM must offer the reversionary interest and convey the reversionary interest to the buyer upon payment. The payment must be in an amount that is at least the fair market value of the reversionary interest. The buyer must also pay all costs relat …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 952 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr952.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-970",
+      "title": "Fairness for Servicemembers and their Families Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-54",
+      "date": "2025-12-12",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 970 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/970/all-actions"
+      },
+      "summary": "Fairness for Servicemembers and their Families Act of 2025 This act requires the Department of Veterans Affairs (VA) to periodically review and report on the maximum coverage available under the Servicemembers' Group Life Insurance and Veterans' Group Life Insurance programs. Specifically, the VA must review such coverage amount every five years, taking into account the average percentage by which the Consumer Price Index for All Urban Consumers (CPI-U) increased in the five fiscal years preceding the review.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 970 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr970.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-972",
+      "title": "Sloan Canyon Conservation and Lateral Pipeline Act",
+      "status": "law",
+      "law": "Public Law 119-91",
+      "date": "2026-05-19",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 972 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/972/all-actions"
+      },
+      "summary": "Sloan Canyon Conservation and Lateral Pipeline Act This act expands the boundaries of the Sloan Canyon National Conservation Area in Clark County, Nevada, and grants rights-of-way through the conservation area and other land administered by the Bureau of Land Management (BLM) for the construction of a water transmission pipeline and related facilities. Specifically, the act requires the BLM to grant certain rights-of-way to the Southern Nevada Water Authority (SNWA) for the purposes of (1) performing geotechnical investigations within the rights-of-way, and (2) constructing and operating a wat …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 972 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr972.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-983",
+      "title": "Montgomery GI Bill Selected Reserves Tuition Fairness Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-55",
+      "date": "2025-12-12",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 983 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/983/all-actions"
+      },
+      "summary": "Montgomery GI Bill Selected Reserves Tuition Fairness Act of 2025 This act requires that the Department of Veterans Affairs disapprove courses of education provided by educational institutions that charge higher than in-state tuition for individuals utilizing the Montgomery GI Bill-Selected Reserve education benefits while living in the state where the education is located, regardless of the individual’s state of residence.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 983 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr983.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-997",
+      "title": "National Taxpayer Advocate Enhancement Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-139",
+      "date": "2026-11-10",
+      "area": "Budget & fiscal policy",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 997 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/997/all-actions"
+      },
+      "summary": "National Taxpayer Advocate Enhancement Act of 2025 This act authorizes the National Taxpayer Advocate to appoint legal counsel within the Taxpayer Advocate Service (TAS) to report directly to the National Taxpayer Advocate. The act also expands the authority of the National Taxpayer Advocate to take personnel actions with respect to local taxpayer advocates (located in each state) to include actions with respect to any employee of TAS. Prior to this act, pursuant to a Department of the Treasury order, all legal counsel whose duties include providing legal advice to any official in any office o …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 997 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr997.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-998",
+      "title": "Internal Revenue Service Math and Taxpayer Help Act",
+      "status": "law",
+      "law": "Public Law 119-39",
+      "date": "2025-11-25",
+      "area": "Budget & fiscal policy",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 998 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/998/all-actions"
+      },
+      "summary": "Internal Revenue Service Math and Taxpayer Help Act This act requires the Internal Revenue Service (IRS) to provide specific information on a notice related to a math or clerical error, send a notice related to an abatement of taxes assessed due to a math or clerical error, provide procedures for requesting such an abatement, and implement a pilot program for sending notices of a math or clerical error. Under the act, a notice sent by the IRS regarding a math or clerical error must include a clear description of the error, including the type of error and the specific federal tax return line on …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 998 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr998.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-1043",
+      "title": "La Paz County Solar Energy and Job Creation Act",
+      "status": "law",
+      "law": "Public Law 119-68",
+      "date": "2025-12-29",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 1043 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/1043/all-actions"
+      },
+      "summary": "La Paz County Solar Energy and Job Creation Act This act directs the Department of the Interior, after receiving a request from La Paz County, Arizona, to convey approximately 3,400 acres of identified land managed by the Bureau of Land Management to the county for fair market value. Interior must exclude from the conveyance any federal land that contains significant cultural, environmental, wildlife, or recreational resources. As a condition of the conveyance, La Paz County and any subsequent owner must make good faith efforts to avoid disturbing tribal artifacts; minimize impacts on tribal a …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 1043 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1043.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-1276",
+      "title": "To remove restrictions from a parcel of land in Paducah, Kentucky.",
+      "status": "law",
+      "law": "Public Law 119-105",
+      "date": "2026-09-11",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 1276 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/1276/all-actions"
+      },
+      "summary": "This act directs the Department of the Interior to remove all deed restrictions from approximately 3.62 acres located at 2956 Park Avenue, on the Paducah Memorial Army Reserve Center in Paducah, Kentucky. The restrictions include easements, exceptions, reservations, terms, conditions, and covenants described in the quitclaim deed that was executed on April 27, 2012. The deed conveyed land from Interior to the City of Paducah, Kentucky. The act conditions the removal of the restrictions upon (1) the city transferring the acres to the Oscar Cross Boys & Girls Club of Paducah, (2) the club offeri …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 1276 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1276.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-1316",
+      "title": "Maintaining American Superiority by Improving Export Control Transparency Act",
+      "status": "law",
+      "law": "Public Law 119-34",
+      "date": "2025-08-19",
+      "area": "Trade & tariffs",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 1316 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/1316/all-actions"
+      },
+      "summary": "Maintaining American Superiority by Improving Export Control Transparency Act This act requires the Department of Commerce's Bureau of Industry and Security (BIS) to annually report to Congress on export control licensing. Under current law, BIS administers and enforces controls on the export of dual-use goods (e.g., items with both civilian and military uses) and certain military parts and components. These export controls are implemented primarily under the Export Control Reform Act of 2018 (ECRA) through the Export Administration Regulations (EAR). Under this act, BIS must annually report t …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 1316 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1316.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-1491",
+      "title": "Disaster Related Extension of Deadlines Act",
+      "status": "law",
+      "law": "Public Law 119-64",
+      "date": "2025-12-26",
+      "area": "Budget & fiscal policy",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 1491 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/1491/all-actions"
+      },
+      "summary": "Disaster Related Extension of Deadlines Act This act requires the Internal Revenue Service (IRS) to treat the postponement of the federal tax return deadline due to a federally declared disaster or certain other events as an extension of such deadline for purposes of calculating the limit on a tax refund. The act also provides that the IRS’s deadline for sending certain notices includes such postponement. Under current law, a tax refund claim must be filed within three years of the date that the federal tax return is filed. (Some exceptions apply.) The tax refund amount generally is limited to …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 1491 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1491.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-1512",
+      "title": "Taiwan Assurance Implementation Act",
+      "status": "law",
+      "law": "Public Law 119-45",
+      "date": "2025-12-02",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 1512 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/1512/all-actions"
+      },
+      "summary": "Taiwan Assurance Implementation Act This act expands an existing requirement for the Department of State to review and report on its guidance to federal agencies on the U.S.-Taiwan relationship. (The U.S.-Taiwan relationship has been unofficial since 1979, when the United States established diplomatic relations with China and broke them with Taiwan.) In 2020, Congress required the State Department to conduct a one-time review of its guidance governing relations with Taiwan and report to Congress on this review. Under this act, the State Department must review that guidance, reissue it, and rep …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 1512 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1512.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-1550",
+      "title": "Strengthening America’s Turning Point Act",
+      "status": "law",
+      "law": "Public Law 119-147",
+      "date": "2026-11-23",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 1550 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/1550/all-actions"
+      },
+      "summary": "Strengthening America’s Turning Point Act This act renames the Saratoga National Historical Park, located in Stillwater, New York, as Saratoga National Battlefield Park.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 1550 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1550.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-1703",
+      "title": "Choices for Increased Mobility Act of 2026",
+      "status": "law",
+      "law": "Public Law 119-140",
+      "date": "2026-11-10",
+      "area": "Health care",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 1703 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/1703/all-actions"
+      },
+      "summary": "Choices for Increased Mobility Act of 2026 This act requires the Centers for Medicare & Medicaid Services (CMS) to establish specific billing codes under Medicare for certain materials used in ultralightweight manual wheelchairs. Specifically, the CMS must establish at least two billing codes for the base of the wheelchair, with at least one code for a base with titanium or carbon fiber construction material and at least one code for a base without these materials. Suppliers receive the same payment under Medicare for these wheelchairs as would otherwise apply, but may bill beneficiaries for a …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 1703 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1703.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-1721",
+      "title": "Critical Infrastructure Manufacturing Feasibility Act",
+      "status": "law",
+      "law": "Public Law 119-127",
+      "date": "2026-10-20",
+      "area": "Consumer protection & commerce",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 1721 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/1721/all-actions"
+      },
+      "summary": "Critical Infrastructure Manufacturing Feasibility Act This act requires the Department of Commerce to study and report on products that are in high demand across the critical infrastructure sectors. Critical infrastructure sectors are those whose assets, systems, and networks are vital to national security, the economy, public health or safety, or any combination of those matters. The study must (1) identify the products in high demand across those sectors that are being imported due to manufacturing, material, or supply chain constraints; and (2) analyze the costs, benefits, and feasibility o …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 1721 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1721.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-1744",
+      "title": "United States Commission on International Religious Freedom Reauthorization Act of 2026",
+      "status": "law",
+      "law": "Public Law 119-137",
+      "date": "2026-11-03",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 1744 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/1744/all-actions"
+      },
+      "summary": "United States Commission on International Religious Freedom Reauthorization Act of 2026 This act reauthorizes the U.S. Commission on International Religious Freedom through 2028. The commission is an independent federal commission tasked with monitoring international religious freedom conditions, reviewing U.S. government policy, and making policy recommendations. (Under current law, the commission is authorized through December 11, 2026.)",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 1744 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1744.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-1815",
+      "title": "VA Home Loan Program Reform Act",
+      "status": "law",
+      "law": "Public Law 119-31",
+      "date": "2025-07-30",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 1815 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/1815/all-actions"
+      },
+      "summary": "VA Home Loan Program Reform Act This act authorizes the Department of Veterans Affairs (VA) to take certain actions in cases of default on home loans under the VA home loan program, establishes a partial claim program, and temporarily increases amounts authorized for transitional housing and supportive services for veterans who are experiencing homelessness. First, the act authorizes the VA to pay the holder of a loan guaranteed by the VA an amount necessary to avoid the foreclosure of the loan, provided that the holder of the loan and the veteran obligated on the loan execute documents to ens …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 1815 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1815.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-1823",
+      "title": "VA Budget Shortfall Accountability Act",
+      "status": "law",
+      "law": "Public Law 119-71",
+      "date": "2026-01-20",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 1823 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/1823/all-actions"
+      },
+      "summary": "VA Budget Shortfall Accountability Act This act requires the Government Accountability Office (GAO) to review and report on the circumstances and causes of the shortfall in funding of the Veterans Benefits Administration for FY2024 and the expected shortfall in funding of the Veterans Health Administration in FY2025. The Department of Veterans Affairs must submit such GAO report to Congress. For each of the five fiscal years following the date of enactment of this act, GAO must conduct subsequent reviews and reports regarding the funding of the VA.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 1823 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1823.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-1912",
+      "title": "Veteran Fraud Reimbursement Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-56",
+      "date": "2025-12-12",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 1912 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/1912/all-actions"
+      },
+      "summary": "Veteran Fraud Reimbursement Act of 2025 This act modifies the procedures by which the Department of Veterans Affairs (VA) reissues misused benefits to a beneficiary, including by requiring the VA to establish methods and timing with respect to determining whether an instance of misuse by a fiduciary is the result of negligence by the VA. The act also provides that if a beneficiary predeceases a reissuance, the VA must pay the amount to a surviving beneficiary in the same method as certain other VA benefits are paid upon the death of a beneficiary. Under the act, the VA may not withhold the rei …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 1912 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1912.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-1945",
+      "title": "America's National Churchill Museum National Historic Landmark Act",
+      "status": "law",
+      "law": "Public Law 119-141",
+      "date": "2026-11-10",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 1945 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/1945/all-actions"
+      },
+      "summary": "America's National Churchill Museum National Historic Landmark Act This act designates the America’s National Churchill Museum, including the Winston Churchill Memorial, located at Westminster College in Fulton, Missouri, as the America’s National Churchill Museum National Historic Landmark. (Former British Prime Minister Winston Churchill gave a speech titled The Sinews of Peace , also widely known as the Iron Curtain Speech, at the college in 1946.) The act permits the Department of the Interior to enter into cooperative agreements with public and private entities for the purposes of protect …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 1945 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1945.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-2066",
+      "title": "Investing in All of America Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-92",
+      "date": "2026-05-19",
+      "area": "Consumer protection & commerce",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 2066 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/2066/all-actions"
+      },
+      "summary": "Investing in All of America Act of 2025 This act modifies the limit on the amount of financing available to a Small Business Investment Company (SBIC) from the Small Business Administration (SBA). It also expands the definition of private capital with respect to SBICs. Specifically, the act reduces the maximum outstanding financing available to an SBIC from 300% to 200% of the SBIC's private capital. The act increases from $350 million to $475 million the maximum financing available to two or more commonly controlled SBICs that make quarterly or semiannual interest payments. The act also expan …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 2066 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2066.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-2069",
+      "title": "Stop Secret Spending Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-106",
+      "date": "2026-09-11",
+      "area": "Government oversight & accountability",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 2069 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/2069/all-actions"
+      },
+      "summary": "Stop Secret Spending Act of 2025 This act expands a requirement for federal agencies to report expenditures on the USAspending.gov website to include other transaction agreement expenditures. (Other transaction agreements, or OTAs, are contractual instruments other than standard procurement contracts, grants, or cooperative agreements; they are exempt from many federal procurement laws and regulations). Under current law, federal agencies must report expenditures on federal awards to USAspending.gov with the term federal award defined as federal grants, loans, cooperative agreements, contracts …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 2069 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2069.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-2170",
+      "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Toms River, New Jersey, the Leonard G. 'Bud' Lomell, VA Clinic, and for other purposes.",
+      "status": "law",
+      "law": "Public Law 119-35",
+      "date": "2025-09-05",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 2170 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/2170/all-actions"
+      },
+      "summary": "This act designates the community-based outpatient clinic of the Department of Veterans Affairs in Toms River, New Jersey, as the Leonard G. “Bud” Lomell VA Clinic.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 2170 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2170.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-2196",
+      "title": "National Emergency Medical Services Memorial Extension Act",
+      "status": "law",
+      "law": "Public Law 119-107",
+      "date": "2026-09-11",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 2196 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/2196/all-actions"
+      },
+      "summary": "National Emergency Medical Services Memorial Extension Act This act reauthorizes the National Emergency Medical Services Memorial Foundation to establish in Washington, DC, a monument to commemorate the commitment and service represented by emergency medical services. This authorization expires in seven years.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 2196 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2196.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-2215",
+      "title": "Salem Maritime National Historical Park Redesignation and Boundary Study Act",
+      "status": "law",
+      "law": "Public Law 119-25",
+      "date": "2025-07-15",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 2215 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/2215/all-actions"
+      },
+      "summary": "Salem Maritime National Historical Park Redesignation and Boundary Study Act This act redesignates the Salem Maritime National Historic Site in Massachusetts as the Salem Maritime National Historical Park. In addition, the act directs the Department of the Interior to conduct and report on a boundary study. The study must evaluate the suitability and feasibility of including in the National Park System, as part of the Salem Maritime National Historical Park, sites and resources in the study area associated with its maritime history, coastal defenses, and military history.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 2215 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2215.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-2316",
+      "title": "Wetlands Conservation and Access Improvement Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-40",
+      "date": "2025-11-25",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 2316 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/2316/all-actions"
+      },
+      "summary": "Wetlands Conservation and Access Improvement Act of 2025 This act extends until FY2033 a requirement for the interest earned on certain funds held in the Federal Aid to Wildlife Restoration Fund to be distributed to states for carrying out certain wildlife conservation and restoration programs. Specifically, the act extends the period in which the interest earned on revenue generated from excise taxes on certain firearms, ammunition, and archery equipment must be used for wildlife conservation and restoration programs established under the North American Wetlands Conservation Act. This require …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 2316 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2316.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-2388",
+      "title": "Lower Elwha Klallam Tribe Project Lands Restoration Act",
+      "status": "law",
+      "law": "Public Law 119-128",
+      "date": "2026-10-20",
+      "area": "Native American affairs",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 2388 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/2388/all-actions"
+      },
+      "summary": "Lower Elwha Klallam Tribe Project Lands Restoration Act This act takes approximately 1,082.63 acres of specified lands in Washington into trust for the benefit of the Lower Elwha Klallam Tribe. Land taken into trust shall be part of the tribe's reservation. Further, the act prohibits gaming on the land taken into trust.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 2388 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2388.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-2481",
+      "title": "Romance Scam Prevention Act",
+      "status": "law",
+      "law": "Public Law 119-129",
+      "date": "2026-10-20",
+      "area": "Consumer protection & commerce",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 2481 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/2481/all-actions"
+      },
+      "summary": "Romance Scam Prevention Act This act requires online dating service providers (i.e., mobile applications or websites) to provide users with a fraud ban notification if the user has established an account with the service and received a message through the service from a banned user of the service. The fraud ban notification must include (1) the username or other profile identifier of the banned user and the most recent time when the user who is receiving the notification sent or received a message through the service to or from the banned user, (2) a statement that the banned user may have bee …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 2481 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2481.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-2483",
+      "title": "SUPPORT for Patients and Communities Reauthorization Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-44",
+      "date": "2025-12-01",
+      "area": "Health care",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 2483 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/2483/all-actions"
+      },
+      "summary": "SUPPORT for Patients and Communities Reauthorization Act of 2025 This act reauthorizes and revises programs and activities relating to addressing substance use disorders, overdoses, and mental health. (For additional information on each section of this act, see CRS Report R48864 .) TITLE I--PREVENTION (Sec. 101) This section reauthorizes through FY2030 Centers for Disease Control and Prevention (CDC) programs that provide information, grants, and technical assistance relating to studying and preventing prenatal and postnatal substance use disorders. (Sec. 102) This section reauthorizes through …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 2483 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2483.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-2808",
+      "title": "Homebuyers Privacy Protection Act",
+      "status": "law",
+      "law": "Public Law 119-36",
+      "date": "2025-09-05",
+      "area": "Banking & finance",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 2808 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/2808/all-actions"
+      },
+      "summary": "Homebuyers Privacy Protection Act This act limits the circumstances in which credit reporting agencies may provide consumer credit reports to third parties in connection with residential mortgage transactions. Specifically, the act prohibits a credit reporting agency from providing a consumer's credit report to a third party in connection with a residential mortgage transaction unless the transaction consists of a firm offer of credit or insurance and (1) the third party provides documentation certifying that it has the consumer's consent; or (2) the third party has originated a mortgage on be …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 2808 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2808.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-2815",
+      "title": "Cape Fox Land Entitlement Finalization Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-93",
+      "date": "2026-05-19",
+      "area": "Native American affairs",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 2815 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/2815/all-actions"
+      },
+      "summary": "Cape Fox Land Entitlement Finalization Act of 2025 This act waives a statutory core township selection requirement for the Cape Fox Corporation and allows Cape Fox to receive other lands to fulfill its remaining land entitlement. Cape Fox is an Alaska Native village corporation for the Alaska Native village of Saxman, Alaska. Specifically, the act states that Cape Fox shall not be required to receive its previously selected land of approximately 185 acres located within the township in which the Alaska Native village of Saxman, Alaska, is located. Instead, the act allows Cape Fox to receive la …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 2815 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2815.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-3377",
+      "title": "To authorize the President to award the Medal of Honor to James Capers, Jr., for acts of valor as a member of the Marine Corps during the Vietnam War.",
+      "status": "law",
+      "law": "Public Law 119-1",
+      "date": "2026-03-26",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 3377 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/3377/all-actions"
+      },
+      "summary": "This act authorizes the President to award the Medal of Honor to James Capers, Jr. for his acts of valor as a member of the Marine Corps during the Vietnam War from March 31 through April 3, 1967, for which he was previously awarded the Silver Star.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 3377 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3377.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-3490",
+      "title": "Gerald E. Connolly Esophageal Cancer Awareness Act of 2025",
+      "aka": [
+        "Esophageal Cancer Awareness Act"
+      ],
+      "status": "law",
+      "law": "Public Law 119-96",
+      "date": "2026-06-09",
+      "area": "Government oversight & accountability",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 3490 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/3490/all-actions"
+      },
+      "summary": "Gerald E. Connolly Esophageal Cancer Awareness Act of 2025 This act requires the Government Accountability Office to report to Congress on (1) the impact of esophageal cancer-related health care spending under the Federal Employees Health Benefits Program (FEHBP) for federal employees and retirees diagnosed with esophageal cancer, and (2) how often FEHBP participants with a high risk of esophageal cancer undergo screenings according to established guidelines.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 3490 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3490.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-3497",
+      "title": "Medal of Sacrifice Act",
+      "status": "law",
+      "law": "Public Law 119-94",
+      "date": "2026-05-28",
+      "area": "Criminal justice & policing",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 3497 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/3497/all-actions"
+      },
+      "summary": "Medal of Sacrifice Act of 2025 This act directs the President to issue a medal of sacrifice for eligible law enforcement officers and first responders who are killed in the line of duty. The act also directs the President to establish a commission on the medal of sacrifice and appoint its members. The act sets forth responsibilities of the commission, including to advise on the design of the medal and determine how the medal will be presented. Under the act, eligible law enforcement officers and first responders include federal, state, local, tribal, or territorial law enforcement officers or  …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 3497 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3497.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-3620",
+      "title": "Southcentral Foundation Land Transfer Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-130",
+      "date": "2026-10-20",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 3620 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/3620/all-actions"
+      },
+      "summary": "Southcentral Foundation Land Transfer Act of 2025 This act directs the Department of Health and Human Services (HHS) to convey approximately 3.4 acres in Anchorage, Alaska, to the Southcentral Foundation (SCF) for use in connection with health and social services programs. The conveyance must be made by warranty deed. The conveyance may not (1) require any consideration (such as payment) from the SCF for the property; (2) impose any obligation, term, or condition on the SCF relating to that property; or (3) allow for any U.S. reversionary interest in the property. HHS must be accorded any ease …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 3620 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3620.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-3657",
+      "title": "Hydropower Licensing Transparency Act",
+      "aka": [
+        "Hydropower Relicensing Transparency Act"
+      ],
+      "status": "law",
+      "law": "Public Law 119-112",
+      "date": "2026-09-25",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 3657 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/3657/all-actions"
+      },
+      "summary": "Hydropower Relicensing Transparency Act This bill directs the Federal Energy Regulatory Commission to report annually to Congress on the status of the relicensing process for each application for a renewed hydropower dam license.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 3657 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3657.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-4307",
+      "title": "Enhancing Detection of Human Trafficking Act",
+      "status": "law",
+      "law": "Public Law 119-131",
+      "date": "2026-10-20",
+      "area": "Criminal justice & policing",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 4307 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/4307/all-actions"
+      },
+      "summary": "Enhancing Detection of Human Trafficking Act This act requires the Department of Labor to provide training and education to its employees on how to effectively assist law enforcement in detecting human trafficking. The act directs Labor to determine which employees should receive the training and education based on their official duties. Further, it requires the training and education to include information that is appropriate for the employees' location or environment; that reflects current trends and best practices for the location or environment; and that is relevant to detecting human traf …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 4307 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4307.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-4323",
+      "title": "Trafficking Survivors Relief Act",
+      "status": "law",
+      "law": "Public Law 119-73",
+      "date": "2026-01-23",
+      "area": "Criminal justice & policing",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 4323 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/4323/all-actions"
+      },
+      "summary": "Trafficking Survivors Relief Act This act establishes a process to vacate convictions and expunge arrest records for certain criminal offenses committed by victims of human trafficking that directly result from or relate to having been a trafficking victim. It defines the offenses eligible to be vacated or expunged and sets forth procedures for filing a motion. The Government Accountability Office must assess the impact of this process, including the number of human trafficking survivors who file motions to vacate convictions or expunge records. Under the act, U.S. Attorneys' Offices must repo …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 4323 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4323.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-4446",
+      "title": "Focused Assistance and Skills Training for Veterans’ Employment and Transition Success Act",
+      "aka": [
+        "FAST VETS Act"
+      ],
+      "status": "law",
+      "law": "Public Law 119-72",
+      "date": "2026-01-20",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 4446 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/4446/all-actions"
+      },
+      "summary": "Focused Assistance and Skills Training for Veterans' Employment and Transition Success Act or the FAST VETS Act This act establishes conditions under which a veteran's individualized vocational rehabilitation plan (under the Veteran Readiness and Employment program) must be redeveloped. The program provides job training and employment-related services to veterans with service-connected disabilities. Currently, the Department of Veterans Affairs (VA) must formulate and annually review an individualized vocational rehabilitation plan for veterans who have a serious employment handicap and have a …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 4446 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4446.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-4467",
+      "title": "Vicksburg National Military Park Boundary Modification Act",
+      "status": "law",
+      "law": "Public Law 119-132",
+      "date": "2026-10-20",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 4467 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/4467/all-actions"
+      },
+      "summary": "Vicksburg National Military Park Boundary Modification Act This act directs the Department of the Interior to convey approximately 7 acres of specified land (in two parcels) within the Vicksburg National Military Park to Mississippi for an interpretive center. The conveyed land must facilitate public access to the park, may not be used in a manner that adversely impacts the park's resources or visitor experience, and remains subject to any use restriction that Interior determines is appropriate. Interior must convey the land by quitclaim deed and without consideration, such as payment. Upon th …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 4467 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4467.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-4930",
+      "title": "To expand the sharing of information with respect to suspected violations of intellectual property rights in trade.",
+      "status": "law",
+      "law": "Public Law 119-148",
+      "date": "2026-11-23",
+      "area": "Trade & tariffs",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 4930 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/4930/all-actions"
+      },
+      "summary": "This bill expands the authority of U.S. Customs and Border Protection (CBP) to provide information to certain persons (e.g., trademark or copyright owners) regarding suspected violations of intellectual property rights in trade. Under current law, if CBP suspects that merchandise is being imported in violation of certain trademark and copyright laws, it may request assistance from specified persons when determining whether the merchandise is imported in violation of these laws. To permit the party to conduct examination and testing, CBP must provide them with specified information that appears …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 4930 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4930.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-5284",
+      "title": "Claiming Age Clarity Act",
+      "status": "law",
+      "law": "Public Law 119-144",
+      "date": "2026-11-20",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 5284 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/5284/all-actions"
+      },
+      "summary": "Claiming Age Clarity Act This bill changes certain terms that are used by the Social Security Administration (SSA) to describe the ages at which a worker may claim Social Security retirement benefits. First, the SSA must use minimum monthly benefit age instead of early eligibility age . This refers to the earliest age (62 under current law) at which a worker may claim benefits. (Currently, the benefit amount of a worker who claims benefits early is reduced to account for the longer period during which the worker is expected to receive benefits.) Second, the SSA must use standard monthly benefi …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 5284 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5284.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "area": "Social welfare"
+    },
+    {
+      "id": "119-hr-5334",
+      "title": "SEED Act",
+      "aka": [
+        "Supporting Early-childhood Educators’ Deductions Act",
+        "Lindsey O. Graham Sanctioning Russia and Iran Act of 2026"
+      ],
+      "status": "law",
+      "law": "Public Law 119-111",
+      "date": "2026-09-18",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 5334 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/5334/all-actions"
+      },
+      "summary": "Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 This act imposes a variety of sanctions, tariffs, and prohibitions related to Russia, extends an Iran-related sanctions law, and expands a tax deduction for teacher expenses to include early childhood educators. DIVISION A--LINDSEY O. GRAHAM SANCTIONING RUSSIA AND IRAN ACT OF 2026 TITLE I--SANCTIONS WITH RESPECT TO THE RUSSIAN FEDERATION Under the act, the President must impose visa- and property-blocking sanctions on specified persons (individuals and entities) such as the Russian president and certain Russian military commanders. The  …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 5334 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5334.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-5345",
+      "title": "Improving Social Security’s Service to Victims of Identity Theft Act",
+      "status": "law",
+      "law": "Public Law 119-119",
+      "date": "2026-10-07",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 5345 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/5345/all-actions"
+      },
+      "summary": "Improving Social Security's Service to Victims of Identity Theft Act This act requires the Social Security Administration to provide a single point of contact for any individual whose Social Security number has been misused or whose Social Security card has been lost in transport. The point of contact must track cases to completion and coordinate with other units to resolve issues as quickly as possible. The point of contact must consist of a team or subset of specially trained employees. Staffing may change provided there are procedures in place to ensure continuity of records and notify affe …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 5345 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5345.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "area": "Social welfare"
+    },
+    {
+      "id": "119-hr-5366",
+      "title": "Doug LaMalfa Federal Disaster Tax Relief Certainty Act",
+      "aka": [
+        "Federal Disaster Tax Relief Act of 2025"
+      ],
+      "status": "law",
+      "law": "Public Law 119-108",
+      "date": "2026-09-11",
+      "area": "Budget & fiscal policy",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 5366 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/5366/all-actions"
+      },
+      "summary": "Doug LaMalfa Federal Disaster Tax Relief Certainty Act This act extends the federal tax deduction for qualified disaster-related personal casualty losses and the exclusion from gross income of qualified wildfire relief payments. Under current law, unreimbursed personal casualty losses arising in a qualified disaster area (qualified disaster-related personal casualty losses) are deductible (as an itemized tax deduction or as part of the standard tax deduction) if such losses exceed $500 per casualty. A qualified disaster area is an area with respect to which a major disaster has been declared d …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 5366 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5366.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-6380",
+      "title": "Chiricahua National Park Act",
+      "status": "law",
+      "law": "Public Law 119-133",
+      "date": "2026-10-20",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 6380 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/6380/all-actions"
+      },
+      "summary": "Chiricahua National Park Act This act redesignates the Chiricahua National Monument in Arizona as the Chiricahua National Park. The act directs the National Park Service (NPS) to (1) ensure the protection of traditional cultural and religious sites in the park, and (2) provide access to those sites by members of Indian tribes for traditional cultural and customary uses. Upon the request of an Indian tribe, the NPS may temporarily close to general public use one or more specific areas of the park to protect traditional cultural and customary uses in the area by members of the tribe. The closure …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 6380 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6380.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-6500",
+      "title": "Continuing Appropriations and Extensions Act, 2027",
+      "aka": [
+        "AGOA Extension Act",
+        "Continuing Appropriations Act, 2027",
+        "Surface Transportation Extension Act of 2026"
+      ],
+      "status": "law",
+      "law": "Public Law 119-103",
+      "date": "2026-09-02",
+      "area": "Budget & fiscal policy",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 6500 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/6500/all-actions"
+      },
+      "summary": "Continuing Appropriations and Extensions Act, 2027 This act provides continuing FY2027 appropriations for federal agencies through December 11, 2026, and extends various expiring programs and authorities. DIVISION A--CONTINUING APPROPRIATIONS ACT, 2027 Continuing Appropriations Act, 2027 This division provides continuing FY2027 appropriations to federal agencies through the earlier of December 11, 2026, or the enactment of the applicable appropriations act. It is known as a continuing resolution (CR) and prevents a government shutdown that would otherwise occur if the FY2027 appropriations bil …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 6500 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6500.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-6644",
+      "title": "21st Century ROAD to Housing Act",
+      "aka": [
+        "Housing for the 21st Century Act"
+      ],
+      "status": "law",
+      "law": "Public Law 119-101",
+      "date": "2026-07-11",
+      "area": "Housing",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 6644 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/6644/all-actions"
+      },
+      "summary": "21st Century ROAD to Housing Act This act establishes and modifies various federal housing programs. TITLE I--OPPORTUNITIES FOR HOUSING (Sec. 101) This section requires the Department of Housing and Urban Development (HUD) to review the performance of organizations that receive grants to provide housing counseling services. Such review may take into account the performance of individual counselors. HUD may terminate assistance for such organizations that are not in compliance with the program's requirements. (Sec. 102) This section requires HUD to establish best practices and provide technical …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 6644 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6644.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-6938",
+      "title": "Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026",
+      "aka": [
+        "Commerce, Justice, Science, and Related Agencies Appropriations Act, 2026",
+        "Science Appropriations Act, 2026",
+        "Department of Justice Appropriations Act, 2026",
+        "Department of Commerce Appropriations Act, 2026",
+        "Energy and Water Development and Related Agencies Appropriations Act, 2026",
+        "Department of the Interior, Environment, and Related Agencies Appropriations Act, 2026"
+      ],
+      "status": "law",
+      "law": "Public Law 119-74",
+      "date": "2026-01-23",
+      "area": "Budget & fiscal policy",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 6938 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/6938/all-actions"
+      },
+      "summary": "Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026 This bill provides FY2026 appropriations to several federal departments and agencies for activities and programs related to commerce, law enforcement, science, energy and water development, public lands, and the environment. Specifically, the bill includes 3 of the 12 regular FY2026 appropriations bills: the Commerce, Justice, Science, and Related Agencies Appropriations Act, 2026; the Energy and Water Development and Related Agencies Appropriations Act, 2026; and the Department of t …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 6938 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6938.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-7022",
+      "title": "Mystic Alerts Act",
+      "status": "law",
+      "law": "Public Law 119-136",
+      "date": "2026-10-22",
+      "area": "Technology & industrial policy",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 7022 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/7022/all-actions"
+      },
+      "summary": "Mystic Alerts Act This bill provides for wireless emergency alerts to be transmitted to mobile devices via satellite. (Currently, wireless emergency alerts are sent via terrestrial mobile networks to individual devices in geographically targeted areas. Commercial mobile service providers are not required to participate; only devices connected to a participating service provider’s network receive alerts.) Under the bill, commercial mobile service providers that participate in the wireless emergency alerts system must give notice to the Federal Communications Commission (FCC) indicating whether  …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 7022 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7022.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-7147",
+      "title": "Homeland Security and Further Additional Continuing Appropriations Act, 2026.",
+      "aka": [
+        "Department of Homeland Security Appropriations Act, 2026",
+        "Further Additional Continuing Appropriations Act, 2026"
+      ],
+      "status": "law",
+      "law": "Public Law 119-86",
+      "date": "2026-04-30",
+      "area": "Budget & fiscal policy",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 7147 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/7147/all-actions"
+      },
+      "summary": "Homeland Security and Further Additional Continuing Appropriations Act, 2026 This act provides FY2026 appropriations for agencies and offices within the Department of Homeland Security (DHS) except for (1) U.S. Immigration and Customs Enforcement (ICE), and (2) the U.S. Border Patrol. The act also includes provisions that approve obligations and provide for back pay related to the partial DHS shutdown that began on February 14, 2026, due to a lapse in appropriations for DHS. (Sec. 3) This section provides that references to this Act included in any division of this act refer only to the provis …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 7147 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7147.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-7194",
+      "title": "Nicholas Dockery Medal of Honor Act",
+      "aka": [
+        "Kareem N. Dockery Medal of Honor Act"
+      ],
+      "status": "law",
+      "law": "Public Law 119-2",
+      "date": "2026-03-26",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 7194 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/7194/all-actions"
+      },
+      "summary": "Nicholas Dockery Medal of Honor Act This bill authorizes the President to award the Medal of Honor to Nicholas Dockery (formerly known as Kareem N. Dockery), for his acts of valor on October 2, 2012, as a member of the Army while serving in Afghanistan, for which he was previously awarded the Silver Star.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 7194 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7194.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-7211",
+      "title": "To authorize the President to award the Medal of Honor to John W. Ripley for acts of valor during the Vietnam War, and for other purposes.",
+      "status": "law",
+      "law": "Public Law 119-81",
+      "date": "2026-03-26",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 7211 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/7211/all-actions"
+      },
+      "summary": "This bill authorizes the President to award the Medal of Honor to John W. Ripley for his acts of valor on April 2, 1972, as a member of the Marine Corps during the Vietnam War, for which he was previously awarded the Navy Cross.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 7211 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7211.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-7250",
+      "title": "To reauthorize the Fort Peck Reservation Rural Water System Act of 2000.",
+      "status": "law",
+      "law": "Public Law 119-113",
+      "date": "2026-09-25",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 7250 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/7250/all-actions"
+      },
+      "summary": "This act reauthorizes through FY2028 the planning, design, and construction of the Assiniboine and Sioux Rural Water System and the Dry Prairie Rural Water System, both located in Montana.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 7250 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7250.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "area": "Infrastructure & transportation"
+    },
+    {
+      "id": "119-hr-7730",
+      "title": "Bankruptcy Threshold Adjustment Act",
+      "status": "law",
+      "law": "Public Law 119-142",
+      "date": "2026-11-10",
+      "area": "Banking & finance",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 7730 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/7730/all-actions"
+      },
+      "summary": "Bankruptcy Threshold Adjustment Act This act restores changes that expired in 2024 applicable to debt limits for Subchapter V (small business reorganization) and Chapter 13 (the wage earner's plan) bankruptcies. Specifically, the act increases the debt limit under Subchapter V from approximately $3.4 million to $7.5 million and increases the cumulative debt limit under Chapter 13 from approximately $2.1 million to $2.75 million. The act also applies both secured and unsecured debt towards the Chapter 13 limit. (Currently, separate limits apply to secured and unsecured debt under Chapter 13 ban …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 7730 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7730.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-7831",
+      "title": "License to Drill Act",
+      "status": "law",
+      "law": "Public Law 119-134",
+      "date": "2026-10-20",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 7831 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/7831/all-actions"
+      },
+      "summary": "License to Drill Act This act extends through FY2037 the Bureau of Land Management’s (BLM’s) authority to collect oil and gas permit processing fees. For each new permit application, BLM collects a fee that is transferred to the BLM Permit Processing Improvement Fund. (Under current law, the fees are authorized through FY2026.)",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 7831 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7831.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-8205",
+      "title": "Accelerating Access to Critical Therapies for ALS Reauthorization Act of 2026",
+      "status": "law",
+      "law": "Public Law 119-138",
+      "date": "2026-11-03",
+      "area": "Health care",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 8205 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/8205/all-actions"
+      },
+      "summary": "Accelerating Access to Critical Therapies for ALS Reauthorization Act of 2026 This act reauthorizes through FY2031 and revises programs that support research and development of drugs and other therapies to address amyotrophic lateral sclerosis (also known as ALS or Lou Gehrig's disease) and other neurodegenerative diseases. The act reauthorizes grants from the National Institutes of Health (NIH) for scientific research on investigational drugs to prevent or treat ALS for individuals not otherwise eligible for clinical trials, grants from the Food and Drug Administration (FDA) for research and  …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 8205 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8205.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-8322",
+      "title": "To amend the FISA Amendments Act of 2008 to extend the authorities of title VII of the Foreign Intelligence Surveillance Act of 1978 through April 30, 2026, and for other purposes.",
+      "status": "law",
+      "law": "Public Law 119-84",
+      "date": "2026-04-18",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 8322 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/8322/all-actions"
+      },
+      "summary": "This act extends the authorities of Title VII of the Foreign Intelligence Surveillance Act (FISA) until April 30, 2026. The act also extends certain transition procedures that become effective in the event that the authorities of Title VII expire. Under these transition procedures, any order, authorization, or directive in effect when Title VII expires continues in effect until the expiration date of such order, authorization, or directive. Title VII of FISA generally addresses electronic surveillance and other methods of acquiring foreign intelligence information that are directed at targets  …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 8322 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8322.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-8352",
+      "title": "Criminal History Access Act of 2026",
+      "status": "law",
+      "law": "Public Law 119-145",
+      "date": "2026-11-20",
+      "area": "Government oversight & accountability",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 8352 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/8352/all-actions"
+      },
+      "summary": "Criminal History Access Act of 2026 This act authorizes a new type of entity—peace officer standards and training agencies—to access criminal history record information maintained by the Federal Bureau of Investigation. The term peace officer standards and training agency means an agency of a state, the District of Columbia, or a U.S. territory that is authorized to set standards for the hiring, training, ethical conduct, and retention of its law enforcement officers through certification, licensing, or other similar qualification processes.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 8352 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8352.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-8552",
+      "title": "Veterans’ Compensation Cost-of-Living Adjustment Act of 2026",
+      "status": "law",
+      "law": "Public Law 119-149",
+      "date": "2026-11-23",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 8552 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/8552/all-actions"
+      },
+      "summary": "Veterans' Compensation Cost-of-Living Adjustment Act of 2026 This bill requires the Department of Veterans Affairs (VA) to increase the amounts payable for wartime disability compensation, additional compensation for dependents, the clothing allowance for certain disabled veterans, and dependency and indemnity compensation for surviving spouses and children. Specifically, the VA must increase the amounts by the same percentage as the cost-of-living increase in benefits for Social Security recipients that is effective on December 1, 2026. The act requires the VA to publish the amounts payable,  …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 8552 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8552.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-10159",
+      "title": "To authorize the Secretary of the Army to convey to the State of North Carolina a certain parcel of real property located at Fort Bragg, North Carolina, on which the State shall construct a veterans’ State home, and for other purposes.",
+      "status": "law",
+      "law": "Public Law 119-146",
+      "date": "2026-11-20",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 10159 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/10159/all-actions"
+      },
+      "summary": "This act authorizes the Department of the Army to transfer, without compensation or other consideration, all right, title, and interest to a specified 20-acre parcel of land on Fort Bragg to the State of North Carolina for the purpose of constructing a state home under the jurisdiction of the North Carolina Department of Military and Veterans Affairs. (A state home is a home established by a state for veterans who are disabled by age, disease, or otherwise and are incapable of earning a living because of such disability. The term also includes a home that furnishes nursing home care for vetera …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 10159 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10159.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-10167",
+      "title": "Common Cents Act",
+      "status": "law",
+      "law": "Public Law 119-143",
+      "date": "2026-11-20",
+      "area": "Banking & finance",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 10167 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/10167/all-actions"
+      },
+      "summary": "Common Cents Act This act ends the production of the penny for general circulation, requires rounding to an amount divisible by five for the payment or transfer of cash, and allows the nickel to be composed of different material. The Department of the Treasury must stop producing the penny, except to meet collector needs. The penny shall continue to be legal tender. Any person selling goods or services in a cash transaction, entering into other transfers of cash, or paying cash wages to an employee must round the payment up or down in accordance with the act. The act also allows Treasury to di …",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 10167 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10167.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-2",
+      "title": "Secure America Act",
+      "status": "law",
+      "law": "Public Law 119-98",
+      "date": "2026-06-10",
+      "area": "Immigration & border",
+      "statusSrc": {
+        "t": "Congress.gov: S. 2 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/2/all-actions"
+      },
+      "summary": "Secure America Act This act provides $70 billion in funding to the Department of Homeland Security (DHS), U.S. Customs and Border Protection (CBP), and U.S. Immigration and Customs Enforcement (ICE) through FY2029 for immigration enforcement, border security, and related activities. It is known as a reconciliation bill and includes legislation submitted by certain congressional committees pursuant to provisions in the FY2026 congressional budget resolution ( S. Con. Res. 33 ) that directed the committees to submit legislation to the House or Senate Budget Committee that will increase the defic …",
+      "summarySrc": {
+        "t": "CRS summary of S. 2 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-32",
+      "title": "LACA",
+      "aka": [
+        "Local Access to Courts Act"
+      ],
+      "status": "law",
+      "law": "Public Law 119-109",
+      "date": "2026-09-16",
+      "area": "Government oversight & accountability",
+      "statusSrc": {
+        "t": "Congress.gov: S. 32 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/32/all-actions"
+      },
+      "summary": "Local Access to Courts Act or LACA This act adds College Station to the list of places where court must be held in the Galveston Division of the Southern District of Texas. Additionally, the act adds El Centro to the list of places where court must be held in the Southern District of California.",
+      "summarySrc": {
+        "t": "CRS summary of S. 32 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s32.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-98",
+      "title": "Rural Broadband Protection Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-89",
+      "date": "2026-05-11",
+      "area": "Technology & industrial policy",
+      "statusSrc": {
+        "t": "Congress.gov: S. 98 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/98/all-actions"
+      },
+      "summary": "Rural Broadband Protection Act of 2025 This act requires the Federal Communications Commission (FCC) to vet the qualifications of applicants for certain funding programs that support affordable broadband deployment in high-cost areas (e.g., rural communities). Specifically, the FCC must develop a vetting process for applicants seeking funding under high-cost universal service programs for the deployment of a broadband-capable network and the provision of supported services over the network. The FCC must require applicants to submit a proposal that contains sufficient detail and documentation f …",
+      "summarySrc": {
+        "t": "CRS summary of S. 98 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s98.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-146",
+      "title": "Tools to Address Known Exploitation by Immobilizing Technological Deepfakes on Websites and Networks Act",
+      "aka": [
+        "TAKE IT DOWN Act"
+      ],
+      "status": "law",
+      "law": "Public Law 119-12",
+      "date": "2025-05-19",
+      "area": "Technology & industrial policy",
+      "statusSrc": {
+        "t": "Congress.gov: S. 146 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/146/all-actions"
+      },
+      "summary": "Tools to Address Known Exploitation by Immobilizing Technological Deepfakes on Websites and Networks Act or the TAKE IT DOWN Act This act generally prohibits the nonconsensual online publication of intimate visual depictions of individuals, both authentic and computer-generated, and requires certain online platforms (e.g., social media platforms) to promptly remove such depictions upon receiving notice of their existence. Specifically, the act prohibits the online publication of intimate visual depictions of an adult subject where publication is intended to cause or does cause harm to the subj …",
+      "summarySrc": {
+        "t": "CRS summary of S. 146 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s146.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-160",
+      "title": "Aerial Firefighting Enhancement Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-18",
+      "date": "2025-06-12",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: S. 160 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/160/all-actions"
+      },
+      "summary": "Aerial Firefighting Enhancement Act of 2025 This act reauthorizes the Department of Defense to sell its excess aircraft and aircraft parts that are acceptable for commercial sale for wildfire suppression purposes. Such authority begins June 12, 2025, and ends October 1, 2035. The act also provides that such aircraft may be used to deliver water by air in order to suppress wildfire (the previous authority only provided for the delivery of fire retardant). The act removes the previous limitation on providing international wildfire suppression assistance with such purchased aircraft.",
+      "summarySrc": {
+        "t": "CRS summary of S. 160 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s160.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-195",
+      "title": "American Music Tourism Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-121",
+      "date": "2026-10-09",
+      "statusSrc": {
+        "t": "Congress.gov: S. 195 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/195/all-actions"
+      },
+      "summary": "American Music Tourism Act of 2025 This act directs the National Travel and Tourism Office (NTTO) of the Department of Commerce to promote tourism to music-related and sports attractions. The act requires NTTO to promote domestic and international travel and tourism to U.S. music festivals, concert venues, and other music-related attractions and locations. The act also expands NTTO's current mandate to facilitate sports and recreation events and activities to include the promotion of international travel and tourism to such activities in the United States. NTTO must report its activities and f …",
+      "summarySrc": {
+        "t": "CRS summary of S. 195 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s195.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "area": "Arts & culture"
+    },
+    {
+      "id": "119-s-201",
+      "title": "ACES Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-32",
+      "date": "2025-08-14",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: S. 201 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/201/all-actions"
+      },
+      "summary": "ACES Act of 2025 This act requires the Department of Veterans Affairs to enter into an agreement with the National Academies of Sciences, Engineering, and Medicine to study and report on the prevalence and mortality of cancers among veterans who served on active duty as aircrew members and regularly flew in fixed-wing aircraft.",
+      "summarySrc": {
+        "t": "CRS summary of S. 201 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s201.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-216",
+      "title": "Save Our Seas 2.0 Amendments Act",
+      "status": "law",
+      "law": "Public Law 119-65",
+      "date": "2025-12-26",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: S. 216 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/216/all-actions"
+      },
+      "summary": "Save Our Seas 2.0 Amendments Act This bill reauthorizes and modifies administration of Marine Debris Program (MDP) activities and the Marine Debris Foundation. (The program and the foundation support efforts to assess, prevent, and otherwise address marine debris and its adverse impacts on the U.S. economy, the marine environment, and navigation safety.) First, the bill reauthorizes the National Oceanic and Atmospheric Administration's (NOAA's) Marine Debris Program through FY2029. The bill authorizes NOAA to provide contributions for MDP project costs on an in-kind basis in an amount that NOA …",
+      "summarySrc": {
+        "t": "CRS summary of S. 216 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s216.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-222",
+      "title": "Whole Milk for Healthy Kids Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-69",
+      "date": "2026-01-14",
+      "statusSrc": {
+        "t": "Congress.gov: S. 222 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/222/all-actions"
+      },
+      "summary": "Whole Milk for Healthy Kids Act of 2025 This act revises requirements for milk provided by the National School Lunch Program of the Department of Agriculture (USDA) to allow schools to offer students whole and reduced-fat milk. The act also requires that local school food service personnel receive annual training and certification on food allergies. The act permits schools to offer students whole, reduced-fat (2%), low-fat (1%), and fat-free flavored and unflavored milk. The milk that is offered may be organic or nonorganic. Currently, USDA regulations require milk to be fat-free or low-fat an …",
+      "summarySrc": {
+        "t": "CRS summary of S. 222 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s222.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "area": "Agriculture & food"
+    },
+    {
+      "id": "119-s-240",
+      "title": "Crow Tribe Water Rights Settlement Amendments Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-122",
+      "date": "2026-10-15",
+      "area": "Native American affairs",
+      "statusSrc": {
+        "t": "Congress.gov: S. 240 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/240/all-actions"
+      },
+      "summary": "Crow Tribe Water Rights Settlement Amendments Act of 2025 This act revises the water rights settlement agreement entered into by the Crow Tribe of Montana and Montana. The Crow Tribe Water Rights Settlement Act of 2010 ratified, authorized, and confirmed the water rights compact between the tribe and Montana. Among other provisions, this settlement act authorized the Bureau of Reclamation to plan, design and construct the following two major projects on the Crow Reservation: (1) the rehabilitation and improvement of the Crow Irrigation Project; and (2) the planning, design, and construction of …",
+      "summarySrc": {
+        "t": "CRS summary of S. 240 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s240.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-254",
+      "title": "ARTIST Act",
+      "aka": [
+        "Alaska’s Right to Ivory Sales and Tradition Act"
+      ],
+      "status": "law",
+      "law": "Public Law 119-99",
+      "date": "2026-06-12",
+      "area": "Native American affairs",
+      "statusSrc": {
+        "t": "Congress.gov: S. 254 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/254/all-actions"
+      },
+      "summary": "Alaska’s Right to Ivory Sales and Tradition Act or the ARTIST Act This act prohibits states from imposing bans on marine mammal products produced by Alaska Natives. Specifically, states may not prohibit the interstate commerce, importation, sale, transfer, trade, barter, or possession of marine mammal ivory, marine mammal bone, or baleen legally produced by an Alaska Native as an authentic Alaska Native article of handicrafts and clothing.",
+      "summarySrc": {
+        "t": "CRS summary of S. 254 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s254.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-260",
+      "title": "Bottles and Breastfeeding Equipment Screening Enhancement Act",
+      "status": "law",
+      "law": "Public Law 119-41",
+      "date": "2025-11-25",
+      "area": "Infrastructure & transportation",
+      "statusSrc": {
+        "t": "Congress.gov: S. 260 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/260/all-actions"
+      },
+      "summary": "Bottles and Breastfeeding Equipment Screening Enhancement Act This bill directs the Transportation Security Administration to issue or update guidance to minimize the risk for contamination of breast milk, baby formula, purified deionized water for infants, juice, and related products that are subject to re-screening or additional screening, including by ensuring adherence to hygienic standards. Related products include ice packs, freezer packs, frozen gel packs, and other accessories required to cool breast milk, baby formula, and juice. In addition, the bill directs the Department of Homelan …",
+      "summarySrc": {
+        "t": "CRS summary of S. 260 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s260.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-269",
+      "title": "Ending Improper Payments to Deceased People Act",
+      "status": "law",
+      "law": "Public Law 119-77",
+      "date": "2026-02-10",
+      "statusSrc": {
+        "t": "Congress.gov: S. 269 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/269/all-actions"
+      },
+      "summary": "Ending Improper Payments to Deceased People Act This act permanently allows the Department of the Treasury to access certain death records maintained by the Social Security Administration (SSA) to help prevent and recover improper payments (e.g., payments to deceased individuals). The act also establishes evidentiary requirements the SSA must meet before identifying an individual as deceased. Current law requires the SSA to share its Death Master File with the Do Not Pay system maintained by Treasury for three years. The act makes this requirement permanent. Treasury must enter into an agreeme …",
+      "summarySrc": {
+        "t": "CRS summary of S. 269 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s269.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "area": "Social welfare"
+    },
+    {
+      "id": "119-s-283",
+      "title": "Illegal Red Snapper and Tuna Enforcement Act",
+      "status": "law",
+      "law": "Public Law 119-123",
+      "date": "2026-10-15",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: S. 283 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/283/all-actions"
+      },
+      "summary": "Illegal Red Snapper and Tuna Enforcement Act This act directs the National Oceanic and Atmospheric Administration (NOAA) and the National Institute of Standards and Technology (NIST) to jointly develop a standard methodology for identifying the country of origin of seafood to support enforcement against illegal, unreported, and unregulated fishing (IUU fishing) and seafood fraud. NOAA and NIST must consult with U.S. Customs and Border Protection and the Coast Guard in developing the methodology, which must use chemical analysis to identify the country of origin of seafood. The methodology must …",
+      "summarySrc": {
+        "t": "CRS summary of S. 283 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s283.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-284",
+      "title": "Congressional Award Program Reauthorization Act",
+      "status": "law",
+      "law": "Public Law 119-66",
+      "date": "2025-12-26",
+      "statusSrc": {
+        "t": "Congress.gov: S. 284 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/284/all-actions"
+      },
+      "summary": "Congressional Award Program Reauthorization Act This act reauthorizes through FY2028 the Congressional Award Board, the board that administers the Congressional Award Program, and modifies program medals. (The program, established by law in 1979, awards medals to youth ages 14 to 23 who satisfy standards of achievement set by the board. The program aims to promote initiative, achievement, and excellence among youth in the areas of public service, personal development, and physical fitness.) The act removes a requirement for program medals to consist of gold-plate over bronze, rhodium over bron …",
+      "summarySrc": {
+        "t": "CRS summary of S. 284 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s284.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "area": "Government oversight & accountability"
+    },
+    {
+      "id": "119-s-307",
+      "title": "Prison Staff Safety Enhancement Act",
+      "status": "law",
+      "law": "Public Law 119-110",
+      "date": "2026-09-16",
+      "area": "Criminal justice & policing",
+      "statusSrc": {
+        "t": "Congress.gov: S. 307 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/307/all-actions"
+      },
+      "summary": "Prison Staff Safety Enhancement Act This act establishes requirements for the Department of Justice (DOJ) and component agencies to assess and respond to incidents of sexual harassment and sexual assault by incarcerated individuals against Bureau of Prisons (BOP) staff. Specifically, the act requires DOJ to adopt national standards for the prevention, reduction, and punishment of sexual harassment and sexual assault by incarcerated individuals against correctional officers or other employees of the BOP. Additionally, the act requires the BOP to fully implement the recommendations of the DOJ In …",
+      "summarySrc": {
+        "t": "CRS summary of S. 307 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s307.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-331",
+      "title": "HALT Fentanyl Act",
+      "aka": [
+        "Halt All Lethal Trafficking of Fentanyl Act"
+      ],
+      "status": "law",
+      "law": "Public Law 119-26",
+      "date": "2025-07-16",
+      "area": "Criminal justice & policing",
+      "statusSrc": {
+        "t": "Congress.gov: S. 331 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/331/all-actions"
+      },
+      "summary": "Halt All Lethal Trafficking of Fentanyl Act or the HALT Fentanyl Act This act permanently places fentanyl-related substances as a class into schedule I of the Controlled Substances Act. A schedule I controlled substance is a drug, substance, or chemical that has a high potential for abuse; has no currently accepted medical value; and is subject to regulatory controls and administrative, civil, and criminal penalties under the Controlled Substances Act. Under the act, offenses involving fentanyl-related substances are triggered by the same quantity thresholds and subject to the same penalties a …",
+      "summarySrc": {
+        "t": "CRS summary of S. 331 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s331.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-356",
+      "title": "Secure Rural Schools Reauthorization Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-58",
+      "date": "2025-12-18",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: S. 356 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/356/all-actions"
+      },
+      "summary": "Secure Rural Schools Reauthorization Act of 2025 This act extends and modifies the Secure Rural Schools (SRS) program, under which states and counties containing certain federal land may receive payments from the Forest Service or the Bureau of Land Management (BLM) for schools, roads, and certain other municipal services. The act modifies the SRS program, including by extending payments made to states and counties containing federal land through FY2026, providing lapsed payments for FY2024 and FY2025, extending the authority of counties to initiate projects using such funds through FY2028, an …",
+      "summarySrc": {
+        "t": "CRS summary of S. 356 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s356.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-423",
+      "title": "Improving Veterans’ Experience Act of 2025",
+      "aka": [
+        "PRO Veterans Act of 2025",
+        "Protecting Regular Order for Veterans Act of 2025"
+      ],
+      "status": "law",
+      "law": "Public Law 119-33",
+      "date": "2025-08-14",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: S. 423 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/423/all-actions"
+      },
+      "summary": "This bill requires the Department of Veterans Affairs (VA) to provide quarterly budget briefings to Congress, prohibits the VA from providing specified pay incentives to senior-level employees, and establishes an office to carry out customer service initiatives of the VA. Protecting Regular Order for Veterans Act of 2025 or the PRO Veterans Act of 2025 (Sec. 1) This section requires the VA to provide quarterly budget briefings to Congress, which must include information on any budget shortfalls the VA may be experiencing. The VA must present its plans to address or mitigate shortfalls during s …",
+      "summarySrc": {
+        "t": "CRS summary of S. 423 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s423.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-550",
+      "title": "A bill to provide for the equitable settlement of certain Indian land disputes regarding land in Illinois, and for other purposes.",
+      "status": "law",
+      "law": "Public Law 119-114",
+      "date": "2026-09-25",
+      "area": "Native American affairs",
+      "statusSrc": {
+        "t": "Congress.gov: S. 550 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/550/all-actions"
+      },
+      "summary": "This act confers jurisdiction to the U.S. Court of Federal Claims for the Miami Tribe of Oklahoma's land claim arising under the Treaty of Grouseland. The court must render judgement without regard to the statute of limitations or any delay-based defense. This jurisdiction expires unless such a claim is filed within one year. All other claims, including any future claims, of the tribe to land in Illinois are extinguished.",
+      "summarySrc": {
+        "t": "CRS summary of S. 550 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s550.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-603",
+      "title": "A bill to designate the General George C. Marshall House, in the Commonwealth of Virginia, as an affiliated area of the National Park System, and for other purposes.",
+      "status": "law",
+      "law": "Public Law 119-115",
+      "date": "2026-09-25",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: S. 603 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/603/all-actions"
+      },
+      "summary": "This act establishes the General George C. Marshall House in Leesburg, Virginia, as an affiliated area of the National Park System to promote public appreciation of the historic contributions made by George Catlett Marshall, Jr. (George Catlett Marshall, Jr. served as Army Chief of Staff during World War II, and later as Secretary of State, president of the American Red Cross, and Secretary of Defense.) The act designates the George C. Marshall International Center as the management entity for the affiliated area. The Department of the Interior must enter into an agreement with the center that …",
+      "summarySrc": {
+        "t": "CRS summary of S. 603 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s603.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-616",
+      "title": "Foundation of the Federal Bar Association Charter Amendments Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-57",
+      "date": "2025-12-12",
+      "area": "Government oversight & accountability",
+      "statusSrc": {
+        "t": "Congress.gov: S. 616 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/616/all-actions"
+      },
+      "summary": "Foundation of the Federal Bar Association Charter Amendments Act of 2025 This act revises the federal charter for the Foundation of the Federal Bar Association to shift authority from the charter to the bylaws. Specifically, it makes the following changes: removes the requirement for the foundation to be incorporated and domiciled in the District of Columbia; requires the board of directors to decide, and specify in the bylaws, the location of the principal office; specifies that the bylaws—not the charter—must provide for the terms of membership, the responsibilities of the board of directors …",
+      "summarySrc": {
+        "t": "CRS summary of S. 616 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s616.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-629",
+      "title": "Emergency Conservation Program Improvement Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-102",
+      "date": "2026-07-12",
+      "statusSrc": {
+        "t": "Congress.gov: S. 629 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/629/all-actions"
+      },
+      "summary": "Emergency Conservation Program Improvement Act of 2025 This act revises the Emergency Conservation Program (ECP) and the Emergency Forest Restoration Program (EFRP) to expand eligibility for payments to agricultural producers and owners of forest land impacted by natural disasters. The act also provides additional options to receive an advance on cost-sharing payments before carrying out emergency measures. The act expands advance ECP payments to include the replacement, repair, or restoration of farmland or conservation structures requiring an immediate response. Producers may receive an adva …",
+      "summarySrc": {
+        "t": "CRS summary of S. 629 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s629.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "area": "Agriculture & food"
+    },
+    {
+      "id": "119-s-723",
+      "title": "Tribal Trust Land Homeownership Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-88",
+      "date": "2026-05-04",
+      "area": "Native American affairs",
+      "statusSrc": {
+        "t": "Congress.gov: S. 723 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/723/all-actions"
+      },
+      "summary": "Tribal Trust Land Homeownership Act of 2025 This act sets forth requirements for the processing of a proposed residential leasehold mortgage, business leasehold mortgage, land mortgage, or right-of-way document by the Bureau of Indian Affairs (BIA). The BIA must notify lenders upon receipt of such documentation, perform a preliminary review of such documents not later than 10 days after receipt, and approve or disapprove of such documents within 20 or 30 days, depending on the type of application. Additionally, the act sets forth requirements for the BIA regarding (1) response times for the co …",
+      "summarySrc": {
+        "t": "CRS summary of S. 723 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s723.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-759",
+      "title": "Modernizing Access to Our Public Oceans Act",
+      "status": "law",
+      "law": "Public Law 119-116",
+      "date": "2026-09-25",
+      "area": "Infrastructure & transportation",
+      "statusSrc": {
+        "t": "Congress.gov: S. 759 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/759/all-actions"
+      },
+      "summary": "Modernizing Access to Our Public Oceans Act This act directs the National Oceanic and Atmospheric Administration (NOAA) to standardize and publish geospatial data related to public recreational use of federal waterways (e.g., boating and fishing). Under the act, NOAA must consult with relevant stakeholders (including state and local governments, Indian tribes, and Native Hawaiian organizations) to develop and adopt standards for the coordination and dissemination of geospatial data relating to fishing restrictions and recreational vessels' use of federal waterways, including the exclusive econ …",
+      "summarySrc": {
+        "t": "CRS summary of S. 759 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s759.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-766",
+      "title": "Billion Dollar Boondoggle Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-120",
+      "date": "2026-10-07",
+      "area": "Government oversight & accountability",
+      "statusSrc": {
+        "t": "Congress.gov: S. 766 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/766/all-actions"
+      },
+      "summary": "Billion Dollar Boondoggle Act This act requires the Office of Management and Budget (OMB) to collect information from federal agencies and report to Congress regarding projects that are behind schedule or have expenditures that have exceeded the original cost estimate. Specifically, the act requires OMB to issue guidance directing federal agencies to annually submit specified information to OMB regarding certain federally funded projects that (1) are more than five years behind schedule, or (2) have expenditures that are at least $1 billion more than the original cost estimate for the project. …",
+      "summarySrc": {
+        "t": "CRS summary of S. 766 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s766.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-858",
+      "title": "Hershel ‘Woody' Williams National Medal of Honor Monument Location Act",
+      "status": "law",
+      "law": "Public Law 119-104",
+      "date": "2026-09-10",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: S. 858 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/858/all-actions"
+      },
+      "summary": "Hershel \"Woody\" Williams National Medal of Honor Monument Location Act This act requires the authorized monument honoring Medal of Honor recipients to be located within the Reserve (the great cross-axis of the National Mall, which generally extends from the Capitol to the Lincoln Memorial and from the White House to the Jefferson Memorial).",
+      "summarySrc": {
+        "t": "CRS summary of S. 858 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s858.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-1003",
+      "title": "Lulu’s Law",
+      "status": "law",
+      "law": "Public Law 119-100",
+      "date": "2026-06-26",
+      "area": "Technology & industrial policy",
+      "statusSrc": {
+        "t": "Congress.gov: S. 1003 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/1003/all-actions"
+      },
+      "summary": "Lulu’s Law This act requires the Federal Communications Commission to issue an order explicitly permitting the transmission of wireless emergency alerts to mobile phones in the event of a shark attack. (Under current regulations, authorized government authorities are permitted to send wireless emergency alerts regarding public safety emergencies, including severe weather, missing children, and other threats to life or property.)",
+      "summarySrc": {
+        "t": "CRS summary of S. 1003 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1003.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-1020",
+      "title": "A bill to require the Federal Energy Regulatory Commission to extend the time period during which licensees are required to commence construction of certain hydropower projects.",
+      "status": "law",
+      "law": "Public Law 119-90",
+      "date": "2026-05-11",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: S. 1020 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/1020/all-actions"
+      },
+      "summary": "This act authorizes the Federal Energy Regulatory Commission (FERC) to extend construction deadlines for hydropower projects that were issued a license before March 13, 2020. FERC is authorized, upon the request of the licensees, to extend the deadline for beginning construction on such projects an additional six years beyond the eight-year extension FERC is authorized to provide under current law. The extension must consist of no more than three consecutive two-year periods. The act also provides that FERC may reinstate certain expired licenses for projects with construction deadlines extende …",
+      "summarySrc": {
+        "t": "CRS summary of S. 1020 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1020.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-1071",
+      "title": "National Defense Authorization Act for Fiscal Year 2026",
+      "aka": [
+        "Atomic Energy Testing Liability Act",
+        "Western Balkans Democracy and Prosperity Act",
+        "BUST Fentanyl Act",
+        "Break Up Suspicious Transactions of Fentanyl Act",
+        "Taiwan Non-Discrimination Act of 2025",
+        "DFC Modernization and Reauthorization Act of 2025",
+        "SAFER SKIES Act",
+        "Countering Wrongful Detention Act of 2025",
+        "Coast Guard Authorization Act of 2025",
+        "Intelligence Authorization Act for Fiscal Year 2026",
+        "Lumbee Fairness Act",
+        "Abducted Ukrainian Children Recovery and Accountability Act",
+        "Holding Foreign Insiders Accountable Act"
+      ],
+      "status": "law",
+      "law": "Public Law 119-60",
+      "date": "2025-12-18",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: S. 1071 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/1071/all-actions"
+      },
+      "summary": "National Defense Authorization Act for Fiscal Year 2026 This bill sets forth policies and authorities for FY2026 for Department of Defense (DOD) programs and activities, military construction, and the national security programs of the Department of Energy (DOE). The bill also sets forth policies and authorities for the Department of State, the Coast Guard, and the Intelligence Community (IC). Among other elements, the bill authorizes the procurement of various items, including aircraft, ships, and missiles; sets active duty and reserve component personnel strength levels; sets policy regarding …",
+      "summarySrc": {
+        "t": "CRS summary of S. 1071 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1071.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-1884",
+      "title": "Holocaust Expropriated Art Recovery Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-82",
+      "date": "2026-04-13",
+      "area": "Government oversight & accountability",
+      "statusSrc": {
+        "t": "Congress.gov: S. 1884 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/1884/all-actions"
+      },
+      "summary": "Holocaust Expropriated Art Recovery Act of 2025 This act permanently extends and expands judicial authority under the Holocaust Expropriated Art Recovery Act of 2016. The law allows and establishes procedures for civil claims and causes of action to recover artwork and other property lost between 1933 and 1945 because of Nazi persecution. Among the changes, the act removes the deadline for filing civil claims or causes of action. Currently, the filing deadline is December 31, 2026. (Claims must still be filed within six years of the claimant's discovery of the property in question.) The act pe …",
+      "summarySrc": {
+        "t": "CRS summary of S. 1884 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1884.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-2392",
+      "title": "Veterans’ Compensation Cost-of-Living Adjustment Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-42",
+      "date": "2025-11-25",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: S. 2392 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/2392/all-actions"
+      },
+      "summary": "Veterans' Compensation Cost-of-Living Adjustment Act of 2025 This act requires the Department of Veterans Affairs (VA) to increase the amounts payable for wartime disability compensation, additional compensation for dependents, the clothing allowance for certain disabled veterans, and dependency and indemnity compensation for surviving spouses and children. Specifically, the VA must increase the amounts by the same percentage as the cost-of-living increase in benefits for Social Security recipients that is effective on December 1, 2025. The act requires the VA to publish the amounts payable, a …",
+      "summarySrc": {
+        "t": "CRS summary of S. 2392 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2392.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-2393",
+      "title": "Fiscal Year 2025 Veterans Affairs Major Medical Facility Authorization Act",
+      "status": "law",
+      "law": "Public Law 119-97",
+      "date": "2026-06-09",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: S. 2393 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/2393/all-actions"
+      },
+      "summary": "Fiscal Year 2025 Veterans Affairs Major Medical Facility Authorization Act This act authorizes the Department of Veterans Affairs to carry out a major medical facility project in St. Louis, Missouri, during FY2026. The act specifies the maximum amount that may be spent on the project and details that the project consists of the construction of a new bed tower, clinical building expansion, consolidated administrative building and warehouse, utility plant, and parking garages.",
+      "summarySrc": {
+        "t": "CRS summary of S. 2393 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2393.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-2398",
+      "title": "Kay Hagan Tick Reauthorization Act",
+      "status": "law",
+      "law": "Public Law 119-118",
+      "date": "2026-09-30",
+      "area": "Health care",
+      "statusSrc": {
+        "t": "Congress.gov: S. 2398 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/2398/all-actions"
+      },
+      "summary": "Kay Hagan Tick Reauthorization Act This act reauthorizes through FY2030 activities of the Centers for Disease Control and Prevention to address vector-borne diseases (e.g., diseases spread by bites from ticks or mosquitoes). These activities include (1) a national strategy, (2) grants for regional centers of excellence, and (3) cooperative agreements with state, local, and tribal health departments to increase capacity for preventing and responding to vector-borne diseases.",
+      "summarySrc": {
+        "t": "CRS summary of S. 2398 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2398.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-2403",
+      "title": "Retire through Ownership Act",
+      "status": "law",
+      "law": "Public Law 119-124",
+      "date": "2026-10-15",
+      "area": "Labor & workers",
+      "statusSrc": {
+        "t": "Congress.gov: S. 2403 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/2403/all-actions"
+      },
+      "summary": "Retire through Ownership Act This act allows the fiduciary of an Employee Stock Ownership Plan (ESOP) to rely on a valuation provided by an independent valuation expert or business appraiser in determining the fair market value of the plan's assets if the assets are not securities for which there is a generally recognized market and the expert or appraiser follows specified methodologies. In general, ESOPs are defined contribution pension plans where employees accrue shares of their employers' stock in individual accounts as part of their compensation. After separating from employment or retir …",
+      "summarySrc": {
+        "t": "CRS summary of S. 2403 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2403.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-2878",
+      "title": "Great Lakes Fishery Research Reauthorization Act",
+      "status": "law",
+      "law": "Public Law 119-67",
+      "date": "2025-12-26",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: S. 2878 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/2878/all-actions"
+      },
+      "summary": "Great Lakes Fishery Research Reauthorization Act This act reauthorizes through FY2030 research and monitoring conducted by the U.S. Geological Survey in support of binational fisheries within the Great Lakes Basin. This research is completed through the Great Lakes Science Center and may involve invasive species science, studies on fishery resources, and the use of biological assessment tools and other capabilities to support fishery management decisions.",
+      "summarySrc": {
+        "t": "CRS summary of S. 2878 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2878.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-3424",
+      "title": "Bankruptcy Administration Improvement Act of 2025",
+      "status": "law",
+      "law": "Public Law 119-76",
+      "date": "2026-02-06",
+      "area": "Banking & finance",
+      "statusSrc": {
+        "t": "Congress.gov: S. 3424 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/3424/all-actions"
+      },
+      "summary": "Bankruptcy Administration Improvement Act of 2025 This act makes several changes to the administration of bankruptcy cases, particularly by increasing amounts received by certain trustees, extending the sunset date of various fees, and extending the term of specified bankruptcy judgeships. (Sec. 3) The act increases the amounts paid out of fees to the trustee in Chapter 7 (liquidation) cases. (Sec. 4) The act extends for an additional five years the fees paid quarterly to the U.S. trustee in Chapter 11 (reorganization) cases. The act also increases the fee percentage for cases with large disbu …",
+      "summarySrc": {
+        "t": "CRS summary of S. 3424 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3424.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-3705",
+      "title": "Semiquincentennial Congressional Time Capsule Act",
+      "status": "law",
+      "law": "Public Law 119-79",
+      "date": "2026-02-18",
+      "statusSrc": {
+        "t": "Congress.gov: S. 3705 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/3705/all-actions"
+      },
+      "summary": "Semiquincentennial Congressional Time Capsule Act This act requires the Architect of the Capitol to create a congressional time capsule in honor of the 250 th anniversary of the Declaration of Independence to be buried in the Capitol Visitor Center on or before July 4, 2026. The time capsule shall contain a joint letter from congressional leadership (the Speaker and Minority Leader of the House of Representatives and the Majority and Minority Leaders of the Senate) and such other contents as they shall determine. The act directs the Architect of the Capitol to also install a plaque about the t …",
+      "summarySrc": {
+        "t": "CRS summary of S. 3705 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3705.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "area": "Government oversight & accountability"
+    },
+    {
+      "id": "119-s-3971",
+      "title": "Small Business Innovation and Economic Security Act",
+      "status": "law",
+      "law": "Public Law 119-83",
+      "date": "2026-04-13",
+      "area": "Consumer protection & commerce",
+      "statusSrc": {
+        "t": "Congress.gov: S. 3971 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/3971/all-actions"
+      },
+      "summary": "Small Business Innovation and Economic Security Act This act reauthorizes through FY2031 and modifies the Small Business Innovation Research (SBIR) program, the Small Business Technology Transfer (STTR) program, and related pilot programs. (The SBIR and STTR programs are administered by various federal agencies and provide competitive awards for domestic small businesses to conduct research and development projects that have the potential for commercialization.) Specifically, the act expands the requirements for federal agencies administering these programs to evaluate the security risks of th …",
+      "summarySrc": {
+        "t": "CRS summary of S. 3971 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3971.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-4138",
+      "title": "A bill to waive the 60-day notice requirement for the posthumous honorary promotion of Captain Cody Khork, United States Army.",
+      "status": "law",
+      "law": "Public Law 119-80",
+      "date": "2026-03-20",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: S. 4138 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/4138/all-actions"
+      },
+      "summary": "This act allows for the posthumous honorary promotion of Captain Cody Khork to the rank of major in the Army without the required 60-day notice to Congress.",
+      "summarySrc": {
+        "t": "CRS summary of S. 4138 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4138.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-4465",
+      "title": "A bill to amend the FISA Amendments Act of 2008 to extend the authorities of title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes.",
+      "status": "law",
+      "law": "Public Law 119-87",
+      "date": "2026-04-30",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: S. 4465 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/4465/all-actions"
+      },
+      "summary": "This act extends the authorities of Title VII of the Foreign Intelligence Surveillance Act (FISA) until June 12, 2026. Title VII of FISA generally addresses electronic surveillance and other methods of acquiring foreign intelligence information that are directed at targets outside the United States. Title VII includes surveillance under Section 702, which concerns acquiring communications of non-U.S. persons believed to be outside the United States to obtain foreign intelligence information. Information about U.S. persons may incidentally be acquired by this type of surveillance and subsequent …",
+      "summarySrc": {
+        "t": "CRS summary of S. 4465 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4465.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-4530",
+      "title": "A bill to amend chapters 83 and 84 of title 5, United States Code, to authorize an increase of the retirement age for members of the Capitol Police.",
+      "status": "law",
+      "law": "Public Law 119-95",
+      "date": "2026-05-29",
+      "area": "Government oversight & accountability",
+      "statusSrc": {
+        "t": "Congress.gov: S. 4530 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/4530/all-actions"
+      },
+      "summary": "This act authorizes the Capitol Police Board to increase the mandatory retirement age for a member of the Capitol Police to up to age 62 when the board determines such waiver is in the public interest. Under current law, members of the Capitol Police are generally subject to mandatory retirement at (1) age 57; or (2) upon completing 20 years of service if the member is older than 57. Previously, a waiver from the board would authorize a member to continue working until age 60. The act authorizes the board to issue a waiver specifying a retirement age between 57 and 62.",
+      "summarySrc": {
+        "t": "CRS summary of S. 4530 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4530.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-sjres-11",
+      "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Ocean Energy Management relating to \"Protection of Marine Archaeological Resources\".",
+      "status": "law",
+      "law": "Public Law 119-3",
+      "date": "2025-03-14",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: S.J.Res. 11 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/11/all-actions"
+      },
+      "summary": "This joint resolution rescinds a requirement for lessees and operators to submit an archaeological report with any oil and gas exploration or development plan they submit to the Bureau of Ocean Energy Management (BOEM) for approval of activities proposed on the Outer Continental Shelf. (An archaeological report identifies material remains of human life or activities that are at least 50 years old and that are of archaeological interest.) Specifically, the joint resolution nullifies BOEM's final rule titled Protection of Marine Archaeological Resources and published on September 3, 2024. Nullif …",
+      "summarySrc": {
+        "t": "CRS summary of S.J.Res. 11 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres11.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-sjres-13",
+      "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Office of the Comptroller of the Currency of the Department of the Treasury relating to the review of applications under the Bank Merger Act.",
+      "status": "law",
+      "law": "Public Law 119-19",
+      "date": "2025-06-20",
+      "area": "Banking & finance",
+      "statusSrc": {
+        "t": "Congress.gov: S.J.Res. 13 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/13/all-actions"
+      },
+      "summary": "This joint resolution nullifies the final rule issued by the Department of the Treasury’s Office of the Comptroller of the Currency titled Business Combinations Under the Bank Merger Act and published on September 25, 2024. The rule revises procedures for reviewing applications for proposed bank mergers, such as by removing automatic approvals under an expedited review procedure and by discontinuing streamlined application forms.",
+      "summarySrc": {
+        "t": "CRS summary of S.J.Res. 13 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres13.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-sjres-31",
+      "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Review of Final Rule Reclassification of Major Sources as Area Sources Under Section 112 of the Clean Air Act\".",
+      "status": "law",
+      "law": "Public Law 119-20",
+      "date": "2025-06-20",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: S.J.Res. 31 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/31/all-actions"
+      },
+      "summary": "This joint resolution removes the requirements for sources of persistent and bioaccumulative hazardous air pollutants to comply with certain major source emissions standards when those sources reclassify as area sources (which have less stringent standards). Specifically, the joint resolution nullifies the Environmental Protection Agency rule titled Review of Final Rule Reclassification of Major Sources as Area Sources Under Section 112 of the Clean Air Act . The rule requires sources that seek to reclassify as area sources to implement certain control methods (e.g., continue to employ emissio …",
+      "summarySrc": {
+        "t": "CRS summary of S.J.Res. 31 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres31.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-sjres-80",
+      "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"National Petroleum Reserve in Alaska Integrated Activity Plan Record of Decision\".",
+      "status": "law",
+      "law": "Public Law 119-47",
+      "date": "2025-12-05",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: S.J.Res. 80 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80/all-actions"
+      },
+      "summary": "This joint resolution reopens portions of the National Petroleum Reserve for oil and gas leasing. (The reserve is an approximately 23-million-acre area on Alaska’s North Slope.) Specifically, the joint resolution nullifies a plan submitted by the Bureau of Land Management in a rule titled National Petroleum Reserve in Alaska Integrated Activity Plan Record of Decision and issued on April 25, 2022. The 2022 plan replaced the 2020 plan and closed approximately 48% of the reserve to oil and gas leasing in order to protect certain surface resources and uses, such as protecting wildlife and providi …",
+      "summarySrc": {
+        "t": "CRS summary of S.J.Res. 80 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres80.xml"
+      },
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
     }
   ],
   "bundled": {

@@ -48,6 +48,27 @@ export default {
  "119-hjres-101": [
   "flag-burning"
  ],
+ "119-hjres-131": [
+  "arctic-drilling"
+ ],
+ "119-hjres-25": [
+  "crypto-regulation"
+ ],
+ "119-hjres-35": [
+  "climate-regulations"
+ ],
+ "119-hjres-87": [
+  "climate-regulations",
+  "ev-mandate"
+ ],
+ "119-hjres-88": [
+  "climate-regulations",
+  "ev-mandate"
+ ],
+ "119-hjres-89": [
+  "climate-regulations",
+  "diesel-emissions"
+ ],
  "119-hr-1": [
   "tax-the-rich",
   "medicaid-funding",
@@ -102,6 +123,9 @@ export default {
  "119-hr-5408": [
   "union-rights"
  ],
+ "119-hr-6644": [
+  "affordable-housing"
+ ],
  "119-hr-7008": [
   "congress-stock-trading"
  ],
@@ -113,6 +137,9 @@ export default {
  ],
  "119-s-1879": [
   "congress-stock-trading"
+ ],
+ "119-s-2": [
+  "border-security"
  ],
  "119-s-5": [
   "local-police-ice",
