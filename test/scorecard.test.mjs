@@ -51,7 +51,7 @@ test('six money boxes: raised, cash on hand and spent, then net worth, stocks he
   const boxes=[...svg.matchAll(/<rect x="([\d.]+)" y="(568|774)" width="([\d.]+)" height="190"/g)];
   assert.equal(boxes.length,6);assert.ok(boxes.every(b=>+b[1]>=416),'beside the lobby column');
   // A president (no disclosures here): three boxes beside the lobby box. A basic profile (no checklist): the boxes take the whole width.
-  assert.equal([...renderScorecardSvg({...model,trackers}).matchAll(/height="190"/g)].length,4);
+  assert.equal([...renderScorecardSvg({...model,trackers}).matchAll(/height="300"/g)].length,4);
   const basic=renderScorecardSvg({...model,wealth});assert.match(basic,/<rect x="28" y="568" width="[\d.]+" height="155"/);assert.doesNotMatch(basic,/BONUSES|PLEDGES|TRACKING LOBBY/);
 });
 
@@ -106,4 +106,25 @@ test('the funding overview on the card: the shares, a donut, the total, and the 
   assert.equal([...noSizes.matchAll(/stroke="#121519" stroke-width="2" fill-rule/g)].length,5,'individuals in one piece');
   // Without a campaign total (or its split), the evidence box as before.
   const none=renderScorecardSvg({...model,trackers});assert.match(none,tag('SEE THE EVIDENCE, NOT JUST THE LETTER\\.'));assert.doesNotMatch(none,/FUNDING OVERVIEW/);
+});
+
+test('Ideology on the card: a position on the scale (not a grade), provisional with a dashed dot, or not placed yet',()=>{
+  const placed=renderScorecardSvg({...model,ideology:{lean:-39,label:'Liberal'}});
+  assert.match(placed,tag('IDEOLOGY'));assert.match(placed,tag('−39','fill="#2f6fdd"'));assert.match(placed,tag('LIBERAL · A POSITION, NOT A GRADE'));assert.match(placed,/url\(#lean\)/);
+  assert.match(renderScorecardSvg({...model,ideology:{lean:98,label:'Very conservative'}}),tag('\\+98','fill="#d6404c"'));
+  const prov=renderScorecardSvg({...model,ideology:{lean:null,provisional:90}});
+  assert.match(prov,tag('\\+90'));assert.match(prov,tag('PROVISIONAL · A POSITION, NOT A GRADE'));assert.match(prov,/stroke-dasharray="3 3"/);
+  const none=renderScorecardSvg({...model,ideology:{lean:null,provisional:null}});
+  assert.match(none,tag('NOT PLACED YET'));assert.doesNotMatch(none,/<rect[^>]*fill="url\(#lean\)"/,'the bar is grayed out');
+  assert.doesNotMatch(renderScorecardSvg(model),/IDEOLOGY/,'no ideology in the model, no row');
+  assert.match(placed,/width="1000" height="1250"/);
+});
+
+test('a funding source the report leaves out is not read, never 0%; the rest is not read too',()=>{
+  const f=fundingParts({receipts:1000,indiv:400,pac:null,transfers:null,party:0,self:0});
+  assert.equal(f.parts.find(p=>p.key==='transfers').unread,true);assert.equal(f.parts.find(p=>p.key==='other').unread,true);assert.equal(f.parts.find(p=>p.key==='indiv').unread,false);
+  const svg=renderScorecardSvg({...model,raised:1000,funding:f});
+  assert.match(svg,tag('TRANSFERS NOT READ'));assert.match(svg,tag('PACS NOT READ'));assert.doesNotMatch(svg,/100% OTHER|0% TRANSFERS/);
+  const full=fundingParts({receipts:1000,indiv:400,pac:100,transfers:300,party:0,self:0});assert.ok(full.parts.every(p=>!p.unread));
+  assert.match(renderScorecardSvg({...model,raised:1000,funding:fundingParts({receipts:1000,pac:5,transfers:0,party:0})}),tag('INDIVIDUALS NOT READ'));
 });

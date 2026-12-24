@@ -24,7 +24,7 @@ test('the No lobby money bonus follows the eight lobbies only: union money never
   const inp={pacLines:[{cid:'C00011114',name:'AFSCME P E O P L E',amount:10000},{cid:'C00252940',name:'LEAGUE OF CONSERVATION VOTERS ACTION FUND',amount:1000}],routed:{jstreet:5000},routedKnown:true,donors:{}};
   assert.equal(lobbySummary(lookouts(inp)).status,'none');
   assert.ok(app.includes('if(d?.money||period!==\'this\')return lobbySummary(lookouts(lookoutInputs(s,d,period)));'),'the bonus reads lookouts() with its default list');
-  assert.ok(app.includes("trackers:inp?lookouts(inp).map(x=>"),'the report card: the lobbies');
+  assert.ok(app.includes("trackers:LOBBIES.map(t=>"),'the report card: the lobbies');
   assert.ok(app.includes("const SEAT_BY=[['corporate','Corporate PACs'],...LOBBIES.map(t=>[t.key,t.name])];"),'the seating charts: the lobbies');
 });
 
