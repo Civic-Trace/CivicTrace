@@ -3327,12 +3327,12 @@ function mtOverYearsHTML(d,key,year){
   let g=[0,25,50,75,100].map(p=>`<line class="mt-gl" x1="${L}" x2="${W}" y1="${y(p)}" y2="${y(p)}"/><text class="mt-ax" x="${L-4}" y="${y(p)+3}" text-anchor="end">${p}</text>`).join('');
   const shown=w=>w&&!w.few?w.pct:null;
   S.forEach((r,i)=>{if(r.year===year)g+=`<rect class="mt-selband" x="${X(i)-cw/2+2}" y="${T-12}" width="${cw-4}" height="${H-T-B+12+B}" rx="6"/>`;
-    const p=shown(r.backed),site=r.results==='site';
+    const p=shown(r.backed),site=r.results==='site'&&!r.allCalled;
     g+=p==null?`<rect class="mt-nob" x="${X(i)-bw/2}" y="${y(0)-14}" width="${bw}" height="14" rx="3"/>`
       :`<rect class="mt-bar-b${site?' site':''}" x="${X(i)-bw/2}" y="${y(p)}" width="${bw}" height="${y(0)-y(p)}" rx="3"/><text class="mt-val ${site?'site':'bar'}" x="${X(i)}" y="${y(0)-7}" text-anchor="middle">${p}</text>`;});
   let pts=[];const flush=()=>{if(pts.length>1)g+=`<polyline class="mt-ln" points="${pts.join(' ')}"/>`;pts=[];};
   S.forEach((r,i)=>{const p=shown(r.opposed);if(p==null){flush();return;}pts.push(`${X(i)},${y(p)}`);});flush();
-  S.forEach((r,i)=>{const p=shown(r.opposed),site=r.results==='site';
+  S.forEach((r,i)=>{const p=shown(r.opposed),site=r.results==='site'&&!r.allCalled;
     if(p!=null)g+=`<circle class="mt-dot${site?' site':''}" cx="${X(i)}" cy="${y(p)}" r="5"/><text class="mt-val line" x="${X(i)}" y="${y(p)-9}" text-anchor="middle">${p}</text>`;
     else if(shown(r.backed)==null)g+=`<text class="mt-ax" x="${X(i)}" y="${y(0)-20}" text-anchor="middle" style="font-size:9px">${!r.money?'no money':(r.backed||r.opposed)?'too few':'none'}</text>`;
     g+=`<text class="mt-ax mt-yr${r.year===year?' on':''}" x="${X(i)}" y="${H-8}" text-anchor="middle">${r.year}</text>
@@ -3340,7 +3340,7 @@ function mtOverYearsHTML(d,key,year){
   return `<div class="mt-yrs"><div class="mt-yrs-h"><div><h3>${t.emoji} ${esc(t.name)} over the years</h3><p class="small muted">Bars: backed candidates who won. Line: opposed candidates who lost. Tap a year to open it.</p></div>
     <label class="small muted mt-sort">Tracker <select id="mt-tracker" aria-label="Pick a tracker">${[...LOBBIES,...CAUSES].map(x=>`<option value="${x.key}" ${x.key===t.key?'selected':''}>${esc(x.name)}</option>`).join('')}</select></label></div>
     <svg viewBox="0 0 ${W} ${H}" role="group" aria-label="${esc(t.name)}: share of backed candidates who won and opposed candidates who lost, by election">${g}</svg>
-    <div class="mt-legend"><span><i class="mt-sw bk"></i>Backed candidates who won</span><span><i class="mt-sw op"></i>Opposed candidates who lost</span><span><i class="mt-sw hollow"></i>Race calls, not official yet</span><span><i class="mt-sw dash"></i>Too few to give a %</span></div>
+    <div class="mt-legend"><span><i class="mt-sw bk"></i>Backed candidates who won</span><span><i class="mt-sw op"></i>Opposed candidates who lost</span>${S.some(r=>r.results==='site'&&!r.allCalled)?'<span><i class="mt-sw hollow"></i>Race calls, not official yet</span>':''}<span><i class="mt-sw dash"></i>Too few to give a %</span></div>
     <p class="small muted">Backing a winner doesn't show the money caused the win: money often follows the likely winner.</p></div>`;
 }
 // The picked year's details for the picked tracker, with its largest backed and largest opposed each behind their own
@@ -3356,7 +3356,7 @@ function mtYearDetailHTML(d,key,year,open){
     return tot>0?`<span class="mt-track"><span class="mt-bar" style="width:${Math.max(1.5,100*tot/scale)}%">${seg('won',won,'Candidate won')}${seg('lost',lost,'Candidate lost')}</span></span>`:'<span class="mt-track"></span>';};
   const row=(k,label,list,cls)=>{const c=Array.isArray(list)?list.length:null;
     return `<details class="mt-fold" data-k="${k}"${open[k]?' open':''}><summary><span>${label}${c!=null?` <b>${c}</b>`:''}</span></summary>${Array.isArray(list)?(list.length?mtCands(list,k,funded):`<p class="small muted">None.</p>`):'<p class="small muted">The list comes with the next full read of the FEC\'s files (npm run superpacs:midterms).</p>'}</details>`;};
-  const src=d.years[year].results==='fec'?"the FEC's official results":d.years[year].results==='legislators'?'who took office the next January':"the site's race calls, not official yet";
+  const src=d.years[year].results==='fec'?"the FEC's official results":d.years[year].results==='legislators'?'who took office the next January':d.years[year].allCalled?"the site's own calls: every race is called, but the FEC hasn't published its official results yet":"the site's race calls, not official yet";
   return `<div class="mt-yd" aria-live="polite"><h3>${year} elections</h3>
     <div class="mt-yd-2">${side('Backed',w,`of the ${w?.n} candidates ${funded?'its super PACs':'it'} backed won${w?.open?` (${w.open} not called yet)`:''}`,`backed ${w?.n}`,funded?(x.gave>0?`It gave ${shortMoney(x.gave)} to super PACs, but none got ${shortMoney(FUNDED_CUTOFF)} or more`:'It gave nothing to super PACs'):'Backed no candidate')}
       ${side('Opposed',o,`of the ${o?.n} candidates ${funded?'its super PACs':'it'} opposed lost${o?.open?` (${o.open} not called yet)`:''}`,`opposed ${o?.n}`,'Opposed no candidate with a race called')}</div>
@@ -3381,7 +3381,7 @@ async function renderMidtermTrackers(){
     <div class="mt-legend" aria-hidden="true"><span><i class="mt-sw won"></i>Candidate won</span><span><i class="mt-sw lost"></i>Candidate lost</span></div>
     <div class="mt-grid">${midtermCardsHTML(d,mtYear,LOBBIES)}</div>
     ${CAUSES.length?`<h3 class="mt-group">Cause groups</h3><p class="small muted">Union, environmental and peace groups' own super PACs, on the same scale as the lobbies' above.</p><div class="mt-grid">${midtermCardsHTML(d,mtYear,CAUSES)}</div>`:''}
-    <p class="small muted mt-note"><b>Own super PACs:</b> run by the tracker itself. <b>Super PACs it funds:</b> for the five lobbies with none of their own, the super PACs their companies and trade groups gave to, counted by the lobby's share of each one's money; its win rate uses only those it gave ${shortMoney(FUNDED_CUTOFF)} or more. Employees' own gifts are shown, not counted. Money hidden behind nonprofits can't be traced, so these are floors. House and Senate races, primaries included${Y.through?`, through ${fmtDate(Y.through)}`:''}; each candidate counts once, and a primary loss is a loss. Winners from ${Y.results==='fec'?'the FEC\'s official results':Y.results==='legislators'?'who took office the next January':'the site\'s race calls'}.${prev?` Arrow compares with ${prev}.`:''}</p>
+    <p class="small muted mt-note"><b>Own super PACs:</b> run by the tracker itself. <b>Super PACs it funds:</b> for the five lobbies with none of their own, the super PACs their companies and trade groups gave to, counted by the lobby's share of each one's money; its win rate uses only those it gave ${shortMoney(FUNDED_CUTOFF)} or more. Employees' own gifts are shown, not counted. Money hidden behind nonprofits can't be traced, so these are floors. House and Senate races, primaries included${Y.through?`, through ${fmtDate(Y.through)}`:''}; each candidate counts once, and a primary loss is a loss. Winners from ${Y.results==='fec'?'the FEC\'s official results':Y.results==='legislators'?'who took office the next January':Y.allCalled?'the site\'s own calls (every race is called; the FEC\'s official results aren\'t out yet)':'the site\'s race calls'}.${prev?` Arrow compares with ${prev}.`:''}</p>
   </section>`;
   el.querySelectorAll('.mt-hit').forEach(h=>{const pick=()=>{mtYear=Number(h.dataset.y);renderMidtermTrackers();};
     h.addEventListener('click',pick);h.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick();}});});

@@ -7,7 +7,10 @@
  },
  "seats": {
   "AK-0": {
-   "pending": "Not called yet: ranked-choice count, no result found (Nov. 19, 2026)"
+   "name": "Nick Begich III",
+   "party": "R",
+   "id": "begich",
+   "via": "member"
   },
   "AL-1": {
    "name": "Jerry Carl",
@@ -262,7 +265,10 @@
    "via": "profile"
   },
   "CA-23": {
-   "pending": "Not called yet in the sources on file (Nov. 19, 2026)"
+   "name": "Jay Obernolte",
+   "party": "R",
+   "id": "obernolte",
+   "via": "member"
   },
   "CA-24": {
    "name": "Salud Carbajal",
@@ -1063,10 +1069,16 @@
    "via": "member"
   },
   "LA-5": {
-   "pending": "Runoff Dec. 12, 2026"
+   "name": "Gabe Firment",
+   "party": "R",
+   "id": "firment",
+   "via": "elect"
   },
   "LA-6": {
-   "pending": "Runoff Dec. 12, 2026"
+   "name": "Blake Miguez",
+   "party": "R",
+   "id": "miguez",
+   "via": "elect"
   },
   "MA-1": {
    "name": "Richard Neal",
@@ -1261,7 +1273,10 @@
    "via": "elect"
   },
   "MN-1": {
-   "pending": "Not called yet: Jake Johnson 50.0%, Brad Finstad 49.9% (Nov. 18, 2026)"
+   "name": "Jake Johnson",
+   "party": "D",
+   "id": "johnsonmn",
+   "via": "elect"
   },
   "MN-2": {
    "name": "Matt Little",
@@ -1414,7 +1429,10 @@
    "via": "member"
   },
   "NC-5": {
-   "pending": "Recount: Chuck Hubbard leads Virginia Foxx by about 300 votes (Nov. 18, 2026)"
+   "name": "Chuck Hubbard",
+   "party": "D",
+   "id": "hubbard",
+   "via": "elect"
   },
   "NC-6": {
    "name": "Cyril Jefferson",
@@ -1441,7 +1459,10 @@
    "via": "profile"
   },
   "NC-10": {
-   "pending": "Recount: Pat Harrigan leads by about 2,500 votes after the canvass (Nov. 17, 2026)"
+   "name": "Pat Harrigan",
+   "party": "R",
+   "id": "harrigan",
+   "via": "member"
   },
   "NC-11": {
    "name": "Jamie Ager",
@@ -2368,7 +2389,10 @@
    "via": "member"
   },
   "TX-38": {
-   "pending": "Not called yet in the sources on file (Nov. 19, 2026)"
+   "name": "Jon Bonck",
+   "party": "R",
+   "id": "bonck",
+   "via": "elect"
   },
   "UT-1": {
    "name": "Ben McAdams",

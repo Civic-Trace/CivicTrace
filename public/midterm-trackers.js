@@ -75,7 +75,7 @@ export function lossShare(x,min=MIN_CANDIDATES){
 export function trackerSeries(d,key){
   return Object.keys(d?.years||{}).map(Number).sort((a,b)=>a-b).map(year=>{
     const Y=d.years[year],x=Y.trackers?.[key];
-    return {year,results:Y.results||null,through:Y.through||null,money:hadMoney(x),gave:x?.kind==='funded'?x.gave||0:null,backed:winShare(x)&&{...winShare(x),won:x.supported.won},opposed:lossShare(x)};});
+    return {year,results:Y.results||null,allCalled:!!Y.allCalled,through:Y.through||null,money:hadMoney(x),gave:x?.kind==='funded'?x.gave||0:null,backed:winShare(x)&&{...winShare(x),won:x.supported.won},opposed:lossShare(x)};});
 }
 // How one side's share compares with the election before, as the cards say it (versus): {dir,delta,text} or null.
 export function seriesChange(series,i,side){
@@ -98,7 +98,7 @@ export function yearTipLines(series,i){
     if(!v)return [[head]];
     if(v.dir==='up'||v.dir==='down')return [[head+' · '],[`${v.dir==='up'?'▲ +':'▼ −'}${Math.abs(v.delta)} pt${Math.abs(v.delta)===1?'':'s'}`,v.delta],[` from ${series[i-1][side].pct}% in ${series[i-1].year}`]];
     return [[head+' · '+(v.dir==='same'?`same as ${series[i-1].year}`:v.text.charAt(0).toLowerCase()+v.text.slice(1))]];};
-  return [[[`${r.year}${r.results==='site'?' (race calls, not official)':''}`]],part('backed','Backed won'),part('opposed','Opposed lost')];
+  return [[[`${r.year}${r.results==='site'?(r.allCalled?' (every race called)':' (race calls, not official)'):''}`]],part('backed','Backed won'),part('opposed','Opposed lost')];
 }
 // The same hover as structured data for the card: {year, calls (the site's own race calls, not official), blocks: [{side, label, pct, count, n,
 // change: {dir, delta, from, fromYear, text} | null, note}]}. A side with nothing to show carries only a note.
