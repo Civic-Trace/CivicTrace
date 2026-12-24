@@ -45,3 +45,9 @@ test('a name with a description (organization hover) uses the same dark card',()
   assert.match(read('public/tip-text.js'),/export function fillTipNamed/);
   assert.match(read('public/charts.js'),/fillTipNamed\(tip,n,/);
 });
+test('a party or person leading a hover fact is bold with a colon, the number unchanged',()=>{
+  const t=read('public/tip-text.js');
+  assert.match(t,/const WHO=/);
+  assert.match(t,/className='tt-who'/);
+  assert.match(read('public/remake.css'),/b\.tt-who/);
+});
