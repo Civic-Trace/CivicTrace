@@ -57,9 +57,13 @@ export function mainIssues(text){
   const main=Object.keys(n).filter(c=>n[c]===best);
   return main.length>2?[]:main.map(c=>[c,n[c]]);
 }
-// The subtopics shown in small type under three broad issues, Economic, Foreign Policy and Healthcare (since Dec. 8, 2026): among their statements mainly about the
+// The subtopics shown in small type under each issue (Economic, Foreign Policy and Healthcare since Dec. 8, 2026; all 17 since Dec. 24, 2026): among their statements mainly about the
 // issue, each subtopic counts once for every statement that names it; up to 3 shown, each named in at least MIN_SUBTOPIC.
 export const MIN_SUBTOPIC=3;
+// Bump when SUBTOPICS changes: Pulse files saved with an older number have no words to re-read, so they are fetched again (npm run pulse:congress does it by itself).
+// 1 = Economic, Foreign Policy and Healthcare only; 2 = all 17 issues (Dec. 24, 2026).
+export const SUBS_VERSION=2;
+const OLD_SUBS=new Set(['economic','foreign','healthcare']);
 const W=w=>new RegExp(`(?<![a-z])(?:${w})`,'i');
 export const SUBTOPICS={
   economic:[['Taxes',W('tax cuts?|taxes\\b|tax code|tax credits?|\\birs\\b|tax breaks?|tax hikes?|income tax')],['Tariffs',W('tariffs?|trade deals?|trade war|free trade')],
@@ -72,6 +76,33 @@ export const SUBTOPICS={
     ['Foreign aid',W('foreign aid|usaid')],['Cuba',W('\\bcuba')],['Mexico',W('mexic')]],
   healthcare:[['Medicaid',W('medicaid')],['Medicare',W('medicare\\b')],['ACA and premiums',W('affordable care act|obamacare|\\baca\\b|premiums|health insurance')],
     ['Drug prices',W('prescription drug|drug prices|insulin')],['Mental health',W('mental health')],['Opioids',W('opioid|fentanyl overdose')],['Hospitals',W('hospital')]],
+  // Every other issue gets them too (since Dec. 24, 2026): what they say about it most.
+  'national-security':[['Veterans',W('veterans?\\b|\\bva\\b')],['Troops and service members',W('troops|service ?members|armed forces|soldiers|servicemembers')],['Defense budget',W('defense budget|national defense|\\bndaa\\b|pentagon|defense spending|defense authorization')],
+    ['Terrorism',W('terroris')],['Missiles and weapons',W('missile|weapons? systems?|drones?\\b|hypersonic')],['Navy, Army and Air Force',W('navy|\\barmy\\b|air force|marines?\\b|space force|coast guard')],['Border and homeland security',W('homeland security|border security|national guard')]],
+  immigration:[['Border security',W('border security|southern border|the border\\b|border wall|border patrol|border crisis')],['Deportations',W('deport|removals?\\b|\\bICE\\b|illegal aliens?|illegal immigra')],['Asylum',W('asylum|refugees?\\b')],
+    ['Visas and legal immigration',W('visas?\\b|legal immigration|green cards?|citizenship|naturaliz|h-1b')],['Dreamers and DACA',W('daca|dreamers')],['Cartels and fentanyl',W('cartels?\\b|fentanyl|traffick')]],
+  guns:[['Gun violence',W('gun violence|mass shootings?|shooting')],['Second Amendment',W('second amendment|2nd amendment|gun rights|gun owners')],['Background checks',W('background checks?')],['Assault weapons',W('assault weapons|assault-style|high-capacity|ghost guns?')],['Red flag laws',W('red flag')],['Concealed carry',W('concealed carry|reciprocity')]],
+  social:[['Abortion',W('abortion|roe v|pro-life|reproductive|dobbs')],['LGBTQ and transgender issues',W('transgender|lgbtq|same-sex|marriage equality|gender identity')],['Religious freedom',W('religious liberty|religious freedom|faith|church')],
+    ['DEI',W('\\bdei\\b|diversity, equity')],['Civil rights',W('civil rights|racial|discriminat|voting rights act')],['Free speech',W('free speech|first amendment|censorship')],['IVF and family',W('\\bivf\\b|fertility|child care|adoption')]],
+  criminal:[['Police and law enforcement',W('police|policing|law enforcement|sheriffs?\\b|officers?\\b')],['Violent crime',W('violent crime|\\bcrime\\b|criminals|murder|homicide')],['Cartels and drug trafficking',W('cartels?\\b|drug traffick|fentanyl')],
+    ['Prisons and sentencing',W('prisons?\\b|incarcerat|sentencing|first step act|bail')],['Marijuana',W('marijuana|cannabis')],['Epstein files',W('epstein')],['Death penalty',W('death penalty|capital punishment')]],
+  environmental:[['Energy prices',W('energy prices|electricity|power grid|utility bills?|gas prices')],['Oil and gas',W('oil and gas|fossil fuel|drilling|\\blng\\b|natural gas|pipelines?\\b|coal')],['Clean energy',W('clean energy|renewable|solar|wind energy|nuclear energy|energy tax credits?')],
+    ['Climate',W('climate|emissions|carbon|greenhouse')],['Public lands and wildlife',W('public lands|wildlife|conservation|national parks?|endangered species|forest')],['Clean air and water',W('clean air|clean water|pollution|\\bepa\\b|pfas')]],
+  education:[['Student loans',W('student loans?|student debt|pell')],['K-12 schools',W('k-12|elementary|public schools?|school districts?|classrooms?')],['School choice',W('school choice|charter schools?|vouchers?')],
+    ['Colleges and universities',W('college|universit|higher education')],['Teachers',W('teachers?\\b')],['Department of Education',W('department of education')]],
+  electoral:[['Voter ID and election integrity',W('voter id|election integrity|noncitizen|non-citizen|save act|proof of citizenship')],['Voting rights',W('voting rights|vote by mail|mail-in|early voting')],['Redistricting',W('redistricting|gerrymander|maps?\\b')],
+    ['Campaign finance',W('campaign finance|citizens united|dark money|super pacs?|donors?\\b')],['Ballots and counting',W('ballots?\\b|counting|certif')]],
+  governance:[['Government shutdown',W('government shutdown|shutdown|continuing resolution|appropriations')],['Corruption and ethics',W('corruption|ethics|lobbyists?|impeach|accountab')],['Stock trading ban',W('stock trading|trading stocks|stock ban')],
+    ['Executive power',W('executive orders?|separation of powers|executive power|\\bunitary')],['Federal workforce and DOGE',W('federal workforce|federal employees|doge\\b|civil service')],['Supreme Court',W('supreme court|judges?\\b|judiciary|nominee')],['Transparency',W('transparency|oversight')]],
+  housing:[['Affordable housing',W('affordable housing|affordable homes|housing costs|housing supply')],['Homelessness',W('homeless')],['Renters',W('\\brent\\b|renters|tenants?|eviction')],['Mortgages and homeownership',W('mortgage|home ?ownership|homebuyers|interest rates')],['Public housing and HUD',W('public housing|\\bhud\\b|section 8|vouchers')]],
+  technology:[['Artificial intelligence',W('artificial intelligence|\\bai\\b|chatbots?')],['Social media and kids online',W('social media|online safety|kids online|children online|tiktok|big tech')],['Data privacy',W('data privacy|privacy|surveillance')],
+    ['Cybersecurity',W('cybersecurity|cyber|hackers?\\b|ransomware')],['Broadband',W('broadband|internet access|rural internet')],['Crypto',W('crypto|bitcoin|digital assets?|stablecoins?')],['Data centers',W('data centers?')]],
+  transportation:[['Roads and bridges',W('highways?|roads and bridges|roads\\b|bridges?\\b')],['Aviation and air traffic',W('airports?|aviation|air traffic|\\bfaa\\b|airlines?\\b|flights?\\b')],['Rail and transit',W('railroads?|amtrak|transit\\b|rail\\b|trains?\\b')],
+    ['Ports and shipping',W('ports?\\b|shipping|maritime|freight|trucking|truckers?')],['Electric vehicles',W('electric vehicles?|\\bevs?\\b')]],
+  infrastructure:[['Disaster relief and FEMA',W('disaster|fema\\b|hurricane|wildfire|flood|tornado|emergency')],['Water',W('drinking water|water infrastructure|water systems?|dams?\\b|lead pipes')],['Permitting',W('permitting|nepa|environmental review')],
+    ['Roads and bridges',W('roads and bridges|highways?|bridges?\\b')],['Broadband',W('broadband')],['Power grid',W('power grid|electric grid|transmission')]],
+  science:[['Vaccines',W('vaccines?\\b|vaccination')],['NIH and medical research',W('\\bnih\\b|cancer research|medical research|clinical trials?')],['NASA and space',W('\\bnasa\\b|space exploration|space\\b|moon\\b|mars\\b')],
+    ['Research funding',W('scientific research|\\bnsf\\b|research funding|grants?\\b|basic research')],['Public health',W('public health|\\bcdc\\b|\\bfda\\b|pandemic|covid')]],
 };
 // Paperwork a member only submits for the Record, not their words: the Foreign Relations chair's arms-sale notices.
 export const PAPERWORK=/^ARMS SALES NOTIFICATIONS?\b/i;
@@ -104,9 +135,10 @@ export function statementsOf(id,{root=ROOT,since=SINCE}={}){
   // Their press releases and newsletters in America's Political Pulse, saved as issue counts (no words): each counts
   // unless the site already read the same link or the same words.
   const links=new Set(out.map(s=>linkKey(s.url)).filter(Boolean)),hashes=new Set(out.filter(s=>s.w.length>40).map(s=>hashWords(s.w)));
-  for(const [date,url,source,h,main,subs] of readIf(`data/pulse-statements/${id}.json`)?.statements||[]){
+  const pf=readIf(`data/pulse-statements/${id}.json`),oldSubs=(pf?.subsV||1)<SUBS_VERSION;
+  for(const [date,url,source,h,main,subs] of pf?.statements||[]){
     if(!date||date<since)continue;const k=linkKey(url);if((k&&links.has(k))||hashes.has(h))continue;if(k)links.add(k);hashes.add(h);
-    out.push({source,date,text:'',url:url||null,main,subs});
+    out.push({source,date,text:'',url:url||null,main,subs,...(oldSubs?{oldSubs:true}:{})});
   }
   return out.map(({w,...s})=>s);
 }
@@ -124,7 +156,10 @@ export function topIssues(statements){
   const enough=n>=MIN_STATEMENTS,top=enough?order.filter(c=>count[c]>=MIN_ISSUE).slice(0,3).map(c=>[c,count[c]]):[];
   const subs={};
   for(const [c] of top){
-    if(!SUBTOPICS[c])continue;const k={};
+    if(!SUBTOPICS[c])continue;
+    // Unknown is not none: an old Pulse row only knows its subtopics under Economic, Foreign Policy and Healthcare, so under any other issue they wait for the re-read.
+    if(!OLD_SUBS.has(c)&&statements.some(s=>s.oldSubs&&(s.main||[]).some(m=>m[0]===c)))continue;
+    const k={};
     for(const s of statements)if((s.main||mainIssues(s.text)).some(m=>m[0]===c))for(const [name,re] of SUBTOPICS[c])if(s.subs?s.subs.includes(name):re.test(s.text))k[name]=(k[name]||0)+1;
     subs[c]=Object.entries(k).filter(x=>x[1]>=MIN_SUBTOPIC).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,3);
   }
