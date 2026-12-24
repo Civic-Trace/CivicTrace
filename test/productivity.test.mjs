@@ -93,3 +93,8 @@ test('the tab: the formula, both cards, and old and new links',()=>{
   assert.ok(app.includes("const TAB_ALIAS={effectiveness:['showsup'],productivity:['showsup'],"),'#…-productivity and #…-effectiveness open the tab; #…-showsup still does');
   assert.ok(app.includes("['showsup','Productivity']"));
 });
+
+test('a president\'s Productivity tab asks "Did Congress pass what they asked for?" and members keep their own line',()=>{
+  const app=read('../public/app.js');
+  assert.ok(app.includes("key==='showsup'&&s.office==='president'?{...SIX_BY[key],q2:'Did Congress pass what they asked for?'}"));
+});
