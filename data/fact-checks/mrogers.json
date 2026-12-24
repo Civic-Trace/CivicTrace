@@ -2,13 +2,13 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "mrogers",
  "name": "Mike Rogers",
- "built": "2026-12-23",
+ "built": "2026-12-24",
  "claims": [
   {
    "claim": "After El-Sayed secured the Democratic nomination, his Republican opponent, Mike Rogers, posted a statement on X, calling him \"someone who believes America deserved 9/11.\"",
    "claimant": "Mike Rogers",
    "date": "2026-08-14",
-   "publisher": "DW.com",
+   "publisher": "DW News",
    "rating": "DW Fact check: False. The allegation has come up repeatedly but conflates previous remarks made by El-Sayed supporter Hasan Piker with El-Sayed's own views.",
    "url": "https://www.dw.com/en/fact-check-false-claims-target-us-senate-candidate-abdul-el-sayed/a-78340951"
   },

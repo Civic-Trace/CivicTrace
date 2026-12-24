@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "ocasiocortez",
  "name": "Alexandria Ocasio-Cortez",
- "built": "2026-12-23",
+ "built": "2026-12-24",
  "claims": [
   {
    "claim": "\"Just a few weeks ago, every single House Republican voted to cut Medicaid in this country. ...They voted to cut $880 billion from the committee that governs Medicaid.\"",
@@ -69,36 +69,20 @@
    "url": "https://www.factcheck.org/2019/07/confusion-at-the-border/"
   },
   {
+   "claim": "\"This administration has established concentration camps on the southern border of the United States for immigrants.\"",
+   "claimant": "Alexandria Ocasio-Cortez",
+   "date": "2019-06-18",
+   "publisher": "PolitiFact",
+   "rating": "Loaded language confuses issue",
+   "url": "https://politifact.com/article/2019/jun/20/alexandria-ocasio-cortez-compared-migrant-camps-co/"
+  },
+  {
    "claim": "Says Amazon is \"paying full-time employees so little that they require gov food assistance.\"",
    "claimant": "Alexandria Ocasio-Cortez",
    "date": "2019-06-17",
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2019/jun/21/alexandria-ocasio-cortez/fact-checking-alexandria-ocasio-cortez-amazon-star/"
-  },
-  {
-   "claim": "\"They had to amend the Constitution of the United States to make sure Roosevelt did not get reelected.”",
-   "claimant": "Alexandria Ocasio-Cortez",
-   "date": "2019-04-02",
-   "publisher": "FactCheck.org",
-   "rating": "False",
-   "url": "https://www.factcheck.org/2019/04/ocasio-cortez-gets-fdr-history-lesson-wrong/"
-  },
-  {
-   "claim": "\"70 percent of Americans believe in improved and expanded Medicare for All.\"",
-   "claimant": "Alexandria Ocasio-Cortez",
-   "date": "2019-02-06",
-   "publisher": "PolitiFact",
-   "rating": "Half True",
-   "url": "https://politifact.com/factchecks/2019/feb/06/alexandria-ocasio-cortez/ocasio-cortez-70-support-medicare-all/"
-  },
-  {
-   "claim": "$21 trillion in \"Pentagon accounting errors\" could finance two-thirds of Medicare for All.",
-   "claimant": "Alexandria Ocasio-Cortez",
-   "date": "2018-12-04",
-   "publisher": "FactCheck.org",
-   "rating": "False",
-   "url": "https://www.factcheck.org/2018/12/ocasio-cortezs-misguided-tweet/"
   },
   {
    "claim": "\"$21T in Pentagon accounting errors. Medicare for All costs ~$32T. That means 66% of Medicare for All could have been funded already by the Pentagon.\"",
@@ -125,7 +109,7 @@
    "url": "https://www.factcheck.org/2018/08/the-cost-of-medicare-for-all/"
   },
   {
-   "claim": "\"Just last year we gave the military a $700 billion budget increase, which they didn’t even ask for.\"",
+   "claim": "“Just last year we gave the military a $700 billion budget increase, which they didn’t even ask for.”",
    "claimant": "Alexandria Ocasio-Cortez",
    "date": "2018-08-01",
    "publisher": "PolitiFact",

@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "lieu",
  "name": "Ted Lieu",
- "built": "2026-12-23",
+ "built": "2026-12-24",
  "claims": [
   {
    "claim": "“Multiple Supreme Court Justices lied during their confirmation process about their view of #RoeVWade and stare decisis. Those are the facts.”",
@@ -27,6 +27,14 @@
    "publisher": "PolitiFact",
    "rating": "Follows 1946 law",
    "url": "https://politifact.com/article/2017/aug/10/nuclear-strike-against-north-korea-constitutional/"
+  },
+  {
+   "claim": "\"The chances of being killed by a refugee committing a terrorist act is 1 in 3.6 billion.\"",
+   "claimant": "Ted Lieu",
+   "date": "2017-02-02",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2017/feb/01/ted-lieu/odds-youll-be-killed-terror-attack-america-refugee/"
   }
  ]
 }

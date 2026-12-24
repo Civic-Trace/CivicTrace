@@ -2,8 +2,56 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "gmoore",
  "name": "Gwen Moore",
- "built": "2026-12-23",
+ "built": "2026-12-24",
  "claims": [
+  {
+   "claim": "Thanks to negotiating drug prices, \"our seniors, instead of paying $500 a month for drugs, are paying no more than 35 cents.\"",
+   "claimant": "Gwen Moore",
+   "date": "2023-08-23",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2023/oct/09/gwen-moore/moores-claim-seniors-are-paying-no-more-than-35-ce/"
+  },
+  {
+   "claim": "“If you’re a low-wage worker and you’re single and don’t have children, we’re literally taxing you into poverty.\"",
+   "claimant": "Gwen Moore",
+   "date": "2021-10-30",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2021/nov/11/gwen-moore/yes-it-possible-low-wage-workers-be-taxed-poverty/"
+  },
+  {
+   "claim": "“President Biden has created more jobs in his first 7 months than any POTUS in history.”",
+   "claimant": "Gwen Moore",
+   "date": "2021-09-03",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2021/sep/21/gwen-moore/biden-has-overseen-large-increase-jobs-hes-not-rea/"
+  },
+  {
+   "claim": "“324,000 pregnant people experience domestic violence during their pregnancy.”",
+   "claimant": "Gwen Moore",
+   "date": "2021-08-03",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2021/aug/13/gwen-moore/yes-about-324000-americans-year-experience-domesti/"
+  },
+  {
+   "claim": "You can vote in Wisconsin with a photo ID \"even if that ID is expired or you've moved.\"",
+   "claimant": "Gwen Moore",
+   "date": "2020-10-20",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2020/oct/21/gwen-moore/yes-you-can-vote-expired-photo-id-one-caveat/"
+  },
+  {
+   "claim": "In contrast to how a Black man who was shot by police was treated, Kenosha police officers \"let an armed white supremacist walk right past them after shooting people.\"",
+   "claimant": "Gwen Moore",
+   "date": "2020-08-26",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2020/sep/01/gwen-moore/kenosha-police-did-let-kyle-rittenhouse-go-claim-g/"
+  },
   {
    "claim": "Says President Donald “Trump promised 13,000 new jobs to the people of #Wisconsin. 3 years later, we’re still waiting…”",
    "claimant": "Gwen Moore",
@@ -11,6 +59,38 @@
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2020/mar/11/gwen-moore/foxconn-progress-slow-gwen-moore-wrong-expecting-1/"
+  },
+  {
+   "claim": "\"More than half of death row prisoners are people of color.\"",
+   "claimant": "Gwen Moore",
+   "date": "2019-07-26",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2019/oct/01/gwen-moore/state-lawmaker-hits-target-claim-racial-background/"
+  },
+  {
+   "claim": "The House tax plan \"would provide permanent tax cuts for individuals who are multi-millionaires and billionaires,\" but \"all middle-class families will eventually face a tax increase, since tax relief for them expires.\"",
+   "claimant": "Gwen Moore",
+   "date": "2017-12-15",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2017/dec/15/gwen-moore/house-tax-plan-permanent-tax-cuts-rich-eventually/"
+  },
+  {
+   "claim": "Says Dontre Hamilton “was shot 14 times by police for resting on a park bench in Milwaukee.”",
+   "claimant": "Gwen Moore",
+   "date": "2017-08-01",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2017/aug/01/gwen-moore/case-dontre-hamilton-did-milwaukee-police-shoot-ma/"
+  },
+  {
+   "claim": "\"Under ‘Trumpcare,’\" domestic violence and sexual assault \"could be considered pre-existing conditions.\"",
+   "claimant": "Gwen Moore",
+   "date": "2017-05-09",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2017/may/09/gwen-moore/sexual-assault-domestic-violence-themselves-are-no/"
   }
  ]
 }

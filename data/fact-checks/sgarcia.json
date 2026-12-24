@@ -1,0 +1,16 @@
+{
+ "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
+ "person": "sgarcia",
+ "name": "Sylvia R. Garcia",
+ "built": "2026-12-24",
+ "claims": [
+  {
+   "claim": "Says that in Texas, it’s \"already illegal to enter a bathroom to harm someone.\"",
+   "claimant": "Sylvia Garcia",
+   "date": "2017-02-01",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2017/feb/01/sylvia-garcia/half-true-senators-claim-its-already-illegal-enter/"
+  }
+ ]
+}

@@ -1,7 +1,952 @@
 {
  "about": "Numbers pages show that changed in the last 14 days because new outside data came in, for the red dots (public/changes.js). Written by scripts/build-changes.mjs.",
- "built": "2026-12-23T07:28:12.217Z",
+ "built": "2026-12-24T09:03:10.760Z",
  "entries": [
+  {
+   "id": "*",
+   "key": "trackers",
+   "tab": null,
+   "from": "tracker numbers changed",
+   "to": "tracker numbers changed",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "asmith",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "93.1%",
+   "to": "100.0%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "asmith",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "88.0%",
+   "to": "91.1%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "bacon",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "37.6%",
+   "to": "37.4%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "bacon",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "70.9%",
+   "to": "70.8%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "banks",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "5.7% of bills advanced",
+   "to": "45.5%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "banks",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "68.9%",
+   "to": "68.7%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "beyer",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "36.3%",
+   "to": "35.6%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "beyer",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "67.1%",
+   "to": "66.8%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "blackburn",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "62.0%",
+   "to": "58.8%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "blackburn",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "69.6%",
+   "to": "68.2%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "bonamici",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "75.3%",
+   "to": "75.0%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "bonamici",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "85.3%",
+   "to": "85.2%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "boozman",
+   "key": "newtrades",
+   "tab": "unbought",
+   "from": "34 trades",
+   "to": "36 trades",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "boyle",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "74.1%",
+   "to": "73.3%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "boyle",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "77.5%",
+   "to": "77.2%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "britt",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "90.0%",
+   "to": "86.5%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "britt",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "88.4%",
+   "to": "86.8%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "budd",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "33.1%",
+   "to": "41.0%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "budd",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "58.0%",
+   "to": "61.6%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "cassidy",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "70.8%",
+   "to": "70.3%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "cassidy",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "79.3%",
+   "to": "79.1%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "cotton",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "15.0%",
+   "to": "14.9%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "cramer",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "89.3%",
+   "to": "88.8%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "cramer",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "82.4%",
+   "to": "82.2%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "crapo",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "98.3%",
+   "to": "97.8%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "crapo",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "94.7%",
+   "to": "94.5%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "crow",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "57.6%",
+   "to": "57.3%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "crow",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "78.0%",
+   "to": "77.9%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "cruz",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "98.4%",
+   "to": "97.8%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "cruz",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "83.9%",
+   "to": "83.6%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "deluzio",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "36.5%",
+   "to": "35.9%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "deluzio",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "70.8%",
+   "to": "70.5%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "ernst",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "89.9%",
+   "to": "89.4%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "ernst",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "87.3%",
+   "to": "87.0%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "gill",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "88.9%",
+   "to": "85.7%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "gill",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "71.4%",
+   "to": "70.0%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "gthompson",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "98.2%",
+   "to": "100.0%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "gthompson",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "96.6%",
+   "to": "97.5%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "hagerty",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "55.2%",
+   "to": "54.7%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "hagerty",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "61.3%",
+   "to": "61.1%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "hawley",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "97.7%",
+   "to": "97.1%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "hawley",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "93.8%",
+   "to": "93.5%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "horsford",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "25.2%",
+   "to": "24.5%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "horsford",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "58.5%",
+   "to": "58.2%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "jwilson",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "92.7%",
+   "to": "91.7%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "jwilson",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "91.5%",
+   "to": "91.0%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "kennedy",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "62.3%",
+   "to": "61.9%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "kennedy",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "71.1%",
+   "to": "71.0%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "kim",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "89.9%",
+   "to": "89.4%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "kim",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "86.0%",
+   "to": "85.7%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "langworthy",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "100.0%",
+   "to": "99.9%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "lee",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "70.4%",
+   "to": "70.0%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "lee",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "66.9%",
+   "to": "66.7%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "lujan",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "62.7%",
+   "to": "62.5%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "lujan",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "77.7%",
+   "to": "77.6%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "lummis",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "77.1%",
+   "to": "74.5%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "lummis",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "74.2%",
+   "to": "73.0%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "mcguire",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "33.3%",
+   "to": "66.7%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "mcguire",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "52.0%",
+   "to": "67.0%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "moody",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "38.3%",
+   "to": "45.9%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "moody",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "57.7%",
+   "to": "61.2%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "moreno",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "82.4%",
+   "to": "100.0%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "moreno",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "80.3%",
+   "to": "88.2%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "neguse",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "93.4%",
+   "to": "93.2%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "ogles",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "25.8%",
+   "to": "25.6%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "ogles",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "37.0%",
+   "to": "36.9%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "paul",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "75.0%",
+   "to": "74.6%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "paul",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "72.6%",
+   "to": "72.5%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "pressley",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "75.6%",
+   "to": "75.3%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "pressley",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "67.9%",
+   "to": "67.7%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "ricketts",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "76.6%",
+   "to": "73.4%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "ricketts",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "81.7%",
+   "to": "80.2%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rounds",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "51.8%",
+   "to": "51.5%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rounds",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "64.0%",
+   "to": "63.8%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rscott",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "60.7%",
+   "to": "59.7%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rscott",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "67.1%",
+   "to": "66.6%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "ryan",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "50.3%",
+   "to": "49.3%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "ryan",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "76.7%",
+   "to": "76.2%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "salazar",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "99.2%",
+   "to": "97.4%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "salazar",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "88.0%",
+   "to": "87.2%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "salinas",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "70.8%",
+   "to": "68.7%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "salinas",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "85.9%",
+   "to": "84.9%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "scanlon",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "62.3%",
+   "to": "61.9%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "scanlon",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "70.1%",
+   "to": "70.0%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "schrier",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "73.4%",
+   "to": "73.0%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "schrier",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "86.8%",
+   "to": "86.6%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "sheehy",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "54.2%",
+   "to": "51.2%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "sheehy",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "74.6%",
+   "to": "73.3%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "slotkin",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "76.2%",
+   "to": "75.8%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "slotkin",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "84.5%",
+   "to": "84.3%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "sykes",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "36.9%",
+   "to": "36.3%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "sykes",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "67.1%",
+   "to": "66.9%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "tillis",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "71.8%",
+   "to": "71.4%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "tillis",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "74.3%",
+   "to": "74.1%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "tlaib",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "94.4%",
+   "to": "93.9%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "tlaib",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "76.7%",
+   "to": "76.5%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "tscott",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "62.8%",
+   "to": "62.4%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "tscott",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "71.7%",
+   "to": "71.5%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "tuberville",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "68.3%",
+   "to": "67.5%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "tuberville",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "60.8%",
+   "to": "60.4%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "welch",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "33.4%",
+   "to": "29.2%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "welch",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "62.0%",
+   "to": "60.1%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "young",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "72.1%",
+   "to": "71.6%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "young",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "85.2%",
+   "to": "84.9%",
+   "at": "2026-12-24T09:03:10.760Z",
+   "date": "2026-12-24"
+  },
   {
    "id": "alford",
    "key": "attendance",
@@ -35,15 +980,6 @@
    "tab": "showsup",
    "from": "13 of 740 (1.8%)",
    "to": "13 of 743 (1.7%)",
-   "at": "2026-12-23T07:22:04.206Z",
-   "date": "2026-12-23"
-  },
-  {
-   "id": "banks",
-   "key": "lawmaking",
-   "tab": "showsup",
-   "from": "5.7% of bills advanced",
-   "to": "6.1% of bills advanced",
    "at": "2026-12-23T07:22:04.206Z",
    "date": "2026-12-23"
   },

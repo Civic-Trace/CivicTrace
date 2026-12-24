@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "jordan",
  "name": "Jim Jordan",
- "built": "2026-12-23",
+ "built": "2026-12-24",
  "claims": [
   {
    "claim": "Dr. Anthony Fauci pressured virologists to change their minds on the origin of COVID-19 in exchange for a $9 million grant.",
@@ -37,19 +37,19 @@
    "url": "https://www.factcheck.org/2022/01/jim-jordans-beef-with-jan-6-committee/"
   },
   {
-   "claim": "80 million Americans, half the electorate, have doubts about the election.",
+   "claim": "\"Democrats objected to more states in 2017 than we did last week, but somehow we’re wrong.\"",
    "claimant": "Jim Jordan",
    "date": "2021-01-14",
    "publisher": "PolitiFact",
-   "rating": "Close, unclear meaning",
+   "rating": "Misleading on two counts",
    "url": "https://politifact.com/article/2021/jan/13/fact-checking-house-impeachment-debate-about-trump/"
   },
   {
-   "claim": "\"The Ukrainians, third, didn’t know the aid was held up at the time of the phone call.\"",
+   "claim": "\"The Ukrainians never started, never promised to start and never announced an investigation in the time that the aid was paused. Never once.\"",
    "claimant": "Jim Jordan",
    "date": "2019-12-05",
    "publisher": "FactCheck.org",
-   "rating": "Unclear When They Knew",
+   "rating": "Misleading",
    "url": "https://www.factcheck.org/2019/12/republicans-cherry-pick-facts-on-impeachment/"
   }
  ]

@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "justice",
  "name": "James C. Justice",
- "built": "2026-11-29",
+ "built": "2026-12-24",
  "sites": [
   "https://jimjusticewv.com/"
  ],
@@ -85,7 +85,8 @@
      "text": "## Jobs & Hope for West Virginians\nCreated the Jobs and Hope West Virginia Program, which offers support through a statewide collaboration of agencies that provide West Virginians in recovery the opportunity to obtain career training and secure meaningful employment.\n## Elect Jim Justice to Fight for West Virginia in the Senate"
     }
    ],
-   "posts": []
+   "posts": [],
+   "tries": 1
   },
   {
    "year": 2026,
@@ -161,6 +162,17 @@
      "text": "## EDUCATION\nThe Democrats’ disastrous COVID policies and obsession with wokeness have led to a generation of young people struggling in school. Our kids are our future. These policies must stop.\nWe must return to the basics like reading, writing, and math instead of wasting valuable resources and time on divisive and controversial political indoctrination. We must let kids be kids and keep politics out of the classroom.\nWe must also ensure all our schools have the resources to properly teach our children and prepare them for careers in the 21st century.\nAs Governor, Jim Justice made education West Virginia’s centerpiece and was proud to have increased teacher and school service personnel pay four times and expanded access to computer science education for all West Virginia students. In addition, he expanded school choice with more charter schools and micro-schools and signed legislation to create the Hope Scholarship so parents and children can choose the education path that best meets their needs.\nIn the Senate, he will work to restore local control of education, cut down the federal education bureaucracy, and promote funding for career and technical education.\n## Support Jim Justice’s Campaign for Senate"
     }
    ],
+   "unread": [
+    "https://jimjusticewv.com/issue/energy",
+    "https://jimjusticewv.com/issue/health-care",
+    "https://jimjusticewv.com/issue/inflation",
+    "https://jimjusticewv.com/issue/peace-through-strength",
+    "https://jimjusticewv.com/issue/pro-life-champion",
+    "https://jimjusticewv.com/issue/promise-to-seniors",
+    "https://jimjusticewv.com/issue/second-amendment"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   }
  ]
