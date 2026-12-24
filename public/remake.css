@@ -3049,3 +3049,10 @@ tr.lost-head td { padding-top: 14px; }
 .pt-table tbody th[scope=row]{text-transform:none;letter-spacing:0;font-weight:700;color:var(--ink)}
 .pt-table tbody th[scope=row] small{text-transform:none;letter-spacing:0;font-weight:400;color:var(--muted);font-size:.84rem}
 @media (max-width:640px){.pt-table tbody th[scope=row] small{font-size:.78rem}}
+/* Parties page: the chamber filter. */
+.pt-filter{display:inline-flex;align-items:center;gap:6px;margin:14px 0 10px;padding:4px;border:1px solid var(--line-2);border-radius:999px;background:var(--surface)}
+.pt-filter span{padding:0 8px 0 10px;color:var(--muted);font-size:.86rem}
+.pt-filter button{font:inherit;font-weight:700;font-size:.92rem;padding:7px 16px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);cursor:pointer}
+.pt-filter button:hover{color:var(--ink)}
+.pt-filter button[aria-checked=true]{background:var(--ink);color:var(--bg)}
+.pt-filter button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}

@@ -163,7 +163,12 @@ export function donutHTML(party,name){
   return `<div class="pt-dn"><div class="pt-ring" role="img" aria-label="${esc(name)} racial makeup" data-donut="${esc(JSON.stringify(party.slices.map(x=>[`${name} · ${x.label}: ${x.count} of ${tot} (${Math.round(100*x.count/tot)}%)`,x.count/tot])))}" style="background:conic-gradient(${st.join(',')})"><div><b>${pct(w.count,tot)}</b><small>${esc(SHORT[w.key]||w.label)}</small></div></div></div>`;
 }
 const SCORE_NOTE='Each dot is one member; hover for the name. Only people with a grade are drawn (the rest are unknown, not zero).';
-export function partiesHTML(d){
+// The chamber filter: both chambers, or the House alone, or the Senate alone (public/party-compare.json's byChamber).
+export const CHAMBERS=[['both','Both chambers'],['H','House'],['S','Senate']];
+export function partiesHTML(d,chamber='both'){
+  const one=chamber!=='both'&&d?.byChamber?.[chamber]?chamber:null;
+  const full=d;
+  if(one)d={...d,parties:d.byChamber[one].parties,race:null,left:d.byChamber[one].left};
   if(!d?.parties?.D||!d?.parties?.R)return `<section class="section"><div class="page-eyebrow">PARTIES</div><h1>Democrats vs. Republicans</h1><p class="intro">The numbers for this page haven't been built yet.</p></section>`;
   const D=d.parties.D,R=d.parties.R,rows=[];
   rows.push(sec('Demographics'));
@@ -172,6 +177,7 @@ export function partiesHTML(d){
   rows.push(row('Men','',big(D.gender.men,`(${pct(D.gender.men,gd)})`),big(R.gender.men,`(${pct(R.gender.men,gr)})`),[D.gender.men/gd,R.gender.men/gr]));
   rows.push(row('Average age',`Median ${D.age.median} vs ${R.age.median}. From birth dates, as of ${esc(d.built)}`,big(D.age.mean,'years'),big(R.age.mean,'years')));
   if(D.dist?.age&&R.dist?.age)rows.push(distRow('Show how ages are spread',agePyramid(D.dist.age,R.dist.age,D.age,R.age),'Each bar is 5 years of age, as of the build date. Bars share one scale.'));
+  if(one)rows.push(row('Racial makeup','The Congressional Research Service publishes race counts for all of Congress, not by chamber, so this is unknown for one chamber. Switch to Both chambers to see it',`<b class="pt-unk">Unknown</b>`,`<b class="pt-unk">Unknown</b>`));
   if(d.race){
     const rp=d.race.parties,sl=g=>rp[g].slices;
     const nums=g=>`<ul class="pt-rnums">${sl(g).map(x=>`<li><span>${esc(x.label)}</span><b>${pct(x.count,rp[g].total)}</b><em>${x.count}</em></li>`).join('')}</ul>`;
@@ -208,8 +214,9 @@ export function partiesHTML(d){
   <div class="page-eyebrow">PARTIES</div><h1>Democrats vs. Republicans, by the numbers</h1>
   <p class="intro">The two parties side by side on who they are, how they're funded and how they trade, and how the six scores average out. These describe groups of people; nothing here is a grade for a party.</p>
   <p class="pt-who"><span><b>Counted:</b> everyone in Congress now, including ${D.lostSeats+R.lostSeats} members who lost in November and serve until Jan. 3, 2027.</span>${ind.length?`<span><b>Independents</b> count with the party they caucus with: ${esc(D.independents.join(' and '))}${D.independents.length&&R.independents.length?' with the Democrats; ':D.independents.length?' with the Democrats.':''}${R.independents.length?`${esc(R.independents.join(' and '))} with the Republicans.`:''}</span>`:''}</p>
+  ${full?.byChamber?`<div class="pt-filter" role="radiogroup" aria-label="Chambers"><span>Show</span>${CHAMBERS.map(([k,l])=>`<button type="button" role="radio" data-chamber="${k}" aria-checked="${(one||'both')===k}">${l}</button>`).join('')}</div>`:''}
   <div class="tablewrap pt-wrap"><table class="pt-table"><colgroup><col class="pt-c0"><col><col></colgroup>
-  <thead><tr><th></th><th class="pt-d">Democrats<small>${D.members} members · ${D.house} House, ${D.senate} Senate</small></th><th class="pt-r">Republicans<small>${R.members} members · ${R.house} House, ${R.senate} Senate</small></th></tr></thead>
+  <thead><tr><th></th><th class="pt-d">Democrats<small>${one?`${D.members} ${one==='H'?'House':'Senate'} members`:`${D.members} members · ${D.house} House, ${D.senate} Senate`}</small></th><th class="pt-r">Republicans<small>${one?`${R.members} ${one==='H'?'House':'Senate'} members`:`${R.members} members · ${R.house} House, ${R.senate} Senate`}</small></th></tr></thead>
   <tbody>${rows.join('')}</tbody></table></div>
   <div class="pt-note"><b>How to read the blanks.</b> A score average counts only people who have a grade; "34 of 263 graded" means the other ${263-34} are still unknown, not zero. Net worth and stocks come from disclosures read so far (${D.netWorth.unread} Democrats and ${R.netWorth.unread} Republicans are not read yet, and ${D.netWorth.open} and ${R.netWorth.open} more filed ranges with no upper limit). The members who lost in November have no scores or money on the site, so they count only in the demographics.
   <ul><li><b>Big Money Independence</b> shows as unknown: it is worked out on the computer that runs the app, and its scores are not saved to the site's files yet.</li><li>Net worth leaves out a home that earns no income, and each filing is a range, so these are midpoints.</li></ul>
@@ -238,6 +245,11 @@ export async function renderParties(app){
   document.body.dataset.page='parties';
   app.innerHTML='<section class="section"><p class="intro">Loading…</p></section>';
   const d=await fetch('/party-compare.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
-  app.innerHTML=partiesHTML(d);
-  const sec=app.querySelector('.pt');if(sec)attachTips(sec);
+  const draw=chamber=>{
+    app.innerHTML=partiesHTML(d,chamber);
+    const sec=app.querySelector('.pt');if(!sec)return;
+    attachTips(sec);
+    sec.querySelectorAll('[data-chamber]').forEach(b=>b.addEventListener('click',()=>{const y=scrollY;draw(b.dataset.chamber);scrollTo(0,y);app.querySelector(`[data-chamber="${b.dataset.chamber}"]`)?.focus({preventScroll:true});}));
+  };
+  draw('both');
 }

@@ -35,9 +35,11 @@ export function groupOf(person,bio){
 // inputs: {house,senate,bio,coverage,campaign:{id:snap},corpPacs,netWorth:{id:snap},trades:{id:snap},race,today,year}
 export function partyCompare(inp){
   const {house,senate,bio={},coverage=[],campaign={},corpPacs={},netWorth={},trades={},race,today}=inp;
-  const people=[
+  const people0=[
     ...(house.members||[]).map(m=>({...m,chamber:'H'})),...(house.lostSeats||[]).map(m=>({...m,chamber:'H',lost:true,id:`lost-${m.bioguide}`})),
     ...(senate.senators||[]).map(m=>({...m,chamber:'S'})),...(senate.lostSeats||[]).map(m=>({...m,chamber:'S',lost:true,id:`lost-${m.bioguide}`}))];
+  // inp.chamber 'H' or 'S' counts only that chamber (the Parties page's chamber filter); race is published for all of Congress only.
+  const people=inp.chamber?people0.filter(p=>p.chamber===inp.chamber):people0;
   const cov=Object.fromEntries(coverage.map(p=>[p.id,p]));
   // Big Money Independence grades, saved from the computer that runs npm start (scripts/bmi-scores.mjs); none until that has run.
   for(const [id,pct] of Object.entries(inp.bmi?.scores||{}))if(cov[id])cov[id]={...cov[id],scores:{...cov[id].scores,unbought:{graded:pct!=null,value:pct}}};
@@ -90,7 +92,7 @@ export function partyCompare(inp){
   }
   out.left=people.filter(p=>!groupOf(p,bio)).map(p=>p.name);
   // Race: CRS counts by group, with White as everyone not in a listed group.
-  if(race){
+  if(race&&!inp.chamber){
     out.race={source:race.source,url:race.url,asOf:race.asOf,note:race.note,parties:{}};
     for(const g of ['D','R']){
       const listed=Object.entries(race.groups).map(([k,v])=>({key:k,label:v.label,count:v[g]}));
@@ -105,9 +107,12 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const jl=f=>fs.readFileSync(path.join(ROOT,'data/seed',f),'utf8').split('\n').filter(Boolean).map(l=>JSON.parse(l));
   const snaps=files=>Object.fromEntries(files.flatMap(jl).filter(r=>r.snapshot).map(r=>[r.subject,r.snapshot]));
   const today=new Date().toISOString().slice(0,10);
-  const res=partyCompare({house:read('public/house.json'),senate:read('public/senate.json'),bio:read('data/member-bio.json').people,
+  const input={house:read('public/house.json'),senate:read('public/senate.json'),bio:read('data/member-bio.json').people,
     coverage:read('data/score-coverage.json').people,bmi:readIf('data/bmi-scores.json'),campaign:snaps(['campaign.jsonl']),corpPacs:read('public/corporate-pacs.json').people,
-    netWorth:snaps(['net-worth-house.jsonl','net-worth-senate.jsonl']),trades:snaps(['trades-house.jsonl','trades-senate.jsonl']),race:read('data/party-race.json'),today});
+    netWorth:snaps(['net-worth-house.jsonl','net-worth-senate.jsonl']),trades:snaps(['trades-house.jsonl','trades-senate.jsonl']),race:read('data/party-race.json'),today};
+  const res=partyCompare(input);
+  // The same numbers for the House alone and the Senate alone (the page's chamber filter).
+  res.byChamber=Object.fromEntries(['H','S'].map(c=>{const r=partyCompare({...input,chamber:c});return [c,{parties:r.parties,left:r.left}];}));
   const bio=read('data/member-bio.json'),cov=read('data/score-coverage.json'),pacs=read('public/corporate-pacs.json');
   fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify({built:today,sources:{bio:bio.built,scores:cov.built,corporatePacs:pacs.through,members:read('public/house.json').checked,bmiScores:readIf('data/bmi-scores.json')?.built||null,bmi:(b=>b?{ready:b.ready,members:b.members,waiting:b.waiting,built:b.built}:null)(readIf('data/bmi-coverage.json'))},...res})+'\n');
   for(const g of ['D','R'])console.log(g,res.parties[g].members,'members;',res.parties[g].gender,'age',res.parties[g].age.mean);
