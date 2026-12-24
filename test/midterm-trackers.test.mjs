@@ -217,7 +217,7 @@ test('the file\'s candidate lists match its cards: as many backed as each card c
 });
 
 // A tracker over the years (Dec. 23, 2026, Option D): the opposed share, the series and the hover card.
-import {lossShare,trackerSeries,yearTip} from '../public/midterm-trackers.js';
+import {lossShare,trackerSeries,yearTip,yearTipCard} from '../public/midterm-trackers.js';
 test('the share of opposed candidates who lost, and never a share from too few or from none called',()=>{
   const o=(...f)=>({opposed:f.map((w,i)=>['C'+i,null,'D','H-NY-01',1000,'G',w])});
   assert.deepEqual(lossShare(o(0,0,0,1,null,0)),{pct:80,n:5,lost:4,open:1,few:false});
@@ -285,4 +285,11 @@ test('the super PACs added after the gap check (Dec. 23, 2026) count for their t
   assert.ok(own2(TR2.environment,{id:'C00547349',name:'NextGen Climate Action Committee'}));
   assert.ok(own2(TR2.crypto,{id:'C00804187',name:'Web3 Forward'})&&own2(TR2.crypto,{id:'C00804732',name:'Crypto Innovation'}));
   assert.ok(!own2(TR2.crypto,{id:'C00816892',name:'CRYPTO FREEDOM PAC'}),'funded by Jeff Yass and Club for Growth, not by the crypto industry: left out');
+});
+
+test('the structured hover card: tagged as race calls until every race is called, then not',()=>{
+  const t={supported:{n:10,won:6,open:0},for:1,against:1,opposed:[]};
+  const mk=allCalled=>trackerSeries({years:{2026:{results:'site',allCalled,trackers:{t}}}},'t');
+  assert.deepEqual([yearTipCard(mk(false),0).calls,yearTipCard(mk(false),0).allCalled],[true,false]);
+  assert.deepEqual([yearTipCard(mk(true),0).calls,yearTipCard(mk(true),0).allCalled],[false,true]);
 });

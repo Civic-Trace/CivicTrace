@@ -32,7 +32,7 @@ export function fillTip(tip,el){
   if(el.dataset.tipYear){
     // A year's hover on the Trackers chart: the year and, when the site made the race calls itself, a tag; then each side's share, its count and its change.
     const d=JSON.parse(el.dataset.tipYear),mk=(tag,cls,x)=>{const e=document.createElement(tag);e.className=cls;if(x!=null)e.textContent=x;return e;};
-    const hd=mk('div','nt-hd');hd.append(mk('span','nt-yr',String(d.year)));if(d.calls)hd.append(mk('span','nt-chip warn','Race calls · not official'));
+    const hd=mk('div','nt-hd');hd.append(mk('span','nt-yr',String(d.year)));if(d.calls)hd.append(mk('span','nt-chip warn','Race calls · not official'));else if(d.allCalled)hd.append(mk('span','nt-chip','Every race called'));
     tip.classList.remove('tip-card');tip.classList.add('tip-year');tip.replaceChildren(hd);
     for(const b of d.blocks){const sec=mk('div','nt-sec'),k=mk('div','nt-k');k.append(mk('i',b.side==='backed'?'bk':'op'),b.label);sec.append(k);
       if(b.pct==null){sec.append(mk('div','nt-d',b.note));}
