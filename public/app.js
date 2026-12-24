@@ -820,6 +820,12 @@ let homeParty='', homeStatus='';
 // who lost and serve until January), newly elected (won a 2026 race for a seat they don't hold now) or lost (lost a
 // 2026 race). Someone can be both: a House member who won a Senate seat is current and newly elected.
 const SITTING={S:new Set(SENATE.map(m=>m.bioguide).filter(Boolean)),H:new Set(HOUSE.map(m=>m.bioguide).filter(Boolean))};
+// The chamber whose trade reports and annual report someone files: the one they sit in now. A sitting House member running for the
+// Senate (Hageman, Pappas, Barr, Moore, Letlow) is listed as a Senate candidate (s.chamber 'S'), but still files with the House Clerk,
+// so looking for their trades under the Senate showed "haven't been read yet" while the home card (which uses the chamber they sit
+// in) showed them. Since Dec. 24, 2026.
+const filesTradesIn=s=>s.bioguide&&SITTING.H.has(s.bioguide)?'H':s.bioguide&&SITTING.S.has(s.bioguide)?'S':s.chamber;
+for(const s of ALL)if(s.bioguide&&s.chamber!==filesTradesIn(s))s.filesIn=filesTradesIn(s);
 // Their 2026 race and their key in it: a profiled race, or a results-only race or member-elect race that lists them by
 // profile, ID, Bioguide ID or FEC candidate ID (raceOf finds only the first two kinds).
 function raceFor(s){
@@ -1321,7 +1327,7 @@ function wealthRowHTML(s,st){
 }
 async function fillWealthHeader(s){
   if(!document.getElementById('profile-wealth'))return;
-  const d=await window.RecordLive.disclosure(s.id,s.chamber);
+  const d=await window.RecordLive.disclosure(s.id,filesTradesIn(s));
   const el=document.getElementById('profile-wealth');if(!el||!location.hash.startsWith('#'+s.id))return;
   el.outerHTML=wealthRowHTML(s,d?wealthOf(s,d):'offline');
   bindTips(document.getElementById('profile-wealth'));
@@ -1362,7 +1368,7 @@ function bindProfileActions(s,pane){
     const m=scoreFor(s), i=integritySnapshot(s), v=personPvp(s);
     // Their disclosures, as the top of the profile reads them (5 seconds at most; the card says when they couldn't be
     // read), for their net worth and stocks, and Big Money Independence's bonuses and pledges, each with why.
-    const d=s.office?null:await Promise.race([window.RecordLive.disclosure(s.id,s.chamber).catch(()=>null),new Promise(r=>setTimeout(()=>r(null),5000))]);
+    const d=s.office?null:await Promise.race([window.RecordLive.disclosure(s.id,filesTradesIn(s)).catch(()=>null),new Promise(r=>setTimeout(()=>r(null),5000))]);
     const u=s.office?unbought(s):unbought(s,{...unboughtInputs(s,d),sizes:d?.sizes||null,snapshot:d?.netWorth||null,trades:d?.trades||null});
     // The funding overview: where the money came from, and the eight trackers as the profile's Tracking Lobby Money box
     // shows them this cycle, with their super PACs' spending (the refresh's records, else the file's).
@@ -1391,7 +1397,7 @@ const rankSeat=s=>s.office?'P':SEAT_S.has(s.id)?'S':SEAT_H.has(s.id)?'H':null;
 const rankOffice=s=>{const seat=rankSeat(s);return seat==='P'?'President':seat==='S'?'Senate':seat==='H'?'House':wonSeat(s)?electLabel(wonSeat(s)):s.cand?`${s.chamber==='H'?'House':'Senate'} candidate`:s.chamber==='S'?'Senate':'House';};
 function rankDisclosure(s,fin){
   const d=fin?.people?.[s.id];if(!d)return null;
-  const kind=s.chamber==='S'?'trades-senate':'trades-house',job=fin.sourceCoverage?.[s.id]?.[kind];
+  const kind=filesTradesIn(s)==='S'?'trades-senate':'trades-house',job=fin.sourceCoverage?.[s.id]?.[kind];
   const {why,asOf,readable,readWhy,paperFiled}=tradeCoverage(job?.last_success?{more:!!d.tradesMore}:null,job,d.tradesUnread||[]);
   return {sizes:d.sizes||null,netWorth:d.netWorth||null,trades:{rows:(d.trades||[]).filter(t=>t.official),covered:!why,why,asOf,readable,readWhy,paperFiled}};
 }
@@ -2744,7 +2750,7 @@ function paneUnbought(s,pane){
   hoverTips(pane);
   bindTrackers(pane);fillTrackers();
   loadSuperPacs().then(d=>{sp=d;if(pane.isConnected&&location.hash.startsWith('#'+s.id)){fillTrackers();fillLookouts();}});
-  window.RecordLive.disclosure(s.id,s.chamber).then(d=>{
+  window.RecordLive.disclosure(s.id,filesTradesIn(s)).then(d=>{
     if(!pane.isConnected||!location.hash.startsWith('#'+s.id))return;
     live=d;
     const offline='The update service is offline, so their financial disclosure can\'t be read right now';
@@ -2885,7 +2891,7 @@ function paneAboveBoard(s,pane){
   fill(start);
   const eth=pane.querySelector('#ab-ethics');paneEthics(s,eth,{embedded:true});eth.querySelector('#eth-indexes')?.remove();
   if(s.office||!s.bioguide)return;
-  window.RecordLive.disclosure(s.id,s.chamber).then(d=>{
+  window.RecordLive.disclosure(s.id,filesTradesIn(s)).then(d=>{
     if(!pane.isConnected||!location.hash.startsWith('#'+s.id))return;
     const rp=pane.querySelector('#ab-report');if(rp)rp.innerHTML=reportPartsHTML(s,d);
     if(!d)return;
@@ -2947,7 +2953,7 @@ function panePeopleFirst(s,pane){
 // On a profile's Overview, Big Money Independence and Ethics Record use the official records read by the refresh.
 function fillProfileTiles(s){
   if(s.office){const t=document.querySelector(`[data-six-tile="unbought"][href="#${s.id}-unbought"]`);if(t)fillSixTile(t,unbought(s));return;}
-  window.RecordLive.disclosure(s.id,s.chamber).then(d=>{
+  window.RecordLive.disclosure(s.id,filesTradesIn(s)).then(d=>{
     if(!location.hash.startsWith('#'+s.id))return;
     const u=document.querySelector(`[data-six-tile="unbought"][href="#${s.id}-unbought"]`);
     if(u){const x=unbought(s,{...unboughtInputs(s,d),sizes:d?.sizes||null,snapshot:d?.netWorth||null,trades:d?.trades||null});if(!d)x.why='The update service is offline';fillSixTile(u,x);}
@@ -3883,7 +3889,7 @@ async function loadIntegrityPreview(s,pane,workers){
   const asOfYear=Number(String(DATA.asof||'').match(/\b(19|20)\d{2}\b/)?.[0])||null;
   const [sizes,annual]=await Promise.all([
     window.RecordLive.section(s.id,'donor-sizes').catch(()=>null),
-    window.RecordLive.section(s.id,s.chamber==='S'?'net-worth-senate':'net-worth-house').catch(()=>null)
+    window.RecordLive.section(s.id,filesTradesIn(s)==='S'?'net-worth-senate':'net-worth-house').catch(()=>null)
   ]);
   if(host&&!host.isConnected||!location.hash.startsWith('#'+s.id))return;
   const typed=[];for(const [i,amount] of (s.pac?.rows||[])){const t=pacTypeOf(DATA,i);if(!t)continue;
