@@ -156,7 +156,7 @@ export function cardHTML(b){
       <div class="hc-mt"><b class="hc-two"><i class="sw lg-sw-for"></i>${money(b.moneyFor)} <em>its backers</em><br><i class="sw lg-sw-against"></i>${money(b.moneyAgainst)} <em>its opponents</em></b><span>Their money in these races</span></div>
     </div>
     <div class="lg-flags">${pfText(b.pf)?`<span class="lg-flag">Working Families First: ${esc(pfText(b.pf))}</span>`:''}${b.fewDonors?`<span class="lg-flag lg-dark">◐ ${b.fewDonors} group${b.fewDonors===1?'':'s'} on a side list${b.fewDonors===1?'s':''} few donors</span>`:''}</div>
-    <div class="hc-ft"><span>${esc(b.status==='law'?(b.law||'Public law'):stageLine(b))}</span><span>Open →</span></div>
+    <div class="hc-ft"><span>${esc(b.status==='law'?(b.law||'Signed · Public Law number not yet on Congress.gov'):stageLine(b))}</span><span>Open →</span></div>
   </article>`;
 }
 // The tab's main page: heading, search and filters, and the cards. state: {q, issue, status, sort}.
