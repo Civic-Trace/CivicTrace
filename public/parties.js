@@ -24,12 +24,26 @@ const big=(v,small='')=>`<b>${v}</b>${small?` <span>${small}</span>`:''}`;
 // A histogram of one party's spread (public/party-compare.json dist), bars on a scale shared by both parties so they compare.
 // Skew: a long tail on the right (+) or the left (−); near 0 is even.
 const skewWords=(sk,lo,hi)=>sk==null?'':Math.abs(sk)<.3?'fairly even':sk>0?`a longer tail toward ${hi}`:`a longer tail toward ${lo}`;
+// A smooth line through the tops of the bars (Catmull-Rom turned into Bezier curves), in a 100 x 100 box with 0 at the bottom.
+export function linePath(bins,mx){
+  if(!mx||bins.length<2)return '';
+  const P=bins.map((c,i)=>[100*(i+.5)/bins.length,100-100*c/mx]),f=n=>n.toFixed(2);
+  let d=`M${f(P[0][0])},${f(P[0][1])}`;
+  for(let i=0;i<P.length-1;i++){
+    const p0=P[i-1]||P[i],p1=P[i],p2=P[i+1],p3=P[i+2]||P[i+1];
+    const c1=[p1[0]+(p2[0]-p0[0])/6,p1[1]+(p2[1]-p0[1])/6],c2=[p2[0]-(p3[0]-p1[0])/6,p2[1]-(p3[1]-p1[1])/6];
+    const cl=y=>Math.min(100,Math.max(0,y));
+    d+=` C${f(c1[0])},${f(cl(c1[1]))} ${f(c2[0])},${f(cl(c2[1]))} ${f(p2[0])},${f(p2[1])}`;
+  }
+  return d;
+}
 export function histHTML(d,mx,cls,o){
   const n=d.bins.length,total=d.bins.reduce((t,x)=>t+x,0);
-  const bars=d.bins.map((c,i)=>{const a=d.lo+i*d.step,b=a+d.step;return `<i class="pt-hb ${cls}" style="height:${mx?Math.round(100*c/mx):0}%" title="${o.fmt(a)} to ${o.fmt(b)}: ${c}"></i>`;}).join('');
+  const bars=d.bins.map((c,i)=>{const a=d.lo+i*d.step,b=a+d.step;return `<span class="pt-hs" title="${o.fmt(a)} to ${o.fmt(b)}: ${c}"><i class="pt-hb ${cls}" style="height:${mx?Math.round(100*c/mx):0}%"></i></span>`;}).join('');
+  const line=`<svg class="pt-hline ${cls}" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="${linePath(d.bins,mx)}"/></svg>`;
   const med=d.median!=null?d.median:null;
   const sk=d.skew==null?'':` · skew ${d.skew>0?'+':d.skew<0?'−':''}${Math.abs(d.skew)}, ${skewWords(d.skew,o.loWord,o.hiWord)}`;
-  return `<div class="pt-hist"><div class="pt-hbars" role="img" aria-label="${esc(o.label)}: ${total} people${med!=null?`, median ${o.fmt(med)}`:''}">${bars}${med!=null?`<u class="pt-med" style="left:${Math.min(100,Math.max(0,100*(med-d.lo)/(d.hi-d.lo)))}%"></u>`:''}</div>
+  return `<div class="pt-hist"><div class="pt-hbars" role="img" aria-label="${esc(o.label)}: ${total} people${med!=null?`, median ${o.fmt(med)}`:''}">${bars}${line}${med!=null?`<u class="pt-med" style="left:${Math.min(100,Math.max(0,100*(med-d.lo)/(d.hi-d.lo)))}%"></u>`:''}</div>
   <div class="pt-haxis">${o.ticks.map(t=>`<span style="left:${100*(t-d.lo)/(d.hi-d.lo)}%">${o.fmt(t)}</span>`).join('')}</div>
   <p class="pt-hcap">${total} people${med!=null?` · median ${o.fmt(med)}`:''}${sk}</p></div>`;
 }

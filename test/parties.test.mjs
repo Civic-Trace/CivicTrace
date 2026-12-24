@@ -76,3 +76,10 @@ test('the spread graphs: a histogram on a shared scale, with the median and skew
   assert.equal((html.match(/class="pt-hbars"/g)||[]).length,4,'two parties, two graphs');
   assert.equal(d.parties.D.dist.ideology.bins.reduce((t,x)=>t+x,0),d.parties.D.scores.ideology.graded,'every graded person is in a bar');
 });
+test('the spread graphs draw a smooth line through the bar tops', async ()=>{
+  const {linePath}=await import('../public/parties.js');
+  const p=linePath([0,5,10,5],10);
+  assert.match(p,/^M12\.50,100\.00 C/);assert.equal((p.match(/C/g)||[]).length,3,'one curve between each pair of bars');
+  assert.equal(linePath([],0),'');
+  assert.match(partiesHTML(JSON.parse(fs.readFileSync(new URL('../public/party-compare.json',import.meta.url)))),/class="pt-hline d"/);
+});
