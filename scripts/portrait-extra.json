@@ -300,16 +300,7 @@
  },
  "poindexter": {
   "file": "data/portraits/poindexter.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
-  "choke": 2.5,
-  "erase": [
-   [
-    188,
-    113,
-    192,
-    118
-   ]
-  ]
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "brooks": {
   "file": "data/portraits/brooks.jpg",
@@ -651,15 +642,13 @@
   "file": "data/portraits/tronegarriott.jpg",
   "credit": "Photo: House Creative Services, public domain, via Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Rep._Sarah_Trone_Garriott,_120th_Congress_portrait.jpg",
-  "zoom": 0.88,
-  "choke": 1.5
+  "zoom": 0.88
  },
  "H6IA03268": {
   "file": "data/portraits/H6IA03268.jpg",
   "credit": "Photo: House Creative Services, public domain, via Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Rep._Sarah_Trone_Garriott,_120th_Congress_portrait.jpg",
-  "zoom": 0.88,
-  "choke": 1.5
+  "zoom": 0.88
  },
  "H6MI10276": {
   "file": "data/portraits/H6MI10276.jpg",
@@ -733,7 +722,8 @@
  "knickerbocker": {
   "file": "data/portraits/knickerbocker.jpg",
   "credit": "Photo: This United States Congress image is in the public domain . This may be because it was taken by an employee of the Congr, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Kristina_Knickerbocker_Nov_2026.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Kristina_Knickerbocker_Nov_2026.jpg",
+  "nudge": 26
  },
  "leonard": {
   "file": "data/portraits/leonard.jpg",
@@ -783,15 +773,7 @@
  },
  "elsayed": {
   "file": "data/portraits/elsayed.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
-  "erase": [
-   [
-    44,
-    116,
-    60,
-    152
-   ]
-  ]
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "cooper": {
   "file": "data/portraits/cooper.jpg",
@@ -842,7 +824,15 @@
  },
  "andrews": {
   "file": "data/portraits/andrews.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "erase": [
+   [
+    244,
+    246,
+    264,
+    265
+   ]
+  ]
  },
  "grahamnordone": {
   "file": "data/portraits/grahamnordone.jpg",
@@ -851,7 +841,15 @@
  },
  "sc-andrews": {
   "file": "data/portraits/sc-andrews.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "erase": [
+   [
+    244,
+    246,
+    264,
+    265
+   ]
+  ]
  },
  "hatcher": {
   "file": "data/portraits/hatcher.jpg",
