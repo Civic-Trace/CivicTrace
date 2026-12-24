@@ -3127,3 +3127,4 @@ tr.lost-head td { padding-top: 14px; }
 .tip-year .nt-v span{color:var(--ink-2);font-size:.82rem}.tip-year .nt-c{font-size:.9rem;color:var(--ink)}
 .tip-year .nt-d{margin-top:4px;color:var(--ink-2);font-size:.82rem}.tip-year .nt-d b{font-weight:700}.tip-year .nt-d b.nt-c{color:var(--ink);font-size:inherit}
 .tip-year .nt-ft{padding:7px 14px 8px;border-top:1px solid var(--line-2);color:var(--muted);font-size:.74rem}
+.tip-lines .tt-l b.tt-who{color:var(--ink)}
