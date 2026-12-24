@@ -2962,17 +2962,11 @@ tr.lost-head td { padding-top: 14px; }
 .pt-table td em{font-style:normal;font-size:.7rem;font-weight:700;color:var(--warn);border:1px solid currentColor;border-radius:999px;padding:0 6px;margin-left:4px;white-space:nowrap}
 .pt-table td .pt-unk{color:var(--muted)}
 .pt-bar{display:block;height:5px;border-radius:3px;margin-top:6px;min-width:2px}.pt-bar.d{background:var(--dem)}.pt-bar.r{background:var(--rep)}
-.pt-pie .pt-disc{width:190px;height:190px;border-radius:50%;margin:2px 0 14px}
-.pt-pie ul{list-style:none;margin:0;padding:0;max-width:360px}
-.pt-pie li{display:grid;grid-template-columns:12px 1fr auto 2.6rem;gap:8px;align-items:center;padding:4px 0;border-top:1px solid var(--line);font-size:.88rem}
-.pt-pie li i{width:12px;height:12px;border-radius:3px}.pt-pie li s{display:none;text-decoration:none}
-.pt-pie li b{font-size:.9rem}.pt-pie li em{border:0;margin:0;padding:0;font-size:.85rem;font-weight:400;color:var(--muted);text-align:right}
 .pt-note{margin:22px 0 0;padding:16px 18px;border:1px solid var(--line-2);border-radius:12px;background:var(--surface);color:var(--ink-2);font-size:.88rem;line-height:1.5}
 .pt-note ul{margin:6px 0 0;padding-left:18px}.pt-note .pt-asof{display:block;margin-top:8px;color:var(--muted);font-size:.8rem}
 @media (max-width:640px){
   .pt-table thead th{font-size:.95rem;padding:10px 6px}.pt-table td,.pt-table tbody th[scope=row]{padding:9px 6px}
   .pt-table tbody th[scope=row]{font-size:.86rem}.pt-table .pt-c0{width:32%}.pt-table td b{font-size:.98rem}.pt-table td span{display:block}
-  .pt-pie .pt-disc{width:96px;height:96px}.pt-pie li{grid-template-columns:10px 1fr auto;gap:5px;font-size:.78rem}.pt-pie li em,.pt-pie li u{display:none}.pt-pie li s{display:inline}.pt-pie li i{width:10px;height:10px}
   .pt-table tr.pt-racerow th small{display:none}
 }
 /* Parties page: the open/close spread graphs under the Ideology and Age rows. */
@@ -2983,33 +2977,40 @@ tr.lost-head td { padding-top: 14px; }
 .pt-dist details[open] summary::before{content:"−"}
 .pt-dist summary:hover{color:var(--ink)}
 .pt-hcols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding:6px 0 4px}
-.pt-hbars{position:relative;display:flex;align-items:flex-end;height:130px;border-bottom:1px solid var(--line-2)}
-.pt-hs{flex:1;min-width:0;height:100%;display:flex;align-items:flex-end;justify-content:center}
-.pt-hb{width:52%;border-radius:2px 2px 0 0;min-height:1px;opacity:.85}
-.pt-hline{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}.pt-hline path{fill:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}.pt-hline.d path{stroke:var(--dem)}.pt-hline.r path{stroke:var(--rep)}.pt-hb.d{background:var(--dem)}.pt-hb.r{background:var(--rep)}
-.pt-med{position:absolute;top:0;bottom:0;width:0;border-left:2px dashed var(--ink)}
-.pt-haxis{position:relative;height:18px;margin-top:4px;color:var(--muted);font-size:.72rem}
-.pt-haxis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
-.pt-haxis span:first-child{transform:none}.pt-haxis span:last-child{transform:translateX(-100%)}
-.pt-hcap{margin:6px 0 0;color:var(--muted);font-size:.8rem}
 .pt-hnote{margin:10px 0 0;color:var(--muted);font-size:.78rem}
-@media (max-width:640px){.pt-table tr.pt-dist td{padding:0 6px 10px}.pt-hcols{gap:10px}.pt-hbars{height:90px}.pt-haxis{font-size:.62rem}.pt-hcap{font-size:.72rem}}
-.pt-pie li u{text-decoration:none}
 /* Parties page: labeled bars (net worth bands, stock counts, months). */
-.pt-clabs{display:flex;margin-top:4px;color:var(--muted);font-size:.74rem;text-align:center}
-.pt-clabs span{display:block;min-width:0;white-space:nowrap}.pt-cvals{margin-top:0;color:var(--ink-2);font-weight:700;font-variant-numeric:tabular-nums}
-@media (max-width:640px){.pt-clabs{font-size:.6rem}}
-.pt-hcap{overflow-wrap:anywhere}
 /* Parties page: racial makeup as numbers, pies in the tab below; and the bar slots stay flex boxes inside table cells. */
-.pt-table td .pt-hs{display:flex;color:inherit;font-size:inherit}
 .pt-rnums{list-style:none;margin:0;padding:0}
 .pt-rnums li{display:grid;grid-template-columns:minmax(0,1fr) auto 2.6rem;gap:8px;align-items:baseline;padding:3px 0}
 .pt-rnums li+li{border-top:1px solid var(--line)}
 .pt-table td .pt-rnums span{display:block;color:var(--ink-2);font-size:.88rem}
 .pt-rnums b{font-size:.95rem}.pt-table td .pt-rnums em{border:0;margin:0;padding:0;font-size:.85rem;font-weight:400;color:var(--muted);text-align:right}
-@media (max-width:640px){.pt-table td .pt-rnums span{font-size:.74rem}.pt-rnums li{grid-template-columns:minmax(0,1fr) auto;gap:4px}.pt-table td .pt-rnums em{display:none}.pt-table td .pt-rnums b{font-size:.82rem}.pt-pie .pt-disc{width:140px;height:140px}}
+@media (max-width:640px){.pt-table td .pt-rnums span{font-size:.74rem}.pt-rnums li{grid-template-columns:minmax(0,1fr) auto;gap:4px}.pt-table td .pt-rnums em{display:none}.pt-table td .pt-rnums b{font-size:.82rem}}
 @media (max-width:640px){.pt-table tr.pt-sec th{font-size:1rem;padding:20px 6px 8px}}
 /* Parties page: the dotted average line across the monthly trades graph. */
-.pt-avg{position:absolute;left:0;right:0;height:0;border-top:2px dotted var(--ink);opacity:.85;pointer-events:none}
-.pt-avg em{position:absolute;right:0;bottom:3px;font-style:normal;font-size:.72rem;font-weight:700;color:var(--ink);background:var(--surface);padding:0 4px;border-radius:3px}
-.pt-table td .pt-avg em{border:0;margin:0;color:var(--ink)}
+/* Parties page: the graphs in the open/close tabs (Dec. 24, 2026 redesign): one chart shape per row. */
+.pt-dist td .pt-hcols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding:6px 0 4px}
+.pt-hcap{margin:8px 0 0;color:var(--muted);font-size:.8rem;overflow-wrap:anywhere}
+.pt-sv{width:100%;height:auto;display:block;font-family:var(--font-body)}
+.pt-leg{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;color:var(--ink-2);font-size:.82rem}
+.pt-dist td .pt-leg span{display:inline-flex;align-items:center;gap:6px;color:var(--ink-2);font-size:.82rem}.pt-leg i{width:11px;height:11px;border-radius:3px;display:inline-block}
+.pt-pyr{width:100%}.pt-pr{display:grid;grid-template-columns:1fr 64px 1fr;align-items:center;gap:8px;margin:3px 0}
+.pt-dist td .pt-pr em{font-style:normal;text-align:center;color:var(--muted);font-size:.8rem;font-weight:400;border:0;padding:0;margin:0}
+.pt-ph{font-weight:700;margin-bottom:6px}.pt-dist td .pt-ph span{font-size:.95rem;color:inherit}.pt-ph span:first-child{text-align:right}
+.pt-dist td .pt-pl{display:flex;align-items:center;justify-content:flex-end;gap:6px;height:18px;color:var(--ink-2)}.pt-pl.r{justify-content:flex-start}
+.pt-pl i{display:block;height:100%;min-width:2px}.pt-pl:not(.r) i{border-radius:3px 0 0 3px}.pt-pl.r i{border-radius:0 3px 3px 0}.pt-pl b{font-size:.74rem;color:var(--ink-2);font-weight:600}
+.pt-sr{display:flex;align-items:center;gap:14px;margin:10px 0 4px}.pt-dist td .pt-sn{width:110px;flex:none;font-weight:700;font-size:.95rem}
+.pt-sbar{flex:1;display:flex;height:46px;gap:2px;min-width:0}.pt-sg{display:flex;flex-direction:column;justify-content:center;align-items:center;border-radius:4px;min-width:0;overflow:hidden}.pt-sg b{font-size:.95rem}.pt-sg small{font-size:.7rem;opacity:.8}
+.pt-top{margin:0 0 12px 124px;color:var(--muted);font-size:.8rem}
+.pt-wf2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}.pt-wf2 h3{margin:0 0 8px;font-size:1rem}.pt-wf2 h3 small{color:var(--muted);font-weight:400}
+.pt-wf{display:grid;grid-template-columns:repeat(20,1fr);gap:3px}.pt-wf i{aspect-ratio:1;border-radius:2px;display:block}
+.pt-bxs{max-width:900px}.pt-br{display:grid;grid-template-columns:110px 1fr 34px;align-items:center;gap:10px;margin:6px 0}
+.pt-bt{position:relative;height:22px;background:var(--surface-2);border-radius:4px}.pt-bt i{position:absolute;display:block}
+.pt-bt .wh{top:10px;height:2px;opacity:.7}.pt-bt .bb{top:4px;height:14px;border-radius:3px;opacity:.9}.pt-bt .bm{top:1px;width:3px;height:20px;background:#fff;border-radius:2px;margin-left:-1px}
+.pt-br b{text-align:right}.pt-bax{display:flex;justify-content:space-between;margin:2px 44px 0 120px}.pt-dist td .pt-bax span{font-size:.72rem;color:var(--muted)}
+.pt-dn{text-align:center}.pt-ring{width:170px;height:170px;border-radius:50%;margin:4px auto;position:relative;display:grid;place-items:center}
+.pt-ring::after{content:"";position:absolute;inset:34px;border-radius:50%;background:var(--surface)}.pt-ring div{position:relative;z-index:1;text-align:center}.pt-ring b{display:block;font-size:1.6rem;font-family:var(--font-display)}.pt-dist td .pt-ring small{color:var(--muted);font-size:.8rem}
+@media (max-width:640px){
+  .pt-dist td .pt-hcols{gap:10px}.pt-wf2{grid-template-columns:1fr;gap:18px}.pt-dist td .pt-sn{width:78px;font-size:.8rem}.pt-top{margin-left:0}.pt-sg small{display:none}
+  .pt-br{grid-template-columns:78px 1fr 28px}.pt-bax{margin-left:88px;margin-right:38px}.pt-pr{grid-template-columns:1fr 50px 1fr}.pt-ring{width:130px;height:130px}.pt-ring::after{inset:28px}.pt-ring b{font-size:1.25rem}
+}

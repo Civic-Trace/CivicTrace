@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {partyCompare,groupOf} from '../scripts/party-compare.mjs';
 import {bioFrom} from '../scripts/member-bio.mjs';
-import {partiesHTML,money} from '../public/parties.js';
+import {partiesHTML,money,curve} from '../public/parties.js';
 
 const house={members:[{id:'a',name:'A',party:'D',bioguide:'A1',chamber:'H'},{id:'b',name:'B',party:'R',bioguide:'B1'},{id:'c',name:'C',party:'R',bioguide:'C1'}],
   lostSeats:[{name:'L',party:'R',bioguide:'L1'},{name:'Kay',party:'I',bioguide:'K1'}]};
@@ -56,7 +56,7 @@ test('the page shows few-graded marks, unknown, the independents and both pies',
   const d={built:'2026-12-24',sources:{},...partyCompare(base)};
   const html=partiesHTML(d);
   assert.match(html,/few graded/);assert.match(html,/Unknown/);assert.match(html,/Sand with the Democrats/);
-  assert.equal((html.match(/conic-gradient/g)||[]).length,2);assert.match(html,/White \/ Caucasian/);assert.match(html,/Show racial makeup as pie charts/);assert.match(html,/class="pt-rnums"/);
+  assert.equal((html.match(/conic-gradient/g)||[]).length,2);assert.match(html,/White \/ Caucasian/);assert.match(html,/Show racial makeup as donut charts/);assert.match(html,/class="pt-rnums"/);
   assert.match(partiesHTML(null),/haven't been built yet/);
   assert.equal(money(1234567),'$1.2M');assert.equal(money(null),'—');
 });
@@ -66,25 +66,23 @@ test('the built file matches the repo: both parties, every score, race slices ad
     assert.equal(d.race.parties[g].slices.reduce((t,x)=>t+x.count,0),d.race.parties[g].total);}
   assert.deepEqual(d.left,[]);
 });
-test('the spread graphs: a histogram on a shared scale, with the median and skew', async ()=>{
-  const {hist,skew}=await import('../scripts/party-compare.mjs');
+test('each row has its own graph: ideology gap, age pyramid, net worth bars, stock squares, trades lines, range bars, donuts', async ()=>{
+  const {hist,skew,quantile}=await import('../scripts/party-compare.mjs');
   assert.deepEqual(hist([-100,-95,0,100],-100,100,50),[2,0,1,1]);
-  assert.ok(skew([1,1,1,1,10])>0,'a long tail to the right is positive');assert.ok(skew([-10,1,1,1,1])<0);
+  assert.ok(skew([1,1,1,1,10])>0);assert.ok(skew([-10,1,1,1,1])<0);
+  assert.equal(quantile([1,2,3,4,5],.5),3);assert.equal(quantile([0,10],.25),2.5);assert.equal(quantile([],.5),null);
   const d=JSON.parse(fs.readFileSync(new URL('../public/party-compare.json',import.meta.url)));
   const html=partiesHTML(d);
-  assert.match(html,/Show how ideology is spread/);assert.match(html,/Show how ages are spread/);
-  assert.ok((html.match(/class="pt-hbars"/g)||[]).length>=4&&(html.match(/class="pt-hbars"/g)||[]).length%2===0,'two graphs, one per party, for each opened tab');
-  assert.equal(d.parties.D.dist.ideology.bins.reduce((t,x)=>t+x,0),d.parties.D.scores.ideology.graded,'every graded person is in a bar');
-});
-test('the spread graphs draw a smooth line through the bar tops', async ()=>{
-  const {linePath}=await import('../public/parties.js');
-  const p=linePath([0,5,10,5],10);
-  assert.match(p,/^M12\.50,100\.00 C/);assert.equal((p.match(/C/g)||[]).length,3,'one curve between each pair of bars');
-  assert.equal(linePath([],0),'');
-  assert.match(partiesHTML(JSON.parse(fs.readFileSync(new URL('../public/party-compare.json',import.meta.url)))),/class="pt-hline d"/);
+  for(const t of ['Show how ideology is spread','Show how ages are spread','Show how net worth is spread','Show how many stocks members hold','Show trades month by month','Show how Working Families First is spread','Show how Ethics Record is spread','Show how Effectiveness is spread','Show racial makeup as donut charts'])assert.match(html,new RegExp(t),t);
+  assert.match(html,/nobody between −2 and \+9/,'the empty middle of the ideology scale is named');
+  assert.equal((html.match(/class="pt-pr"/g)||[]).length>10,true);assert.equal((html.match(/class="pt-sbar"/g)||[]).length,2);
+  assert.equal((html.match(/class="pt-wf"/g)||[]).length,2);assert.equal((html.match(/class="pt-br"/g)||[]).length,6);assert.equal((html.match(/class="pt-ring"/g)||[]).length,2);
+  assert.equal(d.parties.D.dist.ideology.bins.reduce((t,x)=>t+x,0),d.parties.D.scores.ideology.graded,'every graded person is in the graph');
+  assert.equal((html.match(/<circle/g)||[]).length,24,'12 months for each party');
+  const wf=html.match(/class="pt-wf">(.*?)<\/div>/s)[1];assert.equal((wf.match(/<i /g)||[]).length,d.parties.D.dist.stocks.n,'one square per member read');
 });
 test('the monthly trades graph has a dotted average of the completed months', ()=>{
   const d=JSON.parse(fs.readFileSync(new URL('../public/party-compare.json',import.meta.url)));
   for(const g of ['D','R']){const t=d.parties[g].dist.trades,cur=Number(d.built.slice(5,7))-1,done=t.bins.slice(0,cur);assert.ok(Math.abs(t.avg-done.reduce((a,b)=>a+b,0)/cur)<.06);}
-  assert.equal((partiesHTML(d).match(/class="pt-avg"/g)||[]).length,2);
+  assert.equal((partiesHTML(d).match(/avg \d/g)||[]).length,2);
 });
