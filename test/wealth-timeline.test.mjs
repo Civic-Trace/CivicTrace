@@ -109,3 +109,12 @@ test('net worth draws runs of ranges as one band with a dashed middle line, and 
   assert.equal((a.innerHTML.match(/class="cx-mid"/g)||[]).length,2);assert.match(a.innerHTML,/class="cx-gapbox"/);
   assert.doesNotMatch((a.innerHTML.match(/data-tip="[^"]*"/g)||[]).join(' '),/middle|estimate/i,'tooltips give only the reported range');
 });
+
+test('open-ended years join one fading band along their lowest values, and the middle line skips them',()=>{
+  const mk=(year,low,high)=>({year,low,high});
+  const tl=wealthTimeline({year:2022,low:2700000,high:null,history:[mk(2019,9370000,27300000),mk(2020,8000000,null),mk(2021,4500000,null),mk(2022,2700000,null)]},[]);
+  const a={clientWidth:520,innerHTML:'',querySelectorAll:()=>[]};drawNetWorthYears(a,tl);
+  assert.equal((a.innerHTML.match(/class="cx-band"/g)||[]).length,3,'one band piece between each pair of years, 2019 joined to 2020');
+  assert.match(a.innerHTML,/wt-bandfade\)/);assert.equal((a.innerHTML.match(/class="cx-open"/g)||[]).length,3);
+  assert.doesNotMatch(a.innerHTML,/class="cx-mid"/,'no middle without a top');assert.doesNotMatch(a.innerHTML,/class="cx-bar|<rect[^>]*var\(--s1\)/,'no stand-alone bars');
+});
