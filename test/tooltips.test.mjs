@@ -21,3 +21,15 @@ test('the trade pages name the Ethics Record, not the retired Integrity grade',(
 test('the stock trades table is an open/close row',()=>{
   assert.match(read('public/live.js'),/<details class="tv"><summary>All stock trades in a table/);
 });
+test('hover facts bold the numbers, dates and trade words a reader looks for',()=>{
+  const t=read('public/tip-text.js');
+  assert.match(t,/function bold\(/);
+  assert.match(t,/bought\|sold\|exchanged/);
+  assert.match(read('public/remake.css'),/\.tip-lines \.tt-l b\{/);
+});
+test('the Overview legal card is named Ethics Record; its old #...-integrity link still works',()=>{
+  const a=read('public/app.js');
+  assert.match(a,/ovCard\('Ethics Record','Legal & ethics records'/);
+  assert.match(a,/Details and sources in Ethics Record →/);
+  assert.match(a,/integrity:\['overview'\]/);
+});

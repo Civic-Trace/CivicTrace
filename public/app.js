@@ -3775,7 +3775,7 @@ function ovEthicsCard(s){
   const body=list.length?`<ul class="ov-eths">${list.map(e=>{const [lab,cls]=ETH_TAG[e.status]||[e.type,'ghost'];return `<li class="ov-eth"><span class="chip ${cls}">${esc(lab)}</span><b>${esc(e.title)}</b> <span class="mono muted">${esc(e.date)}</span><div class="small muted ov-clamp" style="margin-top:4px">${esc(e.outcome)}</div></li>`}).join('')}</ul>
     ${points([['Allegation','A formal complaint or accusation that no official body has resolved yet. It counts like an open investigation.'],['Investigation',`A formal inquiry, lawsuit or case, still open or ended without a finding against ${esc(s.short)}.`],['Confirmed finding',`A court, agency or ethics body found a violation or issued a penalty, or ${esc(s.short)} admitted it.`],['Context','Reported, but no one has formally accused them of breaking a rule. Shown, not scored.']],'small')}`
     :`<p class="small" style="margin:8px 0 0">No documented violations, penalties or findings located in the sources checked.</p>`;
-  return ovCard('Integrity','Legal & ethics records',`${list.length?`${list.length} item${list.length===1?'':'s'}, most certain first`:'Sources checked'}`,body,`<a href="#${s.id}-integrity">Details and sources in Integrity →</a>`,'ov-top-align');
+  return ovCard('Ethics Record','Legal & ethics records',`${list.length?`${list.length} item${list.length===1?'':'s'}, most certain first`:'Sources checked'}`,body,`<a href="#${s.id}-integrity">Details and sources in Ethics Record →</a>`,'ov-top-align');
 }
 // The ethics card, with a line for the net-worth range from the member's latest annual disclosure (filled from the refresh).
 function ovEthics(s){
