@@ -122,6 +122,16 @@ class Detector:
         return self.d.detect(mp_image(rgb)).detections
 
 
+def save_webp(img, path):
+    """Written to a side file, read back, then moved into place, so a stop halfway (npm start restarted while the job runs)
+    can never leave an empty or cut-off portrait over a good one."""
+    tmp = path + '.part'
+    img.save(tmp, 'WEBP', quality=82, method=6)
+    with Image.open(tmp) as check:
+        check.load()
+    os.replace(tmp, path)
+
+
 def eyes(rgb, detectors):
     for detector in detectors:  # the full-range model first, then the close-up one, which finds tightly framed faces
         faces = detector.process(rgb)
@@ -422,7 +432,7 @@ def main():
             if s['id'] in old and os.path.exists(os.path.join(OUT, s['id'] + '.webp')):
                 people[s['id']] = old[s['id']]  # keep the portrait already built rather than lose it
             continue
-        img.save(os.path.join(OUT, s['id'] + '.webp'), 'WEBP', quality=82, method=6)
+        save_webp(img, os.path.join(OUT, s['id'] + '.webp'))
         people[s['id']] = {'file': f'portraits/{s["id"]}.webp', 'credit': credit}
         if best[1]:
             people[s['id']]['src'] = best[1]
