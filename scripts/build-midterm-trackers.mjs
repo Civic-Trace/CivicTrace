@@ -140,15 +140,19 @@ const noteEle=(e,r)=>{const t=String(r.ele_type||'').toUpperCase()[0];if(t==='P'
 // called yet; seats (results file) and nominees (the site's) fill in a record without a candidate ID.
 // The candidate a record is about: {seat, key, id} (key: the ID, else seat and last name), or null outside the House and
 // Senate.
-function candidateOf(recs,{seats=new Map(),nominees=[]}){
+// A record with no candidate ID is matched to the FEC's candidate master file only by office, state, last name and first
+// name together, and only when exactly one candidate in that state has them (nameIds: key -> ID, null when two do).
+export const nameKey=(office,state,name)=>{const [last,first]=String(name||'').split(',');const f=String(first||'').trim().split(/\s+/)[0];return last&&f?`${office}|${state}|${lastName(last)}|${f.toLowerCase().replace(/[^a-z]/g,'')}`:null;};
+export function masterNameIds(lines){const m=new Map();for(const l of lines){const v=l.split('|');if(!v[0]||!/^[HS]/.test(v[0]))continue;const k=nameKey(v[5],v[4],v[1]);if(k)m.set(k,m.has(k)&&m.get(k)!==v[0]?null:v[0]);}return m;}
+function candidateOf(recs,{seats=new Map(),nominees=[],nameIds=new Map()}){
   const fileIds=new Map();
   for(const r of recs){const seat=seatOf(r.can_office,r.can_office_state,r.can_office_dis);if(seat&&r.cand_id)fileIds.set(`${seat}|${lastName(r.cand_name)}`,r.cand_id);}
   for(const [seat,last,id] of nominees)if(!fileIds.has(`${seat}|${last}`))fileIds.set(`${seat}|${last}`,id);
   return r=>{const seat=seatOf(r.can_office,r.can_office_state,r.can_office_dis);if(!seat)return null;const last=lastName(r.cand_name);
-    const id=r.cand_id||fileIds.get(`${seat}|${last}`)||(seats.get(seat)||[]).find(x=>x.last===last)?.id||null;return {seat,last,id,key:id||`${seat}|${last}`};};
+    const id=r.cand_id||fileIds.get(`${seat}|${last}`)||(seats.get(seat)||[]).find(x=>x.last===last)?.id||nameIds.get(nameKey(r.can_office,r.can_office_state,r.cand_name))||null;return {seat,last,id,key:id||`${seat}|${last}`};};
 }
-export function midtermTrackers(records,{won,open=new Set(),seats=new Map(),nominees=[],people=new Map(),names=new Map(),parties=new Map()}){
-  const recs=latestVersions(records),cand=candidateOf(recs,{seats,nominees});let through='';
+export function midtermTrackers(records,{won,open=new Set(),seats=new Map(),nominees=[],nameIds=new Map(),people=new Map(),names=new Map(),parties=new Map()}){
+  const recs=latestVersions(records),cand=candidateOf(recs,{seats,nominees,nameIds});let through='';
   const by={};
   for(const r of recs){
     const t=TRACKERS.find(x=>x.superPacs.length&&isOwnSuperPac(x,{id:r.spe_id,name:r.spe_nam}));if(!t)continue;
@@ -173,8 +177,8 @@ export function midtermTrackers(records,{won,open=new Set(),seats=new Map(),nomi
 // ---------- The five lobbies without a super PAC of their own ----------
 // Every super PAC's spending in the midterm, by candidate: Map(committee ID -> {id, name, cands: Map(candidate key ->
 // {for, against, res})}). types: the FEC's committee types by ID (cm file).
-export function superPacSpending(records,{types,won,open=new Set(),seats=new Map(),nominees=[]}){
-  const recs=latestVersions(records),cand=candidateOf(recs,{seats,nominees}),out=new Map();
+export function superPacSpending(records,{types,won,open=new Set(),seats=new Map(),nominees=[],nameIds=new Map()}){
+  const recs=latestVersions(records),cand=candidateOf(recs,{seats,nominees,nameIds}),out=new Map();
   for(const r of recs){
     const t=types.get(r.spe_id);if(!t||!SUPER_PAC_TYPES.has(t.type))continue;
     const c=cand(r);if(!c)continue;
@@ -293,8 +297,8 @@ export async function buildMidterm(year,{dir,refresh=false,log=console.log,own=f
   for(const f of ['public/research.json','public/house.json','public/senate.json','public/members-elect.json']){const d=readJson(f)||{};
     for(const p of [...(d.members||[]),...(d.cands||[]),...(d.senators||[])])if(p?.fecCand&&p.id&&!people.has(p.fecCand)){people.set(p.fecCand,p.id);names.set(p.id,p.name);}}
   // each candidate's party by FEC ID, from the candidate master file (small), for those the IE records leave blank
-  const parties=new Map();
-  try{const yy=String(year).slice(2);for(const l of zipText(await download(path.join(dir,`cn${yy}.zip`),`${BASE}/${year}/cn${yy}.zip`,refresh)).split('\n')){const v=l.split('|'),pty=masterParty(v[2]);if(v[0]&&pty)parties.set(v[0],pty);}}
+  const parties=new Map(),nameIds=new Map();
+  try{const yy=String(year).slice(2);const cn=zipText(await download(path.join(dir,`cn${yy}.zip`),`${BASE}/${year}/cn${yy}.zip`,refresh)).split('\n');for(const l of cn){const v=l.split('|'),pty=masterParty(v[2]);if(v[0]&&pty)parties.set(v[0],pty);}for(const [k,id] of masterNameIds(cn))nameIds.set(k,id);}
   catch(e){log(`  ${year}: no candidate master file (${e.message}); a blank party stays blank.`);}
   // then, for one the master lacks, the party of the member congress-legislators lists under that exact FEC ID (their latest term)
   try{for(const f of ['legislators-current.json','legislators-historical.json']){
@@ -302,12 +306,12 @@ export async function buildMidterm(year,{dir,refresh=false,log=console.log,own=f
     for(const p of JSON.parse(fs.readFileSync(file,'utf8'))){const term=(p.terms||[]).at(-1),pty=legislatorParty(term?.party);
       for(const id of p.id?.fec||[])if(pty&&!parties.has(id))parties.set(id,pty);}}}
   catch(e){log(`  ${year}: no congress-legislators file (${e.message}).`);}
-  const records=await readIeRecords(ie),out=midtermTrackers(records,{...results,people,names,parties});
+  const records=await readIeRecords(ie),out=midtermTrackers(records,{...results,people,names,parties,nameIds});
   log(`  ${year}: ${Object.keys(out.trackers).length} trackers with their own super PAC spending, results from ${results.kind==='fec'?'the FEC':results.kind==='legislators'?'congress-legislators':'the site\'s race calls'}, through ${out.through||'—'}.`);
   // The five without their own: from the donor files, or the last file's when skipped or when a download fails.
   const kept=Object.fromEntries(Object.entries(last?.trackers||{}).filter(([,x])=>x.kind==='funded'));
   if(own)Object.assign(out.trackers,kept);
-  else try{const funded=await buildFunded(year,records,{...results,people,names,parties},{dir,refresh,log});Object.assign(out.trackers,funded);
+  else try{const funded=await buildFunded(year,records,{...results,people,names,parties,nameIds},{dir,refresh,log});Object.assign(out.trackers,funded);
     log(`  ${year}: ${Object.entries(funded).map(([k,x])=>`${k} gave ${Math.round(x.gave).toLocaleString('en-US')}`).join(', ')}.`);}
   catch(e){log(`  ${year}: couldn't read the donor files (${e.message}); the last file's cards for the five lobbies without their own super PACs are kept.`);Object.assign(out.trackers,kept);}
   return {results:results.kind,...(results.allCalled?{allCalled:true}:{}),...out};

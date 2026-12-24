@@ -293,3 +293,17 @@ test('the structured hover card: tagged as race calls until every race is called
   assert.deepEqual([yearTipCard(mk(false),0).calls,yearTipCard(mk(false),0).allCalled],[true,false]);
   assert.deepEqual([yearTipCard(mk(true),0).calls,yearTipCard(mk(true),0).allCalled],[false,true]);
 });
+
+import {masterNameIds,nameKey} from '../scripts/build-midterm-trackers.mjs';
+test('a record with no candidate ID is matched by office, state, last and first name, and only when one candidate has them',()=>{
+  const m=masterNameIds([
+    'H6CA05195|MATSUI, DORIS|DEM|2026|CA|H|07|I|C|C1',
+    'H6CA14213|MALDONADO, DENA MARIE|REP|2026|CA|H|14|O|N|C2',
+    'H0TX00001|SMITH, JOHN|REP|2026|TX|H|01|C|C|C3','H0TX00002|SMITH, JOHN A|DEM|2026|TX|H|09|C|C|C4',
+    'S0CA00001|MATSUI, DORIS|DEM|2026|CA|S|00|C|C|C5']);
+  assert.equal(m.get(nameKey('H','CA','Matsui, Doris')),'H6CA05195','the master lists a middle initial or not: first name only');
+  assert.equal(m.get(nameKey('H','CA','Maldonado, Dena')),'H6CA14213');
+  assert.equal(m.get(nameKey('H','TX','Smith, John')),null,'two John Smiths in a state: nobody');
+  assert.equal(m.get(nameKey('H','NY','Matsui, Doris')),undefined,'another state: nobody');
+  assert.notEqual(m.get(nameKey('S','CA','Matsui, Doris')),m.get(nameKey('H','CA','Matsui, Doris')),'the Senate and the House are separate');
+});
