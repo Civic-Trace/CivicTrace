@@ -47,6 +47,7 @@ OFFICIAL = 'Official congressional portrait (public domain), via the unitedstate
 
 # Output canvas: 3x the card's 88 x 104 px portrait box. Eyes are centered at EYE_Y, EYE_GAP px apart.
 W, H, EYE_Y, EYE_GAP = 264, 312, 124, 50
+AUTOZOOM_CAP = 1.25
 
 
 def fetch(bioguide, size):
@@ -214,6 +215,20 @@ def cutout(m, segmenter, opts):
         near[chin:] = cv2.dilate(body, np.ones((3, 3), np.uint8), iterations=2)[chin:]
         alpha *= near
     s = EYE_GAP / max(1.0, m['gap']) * opts.get('zoom', 1)
+    if 'zoom' not in opts:
+        # A tight crop leaves part of the frame's bottom as painted-on clothing. Enlarge up to AUTOZOOM_CAP so more of
+        # the frame is the real photo; the frame stays the same size for everyone, only the head grows a little.
+        real = (rgb.shape[0] - (m['eyes'][0][1] + m['eyes'][1][1]) / 2) * s
+        grow = min(AUTOZOOM_CAP, max(1.0, (H - EYE_Y) / max(1.0, real)))
+        # ...but never so far that the top of the hair or hat runs off the frame.
+        rows = np.where((alpha > 0.5).any(axis=1))[0]
+        if len(rows):
+            above = (m['eyes'][0][1] + m['eyes'][1][1]) / 2 - rows[0]
+            if above * s > EYE_Y - 4:
+                grow = 1.0
+            else:
+                grow = min(grow, (EYE_Y - 4) / (above * s))
+        s *= max(1.0, grow)
     if opts.get('choke'):
         c = max(1, round(opts['choke'] / s))
         alpha = cv2.erode(alpha, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * c + 1, 2 * c + 1)))
