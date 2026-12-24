@@ -34,6 +34,18 @@ export function fillTip(tip,el){
       for(const [t,c] of line){const sp=document.createElement('span');sp.textContent=t;if(c){sp.style.color=c;sp.style.fontWeight='700';}d.append(sp);}tip.append(d);});
     return;
   }
+  if(el.dataset.tipTrade){
+    // One trade's hover card: a LATE / ON TIME tag, the full name, the days as the headline, then the facts in rows.
+    const d=JSON.parse(el.dataset.tipTrade),mk=(tag,cls,x)=>{const e=document.createElement(tag);e.className=cls;if(x!=null)e.textContent=x;return e;};
+    const top=mk('div','nt-top'),hd=mk('div','tc-hd');
+    top.append(mk('span',`nt-chip ${d.state}`,d.state==='late'?'Late':'On time'));if(d.ticker)top.append(mk('span','nt-tk',d.ticker));
+    hd.append(top,mk('div','tc-nm',d.name));
+    const big=mk('div',`nt-big ${d.state}`);big.append(mk('b','',d.days==null?'Never':`${d.days} days`),mk('span','',d.note));
+    const rows=mk('div','tc-rows');
+    for(const [k,v] of d.rows){if(!v)continue;const r=mk('div','nt-r');r.append(mk('span','nt-k',k),mk('span','nt-v',v));rows.append(r);}
+    tip.classList.add('tip-card','tip-trade');tip.replaceChildren(hd,big,rows);return;
+  }
+  tip.classList.remove('tip-trade');
   const t=el.dataset.tip,n=el.dataset.tipName||(/^([^\n]+?):[ \t]*(?=\n\[)/.exec(el.dataset.tip)||[])[1],rest=n&&t.startsWith(n)?t.slice(n.length):null,body=rest??t;
   const isCard=rest!==null&&/\n• Who: /.test(body);
   if(el.dataset.tipFact!==undefined){
@@ -143,6 +155,13 @@ export function drawScatter(el,pts,{x,y}){
   hoverTips(el);
 }
 
+// The data for one trade's hover card (see fillTip). A name the filing cut off mid-word ("Class C Common Sto") is finished; anything else is shown as filed.
+const fullName=n=>String(n||'').replace(/\bSto(c)?$/,'Stock').replace(/\bCom$/,'Common').replace(/\bCommo$/,'Common');
+const tradeTip=(r,deadline)=>{const late=!!r.late,never=!!r.missing,gap=never?null:r.days-deadline;
+  const own=r.owner&&!/^self$/i.test(r.owner)?r.owner:'',kind=r.type?String(r.type).replace(/^./,c=>c.toUpperCase()):'';
+  return JSON.stringify({state:late?'late':'ok',ticker:r.ticker||'',name:fullName(r.company||r.asset||r.ticker||'Trade'),days:never?null:r.days,
+    note:never?'no disclosure on record':late?`to disclose · ${gap} past the ${deadline}-day deadline`:`to disclose · ${-gap} before the ${deadline}-day deadline`,
+    rows:[['Traded',when(r.traded)],['Disclosed',(r.disclosed||r.filed)?when(r.disclosed||r.filed):never?'Never':''],['Type',[kind,own].filter(Boolean).join(' · ')],['Amount',r.amount||'']]});};
 // Filing delay: one dot per trade at its days from trade to disclosure, with a line at the deadline.
 export function drawDelay(el,trades,deadline){
   if(!el)return;const W=Math.max(300,el.clientWidth),mL=10,mR=14,H=96,base=58;
@@ -154,7 +173,7 @@ export function drawDelay(el,trades,deadline){
   g+=`<line class="cx-deadline" x1="${X(deadline)}" x2="${X(deadline)}" y1="8" y2="${base+2}"></line><text class="cx-tick" x="${X(deadline)+4}" y="16">${deadline}-day deadline</text>`;
   const lanes={};
   for(const r of pts){const d=r.missing?maxD:r.days,k=Math.round(X(d)/9);lanes[k]=(lanes[k]||0)+1;
-    g+=`<circle class="cx-dot ${r.late?'late':'ontime'}" cx="${X(d).toFixed(1)}" cy="${base-8-(lanes[k]-1)*9}" r="4" data-tip="${esc(`${r.company||r.asset||r.ticker||'Trade'} · traded ${when(r.traded)} · ${r.missing?'never disclosed':`disclosed after ${r.days} days`}${r.late?' (late)':''}`)}"></circle>`;}
+    g+=`<circle class="cx-dot ${r.late?'late':'ontime'}" cx="${X(d).toFixed(1)}" cy="${base-8-(lanes[k]-1)*9}" r="4" data-tip="${esc(`${r.company||r.asset||r.ticker||'Trade'} · traded ${when(r.traded)} · ${r.missing?'never disclosed':`disclosed after ${r.days} days`}${r.late?' (late)':''}`)}" data-tip-trade="${esc(tradeTip(r,deadline))}"></circle>`;}
   g+=`<text class="cx-cap" x="${mL}" y="${H-4}">Days from trade to disclosure</text>`;
   el.innerHTML=svgOpen(W,H,`Filing delay for ${pts.length} trades; ${pts.filter(r=>r.late).length} after the ${deadline}-day deadline`)+g+'</svg>';
   hoverTips(el);

@@ -3056,3 +3056,21 @@ tr.lost-head td { padding-top: 14px; }
 .pt-filter button:hover{color:var(--ink)}
 .pt-filter button[aria-checked=true]{background:var(--ink);color:var(--bg)}
 .pt-filter button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Trade hover card (Days from trade to disclosure): a tag, the full name, the days as the headline, then the facts in rows. */
+.tooltip.tip-trade{width:320px;font-size:.84rem;line-height:1.35}
+.tip-trade .tc-hd{padding:11px 14px 10px}
+.tip-trade .nt-top{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.tip-trade .nt-chip{display:inline-flex;align-items:center;gap:6px;font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px 2px 7px;border-radius:999px;border:1px solid currentColor}
+.tip-trade .nt-chip::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.tip-trade .nt-chip.late{color:var(--crit)}.tip-trade .nt-chip.ok{color:var(--good)}
+.tip-trade .nt-tk{font-size:.72rem;font-weight:700;letter-spacing:.05em;color:var(--muted)}
+.tip-trade .tc-nm{font-family:var(--font-display);font-size:.9rem;line-height:1.25;color:var(--ink)}
+.tip-trade .nt-big{display:flex;align-items:baseline;gap:6px;padding:9px 14px 10px;border-top:1px solid var(--line-2);background:var(--surface-2)}
+.tip-trade .nt-big b{white-space:nowrap;font-family:var(--font-display);font-size:1.25rem;line-height:1;font-variant-numeric:tabular-nums}
+.tip-trade .nt-big span{color:var(--ink-2);font-size:.82rem}
+.tip-trade .nt-big.late b{color:var(--crit)}.tip-trade .nt-big.ok b{color:var(--good)}
+.tip-trade .tc-rows{border-top:1px solid var(--line-2)}
+.tip-trade .nt-r{display:flex;justify-content:space-between;gap:14px;padding:6px 14px;border-bottom:1px solid var(--line-2)}.tip-trade .nt-r:last-child{border-bottom:0}
+.tip-trade .nt-k{font-size:.66rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);padding-top:2px;white-space:nowrap}
+.tip-trade .nt-v{text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
