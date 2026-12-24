@@ -2,17 +2,37 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "donalds",
  "name": "Byron Donalds",
- "built": "2026-11-30",
+ "built": "2026-12-24",
  "sites": [
   "https://www.byrondonalds.com/"
  ],
  "years": [
+  2016,
+  2018,
   2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.byrondonalds.com/",
+   "saved": false,
+   "error": "web.archive.org returned HTTP 429",
+   "pages": [],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.byrondonalds.com/",
+   "saved": false,
+   "error": "web.archive.org returned HTTP 429",
+   "pages": [],
+   "posts": []
+  },
   {
    "year": 2020,
    "electionDay": "2020-11-03",
@@ -247,6 +267,35 @@
      "text": "{{ post.date }}\n## More from the campaign trail\nAll Press Releases\nByron Donalds: I Stand for Election Integrity. Do Florida Democrats?\nByron Donalds: I Stand for Election Integrity. Do Florida Democrats? - Byron Donalds for Governor\nAs the House votes today on the SAVE America Act, voters deserve to know where David Jolly and Jerry Demings stand on election integrity. Byron Donalds has been clear: ONLY U.S. citizens should vote in U.S. elections. The SAVE America Act advances that principle by requiring citizenship verification and reinforcing basic, commonsense safeguards supported by the vast majority of Americans."
     }
    ],
+   "unread": [
+    "https://byrondonalds.com/byron-donalds-unveils-plan-to-make-florida-the-most-transparent-government-in-america",
+    "https://byrondonalds.com/byron-donalds-unveils-student-success-plan-a-personalized-roadmap-for-every-florida-student",
+    "https://byrondonalds.com/david-jolly-has-spent-his-career-flip-flopping-on-the-most-important-issues-to-floridians-as-he-continues-to-lie-in-his-campaign-for-governor-why-should-voters-trust-him",
+    "https://byrondonalds.com/donalds-campaign-blasts-david-jolly-for-embracing-radical-democrat-values-in-first-web-ad",
+    "https://www.byrondonalds.com/federal_policy",
+    "https://byrondonalds.com/florida-police-chiefs-association-endorses-byron-donaldsfor-governor",
+    "https://byrondonalds.com/issues",
+    "https://byrondonalds.com/student-success-plans",
+    "https://byrondonalds.com/trump-endorsed-byron-donalds-continues-defending-the-florida-dream-tour-with-stop-in-coconut-creek-to-announce-workforce-development-policy-initiative-launchpad",
+    "https://byrondonalds.com/trump-endorsed-byron-donalds-raises-record-22-million-haul-in-q1",
+    "https://byrondonalds.com/es/issues",
+    "https://byrondonalds.com/issues/backing-the-blue",
+    "https://byrondonalds.com/issues/environment",
+    "https://byrondonalds.com/issues/healthy-florida",
+    "https://byrondonalds.com/issues/infrastructure",
+    "https://byrondonalds.com/es/issues/affordability",
+    "https://byrondonalds.com/es/issues/backing-the-blue",
+    "https://byrondonalds.com/es/issues/economy",
+    "https://byrondonalds.com/es/issues/education",
+    "https://byrondonalds.com/es/issues/environment",
+    "https://byrondonalds.com/es/issues/healthcare",
+    "https://byrondonalds.com/es/issues/healthy-florida",
+    "https://byrondonalds.com/es/issues/infrastructure",
+    "https://byrondonalds.com/es/issues/law-and-order",
+    "https://byrondonalds.com/es/issues/space-and-tech"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   }
  ]
