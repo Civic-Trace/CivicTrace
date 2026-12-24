@@ -88,6 +88,14 @@ export function namesOf(b){
   return {headline,aka,renamed,acronym:acronym(headline)};
 }
 
+// A summary cut to about max characters: at the end of a full sentence when one fits after the first 200 characters, otherwise at a
+// whole word with " …" (it used to cut mid-word, "a set percentag …").
+export function clipSummary(text,max=600){
+  const t=String(text||'');if(t.length<=max)return t;
+  const head=t.slice(0,max),end=Math.max(head.lastIndexOf('. '),head.lastIndexOf('.\u201d '));
+  if(end>=200)return head.slice(0,end+1);
+  return head.replace(/\s+\S*$/,'').replace(/[\s,;:(–-]+$/,'')+' …';
+}
 // --- Rule 1: the measures that never belong on the tab.
 const RULE_ONE=[
   [/^providing for (the )?consideration of/i,'a rule for debate'],
@@ -169,7 +177,7 @@ export function scanBills(bills,{from,to,research,amendments=[]}){
       ...(lawStep&&lawStep.date<=to?{law:`Public Law ${lawStep.law}`,date:lawStep.date}:{}),
       steps:(b.steps||[]).filter(s=>s.date<=to),last:last?{date:last.date,text:last.text}:b.latest||null,
       rolls:rolls.map(v=>rollLine(b,v)),area:b.area||null,
-      summary:b.summary?b.summary.slice(0,600)+(b.summary.length>600?' …':''):null,
+      summary:b.summary?clipSummary(b.summary):null,
       sponsor:b.sponsor||null,links:{congress:congressUrl(b),actions:congressUrl(b)+'/all-actions',status:statusUrl(b)}});
   }
   const rank=x=>x.kind==='update'?(x.law?1:3):x.status==='law'?0:x.renamed||x.sameAs?1:2;
