@@ -76,9 +76,10 @@ test('each row has its own graph: ideology gap, age pyramid, net worth bars, sto
   for(const t of ['Show how ideology is spread','Show how ages are spread','Show how net worth is spread','Show how many stocks members hold','Show trades month by month','Show how Working Families First is spread','Show how Ethics Record is spread','Show how Effectiveness is spread','Show racial makeup as donut charts'])assert.match(html,new RegExp(t),t);
   assert.match(html,/nobody between −2 and \+9/,'the empty middle of the ideology scale is named');
   assert.equal((html.match(/class="pt-pr"/g)||[]).length>10,true);assert.equal((html.match(/class="pt-sbar"/g)||[]).length,2);
-  assert.equal((html.match(/class="pt-wf"/g)||[]).length,2);assert.equal((html.match(/class="pt-br"/g)||[]).length,6);assert.equal((html.match(/class="pt-ring"/g)||[]).length,2);
+  assert.equal((html.match(/class="pt-wf"/g)||[]).length,2);assert.equal((html.match(/class="pt-bp"/g)||[]).length,3,'one standing box plot per score tab');assert.equal((html.match(/class="pt-ring"/g)||[]).length,2);
   assert.equal(d.parties.D.dist.ideology.bins.reduce((t,x)=>t+x,0),d.parties.D.scores.ideology.graded,'every graded person is in the graph');
-  assert.equal((html.match(/<circle/g)||[]).length,24,'12 months for each party');
+  const trades=html.slice(html.indexOf('Show trades month by month'));assert.equal((trades.slice(0,trades.indexOf('</details>')).match(/<circle/g)||[]).length,24,'12 months for each party');
+  for(const k of ['showsup','aboveboard','peoplefirst'])assert.equal(d.parties.D.dist[k].pts.length,d.parties.D.dist[k].n,'a dot for every graded member');
   const wf=html.match(/class="pt-wf">(.*?)<\/div>/s)[1];assert.equal((wf.match(/<i /g)||[]).length,d.parties.D.dist.stocks.n,'one square per member read');
 });
 test('the monthly trades graph has a dotted average of the completed months', ()=>{
@@ -93,4 +94,17 @@ test('Big Money Independence grades saved from the Mac are averaged; a null stay
   const r=partyCompare({...base,bmi:{scores:{a:60,s:null}}});
   assert.equal(r.parties.D.scores.unbought.avg,60);assert.equal(r.parties.D.scores.unbought.graded,1);assert.equal(r.parties.D.scores.unbought.of,2);
   assert.equal(partyCompare(base).parties.D.scores.unbought.avg,null,'with no saved grades the row stays unknown');
+});
+
+test('net worth Q-Q plot: one dot per rank, debt shown with a minus, nothing drawn without data', async()=>{
+  const {netWorthQQ,money}=await import('../public/parties.js');
+  const q=[-5e5,1e5,2e6],d={qq:q},r={qq:[1e5,5e5,4e6]};
+  const svg=netWorthQQ(d,r);assert.equal((svg.match(/<circle/g)||[]).length,3);
+  assert.equal(money(-549201),'−$549K');assert.equal(netWorthQQ({},r),'');
+});
+
+test('box plot statistics: whiskers stop at the furthest member within 1.5 box-heights, the rest are outliers', async()=>{
+  const {boxStats}=await import('../public/parties.js');
+  const b=boxStats([1,2,3,4,5,6,7,8,9,100]);
+  assert.equal(b.med,5.5);assert.equal(b.hi,9);assert.equal(b.lo,1);assert.equal(boxStats([]),null);
 });

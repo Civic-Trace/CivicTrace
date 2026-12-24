@@ -20,6 +20,7 @@ const median=a=>{if(!a.length)return null;const s=[...a].sort((x,y)=>x-y),m=s.le
 export const hist=(vals,lo,hi,step)=>{const n=Math.ceil((hi-lo)/step),c=Array(n).fill(0);for(const v of vals){let i=Math.floor((v-lo)/step);if(i<0)i=0;if(i>=n)i=n-1;c[i]++;}return c;};
 export const skew=a=>{if(a.length<3)return null;const m=mean(a),sd=Math.sqrt(mean(a.map(x=>(x-m)**2)));return sd?Math.round(mean(a.map(x=>((x-m)/sd)**3))*100)/100:0;};
 // The q-th quantile (0 to 1) of a list, by linear interpolation.
+export const QQ_PROBS=[.05,.1,.15,.2,.25,.3,.35,.4,.45,.5,.55,.6,.65,.7,.75,.8,.85,.9,.95,.98];
 export const quantile=(a,q)=>{if(!a.length)return null;const s=[...a].sort((x,y)=>x-y),i=(s.length-1)*q,lo=Math.floor(i),hi=Math.min(lo+1,s.length-1);return s[lo]+(s[hi]-s[lo])*(i-lo);};
 const r1=x=>x==null?null:Math.round(x*10)/10;
 // Net worth on a log-like scale (midpoint of the disclosed range), and how many individual stocks a member lists.
@@ -58,7 +59,7 @@ export function partyCompare(inp){
       const vals=rows.filter(x=>x.graded===true&&x.value!=null).map(x=>x.value);
       o.scores[k]={avg:r1(mean(vals)),graded:vals.length,of:rows.length};
       if(k==='ideology')o.dist.ideology={lo:-100,hi:100,step:10,bins:hist(vals,-100,100,10),skew:skew(vals),median:r1(median(vals)),n:vals.length,min:vals.length?Math.min(...vals):null,max:vals.length?Math.max(...vals):null};
-      else if(['showsup','aboveboard','peoplefirst','unbought'].includes(k)&&vals.length>=1)o.dist[k]={lo:0,hi:100,step:5,bins:hist(vals,0,100,5),skew:skew(vals),median:r1(median(vals)),n:vals.length,q:[.1,.25,.5,.75,.9].map(f=>r1(quantile(vals,f)))};
+      else if(['showsup','aboveboard','peoplefirst','unbought'].includes(k)&&vals.length>=1)o.dist[k]={lo:0,hi:100,step:5,bins:hist(vals,0,100,5),skew:skew(vals),median:r1(median(vals)),n:vals.length,q:[.1,.25,.5,.75,.9].map(f=>r1(quantile(vals,f))),pts:ps.filter(p=>{const x=cov[p.id]?.scores?.[k];return x&&x.graded===true&&x.value!=null;}).map(p=>[p.name,cov[p.id].scores[k].value]).sort((a,b)=>a[1]-b[1])};
     }
     const pac=ps.map(p=>campOf(p)?.pac).filter(v=>v!=null),corp=ps.map(p=>corpPacs[p.id]?.[0]).filter(v=>v!=null);
     o.pac={total:Math.round(pac.reduce((t,x)=>t+x,0)),avg:Math.round(mean(pac)||0),n:pac.length};
@@ -73,6 +74,7 @@ export function partyCompare(inp){
     }
     o.netWorth={n:mids.length,median:Math.round(median(mids)||0)||null,avg:Math.round(mean(mids)||0)||null,unread,open};
     o.dist.netWorth={labels:NW_LABELS,bins:NW_EDGES.map((lo,i)=>mids.filter(v=>v>=lo&&v<(NW_EDGES[i+1]??Infinity)).length),n:mids.length,
+      qq:QQ_PROBS.map(f=>Math.round(quantile(mids,f)||0)),
       top:rich.sort((a,b)=>b[1]-a[1]).slice(0,3).map(([name,mid])=>({name,mid:Math.round(mid)}))};
     o.dist.stocks={labels:ST_LABELS,bins:ST_EDGES.map((lo,i)=>stocks.filter(v=>v>=lo&&v<(ST_EDGES[i+1]??Infinity)).length),n:stocks.length};
     const owners=stocks.filter(x=>x>0);
