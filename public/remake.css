@@ -3041,3 +3041,7 @@ tr.lost-head td { padding-top: 14px; }
 .pt-dist svg.pt-bp{display:block;width:100%;max-width:520px;height:auto;margin:6px auto}
 .pt-dist svg.pt-bp circle{transition:r .1s}.pt-dist svg.pt-bp circle:hover,.pt-dist svg.pt-bp circle:focus-visible{r:6;outline:none;fill-opacity:1}
 .pt-dist .pt-leg i[style*="transparent"]{border:2px solid var(--ink-2);border-radius:50%;background:transparent!important}
+/* Parties page: only the column header sticks; the row and section titles scroll with their rows. Section titles carry an icon. */
+.pt-table tbody th{position:static}
+.pt-table thead th{z-index:3}
+.pt-table tr.pt-sec th .pt-sec-ic{display:inline-block;margin-right:.55em;font-size:1.05em;letter-spacing:0;text-transform:none;filter:none}
