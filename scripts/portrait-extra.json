@@ -318,7 +318,21 @@
  },
  "ojeda": {
   "file": "data/portraits/ojeda.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "erase": [
+   [
+    64,
+    64,
+    71,
+    75
+   ],
+   [
+    53,
+    82,
+    62,
+    114
+   ]
+  ]
  },
  "carl": {
   "file": "data/portraits/carl.jpg",
@@ -1320,5 +1334,34 @@
     20
    ]
   ]
+ },
+ "cotton": {
+  "file": "data/portraits/cotton.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+ },
+ "slotkin": {
+  "file": "data/portraits/slotkin.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "model": 1
+ },
+ "peters": {
+  "file": "data/portraits/peters.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+ },
+ "paul": {
+  "file": "data/portraits/paul.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+ },
+ "budd": {
+  "file": "data/portraits/budd.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+ },
+ "mccormick": {
+  "file": "data/portraits/mccormick.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+ },
+ "cruz": {
+  "file": "data/portraits/cruz.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  }
 }
