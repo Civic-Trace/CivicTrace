@@ -83,3 +83,8 @@ test('the spread graphs draw a smooth line through the bar tops', async ()=>{
   assert.equal(linePath([],0),'');
   assert.match(partiesHTML(JSON.parse(fs.readFileSync(new URL('../public/party-compare.json',import.meta.url)))),/class="pt-hline d"/);
 });
+test('the monthly trades graph has a dotted average of the completed months', ()=>{
+  const d=JSON.parse(fs.readFileSync(new URL('../public/party-compare.json',import.meta.url)));
+  for(const g of ['D','R']){const t=d.parties[g].dist.trades,cur=Number(d.built.slice(5,7))-1,done=t.bins.slice(0,cur);assert.ok(Math.abs(t.avg-done.reduce((a,b)=>a+b,0)/cur)<.06);}
+  assert.equal((partiesHTML(d).match(/class="pt-avg"/g)||[]).length,2);
+});
