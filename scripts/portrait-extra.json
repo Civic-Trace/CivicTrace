@@ -301,7 +301,7 @@
  "poindexter": {
   "file": "data/portraits/poindexter.jpg",
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
-  "model": 1
+  "choke": 2.5
  },
  "brooks": {
   "file": "data/portraits/brooks.jpg",
@@ -1285,6 +1285,7 @@
  },
  "cmurphy": {
   "file": "data/portraits/cmurphy.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "zoom": 1.2
  }
 }
