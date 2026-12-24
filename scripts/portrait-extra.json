@@ -301,8 +301,7 @@
  "poindexter": {
   "file": "data/portraits/poindexter.jpg",
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
-  "model": 1,
-  "zoom": 0.85
+  "model": 1
  },
  "brooks": {
   "file": "data/portraits/brooks.jpg",
@@ -777,8 +776,7 @@
  "elsayed": {
   "file": "data/portraits/elsayed.jpg",
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
-  "zoom": 0.85,
-  "nudge": 14
+  "choke": 1.5
  },
  "cooper": {
   "file": "data/portraits/cooper.jpg",
@@ -804,8 +802,7 @@
  },
  "jackson": {
   "file": "data/portraits/jackson.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
-  "zoom": 0.88
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "hamilton": {
   "file": "data/portraits/hamilton.jpg",
@@ -830,9 +827,7 @@
  },
  "andrews": {
   "file": "data/portraits/andrews.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
-  "zoom": 0.88,
-  "choke": 1.5
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "grahamnordone": {
   "file": "data/portraits/grahamnordone.jpg",
@@ -841,9 +836,7 @@
  },
  "sc-andrews": {
   "file": "data/portraits/sc-andrews.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
-  "zoom": 0.88,
-  "choke": 1.5
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "hatcher": {
   "file": "data/portraits/hatcher.jpg",
@@ -1275,6 +1268,22 @@
  },
  "gillen": {
   "file": "data/portraits/gillen.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+ },
+ "kelly": {
+  "file": "data/portraits/kelly.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+ },
+ "schiff": {
+  "file": "data/portraits/schiff.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+ },
+ "gallego": {
+  "file": "data/portraits/gallego.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+ },
+ "cmurphy": {
+  "file": "data/portraits/cmurphy.jpg",
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  }
 }
