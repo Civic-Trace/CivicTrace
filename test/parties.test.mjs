@@ -56,7 +56,7 @@ test('the page shows few-graded marks, unknown, the independents and both pies',
   const d={built:'2026-12-24',sources:{},...partyCompare(base)};
   const html=partiesHTML(d);
   assert.match(html,/few graded/);assert.match(html,/Unknown/);assert.match(html,/Sand with the Democrats/);
-  assert.equal((html.match(/conic-gradient/g)||[]).length,2);assert.match(html,/White \/ Caucasian/);
+  assert.equal((html.match(/conic-gradient/g)||[]).length,2);assert.match(html,/White \/ Caucasian/);assert.match(html,/Show racial makeup as pie charts/);assert.match(html,/class="pt-rnums"/);
   assert.match(partiesHTML(null),/haven't been built yet/);
   assert.equal(money(1234567),'$1.2M');assert.equal(money(null),'—');
 });
@@ -73,7 +73,7 @@ test('the spread graphs: a histogram on a shared scale, with the median and skew
   const d=JSON.parse(fs.readFileSync(new URL('../public/party-compare.json',import.meta.url)));
   const html=partiesHTML(d);
   assert.match(html,/Show how ideology is spread/);assert.match(html,/Show how ages are spread/);
-  assert.equal((html.match(/class="pt-hbars"/g)||[]).length,4,'two parties, two graphs');
+  assert.ok((html.match(/class="pt-hbars"/g)||[]).length>=4&&(html.match(/class="pt-hbars"/g)||[]).length%2===0,'two graphs, one per party, for each opened tab');
   assert.equal(d.parties.D.dist.ideology.bins.reduce((t,x)=>t+x,0),d.parties.D.scores.ideology.graded,'every graded person is in a bar');
 });
 test('the spread graphs draw a smooth line through the bar tops', async ()=>{

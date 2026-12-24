@@ -2982,7 +2982,7 @@ tr.lost-head td { padding-top: 14px; }
 .pt-dist summary::before{content:"+";display:inline-grid;place-items:center;width:20px;height:20px;margin-right:8px;border-radius:50%;background:var(--surface-2);color:var(--ink)}
 .pt-dist details[open] summary::before{content:"−"}
 .pt-dist summary:hover{color:var(--ink)}
-.pt-hcols{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:6px 0 4px}
+.pt-hcols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding:6px 0 4px}
 .pt-hbars{position:relative;display:flex;align-items:flex-end;height:130px;border-bottom:1px solid var(--line-2)}
 .pt-hs{flex:1;min-width:0;height:100%;display:flex;align-items:flex-end;justify-content:center}
 .pt-hb{width:52%;border-radius:2px 2px 0 0;min-height:1px;opacity:.85}
@@ -2995,3 +2995,16 @@ tr.lost-head td { padding-top: 14px; }
 .pt-hnote{margin:10px 0 0;color:var(--muted);font-size:.78rem}
 @media (max-width:640px){.pt-table tr.pt-dist td{padding:0 6px 10px}.pt-hcols{gap:10px}.pt-hbars{height:90px}.pt-haxis{font-size:.62rem}.pt-hcap{font-size:.72rem}}
 .pt-pie li u{text-decoration:none}
+/* Parties page: labeled bars (net worth bands, stock counts, months). */
+.pt-clabs{display:flex;margin-top:4px;color:var(--muted);font-size:.74rem;text-align:center}
+.pt-clabs span{display:block;min-width:0;white-space:nowrap}.pt-cvals{margin-top:0;color:var(--ink-2);font-weight:700;font-variant-numeric:tabular-nums}
+@media (max-width:640px){.pt-clabs{font-size:.6rem}}
+.pt-hcap{overflow-wrap:anywhere}
+/* Parties page: racial makeup as numbers, pies in the tab below; and the bar slots stay flex boxes inside table cells. */
+.pt-table td .pt-hs{display:flex;color:inherit;font-size:inherit}
+.pt-rnums{list-style:none;margin:0;padding:0}
+.pt-rnums li{display:grid;grid-template-columns:minmax(0,1fr) auto 2.6rem;gap:8px;align-items:baseline;padding:3px 0}
+.pt-rnums li+li{border-top:1px solid var(--line)}
+.pt-table td .pt-rnums span{display:block;color:var(--ink-2);font-size:.88rem}
+.pt-rnums b{font-size:.95rem}.pt-table td .pt-rnums em{border:0;margin:0;padding:0;font-size:.85rem;font-weight:400;color:var(--muted);text-align:right}
+@media (max-width:640px){.pt-table td .pt-rnums span{font-size:.74rem}.pt-rnums li{grid-template-columns:minmax(0,1fr) auto;gap:4px}.pt-table td .pt-rnums em{display:none}.pt-table td .pt-rnums b{font-size:.82rem}.pt-pie .pt-disc{width:140px;height:140px}}
