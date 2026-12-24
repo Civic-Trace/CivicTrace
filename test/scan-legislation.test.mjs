@@ -6,7 +6,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {billRecord,floorSteps} from '../scripts/build-bill-index.mjs';
-import {autoApplyLaws,scanBills,namesOf,acronym,ruleOne,addToQueue,decide,applyApproved,entryOf,itemKey,rollUrl,stageOf,describe} from '../scripts/scan-legislation.mjs';
+import {clipSummary,autoApplyLaws,scanBills,namesOf,acronym,ruleOne,addToQueue,decide,applyApproved,entryOf,itemKey,rollUrl,stageOf,describe} from '../scripts/scan-legislation.mjs';
 import {billFamilies} from '../public/bills.js';
 import {filterBills,legislationModel} from '../public/legislation-page.js';
 
@@ -176,4 +176,12 @@ test('Rule 3: a law goes on the tab by itself, a bill still moving waits, and th
   assert.deepEqual(out.reviews.decisions.map(d=>d.decision),['auto','auto']);
   const names=namesOf({title:'To prohibit discrimination in organ transplants.',t:'hr',names:[{type:'Short Title(s) as Introduced',title:'Charlotte Woodward Act'},{type:'Short Titles from ENR (Enrolled) bill text',title:'Further Continuing Appropriations Act, 2027'},{type:'Short Titles for portions of this bill from ENR (Enrolled) bill text',title:'Legislative Branch Appropriations Act, 2027'}]});
   assert.equal(names.headline,'Further Continuing Appropriations Act, 2027');
+});
+
+test('a long summary is cut at a full sentence, or else at a whole word, never mid-word',()=>{
+  const sent='This bill does a thing. '.repeat(40);
+  assert.ok(clipSummary(sent).endsWith('thing.')&&clipSummary(sent).length<=600);
+  const longOne='word '.repeat(300),c=clipSummary(longOne);
+  assert.ok(c.endsWith('word …')&&c.length<=602);
+  assert.equal(clipSummary('Short.'),'Short.');
 });
