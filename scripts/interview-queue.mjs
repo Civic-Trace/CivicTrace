@@ -18,6 +18,8 @@ export function knownPeople(){
   const ids=new Set();
   for(const [f,k] of [['public/senate.json','senators'],['public/house.json','members'],['public/members-elect.json','members']])
     try{for(const p of read(f)[k]||[])if(p.id)ids.add(p.id);}catch{}
+  // Candidates and others with a portrait and question statements but no seat yet (e.g. Senator-elect El-Sayed), Dec. 24, 2026
+  try{for(const id of Object.keys(read('public/question-statements.json').people||{}))ids.add(id);}catch{}
   return ids;
 }
 const isDate=s=>/^\d{4}-\d{2}-\d{2}$/.test(s)&&!Number.isNaN(Date.parse(s));
