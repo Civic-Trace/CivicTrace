@@ -119,6 +119,12 @@ test('a bill\'s other names find it: BAAJA, and the official title of the bill w
   const data=JSON.parse(fsIssues.readFileSync(new URL('../public/research.json',import.meta.url),'utf8'));
   const bills=legislationModel(data,{scored:[],billQuestions:BILL_QUESTIONS,...QX});
   for(const q of ['BAAJA','affordability and jobs','survivor justice','H.R. 2347'])
-    assert.deepEqual(filterBills(bills,{q}).map(b=>b.id),['119-hr-2347'],q);
+    assert.ok(filterBills(bills,{q}).some(b=>b.id==='119-hr-2347'),q);  // (other laws whose text mentions the name can match too)
   assert.deepEqual(filterBills([{title:'X',aka:['Nickname Act'],num:'H.R. 1',sides:{for:[],against:[]},st:{key:'law'}}],{q:'nickname'}).length,1);
+});
+
+test('a signed law with no Public Law number yet says it is waiting on Congress.gov',()=>{
+  const b={id:'119-hr-11270',title:'Farm bill',num:'H.R. 11270',st:{key:'law',label:'Became law'},status:'law',date:'2026-12-23',votes:[],sides:{for:[],against:[]},moneyFor:0,moneyAgainst:0,issues:[],keys:[]};
+  assert.match(cardHTML(b),/Public Law number not yet on Congress\.gov/);
+  assert.match(cardHTML({...b,law:'Public Law 119-170'}),/Public Law 119-170/);
 });

@@ -20,7 +20,7 @@ export const AREA_ISSUES={'Government ethics':['governance'],'Government oversig
   'Health care':['healthcare'],'Social Security & Medicare':['economic'],'Foreign policy & defense':['foreign'],'Elections & voting':['electoral'],
   'Immigration & border':['immigration'],'Reproductive rights':['social'],'Civil rights':['social'],'Civil liberties':[],
   'Technology & industrial policy':['technology','economic'],'Guns & public safety':['guns'],'Infrastructure & transportation':['infrastructure','transportation'],
-  'Criminal justice & policing':['criminal'],Housing:['housing'],'Native American affairs':['social'],'Sports & recreation':['economic'],'Consumer protection & commerce':['economic'],'Energy & environment':['environmental','infrastructure']};
+  'Criminal justice & policing':['criminal'],Housing:['housing'],'Native American affairs':['social'],'Social welfare':['economic'],'Arts & culture':['social'],'Agriculture & food':['economic'],'Sports & recreation':['economic'],'Consumer protection & commerce':['economic'],'Energy & environment':['environmental','infrastructure']};
 // (crypto is Technology, where the alignment questions put it)
 const CRYPTO=/crypto|stablecoin|digital asset/i;
 // [{id, name, icon, questions: [question text]}]. billQuestions: public/bill-questions.js; questions and categories:
@@ -156,7 +156,7 @@ export function cardHTML(b){
       <div class="hc-mt"><b class="hc-two"><i class="sw lg-sw-for"></i>${money(b.moneyFor)} <em>its backers</em><br><i class="sw lg-sw-against"></i>${money(b.moneyAgainst)} <em>its opponents</em></b><span>Their money in these races</span></div>
     </div>
     <div class="lg-flags">${pfText(b.pf)?`<span class="lg-flag">Working Families First: ${esc(pfText(b.pf))}</span>`:''}${b.fewDonors?`<span class="lg-flag lg-dark">◐ ${b.fewDonors} group${b.fewDonors===1?'':'s'} on a side list${b.fewDonors===1?'s':''} few donors</span>`:''}</div>
-    <div class="hc-ft"><span>${esc(b.status==='law'?(b.law||'Public law'):stageLine(b))}</span><span>Open →</span></div>
+    <div class="hc-ft"><span>${esc(b.status==='law'?(b.law||'Signed · Public Law number not yet on Congress.gov'):stageLine(b))}</span><span>Open →</span></div>
   </article>`;
 }
 // The tab's main page: heading, search and filters, and the cards. state: {q, issue, status, sort}.

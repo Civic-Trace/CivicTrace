@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "frankel",
  "name": "Lois Frankel",
- "built": "2026-11-30",
+ "built": "2026-12-24",
  "sites": [
   "https://www.loisfrankelforcongress.com/"
  ],
@@ -90,8 +90,23 @@
     }
    ],
    "unread": [
-    "the list of loisfrankelforcongress.com's saved pages"
+    "https://www.loisfrankelforcongress.com/from-day-one-hasner-will-support-without-hesitation-romney-ryan-plan-to-end-medicare-force-florida-seniors-to-pay-more-for-prescription-drugs",
+    "https://www.loisfrankelforcongress.com/hasner-cant-run-from-his-extreme-anti-women-record",
+    "https://www.loisfrankelforcongress.com/representative-elect-lois-frankel-stands-shoulder-to-shoulder-with-israel",
+    "https://www.loisfrankelforcongress.com/from-day-one-hasner-will-support-without-hesitation-romney-ryan-plan-to-end-medicare-force-florida-seniors-to-pay-more-for-prescription-drugs/embed",
+    "https://www.loisfrankelforcongress.com/hasner-cant-run-from-his-extreme-anti-women-record/embed",
+    "https://www.loisfrankelforcongress.com/issues/embed",
+    "https://www.loisfrankelforcongress.com/representative-elect-lois-frankel-stands-shoulder-to-shoulder-with-israel/embed",
+    "https://www.loisfrankelforcongress.com/issues/education/embed",
+    "https://www.loisfrankelforcongress.com/issues/health-care/embed",
+    "https://www.loisfrankelforcongress.com/issues/israel/embed",
+    "https://www.loisfrankelforcongress.com/issues/jobs-and-the-economy/embed",
+    "https://www.loisfrankelforcongress.com/issues/social-security/embed",
+    "https://www.loisfrankelforcongress.com/issues/veterans/embed",
+    "https://www.loisfrankelforcongress.com/issues/women-and-families/embed"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -120,8 +135,11 @@
     }
    ],
    "unread": [
-    "the list of loisfrankelforcongress.com's saved pages"
+    "https://www.loisfrankelforcongress.com/issues",
+    "https://act.loisfrankelforcongress.com/page/s/denounce-trump-s-anti-immigrant-agenda-"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -152,6 +170,8 @@
    "unread": [
     "the list of loisfrankelforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -209,6 +229,8 @@
    "unread": [
     "the list of loisfrankelforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -239,6 +261,8 @@
    "unread": [
     "the list of loisfrankelforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   }
  ]
