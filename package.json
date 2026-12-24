@@ -107,6 +107,8 @@
     "interviews:apply": "node scripts/apply-interviews.mjs",
     "trackaipac:check": "node scripts/check-trackaipac.mjs",
     "epstein:count": "node scripts/epstein-count.mjs",
+    "cel:import": ".local/cel/venv/bin/python scripts/import-cel.py",
+    "cel:effect": "node scripts/cel-effect.mjs",
     "legal:check": "node --env-file-if-exists=.dev.vars scripts/legal-check.mjs",
     "pulse:congress": "node --env-file-if-exists=.dev.vars scripts/pulse-congress.mjs",
     "promises:ai": "node --env-file-if-exists=.dev.vars --no-warnings=ExperimentalWarning scripts/find-promises-ai.mjs",
