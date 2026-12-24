@@ -33,3 +33,15 @@ test('the Overview legal card is named Ethics Record; its old #...-integrity lin
   assert.match(a,/Details and sources in Ethics Record →/);
   assert.match(a,/integrity:\['overview'\]/);
 });
+test('Trackers year hover is a dark card above the chart; the "not official" tag shows only while the year uses the site\'s own race calls',()=>{
+  const m=read('public/midterm-trackers.js'),c=read('public/charts.js'),a=read('public/app.js');
+  assert.match(m,/export function yearTipCard/);
+  assert.match(m,/calls:r\.results==='site'/);
+  assert.match(c,/if\(d\.calls\)hd\.append\(mk\('span','nt-chip warn','Race calls · not official'\)\)/);
+  assert.match(c,/export function anchorTip/);
+  assert.match(a,/data-tip-anchor="top"/);
+});
+test('a name with a description (organization hover) uses the same dark card',()=>{
+  assert.match(read('public/tip-text.js'),/export function fillTipNamed/);
+  assert.match(read('public/charts.js'),/fillTipNamed\(tip,n,/);
+});

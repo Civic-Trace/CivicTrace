@@ -237,6 +237,15 @@ test('the hover card says the change from the election before, and "too few" ins
   assert.match(yearTip(S,0),/Backed won: none with a race called/);
 });
 
+test('once every race is called, the year drops "not official" from its hover card and keeps saying whose calls they are',()=>{
+  const t={supported:{n:10,won:6,open:0},for:1,against:1,opposed:[]};
+  const d={years:{2024:{results:'fec',trackers:{t}},2026:{results:'site',allCalled:true,trackers:{t}}}};
+  const S=trackerSeries(d,'t');
+  assert.equal(S.at(-1).allCalled,true);
+  assert.match(yearTip(S,1),/2026 \(every race called\)/);
+  assert.doesNotMatch(yearTip(S,1),/not official/);
+});
+
 test('a funded lobby\'s empty year says what it gave and why nobody counts (Dec. 23, 2026)',()=>{
   const d={years:{2022:{results:'fec',trackers:{p:{kind:'funded',gave:80500,funded:0,for:26111,against:13227,supported:{n:0,won:0,open:0},opposed:[]}}}}};
   const S=trackerSeries(d,'p');

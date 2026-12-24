@@ -1,16 +1,7 @@
 {
   "about": "House districts left out of public/members-elect.json (scripts/build-members-elect.mjs): a race not called yet, or a result no source on file confirms. Remove a district once its race is called, then run npm run house:elect again.",
-  "skip": {
-    "AK-AL": "Not called yet: ranked-choice count, no result found (Nov. 19, 2026)",
-    "CA-23": "Not called yet in the sources on file (Nov. 19, 2026)",
-    "LA-05": "Runoff Dec. 12, 2026",
-    "LA-06": "Runoff Dec. 12, 2026",
-    "MN-01": "Not called yet: Jake Johnson 50.0%, Brad Finstad 49.9% (Nov. 18, 2026)",
-    "NC-05": "Recount: Chuck Hubbard leads Virginia Foxx by about 300 votes (Nov. 18, 2026)",
-    "NC-10": "Recount: Pat Harrigan leads by about 2,500 votes after the canvass (Nov. 17, 2026)",
-    "TX-38": "Not called yet in the sources on file (Nov. 19, 2026)"
-  },
-  "checked": "2026-11-19",
+  "skip": {},
+  "checked": "2026-12-24",
   "called": {
     "about": "Districts taken off the list once called, with the source that settled each.",
     "CA-04": "Eric Jones defeated Rep. Mike Thompson, 52.5% to 47.5% (Ballotpedia; Wikipedia's results, 98% counted, Nov. 16)",
@@ -18,6 +9,14 @@
     "ME-02": "Paul LePage won after the ranked-choice count; called by the AP Nov. 12 (New Hampshire Public Radio)",
     "NC-03": "Raymond Smith defeated Rep. Greg Murphy; called by the AP (WRAL, Nov. 18)",
     "NC-07": "Rep. David Rouzer re-elected; called by the AP 13 days after the election (Axios Raleigh, Nov. 17)",
-    "TN-04": "Rep. Scott DesJarlais conceded to Victoria Broderick on Nov. 16 (WRAL, Nov. 18)"
+    "TN-04": "Rep. Scott DesJarlais conceded to Victoria Broderick on Nov. 16 (WRAL, Nov. 18)",
+    "AK-AL": "Rep. Nick Begich III re-elected, 47.5% to Bill Hill's 41.8%; the state certified the results Nov. 23 (Alaska Division of Elections, via Yahoo News, Nov. 25)",
+    "CA-23": "Rep. Jay Obernolte re-elected, 50.7% to 49.3%; called by the AP; the Secretary of State certified Dec. 11 (WTOP; callthemap.com)",
+    "LA-05": "Gabe Firment (R) won the Dec. 12 runoff over Pat Moore, about 58% to 42%, per the AP (Roll Call, Dec. 12). Louisiana's certification not confirmed",
+    "LA-06": "Blake Miguez (R) won the Dec. 12 runoff over Chauna Banks, about 56% to 44%, per the AP (Roll Call, Dec. 12). Louisiana's certification not confirmed",
+    "MN-01": "Jake Johnson defeated Rep. Brad Finstad; the hand recount left Johnson ahead by 317 votes, both campaigns dropped their challenges, Finstad conceded and the state canvassing board certified Dec. 8 (Fox 9, Dec. 8)",
+    "NC-05": "Chuck Hubbard defeated Rep. Virginia Foxx; called by the AP Nov. 22, and Foxx conceded after the recount (Yahoo News, Nov. 25; Carolina Journal)",
+    "NC-10": "Rep. Pat Harrigan re-elected, 49.6% to 48.8%, a margin of 2,516 votes; the state board certified Nov. 24 (callthemap.com)",
+    "TX-38": "Jon Bonck (R) won the open seat, 51.5% to Melissa McDonough's 47.4%; the state certified Dec. 4 (callthemap.com)"
   }
 }

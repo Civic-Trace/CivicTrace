@@ -14,3 +14,9 @@ export function fillTipText(box,text){
   if(title)box.append(mk('tt-t',title));
   for(const l of lines)box.append(bold(mk('tt-l',''),l));
 }
+// A name with a description (an organization on the page): the name as the title, the description under it.
+export function fillTipNamed(box,name,text){
+  const mk=(cls,x)=>{const e=document.createElement('div');e.className=cls;e.textContent=x;return e;};
+  box.classList.add('tip-lines');box.classList.remove('tip-card');box.replaceChildren(mk('tt-t',name));
+  const l=mk('tt-l','');bold(l,text);box.append(l);
+}

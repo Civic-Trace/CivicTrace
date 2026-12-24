@@ -80,7 +80,7 @@ test('hover card: name, party letter and the amount; not read is not $0',async()
   assert.match(tipAttrs(m,'none',()=>0),/data-tip-amt="\$0"/);
   assert.match(tipAttrs(m,'waiting',()=>null),/data-tip-amt="Not read yet"/);
   assert.match(tipAttrs(m,'took',()=>null),/data-tip-amt="Took some; amount not read yet"/);
-  const svg=houseMap(dist,geo,[],houseSeats.seats,{statusOf:()=>'none'});
+  const svg=houseMap(dist,geo,[],{...houseSeats.seats,'AK-0':{pending:'Not called yet'}},{statusOf:()=>'none'});
   assert.match(svg,/<g data-tip-name="AK at large" data-tip-party="" data-tip-amt="Not called yet">/);
 });
 

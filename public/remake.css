@@ -3107,3 +3107,17 @@ tr.lost-head td { padding-top: 14px; }
 .cb-under{fill:var(--pac-pink);background:var(--pac-pink)}.cb-none{fill:#9aa3b2;background:#9aa3b2}
 .cb-leg{align-items:center}.cb-leg span{display:inline}.cb-leg span.cb-sp{display:inline-flex;align-items:center;gap:6px}.cb-sw{width:11px;height:11px;border-radius:50%;display:inline-block;border:1px solid rgba(255,255,255,.5)}
 .cb-foot{margin:8px 0 0}
+
+/* Trackers year hover (fillTip, data-tip-year): the year, a tag when the site made the race calls, each side's share and its change. */
+.tooltip.tip-year{background:var(--surface,#1c2128);color:var(--ink);border:1px solid var(--line-2);border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.5);padding:0;width:300px;max-width:calc(100vw - 16px);white-space:normal;font-size:.84rem;line-height:1.35;overflow:hidden}
+.tip-year .nt-hd{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px 9px}
+.tip-year .nt-yr{font-family:var(--font-display);font-weight:700;font-size:.95rem}
+.tip-year .nt-chip{font-size:.66rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:2px 8px;white-space:nowrap}.tip-year .nt-chip.warn{color:var(--warn)}
+.tip-year .nt-sec{padding:8px 14px 9px;border-top:1px solid var(--line-2)}
+.tip-year .nt-k{display:flex;align-items:center;gap:7px;font-size:.66rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.tip-year .nt-k i{width:9px;height:9px;border-radius:2px;display:inline-block}.tip-year .nt-k i.bk{background:#75c0a2}.tip-year .nt-k i.op{background:#e8a98a}
+.tip-year .nt-v{display:flex;align-items:baseline;gap:7px;margin-top:3px}
+.tip-year .nt-v>b{font-family:var(--font-display);font-size:1.2rem;line-height:1;font-variant-numeric:tabular-nums}
+.tip-year .nt-v span{color:var(--ink-2);font-size:.82rem}.tip-year .nt-c{font-size:.9rem;color:var(--ink)}
+.tip-year .nt-d{margin-top:4px;color:var(--ink-2);font-size:.82rem}.tip-year .nt-d b{font-weight:700}.tip-year .nt-d b.nt-c{color:var(--ink);font-size:inherit}
+.tip-year .nt-ft{padding:7px 14px 8px;border-top:1px solid var(--line-2);color:var(--muted);font-size:.74rem}
