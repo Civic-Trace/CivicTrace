@@ -18,7 +18,7 @@ import {makeScorer,voteBill,markBasic,sixContext} from './scoring.js';
 import {applyLegalCheck} from './legal-checks.js';
 import {epsteinCardHTML} from './epstein-mentions.js';
 import {newTradesHTML,bindNewTrades,loadNewTrades} from './new-trades.js';
-import {money,hoverTips,fillTip,tableView,legend,rankBars,stackRows,divergingRows,leanRows,categoryBars,drawScatter,drawDelay,drawTradeTimeline,drawCaseTimeline,drawTreemap,sectorSpendBars,drawNetWorthYears,drawStocksTrades,drawTradeStrip,drawScoreCycles,pieSVG,squarify} from './charts.js';
+import {money,hoverTips,anchorTip,fillTip,tableView,legend,rankBars,stackRows,divergingRows,leanRows,categoryBars,drawScatter,drawDelay,drawTradeTimeline,drawCaseTimeline,drawTreemap,sectorSpendBars,drawNetWorthYears,drawStocksTrades,drawTradeStrip,drawScoreCycles,pieSVG,squarify} from './charts.js';
 import {makeOrgs,whoOf,tipSpan,SMALL_DOLLAR_ABOUT} from './orgs.js';
 import {billFamilies,groupInfo,issueEvidence} from './bills.js';
 import {npOf,npLine,npDetails,npChip} from './nonprofits.js';
@@ -32,7 +32,7 @@ import {sizeParts,sizeShare} from './donor-sizes.js';
 import {pacTypeOf,pacKindTotals,pacKind} from './pac-types.js';
 import {periodCycles,periodLabel,periodOptions,combinePeriod,statePie} from './fec-money.js';
 import {COMPANIES,EXECUTIVES,SUPER_PACS} from './industries.js';
-import {winShare,lossShare,trackerSeries,yearTip,yearTipLines,versus,electionYears,prevElection,orderTrackers,SORTS,hadMoney,SUPER_PAC_NAMES,FUNDED_CUTOFF,MIN_CANDIDATES,trendColor,trendPoints} from './midterm-trackers.js';
+import {winShare,lossShare,trackerSeries,yearTip,yearTipLines,yearTipCard,versus,electionYears,prevElection,orderTrackers,SORTS,hadMoney,SUPER_PAC_NAMES,FUNDED_CUTOFF,MIN_CANDIDATES,trendColor,trendPoints} from './midterm-trackers.js';
 import {ISSUE_ICON,PLEDGE_CATEGORY,topicCategory} from './issue-icons.js';
 import {CLUB_KEYS,CLUB_LABEL,CLUB_RANGE,chamberCareer,routedStatus,careerAmount,periodHistory,splitCycles,PERIODS,PERIOD_WORDS} from './career.js';
 import {trackerAboutHTML,trackerPanel as aboutPanel} from './tracker-about.js';
@@ -3319,6 +3319,7 @@ function midtermCardsHTML(d,year,list=TRACKERS){
 // line the share of those it opposed who lost. A year with too few candidates (or none) is a dashed box, never a 0. Tapping a
 // year picks it (the cards below show that election too); its hover card gives the change from the election before.
 const TIP_TREND={good:'--tip-good',crit:'--tip-crit',mid:'--tip-mid'};
+const yearTipCardColored=(S,i)=>{const c=yearTipCard(S,i);for(const b of c.blocks)if(b.change?.delta!=null)b.change.color=trendColor(b.change.delta,TIP_TREND);return c;};
 function mtOverYearsHTML(d,key,year){
   const t=TRACKERS.find(x=>x.key===key)||TRACKERS[0],S=trackerSeries(d,t.key),n=S.length;
   if(n<2)return '';
@@ -3335,7 +3336,7 @@ function mtOverYearsHTML(d,key,year){
     if(p!=null)g+=`<circle class="mt-dot${site?' site':''}" cx="${X(i)}" cy="${y(p)}" r="5"/><text class="mt-val line" x="${X(i)}" y="${y(p)-9}" text-anchor="middle">${p}</text>`;
     else if(shown(r.backed)==null)g+=`<text class="mt-ax" x="${X(i)}" y="${y(0)-20}" text-anchor="middle" style="font-size:9px">${!r.money?'no money':(r.backed||r.opposed)?'too few':'none'}</text>`;
     g+=`<text class="mt-ax mt-yr${r.year===year?' on':''}" x="${X(i)}" y="${H-8}" text-anchor="middle">${r.year}</text>
-      <rect class="mt-hit" data-y="${r.year}" data-tip="${esc(yearTip(S,i))}" data-tip-lines="${esc(JSON.stringify(yearTipLines(S,i).map(l=>l.map(([t,dl])=>dl?[t,trendColor(dl,TIP_TREND)]:[t]))))}" role="button" aria-pressed="${r.year===year}" aria-label="${esc(yearTip(S,i).replace(/\n/g,'. '))}" x="${X(i)-cw/2}" y="0" width="${cw}" height="${H}"/>`;});
+      <rect class="mt-hit" data-y="${r.year}" data-tip="${esc(yearTip(S,i))}" data-tip-year="${esc(JSON.stringify(yearTipCardColored(S,i)))}" data-tip-anchor="top" role="button" aria-pressed="${r.year===year}" aria-label="${esc(yearTip(S,i).replace(/\n/g,'. '))}" x="${X(i)-cw/2}" y="0" width="${cw}" height="${H}"/>`;});
   return `<div class="mt-yrs"><div class="mt-yrs-h"><div><h3>${t.emoji} ${esc(t.name)} over the years</h3><p class="small muted">Bars: backed candidates who won. Line: opposed candidates who lost. Tap a year to open it.</p></div>
     <label class="small muted mt-sort">Tracker <select id="mt-tracker" aria-label="Pick a tracker">${[...LOBBIES,...CAUSES].map(x=>`<option value="${x.key}" ${x.key===t.key?'selected':''}>${esc(x.name)}</option>`).join('')}</select></label></div>
     <svg viewBox="0 0 ${W} ${H}" role="group" aria-label="${esc(t.name)}: share of backed candidates who won and opposed candidates who lost, by election">${g}</svg>
@@ -5036,7 +5037,7 @@ function resultsLine(){
 // lawmakers on each side, the groups that wanted it passed or opposed it with their records and the money they put into
 // the races tracked here, whether the lawmakers each group helped voted its way, who gains, its sponsors here and the
 // lobbying on it. It replaces the Bills page (#bills links open it).
-let lgState={q:'',issue:'',status:'',sort:'money'},LG_BILLS=null;
+let lgState={q:'',issue:'',status:'',sort:'newest'},LG_BILLS=null;
 const lgBills=()=>LG_BILLS||(LG_BILLS=legislationModel(DATA,{scored:PVP_BILLS,voteParty:window.VOTE_PARTY,orgOf:k=>groupInfo(DATA,k).org,
   billQuestions:BILL_QUESTIONS,questions:QUESTIONS.questions,categories:QUESTIONS.categories}));
 const LG_DIR=new Map([...SENATE,...HOUSE].map(x=>[x.id,x]));
@@ -5967,11 +5968,11 @@ function bindTips(root){
   root.querySelectorAll('[data-tip]').forEach(el=>{
     if(el.closest('.pt'))return;
     if(el.dataset.tipBound)return;el.dataset.tipBound='1';
-    el.addEventListener('mouseenter',()=>{fillTip(tip,el);tip.classList.add('show');});
-    el.addEventListener('mousemove',e=>{const x=Math.max(10,Math.min(e.clientX+12,window.innerWidth-370));tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px';});
+    el.addEventListener('mouseenter',()=>{fillTip(tip,el);tip.classList.add('show');if(el.dataset.tipAnchor)anchorTip(tip,el);});
+    el.addEventListener('mousemove',e=>{if(el.dataset.tipAnchor){anchorTip(tip,el);return;}const x=Math.max(10,Math.min(e.clientX+12,window.innerWidth-370));tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px';});
     el.addEventListener('mouseleave',()=>tip.classList.remove('show'));
     el.setAttribute('tabindex','0');el.setAttribute('aria-label',el.dataset.tip);
-    el.addEventListener('focus',()=>{const r=el.getBoundingClientRect();fillTip(tip,el);tip.style.left=Math.max(10,Math.min(r.left,window.innerWidth-370))+'px';tip.style.top=(r.bottom+6)+'px';tip.classList.add('show')});
+    el.addEventListener('focus',()=>{const r=el.getBoundingClientRect();fillTip(tip,el);tip.style.left=Math.max(10,Math.min(r.left,window.innerWidth-370))+'px';tip.style.top=(r.bottom+6)+'px';tip.classList.add('show');if(el.dataset.tipAnchor)anchorTip(tip,el)});
     el.addEventListener('blur',()=>tip.classList.remove('show'));
   });
 }

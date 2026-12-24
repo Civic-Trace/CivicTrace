@@ -100,5 +100,19 @@ export function yearTipLines(series,i){
     return [[head+' · '+(v.dir==='same'?`same as ${series[i-1].year}`:v.text.charAt(0).toLowerCase()+v.text.slice(1))]];};
   return [[[`${r.year}${r.results==='site'?(r.allCalled?' (every race called)':' (race calls, not official)'):''}`]],part('backed','Backed won'),part('opposed','Opposed lost')];
 }
+// The same hover as structured data for the card: {year, calls (the site's own race calls, not official), blocks: [{side, label, pct, count, n,
+// change: {dir, delta, from, fromYear, text} | null, note}]}. A side with nothing to show carries only a note.
+export function yearTipCard(series,i){
+  const r=series[i],block=(side,label)=>{const w=r[side],b={side,label};
+    if(!r.money){b.note='No super PAC money that year';return b;}
+    if(!w){b.note=side==='backed'&&r.gave>0?`None (it gave ${gaveText(r.gave)} to super PACs, but none got ${gaveText(FUNDED_CUTOFF)} or more)`:'None with a race called';return b;}
+    if(w.few){b.note=`Too few candidates to say (${w.n})`;return b;}
+    b.pct=w.pct;b.n=w.n;b.count=`${side==='backed'?w.won:w.lost} of ${w.n}`;
+    const v=seriesChange(series,i,side);
+    if(v&&(v.dir==='up'||v.dir==='down'))b.change={dir:v.dir,delta:v.delta,from:series[i-1][side].pct,fromYear:series[i-1].year};
+    else if(v)b.change={dir:v.dir,text:v.dir==='same'?`Same as ${series[i-1].year}`:v.text,fromYear:series[i-1].year};
+    return b;};
+  return {year:r.year,calls:r.results==='site',blocks:[block('backed','Backed won'),block('opposed','Opposed lost')]};
+}
 // The same as plain text, one line each.
 export const yearTip=(series,i)=>yearTipLines(series,i).map(l=>l.map(x=>x[0]).join('')).join('\n');

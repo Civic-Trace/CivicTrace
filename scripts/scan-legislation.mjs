@@ -18,7 +18,10 @@
 //   recognition are left out, and listed by name in the queue file's "ruleOne" so the rule can be checked.
 // Rule 2 (decides itself): a bill that only passed by voice vote or unanimous consent isn't queued yet. It's counted, and
 //   it's queued once it gets a roll call or becomes law.
-// Nothing goes on the site by itself. Items wait in data/legislation-queue.json; every decision is kept in
+// Rule 3 (decides itself, since Dec. 24, 2026): a bill that became law goes on the tab by itself, and a listed bill that became
+//   law is marked as law (a law is a clear-cut fact, and the tab only shows it; its roll calls still don't count toward any
+//   score). Rule 1 still applies first. The decision is kept in data/legislation-reviews.json as "auto".
+// Nothing else goes on the site by itself. Anything else (a bill still moving, a new roll call) goes on the site only when approved. Items wait in data/legislation-queue.json; every decision is kept in
 // data/legislation-reviews.json, so a decided item never comes back (a rejected bill comes back once, if it becomes law).
 //   npm run bills:scan                                  scan since the last scan (10 days the first time, at most 21)
 //   npm run bills:scan -- --since 2026-11-16 --until 2026-12-06 --dry   any window, printed and not saved
@@ -57,7 +60,9 @@ const words=s=>new Set(normTitle(s).split(' ').filter(w=>w&&!STOP.has(w)));
 // Share of the smaller title's words found in the other (0 to 1).
 export function overlap(a,b){const x=words(a),y=words(b);if(!x.size||!y.size)return 0;let n=0;for(const w of x)if(y.has(w))n++;return n/Math.min(x.size,y.size);}
 const isShort=t=>/short title/i.test(t),isPopular=t=>/popular title/i.test(t);
-const stageRank=t=>/enacted/i.test(t)?5:/passed senate|passed house/i.test(t)?(/senate/i.test(t)?4:3):/reported|engrossed/i.test(t)?2:/introduced/i.test(t)?1:0;
+// The enrolled (final) text's names come first: a bill whose text was replaced is known by the name it became law under (H.R. 1520, an
+// organ-transplant bill, became the 2027 spending law). A title only for portions of the bill ranks below one for the whole.
+const stageRank=t=>/enrolled|\bENR\b/i.test(t)?(/portions/i.test(t)?5.5:6):/enacted/i.test(t)?5:/passed senate|passed house/i.test(t)?(/senate/i.test(t)?4:3):/reported|engrossed/i.test(t)?2:/introduced/i.test(t)?1:0;
 // The short titles, newest stage first.
 export function shortNames(b){
   const list=(b.names||[]).filter(x=>isShort(x.type)).map((x,i)=>({...x,rank:stageRank(x.type),i}));
@@ -140,7 +145,7 @@ export function scanBills(bills,{from,to,research,amendments=[]}){
     if(onSite){
       // a bill the tab already has: new roll calls, and a law it doesn't show yet
       const fresh=rolls.filter(v=>!site.votes.has(voteKey({...v,c:v.c||b.c})));
-      const lawNew=lawStep&&inWindow(lawStep.date,from,to)&&onSite.status!=='law';
+      const lawNew=lawStep&&((inWindow(lawStep.date,from,to)&&onSite.status!=='law')||(onSite.lawPending&&!onSite.law));
       if(!fresh.length&&!lawNew)continue;
       items.push({kind:'update',id:b.id,site:onSite.id,num:billNum(b),title:onSite.title,
         ...(lawNew?{law:`Public Law ${lawStep.law}`,date:lawStep.date}:{}),rolls:fresh.map(v=>rollLine(b,v)),
@@ -200,7 +205,9 @@ const AREA={'Environmental Protection':'Energy & environment','Energy':'Energy &
   'Economics and Public Finance':'Budget & fiscal policy','Taxation':'Budget & fiscal policy','Immigration':'Immigration & border',
   'International Affairs':'Foreign policy & defense','Armed Forces and National Security':'Foreign policy & defense','Health':'Health care',
   'Civil Rights and Liberties, Minority Issues':'Civil liberties','Foreign Trade and International Finance':'Trade & tariffs',
-  'Transportation and Public Works':'Infrastructure & transportation','Science, Technology, Communications':'Technology & industrial policy'};
+  'Transportation and Public Works':'Infrastructure & transportation',
+  'Public Lands and Natural Resources':'Energy & environment','Native Americans':'Native American affairs','Sports and Recreation':'Sports & recreation',
+  'Commerce':'Consumer protection & commerce','Government Operations and Politics':'Government oversight & accountability','Law':'Government oversight & accountability','Science, Technology, Communications':'Technology & industrial policy'};
 const MON=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'];
 const longDay=d=>`${MON[Number(d.slice(5,7))-1]} ${Number(d.slice(8,10))}, ${d.slice(0,4)}`;
 const CH={H:'House',S:'Senate'};
@@ -238,11 +245,27 @@ export function applyApproved(items,research,{aka=[]}={}){
       r.billIndex.push(entryOf(it,aka));done.push(`${it.num} (${it.title}) added to the Legislation tab`);
     }else{
       const e=r.billIndex.find(x=>x.id===it.site);
-      if(e&&it.law&&e.status!=='law'){Object.assign(e,{status:'law',law:it.law,date:it.date});delete e.stage;done.push(`${it.num}: now shows as ${it.law}`);}
+      if(e&&it.law&&(e.status!=='law'||!e.law)){Object.assign(e,{status:'law',law:it.law,date:it.date});delete e.stage;if(e.lawPending){delete e.lawPending;e.note=String(e.note||'').replace(/ Congress\.gov and GovInfo hadn't recorded[^.]*\.[^.]*\./,'');}done.push(`${it.num}: now shows as ${it.law}`);}
       if((it.rolls||[]).length)done.push(`${it.num}: roll call${it.rolls.length>1?'s':''} ${it.rolls.map(v=>`${CH[v.ch]} ${v.roll}`).join(', ')} noted (adding to the key-vote list is a separate step, since it changes scores)`);
     }
   }
   return {research:r,done};
+}
+// Rule 3: applies every law in the queue to research.json by itself. A listed bill's new roll calls stay waiting.
+// Returns {research, queue, reviews, done: [lines]}.
+export function autoApplyLaws(queue,reviews,research,at){
+  const laws=(queue.items||[]).filter(x=>x.kind==='new'?x.status==='law':!!x.law);
+  if(!laws.length)return {research,queue,reviews,done:[]};
+  const applied=applyApproved(laws,research);
+  const lawIds=new Set(laws.map(x=>x.id+'|'+x.kind));
+  const left=(queue.items||[]).flatMap(x=>{
+    if(!lawIds.has(x.id+'|'+x.kind))return [x];
+    if(x.kind==='update'&&(x.rolls||[]).length){const {law,date,...rest}=x;return [rest];}
+    return [];
+  }).map((x,i)=>({...x,n:i+1}));
+  return {research:applied.research,queue:{...queue,items:left},
+    reviews:{...reviews,decisions:[...(reviews.decisions||[]),...laws.map(x=>({key:itemKey(x),decision:'auto',rule:'Rule 3: became law',at,id:x.id,title:x.title,rolls:(x.rolls||[]).map(r=>`${r.ch}${r.roll}`)}))]},
+    done:applied.done.filter(l=>!/roll call/.test(l))};
 }
 export function decide(queue,reviews,nums,decision,at){
   const pick=new Set(nums),chosen=(queue.items||[]).filter(x=>pick.has(x.n)),left=(queue.items||[]).filter(x=>!pick.has(x.n));
@@ -307,5 +330,8 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   if(dry){console.log('\n(--dry: nothing saved)');process.exit(0);}
   const {today:_,...saved}=q.queue;
   write(QUEUE,{...saved,checked:until,ruleOne:r.ruleOne,voiceOnly:r.voiceOnly});
-  if(q.added)console.log(`\nWaiting: npm run bills:scan -- --list, then --approve N or --reject N.`);
+  const auto=autoApplyLaws(q.queue,reviews,read(RESEARCH),today);
+  if(auto.done.length){write(RESEARCH,auto.research,2);write(QUEUE,{...saved,items:auto.queue.items,checked:until,ruleOne:r.ruleOne,voiceOnly:r.voiceOnly});write(REVIEWS,auto.reviews);
+    console.log(`\nRule 3 put ${auto.done.length} law${auto.done.length>1?'s':''} on the Legislation tab by itself:\n${auto.done.map(d=>'  '+d).join('\n')}`);}
+  if(auto.queue.items.length&&q.added)console.log(`\nWaiting: npm run bills:scan -- --list, then --approve N or --reject N.`);
 }

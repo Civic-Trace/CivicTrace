@@ -15,7 +15,7 @@ test('each listed bill has a valid number, a status, and cited positions from kn
     assert.match(b.id,KEY,b.id);assert.ok(!ids.has(b.id),`${b.id} listed twice`);ids.add(b.id);
     for(const k of b.versions||[])assert.match(k,KEY,`${b.id} version ${k}`);
     assert.ok(b.title,b.id);
-    if(b.status==='law'){assert.match(b.law,/^Public Law \d{3}-\d+$/,b.id);assert.match(b.date,/^\d{4}-\d{2}-\d{2}$/,b.id);}
+    if(b.status==='law'){if(b.lawPending)assert.ok(b.statusSrc?.u&&!b.law,`${b.id}: signed, number not recorded yet, so it needs its source`);else assert.match(b.law,/^Public Law \d{3}-\d+$/,b.id);assert.match(b.date,/^\d{4}-\d{2}-\d{2}$/,b.id);}
     else{assert.equal(b.status,'not',b.id);assert.ok(b.stage&&b.stage.length>20,b.id);}
     for(const g of b.groups||[]){
       assert.notEqual(groupInfo(D,g.group).org,g.group,`${b.id}: unknown group ${g.group}`);
