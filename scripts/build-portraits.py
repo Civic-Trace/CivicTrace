@@ -9,7 +9,7 @@
 # for use here, are kept in data/portraits/ and listed in scripts/portrait-extra.json, which takes precedence:
 #   {"<person id>": {"file": "data/portraits/<id>.jpg", "credit": "Photo: <who>, used with permission", "url": optional}}
 # For a photo whose cut-out keeps a halo of a light background, add "tighten": true (refit the edge to the photo's own
-# colors), "tighten": "left" or "right" (only that side of the photo, keeping the hair on top), and/or "choke": <px> (trim
+# colors), "tighten": "left" or "right" (only that side of the photo, keeping the hair on top),, "erase": [[x0, y0, x1, y1]] (clear a stray mark in the finished 264 x 312 picture), and/or "choke": <px> (trim
 # that many output pixels off the edge). Where the outline strays into a background of a similar color (blond hair against
 # a light wall), "model": 1 uses MediaPipe's other segmentation model; where a checked shirt steps the edge, "smooth": true
 # follows the outline more loosely. Where a red flag stripe is kept beside the jaw or collar, "clear": "red" drops it, and
@@ -243,6 +243,16 @@ def cutout(m, segmenter, opts):
     t = np.float32([[s, 0, W / 2 + opts.get('nudge', 0) - (cx + pad) * s], [0, s, EYE_Y - cy * s]])
     out = cv2.warpAffine(rgba, t, (W, H), flags=cv2.INTER_AREA if s < 1 else cv2.INTER_CUBIC,
                          borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
+    for x0, y0, x1, y1 in opts.get('erase', []):
+        out[y0:y1, x0:x1] = 0  # clear a stray mark: box in the finished 264 x 312 picture
+    if opts.get('despeckle'):
+        # Drop small stray bits (a bystander's hair at the edge, say) that are not joined to the person.
+        n, lab, st, _ = cv2.connectedComponentsWithStats((out[..., 3] > 20).astype(np.uint8), connectivity=8)
+        if n > 2:
+            big = st[1:, cv2.CC_STAT_AREA].max()
+            for i in range(1, n):
+                if st[i, cv2.CC_STAT_AREA] < 0.05 * big:
+                    out[lab == i] = 0
     return Image.fromarray(out, 'RGBA')
 
 

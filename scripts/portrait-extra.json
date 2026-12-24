@@ -775,7 +775,15 @@
  },
  "elsayed": {
   "file": "data/portraits/elsayed.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "erase": [
+   [
+    44,
+    116,
+    60,
+    152
+   ]
+  ]
  },
  "cooper": {
   "file": "data/portraits/cooper.jpg",
