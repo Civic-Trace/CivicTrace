@@ -163,6 +163,9 @@ export const JOBS=[
   {key:'portraits-build',when:'week',day:1,hour:8,what:'portraits: cut-outs rebuilt, so new official portraits and fetched free photos show',hours:2,steps:[['scripts/build-portraits.mjs']]},
   {key:'bmi-why',when:'month',what:'Big Money Independence: what each member\'s grade waits on',steps:[['scripts/bmi-coverage.mjs','--save']]},
   {key:'scores-monthly',when:'month',what:'the monthly grade log, and who has each grade yet',steps:[['scripts/scores-monthly.mjs'],['scripts/integrity-preview-monthly.mjs'],['scripts/score-coverage.mjs']]},
+  // Since Dec. 24, 2026: the Parties page (#parties). Gender, birth dates and caucus come from the public congress-legislators file, then
+  // the party averages are worked out from the records the site already has (scores come from scores-monthly just above).
+  {key:'party-compare',when:'month',what:'the Parties page: Democrats and Republicans side by side',steps:[['scripts/member-bio.mjs'],['scripts/party-compare.mjs']]},
   // Quarterly, after the lobbying deadlines; 990s monthly, as the IRS posts them.
   {key:'lobbying',when:'quarter',what:'Working Families First: bills their donors lobbied on',hours:4,steps:[['scripts/build-lobbied-bills.mjs']]},
   {key:'nonprofits',when:'month',what:'nonprofits\' 990 filings',hours:4,steps:[['scripts/build-990.mjs']]},
