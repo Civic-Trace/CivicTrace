@@ -5099,7 +5099,7 @@ function renderBill(id){
       <div class="lg-m">${parts.length?`${parts.join(' · ')} in the races tracked here`:'No money in the races tracked here'}</div>
       ${hv.n?`<div class="lg-m">Lawmakers it helped who voted on this: <b class="lg-ink">${hv.ok} of ${hv.n}</b> voted its way</div>`:''}${npOf(window.NONPROFITS,{group:g.group})?`<div class="lg-m">${npLine(npOf(window.NONPROFITS,{group:g.group}))}</div>`:''}</li>`;};
   const statusSrc=b.statusSrc?.u?` <a href="${esc(b.statusSrc.u)}" target="_blank" rel="noopener" title="${esc(b.statusSrc.t||'')}">Source ↗</a>`:'';
-  const where=b.status==='law'?`<b>Became law</b>: ${esc(b.law||'')}, signed ${fmtDate(b.date)}.${statusSrc}`:`<b>${b.reintroduced?'Not passed; reintroduced':'Not passed'}</b>: ${esc(b.stage||'')}${statusSrc}`;
+  const where=b.status==='law'?`<b>Became law</b>: ${esc(b.law||'Public Law number not yet recorded by Congress.gov (the daily check adds it)')}, signed ${fmtDate(b.date)}.${statusSrc}`:`<b>${b.reintroduced?'Not passed; reintroduced':'Not passed'}</b>: ${esc(b.stage||'')}${statusSrc}`;
   const here=[...new Set([...(b.work?.cosponsors||[]),...(b.cosponsors||[])].map(c=>c.person))].filter(pid=>byId[pid]).map(pid=>`<a href="#${pid}">${esc(byId[pid].short||byId[pid].name)}</a>`);
   const gains=b.work?.gains,u=billUrl(b.id),F=b.sides.for,A=b.sides.against;
   const jump=[['lg-where','Where it stands'],['lg-votes','Votes'],['lg-sides','Who wanted what'],gains?['lg-gains','Who gains']:null,['lg-lobby','Who lobbied'],['lg-sponsor','Sponsor funding'],['lg-more','Sponsors & lobbying']].filter(Boolean);

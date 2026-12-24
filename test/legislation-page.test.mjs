@@ -122,3 +122,9 @@ test('a bill\'s other names find it: BAAJA, and the official title of the bill w
     assert.ok(filterBills(bills,{q}).some(b=>b.id==='119-hr-2347'),q);  // (other laws whose text mentions the name can match too)
   assert.deepEqual(filterBills([{title:'X',aka:['Nickname Act'],num:'H.R. 1',sides:{for:[],against:[]},st:{key:'law'}}],{q:'nickname'}).length,1);
 });
+
+test('a signed law with no Public Law number yet says it is waiting on Congress.gov',()=>{
+  const b={id:'119-hr-11270',title:'Farm bill',num:'H.R. 11270',st:{key:'law',label:'Became law'},status:'law',date:'2026-12-23',votes:[],sides:{for:[],against:[]},moneyFor:0,moneyAgainst:0,issues:[],keys:[]};
+  assert.match(cardHTML(b),/Public Law number not yet on Congress\.gov/);
+  assert.match(cardHTML({...b,law:'Public Law 119-170'}),/Public Law 119-170/);
+});
