@@ -1619,7 +1619,7 @@ function stGrade(key,res){
 }
 const stCardBox=(ico,title,sub,body,extra='',cls='')=>`<section class="st2-card ${cls}"><header class="st2-ch"><span class="st2-ico" aria-hidden="true">${ico}</span><div><h3>${title}</h3>${sub?`<p>${sub}</p>`:''}</div>${extra}</header>${body}</section>`;
 function stFrame(s,key,{res,breakdown='',rows=false,formula='',breakdownTitle='Score breakdown',breakdownNote='',chip='',sources,needs,notes=[],needsTitle='What we need before grading',evidenceTitle,evidence='',shown='',calc,assumptions=[],method,side='',lead='',under='',afterGrid=''}){
-  const m=SIX_BY[key],tick=ok=>`<span class="st2-tick ${ok?'ok':'no'}" aria-hidden="true">${ok?'✓':''}</span>`;
+  const m=key==='showsup'&&s.office==='president'?{...SIX_BY[key],q2:'Did Congress pass what they asked for?'}:SIX_BY[key],tick=ok=>`<span class="st2-tick ${ok?'ok':'no'}" aria-hidden="true">${ok?'✓':''}</span>`;
   const body=rows&&res?.parts?.length?unboughtBreakdown(res):`${res?.position!=null?`<div class="st2-pos">${res.position}</div>`:''}${breakdown||(rows?'<p class="muted">The parts show once the records are read.</p>':'')}`;
   const top=`<div class="st2-top">
     <section class="st2-hero"><div class="st2-hero-l"><div class="st2-eyebrow"><i></i>${esc(m.tag)}</div><h2>${esc(m.name)}</h2><p class="st2-q">${esc(m.q)}</p>${m.q2?`<p class="st2-q2">${esc(m.q2)}</p>`:''}
