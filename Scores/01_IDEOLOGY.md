@@ -74,6 +74,7 @@ Groups that `npm run ratings:collect` can't read (no reader yet, or the site tur
 - A signature on a bill with an alignment code counts like a Yea; a veto counts like a Nay (1 point each, one per bill).
 - A White House formal position (statement of administration policy) counts at half weight, one credit per question, side and Congress (the latest), so repeated statements do not stack.
 - Executive orders count once their codes are approved (code-executive-orders skill). An order that takes a side but does not make it binding (duties set and then waived, a declared policy with no requirement) is coded as a lean and counts half a point, like a White House statement; a binding order counts 1 point like a signature (approved by the owner Dec. 23, 2026; first uses: eo-14436 tariffs Yes, eo-14420 childhood vaccines No).
+- Trade orders on "tariffs" (approved by the owner Dec. 24, 2026): code only a clear direction. An order that adds a tariff, tariff-rate quota above quota duty or minimum-price duty codes Yes; an order that lowers duties or raises a duty-free quota codes No. An order that changes the scope of an existing duty by both adding and removing products (for example proc-11076) is saved as none. An order that replaces a duty with an import ban (for example proc-11062) is saved as none, because a ban is not a tariff. A short delay of when a duty starts (proc-11056, 3 days) is saved as none. Revisit if the owner asks.
 - The usual minimum applies: 3 points to place a question, 15 questions across 5 categories to grade.
 
 
