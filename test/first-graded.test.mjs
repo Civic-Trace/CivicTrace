@@ -60,7 +60,7 @@ test('Who\'s graded tags the new people, counts them on the tile and filters to 
   assert.match(freshNote(rows,{...fresh,seen:null}),/New in the last 14 days:/);
 });
 
-test('the saved history: no first Ethics Record grades (the 410 were the script grading people the page doesn\'t), Everton Blair Jr. on Effectiveness, no Trustworthy regrades', ()=>{
+test('the saved history: no first Ethics Record grades (the 410 were the script grading people the page doesn\'t), Everton Blair Jr. on Productivity, no Trustworthy regrades', ()=>{
   const f=JSON.parse(fs.readFileSync(new URL('../public/first-graded.json',import.meta.url)));
   assert.equal(f.since,'2026-12-03');
   const {byKey}=newlyGraded(f,'2026-12-10');

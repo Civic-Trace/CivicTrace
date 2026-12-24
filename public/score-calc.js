@@ -68,27 +68,27 @@ function trustworthy({pres,mine,graceMonths=6}){
   return wrap(formula,rest,mine,'Promises: campaign websites (archived copies, dated), the Congressional Record, press releases, posts and signed pledges. Checked against: roll-call votes (Voteview) and the bills they sponsored or cosponsored (Congress.gov). Fact-checks: Google\'s Fact Check Tools, cleared publishers only. A president: PolitiFact\'s promise tracker.');
 }
 
-// ---------- 3. Effectiveness ----------
+// ---------- 3. Productivity ----------
 // A member's. A president's tab has its own panel (panePushes in app.js: pushes on Congress), so pres isn't used here.
 function effectiveness({mine}){
   const E=EFFECTIVENESS,A=ACROSS_MIN;
-  const formula=f('Effectiveness',`${E.attendance.toFixed(2)} × Attendance + ${E.lawmaking.toFixed(2)} × Lawmaking + ${E.across.toFixed(2)} × Working Across the Aisle`,'a part without a record drops out; Attendance is required')+hr
+  const formula=f('Productivity',`${E.attendance.toFixed(2)} × Attendance + ${E.lawmaking.toFixed(2)} × Bills Advanced + ${E.across.toFixed(2)} × Working Across the Aisle`,'a part without a record drops out; Attendance is required')+hr
     +f('Attendance',`100% − ${SHOWING_UP_PER_POINT} × the percentage of votes missed`,'missing 2% scores 90%')
-    +f('Lawmaking','Get It Done','½ × min(1, Legislative Effectiveness Score ÷ benchmark) + ½ × Get It Done once the Center allows its scores')
-    +f('Get It Done','100% × min(1, their share of bills advanced ÷ their party\'s typical share)')
+    +f('Bills Advanced','Advance Rate','½ × min(1, Legislative Effectiveness Score ÷ benchmark) + ½ × Advance Rate once the Center allows its scores')
+    +f('Advance Rate','100% × min(1, their share of bills advanced ÷ their party\'s typical share)')
     +f('Working Across the Aisle','½ × 100% × min(1, their bills with an other-party cosponsor ÷ typical) + ½ × 100% × min(1, their cosponsorships on the other party\'s bills ÷ typical)');
-  const rest=`<h4>What goes in</h4>${ul(['Every recorded roll call from 2018 on, and the votes they missed','The bills they sponsored and how far each one got','Every bill and joint resolution this Congress with its sponsor and cosponsors, and each one\'s party','The typical member: their party\'s rate in their chamber for Get It Done, their chamber\'s median for Working Across the Aisle'])}
-  <h4>Weights</h4>${grid(card('Share of the grade','Before any part drops out',rows([['Attendance',E.attendance.toFixed(2)],['Lawmaking',E.lawmaking.toFixed(2)],['Working Across the Aisle',E.across.toFixed(2)]])),
-    card('If a part has no record','The others count more',rows([['No cross-party record','Attendance 40% · Lawmaking 60%'],['Attendance alone','shown "attendance only", ranked apart']],true)))}
-  <h4>What it takes to get a grade</h4>${grid(card('Each part needs',null,rows([['Attendance',`${SHOWING_UP_MIN_VOTES} roll-call votes`,true],['Get It Done',`${GET_IT_DONE_MIN_BILLS} sponsored bills`,true],['Working Across the Aisle',`${A.bills} sponsored bills or ${A.cosponsored} cosponsorships`,true]])),
+  const rest=`<h4>What goes in</h4>${ul(['Every recorded roll call from 2018 on, and the votes they missed','The bills they sponsored and how far each one got','Every bill and joint resolution this Congress with its sponsor and cosponsors, and each one\'s party','The typical member: their party\'s rate in their chamber for Bills Advanced, their chamber\'s median for Working Across the Aisle'])}
+  <h4>Weights</h4>${grid(card('Share of the grade','Before any part drops out',rows([['Attendance',E.attendance.toFixed(2)],['Bills Advanced',E.lawmaking.toFixed(2)],['Working Across the Aisle',E.across.toFixed(2)]])),
+    card('If a part has no record','The others count more',rows([['No cross-party record','Attendance 40% · Bills Advanced 60%'],['Attendance alone','shown "attendance only", ranked apart']],true)))}
+  <h4>What it takes to get a grade</h4>${grid(card('Each part needs',null,rows([['Attendance',`${SHOWING_UP_MIN_VOTES} roll-call votes`,true],['Bills Advanced',`${GET_IT_DONE_MIN_BILLS} sponsored bills`,true],['Working Across the Aisle',`${A.bills} sponsored bills or ${A.cosponsored} cosponsorships`,true]])),
     card('Left out',null,rows([['Delegates and Puerto Rico\'s Resident Commissioner','not graded'],['Party leaders','no Working Across the Aisle'],['Excused absences','removed']],true)))}
-  <h4>Notes</h4>${ul(['Effective isn\'t the same as good: passing a bill you dislike counts the same as passing one you like. Working Families First and Trustworthy cover what the bills do.','Each member is set against the typical member of their own party (Get It Done) or chamber (Working Across the Aisle), over the same years.','"Not voting", paired and announced votes count as missed; Present counts as there.','Bills and joint resolutions count; simple and concurrent resolutions don\'t. Independents count with the party they caucus with.','Unknown is not zero: without a record, a part drops out.'])}`;
+  <h4>Notes</h4>${ul(['Productive isn\'t the same as good: passing a bill you dislike counts the same as passing one you like. Working Families First and Trustworthy cover what the bills do.','Each member is set against the typical member of their own party (Bills Advanced) or chamber (Working Across the Aisle), over the same years.','"Not voting", paired and announced votes count as missed; Present counts as there.','Bills and joint resolutions count; simple and concurrent resolutions don\'t. Independents count with the party they caucus with.','Unknown is not zero: without a record, a part drops out.'])}`;
   return wrap(formula,rest,mine,'Roll calls: Voteview. Sponsored bills: Congress.gov. Cosponsors: GovInfo\'s bill status files. The Center for Effective Lawmaking\'s scores (Volden and Wiseman, thelawmakers.org) wait for its permission.');
 }
 
-// ---------- 3b. A president's Effectiveness: pushes on Congress (approved Dec. 22, 2026) ----------
+// ---------- 3b. A president's Productivity: pushes on Congress (approved Dec. 22, 2026) ----------
 function pushes({mine}){
-  const formula=f('Effectiveness (president)','100% × min(1, push success ÷ the median of the three completed terms)','Obama 2013–2017, Trump 2017–2021, Biden 2021–2025')+hr
+  const formula=f('Productivity (president)','100% × min(1, push success ÷ the median of the three completed terms)','Obama 2013–2017, Trump 2017–2021, Biden 2021–2025')+hr
     +f('Push success','Σ (weight × credit) ÷ Σ weight','over the pushes with an outcome')
     +f('Weight','1 + min(2, months from the first to the last call ÷ 6)','one call weighs 1; a year or more weighs 3')
     +f('Credit','law 1 · sourced partial win ½ · died 0','pending: no credit yet')
@@ -96,7 +96,7 @@ function pushes({mine}){
   const rest=`<h4>What goes in</h4>${ul(['The White House\'s formal positions on bills (Statements of Administration Policy), from the American Presidency Project, back to 2013','What became of each bill, from GovInfo\'s bill status files: law, partly enacted, died or still pending','The same record for the completed terms before, as the comparison','Not counted yet: speeches and executive orders, until they are read for every term. An order will count only when its own text asks Congress for a named bill or goal.'])}
   <h4>Weights</h4>${grid(card('Weight of a push','Longer pushes count more',rows([['One call, or under a month','1'],['Pressed for 6 months','2'],['Pressed for a year or more','3']])),card('Credit for a push','Wins and failures found the same way',rows([['Became law in the term','1'],['A law passed part of the specific ask','½'],['Every bill died, its Congress ended','0'],['Its Congress is still sitting','pending']],true)))}
   <h4>What it takes to get a grade</h4>${card(null,null,rows([['Pushes with an outcome, in each of 4 terms',`at least ${PUSHES.minResolved}`,true],['A push still pending in the current term','the score waits and shows a range'],['A term not fully read','unknown, never zero'],['Days at personal properties','not scored']],true))}
-  <h4>Notes</h4>${ul(['Effective isn\'t the same as good: a push for a bill you dislike counts the same as one you like. Working Families First and Trustworthy cover what the bills do.','Only bills and joint resolutions count: a simple or concurrent resolution can\'t become law.','Pending isn\'t failed: a bill in a Congress still sitting has no outcome. The score waits until it ends rather than counting only the wins so far.','Unknown is not zero. The same record is read for every term.'])}`;
+  <h4>Notes</h4>${ul(['Productive isn\'t the same as good: a push for a bill you dislike counts the same as one you like. Working Families First and Trustworthy cover what the bills do.','Only bills and joint resolutions count: a simple or concurrent resolution can\'t become law.','Pending isn\'t failed: a bill in a Congress still sitting has no outcome. The score waits until it ends rather than counting only the wins so far.','Unknown is not zero. The same record is read for every term.'])}`;
   return wrap(formula,rest,mine,'Dated calls: Statements of Administration Policy, American Presidency Project. What became of each bill: GovInfo\'s bill status files, 113th Congress on. Each push with its letters is in data/president-pushes.json.');
 }
 

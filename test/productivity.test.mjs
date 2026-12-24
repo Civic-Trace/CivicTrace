@@ -1,4 +1,4 @@
-// Effectiveness (Nov. 29, 2026; Shows Up before): 0.30 × Attendance + 0.45 × Lawmaking + 0.25 × Working Across the
+// Productivity (Nov. 29, 2026; Shows Up before): 0.30 × Attendance + 0.45 × Bills Advanced + 0.25 × Working Across the
 // Aisle, a part without a record dropping out; the cross-party counts from the bill index (scripts/build-across.mjs).
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -10,10 +10,10 @@ import {JOBS} from '../scripts/autopilot.mjs';
 const read=f=>fs.readFileSync(new URL(f,import.meta.url),'utf8');
 const app=read('../public/app.js');
 
-test('the weights add to 1, and the score is called Effectiveness',()=>{
+test('the weights add to 1, and the score is called Productivity',()=>{
   assert.deepEqual(EFFECTIVENESS,{attendance:0.30,lawmaking:0.45,across:0.25});
   const s=SIX.find(x=>x.key==='showsup');
-  assert.deepEqual([s.name,s.q,s.q2],['Effectiveness','All talk, no action? Do they actually do their job, or are they too busy campaigning, fundraising and going on TV to show up?','Do they show up to vote, move their bills forward and work across the aisle?']);
+  assert.deepEqual([s.name,s.q,s.q2],['Productivity','All talk, no action? Do they actually do their job, or are they too busy campaigning, fundraising and going on TV to show up?','Do they show up to vote, move their bills forward and work across the aisle?']);
 });
 
 test('counting: bills with an other-party cosponsor, and cosponsorships on the other party\'s bills',()=>{
@@ -76,7 +76,7 @@ test('the three parts, and what drops out',()=>{
   const lead=showsUp({id:'l'},{attendance,getItDone,across:file,asOfYear:2026});
   assert.deepEqual([lead.pct,lead.parts[2].value],[96,null]);
   assert.equal(lead.needs.find(n=>/GovInfo/.test(n[0]))[1],true,'their bills were read; they\'re left out, not waiting');
-  // Attendance and Working Across the Aisle without Lawmaking: 0.30/0.55 × 90 + 0.25/0.55 × 50; more than one part, so 'both'.
+  // Attendance and Working Across the Aisle without Bills Advanced: 0.30/0.55 × 90 + 0.25/0.55 × 50; more than one part, so 'both'.
   const noLaw=showsUp({id:'x'},{attendance,getItDone:null,across:file,asOfYear:2026});
   assert.deepEqual([noLaw.pct,noLaw.basis],[71.8,'both']);
   // Attendance alone: graded, marked attendance only. No attendance: not graded at all.
@@ -86,10 +86,10 @@ test('the three parts, and what drops out',()=>{
 });
 
 test('the tab: the formula, both cards, and old and new links',()=>{
-  assert.ok(app.includes("formula:'0.30 × Attendance + 0.45 × Lawmaking + 0.25 × Working Across the Aisle'"));
-  assert.ok(app.includes("stCardBox('⚖','Lawmaking','How far their bills get, compared with what\\'s expected of them',"));
+  assert.ok(app.includes("formula:'0.30 × Attendance + 0.45 × Bills Advanced + 0.25 × Working Across the Aisle'"));
+  assert.ok(app.includes("stCardBox('⚖','Bills Advanced','How far their bills get, compared with what\\'s expected of them',"));
   assert.ok(app.includes("stCardBox('⇄','Working Across the Aisle',"));
   assert.ok(app.includes('<span class="ef-wait">Waiting for permission</span>'));
-  assert.ok(app.includes("const TAB_ALIAS={effectiveness:['showsup'],"),'#…-effectiveness opens the tab; #…-showsup still does');
-  assert.ok(app.includes("['showsup','Effectiveness']"));
+  assert.ok(app.includes("const TAB_ALIAS={effectiveness:['showsup'],productivity:['showsup'],"),'#…-productivity and #…-effectiveness open the tab; #…-showsup still does');
+  assert.ok(app.includes("['showsup','Productivity']"));
 });

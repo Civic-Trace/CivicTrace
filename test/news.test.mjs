@@ -122,7 +122,7 @@ test('a change in how a grade is worked out isn\'t news: that grade\'s changes w
   const nov10={date:'2026-11-10',formula:'six',scores:{a:{showsup:{pct:91},word:{pct:67}},b:{showsup:{pct:72}}}};
   const items=[g('a','showsup',91,78.4),g('b','showsup',72,73.5),g('a','word',67,85),{key:'site:x',kind:'site',date:'2026-11-30'}];
   assert.deepEqual(items.filter(x=>onCurrentScoring(x,[nov10])).map(x=>x.key),['grade:a:word:67>85','site:x'],
-    'before a log under the new scoring: no Effectiveness changes, from before the switch (old scale) or after it (the switch itself)');
+    'before a log under the new scoring: no Productivity changes, from before the switch (old scale) or after it (the switch itself)');
   const dec1={date:'2026-12-01',formula:'six',scores:{a:{showsup:{pct:78.4}}}};
   const later=[g('a','showsup',78.4,81),g('c','showsup',null,80)];
   assert.deepEqual([...items,...later].filter(x=>onCurrentScoring(x,[nov10,dec1])).map(x=>x.key),['grade:a:word:67>85','site:x','grade:a:showsup:78.4>81','grade:c:showsup:n>80'],

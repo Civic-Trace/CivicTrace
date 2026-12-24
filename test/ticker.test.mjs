@@ -95,7 +95,7 @@ test('the news build\'s items: grade changes, promise checks, the trackers\' PAC
   const items=newsItems(news,{now:NOV14,people});
   assert.deepEqual(items.map(text),[
     'Marshall (R) Trustworthy D → B (67.0% → 85.0%): 10 more promises checked, 1 broken','Ossoff (D) Trustworthy: C (74.0%), 23 promises decided',
-    'Collins (R) Effectiveness: no longer graded (their record changed)','Booker (D): drug decriminalization promise (Apr 2021), partially kept',
+    'Collins (R) Productivity: no longer graded (their record changed)','Booker (D): drug decriminalization promise (Apr 2021), partially kept',
     'Big Defense 🪖 · The Boeing Company PAC gave $5,000 each to Clyburn (D), Moolenaar (R), Meng (D), Hagerty (R) and 1 more',
     'Big Pharma 💊 · Peraton Corp. PAC gave $1,000 to Clark (D)',
     'Crypto 🤑 · Defend American Jobs spent $2.65M against Osborn (I), Nebraska Senate',

@@ -133,7 +133,7 @@ export function liveItems(live,{now=Date.now(),people,days=TICKER.pageDays}={}){
 }
 // From the news build (public/news.json, scripts/build-news.mjs): grade changes, reviewed promise verdicts, the
 // trackers' PAC checks and their super PACs' spending.
-const GRADE_NAME={word:'Trustworthy',showsup:'Effectiveness',peoplefirst:'Working Families First'};
+const GRADE_NAME={word:'Trustworthy',showsup:'Productivity',peoplefirst:'Working Families First'};
 const VERDICT={kept:'kept',partly:'partially kept',broken:'broken',alleged:'allegedly broken'};
 // A promise's topic in a few words (the question it's checked against, public/questions.json), so the line stays short:
 // "Cory Booker (D): drug decriminalization promise (Apr 2021), partially kept". A topic not listed reads from its id.

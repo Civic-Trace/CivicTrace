@@ -28,7 +28,7 @@ export const LOG='data/research-log.json',LEGAL_QUEUE='data/legal-review-queue.j
 export const WINDOW_DAYS=60;
 // the six scores, by the names a scan uses, and their keys in data/score-coverage.json
 export const SCORES={ideology:'ideology',trustworthy:'word',effectiveness:'showsup',bmi:'unbought',ethics:'aboveboard',wff:'peoplefirst'};
-export const SCORE_NAMES={ideology:'Ideology',trustworthy:'Trustworthy',effectiveness:'Effectiveness',bmi:'Big Money Independence',ethics:'Ethics Record',wff:'Working Families First'};
+export const SCORE_NAMES={ideology:'Ideology',trustworthy:'Trustworthy',effectiveness:'Productivity',bmi:'Big Money Independence',ethics:'Ethics Record',wff:'Working Families First'};
 export const TOPICS=['ethics','fec','fact-check','scorecard','promise','legal','vote','money','other'];
 export const SOURCE_TYPES=['news','government record','court record','report','press release','scorecard','fact-check','dataset','other'];
 export const ACCESS=['open','paywalled','registration'];

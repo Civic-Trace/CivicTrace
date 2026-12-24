@@ -191,7 +191,7 @@ test('Pushes on Congress: weighted success against the median of the three compl
   assert.match(pushesScore(pushStats(statements,lawDate,known,new Set([119]),opt)).why,/Waiting.*Congress bill files/);
   assert.match(pushesScore(pushStats(statements,lawDate,known,have,{...opt,from:'2025-01-20'})).why,/statements back to its start/);
   assert.equal(pushesScore(pushStats(statements.filter(x=>x.person!=='obama'||x.bills[0]<'113-hr-5'),lawDate,known,have,opt)).pct,null,'fewer than 10 pushes with an outcome in a term');
-  // the president's Effectiveness on the profile
+  // the president's Productivity on the profile
   const pres={id:'trump',office:'president',execEffectiveness:st};
   const r=showsUp(pres,{});assert.equal(r.pct,100);assert.equal(r.parts[0].key,'pushes');
   assert.equal(showsUp({id:'trump',office:'president'},{}).pct,null);
