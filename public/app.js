@@ -2559,7 +2559,7 @@ function lookoutsBox(s,inp){
     const text=c.club==='none'?'None in their career':`${c.club==='under'?'':`${CLUB_LABEL[c.club]} · `}#${c.rank} of ${r.of} ${chs} · career ${c.total>=1e6?`$${(c.total/1e6).toFixed(2)}M`:c.total>=1e5?`$${Math.round(c.total/1e3)}K`:fmtFull(c.total)}`;
     // Behind a small "More info" (Nov. 14, 2026), so the list stays short: the career standing, what it counts, and a link.
     const what=c.club==='none'?`No checks or passed-on gifts from ${x.name} to their campaigns in any cycle read`:`Their campaigns' career total from ${x.name}${c.first?`, ${c.first-1}–${c.last}`:''}, ranked among ${r.of} ${chs}`;
-    return `<details class="lk-more"><summary>More info</summary><div class="lk-more-body"><a class="ti-tag ${c.club}" href="#career-${x.key}" data-ch="${r.chamber}">${esc(text)}</a><span>${esc(what)}, from the FEC's bulk files. <a href="#career-${x.key}">Career Totals →</a></span></div></details>`;};
+    return `<details class="lk-more"><summary>More info</summary><div class="lk-more-body"><a class="ti-tag ${c.club}" href="#career-${x.key}" data-ch="${r.chamber}">${esc(text)}</a><span>${esc(what)}, from the FEC's bulk files. <a href="#career-${x.key}">Top Recipients →</a></span></div></details>`;};
   // A cause group's line (since Nov. 28, 2026) is the same with a gray ● for took some and ○ for none (never a mark against
   // them), with passed-on gifts (J Street's) shown apart from the PAC checks.
   // Two columns (Nov. 28, 2026): what the campaign took (its PAC checks and passed-on gifts, which set the mark) and what
@@ -2581,7 +2581,7 @@ function lookoutsBox(s,inp){
       <span class="lk-amt">${x.status==='waiting'?'<span class="muted">not read yet</span>':`<b class="num">${fmtFull(x.total)}</b>`}${x.employees>0?`<small>+ ${fmtFull(x.employees)} from employees</small>`:''}</span>${spentCell(x)}${split}${rivalsLine(x)}${tierTag(x)}</li>`;};
   const cols='<div class="lk-cols" aria-hidden="true"><span></span><span>Gave the campaign</span><span>Super PACs spent</span></div>';
   // On wide screens (since Nov. 28, 2026) a table: the lobbies across the top (icon, short name, mark), and down the side
-  // what each gave the campaign, what its super PACs spent, and the career rank (a link to Career Totals; "None"
+  // what each gave the campaign, what its super PACs spent, and the career rank (a link to Top Recipients; "None"
   // when no cycle since 1979 shows any, "Not ranked yet" where that group's career totals aren't worked out). What went
   // against an opponent and what a group passed on show as notes under it. Phones keep the rows.
   const SHORT={aipac:'Pro-Israel',pharma:'Pharma',insurers:'Insurers + PBMs',oil:'Oil',tech:'Tech + AI',crypto:'Crypto',defense:'Defense',wallstreet:'Wall Street',union:'Union',environment:'Environment',peace:'Peace / Two-State'};
@@ -3117,11 +3117,11 @@ function renderSenate(){
   $('#sen-sort').addEventListener('change',e=>{senSort=e.target.value;draw();});
   draw();
 }
-// ---------- Career Totals: each sitting member's career money from one tracker, ranked in dollar clubs (public/career.js) ----------
+// ---------- Top Recipients (was Career Totals): each sitting member's career money from one tracker, ranked in dollar clubs (public/career.js) ----------
 // The Trackers page's four views (since Dec. 3, 2026; the top menu's Super PACs tab became Trackers, and every old link
 // still works): About (#trackers-about, where the menu opens), Midterm results (#superpacs), Money Taken (#trackers-<key>),
 // Career Totals (#career).
-const trackerViews=v=>`<nav class="seg tr-page-tabs tr-views" aria-label="Trackers">${[['trackers-about','About'],['superpacs','Midterm results'],['trackers','Money Taken'],['career','Career Totals']].map(([k,l])=>`<a href="#${k}"${k===v?' class="active" aria-current="page"':''}>${l}</a>`).join('')}</nav>`;
+const trackerViews=v=>`<nav class="seg tr-page-tabs tr-views" aria-label="Trackers">${[['trackers-about','About'],['superpacs','Midterm results'],['trackers','Money Taken'],['career','Top Recipients']].map(([k,l])=>`<a href="#${k}"${k===v?' class="active" aria-current="page"':''}>${l}</a>`).join('')}</nav>`;
 let tierCh='H',tierParty='',tierStatus='';const tierOpen=new Set();
 // No Status menu since Nov. 19, 2026: the members who lost in 2026 were taken off the site (data/removed.json).
 const TIER_STATUS=[['','All','Every sitting member']];
@@ -3144,7 +3144,7 @@ const CLUB_SHOWN={club:24,half:24,six:24,mid:12,low:12,under:12,none:9};
 const cycleSpan=c=>`${c-1}–${String(c).slice(2)}`;
 function renderCareer(key){
   const h=window.TRACKER_HISTORY,head=`<section class="section" id="career"><div class="kicker">Trackers</div>${trackerViews('career')}`;
-  if(!h?.trackers||!h.cycles){app.innerHTML=`${head}<h1>Career Totals</h1><div class="note">The career totals (npm run corporate:pacs) aren't on file yet, so the ranking can't be drawn.</div></section>`;return;}
+  if(!h?.trackers||!h.cycles){app.innerHTML=`${head}<h1>Top Recipients</h1><div class="note">The career totals (npm run corporate:pacs) aren't on file yet, so the ranking can't be drawn.</div></section>`;return;}
   const t=TRACKER[key]||TRACKERS.find(x=>careerDone(x.key))||TRACKERS[0],rs=routedStatus(h);
   const pick=`<div class="hdd tr-pick" data-k="t"><button type="button" class="hdd-b" aria-haspopup="listbox" aria-expanded="false"><span aria-hidden="true">${t.emoji}</span> ${esc(t.name)} <span class="hdd-car" aria-hidden="true">▾</span></button>
     <div class="hdd-menu" role="listbox" aria-label="Tracker" hidden>${TRACKERS.map((x,i)=>(x.cause&&!TRACKERS[i-1]?.cause?'<div class="hdd-group" role="presentation">Cause groups</div>':'')+`<button type="button" role="option" class="hdd-opt" data-v="${x.key}" aria-selected="${x.key===t.key}"><span class="hdd-ck" aria-hidden="true">${x.key===t.key?'✓':''}</span><span><span aria-hidden="true">${x.emoji}</span> ${esc(x.name)}</span><span class="hdd-n">${careerStale(x.key)?'not read yet':`${careerOf(x.key,tierCh).took} took some`}</span></button>`).join('')}</div></div>`;
@@ -5854,7 +5854,7 @@ function methodTrackers(){
       <li><b>What counts toward the mark</b> (<span class="lk-mark lk-took">✕</span> took some, <span class="lk-mark lk-none">✓</span> none, <span class="lk-mark lk-waiting">…</span> not read yet): checks from the tracker's PACs to the campaign, found by FEC committee ID or by name, refunds taken off; the gifts a group collected from donors and passed on (the Pro-Israel Lobby's AIPAC, NORPAC, JACPAC and the RJC); and, for the Pro-Israel Lobby, its named donors' own checks.</li>
       <li><b>Shown beside it, never counted:</b> gifts from people who work for the companies on the crypto and AI list (Big Tech + AI and Crypto), and super PAC spending, which no campaign takes.</li>
       <li><b>Tracking Lobby Money:</b> on each profile's Big Money Independence tab, one line a tracker with its mark and amount for the period picked. A ✓ on all eight this cycle earns Big Money Independence's No lobby money bonus (+5, since Nov. 26, 2026). Under the Pro-Israel Lobby, Crypto and Big Tech + AI, "Spent to help them win" adds what their own super PACs spent for the person and against their opponents in a race they were in, and "Spent against them".</li>
-      <li><b>Career Totals:</b> every sitting member ranked by what their campaigns have taken from a tracker over their whole career (every FEC cycle since 1979–80), in seven bands, from the Million Dollar Club down to $5K to $25K, Under $5K and None, ever.</li>
+      <li><b>Top Recipients:</b> every sitting member ranked by what their campaigns have taken from a tracker over their whole career (every FEC cycle since 1979–80), in seven bands, from the Million Dollar Club down to $5K to $25K, Under $5K and None, ever.</li>
       <li><b>The Trackers view (on the Super PACs page) and the seating charts:</b> every reviewed profile ranked by this cycle's money from each tracker, and every seat in the House and Senate colored by whether its member took any.</li>
       <li><b>Sources:</b> the FEC's bulk files of PAC checks (pas2) and committees (cm) for every cycle and its independent-expenditure file, and, with the FEC key, the payments that show gifts passed on and the named donors' gifts. <span class="mono">npm run corporate:pacs</span> builds them.</li>
       <li><b>Who's in and who's out:</b> each tracker's companies, groups and PACs are under "Who is followed" on every profile's tracker tabs. Big Pharma and Health Insurers + PBMs were one tracker until November 18, 2026: they're two because insurers and drugmakers often lobby against each other on drug prices.</li>

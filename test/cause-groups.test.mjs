@@ -61,7 +61,7 @@ test('the page: a "Cause groups" section that opens and closes, gray marks, and 
   assert.ok(app.includes("mark=x.status==='took'?(cause?'●':'✕'):x.status==='none'?(cause?'○':'✓'):'…'"));
   assert.ok(app.includes('<div class="lkx-only">${grid(C)}</div><div class="lk-rows-only">${cols}<ul class="lk-list lk-causes">'),'the same table and rows as the lobbies');
   assert.ok(app.includes("(t.cause&&!TRACKERS[i-1]?.cause?'<span class=\"tr-group-label\">Cause groups</span>':'')"),'the profile\'s Trackers tabs');
-  assert.ok(app.includes("'<div class=\"hdd-group\" role=\"presentation\">Cause groups</div>'"),'the Career Totals menu');
+  assert.ok(app.includes("'<div class=\"hdd-group\" role=\"presentation\">Cause groups</div>'"),'the Top Recipients menu');
   assert.ok(app.includes('<h3 class="mt-group">Cause groups</h3>'),'the Super PACs page');
   assert.ok(app.includes("${t.cause?'Career totals from':'How highly bought &amp; paid for by'} ${pick}"),'a neutral heading');
   const css=read('../public/remake.css');
