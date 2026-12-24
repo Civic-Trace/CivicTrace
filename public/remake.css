@@ -2954,7 +2954,7 @@ tr.lost-head td { padding-top: 14px; }
 .pt-table thead th{position:sticky;top:0;background:var(--surface);padding:12px;text-align:left;font-family:var(--font-display);font-size:1.05rem;border-bottom:2px solid var(--line-2)}
 .pt-table thead th.pt-d{color:var(--dem)}.pt-table thead th.pt-r{color:var(--rep)}
 .pt-table thead th small{display:block;font-family:var(--font-body);font-weight:600;color:var(--muted);font-size:.78rem}
-.pt-table tr.pt-sec th{text-align:left;padding:22px 12px 8px;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line-2);background:transparent}
+.pt-table tr.pt-sec th{text-align:left;padding:26px 12px 10px;font-family:var(--font-display);font-size:1.15rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line-2);background:transparent}
 .pt-table tbody th[scope=row]{text-align:left;font-weight:600;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top;font-family:var(--font-body)}
 .pt-table tbody th small{display:block;font-weight:400;color:var(--muted);font-size:.76rem;line-height:1.35;margin-top:2px}
 .pt-table td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top;font-variant-numeric:tabular-nums}
@@ -3008,3 +3008,4 @@ tr.lost-head td { padding-top: 14px; }
 .pt-table td .pt-rnums span{display:block;color:var(--ink-2);font-size:.88rem}
 .pt-rnums b{font-size:.95rem}.pt-table td .pt-rnums em{border:0;margin:0;padding:0;font-size:.85rem;font-weight:400;color:var(--muted);text-align:right}
 @media (max-width:640px){.pt-table td .pt-rnums span{font-size:.74rem}.pt-rnums li{grid-template-columns:minmax(0,1fr) auto;gap:4px}.pt-table td .pt-rnums em{display:none}.pt-table td .pt-rnums b{font-size:.82rem}.pt-pie .pt-disc{width:140px;height:140px}}
+@media (max-width:640px){.pt-table tr.pt-sec th{font-size:1rem;padding:20px 6px 8px}}
