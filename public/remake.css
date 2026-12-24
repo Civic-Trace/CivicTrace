@@ -216,6 +216,9 @@ input, select { font-family: inherit; }
 .hc-more, .hc-more ~ *, body > footer { overflow-anchor: none; }
 .hc { padding: 23px 21px 18px; gap: 15px; border: 1px solid var(--person-line); border-top: 3px solid var(--person); background: var(--surface); }
 .hc:hover, .hc:focus-visible { border-color: var(--person); box-shadow: 0 8px 28px #0004; }
+.hc { position: relative; }
+.hc-flag { position: absolute; top: 14px; right: 14px; height: 20px; width: auto; max-width: 34px; object-fit: cover; border-radius: 3px; border: 1px solid #ffffff33; box-shadow: 0 1px 3px #0006; pointer-events: none; }
+.hc-who .row { padding-right: 42px; flex-wrap: wrap; }
 .hc-top { gap: 15px; align-items: center; }
 .hc .hc-pv { width: 82px; height: 100px; margin: 0; clip-path: none; border-radius: 9px; overflow: hidden; background: var(--person-soft); border: 1px solid var(--person-line); }
 .hc .hc-pv::before { display: none; }
