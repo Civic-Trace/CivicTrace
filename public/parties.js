@@ -168,7 +168,7 @@ export const CHAMBERS=[['both','Both chambers'],['H','House'],['S','Senate']];
 export function partiesHTML(d,chamber='both'){
   const one=chamber!=='both'&&d?.byChamber?.[chamber]?chamber:null;
   const full=d;
-  if(one)d={...d,parties:d.byChamber[one].parties,race:null,left:d.byChamber[one].left};
+  if(one)d={...d,parties:d.byChamber[one].parties,race:d.byChamber[one].race||null,left:d.byChamber[one].left};
   if(!d?.parties?.D||!d?.parties?.R)return `<section class="section"><div class="page-eyebrow">PARTIES</div><h1>Democrats vs. Republicans</h1><p class="intro">The numbers for this page haven't been built yet.</p></section>`;
   const D=d.parties.D,R=d.parties.R,rows=[];
   rows.push(sec('Demographics'));
@@ -177,7 +177,7 @@ export function partiesHTML(d,chamber='both'){
   rows.push(row('Men','',big(D.gender.men,`(${pct(D.gender.men,gd)})`),big(R.gender.men,`(${pct(R.gender.men,gr)})`),[D.gender.men/gd,R.gender.men/gr]));
   rows.push(row('Average age',`Median ${D.age.median} vs ${R.age.median}. From birth dates, as of ${esc(d.built)}`,big(D.age.mean,'years'),big(R.age.mean,'years')));
   if(D.dist?.age&&R.dist?.age)rows.push(distRow('Show how ages are spread',agePyramid(D.dist.age,R.dist.age,D.age,R.age),'Each bar is 5 years of age, as of the build date. Bars share one scale.'));
-  if(one)rows.push(row('Racial makeup','The Congressional Research Service publishes race counts for all of Congress, not by chamber, so this is unknown for one chamber. Switch to Both chambers to see it',`<b class="pt-unk">Unknown</b>`,`<b class="pt-unk">Unknown</b>`));
+  if(one&&!d.race)rows.push(row('Racial makeup','Race counts by chamber are not on file',`<b class="pt-unk">Unknown</b>`,`<b class="pt-unk">Unknown</b>`));
   if(d.race){
     const rp=d.race.parties,sl=g=>rp[g].slices;
     const nums=g=>`<ul class="pt-rnums">${sl(g).map(x=>`<li><span>${esc(x.label)}</span><b>${pct(x.count,rp[g].total)}</b><em>${x.count}</em></li>`).join('')}</ul>`;

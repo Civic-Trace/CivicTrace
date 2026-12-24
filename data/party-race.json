@@ -1,16 +1,90 @@
 {
-  "about": "Race and ethnicity by party, from the Congressional Research Service. The site holds no race data of its own and never infers it from names or photos, so the Parties page's pies come from this published count. Edit it by hand when CRS posts a newer profile.",
-  "source": "Congressional Research Service, Membership of the 119th Congress: A Profile (R48535)",
-  "url": "https://www.congress.gov/crs_external_products/R/PDF/R48535/R48535.3.pdf",
-  "asOf": "2025-08-04",
-  "members": {"D": 262, "R": 275},
-  "membersNote": "House 219 Republicans (plus 3 Delegates) and 212 Democrats (plus 2 Delegates and the Resident Commissioner); Senate 53 Republicans, 45 Democrats and 2 Independents who caucus with the Democrats.",
-  "groups": {
-    "black": {"label": "Black or African American", "D": 61, "R": 5},
-    "hispanic": {"label": "Hispanic or Latino", "D": 42, "R": 14},
-    "asian": {"label": "Asian or Pacific Islander", "D": 19, "R": 5},
-    "native": {"label": "Native American", "D": 1, "R": 3}
+ "about": "Race and ethnicity by party, from the Congressional Research Service. The site holds no race data of its own and never infers it from names or photos, so the Parties page's pies come from this published count. Edit it by hand when CRS posts a newer profile.",
+ "source": "Congressional Research Service, Membership of the 119th Congress: A Profile (R48535)",
+ "url": "https://www.congress.gov/crs_external_products/R/PDF/R48535/R48535.3.pdf",
+ "asOf": "2025-08-04",
+ "members": {
+  "D": 262,
+  "R": 275
+ },
+ "membersNote": "House 219 Republicans (plus 3 Delegates) and 212 Democrats (plus 2 Delegates and the Resident Commissioner); Senate 53 Republicans, 45 Democrats and 2 Independents who caucus with the Democrats.",
+ "groups": {
+  "black": {
+   "label": "Black or African American",
+   "D": 61,
+   "R": 5
   },
-  "overlap": 5,
-  "note": "CRS prints no White count, so White is everyone not in a listed group. Five members belong to two groups and are counted in both, so White may be understated by up to 5."
+  "hispanic": {
+   "label": "Hispanic or Latino",
+   "D": 42,
+   "R": 14
+  },
+  "asian": {
+   "label": "Asian or Pacific Islander",
+   "D": 19,
+   "R": 5
+  },
+  "native": {
+   "label": "Native American",
+   "D": 1,
+   "R": 3
+  }
+ },
+ "overlap": 5,
+ "note": "CRS prints no White count, so White is everyone not in a listed group. Five members belong to two groups and are counted in both, so White may be understated by up to 5.",
+ "chambers": {
+  "H": {
+   "members": {
+    "D": 215,
+    "R": 222
+   },
+   "groups": {
+    "black": {
+     "D": 57,
+     "R": 4
+    },
+    "hispanic": {
+     "D": 38,
+     "R": 12
+    },
+    "asian": {
+     "D": 16,
+     "R": 5
+    },
+    "native": {
+     "D": 1,
+     "R": 2
+    }
+   },
+   "overlap": 5,
+   "note": "CRS prints no White count, so White is everyone not in a listed group. Five House members belong to two groups and are counted in both, so White may be understated by up to 5."
+  },
+  "S": {
+   "members": {
+    "D": 47,
+    "R": 53
+   },
+   "groups": {
+    "black": {
+     "D": 4,
+     "R": 1
+    },
+    "hispanic": {
+     "D": 4,
+     "R": 2
+    },
+    "asian": {
+     "D": 3,
+     "R": 0
+    },
+    "native": {
+     "D": 0,
+     "R": 1
+    }
+   },
+   "overlap": 0,
+   "note": "CRS prints no White count, so White is everyone not in a listed group. No Senator belongs to two groups, so White is exact."
+  }
+ },
+ "chambersNote": "By chamber, from the same report's text: House 215 Democrats (212 plus 2 Delegates and the Resident Commissioner) and 222 Republicans (219 plus 3 Delegates); Senate 47 Democrats (45 plus 2 Independents who caucus with them) and 53 Republicans. All five members who belong to two groups serve in the House."
 }

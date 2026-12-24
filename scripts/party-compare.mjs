@@ -92,12 +92,13 @@ export function partyCompare(inp){
   }
   out.left=people.filter(p=>!groupOf(p,bio)).map(p=>p.name);
   // Race: CRS counts by group, with White as everyone not in a listed group.
-  if(race&&!inp.chamber){
-    out.race={source:race.source,url:race.url,asOf:race.asOf,note:race.note,parties:{}};
+  const rc=inp.chamber?(race?.chambers?.[inp.chamber]?{...race,...race.chambers[inp.chamber],groups:Object.fromEntries(Object.entries(race.chambers[inp.chamber].groups).map(([k,v])=>[k,{...race.groups[k],...v}]))}:null):race;
+  if(rc){
+    out.race={source:rc.source,url:rc.url,asOf:rc.asOf,note:rc.note,parties:{}};
     for(const g of ['D','R']){
-      const listed=Object.entries(race.groups).map(([k,v])=>({key:k,label:v.label,count:v[g]}));
-      const white=race.members[g]-listed.reduce((t,x)=>t+x.count,0);
-      out.race.parties[g]={total:race.members[g],slices:[{key:'white',label:'White / Caucasian',count:white},...listed]};
+      const listed=Object.entries(rc.groups).map(([k,v])=>({key:k,label:v.label,count:v[g]}));
+      const white=rc.members[g]-listed.reduce((t,x)=>t+x.count,0);
+      out.race.parties[g]={total:rc.members[g],slices:[{key:'white',label:'White / Caucasian',count:white},...listed]};
     }
   }
   return out;
@@ -112,7 +113,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     netWorth:snaps(['net-worth-house.jsonl','net-worth-senate.jsonl']),trades:snaps(['trades-house.jsonl','trades-senate.jsonl']),race:read('data/party-race.json'),today};
   const res=partyCompare(input);
   // The same numbers for the House alone and the Senate alone (the page's chamber filter).
-  res.byChamber=Object.fromEntries(['H','S'].map(c=>{const r=partyCompare({...input,chamber:c});return [c,{parties:r.parties,left:r.left}];}));
+  res.byChamber=Object.fromEntries(['H','S'].map(c=>{const r=partyCompare({...input,chamber:c});return [c,{parties:r.parties,left:r.left,race:r.race||null}];}));
   const bio=read('data/member-bio.json'),cov=read('data/score-coverage.json'),pacs=read('public/corporate-pacs.json');
   fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify({built:today,sources:{bio:bio.built,scores:cov.built,corporatePacs:pacs.through,members:read('public/house.json').checked,bmiScores:readIf('data/bmi-scores.json')?.built||null,bmi:(b=>b?{ready:b.ready,members:b.members,waiting:b.waiting,built:b.built}:null)(readIf('data/bmi-coverage.json'))},...res})+'\n');
   for(const g of ['D','R'])console.log(g,res.parties[g].members,'members;',res.parties[g].gender,'age',res.parties[g].age.mean);
