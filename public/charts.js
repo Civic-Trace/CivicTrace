@@ -26,9 +26,22 @@ export function leanBar(line){
 // A card row's heading color key: the same heading has the same color on every card.
 export const TC_KEY={'What it measures':'m','What it means':'m','What it rates':'m','Why it matters':'w','Example':'e','Who':'who','Type':'type'};
 const keyRow=(row,k)=>{if(TC_KEY[k])row.dataset.k=TC_KEY[k];return row;};
-import {fillTipText} from './tip-text.js';
+import {fillTipText,fillTipNamed} from './tip-text.js';
 export function fillTip(tip,el){
-  tip.classList.remove('tip-lines','tip-trade');
+  tip.classList.remove('tip-lines','tip-trade','tip-year');
+  if(el.dataset.tipYear){
+    // A year's hover on the Trackers chart: the year and, when the site made the race calls itself, a tag; then each side's share, its count and its change.
+    const d=JSON.parse(el.dataset.tipYear),mk=(tag,cls,x)=>{const e=document.createElement(tag);e.className=cls;if(x!=null)e.textContent=x;return e;};
+    const hd=mk('div','nt-hd');hd.append(mk('span','nt-yr',String(d.year)));if(d.calls)hd.append(mk('span','nt-chip warn','Race calls · not official'));
+    tip.classList.remove('tip-card');tip.classList.add('tip-year');tip.replaceChildren(hd);
+    for(const b of d.blocks){const sec=mk('div','nt-sec'),k=mk('div','nt-k');k.append(mk('i',b.side==='backed'?'bk':'op'),b.label);sec.append(k);
+      if(b.pct==null){sec.append(mk('div','nt-d',b.note));}
+      else{const v=mk('div','nt-v');v.append(mk('b','',`${b.pct}%`));const sp=mk('span','');sp.append(mk('b','nt-c',b.count),` candidate${b.n===1?'':'s'}`);v.append(sp);sec.append(v);
+        if(b.change){const c=mk('div','nt-d');if(b.change.delta!=null){const x=mk('b','',`${b.change.dir==='up'?'▲ +':'▼ −'}${Math.abs(b.change.delta)} pt${Math.abs(b.change.delta)===1?'':'s'}`);if(b.change.color)x.style.color=b.change.color;c.append(x,' from ',mk('b','nt-c',`${b.change.from}%`),` in ${b.change.fromYear}`);}else c.append(b.change.text);sec.append(c);}}
+      tip.append(sec);}
+    if(d.calls)tip.append(mk('div','nt-ft',"Race calls are the site's own, not official results."));
+    return;
+  }
   if(el.dataset.tipLines){
     // A hover card with colored parts (the over-the-years chart): [[ [text, color?], ... ], ...], one line each.
     tip.classList.remove('tip-card');tip.replaceChildren();
@@ -60,7 +73,7 @@ export function fillTip(tip,el){
   }
   tip.classList.toggle('tip-card',isCard);
   if(!isCard){
-    if(rest!==null){const b=document.createElement('b');b.textContent=n;tip.replaceChildren(b,rest);}else fillTipText(tip,t);
+    if(rest!==null)fillTipNamed(tip,n,rest.replace(/^:\s*/,''));else fillTipText(tip,t);
     return;
   }
   const h=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;};
@@ -88,16 +101,22 @@ export function fillTip(tip,el){
     rows.append(row);}
   tip.replaceChildren(head,rows);
 }
+// A hover that must not cover what it describes (data-tip-anchor="top"): the card sits above the chart, centered on the column, or below when there is no room above.
+export function anchorTip(tip,el){
+  const c=el.closest('svg')||el,r=el.getBoundingClientRect(),cr=c.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;
+  const x=Math.max(8,Math.min(r.left+r.width/2-w/2,window.innerWidth-w-8)),above=cr.top-h-10;
+  tip.style.left=x+'px';tip.style.top=(above>=8?above:Math.min(cr.bottom+10,window.innerHeight-h-8))+'px';
+}
 export function hoverTips(root){
   const tip=document.querySelector('#tip');if(!tip||!root)return;
   root.querySelectorAll('[data-tip]').forEach(el=>{
     if(el.closest('.pt'))return; // the Parties page draws its own hover card (parties.js); two would stack
     if(el.dataset.tipBound)return;el.dataset.tipBound='1';
-    el.addEventListener('mouseenter',()=>{fillTip(tip,el);tip.classList.add('show');});
-    el.addEventListener('mousemove',e=>{tip.style.left=Math.max(10,Math.min(e.clientX+12,window.innerWidth-370))+'px';tip.style.top=(e.clientY+14)+'px';});
+    el.addEventListener('mouseenter',()=>{fillTip(tip,el);tip.classList.add('show');if(el.dataset.tipAnchor)anchorTip(tip,el);});
+    el.addEventListener('mousemove',e=>{if(el.dataset.tipAnchor){anchorTip(tip,el);return;}tip.style.left=Math.max(10,Math.min(e.clientX+12,window.innerWidth-370))+'px';tip.style.top=(e.clientY+14)+'px';});
     el.addEventListener('mouseleave',()=>tip.classList.remove('show'));
     el.setAttribute('tabindex','0');el.setAttribute('aria-label',el.dataset.tip);
-    el.addEventListener('focus',()=>{const r=el.getBoundingClientRect();fillTip(tip,el);tip.style.left=Math.max(10,Math.min(r.left,window.innerWidth-370))+'px';tip.style.top=(r.bottom+6)+'px';tip.classList.add('show');});
+    el.addEventListener('focus',()=>{const r=el.getBoundingClientRect();fillTip(tip,el);tip.style.left=Math.max(10,Math.min(r.left,window.innerWidth-370))+'px';tip.style.top=(r.bottom+6)+'px';tip.classList.add('show');if(el.dataset.tipAnchor)anchorTip(tip,el);});
     el.addEventListener('blur',()=>tip.classList.remove('show'));
   });
 }
