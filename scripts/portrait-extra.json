@@ -748,8 +748,64 @@
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "trump": {
-  "skip": "The supplied photo has a near-black background that merges with his dark suit, so the cut-out keeps a dark block and a band at the bottom; initials until a photo on a lighter background is supplied",
-  "lookup": false
+  "file": "data/portraits/trump.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "erase": [
+   [
+    246,
+    180,
+    248,
+    202
+   ],
+   [
+    248,
+    180,
+    250,
+    203
+   ],
+   [
+    250,
+    180,
+    252,
+    205
+   ],
+   [
+    252,
+    180,
+    254,
+    206
+   ],
+   [
+    254,
+    180,
+    256,
+    207
+   ],
+   [
+    256,
+    180,
+    258,
+    208
+   ],
+   [
+    258,
+    180,
+    260,
+    210
+   ],
+   [
+    260,
+    180,
+    262,
+    211
+   ],
+   [
+    262,
+    180,
+    264,
+    212
+   ]
+  ]
  },
  "talarico": {
   "file": "data/portraits/talarico.jpg",

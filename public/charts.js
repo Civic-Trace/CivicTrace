@@ -276,21 +276,34 @@ export function drawNetWorthYears(el,tl){
   const Y=v=>bot-(v-yMin)/(yMax-yMin)*(bot-top),{band,cx,labels}=yearBands(tl,W,mL,mR),bw=Math.min(22,band*.5);
   let g='';
   for(const v of ticks)g+=`<line class="${v===0?'cx-axis':'cx-grid'}" x1="${mL}" x2="${W-mR}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}"></line><text class="cx-tick" x="${mL-7}" y="${(Y(v)+4).toFixed(1)}" text-anchor="end">${v?money(v):'$0'}</text>`;
+  // Runs of years whose range has both ends draw as one shaded band with a dashed line through the middle of each range. The
+  // middle is our own estimate (the forms only give a range), so it's never in a tooltip as a value. A year with no report, a paper
+  // report, an open-ended top or a lone year breaks the band and keeps its own marker.
+  const bounded=w=>w&&!w.unreadable&&Number.isFinite(w.low)&&Number.isFinite(w.high),runs=[];let run=[];
+  for(const y of tl.years){if(bounded(y.worth))run.push(y);else{if(run.length)runs.push(run);run=[];}}if(run.length)runs.push(run);
+  const inBand=new Set(runs.filter(r=>r.length>1).flat().map(y=>y.year)),P=(x,v)=>`${x.toFixed(1)},${Y(v).toFixed(1)}`;
+  for(const r of runs.filter(r=>r.length>1)){
+    const hi=r.map(y=>P(cx(y.year),y.worth.high)),lo=r.map(y=>P(cx(y.year),y.worth.low));
+    g+=`<path class="cx-band" d="M${hi.join(' L')} L${[...lo].reverse().join(' L')} Z"></path><polyline class="cx-edge" points="${hi.join(' ')}"></polyline><polyline class="cx-edge" points="${lo.join(' ')}"></polyline><polyline class="cx-mid" points="${r.map(y=>P(cx(y.year),(y.worth.low+y.worth.high)/2)).join(' ')}"></polyline>`;
+  }
   for(const {year,worth:w} of tl.years){const x=cx(year);
     if(!w){g+=yearHit(x,band,top,bot,`${year}: no annual report on file`);continue;}
     if(w.unreadable){const a=Y(yMin+(yMax-yMin)*.35),b=Y(yMin+(yMax-yMin)*.08);
       g+=`<rect x="${(x-bw/2).toFixed(1)}" y="${a.toFixed(1)}" width="${bw.toFixed(1)}" height="${(b-a).toFixed(1)}" rx="4" class="cx-gapbox"></rect><text class="cx-tick" x="${x.toFixed(1)}" y="${(a-6).toFixed(1)}" text-anchor="middle">paper</text>`;
       g+=yearHit(x,band,top,bot,`${year} annual report: filed on paper, so it can't be read automatically. Left blank, not guessed.`);continue;}
     if(w.low==null&&w.high==null){g+=yearHit(x,band,top,bot,`${year} annual report: its net worth can't be bounded from the form`);continue;}
-    // An open-ended top fades out toward the top of the chart: its height isn't a value.
-    const yt=w.high==null?top:Y(w.high),yb=w.low==null?Y(yMin):Y(w.low);
-    g+=roundBar(x-bw/2,bw,yt,yb,w.high==null?'url(#wt-fade)':'var(--s1)',true);
-    if(w.high==null)g+=`<path class="cx-open" d="M${(x-5).toFixed(1)},${(yt+10).toFixed(1)} L${x.toFixed(1)},${(yt+4).toFixed(1)} L${(x+5).toFixed(1)},${(yt+10).toFixed(1)}"></path>`;
+    if(inBand.has(year))g+=`<circle class="cx-mid-dot" cx="${x.toFixed(1)}" cy="${Y((w.low+w.high)/2).toFixed(1)}" r="4"></circle>`;
+    else{
+      // An open-ended top fades out toward the top of the chart: its height isn't a value.
+      const yt=w.high==null?top:Y(w.high),yb=w.low==null?Y(yMin):Y(w.low);
+      g+=roundBar(x-bw/2,bw,yt,yb,w.high==null?'url(#wt-fade)':'var(--s1)',true);
+      if(w.high==null)g+=`<path class="cx-open" d="M${(x-5).toFixed(1)},${(yt+10).toFixed(1)} L${x.toFixed(1)},${(yt+4).toFixed(1)} L${(x+5).toFixed(1)},${(yt+10).toFixed(1)}"></path>`;
+    }
     g+=yearHit(x,band,top,bot,`${year} annual report · net worth ${rangeTip(w.low,w.high)}${w.filed?` · filed ${when(w.filed)}`:''}`);
   }
   const last=tl.latest;if(last&&last.high!=null&&last.low!=null&&W>=360)g+=`<text class="cx-lab" x="${(cx(last.year)+bw/2).toFixed(1)}" y="${(Y(last.high)-7).toFixed(1)}" text-anchor="end">${money(last.low)}–${money(last.high)}</text>`;
   const fade='<defs><linearGradient id="wt-fade" x1="0" y1="1" x2="0" y2="0"><stop offset="0" style="stop-color:var(--s1)"></stop><stop offset=".55" style="stop-color:var(--s1);stop-opacity:.75"></stop><stop offset="1" style="stop-color:var(--s1);stop-opacity:.08"></stop></linearGradient></defs>';
-  el.innerHTML=svgOpen(W,H,`Net worth by year, ${tl.from} to ${tl.to}: each annual report's range`)+fade+g+labels(H)+'</svg>';
+  el.innerHTML=svgOpen(W,H,`Net worth by year, ${tl.from} to ${tl.to}: each annual report's range, with the middle of each range as our estimate`)+fade+g+labels(H)+'</svg>';
   hoverTips(el);
 }
 // Stocks held (left axis) and bought and sold each year (right axis): the line is the middle of the individual stocks'

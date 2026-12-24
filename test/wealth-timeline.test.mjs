@@ -100,3 +100,12 @@ test('the profile header\'s Net worth, Stocks held and Stock trades: the timelin
   assert.match(css,/\.profile-fact > span \{ display: block;[^}]*font-weight: 700;/,'bold titles');
   assert.match(css,/\.profile-period \{ text-align: center;/);
 });
+
+test('net worth draws runs of ranges as one band with a dashed middle line, and breaks it at a paper year',()=>{
+  const mk=(year,low,high,extra={})=>({year,low,high,...extra});
+  const tl=wealthTimeline({year:2024,low:600000,high:5100000,history:[mk(2020,1750000,7600000),mk(2021,650000,9700000),mk(2022,0,0,{unreadable:true}),mk(2023,600000,5100000),mk(2024,600000,5100000)]},[]);
+  const a={clientWidth:520,innerHTML:'',querySelectorAll:()=>[]};drawNetWorthYears(a,tl);
+  assert.equal((a.innerHTML.match(/class="cx-band"/g)||[]).length,2,'2020-21 and 2023-24 are two bands, split at the paper year');
+  assert.equal((a.innerHTML.match(/class="cx-mid"/g)||[]).length,2);assert.match(a.innerHTML,/class="cx-gapbox"/);
+  assert.doesNotMatch((a.innerHTML.match(/data-tip="[^"]*"/g)||[]).join(' '),/middle|estimate/i,'tooltips give only the reported range');
+});

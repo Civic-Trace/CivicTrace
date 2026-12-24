@@ -141,9 +141,14 @@ test('legal check: the reviewed records (data/legal-reviews.json) are complete c
       assert.ok(c.sources?.length&&c.sources.every(x=>x.t&&/^https:\/\//.test(x.u)),`${id}: ${c.title} sources`);
       assert.ok(!c.auto,'read individually, not automatic');}}
   // as decided: Schweikert's reprimand and fine a finding (20), an upheld mask fine a technical finding (10), an
-  // unresolved referral open (15), a granted appeal closed (2.5), an old closed matter halved (1.25)
+  // unresolved referral open (15, Mace's), a granted appeal closed (2.5), an old closed matter halved (1.25)
   const pts=id=>legalTrouble(r.people[id].cases,{asOfYear:2026}).index;
-  assert.deepEqual(['schweikert','massie','ogles','crenshaw','aderholt'].map(pts),[20,10,15,2.5,1.25]);
+  assert.deepEqual(['schweikert','massie','mace','crenshaw','aderholt'].map(pts),[20,10,15,2.5,1.25]);
+  // Dec. 24, 2026: the full committee's report is a confirmed finding (Mills's ordered repayment for a Gift Rule violation;
+  // Ogles's report of substantial evidence and substantial reason to believe, closed by the committee with a referral to the
+  // Justice Department), 20 each; a referral adds no points of its own. A closed matter with no evidence is 5 (Boebert).
+  assert.deepEqual(['mills','ogles','boebert'].map(pts),[20,20,5]);
+  for(const id of ['mills','ogles'])assert.equal(r.people[id].cases.length,1,`${id}: the Justice Department referral is in the case, not a second case`);
 });
 
 test('legal check: the right chamber, after they took office, not a namesake\'s record, not staff or a panel (Dec. 4, 2026)',()=>{

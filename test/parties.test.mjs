@@ -76,7 +76,7 @@ test('each row has its own graph: ideology gap, age pyramid, net worth bars, sto
   for(const t of ['Show how ideology is spread','Show how ages are spread','Show how net worth is spread','Show how many stocks members hold','Show trades month by month','Show how Working Families First is spread','Show how Ethics Record is spread','Show how Effectiveness is spread','Show racial makeup as donut charts'])assert.match(html,new RegExp(t),t);
   assert.match(html,/nobody between −2 and \+9/,'the empty middle of the ideology scale is named');
   assert.equal((html.match(/class="pt-pr"/g)||[]).length>10,true);assert.equal((html.match(/class="pt-sbar"/g)||[]).length,2);
-  assert.equal((html.match(/class="pt-wf"/g)||[]).length,2);assert.equal((html.match(/class="pt-bp"/g)||[]).length,3,'one standing box plot per score tab');assert.equal((html.match(/class="pt-ring"/g)||[]).length,2);
+  assert.equal((html.match(/class="pt-wf"/g)||[]).length,2);assert.equal((html.match(/class="pt-bp"/g)||[]).length,['showsup','aboveboard','peoplefirst','unbought'].filter(k=>d.parties.D.dist[k]&&d.parties.R.dist[k]).length,'one standing box plot per score tab that has grades');assert.equal((html.match(/class="pt-ring"/g)||[]).length,2);
   assert.equal(d.parties.D.dist.ideology.bins.reduce((t,x)=>t+x,0),d.parties.D.scores.ideology.graded,'every graded person is in the graph');
   const trades=html.slice(html.indexOf('Show trades month by month'));assert.equal((trades.slice(0,trades.indexOf('</details>')).match(/<circle/g)||[]).length,24,'12 months for each party');
   for(const k of ['showsup','aboveboard','peoplefirst'])assert.equal(d.parties.D.dist[k].pts.length,d.parties.D.dist[k].n,'a dot for every graded member');
