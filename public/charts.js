@@ -26,7 +26,9 @@ export function leanBar(line){
 // A card row's heading color key: the same heading has the same color on every card.
 export const TC_KEY={'What it measures':'m','What it means':'m','What it rates':'m','Why it matters':'w','Example':'e','Who':'who','Type':'type'};
 const keyRow=(row,k)=>{if(TC_KEY[k])row.dataset.k=TC_KEY[k];return row;};
+import {fillTipText} from './tip-text.js';
 export function fillTip(tip,el){
+  tip.classList.remove('tip-lines','tip-trade');
   if(el.dataset.tipLines){
     // A hover card with colored parts (the over-the-years chart): [[ [text, color?], ... ], ...], one line each.
     tip.classList.remove('tip-card');tip.replaceChildren();
@@ -58,7 +60,7 @@ export function fillTip(tip,el){
   }
   tip.classList.toggle('tip-card',isCard);
   if(!isCard){
-    if(rest!==null){const b=document.createElement('b');b.textContent=n;tip.replaceChildren(b,rest);}else tip.textContent=t;
+    if(rest!==null){const b=document.createElement('b');b.textContent=n;tip.replaceChildren(b,rest);}else fillTipText(tip,t);
     return;
   }
   const h=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;};
@@ -89,6 +91,7 @@ export function fillTip(tip,el){
 export function hoverTips(root){
   const tip=document.querySelector('#tip');if(!tip||!root)return;
   root.querySelectorAll('[data-tip]').forEach(el=>{
+    if(el.closest('.pt'))return; // the Parties page draws its own hover card (parties.js); two would stack
     if(el.dataset.tipBound)return;el.dataset.tipBound='1';
     el.addEventListener('mouseenter',()=>{fillTip(tip,el);tip.classList.add('show');});
     el.addEventListener('mousemove',e=>{tip.style.left=Math.max(10,Math.min(e.clientX+12,window.innerWidth-370))+'px';tip.style.top=(e.clientY+14)+'px';});

@@ -4,6 +4,7 @@
 // An independent counts with the party they caucus with. A score average counts only people with a grade and says how many that
 // is (unknown is not zero); net worth, stocks and trades count only people whose disclosures were read, and say how many that is.
 // Race is the Congressional Research Service's published count (the site holds none of its own and never infers it).
+import {fillTipText} from './tip-text.js';
 import {gradeMark,gradeKey,GRADE_COLOR} from './grades.js';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const money=n=>{if(n==null)return '—';const a=Math.abs(n);return (n<0?'−':'')+(a>=1e9?`$${(a/1e9).toFixed(1)}B`:a>=1e6?`$${(a/1e6).toFixed(1)}M`:a>=1e3?`$${Math.round(a/1e3)}K`:`$${Math.round(a)}`);};
@@ -226,7 +227,7 @@ export function partiesHTML(d,chamber='both'){
 // Hover (and focus, and tap) tooltips for the graphs: any element with data-tip, and a donut by the angle of the pointer.
 export function attachTips(root){
   const box=document.createElement('div');box.className='pt-tip';box.setAttribute('role','tooltip');box.hidden=true;root.appendChild(box);
-  const put=(t,x,y)=>{box.textContent=t;box.hidden=false;const w=box.offsetWidth,h=box.offsetHeight;box.style.left=`${Math.max(8,Math.min(x+14,innerWidth-w-8))}px`;box.style.top=`${y+18+h>innerHeight?Math.max(8,y-h-12):y+18}px`;};
+  const put=(t,x,y)=>{fillTipText(box,t);box.hidden=false;const w=box.offsetWidth,h=box.offsetHeight;box.style.left=`${Math.max(8,Math.min(x+14,innerWidth-w-8))}px`;box.style.top=`${y+18+h>innerHeight?Math.max(8,y-h-12):y+18}px`;};
   const textAt=(el,e)=>{
     const d=el.closest?.('[data-donut]');
     if(d){const r=d.getBoundingClientRect(),a=((Math.atan2(e.clientY-(r.top+r.height/2),e.clientX-(r.left+r.width/2))*180/Math.PI+90)%360+360)%360/360;let acc=0;for(const [t,f] of JSON.parse(d.dataset.donut)){acc+=f;if(a<=acc+1e-9)return t;}return null;}

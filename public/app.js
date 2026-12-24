@@ -3505,7 +3505,7 @@ function ballotLine(s){
   return res?.decided?`Not running in 2026 · ${name} won the seat`:'Not running in 2026 · the race for the seat is not called yet';
 }
 const BASIC_GRADE={match:'No reviewed record of their votes and statements on the site\'s issues yet.',prom:'No statements checked against the record yet.',
-  eth:'No cases reviewed yet. Leads from official records are on the Integrity tab.',pvp:'No scored votes or sponsorships reviewed yet.'};
+  eth:'No cases reviewed yet. Leads from official records are on the Ethics Record tab.',pvp:'No scored votes or sponsorships reviewed yet.'};
 // A basic profile's tiles: Ideology, Effectiveness and Working Families First from official records alone (their positions on the coded
 // roll calls, their attendance and bills); Trustworthy, Big Money Independence and Ethics Record wait on reviewed research.
 function basicReport(s,links){return sixTiles(s,links);}
@@ -5940,6 +5940,7 @@ function methodTree(root){
 })();
 function bindTips(root){
   root.querySelectorAll('[data-tip]').forEach(el=>{
+    if(el.closest('.pt'))return;
     if(el.dataset.tipBound)return;el.dataset.tipBound='1';
     el.addEventListener('mouseenter',()=>{fillTip(tip,el);tip.classList.add('show');});
     el.addEventListener('mousemove',e=>{const x=Math.max(10,Math.min(e.clientX+12,window.innerWidth-370));tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px';});
