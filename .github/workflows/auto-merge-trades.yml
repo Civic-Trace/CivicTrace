@@ -1,4 +1,4 @@
-name: Auto-merge trade-watch queue
+name: Auto-merge queue files
 
 # The daily trade-watch run pushes a claude/* branch. If that branch changes ONLY the two trade-watch queue files and
 # npm test passes, this opens a pull request and squash-merges it. Any other changed file, or a red test, stops it
@@ -19,6 +19,7 @@ env:
   ALLOWED: |
     data/trade-watch-queue.json
     public/new-trades.json
+    data/interview-queue.json
 
 jobs:
   merge:
@@ -55,8 +56,8 @@ jobs:
           pr=$(gh pr list --head "$branch" --base main --state open --json number --jq '.[0].number')
           if [ -z "$pr" ]; then
             gh pr create --base main --head "$branch" \
-              --title "Trade watch: new trades ($(date -u +%F))" \
-              --body "Automatic: only the trade-watch queue files changed and npm test passed. Reported trades only; no score changed."
+              --title "Queue update: ${branch} ($(date -u +%F))" \
+              --body "Automatic: only queue files changed and npm test passed. Queued items only; no score changed."
             pr=$(gh pr list --head "$branch" --base main --state open --json number --jq '.[0].number')
           fi
           gh pr merge "$pr" --squash --delete-branch=false

@@ -39,7 +39,7 @@ the site until the owner approves it (sets `status` to `approved`), and the site
    plus a name-specific search for the people the issue is in the news for. Echonews is thin on mainstream outlets, so lean on TinyFish.
 3. Open each candidate story or transcript (TinyFish `fetch_content`) and apply "What counts". Quote exactly.
 4. Append passing items to `data/interview-queue.json`, run `npm run interviews:check` and `npm test` (must show `# fail 0`).
-5. Commit and push the data file. If nothing was found, do not commit; just report the week's search and what was rejected and why.
+5. Commit and push the data file. If that is the only file changed, `.github/workflows/auto-merge-trades.yml` merges it into main by itself when `npm test` passes (Dec. 24, 2026); a change to any other file still waits for the owner. If nothing was found, do not commit; just report the week's search and what was rejected and why.
 6. Report: how many were found, each with person, issue, answer, quote and link, and what was rejected.
 
 ## After approval (since Dec. 23, 2026)
