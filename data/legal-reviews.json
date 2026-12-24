@@ -1,6 +1,6 @@
 {
  "about": "Ethics and enforcement records a person read and decided for someone whose legal record is checked automatically (scripts/legal-check.mjs): their cases, scored as a full profile's are, and the records reviewed (each a case here, or not about them). A reviewed record doesn't wait again; a new one does.",
- "reviewed": "2026-12-17",
+ "reviewed": "2026-12-24",
  "people": {
   "lujan": {
    "name": "Ben Ray Luján",
@@ -258,21 +258,29 @@
   },
   "mills": {
    "name": "Cory Mills",
-   "reviewed": "2026-12-04",
+   "reviewed": "2026-12-24",
    "cases": [
     {
-     "title": "Investigative subcommittee: campaign finance, financial disclosure and other allegations",
+     "title": "Committee report: Gift Rule violation on April 2025 trip, referral to the Justice Department",
      "type": "House Ethics Committee",
-     "date": "2025-11-19",
-     "status": "investigation",
-     "stage": "open",
+     "date": "2026-12-18",
+     "decided": 2026,
+     "status": "finding",
      "kind": "ethics",
-     "summary": "An investigative subcommittee is reviewing allegations that he violated campaign-finance laws in his 2022 and 2024 campaigns, omitted or misrepresented information on his financial disclosures, and other conduct, including a February 2025 incident in which police responded to an assault report and did not charge him. It began with an Office of Congressional Ethics referral in 2024.",
-     "outcome": "Open: no public resolution as of the committee's last statement (2026-05-11).",
+     "summary": "After an investigative subcommittee, the full committee adopted its report (Dec. 2, 2026). It agreed that he violated the Gift Rule in connection with privately sponsored travel in April 2025 and that his financial disclosure reports contain errors and omissions. The subcommittee also found substantial reason to believe he violated campaign-finance rules in connection with his reported campaign loans, and a \"disturbing pattern\" in his conduct toward women. It found no substantial reason to believe that his congressional role influenced PACEM's federal contracts. The committee referred him to the Justice Department for investigation of potential criminal activity related to over $450,000 in cash from an unknown source; a referral is not a charge and is not scored on its own.",
+     "outcome": "The committee directed him to repay $11,159.82 to the U.S. Treasury and to amend his financial disclosure reports. Referred to the Justice Department under Committee Rule 28; no charge reported (Dec. 18, 2026).",
      "sources": [
       {
-       "t": "House Ethics Committee statement (2026-05-11)",
-       "u": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-cory-mills-4/"
+       "t": "House Ethics Committee report (Dec. 18, 2026)",
+       "u": "https://ethics.house.gov/wp-content/uploads/2026/12/Committee-Report-Rep.-Mills.pdf"
+      },
+      {
+       "t": "Report of the Investigative Subcommittee",
+       "u": "https://ethics.house.gov/wp-content/uploads/2026/12/ISC-Report-Rep.-Mills.pdf"
+      },
+      {
+       "t": "House Ethics Committee statement (Dec. 18, 2026)",
+       "u": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-cory-mills-5/"
       },
       {
        "t": "Office of Congressional Ethics referral",
@@ -287,7 +295,9 @@
     "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-cory-mills-2/",
     "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-cory-mills-3/",
     "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-cory-mills-4/",
-    "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-cory-mills"
+    "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-cory-mills",
+    "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-cory-mills-5/",
+    "https://ethics.house.gov/committee-reports/in-the-matter-of-allegations-relating-to-representative-cory-mills/"
    ]
   },
   "buchanan": {
@@ -1238,21 +1248,25 @@
   },
   "ogles": {
    "name": "Andrew Ogles",
-   "reviewed": "2026-12-04",
+   "reviewed": "2026-12-24",
    "cases": [
     {
-     "title": "Campaign loan reports and financial disclosures",
+     "title": "Campaign loan reports, unregistered committee and financial disclosures: committee report, referral to the Justice Department",
      "type": "House Ethics Committee",
-     "date": "2025-01-02",
-     "status": "investigation",
-     "stage": "open",
+     "date": "2026-12-17",
+     "decided": 2026,
+     "status": "finding",
      "kind": "ethics",
-     "summary": "The Office of Congressional Ethics referred allegations that his financial disclosures or FEC reports omitted or misrepresented information, and that his campaign accepted excessive contributions reported as personal loans from him. The committee extended its review and took it up under Committee Rule 18(a).",
-     "outcome": "Open: no public resolution as of the committee's last statement (2025-01-02).",
+     "summary": "The Office of Congressional Ethics referred allegations about a $320,000 personal loan his campaign reported. The committee received substantial evidence that he reported an inflated loan to induce further contributions; that he directed donors to an unregistered committee whose account he controlled, with contributions above the limits, and moved $15,000 of those funds to his personal account; and that he did not timely file his financial disclosures and left out required information, including a $20,000 consulting fee from a donor. It found substantial reason to believe he knowingly and willfully failed to disclose required information. It did not find substantial evidence of a Gift Rule violation. He invoked the Fifth Amendment and did not testify.",
+     "outcome": "Report released Dec. 17, 2026 and the matter closed by the committee, which referred substantial evidence of potential federal crimes to the Justice Department; no sanction, and no charge reported.",
      "sources": [
       {
-       "t": "House Ethics Committee statement (2025-01-02)",
-       "u": "https://ethics.house.gov/press-releases/statement-of-the-committee-on-ethics-regarding-representative-andy-ogles/"
+       "t": "House Ethics Committee report (Dec. 17, 2026)",
+       "u": "https://ethics.house.gov/wp-content/uploads/2026/12/Committee-Report-Rep.-Ogles.pdf"
+      },
+      {
+       "t": "House Ethics Committee statement (Dec. 17, 2026)",
+       "u": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-andy-ogles-2/"
       },
       {
        "t": "Office of Congressional Ethics referral",
@@ -1264,7 +1278,9 @@
    "records": [
     "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-andy-ogles/",
     "https://ethics.house.gov/press-releases/statement-of-the-committee-on-ethics-regarding-representative-andy-ogles/",
-    "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-andy-ogles"
+    "https://conduct.house.gov/reports/investigations/oce-referral-regarding-rep-andy-ogles",
+    "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-andy-ogles-2/",
+    "https://ethics.house.gov/committee-reports/in-the-matter-of-allegations-relating-to-representative-andy-ogles/"
    ]
   },
   "crenshaw": {
@@ -1787,6 +1803,32 @@
     "https://www.fec.gov/data/legal/matter-under-review/641/"
    ],
    "note": "Five FEC cases name \"Jordan, James M.\" (1998 to 2004) or \"Jordan, J M\" (1979): the Democratic strategist James M. Jordan and an earlier namesake, not Rep. Jim Jordan (James Daniel Jordan, who first ran for Congress in 2006)."
+  },
+  "boebert": {
+   "name": "Lauren Boebert",
+   "reviewed": "2026-12-24",
+   "cases": [
+    {
+     "title": "Allegations of a relationship with staff, misuse of resources and payments to discourage truthful information",
+     "type": "House Ethics Committee",
+     "date": "2026-12-10",
+     "decided": 2026,
+     "status": "investigation",
+     "stage": "closed",
+     "kind": "ethics",
+     "summary": "The committee became aware in September 2026 of publicly reported allegations that she may have had an inappropriate personal relationship with one or more congressional staffers, misused official or campaign resources, and/or made payments to discourage the submission of truthful information to the committee. It opened an investigation under Committee Rule 18(a).",
+     "outcome": "Closed: after preliminary fact finding the committee found no evidence supporting the allegations; she and the people alleged to be victims denied them (Dec. 10, 2026). She resigned from the House on Dec. 22, 2026.",
+     "sources": [
+      {
+       "t": "House Ethics Committee statement (Dec. 10, 2026)",
+       "u": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-lauren-boebert/"
+      }
+     ]
+    }
+   ],
+   "records": [
+    "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-lauren-boebert/"
+   ]
   }
  }
 }

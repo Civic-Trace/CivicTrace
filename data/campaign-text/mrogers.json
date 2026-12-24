@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "mrogers",
  "name": "Mike Rogers",
- "built": "2026-11-29",
+ "built": "2026-12-24",
  "sites": [
   "https://www.mikerogersforcongress.com/"
  ],
@@ -36,6 +36,8 @@
    "unread": [
     "the list of mikerogersforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -59,6 +61,8 @@
    "unread": [
     "the list of mikerogersforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -82,6 +86,8 @@
    "unread": [
     "the list of mikerogersforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {

@@ -158,8 +158,16 @@ export const JOBS=[
   // Since Dec. 18, 2026 (the owner's call): a free-licensed Wikipedia photo for whoever still shows initials (npm run portraits:fetch; no key).
   // It saves the photo and its credit only; the cut-out the site shows still comes from scripts/build-portraits.py (the Mac's .local/pv).
   {key:'portraits-fetch',when:'month',what:'portraits: free-licensed photos for people still on initials (Wikipedia and Wikimedia Commons)',hours:2,steps:[['scripts/fetch-portrait-photos.mjs']]},
+  // Since Dec. 23, 2026 (the owner's call): the cut-out portraits are rebuilt each Monday, so a new official portrait (the House
+  // members-elect once they sit on Jan. 3, 2027) shows within a week of unitedstates/images adding it. Needs the Mac's .local/pv Python.
+  {key:'portraits-build',when:'week',day:1,hour:8,what:'portraits: cut-outs rebuilt, so new official portraits and fetched free photos show',hours:2,steps:[['scripts/build-portraits.mjs']]},
   {key:'bmi-why',when:'month',what:'Big Money Independence: what each member\'s grade waits on',steps:[['scripts/bmi-coverage.mjs','--save']]},
+  // Since Dec. 24, 2026: each member's Big Money Independence grade itself, read from the Rankings page in a headless browser, so the Parties page can average it.
+  {key:'bmi-scores',when:'month',what:'Big Money Independence: each member\'s grade, for the Parties page',steps:[['scripts/bmi-scores.mjs']]},
   {key:'scores-monthly',when:'month',what:'the monthly grade log, and who has each grade yet',steps:[['scripts/scores-monthly.mjs'],['scripts/integrity-preview-monthly.mjs'],['scripts/score-coverage.mjs']]},
+  // Since Dec. 24, 2026: the Parties page (#parties). Gender, birth dates and caucus come from the public congress-legislators file, then
+  // the party averages are worked out from the records the site already has (scores come from scores-monthly just above).
+  {key:'party-compare',when:'month',what:'the Parties page: Democrats and Republicans side by side',steps:[['scripts/member-bio.mjs'],['scripts/party-compare.mjs']]},
   // Quarterly, after the lobbying deadlines; 990s monthly, as the IRS posts them.
   {key:'lobbying',when:'quarter',what:'Working Families First: bills their donors lobbied on',hours:4,steps:[['scripts/build-lobbied-bills.mjs']]},
   {key:'nonprofits',when:'month',what:'nonprofits\' 990 filings',hours:4,steps:[['scripts/build-990.mjs']]},

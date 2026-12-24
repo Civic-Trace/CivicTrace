@@ -45,5 +45,11 @@ test('an employer that is a street address behind one or two gifts is not ranked
   assert.equal(identifiesDonor('5 Perry Street',1),true);
   assert.equal(identifiesDonor('1635 Chestnut St',2),true);
   assert.equal(identifiesDonor('5 Perry Street',3),false,'three gifts: not one donor');
+  const {hashLabel}=await import('../scripts/employers.mjs');
+  const made=new Set([hashLabel('Zelda Q Pemberton')]);
+  assert.equal(identifiesDonor('Zelda Q. Pemberton',1,made),true,'a reviewed name is withheld, punctuation aside');
+  assert.equal(identifiesDonor('Zelda Q Pemberton',3,made),false);
+  assert.equal(identifiesDonor('Zelda Q Pemberton',1),false,'a name not on the list is shown');
+  assert.ok(JSON.parse((await import('node:fs')).readFileSync(new URL('../data/employer-withheld.json',import.meta.url),'utf8')).hashes.every(x=>/^[0-9a-f]{64}$/.test(x)),'only hashes in the data file');
   for(const n of ['Google','Quinn Emanuel','Y Combinator','3M','Route 66 Diner','Hess Corp'])assert.equal(identifiesDonor(n,1),false,n);
 });

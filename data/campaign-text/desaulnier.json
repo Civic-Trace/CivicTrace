@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "desaulnier",
  "name": "Mark DeSaulnier",
- "built": "2026-11-30",
+ "built": "2026-12-24",
  "sites": [
   "https://desaulnierforcongress.com/"
  ],
@@ -34,8 +34,10 @@
     }
    ],
    "unread": [
-    "the list of desaulnierforcongress.com's saved pages"
+    "https://desaulnierforcongress.com/gallery-item/vision"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -57,8 +59,11 @@
     }
    ],
    "unread": [
-    "the list of desaulnierforcongress.com's saved pages"
+    "https://desaulnierforcongress.com/gallery-item/vision",
+    "https://desaulnierforcongress.com/gallery-item/vision/embed"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -80,8 +85,10 @@
     }
    ],
    "unread": [
-    "the list of desaulnierforcongress.com's saved pages"
+    "https://desaulnierforcongress.com/gallery-item/vision"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -184,7 +191,98 @@
      "text": "## It is the honor of my life to serve as your representative in Congress, and I’m proud of all we have accomplished together. I am running for re-election in 2024 so I can keep fighting for you and California’s 10th Congressional District.\nMessage from Congressman DeSaulnier: / April 10, 2023 April 10, 2023\nIt is the honor of my life to serve as your representative in Congress, and I’m proud of all we have accomplished together. I am running for re-election in 2024 so I can keep fighting for you and California’s 10th Congressional District."
     }
    ],
-   "posts": []
+   "posts": [
+    {
+     "date": "2026-10-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repmarkdesaulnier.bsky.social/post/3mz4tfkvkws23",
+     "text": "I have had constituents reach out to ask why I did not join a letter in support of my colleague Rep. Omar. As Ranking Member of the House Ethics Committee, I cannot sign letters like it because I’m not able to comment on matters involving my colleagues that may come before the Committee."
+    },
+    {
+     "date": "2026-10-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repmarkdesaulnier.bsky.social/post/3mz4tw4qenk23",
+     "text": "Since the beginning of the war in Iran, Americans have spent an estimated extra $147 billion on gasoline and diesel, which equates to more than $1,100 per household."
+    },
+    {
+     "date": "2026-10-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repmarkdesaulnier.bsky.social/post/3mz4uf4tjqk2h",
+     "text": "I joined an enthusiastic crowd of Northgate High School students yesterday afternoon as part of my ongoing Education Listening Tour."
+    },
+    {
+     "date": "2026-10-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repmarkdesaulnier.bsky.social/post/3mz4vdz7eks2h",
+     "text": "From meeting with students to hosting a virtual town hall, my week in the East Bay was packed! Tune in to hear about how I spent the past few days in CA-10."
+    },
+    {
+     "date": "2026-10-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repmarkdesaulnier.bsky.social/post/3mz4w7tywcc2h",
+     "text": "If you missed yesterday’s Town Hall on Social Media and Mental Health, we discussed the challenges of keeping kids safe online, especially with the rise of AI, how to identify if you or your child are being negatively impacted by social media use, and more."
+    },
+    {
+     "date": "2026-10-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repmarkdesaulnier.bsky.social/post/3mz6lgutk5s2h",
+     "text": "Wishing everyone in CA-10 a safe, spooky, and fun Halloween. Whether you are dressing up, handing out candy, or enjoying a scary movie at home, Team DeSaulnier wishes you a fun-filled night!"
+    },
+    {
+     "date": "2026-10-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repmarkdesaulnier.bsky.social/post/3mz6ljlhaik2h",
+     "text": "This week I visited with my friends Isabel and Karla Bueso. During the last Trump Administration, Isabel and her family were targeted by the President, despite being invited to the U.S. to receive lifesaving treatment."
+    },
+    {
+     "date": "2026-10-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repmarkdesaulnier.bsky.social/post/3mz6lvkqlpc2h",
+     "text": "Halloween costs more this year than it did last year thanks to Trump’s failing policies."
+    },
+    {
+     "date": "2026-10-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repmarkdesaulnier.bsky.social/post/3mz6m26p3md2h",
+     "text": "Wishing the Valkyries the best of luck tonight as they head into Game 7 of the WNBA finals tonight. The Bay Area is behind you!"
+    },
+    {
+     "date": "2026-11-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repmarkdesaulnier.bsky.social/post/3mzb7wzxh5k2a",
+     "text": "With Election Day around the corner, I wanted to share reminders from the @aclu.org  about your protected rights while voting:"
+    },
+    {
+     "date": "2026-11-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repmarkdesaulnier.bsky.social/post/3mzejdyap2s2k",
+     "text": "🚨The Supreme Court just swiftly rejected a request from the Trump Administration to require California to set aside 20,000 ballots, including here in Contra Costa. This is a win for California and for the free and fair elections our state’s dedicated election officials work to ensure."
+    },
+    {
+     "date": "2026-11-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repmarkdesaulnier.bsky.social/post/3mzejihjiwk2k",
+     "text": "I joined my fellow @democrats-edworkforce.house.gov colleagues in demanding answer from the Trump Administration for failing to hold employers accountable when they undermine workers’ efforts to form unions and bargain for higher wages, better benefits, and safer workplaces."
+    },
+    {
+     "date": "2026-11-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repmarkdesaulnier.bsky.social/post/3mzeke5n2uc2k",
+     "text": "Tomorrow is Election Day! Our democracy is strongest when every eligible voter makes their voice heard. Make a plan to vote before 8:00 p.m. tomorrow and encourage your friends and family to do the same."
+    },
+    {
+     "date": "2026-11-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repmarkdesaulnier.bsky.social/post/3mzgxrou4lk2x",
+     "text": "Election Day is here! Every vote is an opportunity to help shape our country's future. Polling places in California are open until 8 p.m. tonight. If you haven't voted yet, make a plan to cast your ballot and remember – if you are in line by 8 p.m., you must be allowed to vote."
+    },
+    {
+     "date": "2026-11-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repmarkdesaulnier.bsky.social/post/3mzgyy4b2qk2x",
+     "text": "The Trump Administration is threatening to roll back workplace protections for pregnant women, putting them at higher risk of workplace discrimination and retaliation. Pregnant workers should not have to choose between the financial security of their families and a healthy pregnancy."
+    }
+   ]
   }
  ]
 }

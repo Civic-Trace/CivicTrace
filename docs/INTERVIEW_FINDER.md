@@ -23,7 +23,7 @@ the site until the owner approves it (sets `status` to `approved`), and the site
 
 ## What a queue item is
 `{id, person, issue, side, kind, asked, quote, date, url, outlet, found, status:"pending"}`
-- `person` is the site id (`public/senate.json`, `public/house.json`, `public/members-elect.json`); `issue` is the item's label exactly.
+- `person` is the site id (`public/senate.json`, `public/house.json`, `public/members-elect.json`, or any id in `public/question-statements.json` `people`, which covers senators-elect and candidates such as `elsayed`, owner's yes Dec. 24, 2026); `issue` is the item's label exactly.
 - `side` is `support` or `oppose`, meaning what they said about the issue as worded (not the question's side).
 - `kind` is `direct` (their own words, the transcript/video) or `reported` (a story says they answered yes or no).
 - `asked` is the question as put to them; `quote` the exact words (for `reported`, the story's sentence).
@@ -39,7 +39,7 @@ the site until the owner approves it (sets `status` to `approved`), and the site
    plus a name-specific search for the people the issue is in the news for. Echonews is thin on mainstream outlets, so lean on TinyFish.
 3. Open each candidate story or transcript (TinyFish `fetch_content`) and apply "What counts". Quote exactly.
 4. Append passing items to `data/interview-queue.json`, run `npm run interviews:check` and `npm test` (must show `# fail 0`).
-5. Commit and push the data file. If nothing was found, do not commit; just report the week's search and what was rejected and why.
+5. Commit and push the data file. If that is the only file changed, `.github/workflows/auto-merge-trades.yml` merges it into main by itself when `npm test` passes (Dec. 24, 2026); a change to any other file still waits for the owner. If nothing was found, do not commit; just report the week's search and what was rejected and why.
 6. Report: how many were found, each with person, issue, answer, quote and link, and what was rejected.
 
 ## After approval (since Dec. 23, 2026)

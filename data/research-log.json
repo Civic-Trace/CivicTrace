@@ -368,7 +368,37 @@
    "legal_source": "house-ethics",
    "query": "Ilhan Omar House Ethics Committee statement December 17",
    "status": "new"
+  },
+  {
+   "run": "2026-12-23-daily",
+   "found": "2026-12-24",
+   "url": "https://venable.com/insights/publications/2026/12/fec-poised-to-resume-campaign-finance-enforcement",
+   "title": "FEC poised to resume campaign finance enforcement after 19-month hiatus",
+   "publisher": "Venable LLP",
+   "published": "2026-12-21",
+   "source_type": "report",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "A law firm's note says the Senate voted 50-47 on Dec. 20 to confirm two Republican commissioners, which will bring the FEC back to four members and a working quorum after more than 19 months. It says the agency had 334 enforcement matters pending at the end of September, 101 of them facing statute-of-limitations deadlines within 18 months.",
+   "people": [],
+   "unmatched": [
+    "Ashley Stow",
+    "Andrew Woodson"
+   ],
+   "topics": [
+    "fec"
+   ],
+   "scores": [
+    "ethics",
+    "bmi"
+   ],
+   "touches": [],
+   "significance": "medium",
+   "rationale": "FEC enforcement cases feed the legal part of the Ethics Record, and none could be decided during the quorum gap, so new outcomes may start to appear.",
+   "action": "Confirm the swearing-in on fec.gov, and watch for new closed enforcement cases in the next monthly legal:check.",
+   "query": "FEC enforcement settlement fine campaign December 2026",
+   "status": "new"
   }
  ],
- "updated": "2026-12-22"
+ "updated": "2026-12-24"
 }

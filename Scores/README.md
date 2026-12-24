@@ -11,7 +11,7 @@ The parts inside two grades that aren't shares of anything are numbers from 0 to
 5. [Ethics Record](05_ETHICS_RECORD.md)
 6. [Working Families First](06_WORKING_FAMILIES_FIRST.md)
 
-**On the home page's cards** they're in two groups: **Dark Money Affiliated Scores** (Big Money Independence, Ethics Record and Working Families First) and **Other Scores** (Ideology, Trustworthy and Effectiveness). The card's third group, **Wealth** (net worth, stocks owned and stock trades this cycle), comes from their own disclosures and isn't a score.
+**On the home page's cards** they're in two groups: **Special Interest Affiliated** (Big Money Independence, Ethics Record and Working Families First) and **Other Scores** (Ideology, Trustworthy and Effectiveness). The card's third group, **Wealth** (net worth, stocks owned and stock trades this cycle), comes from their own disclosures and isn't a score.
 
 The calculations are in `public/six-scores.js`; Lobbied Bills' name matching is in `public/lobbied.js`.
 

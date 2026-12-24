@@ -216,6 +216,9 @@ input, select { font-family: inherit; }
 .hc-more, .hc-more ~ *, body > footer { overflow-anchor: none; }
 .hc { padding: 23px 21px 18px; gap: 15px; border: 1px solid var(--person-line); border-top: 3px solid var(--person); background: var(--surface); }
 .hc:hover, .hc:focus-visible { border-color: var(--person); box-shadow: 0 8px 28px #0004; }
+.hc { position: relative; }
+.hc-flag { position: absolute; top: 14px; right: 14px; height: 20px; width: auto; max-width: 34px; object-fit: cover; border-radius: 3px; border: 1px solid #ffffff33; box-shadow: 0 1px 3px #0006; pointer-events: none; }
+.hc-who .row { padding-right: 42px; flex-wrap: wrap; }
 .hc-top { gap: 15px; align-items: center; }
 .hc .hc-pv { width: 82px; height: 100px; margin: 0; clip-path: none; border-radius: 9px; overflow: hidden; background: var(--person-soft); border: 1px solid var(--person-line); }
 .hc .hc-pv::before { display: none; }
@@ -227,6 +230,8 @@ input, select { font-family: inherit; }
 .hc-sh { padding-top: 15px; }
 .hc-sh h3, .hc-sh h4 { font-size: .95rem; }
 .hc-sh p { font-size: .74rem; line-height: 1.5; margin-top: 4px; }
+.hc-sh h3 { display: flex; align-items: center; gap: 10px; }
+.hc-sh h3 > i { flex: 0 0 1.25em; width: 1.25em; margin: 0; padding: 0; text-align: center; font-style: normal; }
 .hc-rc { gap: 8px; }
 .hc-gt { background: #181c23; border-color: var(--line); border-radius: 9px; padding: 10px 8px; }
 .hc .hc-gt[href] { color: inherit; text-decoration: none; cursor: pointer; }
@@ -1381,6 +1386,14 @@ input, select { accent-color: var(--accent); }
 .wt-strip .wt-axes { justify-content: flex-start; }
 .wt-axes span { display: inline-flex; align-items: center; gap: 6px; }
 .wt-sw-bar { width: 9px; height: 14px; border-radius: 3px; background: var(--s1); }
+.wt-sw-band { width: 16px; height: 12px; border-radius: 3px; background: color-mix(in srgb, var(--s1) 25%, transparent); border: 1px solid var(--s1); }
+.wt-sw-mid { width: 18px; height: 0; border-top: 2px dashed var(--ink); }
+.wt-sw-open { width: 16px; height: 12px; border-radius: 3px; background: linear-gradient(to top, color-mix(in srgb, var(--s1) 35%, transparent), transparent); border-bottom: 1px solid var(--s1); }
+.cx-low-dot { fill: var(--s1); pointer-events: none; }
+.cx-band { fill: var(--s1); fill-opacity: .22; }
+.cx-edge { fill: none; stroke: var(--s1); stroke-width: 1.5; stroke-linejoin: round; }
+.cx-mid { fill: none; stroke: var(--ink); stroke-width: 2; stroke-dasharray: 6 5; stroke-linejoin: round; }
+.cx-mid-dot { fill: var(--bg); stroke: var(--ink); stroke-width: 2; pointer-events: none; }
 .wt-sw-line { width: 18px; height: 2px; background: var(--s4); position: relative; }
 .wt-sw-line::after { content: ""; position: absolute; left: 5px; top: -4px; width: 8px; height: 8px; border-radius: 50%; background: var(--s4); }
 .wt-sw-col { width: 7px; height: 12px; border-radius: 2px 2px 0 0; }
@@ -2943,3 +2956,134 @@ tr.lost-head td { padding-top: 14px; }
 .profile-period a, .profile-wealth-note a, .profile-coverage a, .profile-details a, .explore-notice a { text-decoration: underline; }
 /* Accessibility: "Show more" button text meets 4.5:1 on its background (WCAG 1.4.3) */
 .hc-more .hero-secondary { color: var(--ink); }
+
+/* Parties page (#parties, since Dec. 24, 2026; public/parties.js): Democrats and Republicans side by side. Text uses the site's fonts. */
+.pt .pt-who{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 18px;color:var(--muted);font-size:.9rem}
+.pt-wrap{overflow:visible}
+.pt-table{width:100%;border-collapse:collapse;table-layout:fixed}
+.pt-table .pt-c0{width:34%}
+.pt-table thead th{position:sticky;top:0;background:var(--surface);padding:12px;text-align:left;font-family:var(--font-display);font-size:1.05rem;border-bottom:2px solid var(--line-2)}
+.pt-table thead th.pt-d{color:var(--dem)}.pt-table thead th.pt-r{color:var(--rep)}
+.pt-table thead th small{display:block;font-family:var(--font-body);font-weight:600;color:var(--muted);font-size:.78rem}
+.pt-table tr.pt-sec th{text-align:left;padding:26px 12px 10px;border-top:4px solid var(--muted);font-family:var(--font-display);font-size:1.15rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line-2);background:transparent}
+.pt-table tbody th[scope=row]{text-align:left;font-weight:600;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top;font-family:var(--font-body)}
+.pt-table tbody th small{display:block;font-weight:400;color:var(--muted);font-size:.76rem;line-height:1.35;margin-top:2px}
+.pt-table td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top;font-variant-numeric:tabular-nums}
+.pt-table td b{font-size:1.08rem}.pt-table td span{color:var(--muted);font-size:.84rem}
+.pt-table td em{font-style:normal;font-size:.7rem;font-weight:700;color:var(--warn);border:1px solid currentColor;border-radius:999px;padding:0 6px;margin-left:4px;white-space:nowrap}
+.pt-table td .pt-unk{color:var(--muted)}
+.pt-bar{display:block;height:5px;border-radius:3px;margin-top:6px;min-width:2px}.pt-bar.d{background:var(--dem)}.pt-bar.r{background:var(--rep)}
+.pt-note{margin:22px 0 0;padding:16px 18px;border:1px solid var(--line-2);border-radius:12px;background:var(--surface);color:var(--ink-2);font-size:.88rem;line-height:1.5}
+.pt-note ul{margin:6px 0 0;padding-left:18px}.pt-note .pt-asof{display:block;margin-top:8px;color:var(--muted);font-size:.8rem}
+@media (max-width:640px){
+  .pt-table thead th{font-size:.95rem;padding:10px 6px}.pt-table td,.pt-table tbody th[scope=row]{padding:9px 6px}
+  .pt-table tbody th[scope=row]{font-size:.86rem}.pt-table .pt-c0{width:32%}.pt-table td b{font-size:.98rem}.pt-table td span{display:block}
+  .pt-table tr.pt-racerow th small{display:none}
+}
+/* Parties page: the open/close spread graphs under the Ideology and Age rows. */
+.pt-table tr.pt-dist td{padding:0 12px 12px;border-bottom:1px solid var(--line)}
+.pt-dist summary{cursor:pointer;color:var(--ink-2);font-weight:700;font-size:.86rem;padding:8px 0;list-style:none}
+.pt-dist summary::-webkit-details-marker{display:none}
+.pt-dist summary::before{content:"+";display:inline-grid;place-items:center;width:20px;height:20px;margin-right:8px;border-radius:50%;background:var(--surface-2);color:var(--ink)}
+.pt-dist details[open] summary::before{content:"−"}
+.pt-dist summary:hover{color:var(--ink)}
+.pt-hcols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding:6px 0 4px}
+.pt-hnote{margin:10px 0 0;color:var(--muted);font-size:.78rem}
+/* Parties page: labeled bars (net worth bands, stock counts, months). */
+/* Parties page: racial makeup as numbers, pies in the tab below; and the bar slots stay flex boxes inside table cells. */
+.pt-rnums{list-style:none;margin:0;padding:0}
+.pt-rnums li{display:grid;grid-template-columns:minmax(0,1fr) auto 2.6rem;gap:8px;align-items:baseline;padding:3px 0}
+.pt-rnums li+li{border-top:1px solid var(--line)}
+.pt-table td .pt-rnums span{display:block;color:var(--ink-2);font-size:.88rem}
+.pt-rnums b{font-size:.95rem}.pt-table td .pt-rnums em{border:0;margin:0;padding:0;font-size:.85rem;font-weight:400;color:var(--muted);text-align:right}
+@media (max-width:640px){.pt-table td .pt-rnums span{font-size:.74rem}.pt-rnums li{grid-template-columns:minmax(0,1fr) auto;gap:4px}.pt-table td .pt-rnums em{display:none}.pt-table td .pt-rnums b{font-size:.82rem}}
+@media (max-width:640px){.pt-table tr.pt-sec th{font-size:1rem;padding:20px 6px 8px}}
+/* Parties page: the dotted average line across the monthly trades graph. */
+/* Parties page: the graphs in the open/close tabs (Dec. 24, 2026 redesign): one chart shape per row. */
+.pt-dist td .pt-hcols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding:6px 0 4px}
+.pt-hcap{margin:8px 0 0;color:var(--muted);font-size:.8rem;overflow-wrap:anywhere}
+.pt-sv{width:100%;height:auto;display:block;font-family:var(--font-body)}
+.pt-leg{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;color:var(--ink-2);font-size:.82rem}
+.pt-dist td .pt-leg span{display:inline-flex;align-items:center;gap:6px;color:var(--ink-2);font-size:.82rem}.pt-leg i{width:11px;height:11px;border-radius:3px;display:inline-block}
+.pt-pyr{width:100%}.pt-pr{display:grid;grid-template-columns:1fr 64px 1fr;align-items:center;gap:8px;margin:3px 0}
+.pt-dist td .pt-pr em{font-style:normal;text-align:center;color:var(--muted);font-size:.8rem;font-weight:400;border:0;padding:0;margin:0}
+.pt-ph{font-weight:700;margin-bottom:6px}.pt-dist td .pt-ph span{font-size:.95rem;color:inherit}.pt-ph span:first-child{text-align:right}
+.pt-dist td .pt-pl{display:flex;align-items:center;justify-content:flex-end;gap:6px;height:18px;color:var(--ink-2)}.pt-pl.r{justify-content:flex-start}
+.pt-pl i{display:block;height:100%;min-width:2px}.pt-pl:not(.r) i{border-radius:3px 0 0 3px}.pt-pl.r i{border-radius:0 3px 3px 0}.pt-pl b{font-size:.74rem;color:var(--ink-2);font-weight:600}
+.pt-sr{display:flex;align-items:center;gap:14px;margin:10px 0 4px}.pt-dist td .pt-sn{width:110px;flex:none;font-weight:700;font-size:.95rem}
+.pt-sbar{flex:1;display:flex;height:46px;gap:2px;min-width:0}.pt-sg{display:flex;flex-direction:column;justify-content:center;align-items:center;border-radius:4px;min-width:0;overflow:hidden}.pt-sg b{font-size:.95rem}.pt-sg small{font-size:.7rem;opacity:.8}
+.pt-top{margin:0 0 12px 124px;color:var(--muted);font-size:.8rem}
+.pt-wf2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}.pt-wf2 h3{margin:0 0 8px;font-size:1rem}.pt-wf2 h3 small{color:var(--muted);font-weight:400}
+.pt-wf{display:grid;grid-template-columns:repeat(20,1fr);gap:3px}.pt-wf i{aspect-ratio:1;border-radius:2px;display:block}
+.pt-bxs{max-width:900px}.pt-br{display:grid;grid-template-columns:110px 1fr 34px;align-items:center;gap:10px;margin:6px 0}
+.pt-bt{position:relative;height:22px;background:var(--surface-2);border-radius:4px}.pt-bt i{position:absolute;display:block}
+.pt-bt .wh{top:10px;height:2px;opacity:.7}.pt-bt .bb{top:4px;height:14px;border-radius:3px;opacity:.9}.pt-bt .bm{top:1px;width:3px;height:20px;background:#fff;border-radius:2px;margin-left:-1px}
+.pt-br b{text-align:right}.pt-bax{display:flex;justify-content:space-between;margin:2px 44px 0 120px}.pt-dist td .pt-bax span{font-size:.72rem;color:var(--muted)}
+.pt-dn{text-align:center}.pt-ring{width:170px;height:170px;border-radius:50%;margin:4px auto;position:relative;display:grid;place-items:center}
+.pt-ring::after{content:"";position:absolute;inset:34px;border-radius:50%;background:var(--surface)}.pt-ring div{position:relative;z-index:1;text-align:center}.pt-ring b{display:block;font-size:1.6rem;font-family:var(--font-display)}.pt-dist td .pt-ring small{color:var(--muted);font-size:.8rem}
+@media (max-width:640px){
+  .pt-dist td .pt-hcols{gap:10px}.pt-wf2{grid-template-columns:1fr;gap:18px}.pt-dist td .pt-sn{width:78px;font-size:.8rem}.pt-top{margin-left:0}.pt-sg small{display:none}
+  .pt-br{grid-template-columns:78px 1fr 28px}.pt-bax{margin-left:88px;margin-right:38px}.pt-pr{grid-template-columns:1fr 50px 1fr}.pt-ring{width:130px;height:130px}.pt-ring::after{inset:28px}.pt-ring b{font-size:1.25rem}
+}
+/* Parties page: a bolder line above each section, and row titles a step below the section names (1.15rem). */
+.pt-table tr.pt-sec th{border-top:4px solid var(--muted)}
+.pt-table tbody th[scope=row]{font-size:1rem;letter-spacing:.06em}
+.pt-table tbody th[scope=row] small{font-size:.76rem;letter-spacing:normal}
+@media (max-width:640px){.pt-table tbody th[scope=row]{font-size:.9rem}.pt-table tbody th[scope=row] small{font-size:.7rem}}
+/* Parties page: hover tooltips on the graphs. */
+.pt-tip{position:fixed;z-index:50;max-width:min(320px,calc(100vw - 16px));padding:8px 11px;border-radius:8px;background:var(--surface-2);border:1px solid var(--line-2);color:var(--ink);font-size:.84rem;line-height:1.35;box-shadow:0 6px 24px rgba(0,0,0,.45);pointer-events:none}
+.pt-tip[hidden]{display:none}
+.pt-hit{fill:transparent}.pt-hit:hover{fill:rgba(255,255,255,.07)}
+[data-tip]{cursor:default}.pt-sg:hover,.pt-bt:hover{filter:brightness(1.15)}.pt-pr[data-tip]:hover{background:rgba(255,255,255,.05)}.pt-wf i:hover{outline:2px solid var(--ink);outline-offset:-1px}
+.pt-pr:focus-visible,.pt-sg:focus-visible,.pt-bt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.pt-ring{cursor:crosshair}
+/* Parties page: the net worth Q-Q plot. */
+.pt-dist .pt-qqh{margin:22px 0 4px;font-family:var(--font-display);font-size:1rem}
+.pt-dist svg.pt-qq{display:block;width:100%;max-width:460px;height:auto;margin:6px auto}
+.pt-dist svg.pt-qq circle:hover,.pt-dist svg.pt-qq circle:focus-visible{r:7;outline:none}
+.pt-dist .pt-qqn{font-size:.84rem;color:var(--ink-2);margin:4px 0 0}
+/* Parties page: standing box plots with a dot for each member. */
+.pt-dist svg.pt-bp{display:block;width:100%;max-width:520px;height:auto;margin:6px auto}
+.pt-dist svg.pt-bp circle{transition:r .1s}.pt-dist svg.pt-bp circle:hover,.pt-dist svg.pt-bp circle:focus-visible{r:6;outline:none;fill-opacity:1}
+.pt-dist .pt-leg i[style*="transparent"]{border:2px solid var(--ink-2);border-radius:50%;background:transparent!important}
+/* Parties page: only the column header sticks; the row and section titles scroll with their rows. Section titles carry an icon. */
+.pt-table tbody th{position:static}
+.pt-table thead th{z-index:3}
+.pt-table tr.pt-sec th .pt-sec-ic{display:inline-block;margin-right:.55em;font-size:1.05em;letter-spacing:0;text-transform:none;filter:none}
+/* Parties page: row titles and their notes in normal capitalization, titles bold; section titles keep their capitals. */
+.pt-table tbody th[scope=row]{text-transform:none;letter-spacing:0;font-weight:700;color:var(--ink)}
+.pt-table tbody th[scope=row] small{text-transform:none;letter-spacing:0;font-weight:400;color:var(--muted);font-size:.84rem}
+@media (max-width:640px){.pt-table tbody th[scope=row] small{font-size:.78rem}}
+/* Parties page: the chamber filter. */
+.pt-filter{display:inline-flex;align-items:center;gap:6px;margin:14px 0 10px;padding:4px;border:1px solid var(--line-2);border-radius:999px;background:var(--surface)}
+.pt-filter span{padding:0 8px 0 10px;color:var(--muted);font-size:.86rem}
+.pt-filter button{font:inherit;font-weight:700;font-size:.92rem;padding:7px 16px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);cursor:pointer}
+.pt-filter button:hover{color:var(--ink)}
+.pt-filter button[aria-checked=true]{background:var(--ink);color:var(--bg)}
+.pt-filter button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Trade hover card (Days from trade to disclosure): a tag, the full name, the days as the headline, then the facts in rows. */
+.tooltip.tip-trade{width:320px;font-size:.84rem;line-height:1.35}
+.tip-trade .tc-hd{padding:11px 14px 10px}
+.tip-trade .nt-top{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.tip-trade .nt-chip{display:inline-flex;align-items:center;gap:6px;font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px 2px 7px;border-radius:999px;border:1px solid currentColor}
+.tip-trade .nt-chip::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.tip-trade .nt-chip.late{color:var(--crit)}.tip-trade .nt-chip.ok{color:var(--good)}
+.tip-trade .nt-tk{font-size:.72rem;font-weight:700;letter-spacing:.05em;color:var(--muted)}
+.tip-trade .tc-nm{font-family:var(--font-display);font-size:.9rem;line-height:1.25;color:var(--ink)}
+.tip-trade .nt-big{display:flex;align-items:baseline;gap:6px;padding:9px 14px 10px;border-top:1px solid var(--line-2);background:var(--surface-2)}
+.tip-trade .nt-big b{white-space:nowrap;font-family:var(--font-display);font-size:1.25rem;line-height:1;font-variant-numeric:tabular-nums}
+.tip-trade .nt-big span{color:var(--ink-2);font-size:.82rem}
+.tip-trade .nt-big.late b{color:var(--crit)}.tip-trade .nt-big.ok b{color:var(--good)}
+.tip-trade .tc-rows{border-top:1px solid var(--line-2)}
+.tip-trade .nt-r{display:flex;justify-content:space-between;gap:14px;padding:6px 14px;border-bottom:1px solid var(--line-2)}.tip-trade .nt-r:last-child{border-bottom:0}
+.tip-trade .nt-k{font-size:.66rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);padding-top:2px;white-space:nowrap}
+.tip-trade .nt-v{text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+
+/* Plain hover text as a card (fillTipText): a bold title, then one line per fact. Short hovers stay short. */
+.tooltip.tip-lines,.pt-tip.tip-lines{background:var(--surface,#1c2128);color:var(--ink);border:1px solid var(--line-2);border-radius:10px;box-shadow:0 12px 32px rgba(0,0,0,.45);padding:9px 12px 10px;white-space:normal;font-size:.84rem;line-height:1.35;max-width:min(320px,calc(100vw - 20px))}
+.tip-lines .tt-t{font-family:var(--font-display);font-weight:700;font-size:.9rem;line-height:1.25;color:var(--ink)}
+.tip-lines .tt-t+.tt-l{margin-top:5px;padding-top:5px;border-top:1px solid var(--line-2)}
+.tip-lines .tt-l{color:var(--ink-2);font-size:.82rem}.tip-lines .tt-l+.tt-l{margin-top:2px}.tip-lines .tt-t:only-child{font-weight:600}
+
+.tip-lines .tt-l b{color:var(--ink);font-weight:700}

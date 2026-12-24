@@ -600,6 +600,7 @@ function route(){
   else if(m[1]==='latest'){import('./ticker.js').then(t=>t.renderLatest(app,{research:window.DATA,log:window.SCOREMIGRATIONS,ratings:window.GROUP_RATINGS,news:window.NEWS,people:t.pagePeople(window)}));}
   // (the Tiers tab became Career Totals: its old links open it)
   else if(m[1]==='tiers'){history.replaceState(null,'',`#career${m[2]?`-${m[2]}`:''}`);renderCareer(m[2]);}
+  else if(m[1]==='parties'){import('./parties.js').then(t=>t.renderParties(app));}
   else if(m[1]==='compare'){if(m[2])cmpCh=m[2]==='house'?'H':'S';renderCompare();}
   else if(m[1]==='method'){renderMethod();if(m[2]){const t=document.getElementById('method-'+m[2]);if(t){openTo(t);setTimeout(()=>t.scrollIntoView({block:'start'}),0);}}}
   // The trust pages (public/trust-pages.js, since Dec. 16, 2026).
@@ -740,9 +741,15 @@ function miniOutside(s,bare,live){
     <div class="hc-mx" aria-hidden="true">${months.map(m=>`<span>${MON[+m.slice(5,7)-1]}</span>`).join('')}</div>
     <div class="hc-ms"><span><i class="sw" style="background:var(--s3)"></i>${fw}</span><span><i class="sw" style="background:var(--s2)"></i>${aw}</span><span><i class="hc-ln"></i>ratio, right scale</span><span>tallest bar ${fmt$(max)}</span></div></div>`;
 }
-// A titled section of a home card: the money scores with what their disclosures show ("Dark Money Affiliated Scores"),
+// A titled section of a home card: the money scores with what their disclosures show ("Special Interest Affiliated"),
 // then the others ("Other Scores").
 const hcHead=(icon,cls,title,sub)=>`<div class="hc-sh"><h3><i class="${cls}" aria-hidden="true">${icon}</i>${title}</h3><p>${sub}</p></div>`;
+// A small flag of the person's state (or territory, or the U.S. flag for the president) in the top right of a home card.
+const FLAG_NAMES={US:'United States',DC:'District of Columbia',PR:'Puerto Rico',GU:'Guam',VI:'U.S. Virgin Islands',AS:'American Samoa',MP:'Northern Mariana Islands'};
+function stateFlag(s){
+  const code=String(s.state||'').toUpperCase(),name=FLAG_NAMES[code]||STATE_NAMES[code];
+  return name?`<img class="hc-flag" src="/flags/${code}.webp" alt="${esc(name)} flag" title="${esc(name)}" width="30" height="20" loading="lazy" decoding="async">`:'';
+}
 function homeCard(s){
   const c=s.camp, o=s.out, it=ideoText(s), race=raceOf(s), riv=rivalsOf(s), res=personResult(s);
   const ideo=s.cand&&!s.ideo&&s.ideoKind!=='former_text'&&s.ideoKind!=='state'?`No voting score · ${REC_LABEL[s.recordType]||it.short}`:it.short;
@@ -752,16 +759,17 @@ function homeCard(s){
       <div class="row" style="gap:5px"><span class="chip ${s.party}">${s.party} · ${esc(seatLabel(s))}</span><span class="${chipCls(s)}">${chipCh(s)}</span>${res?`<span title="${esc(res.text)}">${resultChip(res.o)}</span>`:''}</div>
       <div class="name">${esc(s.name)}</div><div class="hc-sub">${esc(sub)}</div></div></div>
     <div class="hc-ideo">${esc(ideo)}</div>
-    ${hcHead('$','mi','Dark Money Affiliated Scores','Three A–F grades on money and influence')}
+    ${hcHead('$','mi','Special Interest Affiliated','Three A–F grades on money and influence')}
     ${sixTiles(s,true,MONEY_SCORES)}
     ${hcHead('✓','rc','Other Scores','The Ideology lean and two A–F grades from the voting record and promises')}
     ${sixTiles(s,true,OTHER_SCORES)}
     ${hcHead('◆','wl','Wealth','What their own disclosures show they own and trade')}
     <div class="hc-live" data-wealth="${s.id}">${wealthTiles(s,undefined)}</div>
     <div class="hc-ft"><span>${race?esc(race.label):''}</span><span class="hc-vs">${riv.length?'vs. '+esc(riv.map(x=>x.short).join(', ')):'No profiled opponent'}</span></div>
+    ${stateFlag(s)}
   </article>`;
 }
-// The featured card (the president): the same Dark Money Affiliated Scores, Other Scores and Wealth as the others. Not being on the
+// The featured card (the president): the same Special Interest Affiliated, Other Scores and Wealth as the others. Not being on the
 // 2026 ballot, there is no reviewed race money, so the money comes from the daily FEC refresh of the committee that
 // still files (filled in by fillFeatured).
 function featuredCard(s){
@@ -770,13 +778,14 @@ function featuredCard(s){
       <div class="row" style="gap:5px"><span class="chip ${s.party}">${s.party} · ${esc(seatLabel(s))}</span><span class="${chipCls(s)}">${chipCh(s)}</span></div>
       <div class="name">${esc(s.name)}</div><div class="hc-sub">${esc(s.term)}</div></div></div>
     <div class="hc-ideo">${esc(REC_SHORT[s.recordType]||'')} · ${esc(s.seat)}</div>
-    ${hcHead('$','mi','Dark Money Affiliated Scores','Three A–F grades on money and influence')}
+    ${hcHead('$','mi','Special Interest Affiliated','Three A–F grades on money and influence')}
     ${sixTiles(s,true,MONEY_SCORES)}
     ${hcHead('✓','rc','Other Scores','The Ideology lean and two A–F grades from the voting record and promises')}
     ${sixTiles(s,true,OTHER_SCORES)}
     ${hcHead('◆','wl','Wealth','What their own disclosures show they own and trade')}
     <div class="hc-live" data-wealth="${s.id}">${wealthTiles(s,undefined)}</div>
     <div class="hc-ft"><span>Not on the 2026 ballot</span><span class="hc-vs">Open profile →</span></div>
+    ${stateFlag(s)}
   </article>`;
 }
 // p is the person's refreshed records (/api/profile), null while loading, or false when the refresh is unreachable.
@@ -1449,7 +1458,7 @@ function renderGraded(){
   host.addEventListener('input',e=>{const f=e.target.closest('input[data-cfilter]');if(f){coverState={...coverState,q:f.value,all:false};draw('input[data-cfilter="q"]');const i=host.querySelector('input[data-cfilter="q"]');if(i)i.setSelectionRange(i.value.length,i.value.length);}});
   draw();
   let fin=null,cards=null;
-  Promise.all([officialData(financeExplorerModel()).catch(()=>null),loadCards()]).then(([j,c])=>{fin=j;cards=c;}).catch(()=>{}).finally(()=>{if(!host.isConnected||location.hash!==hash)return;loading=false;rows=rankRows(fin,cards);draw();});
+  Promise.all([officialData(financeExplorerModel()).catch(()=>null),loadCards()]).then(([j,c])=>{fin=j;cards=c;}).catch(()=>{}).finally(()=>{if(!host.isConnected||location.hash!==hash)return;loading=false;rows=rankRows(fin,cards);window.__civicRanks={withRecords:!!fin,rows};draw();});
 }
 function renderRankings(){
   app.innerHTML=`<section class="rk" id="rk-scores"></section><div id="rk-money"></div>`;
@@ -1463,7 +1472,7 @@ function renderRankings(){
   host.addEventListener('change',e=>{const f=e.target.closest('[data-filter]');if(f){rankState={...rankState,[f.dataset.filter]:f.value,open:{}};draw();}});
   draw();
   let cards=null;
-  Promise.all([officialData(financeExplorerModel()).catch(()=>null),loadCards()]).then(([j,c])=>{fin=j;cards=c;}).catch(()=>{}).finally(()=>{if(!host.isConnected||location.hash!==hash)return;loading=false;rows=rankRows(fin,cards);draw();});
+  Promise.all([officialData(financeExplorerModel()).catch(()=>null),loadCards()]).then(([j,c])=>{fin=j;cards=c;}).catch(()=>{}).finally(()=>{if(!host.isConnected||location.hash!==hash)return;loading=false;rows=rankRows(fin,cards);window.__civicRanks={withRecords:!!fin,rows};draw();});
   mountRankings($('#rk-money'),{...financeExplorerModel(),embedded:true});
 }
 function profileLocation(view){
@@ -2332,11 +2341,14 @@ function wealthTimelineHTML(s,d,tl){
     ${tile(`Individual stocks held${L?` (${L.year})`:''}`,st==null?'Not readable':st.count===0?'None':`about ${fmt$(st.value)}${st.open?'+':''}`,st?.count?`${st.count} stock${st.count===1?'':'s'} or option${st.count===1?'':'s'}`:st?.count===0?'no individual stocks on the report':'its stock values can\'t be read')}
     ${tile(c.trades?`Stock trades since ${tl.trades[0].year}`:'Stock trades',String(c.trades),`${c.buys} buys, ${c.sells} sells${c.late?` · ${c.late} reported late`:''}`)}</div>`;
   const sw=(cls,label)=>`<span><i class="${cls}"></i>${label}</span>`;
+  // The caption says only what the chart draws: a dashed middle only where a report gives both ends, a fade only where one has no top.
+  const worthCaption=t=>{const ok=y=>y.worth&&!y.worth.unreadable&&y.worth.low!=null;const open=t.years.some(y=>ok(y)&&y.worth.high==null),mid=t.years.some(y=>ok(y)&&y.worth.high!=null);
+    return 'Each year is the lowest to the highest value the report allows.'+(open?' Where a report has no upper limit ("or more"), the shading fades out toward the top.':'')+(mid?' The dashed line is the middle of a range, our estimate, not a number they reported; it is drawn only where a report gives both ends.':'');};
   const rows=tl.years.map(y=>{const w=y.worth,h=w?.stocks;return [String(y.year),!w?'No report':w.unreadable?'Filed on paper':esc(rangeText(w,fmt$)),!w||w.unreadable||h==null?'—':h.count===0?'None':`${fmt$(h.value)}${h.open?'+':''}`,
     y.bought.n?`${fmt$(y.bought.mid)} (${y.bought.n})`:'—',y.sold.n?`${fmt$(y.sold.mid)} (${y.sold.n})`:'—'];});
   return `${head}<p class="small">From their annual financial disclosures and stock trade reports, ${tl.from}–${tl.to}. Every value on the forms is a range.${why?` <b>Not complete:</b> ${esc(why)}.`:''}</p>${stats}
     <div class="wt-pair">
-      <div class="wt-panel"><h5>Net worth</h5><p class="small muted">Each bar runs from the lowest to the highest value the report allows.</p><div class="wt-axes">${sw('wt-sw-bar','Net worth')}</div><div class="cx-plot" id="wt-worth"></div></div>
+      <div class="wt-panel"><h5>Net worth</h5><p class="small muted">${esc(worthCaption(tl))}</p><div class="wt-axes">${sw('wt-sw-band','Range the report allows')}${tl.years.some(y=>y.worth&&!y.worth.unreadable&&y.worth.low!=null&&y.worth.high==null)?sw('wt-sw-open','No upper limit'):''}${tl.years.some(y=>y.worth&&!y.worth.unreadable&&y.worth.low!=null&&y.worth.high!=null)?sw('wt-sw-mid','Middle of the range (our estimate)'):''}</div><div class="cx-plot" id="wt-worth"></div></div>
       <div class="wt-panel"><h5>Stocks held, and buys and sells</h5><p class="small muted">The line is the value of their individual stocks; the columns, how much they bought and sold that year.</p><div class="wt-axes">${sw('wt-sw-line','Stocks held · left axis')}<span><i class="wt-sw-col buy"></i>Bought <i class="wt-sw-col sell"></i>Sold · per year, right axis</span></div><div class="cx-plot" id="wt-stocks"></div></div>
     </div>
     <div class="wt-panel wt-strip"><h5>Every trade</h5><div class="wt-axes">${sw('wt-sw-dot buy','Buy')}${sw('wt-sw-dot sell','Sell')}${sw('wt-sw-ring','Reported late or never')}<span class="muted">Dot size: $1K–15K · $15K–50K · over $50K</span></div><div class="cx-plot" id="wt-strip"></div></div>
@@ -3504,7 +3516,7 @@ function ballotLine(s){
   return res?.decided?`Not running in 2026 · ${name} won the seat`:'Not running in 2026 · the race for the seat is not called yet';
 }
 const BASIC_GRADE={match:'No reviewed record of their votes and statements on the site\'s issues yet.',prom:'No statements checked against the record yet.',
-  eth:'No cases reviewed yet. Leads from official records are on the Integrity tab.',pvp:'No scored votes or sponsorships reviewed yet.'};
+  eth:'No cases reviewed yet. Leads from official records are on the Ethics Record tab.',pvp:'No scored votes or sponsorships reviewed yet.'};
 // A basic profile's tiles: Ideology, Effectiveness and Working Families First from official records alone (their positions on the coded
 // roll calls, their attendance and bills); Trustworthy, Big Money Independence and Ethics Record wait on reviewed research.
 function basicReport(s,links){return sixTiles(s,links);}
@@ -3527,13 +3539,14 @@ function basicCard(s){
       <div class="row" style="gap:5px"><span class="chip ${s.party}">${s.party} · ${esc(s.chamber==='H'?s.seat:s.state)}</span>${s.elect?`<span class="chip ch elect">${electLabel('H')}</span>${(r=>r?`<span title="${esc(r.text)}">${resultChip(r.o)}</span>`:'')(personResult(s))}`:`<span class="chip ch">${s.chamber==='H'?'House':'Senate'}</span>`}</div>
       <div class="name">${esc(s.name)}</div><div class="hc-sub">${esc(s.elect?[s.how||'Elected Nov. 3, 2026',`takes office ${fmtDate(s.takesOffice||'2027-01-03')}`].join(' · '):`In the ${s.chamber==='H'?'House':'Senate'} since ${String(s.since).slice(0,4)} · ${electionNote(s)||`Next election ${s.nextElection}`}`)}</div></div></div>
     <div class="hc-ideo">${esc(s.ideo?ideoText(s).short:'No voting score yet')}</div>
-    ${hcHead('$','mi','Dark Money Affiliated Scores','Three A–F grades on money and influence')}
+    ${hcHead('$','mi','Special Interest Affiliated','Three A–F grades on money and influence')}
     ${sixTiles(s,true,MONEY_SCORES)}
     ${hcHead('✓','rc','Other Scores','The Ideology lean and two A–F grades from the voting record and promises')}
     ${sixTiles(s,true,OTHER_SCORES)}
     ${hcHead('◆','wl','Wealth','What their own disclosures show they own and trade')}
     <div class="hc-live" data-wealth="${s.id}">${wealthTiles(s,undefined)}</div>
     <div class="hc-ft"><span>${esc(ballotLine(s))}</span><span class="hc-vs">Basic profile →</span></div>
+    ${stateFlag(s)}
   </article>`;
 }
 async function fillBasic(root=document){
@@ -3771,7 +3784,7 @@ function ovEthicsCard(s){
   const body=list.length?`<ul class="ov-eths">${list.map(e=>{const [lab,cls]=ETH_TAG[e.status]||[e.type,'ghost'];return `<li class="ov-eth"><span class="chip ${cls}">${esc(lab)}</span><b>${esc(e.title)}</b> <span class="mono muted">${esc(e.date)}</span><div class="small muted ov-clamp" style="margin-top:4px">${esc(e.outcome)}</div></li>`}).join('')}</ul>
     ${points([['Allegation','A formal complaint or accusation that no official body has resolved yet. It counts like an open investigation.'],['Investigation',`A formal inquiry, lawsuit or case, still open or ended without a finding against ${esc(s.short)}.`],['Confirmed finding',`A court, agency or ethics body found a violation or issued a penalty, or ${esc(s.short)} admitted it.`],['Context','Reported, but no one has formally accused them of breaking a rule. Shown, not scored.']],'small')}`
     :`<p class="small" style="margin:8px 0 0">No documented violations, penalties or findings located in the sources checked.</p>`;
-  return ovCard('Integrity','Legal & ethics records',`${list.length?`${list.length} item${list.length===1?'':'s'}, most certain first`:'Sources checked'}`,body,`<a href="#${s.id}-integrity">Details and sources in Integrity →</a>`,'ov-top-align');
+  return ovCard('Ethics Record','Legal & ethics records',`${list.length?`${list.length} item${list.length===1?'':'s'}, most certain first`:'Sources checked'}`,body,`<a href="#${s.id}-integrity">Details and sources in Ethics Record →</a>`,'ov-top-align');
 }
 // The ethics card, with a line for the net-worth range from the member's latest annual disclosure (filled from the refresh).
 function ovEthics(s){
@@ -5939,6 +5952,7 @@ function methodTree(root){
 })();
 function bindTips(root){
   root.querySelectorAll('[data-tip]').forEach(el=>{
+    if(el.closest('.pt'))return;
     if(el.dataset.tipBound)return;el.dataset.tipBound='1';
     el.addEventListener('mouseenter',()=>{fillTip(tip,el);tip.classList.add('show');});
     el.addEventListener('mousemove',e=>{const x=Math.max(10,Math.min(e.clientX+12,window.innerWidth-370));tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px';});

@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "scalise",
  "name": "Steve Scalise",
- "built": "2026-12-23",
+ "built": "2026-12-24",
  "claims": [
   {
    "claim": "Joe Biden removed White House press credentials from over 400 journalists",
@@ -53,11 +53,11 @@
    "url": "https://politifact.com/factchecks/2020/aug/31/steve-scalise/house-republicans-video-manipulates-activists-comp/"
   },
   {
-   "claim": "\"Wages (are) rising the fastest for lower income levels.\"",
+   "claim": "\"Joe Biden has embraced the left’s insane mission to defund (the police).\"",
    "claimant": "Steve Scalise",
    "date": "2020-08-25",
    "publisher": "PolitiFact",
-   "rating": "No evidence",
+   "rating": "False",
    "url": "https://politifact.com/article/2020/aug/25/fact-checking-night-1-2020-rnc/"
   },
   {

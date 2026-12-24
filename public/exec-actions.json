@@ -1,6 +1,6 @@
 {
  "about": "What a president's signatures, vetoes and the White House's formal positions add to the scores (approved rules, Dec. 15, 2026): \"scored\" the signed or vetoed bills Working Families First scores, \"statements\" the White House's positions on those bills, \"ideology\" the items on the bills coded to alignment questions. From the bill index (GovInfo) and scripts/exec-statements.mjs. Written by scripts/exec-actions.mjs every day.",
- "built": "2026-12-23",
+ "built": "2026-12-24",
  "people": {
   "trump": {
    "scored": [
@@ -295,16 +295,6 @@
     },
     {
      "question": "tariffs",
-     "bill": "proc-11059",
-     "kind": "signed",
-     "date": "2026-08-26",
-     "side": 1,
-     "title": "Further Ensuring Affordable Beef for the American Consumer",
-     "law": null,
-     "url": "https://www.federalregister.gov/documents/2026/08/31/2026-17842/further-ensuring-affordable-beef-for-the-american-consumer"
-    },
-    {
-     "question": "tariffs",
      "bill": "proc-11055",
      "kind": "signed",
      "date": "2026-08-13",
@@ -332,26 +322,6 @@
      "title": "Continuing To Protect the Meaning and Value of American Citizenship",
      "law": null,
      "url": "https://www.federalregister.gov/documents/2026/08/11/2026-16403/continuing-to-protect-the-meaning-and-value-of-american-citizenship"
-    },
-    {
-     "question": "tariffs",
-     "bill": "proc-11052",
-     "kind": "signed",
-     "date": "2026-08-06",
-     "side": 0,
-     "title": "Adjusting Imports of Polysilicon and Its Derivatives Into the United States",
-     "law": null,
-     "url": "https://www.federalregister.gov/documents/2026/08/11/2026-16400/adjusting-imports-of-polysilicon-and-its-derivatives-into-the-united-states"
-    },
-    {
-     "question": "tariffs",
-     "bill": "proc-11051",
-     "kind": "signed",
-     "date": "2026-07-31",
-     "side": 0,
-     "title": "To Facilitate Positive Adjustment to Competition From Imports of Quartz Surface Products",
-     "law": null,
-     "url": "https://www.federalregister.gov/documents/2026/08/05/2026-15975/to-facilitate-positive-adjustment-to-competition-from-imports-of-quartz-surface-products"
     },
     {
      "question": "war-powers",

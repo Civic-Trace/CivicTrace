@@ -1,16 +1,62 @@
 {
  "about": "Commitments found in collected statements, linked to the bill each is about and what the person did on it, waiting for review (npm run promises:review). Nothing here counts on the site until it is reviewed. From scripts/find-promises.mjs.",
- "built": "2026-12-23",
+ "built": "2026-12-24",
  "since": 2016,
  "counts": {
-  "statements": 132219,
-  "commitments": 9196,
-  "linked": 564,
+  "statements": 146816,
+  "commitments": 10072,
+  "linked": 587,
   "onFile": 28,
-  "decided": 355,
-  "queued": 181
+  "decided": 394,
+  "queued": 165
  },
  "items": [
+  {
+   "id": "courtney|119-hr-2102|support",
+   "person": "courtney",
+   "bill": "119-hr-2102",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Ahead of Veterans Day, Rep. Joe Courtney Calls for Passage of the Major Richard Star Act",
+    "date": "2026-11-09",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: Ahead of Veterans Day, Rep. Joe Courtney Calls for Passage of the Major Richard Star Act",
+     "u": "https://www.youtube.com/watch?v=6QsgdFjNInw"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "119-hr-2102",
+     "date": "2026-11-12",
+     "question": "On Passage",
+     "what": "Major Richard Star Act",
+     "measure": "H.R. 2102",
+     "chamber": "H",
+     "congress": 119,
+     "session": 2,
+     "number": 323,
+     "url": "https://clerk.house.gov/Votes/2026323",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (passage, Nov 12, 2026), as the statement said they would."
+   },
+   "flags": [],
+   "confidence": "high",
+   "also": [],
+   "name": "Joe Courtney",
+   "measure": "H.R. 2102",
+   "title": "Major Richard Star Act"
+  },
   {
    "id": "hassan|119-hr-1|support",
    "person": "hassan",
@@ -158,18 +204,18 @@
    "title": "One Big Beautiful Bill Act"
   },
   {
-   "id": "arrington|119-hr-1|support",
-   "person": "arrington",
-   "bill": "119-hr-1",
+   "id": "djoyce|118-hr-5009|support",
+   "person": "djoyce",
+   "bill": "118-hr-5009",
    "side": "support",
    "kind": "stance",
    "said": {
-    "text": "\"LET'S GIVE THE PEOPLE WHAT THEY VOTED FOR\" - Arrington Urges Passage of One Big Beautiful Bill Act",
-    "date": "2025-05-22",
+    "text": "Congressman Dave Joyce Supports the WILD Act on the House Floor",
+    "date": "2024-02-05",
     "source": "youtube",
     "src": {
-     "t": "YouTube video: \"LET'S GIVE THE PEOPLE WHAT THEY VOTED FOR\" - Arrington Urges Passage of One Big Beautiful Bill Act",
-     "u": "https://www.youtube.com/watch?v=3_e8RClJld8"
+     "t": "YouTube video: Congressman Dave Joyce Supports the WILD Act on the House Floor",
+     "u": "https://www.youtube.com/watch?v=D7GVFzYAn9w"
     }
    },
    "link": {
@@ -178,158 +224,30 @@
    "did": [
     {
      "kind": "vote",
-     "key": "119-hr-1",
-     "date": "2025-05-22",
-     "vote": "Yea",
-     "question": "On passage",
-     "what": "One Big Beautiful Bill Act",
-     "measure": "H.R. 1",
-     "chamber": "H",
-     "congress": 119,
-     "session": 1,
-     "number": 145,
-     "url": "https://clerk.house.gov/Votes/2025145"
-    },
-    {
-     "kind": "vote",
-     "key": "119-hr-1",
-     "date": "2025-05-22",
-     "question": "On Motion to Recommit",
-     "what": "One Big Beautiful Act",
-     "measure": "H.R. 1",
-     "chamber": "H",
-     "congress": 119,
-     "session": 1,
-     "number": 144,
-     "url": "https://clerk.house.gov/Votes/2025144",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "119-hr-1",
-     "date": "2025-07-03",
-     "vote": "Yea",
-     "question": "On motion to concur in the Senate amendment",
-     "what": "One Big Beautiful Bill Act",
-     "measure": "H.R. 1",
-     "chamber": "H",
-     "congress": 119,
-     "session": 1,
-     "number": 190,
-     "url": "https://clerk.house.gov/Votes/2025190"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (motion to concur in the senate amendment, Jul 3, 2025), as the statement said they would."
-   },
-   "flags": [],
-   "confidence": "high",
-   "also": [],
-   "name": "Jodey C. Arrington",
-   "measure": "H.R. 1",
-   "title": "One Big Beautiful Bill Act"
-  },
-  {
-   "id": "clyde|119-s-5|support",
-   "person": "clyde",
-   "bill": "119-s-5",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Rep. Clyde Urges Support for the Laken Riley Act",
-    "date": "2025-01-07",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Rep. Clyde Urges Support for the Laken Riley Act",
-     "u": "https://www.youtube.com/watch?v=3sDjr89VLgc"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "119-s-5",
-     "date": "2025-01-22",
-     "vote": "Yea",
-     "question": "On passage",
-     "what": "Laken Riley Act",
-     "measure": "S. 5",
-     "chamber": "H",
-     "congress": 119,
-     "session": 1,
-     "number": 23,
-     "url": "https://clerk.house.gov/Votes/202523"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (passage, Jan 22, 2025), as the statement said they would."
-   },
-   "flags": [],
-   "confidence": "high",
-   "also": [],
-   "name": "Andrew S. Clyde",
-   "measure": "S. 5",
-   "title": "Laken Riley Act"
-  },
-  {
-   "id": "smucker|118-hr-6655|support",
-   "person": "smucker",
-   "bill": "118-hr-6655",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Rep. Smucker Supports A Stronger Workforce for America Act",
-    "date": "2023-12-12",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Rep. Smucker Supports A Stronger Workforce for America Act",
-     "u": "https://www.youtube.com/watch?v=jq4i24QSBuo"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "cosponsored",
-     "key": "118-hr-6655",
-     "date": "2023-12-12",
-     "what": "A Stronger Workforce for America Act",
-     "measure": "H.R. 6655",
-     "url": "https://www.congress.gov/bill/118th-congress/house-bill/6655"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-6655",
-     "date": "2024-04-09",
-     "question": "On Motion to Suspend the Rules and Pass, as Amended",
-     "what": "A Stronger Workforce for America Act",
-     "measure": "H.R. 6655",
+     "key": "118-hr-5009",
+     "date": "2024-12-11",
+     "question": "On Motion to Concur in the Senate Amendment with an Amendment",
+     "what": "WILD Act",
+     "measure": "H.R. 5009",
      "chamber": "H",
      "congress": 118,
      "session": 2,
-     "number": 105,
-     "url": "https://clerk.house.gov/Votes/2024105",
+     "number": 500,
+     "url": "https://clerk.house.gov/Votes/2024500",
      "vote": "Yea"
     }
    ],
    "draft": {
     "assessment": "consistent",
     "label": "kept",
-    "why": "Voted Yea (motion to suspend the rules and pass, as amended, Apr 9, 2024), as the statement said they would."
+    "why": "Voted Yea (motion to concur in the senate amendment with an amendment, Dec 11, 2024), as the statement said they would."
    },
    "flags": [],
    "confidence": "high",
    "also": [],
-   "name": "Lloyd Smucker",
-   "measure": "H.R. 6655",
-   "title": "A Stronger Workforce for America Act"
+   "name": "David P. Joyce",
+   "measure": "H.R. 5009",
+   "title": "WILD Act"
   },
   {
    "id": "clyde|118-hr-7217|support",
@@ -376,150 +294,6 @@
    "name": "Andrew S. Clyde",
    "measure": "H.R. 7217",
    "title": "Israel Security Supplemental Appropriations Act"
-  },
-  {
-   "id": "speters|118-hr-1|oppose",
-   "person": "speters",
-   "bill": "118-hr-1",
-   "side": "oppose",
-   "kind": "stance",
-   "said": {
-    "text": "Rep. Peters Calls for Bipartisan Path on Permitting Reform, Rejects Republicans' H.R. 1",
-    "date": "2023-03-28",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Rep. Peters Calls for Bipartisan Path on Permitting Reform, Rejects Republicans' H.R. 1",
-     "u": "https://www.youtube.com/watch?v=AtpZizls-Mo"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "118-hr-1",
-     "date": "2023-03-30",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 1",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 175,
-     "url": "https://clerk.house.gov/Votes/2023175",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-1",
-     "date": "2023-03-30",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 1",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 176,
-     "url": "https://clerk.house.gov/Votes/2023176",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-1",
-     "date": "2023-03-30",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 1",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 177,
-     "url": "https://clerk.house.gov/Votes/2023177",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-1",
-     "date": "2023-03-30",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 1",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 178,
-     "url": "https://clerk.house.gov/Votes/2023178",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-1",
-     "date": "2023-03-30",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 1",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 179,
-     "url": "https://clerk.house.gov/Votes/2023179",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-1",
-     "date": "2023-03-30",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 1",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 180,
-     "url": "https://clerk.house.gov/Votes/2023180",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-1",
-     "date": "2023-03-30",
-     "question": "On Motion to Recommit",
-     "what": "Lower Energy Costs Act",
-     "measure": "H.R. 1",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 181,
-     "url": "https://clerk.house.gov/Votes/2023181",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-1",
-     "date": "2023-03-30",
-     "question": "On Passage",
-     "what": "Lower Energy Costs Act",
-     "measure": "H.R. 1",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 182,
-     "url": "https://clerk.house.gov/Votes/2023182",
-     "vote": "Nay"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Nay (passage, Mar 30, 2023), as the statement said they would."
-   },
-   "flags": [],
-   "confidence": "high",
-   "also": [],
-   "name": "Scott H. Peters",
-   "measure": "H.R. 1",
-   "title": "Lower Energy Costs Act"
   },
   {
    "id": "boozman|117-hr-3684|support",
@@ -664,6 +438,52 @@
    "name": "John Boozman",
    "measure": "H.R. 3684",
    "title": "Infrastructure Investment and Jobs Act"
+  },
+  {
+   "id": "ruiz|116-hr-925|support",
+   "person": "ruiz",
+   "bill": "116-hr-925",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Dr. Ruiz Urges Passage on the Heroes Act",
+    "date": "2020-05-15",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: Dr. Ruiz Urges Passage on the Heroes Act",
+     "u": "https://www.youtube.com/watch?v=C-vbfu83PEc"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "116-hr-925",
+     "date": "2020-10-01",
+     "question": "On Motion to Concur in the Senate Amendments with an Amendment",
+     "what": "America’s Conservation Enhancement Act",
+     "measure": "H.R. 925",
+     "chamber": "H",
+     "congress": 116,
+     "session": 2,
+     "number": 214,
+     "url": "https://clerk.house.gov/Votes/2020214",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (motion to concur in the senate amendments with an amendment, Oct 1, 2020), as the statement said they would."
+   },
+   "flags": [],
+   "confidence": "high",
+   "also": [],
+   "name": "Raul Ruiz",
+   "measure": "H.R. 925",
+   "title": "America’s Conservation Enhancement Act"
   },
   {
    "id": "schiff|115-hr-695|support",
@@ -1835,6 +1655,134 @@
    "title": "AGOA Extension Act"
   },
   {
+   "id": "walkinshaw|119-hconres-40|support",
+   "person": "walkinshaw",
+   "bill": "119-hconres-40",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Walkinshaw Demands Speaker Johnson Call Congress Back in Session to Vote on War Powers Resolution",
+    "date": "2026-04-09",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: Walkinshaw Demands Speaker Johnson Call Congress Back in Session to Vote on War Powers Resolution",
+     "u": "https://www.youtube.com/watch?v=Qz6f-ChlyMk"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 9.54,
+    "words": [
+     "war powers",
+     "power"
+    ]
+   },
+   "did": [
+    {
+     "kind": "cosponsored",
+     "key": "119-hconres-40",
+     "date": "2026-04-14",
+     "what": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
+     "measure": "H.Con.Res. 40",
+     "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/40"
+    },
+    {
+     "kind": "vote",
+     "key": "119-hconres-40",
+     "date": "2026-04-16",
+     "question": "On Agreeing to the Resolution",
+     "what": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
+     "measure": "H.Con.Res. 40",
+     "chamber": "H",
+     "congress": 119,
+     "session": 2,
+     "number": 114,
+     "url": "https://clerk.house.gov/Votes/2026114",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (agreeing to the resolution, Apr 16, 2026), as the statement said they would."
+   },
+   "flags": [
+    "subject"
+   ],
+   "confidence": "medium",
+   "also": [],
+   "name": "James R. Walkinshaw",
+   "measure": "H.Con.Res. 40",
+   "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran."
+  },
+  {
+   "id": "kennedy|119-pn-72611|support",
+   "person": "kennedy",
+   "bill": "119-pn-72611",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Kennedy supports Justin Olson's nomination in Senate Judiciary Committee",
+    "date": "2026-01-15",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: Kennedy supports Justin Olson's nomination in Senate Judiciary Committee",
+     "u": "https://www.youtube.com/watch?v=1aa8UH_OACc"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 10,
+    "words": [
+     "olson",
+     "justin"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "119-pn-72611",
+     "date": "2026-02-05",
+     "question": "On the Cloture Motion",
+     "what": "Justin R. Olson, of Indiana, to be United States District Judge for the Southern District of Indiana",
+     "measure": "",
+     "chamber": "S",
+     "congress": 119,
+     "session": 2,
+     "number": 31,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00031.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "119-pn-72611",
+     "date": "2026-02-05",
+     "question": "On the Nomination",
+     "what": "Justin R. Olson, of Indiana, to be United States District Judge for the Southern District of Indiana",
+     "measure": "",
+     "chamber": "S",
+     "congress": 119,
+     "session": 2,
+     "number": 32,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00032.htm",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (nomination, Feb 5, 2026), as the statement said they would."
+   },
+   "flags": [
+    "subject"
+   ],
+   "confidence": "medium",
+   "also": [],
+   "name": "John Kennedy",
+   "measure": "",
+   "title": ""
+  },
+  {
    "id": "ellzey|119-hr-7148|support",
    "person": "ellzey",
    "bill": "119-hr-7148",
@@ -2431,6 +2379,157 @@
    "title": "Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2026"
   },
   {
+   "id": "warren|119-hconres-14|oppose",
+   "person": "warren",
+   "bill": "119-hconres-14",
+   "side": "oppose",
+   "kind": "stance",
+   "said": {
+    "text": "On Senate Floor, Warren Opposes House Republicans “Non-Starter” Budget Proposal",
+    "date": "2025-03-11",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: On Senate Floor, Warren Opposes House Republicans “Non-Starter” Budget Proposal",
+     "u": "https://www.youtube.com/watch?v=8sV97dh_o8w"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 9.13,
+    "words": [
+     "proposal",
+     "budget"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "119-hconres-14",
+     "date": "2025-04-05",
+     "question": "On the Amendment",
+     "what": "To establish a deficit-neutral reserve fund to prevent increased barriers to American caregivers, including individuals caring for seniors, children, home care workers, and individuals engaged in the ",
+     "measure": "H.Con.Res. 14",
+     "chamber": "S",
+     "congress": 119,
+     "session": 1,
+     "number": 183,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00183.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "119-hconres-14",
+     "date": "2025-04-05",
+     "question": "On the Amendment",
+     "what": "To make sure the Senate can increase the Federal minimum wage to $17 an hour by a simple majority vote.",
+     "measure": "H.Con.Res. 14",
+     "chamber": "S",
+     "congress": 119,
+     "session": 1,
+     "number": 184,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00184.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "119-hconres-14",
+     "date": "2025-04-05",
+     "question": "On the Motion",
+     "what": "To create a point of order against legislation that would increase drug costs for seniors and people with disabilities on Medicare.",
+     "measure": "H.Con.Res. 14",
+     "chamber": "S",
+     "congress": 119,
+     "session": 1,
+     "number": 185,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00185.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "119-hconres-14",
+     "date": "2025-04-05",
+     "question": "On the Amendment",
+     "what": "To establish a deficit-neutral reserve fund relating to preventing a reduction in Medicaid funding that could lead to rural hospital closures, cost increases for individuals with other kinds of insura",
+     "measure": "H.Con.Res. 14",
+     "chamber": "S",
+     "congress": 119,
+     "session": 1,
+     "number": 186,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00186.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "119-hconres-14",
+     "date": "2025-04-05",
+     "question": "On the Amendment",
+     "what": "To preserve access to Social Security's phone service.",
+     "measure": "H.Con.Res. 14",
+     "chamber": "S",
+     "congress": 119,
+     "session": 1,
+     "number": 187,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00187.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "119-hconres-14",
+     "date": "2025-04-05",
+     "question": "On the Amendment",
+     "what": "To establish a deficit-neutral reserve fund relating to access to health care, which may include legislation preventing reductions in funding for Medicaid that could lead to benefit cuts, coverage los",
+     "measure": "H.Con.Res. 14",
+     "chamber": "S",
+     "congress": 119,
+     "session": 1,
+     "number": 188,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00188.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "119-hconres-14",
+     "date": "2025-04-05",
+     "question": "On the Amendment",
+     "what": "To strike section 2001(b)(4) relating to reconciliation instructions to the Committee on Energy and Commerce of the House of Representatives to cut $880,000,000,000 from Medicaid.",
+     "measure": "H.Con.Res. 14",
+     "chamber": "S",
+     "congress": 119,
+     "session": 1,
+     "number": 189,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00189.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "119-hconres-14",
+     "date": "2025-04-05",
+     "question": "On the Amendment",
+     "what": "To provide tax relief for the middle class.",
+     "measure": "H.Con.Res. 14",
+     "chamber": "S",
+     "congress": 119,
+     "session": 1,
+     "number": 190,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00190.htm",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Nay (concurrent resolution, Apr 5, 2025), as the statement said they would."
+   },
+   "flags": [
+    "subject"
+   ],
+   "confidence": "medium",
+   "also": [],
+   "name": "Elizabeth Warren",
+   "measure": "H.Con.Res. 14",
+   "title": "Fiscal year 2025 budget resolution"
+  },
+  {
    "id": "meng|119-hconres-14|oppose",
    "person": "meng",
    "bill": "119-hconres-14",
@@ -2776,7 +2875,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 8.99,
+    "score": 8.97,
     "words": [
      "employer",
      "standard"
@@ -4690,7 +4789,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 13.76,
+    "score": 13.74,
     "words": [
      "sanction",
      "activity",
@@ -5002,6 +5101,49 @@
    "name": "Christopher A. Coons",
    "measure": "S. 4668",
    "title": "Protect College Sports Act"
+  },
+  {
+   "id": "balint|119-hr-11312|support",
+   "person": "balint",
+   "bill": "119-hr-11312",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "That’s why I introduced the CLAIM Act alongside @trahan.house.gov, @blumenthal.senate.gov, and @schiff.senate.gov today – people deserve justice.",
+    "context": "AI companies should be on notice: design your products carefully or you will be held responsible for the harm they cause. That’s why I introduced the CLAIM Act alongside @trahan.house.gov, @blumenthal.senate.gov, and @schiff.senate.gov today – people deserve justice.",
+    "date": "2026-12-09",
+    "source": "bluesky",
+    "src": {
+     "t": "Bluesky post (@balint.house.gov)",
+     "u": "https://bsky.app/profile/balint.house.gov/post/3n4bcixmd3s2z"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "cosponsored",
+     "key": "119-hr-11312",
+     "date": "2026-12-09",
+     "what": "CLAIM Act",
+     "measure": "H.R. 11312",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11312"
+    }
+   ],
+   "draft": {
+    "assessment": "pending",
+    "label": "no vote on it yet",
+    "why": "No vote on it yet; they cosponsored it on Dec 9, 2026."
+   },
+   "flags": [
+    "sponsor-only"
+   ],
+   "confidence": "low",
+   "also": [],
+   "name": "Becca Balint",
+   "measure": "H.R. 11312",
+   "title": "CLAIM Act"
   },
   {
    "id": "higgins|119-s-4668|unclear",
@@ -5377,7 +5519,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 8.99,
+    "score": 8.97,
     "words": [
      "increase",
      "protect"
@@ -5571,7 +5713,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 17.54,
+    "score": 17.52,
     "words": [
      "received",
      "nuclear",
@@ -5698,6 +5840,48 @@
    "name": "Doris O. Matsui",
    "measure": "H.R. 10834",
    "title": "Gas Money Saved Act"
+  },
+  {
+   "id": "ansari|119-hr-10832|support",
+   "person": "ansari",
+   "bill": "119-hr-10832",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Ansari Introduces Bipartisan IRAN Act to Expand Internet Freedom for the Iranian People",
+    "date": "2026-10-15",
+    "source": "press",
+    "src": {
+     "t": "Press release: Ansari Introduces Bipartisan IRAN Act to Expand Internet Freedom for the Iranian People",
+     "u": "https://ansari.house.gov/media/press-releases/ansari-introduces-bipartisan-iran-act-to-expand-internet-freedom-for-the-iranian-people"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "cosponsored",
+     "key": "119-hr-10832",
+     "date": "2026-10-15",
+     "what": "IRAN Act",
+     "measure": "H.R. 10832",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/10832"
+    }
+   ],
+   "draft": {
+    "assessment": "pending",
+    "label": "no vote on it yet",
+    "why": "No vote on it yet; they cosponsored it on Oct 15, 2026."
+   },
+   "flags": [
+    "sponsor-only"
+   ],
+   "confidence": "low",
+   "also": [],
+   "name": "Yassamin Ansari",
+   "measure": "H.R. 10832",
+   "title": "IRAN Act"
   },
   {
    "id": "foushee|119-hr-10642|unclear",
@@ -6048,6 +6232,64 @@
    "title": ""
   },
   {
+   "id": "courtney|119-hconres-40|support",
+   "person": "courtney",
+   "bill": "119-hconres-40",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Courtney Calls on Congress to Pass Bipartisan War Powers Resolution to End Iran War",
+    "date": "2026-04-14",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: Courtney Calls on Congress to Pass Bipartisan War Powers Resolution to End Iran War",
+     "u": "https://www.youtube.com/watch?v=wj3CEMkrjL0"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 13.85,
+    "words": [
+     "war powers",
+     "power",
+     "iran"
+    ],
+    "others": [
+     "119-hconres-75"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "119-hconres-40",
+     "date": "2026-04-16",
+     "question": "On Agreeing to the Resolution",
+     "what": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
+     "measure": "H.Con.Res. 40",
+     "chamber": "H",
+     "congress": 119,
+     "session": 2,
+     "number": 114,
+     "url": "https://clerk.house.gov/Votes/2026114",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (agreeing to the resolution, Apr 16, 2026), as the statement said they would."
+   },
+   "flags": [
+    "subject",
+    "others"
+   ],
+   "confidence": "low",
+   "also": [],
+   "name": "Joe Courtney",
+   "measure": "H.Con.Res. 40",
+   "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran."
+  },
+  {
    "id": "sanders|119-sjres-32|oppose",
    "person": "sanders",
    "bill": "119-sjres-32",
@@ -6182,7 +6424,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 16.05,
+    "score": 16.02,
     "words": [
      "level",
      "administration",
@@ -8378,7 +8620,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 9.82,
+    "score": 9.81,
     "words": [
      "allow",
      "summary"
@@ -8408,6 +8650,63 @@
    "name": "David J. Taylor",
    "measure": "H.R. 22",
    "title": "Safeguard American Voter Eligibility Act (SAVE Act)"
+  },
+  {
+   "id": "levin|118-hr-3602|support",
+   "person": "levin",
+   "bill": "118-hr-3602",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Rep. Mike Levin Calls for Maritime Border Security Bill",
+    "date": "2024-04-18",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: Rep. Mike Levin Calls for Maritime Border Security Bill",
+     "u": "https://www.youtube.com/watch?v=Ofd9uNG4EmY"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 9.52,
+    "words": [
+     "border"
+    ],
+    "others": [
+     "118-hres-1210",
+     "118-hr-8146"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "118-hr-3602",
+     "date": "2024-04-20",
+     "question": "On Motion to Suspend the Rules and Pass, as Amended",
+     "what": "End the Border Catastrophe Act",
+     "measure": "H.R. 3602",
+     "chamber": "H",
+     "congress": 118,
+     "session": 2,
+     "number": 143,
+     "url": "https://clerk.house.gov/Votes/2024143",
+     "vote": "Nay"
+    }
+   ],
+   "draft": {
+    "assessment": "contradiction",
+    "label": "broken",
+    "why": "Voted Nay (motion to suspend the rules and pass, as amended, Apr 20, 2024), the opposite of the statement."
+   },
+   "flags": [
+    "subject",
+    "others"
+   ],
+   "confidence": "low",
+   "also": [],
+   "name": "Mike Levin",
+   "measure": "H.R. 3602",
+   "title": "End the Border Catastrophe Act"
   },
   {
    "id": "costa|118-hr-7217|support",
@@ -10260,7 +10559,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 10.59,
+    "score": 10.57,
     "words": [
      "increase",
      "defense",
@@ -10550,18 +10849,18 @@
    "title": "Major Richard Star Act"
   },
   {
-   "id": "speters|118-hr-8790|support",
-   "person": "speters",
-   "bill": "118-hr-8790",
+   "id": "gooden|119-s-2|support",
+   "person": "gooden",
+   "bill": "119-s-2",
    "side": "support",
    "kind": "stance",
    "said": {
-    "text": "Rep Peters Urges Passage of his Fix Our Forests Act",
-    "date": "2024-09-24",
+    "text": "\"Democrats want an open border.\" | Gooden Urges Passage of Secure America Act",
+    "date": "2026-06-09",
     "source": "youtube",
     "src": {
-     "t": "YouTube video: Rep Peters Urges Passage of his Fix Our Forests Act",
-     "u": "https://www.youtube.com/watch?v=Av4dX_coRNo"
+     "t": "YouTube video: \"Democrats want an open border.\" | Gooden Urges Passage of Secure America Act",
+     "u": "https://www.youtube.com/watch?v=nEGlARmTLOM"
     }
    },
    "link": {
@@ -10570,80 +10869,37 @@
    "did": [
     {
      "kind": "vote",
-     "key": "118-hr-8790",
-     "date": "2024-09-24",
-     "question": "On Passage",
-     "what": "Fix Our Forests Act",
-     "measure": "H.R. 8790",
+     "key": "119-s-2",
+     "date": "2026-06-09",
+     "question": "On Motion to Commit",
+     "what": "Secure America Act",
+     "measure": "S. 2",
      "chamber": "H",
-     "congress": 118,
+     "congress": 119,
      "session": 2,
-     "number": 448,
-     "url": "https://clerk.house.gov/Votes/2024448",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (passage, Sep 24, 2024), as the statement said they would."
-   },
-   "flags": [
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "high",
-   "also": [],
-   "name": "Scott H. Peters",
-   "measure": "H.R. 8790",
-   "title": "Fix Our Forests Act"
-  },
-  {
-   "id": "womack|118-hr-7217|support",
-   "person": "womack",
-   "bill": "118-hr-7217",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Womack Urges Congress to Support Israel Security Supplemental Appropriations Act",
-    "date": "2024-02-06",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Womack Urges Congress to Support Israel Security Supplemental Appropriations Act",
-     "u": "https://www.youtube.com/watch?v=ApHABfwNAMU"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
+     "number": 213,
+     "url": "https://clerk.house.gov/Votes/2026213",
+     "vote": "Nay"
+    },
     {
      "kind": "vote",
-     "key": "118-hr-7217",
-     "date": "2024-02-06",
-     "question": "On Motion to Suspend the Rules and Pass",
-     "what": "Israel Security Supplemental Appropriations Act",
-     "measure": "H.R. 7217",
+     "key": "119-s-2",
+     "date": "2026-06-09",
+     "question": "On Passage",
+     "what": "Secure America Act",
+     "measure": "S. 2",
      "chamber": "H",
-     "congress": 118,
+     "congress": 119,
      "session": 2,
-     "number": 38,
-     "url": "https://clerk.house.gov/Votes/202438",
+     "number": 214,
+     "url": "https://clerk.house.gov/Votes/2026214",
      "vote": "Yea"
-    },
-    {
-     "kind": "cosponsored",
-     "key": "118-hr-7217",
-     "date": "2024-02-06",
-     "what": "Israel Security Supplemental Appropriations Act, 2024",
-     "measure": "H.R. 7217",
-     "url": "https://www.congress.gov/bill/118th-congress/house-bill/7217"
     }
    ],
    "draft": {
     "assessment": "consistent",
     "label": "kept",
-    "why": "Voted Yea (motion to suspend the rules and pass, Feb 6, 2024), as the statement said they would."
+    "why": "Voted Yea (passage, Jun 9, 2026), as the statement said they would."
    },
    "flags": [
     "debate"
@@ -10651,527 +10907,23 @@
    "debate": true,
    "confidence": "high",
    "also": [],
-   "name": "Steve Womack",
-   "measure": "H.R. 7217",
-   "title": "Israel Security Supplemental Appropriations Act"
+   "name": "Lance Gooden",
+   "measure": "S. 2",
+   "title": "To rescind unobligated balances under the One Big Beautiful Bill Act."
   },
   {
-   "id": "smucker|118-hr-1147|support",
-   "person": "smucker",
-   "bill": "118-hr-1147",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Rep. Smucker Supports the Whole Milk for Healthy Kids Act",
-    "date": "2023-12-13",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Rep. Smucker Supports the Whole Milk for Healthy Kids Act",
-     "u": "https://www.youtube.com/watch?v=cRNBl4CP5YA"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "118-hr-1147",
-     "date": "2023-12-13",
-     "question": "On Passage",
-     "what": "Whole Milk for Healthy Kids Act",
-     "measure": "H.R. 1147",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 718,
-     "url": "https://clerk.house.gov/Votes/2023718",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (passage, Dec 13, 2023), as the statement said they would."
-   },
-   "flags": [
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "high",
-   "also": [],
-   "name": "Lloyd Smucker",
-   "measure": "H.R. 1147",
-   "title": "Whole Milk for Healthy Kids Act"
-  },
-  {
-   "id": "bergman|118-hr-542|support",
-   "person": "bergman",
-   "bill": "118-hr-542",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Bergman Supports H.R. 542 - Elizabeth Dole Home Care Act of 2023",
-    "date": "2023-12-05",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Bergman Supports H.R. 542 - Elizabeth Dole Home Care Act of 2023",
-     "u": "https://www.youtube.com/watch?v=tgjGuO4nnAk"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "118-hr-542",
-     "date": "2023-12-05",
-     "question": "On Motion to Suspend the Rules and Pass, as Amended",
-     "what": "Elizabeth Dole Home- and Community-Based Services for Veterans and Caregivers Act",
-     "measure": "H.R. 542",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 696,
-     "url": "https://clerk.house.gov/Votes/2023696",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (motion to suspend the rules and pass, as amended, Dec 5, 2023), as the statement said they would."
-   },
-   "flags": [
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "high",
-   "also": [],
-   "name": "Jack Bergman",
-   "measure": "H.R. 542",
-   "title": "Elizabeth Dole Home- and Community-Based Services for Veterans and Caregivers Act"
-  },
-  {
-   "id": "walberg|118-hr-467|support",
-   "person": "walberg",
-   "bill": "118-hr-467",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Walberg Urges Passage of HALT Fentanyl Act",
-    "date": "2023-05-24",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Walberg Urges Passage of HALT Fentanyl Act",
-     "u": "https://www.youtube.com/watch?v=s6IORP_QxJE"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "118-hr-467",
-     "date": "2023-05-25",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 467",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 236,
-     "url": "https://clerk.house.gov/Votes/2023236",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-467",
-     "date": "2023-05-25",
-     "question": "On Passage",
-     "what": "HALT Fentanyl Act",
-     "measure": "H.R. 467",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 237,
-     "url": "https://clerk.house.gov/Votes/2023237",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (passage, May 25, 2023), as the statement said they would."
-   },
-   "flags": [
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "high",
-   "also": [],
-   "name": "Tim Walberg",
-   "measure": "H.R. 467",
-   "title": "HALT Fentanyl Act"
-  },
-  {
-   "id": "walberg|118-hr-1|support",
-   "person": "walberg",
-   "bill": "118-hr-1",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Walberg Urges Passage of H.R. 1, the Lower Energy Costs Act",
-    "date": "2023-03-29",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Walberg Urges Passage of H.R. 1, the Lower Energy Costs Act",
-     "u": "https://www.youtube.com/watch?v=Rv50ZfjLTZA"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "118-hr-1",
-     "date": "2023-03-30",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 1",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 175,
-     "url": "https://clerk.house.gov/Votes/2023175",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-1",
-     "date": "2023-03-30",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 1",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 176,
-     "url": "https://clerk.house.gov/Votes/2023176",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-1",
-     "date": "2023-03-30",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 1",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 177,
-     "url": "https://clerk.house.gov/Votes/2023177",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-1",
-     "date": "2023-03-30",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 1",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 178,
-     "url": "https://clerk.house.gov/Votes/2023178",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-1",
-     "date": "2023-03-30",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 1",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 179,
-     "url": "https://clerk.house.gov/Votes/2023179",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-1",
-     "date": "2023-03-30",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 1",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 180,
-     "url": "https://clerk.house.gov/Votes/2023180",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-1",
-     "date": "2023-03-30",
-     "question": "On Motion to Recommit",
-     "what": "Lower Energy Costs Act",
-     "measure": "H.R. 1",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 181,
-     "url": "https://clerk.house.gov/Votes/2023181",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-1",
-     "date": "2023-03-30",
-     "question": "On Passage",
-     "what": "Lower Energy Costs Act",
-     "measure": "H.R. 1",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 182,
-     "url": "https://clerk.house.gov/Votes/2023182",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (passage, Mar 30, 2023), as the statement said they would."
-   },
-   "flags": [
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "high",
-   "also": [],
-   "name": "Tim Walberg",
-   "measure": "H.R. 1",
-   "title": "Lower Energy Costs Act"
-  },
-  {
-   "id": "tkelly|118-s-619|support",
-   "person": "tkelly",
-   "bill": "118-s-619",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Kelly Supports Passage of S. 619",
-    "date": "2023-03-10",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Kelly Supports Passage of S. 619",
-     "u": "https://www.youtube.com/watch?v=_zlUzfIDoR0"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "118-s-619",
-     "date": "2023-03-10",
-     "question": "On Passage",
-     "what": "COVID-19 Origin Act",
-     "measure": "S. 619",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 143,
-     "url": "https://clerk.house.gov/Votes/2023143",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (passage, Mar 10, 2023), as the statement said they would."
-   },
-   "flags": [
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "high",
-   "also": [],
-   "name": "Trent Kelly",
-   "measure": "S. 619",
-   "title": "COVID-19 Origin Act"
-  },
-  {
-   "id": "walberg|118-hr-21|support",
-   "person": "walberg",
-   "bill": "118-hr-21",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Walberg Supports Strategic Production Response Act",
-    "date": "2023-01-26",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Walberg Supports Strategic Production Response Act",
-     "u": "https://www.youtube.com/watch?v=JWZi5TpT06g"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "118-hr-21",
-     "date": "2023-01-27",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 21",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 86,
-     "url": "https://clerk.house.gov/Votes/202386",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-21",
-     "date": "2023-01-27",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 21",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 87,
-     "url": "https://clerk.house.gov/Votes/202387",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-21",
-     "date": "2023-01-27",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 21",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 88,
-     "url": "https://clerk.house.gov/Votes/202388",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-21",
-     "date": "2023-01-27",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 21",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 89,
-     "url": "https://clerk.house.gov/Votes/202389",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-21",
-     "date": "2023-01-27",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 21",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 90,
-     "url": "https://clerk.house.gov/Votes/202390",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-21",
-     "date": "2023-01-27",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 21",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 91,
-     "url": "https://clerk.house.gov/Votes/202391",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-21",
-     "date": "2023-01-27",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 21",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 92,
-     "url": "https://clerk.house.gov/Votes/202392",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "118-hr-21",
-     "date": "2023-01-27",
-     "question": "On Passage",
-     "what": "Strategic Production Response Act",
-     "measure": "H.R. 21",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 93,
-     "url": "https://clerk.house.gov/Votes/202393",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (passage, Jan 27, 2023), as the statement said they would."
-   },
-   "flags": [
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "high",
-   "also": [],
-   "name": "Tim Walberg",
-   "measure": "H.R. 21",
-   "title": "Strategic Production Response Act"
-  },
-  {
-   "id": "bergman|117-hr-1836|oppose",
-   "person": "bergman",
-   "bill": "117-hr-1836",
+   "id": "pressley|119-hr-28|oppose",
+   "person": "pressley",
+   "bill": "119-hr-28",
    "side": "oppose",
    "kind": "stance",
    "said": {
-    "text": "Rep. Bergman opposes H.R.1836",
-    "date": "2022-01-12",
+    "text": "Rep. Ayanna Pressley Condemns Republicans’ H.R. 28 Anti-Trans, Anti-Child Legislation",
+    "date": "2025-01-14",
     "source": "youtube",
     "src": {
-     "t": "YouTube video: Rep. Bergman opposes H.R.1836",
-     "u": "https://www.youtube.com/watch?v=CaFzWa6Nc1U"
+     "t": "YouTube video: Rep. Ayanna Pressley Condemns Republicans’ H.R. 28 Anti-Trans, Anti-Child Legislation",
+     "u": "https://www.youtube.com/watch?v=aWk6tj5jXCc"
     }
    },
    "link": {
@@ -11180,254 +10932,352 @@
    "did": [
     {
      "kind": "vote",
-     "key": "117-hr-1836",
-     "date": "2022-01-12",
+     "key": "119-hr-28",
+     "date": "2025-01-14",
+     "question": "On Motion to Recommit",
+     "what": "Protection of Women and Girls in Sports Act",
+     "measure": "H.R. 28",
+     "chamber": "H",
+     "congress": 119,
+     "session": 1,
+     "number": 11,
+     "url": "https://clerk.house.gov/Votes/202511",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "119-hr-28",
+     "date": "2025-01-14",
+     "question": "On Passage",
+     "what": "Protection of Women and Girls in Sports Act",
+     "measure": "H.R. 28",
+     "chamber": "H",
+     "congress": 119,
+     "session": 1,
+     "number": 12,
+     "url": "https://clerk.house.gov/Votes/202512",
+     "vote": "Nay"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Nay (passage, Jan 14, 2025), as the statement said they would."
+   },
+   "flags": [
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "high",
+   "also": [],
+   "name": "Ayanna Pressley",
+   "measure": "H.R. 28",
+   "title": "Protection of Women and Girls in Sports Act"
+  },
+  {
+   "id": "fischbach|118-hr-8281|support",
+   "person": "fischbach",
+   "bill": "118-hr-8281",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Rep. Fischbach supports the SAVE Act",
+    "date": "2024-07-10",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: Rep. Fischbach supports the SAVE Act",
+     "u": "https://www.youtube.com/watch?v=n6O98iwl91o"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "118-hr-8281",
+     "date": "2024-07-10",
+     "question": "On Motion to Recommit",
+     "what": "Safeguard American Voter Eligibility Act",
+     "measure": "H.R. 8281",
+     "chamber": "H",
+     "congress": 118,
+     "session": 2,
+     "number": 344,
+     "url": "https://clerk.house.gov/Votes/2024344",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "118-hr-8281",
+     "date": "2024-07-10",
+     "question": "On Passage",
+     "what": "Safeguard American Voter Eligibility Act",
+     "measure": "H.R. 8281",
+     "chamber": "H",
+     "congress": 118,
+     "session": 2,
+     "number": 345,
+     "url": "https://clerk.house.gov/Votes/2024345",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (passage, Jul 10, 2024), as the statement said they would."
+   },
+   "flags": [
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "high",
+   "also": [],
+   "name": "Michelle Fischbach",
+   "measure": "H.R. 8281",
+   "title": "Safeguard American Voter Eligibility Act"
+  },
+  {
+   "id": "pressley|117-hr-2116|support",
+   "person": "pressley",
+   "bill": "117-hr-2116",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Rep. Ayanna Pressley Calls for House Passage of the CROWN Act to Ban Hair Discrimination",
+    "date": "2022-03-18",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: Rep. Ayanna Pressley Calls for House Passage of the CROWN Act to Ban Hair Discrimination",
+     "u": "https://www.youtube.com/watch?v=TNuCTT_nAUg"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "117-hr-2116",
+     "date": "2022-03-18",
+     "question": "On Passage",
+     "what": "Creating a Respectful and Open World for Natural Hair Act",
+     "measure": "H.R. 2116",
+     "chamber": "H",
+     "congress": 117,
+     "session": 2,
+     "number": 82,
+     "url": "https://clerk.house.gov/Votes/202282",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (passage, Mar 18, 2022), as the statement said they would."
+   },
+   "flags": [
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "high",
+   "also": [],
+   "name": "Ayanna Pressley",
+   "measure": "H.R. 2116",
+   "title": "Creating a Respectful and Open World for Natural Hair Act"
+  },
+  {
+   "id": "djoyce|117-hr-654|support",
+   "person": "djoyce",
+   "bill": "117-hr-654",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Congressman Joyce Urges Passage of the Drug-Free Communities Pandemic Relief Act",
+    "date": "2021-10-20",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: Congressman Joyce Urges Passage of the Drug-Free Communities Pandemic Relief Act",
+     "u": "https://www.youtube.com/watch?v=7XOIqq3OaXI"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "117-hr-654",
+     "date": "2021-10-20",
+     "question": "On Motion to Suspend the Rules and Pass, as Amended",
+     "what": "Drug-Free Communities Pandemic Relief Act",
+     "measure": "H.R. 654",
+     "chamber": "H",
+     "congress": 117,
+     "session": 1,
+     "number": 321,
+     "url": "https://clerk.house.gov/Votes/2021321",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (motion to suspend the rules and pass, as amended, Oct 20, 2021), as the statement said they would."
+   },
+   "flags": [
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "high",
+   "also": [],
+   "name": "David P. Joyce",
+   "measure": "H.R. 654",
+   "title": "Drug-Free Communities Pandemic Relief Act"
+  },
+  {
+   "id": "sherman|116-s-178|support",
+   "person": "sherman",
+   "bill": "116-s-178",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Sherman Urges the Passage of the UIGHUR Act",
+    "date": "2019-12-03",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: Sherman Urges the Passage of the UIGHUR Act",
+     "u": "https://www.youtube.com/watch?v=R5e13Ybwrw4"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "116-s-178",
+     "date": "2019-12-03",
+     "question": "On Motion to Suspend the Rules and Pass, as Amended",
+     "what": "Uighur Intervention and Global Humanitarian Unified Response Act",
+     "measure": "S. 178",
+     "chamber": "H",
+     "congress": 116,
+     "session": 1,
+     "number": 644,
+     "url": "https://clerk.house.gov/Votes/2019644",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (motion to suspend the rules and pass, as amended, Dec 3, 2019), as the statement said they would."
+   },
+   "flags": [
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "high",
+   "also": [],
+   "name": "Brad Sherman",
+   "measure": "S. 178",
+   "title": "Uighur Intervention and Global Humanitarian Unified Response Act"
+  },
+  {
+   "id": "courtney|116-hr-1644|support",
+   "person": "courtney",
+   "bill": "116-hr-1644",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Congressman Courtney supports Net Neutrality & the \"Save the Internet Act\"",
+    "date": "2019-04-09",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: Congressman Courtney supports Net Neutrality & the \"Save the Internet Act\"",
+     "u": "https://www.youtube.com/watch?v=gFs2dm1dpYw"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "116-hr-1644",
+     "date": "2019-04-10",
      "question": "On Agreeing to the Amendment",
      "what": "",
-     "measure": "H.R. 1836",
+     "measure": "H.R. 1644",
      "chamber": "H",
-     "congress": 117,
-     "session": 2,
-     "number": 4,
-     "url": "https://clerk.house.gov/Votes/20224",
+     "congress": 116,
+     "session": 1,
+     "number": 163,
+     "url": "https://clerk.house.gov/Votes/2019163",
      "vote": "Yea"
     },
     {
      "kind": "vote",
-     "key": "117-hr-1836",
-     "date": "2022-01-12",
-     "question": "On Motion to Recommit",
-     "what": "Guard and Reserve GI Bill Parity Act",
-     "measure": "H.R. 1836",
-     "chamber": "H",
-     "congress": 117,
-     "session": 2,
-     "number": 5,
-     "url": "https://clerk.house.gov/Votes/20225",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "117-hr-1836",
-     "date": "2022-01-12",
-     "question": "On Passage",
-     "what": "Guard and Reserve GI Bill Parity Act",
-     "measure": "H.R. 1836",
-     "chamber": "H",
-     "congress": 117,
-     "session": 2,
-     "number": 6,
-     "url": "https://clerk.house.gov/Votes/20226",
-     "vote": "Nay"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Nay (passage, Jan 12, 2022), as the statement said they would."
-   },
-   "flags": [
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "high",
-   "also": [],
-   "name": "Jack Bergman",
-   "measure": "H.R. 1836",
-   "title": "Guard and Reserve GI Bill Parity Act"
-  },
-  {
-   "id": "raskin|117-hr-1446|support",
-   "person": "raskin",
-   "bill": "117-hr-1446",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Raskin Urges Passage of Enhanced Background Checks Act to Close Charleston Loophole",
-    "date": "2021-03-10",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Raskin Urges Passage of Enhanced Background Checks Act to Close Charleston Loophole",
-     "u": "https://www.youtube.com/watch?v=Whty3e6Wzyg"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "117-hr-1446",
-     "date": "2021-03-10",
+     "key": "116-hr-1644",
+     "date": "2019-04-10",
      "question": "On Agreeing to the Amendment",
      "what": "",
-     "measure": "H.R. 1446",
+     "measure": "H.R. 1644",
      "chamber": "H",
-     "congress": 117,
+     "congress": 116,
      "session": 1,
-     "number": 73,
-     "url": "https://clerk.house.gov/Votes/202173",
+     "number": 164,
+     "url": "https://clerk.house.gov/Votes/2019164",
      "vote": "Yea"
     },
     {
      "kind": "vote",
-     "key": "117-hr-1446",
-     "date": "2021-03-11",
-     "question": "On Motion to Recommit",
-     "what": "Enhanced Background Checks Act of 2021",
-     "measure": "H.R. 1446",
+     "key": "116-hr-1644",
+     "date": "2019-04-10",
+     "question": "On Agreeing to the Amendment",
+     "what": "",
+     "measure": "H.R. 1644",
      "chamber": "H",
-     "congress": 117,
+     "congress": 116,
      "session": 1,
-     "number": 76,
-     "url": "https://clerk.house.gov/Votes/202176",
-     "vote": "Nay"
+     "number": 165,
+     "url": "https://clerk.house.gov/Votes/2019165",
+     "vote": "Yea"
     },
     {
      "kind": "vote",
-     "key": "117-hr-1446",
-     "date": "2021-03-11",
-     "question": "On Passage",
-     "what": "Enhanced Background Checks Act of 2021",
-     "measure": "H.R. 1446",
-     "chamber": "H",
-     "congress": 117,
-     "session": 1,
-     "number": 77,
-     "url": "https://clerk.house.gov/Votes/202177",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (passage, Mar 11, 2021), as the statement said they would."
-   },
-   "flags": [
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "high",
-   "also": [],
-   "name": "Jamie Raskin",
-   "measure": "H.R. 1446",
-   "title": "Enhanced Background Checks Act of 2021"
-  },
-  {
-   "id": "raskin|117-hr-8|support",
-   "person": "raskin",
-   "bill": "117-hr-8",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Rep Raskin Urges Passage of Bipartisan Background Checks Act",
-    "date": "2021-03-10",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Rep Raskin Urges Passage of Bipartisan Background Checks Act",
-     "u": "https://www.youtube.com/watch?v=mmqz4nhmvVA"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "117-hr-8",
-     "date": "2021-03-11",
-     "question": "On Motion to Recommit",
-     "what": "Bipartisan Background Checks Act",
-     "measure": "H.R. 8",
-     "chamber": "H",
-     "congress": 117,
-     "session": 1,
-     "number": 74,
-     "url": "https://clerk.house.gov/Votes/202174",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "117-hr-8",
-     "date": "2021-03-11",
-     "question": "On Passage",
-     "what": "Bipartisan Background Checks Act",
-     "measure": "H.R. 8",
-     "chamber": "H",
-     "congress": 117,
-     "session": 1,
-     "number": 75,
-     "url": "https://clerk.house.gov/Votes/202175",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (passage, Mar 11, 2021), as the statement said they would."
-   },
-   "flags": [
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "high",
-   "also": [],
-   "name": "Jamie Raskin",
-   "measure": "H.R. 8",
-   "title": "Bipartisan Background Checks Act"
-  },
-  {
-   "id": "walberg|115-hr-3441|support",
-   "person": "walberg",
-   "bill": "115-hr-3441",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Walberg Champions Save Local Business Act",
-    "date": "2017-11-07",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Walberg Champions Save Local Business Act",
-     "u": "https://www.youtube.com/watch?v=Dxkg06FPSpA"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "115-hr-3441",
-     "date": "2017-11-07",
+     "key": "116-hr-1644",
+     "date": "2019-04-10",
      "question": "On Motion to Recommit with Instructions",
-     "what": "Save Local Business Act",
-     "measure": "H.R. 3441",
+     "what": "Save the Internet Act",
+     "measure": "H.R. 1644",
      "chamber": "H",
-     "congress": 115,
+     "congress": 116,
      "session": 1,
-     "number": 613,
-     "url": "https://clerk.house.gov/Votes/2017613",
+     "number": 166,
+     "url": "https://clerk.house.gov/Votes/2019166",
      "vote": "Nay"
     },
     {
      "kind": "vote",
-     "key": "115-hr-3441",
-     "date": "2017-11-07",
+     "key": "116-hr-1644",
+     "date": "2019-04-10",
      "question": "On Passage",
-     "what": "Save Local Business Act",
-     "measure": "H.R. 3441",
+     "what": "Save the Internet Act",
+     "measure": "H.R. 1644",
      "chamber": "H",
-     "congress": 115,
+     "congress": 116,
      "session": 1,
-     "number": 614,
-     "url": "https://clerk.house.gov/Votes/2017614",
+     "number": 167,
+     "url": "https://clerk.house.gov/Votes/2019167",
      "vote": "Yea"
     }
    ],
    "draft": {
     "assessment": "consistent",
     "label": "kept",
-    "why": "Voted Yea (passage, Nov 7, 2017), as the statement said they would."
+    "why": "Voted Yea (passage, Apr 10, 2019), as the statement said they would."
    },
    "flags": [
     "debate"
@@ -11435,23 +11285,23 @@
    "debate": true,
    "confidence": "high",
    "also": [],
-   "name": "Tim Walberg",
-   "measure": "H.R. 3441",
-   "title": "Save Local Business Act"
+   "name": "Joe Courtney",
+   "measure": "H.R. 1644",
+   "title": "Save the Internet Act"
   },
   {
-   "id": "westerman|115-hr-2936|support",
-   "person": "westerman",
-   "bill": "115-hr-2936",
+   "id": "dingell|115-hr-5041|support",
+   "person": "dingell",
+   "bill": "115-hr-5041",
    "side": "support",
    "kind": "stance",
    "said": {
-    "text": "Westerman Urges Passage of Resilient Federal Forests Act",
-    "date": "2017-11-01",
+    "text": "Dingell Urges Colleagues to Support the Safe Disposal of Unused Medication Act",
+    "date": "2018-06-12",
     "source": "youtube",
     "src": {
-     "t": "YouTube video: Westerman Urges Passage of Resilient Federal Forests Act",
-     "u": "https://www.youtube.com/watch?v=qU6osGpUjY8"
+     "t": "YouTube video: Dingell Urges Colleagues to Support the Safe Disposal of Unused Medication Act",
+     "u": "https://www.youtube.com/watch?v=Bz3O4iIAT3c"
     }
    },
    "link": {
@@ -11460,79 +11310,23 @@
    "did": [
     {
      "kind": "vote",
-     "key": "115-hr-2936",
-     "date": "2017-11-01",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 2936",
+     "key": "115-hr-5041",
+     "date": "2018-06-12",
+     "question": "On Motion to Suspend the Rules and Pass, as Amended",
+     "what": "Safe Disposal of Unused Medication Act",
+     "measure": "H.R. 5041",
      "chamber": "H",
      "congress": 115,
-     "session": 1,
-     "number": 594,
-     "url": "https://clerk.house.gov/Votes/2017594",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "115-hr-2936",
-     "date": "2017-11-01",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 2936",
-     "chamber": "H",
-     "congress": 115,
-     "session": 1,
-     "number": 595,
-     "url": "https://clerk.house.gov/Votes/2017595",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "115-hr-2936",
-     "date": "2017-11-01",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 2936",
-     "chamber": "H",
-     "congress": 115,
-     "session": 1,
-     "number": 596,
-     "url": "https://clerk.house.gov/Votes/2017596",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "115-hr-2936",
-     "date": "2017-11-01",
-     "question": "On Motion to Recommit with Instructions",
-     "what": "Resilient Federal Forests Act of 2017",
-     "measure": "H.R. 2936",
-     "chamber": "H",
-     "congress": 115,
-     "session": 1,
-     "number": 597,
-     "url": "https://clerk.house.gov/Votes/2017597",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "115-hr-2936",
-     "date": "2017-11-01",
-     "question": "On Passage",
-     "what": "Resilient Federal Forests Act of 2017",
-     "measure": "H.R. 2936",
-     "chamber": "H",
-     "congress": 115,
-     "session": 1,
-     "number": 598,
-     "url": "https://clerk.house.gov/Votes/2017598",
+     "session": 2,
+     "number": 259,
+     "url": "https://clerk.house.gov/Votes/2018259",
      "vote": "Yea"
     }
    ],
    "draft": {
     "assessment": "consistent",
     "label": "kept",
-    "why": "Voted Yea (passage, Nov 1, 2017), as the statement said they would."
+    "why": "Voted Yea (motion to suspend the rules and pass, as amended, Jun 12, 2018), as the statement said they would."
    },
    "flags": [
     "debate"
@@ -11540,9 +11334,58 @@
    "debate": true,
    "confidence": "high",
    "also": [],
-   "name": "Bruce Westerman",
-   "measure": "H.R. 2936",
-   "title": "Resilient Federal Forests Act of 2017"
+   "name": "Debbie Dingell",
+   "measure": "H.R. 5041",
+   "title": "Safe Disposal of Unused Medication Act"
+  },
+  {
+   "id": "norman|115-hr-4712|support",
+   "person": "norman",
+   "bill": "115-hr-4712",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Congressman Norman Supports Born Alive Abortion Survivors Protection Act",
+    "date": "2018-01-19",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: Congressman Norman Supports Born Alive Abortion Survivors Protection Act",
+     "u": "https://www.youtube.com/watch?v=vaAmlqL4AeE"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "115-hr-4712",
+     "date": "2018-01-19",
+     "question": "On Passage",
+     "what": "Born-Alive Abortion Survivors Protection Act",
+     "measure": "H.R. 4712",
+     "chamber": "H",
+     "congress": 115,
+     "session": 2,
+     "number": 36,
+     "url": "https://clerk.house.gov/Votes/201836",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (passage, Jan 19, 2018), as the statement said they would."
+   },
+   "flags": [
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "high",
+   "also": [],
+   "name": "Ralph Norman",
+   "measure": "H.R. 4712",
+   "title": "Born-Alive Abortion Survivors Protection Act"
   },
   {
    "id": "heinrich|115-hr-1628|oppose",
@@ -11666,18 +11509,18 @@
    "title": "American Health Care Act"
   },
   {
-   "id": "walberg|115-hr-1101|support",
-   "person": "walberg",
-   "bill": "115-hr-1101",
+   "id": "mkelly|115-hr-5|support",
+   "person": "mkelly",
+   "bill": "115-hr-5",
    "side": "support",
    "kind": "stance",
    "said": {
-    "text": "Walberg Champions Small Business Health Fairness Act",
-    "date": "2017-03-21",
+    "text": "Rep. Mike Kelly Champions Regulatory Accountability Act on House Floor",
+    "date": "2017-01-11",
     "source": "youtube",
     "src": {
-     "t": "YouTube video: Walberg Champions Small Business Health Fairness Act",
-     "u": "https://www.youtube.com/watch?v=eZZDkiDVa-M"
+     "t": "YouTube video: Rep. Mike Kelly Champions Regulatory Accountability Act on House Floor",
+     "u": "https://www.youtube.com/watch?v=zJp0bSsBVTY"
     }
    },
    "link": {
@@ -11686,37 +11529,121 @@
    "did": [
     {
      "kind": "vote",
-     "key": "115-hr-1101",
-     "date": "2017-03-22",
-     "question": "On Motion to Recommit with Instructions",
-     "what": "Small Business Health Fairness Act",
-     "measure": "H.R. 1101",
+     "key": "115-hr-5",
+     "date": "2017-01-11",
+     "question": "On Agreeing to the Amendment",
+     "what": "",
+     "measure": "H.R. 5",
      "chamber": "H",
      "congress": 115,
      "session": 1,
-     "number": 185,
-     "url": "https://clerk.house.gov/Votes/2017185",
+     "number": 38,
+     "url": "https://clerk.house.gov/Votes/201738",
      "vote": "Nay"
     },
     {
      "kind": "vote",
-     "key": "115-hr-1101",
-     "date": "2017-03-22",
-     "question": "On Passage",
-     "what": "Small Business Health Fairness Act",
-     "measure": "H.R. 1101",
+     "key": "115-hr-5",
+     "date": "2017-01-11",
+     "question": "On Agreeing to the Amendment",
+     "what": "",
+     "measure": "H.R. 5",
      "chamber": "H",
      "congress": 115,
      "session": 1,
-     "number": 186,
-     "url": "https://clerk.house.gov/Votes/2017186",
+     "number": 39,
+     "url": "https://clerk.house.gov/Votes/201739",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "115-hr-5",
+     "date": "2017-01-11",
+     "question": "On Agreeing to the Amendment",
+     "what": "",
+     "measure": "H.R. 5",
+     "chamber": "H",
+     "congress": 115,
+     "session": 1,
+     "number": 40,
+     "url": "https://clerk.house.gov/Votes/201740",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "115-hr-5",
+     "date": "2017-01-11",
+     "question": "On Agreeing to the Amendment",
+     "what": "",
+     "measure": "H.R. 5",
+     "chamber": "H",
+     "congress": 115,
+     "session": 1,
+     "number": 41,
+     "url": "https://clerk.house.gov/Votes/201741",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "115-hr-5",
+     "date": "2017-01-11",
+     "question": "On Agreeing to the Amendment",
+     "what": "",
+     "measure": "H.R. 5",
+     "chamber": "H",
+     "congress": 115,
+     "session": 1,
+     "number": 42,
+     "url": "https://clerk.house.gov/Votes/201742",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "115-hr-5",
+     "date": "2017-01-11",
+     "question": "On Agreeing to the Amendment",
+     "what": "",
+     "measure": "H.R. 5",
+     "chamber": "H",
+     "congress": 115,
+     "session": 1,
+     "number": 43,
+     "url": "https://clerk.house.gov/Votes/201743",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "115-hr-5",
+     "date": "2017-01-11",
+     "question": "On Motion to Recommit with Instructions",
+     "what": "Regulatory Accountability Act of 2017",
+     "measure": "H.R. 5",
+     "chamber": "H",
+     "congress": 115,
+     "session": 1,
+     "number": 44,
+     "url": "https://clerk.house.gov/Votes/201744",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "115-hr-5",
+     "date": "2017-01-11",
+     "question": "On Passage",
+     "what": "Regulatory Accountability Act of 2017",
+     "measure": "H.R. 5",
+     "chamber": "H",
+     "congress": 115,
+     "session": 1,
+     "number": 45,
+     "url": "https://clerk.house.gov/Votes/201745",
      "vote": "Yea"
     }
    ],
    "draft": {
     "assessment": "consistent",
     "label": "kept",
-    "why": "Voted Yea (passage, Mar 22, 2017), as the statement said they would."
+    "why": "Voted Yea (passage, Jan 11, 2017), as the statement said they would."
    },
    "flags": [
     "debate"
@@ -11724,34 +11651,34 @@
    "debate": true,
    "confidence": "high",
    "also": [],
-   "name": "Tim Walberg",
-   "measure": "H.R. 1101",
-   "title": "Small Business Health Fairness Act"
+   "name": "Mike Kelly",
+   "measure": "H.R. 5",
+   "title": "Regulatory Accountability Act of 2017"
   },
   {
-   "id": "menefee|119-hr-2347|oppose",
-   "person": "menefee",
+   "id": "legerfernandez|119-hr-2347|oppose",
+   "person": "legerfernandez",
    "bill": "119-hr-2347",
    "side": "oppose",
    "kind": "promise",
    "said": {
-    "text": "I cannot support gutting communities’ ability to protect themselves in court when large infrastructure projects violate environmental laws. menefee.house.gov/media/press-...",
-    "context": "I’m voting no on BAAJA. I cannot support gutting communities’ ability to protect themselves in court when large infrastructure projects violate environmental laws. menefee.house.gov/media/press-...",
+    "text": "I will continue to stand up and fight against this bill.",
+    "context": "America needs real permitting reform but not if it comes at the cost of our sacred lands, water and tribal sovereignty. I will continue to stand up and fight against this bill.",
     "date": "2026-12-01",
     "source": "bluesky",
     "src": {
-     "t": "Bluesky post (@menefee.house.gov)",
-     "u": "https://bsky.app/profile/menefee.house.gov/post/3n3n2s2nscc2p"
+     "t": "Bluesky post (@fernandez.house.gov)",
+     "u": "https://bsky.app/profile/fernandez.house.gov/post/3n3mtg3q3vs24"
     }
    },
    "link": {
     "how": "subject",
-    "score": 24.03,
+    "score": 17.81,
     "words": [
-     "infrastructure",
-     "large",
-     "project",
-     "environmental"
+     "permitting",
+     "land",
+     "water",
+     "reform"
     ]
    },
    "did": [
@@ -11782,7 +11709,7 @@
    "debate": true,
    "confidence": "medium",
    "also": [],
-   "name": "Christian D. Menefee",
+   "name": "Teresa Leger Fernandez",
    "measure": "H.R. 2347",
    "title": "Bipartisan American Affordability and Jobs Act of 2026"
   },
@@ -11841,309 +11768,6 @@
    "name": "Jared Moskowitz",
    "measure": "H.R. 2347",
    "title": "Bipartisan American Affordability and Jobs Act of 2026"
-  },
-  {
-   "id": "balderson|119-hr-2347|support",
-   "person": "balderson",
-   "bill": "119-hr-2347",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Balderson Backs Permitting Reform to Strengthen Grid, Lower Costs.",
-    "context": "Balderson Backs Permitting Reform to Strengthen Grid, Lower Costs. WASHINGTON, D.C. – Congressman Troy Balderson (OH-12) today applauded House passage of the Bipartisan American Affordability and Jobs Act (BAAJA), a major permitting reform package that will help get critical energy and infrastructure projects moving, lower costs for Ohioans, and create thousands o…",
-    "date": "2026-12-01",
-    "source": "press",
-    "src": {
-     "t": "Press release: Balderson Backs Permitting Reform to Strengthen Grid, Lower Costs",
-     "u": "https://balderson.house.gov/news/documentsingle.aspx?DocumentID=3016"
-    }
-   },
-   "link": {
-    "how": "subject",
-    "score": 9.17,
-    "words": [
-     "permitting",
-     "reform"
-    ]
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "119-hr-2347",
-     "date": "2026-12-01",
-     "vote": "Yea",
-     "question": "On motion to concur in the Senate amendment",
-     "what": "Bipartisan American Affordability and Jobs Act of 2026",
-     "measure": "H.R. 2347",
-     "chamber": "H",
-     "congress": 119,
-     "session": 2,
-     "number": 332,
-     "url": "https://clerk.house.gov/Votes/2026332"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would."
-   },
-   "flags": [
-    "subject",
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "medium",
-   "also": [],
-   "name": "Troy Balderson",
-   "measure": "H.R. 2347",
-   "title": "Bipartisan American Affordability and Jobs Act of 2026"
-  },
-  {
-   "id": "smucker|119-s-2|support",
-   "person": "smucker",
-   "bill": "119-s-2",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Smucker Supports Reconciliation 2.0 on the House Floor",
-    "date": "2026-06-09",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Smucker Supports Reconciliation 2.0 on the House Floor",
-     "u": "https://www.youtube.com/watch?v=jdLJCiH2mOk"
-    }
-   },
-   "link": {
-    "how": "subject",
-    "score": 10,
-    "words": [
-     "reconciliation"
-    ]
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "119-s-2",
-     "date": "2026-06-09",
-     "question": "On Motion to Commit",
-     "what": "Secure America Act",
-     "measure": "S. 2",
-     "chamber": "H",
-     "congress": 119,
-     "session": 2,
-     "number": 213,
-     "url": "https://clerk.house.gov/Votes/2026213",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "119-s-2",
-     "date": "2026-06-09",
-     "question": "On Passage",
-     "what": "Secure America Act",
-     "measure": "S. 2",
-     "chamber": "H",
-     "congress": 119,
-     "session": 2,
-     "number": 214,
-     "url": "https://clerk.house.gov/Votes/2026214",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (passage, Jun 9, 2026), as the statement said they would."
-   },
-   "flags": [
-    "subject",
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "medium",
-   "also": [],
-   "name": "Lloyd Smucker",
-   "measure": "S. 2",
-   "title": "To rescind unobligated balances under the One Big Beautiful Bill Act."
-  },
-  {
-   "id": "womack|119-hr-8469|support",
-   "person": "womack",
-   "bill": "119-hr-8469",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Womack Urges Support for FY27 Military Construction and Veterans Affairs funding bill",
-    "date": "2026-05-14",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Womack Urges Support for FY27 Military Construction and Veterans Affairs funding bill",
-     "u": "https://www.youtube.com/watch?v=S4jgnDFrLUA"
-    }
-   },
-   "link": {
-    "how": "subject",
-    "score": 15.78,
-    "words": [
-     "construction",
-     "military",
-     "affair",
-     "veteran"
-    ]
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "119-hr-8469",
-     "date": "2026-05-15",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 8469",
-     "chamber": "H",
-     "congress": 119,
-     "session": 2,
-     "number": 174,
-     "url": "https://clerk.house.gov/Votes/2026174",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "119-hr-8469",
-     "date": "2026-05-15",
-     "question": "On Passage",
-     "what": "Making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2027, and for other purposes",
-     "measure": "H.R. 8469",
-     "chamber": "H",
-     "congress": 119,
-     "session": 2,
-     "number": 175,
-     "url": "https://clerk.house.gov/Votes/2026175",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (passage, May 15, 2026), as the statement said they would."
-   },
-   "flags": [
-    "subject",
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "medium",
-   "also": [],
-   "name": "Steve Womack",
-   "measure": "H.R. 8469",
-   "title": ""
-  },
-  {
-   "id": "hagerty|119-sjres-59|oppose",
-   "person": "hagerty",
-   "bill": "119-sjres-59",
-   "side": "oppose",
-   "kind": "stance",
-   "said": {
-    "text": "For this reason, I urge my colleagues to oppose S.J. Res. 59.",
-    "context": "We should not be here debating how to constrain effective Presidential leadership but, rather, discussing how to recognize effective leadership and support it. For this reason, I urge my colleagues to oppose S.J. Res. 59.",
-    "date": "2025-06-27",
-    "source": "floor",
-    "src": {
-     "t": "Congressional Record, June 27, 2025: Motion to Discharge--S.J. Res. 59",
-     "u": "https://www.govinfo.gov/app/details/CREC-2025-06-27/CREC-2025-06-27-pt1-PgS3583-2"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "119-sjres-59",
-     "date": "2025-06-27",
-     "question": "On the Motion to Discharge",
-     "what": "A joint resolution to direct the removal of United States Armed Forces from hostilities against the Islamic Republic of Iran that have not been authorized by Congress.",
-     "measure": "S.J.Res. 59",
-     "chamber": "S",
-     "congress": 119,
-     "session": 1,
-     "number": 328,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00328.htm",
-     "vote": "Nay"
-    }
-   ],
-   "draft": {
-    "assessment": "partial",
-    "label": "partly kept",
-    "why": "Only a procedural vote so far, and it matches: Nay (motion to discharge, Jun 27, 2025)."
-   },
-   "flags": [
-    "procedural",
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "medium",
-   "also": [],
-   "name": "Bill Hagerty",
-   "measure": "S.J.Res. 59",
-   "title": ""
-  },
-  {
-   "id": "smucker|119-hconres-14|support",
-   "person": "smucker",
-   "bill": "119-hconres-14",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Rep. Smucker Supports Middle Class with \"One Big, Beautiful Bill\"",
-    "date": "2025-02-25",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Rep. Smucker Supports Middle Class with \"One Big, Beautiful Bill\"",
-     "u": "https://www.youtube.com/watch?v=MrOUjMOMvCY"
-    }
-   },
-   "link": {
-    "how": "subject",
-    "score": 19.68,
-    "words": [
-     "reconciliation",
-     "beautiful",
-     "class",
-     "middle"
-    ]
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "119-hconres-14",
-     "date": "2025-02-25",
-     "vote": "Yea",
-     "question": "On agreeing to the resolution, as amended",
-     "what": "Fiscal year 2025 budget resolution",
-     "measure": "H.Con.Res. 14",
-     "chamber": "H",
-     "congress": 119,
-     "session": 1,
-     "number": 50,
-     "url": "https://clerk.house.gov/Votes/202550"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (agreeing to the resolution, as amended, Feb 25, 2025), as the statement said they would."
-   },
-   "flags": [
-    "subject",
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "medium",
-   "also": [],
-   "name": "Lloyd Smucker",
-   "measure": "H.Con.Res. 14",
-   "title": "Fiscal year 2025 budget resolution"
   },
   {
    "id": "welch|118-hr-2670|support",
@@ -12257,61 +11881,6 @@
    "title": "National Defense Authorization Act"
   },
   {
-   "id": "pingree|118-hr-676|support",
-   "person": "pingree",
-   "bill": "118-hr-676",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Ahead of House Vote, Pingree Urges Support for Her Bipartisan Ocean Acidification Bill",
-    "date": "2023-05-09",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Ahead of House Vote, Pingree Urges Support for Her Bipartisan Ocean Acidification Bill",
-     "u": "https://www.youtube.com/watch?v=JNqMrnSgsRg"
-    }
-   },
-   "link": {
-    "how": "subject",
-    "score": 10,
-    "words": [
-     "acidification",
-     "ocean"
-    ]
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "118-hr-676",
-     "date": "2023-05-09",
-     "question": "On Motion to Suspend the Rules and Pass",
-     "what": "Coastal Communities Ocean Acidification Act",
-     "measure": "H.R. 676",
-     "chamber": "H",
-     "congress": 118,
-     "session": 1,
-     "number": 203,
-     "url": "https://clerk.house.gov/Votes/2023203",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (motion to suspend the rules and pass, May 9, 2023), as the statement said they would."
-   },
-   "flags": [
-    "subject",
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "medium",
-   "also": [],
-   "name": "Chellie Pingree",
-   "measure": "H.R. 676",
-   "title": "Coastal Communities Ocean Acidification Act"
-  },
-  {
    "id": "walberg|117-hr-6833|support",
    "person": "walberg",
    "bill": "117-hr-6833",
@@ -12381,118 +11950,6 @@
    "title": "Affordable Insulin Now Act"
   },
   {
-   "id": "walberg|117-hr-446|support",
-   "person": "walberg",
-   "bill": "117-hr-446",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Walberg Champions Bill to Protect Seniors from Scams",
-    "date": "2021-04-14",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Walberg Champions Bill to Protect Seniors from Scams",
-     "u": "https://www.youtube.com/watch?v=ct7kROWtr0o"
-    }
-   },
-   "link": {
-    "how": "subject",
-    "score": 10,
-    "words": [
-     "scam",
-     "senior"
-    ]
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "117-hr-446",
-     "date": "2021-04-15",
-     "question": "On Motion to Suspend the Rules and Pass",
-     "what": "Protecting Seniors from Emergency Scams Act",
-     "measure": "H.R. 446",
-     "chamber": "H",
-     "congress": 117,
-     "session": 1,
-     "number": 110,
-     "url": "https://clerk.house.gov/Votes/2021110",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (motion to suspend the rules and pass, Apr 15, 2021), as the statement said they would."
-   },
-   "flags": [
-    "subject",
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "medium",
-   "also": [],
-   "name": "Tim Walberg",
-   "measure": "H.R. 446",
-   "title": "Protecting Seniors from Emergency Scams Act"
-  },
-  {
-   "id": "raskin|116-hr-7573|support",
-   "person": "raskin",
-   "bill": "116-hr-7573",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Raskin Supports House Legislation to Remove Confederate Statues from U.S. Capitol",
-    "date": "2020-07-22",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Raskin Supports House Legislation to Remove Confederate Statues from U.S. Capitol",
-     "u": "https://www.youtube.com/watch?v=aLR3r4sNWWU"
-    }
-   },
-   "link": {
-    "how": "subject",
-    "score": 20,
-    "words": [
-     "confederate",
-     "statue",
-     "capitol",
-     "remove"
-    ]
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "116-hr-7573",
-     "date": "2020-07-22",
-     "question": "On Motion to Suspend the Rules and Pass, as Amended",
-     "what": "To direct the Architect of the U.S. Capitol to replace the bust of Roger Brooke Taney with a bust of Thurgood Marshall, to remove certain statues from areas of the Capitol which are accessible to the ",
-     "measure": "H.R. 7573",
-     "chamber": "H",
-     "congress": 116,
-     "session": 2,
-     "number": 156,
-     "url": "https://clerk.house.gov/Votes/2020156",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (motion to suspend the rules and pass, as amended, Jul 22, 2020), as the statement said they would."
-   },
-   "flags": [
-    "subject",
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "medium",
-   "also": [],
-   "name": "Jamie Raskin",
-   "measure": "H.R. 7573",
-   "title": "To direct the Joint Committee on the Library to replace the bust of Roger Brooke Taney in the Old Supreme Court Chamber of the United States Capitol with a bust of Thurgood Marshall to be obtained by the Joint Committee on the Library and to remove certain statues from areas of the United States Capitol which are accessible to the public, to remove all statues of individuals who voluntarily served the Confederate States of America from display in the United States Capitol, and for other purposes."
-  },
-  {
    "id": "walberg|116-hr-3|support",
    "person": "walberg",
    "bill": "116-hr-3",
@@ -12509,7 +11966,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 14.45,
+    "score": 14.43,
     "words": [
      "lower",
      "drug",
@@ -12633,506 +12090,126 @@
    "title": "Elijah E. Cummings Lower Drug Costs Now Act"
   },
   {
-   "id": "smucker|119-hr-4464|unclear",
-   "person": "smucker",
-   "bill": "119-hr-4464",
-   "side": "unclear",
-   "kind": "stance",
-   "said": {
-    "text": "Rep. Smucker Supports Passage of Preventive Health Savings Act",
-    "date": "2026-11-19",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Rep. Smucker Supports Passage of Preventive Health Savings Act",
-     "u": "https://www.youtube.com/watch?v=mh75ivQWY70"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "119-hr-4464",
-     "date": "2026-11-19",
-     "question": "On Motion to Suspend the Rules and Pass",
-     "what": "Preventive Health Savings Act",
-     "measure": "H.R. 4464",
-     "chamber": "H",
-     "congress": 119,
-     "session": 2,
-     "number": 327,
-     "url": "https://clerk.house.gov/Votes/2026327",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "unclear",
-    "label": "needs a closer look",
-    "why": "Their statements on this bill point both ways, so which one they meant is unclear."
-   },
-   "flags": [
-    "side",
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "low",
-   "also": [],
-   "name": "Lloyd Smucker",
-   "measure": "H.R. 4464",
-   "title": "Preventive Health Savings Act"
-  },
-  {
-   "id": "obernolte|119-hr-4464|unclear",
-   "person": "obernolte",
-   "bill": "119-hr-4464",
-   "side": "unclear",
-   "kind": "stance",
-   "said": {
-    "text": "Mr. Speaker, I rise in support of my bipartisan legislation, the Preventive Health Savings Act, and I, too, would like to thank my colleagues, Representatives Diana DeGette, Buddy Carter, and Scott Peters, for joining me on this bill.",
-    "context": "Mr. Speaker, I rise in support of my bipartisan legislation, the Preventive Health Savings Act, and I, too, would like to thank my colleagues, Representatives Diana DeGette, Buddy Carter, and Scott Peters, for joining me on this bill. I also would like to recognize and thank my former colleague, Dr. Michael Burgess, whose leadership helped to advance this legislation in the previous Congress.",
-    "date": "2026-11-18",
-    "source": "floor",
-    "src": {
-     "t": "Congressional Record, November 18, 2026: Preventive Health Savings Act",
-     "u": "https://www.govinfo.gov/app/details/CREC-2026-11-18/CREC-2026-11-18-pt1-PgH6266"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "119-hr-4464",
-     "date": "2026-11-19",
-     "question": "On Motion to Suspend the Rules and Pass",
-     "what": "Preventive Health Savings Act",
-     "measure": "H.R. 4464",
-     "chamber": "H",
-     "congress": 119,
-     "session": 2,
-     "number": 327,
-     "url": "https://clerk.house.gov/Votes/2026327",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "unclear",
-    "label": "needs a closer look",
-    "why": "Voted Yea (motion to suspend the rules and pass, Nov 19, 2026); the statement doesn't say which way they'd vote."
-   },
-   "flags": [
-    "side",
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "low",
-   "also": [],
-   "name": "Jay Obernolte",
-   "measure": "H.R. 4464",
-   "title": "Preventive Health Savings Act"
-  },
-  {
-   "id": "speters|119-hr-4464|unclear",
-   "person": "speters",
-   "bill": "119-hr-4464",
-   "side": "unclear",
-   "kind": "stance",
-   "said": {
-    "text": "Mr. Speaker, I rise today to support the Preventive Health Savings Act, which I co-lead with my, colleagues, Representatives Obernolte, DeGette, and Carter.",
-    "context": "We will miss him, and I will have more to say about that personally to him later. Mr. Speaker, I rise today to support the Preventive Health Savings Act, which I co-lead with my, colleagues, Representatives Obernolte, DeGette, and Carter. The Congressional Budget Office, or CBO, has provided Congress with objective, nonpartisan analysis to support evidence-based decisionmaking for more than 50 years.",
-    "date": "2026-11-18",
-    "source": "floor",
-    "src": {
-     "t": "Congressional Record, November 18, 2026: Preventive Health Savings Act",
-     "u": "https://www.govinfo.gov/app/details/CREC-2026-11-18/CREC-2026-11-18-pt1-PgH6266"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "119-hr-4464",
-     "date": "2026-11-19",
-     "question": "On Motion to Suspend the Rules and Pass",
-     "what": "Preventive Health Savings Act",
-     "measure": "H.R. 4464",
-     "chamber": "H",
-     "congress": 119,
-     "session": 2,
-     "number": 327,
-     "url": "https://clerk.house.gov/Votes/2026327",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "unclear",
-    "label": "needs a closer look",
-    "why": "Voted Yea (motion to suspend the rules and pass, Nov 19, 2026); the statement doesn't say which way they'd vote."
-   },
-   "flags": [
-    "side",
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "low",
-   "also": [],
-   "name": "Scott H. Peters",
-   "measure": "H.R. 4464",
-   "title": "Preventive Health Savings Act"
-  },
-  {
-   "id": "edwards|119-hr-4464|unclear",
-   "person": "edwards",
-   "bill": "119-hr-4464",
-   "side": "unclear",
-   "kind": "stance",
-   "said": {
-    "text": "Mr. Speaker, I rise in support of the Preventive Health Savings Act, and I sincerely thank my colleague Congressman Jay Obernolte for his work on this legislation.",
-    "context": "Mr. Speaker, I rise in support of the Preventive Health Savings Act, and I sincerely thank my colleague Congressman Jay Obernolte for his work on this legislation. In western North Carolina, we know that addressing problems early can keep them from becoming bigger challenges for families.",
-    "date": "2026-11-18",
-    "source": "floor",
-    "src": {
-     "t": "Congressional Record, November 18, 2026: Preventive Health Savings Act",
-     "u": "https://www.govinfo.gov/app/details/CREC-2026-11-18/CREC-2026-11-18-pt1-PgH6266"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "119-hr-4464",
-     "date": "2026-11-19",
-     "question": "On Motion to Suspend the Rules and Pass",
-     "what": "Preventive Health Savings Act",
-     "measure": "H.R. 4464",
-     "chamber": "H",
-     "congress": 119,
-     "session": 2,
-     "number": 327,
-     "url": "https://clerk.house.gov/Votes/2026327",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "unclear",
-    "label": "needs a closer look",
-    "why": "Voted Yea (motion to suspend the rules and pass, Nov 19, 2026); the statement doesn't say which way they'd vote."
-   },
-   "flags": [
-    "side",
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "low",
-   "also": [],
-   "name": "Chuck Edwards",
-   "measure": "H.R. 4464",
-   "title": "Preventive Health Savings Act"
-  },
-  {
-   "id": "bost|119-hr-2102|unclear",
-   "person": "bost",
-   "bill": "119-hr-2102",
-   "side": "unclear",
-   "kind": "stance",
-   "said": {
-    "text": "Mr. Speaker, I rise today in support of the Major Richard Star Act, though I have concerns about how it will be paid for.",
-    "context": "Mr. Speaker, I yield myself such time as I may consume. Mr. Speaker, I rise today in support of the Major Richard Star Act, though I have concerns about how it will be paid for. Last week, the Congressional Budget Office published a report that said passing this bill would cost a combined $20 billion in total spending completely unpaid for.",
-    "date": "2026-11-12",
-    "source": "floor",
-    "src": {
-     "t": "Congressional Record, November 12, 2026: Providing for Consideration of H.R. 2102, Major Richard Star Act",
-     "u": "https://www.govinfo.gov/app/details/CREC-2026-11-12/CREC-2026-11-12-pt1-PgH6194-4"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "119-hr-2102",
-     "date": "2026-11-12",
-     "question": "On Passage",
-     "what": "Major Richard Star Act",
-     "measure": "H.R. 2102",
-     "chamber": "H",
-     "congress": 119,
-     "session": 2,
-     "number": 323,
-     "url": "https://clerk.house.gov/Votes/2026323",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "unclear",
-    "label": "needs a closer look",
-    "why": "Voted Yea (passage, Nov 12, 2026); the statement doesn't say which way they'd vote."
-   },
-   "flags": [
-    "side",
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "low",
-   "also": [],
-   "name": "Mike Bost",
-   "measure": "H.R. 2102",
-   "title": "Major Richard Star Act"
-  },
-  {
-   "id": "womack|119-hr-2312|support",
-   "person": "womack",
-   "bill": "119-hr-2312",
+   "id": "pressley|119-hconres-84|support",
+   "person": "pressley",
+   "bill": "119-hconres-84",
    "side": "support",
    "kind": "stance",
    "said": {
-    "text": "Womack Urges Congress to Support the Tipped Employee Protection Act",
-    "date": "2026-01-13",
+    "text": "Rep. Pressley Urges Congress to Support Lebanon War Powers Resolution, Demands White House End War",
+    "date": "2026-06-03",
     "source": "youtube",
     "src": {
-     "t": "YouTube video: Womack Urges Congress to Support the Tipped Employee Protection Act",
-     "u": "https://www.youtube.com/watch?v=ATTBH_CF1tI"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "119-hr-2312",
-     "date": "2026-01-13",
-     "question": "On Motion to Recommit",
-     "what": "Tipped Employee Protection Act",
-     "measure": "H.R. 2312",
-     "chamber": "H",
-     "congress": 119,
-     "session": 2,
-     "number": 21,
-     "url": "https://clerk.house.gov/Votes/202621",
-     "vote": "Nay"
-    }
-   ],
-   "draft": {
-    "assessment": "unclear",
-    "label": "needs a closer look",
-    "why": "A procedural vote went the other way: Nay (motion to recommit, Jan 13, 2026)."
-   },
-   "flags": [
-    "procedural",
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "low",
-   "also": [],
-   "name": "Steve Womack",
-   "measure": "H.R. 2312",
-   "title": "Tipped Employee Protection Act"
-  },
-  {
-   "id": "bennet|119-hr-4|unclear",
-   "person": "bennet",
-   "bill": "119-hr-4",
-   "side": "unclear",
-   "kind": "stance",
-   "said": {
-    "text": "I urge my colleagues to support these motions and reject the legislation before us today. ____________________",
-    "context": "This proposal's principal outcome will be the further erosion of our local media, the impoverishment of our children's educational opportunities, and the dismantling of our country's critical emergency infrastructure that saves countless lives every year. I urge my colleagues to support these motions and reject the legislation before us today. ____________________",
-    "date": "2025-07-16",
-    "source": "floor",
-    "src": {
-     "t": "Congressional Record, July 16, 2025: H.R. 4",
-     "u": "https://www.govinfo.gov/app/details/CREC-2025-07-16/CREC-2025-07-16-pt1-PgS4414-4"
-    }
-   },
-   "link": {
-    "how": "named",
-    "via": "title"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "119-hr-4",
-     "date": "2025-07-16",
-     "question": "On the Amendment",
-     "what": "To strike the rescission of funds appropriated for the Feed the Future Program to improve global food security and agricultural resiliency and support agriculture research that benefits United States ",
-     "measure": "H.R. 4",
-     "chamber": "S",
-     "congress": 119,
-     "session": 1,
-     "number": 404,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00404.htm",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "119-hr-4",
-     "date": "2025-07-17",
-     "vote": "Nay",
-     "question": "On passage",
-     "what": "Rescissions Act of 2025",
-     "measure": "H.R. 4",
-     "chamber": "S",
-     "congress": 119,
-     "session": 1,
-     "number": 411,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00411.htm"
-    },
-    {
-     "kind": "vote",
-     "key": "119-hr-4",
-     "date": "2025-07-17",
-     "question": "On the Motion to Table",
-     "what": "In the nature of a substitute.",
-     "measure": "H.R. 4",
-     "chamber": "S",
-     "congress": 119,
-     "session": 1,
-     "number": 405,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00405.htm",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "119-hr-4",
-     "date": "2025-07-17",
-     "question": "On the Amendment",
-     "what": "To improve the bill.",
-     "measure": "H.R. 4",
-     "chamber": "S",
-     "congress": 119,
-     "session": 1,
-     "number": 406,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00406.htm",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "119-hr-4",
-     "date": "2025-07-17",
-     "question": "On the Amendment",
-     "what": "To reduce the amount rescinded from Assistance to Europe, Eurasia, and Central Asia.",
-     "measure": "H.R. 4",
-     "chamber": "S",
-     "congress": 119,
-     "session": 1,
-     "number": 407,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00407.htm",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "119-hr-4",
-     "date": "2025-07-17",
-     "question": "On the Amendment",
-     "what": "To reduce the amount rescinded from International Organizations and Programs and to ensure that UNICEF receives all of the funding previously appropriated to it by Congress.",
-     "measure": "H.R. 4",
-     "chamber": "S",
-     "congress": 119,
-     "session": 1,
-     "number": 408,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00408.htm",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "119-hr-4",
-     "date": "2025-07-17",
-     "question": "On the Amendment",
-     "what": "To strike the paragraph of the bill that rescinds $15,000,000 that had been appropriated for the United States Institute of Peace.",
-     "measure": "H.R. 4",
-     "chamber": "S",
-     "congress": 119,
-     "session": 1,
-     "number": 409,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00409.htm",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "119-hr-4",
-     "date": "2025-07-17",
-     "question": "On the Amendment",
-     "what": "In the nature of a substitute.",
-     "measure": "H.R. 4",
-     "chamber": "S",
-     "congress": 119,
-     "session": 1,
-     "number": 410,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00410.htm",
-     "vote": "Nay"
-    }
-   ],
-   "draft": {
-    "assessment": "unclear",
-    "label": "needs a closer look",
-    "why": "Voted Nay (passage, Jul 17, 2025); the statement doesn't say which way they'd vote."
-   },
-   "flags": [
-    "side",
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "low",
-   "also": [],
-   "name": "Michael F. Bennet",
-   "measure": "H.R. 4",
-   "title": "Rescissions Act of 2025"
-  },
-  {
-   "id": "womack|118-hr-6126|support",
-   "person": "womack",
-   "bill": "118-hr-6126",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Womack Urges Colleagues to Support Israel Emergency Supplemental Package",
-    "date": "2023-11-02",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Womack Urges Colleagues to Support Israel Emergency Supplemental Package",
-     "u": "https://www.youtube.com/watch?v=PFRwvfPBEXI"
+     "t": "YouTube video: Rep. Pressley Urges Congress to Support Lebanon War Powers Resolution, Demands White House End War",
+     "u": "https://www.youtube.com/watch?v=qJT2fg1z1SQ"
     }
    },
    "link": {
     "how": "subject",
-    "score": 18.56,
+    "score": 14.54,
     "words": [
-     "israel",
-     "supplemental",
-     "emergency"
+     "war powers",
+     "lebanon",
+     "power"
     ],
     "others": [
-     "118-hres-838"
+     "119-hconres-108"
     ]
    },
    "did": [
     {
      "kind": "vote",
-     "key": "118-hr-6126",
-     "date": "2023-11-02",
-     "question": "On Passage",
-     "what": "",
-     "measure": "H.R. 6126",
+     "key": "119-hconres-84",
+     "date": "2026-06-04",
+     "question": "On Agreeing to the Resolution",
+     "what": "Directing the President pursuant to section 5(c) of the War Powers Resolution to remove United States Armed Forces from Lebanon",
+     "measure": "H.Con.Res. 84",
      "chamber": "H",
-     "congress": 118,
+     "congress": 119,
+     "session": 2,
+     "number": 201,
+     "url": "https://clerk.house.gov/Votes/2026201",
+     "vote": "Not Voting"
+    }
+   ],
+   "draft": {
+    "assessment": "unclear",
+    "label": "needs a closer look",
+    "why": "They didn't vote: Not Voting (agreeing to the resolution, Jun 4, 2026)."
+   },
+   "flags": [
+    "missed",
+    "subject",
+    "others",
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "low",
+   "also": [],
+   "name": "Ayanna Pressley",
+   "measure": "H.Con.Res. 84",
+   "title": "Directing the President pursuant to section 5(c) of the War Powers Resolution to remove United States Armed Forces from Lebanon."
+  },
+  {
+   "id": "sewell|116-hres-577|support",
+   "person": "sewell",
+   "bill": "116-hres-577",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Rep. Sewell urges colleagues to support whistleblower complaint resolution",
+    "date": "2019-09-25",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: Rep. Sewell urges colleagues to support whistleblower complaint resolution",
+     "u": "https://www.youtube.com/watch?v=dy0M-J8bYAQ"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 10,
+    "words": [
+     "complaint",
+     "whistleblower"
+    ],
+    "others": [
+     "116-hres-576"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "116-hres-577",
+     "date": "2019-09-25",
+     "question": "On Ordering the Previous Question on the Amendment and the Resolution",
+     "what": "Providing for consideration of H.R. 2203, the Homeland Security Improvement Act; H.R. 3525, the US Border Patrol Medical Screening Standards Act ; and H.Res. 576, expressing the sense of the House wit",
+     "measure": "H.Res. 577",
+     "chamber": "H",
+     "congress": 116,
      "session": 1,
-     "number": 577,
-     "url": "https://clerk.house.gov/Votes/2023577",
+     "number": 542,
+     "url": "https://clerk.house.gov/Votes/2019542",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "116-hres-577",
+     "date": "2019-09-25",
+     "question": "On Agreeing to the Resolution",
+     "what": "Providing for consideration of H.R. 2203, the Homeland Security Improvement Act; H.R. 3525, the US Border Patrol Medical Screening Standards Act ; and H.Res. 576, expressing the sense of the House wit",
+     "measure": "H.Res. 577",
+     "chamber": "H",
+     "congress": 116,
+     "session": 1,
+     "number": 543,
+     "url": "https://clerk.house.gov/Votes/2019543",
      "vote": "Yea"
     }
    ],
    "draft": {
     "assessment": "consistent",
     "label": "kept",
-    "why": "Voted Yea (passage, Nov 2, 2023), as the statement said they would."
+    "why": "Voted Yea (agreeing to the resolution, Sep 25, 2019), as the statement said they would."
    },
    "flags": [
     "subject",
@@ -13142,187 +12219,9 @@
    "debate": true,
    "confidence": "low",
    "also": [],
-   "name": "Steve Womack",
-   "measure": "H.R. 6126",
-   "title": "Israel Security Supplemental Appropriations Act, 2024"
-  },
-  {
-   "id": "green|117-hr-2116|unclear",
-   "person": "green",
-   "bill": "117-hr-2116",
-   "side": "unclear",
-   "kind": "stance",
-   "said": {
-    "text": "Rep. Al Green Supports CROWN Act to End Discrimination Against People Based on Texture/Style of Hair",
-    "date": "2022-03-18",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Rep. Al Green Supports CROWN Act to End Discrimination Against People Based on Texture/Style of Hair",
-     "u": "https://www.youtube.com/watch?v=PXjIxZe75_8"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "117-hr-2116",
-     "date": "2022-03-18",
-     "question": "On Passage",
-     "what": "Creating a Respectful and Open World for Natural Hair Act",
-     "measure": "H.R. 2116",
-     "chamber": "H",
-     "congress": 117,
-     "session": 2,
-     "number": 82,
-     "url": "https://clerk.house.gov/Votes/202282",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "unclear",
-    "label": "needs a closer look",
-    "why": "Voted Yea (passage, Mar 18, 2022); the statement doesn't say which way they'd vote."
-   },
-   "flags": [
-    "side",
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "low",
-   "also": [],
-   "name": "Al Green",
-   "measure": "H.R. 2116",
-   "title": "Creating a Respectful and Open World for Natural Hair Act"
-  },
-  {
-   "id": "cohen|117-hr-2119|unclear",
-   "person": "cohen",
-   "bill": "117-hr-2119",
-   "side": "unclear",
-   "kind": "stance",
-   "said": {
-    "text": "Congressman Cohen Urges Support for Family Violence Prevention and Services Improvement Act",
-    "date": "2021-10-26",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Congressman Cohen Urges Support for Family Violence Prevention and Services Improvement Act",
-     "u": "https://www.youtube.com/watch?v=CtTtSoOQvFQ"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "117-hr-2119",
-     "date": "2021-10-26",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 2119",
-     "chamber": "H",
-     "congress": 117,
-     "session": 1,
-     "number": 334,
-     "url": "https://clerk.house.gov/Votes/2021334",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "117-hr-2119",
-     "date": "2021-10-26",
-     "question": "On Agreeing to the Amendment",
-     "what": "",
-     "measure": "H.R. 2119",
-     "chamber": "H",
-     "congress": 117,
-     "session": 1,
-     "number": 335,
-     "url": "https://clerk.house.gov/Votes/2021335",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "117-hr-2119",
-     "date": "2021-10-26",
-     "question": "On Passage",
-     "what": "Family Violence Prevention and Services Improvement Act",
-     "measure": "H.R. 2119",
-     "chamber": "H",
-     "congress": 117,
-     "session": 1,
-     "number": 336,
-     "url": "https://clerk.house.gov/Votes/2021336",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "unclear",
-    "label": "needs a closer look",
-    "why": "Voted Yea (passage, Oct 26, 2021); the statement doesn't say which way they'd vote."
-   },
-   "flags": [
-    "side",
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "low",
-   "also": [],
-   "name": "Steve Cohen",
-   "measure": "H.R. 2119",
-   "title": "Family Violence Prevention and Services Improvement Act"
-  },
-  {
-   "id": "latta|115-hr-4227|unclear",
-   "person": "latta",
-   "bill": "115-hr-4227",
-   "side": "unclear",
-   "kind": "stance",
-   "said": {
-    "text": "Latta Urges Passage of the Vehicular Terrorism Prevention Act",
-    "date": "2018-12-20",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: Latta Urges Passage of the Vehicular Terrorism Prevention Act",
-     "u": "https://www.youtube.com/watch?v=J6sSGm0iDBA"
-    }
-   },
-   "link": {
-    "how": "named"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "115-hr-4227",
-     "date": "2018-12-20",
-     "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
-     "what": "Vehicular Terrorism Prevention Act of 2018",
-     "measure": "H.R. 4227",
-     "chamber": "H",
-     "congress": 115,
-     "session": 2,
-     "number": 456,
-     "url": "https://clerk.house.gov/Votes/2018456",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "unclear",
-    "label": "needs a closer look",
-    "why": "Voted Yea (motion to suspend the rules and concur in the senate amendments, Dec 20, 2018); the statement doesn't say which way they'd vote."
-   },
-   "flags": [
-    "side",
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "low",
-   "also": [],
-   "name": "Robert E. Latta",
-   "measure": "H.R. 4227",
-   "title": "Vehicular Terrorism Prevention Act of 2018"
+   "name": "Terri A. Sewell",
+   "measure": "H.Res. 577",
+   "title": ""
   },
   {
    "id": "schatz|115-hr-1628|oppose",
@@ -13445,59 +12344,6 @@
    "name": "Brian Schatz",
    "measure": "H.R. 1628",
    "title": "American Health Care Act"
-  },
-  {
-   "id": "sanders|115-sjres-42|unclear",
-   "person": "sanders",
-   "bill": "115-sjres-42",
-   "side": "unclear",
-   "kind": "stance",
-   "said": {
-    "text": "These are the reasons I strongly support the resolution of disapproval offered by my colleagues and their effort to block some of these arms sales to Saudi Arabia.",
-    "context": "In addition to being morally indefensible and strategically shortsighted, the Trump administration's unconditional support for the Saudi coalition, including billions of dollars in arms sales, risks dragging the United States into yet another war in the Middle East. These are the reasons I strongly support the resolution of disapproval offered by my colleagues and their effort to block some of these arms sales to Saudi Arabia. I also think it is long past time that we begin to take a very hard look at our relationship with Saudi Arabia.",
-    "date": "2017-06-13",
-    "source": "floor",
-    "src": {
-     "t": "Congressional Record, June 13, 2017: Motion to Discharge--S.J. Res. 42",
-     "u": "https://www.govinfo.gov/app/details/CREC-2017-06-13/CREC-2017-06-13-pt1-PgS3416-3"
-    }
-   },
-   "link": {
-    "how": "named",
-    "via": "title"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "115-sjres-42",
-     "date": "2017-06-13",
-     "question": "On the Motion to Discharge",
-     "what": "A joint resolution relating to the disapproval of the proposed export to the Government of the Kingdom of Saudi Arabia of certain defense articles.",
-     "measure": "S.J.Res. 42",
-     "chamber": "S",
-     "congress": 115,
-     "session": 1,
-     "number": 143,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00143.htm",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "unclear",
-    "label": "needs a closer look",
-    "why": "Voted Yea (motion to discharge, Jun 13, 2017); the statement doesn't say which way they'd vote."
-   },
-   "flags": [
-    "procedural",
-    "side",
-    "debate"
-   ],
-   "debate": true,
-   "confidence": "low",
-   "also": [],
-   "name": "Bernard Sanders",
-   "measure": "S.J.Res. 42",
-   "title": "A joint resolution relating to the disapproval of the proposed export to the Government of the Kingdom of Saudi Arabia of certain defense articles."
   },
   {
    "id": "blumenthal|115-hjres-83|support",

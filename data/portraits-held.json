@@ -1,0 +1,3263 @@
+{
+ "about": "Photos taken off the site on Dec. 23, 2026 because nobody could document where they came from or that their use was permitted (Mak approved replacing them). Each entry keeps the old scripts/portrait-extra.json entry and public/portraits/index.json entry so a photo can go back once permission is on file: add the entry back to scripts/portrait-extra.json and rebuild. The image files stay in data/portraits/.",
+ "held": {
+  "booker": {
+   "extra": {
+    "file": "data/portraits/booker.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/booker.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "kaptur": {
+   "extra": {
+    "file": "data/portraits/kaptur.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true,
+    "choke": 1
+   },
+   "index": {
+    "file": "portraits/kaptur.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "mgp": {
+   "extra": {
+    "file": "data/portraits/mgp.jpg",
+    "credit": "Official congressional portrait (public domain), supplied by the site's editor",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/mgp.webp",
+    "credit": "Official congressional portrait (public domain), supplied by the site's editor"
+   }
+  },
+  "gonzalez": {
+   "extra": {
+    "file": "data/portraits/gonzalez.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true,
+    "model": 1
+   },
+   "index": {
+    "file": "portraits/gonzalez.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "castor": {
+   "extra": {
+    "file": "data/portraits/castor.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/castor.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "talarico": {
+   "extra": {
+    "file": "data/portraits/talarico.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/talarico.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "elsayed": {
+   "extra": {
+    "file": "data/portraits/elsayed.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true,
+    "choke": 2
+   },
+   "index": {
+    "file": "portraits/elsayed.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "cooper": {
+   "extra": {
+    "file": "data/portraits/cooper.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/cooper.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "turek": {
+   "extra": {
+    "file": "data/portraits/turek.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/turek.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "flanagan": {
+   "extra": {
+    "file": "data/portraits/flanagan.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/flanagan.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "stratton": {
+   "extra": {
+    "file": "data/portraits/stratton.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/stratton.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "barr": {
+   "extra": {
+    "file": "data/portraits/barr.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/barr.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "alme": {
+   "extra": {
+    "file": "data/portraits/alme.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "choke": 2
+   },
+   "index": {
+    "file": "portraits/alme.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "hageman": {
+   "extra": {
+    "file": "data/portraits/hageman.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/hageman.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "brown": {
+   "extra": {
+    "file": "data/portraits/brown.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/brown.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "ricketts": {
+   "extra": {
+    "file": "data/portraits/ricketts.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/ricketts.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "jackson": {
+   "extra": {
+    "file": "data/portraits/jackson.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true,
+    "choke": 2
+   },
+   "index": {
+    "file": "portraits/jackson.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "peltola": {
+   "extra": {
+    "file": "data/portraits/peltola.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/peltola.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "hamilton": {
+   "extra": {
+    "file": "data/portraits/hamilton.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/hamilton.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "stelson": {
+   "extra": {
+    "file": "data/portraits/stelson.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true,
+    "choke": 2
+   },
+   "index": {
+    "file": "portraits/stelson.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "conley": {
+   "extra": {
+    "file": "data/portraits/conley.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true,
+    "choke": 2
+   },
+   "index": {
+    "file": "portraits/conley.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "rutinel": {
+   "extra": {
+    "file": "data/portraits/rutinel.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/rutinel.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "bohannan": {
+   "extra": {
+    "file": "data/portraits/bohannan.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/bohannan.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "andrews": {
+   "extra": {
+    "file": "data/portraits/andrews-2026.png",
+    "credit": "Photo supplied by the site's editor for use on this site; background removed"
+   },
+   "index": {
+    "file": "portraits/andrews.webp",
+    "credit": "Photo supplied by the site's editor for use on this site; background removed"
+   }
+  },
+  "trump": {
+   "extra": {
+    "file": "data/portraits/trump.jpg",
+    "credit": "Official presidential portrait (public domain, U.S. government work), supplied by the site's editor"
+   },
+   "index": {
+    "file": "portraits/trump.webp",
+    "credit": "Official presidential portrait (public domain, U.S. government work), supplied by the site's editor"
+   }
+  },
+  "murkowski": {
+   "extra": {
+    "file": "data/portraits/murkowski.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/murkowski.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "britt": {
+   "extra": {
+    "file": "data/portraits/britt.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/britt.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "boozman": {
+   "extra": {
+    "file": "data/portraits/boozman.png",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/boozman.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "cotton": {
+   "extra": {
+    "file": "data/portraits/cotton.png",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/cotton.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "gallego": {
+   "extra": {
+    "file": "data/portraits/gallego.png",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/gallego.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "kelly": {
+   "extra": {
+    "file": "data/portraits/kelly.png",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/kelly.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "schiff": {
+   "extra": {
+    "file": "data/portraits/schiff.png",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/schiff.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "bennet": {
+   "extra": {
+    "file": "data/portraits/bennet.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "smooth": true
+   },
+   "index": {
+    "file": "portraits/bennet.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "blumenthal": {
+   "extra": {
+    "file": "data/portraits/blumenthal.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/blumenthal.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "cmurphy": {
+   "extra": {
+    "file": "data/portraits/cmurphy.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/cmurphy.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "bluntrochester": {
+   "extra": {
+    "file": "data/portraits/bluntrochester.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/bluntrochester.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "coons": {
+   "extra": {
+    "file": "data/portraits/coons.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/coons.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "hirono": {
+   "extra": {
+    "file": "data/portraits/hirono.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/hirono.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "schatz": {
+   "extra": {
+    "file": "data/portraits/schatz.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/schatz.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "grassley": {
+   "extra": {
+    "file": "data/portraits/grassley.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/grassley.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "crapo": {
+   "extra": {
+    "file": "data/portraits/crapo.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/crapo.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "risch": {
+   "extra": {
+    "file": "data/portraits/risch.png",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": "right"
+   },
+   "index": {
+    "file": "portraits/risch.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "duckworth": {
+   "extra": {
+    "file": "data/portraits/duckworth.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "choke": 2
+   },
+   "index": {
+    "file": "portraits/duckworth.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "durbin": {
+   "extra": {
+    "file": "data/portraits/durbin.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/durbin.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "banks": {
+   "extra": {
+    "file": "data/portraits/banks.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/banks.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "young": {
+   "extra": {
+    "file": "data/portraits/young.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/young.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "moran": {
+   "extra": {
+    "file": "data/portraits/moran.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/moran.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "mcconnell": {
+   "extra": {
+    "file": "data/portraits/mcconnell.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/mcconnell.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "paul": {
+   "extra": {
+    "file": "data/portraits/paul.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/paul.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "cassidy": {
+   "extra": {
+    "file": "data/portraits/cassidy.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/cassidy.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "markey": {
+   "extra": {
+    "file": "data/portraits/markey.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/markey.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "warren": {
+   "extra": {
+    "file": "data/portraits/warren.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/warren.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "alsobrooks": {
+   "extra": {
+    "file": "data/portraits/alsobrooks.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "choke": 2
+   },
+   "index": {
+    "file": "portraits/alsobrooks.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "vanhollen": {
+   "extra": {
+    "file": "data/portraits/vanhollen.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/vanhollen.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "king": {
+   "extra": {
+    "file": "data/portraits/king.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/king.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "peters": {
+   "extra": {
+    "file": "data/portraits/peters.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/peters.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "slotkin": {
+   "extra": {
+    "file": "data/portraits/slotkin.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true,
+    "choke": 2
+   },
+   "index": {
+    "file": "portraits/slotkin.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "klobuchar": {
+   "extra": {
+    "file": "data/portraits/klobuchar.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/klobuchar.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "smith": {
+   "extra": {
+    "file": "data/portraits/smith.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/smith.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "schmitt": {
+   "extra": {
+    "file": "data/portraits/schmitt.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/schmitt.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "wicker": {
+   "extra": {
+    "file": "data/portraits/wicker.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/wicker.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "daines": {
+   "extra": {
+    "file": "data/portraits/daines.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/daines.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "sheehy": {
+   "extra": {
+    "file": "data/portraits/sheehy.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/sheehy.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "cramer": {
+   "extra": {
+    "file": "data/portraits/cramer.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/cramer.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "hoeven": {
+   "extra": {
+    "file": "data/portraits/hoeven.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/hoeven.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "fischer": {
+   "extra": {
+    "file": "data/portraits/fischer.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/fischer.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "shaheen": {
+   "extra": {
+    "file": "data/portraits/shaheen.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/shaheen.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "heinrich": {
+   "extra": {
+    "file": "data/portraits/heinrich.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/heinrich.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "lujan": {
+   "extra": {
+    "file": "data/portraits/lujan.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/lujan.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "rosen": {
+   "extra": {
+    "file": "data/portraits/rosen.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/rosen.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "gillibrand": {
+   "extra": {
+    "file": "data/portraits/gillibrand.png",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "model": 1
+   },
+   "index": {
+    "file": "portraits/gillibrand.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "schumer": {
+   "extra": {
+    "file": "data/portraits/schumer.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": "right"
+   },
+   "index": {
+    "file": "portraits/schumer.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "moreno": {
+   "extra": {
+    "file": "data/portraits/moreno.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/moreno.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "armstrong": {
+   "extra": {
+    "file": "data/portraits/armstrong.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/armstrong.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "lankford": {
+   "extra": {
+    "file": "data/portraits/lankford.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/lankford.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "merkley": {
+   "extra": {
+    "file": "data/portraits/merkley.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/merkley.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "wyden": {
+   "extra": {
+    "file": "data/portraits/wyden.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/wyden.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "fetterman": {
+   "extra": {
+    "file": "data/portraits/fetterman.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/fetterman.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "mccormick": {
+   "extra": {
+    "file": "data/portraits/mccormick.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/mccormick.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "reed": {
+   "extra": {
+    "file": "data/portraits/reed.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/reed.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "whitehouse": {
+   "extra": {
+    "file": "data/portraits/whitehouse.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/whitehouse.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "grahamnordone": {
+   "extra": {
+    "file": "data/portraits/grahamnordone.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/grahamnordone.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "tscott": {
+   "extra": {
+    "file": "data/portraits/tscott.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/tscott.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "thune": {
+   "extra": {
+    "file": "data/portraits/thune.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/thune.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "blackburn": {
+   "extra": {
+    "file": "data/portraits/blackburn.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/blackburn.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "cornyn": {
+   "extra": {
+    "file": "data/portraits/cornyn.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/cornyn.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "cruz": {
+   "extra": {
+    "file": "data/portraits/cruz.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/cruz.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "curtis": {
+   "extra": {
+    "file": "data/portraits/curtis.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/curtis.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "lee": {
+   "extra": {
+    "file": "data/portraits/lee.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/lee.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "kaine": {
+   "extra": {
+    "file": "data/portraits/kaine.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true
+   },
+   "index": {
+    "file": "portraits/kaine.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "warner": {
+   "extra": {
+    "file": "data/portraits/warner.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/warner.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "sanders": {
+   "extra": {
+    "file": "data/portraits/sanders.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/sanders.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "welch": {
+   "extra": {
+    "file": "data/portraits/welch.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/welch.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "cantwell": {
+   "extra": {
+    "file": "data/portraits/cantwell.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site",
+    "tighten": true,
+    "choke": 2
+   },
+   "index": {
+    "file": "portraits/cantwell.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "murray": {
+   "extra": {
+    "file": "data/portraits/murray.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/murray.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "baldwin": {
+   "extra": {
+    "file": "data/portraits/baldwin.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/baldwin.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "johnson": {
+   "extra": {
+    "file": "data/portraits/johnson.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/johnson.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "capito": {
+   "extra": {
+    "file": "data/portraits/capito.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/capito.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "justice": {
+   "extra": {
+    "file": "data/portraits/justice.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/justice.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "barrasso": {
+   "extra": {
+    "file": "data/portraits/barrasso.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/barrasso.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "lummis": {
+   "extra": {
+    "file": "data/portraits/lummis.jpg",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   },
+   "index": {
+    "file": "portraits/lummis.webp",
+    "credit": "Photo supplied by the site's editor for use on this site"
+   }
+  },
+  "sc-andrews": {
+   "extra": {
+    "file": "data/portraits/andrews-2026.png",
+    "credit": "Photo supplied by the site's editor for use on this site; background removed"
+   },
+   "index": {
+    "file": "portraits/sc-andrews.webp",
+    "credit": "Photo supplied by the site's editor for use on this site; background removed"
+   }
+  }
+ },
+ "poorCrop": {
+  "hamilton": {
+   "extra": {
+    "file": "data/portraits/hamilton.jpg",
+    "credit": "Photo: Leoniceno, CC0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Adam_Hamilton_campaign_rally,_Newton,_Kansas,_30_Oct_2026_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/hamilton.webp",
+    "credit": "Photo: Leoniceno, CC0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Adam_Hamilton_campaign_rally,_Newton,_Kansas,_30_Oct_2026_(cropped).jpg"
+   }
+  },
+  "irwin": {
+   "extra": {
+    "file": "data/portraits/irwin.jpg",
+    "credit": "Photo: California National Guard, CC BY 2.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Jacqui_Irwin_(cropped)_150302-Z-WQ610-_(16698067641).jpg"
+   },
+   "index": {
+    "file": "portraits/irwin.webp",
+    "credit": "Photo: California National Guard, CC BY 2.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Jacqui_Irwin_(cropped)_150302-Z-WQ610-_(16698067641).jpg"
+   }
+  },
+  "rogersfl": {
+   "extra": {
+    "file": "data/portraits/rogersfl.png",
+    "credit": "Photo: The 850 Podcast, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Austin_Rogers_FL.png"
+   },
+   "index": {
+    "file": "portraits/rogersfl.webp",
+    "credit": "Photo: The 850 Podcast, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Austin_Rogers_FL.png"
+   }
+  },
+  "gonzalestorres": {
+   "extra": {
+    "file": "data/portraits/gonzalestorres.png",
+    "credit": "Photo: LA Progressive, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Angela_Gonzales-Torres_LAP.png"
+   },
+   "index": {
+    "file": "portraits/gonzalestorres.webp",
+    "credit": "Photo: LA Progressive, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Angela_Gonzales-Torres_LAP.png"
+   }
+  },
+  "steinmann": {
+   "extra": {
+    "file": "data/portraits/steinmann.png",
+    "credit": "Photo: America First Policy Institute, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Jessica_Hart_Steinmann.png"
+   },
+   "index": {
+    "file": "portraits/steinmann.webp",
+    "credit": "Photo: America First Policy Institute, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Jessica_Hart_Steinmann.png"
+   }
+  },
+  "yarbrough": {
+   "extra": {
+    "file": "data/portraits/yarbrough.jpg",
+    "credit": "Photo: Lt.Cmdr. Jim Remington, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Joint_Base_Commander_visits_the_US_Air_Force_Honor_Guard_-_Jace_Yarbrough_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/yarbrough.webp",
+    "credit": "Photo: Lt.Cmdr. Jim Remington, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Joint_Base_Commander_visits_the_US_Air_Force_Honor_Guard_-_Jace_Yarbrough_(cropped).jpg"
+   }
+  },
+  "teixeira": {
+   "extra": {
+    "file": "data/portraits/teixeira.jpg",
+    "credit": "Photo: Keith Allison, CC BY-SA 2.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Mark_Teixeira_basepaths_2011.jpg"
+   },
+   "index": {
+    "file": "portraits/teixeira.webp",
+    "credit": "Photo: Keith Allison, CC BY-SA 2.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Mark_Teixeira_basepaths_2011.jpg"
+   }
+  },
+  "valdez": {
+   "extra": {
+    "file": "data/portraits/valdez.jpg",
+    "credit": "Photo: Metropolitan Transportation Authority, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Queens_Bus_Network_Redesign_Claire_Valdez_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/valdez.webp",
+    "credit": "Photo: Metropolitan Transportation Authority, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Queens_Bus_Network_Redesign_Claire_Valdez_(cropped).jpg"
+   }
+  },
+  "taylorva": {
+   "extra": {
+    "file": "data/portraits/taylorva.jpg",
+    "credit": "Photo: Nate Payne, House Creative Services, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Shannon_Taylor_Nov_2026.jpg"
+   },
+   "index": {
+    "file": "portraits/taylorva.webp",
+    "credit": "Photo: Nate Payne, House Creative Services, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Shannon_Taylor_Nov_2026.jpg"
+   }
+  },
+  "barringer": {
+   "extra": {
+    "file": "data/portraits/barringer.jpg",
+    "credit": "Photo: Office of Rep. Deborah Ross (D-NC), public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:NC_Democratic_House_Delegation_Nov_2026_(Barringer-cropped).jpeg"
+   },
+   "index": {
+    "file": "portraits/barringer.webp",
+    "credit": "Photo: Office of Rep. Deborah Ross (D-NC), public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:NC_Democratic_House_Delegation_Nov_2026_(Barringer-cropped).jpeg"
+   }
+  },
+  "broderick": {
+   "extra": {
+    "file": "data/portraits/broderick.jpg",
+    "credit": "Photo: House Creative Services, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Victoria_Broderick_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/broderick.webp",
+    "credit": "Photo: House Creative Services, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Victoria_Broderick_(cropped).jpg"
+   }
+  },
+  "rabb": {
+   "extra": {
+    "file": "data/portraits/rabb.jpg",
+    "credit": "Photo: Yolanda Cheers, CC0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Rep._Chris_Rabb_speaks_at_a_fundraiser.jpg"
+   },
+   "index": {
+    "file": "portraits/rabb.webp",
+    "credit": "Photo: Yolanda Cheers, CC0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Rep._Chris_Rabb_speaks_at_a_fundraiser.jpg"
+   }
+  },
+  "powell": {
+   "extra": {
+    "file": "data/portraits/powell.jpg",
+    "credit": "Photo: Anthonymigueldildine, CC0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Denise_Powell_talking_at_Campaign_Rally_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/powell.webp",
+    "credit": "Photo: Anthonymigueldildine, CC0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Denise_Powell_talking_at_Campaign_Rally_(cropped).jpg"
+   }
+  },
+  "bronin": {
+   "extra": {
+    "file": "data/portraits/bronin.jpg",
+    "credit": "Photo: Dannel Malloy, CC BY 2.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Luke_Bronin_(42831415392).jpg"
+   },
+   "index": {
+    "file": "portraits/bronin.webp",
+    "credit": "Photo: Dannel Malloy, CC BY 2.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Luke_Bronin_(42831415392).jpg"
+   }
+  },
+  "garciatx": {
+   "extra": {
+    "file": "data/portraits/garciatx.png",
+    "credit": "Photo: The Contrarian, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Johnny_Garcia_TX.png"
+   },
+   "index": {
+    "file": "portraits/garciatx.webp",
+    "credit": "Photo: The Contrarian, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Johnny_Garcia_TX.png"
+   }
+  },
+  "toth": {
+   "extra": {
+    "file": "data/portraits/toth.jpg",
+    "credit": "Photo: Jonmallard, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Steve_Toth_at_Alamo_Cenotaph_(cropped).jpg",
+    "article": "Steve Toth",
+    "state": "Texas"
+   },
+   "index": {
+    "file": "portraits/toth.webp",
+    "credit": "Photo: Jonmallard, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Steve_Toth_at_Alamo_Cenotaph_(cropped).jpg"
+   }
+  }
+ },
+ "identityPending": {
+  "elsayed": {
+   "extra": {
+    "file": "data/portraits/elsayed.jpg",
+    "credit": "Photo: Conlan Houston, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_5_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/elsayed.webp",
+    "credit": "Photo: Conlan Houston, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_5_(cropped).jpg"
+   }
+  },
+  "cooper": {
+   "extra": {
+    "file": "data/portraits/cooper.jpg",
+    "credit": "Photo: NetwonsBucket, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Roy_Cooper_at_Roy_Cooper_Rally_April_2026-2_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/cooper.webp",
+    "credit": "Photo: NetwonsBucket, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Roy_Cooper_at_Roy_Cooper_Rally_April_2026-2_(cropped).jpg"
+   }
+  },
+  "flanagan": {
+   "extra": {
+    "file": "data/portraits/flanagan.jpg",
+    "credit": "Photo: Office of Governor Tim Walz & Lt. Governor Peggy Flanagan, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Peggy_Flanagan_and_Premier_Kinew_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/flanagan.webp",
+    "credit": "Photo: Office of Governor Tim Walz & Lt. Governor Peggy Flanagan, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Peggy_Flanagan_and_Premier_Kinew_(cropped).jpg"
+   }
+  },
+  "stratton": {
+   "extra": {
+    "file": "data/portraits/stratton.jpg",
+    "credit": "Photo: University of Chicago Institute of Politics, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Juliana_Stratton_2026.jpg"
+   },
+   "index": {
+    "file": "portraits/stratton.webp",
+    "credit": "Photo: University of Chicago Institute of Politics, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Juliana_Stratton_2026.jpg"
+   }
+  },
+  "alme": {
+   "extra": {
+    "file": "data/portraits/alme.jpg",
+    "credit": "Photo: United States Department of Justice, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Kurt_G._Alme_official_photo.jpg"
+   },
+   "index": {
+    "file": "portraits/alme.webp",
+    "credit": "Photo: United States Department of Justice, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Kurt_G._Alme_official_photo.jpg"
+   }
+  },
+  "conley": {
+   "extra": {
+    "file": "data/portraits/conley.jpg",
+    "credit": "Photo: Cybersecurity and Infrastructure Security Agency, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Cait_Conley.jpg"
+   },
+   "index": {
+    "file": "portraits/conley.webp",
+    "credit": "Photo: Cybersecurity and Infrastructure Security Agency, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Cait_Conley.jpg"
+   }
+  },
+  "poindexter": {
+   "extra": {
+    "file": "data/portraits/poindexter.jpg",
+    "credit": "Photo: KJohnNR, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Brian_Poindexter_delivering_remarks_after_victory.jpg"
+   },
+   "index": {
+    "file": "portraits/poindexter.webp",
+    "credit": "Photo: KJohnNR, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Brian_Poindexter_delivering_remarks_after_victory.jpg"
+   }
+  },
+  "ojeda": {
+   "extra": {
+    "file": "data/portraits/ojeda.jpg",
+    "credit": "Photo: Richard Ojeda , campaign Flickr account, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Richard_Ojeda_shirt.jpg"
+   },
+   "index": {
+    "file": "portraits/ojeda.webp",
+    "credit": "Photo: Richard Ojeda , campaign Flickr account, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Richard_Ojeda_shirt.jpg"
+   }
+  },
+  "shah": {
+   "extra": {
+    "file": "data/portraits/shah.jpg",
+    "credit": "Photo: Gage Skidmore, CC BY-SA 3.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Amish_Shah_by_Gage_Skidmore_2.jpg"
+   },
+   "index": {
+    "file": "portraits/shah.webp",
+    "credit": "Photo: Gage Skidmore, CC BY-SA 3.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Amish_Shah_by_Gage_Skidmore_2.jpg"
+   }
+  },
+  "solis": {
+   "extra": {
+    "file": "data/portraits/solis.jpg",
+    "credit": "Photo: Los Angeles County Board of Supervisors, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Hilda_Solis,_2025.jpg"
+   },
+   "index": {
+    "file": "portraits/solis.webp",
+    "credit": "Photo: Los Angeles County Board of Supervisors, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Hilda_Solis,_2025.jpg"
+   }
+  },
+  "vonwilpert": {
+   "extra": {
+    "file": "data/portraits/vonwilpert.jpg",
+    "credit": "Photo: City of San Diego, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Marni_von_Wilpert.jpg"
+   },
+   "index": {
+    "file": "portraits/vonwilpert.webp",
+    "credit": "Photo: City of San Diego, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Marni_von_Wilpert.jpg"
+   }
+  },
+  "kiros": {
+   "extra": {
+    "file": "data/portraits/kiros.jpg",
+    "credit": "Photo: Andra Turner, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Melat_Kiros_Portrait.jpg"
+   },
+   "index": {
+    "file": "portraits/kiros.webp",
+    "credit": "Photo: Andra Turner, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Melat_Kiros_Portrait.jpg"
+   }
+  },
+  "laubacher": {
+   "extra": {
+    "file": "data/portraits/laubacher.jpg",
+    "credit": "Photo: U.S. Navy, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Eileen_H._Laubacher_(3).jpg"
+   },
+   "index": {
+    "file": "portraits/laubacher.webp",
+    "credit": "Photo: U.S. Navy, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Eileen_H._Laubacher_(3).jpg"
+   }
+  },
+  "gilbert": {
+   "extra": {
+    "file": "data/portraits/gilbert.jpg",
+    "credit": "Photo: DeveryR7, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:OG3_High_Res_headshot.jpg"
+   },
+   "index": {
+    "file": "portraits/gilbert.webp",
+    "credit": "Photo: DeveryR7, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:OG3_High_Res_headshot.jpg"
+   }
+  },
+  "garcia": {
+   "extra": {
+    "file": "data/portraits/garcia.jpg",
+    "credit": "Photo: Paul Goyette, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Patty_Garcia_with_Alderman_Andre_Vasquez_at_Fundraiser_Cropped.jpg"
+   },
+   "index": {
+    "file": "portraits/garcia.webp",
+    "credit": "Photo: Paul Goyette, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Patty_Garcia_with_Alderman_Andre_Vasquez_at_Fundraiser_Cropped.jpg"
+   }
+  },
+  "ford": {
+   "extra": {
+    "file": "data/portraits/ford.jpg",
+    "credit": "Photo: US Department of Education, CC BY 2.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:La_Shawn_K._Ford_on_11_December_2023_-_8_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/ford.webp",
+    "credit": "Photo: US Department of Education, CC BY 2.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:La_Shawn_K._Ford_on_11_December_2023_-_8_(cropped).jpg"
+   }
+  },
+  "biss": {
+   "extra": {
+    "file": "data/portraits/biss.jpg",
+    "credit": "Photo: Paul Goyette, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Biss_2026.jpg"
+   },
+   "index": {
+    "file": "portraits/biss.webp",
+    "credit": "Photo: Paul Goyette, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Biss_2026.jpg"
+   }
+  },
+  "gallrein": {
+   "extra": {
+    "file": "data/portraits/gallrein.jpg",
+    "credit": "Photo: Gage Skidmore, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Ed_Gallrein_(55505179851)_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/gallrein.webp",
+    "credit": "Photo: Gage Skidmore, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Ed_Gallrein_(55505179851)_(cropped).jpg"
+   }
+  },
+  "dembo": {
+   "extra": {
+    "file": "data/portraits/dembo.jpg",
+    "credit": "Photo: U.S. Navy, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Zach_Dembo.jpg"
+   },
+   "index": {
+    "file": "portraits/dembo.webp",
+    "credit": "Photo: U.S. Navy, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Zach_Dembo.jpg"
+   }
+  },
+  "little": {
+   "extra": {
+    "file": "data/portraits/little.jpg",
+    "credit": "Photo: Travellers & Tinkers, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:MattLittleGOTV.jpg"
+   },
+   "index": {
+    "file": "portraits/little.webp",
+    "credit": "Photo: Travellers & Tinkers, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:MattLittleGOTV.jpg"
+   }
+  },
+  "wellman": {
+   "extra": {
+    "file": "data/portraits/wellman.png",
+    "credit": "Photo: Frederic Poag, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Fred_Wellman,_August_2025.png"
+   },
+   "index": {
+    "file": "portraits/wellman.webp",
+    "credit": "Photo: Frederic Poag, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Fred_Wellman,_August_2025.png"
+   }
+  },
+  "stigall": {
+   "extra": {
+    "file": "data/portraits/stigall.jpg",
+    "credit": "Photo: Jared Hart, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Chris_Stigall_2017_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/stigall.webp",
+    "credit": "Photo: Jared Hart, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Chris_Stigall_2017_(cropped).jpg"
+   }
+  },
+  "shaheennh": {
+   "extra": {
+    "file": "data/portraits/shaheennh.jpg",
+    "credit": "Photo: Jeanne Shaheen, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Stefany_Shaheen,_2015_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/shaheennh.webp",
+    "credit": "Photo: Jeanne Shaheen, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Stefany_Shaheen,_2015_(cropped).jpg"
+   }
+  },
+  "lander": {
+   "extra": {
+    "file": "data/portraits/lander.jpg",
+    "credit": "Photo: Tessa Bury, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Brad_Lander.jpg"
+   },
+   "index": {
+    "file": "portraits/lander.webp",
+    "credit": "Photo: Tessa Bury, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Brad_Lander.jpg"
+   }
+  },
+  "lasher": {
+   "extra": {
+    "file": "data/portraits/lasher.jpg",
+    "credit": "Photo: Lance Cpl. Steven Wells, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:FWNY25;_U.S._Marines_and_Sailors_hold_wreath_laying_ceremony_Micah_Lasher_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/lasher.webp",
+    "credit": "Photo: Lance Cpl. Steven Wells, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:FWNY25;_U.S._Marines_and_Sailors_hold_wreath_laying_ceremony_Micah_Lasher_(cropped).jpg"
+   }
+  },
+  "avilachevalier": {
+   "extra": {
+    "file": "data/portraits/avilachevalier.jpg",
+    "credit": "Photo: A LO CLARO and Indhira Baez, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Darializa_Avila_Chevalier_during_interview_on_Secretos_CEO.jpg"
+   },
+   "index": {
+    "file": "portraits/avilachevalier.webp",
+    "credit": "Photo: A LO CLARO and Indhira Baez, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Darializa_Avila_Chevalier_during_interview_on_Secretos_CEO.jpg"
+   }
+  },
+  "lacore": {
+   "extra": {
+    "file": "data/portraits/lacore.jpg",
+    "credit": "Photo: U.S. Navy, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:VADM_Nancy_S._Lacore_(2).jpg"
+   },
+   "index": {
+    "file": "portraits/lacore.webp",
+    "credit": "Photo: U.S. Navy, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:VADM_Nancy_S._Lacore_(2).jpg"
+   }
+  },
+  "toth": {
+   "extra": {
+    "file": "data/portraits/toth.jpg",
+    "credit": "Photo: Jonmallard, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Steve_Toth_at_Alamo_Cenotaph_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/toth.webp",
+    "credit": "Photo: Jonmallard, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Steve_Toth_at_Alamo_Cenotaph_(cropped).jpg"
+   }
+  },
+  "gutierrez": {
+   "extra": {
+    "file": "data/portraits/gutierrez.jpg",
+    "credit": "Photo: Mecpapctb, CC0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Leticia_Gutierrez_(cropped2).jpg"
+   },
+   "index": {
+    "file": "portraits/gutierrez.webp",
+    "credit": "Photo: Mecpapctb, CC0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Leticia_Gutierrez_(cropped2).jpg"
+   }
+  },
+  "padillastout": {
+   "extra": {
+    "file": "data/portraits/padillastout.jpg",
+    "credit": "Photo: KatyPadillaStoutPress, CC0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Katypadillastoutofficialcampaign.jpg"
+   },
+   "index": {
+    "file": "portraits/padillastout.webp",
+    "credit": "Photo: KatyPadillaStoutPress, CC0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Katypadillastoutofficialcampaign.jpg"
+   }
+  },
+  "haynesiii": {
+   "extra": {
+    "file": "data/portraits/haynesiii.png",
+    "credit": "Photo: Calvary Baptist Church Jamaica, NY, CC BY 3.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Frederick_Haynes_III_at_Calvary_Baptist_Church.png"
+   },
+   "index": {
+    "file": "portraits/haynesiii.webp",
+    "credit": "Photo: Calvary Baptist Church Jamaica, NY, CC BY 3.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Frederick_Haynes_III_at_Calvary_Baptist_Church.png"
+   }
+  },
+  "mckinneywa": {
+   "extra": {
+    "file": "data/portraits/mckinneywa.jpg",
+    "credit": "Photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Amanda_McKinney_(55022651563)_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/mckinneywa.webp",
+    "credit": "Photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Amanda_McKinney_(55022651563)_(cropped).jpg"
+   }
+  },
+  "alfonso": {
+   "extra": {
+    "file": "data/portraits/alfonso.jpg",
+    "credit": "Photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Michael_Alfonso_2025.jpg"
+   },
+   "index": {
+    "file": "portraits/alfonso.webp",
+    "credit": "Photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Michael_Alfonso_2025.jpg"
+   }
+  },
+  "graywy": {
+   "extra": {
+    "file": "data/portraits/graywy.jpg",
+    "credit": "Photo: Gage Skidmore, CC BY-SA 2.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Chuck_Gray_in_2025_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/graywy.webp",
+    "credit": "Photo: Gage Skidmore, CC BY-SA 2.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Chuck_Gray_in_2025_(cropped).jpg"
+   }
+  },
+  "H6OH07168": {
+   "extra": {
+    "file": "data/portraits/H6OH07168.jpg",
+    "credit": "Photo: KJohnNR, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Brian_Poindexter_delivering_remarks_after_victory.jpg"
+   },
+   "index": {
+    "file": "portraits/H6OH07168.webp",
+    "credit": "Photo: KJohnNR, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Brian_Poindexter_delivering_remarks_after_victory.jpg"
+   }
+  }
+ },
+ "replaced": {
+  "villegas": {
+   "extra": {
+    "file": "data/portraits/villegas-wikimedia.jpg",
+    "credit": "Photo: Maremoto Fund, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Randy_Villegas_at_Vota_Palooza_in_2024_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/villegas.webp",
+    "credit": "Photo: Maremoto Fund, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Randy_Villegas_at_Vota_Palooza_in_2024_(cropped).jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "H6CA22190": {
+   "extra": {
+    "file": "data/portraits/H6CA22190-wikimedia.jpg",
+    "credit": "Photo: Maremoto Fund, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Randy_Villegas_at_Vota_Palooza_in_2024_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/H6CA22190.webp",
+    "credit": "Photo: Maremoto Fund, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Randy_Villegas_at_Vota_Palooza_in_2024_(cropped).jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "ma-deaton": {
+   "extra": {
+    "file": "data/portraits/ma-deaton-wikimedia.jpg",
+    "credit": "Photo: Jeff Dranetz, CC BY 3.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:John_Deaton,_2024_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/ma-deaton.webp",
+    "credit": "Photo: Jeff Dranetz, CC BY 3.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:John_Deaton,_2024_(cropped).jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "cognetti": {
+   "extra": {
+    "file": "data/portraits/cognetti-wikimedia.jpg",
+    "credit": "Photo: US Department of Labor, CC BY 2.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Paige_Cognetti_(52165104986)_(3x4a).jpg"
+   },
+   "index": {
+    "file": "portraits/cognetti.webp",
+    "credit": "Photo: US Department of Labor, CC BY 2.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Paige_Cognetti_(52165104986)_(3x4a).jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "H6PA08293": {
+   "extra": {
+    "file": "data/portraits/H6PA08293-wikimedia.jpg",
+    "credit": "Photo: US Department of Labor, CC BY 2.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Paige_Cognetti_(52165104986)_(3x4a).jpg"
+   },
+   "index": {
+    "file": "portraits/H6PA08293.webp",
+    "credit": "Photo: US Department of Labor, CC BY 2.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Paige_Cognetti_(52165104986)_(3x4a).jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "cooke": {
+   "extra": {
+    "file": "data/portraits/cooke-wikimedia.jpg",
+    "credit": "Photo: UpNorthNews, CC BY 3.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Rebecca_Cooke_on_UpNorthNews_March_2025_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/cooke.webp",
+    "credit": "Photo: UpNorthNews, CC BY 3.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Rebecca_Cooke_on_UpNorthNews_March_2025_(cropped).jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "H4WI03169": {
+   "extra": {
+    "file": "data/portraits/H4WI03169-wikimedia.jpg",
+    "credit": "Photo: UpNorthNews, CC BY 3.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Rebecca_Cooke_on_UpNorthNews_March_2025_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/H4WI03169.webp",
+    "credit": "Photo: UpNorthNews, CC BY 3.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Rebecca_Cooke_on_UpNorthNews_March_2025_(cropped).jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "id-achilles": {
+   "extra": {
+    "file": "data/portraits/id-achilles-wikimedia.jpg",
+    "credit": "Photo: DL a.k.a. LibertyDad, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Todd_Achilles_on_LibertyDad%27s_stream.png"
+   },
+   "index": {
+    "file": "portraits/id-achilles.webp",
+    "credit": "Photo: DL a.k.a. LibertyDad, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Todd_Achilles_on_LibertyDad%27s_stream.png"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "lawrence": {
+   "extra": {
+    "file": "data/portraits/lawrence-wikimedia.jpg",
+    "credit": "Photo: Sabio117, CC0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:William_Lawrence_2026.jpg"
+   },
+   "index": {
+    "file": "portraits/lawrence.webp",
+    "credit": "Photo: Sabio117, CC0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:William_Lawrence_2026.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "H6MI07298": {
+   "extra": {
+    "file": "data/portraits/H6MI07298-wikimedia.jpg",
+    "credit": "Photo: Sabio117, CC0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:William_Lawrence_2026.jpg"
+   },
+   "index": {
+    "file": "portraits/H6MI07298.webp",
+    "credit": "Photo: Sabio117, CC0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:William_Lawrence_2026.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "poindexter": {
+   "extra": {
+    "file": "data/portraits/poindexter-wikimedia.jpg",
+    "credit": "Photo: KJohnNR, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Brian_Poindexter_delivering_remarks_after_victory.jpg",
+    "article": "Brian Poindexter",
+    "state": "Ohio"
+   },
+   "index": {
+    "file": "portraits/poindexter.webp",
+    "credit": "Photo: KJohnNR, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Brian_Poindexter_delivering_remarks_after_victory.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "H6OH07168": {
+   "extra": {
+    "file": "data/portraits/H6OH07168-wikimedia.jpg",
+    "credit": "Photo: KJohnNR, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Brian_Poindexter_delivering_remarks_after_victory.jpg",
+    "article": "Brian Poindexter",
+    "state": "Ohio"
+   },
+   "index": {
+    "file": "portraits/H6OH07168.webp",
+    "credit": "Photo: KJohnNR, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Brian_Poindexter_delivering_remarks_after_victory.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "stigall": {
+   "extra": {
+    "file": "data/portraits/stigall-wikimedia.jpg",
+    "credit": "Photo: Jared Hart, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Chris_Stigall_2017_(cropped).jpg",
+    "article": "Chris Stigall",
+    "state": "Missouri"
+   },
+   "index": {
+    "file": "portraits/stigall.webp",
+    "credit": "Photo: Jared Hart, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Chris_Stigall_2017_(cropped).jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "avilachevalier": {
+   "extra": {
+    "file": "data/portraits/avilachevalier-wikimedia.jpg",
+    "credit": "Photo: A LO CLARO and Indhira Baez, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Darializa_Avila_Chevalier_during_interview_on_Secretos_CEO.jpg",
+    "article": "Darializa Avila Chevalier",
+    "state": "New York"
+   },
+   "index": {
+    "file": "portraits/avilachevalier.webp",
+    "credit": "Photo: A LO CLARO and Indhira Baez, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Darializa_Avila_Chevalier_during_interview_on_Secretos_CEO.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "elsayed": {
+   "extra": {
+    "file": "data/portraits/elsayed-wikimedia.jpg",
+    "credit": "Photo: Conlan Houston, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_5_(cropped).jpg",
+    "article": "Abdul El-Sayed",
+    "state": "Michigan"
+   },
+   "index": {
+    "file": "portraits/elsayed.webp",
+    "credit": "Photo: Conlan Houston, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_5_(cropped).jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "cooper": {
+   "extra": {
+    "file": "data/portraits/cooper-wikimedia.jpg",
+    "credit": "Photo: NetwonsBucket, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Roy_Cooper_at_Roy_Cooper_Rally_April_2026-2_(cropped).jpg",
+    "article": "Roy Cooper",
+    "state": "North Carolina"
+   },
+   "index": {
+    "file": "portraits/cooper.webp",
+    "credit": "Photo: NetwonsBucket, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Roy_Cooper_at_Roy_Cooper_Rally_April_2026-2_(cropped).jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "flanagan": {
+   "extra": {
+    "file": "data/portraits/flanagan-wikimedia.jpg",
+    "credit": "Photo: Office of Governor Tim Walz & Lt. Governor Peggy Flanagan, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Peggy_Flanagan_and_Premier_Kinew_(cropped).jpg",
+    "article": "Peggy Flanagan",
+    "state": "Minnesota"
+   },
+   "index": {
+    "file": "portraits/flanagan.webp",
+    "credit": "Photo: Office of Governor Tim Walz & Lt. Governor Peggy Flanagan, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Peggy_Flanagan_and_Premier_Kinew_(cropped).jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "talarico": {
+   "extra": {
+    "file": "data/portraits/talarico-wikimedia.jpg",
+    "credit": "Photo: John Shinkle/Sen. John Cornyn's office, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Senator-elect_James_Talarico_meets_Senator_John_Cornyn_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/talarico.webp",
+    "credit": "Photo: John Shinkle/Sen. John Cornyn's office, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Senator-elect_James_Talarico_meets_Senator_John_Cornyn_(cropped).jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "andrews": {
+   "extra": {
+    "file": "data/portraits/andrews-wikimedia.jpg",
+    "credit": "Photo: U.S. House of Representatives, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Jim_Clyburn_and_Annie_Andrews_in_November_2026_(cropped_2).jpg"
+   },
+   "index": {
+    "file": "portraits/andrews.webp",
+    "credit": "Photo: U.S. House of Representatives, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Jim_Clyburn_and_Annie_Andrews_in_November_2026_(cropped_2).jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "sc-andrews": {
+   "extra": {
+    "file": "data/portraits/sc-andrews-wikimedia.jpg",
+    "credit": "Photo: U.S. House of Representatives, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Jim_Clyburn_and_Annie_Andrews_in_November_2026_(cropped_2).jpg"
+   },
+   "index": {
+    "file": "portraits/sc-andrews.webp",
+    "credit": "Photo: U.S. House of Representatives, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Jim_Clyburn_and_Annie_Andrews_in_November_2026_(cropped_2).jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "jackson": {
+   "extra": {
+    "file": "data/portraits/jackson-wikimedia.jpg",
+    "credit": "Photo: ArenLeBrun, CC0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Troy_Jackson_in_the_Senate_Chamber_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/jackson.webp",
+    "credit": "Photo: ArenLeBrun, CC0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Troy_Jackson_in_the_Senate_Chamber_(cropped).jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "ager": {
+   "extra": {
+    "file": "data/portraits/ager-wikimedia.jpg",
+    "credit": "Photo: Office of Rep. Deborah Ross (D-NC), public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:NC_Democratic_House_Delegation_Nov_2026_(Ager-cropped).jpeg"
+   },
+   "index": {
+    "file": "portraits/ager.webp",
+    "credit": "Photo: Office of Rep. Deborah Ross (D-NC), public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:NC_Democratic_House_Delegation_Nov_2026_(Ager-cropped).jpeg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "H6NC11248": {
+   "extra": {
+    "file": "data/portraits/H6NC11248-wikimedia.jpg",
+    "credit": "Photo: Office of Rep. Deborah Ross (D-NC), public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:NC_Democratic_House_Delegation_Nov_2026_(Ager-cropped).jpeg"
+   },
+   "index": {
+    "file": "portraits/H6NC11248.webp",
+    "credit": "Photo: Office of Rep. Deborah Ross (D-NC), public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:NC_Democratic_House_Delegation_Nov_2026_(Ager-cropped).jpeg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "forstag": {
+   "extra": {
+    "file": "data/portraits/forstag-wikimedia.png",
+    "credit": "Photo: Montana Free Press, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Sam_Forstag_2026.png"
+   },
+   "index": {
+    "file": "portraits/forstag.webp",
+    "credit": "Photo: Montana Free Press, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Sam_Forstag_2026.png"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back."
+  },
+  "lasher": {
+   "extra": {
+    "file": "data/portraits/lasher-wikimedia.jpg",
+    "credit": "Photo: Lance Cpl. Steven Wells, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:FWNY25;_U.S._Marines_and_Sailors_hold_wreath_laying_ceremony_Micah_Lasher_(cropped).jpg",
+    "article": "Micah Lasher",
+    "state": "New York"
+   },
+   "index": {
+    "file": "portraits/lasher.webp",
+    "credit": "Photo: Lance Cpl. Steven Wells, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:FWNY25;_U.S._Marines_and_Sailors_hold_wreath_laying_ceremony_Micah_Lasher_(cropped).jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back."
+  },
+  "haynesiii": {
+   "extra": {
+    "file": "data/portraits/haynesiii-wikimedia.jpg",
+    "credit": "Photo: United States House of Representatives Financial Services Committee, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Frederick_Haynes_-_USHR_Financial_Services_Committee_New_Members_Fair_2026_(1)_(cropped).jpeg",
+    "article": "Frederick Haynes III",
+    "state": "Texas"
+   },
+   "index": {
+    "file": "portraits/haynesiii.webp",
+    "credit": "Photo: United States House of Representatives Financial Services Committee, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Frederick_Haynes_-_USHR_Financial_Services_Committee_New_Members_Fair_2026_(1)_(cropped).jpeg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back."
+  },
+  "gallrein": {
+   "extra": {
+    "file": "data/portraits/gallrein-wikimedia.jpg",
+    "credit": "Photo: Gage Skidmore, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Ed_Gallrein_(55505179851)_(cropped).jpg",
+    "article": "Ed Gallrein",
+    "state": "Kentucky"
+   },
+   "index": {
+    "file": "portraits/gallrein.webp",
+    "credit": "Photo: Gage Skidmore, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Ed_Gallrein_(55505179851)_(cropped).jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back."
+  },
+  "garcia": {
+   "extra": {
+    "file": "data/portraits/garcia-wikimedia.jpg",
+    "credit": "Photo: Paul Goyette, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Patty_Garcia_with_Alderman_Andre_Vasquez_at_Fundraiser_Cropped.jpg",
+    "article": "Patty García",
+    "state": "Illinois"
+   },
+   "index": {
+    "file": "portraits/garcia.webp",
+    "credit": "Photo: Paul Goyette, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Patty_Garcia_with_Alderman_Andre_Vasquez_at_Fundraiser_Cropped.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back."
+  },
+  "ford": {
+   "extra": {
+    "file": "data/portraits/ford-wikimedia.jpg",
+    "credit": "Photo: US Department of Education, CC BY 2.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:La_Shawn_K._Ford_on_11_December_2023_-_8_(cropped).jpg",
+    "article": "La Shawn Ford",
+    "state": "Illinois"
+   },
+   "index": {
+    "file": "portraits/ford.webp",
+    "credit": "Photo: US Department of Education, CC BY 2.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:La_Shawn_K._Ford_on_11_December_2023_-_8_(cropped).jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back."
+  },
+  "shaheennh": {
+   "extra": {
+    "file": "data/portraits/shaheennh-wikimedia.jpg",
+    "credit": "Photo: Jeanne Shaheen, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Stefany_Shaheen,_2015_(cropped).jpg",
+    "article": "Stefany Shaheen",
+    "state": "New Hampshire"
+   },
+   "index": {
+    "file": "portraits/shaheennh.webp",
+    "credit": "Photo: Jeanne Shaheen, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Stefany_Shaheen,_2015_(cropped).jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back."
+  },
+  "kaptur": {
+   "extra": null,
+   "index": {
+    "file": "portraits/kaptur.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/K000009.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back."
+  },
+  "booker": {
+   "extra": null,
+   "index": {
+    "file": "portraits/booker.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/B001288.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before). The photo it replaced is data/portraits/booker-prev.jpg."
+  },
+  "mgp": {
+   "extra": null,
+   "index": {
+    "file": "portraits/mgp.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/G000600.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before). The photo it replaced is data/portraits/mgp-prev.jpg."
+  },
+  "gonzalez": {
+   "extra": null,
+   "index": {
+    "file": "portraits/gonzalez.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/G000581.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before). The photo it replaced is data/portraits/gonzalez-prev.jpg."
+  },
+  "castor": {
+   "extra": null,
+   "index": {
+    "file": "portraits/castor.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/C001066.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before). The photo it replaced is data/portraits/castor-prev.jpg."
+  },
+  "barr": {
+   "extra": null,
+   "index": {
+    "file": "portraits/barr.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/B001282.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before). The photo it replaced is data/portraits/barr-prev.jpg."
+  },
+  "brown": {
+   "extra": null,
+   "index": {
+    "file": "portraits/brown.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/B000944.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before). The photo it replaced is data/portraits/brown-prev.jpg."
+  },
+  "mrogers": {
+   "extra": null,
+   "index": {
+    "file": "portraits/mrogers.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/R000575.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "sanders": {
+   "extra": null,
+   "index": {
+    "file": "portraits/sanders.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/S000033.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "schakowsky": {
+   "extra": null,
+   "index": {
+    "file": "portraits/schakowsky.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/S001145.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "mkelly": {
+   "extra": null,
+   "index": {
+    "file": "portraits/mkelly.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/K000376.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "whitehouse": {
+   "extra": null,
+   "index": {
+    "file": "portraits/whitehouse.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/W000802.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "hrogers": {
+   "extra": null,
+   "index": {
+    "file": "portraits/hrogers.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/R000395.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "schumer": {
+   "extra": null,
+   "index": {
+    "file": "portraits/schumer.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/S000148.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "lucas": {
+   "extra": null,
+   "index": {
+    "file": "portraits/lucas.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/L000491.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "reed": {
+   "extra": null,
+   "index": {
+    "file": "portraits/reed.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/R000122.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "capito": {
+   "extra": null,
+   "index": {
+    "file": "portraits/capito.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/C001047.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "aguilar": {
+   "extra": null,
+   "index": {
+    "file": "portraits/aguilar.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/A000371.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "clyburn": {
+   "extra": null,
+   "index": {
+    "file": "portraits/clyburn.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/C000537.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "rwilliams": {
+   "extra": null,
+   "index": {
+    "file": "portraits/rwilliams.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/W000816.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "foster": {
+   "extra": null,
+   "index": {
+    "file": "portraits/foster.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/F000454.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "fry": {
+   "extra": null,
+   "index": {
+    "file": "portraits/fry.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/F000478.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "shaheen": {
+   "extra": null,
+   "index": {
+    "file": "portraits/shaheen.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/S001181.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "schweikert": {
+   "extra": null,
+   "index": {
+    "file": "portraits/schweikert.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/S001183.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "delauro": {
+   "extra": null,
+   "index": {
+    "file": "portraits/delauro.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/D000216.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "pettersen": {
+   "extra": null,
+   "index": {
+    "file": "portraits/pettersen.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/P000620.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "gillibrand": {
+   "extra": null,
+   "index": {
+    "file": "portraits/gillibrand.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/G000555.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "aharris": {
+   "extra": null,
+   "index": {
+    "file": "portraits/aharris.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/H001052.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "hoyer": {
+   "extra": null,
+   "index": {
+    "file": "portraits/hoyer.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/H000874.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "cohen": {
+   "extra": null,
+   "index": {
+    "file": "portraits/cohen.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/C001068.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "velazquez": {
+   "extra": null,
+   "index": {
+    "file": "portraits/velazquez.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/V000081.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "larson": {
+   "extra": null,
+   "index": {
+    "file": "portraits/larson.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/L000557.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "djoyce": {
+   "extra": null,
+   "index": {
+    "file": "portraits/djoyce.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/J000295.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "beyer": {
+   "extra": null,
+   "index": {
+    "file": "portraits/beyer.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/B001292.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "klobuchar": {
+   "extra": null,
+   "index": {
+    "file": "portraits/klobuchar.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/K000367.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "clarke": {
+   "extra": null,
+   "index": {
+    "file": "portraits/clarke.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/C001067.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "salinas": {
+   "extra": null,
+   "index": {
+    "file": "portraits/salinas.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/S001226.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "cleaver": {
+   "extra": null,
+   "index": {
+    "file": "portraits/cleaver.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/C001061.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "sessions": {
+   "extra": null,
+   "index": {
+    "file": "portraits/sessions.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/S000250.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "mjohnson": {
+   "extra": null,
+   "index": {
+    "file": "portraits/mjohnson.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/J000299.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "chu": {
+   "extra": null,
+   "index": {
+    "file": "portraits/chu.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/C001080.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "vargas": {
+   "extra": null,
+   "index": {
+    "file": "portraits/vargas.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/V000130.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "csmith": {
+   "extra": null,
+   "index": {
+    "file": "portraits/csmith.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/S000522.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "diazbalart": {
+   "extra": null,
+   "index": {
+    "file": "portraits/diazbalart.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/D000600.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "crockett": {
+   "extra": null,
+   "index": {
+    "file": "portraits/crockett.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/C001130.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "ddavis": {
+   "extra": null,
+   "index": {
+    "file": "portraits/ddavis.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/D000096.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "davisnc": {
+   "extra": null,
+   "index": {
+    "file": "portraits/davisnc.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/D000230.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "risch": {
+   "extra": null,
+   "index": {
+    "file": "portraits/risch.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/R000584.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "moran": {
+   "extra": null,
+   "index": {
+    "file": "portraits/moran.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/M000934.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "alford": {
+   "extra": null,
+   "index": {
+    "file": "portraits/alford.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/A000379.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "costa": {
+   "extra": null,
+   "index": {
+    "file": "portraits/costa.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/C001059.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "gthompson": {
+   "extra": null,
+   "index": {
+    "file": "portraits/gthompson.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/T000467.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "fleischmann": {
+   "extra": null,
+   "index": {
+    "file": "portraits/fleischmann.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/F000459.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "vasquez": {
+   "extra": null,
+   "index": {
+    "file": "portraits/vasquez.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/V000136.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "meeks": {
+   "extra": null,
+   "index": {
+    "file": "portraits/meeks.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/M001137.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo (the official portrait built before)."
+  },
+  "welch": {
+   "extra": null,
+   "index": {
+    "file": "portraits/welch.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/W000800.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "daines": {
+   "extra": null,
+   "index": {
+    "file": "portraits/daines.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/D000618.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "baldwin": {
+   "extra": null,
+   "index": {
+    "file": "portraits/baldwin.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/B001230.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "llee": {
+   "extra": null,
+   "index": {
+    "file": "portraits/llee.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/L000597.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "hunt": {
+   "extra": null,
+   "index": {
+    "file": "portraits/hunt.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/H001095.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "grassley": {
+   "extra": null,
+   "index": {
+    "file": "portraits/grassley.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/G000386.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "edwards": {
+   "extra": null,
+   "index": {
+    "file": "portraits/edwards.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/E000246.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "conaway": {
+   "extra": null,
+   "index": {
+    "file": "portraits/conaway.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/C001136.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "simpson": {
+   "extra": null,
+   "index": {
+    "file": "portraits/simpson.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/S001148.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "delbene": {
+   "extra": null,
+   "index": {
+    "file": "portraits/delbene.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/D000617.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "sherman": {
+   "extra": null,
+   "index": {
+    "file": "portraits/sherman.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/S000344.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "neal": {
+   "extra": null,
+   "index": {
+    "file": "portraits/neal.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/N000015.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "haridopolos": {
+   "extra": null,
+   "index": {
+    "file": "portraits/haridopolos.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/H001099.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "deluzio": {
+   "extra": null,
+   "index": {
+    "file": "portraits/deluzio.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/D000530.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "carson": {
+   "extra": null,
+   "index": {
+    "file": "portraits/carson.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/C001072.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "walberg": {
+   "extra": null,
+   "index": {
+    "file": "portraits/walberg.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/W000798.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "young": {
+   "extra": null,
+   "index": {
+    "file": "portraits/young.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/Y000064.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "scalise": {
+   "extra": null,
+   "index": {
+    "file": "portraits/scalise.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/S001176.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "grothman": {
+   "extra": null,
+   "index": {
+    "file": "portraits/grothman.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/G000576.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "asmith": {
+   "extra": null,
+   "index": {
+    "file": "portraits/asmith.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/S001172.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "foushee": {
+   "extra": null,
+   "index": {
+    "file": "portraits/foushee.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/F000477.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "scholten": {
+   "extra": null,
+   "index": {
+    "file": "portraits/scholten.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/S001221.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "cassidy": {
+   "extra": null,
+   "index": {
+    "file": "portraits/cassidy.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/C001075.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "matsui": {
+   "extra": null,
+   "index": {
+    "file": "portraits/matsui.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/M001163.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "graves": {
+   "extra": null,
+   "index": {
+    "file": "portraits/graves.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/G000546.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "jcarter": {
+   "extra": null,
+   "index": {
+    "file": "portraits/jcarter.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/C001051.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "markey": {
+   "extra": null,
+   "index": {
+    "file": "portraits/markey.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/M000133.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "lalota": {
+   "extra": null,
+   "index": {
+    "file": "portraits/lalota.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/L000598.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "riley": {
+   "extra": null,
+   "index": {
+    "file": "portraits/riley.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/R000622.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "curtis": {
+   "extra": null,
+   "index": {
+    "file": "portraits/curtis.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/C001114.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "cornyn": {
+   "extra": null,
+   "index": {
+    "file": "portraits/cornyn.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/C001056.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "mannion": {
+   "extra": null,
+   "index": {
+    "file": "portraits/mannion.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/M001231.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "mullin": {
+   "extra": null,
+   "index": {
+    "file": "portraits/mullin.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/M001225.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "bera": {
+   "extra": null,
+   "index": {
+    "file": "portraits/bera.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/B001287.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "vanhollen": {
+   "extra": null,
+   "index": {
+    "file": "portraits/vanhollen.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/V000128.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "issa": {
+   "extra": null,
+   "index": {
+    "file": "portraits/issa.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/I000056.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "griffith": {
+   "extra": null,
+   "index": {
+    "file": "portraits/griffith.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/G000568.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "gillen": {
+   "extra": null,
+   "index": {
+    "file": "portraits/gillen.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/G000602.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "kelly": {
+   "extra": null,
+   "index": {
+    "file": "portraits/kelly.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/K000377.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "schiff": {
+   "extra": null,
+   "index": {
+    "file": "portraits/schiff.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/S001150.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "gallego": {
+   "extra": null,
+   "index": {
+    "file": "portraits/gallego.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/G000574.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "cmurphy": {
+   "extra": null,
+   "index": {
+    "file": "portraits/cmurphy.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/M001169.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "cotton": {
+   "extra": null,
+   "index": {
+    "file": "portraits/cotton.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/C001095.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "slotkin": {
+   "extra": null,
+   "index": {
+    "file": "portraits/slotkin.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/S001208.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "peters": {
+   "extra": null,
+   "index": {
+    "file": "portraits/peters.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/P000595.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "paul": {
+   "extra": null,
+   "index": {
+    "file": "portraits/paul.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/P000603.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "ojeda": {
+   "extra": {
+    "file": "data/portraits/ojeda.jpg",
+    "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+   },
+   "index": {
+    "file": "portraits/ojeda.webp",
+    "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "budd": {
+   "extra": null,
+   "index": {
+    "file": "portraits/budd.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/B001305.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "mccormick": {
+   "extra": null,
+   "index": {
+    "file": "portraits/mccormick.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/M001243.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "cruz": {
+   "extra": null,
+   "index": {
+    "file": "portraits/cruz.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/C001098.jpg"
+   },
+   "note": "Replaced Dec. 23, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "knickerbocker": {
+   "extra": {
+    "file": "data/portraits/knickerbocker.jpg",
+    "credit": "Photo: This United States Congress image is in the public domain . This may be because it was taken by an employee of the Congr, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Kristina_Knickerbocker_Nov_2026.jpg",
+    "nudge": 26
+   },
+   "index": {
+    "file": "portraits/knickerbocker.webp",
+    "credit": "Photo: This United States Congress image is in the public domain . This may be because it was taken by an employee of the Congr, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Kristina_Knickerbocker_Nov_2026.jpg"
+   },
+   "note": "Replaced Dec. 24, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "benitezthompson": {
+   "extra": {
+    "file": "data/portraits/benitezthompson.jpg",
+    "credit": "Photo: Rep. Dina Titus, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Teresa_Benitez-Thompson_(cropped).jpeg"
+   },
+   "index": {
+    "file": "portraits/benitezthompson.webp",
+    "credit": "Photo: Rep. Dina Titus, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Teresa_Benitez-Thompson_(cropped).jpeg"
+   },
+   "note": "Replaced Dec. 24, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "alfonso": {
+   "extra": {
+    "file": "data/portraits/alfonso.jpg",
+    "credit": "Photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Michael_Alfonso_2025.jpg",
+    "article": "Michael Alfonso (politician)",
+    "state": "Wisconsin"
+   },
+   "index": {
+    "file": "portraits/alfonso.webp",
+    "credit": "Photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Michael_Alfonso_2025.jpg"
+   },
+   "note": "Replaced Dec. 24, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "lander": {
+   "extra": {
+    "file": "data/portraits/lander.jpg",
+    "credit": "Photo: Tessa Bury, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Brad_Lander.jpg",
+    "article": "Brad Lander",
+    "state": "New York"
+   },
+   "index": {
+    "file": "portraits/lander.webp",
+    "credit": "Photo: Tessa Bury, CC BY 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Brad_Lander.jpg"
+   },
+   "note": "Replaced Dec. 24, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "lofgren": {
+   "extra": null,
+   "index": {
+    "file": "portraits/lofgren.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/L000397.jpg"
+   },
+   "note": "Replaced Dec. 24, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "murkowski": {
+   "extra": null,
+   "index": {
+    "file": "portraits/murkowski.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/M001153.jpg"
+   },
+   "note": "Replaced Dec. 24, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "cantwell": {
+   "extra": null,
+   "index": {
+    "file": "portraits/cantwell.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/C000127.jpg"
+   },
+   "note": "Replaced Dec. 24, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "thune": {
+   "extra": null,
+   "index": {
+    "file": "portraits/thune.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/T000250.jpg"
+   },
+   "note": "Replaced Dec. 24, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "strada": {
+   "extra": {
+    "file": "data/portraits/strada.jpg",
+    "credit": "Photo: Rep Randy Fine, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Joe_Strada_group_photo_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/strada.webp",
+    "credit": "Photo: Rep Randy Fine, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Joe_Strada_group_photo_(cropped).jpg"
+   },
+   "note": "Replaced Dec. 24, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "jones": {
+   "extra": {
+    "file": "data/portraits/jones.jpg",
+    "credit": "Photo: House Creative Services, public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Rep-elect_Eric_Jones,_New_Member_Orientation_(2026).jpg"
+   },
+   "index": {
+    "file": "portraits/jones.webp",
+    "credit": "Photo: House Creative Services, public domain, via Wikimedia Commons",
+    "src": "https://commons.wikimedia.org/wiki/File:Rep-elect_Eric_Jones,_New_Member_Orientation_(2026).jpg"
+   },
+   "note": "Replaced Dec. 24, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "lamb": {
+   "extra": {
+    "file": "data/portraits/lamb.jpg",
+    "credit": "Photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Mark_Lamb_(55021585032)_(cropped).jpg"
+   },
+   "index": {
+    "file": "portraits/lamb.webp",
+    "credit": "Photo: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Mark_Lamb_(55021585032)_(cropped).jpg"
+   },
+   "note": "Replaced Dec. 24, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "randall": {
+   "extra": null,
+   "index": {
+    "file": "portraits/randall.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/R000621.jpg"
+   },
+   "note": "Replaced Dec. 24, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "shah": {
+   "extra": {
+    "file": "data/portraits/shah.jpg",
+    "credit": "Photo: Gage Skidmore, CC BY-SA 3.0, via Wikimedia Commons; background removed for this site",
+    "url": "https://commons.wikimedia.org/wiki/File:Amish_Shah_by_Gage_Skidmore_2.jpg",
+    "article": "Amish Shah",
+    "state": "Arizona"
+   },
+   "index": {
+    "file": "portraits/shah.webp",
+    "credit": "Photo: Gage Skidmore, CC BY-SA 3.0, via Wikimedia Commons; background removed for this site",
+    "src": "https://commons.wikimedia.org/wiki/File:Amish_Shah_by_Gage_Skidmore_2.jpg"
+   },
+   "note": "Replaced Dec. 24, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "crapo": {
+   "extra": null,
+   "index": {
+    "file": "portraits/crapo.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/C000880.jpg"
+   },
+   "note": "Replaced Dec. 24, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "fwilson": {
+   "extra": null,
+   "index": {
+    "file": "portraits/fwilson.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/W000808.jpg"
+   },
+   "note": "Replaced Dec. 24, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "adams": {
+   "extra": null,
+   "index": {
+    "file": "portraits/adams.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/A000370.jpg"
+   },
+   "note": "Replaced Dec. 24, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "foxx": {
+   "extra": null,
+   "index": {
+    "file": "portraits/foxx.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/F000450.jpg"
+   },
+   "note": "Replaced Dec. 24, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "jeffries": {
+   "extra": null,
+   "index": {
+    "file": "portraits/jeffries.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/J000294.jpg"
+   },
+   "note": "Replaced Dec. 24, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "rulli": {
+   "extra": null,
+   "index": {
+    "file": "portraits/rulli.webp",
+    "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+    "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/R000619.jpg"
+   },
+   "note": "Replaced Dec. 24, 2026 by an editor-supplied photo; old photo and credit kept so it can be switched back"
+  },
+  "trump": {
+   "extra": {
+    "skip": "The supplied photo has a near-black background that merges with his dark suit, so the cut-out keeps a dark block and a band at the bottom; initials until a photo on a lighter background is supplied",
+    "lookup": false
+   },
+   "index": null,
+   "note": "Added Dec. 24, 2026 from an editor-supplied photo; before that the site showed initials"
+  }
+ }
+}

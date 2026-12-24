@@ -2,8 +2,62 @@
  "about": "Court dockets naming a president, from CourtListener, for review. Nothing here counts until a reviewer adds a case to the legal record (scripts/president-legal.mjs).",
  "people": {
   "trump": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-24",
    "leads": [
+    {
+     "docket": "3:26-cv-03446",
+     "caseName": "Seoane v. Trump",
+     "court": "District Court, C.D. Illinois",
+     "filed": "2026-12-23",
+     "nature": null,
+     "url": "https://www.courtlistener.com/docket/75569609/seoane-v-trump/",
+     "named": "other"
+    },
+    {
+     "docket": "4:26-cv-01422",
+     "caseName": "Moore v. Trump",
+     "court": "District Court, E.D. Arkansas",
+     "filed": "2026-12-23",
+     "nature": null,
+     "url": "https://www.courtlistener.com/docket/75566693/moore-v-trump/",
+     "named": "other"
+    },
+    {
+     "docket": "2:26-cv-02754",
+     "caseName": "SEOANE v. TRUMP",
+     "court": "District Court, W.D. Pennsylvania",
+     "filed": "2026-12-23",
+     "nature": null,
+     "url": "https://www.courtlistener.com/docket/75565887/seoane-v-trump/",
+     "named": "other"
+    },
+    {
+     "docket": "3:26-cv-02258",
+     "caseName": "Redshirt v. Trump",
+     "court": "District Court, D. Connecticut",
+     "filed": "2026-12-22",
+     "nature": null,
+     "url": "https://www.courtlistener.com/docket/75567696/redshirt-v-trump/",
+     "named": "other"
+    },
+    {
+     "docket": "1:26-cv-15970",
+     "caseName": "Seoane v. Trump",
+     "court": "District Court, N.D. Illinois",
+     "filed": "2026-12-22",
+     "nature": null,
+     "url": "https://www.courtlistener.com/docket/75564227/seoane-v-trump/",
+     "named": "other"
+    },
+    {
+     "docket": "5:26-cv-00501",
+     "caseName": "Seoane v. Trump",
+     "court": "District Court, E.D. Kentucky",
+     "filed": "2026-12-22",
+     "nature": null,
+     "url": "https://www.courtlistener.com/docket/75560009/seoane-v-trump/",
+     "named": "other"
+    },
     {
      "docket": "1:26-cv-00883",
      "caseName": "Seoane v. Trump",

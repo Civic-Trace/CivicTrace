@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "schiff",
  "name": "Adam B. Schiff",
- "built": "2026-12-23",
+ "built": "2026-12-24",
  "claims": [
   {
    "claim": "“As a Californian, we have given more to the recovery of other states than any other state in the union.”",
@@ -19,6 +19,14 @@
    "publisher": "PolitiFact",
    "rating": "Law doesn't say that",
    "url": "https://politifact.com/article/2019/nov/19/fact-checking-trump-ukraine-impeachment-day-3/"
+  },
+  {
+   "claim": "\"[T]he president has admitted to pressuring a foreign nation to dig up or manufacture dirt on his opponent.\"",
+   "claimant": "Adam Schiff",
+   "date": "2019-10-01",
+   "publisher": "FactCheck.org",
+   "rating": "False",
+   "url": "https://www.factcheck.org/2019/10/schiffs-parody-and-trumps-response/"
   },
   {
    "claim": "\"We have not spoken directly with the whistleblower.\"",

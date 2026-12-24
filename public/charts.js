@@ -26,7 +26,9 @@ export function leanBar(line){
 // A card row's heading color key: the same heading has the same color on every card.
 export const TC_KEY={'What it measures':'m','What it means':'m','What it rates':'m','Why it matters':'w','Example':'e','Who':'who','Type':'type'};
 const keyRow=(row,k)=>{if(TC_KEY[k])row.dataset.k=TC_KEY[k];return row;};
+import {fillTipText} from './tip-text.js';
 export function fillTip(tip,el){
+  tip.classList.remove('tip-lines','tip-trade');
   if(el.dataset.tipLines){
     // A hover card with colored parts (the over-the-years chart): [[ [text, color?], ... ], ...], one line each.
     tip.classList.remove('tip-card');tip.replaceChildren();
@@ -34,6 +36,18 @@ export function fillTip(tip,el){
       for(const [t,c] of line){const sp=document.createElement('span');sp.textContent=t;if(c){sp.style.color=c;sp.style.fontWeight='700';}d.append(sp);}tip.append(d);});
     return;
   }
+  if(el.dataset.tipTrade){
+    // One trade's hover card: a LATE / ON TIME tag, the full name, the days as the headline, then the facts in rows.
+    const d=JSON.parse(el.dataset.tipTrade),mk=(tag,cls,x)=>{const e=document.createElement(tag);e.className=cls;if(x!=null)e.textContent=x;return e;};
+    const top=mk('div','nt-top'),hd=mk('div','tc-hd');
+    top.append(mk('span',`nt-chip ${d.state}`,d.state==='late'?'Late':'On time'));if(d.ticker)top.append(mk('span','nt-tk',d.ticker));
+    hd.append(top,mk('div','tc-nm',d.name));
+    const big=mk('div',`nt-big ${d.state}`);big.append(mk('b','',d.days==null?'Never':`${d.days} days`),mk('span','',d.note));
+    const rows=mk('div','tc-rows');
+    for(const [k,v] of d.rows){if(!v)continue;const r=mk('div','nt-r');r.append(mk('span','nt-k',k),mk('span','nt-v',v));rows.append(r);}
+    tip.classList.add('tip-card','tip-trade');tip.replaceChildren(hd,big,rows);return;
+  }
+  tip.classList.remove('tip-trade');
   const t=el.dataset.tip,n=el.dataset.tipName||(/^([^\n]+?):[ \t]*(?=\n\[)/.exec(el.dataset.tip)||[])[1],rest=n&&t.startsWith(n)?t.slice(n.length):null,body=rest??t;
   const isCard=rest!==null&&/\n• Who: /.test(body);
   if(el.dataset.tipFact!==undefined){
@@ -46,7 +60,7 @@ export function fillTip(tip,el){
   }
   tip.classList.toggle('tip-card',isCard);
   if(!isCard){
-    if(rest!==null){const b=document.createElement('b');b.textContent=n;tip.replaceChildren(b,rest);}else tip.textContent=t;
+    if(rest!==null){const b=document.createElement('b');b.textContent=n;tip.replaceChildren(b,rest);}else fillTipText(tip,t);
     return;
   }
   const h=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;};
@@ -77,6 +91,7 @@ export function fillTip(tip,el){
 export function hoverTips(root){
   const tip=document.querySelector('#tip');if(!tip||!root)return;
   root.querySelectorAll('[data-tip]').forEach(el=>{
+    if(el.closest('.pt'))return; // the Parties page draws its own hover card (parties.js); two would stack
     if(el.dataset.tipBound)return;el.dataset.tipBound='1';
     el.addEventListener('mouseenter',()=>{fillTip(tip,el);tip.classList.add('show');});
     el.addEventListener('mousemove',e=>{tip.style.left=Math.max(10,Math.min(e.clientX+12,window.innerWidth-370))+'px';tip.style.top=(e.clientY+14)+'px';});
@@ -143,6 +158,13 @@ export function drawScatter(el,pts,{x,y}){
   hoverTips(el);
 }
 
+// The data for one trade's hover card (see fillTip). A name the filing cut off mid-word ("Class C Common Sto") is finished; anything else is shown as filed.
+const fullName=n=>String(n||'').replace(/\bSto(c)?$/,'Stock').replace(/\bCom$/,'Common').replace(/\bCommo$/,'Common');
+const tradeTip=(r,deadline)=>{const late=!!r.late,never=!!r.missing,gap=never?null:r.days-deadline;
+  const own=r.owner&&!/^self$/i.test(r.owner)?r.owner:'',kind=r.type?String(r.type).replace(/^./,c=>c.toUpperCase()):'';
+  return JSON.stringify({state:late?'late':'ok',ticker:r.ticker||'',name:fullName(r.company||r.asset||r.ticker||'Trade'),days:never?null:r.days,
+    note:never?'no disclosure on record':late?`to disclose · ${gap} past the ${deadline}-day deadline`:`to disclose · ${-gap} before the ${deadline}-day deadline`,
+    rows:[['Traded',when(r.traded)],['Disclosed',(r.disclosed||r.filed)?when(r.disclosed||r.filed):never?'Never':''],['Type',[kind,own].filter(Boolean).join(' · ')],['Amount',r.amount||'']]});};
 // Filing delay: one dot per trade at its days from trade to disclosure, with a line at the deadline.
 export function drawDelay(el,trades,deadline){
   if(!el)return;const W=Math.max(300,el.clientWidth),mL=10,mR=14,H=96,base=58;
@@ -154,7 +176,7 @@ export function drawDelay(el,trades,deadline){
   g+=`<line class="cx-deadline" x1="${X(deadline)}" x2="${X(deadline)}" y1="8" y2="${base+2}"></line><text class="cx-tick" x="${X(deadline)+4}" y="16">${deadline}-day deadline</text>`;
   const lanes={};
   for(const r of pts){const d=r.missing?maxD:r.days,k=Math.round(X(d)/9);lanes[k]=(lanes[k]||0)+1;
-    g+=`<circle class="cx-dot ${r.late?'late':'ontime'}" cx="${X(d).toFixed(1)}" cy="${base-8-(lanes[k]-1)*9}" r="4" data-tip="${esc(`${r.company||r.asset||r.ticker||'Trade'} · traded ${when(r.traded)} · ${r.missing?'never disclosed':`disclosed after ${r.days} days`}${r.late?' (late)':''}`)}"></circle>`;}
+    g+=`<circle class="cx-dot ${r.late?'late':'ontime'}" cx="${X(d).toFixed(1)}" cy="${base-8-(lanes[k]-1)*9}" r="4" data-tip="${esc(`${r.company||r.asset||r.ticker||'Trade'} · traded ${when(r.traded)} · ${r.missing?'never disclosed':`disclosed after ${r.days} days`}${r.late?' (late)':''}`)}" data-tip-trade="${esc(tradeTip(r,deadline))}"></circle>`;}
   g+=`<text class="cx-cap" x="${mL}" y="${H-4}">Days from trade to disclosure</text>`;
   el.innerHTML=svgOpen(W,H,`Filing delay for ${pts.length} trades; ${pts.filter(r=>r.late).length} after the ${deadline}-day deadline`)+g+'</svg>';
   hoverTips(el);
@@ -276,21 +298,42 @@ export function drawNetWorthYears(el,tl){
   const Y=v=>bot-(v-yMin)/(yMax-yMin)*(bot-top),{band,cx,labels}=yearBands(tl,W,mL,mR),bw=Math.min(22,band*.5);
   let g='';
   for(const v of ticks)g+=`<line class="${v===0?'cx-axis':'cx-grid'}" x1="${mL}" x2="${W-mR}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}"></line><text class="cx-tick" x="${mL-7}" y="${(Y(v)+4).toFixed(1)}" text-anchor="end">${v?money(v):'$0'}</text>`;
+  // Runs of years whose report gives a lowest value draw as one shaded band. Between two reports that both give a top the band
+  // is solid; where a report has no upper limit ("or more") the band fades out toward the top of the chart, since its height isn't
+  // a value. The dashed middle line joins only reports that give both ends: a middle can't be worked out without a top, and it's
+  // our estimate, never shown as a reported value. A paper or missing report breaks the band and keeps its own marker.
+  const hasLow=w=>w&&!w.unreadable&&Number.isFinite(w.low),both=w=>hasLow(w)&&Number.isFinite(w.high),runs=[];let run=[];
+  for(const y of tl.years){if(hasLow(y.worth))run.push(y);else{if(run.length)runs.push(run);run=[];}}if(run.length)runs.push(run);
+  const inBand=new Set(runs.filter(r=>r.length>1).flat().map(y=>y.year)),P=(x,v)=>`${x.toFixed(1)},${Y(v).toFixed(1)}`,PT=x=>`${x.toFixed(1)},${top}`;
+  for(const r of runs){
+    for(let i=0;i+1<r.length;i++){const p=r[i],q=r[i+1],x1=cx(p.year),x2=cx(q.year),open=p.worth.high==null||q.worth.high==null;
+      const t1=p.worth.high==null?PT(x1):P(x1,p.worth.high),t2=q.worth.high==null?PT(x2):P(x2,q.worth.high);
+      g+=`<path class="cx-band" ${open?'style="fill:url(#wt-bandfade);fill-opacity:1"':''} d="M${t1} L${t2} L${P(x2,q.worth.low)} L${P(x1,p.worth.low)} Z"></path>`;
+      if(!open)g+=`<line class="cx-edge" x1="${x1.toFixed(1)}" y1="${Y(p.worth.high).toFixed(1)}" x2="${x2.toFixed(1)}" y2="${Y(q.worth.high).toFixed(1)}"></line>`;
+      g+=`<line class="cx-edge" x1="${x1.toFixed(1)}" y1="${Y(p.worth.low).toFixed(1)}" x2="${x2.toFixed(1)}" y2="${Y(q.worth.low).toFixed(1)}"></line>`;
+      if(both(p.worth)&&both(q.worth))g+=`<line class="cx-mid" x1="${x1.toFixed(1)}" y1="${Y((p.worth.low+p.worth.high)/2).toFixed(1)}" x2="${x2.toFixed(1)}" y2="${Y((q.worth.low+q.worth.high)/2).toFixed(1)}"></line>`;
+    }
+  }
   for(const {year,worth:w} of tl.years){const x=cx(year);
     if(!w){g+=yearHit(x,band,top,bot,`${year}: no annual report on file`);continue;}
     if(w.unreadable){const a=Y(yMin+(yMax-yMin)*.35),b=Y(yMin+(yMax-yMin)*.08);
       g+=`<rect x="${(x-bw/2).toFixed(1)}" y="${a.toFixed(1)}" width="${bw.toFixed(1)}" height="${(b-a).toFixed(1)}" rx="4" class="cx-gapbox"></rect><text class="cx-tick" x="${x.toFixed(1)}" y="${(a-6).toFixed(1)}" text-anchor="middle">paper</text>`;
       g+=yearHit(x,band,top,bot,`${year} annual report: filed on paper, so it can't be read automatically. Left blank, not guessed.`);continue;}
     if(w.low==null&&w.high==null){g+=yearHit(x,band,top,bot,`${year} annual report: its net worth can't be bounded from the form`);continue;}
-    // An open-ended top fades out toward the top of the chart: its height isn't a value.
-    const yt=w.high==null?top:Y(w.high),yb=w.low==null?Y(yMin):Y(w.low);
-    g+=roundBar(x-bw/2,bw,yt,yb,w.high==null?'url(#wt-fade)':'var(--s1)',true);
-    if(w.high==null)g+=`<path class="cx-open" d="M${(x-5).toFixed(1)},${(yt+10).toFixed(1)} L${x.toFixed(1)},${(yt+4).toFixed(1)} L${(x+5).toFixed(1)},${(yt+10).toFixed(1)}"></path>`;
+    if(inBand.has(year)){
+      if(both(w))g+=`<circle class="cx-mid-dot" cx="${x.toFixed(1)}" cy="${Y((w.low+w.high)/2).toFixed(1)}" r="4"></circle>`;
+      else g+=`<circle class="cx-low-dot" cx="${x.toFixed(1)}" cy="${Y(w.low).toFixed(1)}" r="3"></circle><path class="cx-open" d="M${(x-5).toFixed(1)},${(top+9).toFixed(1)} L${x.toFixed(1)},${(top+3).toFixed(1)} L${(x+5).toFixed(1)},${(top+9).toFixed(1)}"></path>`;
+    }else{
+      // A lone report: its own bar. An open-ended top fades out toward the top of the chart: its height isn't a value.
+      const yt=w.high==null?top:Y(w.high),yb=w.low==null?Y(yMin):Y(w.low);
+      g+=roundBar(x-bw/2,bw,yt,yb,w.high==null?'url(#wt-fade)':'var(--s1)',true);
+      if(w.high==null)g+=`<path class="cx-open" d="M${(x-5).toFixed(1)},${(yt+10).toFixed(1)} L${x.toFixed(1)},${(yt+4).toFixed(1)} L${(x+5).toFixed(1)},${(yt+10).toFixed(1)}"></path>`;
+    }
     g+=yearHit(x,band,top,bot,`${year} annual report · net worth ${rangeTip(w.low,w.high)}${w.filed?` · filed ${when(w.filed)}`:''}`);
   }
   const last=tl.latest;if(last&&last.high!=null&&last.low!=null&&W>=360)g+=`<text class="cx-lab" x="${(cx(last.year)+bw/2).toFixed(1)}" y="${(Y(last.high)-7).toFixed(1)}" text-anchor="end">${money(last.low)}–${money(last.high)}</text>`;
-  const fade='<defs><linearGradient id="wt-fade" x1="0" y1="1" x2="0" y2="0"><stop offset="0" style="stop-color:var(--s1)"></stop><stop offset=".55" style="stop-color:var(--s1);stop-opacity:.75"></stop><stop offset="1" style="stop-color:var(--s1);stop-opacity:.08"></stop></linearGradient></defs>';
-  el.innerHTML=svgOpen(W,H,`Net worth by year, ${tl.from} to ${tl.to}: each annual report's range`)+fade+g+labels(H)+'</svg>';
+  const fade=`<defs><linearGradient id="wt-bandfade" gradientUnits="userSpaceOnUse" x1="0" y1="${bot}" x2="0" y2="${top}"><stop offset="0" style="stop-color:var(--s1);stop-opacity:.24"></stop><stop offset=".5" style="stop-color:var(--s1);stop-opacity:.15"></stop><stop offset="1" style="stop-color:var(--s1);stop-opacity:.02"></stop></linearGradient><linearGradient id="wt-fade" x1="0" y1="1" x2="0" y2="0"><stop offset="0" style="stop-color:var(--s1)"></stop><stop offset=".55" style="stop-color:var(--s1);stop-opacity:.75"></stop><stop offset="1" style="stop-color:var(--s1);stop-opacity:.08"></stop></linearGradient></defs>`;
+  el.innerHTML=svgOpen(W,H,`Net worth by year, ${tl.from} to ${tl.to}: each annual report's range, with the middle of each range as our estimate`)+fade+g+labels(H)+'</svg>';
   hoverTips(el);
 }
 // Stocks held (left axis) and bought and sold each year (right axis): the line is the middle of the individual stocks'

@@ -1,6 +1,7 @@
 // Cleaning up the employer a donor typed on a gift (FEC itemized gifts), so the same company counts once and a
 // non-answer is never counted as an employer. Merging is by the clean-up below and the ALIASES list only: two names
 // are never merged for being similar.
+import {createHash} from 'node:crypto';
 export const TOP=10;
 
 // What people write when they have no employer to give. Set aside (counted apart), never ranked.
@@ -31,10 +32,15 @@ export function employerOf(raw){
   return {key:base,label:titleCase(base).split(' ').map((w,i)=>/^[A-Za-z]{2,4}$/.test(w)&&!/[aeiouyAEIOUY]/.test(w)?w.toUpperCase():w).join(' ')};
 }
 
-// Privacy rule (data-source terms review, Dec. 23, 2026): the employer is free text the donor typed, and the FEC bars using
-// contributor names and addresses for solicitation or any commercial purpose (52 U.S.C. 30111(a)(4)). An employer with only
-// one or two gifts behind it that is a street address would point to one donor's home, so it is not shown. Those dollars stay
-// in the member's total (unknown is not none). Employers that read like a person's name are NOT hidden by this rule: a
-// name check can't tell "Quinn Emanuel" (a law firm) from a person, and hid hundreds of real firms when tried.
+// Privacy rule (data-source terms review, Dec. 23, 2026): the employer is free text the donor typed, and some self-employed
+// donors type their own name or home address. The FEC bars using contributor names and addresses for solicitation or any
+// commercial purpose (52 U.S.C. 30111(a)(4)), so an employer with only one or two gifts behind it is not shown when it is a
+// street address, or when it was reviewed as a private person's name (data/employer-withheld.json holds only one-way hashes,
+// so the names stay out of this public repo). Those dollars stay in the member's total (unknown is not none). A name check
+// alone can't tell "Quinn Emanuel" (a law firm) from a person, so new names are reviewed, not guessed.
+import fs from 'node:fs';
 const STREET=/\b\d{1,5}\s+[A-Za-z0-9.]+(\s+[A-Za-z0-9.]+){0,2}\s+(ST|STREET|AVE|AVENUE|RD|ROAD|BLVD|BOULEVARD|DR|DRIVE|LN|LANE|WAY|CT|COURT|PL|PLACE|HWY|HIGHWAY|CIR|CIRCLE|TER|TERRACE)\b/i;
-export const identifiesDonor=(label,gifts)=>gifts<=2&&STREET.test(String(label||''));
+export const hashLabel=l=>createHash('sha256').update(clean(l)).digest('hex');
+let WITHHELD=null;
+const withheld=()=>WITHHELD||(WITHHELD=new Set(JSON.parse(fs.readFileSync(new URL('../data/employer-withheld.json',import.meta.url),'utf8')).hashes));
+export const identifiesDonor=(label,gifts,extra=null)=>gifts<=2&&(STREET.test(String(label||''))||withheld().has(hashLabel(label))||(extra?extra.has(hashLabel(label)):false));

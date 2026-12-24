@@ -9,7 +9,7 @@ const index=JSON.parse(await fs.readFile(new URL('portraits/index.json',root),'u
 const senate=withRemovedSenate(JSON.parse(await fs.readFile(new URL('senate.json',root),'utf8'))).senators;
 const house=withRemovedHouse(JSON.parse(await fs.readFile(new URL('house.json',root),'utf8'))).members;
 // Results-only nominees (liteRaces) are known by their id, or by their FEC candidate ID without one.
-const ids=new Set(data.members.concat(data.cands,data.featured||[]).map(s=>s.id).concat(senate.map(s=>s.id),house.map(s=>s.id),JSON.parse(await fs.readFile(new URL('../data/config.json',import.meta.url),'utf8')).people.map(s=>s.id),data.liteRaces.flatMap(r=>r.nominees.map(n=>n.id||n.fecCand))));
+const ids=new Set(data.members.concat(data.cands,data.featured||[]).map(s=>s.id).concat(senate.map(s=>s.id),house.map(s=>s.id),JSON.parse(await fs.readFile(new URL('members-elect.json',root),'utf8')).members.map(s=>s.id),JSON.parse(await fs.readFile(new URL('../data/config.json',import.meta.url),'utf8')).people.map(s=>s.id),data.liteRaces.flatMap(r=>r.nominees.map(n=>n.id||n.fecCand))));
 test('every portrait belongs to a profiled person, a sitting senator or a House member, exists as a WebP, and says where it came from',async()=>{
   for(const [id,p] of Object.entries(index.people)){
     assert.ok(ids.has(id),id+' is not in research.json, senate.json or house.json');
@@ -55,4 +55,15 @@ test('the people still showing initials are looked up by name and state, and onl
   assert.match((await lookUp(andrews,{ask:wiki({search:['Annie Andrews'],pages:[{title:'Annie Andrews',extract:'… South Carolina …',pageimage:'A.jpg'}],files:[{missing:true}]})})).none,/isn't on Wikimedia Commons/,'a local non-free photo');
   const nc={imageinfo:[{...file.imageinfo[0],extmetadata:{LicenseShortName:{value:'CC BY-NC 2.0'}}}]};
   assert.match((await lookUp(andrews,{ask:wiki({search:['Annie Andrews'],pages:[{title:'Annie Andrews',extract:'South Carolina',pageimage:'A.jpg'}],files:[nc]})})).none,/doesn't allow this use \(CC BY-NC 2\.0\)/);
+});
+
+test('every saved outline has its file, the photo it was made from, and a portrait',async()=>{
+  const dir=new URL('../data/portraits/masks/',import.meta.url);
+  const {people}=JSON.parse(await fs.readFile(new URL('index.json',dir),'utf8'));
+  const files=(await fs.readdir(dir)).filter(f=>f.endsWith('.webp')).map(f=>f.slice(0,-5)).sort();
+  assert.deepEqual(files,Object.keys(people).sort());
+  for(const [id,m] of Object.entries(people)){
+    assert.match(m.sha1,/^[0-9a-f]{40}$/,id);
+    assert.ok(m.at.length===3&&m.at.every(Number.isFinite)&&m.at[0]>0,id);
+  }
 });
