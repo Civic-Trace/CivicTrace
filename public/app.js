@@ -25,6 +25,7 @@ import {npOf,npLine,npDetails,npChip} from './nonprofits.js';
 import BILL_QUESTIONS from './bill-questions.js';
 import {MAINSTREAM_ISSUES,issueMarks,issueSources,issueTally,hasEvidence,MARK_ICON,MARK_WORD} from './mainstream-issues.js';
 import {topRatedCard} from './top-rated.js';
+import {careerBoxPlotHTML} from './career-boxplot.js';
 import {billInfluenceHTML} from './bill-influence.js';
 import {legislationModel,gridHTML,cardHTML as lgCardHTML,issueChips,filterBills,helpedVoted,pfText,money as lgMoney,ordinal,normVote,leanTag as groupLeanTag,leanLegendHTML} from './legislation-page.js';
 import {sizeParts,sizeShare} from './donor-sizes.js';
@@ -3153,12 +3154,16 @@ function renderCareer(key){
   // (a cause group's heading is neutral, like its gray marks)
   app.innerHTML=`${head}<h1 class="ti-h">${t.cause?'Career totals from':'How highly bought &amp; paid for by'} ${pick}${periodNow()==='career'?'':` <span class="ti-per">${esc(PERIODS.find(x=>x[0]===periodNow())[1])}</span>`}</h1>
     <div class="ti-ctl" id="ti-ctl"></div>${aipacNote}
-    <p class="ti-note" id="ti-note"></p><div id="ti-scale"></div><div id="ti-body"></div><p class="small muted" id="ti-foot"></p></section>`;
+    <p class="ti-note" id="ti-note"></p><div id="ti-scale"></div><div id="ti-bp"><div class="cb-in"></div></div><div id="ti-body"></div><p class="small muted" id="ti-foot"></p></section>`;
   const host=$('#career');
   if(careerStale(t.key)){
     $('#ti-body').innerHTML=`<div class="note">Career totals for ${esc(t.name)} come with the next <code>npm run corporate:pacs</code>.${['pharma','insurers'].includes(t.key)?' Big Pharma and Health Insurers + PBMs were one tracker until November 18, 2026, and the file on hand still adds the two together.':t.cause?' The cause groups were added on November 28, 2026, after the file on hand was built.':''}</div>`;
     bindDropdowns(host,(k,v)=>{if(k==='t'&&v!==t.key){tierOpen.clear();location.hash=`career-${v}`;}});return;
   }
+  // The box plot above the table follows the chamber, the period and the Party menu (public/career-boxplot.js); it redraws when the window's width changes.
+  const bpHost=$('#ti-bp'),bpIn=bpHost.querySelector('.cb-in');let bpLast=null;
+  const drawBP=(rows,noun)=>{bpLast=[rows,noun];bpIn.innerHTML=tierParty==='I'?'':careerBoxPlotHTML(rows,{width:Math.max(280,bpHost.clientWidth-34),side:tierParty,noun});};
+  let bpW=bpHost.clientWidth;const bpRO=new ResizeObserver(()=>{if(!bpHost.isConnected){bpRO.disconnect();return;}if(Math.abs(bpHost.clientWidth-bpW)>8&&bpLast){bpW=bpHost.clientWidth;drawBP(...bpLast);}});bpRO.observe(bpHost);
   const draw=()=>{
     const T=careerOf(t.key,tierCh),CH=tierCh==='S'?'senator':'House member',CHS=tierCh==='S'?'senators':'House members';
     const colorRange=amountRange(T.rows.map(r=>r.total));
@@ -3177,6 +3182,7 @@ function renderCareer(key){
       return `<a class="cc-row ${k}" href="#${esc(r.m.id)}-unbought"${colorStyle}>${r.total>0?`<span class="cc-rk num">${r.rank}</span>`:''}<span class="ti-ph">${portrait(s)}</span>
         <span class="cc-nm"><b>${esc(r.m.name)}</b><small>${esc(r.m.party)} · ${esc(r.m.seat||r.m.state)}${how?` · ${esc(how)}`:''}</small></span>
         <span class="cc-amt num" title="${esc(fmtFull(r.total))}">${k==='club'||k==='half'?short(r.total):fmtFull(r.total)}</span></a>`;};
+    drawBP(T.rows,CHS);
     const bandLabel=k=>k==='none'&&periodNow()!=='career'?'None in this period':CLUB_LABEL[k],bandRange=k=>k==='none'&&periodNow()!=='career'?'$0':CLUB_RANGE[k];
     $('#ti-body').innerHTML=CLUB_KEYS.map(k=>{
       const list=T.clubs[k].filter(keep),open=tierOpen.has(k),show=open?list:list.slice(0,CLUB_SHOWN[k]);
@@ -5854,7 +5860,7 @@ function methodTrackers(){
       <li><b>What counts toward the mark</b> (<span class="lk-mark lk-took">✕</span> took some, <span class="lk-mark lk-none">✓</span> none, <span class="lk-mark lk-waiting">…</span> not read yet): checks from the tracker's PACs to the campaign, found by FEC committee ID or by name, refunds taken off; the gifts a group collected from donors and passed on (the Pro-Israel Lobby's AIPAC, NORPAC, JACPAC and the RJC); and, for the Pro-Israel Lobby, its named donors' own checks.</li>
       <li><b>Shown beside it, never counted:</b> gifts from people who work for the companies on the crypto and AI list (Big Tech + AI and Crypto), and super PAC spending, which no campaign takes.</li>
       <li><b>Tracking Lobby Money:</b> on each profile's Big Money Independence tab, one line a tracker with its mark and amount for the period picked. A ✓ on all eight this cycle earns Big Money Independence's No lobby money bonus (+5, since Nov. 26, 2026). Under the Pro-Israel Lobby, Crypto and Big Tech + AI, "Spent to help them win" adds what their own super PACs spent for the person and against their opponents in a race they were in, and "Spent against them".</li>
-      <li><b>Top Recipients:</b> every sitting member ranked by what their campaigns have taken from a tracker over their whole career (every FEC cycle since 1979–80), in seven bands, from the Million Dollar Club down to $5K to $25K, Under $5K and None, ever.</li>
+      <li><b>Top Recipients:</b> every sitting member ranked by what their campaigns have taken from a tracker over their whole career (every FEC cycle since 1979–80), in seven bands, from the Million Dollar Club down to $5K to $25K, Under $5K and None, ever. Above the list, a box plot shows how Democrats and Republicans compare, one dot per member colored like their section.</li>
       <li><b>The Trackers view (on the Super PACs page) and the seating charts:</b> every reviewed profile ranked by this cycle's money from each tracker, and every seat in the House and Senate colored by whether its member took any.</li>
       <li><b>Sources:</b> the FEC's bulk files of PAC checks (pas2) and committees (cm) for every cycle and its independent-expenditure file, and, with the FEC key, the payments that show gifts passed on and the named donors' gifts. <span class="mono">npm run corporate:pacs</span> builds them.</li>
       <li><b>Who's in and who's out:</b> each tracker's companies, groups and PACs are under "Who is followed" on every profile's tracker tabs. Big Pharma and Health Insurers + PBMs were one tracker until November 18, 2026: they're two because insurers and drugmakers often lobby against each other on drug prices.</li>
