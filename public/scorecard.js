@@ -106,7 +106,7 @@ export function renderScorecardSvg(model,portraitDataUrl=''){
       <rect x="${R.x+250}" y="${y-13}" width="176" height="14" rx="3" fill="#d9d3c6"/>
       ${graded?`<rect x="${R.x+250}" y="${y-13}" width="${Math.max(4,Math.round(176*g.value/100))}" height="14" rx="3" fill="${c}"/>
       ${text(gradeMark(g.value),R.x+440,y+4,{size:30,color:c,weight:700,width:2,max:1,family:SANS})}${text(pct1(g.value),R.x+530,y,{size:13,color:SUB,weight:700,width:6,max:1,family:MONO,anchor:'end'})}`
-        :text('NOT GRADED',R.x+530,y,{size:12,color:SUB,weight:700,width:12,max:1,family:MONO,anchor:'end'})}`;
+        :text('NOT GRADED YET',R.x+530,y,{size:11,color:SUB,weight:700,width:16,max:1,family:MONO,anchor:'end'})}`;
   }).join('');
   const gradesBox=`${box(R.x,242,R.w,310,PAPER)}
     ${text('FIVE GRADES',R.x+26,282,{size:24,color:INK,weight:700,width:30,family:SANS})}

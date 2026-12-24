@@ -34,7 +34,7 @@ test('the five grades, each once in order, with a bar as long as the score and t
     assert.match(svg,new RegExp(`width="${Math.round(176*score/100)}" height="14" rx="3" fill="${color}"`));
   }
   const missing=renderScorecardSvg({...model,grades:[{value:null},{value:null},{value:50}]});
-  assert.equal((missing.match(/>NOT GRADED</g)||[]).length,4,'a grade not worked out has no bar, letter or number');
+  assert.equal((missing.match(/>NOT GRADED YET</g)||[]).length,4,'a grade not worked out has no bar, letter or number');
 });
 
 const wealth={items:[{label:'Net worth',value:'$1.15M–$5.35M',sub:'2025 annual report'},{label:'Stocks held',value:'~$250K',sub:'2 stocks or options'},{label:'Stock trades',value:'Not read yet',wait:true,sub:'trade reports not read yet'}]};
