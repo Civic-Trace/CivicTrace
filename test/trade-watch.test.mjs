@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {watch,whoIs,officialLink,assetKind,ownerOf,sideOf,report,tradesIn,publicView} from '../scripts/trade-watch.mjs';
+import {chamberOfFiling,watch,whoIs,officialLink,assetKind,ownerOf,sideOf,report,tradesIn,publicView} from '../scripts/trade-watch.mjs';
 import {counts} from '../scripts/review-desk.mjs';
 
 const T=(o={})=>({politician:{name:'Harriet M. Hageman',state:'WY',chamber:'House'},ticker:'$CSCO',asset:'Cisco Systems, Inc. - Common Stock',side:'partial sell',
@@ -83,4 +83,15 @@ test('a new trade is accepted on its own: it never waits in the review desk, and
   assert.equal(r.added[0].status,'accepted');assert.equal(counts({trade:r.queue}).trade,0);
   const shown=Object.values(publicView(r.queue).people).flat();
   assert.equal(shown.length,1);assert.equal(shown[0].checked,false);
+});
+
+test('a House Clerk filing decides the chamber when Disclosed mislabels it (Hern is a House member)',()=>{
+  const HC='https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf',SE='https://efdsearch.senate.gov/search/view/ptr/x/';
+  assert.equal(chamberOfFiling(HC),'house');assert.equal(chamberOfFiling(SE),'senate');assert.equal(chamberOfFiling('https://oge.gov/x'),null);
+  assert.equal(whoIs({name:'Kevin Hern',state:'OK',chamber:'Senate'}).person,undefined);
+  assert.equal(whoIs({name:'Kevin Hern',state:'OK',chamber:'Senate'},undefined,HC).person?.id,'hern');
+  // the state and name checks still apply: a namesake in another state, or a different first name, never matches
+  assert.equal(whoIs({name:'Kevin Hern',state:'TX',chamber:'Senate'},undefined,HC).person,undefined);
+  assert.equal(whoIs({name:'Rick Scott',state:'FL',chamber:'House'},undefined,SE).person?.id,'rscott');
+  assert.equal(whoIs({name:'Austin Scott',state:'GA',chamber:'Senate'},undefined,SE).person,undefined);
 });
