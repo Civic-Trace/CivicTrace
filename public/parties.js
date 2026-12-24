@@ -21,65 +21,102 @@ function row(label,note,d,r,b){
 }
 const sec=t=>`<tr class="pt-sec"><th colspan="3">${esc(t)}</th></tr>`;
 const big=(v,small='')=>`<b>${v}</b>${small?` <span>${small}</span>`:''}`;
-// A histogram of one party's spread (public/party-compare.json dist), bars on a scale shared by both parties so they compare.
-// Skew: a long tail on the right (+) or the left (−); near 0 is even.
-const skewWords=(sk,lo,hi)=>sk==null?'':Math.abs(sk)<.3?'fairly even':sk>0?`a longer tail toward ${hi}`:`a longer tail toward ${lo}`;
-// A smooth line through the tops of the bars (Catmull-Rom turned into Bezier curves), in a 100 x 100 box with 0 at the bottom.
-export function linePath(bins,mx){
-  if(!mx||bins.length<2)return '';
-  const P=bins.map((c,i)=>[100*(i+.5)/bins.length,100-100*c/mx]),f=n=>n.toFixed(2);
-  let d=`M${f(P[0][0])},${f(P[0][1])}`;
+// ---- The open/close graphs under the rows. Each row has the shape that fits its data (public/party-compare.json "dist"); Democrats are
+// blue and Republicans red (the site's --dem and --rep), grays for bands. Every graph is plain HTML or SVG with a title on each mark.
+const NAME={D:'Democrats',R:'Republicans'},VAR={D:'var(--dem)',R:'var(--rep)'};
+const fmtS=v=>`${v>0?'+':v<0?'−':''}${Math.abs(Math.round(v))}`;
+// A smooth curve (Catmull-Rom turned into Bezier curves) through points [[x,y],...].
+export function curve(P){
+  if(P.length<2)return '';
+  const f=n=>n.toFixed(1);let d=`M${f(P[0][0])},${f(P[0][1])}`;
   for(let i=0;i<P.length-1;i++){
     const p0=P[i-1]||P[i],p1=P[i],p2=P[i+1],p3=P[i+2]||P[i+1];
-    const c1=[p1[0]+(p2[0]-p0[0])/6,p1[1]+(p2[1]-p0[1])/6],c2=[p2[0]-(p3[0]-p1[0])/6,p2[1]-(p3[1]-p1[1])/6];
-    const cl=y=>Math.min(100,Math.max(0,y));
-    d+=` C${f(c1[0])},${f(cl(c1[1]))} ${f(c2[0])},${f(cl(c2[1]))} ${f(p2[0])},${f(p2[1])}`;
+    d+=` C${f(p1[0]+(p2[0]-p0[0])/6)},${f(p1[1]+(p2[1]-p0[1])/6)} ${f(p2[0]-(p3[0]-p1[0])/6)},${f(p2[1]-(p3[1]-p1[1])/6)} ${f(p2[0])},${f(p2[1])}`;
   }
   return d;
 }
-export function histHTML(d,mx,cls,o){
-  const n=d.bins.length,total=d.bins.reduce((t,x)=>t+x,0);
-  const bars=d.bins.map((c,i)=>{const a=d.lo+i*d.step,b=a+d.step;return `<span class="pt-hs" title="${o.fmt(a)} to ${o.fmt(b)}: ${c}"><i class="pt-hb ${cls}" style="height:${mx?Math.round(100*c/mx):0}%"></i></span>`;}).join('');
-  const line=`<svg class="pt-hline ${cls}" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="${linePath(d.bins,mx)}"/></svg>`;
-  const med=d.median!=null?d.median:null;
-  const sk=d.skew==null?'':` · skew ${d.skew>0?'+':d.skew<0?'−':''}${Math.abs(d.skew)}, ${skewWords(d.skew,o.loWord,o.hiWord)}`;
-  return `<div class="pt-hist"><div class="pt-hbars" role="img" aria-label="${esc(o.label)}: ${total} people${med!=null?`, median ${o.fmt(med)}`:''}">${bars}${line}${med!=null?`<u class="pt-med" style="left:${Math.min(100,Math.max(0,100*(med-d.lo)/(d.hi-d.lo)))}%"></u>`:''}</div>
-  <div class="pt-haxis">${o.ticks.map(t=>`<span style="left:${100*(t-d.lo)/(d.hi-d.lo)}%">${o.fmt(t)}</span>`).join('')}</div>
-  <p class="pt-hcap">${total} people${med!=null?` · median ${o.fmt(med)}`:''}${sk}</p></div>`;
+const distRow=(title,body,note)=>`<tr class="pt-dist"><td colspan="3"><details><summary>${esc(title)}</summary>${body}${note?`<p class="pt-hnote">${esc(note)}</p>`:''}</details></td></tr>`;
+const legend=items=>`<div class="pt-leg">${items.map(([c,l])=>`<span><i style="background:${c}"></i>${esc(l)}</span>`).join('')}</div>`;
+// Ideology: both parties as areas on one axis, so the gap between them shows. Medians dashed; the empty middle boxed.
+export function ideologyGraph(D,R){
+  const W=900,H=260,L=20,B=40,mx=Math.max(...D.bins,...R.bins);
+  const x=v=>L+(v+100)/200*(W-2*L),y=c=>H-B-c/mx*(H-B-30),base=y(0);
+  let o=`<svg viewBox="0 0 ${W} ${H}" class="pt-sv" role="img" aria-label="Ideology of each party on one axis from −100 to +100">`;
+  for(const [g,d] of [['D',D],['R',R]]){
+    const pts=[[x(-100),base],...d.bins.map((c,i)=>[x(-100+i*10+5),y(c)]),[x(100),base]],path=curve(pts);
+    o+=`<path d="${path} L${x(100)},${base} L${x(-100)},${base} Z" style="fill:${VAR[g]}" opacity=".28"/><path d="${path}" fill="none" style="stroke:${VAR[g]}" stroke-width="2.2"/>`;
+    o+=`<line x1="${x(d.median)}" x2="${x(d.median)}" y1="${base}" y2="${base-150}" style="stroke:${VAR[g]}" stroke-dasharray="4 4"/><text x="${x(d.median)+6}" y="${base-142}" style="fill:${VAR[g]}" font-size="13" font-weight="700">median ${fmtS(d.median)}</text>`;
+  }
+  const a=D.max,b=R.min;
+  if(a!=null&&b!=null&&a<b)o+=`<rect x="${x(a)}" y="${base-110}" width="${x(b)-x(a)}" height="110" fill="none" stroke="var(--ink-2)" stroke-dasharray="3 3"/><text x="${(x(a)+x(b))/2}" y="${base-118}" text-anchor="middle" fill="var(--ink)" font-size="12.5" font-weight="700">nobody between ${fmtS(a)} and ${fmtS(b)}</text>`;
+  for(const t of [-100,-50,0,50,100])o+=`<text x="${x(t)}" y="${H-14}" text-anchor="middle" fill="var(--muted)" font-size="12">${fmtS(t)}</text>`;
+  o+=`<line x1="${L}" x2="${W-L}" y1="${base}" y2="${base}" stroke="var(--line-2)"/></svg>`;
+  return o+legend([[VAR.D,`Democrats (${D.n} with a position)`],[VAR.R,`Republicans (${R.n})`]]);
 }
-// Bars with a label under each (net worth bands, stock counts, months). line: draws the smooth line across the tops too.
-export function catHTML(d,mx,cls,o){
-  const total=d.bins.reduce((t,x)=>t+x,0);
-  const bars=d.bins.map((c,i)=>`<span class="pt-hs" title="${esc(d.labels[i])}: ${c}"><i class="pt-hb ${cls}" style="height:${mx?Math.round(100*c/mx):0}%"></i></span>`).join('');
-  const line=o.line?`<svg class="pt-hline ${cls}" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="${linePath(d.bins,mx)}"/></svg>`:'';
-  const labs=d.labels.map((l,i)=>`<span class="pt-cl" style="width:${100/d.labels.length}%">${esc(o.short?o.short(l,i):l)}</span>`).join('');
-  const vals=d.bins.map(c=>`<span class="pt-cv" style="width:${100/d.bins.length}%">${c}</span>`).join('');
-  const avg=o.avgLine&&d.avg!=null&&mx?`<u class="pt-avg" style="bottom:${Math.min(100,100*d.avg/mx).toFixed(1)}%"><em>avg ${d.avg}/mo</em></u>`:'';
-  return `<div class="pt-hist"><div class="pt-hbars" role="img" aria-label="${esc(o.label)}: ${total} in all${d.avg!=null&&o.avgLine?`, average ${d.avg} a month`:''}">${bars}${line}${avg}</div><div class="pt-clabs">${labs}</div>${o.counts?`<div class="pt-clabs pt-cvals">${vals}</div>`:''}<p class="pt-hcap">${o.cap?o.cap(d):`${total} in all`}</p></div>`;
+// Age: a population pyramid, age bands down the middle, Democrats left and Republicans right.
+export function agePyramid(D,R,D2,R2){
+  const mx=Math.max(...D.bins,...R.bins);let rows='';
+  for(let i=D.bins.length-1;i>=0;i--){
+    const lo=D.lo+i*D.step;if(lo<30||lo>=95)continue;
+    const w=c=>`${Math.round(100*c/mx)}%`;
+    rows+=`<div class="pt-pr"><span class="pt-pl"><b>${D.bins[i]||''}</b><i style="width:${w(D.bins[i])};background:var(--dem)" title="Democrats ${lo}–${lo+4}: ${D.bins[i]}"></i></span><em>${lo}–${lo+4}</em><span class="pt-pl r"><i style="width:${w(R.bins[i])};background:var(--rep)" title="Republicans ${lo}–${lo+4}: ${R.bins[i]}"></i><b>${R.bins[i]||''}</b></span></div>`;
+  }
+  return `<div class="pt-pyr"><div class="pt-pr pt-ph"><span style="color:var(--dem)">Democrats · average ${D2.mean}</span><em></em><span style="color:var(--rep)">Republicans · average ${R2.mean}</span></div>${rows}</div>`;
 }
-const distRow=(title,D,R,o)=>{
-  const mx=Math.max(...D.bins,...R.bins);
-  if(o.cats)return `<tr class="pt-dist"><td colspan="3"><details><summary>${esc(title)}</summary><div class="pt-hcols"><div class="pt-d">${catHTML(D,mx,'d',o)}</div><div class="pt-r">${catHTML(R,mx,'r',o)}</div></div><p class="pt-hnote">${esc(o.note)}</p></details></td></tr>`;
-  return `<tr class="pt-dist"><td colspan="3"><details><summary>${esc(title)}</summary><div class="pt-hcols"><div class="pt-d">${histHTML(D,mx,'d',o)}</div><div class="pt-r">${histHTML(R,mx,'r',o)}</div></div><p class="pt-hnote">${esc(o.note)}</p></details></td></tr>`;
-};
-const IDEO={label:'Ideology spread',fmt:v=>`${v>0?'+':v<0?'−':''}${Math.abs(Math.round(v))}`,ticks:[-100,-50,0,50,100],loWord:'the left',hiWord:'the right',note:'Each bar is 10 points of the −100 to +100 scale, counting only people with an Ideology position; the line is the median. Bars share one height scale. Ideology is a position, not a grade.'};
-const SCORE=(label,note)=>({label:`${label} spread`,fmt:v=>String(Math.round(v)),ticks:[0,25,50,75,100],loWord:'low scores',hiWord:'high scores',note});
-const SCORE_NOTE='Each bar is 5 points of the 0 to 100 score, counting only people with a grade (others are unknown, not zero); the line across the tops smooths the bars and the dashed line is the median. Bars share one height scale.';
-const NW={cats:true,line:true,label:'Net worth spread',counts:true,short:l=>l.replace('Under ','<').replace('$100K–$1M','$100K–1M').replace('$1M–$10M','$1M–10M'),
-  cap:d=>`${d.n} read${d.top?.length?` · richest: ${esc(d.top.map(t=>`${t.name} (${money(t.mid)})`).join(', '))}`:''}`,
-  note:'How many members fall in each band, by the midpoint of the range on their disclosure. Bands grow tenfold, so a few very rich members stay visible instead of vanishing. Members with no readable disclosure, or a range with no upper limit, are left out.'};
-const STK={cats:true,line:true,label:'Stocks held',counts:true,cap:d=>`${d.n} read`,note:'Individual stocks listed on each member\'s latest annual disclosure (funds and bonds are not counted). Members whose disclosure is not read yet are left out.'};
+// Net worth: each party as one 100% bar split by wealth band, with the richest members named.
+const NWCOL=['#4a4f5a','#6b7280','#a3a9b5','#f2f2f2'];
+export function netWorthBars(D,R){
+  let o='';
+  for(const [g,d] of [['D',D],['R',R]]){
+    const t=d.bins.reduce((a,b)=>a+b,0)||1;
+    o+=`<div class="pt-sr"><span class="pt-sn" style="color:${VAR[g]}">${NAME[g]}</span><div class="pt-sbar">${d.bins.map((c,i)=>`<div class="pt-sg" style="width:${(100*c/t).toFixed(1)}%;background:${NWCOL[i]};color:${i>1?'#111':'#fff'}" title="${esc(d.labels[i])}: ${c}"><b>${Math.round(100*c/t)}%</b><small>${c}</small></div>`).join('')}</div></div>`;
+    if(d.top?.length)o+=`<p class="pt-top">Richest: ${esc(d.top.map(x=>`${x.name} (${money(x.mid)})`).join(', '))}</p>`;
+  }
+  return o+legend(D.labels.map((l,i)=>[NWCOL[i],l]));
+}
+// Stocks held: one square per member, darker for bigger portfolios.
+const SHADE=[.14,.4,.7,1];
+export function stockWaffle(D,R){
+  const one=(g,d)=>`<div><h3 style="color:${VAR[g]}">${NAME[g]} <small>${d.n} members read</small></h3><div class="pt-wf">${d.bins.map((c,i)=>Array.from({length:c},()=>`<i style="background:${VAR[g]};opacity:${SHADE[i]}" title="${esc(d.labels[i])} stocks"></i>`).join('')).join('')}</div></div>`;
+  return `<div class="pt-wf2">${one('D',D)}${one('R',R)}</div>`+legend(D.labels.map((l,i)=>['var(--ink-2)',l==='None'?'No stocks':l]).map(([c,l],i)=>[`color-mix(in srgb, var(--ink-2) ${Math.round(SHADE[i]*100)}%, transparent)`,l]));
+}
+// Trades by month: both parties on one chart and scale, each average dotted; the current month is partial (dashed segment).
+const MON='JFMAMJJASOND';
+export function tradesChart(D,R){
+  const W=900,H=280,L=40,RM=78,B=40,mx=Math.max(...D.bins,...R.bins)*1.1||1;
+  const x=i=>L+i*(W-L-RM)/11,y=v=>H-B-v/mx*(H-B-20);
+  let o=`<svg viewBox="0 0 ${W} ${H}" class="pt-sv" role="img" aria-label="Trades by month for each party, with each average">`;
+  const step=mx>120?50:20;
+  for(let t=0;t<=mx;t+=step)o+=`<line x1="${L}" x2="${W-RM}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="${L-8}" y="${y(t)+4}" text-anchor="end" fill="var(--muted)" font-size="12">${t}</text>`;
+  for(const [g,d] of [['D',D],['R',R]]){
+    const n=d.bins.length-1,done=d.bins.slice(0,n);
+    if(d.avg!=null)o+=`<line x1="${L}" x2="${W-RM}" y1="${y(d.avg)}" y2="${y(d.avg)}" style="stroke:${VAR[g]}" stroke-dasharray="2 5" stroke-width="2" opacity=".9"/><text x="${W-RM+6}" y="${y(d.avg)+4}" style="fill:${VAR[g]}" font-size="12" font-weight="700">avg ${d.avg}</text>`;
+    o+=`<path d="${curve(done.map((v,i)=>[x(i),y(v)]))}" fill="none" style="stroke:${VAR[g]}" stroke-width="2.5"/><path d="M${x(n-1)},${y(d.bins[n-1])} L${x(n)},${y(d.bins[n])}" style="stroke:${VAR[g]}" stroke-width="2.5" stroke-dasharray="3 4" fill="none"/>`;
+    o+=d.bins.map((v,i)=>`<circle cx="${x(i)}" cy="${y(v)}" r="3.5" style="stroke:${VAR[g]}" fill="var(--surface)" stroke-width="2"><title>${NAME[g]}, ${MONTHS[i]}: ${v}</title></circle>`).join('');
+  }
+  const pk=D.peak;if(pk&&pk.count>=(R.peak?.count||0))o+=`<text x="${x(pk.month)-8}" y="${y(pk.count)-4}" text-anchor="end" fill="var(--ink)" font-size="12">${MONTHS[pk.month].slice(0,3)}: ${pk.count}</text>`;
+  else if(R.peak)o+=`<text x="${x(R.peak.month)-8}" y="${y(R.peak.count)-6}" text-anchor="end" fill="var(--ink)" font-size="12">${MONTHS[R.peak.month].slice(0,3)}: ${R.peak.count}</text>`;
+  for(let i=0;i<12;i++)o+=`<text x="${x(i)}" y="${H-14}" text-anchor="middle" fill="var(--muted)" font-size="12">${MON[i]}</text>`;
+  return o+'</svg>'+legend([[VAR.D,'Democrats'],[VAR.R,'Republicans']])+`<p class="pt-hcap">Dotted lines are each party's average of the completed months. ${[D,R].map((d,i)=>d.peak?`${NAME[i?'R':'D']}' busiest month: ${MONTHS[d.peak.month]} (${d.peak.count}${d.peak.by>=d.peak.count/2?`, ${d.peak.by} by ${esc(d.peak.name)}`:''})`:'').filter(Boolean).join('. ')}.</p>`;
+}
+// A score: range bars on one 0 to 100 axis: thin line = the middle 80% of graded members, thick bar = the middle half, white tick = median.
+export function rangeBars(D,R){
+  let o='<div class="pt-bxs">';
+  for(const [g,d] of [['D',D],['R',R]]){
+    const [p10,p25,med,p75,p90]=d.q||[];
+    o+=`<div class="pt-br"><span class="pt-sn" style="color:${VAR[g]}">${NAME[g]}</span><div class="pt-bt" title="${NAME[g]}: middle 80% ${Math.round(p10)}–${Math.round(p90)}, middle half ${Math.round(p25)}–${Math.round(p75)}, median ${Math.round(med)}"><i class="wh" style="left:${p10}%;width:${p90-p10}%;background:${VAR[g]}"></i><i class="bb" style="left:${p25}%;width:${Math.max(p75-p25,.8)}%;background:${VAR[g]}"></i><i class="bm" style="left:${med}%"></i></div><b>${Math.round(med)}</b></div>`;
+  }
+  return o+`<div class="pt-bax"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div></div>`;
+}
 const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
-const TRD={cats:true,line:true,avgLine:true,label:'Trades by month',short:l=>l.slice(0,1),
-  cap:d=>d.peak?`${d.n} in all · busiest: ${MONTHS[d.peak.month]} (${d.peak.count}${d.peak.by>=d.peak.count/2?`, ${d.peak.by} by ${esc(d.peak.name)}`:''})`:`${d.n} in all`,
-  note:'Official trade reports so far this year, by the date of the trade (stocks, bonds and funds together). A tall bar can be one member\'s long list, so the busiest month names who is behind it. The dotted line is the average of the completed months, and the current month is partial.'};
-const AGE={label:'Age spread',fmt:v=>String(Math.round(v)),ticks:[30,50,70,90],loWord:'younger',hiWord:'older',note:'Each bar is 5 years of age, as of the build date. Bars share one height scale.'};
-export function pieHTML(party,name){
-  const p=party,tot=p.total;let acc=0;const stops=[];
-  for(const s of p.slices){const c=COLORS[s.key]||'#888';stops.push(`${c} ${(acc/tot*360).toFixed(2)}deg ${((acc+s.count)/tot*360).toFixed(2)}deg`);acc+=s.count;}
-  return `<div class="pt-pie"><div class="pt-disc" role="img" aria-label="${esc(name)} racial makeup" style="background:conic-gradient(${stops.join(',')})"></div><ul>${
-    p.slices.map(s=>`<li><i style="background:${COLORS[s.key]||'#888'}"></i><span><u>${esc(s.label)}</u><s>${esc(SHORT[s.key]||s.label)}</s></span><b>${pct(s.count,tot)}</b><em>${s.count}</em></li>`).join('')}</ul></div>`;
+// Race: donuts, with the biggest share (White) in the middle.
+export function donutHTML(party,name){
+  const tot=party.total;let acc=0;const st=[];
+  for(const s of party.slices){st.push(`${COLORS[s.key]||'#888'} ${(acc/tot*360).toFixed(1)}deg ${((acc+s.count)/tot*360).toFixed(1)}deg`);acc+=s.count;}
+  const w=party.slices[0];
+  return `<div class="pt-dn"><div class="pt-ring" role="img" aria-label="${esc(name)} racial makeup" style="background:conic-gradient(${st.join(',')})"><div><b>${pct(w.count,tot)}</b><small>${esc(SHORT[w.key]||w.label)}</small></div></div></div>`;
 }
+const SCORE_NOTE='Thin line: the middle 80% of graded members. Thick bar: the middle half. White tick: the median. Only people with a grade count (the rest are unknown, not zero).';
 export function partiesHTML(d){
   if(!d?.parties?.D||!d?.parties?.R)return `<section class="section"><div class="page-eyebrow">PARTIES</div><h1>Democrats vs. Republicans</h1><p class="intro">The numbers for this page haven't been built yet.</p></section>`;
   const D=d.parties.D,R=d.parties.R,rows=[];
@@ -88,25 +125,25 @@ export function partiesHTML(d){
   rows.push(row('Women','Gender from the public congress-legislators file',big(D.gender.women,`(${pct(D.gender.women,gd)})`),big(R.gender.women,`(${pct(R.gender.women,gr)})`),[D.gender.women/gd,R.gender.women/gr]));
   rows.push(row('Men','',big(D.gender.men,`(${pct(D.gender.men,gd)})`),big(R.gender.men,`(${pct(R.gender.men,gr)})`),[D.gender.men/gd,R.gender.men/gr]));
   rows.push(row('Average age',`Median ${D.age.median} vs ${R.age.median}. From birth dates, as of ${esc(d.built)}`,big(D.age.mean,'years'),big(R.age.mean,'years')));
-  if(D.dist?.age&&R.dist?.age)rows.push(distRow('Show how ages are spread',D.dist.age,R.dist.age,AGE));
+  if(D.dist?.age&&R.dist?.age)rows.push(distRow('Show how ages are spread',agePyramid(D.dist.age,R.dist.age,D.age,R.age),'Each bar is 5 years of age, as of the build date. Bars share one scale.'));
   if(d.race){
     const rp=d.race.parties,sl=g=>rp[g].slices;
     const nums=g=>`<ul class="pt-rnums">${sl(g).map(x=>`<li><span>${esc(x.label)}</span><b>${pct(x.count,rp[g].total)}</b><em>${x.count}</em></li>`).join('')}</ul>`;
     rows.push(`<tr class="pt-racerow"><th scope="row">Racial makeup<small>${esc(d.race.source)}, as of ${esc(d.race.asOf)}. <a href="${esc(d.race.url)}" target="_blank" rel="noopener">Source</a>. The site holds no race data and never infers it from names or photos. ${esc(d.race.note)}</small></th><td class="pt-d">${nums('D')}</td><td class="pt-r">${nums('R')}</td></tr>`);
-    rows.push(`<tr class="pt-dist"><td colspan="3"><details><summary>Show racial makeup as pie charts</summary><div class="pt-hcols"><div class="pt-d">${pieHTML(rp.D,'Democrats')}</div><div class="pt-r">${pieHTML(rp.R,'Republicans')}</div></div></details></td></tr>`);
+    rows.push(`<tr class="pt-dist"><td colspan="3"><details><summary>Show racial makeup as donut charts</summary><div class="pt-hcols"><div class="pt-d">${donutHTML(rp.D,'Democrats')}</div><div class="pt-r">${donutHTML(rp.R,'Republicans')}</div></div>${legend(rp.D.slices.map(x=>[COLORS[x.key],x.label]))}</details></td></tr>`);
   }
   rows.push(sec('Money'));
   rows.push(row('Net worth, typical member (median)',`Midpoint of each member's disclosed range. Read for ${D.netWorth.n} Democrats and ${R.netWorth.n} Republicans`,big(money(D.netWorth.median)),big(money(R.netWorth.median)),[D.netWorth.median,R.netWorth.median]));
   rows.push(row('Net worth, average','A few very rich members pull this up, which is why the median leads',big(money(D.netWorth.avg)),big(money(R.netWorth.avg)),[D.netWorth.avg,R.netWorth.avg]));
-  if(D.dist?.netWorth&&R.dist?.netWorth)rows.push(distRow('Show how net worth is spread',D.dist.netWorth,R.dist.netWorth,NW));
+  if(D.dist?.netWorth&&R.dist?.netWorth)rows.push(distRow('Show how net worth is spread',netWorthBars(D.dist.netWorth,R.dist.netWorth),'Share of members in each wealth band, by the midpoint of the range on their disclosure. Bands grow tenfold. Members with no readable disclosure, or a range with no upper limit, are left out.'));
   rows.push(row('PAC money raised this cycle',`All PACs, FEC committee summaries; ${D.pac.n} Democrats and ${R.pac.n} Republicans on file`,big(money(D.pac.total),`(${money(D.pac.avg)} each)`),big(money(R.pac.total),`(${money(R.pac.avg)} each)`),[D.pac.avg,R.pac.avg]));
   rows.push(row('…of it, corporate PACs','FEC bulk files',big(money(D.corporatePac.total),`(${money(D.corporatePac.avg)} each)`),big(money(R.corporatePac.total),`(${money(R.corporatePac.avg)} each)`),[D.corporatePac.avg,R.corporatePac.avg]));
   rows.push(row('Members who own individual stocks',"From each member's latest annual disclosure",big(D.stocks.owners,`of ${D.stocks.read} read (${pct(D.stocks.owners,D.stocks.read)})`),big(R.stocks.owners,`of ${R.stocks.read} read (${pct(R.stocks.owners,R.stocks.read)})`),[D.stocks.owners/(D.stocks.read||1),R.stocks.owners/(R.stocks.read||1)]));
   rows.push(row('Stock holdings listed','',big(num(D.stocks.holdings),`(${D.stocks.perOwner??'—'} per owner)`),big(num(R.stocks.holdings),`(${R.stocks.perOwner??'—'} per owner)`)));
-  if(D.dist?.stocks&&R.dist?.stocks)rows.push(distRow('Show how many stocks members hold',D.dist.stocks,R.dist.stocks,STK));
+  if(D.dist?.stocks&&R.dist?.stocks)rows.push(distRow('Show how many stocks members hold',stockWaffle(D.dist.stocks,R.dist.stocks),"One square per member whose disclosure was read; darker means more individual stocks on the latest annual disclosure (funds and bonds are not counted)."));
   rows.push(row(`Members who traded in ${esc(D.trades.since.slice(0,4))}`,`Official trade reports since Jan. 1`,big(D.trades.traders,`of ${D.trades.checked}`),big(R.trades.traders,`of ${R.trades.checked}`)));
   rows.push(row(`Trades reported in ${esc(D.trades.since.slice(0,4))}`,"Stocks, bonds and funds together; the filing doesn't always say which",big(num(D.trades.count),`(${D.trades.buys} buys, ${D.trades.sales} sales)`),big(num(R.trades.count),`(${R.trades.buys} buys, ${R.trades.sales} sales)`),[D.trades.count,R.trades.count]));
-  if(D.dist?.trades&&R.dist?.trades)rows.push(distRow('Show trades month by month',D.dist.trades,R.dist.trades,TRD));
+  if(D.dist?.trades&&R.dist?.trades)rows.push(distRow('Show trades month by month',tradesChart(D.dist.trades,R.dist.trades),'Official trade reports so far this year by the date of the trade (stocks, bonds and funds together). A tall point can be one member\'s long list.'));
   rows.push(sec('Average scores'));
   for(const [k,label,note] of SCORE_ROWS){
     const cell=s=>{
@@ -116,8 +153,8 @@ export function partiesHTML(d){
     };
     const a=D.scores[k],b=R.scores[k];
     rows.push(row(label,note,cell(a),cell(b),k!=='ideology'&&a?.avg!=null&&b?.avg!=null?[a.avg,b.avg]:null));
-    if(k==='ideology'&&D.dist?.ideology&&R.dist?.ideology)rows.push(distRow('Show how ideology is spread',D.dist.ideology,R.dist.ideology,IDEO));
-    else if(D.dist?.[k]&&R.dist?.[k])rows.push(distRow(`Show how ${label} is spread`,D.dist[k],R.dist[k],SCORE(label,SCORE_NOTE)));
+    if(k==='ideology'&&D.dist?.ideology&&R.dist?.ideology)rows.push(distRow('Show how ideology is spread',ideologyGraph(D.dist.ideology,R.dist.ideology),'Both parties on the −100 to +100 scale, counting only members with an Ideology position. Dashed lines are medians. Ideology is a position, not a grade.'));
+    else if(D.dist?.[k]&&R.dist?.[k])rows.push(distRow(`Show how ${label} is spread`,rangeBars(D.dist[k],R.dist[k]),SCORE_NOTE));
   }
   const ind=[...D.independents,...R.independents];
   return `<section class="section pt">

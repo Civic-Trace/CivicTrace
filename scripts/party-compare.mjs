@@ -19,6 +19,8 @@ const median=a=>{if(!a.length)return null;const s=[...a].sort((x,y)=>x-y),m=s.le
 // Histogram counts per bin over [lo,hi) (the top edge counts in the last bin), and the skew (third standardized moment) of the values.
 export const hist=(vals,lo,hi,step)=>{const n=Math.ceil((hi-lo)/step),c=Array(n).fill(0);for(const v of vals){let i=Math.floor((v-lo)/step);if(i<0)i=0;if(i>=n)i=n-1;c[i]++;}return c;};
 export const skew=a=>{if(a.length<3)return null;const m=mean(a),sd=Math.sqrt(mean(a.map(x=>(x-m)**2)));return sd?Math.round(mean(a.map(x=>((x-m)/sd)**3))*100)/100:0;};
+// The q-th quantile (0 to 1) of a list, by linear interpolation.
+export const quantile=(a,q)=>{if(!a.length)return null;const s=[...a].sort((x,y)=>x-y),i=(s.length-1)*q,lo=Math.floor(i),hi=Math.min(lo+1,s.length-1);return s[lo]+(s[hi]-s[lo])*(i-lo);};
 const r1=x=>x==null?null:Math.round(x*10)/10;
 // Net worth on a log-like scale (midpoint of the disclosed range), and how many individual stocks a member lists.
 export const NW_EDGES=[-Infinity,100000,1000000,10000000],NW_LABELS=['Under $100K','$100K–$1M','$1M–$10M','$10M+'];
@@ -53,8 +55,8 @@ export function partyCompare(inp){
       const rows=ps.map(p=>cov[p.id]?.scores?.[k]).filter(Boolean);
       const vals=rows.filter(x=>x.graded===true&&x.value!=null).map(x=>x.value);
       o.scores[k]={avg:r1(mean(vals)),graded:vals.length,of:rows.length};
-      if(k==='ideology')o.dist.ideology={lo:-100,hi:100,step:10,bins:hist(vals,-100,100,10),skew:skew(vals),median:r1(median(vals)),n:vals.length};
-      else if(['showsup','aboveboard','peoplefirst'].includes(k))o.dist[k]={lo:0,hi:100,step:5,bins:hist(vals,0,100,5),skew:skew(vals),median:r1(median(vals)),n:vals.length};
+      if(k==='ideology')o.dist.ideology={lo:-100,hi:100,step:10,bins:hist(vals,-100,100,10),skew:skew(vals),median:r1(median(vals)),n:vals.length,min:vals.length?Math.min(...vals):null,max:vals.length?Math.max(...vals):null};
+      else if(['showsup','aboveboard','peoplefirst'].includes(k))o.dist[k]={lo:0,hi:100,step:5,bins:hist(vals,0,100,5),skew:skew(vals),median:r1(median(vals)),n:vals.length,q:[.1,.25,.5,.75,.9].map(f=>r1(quantile(vals,f)))};
     }
     const pac=ps.map(p=>campOf(p)?.pac).filter(v=>v!=null),corp=ps.map(p=>corpPacs[p.id]?.[0]).filter(v=>v!=null);
     o.pac={total:Math.round(pac.reduce((t,x)=>t+x,0)),avg:Math.round(mean(pac)||0),n:pac.length};
