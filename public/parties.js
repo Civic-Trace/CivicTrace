@@ -20,7 +20,9 @@ function row(label,note,d,r,b){
   const mx=b?Math.max(b[0],b[1]):0;
   return `<tr><th scope="row">${esc(label)}${note?`<small>${note}</small>`:''}</th><td class="pt-d">${d}${b?bar(b[0],mx,'d'):''}</td><td class="pt-r">${r}${b?bar(b[1],mx,'r'):''}</td></tr>`;
 }
-const sec=t=>`<tr class="pt-sec"><th colspan="3">${esc(t)}</th></tr>`;
+// An icon in front of each section title, the same emoji style the site uses for issue categories (public/issue-icons.js).
+const SEC_ICON={Demographics:'👥',Money:'💰','Average scores':'📊'};
+const sec=t=>`<tr class="pt-sec"><th colspan="3"><span class="pt-sec-ic" aria-hidden="true">${SEC_ICON[t]||''}</span>${esc(t)}</th></tr>`;
 const big=(v,small='')=>`<b>${v}</b>${small?` <span>${small}</span>`:''}`;
 // ---- The open/close graphs under the rows. Each row has the shape that fits its data (public/party-compare.json "dist"); Democrats are
 // blue and Republicans red (the site's --dem and --rep), grays for bands. Every graph is plain HTML or SVG with a title on each mark.
