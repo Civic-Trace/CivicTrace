@@ -299,7 +299,7 @@ export function trackerAboutHTML(trackers,counts={},sel=null,meta={}){
       <td class="r num">${c.took==null?'Waits':`${c.took} of ${c.read}`}</td><td class="r num">${countText(c.career)}</td></tr>`;};
   const lob=trackers.filter(x=>!x.cause),cg=trackers.filter(x=>x.cause);
   const tab=x=>`<button type="button" class="ta-tab" data-ab="${esc(x.key)}" aria-pressed="${x.key===t.key}"><span aria-hidden="true">${esc(x.emoji||'')}</span> ${esc(x.name)}</button>`;
-  return `<p class="intro">${lob.length} lobbies${cg.length?` and ${cg.length} cause group${cg.length===1?'':'s'}`:''}, followed dollar by dollar into every campaign. They show up on each profile's Big Money Independence tab, on Money Taken, on Career Totals and on the seating charts. Shown, never graded.${cg.length?' Cause groups (gray ●) don\'t affect the No lobby money bonus.':''}</p>
+  return `<p class="intro">${lob.length} lobbies${cg.length?` and ${cg.length} cause group${cg.length===1?'':'s'}`:''}, followed dollar by dollar into every campaign. They show up on each profile's Big Money Independence tab, on Money Taken, on Top Recipients and on the seating charts. Shown, never graded.${cg.length?' Cause groups (gray ●) don\'t affect the No lobby money bonus.':''}</p>
     <section class="ta-sec" aria-labelledby="ta-kinds"><h2 id="ta-kinds">What we count</h2>
       <p class="small muted">Only money the campaign took earns an ✕. Everything else sits beside it.</p>
       <div class="ta-kinds">${K.map(k=>`<div class="ta-kind">${pill(k.tag)}<b>${esc(k.name)}</b><p>${esc(k.what)}</p><p><strong>${esc(k.who||'None yet')}</strong></p><p class="ta-src">${esc(k.src)}</p></div>`).join('')}</div></section>

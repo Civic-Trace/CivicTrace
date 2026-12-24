@@ -193,9 +193,9 @@ test('where the cards show: the top of the Super PACs page, before the cycle\'s 
   assert.match(read('scripts/build-corporate-pacs.mjs'),/writeMidtermTrackers\(\{years:\[Number\(cycle\)\],dir,refresh\}\)/);
 });
 
-test('the Trackers page (the menu\'s Super PACs tab until Dec. 3, 2026) has four views: About, Midterm results, Money Taken, Career Totals',()=>{
+test('the Trackers page (the menu\'s Super PACs tab until Dec. 3, 2026) has four views: About, Midterm results, Money Taken, Top Recipients',()=>{
   const app=read('public/app.js'),html=read('public/index.html');
-  assert.ok(app.includes("[['trackers-about','About'],['superpacs','Midterm results'],['trackers','Money Taken'],['career','Career Totals']]"),'the four views, in order');
+  assert.ok(app.includes("[['trackers-about','About'],['superpacs','Midterm results'],['trackers','Money Taken'],['career','Top Recipients']]"),'the four views, in order');
   assert.ok(html.includes('<a href="#trackers-about" data-route="trackers">Trackers</a>'),'the menu tab is Trackers and opens on About');
   assert.ok(!html.includes('data-route="superpacs"'),'no separate Super PACs tab');
   assert.ok(app.includes("<div class=\"kicker\">Trackers</div>${trackerViews('superpacs')}<h1>Super PACs</h1>"),'Midterm results keeps its Super PACs heading');
