@@ -1308,6 +1308,17 @@
  "cmurphy": {
   "file": "data/portraits/cmurphy.jpg",
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
-  "zoom": 1.2
+  "zoom": 1.2,
+  "paint": [
+   [
+    150,
+    20,
+    166,
+    26,
+    22,
+    20,
+    20
+   ]
+  ]
  }
 }

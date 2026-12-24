@@ -245,6 +245,8 @@ def cutout(m, segmenter, opts):
                          borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
     for x0, y0, x1, y1 in opts.get('erase', []):
         out[y0:y1, x0:x1] = 0  # clear a stray mark: box in the finished 264 x 312 picture
+    for x0, y0, x1, y1, r, g, b in opts.get('paint', []):
+        out[y0:y1, x0:x1] = (r, g, b, 255)  # fill a gap (missing hair, say) with a solid colour in the finished picture
     if opts.get('despeckle'):
         # Drop small stray bits (a bystander's hair at the edge, say) that are not joined to the person.
         n, lab, st, _ = cv2.connectedComponentsWithStats((out[..., 3] > 20).astype(np.uint8), connectivity=8)
