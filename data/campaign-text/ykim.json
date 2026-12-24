@@ -2,11 +2,12 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "ykim",
  "name": "Young Kim",
- "built": "2026-11-30",
+ "built": "2026-12-24",
  "sites": [
   "https://www.youngkimforcongress.com/"
  ],
  "years": [
+  2016,
   2018,
   2020,
   2022,
@@ -14,6 +15,14 @@
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.youngkimforcongress.com/",
+   "saved": false,
+   "pages": [],
+   "posts": []
+  },
   {
    "year": 2018,
    "electionDay": "2018-11-06",
@@ -122,6 +131,8 @@
      "text": "Young knows that keeping Americans safe and secure is vital in order to enjoy the freedoms and the prosperity we cherish.\nAt home, Young knows we must make sure that our first responders have the equipment that they need to deal with new and evolving threats to our security.\nAbroad, Young believes that America should be a leader in the world by standing up for the values that have made our country great and given so many hope. We should work to build consensus in the international community to improve our world while showing resolve in the face of rouge nations and terrorism."
     }
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -198,6 +209,17 @@
      "text": "Fullerton, CA – This week, former Assemblywoman Young Kim, authored an opinion piece in the Orange County Register opposing the defunding of police and offering policies to reform law enforcement and address concerns from communities across the nation.\nSee highlights from the piece below:\n“What happened to George Floyd was wrong and should never happen to any American. No American should be deprived of their right to life, liberty, and happiness in that manner by those sworn to protect us. You cannot see what happened to George Floyd without being shaken to your core. The lack of compassion and care for human life by the officer and those with him, are horrifying and inexcusable.”\n“There is no denying that some minority communities have grown to distrust the police. That is a problem and we should work to make sure that our minority communities have strong relationships and trust in law enforcement.\nOne proposal that has been gaining momentum in the media and in cities across America is defunding or dismantling police departments. This is irresponsible and not the solution to the issues we face. The vast majority of our law enforcement officers heroically serve and protect us. They have one of the most difficult jobs in our society. All communities count on law enforcement when they or their property are in peril. Abolishing or drastically cutting law enforcement budgets will not make our communities safer but rather leave those in need of protection vulnerable.”\n“Let us work together as a community to move forward. We must work with our law enforcement to address the issues that have been raised over the years and ensure that we do better.\nAs we have seen over the years a small number of officers abuse their power and commit acts that are unacceptable from those sworn to protect us. As a community and country, we can take steps to address these issues.\nLaw enforcement must first make sure any officers who abuse their power are held accountable for their actions. Increasing transparency to ensure that officers who are fired for gross misconduct are not unwittingly hired by a different department and put back on the streets should also be a priority.”\n“Law enforcement should also reevaluate their use of force regulations as well as increase training to prevent instances of police brutality and decrease unnecessary use of force. Congress can assist by providing funds for training and prioritize de-escalation practices. Federally, we can also ensure law enforcement grants prioritize those departments that are practicing responsible policing techniques, employing body cameras, and are working to build bonds of trust with their communities.\nLet us use this tragedy to move forward and make progress together as a country. That starts with treating each other with respect regardless of our race or occupation and having honest conversations without accusations or judgement. Let us turn our outrage to constructive action that will build up our community and work with our local law enforcement to increase trust and understanding. Change starts with each one of us taking personal responsibility. We can all do our part to be better for our fellow citizens and work together to ensure that the promise of America is available for all.”"
     }
    ],
+   "unread": [
+    "https://www.youngkimforcongress.com/es/issues",
+    "https://www.youngkimforcongress.com/es/website-launched-highlighting-cisneros-broken-promises",
+    "https://www.youngkimforcongress.com/issue/empowering-teachers-and-investing-in-our-schools",
+    "https://www.youngkimforcongress.com/issue/fighting-to-create-jobs-and-strengthen-the-economy",
+    "https://www.youngkimforcongress.com/issue/honoring-our-veterans",
+    "https://www.youngkimforcongress.com/issue/immigration",
+    "https://www.youngkimforcongress.com/issue/keeping-america-safe"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -322,6 +344,16 @@
      "text": "## Fighting Biden’s Tax Hikes with the Largest Tax Cut in American History\nAs inflation exploded across America, Joe Biden doubled down with the largest tax increase in American history, squeezing families even more. Californians continued working harder than ever, but Biden and Newsom kept taking more.\nThat’s why I worked with President Trump to pass the Working Families Tax Cuts, the largest tax cut in American history, to deliver immediate relief to Californians and jumpstart the economy. By raising the standard deduction, expanding the deduction for state and local taxes (SALT) by 300%, and expanding the Child Tax Credit, the Trump tax cuts put more money back in people’s pockets and helped Americans keep more of what they earn. I will always continue the fight for lower taxes and to eliminate wasteful government spending."
     }
    ],
+   "unread": [
+    "https://youngkimforcongress.com/issue/fixing-bidenflation-and-making-california-more-affordable",
+    "https://youngkimforcongress.com/issue/leading-the-future-of-blockchain",
+    "https://youngkimforcongress.com/issue/protecting-election-integrity",
+    "https://youngkimforcongress.com/issue/restoring-an-american-first-economy",
+    "https://youngkimforcongress.com/issue/securing-the-border-enforcing-immigration-laws",
+    "https://youngkimforcongress.com/issue/standing-with-president-trump-to-save-america"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   }
  ]

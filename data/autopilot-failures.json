@@ -1,15 +1,6 @@
 {
  "note": "Autopilot jobs failing on the computer that runs npm start, written by scripts/autopilot.mjs. Empty when every job is working.",
  "jobs": {
-  "across": {
-   "what": "Effectiveness: working across the aisle",
-   "failures": 1,
-   "since": "2026-12-24T07:32:03.304Z",
-   "lastFailedAt": "2026-12-24T07:32:03.304Z",
-   "error": "terminated",
-   "step": "scripts/build-bill-index.mjs --from 119 --to 119",
-   "log": "terminated"
-  },
   "portraits-build": {
    "what": "portraits: cut-outs rebuilt, so new official portraits and fetched free photos show",
    "failures": 1,
@@ -20,5 +11,5 @@
    "log": "Portraits not built: set up the Python first (README, Portraits: python3 -m venv .local/pv && .local/pv/bin/pip install mediapipe==0.10.14 pillow)."
   }
  },
- "updated": "2026-12-24T09:07:21.076Z"
+ "updated": "2026-12-24T13:44:18.067Z"
 }
