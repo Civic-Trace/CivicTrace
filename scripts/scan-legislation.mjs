@@ -207,7 +207,8 @@ const AREA={'Environmental Protection':'Energy & environment','Energy':'Energy &
   'Civil Rights and Liberties, Minority Issues':'Civil liberties','Foreign Trade and International Finance':'Trade & tariffs',
   'Transportation and Public Works':'Infrastructure & transportation',
   'Public Lands and Natural Resources':'Energy & environment','Native Americans':'Native American affairs','Sports and Recreation':'Sports & recreation',
-  'Commerce':'Consumer protection & commerce','Government Operations and Politics':'Government oversight & accountability','Law':'Government oversight & accountability','Science, Technology, Communications':'Technology & industrial policy'};
+  'Commerce':'Consumer protection & commerce','Government Operations and Politics':'Government oversight & accountability','Law':'Government oversight & accountability',
+  'Social Welfare':'Social welfare','Water Resources Development':'Infrastructure & transportation','Arts, Culture, Religion':'Arts & culture','Agriculture and Food':'Agriculture & food','Congress':'Government oversight & accountability','Science, Technology, Communications':'Technology & industrial policy'};
 const MON=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'];
 const longDay=d=>`${MON[Number(d.slice(5,7))-1]} ${Number(d.slice(8,10))}, ${d.slice(0,4)}`;
 const CH={H:'House',S:'Senate'};

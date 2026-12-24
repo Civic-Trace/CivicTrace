@@ -20,7 +20,7 @@ export const AREA_ISSUES={'Government ethics':['governance'],'Government oversig
   'Health care':['healthcare'],'Social Security & Medicare':['economic'],'Foreign policy & defense':['foreign'],'Elections & voting':['electoral'],
   'Immigration & border':['immigration'],'Reproductive rights':['social'],'Civil rights':['social'],'Civil liberties':[],
   'Technology & industrial policy':['technology','economic'],'Guns & public safety':['guns'],'Infrastructure & transportation':['infrastructure','transportation'],
-  'Criminal justice & policing':['criminal'],Housing:['housing'],'Native American affairs':['social'],'Sports & recreation':['economic'],'Consumer protection & commerce':['economic'],'Energy & environment':['environmental','infrastructure']};
+  'Criminal justice & policing':['criminal'],Housing:['housing'],'Native American affairs':['social'],'Social welfare':['economic'],'Arts & culture':['social'],'Agriculture & food':['economic'],'Sports & recreation':['economic'],'Consumer protection & commerce':['economic'],'Energy & environment':['environmental','infrastructure']};
 // (crypto is Technology, where the alignment questions put it)
 const CRYPTO=/crypto|stablecoin|digital asset/i;
 // [{id, name, icon, questions: [question text]}]. billQuestions: public/bill-questions.js; questions and categories:

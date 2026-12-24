@@ -76,8 +76,9 @@ export const JOBS=[
   // (needs ANTHROPIC_API_KEY in .dev.vars) and each item, with its dated link, waits in data/race-2028-queue.json for review.
   // New legislation (since Dec. 9, 2026; daily since Dec. 10): this Congress's bills read again, then the bills that
   // became law or had a roll call since the last scan and aren't on the Legislation tab, including ones renamed when their text was
-  // replaced (like BAAJA), wait in data/legislation-queue.json for review (npm run bills:scan -- --list). No key needed.
-  {key:'new-legislation',when:'day',what:'Legislation: new laws and roll calls not on the Legislation tab, queued for review',hours:2,
+  // replaced (like BAAJA). Since Dec. 24, 2026 (Rule 3) a law goes on the tab by itself; bills still moving and new roll calls wait in
+  // data/legislation-queue.json for review (npm run bills:scan -- --list). No key needed.
+  {key:'new-legislation',when:'day',what:'Legislation: new laws added to the Legislation tab; moving bills and roll calls queued for review',hours:2,
     steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/scan-legislation.mjs']];}},
   // The president's record, as often as each source publishes (since Dec. 10, 2026, the owner's call: daily wherever the
   // source allows). Laws, vetoes and orders: GovInfo's bill files and the Federal Register both update every weekday;
