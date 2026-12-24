@@ -124,3 +124,18 @@ export function coverageHTML(rows,state={},{states=[],loading=false,fresh=null}=
       <tbody>${shown.map(row).join('')||`<tr><td colspan="4" class="rk-empty">${loading&&score.disclosure?'Reading their disclosures…':'No one matches.'}</td></tr>`}</tbody></table></div>
     ${list.length>shown.length?`<div class="rk-foot"><button type="button" class="rk-viewall" data-call>Show all ${list.length.toLocaleString('en-US')}</button></div>`:''}`;
 }
+
+// The label on a profile (since Dec. 24, 2026). "Reviewed research" is only for people whose research a person entered and
+// reviewed (public/research.json); nothing hands it out by count. Everyone else is "Graded from records" when at least
+// REVIEW_MIN_GRADES of the five scores counted from files (Big Money Independence is counted elsewhere) have a full
+// grade (provisional doesn't count), else "Limited grades so far". Scores on these profiles come from rules reading
+// official records, so the labels say that rather than "not reviewed".
+export const REVIEW_MIN_GRADES=3;
+const COUNTED=['ideology','word','showsup','aboveboard','peoplefirst'];
+export function reviewLabel(basic,row){
+  if(!basic)return {key:'reviewed',text:'Reviewed research',tip:'A person entered and reviewed this profile\'s research (biography, statements, ethics tags and issue coding).'};
+  const graded=COUNTED.filter(k=>row?.[k]?.graded===true).length;
+  return graded>=REVIEW_MIN_GRADES
+    ?{key:'records',graded,text:'Graded from records',tip:`${graded} of 5 scores have a full grade, worked out by rules from official records. A person has not reviewed this profile's research.`}
+    :{key:'limited',graded,text:'Limited grades so far',tip:`${graded} of 5 scores have a full grade so far (${REVIEW_MIN_GRADES} are needed to call a profile graded from records). A person has not reviewed this profile's research.`};
+}

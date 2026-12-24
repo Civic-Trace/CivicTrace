@@ -1,6 +1,6 @@
 import {mountRankings,mountStocks,officialData} from './explore-finance.js';
 import {rankingsHTML} from './rankings.js';
-import {coverageRow,coverageHTML} from './coverage.js';
+import {coverageRow,coverageHTML,reviewLabel} from './coverage.js';
 import {newlyGraded,showDot} from './first-graded.js';
 import {changeDots,decorate as decorateChanges} from './change-dots.js';
 import {mountConsistency} from './consistency.js';
@@ -1269,7 +1269,7 @@ function profileHeader(s,showFacts=false){
     <div class="profile-main"><div class="profile-photo">${photo}</div><div class="profile-identity">
       <div class="page-eyebrow">${s.elect?'HOUSE · MEMBER-ELECT':basic?(s.chamber==='H'?'HOUSE DIRECTORY':'SENATE DIRECTORY'):'THE PUBLIC RECORD'}</div><h1>${esc(s.name)}</h1>
       <p class="profile-office">${partyName(s.party)} · ${esc(s.stateName||s.state||'United States')}${s.chamber==='H'?' · '+esc(s.basic?s.seat:s.district):''} · ${office}</p>
-      <div class="row"><span class="chip ${basic?'ghost':'profile-reviewed'}">${basic?'Basic profile · not yet reviewed':'Reviewed research'}</span><span class="small muted">${esc(s.elect?'Takes office '+fmtDate(s.takesOffice):basic?'Term ends '+fmtDate(s.termEnd):termNow(s)||'')}</span></div>
+      <div class="row">${(l=>`<span class="chip ${l.key==='reviewed'?'profile-reviewed':'ghost'}" title="${esc(l.tip)}">${l.text}</span>`)(reviewLabel(basic,basic?coverageRow(sixOf(s)):null))}<span class="small muted">${esc(s.elect?'Takes office '+fmtDate(s.takesOffice):basic?'Term ends '+fmtDate(s.termEnd):termNow(s)||'')}</span></div>
       ${res?`<p class="small profile-result">${resultChip(res.o)} ${esc(res.after)} <span class="muted">(${esc(RESULTS_ASOF())})</span></p>`:''}
       ${s.cand?`<p class="small profile-background">${esc(s.status||s.background||'')}</p>`:''}
     </div><div class="profile-actions"><a class="profile-compare" href="${compareHref}">${s.office?'Explore people':'Compare'}</a><button class="profile-share" type="button">Share scorecard <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M11 3h6v6M17 3l-8 8M8 4H4v12h12v-4"/></svg></button></div></div>
@@ -3070,7 +3070,7 @@ function renderSenate(){
     <div class="kicker">${info.congress?info.congress+'th Congress':'U.S. Senate'}</div><h1>The Senate</h1>
     <p class="intro">The ${SENATE.length} sitting senators who didn't lose in 2026. Those who lost the Nov. 3 general election have no profile on the site; they're listed at the bottom as serving until their terms end, and the winners' profiles show each result.</p>
     ${points([['Full profiles',`${full} senators on the 2026 ballot in the races this site covers: grades, campaign money, outside spending and statement checks.`],
-      ['Basic profiles',`The other ${SENATE.length-full}: their place in the Senate, their committees, and the records the daily refresh collects (votes, bills, statements, stock trades and campaign money). Ideology, Effectiveness and Working Families First come from official records alone; Trustworthy, Big Money Independence and Ethics Record wait on reviewed research.`],
+      ['Basic profiles',`The other ${SENATE.length-full}: their place in the Senate, their committees, and the records the daily refresh collects (votes, bills, statements, stock trades and campaign money). Their scores are worked out by rules from official records, not reviewed by a person: each profile says "Graded from records" when at least 3 of the 5 file-counted scores have a full grade, else "Limited grades so far".`],
       ['Ideology','Voteview DW-NOMINATE, from every roll call they have cast, the same as on the full profiles.'],
       info.source&&['Source',`<a href="${esc(info.source)}" target="_blank" rel="noopener">congress-legislators</a>, checked ${fmtDate(info.checked)}.`]])}
     <div class="toolbar">
@@ -3447,7 +3447,7 @@ function renderHouse(){
     <div class="kicker">${info.congress?info.congress+'th Congress':'U.S. House'}</div><h1>The House</h1>
     <p class="intro">The ${HOUSE.length-dels} members of the House who didn't lose in 2026${dels?`, and its ${dels} non-voting delegates`:''}. Those who lost the Nov. 3 general election have no profile on the site; they're listed at the bottom as serving until Jan. 3, 2027, their races show the result, and the winners are here as members-elect.</p>
     ${points([['Full profiles',`${full} members in the races this site covers: every score, campaign money, outside spending and statement checks.`],
-      ['Basic profiles',`The other ${HOUSE.length-full}: their seat, their committees, and the records the refresh collects for them (their bills, their stock trades and annual disclosures, and their campaign money). Ideology, Effectiveness and Working Families First come from official records alone; Trustworthy, Big Money Independence and Ethics Record wait on reviewed research.`],
+      ['Basic profiles',`The other ${HOUSE.length-full}: their seat, their committees, and the records the refresh collects for them (their bills, their stock trades and annual disclosures, and their campaign money). Their scores are worked out by rules from official records, not reviewed by a person: each profile says "Graded from records" when at least 3 of the 5 file-counted scores have a full grade, else "Limited grades so far".`],
       ['Ideology','Voteview DW-NOMINATE, from every roll call they have cast, the same as on the full profiles.'],
       ['New Congress','The list follows the House as it is now. When the new Congress is sworn in on January 3, 2027, running npm run house:build swaps the departing members for the new ones.'],
       info.source&&['Source',`<a href="${esc(info.source)}" target="_blank" rel="noopener">congress-legislators</a>, checked ${fmtDate(info.checked)}.`]])}
@@ -3510,7 +3510,7 @@ function ballotLine(s){
 const BASIC_GRADE={match:'No reviewed record of their votes and statements on the site\'s issues yet.',prom:'No statements checked against the record yet.',
   eth:'No cases reviewed yet. Leads from official records are on the Ethics Record tab.',pvp:'No scored votes or sponsorships reviewed yet.'};
 // A basic profile's tiles: Ideology, Effectiveness and Working Families First from official records alone (their positions on the coded
-// roll calls, their attendance and bills); Trustworthy, Big Money Independence and Ethics Record wait on reviewed research.
+// roll calls, their attendance and bills); Trustworthy, Big Money Independence and Ethics Record likewise where their records are read.
 function basicReport(s,links){return sixTiles(s,links);}
 // Campaign and outside-money totals for everyone, loaded once (/api/cards) and reused by the cards and profiles.
 let cardsData=null,cardsTime=0;
@@ -5623,7 +5623,7 @@ function renderMethod(sub){
       <li><b>House:</b> the Cook Political Report rates 22 House races Toss-up (Sept. 25, 2026). Eight have full profiles of both nominees, four seats held by each party. The other 14 have results only (their nominees, verified from results or news reports, and the November 3 results), shown on the winners' profiles. Their nominees' records, statements, ethics and campaign money are not shown, except the winners who weren't already in the House: each has a full profile, added after the election (${CANDS.filter(c=>c.resultsOnly&&c.chamber==='H').length} of them).</li>
       <li><b>Challengers and open seats:</b> every opponent of those incumbents, and both major-party nominees in each open Senate race (plus independent Seth Bodnar in Montana). Nominees were confirmed from primary and runoff results.</li>
       <li><b>The rest of the 2026 Senate races:</b> the ${DATA.liteRaces.filter(r=>r.chamber==='S').length} other Senate races on the November 3 ballot, including Florida's special election, have results only: the nominees, each one's share of the vote, the reported turnout and the winner, shown on the winners' profiles. Sitting senators link to their Senate page profile. Winners who weren't already in the Senate have full profiles, added after the election (${CANDS.filter(c=>c.resultsOnly&&c.chamber==='S').map(c=>esc(c.name)).join(' and ')||'none yet'}); the other nominees don't have profiles yet.</li>
-      <li><b>Every other senator and House member:</b> a basic profile for each sitting senator and member of the House not in these races (see the <a href="#senate">Senate</a> and <a href="#house">House</a> pages): their place in Congress, their committees, and the records the refresh collects. Ideology, Effectiveness and Working Families First are figured from official records alone, the same way as on the full profiles: their positions on the coded roll calls, their attendance and their bills. Trustworthy, Big Money Independence and Ethics Record wait on reviewed research. House members with a basic profile get a lighter set of refresh checks (their bills, their House disclosures and their campaign totals). The lists come from the congress-legislators project.</li>
+      <li><b>Every other senator and House member:</b> a basic profile for each sitting senator and member of the House not in these races (see the <a href="#senate">Senate</a> and <a href="#house">House</a> pages): their place in Congress, their committees, and the records the refresh collects. Ideology, Effectiveness and Working Families First are figured from official records alone, the same way as on the full profiles: their positions on the coded roll calls, their attendance and their bills. Trustworthy, Big Money Independence and Ethics Record are worked out the same way where their records have been read (a person has not reviewed their research). House members with a basic profile get a lighter set of refresh checks (their bills, their House disclosures and their campaign totals). The lists come from the congress-legislators project.</li>
       <li><b>Ohio and Nebraska:</b> Sen. Pete Ricketts and Sherrod Brown are profiled (Sen. Jon Husted and independent Dan Osborn lost and were taken off the site). No Democrat is on the Nebraska ballot: the nominee withdrew in July 2026 and the state party named no replacement.</li>
     </ul>
     <h2>Competitive races</h2>
