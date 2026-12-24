@@ -35,11 +35,28 @@ export function holdingsFrom(text){
   return {lines,bonds,funds,stocks:stocks.length,low};
 }
 
+// One line's value as the form prints it: [low, high], high null for "Over $50,000,000" (no top number); null if no value on it.
+const HIGH={1001:15000,15001:50000,50001:100000,100001:250000,250001:500000,500001:1000000,1000001:5000000,5000001:25000000,25000001:50000000};
+export function lineRange(l){
+  const b=BANDS.find(([re])=>re.test(l));if(b)return [b[1],HIGH[b[1]]];
+  if(/Over\s*\$\s*50,000,000/i.test(l))return [50000001,null];
+  return null;
+}
+// What the report shows as owned (Part 6 lines, funds and bonds too; his business interests on the attached Schedule A are not
+// read) and owed (Part 8), as the members' net worth is worked out (public/net-worth.js): the assets at their lowest and the
+// debts at their lowest, with how many lines have no top number. Paid-off loans are on the report for the year and count.
+export function netWorthPartsFrom(text){
+  const pages=String(text).split('\f'),sum={assetsLow:0,assetsOpen:0,assetLines:0,debtsLow:0,debtsHigh:0,debtsOpen:0,debtLines:0};
+  for(const l of pages.filter(pg=>/Part\s*6\s*:?\s*[A-Za-z]{0,6}\s*Assets/i.test(pg)).join('\n').split('\n')){const r=lineRange(l);if(!r)continue;sum.assetLines++;sum.assetsLow+=r[0];if(r[1]==null)sum.assetsOpen++;}
+  for(const l of pages.filter(pg=>/Part\s*8\s*:?\s*Liabilities/i.test(pg)).join('\n').split('\n')){const r=lineRange(l);if(!r)continue;sum.debtLines++;sum.debtsLow+=r[0];if(r[1]==null)sum.debtsOpen++;else sum.debtsHigh+=r[1];}
+  return sum;
+}
+
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
-  const text=fs.readFileSync(path.join(ROOT,IN),'utf8'),h=holdingsFrom(text);
+  const text=fs.readFileSync(path.join(ROOT,IN),'utf8'),h=holdingsFrom(text),nw=netWorthPartsFrom(text);
   const out={about:'The president\'s stock holdings from his OGE 278e annual report, Part 6 (scripts/build-exec-holdings.mjs). The value is a floor: each line at the low end of its range, from OCR of the scanned pages.',
     report:REPORT.report,source:REPORT.source,
-    built:new Date().toISOString().slice(0,10),stocks:h.stocks,valueAtLeast:h.low,funds:h.funds,bonds:h.bonds,
+    built:new Date().toISOString().slice(0,10),netWorthParts:nw,stocks:h.stocks,valueAtLeast:h.low,funds:h.funds,bonds:h.bonds,
     // Trump Media & Technology Group common stock, "Over $50,000,000" on Part 2, line 349.
     partTwoStock:{name:'Trump Media & Technology Group Corp. common stock',valueAtLeast:50000000,...(REPORT.year===2025?{}:{note:'Carried over from the 2025 report (Part 2, line 349); check it against the '+REPORT.year+' report.'})}};
   fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify(out,null,1)+'\n');

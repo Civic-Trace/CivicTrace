@@ -43,6 +43,7 @@ import {pledgeCheck} from './pledges.js';
 import {holdingsLead,reviewedHoldingsSummary,assetKind} from './holdings.js';
 import {splitFlap} from './split-flap.js';
 import {scoreCalc} from './score-calc.js';
+import {presidentWealth} from './president-wealth.js';
 import {SIX,UNBOUGHT,UNBOUGHT_MEANING,PART_MEANING,TRUSTWORTHY,TRUTH_RULE,TRUTH_POINTS,TRUTH_LABEL,UNBOUGHT_PAC_LABEL,unbought,unboughtPledges,lobbySummary,bonusBadges,aboveBoard,leanLabel,PEOPLE_FIRST,tradeCoverage,PROMISE_RULE,provisionalDetail,provisionalExplain,provisionalPartExplain,provisionalCard} from './six-scores.js';
 import {METHOD_TREE,BUILT_SECTIONS,topicOf,blurbOf} from './method-tree.js';
 import {keyQuestions,QPOINTS,IMPORTANCE,MIN_POINTS,IDEOLOGY_MIN_CATEGORIES,QFORMULA,LEGACY_ISSUES,personStances,matchFrom,stanceWord,recordRows,stanceNet,questionLean,billLink,rollUrl} from './question-scores.js';
@@ -1291,7 +1292,7 @@ function profileHeader(s,showFacts=false){
     </div><div class="profile-actions"><a class="profile-compare" href="${compareHref}">${s.office?'Explore people':'Compare'}</a><button class="profile-share" type="button">Share scorecard <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M11 3h6v6M17 3l-8 8M8 4H4v12h12v-4"/></svg></button></div></div>
     ${showFacts?`<div class="profile-facts">${c?[['Raised',c.receipts],['Cash on hand',c.cash],['Spent',c.disbursements]].map(([label,n])=>`<div class="profile-fact"><span>${factLabel(label)}</span><b title="${esc(n==null?'Not available':fmtFull(n))}">${profileAmount(n)}</b></div>`).join(''):`<div class="profile-fact profile-fact-empty"><span>${s.office?'Officeholder profile':'Campaign records'}</span><b>${s.office?'Not on the 2026 ballot':basic?'Awaiting reviewed data':'No FEC report available'}</b></div>`}</div>
     <p class="profile-period small muted">${c?`Campaign filings: ${period(c.start,c.end)}${c.src?` · <a href="${esc(c.src)}" target="_blank" rel="noopener">FEC source ↗</a>`:''}`:basic?'Official records remain available in the tabs below.':esc(s.seat||'Campaign records are on the Money & Influence tab.')}</p>
-    ${s.office?'':wealthRowHTML(s,'loading')}
+    ${s.office?presidentWealthRow(s):wealthRowHTML(s,'loading')}
     `:''}
     <details class="profile-details"><summary>Biography, committees & source links</summary>${s.cand?`<p class="small">${esc(s.status||'')}${s.statusSrc?` <a href="${esc(s.statusSrc.u)}" target="_blank" rel="noopener">${esc(s.statusSrc.t)} ↗</a>`:''}</p>${s.background?`<p class="small muted">${esc(s.background)}</p>`:''}`:''}${details}</details>
   </header>`;
@@ -1306,6 +1307,12 @@ function wealthRange(low,high){
   if(low==null)return {html:`Up to ${signedMoney(high)}`,title:`${fmtFull(high)} or less`};
   if(low===high)return {html:signedMoney(low),title:fmtFull(low)};
   return {html:`${signedMoney(low)}<span class="to">–</span>${signedMoney(high)}`,title:`${fmtFull(low)} to ${fmtFull(high)}`};
+}
+// A president's three Wealth boxes at the top of the profile, from his OGE files (public/president-wealth.js).
+function presidentWealthRow(s){
+  const w=presidentWealth(s,window.EXEC_TRADES),box=(label,b)=>`<div class="profile-fact${b.wait?' pw-wait':''}"><span>${factLabel(label)}</span><b${b.title?` title="${esc(b.title)}"`:''}><span class="pw-v" style="--n:${String(b.value).length}">${esc(b.value)}</span></b></div>`;
+  const notes=[w.net.wait&&w.net.note?`Net worth can't be told: ${esc(w.net.note)}`:'',w.stocks.note?esc(w.stocks.note):'',w.trades.note?`Trades ${esc(w.trades.note)}`:'',w.stocks.url?`<a href="${esc(w.stocks.url)}" target="_blank" rel="noopener">Report ↗</a>`:''].filter(Boolean);
+  return `<div id="profile-wealth"><div class="profile-facts profile-wealth">${box('Net worth',w.net)}${box('Stocks held',w.stocks)}${box('Stock trades',w.trades)}</div><p class="profile-wealth-note">${notes.join(' · ')}</p></div>`;
 }
 function wealthRowHTML(s,st){
   // --n: the value's length, so its text can shrink to fit a narrow box (remake.css) while the box keeps its height.
@@ -2992,15 +2999,16 @@ const worth=(lo,hi)=>hi==null?`Over ${m1(lo)}`:lo===hi?m1(lo):`${m1(lo)} – ${m
 function wealthTiles(s,w){
   const wait=w===undefined?'Loading…':w===null?'Refresh unavailable':'Not read yet',president=!!s.office,member=!!s.bioguide;
   const nw=w?.netWorth,st=w?.stocks,tr=w?.trades,na=(t,label,sub)=>`<div class="hc-mt"><div class="hc-gl">${label}</div><b class="hc-na">${t}</b><small>${sub}</small></div>`;
-  const netWorth=president?na('On profile','Net worth','a president files OGE reports, on the profile')
+  const pw=president?presidentWealth(s,window.EXEC_TRADES):null,pt=(label,b)=>b.wait?na(b.value,label,b.note):`<div class="hc-mt"><div class="hc-gl">${label}</div><b>${esc(b.value)}</b><small>${esc(b.note)}</small></div>`;
+  const netWorth=president?na(pw.net.value,'Net worth',pw.net.note)
     :nw?.unreadable?na('Can\'t read','Net worth',`their ${nw.year?esc(nw.year)+' ':''}annual report was filed on paper or can't be read as text`)
     :nw?`<div class="hc-mt"><div class="hc-gl">Net worth</div><b class="hc-range">${worth(nw.low,nw.high)}</b><small>${nw.year?`${esc(nw.year)} annual report`:'latest annual report'}${nw.was?` · was ${worth(nw.was.low,nw.was.high)} in ${esc(nw.was.year)}`:''}</small></div>`
     :na(wait,'Net worth',member?'from their annual financial disclosure':'from their candidate financial report, once read');
-  const stocks=president?na('On profile','Stocks owned','from OGE reports, on the profile')
+  const stocks=president?pt('Stocks owned',pw.stocks)
     :st?.blindTrust?`<div class="hc-mt"><div class="hc-gl">Stocks owned</div><b>Blind trust</b><small>a qualified blind trust holds them${st.year?` · ${esc(st.year)} report`:''}</small></div>`
     :st&&st.value!=null?`<div class="hc-mt"><div class="hc-gl">Stocks owned</div><b>${st.atLeast?'At least ':''}${m1(st.value)}</b><small>${st.count?`in ${st.count} compan${st.count===1?'y':'ies'}`:'no individual stocks'}${st.year?` · ${esc(st.year)} annual report`:''}</small></div>`
     :st?na('Can\'t total','Stocks owned',/open-ended/.test(st.why||'')?'a stock on their report has an open-ended value':'their report can\'t be read for this'):na(wait,'Stocks owned',member?'from their annual financial disclosure':'from their candidate financial report, once read');
-  const trades=president?na('On profile','Stock trades','from OGE reports, on the profile')
+  const trades=president?pt('Stock trades',pw.trades)
     :!member?na('Not covered','Stock trades','trade reports cover members of Congress')
     // Only a trade service read so far (Eulerpool, Bargo, FMP): its count is not their record, so it isn't shown as one.
     :tr&&!tr.official?na('Not read yet','Stock trades',`from their official trade reports${tr.n?` · ${tr.n.toLocaleString('en-US')} seen by trade services so far`:''}`)
@@ -3044,7 +3052,7 @@ function renderProfile(s,requested='overview',focus){
   mountPacKinds(content);
   flapOn=overview&&flapSeen!==s.id;if(overview)flapSeen=s.id;
   if(flapOn)splitFlap(document.querySelector('.hc-six'),'tile');
-  if(flapOn)splitFlap(document.querySelector('.profile-facts:not(.profile-wealth)'),'money');
+  if(flapOn&&!s.office)splitFlap(document.querySelector('.profile-facts:not(.profile-wealth)'),'money');
   if(overview)fillProfileTiles(s);
   bindTips(app.querySelector('.profile-facts')?.parentElement||app);
   if(overview&&!s.office)fillWealthHeader(s);
