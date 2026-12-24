@@ -85,3 +85,33 @@ test('the amendments a bill\'s status file lists: sponsor, cosponsors, the bill 
   assert.equal(b.id,'114-hamdt-9');assert.equal(b.bill,'114-hr-5');assert.equal(b.purpose,'An amendment to strike section 2.');assert.deepEqual(b.votes,[]);assert.equal(b.sponsor,null);
   assert.deepEqual(amendmentRecords('<other/>'),[]);
 });
+
+// A GovInfo download that drops mid-file ("TypeError: terminated") used to end the whole nightly job. It is tried again.
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {download} from '../scripts/build-bill-index.mjs';
+
+const dropped=()=>Object.assign(new TypeError('terminated'),{});
+const okBody=text=>({status:200,ok:true,arrayBuffer:async()=>Buffer.from(text)});
+const tmpFile=()=>path.join(fs.mkdtempSync(path.join(os.tmpdir(),'bill-dl-')),'x.zip');
+
+test('download: a dropped connection is tried again and the file is saved', async()=>{
+  const file=tmpFile();let calls=0;
+  const f=async()=>{calls++;if(calls<3)return {status:200,ok:true,arrayBuffer:async()=>{throw dropped();}};return okBody('zipdata');};
+  const got=await download('https://x/y.zip',file,{refresh:true,fetchImpl:f,wait:async()=>{}});
+  assert.equal(got,true);assert.equal(calls,3);assert.equal(fs.readFileSync(file,'utf8'),'zipdata');assert.ok(!fs.existsSync(file+'.part'));
+});
+test('download: a connection that keeps dropping still fails, with the error', async()=>{
+  const file=tmpFile();let calls=0;
+  const f=async()=>{calls++;throw dropped();};
+  await assert.rejects(download('https://x/y.zip',file,{refresh:true,fetchImpl:f,wait:async()=>{}}),/terminated/);
+  assert.equal(calls,4);assert.ok(!fs.existsSync(file));
+});
+test('download: a 404 is "no file", and an HTTP error is not retried', async()=>{
+  const file=tmpFile();
+  assert.equal(await download('https://x/y.zip',file,{refresh:true,fetchImpl:async()=>({status:404,ok:false}),wait:async()=>{}}),null);
+  let calls=0;
+  await assert.rejects(download('https://x/y.zip',file,{refresh:true,fetchImpl:async()=>{calls++;return {status:403,ok:false};},wait:async()=>{}}),/HTTP 403/);
+  assert.equal(calls,1);
+});

@@ -150,10 +150,21 @@ function amendmentsFromParsed(b){
 // The current Congress for a date: the 119th runs 2025–2026.
 export const congressOf=(d=new Date())=>Math.floor((d.getUTCFullYear()-1789)/2)+1;
 
-async function download(url,file,{maxAge,refresh}){
+// A file from GovInfo. The big zips sometimes drop mid-download ("TypeError: terminated"); that is tried again (up to 4 tries)
+// instead of ending the whole job. An HTTP error answer (403, 500) is not a dropped connection and is reported at once.
+export async function download(url,file,{maxAge,refresh,fetchImpl=fetch,wait=ms=>new Promise(r=>setTimeout(r,ms)),tries=4}={}){
   if(!refresh&&fs.existsSync(file)&&(maxAge==null||Date.now()-fs.statSync(file).mtimeMs<maxAge))return false;
-  const r=await fetch(url);if(r.status===404)return null;if(!r.ok)throw new Error(`${url}: HTTP ${r.status}`);
-  const tmp=file+'.part';fs.writeFileSync(tmp,Buffer.from(await r.arrayBuffer()));fs.renameSync(tmp,file);return true;
+  for(let n=1;;n++){
+    try{
+      const r=await fetchImpl(url);if(r.status===404)return null;if(!r.ok)throw Object.assign(new Error(`${url}: HTTP ${r.status}`),{http:true});
+      const tmp=file+'.part';fs.writeFileSync(tmp,Buffer.from(await r.arrayBuffer()));fs.renameSync(tmp,file);return true;
+    }catch(e){
+      fs.rmSync(file+'.part',{force:true});
+      if(e.http||n>=tries)throw e;
+      console.log(`  ${path.basename(file)}: connection dropped (${e.cause?.code||e.message}); trying again (${n})…`);
+      await wait(n*5000);
+    }
+  }
 }
 
 async function main(argv){
