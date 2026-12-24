@@ -139,3 +139,21 @@ export function reviewLabel(basic,row){
     ?{key:'records',graded,text:'Graded from records',tip:`${graded} of 5 scores have a full grade, worked out by rules from official records. A person has not reviewed this profile's research.`}
     :{key:'limited',graded,text:'Limited grades so far',tip:`${graded} of 5 scores have a full grade so far (${REVIEW_MIN_GRADES} are needed to call a profile graded from records). A person has not reviewed this profile's research.`};
 }
+
+// How a basic profile's decided promises were decided (public/promises.json, `by` from scripts/build-promises.mjs):
+// "person" when a reviewer settled it, "rule" when the promise rules did. Promises counted: kept, partly kept, broken.
+export function decidedBy(promises){
+  const out={person:0,rule:0};
+  for(const p of promises||[])if(['kept','partly','broken'].includes(p.status))out[p.by==='person'?'person':'rule']++;
+  return out;
+}
+// The line under the label: who decided what. Only scores with a full grade are listed.
+export function sourceLine(row,promises){
+  const names={ideology:'Ideology',showsup:'Effectiveness',aboveboard:'Ethics Record',peoplefirst:'Working Families First'};
+  const rules=Object.keys(names).filter(k=>row?.[k]?.graded===true).map(k=>names[k]);
+  const parts=[];
+  if(row?.word?.graded===true){const d=decidedBy(promises),pl=n=>`${n} ${n===1?'promise':'promises'}`;
+    parts.push(`Trustworthy: ${pl(d.person+d.rule)} decided, ${d.person} by a person and ${d.rule} by a rule`);}
+  if(rules.length)parts.push(`${rules.join(', ')}: by rules from official records`);
+  return parts.join('. ');
+}

@@ -1,6 +1,6 @@
 import {mountRankings,mountStocks,officialData} from './explore-finance.js';
 import {rankingsHTML} from './rankings.js';
-import {coverageRow,coverageHTML,reviewLabel} from './coverage.js';
+import {coverageRow,coverageHTML,reviewLabel,sourceLine} from './coverage.js';
 import {newlyGraded,showDot} from './first-graded.js';
 import {changeDots,decorate as decorateChanges} from './change-dots.js';
 import {mountConsistency} from './consistency.js';
@@ -1270,6 +1270,7 @@ function profileHeader(s,showFacts=false){
       <div class="page-eyebrow">${s.elect?'HOUSE · MEMBER-ELECT':basic?(s.chamber==='H'?'HOUSE DIRECTORY':'SENATE DIRECTORY'):'THE PUBLIC RECORD'}</div><h1>${esc(s.name)}</h1>
       <p class="profile-office">${partyName(s.party)} · ${esc(s.stateName||s.state||'United States')}${s.chamber==='H'?' · '+esc(s.basic?s.seat:s.district):''} · ${office}</p>
       <div class="row">${(l=>`<span class="chip ${l.key==='reviewed'?'profile-reviewed':'ghost'}" title="${esc(l.tip)}">${l.text}</span>`)(reviewLabel(basic,basic?coverageRow(sixOf(s)):null))}<span class="small muted">${esc(s.elect?'Takes office '+fmtDate(s.takesOffice):basic?'Term ends '+fmtDate(s.termEnd):termNow(s)||'')}</span></div>
+      ${basic&&!s.elect?(l=>l?`<p class="small muted source-line">How these were decided · ${esc(l)}.</p>`:'')(sourceLine(coverageRow(sixOf(s)),window.PROMISES?.people?.[s.id])):''}
       ${res?`<p class="small profile-result">${resultChip(res.o)} ${esc(res.after)} <span class="muted">(${esc(RESULTS_ASOF())})</span></p>`:''}
       ${s.cand?`<p class="small profile-background">${esc(s.status||s.background||'')}</p>`:''}
     </div><div class="profile-actions"><a class="profile-compare" href="${compareHref}">${s.office?'Explore people':'Compare'}</a><button class="profile-share" type="button">Share scorecard <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M11 3h6v6M17 3l-8 8M8 4H4v12h12v-4"/></svg></button></div></div>
