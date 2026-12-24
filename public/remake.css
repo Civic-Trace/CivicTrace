@@ -3087,3 +3087,23 @@ tr.lost-head td { padding-top: 14px; }
 .tip-lines .tt-l{color:var(--ink-2);font-size:.82rem}.tip-lines .tt-l+.tt-l{margin-top:2px}.tip-lines .tt-t:only-child{font-weight:600}
 
 .tip-lines .tt-l b{color:var(--ink);font-weight:700}
+
+/* Top Recipients: the box plot above the ranking (public/career-boxplot.js). A dot is colored like the ranking section its member is in. */
+.cb-wrap{margin:14px 0 18px;padding:14px 16px 12px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.cb-title{display:block;font-family:var(--font-display);font-size:1.05rem;margin-bottom:6px}
+.cb-svg{display:block;max-width:100%}
+.cb-zone{fill:rgba(255,255,255,.04)}.cb-grid{stroke:var(--line)}.cb-ax{font-size:11px;fill:var(--ink-2)}.cb-ax.cb-note{fill:var(--muted)}
+.cb-name{font-size:13px;font-weight:700}.cb-name.D{fill:var(--dem)}.cb-name.R{fill:var(--rep)}.cb-stat{font-size:12px;fill:var(--ink-2)}
+.cb-wh{stroke-width:2}.cb-wh.D,.cb-box.D{stroke:var(--dem)}.cb-wh.R,.cb-box.R{stroke:var(--rep)}
+.cb-box{stroke-width:2}.cb-box.D{fill:color-mix(in srgb,var(--dem) 14%,transparent)}.cb-box.R{fill:color-mix(in srgb,var(--rep) 14%,transparent)}
+.cb-med{stroke:var(--ink);stroke-width:3;pointer-events:none}
+.cb-all{stroke:var(--ink-2);stroke-width:2;stroke-dasharray:2 5;stroke-linecap:round}
+.cb-allt{font-size:11px;fill:var(--ink);stroke:var(--surface);stroke-width:4;paint-order:stroke}
+.cb-dot{stroke:rgba(255,255,255,.5);stroke-width:.8}.cb-dot.out{stroke:rgba(255,255,255,.9);stroke-width:1.8}
+.cb-dot:hover,.cb-dot:focus-visible{outline:none;stroke:#fff;stroke-width:2}
+.cb-club{fill:var(--pac-mahogany);background:var(--pac-mahogany)}.cb-half{fill:var(--pac-wine);background:var(--pac-wine)}.cb-six{fill:var(--pac-rose);background:var(--pac-rose)}
+.cb-mid{fill:color-mix(in srgb,var(--pac-rose) 50%,var(--pac-pink));background:color-mix(in srgb,var(--pac-rose) 50%,var(--pac-pink))}
+.cb-low{fill:color-mix(in srgb,var(--pac-pink) 80%,var(--line));background:color-mix(in srgb,var(--pac-pink) 80%,var(--line))}
+.cb-under{fill:var(--pac-pink);background:var(--pac-pink)}.cb-none{fill:#9aa3b2;background:#9aa3b2}
+.cb-leg{align-items:center}.cb-leg span{display:inline}.cb-leg span.cb-sp{display:inline-flex;align-items:center;gap:6px}.cb-sw{width:11px;height:11px;border-radius:50%;display:inline-block;border:1px solid rgba(255,255,255,.5)}
+.cb-foot{margin:8px 0 0}
