@@ -160,7 +160,7 @@ export function partiesHTML(d){
       return `<b>${v}</b> <span>${s.graded} of ${s.of} graded</span>${s.graded<FEW?' <em>few graded</em>':''}`;
     };
     const a=D.scores[k],b=R.scores[k],bm=d.sources?.bmi;
-    const note2=k==='unbought'&&bm?`Worked out on the computer that runs the app from its saved disclosures, so it can't be averaged here. ${bm.ready} of ${bm.members} members have what it needs (counted ${esc(bm.built)})`:note;
+    const note2=k==='unbought'&&bm&&a?.avg==null?`Worked out on the computer that runs the app from its saved disclosures, so it can't be averaged here. ${bm.ready} of ${bm.members} members have what it needs (counted ${esc(bm.built)})`:note;
     rows.push(row(label,note2,cell(a),cell(b),k!=='ideology'&&a?.avg!=null&&b?.avg!=null?[a.avg,b.avg]:null));
     if(k==='ideology'&&D.dist?.ideology&&R.dist?.ideology)rows.push(distRow('Show how ideology is spread',ideologyGraph(D.dist.ideology,R.dist.ideology),'Both parties on the −100 to +100 scale, counting only members with an Ideology position. Dashed lines are medians. Ideology is a position, not a grade.'));
     else if(D.dist?.[k]&&R.dist?.[k])rows.push(distRow(`Show how ${label} is spread`,rangeBars(D.dist[k],R.dist[k]),SCORE_NOTE));

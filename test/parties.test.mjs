@@ -86,3 +86,11 @@ test('the monthly trades graph has a dotted average of the completed months', ()
   for(const g of ['D','R']){const t=d.parties[g].dist.trades,cur=Number(d.built.slice(5,7))-1,done=t.bins.slice(0,cur);assert.ok(Math.abs(t.avg-done.reduce((a,b)=>a+b,0)/cur)<.06);}
   assert.equal((partiesHTML(d).match(/avg \d/g)||[]).length,2);
 });
+
+test('Big Money Independence grades saved from the Mac are averaged; a null stays unknown, not zero', async()=>{
+  const {pick}=await import('../scripts/bmi-scores.mjs');
+  assert.deepEqual(pick([{id:'a',scores:{unbought:71.26}},{id:'s',scores:{unbought:null}},{id:'x',scores:{unbought:50}}],new Set(['a','s'])),{a:71.3,s:null});
+  const r=partyCompare({...base,bmi:{scores:{a:60,s:null}}});
+  assert.equal(r.parties.D.scores.unbought.avg,60);assert.equal(r.parties.D.scores.unbought.graded,1);assert.equal(r.parties.D.scores.unbought.of,2);
+  assert.equal(partyCompare(base).parties.D.scores.unbought.avg,null,'with no saved grades the row stays unknown');
+});

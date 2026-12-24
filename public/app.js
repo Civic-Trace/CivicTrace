@@ -1450,7 +1450,7 @@ function renderGraded(){
   host.addEventListener('input',e=>{const f=e.target.closest('input[data-cfilter]');if(f){coverState={...coverState,q:f.value,all:false};draw('input[data-cfilter="q"]');const i=host.querySelector('input[data-cfilter="q"]');if(i)i.setSelectionRange(i.value.length,i.value.length);}});
   draw();
   let fin=null,cards=null;
-  Promise.all([officialData(financeExplorerModel()).catch(()=>null),loadCards()]).then(([j,c])=>{fin=j;cards=c;}).catch(()=>{}).finally(()=>{if(!host.isConnected||location.hash!==hash)return;loading=false;rows=rankRows(fin,cards);draw();});
+  Promise.all([officialData(financeExplorerModel()).catch(()=>null),loadCards()]).then(([j,c])=>{fin=j;cards=c;}).catch(()=>{}).finally(()=>{if(!host.isConnected||location.hash!==hash)return;loading=false;rows=rankRows(fin,cards);window.__civicRanks={withRecords:!!fin,rows};draw();});
 }
 function renderRankings(){
   app.innerHTML=`<section class="rk" id="rk-scores"></section><div id="rk-money"></div>`;
@@ -1464,7 +1464,7 @@ function renderRankings(){
   host.addEventListener('change',e=>{const f=e.target.closest('[data-filter]');if(f){rankState={...rankState,[f.dataset.filter]:f.value,open:{}};draw();}});
   draw();
   let cards=null;
-  Promise.all([officialData(financeExplorerModel()).catch(()=>null),loadCards()]).then(([j,c])=>{fin=j;cards=c;}).catch(()=>{}).finally(()=>{if(!host.isConnected||location.hash!==hash)return;loading=false;rows=rankRows(fin,cards);draw();});
+  Promise.all([officialData(financeExplorerModel()).catch(()=>null),loadCards()]).then(([j,c])=>{fin=j;cards=c;}).catch(()=>{}).finally(()=>{if(!host.isConnected||location.hash!==hash)return;loading=false;rows=rankRows(fin,cards);window.__civicRanks={withRecords:!!fin,rows};draw();});
   mountRankings($('#rk-money'),{...financeExplorerModel(),embedded:true});
 }
 function profileLocation(view){
