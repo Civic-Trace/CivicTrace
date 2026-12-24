@@ -317,22 +317,8 @@
   "url": "https://commons.wikimedia.org/wiki/File:Pennsylvania_new_Democrat_house_members_2026_(Brooks-cropped).jpeg"
  },
  "ojeda": {
-  "file": "data/portraits/ojeda.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
-  "erase": [
-   [
-    64,
-    64,
-    71,
-    75
-   ],
-   [
-    53,
-    82,
-    62,
-    114
-   ]
-  ]
+  "file": "data/portraits/ojeda-cutout.webp",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "carl": {
   "file": "data/portraits/carl.jpg",
@@ -830,16 +816,8 @@
   "state": "Montana"
  },
  "jackson": {
-  "file": "data/portraits/jackson.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
-  "erase": [
-   [
-    205,
-    95,
-    222,
-    112
-   ]
-  ]
+  "file": "data/portraits/jackson-cutout.webp",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "hamilton": {
   "file": "data/portraits/hamilton.jpg",
@@ -968,11 +946,11 @@
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "sanders": {
-  "file": "data/portraits/sanders.jpg",
+  "file": "data/portraits/sanders-cutout.webp",
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "schakowsky": {
-  "file": "data/portraits/schakowsky.jpg",
+  "file": "data/portraits/schakowsky-cutout.webp",
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "mkelly": {
@@ -1272,7 +1250,7 @@
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "curtis": {
-  "file": "data/portraits/curtis.jpg",
+  "file": "data/portraits/curtis-cutout.webp",
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "cornyn": {
@@ -1320,32 +1298,19 @@
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "cmurphy": {
-  "file": "data/portraits/cmurphy.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
-  "zoom": 1.2,
-  "paint": [
-   [
-    150,
-    20,
-    166,
-    26,
-    22,
-    20,
-    20
-   ]
-  ]
+  "file": "data/portraits/cmurphy-cutout.webp",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "cotton": {
   "file": "data/portraits/cotton.jpg",
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "slotkin": {
-  "file": "data/portraits/slotkin.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
-  "model": 1
+  "file": "data/portraits/slotkin-cutout.webp",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "peters": {
-  "file": "data/portraits/peters.jpg",
+  "file": "data/portraits/peters-cutout.webp",
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "paul": {
