@@ -318,7 +318,21 @@
  },
  "ojeda": {
   "file": "data/portraits/ojeda.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "erase": [
+   [
+    64,
+    64,
+    71,
+    75
+   ],
+   [
+    53,
+    82,
+    62,
+    114
+   ]
+  ]
  },
  "carl": {
   "file": "data/portraits/carl.jpg",
@@ -1327,7 +1341,8 @@
  },
  "slotkin": {
   "file": "data/portraits/slotkin.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "model": 1
  },
  "peters": {
   "file": "data/portraits/peters.jpg",
