@@ -3080,3 +3080,5 @@ tr.lost-head td { padding-top: 14px; }
 .tip-lines .tt-t{font-family:var(--font-display);font-weight:700;font-size:.9rem;line-height:1.25;color:var(--ink)}
 .tip-lines .tt-t+.tt-l{margin-top:5px;padding-top:5px;border-top:1px solid var(--line-2)}
 .tip-lines .tt-l{color:var(--ink-2);font-size:.82rem}.tip-lines .tt-l+.tt-l{margin-top:2px}.tip-lines .tt-t:only-child{font-weight:600}
+
+.tip-lines .tt-l b{color:var(--ink);font-weight:700}
