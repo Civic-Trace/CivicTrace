@@ -1360,8 +1360,8 @@
    "camp": {
     "receipts": 1399392.44,
     "indiv": 1292923.34,
-    "itemized": 745481.21,
-    "unitemized": 547442.13,
+    "itemized": 746131.21,
+    "unitemized": 546792.13,
     "party": 0,
     "pac": 78178.4,
     "transfers": 0,
@@ -4167,6 +4167,259 @@
    "race": "H-KY-06"
   },
   {
+   "id": "firment",
+   "name": "Gabe Firment",
+   "short": "Firment",
+   "party": "R",
+   "state": "LA",
+   "stateName": "Louisiana",
+   "district": 5,
+   "seat": "LA-5",
+   "elect": true,
+   "takesOffice": "2027-01-03",
+   "how": "Open seat; replacing Julia Letlow (R)",
+   "switched": false,
+   "background": "Louisiana House of Representatives",
+   "born": "1971",
+   "fecCand": "H6LA05317",
+   "fecCmte": "C00954875",
+   "cmteName": "Firment For Congress",
+   "camp": {
+    "receipts": 909324.95,
+    "indiv": 731626.76,
+    "itemized": 720785.76,
+    "unitemized": 10841,
+    "party": 0,
+    "pac": 155800,
+    "transfers": 21850,
+    "candidate": 0,
+    "loans": 0,
+    "disbursements": 626469.28,
+    "cash": 282855.67,
+    "debts": 0,
+    "cmte": "Firment For Congress",
+    "cmteId": "C00954875",
+    "start": "2026-04-01",
+    "end": "2026-11-22",
+    "missing": false,
+    "src": "https://www.fec.gov/data/committee/C00954875/?cycle=2026",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-22.",
+    "other": 48.19,
+    "loansKnown": true,
+    "self": 0,
+    "selfShare": 0
+   },
+   "cycleLabel": "Apr 2026 – Nov 2026",
+   "out": {
+    "start": "2025-01-01",
+    "end": "2026-12-22",
+    "multi": false,
+    "incomplete": [],
+    "for": {
+     "super_pac": 0,
+     "other": 0,
+     "party": 0,
+     "total": 0
+    },
+    "against": {
+     "super_pac": 25500,
+     "other": 0,
+     "party": 0,
+     "total": 25500
+    },
+    "parts": {
+     "S": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     },
+     "O": {
+      "super_pac": 25500,
+      "other": 0,
+      "party": 0
+     },
+     "OO": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     },
+     "SO": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     },
+     "X": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     }
+    },
+    "rivals": [],
+    "others": [],
+    "excludedPre": {
+     "n": 0,
+     "amount": 0
+    },
+    "n": 1,
+    "uncertain": 0,
+    "cms": [],
+    "same": null,
+    "dupRemoved": {
+     "n": 0,
+     "amount": 0
+    },
+    "possibleRepeat": 0,
+    "pinned": 0
+   },
+   "call": {
+    "t": "Republican wins Louisiana runoff for Letlow seat, The Hill (newspaper), December 12, 2026",
+    "u": "https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/"
+   },
+   "list": {
+    "t": "Wikipedia: List of new members of the 120th United States Congress",
+    "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
+   },
+   "race": "H-LA-05",
+   "stateLeg": [
+    "Louisiana House of Representatives, 2020–present"
+   ],
+   "stateLegYears": [
+    2020,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Gabe Firment",
+    "u": "https://en.wikipedia.org/wiki/Gabe_Firment"
+   }
+  },
+  {
+   "id": "miguez",
+   "name": "Blake Miguez",
+   "short": "Miguez",
+   "party": "R",
+   "state": "LA",
+   "stateName": "Louisiana",
+   "district": 6,
+   "seat": "LA-6",
+   "elect": true,
+   "takesOffice": "2027-01-03",
+   "how": "Open seat; replacing Cleo Fields (D)",
+   "switched": true,
+   "background": "Louisiana State Senate ; Majority Leader of the Louisiana House of Representatives",
+   "born": "1981",
+   "fecCand": "H6LA05234",
+   "fecCmte": "C00908459",
+   "cmteName": "Blake Miguez For Louisiana",
+   "camp": {
+    "receipts": 8284361.68,
+    "indiv": 4044110.86,
+    "itemized": 3396776.4,
+    "unitemized": 647334.46,
+    "party": 0,
+    "pac": 299057.82,
+    "transfers": 380407.12,
+    "candidate": 0,
+    "loans": 3514560.59,
+    "disbursements": 7079285.94,
+    "cash": 1205075.74,
+    "debts": 2513458.06,
+    "cmte": "Blake Miguez For Louisiana",
+    "cmteId": "C00908459",
+    "start": "2025-06-16",
+    "end": "2026-11-22",
+    "missing": false,
+    "src": "https://www.fec.gov/data/committee/C00908459/?cycle=2026",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-22.",
+    "other": 46225.29,
+    "loansKnown": true,
+    "self": 3514560.59,
+    "selfShare": 42.4
+   },
+   "cycleLabel": "Jun 2025 – Nov 2026",
+   "out": {
+    "start": "2025-01-01",
+    "end": "2026-12-22",
+    "multi": false,
+    "incomplete": [],
+    "for": {
+     "super_pac": 1185277.93,
+     "other": 0,
+     "party": 0,
+     "total": 1185277.93
+    },
+    "against": {
+     "super_pac": 187968.01,
+     "other": 43500,
+     "party": 0,
+     "total": 231468.01
+    },
+    "parts": {
+     "S": {
+      "super_pac": 1185277.93,
+      "other": 0,
+      "party": 0
+     },
+     "O": {
+      "super_pac": 187968.01,
+      "other": 0,
+      "party": 0
+     },
+     "OO": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     },
+     "SO": {
+      "super_pac": 0,
+      "other": 43500,
+      "party": 0
+     },
+     "X": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     }
+    },
+    "rivals": [],
+    "others": [],
+    "excludedPre": {
+     "n": 0,
+     "amount": 0
+    },
+    "n": 36,
+    "uncertain": 0,
+    "cms": [],
+    "same": null,
+    "dupRemoved": {
+     "n": 0,
+     "amount": 0
+    },
+    "possibleRepeat": 0,
+    "pinned": 0
+   },
+   "call": {
+    "t": "Republican wins Fields’s redistricted House seat in Louisiana, The Hill (newspaper), December 12, 2026",
+    "u": "https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/"
+   },
+   "list": {
+    "t": "Wikipedia: List of new members of the 120th United States Congress",
+    "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
+   },
+   "race": "H-LA-06",
+   "stateLeg": [
+    "Louisiana Senate, 2024–present",
+    "Louisiana House of Representatives, 2015–2024"
+   ],
+   "stateLegYears": [
+    2015,
+    2026
+   ],
+   "stateLegSrc": {
+    "t": "Wikipedia: Blake Miguez",
+    "u": "https://en.wikipedia.org/wiki/Blake_Miguez"
+   }
+  },
+  {
    "id": "lepage",
    "name": "Paul LePage",
    "short": "LePage",
@@ -4901,6 +5154,121 @@
     "t": "Wikipedia: Donavan McKinney",
     "u": "https://en.wikipedia.org/wiki/Donavan_McKinney"
    }
+  },
+  {
+   "id": "johnsonmn",
+   "name": "Jake Johnson",
+   "short": "Johnson",
+   "party": "D",
+   "state": "MN",
+   "stateName": "Minnesota",
+   "district": 1,
+   "seat": "MN-1",
+   "elect": true,
+   "takesOffice": "2027-01-03",
+   "how": "Defeated Brad Finstad (R)",
+   "switched": true,
+   "background": "High school teacher",
+   "born": "1983",
+   "fecCand": "H6MN01190",
+   "fecCmte": "C00902684",
+   "cmteName": "Jake Johnson For Congress",
+   "camp": {
+    "receipts": 4290170.1,
+    "indiv": 3461059.73,
+    "itemized": 2361990.14,
+    "unitemized": 1099069.59,
+    "party": 20997.59,
+    "pac": 479985.88,
+    "transfers": 107339.98,
+    "candidate": 5371.8,
+    "loans": 0,
+    "disbursements": 4026269.53,
+    "cash": 263900.57,
+    "debts": 77824,
+    "cmte": "Jake Johnson For Congress",
+    "cmteId": "C00902684",
+    "start": "2025-04-01",
+    "end": "2026-11-23",
+    "missing": false,
+    "src": "https://www.fec.gov/data/committee/C00902684/?cycle=2026",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 215415.12,
+    "loansKnown": true,
+    "self": 5371.8,
+    "selfShare": 0.1
+   },
+   "cycleLabel": "Apr 2025 – Nov 2026",
+   "out": {
+    "start": "2025-01-01",
+    "end": "2026-12-22",
+    "multi": false,
+    "incomplete": [],
+    "for": {
+     "super_pac": 5568547.18,
+     "other": 493556,
+     "party": 0,
+     "total": 6062103.18
+    },
+    "against": {
+     "super_pac": 3288630.37,
+     "other": 101461.96,
+     "party": 0,
+     "total": 3390092.33
+    },
+    "parts": {
+     "S": {
+      "super_pac": 556990.47,
+      "other": 252306,
+      "party": 0
+     },
+     "O": {
+      "super_pac": 3059188.3,
+      "other": 0,
+      "party": 0
+     },
+     "OO": {
+      "super_pac": 5011556.71,
+      "other": 241250,
+      "party": 0
+     },
+     "SO": {
+      "super_pac": 229442.07,
+      "other": 101461.96,
+      "party": 0
+     },
+     "X": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     }
+    },
+    "rivals": [],
+    "others": [],
+    "excludedPre": {
+     "n": 0,
+     "amount": 0
+    },
+    "n": 226,
+    "uncertain": 0,
+    "cms": [],
+    "same": null,
+    "dupRemoved": {
+     "n": 0,
+     "amount": 0
+    },
+    "possibleRepeat": 0,
+    "pinned": 0
+   },
+   "call": {
+    "t": "In a down-to-the-wire race, Johnson appears to beat Finstad in Minnesota's 1st Congressional District, Post Bulletin, 2026-11-04",
+    "u": "https://www.postbulletin.com/news/minnesota/in-a-down-to-the-wire-race-johnson-appears-to-beat-finstad-in-minnesotas-1st-congressional-district"
+   },
+   "list": {
+    "t": "Wikipedia: List of new members of the 120th United States Congress",
+    "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
+   },
+   "race": "H-MN-01"
   },
   {
    "id": "little",
@@ -6796,6 +7164,121 @@
     "t": "Wikipedia: Raymond Smith Jr.",
     "u": "https://en.wikipedia.org/wiki/Raymond_Smith_Jr."
    }
+  },
+  {
+   "id": "hubbard",
+   "name": "Chuck Hubbard",
+   "short": "Hubbard",
+   "party": "D",
+   "state": "NC",
+   "stateName": "North Carolina",
+   "district": 5,
+   "seat": "NC-5",
+   "elect": true,
+   "takesOffice": "2027-01-03",
+   "how": "Defeated Virginia Foxx (R)",
+   "switched": true,
+   "background": "Newspaper reporter",
+   "born": "1962",
+   "fecCand": "H4NC05294",
+   "fecCmte": "C00841874",
+   "cmteName": "Chuck Hubbard For Congress",
+   "camp": {
+    "receipts": 1272210.96,
+    "indiv": 1157748.79,
+    "itemized": 457254.9,
+    "unitemized": 700493.89,
+    "party": 3000,
+    "pac": 3850,
+    "transfers": 0,
+    "candidate": 0,
+    "loans": 0,
+    "disbursements": 1023910.56,
+    "cash": 255696.41,
+    "debts": 20000,
+    "cmte": "Chuck Hubbard For Congress",
+    "cmteId": "C00841874",
+    "start": "2025-01-01",
+    "end": "2026-11-23",
+    "missing": false,
+    "src": "https://www.fec.gov/data/committee/C00841874/?cycle=2026",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 107612.17,
+    "loansKnown": true,
+    "self": 0,
+    "selfShare": 0
+   },
+   "cycleLabel": "Jan 2025 – Nov 2026",
+   "out": {
+    "start": "2025-01-01",
+    "end": "2026-12-22",
+    "multi": false,
+    "incomplete": [],
+    "for": {
+     "super_pac": 375497.02,
+     "other": 0,
+     "party": 0,
+     "total": 375497.02
+    },
+    "against": {
+     "super_pac": 0,
+     "other": 0,
+     "party": 0,
+     "total": 0
+    },
+    "parts": {
+     "S": {
+      "super_pac": 35539,
+      "other": 0,
+      "party": 0
+     },
+     "O": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     },
+     "OO": {
+      "super_pac": 339958.02,
+      "other": 0,
+      "party": 0
+     },
+     "SO": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     },
+     "X": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     }
+    },
+    "rivals": [],
+    "others": [],
+    "excludedPre": {
+     "n": 0,
+     "amount": 0
+    },
+    "n": 16,
+    "uncertain": 0,
+    "cms": [],
+    "same": null,
+    "dupRemoved": {
+     "n": 0,
+     "amount": 0
+    },
+    "possibleRepeat": 0,
+    "pinned": 0
+   },
+   "call": {
+    "t": "Hubbard appears to have ousted Foxx in NC-05 as provisionals, cured ballots counted, NC Newsline, November 11, 2026",
+    "u": "https://ncnewsline.com/2026/11/11/hubbard-appears-to-defeat-foxx-in-nc-05-as-provisionals-cured-ballots-counted/"
+   },
+   "list": {
+    "t": "Wikipedia: List of new members of the 120th United States Congress",
+    "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
+   },
+   "race": "H-NC-05"
   },
   {
    "id": "jefferson",
@@ -9817,6 +10300,121 @@
    "race": "H-TX-35"
   },
   {
+   "id": "bonck",
+   "name": "Jon Bonck",
+   "short": "Bonck",
+   "party": "R",
+   "state": "TX",
+   "stateName": "Texas",
+   "district": 38,
+   "seat": "TX-38",
+   "elect": true,
+   "takesOffice": "2027-01-03",
+   "how": "Open seat; replacing Wesley Hunt (R)",
+   "switched": false,
+   "background": "Mortgage broker and deacon",
+   "born": "1987",
+   "fecCand": "H6TX02244",
+   "fecCmte": "C00904151",
+   "cmteName": "Jon Bonck For Congress",
+   "camp": {
+    "receipts": 2288517.16,
+    "indiv": 1130868.69,
+    "itemized": 1096044.88,
+    "unitemized": 34823.81,
+    "party": 0,
+    "pac": 396247.02,
+    "transfers": 206031,
+    "candidate": 21231.4,
+    "loans": 430000,
+    "disbursements": 2192861.31,
+    "cash": 95655.85,
+    "debts": 392330,
+    "cmte": "Jon Bonck For Congress",
+    "cmteId": "C00904151",
+    "start": "2025-04-01",
+    "end": "2026-11-23",
+    "missing": false,
+    "src": "https://www.fec.gov/data/committee/C00904151/?cycle=2026",
+    "note": "Figures from the FEC's committee summary file (committee_summary_2026) through 2026-11-23.",
+    "other": 104139.05,
+    "loansKnown": true,
+    "self": 451231.4,
+    "selfShare": 19.7
+   },
+   "cycleLabel": "Apr 2025 – Nov 2026",
+   "out": {
+    "start": "2025-01-01",
+    "end": "2026-12-22",
+    "multi": false,
+    "incomplete": [],
+    "for": {
+     "super_pac": 8279.21,
+     "other": 0,
+     "party": 0,
+     "total": 8279.21
+    },
+    "against": {
+     "super_pac": 0,
+     "other": 0,
+     "party": 0,
+     "total": 0
+    },
+    "parts": {
+     "S": {
+      "super_pac": 5372.81,
+      "other": 0,
+      "party": 0
+     },
+     "O": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     },
+     "OO": {
+      "super_pac": 2906.4,
+      "other": 0,
+      "party": 0
+     },
+     "SO": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     },
+     "X": {
+      "super_pac": 0,
+      "other": 0,
+      "party": 0
+     }
+    },
+    "rivals": [],
+    "others": [],
+    "excludedPre": {
+     "n": 0,
+     "amount": 0
+    },
+    "n": 28,
+    "uncertain": 0,
+    "cms": [],
+    "same": null,
+    "dupRemoved": {
+     "n": 0,
+     "amount": 0
+    },
+    "possibleRepeat": 0,
+    "pinned": 0
+   },
+   "call": {
+    "t": "Wikipedia: 2026 United States House of Representatives elections in Texas",
+    "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Texas#District_38"
+   },
+   "list": {
+    "t": "Wikipedia: List of new members of the 120th United States Congress",
+    "u": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress"
+   },
+   "race": "H-TX-38"
+  },
+  {
    "id": "mcadams",
    "name": "Ben McAdams",
    "short": "McAdams",
@@ -12327,6 +12925,76 @@
    }
   },
   {
+   "id": "H-LA-05",
+   "chamber": "H",
+   "state": "Louisiana",
+   "district": "LA-05",
+   "label": "Louisiana LA-05",
+   "elect": true,
+   "nominees": [
+    {
+     "id": "firment",
+     "name": "Gabe Firment",
+     "party": "R",
+     "fecCand": "H6LA05317"
+    },
+    {
+     "name": "Pat Moore",
+     "party": "D",
+     "fecCand": "H6LA05341"
+    }
+   ],
+   "result": {
+    "winner": "firment",
+    "date": "2026-12-12",
+    "how": "Open seat; replacing Julia Letlow (R)",
+    "src": {
+     "t": "Republican wins Louisiana runoff for Letlow seat, The Hill (newspaper), December 12, 2026",
+     "u": "https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/"
+    },
+    "tally": null
+   },
+   "held": {
+    "party": "R",
+    "by": "Julia Letlow"
+   }
+  },
+  {
+   "id": "H-LA-06",
+   "chamber": "H",
+   "state": "Louisiana",
+   "district": "LA-06",
+   "label": "Louisiana LA-06",
+   "elect": true,
+   "nominees": [
+    {
+     "id": "miguez",
+     "name": "Blake Miguez",
+     "party": "R",
+     "fecCand": "H6LA05234"
+    },
+    {
+     "name": "Chauna Banks",
+     "party": "D",
+     "fecCand": "H6LA06174"
+    }
+   ],
+   "result": {
+    "winner": "miguez",
+    "date": "2026-12-12",
+    "how": "Open seat; replacing Cleo Fields (D)",
+    "src": {
+     "t": "Republican wins Fields’s redistricted House seat in Louisiana, The Hill (newspaper), December 12, 2026",
+     "u": "https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/"
+    },
+    "tally": null
+   },
+   "held": {
+    "party": "D",
+    "by": "Cleo Fields"
+   }
+  },
+  {
    "id": "H-ME-02",
    "chamber": "H",
    "state": "Maine",
@@ -12616,6 +13284,60 @@
    "held": {
     "party": "D",
     "by": "Shri Thanedar"
+   }
+  },
+  {
+   "id": "H-MN-01",
+   "chamber": "H",
+   "state": "Minnesota",
+   "district": "MN-01",
+   "label": "Minnesota MN-01",
+   "elect": true,
+   "nominees": [
+    {
+     "id": "johnsonmn",
+     "name": "Jake Johnson",
+     "party": "D",
+     "fecCand": "H6MN01190"
+    },
+    {
+     "id": "finstad",
+     "bioguide": "F000475",
+     "incumbent": true,
+     "name": "Brad Finstad",
+     "party": "R",
+     "fecCand": "H2MN01223"
+    }
+   ],
+   "result": {
+    "winner": "johnsonmn",
+    "date": "2026-11-04",
+    "how": "Defeated Brad Finstad (R)",
+    "src": {
+     "t": "In a down-to-the-wire race, Johnson appears to beat Finstad in Minnesota's 1st Congressional District, Post Bulletin, 2026-11-04",
+     "u": "https://www.postbulletin.com/news/minnesota/in-a-down-to-the-wire-race-johnson-appears-to-beat-finstad-in-minnesotas-1st-congressional-district"
+    },
+    "tally": {
+     "shares": {
+      "johnsonmn": 49.99,
+      "finstad": 49.89
+     },
+     "votes": {
+      "johnsonmn": 163154,
+      "finstad": 162837
+     },
+     "others": [],
+     "counted": "",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in Minnesota, Minnesota MN-01",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Minnesota#District_1"
+     },
+     "asof": null
+    }
+   },
+   "held": {
+    "party": "R",
+    "by": "Brad Finstad"
    }
   },
   {
@@ -13441,6 +14163,60 @@
    "held": {
     "party": "R",
     "by": "Greg Murphy"
+   }
+  },
+  {
+   "id": "H-NC-05",
+   "chamber": "H",
+   "state": "North Carolina",
+   "district": "NC-05",
+   "label": "North Carolina NC-05",
+   "elect": true,
+   "nominees": [
+    {
+     "id": "hubbard",
+     "name": "Chuck Hubbard",
+     "party": "D",
+     "fecCand": "H4NC05294"
+    },
+    {
+     "id": "foxx",
+     "bioguide": "F000450",
+     "incumbent": true,
+     "name": "Virginia Foxx",
+     "party": "R",
+     "fecCand": "H4NC05146"
+    }
+   ],
+   "result": {
+    "winner": "hubbard",
+    "date": "2026-11-11",
+    "how": "Defeated Virginia Foxx (R)",
+    "src": {
+     "t": "Hubbard appears to have ousted Foxx in NC-05 as provisionals, cured ballots counted, NC Newsline, November 11, 2026",
+     "u": "https://ncnewsline.com/2026/11/11/hubbard-appears-to-defeat-foxx-in-nc-05-as-provisionals-cured-ballots-counted/"
+    },
+    "tally": {
+     "shares": {
+      "hubbard": 48.74,
+      "foxx": 48.62
+     },
+     "votes": {
+      "hubbard": 139769,
+      "foxx": 139439
+     },
+     "others": [],
+     "counted": "",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in North Carolina, North Carolina NC-05",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_North_Carolina#District_5"
+     },
+     "asof": null
+    }
+   },
+   "held": {
+    "party": "R",
+    "by": "Virginia Foxx"
    }
   },
   {
@@ -14819,6 +15595,57 @@
    "held": {
     "party": "D",
     "by": "Greg Casar"
+   }
+  },
+  {
+   "id": "H-TX-38",
+   "chamber": "H",
+   "state": "Texas",
+   "district": "TX-38",
+   "label": "Texas TX-38",
+   "elect": true,
+   "nominees": [
+    {
+     "id": "bonck",
+     "name": "Jon Bonck",
+     "party": "R",
+     "fecCand": "H6TX02244"
+    },
+    {
+     "name": "Melissa McDonough",
+     "party": "D",
+     "fecCand": "H4TX38011"
+    }
+   ],
+   "result": {
+    "winner": "bonck",
+    "date": null,
+    "how": "Open seat; replacing Wesley Hunt (R)",
+    "src": {
+     "t": "Wikipedia: 2026 United States House of Representatives elections in Texas",
+     "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Texas#District_38"
+    },
+    "tally": {
+     "shares": {
+      "bonck": 51.52,
+      "H4TX38011": 47.35
+     },
+     "votes": {
+      "bonck": 157590,
+      "H4TX38011": 144833
+     },
+     "others": [],
+     "counted": "",
+     "src": {
+      "t": "Wikipedia: 2026 United States House of Representatives elections in Texas, Texas TX-38",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Texas#District_38"
+     },
+     "asof": null
+    }
+   },
+   "held": {
+    "party": "R",
+    "by": "Wesley Hunt"
    }
   },
   {

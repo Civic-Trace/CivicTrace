@@ -98,13 +98,13 @@ export function siteResults({research={},elect={},house={},senate={}}){
   const listOf=x=>Array.isArray(x)?x:x?.members||x?.senators||[];
   const people=[...(research.members||[]),...(research.cands||[]),...(research.featured||[]),...listOf(house),...listOf(senate),...(elect.members||[])];
   const fec=new Map();for(const p of people)if(p.id&&p.fecCand&&!fec.has(p.id))fec.set(p.id,p.fecCand);
-  const won=new Set(),open=new Set(),decided=new Set(),nominees=[];
+  const won=new Set(),open=new Set(),decided=new Set(),nominees=[];let undecided=0;
   const raceSeat=id=>{const m=/^([HS])-([A-Z]{2})(?:-(\d+))?$/.exec(id||'');return m?seatKey(m[1],m[2],m[3]):null;};
   for(const race of [...(research.races||[]),...(research.liteRaces||[]),...(elect.races||[])]){
     const seat=raceSeat(race.id),w=race.result?.winner;
     const ids=[...(race.nominees||[]).map(n=>n.fecCand),...(race.keys||[]).map(k=>fec.get(k))].filter(Boolean);
     for(const n of race.nominees||[])if(n.fecCand&&seat)nominees.push([seat,lastName(n.name),n.fecCand]);
-    if(!w){for(const id of ids)open.add(id);continue;}
+    if(!w){undecided++;for(const id of ids)open.add(id);continue;}
     const n=(race.nominees||[]).find(x=>(x.id||x.fecCand)===w),id=n?.fecCand||fec.get(w)||(/^[HS]\d/.test(w)?w:null);
     if(id)won.add(id);if(seat)decided.add(seat);
   }
@@ -115,7 +115,7 @@ export function siteResults({research={},elect={},house={},senate={}}){
   // A sitting House member whose seat had no race on file was re-elected (a seat with a member-elect is in elect.races).
   for(const m of listOf(house)){if(m.delegate||!m.fecCand||!m.state)continue;const seat=seatKey('H',m.state,m.district);if(seat&&!decided.has(seat))won.add(m.fecCand);}
   for(const id of won)open.delete(id);
-  return {won,open,nominees};
+  return {won,open,nominees,undecided};
 }
 
 const cents=n=>Math.round(n*100)/100;
@@ -284,6 +284,9 @@ export async function buildMidterm(year,{dir,refresh=false,log=console.log,own=f
   if(!results||!results.won.size){
     const site=siteResults({research:readJson('public/research.json')||{},elect:readJson('public/members-elect.json')||{},house:readJson('public/house.json')||{},senate:readJson('public/senate.json')||{}});
     results={...site,seats:new Map(),kind:'site'};
+    // Every race called: no Senate or House race on file without a winner, and no House seat waiting in public/house-seats.json.
+    const waiting=Object.values(readJson('public/house-seats.json')?.seats||{}).filter(x=>x.pending).length;
+    results.allCalled=site.undecided===0&&waiting===0;
   }
   // the site's profiles by FEC candidate ID, so a listed candidate links to theirs
   const people=new Map(),names=new Map();
@@ -307,7 +310,7 @@ export async function buildMidterm(year,{dir,refresh=false,log=console.log,own=f
   else try{const funded=await buildFunded(year,records,{...results,people,names,parties},{dir,refresh,log});Object.assign(out.trackers,funded);
     log(`  ${year}: ${Object.entries(funded).map(([k,x])=>`${k} gave ${Math.round(x.gave).toLocaleString('en-US')}`).join(', ')}.`);}
   catch(e){log(`  ${year}: couldn't read the donor files (${e.message}); the last file's cards for the five lobbies without their own super PACs are kept.`);Object.assign(out.trackers,kept);}
-  return {results:results.kind,...out};
+  return {results:results.kind,...(results.allCalled?{allCalled:true}:{}),...out};
 }
 export async function writeMidtermTrackers({years=ELECTIONS,dir,refresh=false,own=false,log=console.log}={}){
   const last=readJson(OUT),out={about:'Each tracker\'s super PACs in each House and Senate election, 2018 on: spending for and against House and Senate candidates (primaries and generals), the part that went to candidates who won in November, and how many of the candidates they backed won. Its own super PACs (kind own), or, for the lobbies that run none, its share of the super PACs its companies, PACs and trade groups gave to (kind funded). From the FEC\'s independent-expenditure, receipts and committee files and its official results (until those are out, the site\'s race calls). Written by npm run superpacs:midterms (scripts/build-midterm-trackers.mjs).',
