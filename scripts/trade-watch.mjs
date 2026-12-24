@@ -28,10 +28,14 @@ export function officialLink(url){
 const CHAMBER={house:'H',senate:'S'};
 // The one person a trade names, or why not. House and Senate: same chamber and state and a name sameName accepts.
 // Executive branch: an exact first and last name among everyone in the data.
-export function whoIs(politician,people=config.people){
+// A House Clerk filing is a House member's and a Senate eFD filing is a senator's, so when Disclosed's chamber label
+// disagrees with the filing's site (it called Rep. Kevin Hern, OK-1, "Senate"), the filing decides. The same-state and
+// same-name checks below still have to find exactly one person in that chamber.
+export const chamberOfFiling=link=>{try{const h=new URL(link).hostname;return h==='disclosures-clerk.house.gov'?'house':h==='efdsearch.senate.gov'?'senate':null;}catch{return null;}};
+export function whoIs(politician,people=config.people,filing=null){
   const name=String(politician?.name||'').replace(SUFFIX,'').trim(),words=name.split(/\s+/).filter(Boolean);
   if(words.length<2)return {why:'no usable name'};
-  const last=words.at(-1),first=words.slice(0,-1).join(' '),chamber=CHAMBER[fold(politician.chamber)];
+  const last=words.at(-1),first=words.slice(0,-1).join(' '),chamber=CHAMBER[chamberOfFiling(filing)||fold(politician.chamber)];
   let hits;
   if(chamber){
     hits=people.filter(p=>p.chamber===chamber&&(!politician.state||!p.state||p.state===politician.state)&&sameName(first,last,p));
@@ -74,7 +78,7 @@ export function watch(input,queue,{people=config.people,today=new Date().toISOSt
   for(const t of list){
     const link=officialLink(t.filing);
     if(!link){left.push({trade:t,why:t.filing?'its filing link is not a House Clerk, Senate eFD or OGE address':'no link to an official filing'});continue;}
-    const w=whoIs(t.politician,people);
+    const w=whoIs(t.politician,people,link);
     if(!w.person){left.push({trade:t,why:w.why,name:t.politician?.name});continue;}
     const base=tradeId(t,link);seen[base]=(seen[base]||0)+1;const id=`${base}#${seen[base]}`;
     // Disclosed sometimes adds a ticker to a trade it first sent without one; the older, name-based id is the same trade.
