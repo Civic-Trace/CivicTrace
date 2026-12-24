@@ -80,6 +80,7 @@
     "review:holdings": "node --no-warnings=ExperimentalWarning scripts/review-holdings.mjs",
     "president:money": "node --env-file-if-exists=.dev.vars scripts/president-money.mjs",
     "bmi:why": "node scripts/bmi-coverage.mjs",
+    "bmi:scores": "node scripts/bmi-scores.mjs",
     "money:update": "node --env-file-if-exists=.dev.vars scripts/update-campaign-money.mjs",
     "portraits:fetch": "node scripts/fetch-portrait-photos.mjs",
     "efd:fetch": "node --no-warnings=ExperimentalWarning scripts/efd-browser.mjs",
