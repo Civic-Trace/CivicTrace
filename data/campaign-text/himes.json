@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "himes",
  "name": "James A. Himes",
- "built": "2026-11-30",
+ "built": "2026-12-24",
  "sites": [
   "https://www.himesforcongress.com/"
  ],
@@ -50,6 +50,8 @@
    "unread": [
     "the list of himesforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -80,6 +82,8 @@
    "unread": [
     "the list of himesforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -184,9 +188,17 @@
      "text": "## Ensuring Equal Rights\nAs a member of the Congressional Equality Caucus, I am immensely proud of the progress we have made towards ensuring equal rights for the LGBTQ+ community. Since I have been in Congress we have seen the end to “Don’t Ask, Don’t Tell” and the Defense of Marriage Act, Obergefell v Hodges legalized same sex marriage, and the Supreme Court made it clear that Americans cannot be fired due to their sexual orientation or gender identity.\nDespite this important progress, LGBTQ+ Americans still face dangerous discrimination in health services, housing, and eduaction. Furthermore, President Trump has done everything in his power to ingrain discrimination against the LGBTQ+ community, such as his alarming decision to allow doctors to discriminate against people for their sexual orientation or gender identity. This discrimination must end — which is why I cosponsored and helped pass the Equality Act in the House. The Equality Act would expand the Civil rights Act to fully include LGBTQ+ Americans and I will not stop fighting until it is signed into law.\n## Show your support"
     }
    ],
-   "unread": [
-    "the list of himesforcongress.com's saved pages"
+   "notSaved": [
+    "https://himesforcongress.com/issues"
    ],
+   "unread": [
+    "the list of himesforcongress.com's saved pages",
+    "https://www.himesforcongress.com/priorities/gun-safety",
+    "https://www.himesforcongress.com/priorities/voting",
+    "https://www.himesforcongress.com/priorities/immigration"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -291,9 +303,17 @@
      "text": "## Ensuring Equal Rights\nAs a member of the Congressional Equality Caucus, Jim is immensely proud of the progress we have made towards ensuring equal rights for the LGBTQ+ community. Since Jim has been in Congress we have seen the end to “Don’t Ask, Don’t Tell” and the Defense of Marriage Act, Obergefell v Hodges legalized same sex marriage, and the Supreme Court made it clear that Americans cannot be fired due to their sexual orientation or gender identity.\nDespite this important progress, LGBTQ+ Americans still face dangerous discrimination in health services, housing, and eduaction. Furthermore, President Trump and others have done everything in their power to ingrain discrimination against the LGBTQ+ community, such as his alarming decision to allow doctors to discriminate against people for their sexual orientation or gender identity. This discrimination must end — which is why Jim cosponsored and helped pass the Equality Act in the House. The Equality Act would expand the Civil rights Act to fully include LGBTQ+ Americans and he will not stop fighting until it is signed into law.\n## Show your support"
     }
    ],
-   "unread": [
-    "the list of himesforcongress.com's saved pages"
+   "notSaved": [
+    "https://himesforcongress.com/issues"
    ],
+   "unread": [
+    "the list of himesforcongress.com's saved pages",
+    "https://www.himesforcongress.com/priorities/gun-safety",
+    "https://www.himesforcongress.com/priorities/voting",
+    "https://www.himesforcongress.com/priorities/immigration"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -331,6 +351,8 @@
    "unread": [
     "the list of himesforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -368,6 +390,8 @@
    "unread": [
     "the list of himesforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   }
  ]

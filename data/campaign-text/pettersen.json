@@ -2,17 +2,28 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "pettersen",
  "name": "Brittany Pettersen",
- "built": "2026-11-30",
+ "built": "2026-12-24",
  "sites": [
   "https://www.brittanypettersen.com/"
  ],
  "years": [
+  2016,
   2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.brittanypettersen.com/",
+   "saved": false,
+   "error": "web.archive.org returned HTTP 429",
+   "pages": [],
+   "posts": []
+  },
   {
    "year": 2018,
    "electionDay": "2018-11-06",
@@ -45,6 +56,15 @@
      "text": "Since 2012, I have been honored to represent the citizens of House District 28 as your voice at the Capitol for the issues that matter most. As your State Senator, I will continue to be an advocate for the following issues: Defending the Colorado Way of Life: As a Colorado native, I grew up with … Continue reading Issues\n## HTML Embed\nCopy and paste this URL into your WordPress site to embed\nCopy and paste this code into your site to embed"
     }
    ],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.brittanypettersen.com/",
+   "saved": false,
+   "error": "web.archive.org returned HTTP 429",
+   "pages": [],
    "posts": []
   },
   {
@@ -141,6 +161,8 @@
      "text": "## white-arrow\n/ January 24, 2019\n## P.O. Box 150887 | Lakewood, CO 80215"
     }
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -168,7 +190,134 @@
      "text": "## On the Issues\nProtecting Our Democracy\n## Economic Recovery and Opportunity\nECONOMY: Brittany knows that even though our economy has continued to recover from the pandemic, far too many families and small businesses are struggling to make ends meet. As a state senator, Brittany worked to help Colorado’s economy rebuild by supporting emergency grants and loans for small businesses, cut millions of dollars in fees for businesses and ensured that every Colorado taxpayer received a $750 check this July to provide relief in this difficult time. In Congress, she will continue to work to help small businesses recover by increasing access to capital, help our economy grow by investing in the research, technology and infrastructure we need, and help fill critical workforce gaps with training, scholarships, and loan forgiveness programs. Brittany will also work to invest in broadband access across rural Colorado to bring reliable internet for our businesses and communities.\nRISING COSTS: Brittany understands that so many of our friends and neighbors are still struggling to keep a roof over their head and put food on the table. Prices for everything are going up because big corporations are increasing costs in a time of crisis while they are making record profits, and politicians in Washington aren’t putting our families first. In the Colorado Senate, Brittany sponsored legislation to hold companies accountable for price gouging and will do the same in Congress. She has worked to lower the price of health insurance premiums by 20%, slashed costs to start a business, and reduced the gas tax in Colorado. She will continue to fight to reduce costs for working families who keep getting squeezed, overlooked and left behind.\nTAX FAIRNESS: The wealthiest and largest corporations continue to avoid paying taxes while the rest of us are stuck footing the bill. As a state senator, Brittany closed offshore tax havens for corporations who were dodging taxes to give millions back to our public schools. She will continue to fight for tax fairness to support working families and invest back in our schools, roads, and small businesses. Brittany knows that we need a more fair and simple tax code that helps rebuild the middle class and invests back in future generations. She will fight to repeal the 2017 Trump tax cuts that only benefited the wealthy and largest corporations, and will work to help give breaks to the middle class who have been left holding the bag for far too long.\nECONOMIC OPPORTUNITY: As a state senator, Brittany wrote and passed the strongest Equal Pay for Equal Work legislation in the country, ensured every worker in Colorado has access to a retirement savings account, and will fight to pass similar policies at the national level. As a young mom, Brittany knows firsthand how essential access to affordable child care is to recovering from the pandemic and helping parents get back to work. She passed laws to keep our child care centers afloat during the pandemic and expand services in childcare deserts, but she believes we need major changes at the federal level to handle the childcare crisis by investing in the workforce, making it easier to start new, safe daycare centers, and helping families afford the skyrocketing cost of childcare.\nWORKFORCE: As the economy has shifted and changed during the pandemic, nearly every sector has struggled to fill their employment needs. In Congress, Brittany will fight to help address critical workforce needs by passing loan forgiveness programs in areas like education and health care. She also supports funding apprenticeship programs and training to help build the skills and workforce needed to address the housing crisis and infrastructure needs of our state.\n## Energy Independence and Protecting the Environment\nENERGY: Brittany supports a balanced and responsible approach to meet our energy needs. She supports a rapid transition to renewable energy like wind, solar, geothermal and other emerging clean technologies. She believes the federal government must play a role in building the energy grid needed to support our state’s future energy and transmission needs. We also need to incentivize the research, development and deployment of renewable technologies so we can grow our economy right here in Colorado’s 7th District, ensure energy independence, strengthen our national security, and address the urgent threat of climate change.\nCLIMATE CHANGE: Brittany knows that climate change is one of the greatest threats we face and is committed to championing legislation to help communities deal with the current impacts of the climate crisis and ensure we mitigate its worst effects. We must act now by investing in an energy grid that will meet the needs of the future for energy transmission, the research to expedite battery and energy storage needs of clean technologies. Brittany’s two-year old son Davis reminds her every day that the clock is ticking and will champion policy solutions to ensure Colorado continues to be a place where Davis and future generations can live and thrive.\nPUBLIC LANDS: Brittany has made it a priority to protect Colorado’s public lands and open spaces in the legislature, and expanded our state parks. Our public lands support over 500,000 jobs and generate billions for our local economies in agriculture, hunting, recreation, and tourism. In Congress, she will fight to protect these spaces from developers to conserve the places that make Colorado the best place to live in the country.\nWATER CONSERVATION: Colorado has continued to see droughts that have impacted our water levels, threatened the tourism industry so many communities in the 7th District rely on, and the water our farms depend on. Brittany will work to prioritize healthy water levels in the Arkansas river to ensure the southwest counties of the district will be able to continue to thrive. She also supports the investments made in the Inflation Reduction Act that work to combat ongoing drought in the West.\n## Health Care\nREDUCING COSTS: Coloradans are having to choose between putting food on the table or paying for their prescription drugs, which is why Brittany stood up to the drug companies and voted to cap the cost of insulin, reduce the price of prescription drugs, and protect Coloradans from surprise medical billing. Brittany also passed a law that made Colorado insurance premiums some of the lowest in the nation. In Congress, she will fight to allow Medicare to negotiate prescription drug prices and improve transparency in medical billing, while working toward ensuring that every single American can afford quality health care.\nPROTECTING THE AFFORDABLE CARE ACT: The ACA has brought critical insurance coverage to millions of Americans and has protected people living with pre-existing conditions from being denied coverage. I will fight to protect the ACA from partisan attacks and work to strengthen the access and quality of care provided.\nREPRODUCTIVE HEALTH CARE: With the Supreme Court ruling, Brittany helped pass legislation to codify Roe v. Wade as a state senator. She believes that deciding if and when someone wants to start a family is one of the most personal decisions to make, and nobody, especially politicians, should do that for them. She has worked to increase access to contraception and protect abortion rights here in Colorado, and in Congress, will vote to protect those rights for everyone. Brittany is pro-choice, supported by Planned Parenthood and NARAL, and has been recognized as a champion for reproductive health care nationally.\nBEHAVIORAL HEALTH SERVICES: Brittany knows firsthand how broken Colorado’s behavioral health system is, which is why she spent a lot of her time in the legislature fighting to ensure access to mental health and substance use disorder services. She has taken her experience fighting to save her mom’s life from an opioid addiction to the state capitol to change the policies necessary to guarantee that everyone struggling with addiction has access to the help they need when they are ready. She also passed legislation to ensure every child in Colorado has access to free counseling services and support to help stem the suicide epidemic. Brittany will take her personal experience to Washington to make sure these issues are a priority.\n## Supporting Our Seniors\nPROTECTING MEDICARE: Brittany will never balance our budget on the backs of seniors by slashing Medicare benefits. Our seniors need to know that they can rely on this essential medical coverage while we also work to save billions combating fraud and abuse.\nSTRENGTHENING SOCIAL SECURITY: Our seniors have been hit the hardest during the pandemic by health complications from COVID and the inability to keep up with the rising costs on their fixed incomes. Brittany’s parents, like so many seniors, rely on social security benefits to get by. Brittany will defend social security and work to increase benefits to adjust for the rising costs.\nPROTECTING OUR SENIORS: Brittany passed legislation to strengthen penalties for those who prey on our seniors. She will fight to address the increased fraud and abuse our seniors continue to face, and support recovery programs to make our seniors whole.\n## Education\nINVESTING IN OUR SCHOOLS AND TEACHERS: Brittany attributes her ability to overcome the obstacles she faced as a kid to her public schools and teachers. As chair of the House Education Committee, she helped build the coalition to raise teacher pay, modernize school buildings, and get the funding for full day kindergarten. She has never forgotten where she comes from and will continue to fight for increased investment in early childhood education, support for our teachers, and additional funding for our students living in poverty.\nAFFORDABLE AND ACCESSIBLE COLLEGE EDUCATION: Every student should be able to graduate with a college degree without being saddled by a mountain of debt. Our state colleges should be affordable and the federal government should not make a profit on student loans. Brittany will ensure that student loans are the best value for students and will work to invest in our state and community colleges to reduce costs for our students. Brittany also supports loan forgiveness programs that dedicate support for students who pursue careers in critical areas of need like education and health care. Brittany had to wait tables to put herself through college and knows that would be impossible today with a lack of public investments in our higher education that have increased tuition costs for students.\n## Protecting Our Democracy\nLike most Americans, Brittany knows that one of the greatest threats we face as a country is the continued attacks on our democracy. As a legislator, she passed a law that made our state’s elections the most secure and accessible in the country. In Congress, she will fight to protect every citizen’s right to vote and increase access to the ballot. Free and fair elections are the fabric of our democracy and Brittany will fight to protect the rule of law and ensure that our Constitution is upheld, no matter who wins an election."
     }
    ],
-   "posts": []
+   "posts": [
+    {
+     "date": "2026-07-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3mq3gbqqozc2q",
+     "text": "The June jobs report is in, and it's a warning sign. Just 57,000 jobs added — that means fewer opportunities for all of us.\n\nI know how hard Coloradans work to stay afloat, and how they are now being forced to do more with less. That's not a success story; that's Trump's economy."
+    },
+    {
+     "date": "2026-07-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3mqaincja5c2s",
+     "text": "The hero firefighters battling the Aspen Acres Fire are losing their own homes while they fight to save our communities.\n\nTo every firefighter, every first responder, every evacuee, and every family starting over: We see you, and we will not let you rebuild alone."
+    },
+    {
+     "date": "2026-07-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3mrscv7qjec2p",
+     "text": "Here in Colorado, we're facing a shortage of over 100,000 homes. But Colorado isn't just seeing the problems—we're leading the way on solutions.\n\nTackling Colorado's housing crisis requires bold, bipartisan solutions that cut red tape and expand inventory where families need it most."
+    },
+    {
+     "date": "2026-07-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3mruocii47s2p",
+     "text": "61 years ago, Medicare and Medicaid became law— a promise that no American should go without care because they can't afford it.\n\nBut Republicans broke that promise with $625 billion cut from Medicaid.\n\nWe must reverse these devastating cuts and get back to supporting the American people."
+    },
+    {
+     "date": "2026-07-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3mrvb5si2yk2p",
+     "text": "Meet Marc from Wheat Ridge.\n\nSince Trump took office, Marc has seen his Medicare and Medicaid benefits continuously slashed. These aren't abstract budget lines—they are real Coloradans losing the healthcare they rely on to stay healthy. Marc deserves better."
+    },
+    {
+     "date": "2026-07-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3mrxiudcz3c2w",
+     "text": "With more than 100,000 acres burned across Colorado this summer, we can't just react after the smoke clears—we have to protect our communities now.\n\nI've introduced six bills to guarantee emergency relief, fight pine beetle outbreaks in our forests, & safeguard healthcare for our hero firefighters."
+    },
+    {
+     "date": "2026-08-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3msivsjilak2y",
+     "text": "Wildfires aren’t a red or blue issue—they're an urgent crisis facing Colorado & the West. That's why I introduced a bipartisan package of wildfire legislation designed to respond to the reality our state faces.\n\nProtecting our homes & public lands will take a sustained, all-hands-on-deck effort."
+    },
+    {
+     "date": "2026-08-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3mtewkvdlik2s",
+     "text": "This is what happens when Trump lets politics decide who gets support and who doesn't. Real communities suffer because our CO chose to protect its citizens rather than bow to political loyalty.\n\nFederal funding should serve the public, not be weaponized to punish communities."
+    },
+    {
+     "date": "2026-08-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3mth75fkdy22s",
+     "text": "Happy first day of school to all the families and educators in Jeffco! I will keep fighting to make sure our kids have the resources they need to succeed."
+    },
+    {
+     "date": "2026-08-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3mthl3kyl5k2r",
+     "text": "More chaos. More dysfunction. And more economic instability. \n\nWhile Trump has paused his 50% Canadian tariff for now, this marks 2 years of turmoil that will have long-lasting impacts on our economy and the costs of goods for Americans."
+    },
+    {
+     "date": "2026-08-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3mtjqkwqdac24",
+     "text": "The cost of everything is going up, including school supplies. I know every family is feeling the crunch.\n\nYet, Trump has consistently said he doesn't care. That's why I'm leading this effort, I will not let him ignore families who are struggling."
+    },
+    {
+     "date": "2026-09-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3muhr77z5ls24",
+     "text": "The 988 Suicide & Crisis Lifeline saves lives, but it can only help people who know it exists. That's why I'm introducing the Public Transit Mental Health Awareness Act to display 988 information on public transit, help meet people where they are, & connect more Americans with lifesaving support."
+    },
+    {
+     "date": "2026-09-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3mumy7j3c5s25",
+     "text": "The Republican health care crisis is hitting families across the country with the largest increase in costs in decades, and it's about to get so much worse. We will never forget that they ripped health care away from millions to give tax cuts to the wealthiest Americans."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3mvlehcdz4c2l",
+     "text": "Head Start ensures our most vulnerable kids have access to the care, nutrition, & health services they need in those early years. Now Trump is trying to gut their services.\n\nI will fight every effort by Trump to dismantle this program & work to protect families and kids across the country."
+    },
+    {
+     "date": "2026-09-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3mw7cl2353s23",
+     "text": "It's a scary world when the President of the United States is ousting media outlets from the White House and pushing his own state-run media.\n\nWe need our independent media to help us hold this rogue admin accountable. I stand with CNN, MS NOW, & POLITICO in fighting this dangerous abuse of power."
+    },
+    {
+     "date": "2026-09-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3mwm42aqcus25",
+     "text": "Every student in Colorado & across the country deserves to feel safe, supported & protected at school, no matter what.\n\nThe Dept of Eds decision to roll back Title IX protections for LGBTQ students is a devastating step backward. I'll keep fighting to ensure EVERY student is protected under the law."
+    },
+    {
+     "date": "2026-10-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3mx7m7z34gc23",
+     "text": "Romance scams cost Americans over $1 BILLION every single year.\n\nThat's why I passed the Romance Scam Prevention Act to hold bad actors accountable & protect Coloradans.\n\nI'm proud this is my 6th bill passed into law this Congress — proving you can stand strong against this admin & get work done."
+    },
+    {
+     "date": "2026-10-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3mxagf6eplk23",
+     "text": "Our president saying a foreign adversary should \"take out\" American cities is dangerous & a complete betrayal of the most crucial responsibility of the commander in chief: to protect the American people.\n\nDonald Trump is the most incompetent, corrupt, & unfit leader our country has ever seen."
+    },
+    {
+     "date": "2026-10-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3mxcg7aex4c23",
+     "text": "Today marks the anniversary of Hamas’ brutal attack on Israel that tragically murdered 1,200 people, took over 100 innocent civilians hostage, and ignited a deadly conflict that has brought devastation to the region. \n\nRead my full statement here:"
+    },
+    {
+     "date": "2026-10-13",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3mxrjrak6dc2t",
+     "text": "Every day Congress delays in passing guardrails for the big tech companies, scammers just make better tools to target our seniors and small businesses. I'm calling for bipartisan rules of the road NOW, not years from now."
+    },
+    {
+     "date": "2026-10-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pettersen.house.gov/post/3mxttl5o2os2t",
+     "text": "Trump's war and economic chaos are costing you at the gas pump and the grocery store. \n\nPeople are hurting, and it's time to stop the games and lower costs for families, not billionaires."
+    }
+   ]
   }
  ]
 }

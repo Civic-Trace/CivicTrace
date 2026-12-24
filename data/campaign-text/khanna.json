@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "khanna",
  "name": "Ro Khanna",
- "built": "2026-11-30",
+ "built": "2026-12-24",
  "sites": [
   "https://www.rokhanna.com/"
  ],
@@ -118,8 +118,14 @@
     }
    ],
    "unread": [
-    "the list of rokhanna.com's saved pages"
+    "the list of rokhanna.com's saved pages",
+    "http://www.rokhanna.com/issues/standing-lgbtq-rights",
+    "http://www.rokhanna.com/issues/safeguarding-civil-liberties",
+    "http://www.rokhanna.com/issues/fulfilling-our-obligation-our-veterans",
+    "http://www.rokhanna.com/issues/providing-healthcare-all"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -225,8 +231,16 @@
     }
    ],
    "unread": [
-    "the list of rokhanna.com's saved pages"
+    "the list of rokhanna.com's saved pages",
+    "http://www.rokhanna.com/issues/ro-khanna-not-endorsing-candidates-cordesfong-race",
+    "http://www.rokhanna.com/issues/safeguarding-civil-liberties",
+    "http://www.rokhanna.com/issues/standing-lgbtq-rights",
+    "http://www.rokhanna.com/issues/standing-working-families",
+    "http://www.rokhanna.com/issues/strengthening-and-expanding-social-security-and-medicare",
+    "http://www.rokhanna.com/issues/women-workplace"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -332,8 +346,15 @@
     }
    ],
    "unread": [
-    "the list of rokhanna.com's saved pages"
+    "the list of rokhanna.com's saved pages",
+    "https://www.rokhanna.com/issues/safeguarding-civil-liberties",
+    "https://www.rokhanna.com/issues/standing-lgbtq-rights",
+    "https://www.rokhanna.com/issues/standing-working-families",
+    "https://www.rokhanna.com/issues/strengthening-and-expanding-social-security-and-medicare",
+    "https://www.rokhanna.com/issues/women-workplace"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -410,6 +431,21 @@
      "text": "## Internet Bill of Rights\nThe Founding Fathers recognized that citizens’ right to privacy over their “persons, houses, papers, and effects” is an essential component of democracy. Although they did not envision the advent of the Internet, the same protections should extend to our online activities. The reality is that our laws have lagged far behind our technological capabilities, resulting in widespread encroachment on our civil liberties.\nTo make matters worse, Congress has been asleep at the switch while the federal government has expanded the security state and private companies have run amok in storing and selling our data. With the revelations that the executive branch is collecting warrantless metadata on American citizens, there has been growing bipartisan support for legislation to strengthen civil liberties.\nSpecifically limiting the reach of the National Security Administration (NSA) is a critical first step – but I believe we need to go farther. That’s why I’ve proposed a comprehensive Internet Bill of Rights. The primary goals are to ensure net neutrality, protect citizens from warrantless government mass surveillance, and provide consumers with more control over their personal data:\nThese six principles will help to mend the trust deficit between the people and their government, as well as between consumers and service providers. But it’s going to take all of us standing together and putting pressure on Congress to make this proposal a reality."
     }
    ],
+   "unread": [
+    "the list of rokhanna.com's saved pages",
+    "https://www.rokhanna.com/issues/preserving-environment",
+    "https://www.rokhanna.com/issues/protecting-womens-rights",
+    "https://www.rokhanna.com/issues/providing-healthcare-all",
+    "https://www.rokhanna.com/issues/reducing-traffic-congestion-1",
+    "https://www.rokhanna.com/issues/safeguarding-civil-liberties",
+    "https://www.rokhanna.com/issues/standing-lgbtq-rights",
+    "https://www.rokhanna.com/issues/standing-working-families",
+    "https://www.rokhanna.com/issues/strengthening-and-expanding-social-security-and-medicare",
+    "https://www.rokhanna.com/issues/women-workplace",
+    "https://www.rokhanna.com/accomplishments"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -486,6 +522,21 @@
      "text": "## Internet Bill of Rights\nThe Founding Fathers recognized that citizens’ right to privacy over their “persons, houses, papers, and effects” is an essential component of democracy. Although they did not envision the advent of the Internet, the same protections should extend to our online activities. The reality is that our laws have lagged far behind our technological capabilities, resulting in widespread encroachment on our civil liberties.\nTo make matters worse, Congress has been asleep at the switch while the federal government has expanded the security state and private companies have run amok in storing and selling our data. With the revelations that the executive branch is collecting warrantless metadata on American citizens, there has been growing bipartisan support for legislation to strengthen civil liberties.\nSpecifically limiting the reach of the National Security Administration (NSA) is a critical first step – but I believe we need to go farther. That’s why I’ve proposed a comprehensive Internet Bill of Rights. The primary goals are to ensure net neutrality, protect citizens from warrantless government mass surveillance, and provide consumers with more control over their personal data:\nThese six principles will help to mend the trust deficit between the people and their government, as well as between consumers and service providers. But it’s going to take all of us standing together and putting pressure on Congress to make this proposal a reality."
     }
    ],
+   "unread": [
+    "the list of rokhanna.com's saved pages",
+    "https://www.rokhanna.com/issues/preserving-environment",
+    "https://www.rokhanna.com/issues/protecting-womens-rights",
+    "https://www.rokhanna.com/issues/providing-healthcare-all",
+    "https://www.rokhanna.com/issues/reducing-traffic-congestion-1",
+    "https://www.rokhanna.com/issues/safeguarding-civil-liberties",
+    "https://www.rokhanna.com/issues/standing-lgbtq-rights",
+    "https://www.rokhanna.com/issues/standing-working-families",
+    "https://www.rokhanna.com/issues/strengthening-and-expanding-social-security-and-medicare",
+    "https://www.rokhanna.com/issues/women-workplace",
+    "https://www.rokhanna.com/accomplishments"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -562,7 +613,317 @@
      "text": "## Internet Bill of Rights\nThe Founding Fathers recognized that citizens’ right to privacy over their “persons, houses, papers, and effects” is an essential component of democracy. Although they did not envision the advent of the Internet, the same protections should extend to our online activities. The reality is that our laws have lagged far behind our technological capabilities, resulting in widespread encroachment on our civil liberties.\nTo make matters worse, Congress has been asleep at the switch while the federal government has expanded the security state and private companies have run amok in storing and selling our data. With the revelations that the executive branch is collecting warrantless metadata on American citizens, there has been growing bipartisan support for legislation to strengthen civil liberties.\nSpecifically limiting the reach of the National Security Administration (NSA) is a critical first step – but I believe we need to go farther. That’s why I’ve proposed a comprehensive Internet Bill of Rights. The primary goals are to ensure net neutrality, protect citizens from warrantless government mass surveillance, and provide consumers with more control over their personal data:\nThese six principles will help to mend the trust deficit between the people and their government, as well as between consumers and service providers. But it’s going to take all of us standing together and putting pressure on Congress to make this proposal a reality."
     }
    ],
-   "posts": []
+   "unread": [
+    "the list of rokhanna.com's saved pages",
+    "https://www.rokhanna.com/issues/preserving-environment",
+    "https://www.rokhanna.com/issues/protecting-womens-rights",
+    "https://www.rokhanna.com/issues/providing-healthcare-all",
+    "https://www.rokhanna.com/issues/reducing-traffic-congestion-1",
+    "https://www.rokhanna.com/issues/safeguarding-civil-liberties",
+    "https://www.rokhanna.com/issues/standing-lgbtq-rights",
+    "https://www.rokhanna.com/issues/standing-working-families",
+    "https://www.rokhanna.com/issues/strengthening-and-expanding-social-security-and-medicare",
+    "https://www.rokhanna.com/issues/women-workplace",
+    "https://www.rokhanna.com/accomplishments"
+   ],
+   "cap": 30,
+   "tries": 1,
+   "posts": [
+    {
+     "date": "2026-07-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mpopbxbuqc2g",
+     "text": "Republicans have adjourned Congress early for the 4th while most Americans are still working. \n\nWe should be in DC to end the Iran war and bring gas and food prices down."
+    },
+    {
+     "date": "2026-07-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mqasfcj5gc23",
+     "text": "Rep. Thomas Massie and I called on the DOJ to comply with our Epstein Files Transparency Act after its botched redaction and failure to release the remaining files. \n\nThe survivors & the public deserve answers. \n\nThanks to Katie Phang & those fighting for transparency."
+    },
+    {
+     "date": "2026-07-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mqpxh7wob22i",
+     "text": "Thomas Massie and I are introducing the Epstein Files Transparency Act 2.0 to force the release of the remaining Epstein files."
+    },
+    {
+     "date": "2026-07-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mr46dhyjrc2r",
+     "text": "Five things House Democrats are going to do once we have the majority:\n\nMedicare for All\nA living wage\nStronger union protections \n$10 a day childcare\nEnd aid to Israel"
+    },
+    {
+     "date": "2026-07-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mr46nhgyvs2r",
+     "text": "Despite spending more than $1 trillion on defense, the U.S. military has yet to fully update its capabilities and still lags behind China.\n\nCongress has the power to fix it.\n\nMy new op-ed in Foreign Affairs:\n\nwww.foreignaffairs.com/united-state..."
+    },
+    {
+     "date": "2026-07-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mrbkyzl7t22m",
+     "text": "The House just passed an additional $60 billion for the war in Iran.\n\nThis money could fund free public college and free childcare for every American while expanding health care coverage for seniors.\n\nIt’s time to end the war and focus on investment here at home."
+    },
+    {
+     "date": "2026-07-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mriemvkp3c24",
+     "text": "Republicans attached the SAVE Act to a congressional stock trading ban, knowing it will make passage impossible in the Senate.\n\nThis is why Americans hate politics."
+    },
+    {
+     "date": "2026-07-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mrpsb7iruc2s",
+     "text": "I’m proud to introduce bipartisan legislation with Rep. Luna to prevent federal elected officials from using campaign funds to go after survivors who bring claims of sexual assault or harassment.\n\nThank you to Cheyenne Hunt for your work and leadership on this issue."
+    },
+    {
+     "date": "2026-07-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mrs53fw7us2p",
+     "text": "I’m proud to re-introduce the Green New Deal for Health with @markey.senate.gov. \n\nThe bill is simple. It says we need to prepare for climate disasters by having healthcare and emergency professionals in communities who are ready to deal with climate events."
+    },
+    {
+     "date": "2026-08-05",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3msdtplfux226",
+     "text": "Happy to be back home for National Night Out! It was great stopping by events across CA-17, catching up with familiar faces, and thanking the incredible law enforcement officers who work every day to help keep our communities safe."
+    },
+    {
+     "date": "2026-08-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3msgc2ilp6k26",
+     "text": "Today, I'm introducing the first-ever Data Center Bill of Rights. \n\nCommunities deserve the right to reject data centers, protect their water, keep electricity bills down, and prevent states from shoving data centers down their throats."
+    },
+    {
+     "date": "2026-08-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3msjcviko7c2c",
+     "text": "Three economic reasons to end the Iran war today:\n\nGas prices would drop by more than $1/gallon\n\nGrocery prices would come down\n\nWe could redirect $60 billion to free childcare and healthcare for Americans"
+    },
+    {
+     "date": "2026-08-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mtcf4y4lwc22",
+     "text": "If Obama had to offer cash to VP Biden when his son Beau was dying of cancer, what does that say about our society? Medicare for All is about human dignity and equality."
+    },
+    {
+     "date": "2026-08-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mtjgkmjz3k2d",
+     "text": "A new Yale analysis found Medicare for All would cover every American AND save more than $1 trillion a year, cutting national health care spending by 20%.\n\nIt would also mean better pay for doctors, nurses, and healthcare providers. \n\nMedicare for All saves money and lives."
+    },
+    {
+     "date": "2026-08-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mtjmqfqz7c2l",
+     "text": "I met with Pope Leo last week to discuss his encyclical Magnifica Humanitas and its call to put human dignity over AI.\n\nI then wrote to AI CEOs asking what they're doing to ensure human beings are making decisions & prevent mass unemployment.\n\n📸: Vatican Media￼"
+    },
+    {
+     "date": "2026-08-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mtm4eksz2k2d",
+     "text": "Medicare for All could save $1 trillion a year and 114,000 lives.\n\nCongress must pass Medicare for All and finally guarantee health care as a right for every American."
+    },
+    {
+     "date": "2026-08-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mtz3qdfn7k2j",
+     "text": "The skeptics saying Medicare for All would bankrupt America have been proven wrong.\n\nA new Yale study shows that Medicare for All would save $1 trillion and 114,000 lives a year."
+    },
+    {
+     "date": "2026-09-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mug5k3rdyc2x",
+     "text": "Thomas Massie and I just introduced a discharge petition to force a vote on the Epstein Files Transparency Act II.\n\nThe DOJ has failed to release millions of files. I’m calling on everyone in Congress to sign this petition and stand up for the survivors."
+    },
+    {
+     "date": "2026-09-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mun63b527c2v",
+     "text": "Mike Johnson is adjourning Congress on September 17th, creating an obstacle for Thomas Massie and me to get the signatures needed for our Epstein files discharge petition."
+    },
+    {
+     "date": "2026-09-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3munew3cwjs2o",
+     "text": "Today, Leon Black defied a congressional subpoena and refused to answer questions about Epstein. \n\nWe need one system of justice in America. I will not rest until people like Leon Black are forced to answer for what they did."
+    },
+    {
+     "date": "2026-09-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mux7kxotus2o",
+     "text": "This Labor Day, we recognize the workers who power our economy and the unions that built it.\n\nAs AI threatens jobs and privacy, we need stronger unions, safer workplaces, a living wage, and a New Economic Patriotism that puts working people first."
+    },
+    {
+     "date": "2026-09-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3muzrdfaxek2f",
+     "text": "Trump says, “Let data reign.”\n\nThat means higher electric bills, increased water use, and noise pollution.\n\nI introduced the first-ever Data Center Bill of Rights, which calls for a ban on data centers in residential areas and farmland, and the right for communities to say no."
+    },
+    {
+     "date": "2026-09-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mv4ffsbbkk2x",
+     "text": "The House voted for a bill that could strip universities of federal funding if students call out the actions of the Israeli government.\n\nThis is a massive assault on the First Amendment. We need to stand with students who have the courage to speak out against the genocide in Gaza."
+    },
+    {
+     "date": "2026-09-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mvalxu7mic27",
+     "text": "On the 25th anniversary of the 9/11 attacks, we remember the nearly 3,000 lives lost and the heroic work of the first responders who risked their lives to save others.\n\nTheir courage and sacrifice will never be forgotten."
+    },
+    {
+     "date": "2026-09-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mvb5moymns27",
+     "text": "Trump is lawyering up in anticipation of losing the House.\n\nDemocrats need the guts to hold the corrupt accountable by subpoenaing:\n\n- The Trump family over their financial deals\n- Elon Musk and DOGE over the unconstitutional cuts\n- ICE officials who killed American citizens"
+    },
+    {
+     "date": "2026-09-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mvbomof6lc2p",
+     "text": "Shana tova to everyone in CA-17 and around the world celebrating Rosh Hashanah.\n\nWishing you and your loved ones peace and joy in the year ahead."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mvjejlffq22h",
+     "text": "We are being ruled by tech lords who are regulating themselves. \n\nInstead of acting, Johnson is sending Congress home at the end of the week because he does not see AI as urgent. \n\nThe future of AI cannot be governed by the companies building it."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mvlp3fgfo22v",
+     "text": "Mike Johnson just said that AI companies can self-regulate and self-police. Take it from the guy representing Silicon Valley, that is crazy!\n\nThe tech billionaires profiting of AI models can’t be trusted to keep us safe."
+    },
+    {
+     "date": "2026-09-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mvlz2rkujc2x",
+     "text": "While the majority of Americans, including many young Republicans, demand an end to aid to Israel, the Trump Administration is sending the Israeli military $2.8 billion of taxpayer funded bombs.\n\nThis is why so many Americans believe our political and economic system is broken."
+    },
+    {
+     "date": "2026-09-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mvoni4k3ws2v",
+     "text": "Mike Johnson sent Congress on vacation through November to prevent votes on the Epstein files, Pete Hegseth’s impeachment and AI regulation.\n\nWe need to be back doing the people’s work."
+    },
+    {
+     "date": "2026-09-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mvychiqiwc2u",
+     "text": "Wishing an easy and meaningful fast to everyone in CA-17 and around the world observing Yom Kippur. G’mar Chatima Tova."
+    },
+    {
+     "date": "2026-09-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mw2o6agkgs27",
+     "text": "Our government is giving $2.8 billon in bombs to Israel.\n\nHow about giving that money to the American people so they can afford food and gas?\n\nI'm tired of this Israel first policy. It's time to put Americans first."
+    },
+    {
+     "date": "2026-09-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mw6ufgz2dk2h",
+     "text": "As the top Democrat on the China Committee, I'm convening an unprecedented hearing today on what it will take to reach an international AI safety agreement with China.\n\nTrump and Xi Jinping must reach an agreement on AI safety standards at their meeting tomorrow."
+    },
+    {
+     "date": "2026-09-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mwj7lwx6a22x",
+     "text": "I introduced the Free Childcare for America Act.\n\nThis is the boldest childcare proposal we have ever had. \n\nIt would provide free childcare to millions, while giving families the flexibility to choose the form of childcare that works best for them."
+    },
+    {
+     "date": "2026-09-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mwlssgwz5k2a",
+     "text": "I am opposing Section 219, which would integrate our military with Israel’s.\n\nThe United States does not have this arrangement with any other country in the world.\n\nWe need to stand up for American sovereignty and strip this provision from the final NDAA."
+    },
+    {
+     "date": "2026-09-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mwo7cslpf22m",
+     "text": "The tech lords use jargon to confuse.\n\nThey count on the tech illiteracy of the elected class.\n\nThey hope we won’t look under the hood.\n\nThey know they can’t gaslight me.\n\nThis is the most comprehensive AI safety legislation to date. \nwww.cnbc.com/2026/09/28/k..."
+    },
+    {
+     "date": "2026-10-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mwtn5txtbs23",
+     "text": "ChatGPT literally helped plan a mass shooting.\n\nEight people were killed.\n\nWe need to hold the executives of these AI companies civilly and criminally liable when their models cause this kind of catastrophic harm."
+    },
+    {
+     "date": "2026-10-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mwwbjvpmzk2t",
+     "text": "Three simple ideas to stop corruption in government:\n\n✅ Get money out of politics.\n✅ Stop insider trading by federal elected officials.\n✅ Prosecute the Epstein class."
+    },
+    {
+     "date": "2026-10-05",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mx5som2knk2g",
+     "text": "HUGE NEWS: Our office has officially become the first in the history of the U.S. Congress to sign a long-term union contract.\n\nIncredibly proud of my team and their hard work.\n\nwww.politico.com/news/2026/10..."
+    },
+    {
+     "date": "2026-10-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mx7lfjcce22o",
+     "text": "Egypt’s arrest of the six journalists at Matsadaash is a brazen assault on press freedom. \n\nI stand with Human Rights Watch, Reporters Without Borders and the 80 other groups objecting to “Egyptian authorities’ failure to allow free expression to thrive.”"
+    },
+    {
+     "date": "2026-10-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mxc6ndwu6c2q",
+     "text": "I’m reintroducing the Campus Accountability and Safety Act.\n\nThis bill would force universities to report sexual assault incidents to the federal government, require clear processes for investigating and reporting sexual assault, and guarantee justice for survivors."
+    },
+    {
+     "date": "2026-10-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mxfrdp2foc2t",
+     "text": "It’s ABSURD that Congress is on vacation until November while our country is at war.\n Gas prices are well over $4. Diesel prices are over $6.\n\nCongress must return to Washington and vote to end Trump’s illegal war."
+    },
+    {
+     "date": "2026-10-13",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mxrjqxkhcc27",
+     "text": "Trump and Hegseth are staging a public execution and live streaming it.\n\nThey have no regard for our kids or our moral standing in the world. \n\nI'm calling for their impeachment."
+    },
+    {
+     "date": "2026-10-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mxwvpcqjgs2n",
+     "text": "Trump just announced that he's backing away from the live streamed public exeucution.\n\nHegseth is so extreme that even Trump realizes he needs to rein him in.\n\nToday, I'm cosponsoring Rep. Vindman’s bill to ban the broadcasting public executions."
+    },
+    {
+     "date": "2026-10-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mysf7s627c25",
+     "text": "I'm introducing the Truth and Accounability Commission to hold the Trump administration and Trump family accountable for their crimes.\n\nNo one is above the law."
+    },
+    {
+     "date": "2026-10-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3myutidwltc2r",
+     "text": "Lowering the Medicare age to 50 would cost $180 billion a year. That's $70 billion less than the budget increase the House passed for the Department of War.\n\nWe could have healthcare over warfare.\n\nI'm proud to cosponsor Rep. Jayapal's bill to lower the age from 65 to 50."
+    },
+    {
+     "date": "2026-10-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mz4utie7kc2h",
+     "text": "A Venezuelan billionaire allegedly paid $50 million to Trump lawyer Alina Habba Mildon.\n\nWeeks later, Trump pardoned him for his bribery conviction. \n\nWhen Trump learned about the payout, he said to give the money to his library. Abolish the pardon power. Hold Trump accountable."
+    },
+    {
+     "date": "2026-11-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mzbirc2dis2c",
+     "text": "Excited to join John Hope Bryant at Stanford on November 4th for a conversation on economic inequality, moderated by Rob Reich and Mehran Sahami!\n\nHope to see you there!"
+    },
+    {
+     "date": "2026-11-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/khanna.house.gov/post/3mzgprs6gjs2j",
+     "text": "BREAKING: Trump just announced he will zero out aid to Israel.\n\nEstablishment Democrats spent two years telling us this is too radical. \n\nProgressives won the debate. Zero aid to Israel and no more military sales."
+    }
+   ]
   }
  ]
 }
