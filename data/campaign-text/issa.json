@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "issa",
  "name": "Darrell Issa",
- "built": "2026-11-30",
+ "built": "2026-12-24",
  "sites": [
   "https://www.darrellissa.com/",
   "https://www.issaforcongress.com/"
@@ -135,6 +135,8 @@
    "unread": [
     "the list of darrellissa.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -165,6 +167,8 @@
    "unread": [
     "the list of darrellissa.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -195,6 +199,8 @@
    "unread": [
     "the list of darrellissa.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   }
  ]

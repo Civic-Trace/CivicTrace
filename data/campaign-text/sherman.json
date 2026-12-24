@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "sherman",
  "name": "Brad Sherman",
- "built": "2026-11-30",
+ "built": "2026-12-24",
  "sites": [
   "https://bradsherman.com/"
  ],
@@ -151,6 +151,18 @@
      "text": "## HTML Embed\nCopy and paste this URL into your WordPress site to embed\nCopy and paste this code into your site to embed"
     }
    ],
+   "unread": [
+    "https://bradsherman.com/img_issues_economy_300/embed",
+    "https://bradsherman.com/img_issues_environment/embed",
+    "https://bradsherman.com/img_issues_envrionment_300/embed",
+    "https://bradsherman.com/img_issues_ss/embed",
+    "https://bradsherman.com/img_issues_ss_300/embed",
+    "https://bradsherman.com/img_issues_wallstreet/embed",
+    "https://bradsherman.com/img_issues_wallstreet_300/embed",
+    "https://bradsherman.com/issues/embed"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -336,7 +348,448 @@
      "text": "## Campaigner Anti Spam Policy\nProtus and its partners (those who make the Campaigner products available to their customers), only support lawful email marketing practices. Unsolicited commercial email (UCE) may not contain an option to unsubscribe. UCE is the opposite of closed-loop authenticated email: those that are requested, anticipated, personal and relevant. UCE may violate the United States of America's CAN-SPAM Act of 2003.\nEncouraging the Creation of Closed-Loop Authenticated Distribution Lists:\nCampaigner technology automatically screens email campaigns for indicators of potential problems such as campaign size, billing plan selected, IP address of user, time between account creation and campaign scheduling, multiple credit card refusals, and user profile information (i.e.: email address used, and specific words used in the subject or content of the campaign). Any email campaign that surpasses a threshold is held until the postmaster reviews and clears it. To protect Protus' reputation, and that of its clients, Protus offers to help new Campaigner customers upload their first large email distribution list. This allows Protus to view the contents of an email distribution list, with the customer's permission. In addition, Protus helps first time Campaigner customers run a sample email campaign to a few select recipients from their list before sending to the rest.\nAs customers use Campaigner's systems, the number of complaints they receive is tracked by an internal reputation system. Customers with a low number of complaints are not subject to the early warning monitoring or list upload restrictions. Larger lists are uploaded not by the customer, but by Protus upon the customer’s instruction, and are subject to manual scrutiny.\nSoftware Control Tools\nProtus provides its Campigner customers with certain tools to assist in compliance with the United States of America's CAN-SPAM Act of 2003. For example, Campaigner Products independently adds an unsubscribe option to each email sent. Unsubscribes can be requested either via a link in each email, or by replying to the email with \"unsubscribe\" in the subject line.\nThis option cannot be removed by the sender; however, they can choose how it will be phrased. Anyone who unsubscribes will be automatically flagged in the database and their email address will be suppressed from all future mailings. Unsubscribe status can't be overwritten by list merging. To further protect recipients from email abuse, contacts receiving email sent using the Campaigner products will only see their own names in the 'To' field. No other recipients' email addresses are visible.\nProtus honors ISP policies (restrictions on number of connections, size of pipe, speed of sending servers, open relay off, reverse DNS enabled, RFC compliance). Authentication standards, such as sender policy framework (SPF), are used for outgoing email campaigns. Campaigner products distinguishes between soft and hard bounces. Hard bounces are immediately flagged and suppressed from future mailings.\nDealing with Complaints\nWhen a complaint is received the following process is followed:\n- Every complaint that is received is reviewed by Protus' postmaster.\n- If the email address of the complainant is known, it will be immediately unsubscribed from the relevant customer list.\n- If the email address of the complainant is known, they will be notified that their email address has been removed. If the complaint came via an ISP, they too will be notified of the action taken.\n- The postmaster will lock the list, review its source with the customer and may either discuss the complaint are received, or terminate the account entirely.\nProtus' Privacy Policy provides for the right of Protus to share the offending user's name and the fact that there have been complaints with any third party, including other providers of email marketing services. If you have received an unsolicited email from one of Protus' customers, please contact postmaster@campaigner.com"
     }
    ],
-   "posts": []
+   "cap": 30,
+   "tries": 1,
+   "posts": [
+    {
+     "date": "2026-07-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mqn22jttw22s",
+     "text": "At today's @ushousefsc.bsky.social hearing with @federalreserve.gov Chairman Kevin Warsh, I urged him to maintain independence especially in the face of #Trump's past and future attempts to bully the #FederalReserve\n\nWatch ⤵️\n\nwww.youtube.com/watch?v=gJmW..."
+    },
+    {
+     "date": "2026-07-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mqowpo6yk22n",
+     "text": "Via @forbes.com  —  Sherman Ruthlessly Presses Fed Chair Warsh Over Crypto Bailout: \"You're Not Really Answering The Question\"\n\nWatch ⤵️\n\nwww.youtube.com/watch?v=Mor5..."
+    },
+    {
+     "date": "2026-07-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mqpfkwn6tc2t",
+     "text": "At today's @ushousefsc.bsky.social hearing, I illustrated the hypocrisy of OMB Director and Acting #CFPB Director Russell Vought who has defunded the agency entrusted with policing crime in corporate suites. Watch ⤵️ (1/2)\n\nyoutube.com/watch?v=GZWvzBlN1z4"
+    },
+    {
+     "date": "2026-07-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mqrq7qmdv22d",
+     "text": "Via @forbes.com —  Brad Sherman Blasts Vought Over Foreign Aid Cuts: \"That Will Result In 3 Million Deaths!\"\n\nWatch ⤵️\nyoutube.com/watch?v=EYzc0Xp83f8"
+    },
+    {
+     "date": "2026-07-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mqrqvxj2uk22",
+     "text": "Via @forbes.com —  Brad Sherman Blasts Massie's Israel Aid Cut Amendment: \"A Political Stunt\"\n\nWatch ⤵️\nwww.youtube.com/watch?v=X7ST..."
+    },
+    {
+     "date": "2026-07-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mqs5yaahpk2u",
+     "text": "On the heels of two fatal shootings carried out by ICE in the span of a week, I joined my colleagues in demanding an independent investigation free from interference.\n\nThe deaths of Lorenzo Salgado Araujo and Johan Sebastián Guerrero demand answers.\n\nThe conduct of #ICE demands accountability. (1/2)"
+    },
+    {
+     "date": "2026-07-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mqsj62mees2g",
+     "text": "The 22nd Amendment to the Constitution states: “No person shall be elected to the office of the President more than twice…”\n\nWe all know Trump was elected in 2016. So if Trump was also elected in 2020, then it was not constitutional for him to be elected in 2024."
+    },
+    {
+     "date": "2026-07-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mqu5rkpgqk22",
+     "text": "The California voter list is available to thousands of candidates and consultants every election. That’s how we send you all that mail. And that list includes your party registration, which is why Democrats got more mail from me than Republicans. (1/4)"
+    },
+    {
+     "date": "2026-07-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mqx6pltd4k2l",
+     "text": "All Californians should once again thank Canada for the help they have given us, again and again, to fight wildfires.\n\nInstead, Donald Trump blames Canada.\n\nAnd Trump has dismantled much of America’s efforts against global climate change."
+    },
+    {
+     "date": "2026-07-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mravi6ktus2r",
+     "text": "At today's @houseforeign.bsky.social hearing, I pressed Trump's UN Ambassador Mike Waltz on the Administration's proposed Saudi nuclear deal and the war with Iran.\n\nWatch ⤵️\nwww.youtube.com/watch?v=QK6F..."
+    },
+    {
+     "date": "2026-07-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mrdl2vpeds2l",
+     "text": "My daughter Molly and I were proud to join @padilla.senate.gov, @schiff.senate.gov & my CA colleagues in celebrating our back-to-back World Series champion Los Angeles @dodgersbot.bsky.social on Capitol Hill.\n\nDodger Blue isn't just a color, it's part of Los Angeles.\n\n#LetsGoDodgers"
+    },
+    {
+     "date": "2026-07-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mrn6ceaqwk22",
+     "text": "Via @forbes.com —  Brad Sherman Torches Saudi Nuclear Deal: \"Poses A Severe Threat of Nuclear Proliferation\"\n\nWatch ⤵️\nyoutube.com/watch?v=IxVxyFzOmXA"
+    },
+    {
+     "date": "2026-08-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3msjhppbctc27",
+     "text": "What @barackobama.bsky.social vowed to bring to the Supreme Court ➡️ the fight for affordable healthcare.\n\nWhat Biden vowed to bring to the Supreme Court ➡️ the fight for student loan relief.\n\nWhat Trump is vowing to bring to the Supreme Court ➡️ the fight for his tacky ballroom."
+    },
+    {
+     "date": "2026-08-10",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3msqoogn33222",
+     "text": "Twenty-seven years ago today, hate struck the North Valley Jewish Community Center in Granada Hills. \n\nBut it did not break our community.\n\nToday, we recommit ourselves to confronting #antisemitism and all forms of hate wherever they appear, and ensure future generations never forget."
+    },
+    {
+     "date": "2026-08-10",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3msqxd3ypsc2z",
+     "text": "It was an honor to join so many dedicated environmental advocates at the Sierra Club Angeles Chapter Political Leadership Awards and discuss my work in Congress to protect our environment, combat #climatechange, and preserve California's natural beauty. (1/2)"
+    },
+    {
+     "date": "2026-08-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mst7iob3jc27",
+     "text": "It was another enjoyable evening at Valley Cultural Foundation's concerts in the Park in Woodland Hills last Sunday, and a wonderful reminder of what makes the San Fernando Valley such a special place to call home. (1/2)"
+    },
+    {
+     "date": "2026-08-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mst7uf2ucc26",
+     "text": "I spoke and took questions at last night's Sherman Oaks Neighborhood Council meeting.\n\nI also thanked the board and all those gathered for their efforts to make our community a better place."
+    },
+    {
+     "date": "2026-08-12",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3msvkrzxuyc2j",
+     "text": "Via @forbes.com —  Sherman Unloads On #DOGE Over #USAID Cuts: \"We've Already Had 700,000 Deaths As Result Of Elon Musk!\"  \n\nWatch ⤵️\nyoutube.com/watch?v=qNWXbJLIY7c&t=14s"
+    },
+    {
+     "date": "2026-08-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mt5rdvuwv22z",
+     "text": "Sending my sincerest congratulations to the people of #India on their 80th Independence Day. \n\nIt is my hope that the next 80 years bring an ever-growing United States-India friendship."
+    },
+    {
+     "date": "2026-08-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mtc46vgtds2g",
+     "text": "It's always a pleasure joining Valley residents at the Valley Cultural Foundation Concerts in the Park and seeing our community come together throughout the summer. (1/2)"
+    },
+    {
+     "date": "2026-08-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mtcose7fes2h",
+     "text": "It was an honor to join Wings Over Wendy’s for their weekly #veterans meeting in the San Fernando Valley today.\n\nI came to hear directly from our local veterans about the issues affecting them and to discuss my work in Congress to ensure we fulfill our commitments to those who served our country."
+    },
+    {
+     "date": "2026-08-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mtd32u7ols2f",
+     "text": "Great meeting with former L.A. City Councilman Dennis Zine to discuss improving quality of life for residents across the San Fernando Valley."
+    },
+    {
+     "date": "2026-08-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mtkpcrz4bs2b",
+     "text": "While Americans struggle with skyrocketing prices from Trump's war in Iran, Trump rakes in billions, most recently by selling early access to his own Truth Social posts. This is crony capitalism at its worst, and it threatens both our economy and national security. (1/2)"
+    },
+    {
+     "date": "2026-08-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mtm44gmzg22q",
+     "text": "Los Angeles is the only city in the world divided by a mountain range.\n\nThe #SantaMonicaMountains contain more than 85,000 acres of public land enjoyed every day by hikers, mountain bikers, horseback riders, climbers, campers, birders and more. And that’s just the human visitors. (1/2)"
+    },
+    {
+     "date": "2026-08-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mttpw7hm5c22",
+     "text": "Now even higher prices, brought to you by the insane man in the White House."
+    },
+    {
+     "date": "2026-08-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mttqgzj62k22",
+     "text": "Great to join LAFD Valley Chief Aldana at an event thanking our heroes — the brave men and women of the \n@lafd.bsky.social  \n\nI’ll never stop fighting to ensure our first responders have the equipment and resources they need to keep our communities safe."
+    },
+    {
+     "date": "2026-08-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mtwq7iust22o",
+     "text": "The entire world will miss Dolly."
+    },
+    {
+     "date": "2026-08-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mu3l445ryk2h",
+     "text": "This is outrageous and stupid. One of the Great Lakes is already named after an American state.\n\nCanadians will naturally be offended. They’ll be less likely to spend their dollars on American products and tourism.\n\nWhat Trump is doing is not just offensive, it will cost American jobs."
+    },
+    {
+     "date": "2026-08-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mu62adfgbk2r",
+     "text": "Why is anyone platforming a man who advocated raping little girls? \n\nNo wonder he rejoiced on October 7 when Hamas followed his advice.\n\nwww.newsweek.com/old-clip-has..."
+    },
+    {
+     "date": "2026-08-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mu654lu3ns2k",
+     "text": "Ben. You don’t speak for Democratic voters. If you did, I wouldn’t have prevailed in my June primary over an opponent you were strongly backing (he got 15% of the vote).\n\nDemocratic voters are pro-Israel and pro-peace. As are Moskowitz and I. (1/2)"
+    },
+    {
+     "date": "2026-08-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mu6572el322k",
+     "text": "Join our Telephone Town Hall next week on Thursday, September 3rd at 7 PM and make your voice heard on all the critical issues facing our country.\n\nSpecial Guest ➡️ CA State Senator Ben Allen\n \nDial to join ➡️ (818) 214-8555\n\nRSVP ➡️ BradSherman.house.gov/RSVP"
+    },
+    {
+     "date": "2026-08-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mufcpt6vgc26",
+     "text": "Hasan Piker is talking about suing me for defamation.\n\nI said he advocated raping little girls, which explained why he praised Hamas for October 7.\n\nMy tweet included a Newsweek article that reproduced his exact words in context. (1/2)"
+    },
+    {
+     "date": "2026-09-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mui7vggxik23",
+     "text": "For over a decade, the Houthis have starved the Yemeni people. \n\nNow, Houthi terrorism in the Red Sea is forcing ships to take a long and costly route around Africa, driving up the price of food for millions of the world’s poorest people. (1/2)\n\nwww.youtube.com/watch?v=HfVR..."
+    },
+    {
+     "date": "2026-09-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3muktge27p22t",
+     "text": "I joined @bloombergtv.bsky.social to discuss the latest developments on the Iran war, the Russia sanctions bill currently being negotiated, and more.\n\nWatch ⤵️\nwww.youtube.com/watch?v=COUu..."
+    },
+    {
+     "date": "2026-09-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mulkhdxbl22l",
+     "text": "After reviewing the proposed U.S.-Saudi Arabia Section 123 Nuclear Agreement submitted to Congress by the Trump Administration, I have serious concerns about the dangerous path this deal could create.\n\nSee my full statement ⤵️\nsherman.house.gov/media-center..."
+    },
+    {
+     "date": "2026-09-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mumrwc6fn226",
+     "text": "Join our Telephone Town Hall Tonight at 7 PM to stay informed and make your voice heard on all the key issues facing Congress.\n\nGuest  ➡️  CA Senator @benallenca.bsky.social \n\nDial to join  ➡️  (818) 214-8555\n\nRSVP  ➡️  BradSherman.house.gov/RSVP"
+    },
+    {
+     "date": "2026-09-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3munb5j6oyk2g",
+     "text": "Today I joined #Iranian American activists to participate in a sobering memorial for the brave and innocent Iranian freedom fighters who have been murdered by the terrorist Islamic Republic regime.\n\nI will always stand with the Iranian people, who will one day be free. \n\n#FreeIran"
+    },
+    {
+     "date": "2026-09-04",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3munsl2ygsk2t",
+     "text": "Speaking on the House Floor, I condemned the Trump Administration’s dismantling of #USAID, which has already cost hundreds of thousands of lives abroad, increased the spread of viral diseases, and vastly undermined American soft power. (1/2)"
+    },
+    {
+     "date": "2026-09-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3muxt4oa2y224",
+     "text": "On #LaborDay, we honor the generations of workers and the labor movement that fought for better wages, benefits, and working conditions.\n\nAs a proud member of the @laborcaucus.house.gov I’ll continue that fight and always stand with hardworking Americans and working families."
+    },
+    {
+     "date": "2026-09-10",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mv6qywhy3s2n",
+     "text": "Via @forbes.com —  Sherman: \"Republicans Are Not Offering Us Any Answer On Affordability Except Blame Biden\"\n\nWatch ⤵️\nwww.youtube.com/watch?v=FwZ8..."
+    },
+    {
+     "date": "2026-09-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mvb5jyln622u",
+     "text": "Today and every day we remember the nearly 3,000 innocent lives taken from us on September 11, 2001.\n\nWe honor their memory, the bravery and sacrifice of our first responders, and the survivors, servicemembers and families who carry the loss of that tragic day with them still.\n\nWe will never forget."
+    },
+    {
+     "date": "2026-09-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mvbqkrbeyc2c",
+     "text": "L’shana tova u’metuka\n\nWishing a happy and sweet new year and a meaningful Rosh Hashanah to all who observe. \n\nMay the year ahead be filled with peace, joy, and new beginnings."
+    },
+    {
+     "date": "2026-09-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mvic2a4yz22y",
+     "text": "(1/2) Via @washingtonpost.com —  \"Political world erupts as AI researchers warn of ‘extinction’ threat\" ⤵️\n\nwww.washingtonpost.com/technology/2..."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mvkyzcvcwk2n",
+     "text": "At today's @ushousefsc.bsky.social hearing, I pressed Treasury Sec. Scott Bessent on the administration's refusal to refill our national oil reserve last year — and now the world faces a petroleum shortage due to Trump's war.\n\nI also confronted him on inflation and Trump's tariffs."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mvlhskmyf22p",
+     "text": "I've opposed the crypto industry's #CLARITYAct and every prior draft from day one.\n\nPleased to see a majority of the Senate saw through it today and voted NO."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mvlof6onuc2l",
+     "text": "Great to meet with a cohort of passionate #Armenian American youth from the The Armenian National Committee of America (ANCA) to discuss our continued fight for #Artsakh and the Armenian cause."
+    },
+    {
+     "date": "2026-09-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mvnav7ad6k2m",
+     "text": "Via @forbes.com: \"We're Doing Such A Terrible Job\" —Sherman Savages U.S. Economy To Bessent's Face As 10-Year Hits 5%.\n\nWatch ⤵️\nyoutube.com/watch?v=b7TlubHYWkM"
+    },
+    {
+     "date": "2026-09-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mvnsl7rgjs2l",
+     "text": "I’m heartbroken by the tragic helicopter crash in Chatsworth last night. My deepest condolences go out to the families and loved ones of those who lost their lives, as well as the entire @nbcla.com and @telemundo52.com Los Angeles family."
+    },
+    {
+     "date": "2026-09-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mvntlz5lxk2q",
+     "text": "Today we remember 22-year-old #MahsaAmini, whom the Islamic Republic of Iran's \"morality police\" murdered 4 years ago today. \n\nMahsa’s brutal murder unleashed a wave of defiance and demands for freedom that reverberated around the world."
+    },
+    {
+     "date": "2026-09-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mvsz4etos22f",
+     "text": "Every Israeli official and voter should watch this clip, and it needs to be translated into Hebrew. Yesterday, I spoke with the Israeli Ambassador. I don’t think he or the majority of Israelis realize what is at stake."
+    },
+    {
+     "date": "2026-09-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mvszsidt632f",
+     "text": "The chancellor is right.\n\nHis critics claim it is a violation of academic freedom for the chancellor of UCLA to express his own opinion. According to his critics, “academic freedom” requires the suppression of all criticism of the murders of Oct. 7.\n\nwww.latimes.com/california/s..."
+    },
+    {
+     "date": "2026-09-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mvtwqcpeps2k",
+     "text": "I joined @pbsnews.org for a debate with former Obama Deputy Energy Secretary Daniel Poneman over Trump's Saudi nuclear agreement.\n\nI explained why Congress must act to prevent Saudi Arabia from gaining the ability to develop a nuclear weapon.\n\nWatch our debate ⤵️\nwww.youtube.com/watch?v=D3w-..."
+    },
+    {
+     "date": "2026-09-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mw4ljgg7ac26",
+     "text": "I hope all who observed Yom Kippur had a meaningful fast and a day of reflection and renewal.\n\nMay the year ahead bring peace, health, and meaning to you and your loved ones."
+    },
+    {
+     "date": "2026-09-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mw4s3gpq722u",
+     "text": "President Trump just announced to the entire world his worst decision: a refusal to regulate AI or enter into international agreements to regulate AI.\n\nwww.pbs.org/newshour/pol..."
+    },
+    {
+     "date": "2026-09-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mwablahmj22u",
+     "text": "Today I joined Habitat for Humanity of Greater Los Angeles\nand volunteers in Pacific Palisades as they help wildfire survivors rebuild their homes and their community.\n\nWe must continue working at every level to help our community rebuild and return home."
+    },
+    {
+     "date": "2026-09-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mwbw7qvg7c2u",
+     "text": "Back in March, I called on Trump to halt petroleum exports and help lower gas prices.\n\nOn May 7, I introduced the \"No U.S. Oil Exports During Iran War Act to require a suspension of U.S. oil exports and shield Americans from soaring gas prices as a result of Trump’s war with Iran."
+    },
+    {
+     "date": "2026-09-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mwejrans4c2n",
+     "text": "U.S. intelligence now assesses that Saudi Arabia has not ruled out developing a nuclear weapons program.\n\nLast week on @pbsnews.org, I explained why the proposed U.S.-Saudi nuclear deal provides woefully inadequate safeguards against exactly this threat."
+    },
+    {
+     "date": "2026-09-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mwez2bgpps24",
+     "text": "Honored today to pay tribute to the WWII combat service of Jay J Stein (d. 2004) with the medals he earned -but was never awarded- for his service in the Po Valley campaign."
+    },
+    {
+     "date": "2026-09-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mwqrjkm5322s",
+     "text": "@chu.house.gov and I welcomed efforts to restart talks with North Korea and urged the Trump Administration to lay the groundwork for meaningful negotiations. \n\nSee our full statement ⤵️\nsherman.house.gov/media-center/press-releases/joint-statement-congressman-brad-sherman-and-congresswoman-judy-chu-0"
+    },
+    {
+     "date": "2026-09-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mwr5fml5jc2w",
+     "text": "Pleased to see that FEMA is paying California the money it owes to the state for providing caseworkers for fire victims through September 30. It is now time for FEMA to approve and fund keeping this program open at least through May of next year.\nwww.washingtonpost.com/climate-envi..."
+    },
+    {
+     "date": "2026-10-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mwulquikj22t",
+     "text": "Welcomed new Consul General of Israel to Los Angeles, Ambassador Modi Ephraim.\n\nI commended the bravery of the Israeli passengers on the Flydubai flight; and we had a frank conversation about the challenges facing the U.S.-Israel relationship."
+    },
+    {
+     "date": "2026-10-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mx7urbba6k2l",
+     "text": "On #MusicAdvocacyDay2026, it was good to meet with some amazingly talented music creators with the GRAMMYs."
+    },
+    {
+     "date": "2026-10-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mx7wxwn3qc2g",
+     "text": "Unhinged and dangerous comments from a President who seems determined to reach a new, unimaginable low every day."
+    },
+    {
+     "date": "2026-10-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mxcegi26fk2x",
+     "text": "Three years ago today, Hamas terrorists carried out the deadliest attack against the Jewish people since the Holocaust, murdering more than 1,200 innocent people and taking some 250 hostages."
+    },
+    {
+     "date": "2026-10-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mxck7vlers2m",
+     "text": "I joined my fellow California Members of Congress in Statement on Trump’s Attacks on Los Angeles and San Diego:"
+    },
+    {
+     "date": "2026-10-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mxffaw2mns22",
+     "text": "The Justice Department is seeking to indict former Trump aide Cassidy Hutchinson for allegedly lying to Congress about Trump's actions on January 6th.\n\nIf we're going to start indicting people for lying to Congress —"
+    },
+    {
+     "date": "2026-10-13",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mxrgce3fdc2g",
+     "text": "I joined @repcohen.bsky.social on @newsnation.bsky.social to discuss rising antisemitism and anti-Israel sentiment, divisions within both parties, and the importance of confronting these challenges while maintaining bipartisan support for Israel.\n\nWatch ⤵️\nwww.youtube.com/watch?v=JVzj..."
+    },
+    {
+     "date": "2026-10-13",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mxrqwfly522w",
+     "text": "We must immediately do more to address the existential threats that dangerous AI systems already pose.\n\nI’m leading my colleagues in urging an immediate and significant increase in funding for AI safety."
+    },
+    {
+     "date": "2026-10-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mxtwcadbns2g",
+     "text": "China is making a huge mistake. These missile-part exports damage the economy of every country in the world. They drive up the cost of petroleum, and China is the number one importer of petroleum."
+    },
+    {
+     "date": "2026-10-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mxx2egrtqs2j",
+     "text": "I am outraged by the anti-Indian and anti-Hindu hate that is rising across the country and impacting so many, including my friend and colleague @congressmanraja.bsky.social"
+    },
+    {
+     "date": "2026-10-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3myasxdhl322f",
+     "text": "Clearly a political prosecution."
+    },
+    {
+     "date": "2026-10-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mydugztbyk2h",
+     "text": "Great meeting with representatives from the Armenian Assembly of America today. We discussed issues important to the Armenian-American community and U.S.-Armenia relations."
+    },
+    {
+     "date": "2026-11-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repbradsherman.bsky.social/post/3mzegck3pu22q",
+     "text": "Election Day is tomorrow, November 3.\n\nI just dropped off my ballot at a local ballot drop box in Sherman Oaks. Make sure you cast yours, too!\n\nLA County voters can return their ballots at any official drop box until 8 PM on Election Day.\n\nFind your nearest yellow box location at LAVote.gov"
+    }
+   ]
   }
  ]
 }

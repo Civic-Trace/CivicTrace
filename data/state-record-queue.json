@@ -1,6 +1,6 @@
 {
  "about": "Everyone scripts/openstates-records.mjs would not pick silently: no Open States match, several, or one whose bills fall outside the years served. Nothing is written for them (they show \"Waiting\"). Set \"openstates\" (the ocd-person ID) on the person in data/config.json to settle one; its entry is then removed here.",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "people": {
   "fulcher": {
    "name": "Russ Fulcher",
@@ -9,7 +9,7 @@
     2005,
     2014
    ],
-   "at": "2026-12-23",
+   "at": "2026-12-24",
    "reason": "No Open States person with their name was found in the state, so nothing is written; set \"openstates\" in data/config.json if they are there under another name",
    "candidates": [],
    "sponsorsWithThatLastName": []

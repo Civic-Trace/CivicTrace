@@ -2,15 +2,15 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "pelosi",
  "name": "Nancy Pelosi",
- "built": "2026-12-23",
+ "built": "2026-12-24",
  "claims": [
   {
-   "claim": "Former President Donald Trump “has the worst record of job loss of any president.”",
+   "claim": "\"The CDC has the power to extend the eviction moratorium.”",
    "claimant": "Nancy Pelosi",
-   "date": "2024-04-29",
+   "date": "2021-08-01",
    "publisher": "PolitiFact",
-   "rating": "Half True",
-   "url": "https://politifact.com/factchecks/2024/may/02/nancy-pelosi/nancy-pelosi-omits-pandemic-in-singling-out-job-lo/"
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2021/aug/03/nancy-pelosi/nancy-pelosis-dubious-claim-about-who-can-extend-e/"
   },
   {
    "claim": "The Republican tax bill passed in 2017 \"gave 83% of the benefits to the top 1%.\"",
@@ -21,6 +21,22 @@
    "url": "https://politifact.com/factchecks/2021/mar/16/nancy-pelosi/nancy-pelosi-repeats-incomplete-talking-point-2017/"
   },
   {
+   "claim": "Federal aid for state and local governments through a proposed coronavirus relief bill would amount to “half of what the Republicans put onto the national debt.”",
+   "claimant": "Nancy Pelosi",
+   "date": "2020-06-28",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2020/jul/07/nancy-pelosi/pelosi-compares-cost-state-and-local-aid-coronavir/"
+  },
+  {
+   "claim": "\"We are 25% of the [COVID-19] cases and the deaths, 25%. We have the worst record of any country in the world.\"",
+   "claimant": "Nancy Pelosi",
+   "date": "2020-06-28",
+   "publisher": "FactCheck.org",
+   "rating": "Not the Whole Story",
+   "url": "https://www.factcheck.org/2020/06/covid-19-cases-and-deaths-by-the-numbers/"
+  },
+  {
    "claim": "HEROES Act would eliminate state requirements for voter IDs in federal elections",
    "claimant": "Nancy Pelosi",
    "date": "2020-05-23",
@@ -29,12 +45,12 @@
    "url": "https://www.usatoday.com/story/news/factcheck/2020/05/23/fact-check-houses-heroes-act-changes-state-voter-id-requirements/5203381002/"
   },
   {
-   "claim": "“Even President Trump’s own EPA has admitted that this rule (on air pollutants) threatens to cause serious health problems including brain damage and death and to inflict billions of dollars of economic damage on our struggling economy.”",
+   "claim": "Cited “security concerns” due to the shutdown as a reason to suggest postponing the State of the Union address.",
    "claimant": "Nancy Pelosi",
-   "date": "2020-04-16",
-   "publisher": "PolitiFact",
-   "rating": "Half True",
-   "url": "https://politifact.com/factchecks/2020/apr/23/nancy-pelosi/nancy-pelosi-right-epa-said-its-own-new-rule-air-p/"
+   "date": "2019-01-18",
+   "publisher": "FactCheck.org",
+   "rating": "Most Secret Service Working",
+   "url": "https://www.factcheck.org/2019/01/examining-shutdown-claims-from-democrats/"
   },
   {
    "claim": "\"There’s bipartisan consensus that (Matthew Whitaker’s) appointment violates the Appointments Clause of the Constitution.\"",
@@ -43,14 +59,6 @@
    "publisher": "PolitiFact",
    "rating": "False",
    "url": "https://politifact.com/factchecks/2018/nov/29/nancy-pelosi/nancy-pelosi-wrong-legal-debate-over-attorney-gene/"
-  },
-  {
-   "claim": "\"Between the first and second quarters of 2018 — after the tax cuts were enacted — real wages fell by 1.8 percent.\"",
-   "claimant": "Nancy Pelosi",
-   "date": "2018-08-01",
-   "publisher": "PolitiFact",
-   "rating": "Mostly False",
-   "url": "https://politifact.com/factchecks/2018/aug/01/nancy-pelosi/did-wages-fall-18-percent-after-donald-trumps-tax/"
   },
   {
    "claim": "Reauthorizing the Children’s Health Insurance Program \"for six years saves $1 billion\" and doing it for 10 years saves $6 billion.",
@@ -69,12 +77,12 @@
    "url": "https://politifact.com/factchecks/2017/nov/29/nancy-pelosi/pelosis-problematic-claim-gop-tax-plan-sabotages-h/"
   },
   {
-   "claim": "Says the GOP plan raises “middle class” taxes by $470 billion.",
+   "claim": "“Seventy-six percent of the American people support us passing the DREAM Act … with citizenship and legalization as part of it all. … More than 60 percent of Republicans support that.”",
    "claimant": "Nancy Pelosi",
-   "date": "2017-10-12",
-   "publisher": "FactCheck.org",
-   "rating": "Spins the Facts",
-   "url": "https://www.factcheck.org/2017/10/tax-hike-benefit-middle-class/"
+   "date": "2017-09-20",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2017/sep/19/nancy-pelosi/nancy-pelosi-claims-three-quarters-americans-suppo/"
   }
  ]
 }

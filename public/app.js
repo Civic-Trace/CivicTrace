@@ -744,6 +744,12 @@ function miniOutside(s,bare,live){
 // A titled section of a home card: the money scores with what their disclosures show ("Special Interest Affiliated"),
 // then the others ("Other Scores").
 const hcHead=(icon,cls,title,sub)=>`<div class="hc-sh"><h3><i class="${cls}" aria-hidden="true">${icon}</i>${title}</h3><p>${sub}</p></div>`;
+// A small flag of the person's state (or territory, or the U.S. flag for the president) in the top right of a home card.
+const FLAG_NAMES={US:'United States',DC:'District of Columbia',PR:'Puerto Rico',GU:'Guam',VI:'U.S. Virgin Islands',AS:'American Samoa',MP:'Northern Mariana Islands'};
+function stateFlag(s){
+  const code=String(s.state||'').toUpperCase(),name=FLAG_NAMES[code]||STATE_NAMES[code];
+  return name?`<img class="hc-flag" src="/flags/${code}.webp" alt="${esc(name)} flag" title="${esc(name)}" width="30" height="20" loading="lazy" decoding="async">`:'';
+}
 function homeCard(s){
   const c=s.camp, o=s.out, it=ideoText(s), race=raceOf(s), riv=rivalsOf(s), res=personResult(s);
   const ideo=s.cand&&!s.ideo&&s.ideoKind!=='former_text'&&s.ideoKind!=='state'?`No voting score · ${REC_LABEL[s.recordType]||it.short}`:it.short;
@@ -760,6 +766,7 @@ function homeCard(s){
     ${hcHead('◆','wl','Wealth','What their own disclosures show they own and trade')}
     <div class="hc-live" data-wealth="${s.id}">${wealthTiles(s,undefined)}</div>
     <div class="hc-ft"><span>${race?esc(race.label):''}</span><span class="hc-vs">${riv.length?'vs. '+esc(riv.map(x=>x.short).join(', ')):'No profiled opponent'}</span></div>
+    ${stateFlag(s)}
   </article>`;
 }
 // The featured card (the president): the same Special Interest Affiliated, Other Scores and Wealth as the others. Not being on the
@@ -778,6 +785,7 @@ function featuredCard(s){
     ${hcHead('◆','wl','Wealth','What their own disclosures show they own and trade')}
     <div class="hc-live" data-wealth="${s.id}">${wealthTiles(s,undefined)}</div>
     <div class="hc-ft"><span>Not on the 2026 ballot</span><span class="hc-vs">Open profile →</span></div>
+    ${stateFlag(s)}
   </article>`;
 }
 // p is the person's refreshed records (/api/profile), null while loading, or false when the refresh is unreachable.
@@ -3539,6 +3547,7 @@ function basicCard(s){
     ${hcHead('◆','wl','Wealth','What their own disclosures show they own and trade')}
     <div class="hc-live" data-wealth="${s.id}">${wealthTiles(s,undefined)}</div>
     <div class="hc-ft"><span>${esc(ballotLine(s))}</span><span class="hc-vs">Basic profile →</span></div>
+    ${stateFlag(s)}
   </article>`;
 }
 async function fillBasic(root=document){

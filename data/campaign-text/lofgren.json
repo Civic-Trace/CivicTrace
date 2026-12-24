@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "lofgren",
  "name": "Zoe Lofgren",
- "built": "2026-12-02",
+ "built": "2026-12-24",
  "sites": [
   "https://zoelofgren.com/"
  ],
@@ -136,8 +136,10 @@
     }
    ],
    "unread": [
-    "the list of zoelofgren.com's saved pages"
+    "https://zoelofgren.com/stand-with-zoe-lofgren"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -222,8 +224,14 @@
     }
    ],
    "unread": [
-    "the list of zoelofgren.com's saved pages"
+    "https://es.zoelofgren.com/issues",
+    "https://es.zoelofgren.com/issues/ending-gun-violence",
+    "https://es.zoelofgren.com/issues/leading-in-the-digital-age",
+    "https://es.zoelofgren.com/issues/reforming-our-broken-immigration-system",
+    "https://es.zoelofgren.com/issues/securing-our-elections"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -258,8 +266,25 @@
     "https://zoelofgren.com/issues/clean-elections"
    ],
    "unread": [
-    "the list of zoelofgren.com's saved pages"
+    "https://zoelofgren.com/stand-with-zoe-lofgren",
+    "https://es.zoelofgren.com/issues",
+    "https://zoelofgren.com/issues/ending-gun-violence",
+    "https://zoelofgren.com/issues/leading-in-the-digital-age",
+    "https://zoelofgren.com/issues/reforming-our-broken-immigration-system",
+    "https://zoelofgren.com/issues/securing-our-elections",
+    "https://es.zoelofgren.com/issues/ending-gun-violence",
+    "https://es.zoelofgren.com/issues/leading-in-the-digital-age",
+    "https://es.zoelofgren.com/issues/reforming-our-broken-immigration-system",
+    "https://es.zoelofgren.com/issues/securing-our-elections",
+    "https://zoelofgren.com/issues/attachment/5027",
+    "https://zoelofgren.com/issues/attachment/___shutterstock_1057468082-jpg",
+    "https://zoelofgren.com/issues/attachment/___taramechanistatue04-16-18-jpg",
+    "https://zoelofgren.com/issues/attachment/___zoebiophoto10-jpg",
+    "https://zoelofgren.com/issues/attachment/___zoeimage5-jpg",
+    "https://zoelofgren.com/issues/attachment/img-1655-2"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -288,9 +313,264 @@
     }
    ],
    "unread": [
-    "the list of zoelofgren.com's saved pages"
+    "https://zoelofgren.com/stand-with-zoe-lofgren"
    ],
-   "posts": []
+   "cap": 30,
+   "tries": 1,
+   "posts": [
+    {
+     "date": "2026-09-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mvapwbadys26",
+     "text": "Today marks 25 years since one of the darkest days in our nation’s history. May we never forget those who lost their lives on September 11th, and may we always remember the heroes who bravely responded in the wake of unimaginable tragedy."
+    },
+    {
+     "date": "2026-09-13",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mvecnodn4k2g",
+     "text": "NSF needs to stop, take 10 steps back, and remember the values that made it the envy of the world for 75 years. democrats-science.house.gov/news/press-r..."
+    },
+    {
+     "date": "2026-09-13",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mvenz4jols2g",
+     "text": "Yesterday, I attended the Patriot Day ceremony in San José alongside San José Fire Department, SJPD, and County Sheriff’s officers. We’ll never forget the bravery and sacrifice of 9/11 first responders as well as those from the Bay Area who crossed the country 25 years ago to help recovery."
+    },
+    {
+     "date": "2026-09-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mvinlt5ef22g",
+     "text": "Farmers across California are being hit hard by the Iran War. The cost of diesel hit a record high last week, and California’s farmers on average spent $2,037 more this planting season than they did last year.\n\nWe can’t afford Trump’s disastrous war of choice."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mvl3dtqjts2k",
+     "text": "Happy Hispanic Heritage Month! This month and every month, we honor the many contributions Latino Americans have made to strengthen our communities and our country."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mvljah2kfk2n",
+     "text": "California, today is National Voter Registration Day! Our democracy works best when everyone who is eligible participates, so please visit vote.gov today to check your registration and make a plan to vote."
+    },
+    {
+     "date": "2026-09-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mvnl7hhem22s",
+     "text": "This is the last week that the House is in DC until November. Republicans aren’t using this valuable time to lower your costs, they’re instead picking a fight with California to help oil and gas companies."
+    },
+    {
+     "date": "2026-09-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mw2ge62ksc25",
+     "text": "I met with @therealancor.bsky.social to discuss improving care for people with intellectual/developmental disabilities. In Congress, I’m fighting to protect Medicaid for these individuals and support the community providers who care for them."
+    },
+    {
+     "date": "2026-09-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mw2tz6jaqc22",
+     "text": "OCT 5: I’ll be having an in-person fireside chat with #CA18 residents in Soledad focused on immigration issues. You can sign up and submit your questions at lofgren.house.gov/firesidechat."
+    },
+    {
+     "date": "2026-09-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mw52zshly22x",
+     "text": "Great to meet with Santa Cruz Metro to discuss their work to get folks where they need to go safely and efficiently. I voted for the Bipartisan Infrastructure Law that funded many of these projects, and I’ll continue to support investments that improve mass transportation."
+    },
+    {
+     "date": "2026-09-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mw6ycgi5d222",
+     "text": "It was a pleasure to visit Hartnell College’s Child Development Center in Salinas to celebrate the $250,000 I secured to help renovate their outdoor learning environment. Thank you for such a warm welcome, and I can’t wait for the kids to enjoy this new space!"
+    },
+    {
+     "date": "2026-09-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mwe43mtc6s2x",
+     "text": "Foreign digital piracy costs the U.S. economy up to $71 billion and 560,000 jobs each year. I just introduced the bipartisan DEFEND IP Act, a smart, targeted way to fight piracy while protecting a free and open internet. lofgren.house.gov/media/press-..."
+    },
+    {
+     "date": "2026-09-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mwea4jhn5c2w",
+     "text": "🚨I’m Urging Removal of Dr. Matthew Wielicki as Leader of the Climate Research Office in a Letter to OSTP Director Kratsios\n\n“Dr. Wielicki is both scientifically and legally unqualified for the job.” democrats-science.house.gov/news/press-r..."
+    },
+    {
+     "date": "2026-09-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mwedysw2d22w",
+     "text": "Today, Research and Technology Subcommittee Chairman Jay Obernolte and I introduced the American Leadership in Fusion Act!\n\nThis critical bill would accelerate the commercialization of fusion energy. ⚛️ democrats-science.house.gov/news/press-r..."
+    },
+    {
+     "date": "2026-09-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mwej7fctgc2k",
+     "text": "I commend @nationalacademies.org  on updating \"On Being a Scientist: A Guide to the Responsible and Ethical Conduct of Research.\"\n\nThis report serves as vital resource for early-career researchers trying to navigate the scientific landscape while adhering to the expectations of Congress."
+    },
+    {
+     "date": "2026-09-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mwelvt7jqk2k",
+     "text": "Did you know over $5 billion worth of America’s fruits and vegetables are grown in the Salinas Valley each year? I met recently with the Organic Trade Association to discuss how we can strengthen domestic organic supply chains and help #CA18 farmers thrive."
+    },
+    {
+     "date": "2026-09-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mwomaamick2q",
+     "text": "Trump’s vanity projects are expected to cost billions of dollars. Instead of building ballrooms and retrofitting his Qatari jet, that money could’ve:\n\n🛒 Covered 1.8 million families’ groceries for the month\n👩‍🏫 Hired 27,000+ new teachers\n🏡 Built 4,000+ new homes"
+    },
+    {
+     "date": "2026-10-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mwt3k6ejgc2d",
+     "text": "🚨I’m demanding that DOE Secretary Chris Wright answers multiple months-overdue oversight requests from the Committee regarding DOE’s 2025 award terminations. democrats-science.house.gov/news/press-r..."
+    },
+    {
+     "date": "2026-10-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mwwarliqh22t",
+     "text": "It’s no wonder why only 26% of Americans approve of Trump’s economy. His policies are taking us backward, and House Republicans are rubber stamping his agenda. It’s time to change direction and get the country back on track."
+    },
+    {
+     "date": "2026-10-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mwwkf7lfbc24",
+     "text": "🔍🚨NEW from @nytimes.com: Agency Diverted $1.4 Billion in Science Funds Mandated by Congress\n\nIt’s a dramatic attack on the science enterprise that has served us very well since World War II. www.nytimes.com/2026/10/02/u..."
+    },
+    {
+     "date": "2026-10-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mx6pos4tkc2z",
+     "text": "Trump’s war spiked diesel to nearly $9 per gallon in California and now he invites Iran to \"take out\" LA and San Diego? He’s out of his mind."
+    },
+    {
+     "date": "2026-10-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mxacikbuu22u",
+     "text": "Thank you to everyone who joined my fireside chat last night in Soledad to discuss immigration, especially our young leaders from the Greenfield Youth Council who read questions from community members! #CA18"
+    },
+    {
+     "date": "2026-10-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mxayehirus2r",
+     "text": "Statement from 43 Members of Congress from California regarding Trump’s attacks on Los Angeles and San Diego:"
+    },
+    {
+     "date": "2026-10-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mxcaaa762s2u",
+     "text": "Happy World Space Week!🌌\n\nAs we celebrate space exploration, we are reminded that all across the world, scientists and engineers are working together to answer some of humanity's biggest questions. Their ingenuity inspires us to pursue the unknown and sparks discovery."
+    },
+    {
+     "date": "2026-10-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mxzi7bpu2c2k",
+     "text": "My San Jose office received a suspicious letter through the mail today. Law enforcement was immediately called. The investigation is ongoing. All of my staffers are safe. I will have more to say after the investigation is complete."
+    },
+    {
+     "date": "2026-10-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3myajskcoes2k",
+     "text": "🚨I’m demanding answers from DOC Secretary Lutnick and DOE Secretary Wright to multiple outstanding oversight requests from the House Science, Space, and Technology Committee. democrats-science.house.gov/news/press-r..."
+    },
+    {
+     "date": "2026-10-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3myawrna6c22k",
+     "text": "Just one more week left to submit entries for the Congressional App Challenge! I’m looking forward to reviewing all the innovative projects our brilliant #CA18 students have been working on. Learn more at lofgren.house.gov/services/app-challenge"
+    },
+    {
+     "date": "2026-10-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mybbn275ok2f",
+     "text": "Thanks to the Trump Administration, the next generation of America’s weather satellites could very well be worse than the current ones.\" - my letter with @amo.house.gov \n\nFrom @CNN ⤵️\nwww.cnn.com/2026/10/19/w..."
+    },
+    {
+     "date": "2026-10-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mybbz63ptc2f",
+     "text": "🛰️ Today, @amo.house.gov and I sent a letter to NOAA Administrator Neil Jacobs demanding answers after a GAO report revealed that the Trump admin inflicted damage on NOAA's GeoXO satellite program.\n\ndemocrats-science.house.gov/news/press-r..."
+    },
+    {
+     "date": "2026-10-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mycv3gw52c2t",
+     "text": "I'm proud to share that I just received a 100% rating on @hrc.org’s scorecard for the 119th Congress! I’ve supported LGBTQ+ rights throughout my public service career, and I’ll continue fighting for dignity and freedom for all Americans."
+    },
+    {
+     "date": "2026-10-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mygbduauuc2n",
+     "text": "(1/2) Today, my colleagues @kevinmullin.house.gov, @rephuffman.bsky.social, Rep. Aisha Wahab, and I conducted an unannounced visit to the detention facility being operated by CBP at SFO."
+    },
+    {
+     "date": "2026-10-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mykwzm4pfc2g",
+     "text": "Donald Trump is terrified of voters holding his party accountable for enabling his disastrous policies. He lost dozens of lawsuits challenging his 2020 election failure, and I hope that this anti-democratic lawsuit is also laughed out of court."
+    },
+    {
+     "date": "2026-10-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3myl4ap7hfs2c",
+     "text": "I had a wonderful time this week visiting the bioengineering labs at @stanfordpress.bsky.social to see some of the cutting edge research they’re doing on plant and fungal biotech. The work that’s being done here is an important part of maintaining America’s scientific and agricultural leadership."
+    },
+    {
+     "date": "2026-10-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3myrxh6fnxc2i",
+     "text": "🚨NEW: @georgewhitesides.bsky.social and I have introduced the SHIELD Our Elections Act, a bill to prevent unlawful ballot seizures and empower state AGs and voters to protect against illegal election interference from federal officials."
+    },
+    {
+     "date": "2026-10-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mysrt3p7qc2v",
+     "text": "As El Niño-powered storms increase rain, flooding, and mudslides over the next few months, it’s important that Californians be prepared. Visit lofgren.house.gov/elnino to learn how you should stay safe before, during, and after a storm. www.washingtonpost.com/weather/2026..."
+    },
+    {
+     "date": "2026-10-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3myvcmot34c2v",
+     "text": "🗳️ Election Day is just one week away! Democracy works best when we all participate, so please visit vote.gov to make a plan to vote on or before November 3rd."
+    },
+    {
+     "date": "2026-10-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3myxaldbkas2g",
+     "text": "(1/2) I’m deeply sad to hear about the passing of Dolores Huerta, a friend and legend in the farmworkers’ movement. Her work and her vision transformed our country, especially here in her home state of California."
+    },
+    {
+     "date": "2026-10-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mz4d7nt5tk2n",
+     "text": "💧GOOD NEWS: @cityofsanjose.bsky.social just received a $3.14 million EPA grant to help strengthen its stormwater infrastructure and stop pollutants from entering SF Bay. I voted for the EPA funding bill this year, and I’ll continue to support projects that keep our water and air clean."
+    },
+    {
+     "date": "2026-10-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mz4ohbfqjs2b",
+     "text": "🚨NEW from @thehill.com: Top Science Democrat probes cuts to research spending at National Science Foundation thehill.com/policy/energ..."
+    },
+    {
+     "date": "2026-10-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mz6vgqx5hc22",
+     "text": "It was a pleasure to visit Gavilan College in Gilroy this week to talk about their legislative priorities and to meet some wonderful folks in the nursing program! #CA18"
+    },
+    {
+     "date": "2026-11-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mzdqejl6ss2i",
+     "text": "🗳️ Election Day is tomorrow! If you encounter any issues at the polls, refer to these resources:"
+    },
+    {
+     "date": "2026-11-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/lofgren.house.gov/post/3mze4a2pxms2o",
+     "text": "💵GREAT NEWS: This year, I secured $54,830,000 for flood protection upgrades along the Pajaro River!\n\nI was proud to submit this as my largest community project request of the year and to celebrate today with leaders in Watsonville."
+    }
+   ]
   }
  ]
 }

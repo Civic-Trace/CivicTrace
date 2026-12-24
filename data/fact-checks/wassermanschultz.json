@@ -2,10 +2,10 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "wassermanschultz",
  "name": "Debbie Wasserman Schultz",
- "built": "2026-12-23",
+ "built": "2026-12-24",
  "claims": [
   {
-   "claim": "“Syria and Nicaragua are the only nations that didn’t sign the Paris Agreement. Nicaragua said it wasn’t tough enough.”",
+   "claim": "\"Syria and Nicaragua are the only nations that didn't sign the Paris Agreement. Nicaragua said it wasn't tough enough.\"",
    "claimant": "Debbie Wasserman Schultz",
    "date": "2017-06-01",
    "publisher": "PolitiFact",

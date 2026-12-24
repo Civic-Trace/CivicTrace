@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "hayes",
  "name": "Jahana Hayes",
- "built": "2026-11-30",
+ "built": "2026-12-24",
  "sites": [
   "https://jahanahayes.com/"
  ],
@@ -35,6 +35,8 @@
    "unread": [
     "the list of jahanahayes.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -140,8 +142,11 @@
     }
    ],
    "unread": [
-    "the list of jahanahayes.com's saved pages"
+    "the list of jahanahayes.com's saved pages",
+    "https://jahanahayes.com/issues/food-security"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -247,8 +252,13 @@
     }
    ],
    "unread": [
-    "the list of jahanahayes.com's saved pages"
+    "the list of jahanahayes.com's saved pages",
+    "https://jahanahayes.com/issues/veterans",
+    "https://jahanahayes.com/issues/education",
+    "https://jahanahayes.com/issues/protecting-the-right-to-choose"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -354,8 +364,13 @@
     }
    ],
    "unread": [
-    "the list of jahanahayes.com's saved pages"
+    "the list of jahanahayes.com's saved pages",
+    "https://jahanahayes.com/issues/connecticut-agriculture",
+    "https://jahanahayes.com/issues/historic-investments-in-infrastructure",
+    "https://jahanahayes.com/issues/protecting-the-right-to-choose"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -461,9 +476,321 @@
     }
    ],
    "unread": [
-    "the list of jahanahayes.com's saved pages"
+    "the list of jahanahayes.com's saved pages",
+    "https://jahanahayes.com/issues/economy",
+    "https://jahanahayes.com/issues/environment",
+    "https://jahanahayes.com/issues/covid-19-response"
    ],
-   "posts": []
+   "cap": 30,
+   "tries": 1,
+   "posts": [
+    {
+     "date": "2026-09-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mvbqbbzqf22o",
+     "text": "Wishing all those celebrating Rosh Hashanah a happy, healthy and sweet new year. May this season of renewal bring you peace, happiness and good health."
+    },
+    {
+     "date": "2026-09-12",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mvdspz5qyj2x",
+     "text": "Another week of great meetings with constituents and advocates across our state. This week we met with Livestock Methane Policy Coalition (LMPC), Breakthrough T1D, and Light Over Darkness. "
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mvkynsggdk27",
+     "text": "Today is National Voter Registration Day! Check your voter registration at myvote.ct.gov"
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mvl4eoqy4s23",
+     "text": "For over a year, the Trump administration has worked to dismantle the Department of Education, undermining workers and putting critical services at risk. This morning, I joined AFGE and colleagues to mark one year since the mass termination of agency staff."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mvlbcdanqk23",
+     "text": "During Hispanic Heritage Month we celebrate the traditions and achievements of Latino Americans and recognize the many ways they have shaped our nation"
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mvldryrtdc2x",
+     "text": "Unions are built upon the work of their membership. Republicans need to stop making workers the villains in their story and enact policies that allow unions to protect the basic rights of workers. youtu.be/O3hJQfuToYA"
+    },
+    {
+     "date": "2026-09-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mvnki2vurk2x",
+     "text": "WIC is a cost-effective investment in families that leads to healthier infants, more nutritious diets and better health care for children. My legislation, the WIC for Kids Act removes barriers to enrollment ensuring more mothers and children receive the support they need. https://bit.ly/4AfcxVB"
+    },
+    {
+     "date": "2026-09-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mvnqciy3rc2y",
+     "text": "The USDA LFPA & LFS programs were designed to create new & consistent markets for local farmers. Yet in 2025, the Trump Admin canceled both programs, disrupting supply chains and leaving farmers unable to meet the needs of people. These cuts have a direct impact on Americans.\nyoutu.be/seZNHnFh3Is"
+    },
+    {
+     "date": "2026-09-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mvnwgd3e2c2y",
+     "text": "I was presented with the AbilityOne Champion Award from CW Resources and The Kennedy Collective for my support of programs that provide employment and life opportunities for individuals with disabilities. I know that by providing accommodations and support these individuals can thrive."
+    },
+    {
+     "date": "2026-09-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mvpzdsro3r2z",
+     "text": "🚨💦 Great news for Waterbury, Danbury, New Britain & Thomaston. The House passed the Water Resources Development Act (WRDA). This is the first step in bringing federal resources to improve water infrastructure and prevent costly water main breaks back to the district!"
+    },
+    {
+     "date": "2026-09-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mvqdmji3bp2e",
+     "text": "Today is Citizenship Day, a day to honor the founding principles of our democracy and uplift all those who chose to make our country their home. When we welcome new citizens, we grow stronger.\n"
+    },
+    {
+     "date": "2026-09-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mvsijqdipc2y",
+     "text": " 🇲🇽Congratulations Abraham Perez on being named Waterbury Mexican Mayor for the Day. We were happy to join in celebrating you for your dedication to the local community."
+    },
+    {
+     "date": "2026-09-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mvuxtztji62q",
+     "text": "The Connecticut Department of Agriculture is now accepting applications for the CT Farm Recovery & Support Block Grant Program to help ag producers affected by eligible weather events in 2023 and 2024.\nTo learn more, visit: portal.ct.gov/FRS   "
+    },
+    {
+     "date": "2026-09-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mvycgafvv32q",
+     "text": "Wishing all those observing a meaningful Yom Kippur. May this be a time of reflection and renewal."
+    },
+    {
+     "date": "2026-09-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mw2gzucj5a2a",
+     "text": "On September 21st, we pause to remember World Alzheimer’s Day.  As a cosponsor of the Alzheimer’s Screening and Prevention (ASAP) Act, I will continue to work to reduce stigma and advocate for programs that support prevention, early detection, and treatment."
+    },
+    {
+     "date": "2026-09-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mw4t34vavc2p",
+     "text": "Another great week of meetings with constituents who were in Washington, D.C. We met with the American Cancer Society Cancer Action Network, National FFA, and Young Audiences Arts for Learning."
+    },
+    {
+     "date": "2026-09-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mw7jtj5pb22m",
+     "text": "It’s always a great day when I can spend time at a school. Today it was in New Britain for the groundbreaking of Smith Elementary School & Pre-K Center. Another boost to education & a much needed investment in our youngest learners. Thank you Mayor Sanchez, Gov Lamont & all who made this happen"
+    },
+    {
+     "date": "2026-09-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mwbmoj6nic2v",
+     "text": "Congratulations to Litchfield Volunteer Ambulance! In 2024 I submitted a CPF for funding to replace the 100 yr old ambulance HQ. That funding was secured & today we cut the ribbon on this new state of the art facility. Thank you for your work to keep communities in Litchfield & across the state safe"
+    },
+    {
+     "date": "2026-09-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mwgnhsqmu226",
+     "text": "We hosted Service Academy Information Sessions at Waterbury Public Schools to share with students the postsecondary educational opportunities the U.S. Service Academies offer.\n\nThe application deadline is 5:00pm on Thursday, October 15. Apply today: hayes.house.gov/military-aca..."
+    },
+    {
+     "date": "2026-09-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mwjgcjsgi226",
+     "text": "58 years ago, Anthony earned a Purple Heart for his service in the USMC but was missing the official certificate. We successfully obtained the missing record for Anthony. As the only Purple Heart Congressional Office in New England, my office stands ready to help all veterans."
+    },
+    {
+     "date": "2026-09-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mwof2djgc224",
+     "text": "Calling all #CT05 middle & high school students📱The deadline to apply for the 2026 Congressional App Challenge is Oct. 26. Put your STEM skills to work & create an original app, like our 2025 Winner, Rhea. Learn more here: hayes.house.gov/congressiona..."
+    },
+    {
+     "date": "2026-09-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mwr2vloowk2t",
+     "text": "Another round of informative meetings. This week we met with the Chef Ann Foundation, March Fourth, and CT Credit Unions. We covered strategies to bring scratch-cooked meals to schools (I have a bill for that!), ending the gun violence epidemic, and the value of community banking."
+    },
+    {
+     "date": "2026-10-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mwtahze7do2v",
+     "text": "Head Start prepares our most vulnerable children for success in school and beyond. Proposed changes by this Administration will cut enrollment and have a serious impact on families. Thank you to the advocates speaking with lawmakers and raising awareness."
+    },
+    {
+     "date": "2026-10-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mwtgx4qwfk2b",
+     "text": "Had a chance to talk to 2026 State Teachers of the year when they came to Washington DC. I welcomed Brian Betesh, Rogers Park Middle School in Danbury, and State Teachers of the Year from NY and NJ. These remarkable educators are on the Hill advocating for students, our schools, and our profession."
+    },
+    {
+     "date": "2026-10-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mwvqlmvwjd2z",
+     "text": "This Polish American Heritage Month, we celebrate the rich history, traditions, and contributions of Polish Americans who have helped strengthen communities in Connecticut and across our country."
+    },
+    {
+     "date": "2026-10-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mwy5o2t2gg2k",
+     "text": "Women across the country cannot fill their estrogen patch prescriptions as a result of a shortage. I joined the @demwomenscaucus in a letter to HHS Sec. Kennedy to get answers and ensure supply chain disruptions and pharmacy delays are addressed with the urgency it deserves."
+    },
+    {
+     "date": "2026-10-04",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mx2o4wq7nv2k",
+     "text": "Our DC Fall Interns had fun on a Capitol Hill scavenger hunt. A great way to explore the campus and prepare to give tours! To book your U.S. Capitol tour, visit: https://hayes.house.gov/services/tours-and-tickets/tour-request-form"
+    },
+    {
+     "date": "2026-10-05",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mx56m6k4fr23",
+     "text": "Need help with a federal agency? Stop by an October Casework on Your Corner event to meet with my team and open a case.\n📍10/6 Meriden\n📍10/14 Simsbury\n📍10/19 Danbury\n📍10/29 New Britain\nLearn more: https://hayes.house.gov/casework-on-your-corner-schedule-2025/d595c808-5841-4c6a-8cdd-5d1170cf2318 "
+    },
+    {
+     "date": "2026-10-05",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mx5l423itk2d",
+     "text": "My response to the videos circulating online of white supremacists rallying on Danbury:"
+    },
+    {
+     "date": "2026-10-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mx7jhn3t4q2z",
+     "text": "CT has the 2nd highest number of new cases of breast cancer in the U.S. Know your risk by talking to your doctor about your family history and schedule your annual screening. Early detection can save a life."
+    },
+    {
+     "date": "2026-10-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mxacw3fxcs22",
+     "text": "1 in 8 women will develop breast cancer in their lifetime which is why early screening & treatment should be accessible to all. Great to meet w/ UConn Health, Comp Scanlon, CT DPH Commr Juthani & state officials to raise awareness, promote early detection & educate on risk factors & patient support."
+    },
+    {
+     "date": "2026-10-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mxepz6px7225",
+     "text": "We met with the National Association of Long Term Hospitals and the National Alliance for Care at Home. Our conversations focused on how lawmakers can improve Medicare and Medicaid, and support seniors."
+    },
+    {
+     "date": "2026-10-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mxhahwc7sb2p",
+     "text": "Service Academy Nomination applications are still open. The deadline to submit is 5:00pm on Thursday, October 15. To learn more about the nomination process and requirements, please visit https://hayes.house.gov/military-academy-nominations\n"
+    },
+    {
+     "date": "2026-10-10",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mxk3cphytl2k",
+     "text": "October is National Domestic Violence Awareness Month. We must work together to support survivors and raise awareness.For more information on how to seek help, call the U.S National Domestic Violence Hotline: 1-800-799-SAFE (7233)."
+    },
+    {
+     "date": "2026-10-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mxw7wdwptf2o",
+     "text": "One incident of sexual violence is one too many. I am committed to protecting students, supporting survivors, and ensuring college campuses are safe learning environments for all. That is why I have introduced the Title IX Take Responsibility Act alongside Rep. Dingell. More: https://bit.ly/3TXIZLO"
+    },
+    {
+     "date": "2026-10-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mxwkiudsw22q",
+     "text": "In 2022 I secured $445,000 in Community Project Funding for Southbury to address safety concerns with pedestrian walkways. Together, with FS O’Neil, neighbors, and friends we officially cut the ribbon on the new improved sidewalks that will connect residents to the Southbury Public Library."
+    },
+    {
+     "date": "2026-10-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mxytsdsyyw22",
+     "text": "📩Subscribers saw it first. Sign up for the Weekly Wrap ➡️https://bit.ly/40qOyn4\n\nHighlights:\n\n1️⃣ Breast Cancer Awareness Month Roundtable\n\n2️⃣ Talcott Mountain Science Center Grant Award\n\n3️⃣ Clean School Bus Reauthorization Act\n\n4️⃣ Title IX Take Responsibility Act\n\n5️⃣Update on Danbury"
+    },
+    {
+     "date": "2026-10-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mxz5rywgfs2p",
+     "text": "From Waterbury ➡️ DC, we've had productive meetings covering job training, access to healthy food, special education, gun safety, arts & humanities, occupational therapy supports, protecting animals, teacher professional development & more. Thank you for sharing your priorities and valuable insights."
+    },
+    {
+     "date": "2026-10-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3my3e6wpdvu22",
+     "text": "As Connecticut resident brace for cooler temperatures, I joined over 70 of my colleagues in urging the House Appropriations Committee to provide an additional $3 billion for the Low-Income Home Energy Assistance Program. https://bit.ly/4jpgC3B"
+    },
+    {
+     "date": "2026-10-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3my5uo6dtqy2e",
+     "text": "📱The 2026 Congressional App Challenge is still open for all #CT05 middle & high school students. Put your STEM skills to work & create an original app for a chance to be featured at the Capitol. Compete as an individual or as a team of up to 4. Learn more here: https://bit.ly/3tR7sF9"
+    },
+    {
+     "date": "2026-10-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3myaf52gzkg2m",
+     "text": "October is Italian American Heritage Month, a time to celebrate the cultural contributions Italian Americans have made to Connecticut and the country."
+    },
+    {
+     "date": "2026-10-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3myaxmy7fus27",
+     "text": "In-person early voting starts today. Make your voting plan and get ready to vote. Check your registration or find your early voting polling location by visiting MyVote.CT.gov"
+    },
+    {
+     "date": "2026-10-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3myd3lsqasc2w",
+     "text": "Congratulations Julia Pimentel, our Cape Verdean Mayor for the Day. Thank you for your decades long leadership in celebrating and honoring your cultural roots with our community."
+    },
+    {
+     "date": "2026-10-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3myimljeysx2p",
+     "text": "CTDOT will receive $15M in emergency relief funding from the Federal Highway Admin to reimburse the state for road & bridge repairs following the Aug '24 storm. I helped lead the effort to secure a national emergency declaration that unlocked federal funds for immediate response and recovery."
+    },
+    {
+     "date": "2026-10-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mykhtmbbw62z",
+     "text": "📩 You’ve got mail. Welcome to your Weekly Wrap! \nSubscribe to my newsletter to receive weekly updates today. https://bit.ly/40qOyn4"
+    },
+    {
+     "date": "2026-10-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3myl24rilmk26",
+     "text": "CT Teacher of the Year honor roll just got bigger\n📚🍎 Congratulations, Christopher Wisniewski, on being named the 2027 CT Teacher of the Year. As a biology teacher at Berlin High School he builds opportunities for innovation and expanded early college experiences."
+    },
+    {
+     "date": "2026-10-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mymxhiijtu2v",
+     "text": "Pleased to have received a score of 100 on the @HRC/@HumanRightsCampaign Congressional Scorecard. Alongside colleagues on the Congressional Equality Caucus, we are working to advance inclusive policies. "
+    },
+    {
+     "date": "2026-10-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3myphwcfqaf2y",
+     "text": "📶 E-rate makes internet and telecommunications more affordable for school and libraries – helping communities access critical services. Unfortunately, the Administration is seeking to cut program funding. We met with CEA and NEA to discuss how Congress can shield against attacks to these programs."
+    },
+    {
+     "date": "2026-10-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3myryfknu3u2y",
+     "text": "The SBA is accepting applications for low-interest disaster loans for businesses, private nonprofits, homeowners, & renters affected by the 9/13/26 severe storms & flash flooding. "
+    },
+    {
+     "date": "2026-10-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3myuiuec75g23",
+     "text": "Since 2019, I have advocated for clean school bus funding, securing over $5 billion for the program in the IIJA, which has supported New Britain, Meriden, Torrington, and Waterbury. My bill, the Clean School Bus Reauthorization Act builds on these efforts. https://bit.ly/3WGDXUY"
+    },
+    {
+     "date": "2026-11-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjahanahayes.bsky.social/post/3mzg3pphakx2y",
+     "text": "Today is Election Day🗳️\n\nPolls in Connecticut are open until 8 PM.\n\nMake your voting plan by visiting: https://portal.ct.gov/sots/election-services/voter-information/where-and-how-do-i-vote"
+    }
+   ]
   }
  ]
 }

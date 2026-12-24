@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "cruz",
  "name": "Ted Cruz",
- "built": "2026-12-23",
+ "built": "2026-12-24",
  "claims": [
   {
    "claim": "Democrats are “dishonestly sending around a video from 2017” claiming it was an Oct. 18 ‘No Kings’ rally in Boston.",
@@ -197,14 +197,6 @@
    "url": "https://politifact.com/factchecks/2018/aug/06/ted-cruz/ted-cruz-says-beto-orourke-open-abolishing-ice/"
   },
   {
-   "claim": "Says Beto O’Rourke is \"the only candidate to the U.S. Senate to call for\" impeaching President Donald Trump.",
-   "claimant": "Ted Cruz",
-   "date": "2018-07-25",
-   "publisher": "PolitiFact",
-   "rating": "False",
-   "url": "https://politifact.com/factchecks/2018/jul/25/ted-cruz/beto-orourke-only-senate-candidate-call-donald-tru/"
-  },
-  {
    "claim": "“There’s actually a court order that prevents keeping the kids with the parents when you put the parents in jail.”",
    "claimant": "Ted Cruz",
    "date": "2018-06-18",
@@ -301,7 +293,7 @@
    "url": "https://politifact.com/factchecks/2017/oct/04/ted-cruz/ted-cruz-asked-if-hes-interacting-texans-says-hes/"
   },
   {
-   "claim": "\"Two-thirds of the (Hurricane Sandy relief) bill had nothing to do with Sandy.\"",
+   "claim": "“Two-thirds of the (Hurricane Sandy relief) bill had nothing to do with Sandy.”",
    "claimant": "Ted Cruz",
    "date": "2017-08-30",
    "publisher": "PolitiFact",
@@ -346,15 +338,23 @@
    "date": "2016-07-21",
    "publisher": "PolitiFact",
    "rating": "Mostly False",
-   "url": "https://politifact.com/article/2016/jul/20/fact-checking-pence-cruz-third-night-republican-na/"
+   "url": "https://politifact.com/factchecks/2015/mar/13/ted-cruz/ted-cruz-says-iran-annually-has-death-america-holi/"
   },
   {
-   "claim": "\"Here, we have Thanksgiving, we have Christmas, we have the 4th of July. Every year in Iran, they celebrate Death to America day.\"",
+   "claim": "Says President Barack Obama \"will not utter the words ‘radical Islamic terrorism’ and as matter of policy, nobody in the administration will say the words ‘radical Islamic terrorism.’\"",
    "claimant": "Ted Cruz",
-   "date": "2016-07-21",
+   "date": "2016-06-13",
    "publisher": "PolitiFact",
-   "rating": "Mostly False",
-   "url": "https://politifact.com/factchecks/2015/mar/13/ted-cruz/ted-cruz-says-iran-annually-has-death-america-holi/"
+   "rating": "True",
+   "url": "https://politifact.com/article/2015/dec/11/war-words-fight-over-radical-islamic-terrorism/"
+  },
+  {
+   "claim": "Says President Barack Obama \"will not utter the words ‘radical Islamic terrorism’ and as matter of policy, nobody in the administration will say the words ‘radical Islamic terrorism.’\"",
+   "claimant": "Ted Cruz",
+   "date": "2016-06-13",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/article/2016/aug/15/donald-trumps-speech-about-fighting-radical-islami/"
   },
   {
    "claim": "Says Donald Trump \"brings in hundreds of foreign workers to replace Americans.\"",
@@ -363,6 +363,14 @@
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2016/may/06/ted-cruz/donald-trump-attacked-bringing-hundreds-foreign-wo/"
+  },
+  {
+   "claim": "Says Donald Trump thinks \"a grown man pretending to be a woman (should) be allowed to use the women's restroom.\"",
+   "claimant": "Ted Cruz",
+   "date": "2016-04-25",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2016/apr/25/ted-cruz/cruz-attack-ad-trump-distorts-transgender-bathroom/"
   },
   {
    "claim": "\"Poll after poll after poll shows me beating Hillary.\"",

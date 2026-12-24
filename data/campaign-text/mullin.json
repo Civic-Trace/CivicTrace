@@ -2,16 +2,43 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "mullin",
  "name": "Kevin Mullin",
- "built": "2026-11-30",
+ "built": "2026-12-24",
  "sites": [
   "https://www.kevinmullinforcongress.com/"
  ],
  "years": [
+  2016,
+  2018,
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.kevinmullinforcongress.com/",
+   "saved": false,
+   "pages": [],
+   "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.kevinmullinforcongress.com/",
+   "saved": false,
+   "pages": [],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.kevinmullinforcongress.com/",
+   "saved": false,
+   "pages": [],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",
@@ -147,7 +174,322 @@
      "text": "## We want to Hear from you !\nWe want to hear from you about the issues that are most important to you, your family, and your neighborhood.\nPlease fill out this survey from my campaign so we can continue to run an issues-based campaign that is by and for the people, and not the Washington insiders.\nChoose your most pressing issues: * Required\n## FILL OUT OUR SURVEY!\nKevin and Jessica with the twins, Liam and Landon\nCongresswoman Jackie Speier endorsing Kevin for Congress"
     }
    ],
-   "posts": []
+   "cap": 30,
+   "tries": 1,
+   "posts": [
+    {
+     "date": "2026-09-12",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mvdeorbuzk2a",
+     "text": "ICYMI: I recently hosted an in-person town hall where I engaged directly with my constituents and discussed my top priorities when the Democrats regain the gavels this November among other issues."
+    },
+    {
+     "date": "2026-09-13",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mvfxqzgyak2a",
+     "text": "Ever wondered what it's like to intern in our District Office? From helping constituents with casework to supporting the Congressman at events across San Mateo County, our interns get a firsthand look at what it takes to serve our community."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mvks3mohds2i",
+     "text": "Hispanic Heritage Month is an opportunity to celebrate the traditions and achievements of Hispanic Americans and recognize the many ways they have shaped our nation. This month and always, we celebrate the diversity and contributions that make our communities stronger."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mvl52l75zs26",
+     "text": "I'm glad the Supreme Court has blocked Trump’s attempt to restrict voting by mail months before midterms as a reminder that the American people decide our elections—not Donald Trump. www.cnn.com/2026/09/14/p..."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mvlmsehykk2c",
+     "text": "There’s a lot on the line this upcoming election: Are you ready to vote? If you're a CA resident, make sure to check out registertovote.ca.gov to be engaged🗳️"
+    },
+    {
+     "date": "2026-09-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mvq7omdnus23",
+     "text": "We should be in DC lowering costs for American families and putting safeguards on AI—not getting sent home because Speaker Johnson doesn’t want a vote on them."
+    },
+    {
+     "date": "2026-09-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mvqj4hebss2q",
+     "text": "Happy Constitution and Citizenship Day! Today, we celebrate those born in America and those who choose to become American. It was inspiring to celebrate San Mateo adult school graduates a few months ago and witness their journeys toward citizenship and a new future here.🇺🇸"
+    },
+    {
+     "date": "2026-09-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mvt2txn45c2u",
+     "text": "Just two weeks after more than 40 parents and family members came to DC to demand action against nitrous oxide abuse, my bipartisan Nitrous Oxide Safety Act passed committee.\n\nThis is what advocacy can accomplish. I’ll keep pushing until this dangerous product is off our shelves."
+    },
+    {
+     "date": "2026-09-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mvyhwfyd2c2d",
+     "text": "All lethal guns should be treated like guns. That's why I introduced Garrett's Law, in honor of my constituent, to ensure lethal airguns are properly regulated."
+    },
+    {
+     "date": "2026-09-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mvyhyoq6b22d",
+     "text": "Wishing everyone in CA-15 and across the country a meaninful Yom Kippur. May this sacred day of reflection and renewal bring peace and meaning to you and your loved ones."
+    },
+    {
+     "date": "2026-09-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mw54fao7bc2q",
+     "text": "Our spring DC internship applications are now open! 🌸🏛Whether you're passionate about public policy, communications, or community outreach, apply to Team Mullin today for hands-on experience in the House of Representatives. \nkevinmullin.house.gov/services/int..."
+    },
+    {
+     "date": "2026-09-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mwejysdcrc2p",
+     "text": "If a weapon is powerful enough to kill, it should be subject to the same common-sense safety standards as any other gun. Read more about my bill at kevinmullin.house.gov/2026/09/25/p..."
+    },
+    {
+     "date": "2026-09-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mwekwcb2qs2s",
+     "text": "These kinds of records that have such historical value need to be preserved in their current state. Read more about my work to protect the San Bruno National Archives at kevinmullin.house.gov/2026/09/24/l..."
+    },
+    {
+     "date": "2026-09-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mweys42rac26",
+     "text": "When political groups hide who is funding their ads, it makes it harder for voters to know who’s behind the messages they’re seeing. We need more transparency in America's elections - that’s why I introduced the Sunlight on SuperPACs Act. \n\nRead more at kevinmullin.house.gov/2026/09/24/m..."
+    },
+    {
+     "date": "2026-09-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mwgltqe52s2j",
+     "text": "Happy National Public Lands Day!🌎🌳🥾I hope everyone takes the opportunity to get outside and explore the incredible public lands in our communities and across the country."
+    },
+    {
+     "date": "2026-09-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mwlyqloye22t",
+     "text": "I'm honored to be named a 2026 Defender for Children by @campaign4kids.bsky.social which works to put children at the center of our country's legislative priorities. As a father of two young boys, I know firsthand that when we invest in our children, we’re investing in the future of our country."
+    },
+    {
+     "date": "2026-09-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mwogtrfrfs2x",
+     "text": "Back in the district, it was great to attend the San Mateo County Economic Development Association roundtable where we heard from local business and nonprofits about the affordability challenges they're facing and how the federal government can support them and keep our local economies moving."
+    },
+    {
+     "date": "2026-09-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mwolgag3hc2m",
+     "text": "Calling all CA-15 middle & high school students📱The Congressional App Challenge is upon us! We're accepting submissions now until October 26, 2026. To learn about the rules & important deadlines visit www.congressionalappchallenge.us"
+    },
+    {
+     "date": "2026-09-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mwoqphh7kc2j",
+     "text": "Happy 50th Anniversary to @samtrans.com!! You have kept San Mateo County connected and moving forward for 5 decades. Grateful to have been included in your celebration of this incredible milestone and thank you for serving our communities every day! 🚍"
+    },
+    {
+     "date": "2026-09-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mwos5sy5dk2o",
+     "text": "While Americans pay more for gas, health care and food under Republican leadership, Trump decides to spend $20 Million of your taxpayer dollars on campaign-style ads glorifying himself. It's sick and desperate.  apnews.com/article/trum..."
+    },
+    {
+     "date": "2026-09-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mwr5leirec2o",
+     "text": "On my recent district exchange with Rep. Obernolte, we visited @playstation.com headquarters in San Mateo where we toured their recording studio and met with employees to learn more about the creative work right here in my district."
+    },
+    {
+     "date": "2026-10-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mwu4jbzbyc23",
+     "text": "The big ugly price of Trump's Big Ugly Bill continues - starting today, additional cuts to food assistance programs that American families rely on go into effect.\n\nwww.npr.org/2026/10/01/n..."
+    },
+    {
+     "date": "2026-10-05",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mx5lk7amxs2y",
+     "text": "FINALLY. Ho Yin Mo is a public servant & constituent who should never have been detained. I’m relieved he’s been released so he can return to helping our community.\nTrump's ICE needs to be reined in & stop ignoring long-established, legal immigration processes.\nwww.sfchronicle.com/bayarea/arti..."
+    },
+    {
+     "date": "2026-10-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mx7yxugtzs2z",
+     "text": "13 million Americans are not “a small price to pay” – absolutely disgusting and unacceptable for President Trump to even joke about such a thing as he continues his war.\n\nThis is a disgusting insult to the nation’s highest office - Republicans & Democrats alike should condemn such callous comments."
+    },
+    {
+     "date": "2026-10-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mxd3x4mgyc2k",
+     "text": "NARA wants to close national archives in San Bruno & Chicago - dismissing sincere concerns from lawmakers and the public about losing direct access to our history.\n\nRead more at: kevinmullin.house.gov/2026/10/07/n..."
+    },
+    {
+     "date": "2026-10-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mxfi2v55g22a",
+     "text": "Our democracy is strongest when it works for everyone. I’m proud to have earned an A from Defend The Vote Action Fund for my record of protecting voting rights, fighting corruption, and standing up for the voice of the people."
+    },
+    {
+     "date": "2026-10-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mxfnohbnbc2u",
+     "text": "💻Calling all middle and high school students interested in coding! Participate in the 2026 Congressional App Challenge for a chance to have your app displayed in the U.S. Capitol. \n\nApply by Oct. 26 at: CongressionalAppChallenge.US"
+    },
+    {
+     "date": "2026-10-12",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mxpjtkt2mk24",
+     "text": "Indigenous Peoples' Day is a chance to honor the histories, cultures, and traditions of Indigenous Peoples. Today and everyday, we remember how Tribal Nations and Indigenous communities have been impacted by American history and yet continue to persevere."
+    },
+    {
+     "date": "2026-10-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mxsi7gkyi22f",
+     "text": "Local history belongs in the communities it represents. I'm fighting NARA's attempt to relocate archives and records that are so important to families here in the Bay Area. Thank you @nbcbayarea.com for highlighting the community's interests! kevinmullin.house.gov/2026/10/07/n..."
+    },
+    {
+     "date": "2026-10-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mxuijtq5xk2p",
+     "text": "Very glad California Attorney General @agrobbonta.oag.ca.gov is suing to stop NARA’s closure of the National Archives in San Bruno. It's crucial for state agencies, university researchers & tribes to have access to these records. Read about my federal bill: kevinmullin.house.gov/2026/10/14/r..."
+    },
+    {
+     "date": "2026-10-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mxxdhxmkcs2k",
+     "text": "🗳️ Are you worried threats to voting rights? 🗓️ Mark your calendars and join me 🔜 Tuesday Oct. 20 at 6pm PT for a virtual town hall with CA's Attorney General @agrobbonta.oag.ca.gov Rob Bonta, & California Voter Foundation President Kim Alexander. \n\n💻 Visit kevinmullin.house.gov for more info."
+    },
+    {
+     "date": "2026-10-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mxzepinj722l",
+     "text": "It's almost time to vote here in California! The last day to register to vote online is Monday, October 19. Head to registertovote.ca.gov to get ready for Election Day and make sure your voice is heard!"
+    },
+    {
+     "date": "2026-10-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mxzihawd7227",
+     "text": "Nutritious food is essential to a healthy life, yet 48 million Americans face food insecurity. This World Food Day, I’m working alongside my Democratic colleagues to protect food assistance programs, restore funding, and ensure more Americans have access to the food they need.🍎🍽️"
+    },
+    {
+     "date": "2026-10-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3myaj5jjwhc2q",
+     "text": "Are you concerned about threats facing our voting rights? 🗳️ Join me, CA's Attorney General Rob Bonta, and CA Voter Foundation President Kim Alexander tomorrow for a virtual town hall where we will hear directly from you and discuss how we can ensure every voice is heard this upcoming election."
+    },
+    {
+     "date": "2026-10-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3myasau3mfk2k",
+     "text": "Californians, today is your last day to register to vote online! 💻🌴🗳️\nRegister on the California Secretary of State's website: registertovote.ca.gov"
+    },
+    {
+     "date": "2026-10-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3myd4ydcaqs2y",
+     "text": "Heads up! The deadline to apply to the Congressional App Challenge is one week away!📱\n\nIf you're a middle or high schooler in CA-15 interested in coding, you can submit your app by October 26 for a chance to win national recognition!"
+    },
+    {
+     "date": "2026-10-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mydmgvx6vc2w",
+     "text": "My district office recently received a suspicious envelope containing white powder, similar to what was sent to other Congressional offices across the U.S. Political violence and intimidation have no place in our country."
+    },
+    {
+     "date": "2026-10-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mydmmzcqp22g",
+     "text": "Recently, my district office received a suspicious envelope containing white powder, similar to what was sent to other Congressional offices across the country. \n\nPolitical violence and intimidation have no place in our country, regardless of party, and especially during an election year."
+    },
+    {
+     "date": "2026-10-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3myiqm3lad22w",
+     "text": "More from yesterday’s oversight visit to CBP's detention facility at SFO with @rephuffman.bsky.social, @lofgren.house.gov Rep. Aisha Wahab. Read more at kevinmullin.house.gov/2026/10/22/b...."
+    },
+    {
+     "date": "2026-10-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mykgld7yc22b",
+     "text": "The cost of living has skyrocketed thanks to Trump.\n\nAfter promising to lower prices, Trump has only focused on rewarding himself and his backers -- and Americans are footing the bill."
+    },
+    {
+     "date": "2026-10-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3myld3jlwoc2f",
+     "text": "Trump weaponized the DOJ & this is another blatant attempt by a bitter election denier to interfere in our elections. CA has PROVEN our elections are secure & fraud is virtually non-existent. Outrageous 48hr demands days before the election are a political stunt.\n\nwww.sfchronicle.com/politics/art..."
+    },
+    {
+     "date": "2026-10-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mys5767wuc2e",
+     "text": "I have consistently voted to stand up against attacks on our LGBTQ+ community, and am proud to have received a 100% score on the @hrc.org Congressional Scorecard. 🏳️‍🌈\n\nEveryone deserves to live authentically, without fear of discrimination."
+    },
+    {
+     "date": "2026-10-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mysmkg2ges2j",
+     "text": "At my recent virtual town hall, we talked with @agrobbonta.oag.ca.gov about protecting voting rights and defending against Trump's attacks on our elections."
+    },
+    {
+     "date": "2026-10-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3myxcxaqfqc2x",
+     "text": "Today, we mourn the loss of American labor movement leader Dolores Huerta, the co-founder of United Farm Workers who fearlessly stood with working people everywhere. www.sfchronicle.com/california/a..."
+    },
+    {
+     "date": "2026-10-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3myy46czc522k",
+     "text": "Trump lost in court and his unprecedented and unlawful attacks on Americans’ voting rights are shameful. \n\nCalifornia’s elections are safe and secure - the biggest threat we face is from this corrupt president who is desperate to hold onto power he doesn’t deserve."
+    },
+    {
+     "date": "2026-10-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mz264zn7nc2a",
+     "text": "ICYMI: I recently hosted a virtual town hall where I engaged directly with you on elections protections in advance of midterms. Hear from Kim Alexander from California Voter Foundation on best voting practices to make sure your ballots get counted!"
+    },
+    {
+     "date": "2026-10-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mz4bkcoeqk2h",
+     "text": "Election Day is four days away, and it's important that you know your rights at the polls to make sure you can cast your vote safely."
+    },
+    {
+     "date": "2026-11-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mz7opl7xnk2y",
+     "text": "Happy Halloween from Team Mullin! 🏈🎃"
+    },
+    {
+     "date": "2026-11-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mzbi4xdkfk2i",
+     "text": "🏆🏀 Talk about making the Bay Area proud! Congrats to the Golden State Valkyries for earning their first @wnba.com championship title after an incredibly inspiring season 👏"
+    },
+    {
+     "date": "2026-11-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mzed5rszkk2u",
+     "text": "Want to fight back against the misinformation coming out of the Trump Administration? Return your ballot at a drop box or a vote center by #ElectionDay! California's elections are safe and secure and your vote is your voice 🗳️"
+    },
+    {
+     "date": "2026-11-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mzekf7mvfs2u",
+     "text": "The Supreme Court rightfully and swiftly rejected Trump’s desperate, sloppy, last-minute attempt to interfere in California’s elections. \nNumerous judges have also ruled against him, with a federal even saying Trump likely violated the U.S. Constitution. \napnews.com/article/midt..."
+    },
+    {
+     "date": "2026-11-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/kevinmullin.house.gov/post/3mzgpf5pipc2q",
+     "text": "Happy Election Day!!🇺🇸 Make sure your voice is heard by casting your ballot TODAY until 8pm PT in California🗳️💙"
+    }
+   ]
   }
  ]
 }

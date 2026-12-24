@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "waters",
  "name": "Maxine Waters",
- "built": "2026-12-23",
+ "built": "2026-12-24",
  "claims": [
   {
    "claim": "“I have not called for impeachment” of President Donald Trump.",
@@ -15,7 +15,7 @@
   {
    "claim": "Claimed allegations of “sex actions” made against President Donald Trump in a dossier on alleged ties between Trump and Russia are “absolutely true.”",
    "claimant": "Maxine Waters",
-   "date": "2017-03-10",
+   "date": "2017-03-09",
    "publisher": "FactCheck.org",
    "rating": "Unsupported",
    "url": "https://www.factcheck.org/2017/03/maxine-waters-on-alleged-sex-actions/"

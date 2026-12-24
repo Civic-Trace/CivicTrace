@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "barrasso",
  "name": "John Barrasso",
- "built": "2026-11-29",
+ "built": "2026-12-24",
  "sites": [
   "https://www.barrassoforwyoming.com/"
  ],
@@ -134,6 +134,18 @@
      "text": "Biden’s energy policies do nothing to increase supply as gas prices break records\nThis weekend America will observe Memorial Day. People across the country will visit cemeteries and pay their respects to those who gave the last full measure of devotion for our freedom. ​For much of our history Memorial Day has also been a time to get together with friends and family. Yet this year, many Americans will be … Continue reading Biden’s energy policies do nothing to increase supply as gas prices break records\n## HTML Embed\nCopy and paste this URL into your WordPress site to embed\nCopy and paste this code into your site to embed"
     }
    ],
+   "unread": [
+    "https://barrassoforwyoming.com/gop-senators-bash-bidens-immigration-policies-after-trip-to-border-increased-threat-for-terrorist-attack/embed",
+    "https://barrassoforwyoming.com/issue-2nd-amendment/embed",
+    "https://barrassoforwyoming.com/issue-crime/embed",
+    "https://barrassoforwyoming.com/issue-energy/embed",
+    "https://barrassoforwyoming.com/issue-healthcare/embed",
+    "https://barrassoforwyoming.com/issue-infrastructure/embed",
+    "https://barrassoforwyoming.com/issue-military/embed",
+    "https://barrassoforwyoming.com/senator-barrasso-on-fox-business-with-larry-kudlow-bidens-fossil-fuel-plan/embed"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -224,6 +236,8 @@
      "text": "## Senator Barrasso on Fox Business with Larry Kudlow: “Biden’s Fossil Fuel Plan”\nYou can help change Washington\nDon’t miss a thing\nSenator Barrasso on Fox Business with Larry Kudlow: \"Biden's Fossil Fuel Plan\" - Barrasso for Wyoming"
     }
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   }
  ]

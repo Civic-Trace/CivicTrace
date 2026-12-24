@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "bera",
  "name": "Ami Bera",
- "built": "2026-11-30",
+ "built": "2026-12-24",
  "sites": [
   "https://www.beraforcongress.com/"
  ],
@@ -50,6 +50,8 @@
    "unread": [
     "the list of beraforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -84,6 +86,8 @@
    "unread": [
     "the list of beraforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -170,6 +174,8 @@
    "unread": [
     "the list of beraforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -249,6 +255,8 @@
    "unread": [
     "the list of beraforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -328,6 +336,8 @@
    "unread": [
     "the list of beraforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -421,7 +431,364 @@
    "unread": [
     "the list of beraforcongress.com's saved pages"
    ],
-   "posts": []
+   "cap": 30,
+   "tries": 1,
+   "posts": [
+    {
+     "date": "2026-08-04",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3msbyatgqrc2x",
+     "text": "A growing number of Americans are now seeking care in emergency rooms because they could no longer afford to pay their health insurance premiums.\nwww.nytimes.com/2026/07/30/b..."
+    },
+    {
+     "date": "2026-08-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3msgp4pbw3k2g",
+     "text": "I was proud to recognize Good Eats Deli in Fair Oaks as my office’s July Small Business of the Month!\n\nAfter losing their longtime San Francisco café during the pandemic, owners Ramzi and Siham Khoury moved to Fair Oaks and rebuilt Good Eats Deli from the ground up alongside their children."
+    },
+    {
+     "date": "2026-08-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3msh23hecac2i",
+     "text": "Today is the 61st anniversary of the Voting Rights Act.\n\nThis landmark law prohibited racial discrimination in voting & helped secure equal access to the ballot."
+    },
+    {
+     "date": "2026-08-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3msrczdu73s2q",
+     "text": "We have already seen the consequences of RFK Jr.’s anti-vaccine rhetoric. \n\nVaccination rates are falling. \n\nMeasles cases are surging. \n\nDiseases we once brought under control are at risk of becoming a threat again."
+    },
+    {
+     "date": "2026-08-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mstrs2hylc2q",
+     "text": "Manufacturing a “national security emergency” to seize control of our elections would be a dangerous abuse of power.\n\nWe must take Trump at his word and be prepared to fight back."
+    },
+    {
+     "date": "2026-08-12",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3msvl3qdcnk2e",
+     "text": "When I talk to families across the Sacramento region, I hear from too many folks who are working hard but still can’t afford to buy a home.\n\nThat’s why I am proud to support the 21st Century ROAD to Housing Act."
+    },
+    {
+     "date": "2026-08-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mt3bbsljms2u",
+     "text": "Social Security is a promise. It’s a promise that after a lifetime of hard work, seniors can retire with security, dignity, and peace of mind.\n\nIn Congress, I will continue fighting to protect and strengthen Social Security to keep that promise alive for the next 91 years and beyond."
+    },
+    {
+     "date": "2026-08-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mtd6caldak2i",
+     "text": "South Korea has stood with the United States for over 70 years and is one of our most capable military allies.\n\nCutting joint exercises undercuts deterrence and undermines confidence in America’s commitments."
+    },
+    {
+     "date": "2026-08-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mteyuw4r6s26",
+     "text": "Secretary Rubio told me directly in June that America’s security posture on the Korean Peninsula \"remains the same.\" \n\nNow Trump says he is \"substantially reducing\" joint military exercises with South Korea because of his personal relationship with Kim Jong Un.\n\nWhat changed?"
+    },
+    {
+     "date": "2026-08-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mttst6lpfc25",
+     "text": "Sacramento County families are paying the price for President Trump’s war with Iran.\n\nSince the start of the war, Sacramento County households have spent an average of $373 more on gas."
+    },
+    {
+     "date": "2026-08-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mtzprs6j522n",
+     "text": "Happy National Dog Day!\n\nA few months ago, I met this adorable rescue pup at the ASPCA’s “Paws for Luck” adoption event hosted on Capitol Hill.\n\nI’m grateful for the shelters and rescue organizations that give animals safety, care, and a second chance at finding a loving home. 🐾🐶"
+    },
+    {
+     "date": "2026-08-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mu3n365gvc2i",
+     "text": "President Trump is plunging our country into a petty and reckless trade war with one of our closest allies while families are struggling to put food on the table, keep the lights on, and afford a roof over their heads.  \n\nAmericans deserve better than this."
+    },
+    {
+     "date": "2026-08-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mu6arkntik2m",
+     "text": "Trump said his war with Iran would last for a few weeks. It has now been six months and there’s no end in sight. \n\nThis war has been a strategic and costly failure for our nation."
+    },
+    {
+     "date": "2026-08-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mu6mwovn5k26",
+     "text": "This goes against the values we stand for as Americans.\n\nCelebrating the deportation of Haitians who came to the United States through a lawful humanitarian program to a country gripped by gang violence, mass displacement, and the collapse of essential services is a moral stain on our nation."
+    },
+    {
+     "date": "2026-08-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mucyiyq6bk23",
+     "text": "Join me this Wednesday at 6:00 PM PT for my next telephone town hall! \n\nI’ll be providing an update on my recent work in Congress and answering your questions about the issues that matter most to you.\n\nRegister ➡ bera.house.gov/townhall"
+    },
+    {
+     "date": "2026-09-04",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mupsdbjrqs2s",
+     "text": "Thank you to the 4,000+ of you who joined me on Wednesday night for my latest telephone town hall.\n\nI know many in our community are struggling right now and are concerned about the future of our nation.\n\nI hear you, and I remain committed to doing everything I can to fight for you in Washington."
+    },
+    {
+     "date": "2026-09-05",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3muqbwc4lqc27",
+     "text": "Today is National Food Bank Day.\n\nWith the high cost of groceries continuing to squeeze family budgets, food banks and their partners across Sacramento County continue to step up and help families in need put food on the table."
+    },
+    {
+     "date": "2026-09-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3muxil2xkzs2w",
+     "text": "Happy Labor Day!\n\nThank you to the hardworking men and women across the Sacramento region who strengthen our communities and help keep our nation moving.\n\nI hope you’re enjoying a restful and well-deserved holiday!"
+    },
+    {
+     "date": "2026-09-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mvas7iap622o",
+     "text": "Twenty-five years ago, our nation was forever changed by the terrorist attacks of September 11, 2001."
+    },
+    {
+     "date": "2026-09-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mvbcx62mzs2w",
+     "text": "My District Chief of Staff Matt Ceccato joined Sacramento County elected officials, first responders, veterans, and community members at Cal Expo’s September 11 Memorial Plaza to mark the 25th anniversary of the September 11 terrorist attacks."
+    },
+    {
+     "date": "2026-09-12",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mvbydlflnc2n",
+     "text": "Wishing a sweet and joyous Rosh Hashanah to all celebrating in the Sacramento region and around the world.\n\nMay 5787 bring you joy, health, and the opportunity for growth and renewal.\n\nL'Shanah Tovah. 🍎 🍯"
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mvjhbcjuhs2b",
+     "text": "The Trump administration’s latest effort to sow chaos in our elections by imposing unworkable, last-minute restrictions on mail-in voting was just blocked by the Supreme Court.\n\nMillions of eligible Californians cast their ballots by mail to make their voices heard in our democracy."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mvkw7dm4ck2m",
+     "text": "It’s National Voter Registration Day!\n\nYour vote is your voice. \n\nTake a minute today to check your voter registration, update your information if you’ve moved, and make sure you’re ready to cast your ballot in November."
+    },
+    {
+     "date": "2026-09-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mvndsblxvs2h",
+     "text": "Last night, I voted again to end President Trump’s illegal war with Iran.\n\nThis war has cost taxpayers more than $38 billion and has fueled inflation from the gas station to the grocery store."
+    },
+    {
+     "date": "2026-09-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mvnqigxfu22v",
+     "text": "Yesterday, I joined more than 100 of my colleagues urging Speaker Johnson to keep the House in session to address the growing risks posed by AI.\n\nInstead of taking action, Speaker Johnson announced that he’s sending us home early for seven weeks."
+    },
+    {
+     "date": "2026-09-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mvocoxuhvc2j",
+     "text": "President Trump has repeatedly abused his tariff authorities.\n\nI do not support giving him additional tariff powers that risk further fueling inflation, especially at a time when Sacramento County families are struggling to make ends meet.\n\nRead my statement following tonight's vote on H.R. 5334:"
+    },
+    {
+     "date": "2026-09-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mvoimnbyr22u",
+     "text": "Happy 916 Day, Sacramento!"
+    },
+    {
+     "date": "2026-09-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mvsqzfzgos2v",
+     "text": "Janine and I are horrified by the attack on Mr. Singh, a Sikh truck driver and member of our Sacramento community who was stabbed 17 times at a rest stop in Wyoming. \n\nRead my full statement condemning this brutal act: \nbera.house.gov/news/press-r..."
+    },
+    {
+     "date": "2026-09-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mvtm32gw522a",
+     "text": "This was another unproductive week in Mike Johnson’s House of Representatives.\n\nThe Speaker canceled votes and sent us home for seven weeks to avoid an impeachment vote on Secretary Hegseth."
+    },
+    {
+     "date": "2026-09-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mvvcrbqzds2n",
+     "text": "Today is the third annual National App Challenge Day!\n\nThe Congressional App Challenge is a unique opportunity for middle and high school students across Sacramento County to showcase their STEM skills and represent our district on the national stage."
+    },
+    {
+     "date": "2026-09-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mvyioax3j22e",
+     "text": "Janine and I wish a safe and meaningful fast to all those observing Yom Kippur in the Sacramento region and beyond. \n\nG’mar Chatima Tova."
+    },
+    {
+     "date": "2026-09-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mw25yfdpjc27",
+     "text": "This report must be a wake-up call. \n\nThe United States and China need reliable crisis communication channels and serious dialogue on AI guardrails before a mistake like this becomes a disaster.\nwww.cnn.com/2026/09/18/p..."
+    },
+    {
+     "date": "2026-09-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mw4jyt53vs24",
+     "text": "Great to have advocates from the American Cancer Society Cancer Action Network stop by my office!\n \nI’ll keep fighting for federal support for cancer research, prevention, and treatment to help end cancer as we know it."
+    },
+    {
+     "date": "2026-09-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mwrjqtdthk2e",
+     "text": "President Trump must end his illegal war with Iran."
+    },
+    {
+     "date": "2026-10-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mwwgdlm7us2q",
+     "text": "I had the honor of recognizing Bob McGarvey as my office’s October Veteran of the Month yesterday at Rancho Cordova City Hall.\n\nBob served our nation in the U.S. Air Force from 1961 to 1967, including 2 1/2 years of active duty at Mather Air Force Base and 2 years in the Air Force Reserve."
+    },
+    {
+     "date": "2026-10-05",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mx5me2x2fk2y",
+     "text": "For 25 years, the Regional Water Authority has brought together water providers and affiliates across the greater Sacramento region to strengthen the reliability, quality, and affordability of our water supply for the 2.2 million people they serve."
+    },
+    {
+     "date": "2026-10-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mx7rad2d5k2j",
+     "text": "Every person should be offended by the contempt President Trump has for millions of our fellow Americans. \n\nPresident Trump: Californians are not collateral damage for your reckless and illegal war with Iran."
+    },
+    {
+     "date": "2026-10-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mxdbhr2ll22p",
+     "text": "As a former educator, I love getting back into the classroom and answering students’ questions about government, current events, and how young people can help shape the future."
+    },
+    {
+     "date": "2026-10-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mxf6g3n5622g",
+     "text": "New findings in a report released by the New York Federal Reserve reveal that the cost of everyday items would have DECLINED without Trump’s tariffs.\n\nI will continue fighting alongside my Democratic colleagues to reverse these tariffs and lower costs.\nwww.cnbc.com/amp/2026/10/..."
+    },
+    {
+     "date": "2026-10-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mxhxezcark2w",
+     "text": "Public executions are the hallmark of oppressive regimes, not free democracies.\n\nThis latest display of deeply disturbing judgment from Secretary Hegseth only strengthens the case for Congress to hold him accountable."
+    },
+    {
+     "date": "2026-10-12",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mxphjarli22e",
+     "text": "On Indigenous Peoples’ Day, we celebrate the rich history, culture, and contributions of Native peoples in Sacramento County and across our nation.\n\nSacramento County is the proud home of Wilton Rancheria, our county’s only federally recognized tribe."
+    },
+    {
+     "date": "2026-10-13",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mxs2ln5nzs2y",
+     "text": "Janine and I had a great time at the California Capital Airshow this weekend at Mather Airport!"
+    },
+    {
+     "date": "2026-10-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mxuad72p5k2z",
+     "text": "Trump’s war with Iran is driving up gas and diesel prices, fueling inflation, and raising costs for families across the Sacramento region.\nwww.cbsnews.com/news/septemb..."
+    },
+    {
+     "date": "2026-10-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mxumub6rn22q",
+     "text": "It was an honor to recognize Evelyn Margolin of Cameron Ranch Elementary School in Carmichael as our October Educator of the Month!"
+    },
+    {
+     "date": "2026-10-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mxwi3eq5w22m",
+     "text": "Trump's war with Iran is driving energy prices higher and his tariffs are making everyday goods more expensive.  We must bring this war to an end and reverse Trump’s tariffs to lower costs for American families."
+    },
+    {
+     "date": "2026-10-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mxwxbytc222r",
+     "text": "Ukrainians continue to fight admirably to defend their own country.\n\nWe have to do everything we can to support the Ukrainian people — not betray them and take the side of Vladimir Putin."
+    },
+    {
+     "date": "2026-10-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mxxdnpul622d",
+     "text": "I was proud to recognize Ismael Pantoja, owner of Cantina Azteca in Carmichael, with our October Small Business of the Month award!"
+    },
+    {
+     "date": "2026-10-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mxzhiw5f322f",
+     "text": "Trump’s diesel deal gives Putin millions to finance his war against the Ukrainian people while doing next to nothing to lower prices at the pump. \n \nThis dangerous & irresponsible decision must be reversed.\n \nThat’s why I joined 17 of my colleagues in introducing bipartisan legislation to block it."
+    },
+    {
+     "date": "2026-10-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3my3nbi2tgs2p",
+     "text": "I was asked earlier this week by CNN if I thought the Trump administration was abandoning Ukraine.  \n\nTrump’s decision to waive new sanctions on Russia should leave no doubt: that is exactly what is happening."
+    },
+    {
+     "date": "2026-10-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3myaz737iic22",
+     "text": "Every American outside of the richest 1% is paying more as a result of Trump’s tax and economic policies.\n\nFamilies across the Sacramento region deserve better. \n\nThat's why I'm fighting in Congress to bring down costs, make our tax code fairer, and build an economy that works for all Americans."
+    },
+    {
+     "date": "2026-10-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mycxtim2mk2r",
+     "text": "Proud to have received a perfect 100 on the Human Rights Campaign's Congressional Scorecard for my commitment to LGBTQ+ equality!\n\nI will always stand up for the rights of LGBTQ+ Americans and push back against efforts to roll back their hard-earned freedoms."
+    },
+    {
+     "date": "2026-10-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mygc4tedxs2f",
+     "text": "Musk and Trump have given conflicting accounts of the slowdown of Starlink and Starshield services used by Ukraine.\n\nBut this is clear: The slowdown crippled Ukrainian defenses & endangered innocent lives.\n\nCongress must investigate who authorized this decision and hold those responsible to account."
+    },
+    {
+     "date": "2026-10-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3myv7lgzlmk2m",
+     "text": "Great to join the Arden + Howe Business Alliance for their second annual State of Arden event at Punch Line Sacramento!"
+    },
+    {
+     "date": "2026-10-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3myx7nwejxs25",
+     "text": "Janine and I are deeply saddened by the passing of Dolores Huerta, a towering voice who dedicated her life to fighting for dignity and opportunity for all."
+    },
+    {
+     "date": "2026-10-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mz2heaw3ec2k",
+     "text": "My office has received reports about an uptick in Immigration and Customs Enforcement (ICE) activity in Sacramento County. \n\nVisit bera.house.gov/know-your-rights to learn more about your rights if you are approached by immigration enforcement officers."
+    },
+    {
+     "date": "2026-11-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mz7pix4kkk2m",
+     "text": "Happy Halloween!\n\nIt was great running into my friends from the Rotary Club of Fair Oaks earlier this week at their annual Safe Halloween event in Fair Oaks Village.\n\nWishing everyone a safe and spooky night! 🎃👻"
+    },
+    {
+     "date": "2026-11-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mzdp7bq5ls2t",
+     "text": "I'm proud to announce that my office has recovered $25 MILLION in benefits and refunds owed to Sacramento County residents!"
+    },
+    {
+     "date": "2026-11-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mzeop7ar4c2k",
+     "text": "Great to join the California Asian Pacific Chamber of Commerce in Sacramento for a ribbon-cutting ceremony for the Small Business Transportation Technical Assistance Center!"
+    },
+    {
+     "date": "2026-11-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/bera.house.gov/post/3mzg6odxde22m",
+     "text": "Happy Election Day! \n\nHere’s a few important reminders as Election Day gets underway."
+    }
+   ]
   }
  ]
 }
