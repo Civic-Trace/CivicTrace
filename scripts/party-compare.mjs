@@ -20,6 +20,9 @@ const median=a=>{if(!a.length)return null;const s=[...a].sort((x,y)=>x-y),m=s.le
 export const hist=(vals,lo,hi,step)=>{const n=Math.ceil((hi-lo)/step),c=Array(n).fill(0);for(const v of vals){let i=Math.floor((v-lo)/step);if(i<0)i=0;if(i>=n)i=n-1;c[i]++;}return c;};
 export const skew=a=>{if(a.length<3)return null;const m=mean(a),sd=Math.sqrt(mean(a.map(x=>(x-m)**2)));return sd?Math.round(mean(a.map(x=>((x-m)/sd)**3))*100)/100:0;};
 const r1=x=>x==null?null:Math.round(x*10)/10;
+// Net worth on a log-like scale (midpoint of the disclosed range), and how many individual stocks a member lists.
+export const NW_EDGES=[-Infinity,100000,1000000,10000000],NW_LABELS=['Under $100K','$100K–$1M','$1M–$10M','$10M+'];
+export const ST_EDGES=[0,1,11,51],ST_LABELS=['None','1–10','11–50','51+'];
 const isStock=x=>x?.code==='ST'||/^Corporate Securities Stock/.test(x?.type||'');
 // The party a member counts under: D or R; an independent counts with their caucus, and with none that is D or R they are left out.
 export function groupOf(person,bio){
@@ -51,24 +54,32 @@ export function partyCompare(inp){
       const vals=rows.filter(x=>x.graded===true&&x.value!=null).map(x=>x.value);
       o.scores[k]={avg:r1(mean(vals)),graded:vals.length,of:rows.length};
       if(k==='ideology')o.dist.ideology={lo:-100,hi:100,step:10,bins:hist(vals,-100,100,10),skew:skew(vals),median:r1(median(vals)),n:vals.length};
+      else if(['showsup','aboveboard','peoplefirst'].includes(k))o.dist[k]={lo:0,hi:100,step:5,bins:hist(vals,0,100,5),skew:skew(vals),median:r1(median(vals)),n:vals.length};
     }
     const pac=ps.map(p=>campOf(p)?.pac).filter(v=>v!=null),corp=ps.map(p=>corpPacs[p.id]?.[0]).filter(v=>v!=null);
     o.pac={total:Math.round(pac.reduce((t,x)=>t+x,0)),avg:Math.round(mean(pac)||0),n:pac.length};
     o.corporatePac={total:Math.round(corp.reduce((t,x)=>t+x,0)),avg:Math.round(mean(corp)||0),n:corp.length};
-    const mids=[];let open=0,unread=0;const stocks=[];
+    const mids=[],rich=[];let open=0,unread=0;const stocks=[];
     for(const p of ps){
       if(p.lost)continue;
       const n=netWorth[p.id];
       if(!n||n.unreadable){unread++;continue;}
-      if(n.low==null||n.high==null)open++;else mids.push((n.low+n.high)/2);
+      if(n.low==null||n.high==null)open++;else{mids.push((n.low+n.high)/2);rich.push([p.name,(n.low+n.high)/2]);}
       stocks.push((n.assets||[]).filter(isStock).length);
     }
     o.netWorth={n:mids.length,median:Math.round(median(mids)||0)||null,avg:Math.round(mean(mids)||0)||null,unread,open};
+    o.dist.netWorth={labels:NW_LABELS,bins:NW_EDGES.map((lo,i)=>mids.filter(v=>v>=lo&&v<(NW_EDGES[i+1]??Infinity)).length),n:mids.length,
+      top:rich.sort((a,b)=>b[1]-a[1]).slice(0,3).map(([name,mid])=>({name,mid:Math.round(mid)}))};
+    o.dist.stocks={labels:ST_LABELS,bins:ST_EDGES.map((lo,i)=>stocks.filter(v=>v>=lo&&v<(ST_EDGES[i+1]??Infinity)).length),n:stocks.length};
     const owners=stocks.filter(x=>x>0);
     o.stocks={read:stocks.length,owners:owners.length,holdings:stocks.reduce((t,x)=>t+x,0),perOwner:r1(mean(owners))};
     let traders=0,count=0,buys=0,sales=0,checked=0;
     for(const p of ps){const t=trades[p.id];if(!t)continue;checked++;const rr=(t.rows||[]).filter(x=>x.traded>=yearStart);if(rr.length)traders++;count+=rr.length;buys+=rr.filter(x=>x.type==='purchase').length;sales+=rr.filter(x=>x.type==='sale').length;}
+    const months=Array(12).fill(0),byMonth=Array.from({length:12},()=>({}));
+    for(const p of ps)for(const x of trades[p.id]?.rows||[])if(x.traded>=yearStart&&x.traded.slice(0,4)===today.slice(0,4)){const m=Number(x.traded.slice(5,7))-1;months[m]++;byMonth[m][p.name]=(byMonth[m][p.name]||0)+1;}
+    const peak=months.indexOf(Math.max(...months)),peakTop=Object.entries(byMonth[peak]).sort((a,b)=>b[1]-a[1])[0];
     o.trades={checked,traders,count,buys,sales,since:yearStart};
+    o.dist.trades={labels:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],bins:months,n:count,peak:count&&peakTop?{month:peak,count:months[peak],name:peakTop[0],by:peakTop[1]}:null};
     out.parties[g]=o;
   }
   out.left=people.filter(p=>!groupOf(p,bio)).map(p=>p.name);

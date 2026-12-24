@@ -47,11 +47,31 @@ export function histHTML(d,mx,cls,o){
   <div class="pt-haxis">${o.ticks.map(t=>`<span style="left:${100*(t-d.lo)/(d.hi-d.lo)}%">${o.fmt(t)}</span>`).join('')}</div>
   <p class="pt-hcap">${total} people${med!=null?` · median ${o.fmt(med)}`:''}${sk}</p></div>`;
 }
+// Bars with a label under each (net worth bands, stock counts, months). line: draws the smooth line across the tops too.
+export function catHTML(d,mx,cls,o){
+  const total=d.bins.reduce((t,x)=>t+x,0);
+  const bars=d.bins.map((c,i)=>`<span class="pt-hs" title="${esc(d.labels[i])}: ${c}"><i class="pt-hb ${cls}" style="height:${mx?Math.round(100*c/mx):0}%"></i></span>`).join('');
+  const line=o.line?`<svg class="pt-hline ${cls}" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="${linePath(d.bins,mx)}"/></svg>`:'';
+  const labs=d.labels.map((l,i)=>`<span class="pt-cl" style="width:${100/d.labels.length}%">${esc(o.short?o.short(l,i):l)}</span>`).join('');
+  const vals=d.bins.map(c=>`<span class="pt-cv" style="width:${100/d.bins.length}%">${c}</span>`).join('');
+  return `<div class="pt-hist"><div class="pt-hbars" role="img" aria-label="${esc(o.label)}: ${total} in all">${bars}${line}</div><div class="pt-clabs">${labs}</div>${o.counts?`<div class="pt-clabs pt-cvals">${vals}</div>`:''}<p class="pt-hcap">${o.cap?o.cap(d):`${total} in all`}</p></div>`;
+}
 const distRow=(title,D,R,o)=>{
   const mx=Math.max(...D.bins,...R.bins);
+  if(o.cats)return `<tr class="pt-dist"><td colspan="3"><details><summary>${esc(title)}</summary><div class="pt-hcols"><div class="pt-d">${catHTML(D,mx,'d',o)}</div><div class="pt-r">${catHTML(R,mx,'r',o)}</div></div><p class="pt-hnote">${esc(o.note)}</p></details></td></tr>`;
   return `<tr class="pt-dist"><td colspan="3"><details><summary>${esc(title)}</summary><div class="pt-hcols"><div class="pt-d">${histHTML(D,mx,'d',o)}</div><div class="pt-r">${histHTML(R,mx,'r',o)}</div></div><p class="pt-hnote">${esc(o.note)}</p></details></td></tr>`;
 };
 const IDEO={label:'Ideology spread',fmt:v=>`${v>0?'+':v<0?'−':''}${Math.abs(Math.round(v))}`,ticks:[-100,-50,0,50,100],loWord:'the left',hiWord:'the right',note:'Each bar is 10 points of the −100 to +100 scale, counting only people with an Ideology position; the line is the median. Bars share one height scale. Ideology is a position, not a grade.'};
+const SCORE=(label,note)=>({label:`${label} spread`,fmt:v=>String(Math.round(v)),ticks:[0,25,50,75,100],loWord:'low scores',hiWord:'high scores',note});
+const SCORE_NOTE='Each bar is 5 points of the 0 to 100 score, counting only people with a grade (others are unknown, not zero); the line across the tops smooths the bars and the dashed line is the median. Bars share one height scale.';
+const NW={cats:true,line:true,label:'Net worth spread',counts:true,short:l=>l.replace('Under ','<').replace('$100K–$1M','$100K–1M').replace('$1M–$10M','$1M–10M'),
+  cap:d=>`${d.n} read${d.top?.length?` · richest: ${esc(d.top.map(t=>`${t.name} (${money(t.mid)})`).join(', '))}`:''}`,
+  note:'How many members fall in each band, by the midpoint of the range on their disclosure. Bands grow tenfold, so a few very rich members stay visible instead of vanishing. Members with no readable disclosure, or a range with no upper limit, are left out.'};
+const STK={cats:true,line:true,label:'Stocks held',counts:true,cap:d=>`${d.n} read`,note:'Individual stocks listed on each member\'s latest annual disclosure (funds and bonds are not counted). Members whose disclosure is not read yet are left out.'};
+const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const TRD={cats:true,line:true,label:'Trades by month',short:l=>l.slice(0,1),
+  cap:d=>d.peak?`${d.n} in all · busiest: ${MONTHS[d.peak.month]} (${d.peak.count}${d.peak.by>=d.peak.count/2?`, ${d.peak.by} by ${esc(d.peak.name)}`:''})`:`${d.n} in all`,
+  note:'Official trade reports so far this year, by the date of the trade (stocks, bonds and funds together). A tall bar can be one member\'s long list, so the busiest month names who is behind it. The current month is partial.'};
 const AGE={label:'Age spread',fmt:v=>String(Math.round(v)),ticks:[30,50,70,90],loWord:'younger',hiWord:'older',note:'Each bar is 5 years of age, as of the build date. Bars share one height scale.'};
 export function pieHTML(party,name){
   const p=party,tot=p.total;let acc=0;const stops=[];
@@ -68,16 +88,24 @@ export function partiesHTML(d){
   rows.push(row('Men','',big(D.gender.men,`(${pct(D.gender.men,gd)})`),big(R.gender.men,`(${pct(R.gender.men,gr)})`),[D.gender.men/gd,R.gender.men/gr]));
   rows.push(row('Average age',`Median ${D.age.median} vs ${R.age.median}. From birth dates, as of ${esc(d.built)}`,big(D.age.mean,'years'),big(R.age.mean,'years')));
   if(D.dist?.age&&R.dist?.age)rows.push(distRow('Show how ages are spread',D.dist.age,R.dist.age,AGE));
-  if(d.race)rows.push(`<tr class="pt-racerow"><th scope="row">Racial makeup<small>${esc(d.race.source)}, as of ${esc(d.race.asOf)}. <a href="${esc(d.race.url)}" target="_blank" rel="noopener">Source</a>. The site holds no race data and never infers it from names or photos. ${esc(d.race.note)}</small></th><td class="pt-d">${pieHTML(d.race.parties.D,'Democrats')}</td><td class="pt-r">${pieHTML(d.race.parties.R,'Republicans')}</td></tr>`);
+  if(d.race){
+    const rp=d.race.parties,sl=g=>rp[g].slices;
+    const nums=g=>`<ul class="pt-rnums">${sl(g).map(x=>`<li><span>${esc(x.label)}</span><b>${pct(x.count,rp[g].total)}</b><em>${x.count}</em></li>`).join('')}</ul>`;
+    rows.push(`<tr class="pt-racerow"><th scope="row">Racial makeup<small>${esc(d.race.source)}, as of ${esc(d.race.asOf)}. <a href="${esc(d.race.url)}" target="_blank" rel="noopener">Source</a>. The site holds no race data and never infers it from names or photos. ${esc(d.race.note)}</small></th><td class="pt-d">${nums('D')}</td><td class="pt-r">${nums('R')}</td></tr>`);
+    rows.push(`<tr class="pt-dist"><td colspan="3"><details><summary>Show racial makeup as pie charts</summary><div class="pt-hcols"><div class="pt-d">${pieHTML(rp.D,'Democrats')}</div><div class="pt-r">${pieHTML(rp.R,'Republicans')}</div></div></details></td></tr>`);
+  }
   rows.push(sec('Money'));
   rows.push(row('Net worth, typical member (median)',`Midpoint of each member's disclosed range. Read for ${D.netWorth.n} Democrats and ${R.netWorth.n} Republicans`,big(money(D.netWorth.median)),big(money(R.netWorth.median)),[D.netWorth.median,R.netWorth.median]));
   rows.push(row('Net worth, average','A few very rich members pull this up, which is why the median leads',big(money(D.netWorth.avg)),big(money(R.netWorth.avg)),[D.netWorth.avg,R.netWorth.avg]));
+  if(D.dist?.netWorth&&R.dist?.netWorth)rows.push(distRow('Show how net worth is spread',D.dist.netWorth,R.dist.netWorth,NW));
   rows.push(row('PAC money raised this cycle',`All PACs, FEC committee summaries; ${D.pac.n} Democrats and ${R.pac.n} Republicans on file`,big(money(D.pac.total),`(${money(D.pac.avg)} each)`),big(money(R.pac.total),`(${money(R.pac.avg)} each)`),[D.pac.avg,R.pac.avg]));
   rows.push(row('…of it, corporate PACs','FEC bulk files',big(money(D.corporatePac.total),`(${money(D.corporatePac.avg)} each)`),big(money(R.corporatePac.total),`(${money(R.corporatePac.avg)} each)`),[D.corporatePac.avg,R.corporatePac.avg]));
   rows.push(row('Members who own individual stocks',"From each member's latest annual disclosure",big(D.stocks.owners,`of ${D.stocks.read} read (${pct(D.stocks.owners,D.stocks.read)})`),big(R.stocks.owners,`of ${R.stocks.read} read (${pct(R.stocks.owners,R.stocks.read)})`),[D.stocks.owners/(D.stocks.read||1),R.stocks.owners/(R.stocks.read||1)]));
   rows.push(row('Stock holdings listed','',big(num(D.stocks.holdings),`(${D.stocks.perOwner??'—'} per owner)`),big(num(R.stocks.holdings),`(${R.stocks.perOwner??'—'} per owner)`)));
+  if(D.dist?.stocks&&R.dist?.stocks)rows.push(distRow('Show how many stocks members hold',D.dist.stocks,R.dist.stocks,STK));
   rows.push(row(`Members who traded in ${esc(D.trades.since.slice(0,4))}`,`Official trade reports since Jan. 1`,big(D.trades.traders,`of ${D.trades.checked}`),big(R.trades.traders,`of ${R.trades.checked}`)));
   rows.push(row(`Trades reported in ${esc(D.trades.since.slice(0,4))}`,"Stocks, bonds and funds together; the filing doesn't always say which",big(num(D.trades.count),`(${D.trades.buys} buys, ${D.trades.sales} sales)`),big(num(R.trades.count),`(${R.trades.buys} buys, ${R.trades.sales} sales)`),[D.trades.count,R.trades.count]));
+  if(D.dist?.trades&&R.dist?.trades)rows.push(distRow('Show trades month by month',D.dist.trades,R.dist.trades,TRD));
   rows.push(sec('Average scores'));
   for(const [k,label,note] of SCORE_ROWS){
     const cell=s=>{
@@ -88,6 +116,7 @@ export function partiesHTML(d){
     const a=D.scores[k],b=R.scores[k];
     rows.push(row(label,note,cell(a),cell(b),k!=='ideology'&&a?.avg!=null&&b?.avg!=null?[a.avg,b.avg]:null));
     if(k==='ideology'&&D.dist?.ideology&&R.dist?.ideology)rows.push(distRow('Show how ideology is spread',D.dist.ideology,R.dist.ideology,IDEO));
+    else if(D.dist?.[k]&&R.dist?.[k])rows.push(distRow(`Show how ${label} is spread`,D.dist[k],R.dist[k],SCORE(label,SCORE_NOTE)));
   }
   const ind=[...D.independents,...R.independents];
   return `<section class="section pt">
