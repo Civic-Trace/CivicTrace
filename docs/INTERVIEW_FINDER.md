@@ -23,7 +23,7 @@ the site until the owner approves it (sets `status` to `approved`), and the site
 
 ## What a queue item is
 `{id, person, issue, side, kind, asked, quote, date, url, outlet, found, status:"pending"}`
-- `person` is the site id (`public/senate.json`, `public/house.json`, `public/members-elect.json`); `issue` is the item's label exactly.
+- `person` is the site id (`public/senate.json`, `public/house.json`, `public/members-elect.json`, or any id in `public/question-statements.json` `people`, which covers senators-elect and candidates such as `elsayed`, owner's yes Dec. 24, 2026); `issue` is the item's label exactly.
 - `side` is `support` or `oppose`, meaning what they said about the issue as worded (not the question's side).
 - `kind` is `direct` (their own words, the transcript/video) or `reported` (a story says they answered yes or no).
 - `asked` is the question as put to them; `quote` the exact words (for `reported`, the story's sentence).
