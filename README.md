@@ -482,7 +482,7 @@ Home cards show a cut-out portrait on a transparent background, its shoulders ru
 
 ```
 python3 -m venv .local/pv
-.local/pv/bin/pip install mediapipe==0.10.14 pillow
+.local/pv/bin/pip install mediapipe pillow opencv-python-headless numpy
 .local/pv/bin/python scripts/build-portraits.py            # add --refresh to download the photos again
 .local/pv/bin/python scripts/build-portraits.py --only osborn,alme   # rebuild just those people
 ```

@@ -5,6 +5,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 ## December 2026
 
 - **Dec. 24: Bill downloads retry when the connection drops.** The nightly bill reader now tries a dropped GovInfo download again instead of stopping. <!-- not news -->
+- **Dec. 24: Portraits build works with current MediaPipe.** The portraits job moved to the MediaPipe version pip now offers, so it sets up on the Mac again. <!-- not news -->
 - **Dec. 23: 5 more of the president's orders coded.** The August order limiting citizenship papers for some children of non-citizens is coded against birthright citizenship, and four others touch no alignment question. <!-- not news -->
 - **Dec. 22: 5 more of the president's orders coded.** Four touch no alignment question, and the drone import duties are coded for higher tariffs. <!-- not news -->
 - **Dec. 22: 8 more of the president's orders coded.** All eight touch no alignment question; five Canada tariff orders and two unread orders wait for review. <!-- not news -->

@@ -31,7 +31,7 @@
 # Each photo's background is removed with MediaPipe selfie segmentation, and the face is found with MediaPipe face
 # detection so every portrait is framed the same way: same eye height, same distance between the eyes.
 #
-#   python3 -m venv .local/pv && .local/pv/bin/pip install mediapipe==0.10.14 pillow
+#   python3 -m venv .local/pv && .local/pv/bin/pip install mediapipe pillow opencv-python-headless numpy
 #   .local/pv/bin/python scripts/build-portraits.py            downloads photos into .local/portraits/
 #   .local/pv/bin/python scripts/build-portraits.py --refresh  downloads them again
 #   .local/pv/bin/python scripts/build-portraits.py --only osborn,alme   rebuilds just those, keeping the rest
@@ -73,16 +73,65 @@ def fetch(bioguide, size):
     return path, url
 
 
+MODELS = os.path.join(ROOT, '.local', 'mp-models')
+MODEL_URL = 'https://storage.googleapis.com/mediapipe-models/'
+MODEL_PATH = {
+    'selfie_segmenter': 'image_segmenter/selfie_segmenter/float16/latest/selfie_segmenter.tflite',
+    'selfie_segmenter_landscape': 'image_segmenter/selfie_segmenter_landscape/float16/latest/selfie_segmenter_landscape.tflite',
+    'blaze_face_short_range': 'face_detector/blaze_face_short_range/float16/latest/blaze_face_short_range.tflite',
+    'blaze_face_full_range': 'face_detector/blaze_face_full_range/float16/latest/blaze_face_full_range.tflite',
+}
+
+
+def model_file(name):
+    """MediaPipe 0.10.30 and later dropped mp.solutions; its models are plain files, downloaded once into .local/mp-models."""
+    path = os.path.join(MODELS, name + '.tflite')
+    if not os.path.exists(path):
+        os.makedirs(MODELS, exist_ok=True)
+        with urllib.request.urlopen(MODEL_URL + MODEL_PATH[name], timeout=120) as r:
+            data = r.read()
+        with open(path + '.part', 'wb') as f:
+            f.write(data)
+        os.replace(path + '.part', path)
+    return path
+
+
+def mp_image(rgb):
+    return mp.Image(image_format=mp.ImageFormat.SRGB, data=np.ascontiguousarray(rgb))
+
+
+class Segmenter:
+    """process(rgb) -> the person's probability, 0..1, one value per pixel."""
+    def __init__(self, name):
+        from mediapipe.tasks.python import vision, BaseOptions
+        self.s = vision.ImageSegmenter.create_from_options(vision.ImageSegmenterOptions(
+            base_options=BaseOptions(model_asset_path=model_file(name)), output_confidence_masks=True, output_category_mask=False))
+
+    def process(self, rgb):
+        return np.array(self.s.segment(mp_image(rgb)).confidence_masks[0].numpy_view(), dtype=np.float32).reshape(rgb.shape[:2])
+
+
+class Detector:
+    """process(rgb) -> the faces found (bounding_box in pixels; keypoints 0 = right eye, 1 = left eye, as 0..1 of the photo)."""
+    def __init__(self, name):
+        from mediapipe.tasks.python import vision, BaseOptions
+        self.d = vision.FaceDetector.create_from_options(vision.FaceDetectorOptions(
+            base_options=BaseOptions(model_asset_path=model_file(name)), min_detection_confidence=0.5))
+
+    def process(self, rgb):
+        return self.d.detect(mp_image(rgb)).detections
+
+
 def eyes(rgb, detectors):
     for detector in detectors:  # the full-range model first, then the close-up one, which finds tightly framed faces
-        res = detector.process(rgb)
-        if res.detections:
+        faces = detector.process(rgb)
+        if faces:
             break
     else:
         return None
     # The largest face is the person; a smaller one can be a painting or poster behind them.
-    d = max(res.detections, key=lambda d: d.location_data.relative_bounding_box.width)
-    k = d.location_data.relative_keypoints  # 0 = right eye, 1 = left eye
+    d = max(faces, key=lambda d: d.bounding_box.width)
+    k = d.keypoints  # 0 = right eye, 1 = left eye
     h, w = rgb.shape[:2]
     return (k[0].x * w, k[0].y * h), (k[1].x * w, k[1].y * h)
 
@@ -197,7 +246,7 @@ def cutout(m, segmenter, opts):
     if m['own'] is not None:
         alpha = m['own']
     else:
-        mask = segmenter.process(rgb).segmentation_mask.astype(np.float32)
+        mask = segmenter.process(rgb).astype(np.float32)
         if opts.get('tighten'):
             fit = tighten(bgr, mask, max(2, int(m['gap'] / 20)))
             # "tighten": "left" or "right" refits only that side of the photo, as seen (past one eye gap from the face's
@@ -301,9 +350,9 @@ def main():
     old_path = os.path.join(OUT, 'index.json')
     old = json.load(open(old_path, encoding='utf8'))['people'] if os.path.exists(old_path) else {}
     people, missing, listed = {}, [], set()
-    seg = mp.solutions.selfie_segmentation.SelfieSegmentation(model_selection=0)
-    seg_alt = mp.solutions.selfie_segmentation.SelfieSegmentation(model_selection=1)
-    det = [mp.solutions.face_detection.FaceDetection(model_selection=m, min_detection_confidence=0.5) for m in (1, 0)]
+    seg = Segmenter('selfie_segmenter')            # the square model (the old model_selection 0)
+    seg_alt = Segmenter('selfie_segmenter_landscape')  # the landscape model (the old model_selection 1)
+    det = [Detector(n) for n in ('blaze_face_full_range', 'blaze_face_short_range')]
     only = set(sys.argv[sys.argv.index('--only') + 1].split(',')) if '--only' in sys.argv else None
     # Every other sitting senator (public/senate.json) gets the same official portrait, for their basic profile's card.
     senate_path = os.path.join(ROOT, 'public', 'senate.json')
