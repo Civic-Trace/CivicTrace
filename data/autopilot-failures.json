@@ -1,15 +1,5 @@
 {
  "note": "Autopilot jobs failing on the computer that runs npm start, written by scripts/autopilot.mjs. Empty when every job is working.",
- "jobs": {
-  "president-legal": {
-   "what": "President: new court dockets and OGE reports, saved for review",
-   "failures": 1,
-   "since": "2026-12-23T20:42:27.402Z",
-   "lastFailedAt": "2026-12-23T20:42:27.402Z",
-   "error": "TypeError: fetch failed (HTTP/2: \"headers timeout after 300000\")",
-   "step": "scripts/president-legal.mjs",
-   "log": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n[TypeError: fetch failed] {\n  [cause]: HeadersTimeoutError: HTTP/2: \"headers timeout after 300000\"\n      at ClientHttp2Stream.onTimeout (node:internal/deps/undici/undici:9367:122)\n      at ClientHttp2Stream.emit (node:events:514:20)\n      at callTimeout (node:internal/http2/core:2620:8)\n      at ClientHttp2Stream._onTimeout (node:internal/http2/core:2266:5)\n      at Timeout.onStreamTimeout (node:internal/stream_base_commons:237:10)\n      at listOnTimeout (node:internal/timers:687:11)\n      at process.processTimers (node:internal/timers:618:7) {\n    code: 'UND_ERR_HEADERS_TIMEOUT'\n  }\n}\nNode.js v26.7.0"
-  }
- },
- "updated": "2026-12-23T20:42:27.403Z"
+ "jobs": {},
+ "updated": "2026-12-24T03:15:57.573Z"
 }
