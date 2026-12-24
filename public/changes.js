@@ -12,9 +12,9 @@ export const CHANGE_DAYS=14,DIGEST_OVER=25;
 export const FIGURES={
   ideology:{tab:'ideology',label:'Ideology',card:'Ideology',pages:['rankings'],what:'Ideology scores'},
   word:{tab:'word',label:'Trustworthy',card:'Trustworthy',pages:['rankings'],what:'Trustworthy grades'},
-  showsup:{tab:'showsup',label:'Effectiveness',card:'Effectiveness',pages:['rankings'],what:'Effectiveness grades'},
+  showsup:{tab:'showsup',label:'Productivity',card:'Productivity',pages:['rankings'],what:'Productivity grades'},
   attendance:{tab:'showsup',label:'Attendance',pane:'Attendance',pages:[],what:'missed-vote counts'},
-  lawmaking:{tab:'showsup',label:'Lawmaking',pane:'Lawmaking',pages:[],what:'Lawmaking scores'},
+  lawmaking:{tab:'showsup',label:'Bills Advanced',pane:'Bills Advanced',pages:[],what:'Bills Advanced scores'},
   across:{tab:'showsup',label:'Working Across the Aisle',pane:'Working Across the Aisle',pages:[],what:'Working Across the Aisle scores'},
   peoplefirst:{tab:'peoplefirst',label:'Working Families First',card:'Working Families First',pages:['rankings'],what:'Working Families First grades'},
   raised:{tab:'overview',label:'Raised',fact:'Raised',pages:[],what:'campaign totals raised'},

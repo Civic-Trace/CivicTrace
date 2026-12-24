@@ -1,5 +1,5 @@
 // The monthly recalculation, run after the month's review: recalculates the grades the profiles show from the site's
-// own files, Trustworthy, Effectiveness and Working Families First (LOGGED_GRADES in public/scoring.js), for everyone graded: the
+// own files, Trustworthy, Productivity and Working Families First (LOGGED_GRADES in public/scoring.js), for everyone graded: the
 // reviewed profiles and every senator's and House member's basic profile. It uses the page's own code and files
 // (gradedPeople, sixContext and makeScorer in public/scoring.js, with research.json, senate.json, house.json,
 // attendance.json, get-it-done.json, across.json, conflicts.json, group-ratings.json, the committee files and vote-party.json), so a
@@ -45,12 +45,12 @@ export function personScores(s,scorer,history,ctx={}){
     flags,
   };
 }
-export const NAMES={word:'Trustworthy',showsup:'Effectiveness',peoplefirst:'Working Families First',promises:'Promises delivered (retired)',ethics:'Ethics (retired)',pvp:'People First (earlier formula)'};
+export const NAMES={word:'Trustworthy',showsup:'Productivity',peoplefirst:'Working Families First',promises:'Promises delivered (retired)',ethics:'Ethics (retired)',pvp:'People First (earlier formula)'};
 // The counts behind each grade, as [field, one, several], for the reason given with each change. The retired grades'
 // are kept so their entries still read.
 const PARTS={
   word:[['kept','kept promise','kept promises'],['half','partly kept or changed promise','partly kept or changed promises'],['broken','contradicted promise','contradicted promises'],['counted','counted check','counted checks']],
-  showsup:[['missed','missed roll call','missed roll calls'],['votes','roll call on record','roll calls on record'],['getItDone','Get It Done point','Get It Done points'],['across','Working Across the Aisle point','Working Across the Aisle points']],
+  showsup:[['missed','missed roll call','missed roll calls'],['votes','roll call on record','roll calls on record'],['getItDone','Bills Advanced point','Bills Advanced points'],['across','Working Across the Aisle point','Working Across the Aisle points']],
   peoplefirst:[['people','action for working people','actions for working people'],['profit','action for the wealthy and corporations','actions for the wealthy and corporations'],['cci','Corporation Compromised point','Corporation Compromised points']],
   promises:[['kept','kept promise','kept promises'],['half','partly kept or changed promise','partly kept or changed promises'],['broken','contradicted promise','contradicted promises'],['counted','counted check','counted checks']],
   ethics:[['finding','confirmed finding','confirmed findings'],['open','open investigation','open investigations'],['closed','investigation closed without a finding','investigations closed without a finding'],['allegation','unresolved allegation','unresolved allegations'],['late','late disclosure','late disclosures'],['conflict','committee-conflict trade','committee-conflict trades'],
@@ -92,7 +92,7 @@ export const sixFiles=()=>({statePvp:readIf('public/state-pvp.json'),senate:read
   execTrades:readIf('public/exec-trades.json'),execActions:readIf('public/exec-actions.json'),execMoney:readIf('public/president-money.json'),execHoldings:readIf('public/exec-holdings.json'),execGifts:readIf('public/exec-gifts.json')});
 // The entry before this one to compare with: the latest of the same formula, not from today.
 export const previousOf=(entries,entry)=>entries.filter(e=>e.date!==entry.date&&formulaOf(e)===formulaOf(entry)).at(-1)||null;
-export const ABOUT='Monthly recalculations, after review, of the grades the profiles show from the site\'s own files (Trustworthy, Effectiveness and Working Families First), for the reviewed profiles and every senator\'s and House member\'s basic profile, with every change and why. Entries marked "retired" logged the grades the six scores replaced (Promises delivered, Ethics and the earlier People First formula) and are kept as they were. Written by scripts/scores-monthly.mjs; newest last.';
+export const ABOUT='Monthly recalculations, after review, of the grades the profiles show from the site\'s own files (Trustworthy, Productivity and Working Families First), for the reviewed profiles and every senator\'s and House member\'s basic profile, with every change and why. Entries marked "retired" logged the grades the six scores replaced (Promises delivered, Ethics and the earlier People First formula) and are kept as they were. Written by scripts/scores-monthly.mjs; newest last.';
 
 // The log file: one entry per line keeps it reviewable as a diff.
 export const logText=log=>`{"about":${JSON.stringify(log.about)},"entries":[\n${log.entries.map(e=>JSON.stringify(e)).join(',\n')}\n]}\n`;

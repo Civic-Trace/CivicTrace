@@ -1,4 +1,4 @@
-// Working Across the Aisle (Nov. 29, 2026), the part of Effectiveness about working with the other party. For each
+// Working Across the Aisle (Nov. 29, 2026), the part of Productivity about working with the other party. For each
 // member of the current Congress, from the bill index (npm run bills:index, GovInfo's BILLSTATUS files, no key):
 //   bills     of the bills and joint resolutions they sponsored, how many drew a cosponsor from the other party
 //   crossing  of the bills and joint resolutions they cosponsored, how many the other party sponsored

@@ -36,10 +36,10 @@ export const JOBS=[
   // Monthly: the IRS's 990 batches, interest-group scorecards (published at different times of year), and the monthly
   // grade log. Quarterly: lobbying, from the day after each deadline. The daily ones come first, so a long FEC job never
   // holds them up.
-  {key:'attendance',when:'day',what:'Effectiveness: missed votes',steps:[['scripts/build-attendance.mjs']]},
-  {key:'get-it-done',when:'day',what:'Effectiveness: bills advanced',steps:[['scripts/build-get-it-done.mjs']]},
+  {key:'attendance',when:'day',what:'Productivity: missed votes',steps:[['scripts/build-attendance.mjs']]},
+  {key:'get-it-done',when:'day',what:'Productivity: bills advanced',steps:[['scripts/build-get-it-done.mjs']]},
   // This Congress's bills read again, then who worked across the aisle on them.
-  {key:'across',when:'day',what:'Effectiveness: working across the aisle',hours:2,
+  {key:'across',when:'day',what:'Productivity: working across the aisle',hours:2,
     steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/build-across.mjs','--congress',c]];}},
   // and since Dec. 3, 2026 the statements the rules make sure are tagged with no one reviewing (npm run statements:auto).
   {key:'statements-export',when:'day',what:'press releases and posts, and the campaign promises tagged automatically',steps:[['scripts/export-statements.mjs'],['scripts/auto-statements.mjs'],['scripts/apply-interviews.mjs'],['scripts/question-statements.mjs'],['scripts/build-promises.mjs']]},
@@ -84,7 +84,7 @@ export const JOBS=[
   // source allows). Laws, vetoes and orders: GovInfo's bill files and the Federal Register both update every weekday;
   // signed or vetoed scored bills count for Working Families First, the rest is saved for review (scripts/exec-actions.mjs).
   {key:'exec-actions',when:'days:1',what:'President: laws signed, vetoes and executive orders',hours:2,
-    // From the 113th (the comparison terms for Effectiveness, from Jan. 2013) on: older Congresses are read once and kept, only the current one again.
+    // From the 113th (the comparison terms for Productivity, from Jan. 2013) on: older Congresses are read once and kept, only the current one again.
     steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from','113','--to',c],['scripts/exec-actions.mjs']];}},
   // The White House's formal positions on bills (Statements of Administration Policy), saved only until their weight is approved.
   {key:'exec-statements',when:'days:1',what:'President: the White House\'s formal positions on bills',hours:4,steps:[['scripts/exec-statements.mjs'],['scripts/exec-actions.mjs','--rebuild-public']]},

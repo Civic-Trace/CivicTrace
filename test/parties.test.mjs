@@ -73,7 +73,7 @@ test('each row has its own graph: ideology gap, age pyramid, net worth bars, sto
   assert.equal(quantile([1,2,3,4,5],.5),3);assert.equal(quantile([0,10],.25),2.5);assert.equal(quantile([],.5),null);
   const d=JSON.parse(fs.readFileSync(new URL('../public/party-compare.json',import.meta.url)));
   const html=partiesHTML(d);
-  for(const t of ['Show how ideology is spread','Show how ages are spread','Show how net worth is spread','Show how many stocks members hold','Show trades month by month','Show how Working Families First is spread','Show how Ethics Record is spread','Show how Effectiveness is spread','Show racial makeup as donut charts'])assert.match(html,new RegExp(t),t);
+  for(const t of ['Show how ideology is spread','Show how ages are spread','Show how net worth is spread','Show how many stocks members hold','Show trades month by month','Show how Working Families First is spread','Show how Ethics Record is spread','Show how Productivity is spread','Show racial makeup as donut charts'])assert.match(html,new RegExp(t),t);
   assert.match(html,/nobody between −2 and \+9/,'the empty middle of the ideology scale is named');
   assert.equal((html.match(/class="pt-pr"/g)||[]).length>10,true);assert.equal((html.match(/class="pt-sbar"/g)||[]).length,2);
   assert.equal((html.match(/class="pt-wf"/g)||[]).length,2);assert.equal((html.match(/class="pt-bp"/g)||[]).length,['showsup','aboveboard','peoplefirst','unbought'].filter(k=>d.parties.D.dist[k]&&d.parties.R.dist[k]).length,'one standing box plot per score tab that has grades');assert.equal((html.match(/class="pt-ring"/g)||[]).length,2);

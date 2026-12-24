@@ -1,7 +1,7 @@
 // A portable view of the same reviewed scores shown on the profile. No scoring is done here.
 const PALETTES={D:{accent:'#70acff',party:'Democrat'},R:{accent:'#ff969c',party:'Republican'},I:{accent:'#bbc2cc',party:'Independent'}};
 // The five letter grades, in the order the profile shows them (Ideology is a position, not a grade).
-const LABELS=['Trustworthy','Effectiveness','Big Money Independence','Ethics Record','Working Families First'];
+const LABELS=['Trustworthy','Productivity','Big Money Independence','Ethics Record','Working Families First'];
 const xml=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
 const finite=value=>typeof value==='number'&&Number.isFinite(value);
 const amount=value=>finite(value)?new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',notation:'compact',minimumFractionDigits:0,maximumFractionDigits:2}).format(value):typeof value==='string'&&value.trim()?value:'Not available';

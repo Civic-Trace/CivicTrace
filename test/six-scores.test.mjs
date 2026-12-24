@@ -26,7 +26,7 @@ test('Ideology: a lean on each left–right issue, the overall average, and the 
   assert.deepEqual(ratingsLean([{org:'X',lean:'liberal'}]),{lean:null,rows:[]});
 });
 
-test('Trustworthy (Keeps Their Word before Dec. 2, 2026) and Effectiveness (Shows Up before Nov. 29, 2026): the examples in the proposal',()=>{
+test('Trustworthy (Keeps Their Word before Dec. 2, 2026) and Productivity (Shows Up before Nov. 29, 2026): the examples in the proposal',()=>{
   const st=a=>({assessment:a});
   // 4 kept, 2 partially kept (one a compromise), 1 broken: 100 × (4 + 0.5 + 0.5) ÷ 7 = 71.
   const w=keepsTheirWord({statements:[st('consistent'),st('consistent'),st('consistent'),st('consistent'),st('partial'),st('compromise'),st('contradiction'),{assessment:'consistent',debate:true}]});
@@ -38,10 +38,10 @@ test('Trustworthy (Keeps Their Word before Dec. 2, 2026) and Effectiveness (Show
   assert.equal(keepsTheirWord({statements:[st('consistent')]}).pct,null);
   const attendance={source:'https://voteview.com/data',people:{x:{years:{2025:{votes:100,missed:2}},spans:[],missed:{}}},days:{}};
   const getItDone={people:{x:{congresses:{119:{chamber:'S',party:'D',sponsored:10,advanced:4}}}},medians:{119:{S:{D:0.2}}}};
-  // Attendance 90 and Lawmaking (Get It Done) 100; no cross-party record, so its 25% goes to the other two: 0.4 × 90 + 0.6 × 100.
+  // Attendance 90 and Bills Advanced (Bills Advanced) 100; no cross-party record, so its 25% goes to the other two: 0.4 × 90 + 0.6 × 100.
   const u=showsUp({id:'x'},{attendance,getItDone,asOfYear:2026});
   assert.deepEqual([u.pct,u.letter,u.parts.map(p=>p.value),u.parts.map(p=>p.weight)],[96,'A',[90,100,null],[0.4,0.6,0]]);
-  // Without Get It Done, Attendance alone.
+  // Without Bills Advanced, Attendance alone.
   assert.equal(showsUp({id:'x'},{attendance,getItDone:null,asOfYear:2026}).pct,90);
   assert.equal(showsUp({id:'y'},{attendance,getItDone,asOfYear:2026}).pct,null);
   // Which way it was graded, so the two kinds are never ranked together.

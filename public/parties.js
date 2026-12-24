@@ -10,7 +10,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 export const money=n=>{if(n==null)return '—';const a=Math.abs(n);return (n<0?'−':'')+(a>=1e9?`$${(a/1e9).toFixed(1)}B`:a>=1e6?`$${(a/1e6).toFixed(1)}M`:a>=1e3?`$${Math.round(a/1e3)}K`:`$${Math.round(a)}`);};
 const pct=(a,b)=>b?`${Math.round(100*a/b)}%`:'—';
 const num=n=>Number(n).toLocaleString('en-US');
-export const SCORE_ROWS=[['ideology','Ideology','Left −100 to right +100. A position, not a grade.'],['word','Trustworthy',''],['showsup','Effectiveness',''],['unbought','Big Money Independence',''],['aboveboard','Ethics Record',''],['peoplefirst','Working Families First','']];
+export const SCORE_ROWS=[['ideology','Ideology','Left −100 to right +100. A position, not a grade.'],['word','Trustworthy',''],['showsup','Productivity',''],['unbought','Big Money Independence',''],['aboveboard','Ethics Record',''],['peoplefirst','Working Families First','']];
 // Below this many graded people, an average is marked "few graded".
 export const FEW=40;
 const COLORS={white:'#e6b450',black:'#5bdfa3',hispanic:'#b48cff',asian:'#ff8c5a',native:'#9aa3b2'};

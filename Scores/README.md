@@ -6,12 +6,12 @@ The parts inside two grades that aren't shares of anything are numbers from 0 to
 
 1. [Ideology](01_IDEOLOGY.md) (a position, not a grade)
 2. [Trustworthy](02_TRUSTWORTHY.md) (called Keeps Their Word until Dec. 2, 2026)
-3. [Effectiveness](03_EFFECTIVENESS.md) (called Shows Up until November 29, 2026)
+3. [Productivity](03_PRODUCTIVITY.md) (called Effectiveness until December 24, 2026, and Shows Up until November 29, 2026)
 4. [Big Money Independence](04_BIG_MONEY_INDEPENDENCE.md)
 5. [Ethics Record](05_ETHICS_RECORD.md)
 6. [Working Families First](06_WORKING_FAMILIES_FIRST.md)
 
-**On the home page's cards** they're in two groups: **Special Interest Affiliated** (Big Money Independence, Ethics Record and Working Families First) and **Other Scores** (Ideology, Trustworthy and Effectiveness). The card's third group, **Wealth** (net worth, stocks owned and stock trades this cycle), comes from their own disclosures and isn't a score.
+**On the home page's cards** they're in two groups: **Special Interest Affiliated** (Big Money Independence, Ethics Record and Working Families First) and **Other Scores** (Ideology, Trustworthy and Productivity). The card's third group, **Wealth** (net worth, stocks owned and stock trades this cycle), comes from their own disclosures and isn't a score.
 
 The calculations are in `public/six-scores.js`; Lobbied Bills' name matching is in `public/lobbied.js`.
 

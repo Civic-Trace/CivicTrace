@@ -14,7 +14,7 @@ const draft='<p class="small muted">This page is a plain-language draft, not leg
 const PAGES={
 about:()=>({title:'About',html:head('about','About','About CivicTrace','What this site is, where every number comes from, and what it will not claim.')+`
 <section class="section prose tp-body"><h2>What it does</h2>
-<p>CivicTrace grades every member of Congress, and those about to join it, on six scores: Ideology, Trustworthy, Effectiveness, Big Money Independence, Ethics Record and Working Families First. Each is worked out from public records and statements, and each grade links to the record it came from.</p>
+<p>CivicTrace grades every member of Congress, and those about to join it, on six scores: Ideology, Trustworthy, Productivity, Big Money Independence, Ethics Record and Working Families First. Each is worked out from public records and statements, and each grade links to the record it came from.</p>
 <div class="tp-grid"><div class="card"><h3>Public records only</h3><p class="small">FEC filings, House and Senate roll calls, Congress.gov, ethics committee reports, court records and linked reporting.</p></div>
 <div class="card"><h3>No sponsors</h3><p class="small">No affiliation with any campaign, party or PAC. Nothing here is a voting recommendation.</p></div>
 <div class="card"><h3>Evidence first</h3><p class="small">A grade needs a minimum of evidence. Below it a number shows as provisional, with no letter and no ranking.</p></div></div>

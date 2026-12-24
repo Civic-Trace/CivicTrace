@@ -1,7 +1,7 @@
 // The site's news, for the ticker under the top bar and the Latest updates page (public/ticker.js), written to
 // public/news.json (approved 2026-11-14):
 //   grade     a grade that moved since the last six-score log (scripts/scores-monthly.mjs, the page's own scoring), or
-//             someone newly graded or no longer graded: Trustworthy, Effectiveness and Working Families First, for everyone graded;
+//             someone newly graded or no longer graded: Trustworthy, Productivity and Working Families First, for everyone graded;
 //             not a move that only reflects a change in how the grade is worked out (SCORING_CHANGES); a person's grade
 //             is listed once, with its newest change (newestPerGrade)
 //   promise   a reviewed promise verdict (data/promise-reviews.json: kept, partially kept, broken, allegedly broken),
@@ -89,7 +89,7 @@ export function gradeNews(before,now,date,{wholeNumbers=false}={}){
 // monthly score log is taken under the new scoring, a move in that grade only reflects the change, not anything the
 // person did, so it isn't news; nor are that grade's earlier moves, whose numbers are on the old scale. A grade change
 // stays only when it's measured from a log taken on or after the change (since Dec. 1, 2026: the switch to
-// Effectiveness had put a grade change for nearly everyone at the top of Latest updates).
+// Productivity had put a grade change for nearly everyone at the top of Latest updates).
 export const SCORING_CHANGES=[{grade:'showsup',date:'2026-11-29',what:'Shows Up became Effectiveness'}];
 // Whether an item stands: anything but a grade change does; a grade change does when its grade's scoring hasn't
 // changed, or when its "from" is a score from a log taken since the change (entries: the score log's).

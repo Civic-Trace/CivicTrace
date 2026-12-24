@@ -10,7 +10,7 @@
 // left for a reviewer (pos null).
 //
 // COUNTED (approved Dec. 15, 2026): a position on a bill counts as the president's statement on it for Working Families
-// First and Ideology (scripts/exec-actions.mjs), and the supports count toward Effectiveness's Agenda Enacted, which
+// First and Ideology (scripts/exec-actions.mjs), and the supports count toward Productivity's Agenda Enacted, which
 // compares the term with the three completed terms before it, so the statements of Obama's second term (from Jan. 20,
 // 2013), Trump's first and Biden's are read too (saved under person "obama", "trump" and "biden").
 //
@@ -87,7 +87,7 @@ export async function run({since=null,fetchImpl:rawFetch=fetch,wait=2000,log=con
   const write=()=>{
     const statements=[...found,...old.statements].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
     const readFrom=finished?(since&&since>BACKFILL_FROM?old.readFrom||null:BACKFILL_FROM):old.readFrom||null;
-    const out={about:'Statements of Administration Policy (the White House\'s formal positions on bills), from the American Presidency Project, with the position read from each statement\'s words (Rule 1: veto threat or "opposes" is oppose, "supports" is support, both or neither waits for a reviewer). Counted for Working Families First, Ideology and Effectiveness (scripts/exec-statements.mjs). readFrom: how far back they have all been read.',built:today,readFrom,statements};
+    const out={about:'Statements of Administration Policy (the White House\'s formal positions on bills), from the American Presidency Project, with the position read from each statement\'s words (Rule 1: veto threat or "opposes" is oppose, "supports" is support, both or neither waits for a reviewer). Counted for Working Families First, Ideology and Productivity (scripts/exec-statements.mjs). readFrom: how far back they have all been read.',built:today,readFrom,statements};
     if(save){fs.mkdirSync(path.join(ROOT,'data'),{recursive:true});fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify(out,null,1)+'\n');}
     return out;
   };

@@ -41,7 +41,7 @@ const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 export const OUT='public/exec-actions.json',ALL='data/exec-actions.json',QUEUE='data/exec-order-queue.json',CODES='data/exec-order-codes.json',PUSHES_FILE='data/president-pushes.json';
 // Each president's terms, from inauguration to the end of the term (the day the next one is sworn in, at noon: a bill
 // signed on that day before noon is rare enough that the day goes to the incoming president).
-// The presidents whose terms Effectiveness compares a profiled president with, who have no profile of their own: the two
+// The presidents whose terms Productivity compares a profiled president with, who have no profile of their own: the two
 // completed terms (Obama's second, Biden's) before Trump's second; Trump's first term is his own (Dec. 15, 2026).
 export const BENCHMARKS={obama:{name:'Barack Obama',terms:[['2013-01-20','2017-01-20']]},biden:{name:'Joe Biden',terms:[['2021-01-20','2025-01-20']]}};
 export const TERMS={trump:{name:'Donald J. Trump',federalRegister:'donald-trump',terms:[['2017-01-20','2021-01-20'],['2025-01-20','2029-01-20']]}};
@@ -165,7 +165,7 @@ export async function run({root=ROOT,fetchOrdersImpl=fetchOrders,noFetch=false,l
   }
   pub.effectiveness=pushStats(stFile.statements,lawDate,known,indexCongresses(index),{from:stFile.readFrom||null,today,families:readIf('data/president-push-families.json')});
   // The full list of pushes (each with its calls, weight and outcome) is for review and stays out of the public file.
-  writeJSON(PUSHES_FILE,{about:'Every push on Congress behind a president\'s Effectiveness (pushStats in scripts/exec-actions.mjs): the bills, the dated White House letters (urls), weight and outcome. Built '+today+'.',built:today,terms:pub.effectiveness.terms.map(t=>({id:t.id,label:t.label,rate:t.rate,rateIfPendingFailed:t.rateIfPendingFailed,list:t.list}))});
+  writeJSON(PUSHES_FILE,{about:'Every push on Congress behind a president\'s Productivity (pushStats in scripts/exec-actions.mjs): the bills, the dated White House letters (urls), weight and outcome. Built '+today+'.',built:today,terms:pub.effectiveness.terms.map(t=>({id:t.id,label:t.label,rate:t.rate,rateIfPendingFailed:t.rateIfPendingFailed,list:t.list}))});
   pub.effectiveness={...pub.effectiveness,terms:pub.effectiveness.terms.map(({list,...t})=>t)};
   writeJSON(OUT,pub);writeJSON(ALL,all);writeJSON(QUEUE,queue);
   return {pub,all,queue};

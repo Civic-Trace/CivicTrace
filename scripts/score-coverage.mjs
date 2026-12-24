@@ -19,7 +19,7 @@ import {recordFirstGraded,FIRST_FILE} from '../public/first-graded.js';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=f=>JSON.parse(fs.readFileSync(path.join(ROOT,f),'utf8')),readIf=f=>{try{return read(f);}catch{return null;}};
 export const OUT='data/score-coverage.json';
-export const SCORES=[['ideology','Ideology'],['word','Trustworthy'],['showsup','Effectiveness'],['unbought','Big Money Independence'],['aboveboard','Ethics Record'],['peoplefirst','Working Families First']];
+export const SCORES=[['ideology','Ideology'],['word','Trustworthy'],['showsup','Productivity'],['unbought','Big Money Independence'],['aboveboard','Ethics Record'],['peoplefirst','Working Families First']];
 // One person's row: for each score, {graded, value, what (the evidence counted, in words), why (no grade yet)}, as the
 // Rankings page's Who's graded view works it out (public/coverage.js). Big Money Independence is null here: it needs the
 // refresh's records of their disclosures.

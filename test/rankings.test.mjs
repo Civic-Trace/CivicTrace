@@ -8,7 +8,7 @@ const row=(id,scores,extra={})=>({id,name:extra.name||id,party:'D',state:'NY',ch
 
 test('the six tabs and their box names',()=>{
   assert.deepEqual(RANK_SCORES.map(s=>[s.key,s.left,s.right]),[
-    ['ideology','Top 10 Liberal','Top 10 Conservative'],['word','Top 10 Most Trustworthy','Top 10 Least Trustworthy'],['showsup','Top 10 Most Effective','Top 10 Least Effective'],
+    ['ideology','Top 10 Liberal','Top 10 Conservative'],['word','Top 10 Most Trustworthy','Top 10 Least Trustworthy'],['showsup','Top 10 Most Productive','Top 10 Least Productive'],
     ['unbought','Top 10 Purists','Top 10 Sellouts'],['aboveboard','Top 10 Ethical','Top 10 Unethical'],['peoplefirst','Top 10 for Working People','Top 10 for the Rich']]);
   assert.deepEqual([RANK.size,RANK.cut],[10,70]);
 });
@@ -59,7 +59,7 @@ test('markup: tabs, the score\'s note, "only N" when fewer qualify, the no-wrong
   assert.match(rankingsHTML([row('i',{ideology:-50})],{key:'ideology'}),/<b>−50<\/b><span class="rk-chip rk-lean rk-lib">Liberal<\/span>/);
 });
 
-test('Effectiveness (Shows Up before Nov. 29, 2026) ranks attendance-only grades apart from grades with more parts (Nov. 18, 2026 audit)',()=>{
+test('Productivity (Shows Up before Nov. 29, 2026) ranks attendance-only grades apart from grades with more parts (Nov. 18, 2026 audit)',()=>{
   const rows=[row('a',{showsup:99},{basis:{showsup:'both'}}),row('b',{showsup:100},{basis:{showsup:'attendance'}}),row('c',{showsup:60},{basis:{showsup:'both'}}),
     row('d',{showsup:50},{basis:{showsup:'attendance'}}),row('e',{showsup:95})];
   const both=rankSides(rows,RANK_BY.showsup);

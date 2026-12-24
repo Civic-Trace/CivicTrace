@@ -17,7 +17,7 @@ test('one frame for every score tab, the old one gone',()=>{
 });
 
 test('each tab gives its formula on one line',()=>{
-  for(const f of ["formula:'75 + Small-Donor Support − PAC Money by Type − Share from PACs − Bundled Donations − Stocks Owned − Stock Trading + Independence Bonuses + Reform Pledges'","formula:'0.30 × Attendance + 0.45 × Lawmaking + 0.25 × Working Across the Aisle'",
+  for(const f of ["formula:'75 + Small-Donor Support − PAC Money by Type − Share from PACs − Bundled Donations − Stocks Owned − Stock Trading + Independence Bonuses + Reform Pledges'","formula:'0.30 × Attendance + 0.45 × Bills Advanced + 0.25 × Working Across the Aisle'",
     "formula:'0.75 × Legislative Action + 0.25 × (100 − Corporation Compromised)'","formula:'Trustworthy = 70% × Campaign Promises Kept + 30% × Truthful Statements'",
     "formula:'Overall lean = the average of the category leans, from −100 (liberal) to +100 (conservative)'"])assert.ok(app.includes(f),f);
   assert.match(app,/formula:'100 − \(0\.35 × Outside Income & Conflicts/);

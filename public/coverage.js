@@ -10,7 +10,7 @@ import {NEW_DAYS} from './first-graded.js';
 export const COVER_SCORES=[
   {key:'ideology',name:'Ideology',done:'placed'},
   {key:'word',name:'Trustworthy',done:'graded'},
-  {key:'showsup',name:'Effectiveness',done:'graded'},
+  {key:'showsup',name:'Productivity',done:'graded'},
   {key:'unbought',name:'Big Money Independence',done:'graded',disclosure:true},
   {key:'aboveboard',name:'Ethics Record',done:'graded',disclosure:true},
   {key:'peoplefirst',name:'Working Families First',done:'graded'},
@@ -149,7 +149,7 @@ export function decidedBy(promises){
 }
 // The line under the label: who decided what. Only scores with a full grade are listed.
 export function sourceLine(row,promises){
-  const names={ideology:'Ideology',showsup:'Effectiveness',aboveboard:'Ethics Record',peoplefirst:'Working Families First'};
+  const names={ideology:'Ideology',showsup:'Productivity',aboveboard:'Ethics Record',peoplefirst:'Working Families First'};
   const rules=Object.keys(names).filter(k=>row?.[k]?.graded===true).map(k=>names[k]);
   const parts=[];
   if(row?.word?.graded===true){const d=decidedBy(promises),pl=n=>`${n} ${n===1?'promise':'promises'}`;

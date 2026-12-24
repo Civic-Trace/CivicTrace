@@ -1,5 +1,5 @@
 // The six scores on each profile (Scores/, one file a score): Ideology (a position from liberal to conservative,
-// not a grade) and five letter grades, Trustworthy, Effectiveness, Big Money Independence, Ethics Record and Working Families First. Each returns
+// not a grade) and five letter grades, Trustworthy, Productivity, Big Money Independence, Ethics Record and Working Families First. Each returns
 // {pct or lean, parts, why, needs}: `parts` is the breakdown shown on the score card (one row per part, with its points or
 // value and how it was figured), `why` says why a score isn't graded yet, and `needs` lists what grading requires and
 // whether each is in hand. Missing data stays unknown: a score without its evidence is "Not graded", never a zero.
@@ -134,10 +134,10 @@ export function trustworthy(person,{promises=null,today=null,truth=null}={}){
 // The name it had before Dec. 2, 2026.
 export const keepsTheirWord=trustworthy;
 
-// ---------- 3. Effectiveness (since Nov. 29, 2026; called Shows Up before, 0.75 × Attendance + 0.25 × Get It Done) ----------
-//   0.30 × Attendance + 0.45 × Lawmaking + 0.25 × Working Across the Aisle. Attendance is required; a part with no
-//   record yet drops out and the others count for more. Lawmaking is Get It Done until the Center for Effective
-//   Lawmaking allows its scores (then half its score ÷ benchmark for their last finished Congress, half Get It Done).
+// ---------- 3. Productivity (since Nov. 29, 2026; called Shows Up before, 0.75 × Attendance + 0.25 × Bills Advanced) ----------
+//   0.30 × Attendance + 0.45 × Bills Advanced + 0.25 × Working Across the Aisle. Attendance is required; a part with no
+//   record yet drops out and the others count for more. Bills Advanced is Bills Advanced until the Center for Effective
+//   Bills Advanced allows its scores (then half its score ÷ benchmark for their last finished Congress, half Bills Advanced).
 //   basis: 'attendance' when Attendance is the only part (ranked apart, as before), else 'both'.
 export const EFFECTIVENESS={attendance:.30,lawmaking:.45,across:.25},ACROSS_MIN={bills:5,cosponsored:10};
 // Working Across the Aisle (public/across.json, scripts/build-across.mjs): their bills with a cosponsor from the other
@@ -155,13 +155,13 @@ export function acrossComponent(person,across){
   if(!have.length)return {...none(`Fewer than ${ACROSS_MIN.bills} sponsored bills and ${ACROSS_MIN.cosponsored} cosponsorships this Congress`),bills,cross};
   return {complete:true,value:have.reduce((t,x)=>t+x.value,0)/have.length,bills,cross,congress:across.congress,chamber:r.chamber,why:null};
 }
-// A president's Effectiveness (approved Dec. 22, 2026; replaces Agenda Enacted of Dec. 15): their pushes on Congress. A push is a bill
+// A president's Productivity (approved Dec. 22, 2026; replaces Agenda Enacted of Dec. 15): their pushes on Congress. A push is a bill
 // (or a family of bills that are the same push) the White House formally supported in a Statement of Administration Policy; each push
 // weighs 1 to 3 by how many months it was pressed (1 + min(2, months ÷ 6)) and earns credit 1 when it became law in the term, 0 when
 // it died, and a sourced partial credit (0.5) when a law passed part of the ask. A push whose Congress is still sitting is pending,
 // never failed early.
 //   Push success = Σ weight × credit ÷ Σ weight, over the pushes with an outcome
-//   Effectiveness = 100% × min(1, their term's success ÷ the median of the three completed terms before: Obama 2013–2017, Trump
+//   Productivity = 100% × min(1, their term's success ÷ the median of the three completed terms before: Obama 2013–2017, Trump
 //   2017–2021, Biden 2021–2025); minimum 10 pushes with an outcome in each of the four terms.
 // A term whose bill files or statements aren't read yet is unknown, and waits the whole score. A term with pending pushes waits too (a
 // score with a third of the pushes unresolved would be only the wins so far): it shows the range between "none of the pending ones
@@ -201,12 +201,12 @@ export function showsUp(person,{attendance=null,getItDone=null,across=null,asOfY
 function showsUpMembers(person,{attendance=null,getItDone=null,across=null,asOfYear=null}={}){
   const a=showingUpComponent(person,attendance,{asOfYear}),d=getItDoneComponent(person,getItDone),x=acrossComponent(person,across);
   const law={complete:!!d.complete,value:d.complete?d.value:null,getItDone:d,cel:null,why:d.why};
-  const list=[['attendance','Attendance',a],['lawmaking','Lawmaking',law],['across','Working Across the Aisle',x]];
+  const list=[['attendance','Attendance',a],['lawmaking','Bills Advanced',law],['across','Working Across the Aisle',x]];
   const on=list.filter(([,,c])=>c.complete),W=on.reduce((t,[k])=>t+EFFECTIVENESS[k],0);
   const value=a.complete?on.reduce((t,[k,,c])=>t+EFFECTIVENESS[k]/W*c.value,0):null,g=a.complete?graded(value):null;
   const pc=v=>`${(v*100).toFixed(1)}%`;
   const notes={attendance:a.complete?`${a.missed.toLocaleString('en-US')} of ${a.votes.toLocaleString('en-US')} votes missed (${a.rate.toFixed(1)}%)`:a.why,
-    lawmaking:d.complete?`Get It Done: ${pc(d.rate)} of their bills advanced; their party's typical rate ${pc(d.typical)}. The Center for Effective Lawmaking's score: waiting for permission`:d.why,
+    lawmaking:d.complete?`Bills Advanced: ${pc(d.rate)} of their bills advanced; their party's typical rate ${pc(d.typical)}. The Center for Effective Lawmaking's score: waiting for permission`:d.why,
     across:x.complete?[x.bills&&`${x.bills.k} of ${x.bills.n} of their bills drew a cosponsor from the other party (typical ${pc(x.bills.typical)})`,x.cross&&`${x.cross.k} of ${x.cross.n} of their cosponsorships were on the other party's bills (typical ${pc(x.cross.typical)})`].filter(Boolean).join('; '):x.why};
   return {...g,pct:g?.pct??null,detail:showingUpPart(a,d),law,across:x,basis:g?(on.length>1?'both':'attendance'):null,
     parts:list.map(([key,label,c])=>({key,label,value:c.complete?round1(c.value):null,weight:c.complete&&W?Math.round(EFFECTIVENESS[key]/W*100)/100:0,base:EFFECTIVENESS[key],note:notes[key]})),
@@ -751,7 +751,7 @@ export function provisionalPartExplain(part,{clear=0,n=0,factChecked=0}={}){
 export const SIX=[
   {key:'ideology',name:'Ideology',tag:'POLITICAL POSITION',q:'Left, right, or somewhere in between? Where do they actually stand, not just where their campaign ads say they do.',q2:'Overall and issue by issue, from how they vote, what they sponsor and what they say.',grade:false},
   {key:'word',name:'Trustworthy',tag:'TRUST',q:'Do they really plan to do what they say, and do they speak the truth? Can you trust their takes?',q2:'Every promise checked against how they voted afterward, plus their claims rated by independent fact-checkers.',grade:true},
-  {key:'showsup',name:'Effectiveness',tag:'JOB PERFORMANCE',q:'All talk, no action? Do they actually do their job, or are they too busy campaigning, fundraising and going on TV to show up?',q2:'Do they show up to vote, move their bills forward and work across the aisle?',grade:true},
+  {key:'showsup',name:'Productivity',tag:'JOB PERFORMANCE',q:'All talk, no action? Do they actually do their job, or are they too busy campaigning, fundraising and going on TV to show up?',q2:'Do they show up to vote, move their bills forward and work across the aisle?',grade:true},
   {key:'unbought',name:'Big Money Independence',tag:'MONEY & INDEPENDENCE',q:'Are they bought and paid for by special interests, or funded by everyday people like you?',q2:'Follow the money: small donors vs. PACs and bundled checks, plus the stocks they own and trade. It\'s about the money, not how they vote.',grade:true},
   {key:'aboveboard',name:'Ethics Record',tag:'CONFLICTS & DISCLOSURE',q:'Part of the swamp? Do they play it straight, or is there a conflict of interest hiding in plain sight?',q2:'Outside income and gifts from groups with business before their committees, stock trades tied to their work, late disclosures and legal trouble. Red flags, not proof of wrongdoing.',grade:true},
   {key:'peoplefirst',name:'Working Families First',tag:'VOTES & WORKERS',q:'Main Street or Wall Street? When it counts, whose side are they really on?',q2:'Based on how they vote and what they sponsor, not on what they say in speeches.',grade:true},

@@ -25,7 +25,7 @@ try {
   const voteParty=fetch('/vote-party.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const attendance=fetch('/attendance.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const getItDone=fetch('/get-it-done.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
-  // Who worked across the aisle this Congress, for Effectiveness (scripts/build-across.mjs).
+  // Who worked across the aisle this Congress, for Productivity (scripts/build-across.mjs).
   const across=fetch('/across.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const conflicts=fetch('/conflicts.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Checked claims, for Trustworthy's Truthful Statements (scripts/build-truth.mjs, since Dec. 2, 2026).

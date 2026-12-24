@@ -1,4 +1,4 @@
-// The five-part Integrity (retired Nov. 7, 2026; its parts feed the six scores): Get It Done inside Showing Up, and Conflicts of Interest.
+// The five-part Integrity (retired Nov. 7, 2026; its parts feed the six scores): Bills Advanced inside Showing Up, and Conflicts of Interest.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {getItDoneComponent,showingUpPart,showingUpComponent,incomeConflicts,lobbyistOverlap,contractsForDonors,foreignAgentFlag,giftsTravel,conflictsComponent,integrityPreview,INTEGRITY_WEIGHTS} from '../public/integrity.js';
@@ -11,7 +11,7 @@ test('the five weights add to 100%',()=>{
   assert.equal(Number(Object.values(INTEGRITY_WEIGHTS).reduce((a,b)=>a+b,0).toFixed(6)),1);
 });
 
-test('Get It Done: bills advanced against the typical member of their party in their chamber',()=>{
+test('Bills Advanced: bills advanced against the typical member of their party in their chamber',()=>{
   // Counting: bills and joint resolutions only; advanced by the latest action.
   const items=[{congress:119,type:'S',latestAction:{text:'Read twice and referred to the Committee on Finance.'}},{congress:119,type:'S',latestAction:{text:'Became Public Law No: 119-12.'}},
     {congress:119,type:'SRES',latestAction:{text:'Submitted in the Senate. Resolution agreed to'}},{congress:118,type:'SJRES',latestAction:{text:'Placed on Senate Legislative Calendar under General Orders.'}},
@@ -27,7 +27,7 @@ test('Get It Done: bills advanced against the typical member of their party in t
     b:{congresses:{119:{chamber:'S',party:'D',sponsored:40,advanced:1}}},few:{congresses:{119:{chamber:'S',party:'D',sponsored:6,advanced:6}}}}};
   assert.equal(getItDoneComponent({id:'a'},data).value,100);assert.equal(getItDoneComponent({id:'b'},data).value,25);
   assert.equal(getItDoneComponent({id:'few'},data).complete,false,'fewer than 10 bills');assert.equal(getItDoneComponent({id:'zz'},data).complete,false);
-  // Showing Up: 75% attendance, 25% Get It Done; attendance alone without it; nothing without attendance.
+  // Showing Up: 75% attendance, 25% Bills Advanced; attendance alone without it; nothing without attendance.
   const att={complete:true,value:90,years:[],excused:[]};
   assert.equal(showingUpPart(att,{complete:true,value:100}).value,92.5);assert.equal(showingUpPart(att,{complete:false}).value,90);
   assert.equal(showingUpPart({complete:false,value:null},{complete:true,value:100}).complete,false);
@@ -68,7 +68,7 @@ test('Shows Up leaves out delegates and the Resident Commissioner, who can\'t vo
   assert.equal(showingUpComponent({id:'d',state:'NY',chamber:'H'},attendance).complete,true,'a voting member is still graded');
 });
 
-test('Get It Done build: paced requests that wait and try again when Congress.gov is busy, and saved progress a week old is read again',async()=>{
+test('Bills Advanced build: paced requests that wait and try again when Congress.gov is busy, and saved progress a week old is read again',async()=>{
   const waits=[],log=[];let calls=0;
   const busy=Object.assign(new Error('HTTP 429'),{statusCode:429,retryAfter:0});
   const request=async()=>{calls++;if(calls<3)throw busy;return {ok:true};};
