@@ -4,6 +4,7 @@
 // An independent counts with the party they caucus with. A score average counts only people with a grade and says how many that
 // is (unknown is not zero); net worth, stocks and trades count only people whose disclosures were read, and say how many that is.
 // Race is the Congressional Research Service's published count (the site holds none of its own and never infers it).
+import {gradeMark,gradeKey,GRADE_COLOR} from './grades.js';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const money=n=>{if(n==null)return '—';const a=Math.abs(n);return (n<0?'−':'')+(a>=1e9?`$${(a/1e9).toFixed(1)}B`:a>=1e6?`$${(a/1e6).toFixed(1)}M`:a>=1e3?`$${Math.round(a/1e3)}K`:`$${Math.round(a)}`);};
 const pct=(a,b)=>b?`${Math.round(100*a/b)}%`:'—';
@@ -139,13 +140,14 @@ export function boxPlots(D,R,{unit='graded'}={}){
   for(const t of [0,25,50,75,100])o+=`<line x1="${L}" x2="${W-8}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="${L-8}" y="${y(t)+4}" text-anchor="end" font-size="11" fill="var(--ink-2)">${t}</text>`;
   for(const [g,d] of [['D',D],['R',R]]){
     const pts=d.pts||[],b=boxStats(pts.map(p=>p[1]));if(!b)continue;const x=cx[g],c=VAR[g];
+    // A dot takes its own grade's color on the site (A+ teal-green through yellow and orange to F red); its party is the box and the label.
+    o+=pts.map(([name,v],i)=>{const out=v<b.lo||v>b.hi,jit=(((i*37)%17)/16-.5)*(bw+56),gc=GRADE_COLOR[gradeKey(v)]||c;
+      return `<circle class="${out?'pt-out':'pt-dot'}" cx="${(x+jit).toFixed(1)}" cy="${y(v).toFixed(1)}" r="${out?5:3.5}" fill="${out?'transparent':gc}" fill-opacity="${out?1:.45}" stroke="${gc}" stroke-width="${out?2.5:0}" stroke-opacity=".75" pointer-events="all" tabindex="0" ${tip(`${name}: ${Math.round(v*10)/10}, grade ${gradeMark(v)}${out?' (outlier)':''}`)}/>`;}).join('');
     o+=`<line x1="${x}" x2="${x}" y1="${y(b.hi)}" y2="${y(b.lo)}" stroke="${c}" stroke-width="2"/><line x1="${x-14}" x2="${x+14}" y1="${y(b.hi)}" y2="${y(b.hi)}" stroke="${c}" stroke-width="2"/><line x1="${x-14}" x2="${x+14}" y1="${y(b.lo)}" y2="${y(b.lo)}" stroke="${c}" stroke-width="2"/>`;
-    o+=`<rect x="${x-bw/2}" y="${y(b.q3)}" width="${bw}" height="${Math.max(2,y(b.q1)-y(b.q3))}" rx="3" fill="${c}" fill-opacity=".22" stroke="${c}" stroke-width="2" tabindex="0" ${tip(`${NAME[g]}: median ${Math.round(b.med)} · middle half ${Math.round(b.q1)}–${Math.round(b.q3)} · typical range ${Math.round(b.lo)}–${Math.round(b.hi)} (${b.n} ${unit})`)}/><line x1="${x-bw/2}" x2="${x+bw/2}" y1="${y(b.med)}" y2="${y(b.med)}" stroke="var(--ink)" stroke-width="3" pointer-events="none"/>`;
-    o+=pts.map(([name,v],i)=>{const out=v<b.lo||v>b.hi,jit=(((i*37)%17)/16-.5)*(bw+56);
-      return `<circle class="${out?'pt-out':'pt-dot'}" cx="${(x+jit).toFixed(1)}" cy="${y(v).toFixed(1)}" r="${out?5:3}" fill="${out?'transparent':c}" fill-opacity="${out?1:.55}" pointer-events="all" stroke="${c}" stroke-width="${out?2:0}" tabindex="0" ${tip(`${name}: ${Math.round(v*10)/10}${out?' (outlier)':''}`)}/>`;}).join('');
+    o+=`<rect x="${x-bw/2}" y="${y(b.q3)}" width="${bw}" height="${Math.max(2,y(b.q1)-y(b.q3))}" rx="3" fill="${c}" fill-opacity=".12" pointer-events="stroke" stroke="${c}" stroke-width="2" tabindex="0" ${tip(`${NAME[g]}: median ${Math.round(b.med)} · middle half ${Math.round(b.q1)}–${Math.round(b.q3)} · typical range ${Math.round(b.lo)}–${Math.round(b.hi)} (${b.n} ${unit})`)}/><line x1="${x-bw/2}" x2="${x+bw/2}" y1="${y(b.med)}" y2="${y(b.med)}" stroke="var(--ink)" stroke-width="3" pointer-events="none"/>`;
     o+=`<text x="${x}" y="${H-10}" text-anchor="middle" font-size="13" font-weight="700" fill="${c}">${NAME[g]}</text>`;
   }
-  return o+'</svg>'+legend([['var(--ink)','Line: median. Box: middle half'],['var(--ink-2)','Whiskers: furthest member within 1.5 box-heights'],['transparent','Ring: outlier. Dot: one member']]);
+  return o+'</svg>'+legend([['var(--ink)','Line: median. Box: middle half'],['var(--ink-2)','Whiskers: furthest member within 1.5 box-heights'],['transparent','Ring: outlier. Dot: one member, colored by their grade'],...[['A+','Ap'],['A','A'],['B','B'],['C','C'],['D','D'],['F','F']].map(([l,k])=>[GRADE_COLOR[k],l])]);
 }
 const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
 // Race: donuts, with the biggest share (White) in the middle.
