@@ -301,7 +301,8 @@
  "poindexter": {
   "file": "data/portraits/poindexter.jpg",
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
-  "model": 1
+  "model": 1,
+  "zoom": 0.85
  },
  "brooks": {
   "file": "data/portraits/brooks.jpg",
@@ -642,12 +643,16 @@
  "tronegarriott": {
   "file": "data/portraits/tronegarriott.jpg",
   "credit": "Photo: House Creative Services, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Rep._Sarah_Trone_Garriott,_120th_Congress_portrait.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Rep._Sarah_Trone_Garriott,_120th_Congress_portrait.jpg",
+  "zoom": 0.88,
+  "choke": 1.5
  },
  "H6IA03268": {
   "file": "data/portraits/H6IA03268.jpg",
   "credit": "Photo: House Creative Services, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Rep._Sarah_Trone_Garriott,_120th_Congress_portrait.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Rep._Sarah_Trone_Garriott,_120th_Congress_portrait.jpg",
+  "zoom": 0.88,
+  "choke": 1.5
  },
  "H6MI10276": {
   "file": "data/portraits/H6MI10276.jpg",
@@ -771,7 +776,9 @@
  },
  "elsayed": {
   "file": "data/portraits/elsayed.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "zoom": 0.85,
+  "nudge": 14
  },
  "cooper": {
   "file": "data/portraits/cooper.jpg",
@@ -797,7 +804,8 @@
  },
  "jackson": {
   "file": "data/portraits/jackson.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "zoom": 0.88
  },
  "hamilton": {
   "file": "data/portraits/hamilton.jpg",
@@ -822,7 +830,9 @@
  },
  "andrews": {
   "file": "data/portraits/andrews.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "zoom": 0.88,
+  "choke": 1.5
  },
  "grahamnordone": {
   "file": "data/portraits/grahamnordone.jpg",
@@ -831,7 +841,9 @@
  },
  "sc-andrews": {
   "file": "data/portraits/sc-andrews.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "zoom": 0.88,
+  "choke": 1.5
  },
  "hatcher": {
   "file": "data/portraits/hatcher.jpg",
