@@ -114,3 +114,9 @@ test('each dot in a score box plot is colored by that member\'s own grade', asyn
   const svg=boxPlots({pts:[['Ann',98],['Bo',40],['Cy',75]]},{pts:[['Di',85]]});
   assert.match(svg,/fill="var\(--g-ap\)"/);assert.match(svg,/data-tip="Ann: 98, grade A\+"/);assert.match(svg,/var\(--g-f\)/);
 });
+
+test('each score box plot has a dotted line at the median of everyone graded in Congress', async()=>{
+  const {boxPlots}=await import('../public/parties.js');
+  const svg=boxPlots({pts:[['a',10],['b',20]]},{pts:[['c',80],['d',90]]});
+  assert.match(svg,/stroke-dasharray="2 5"/);assert.match(svg,/Congress median 50/);
+});
