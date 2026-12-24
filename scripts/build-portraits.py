@@ -17,6 +17,7 @@
 # For something wider than the frame on one
 # side, such as a hat brim, "nudge": <px> moves the portrait sideways (positive is right) without changing its size;
 # if it is wider than the whole frame, "zoom": <factor below 1> shrinks that portrait to fit.
+# "hires": true also writes <id>@2x.webp, the same picture at twice the size, which the share card uses.
 # A supplied photo that already has a transparent background (a PNG cut-out) keeps its own outline.
 # {"<id>": {"skip": "<why>"}} leaves someone on initials, for an official photo that can't be cut out (cropped at the chin).
 # Add "lookup": false when the reason is that their Wikipedia photo was looked at and can't be used, so that
@@ -342,7 +343,13 @@ def cutout(m, segmenter, opts):
             for i in range(1, n):
                 if st[i, cv2.CC_STAT_AREA] < 0.05 * big:
                     out[lab == i] = 0
-    return Image.fromarray(out, 'RGBA')
+    img = Image.fromarray(out, 'RGBA')
+    if opts.get('hires'):
+        # A second, double-size copy for the big picture on the share card (the card's 264 x 312 one looks soft there).
+        t2 = t * 2
+        img.hires = Image.fromarray(cv2.warpAffine(rgba, t2, (2 * W, 2 * H), flags=cv2.INTER_AREA if s * 2 < 1 else cv2.INTER_CUBIC,
+                                                   borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0)), 'RGBA')
+    return img
 
 
 def visible(img):
@@ -434,10 +441,13 @@ def main():
             continue
         save_webp(img, os.path.join(OUT, s['id'] + '.webp'))
         people[s['id']] = {'file': f'portraits/{s["id"]}.webp', 'credit': credit}
+        if getattr(img, 'hires', None) is not None:
+            save_webp(img.hires, os.path.join(OUT, s['id'] + '@2x.webp'))
+            people[s['id']]['hires'] = f'portraits/{s["id"]}@2x.webp'
         if best[1]:
             people[s['id']]['src'] = best[1]
     for f in os.listdir(OUT):  # drop portraits of people no longer listed
-        if f.endswith('.webp') and f[:-5] not in listed:
+        if f.endswith('.webp') and f[:-5].removesuffix('@2x') not in listed:
             os.remove(os.path.join(OUT, f))
     index = {'about': 'Transparent portraits for the home cards. See scripts/build-portraits.py.',
              'built': date.today().isoformat(), 'people': people}
