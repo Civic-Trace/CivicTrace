@@ -301,7 +301,15 @@
  "poindexter": {
   "file": "data/portraits/poindexter.jpg",
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
-  "choke": 2.5
+  "choke": 2.5,
+  "erase": [
+   [
+    186,
+    110,
+    194,
+    121
+   ]
+  ]
  },
  "brooks": {
   "file": "data/portraits/brooks.jpg",
@@ -809,7 +817,15 @@
  },
  "jackson": {
   "file": "data/portraits/jackson.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "erase": [
+   [
+    205,
+    95,
+    222,
+    112
+   ]
+  ]
  },
  "hamilton": {
   "file": "data/portraits/hamilton.jpg",
