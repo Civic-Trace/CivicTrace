@@ -97,7 +97,7 @@ export function partyCompare(inp){
   return out;
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
-  const read=f=>JSON.parse(fs.readFileSync(path.join(ROOT,f),'utf8'));
+  const read=f=>JSON.parse(fs.readFileSync(path.join(ROOT,f),'utf8')),readIf=f=>{try{return read(f);}catch{return null;}};
   const jl=f=>fs.readFileSync(path.join(ROOT,'data/seed',f),'utf8').split('\n').filter(Boolean).map(l=>JSON.parse(l));
   const snaps=files=>Object.fromEntries(files.flatMap(jl).filter(r=>r.snapshot).map(r=>[r.subject,r.snapshot]));
   const today=new Date().toISOString().slice(0,10);
@@ -105,6 +105,6 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     coverage:read('data/score-coverage.json').people,campaign:snaps(['campaign.jsonl']),corpPacs:read('public/corporate-pacs.json').people,
     netWorth:snaps(['net-worth-house.jsonl','net-worth-senate.jsonl']),trades:snaps(['trades-house.jsonl','trades-senate.jsonl']),race:read('data/party-race.json'),today});
   const bio=read('data/member-bio.json'),cov=read('data/score-coverage.json'),pacs=read('public/corporate-pacs.json');
-  fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify({built:today,sources:{bio:bio.built,scores:cov.built,corporatePacs:pacs.through,members:read('public/house.json').checked},...res})+'\n');
+  fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify({built:today,sources:{bio:bio.built,scores:cov.built,corporatePacs:pacs.through,members:read('public/house.json').checked,bmi:(b=>b?{ready:b.ready,members:b.members,waiting:b.waiting,built:b.built}:null)(readIf('data/bmi-coverage.json'))},...res})+'\n');
   for(const g of ['D','R'])console.log(g,res.parties[g].members,'members;',res.parties[g].gender,'age',res.parties[g].age.mean);
 }
