@@ -3009,3 +3009,7 @@ tr.lost-head td { padding-top: 14px; }
 .pt-rnums b{font-size:.95rem}.pt-table td .pt-rnums em{border:0;margin:0;padding:0;font-size:.85rem;font-weight:400;color:var(--muted);text-align:right}
 @media (max-width:640px){.pt-table td .pt-rnums span{font-size:.74rem}.pt-rnums li{grid-template-columns:minmax(0,1fr) auto;gap:4px}.pt-table td .pt-rnums em{display:none}.pt-table td .pt-rnums b{font-size:.82rem}.pt-pie .pt-disc{width:140px;height:140px}}
 @media (max-width:640px){.pt-table tr.pt-sec th{font-size:1rem;padding:20px 6px 8px}}
+/* Parties page: the dotted average line across the monthly trades graph. */
+.pt-avg{position:absolute;left:0;right:0;height:0;border-top:2px dotted var(--ink);opacity:.85;pointer-events:none}
+.pt-avg em{position:absolute;right:0;bottom:3px;font-style:normal;font-size:.72rem;font-weight:700;color:var(--ink);background:var(--surface);padding:0 4px;border-radius:3px}
+.pt-table td .pt-avg em{border:0;margin:0;color:var(--ink)}

@@ -79,7 +79,7 @@ export function partyCompare(inp){
     for(const p of ps)for(const x of trades[p.id]?.rows||[])if(x.traded>=yearStart&&x.traded.slice(0,4)===today.slice(0,4)){const m=Number(x.traded.slice(5,7))-1;months[m]++;byMonth[m][p.name]=(byMonth[m][p.name]||0)+1;}
     const peak=months.indexOf(Math.max(...months)),peakTop=Object.entries(byMonth[peak]).sort((a,b)=>b[1]-a[1])[0];
     o.trades={checked,traders,count,buys,sales,since:yearStart};
-    o.dist.trades={labels:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],bins:months,n:count,peak:count&&peakTop?{month:peak,count:months[peak],name:peakTop[0],by:peakTop[1]}:null};
+    o.dist.trades={labels:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],bins:months,n:count,avg:(()=>{const cur=Number(today.slice(5,7))-1;return cur>0?r1(months.slice(0,cur).reduce((t,x)=>t+x,0)/cur):null;})(),avg_note:'mean of the completed months this year',peak:count&&peakTop?{month:peak,count:months[peak],name:peakTop[0],by:peakTop[1]}:null};
     out.parties[g]=o;
   }
   out.left=people.filter(p=>!groupOf(p,bio)).map(p=>p.name);

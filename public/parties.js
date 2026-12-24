@@ -54,7 +54,8 @@ export function catHTML(d,mx,cls,o){
   const line=o.line?`<svg class="pt-hline ${cls}" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="${linePath(d.bins,mx)}"/></svg>`:'';
   const labs=d.labels.map((l,i)=>`<span class="pt-cl" style="width:${100/d.labels.length}%">${esc(o.short?o.short(l,i):l)}</span>`).join('');
   const vals=d.bins.map(c=>`<span class="pt-cv" style="width:${100/d.bins.length}%">${c}</span>`).join('');
-  return `<div class="pt-hist"><div class="pt-hbars" role="img" aria-label="${esc(o.label)}: ${total} in all">${bars}${line}</div><div class="pt-clabs">${labs}</div>${o.counts?`<div class="pt-clabs pt-cvals">${vals}</div>`:''}<p class="pt-hcap">${o.cap?o.cap(d):`${total} in all`}</p></div>`;
+  const avg=o.avgLine&&d.avg!=null&&mx?`<u class="pt-avg" style="bottom:${Math.min(100,100*d.avg/mx).toFixed(1)}%"><em>avg ${d.avg}/mo</em></u>`:'';
+  return `<div class="pt-hist"><div class="pt-hbars" role="img" aria-label="${esc(o.label)}: ${total} in all${d.avg!=null&&o.avgLine?`, average ${d.avg} a month`:''}">${bars}${line}${avg}</div><div class="pt-clabs">${labs}</div>${o.counts?`<div class="pt-clabs pt-cvals">${vals}</div>`:''}<p class="pt-hcap">${o.cap?o.cap(d):`${total} in all`}</p></div>`;
 }
 const distRow=(title,D,R,o)=>{
   const mx=Math.max(...D.bins,...R.bins);
@@ -69,9 +70,9 @@ const NW={cats:true,line:true,label:'Net worth spread',counts:true,short:l=>l.re
   note:'How many members fall in each band, by the midpoint of the range on their disclosure. Bands grow tenfold, so a few very rich members stay visible instead of vanishing. Members with no readable disclosure, or a range with no upper limit, are left out.'};
 const STK={cats:true,line:true,label:'Stocks held',counts:true,cap:d=>`${d.n} read`,note:'Individual stocks listed on each member\'s latest annual disclosure (funds and bonds are not counted). Members whose disclosure is not read yet are left out.'};
 const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
-const TRD={cats:true,line:true,label:'Trades by month',short:l=>l.slice(0,1),
+const TRD={cats:true,line:true,avgLine:true,label:'Trades by month',short:l=>l.slice(0,1),
   cap:d=>d.peak?`${d.n} in all · busiest: ${MONTHS[d.peak.month]} (${d.peak.count}${d.peak.by>=d.peak.count/2?`, ${d.peak.by} by ${esc(d.peak.name)}`:''})`:`${d.n} in all`,
-  note:'Official trade reports so far this year, by the date of the trade (stocks, bonds and funds together). A tall bar can be one member\'s long list, so the busiest month names who is behind it. The current month is partial.'};
+  note:'Official trade reports so far this year, by the date of the trade (stocks, bonds and funds together). A tall bar can be one member\'s long list, so the busiest month names who is behind it. The dotted line is the average of the completed months, and the current month is partial.'};
 const AGE={label:'Age spread',fmt:v=>String(Math.round(v)),ticks:[30,50,70,90],loWord:'younger',hiWord:'older',note:'Each bar is 5 years of age, as of the build date. Bars share one height scale.'};
 export function pieHTML(party,name){
   const p=party,tot=p.total;let acc=0;const stops=[];
