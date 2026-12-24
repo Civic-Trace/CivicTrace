@@ -2,11 +2,12 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "steube",
  "name": "W. Gregory Steube",
- "built": "2026-11-30",
+ "built": "2026-12-24",
  "sites": [
   "https://www.electgregsteube.com/"
  ],
  "years": [
+  2016,
   2018,
   2020,
   2022,
@@ -14,6 +15,15 @@
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.electgregsteube.com/",
+   "saved": false,
+   "error": "web.archive.org returned HTTP 429",
+   "pages": [],
+   "posts": []
+  },
   {
    "year": 2018,
    "electionDay": "2018-11-06",
@@ -32,9 +42,8 @@
      "text": "## it's that simple.\nThanks for joining our team! Don't forget to vote on August 28!\n## army veteran.\nA fifth-generation Floridian, Greg Steube has dedicated his life to service. Greg earned his undergraduate and law degrees from the University of Florida, majoring in Beef Cattle Sciences and minoring in Agricultural Law. Upon completing law school, Greg decided to enlist in the U.S. Army after the September 11th attacks.\nIn the Army, Greg spent one year as a commissioned Airborne Infantry Officer, and three years in the U.S. Army JAG Corps, serving as a Captain with the 25th Infantry Division in Operation Iraqi Freedom.\nGreg’s service continued with his election to the State House in 2010, and the State Senate in 2016. In the Florida legislature, Greg used his background in agriculture, law, and the military to build a record of accomplishment and strong defense of conservative principles.\nGreg hopes to bring these conservative credentials to Congress, where he is running in District 17. The district covers all of Charlotte, DeSoto, Glades, Hardee, Highlands, and Okeechobee counties, as well parts of Sarasota, Lee, and Polk counties.\nGreg lives in Sarasota with his wife, Jennifer, and son, Ethan.\nPO Box 51957\nSarasota, FL. 34232\n## endorsements\nTrusted by the Conservatives YOU Trust.\n## VETERANS & law enforcement\nCharlotte County Sheriff Bill Prumell\nHighlands County Sheriff Paul Blackman\nLee County Sheriff Mike Scott\nHardee County Sheriff Arnold Lanier\nOkeechobee County Sheriff Noel Stephen\nGlades County Sheriff David Hardin\nFlorida Police Benevolent Association\nSouthwest Florida Chapter FPBA\n\"With Honor\" Veterans Organization\n## strong conservatives\nNational Rifle Association\nClub For Growth\nNational Right to Life\nFamily Research Council\nTRUMP Florida County Chairwoman Sandra Atkinson\nFlorida Family Action President, John Stemberger\nRepublican Liberty Caucus\nNational Association for Gun Rights\n## LOCAL ENDORSEMENTS\nSarasota County Commissioners Mike Moran, Alan Maio, & Paul Caragiulo\nCharlotte County Commissioners Bill Truex, Joe Tiseo, & Ken Doherty\nSarasota County Property Appraiser Bill Furst\nSarasota County Charter Review Board Member Jim Gabbert\nState Attorney Ed Brodsky\nPublic Defender Larry Eger\nCharlotte County Clerk of the Court Roger Eaton\nFormer State Rep. & Polk County Commissioner Neil Combee\nFormer Sarasota County School Board Member Frank Kovach\nManatee-Sarasota Building Industry Association\nSuncoast Professional Firefighters & Paramedics\nThe Hispanic Vote Southwest Florida Chapter\nWant to get involved? Sign up below and help send a real Conservative to DC!\nWould you like a free yard sign and/or bumper sticker?\nPlease let us know where you'd like your campaign materials delivered\nThank you for your support! Don't forget to vote on August 28!\n## ON THE issues\n The Tallahassee establishment was surprised when I actually followed up on my conservative campaign promises. I don’t think the DC swamp will like it either. And that’s just fine with me. \n## 2nd Amendment\n- The only candidate endorsed by the NRA\n- Sponsored more pro-gun bills than any member of the Florida legislature.\n- Supported and will continue to support the repeal of so-called \"gun-free\" zones.\n- Voted against the gun-control bill passed by the legislature.\n## Immigration\n- Build the wall. Secure the border.\n- Ban Sanctuary Cities and restore the Rule of Law.\n- Sponsored Florida's version of \"Kate's Law\" which would ban dangerous criminals from entering our state.\n- Sponsored legislation to repeal Instate Tuition for Illegal Immigrants.\n## Pro Life\n- Received an \"A Rating\" from Florida Right To Life\n- There is no place for abortion in a civilized society.\n- Roe v. Wade is bad law and violates the right to life guaranteed by our Constitution.\n- Sponsored the \"Pain-Capable Unborn Child Protection Act\", which bans abortions in the state of Florida after 20 weeks.\n## Veterans\n- If we can't take care of our Veterans, we have lost our country.\n- Congress needs leaders who will hold the VA accountable and give our vets the care they deserve.\n- Sponsored numerous bills that lower taxes and provide a greater quality of life for Florida's veterans."
     }
    ],
-   "unread": [
-    "the list of electgregsteube.com's saved pages"
-   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -62,9 +71,8 @@
      "text": "## issues\nPreserve the Second Amendment. Build the Wall. Defend Life. Protect our Vets. It’s that simple.\n## 2nd Amendment\nThe only candidate endorsed by the NRA\nSponsored more pro-gun bills than any member of the Florida legislature.\nSupported and will continue to support the repeal of so-called \"gun-free\" zones.\n## Immigration\nBuild the wall. Secure the border.\nBan Sanctuary Cities and restore the Rule of Law.\nSponsored Florida's version of \"Kate's Law\" which would ban dangerous criminals from entering our state.\nSponsored legislation to repeal Instate Tuition for Illegal Immigrants.\n## Pro Life\nReceived an \"A Rating\" from Florida Right To Life\nThere is no place for abortion in a civilized society.\nRoe v. Wade is bad law and violates the right to life guaranteed by our Constitution.\nSponsored the \"Pain-Capable Unborn Child Protection Act\", which bans abortions in the state of Florida after 20 weeks.\n## Veterans\nIf we can't take care of our Veterans, we have lost our country.\nCongress needs leaders who will hold the VA accountable and give our vets the care they deserve.\nSponsored numerous bills that lower taxes and provide a greater quality of life for Florida's veterans."
     }
    ],
-   "unread": [
-    "the list of electgregsteube.com's saved pages"
-   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {

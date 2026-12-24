@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "frost",
  "name": "Maxwell Frost",
- "built": "2026-11-30",
+ "built": "2026-12-24",
  "sites": [
   "https://www.frostforcongress.com/"
  ],
@@ -88,9 +88,492 @@
     }
    ],
    "unread": [
-    "the list of frostforcongress.com's saved pages"
+    "https://www.frostforcongress.com/issues"
    ],
-   "posts": []
+   "cap": 30,
+   "tries": 1,
+   "posts": [
+    {
+     "date": "2026-07-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mpmikhhk7k2y",
+     "text": "Last year, I spoke at the Rules Committee about how Trump's Big Beautiful Bill would take from working people to give to billionaires.\n\nCongressional Republicans passed it anyway. \n\nNow, millions have lost healthcare and food assistance and are paying the price for their greed."
+    },
+    {
+     "date": "2026-07-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mpqrqp554k2y",
+     "text": "One year ago today, House Republicans cheered as they passed Trump's Big Beautiful Bill that gutted Americans’ healthcare and ripped food from hungry families, seniors, veterans, and kids — all to prioritize tax handouts for billionaires.\n\nHow unpatriotic."
+    },
+    {
+     "date": "2026-07-04",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mptb7xupt22y",
+     "text": "🇺🇸Happy Independence Day! As we celebrate the 250th anniversary of our nation's founding, I've been thinking about the next 250 years. I asked Central Floridians to share the future they want to build — here's what they had to say. What do you hope for the next 250? Share your vision in the comments."
+    },
+    {
+     "date": "2026-07-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mpyjvkxdek2y",
+     "text": "Companies are cashing in on the housing crisis with \"rent now, pay later\" plans that trap renters with hidden fees and sky-high interest rates.\n\nI'm working with @oversightdemocrats.bsky.social Dems to demand action from the Consumer Financial Protection Bureau."
+    },
+    {
+     "date": "2026-07-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mq65ek36ys22",
+     "text": "We need housing, not handcuffs.\n\nCongress passed a bipartisan affordable housing bill to help tackle the housing crisis. Instead of signing it into law, President Trump is holding it hostage — all to make it harder for Americans to vote.\n\nThink about that."
+    },
+    {
+     "date": "2026-07-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mqac6jchq22g",
+     "text": "We need an independent investigation into Lorenzo Salgado Araujo’s death. His family deserves the truth and justice."
+    },
+    {
+     "date": "2026-07-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mqac7q7w7s2g",
+     "text": "No matter what, my office is here to help you. If you're in need of assistance with a federal agency, connect with my team at one of our mobile office hours happening at Orange County libraries across Orlando."
+    },
+    {
+     "date": "2026-07-10",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mqctmbg4qc2s",
+     "text": "TPS-related work authorizations for Haitians expire on July 24. How should TPS recipients prepare?\n\nHere's what you need to know:"
+    },
+    {
+     "date": "2026-07-13",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mqkmit6bws2s",
+     "text": "Under Trump, more than 50 people have died in immigration detention. At least 21 people have been shot in encounters with ICE agents, and this is the second person killed by ICE in the last week alone.\n\nNone of this is normal. We need an immediate end to this brutality."
+    },
+    {
+     "date": "2026-07-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mqmn7mifjs2s",
+     "text": "It's the Most Expensive Summer Ever, and Florida families are feeling it every time they pay their electric bill. I'm fighting to lower energy costs so you can stay cool without breaking the bank."
+    },
+    {
+     "date": "2026-07-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mqphzmqhws2s",
+     "text": "I will be voting yes on the Massie amendment to block $3.3 billion in funding to the Israeli military.\n\nHere's why:"
+    },
+    {
+     "date": "2026-07-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mqrddjijtc2e",
+     "text": "Between partisan gerrymandering and attacks on voting rights, we are facing a coordinated effort to undermine Black representation in this country.\n\nI met with local officials and community leaders who want to ensure Floridians feel safe and educated to vote in upcoming elections."
+    },
+    {
+     "date": "2026-07-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mquf2cmgyk2y",
+     "text": "Six years ago today, we lost Congressman John Lewis. From the March on Washington to the Edmund Pettus Bridge to the halls of Congress, he never stopped fighting for justice, equality, and voting rights. Let's honor him by carrying his legacy forward and making good trouble."
+    },
+    {
+     "date": "2026-07-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mr3fpdnqrc2s",
+     "text": "Innovation doesn't just belong to some white dudes in hoodies in Silicon Valley — it belongs to all of us.\n\nOrange County's new Innovation Center, made possible with federal funding, gives folks the tools to turn ideas into reality and build technology that serves our community."
+    },
+    {
+     "date": "2026-07-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mrga47bsjk2d",
+     "text": "The State Department says Haiti is so dangerous that Americans should leave DNA samples before traveling there.\n\nAt the same time, the Trump Administration is trying to force 350,000 Haitian TPS holders to return.\n\nThe hypocrisy is staggering."
+    },
+    {
+     "date": "2026-07-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mrlehukrnk2n",
+     "text": "Haitian families deserve certainty, not fear. \n\nWhile the Supreme Court allowed the Trump Administration to move forward with ending TPS, Congress can still act. \n\nThe House passed a bipartisan TPS extension for Haiti. Now, the Senate needs to finish the job."
+    },
+    {
+     "date": "2026-07-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mrqcagpyk22h",
+     "text": "Over 495,000 Floridians have lost food assistance since Trump's \"Big Beautiful Bill\" became law a year ago.\n\nWe should be expanding food assistance — not ripping it away as grocery costs continue to skyrocket."
+    },
+    {
+     "date": "2026-07-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mruz5eo3zc2o",
+     "text": "Last year, I spoke on the House Floor about how Trump and Congressional Republicans gutted Medicaid to pay for tax breaks for billionaires.\n\nIn the richest country on Earth, healthcare should be a human right — and I'll never stop fighting to protect it."
+    },
+    {
+     "date": "2026-07-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mrv4xcpyys2k",
+     "text": "Join me on August 6 for a Senior Town Hall & Resource Fair.\n\nCome share what's impacting you and your family, hear about our work, and connect with local organizations offering services, support, and resources.\n\nTo RSVP, go to repfrost.us/seniorTH or call our office: (321) 388-9808."
+    },
+    {
+     "date": "2026-07-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mrx7sa6wa22d",
+     "text": "🎉 151 years ago today, Orlando was officially incorporated as a city. Happy birthday, Orlando!"
+    },
+    {
+     "date": "2026-07-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mrxhy6hmjc2j",
+     "text": "Staycations can be fun, but they shouldn't be the only option. And thanks to Trumpflation, too many families are being priced out of a vacation as gas prices and airfare continue to rise. \n\nFamilies work hard all year. They deserve a summer they can actually enjoy."
+    },
+    {
+     "date": "2026-08-04",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3msbfnkhkes2o",
+     "text": "☀️Central FL seniors: Join us this Thursday from 10:30 AM - 12 PM for a town hall and resource fair. \n\nRSVP for more information: repfrost.us/seniorTH"
+    },
+    {
+     "date": "2026-08-04",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3msburilobk2a",
+     "text": "Government should work for the people. When it doesn't, my office is here to help. Thanks to the work of our constituent services team, Nathan was able to receive the Social Security survivor benefits his children deserved.\n\nNeed help with a federal agency? We’re here for you. Visit frost.house.gov."
+    },
+    {
+     "date": "2026-08-05",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3msdthxg5c22s",
+     "text": "The Trump Administration has already come for your healthcare and food assistance. And now they're coming for Head Start, a program that gives more than half a million kids access to free preschool.\n\nThey'll do just about anything except lower costs for you."
+    },
+    {
+     "date": "2026-08-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3msgifw743s2m",
+     "text": "Before school starts next week, I stopped by a few schools in Avalon Park to wish our teachers a great back-to-school season.\n\nThank you, teachers, for showing up every day and fighting for the strong, safe, welcoming public schools every child deserves."
+    },
+    {
+     "date": "2026-08-10",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3msqdatchtk2k",
+     "text": "Central FL students: have an app idea?📱💡\n\nIf you’re a middle or high school student in Central Florida, the Congressional App Challenge is your chance to turn that idea into reality — and potentially have your work displayed in the U.S. Capitol.\n\nLearn more: repfrost.us/AppChallenge"
+    },
+    {
+     "date": "2026-08-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mssv4kavfc2r",
+     "text": "Happy first day of school, Central Florida! 📚🎒\n\nRecently, my constituent services team was out in Bithlo for a back-to-school giveaway, helping make sure students and families have the resources and supplies they need to make this school year a success."
+    },
+    {
+     "date": "2026-08-12",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3msvhuxnfek22",
+     "text": "As if assaulting people and shooting people in the streets wasn’t enough.\n\nNow, they’re spending $20 million of YOUR taxpayer dollars on painful electric shock gloves for their masked, lawless goons.\n\nICE must be stopped."
+    },
+    {
+     "date": "2026-08-12",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3msvprck4ok2h",
+     "text": "Need assistance with a federal agency? Our team is here to help! Connect with my team at one of our mobile office hours happening at Orange County libraries across Orlando this month or you can find us online at repfrost.us/help. 📚"
+    },
+    {
+     "date": "2026-08-13",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3msxvs7znes2t",
+     "text": "Adrian Gonzalez honorably served five years in the United States Air Force in fighter aircraft maintenance before pursuing a bachelor's degree in Information Technology."
+    },
+    {
+     "date": "2026-08-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mtm5h7s5wc2l",
+     "text": "The biggest deportation flight in months is sending Haitian families back to the violence and instability they fled in the first place.\n \nThese folks have nowhere to go because they have lived most of their lives in the U.S. \n \nThis is utterly shameful."
+    },
+    {
+     "date": "2026-08-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mtttw3kors23",
+     "text": "Happy first day of school, Knights ⚔️\n \nToday, I stopped by UCF to meet with Student Government leaders and celebrated the ribbon cutting of the university’s new Military and Veteran Student Success center.\n \nWishing all of Knight Nation an incredible school year ahead. Charge on!"
+    },
+    {
+     "date": "2026-08-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mtw4ika64k24",
+     "text": "I teamed up with Soldiers’ Angels to help distribute groceries to local veterans and their families. As grocery prices continue to rise, we helped get food to countless veteran families who need it.\n\nGrateful for organizations like Soldiers’ Angels doing the work to support our veterans!"
+    },
+    {
+     "date": "2026-08-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mtwg7lhpfk2q",
+     "text": "Trump has repeatedly attacked voting rights and spread false claims about voter fraud, especially when it comes to voting by mail.\n \nAnd yet, Trump just voted by mail in the Florida primary.\n \nThe fight isn’t over. We will not allow them to undermine democracy and rig our elections."
+    },
+    {
+     "date": "2026-08-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mtwjkedqb224",
+     "text": "Are you a high school student interested in applying to one of our nation's service academies? Join my team and I for an upcoming info session on Sept. 8 at Colonial High School to learn more about the nomination process! \n\nRSVP at repfrost.us/serviceacademy"
+    },
+    {
+     "date": "2026-08-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mtykto4z7k2t",
+     "text": "I visited Coca-Cola’s manufacturing and distribution facilities right here in Orlando to see how Coke products make it from the factory floor to your fridge!\n\nIt was great to meet the folks who make it all happen and learn more about how Coke Florida is giving back and supporting our community."
+    },
+    {
+     "date": "2026-08-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mtzgx3n7vs2y",
+     "text": "I’m not a historian, but if it looks like censorship, sounds like censorship, and it’s being done to rewrite our history — it’s probably censorship."
+    },
+    {
+     "date": "2026-08-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mu35cyur622s",
+     "text": "You can’t \"Make America Healthy Again\" while playing games with our food safety."
+    },
+    {
+     "date": "2026-08-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mu3ahbc44c27",
+     "text": "It’s a damn shame we can afford ballrooms, a war costing us $1 billion a day, and tax breaks for the ultra-wealthy but not healthcare for our people. \n\nAnd thanks to Trump and Congressional Republicans, Floridians are forced to choose between paying their bills and staying healthy."
+    },
+    {
+     "date": "2026-08-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mu5n3c3u322y",
+     "text": "Today marks 63 years since the March on Washington, when hundreds of thousands of people gathered to demand justice, freedom, and equality.\n\nLet's honor the civil rights leaders who led that historic march by continuing the fight they started."
+    },
+    {
+     "date": "2026-08-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mucszkcbmc2e",
+     "text": "I went on @jubileemedia.bsky.social’s ‘Surrounded' for a debate about the generational gap. It’s smaller than most Americans realize.\n\nRead more about my experience:"
+    },
+    {
+     "date": "2026-08-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3muctaq5qmc2e",
+     "text": "I went on @jubileemedia.bsky.social to debate 20 Baby Boomers on everything from political activism to student debt cancellation and the American dream.\n\nThe full episode is out now — tune-in!"
+    },
+    {
+     "date": "2026-08-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mufvzqvqms2z",
+     "text": "Restaurants are already struggling with rising costs, and eliminating competition in food distribution could make the problem worse.\n\n@nadler.house.gov and I are calling on the DOJ and FTC to take a hard look at this deal. Families can't afford another hit to their wallets."
+    },
+    {
+     "date": "2026-09-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mukwxtqnys27",
+     "text": "People experiencing homelessness need homes, not cages.\n\nThat’s why I introduced the No Homeless Detention Centers Act to make sure federal housing dollars go toward housing people, not locking them away."
+    },
+    {
+     "date": "2026-09-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mun2tsjjqs2j",
+     "text": "Pierre Damas Bel should be alive. He deserved the chance to build a life and pursue his American Dream.\n\nThe deliberate cruelty and dehumanization of our Haitian brothers, sisters, and siblings is a policy choice. It does not have to be this way.\n\nThe Senate must act NOW to restore Haiti TPS."
+    },
+    {
+     "date": "2026-09-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3munmwarhvc2j",
+     "text": "Congressional Republicans want to talk about \"reverse Robin Hood,\" saying they're defending working people, but their Big Beautiful Bill cut healthcare for 17 million Americans to give tax breaks to billionaires and corporations.\n \nThe hypocrisy writes itself."
+    },
+    {
+     "date": "2026-09-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3muzpwnjrgk23",
+     "text": "Boomers were called the “Me Generation.” Now they’re calling Gen Z lazy.\n\nOlder generations looking down on young people isn’t new — but the world they’re growing up in is. @jubileemedia.bsky.social"
+    },
+    {
+     "date": "2026-09-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mv3puc3opk24",
+     "text": "‼️HAPPENING TONIGHT: Join Equal Ground and me for a town hall on the fight to protect voting rights in Florida and across the country, and the latest efforts to restrict them, including the Florida Voting Rights Act and Trump’s SAVE Act.\n\nRSVP at repfrost.us/townhall"
+    },
+    {
+     "date": "2026-09-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mv4dbofots2t",
+     "text": "For too long, ICE and its partners have exploited rebooking practices and detention agreements to circumvent due process and prolong detention.\n\nThat’s why I introduced the NICE Act to end ICE detainers and immigration holds that allow local jails to keep people in custody."
+    },
+    {
+     "date": "2026-09-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mvanwgsoos2q",
+     "text": "25 years ago, our country experienced an unimaginable tragedy. Nearly 3,000 people never made it home to their families, and countless others have lived with that loss every day since.\n\nWe remember, we mourn, and we recommit ourselves to building a country where we take care of each other."
+    },
+    {
+     "date": "2026-09-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mvb3ldtjy22r",
+     "text": "This week, I hosted a Service Academy Info Session alongside academy officials to help students learn about the incredible opportunities available to them.\n\nThank you to everyone who joined us, asked thoughtful questions, and helped make this event possible."
+    },
+    {
+     "date": "2026-09-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mvbcvfocqs23",
+     "text": "Medicaid money is supposed to help Floridians get healthcare. It is not supposed to be diverted through a nonprofit tied to Governor DeSantis’ family and end up in political campaigns.\n\nFloridians deserve answers. We’re demanding them."
+    },
+    {
+     "date": "2026-09-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mvbhmbkmns2p",
+     "text": "Wishing a happy and sweet new year and a meaningful Rosh Hashanah to the Jewish community in Central Florida and around the world. May the year ahead be filled with peace, joy, and new beginnings."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mvkswzfzo22q",
+     "text": "Happy Hispanic Heritage Month!\n\nAs one of the only Afro-Latinos in Congress, I’m proud to represent Central Florida and our strong Hispanic community. Let’s celebrate the culture, history, and resilience that make our country stronger."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mvlfbyepo22q",
+     "text": "Today my bill, the Post Disaster Protection Act, passed unanimously out of committee, bringing it one step closer to the House floor!\n\nIf FEMA gets 90 days to review an appeal, disaster survivors deserve 90 days to make their case. Let’s get this across the finish line."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mvljylx3sk2q",
+     "text": "The United States can’t arrest it's way out of ending homelessness — but that’s exactly what the Cicero Institute has been pushing for. \n\nThere are proven ways to address this crisis, and cruelty isn’t one of them."
+    },
+    {
+     "date": "2026-09-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mvy7loaoek2j",
+     "text": "G’mar Chatima Tovah to all observing Yom Kippur. May this sacred day of reflection and renewal bring peace and meaning to you and your loved ones."
+    },
+    {
+     "date": "2026-09-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mw26ytc4ts2q",
+     "text": "Winter Park— join Mayor DeCiccio and me for a town hall on October 1st to discuss transportation, housing, property taxes, and other major issues impacting Central Floridians. \n\nRSVP at RepFrost.us/WPtownhall"
+    },
+    {
+     "date": "2026-09-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mw4aiwa56c2d",
+     "text": "Wilber Rafael Garcés Pérez, 28, was shot by ICE while working as a food delivery driver. \n\nICE must be stopped. Their regime of cruelty will continue until they are held accountable.\n\nWe need an independent investigation into this shooting immediately.\n\nwww.nbcnews.com/news/us-news..."
+    },
+    {
+     "date": "2026-09-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mw4n3e5fkc2i",
+     "text": "New whistleblower reports highlight horrific conditions at ICE facilities right here in Florida — in Miramar and Orlando — including black mold, overcrowding, and detainees sleeping on concrete floors or in chains.\n\nThis is unacceptable.\n\nI'm demanding accountability and an end to these abuses."
+    },
+    {
+     "date": "2026-09-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mw55wihmkc2y",
+     "text": "Three years ago today, we worked with President Biden to create the first-ever White House Office of Gun Violence Prevention.\n\nPresident Trump shut it down on his first day back in office. But we’ve never stopped fighting and we won’t stop until we end gun violence & bring this office back for good."
+    },
+    {
+     "date": "2026-09-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mwbrvt5u6s2a",
+     "text": "When you need help navigating the federal government, my office is here for you.\n\nThanks to the work of our constituent services team, Leah was able to get the tax refund she was owed from the IRS.\n\nNeed help with a federal agency? Visit frost.house.gov."
+    },
+    {
+     "date": "2026-09-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mwocjlzvz22o",
+     "text": "Gen-Z is not demanding enough."
+    },
+    {
+     "date": "2026-10-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mwsyx54h2k2x",
+     "text": "Domestic violence impacts millions of Americans each year. It is never too late to ask for help. If you or a loved one is a victim of domestic violence, call the 24-hour National Domestic Violence Hotline at 1-800-799-SAFE."
+    },
+    {
+     "date": "2026-10-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mwtgvrzrds2j",
+     "text": "I'm honored to be named on the @time.com 100 Next 2026 List.\n\nThis is a reminder of what we can accomplish when we organize and refuse to give up.\n\nFrom safer communities and affordable housing to lowering costs, the work continues — and I’ll never stop fighting for Central Florida!"
+    },
+    {
+     "date": "2026-10-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mww33v4dtc27",
+     "text": "Arresting homeless people isn’t a solution to ending homelessness."
+    },
+    {
+     "date": "2026-10-05",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mx5rzjtq4k2z",
+     "text": "Many thanks to all the Winter Park residents who joined Mayor DeCiccio and me for our town hall last week to discuss amendment 3, transportation, & more! Showing up and hearing directly from you helps me bring your priorities back to Congress & fight for the issues that matter most to our community."
+    },
+    {
+     "date": "2026-10-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mxcmbtydhs2x",
+     "text": "Hey FL-10! Need help navigating Social Security, VA benefits, passports, or another federal agency? My team is bringing constituent services to a library near you!\n\nStop by one of our mobile office hours this month where my team will be available to answer your questions."
+    },
+    {
+     "date": "2026-10-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mxd6kbxhrs2m",
+     "text": "The nation’s largest food distributor, Sysco, is buying Restaurant Depot—a deal that could drive up costs for restaurant owners and, ultimately, consumers.\n\nI’m calling on the FTC and DOJ to put a pause on this merger and protect independent restaurant owners and the communities they serve."
+    },
+    {
+     "date": "2026-10-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mxh7zbsuk22r",
+     "text": "I have reached out to ICE several times to reconcile their conflicting responses on whether or not they were holding an ICE protestor database.\n\nNow, records obtained by USA TODAY tell a very different story. We need answers and accountability."
+    },
+    {
+     "date": "2026-10-12",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mxoldpjwhz27",
+     "text": "This Indigenous Peoples’ Day, let’s recognize and celebrate the many cultures, histories, and contributions of Indigenous peoples. Their history is an essential part of our nation’s story. Let’s honor their resilience and the many ways Indigenous communities continue to shape our country and future."
+    },
+    {
+     "date": "2026-10-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mxxhz36pyc2o",
+     "text": "I’m devastated to hear about the senseless mass shooting at Silver Rail Elementary in Bend, Oregon.\n\nOur students deserve to feel safe in their classrooms — and we cannot afford to wait any longer to make that a reality. \n\nWe need to end gun violence and pass meaningful legislation now."
+    },
+    {
+     "date": "2026-10-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mxyuldwbbc24",
+     "text": "Need help navigating a federal agency? My team is here to help.\n\nThanks to the work of our constituent services team, Katina was able to get her passport in time to attend her daughter’s wedding.\n\nVisit frost.house.gov for more information on how we can assist you."
+    },
+    {
+     "date": "2026-10-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mxzb2z4wok24",
+     "text": "Statement from Congressman Maxwell Frost on the suspicious package received at his Orlando office:"
+    },
+    {
+     "date": "2026-10-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mys5rpobc22e",
+     "text": "Today is the LAST DAY to apply to the Congressional App Challenge!\n\nIf you’re a middle or high school student in FL-10, make sure to apply before 9 pm tonight.\n\nFor more information, go to: repfrost.us/AppChallenge."
+    },
+    {
+     "date": "2026-10-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3myur7dmnyk24",
+     "text": "Congratulations to the The Desire Foundation on the grand opening of The Parramore Market.\n\nA huge kudos to Jennifer Desir Hilaire who has dedicated herself to tackling food insecurity and uplifting our most vulnerable people in Orlando."
+    },
+    {
+     "date": "2026-10-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3myxfozmtik2g",
+     "text": "I’m devastated to hear about the passing of Dolores Huerta. She was a powerful voice for farmworkers, a leader in the fight for civil rights, and a testament to the resilience and courage of Latinos. \n\nHer legacy will continue to move us forward. May she rest in power."
+    },
+    {
+     "date": "2026-10-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mz4425jq7s2g",
+     "text": "This week, I joined the City of Orlando, Orange County, and community partners to celebrate the groundbreaking of the Coalition for the Homeless of Central Florida’s Center for Women and Families, made possible in part by $3 million in federal funding I was proud to secure."
+    },
+    {
+     "date": "2026-10-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mz4vdqm6vk2g",
+     "text": "Absolutely disgusting. Nazi’s are NOT welcomed in Central Florida. We say NO to white supremacy, bigotry, antisemitism and voter intimidation. \n\nNo one should ever feel threatened for exercising their right to vote."
+    },
+    {
+     "date": "2026-11-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/frost.house.gov/post/3mzg5uvjewk2l",
+     "text": "Today is Election Day! Every vote is an opportunity to help shape Central Florida and our country's future. \n\nIf you haven't voted yet, make a plan to cast your ballot and remind your friends and family to do the same.\n\nFind your polling place in FL now:\nrepfrost.us/election-day"
+    }
+   ]
   }
  ]
 }
