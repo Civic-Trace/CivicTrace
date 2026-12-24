@@ -2,15 +2,35 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "mcbride",
  "name": "Sarah McBride",
- "built": "2026-11-30",
+ "built": "2026-12-24",
  "sites": [
   "https://www.sarahmcbride.com/"
  ],
  "years": [
+  2020,
+  2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.sarahmcbride.com/",
+   "saved": false,
+   "error": "web.archive.org returned HTTP 429",
+   "pages": [],
+   "posts": []
+  },
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://www.sarahmcbride.com/",
+   "saved": false,
+   "error": "web.archive.org returned HTTP 429",
+   "pages": [],
+   "posts": []
+  },
   {
    "year": 2024,
    "electionDay": "2024-11-05",
@@ -141,9 +161,363 @@
     }
    ],
    "unread": [
-    "the list of sarahmcbride.com's saved pages"
+    "https://sarahmcbride.com/priority/veterans",
+    "https://sarahmcbride.com/priority/voting-rights-and-american-democracy",
+    "https://sarahmcbride.com/priority/workers-rights-strong-unions",
+    "https://sarahmcbride.com/2026/06/congresswoman-sarah-mcbride-kicks-off-people-powered-reelection-campaign-by-visiting-57-municipalities-in-delaware-in-57-hours",
+    "https://sarahmcbride.com/2024/10/release-senator-john-fetterman-endorses-sarah-mcbride-for-congress-ew5mw-66lzl-b8wm8-n3eg2-khp4k-t4jm5-kjx75-nbat2-3d3f4-j5z9a-e3fh3",
+    "https://sarahmcbride.com/priority-sitemap.xml",
+    "https://sarahmcbride.com/priority/building-a-working-families-economy",
+    "https://sarahmcbride.com/priority/modern-economy",
+    "https://sarahmcbride.com/priority/protect-and-expand-access-to-voting",
+    "https://sarahmcbride.com/priority/universal-health-care-expansion"
    ],
-   "posts": []
+   "cap": 30,
+   "tries": 1,
+   "posts": [
+    {
+     "date": "2026-08-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mt5ouzt53s2f",
+     "text": "I met with representatives from Wilmington Tug — a family-owned business with 60+ years of experience supporting the ships & workers that keep our maritime economy thriving — to hear how their work keeps commerce moving along the Delaware River. \n\nThanks to the Wilmington Tug team for stopping by!"
+    },
+    {
+     "date": "2026-08-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mtc5sxhn4c2m",
+     "text": "I toured Solenis’ new Research and Development Center in Wilmington to learn more about the sustainable product development happening in Delaware.\n\nSolenis is solving challenges from water treatment to hygiene, and its new facility is helping accelerate that work."
+    },
+    {
+     "date": "2026-08-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mtjl5y742c2r",
+     "text": "1/ This week we celebrated National Volunteer Firefighter Day and I traveled across all three counties to hear directly from Delaware’s fire service leaders in Wilmington, Dover, and Millsboro."
+    },
+    {
+     "date": "2026-08-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mttxg3fkds25",
+     "text": "1/ I visited the Bellevue Community Center — which used to be part of my State Senate district! — to get an update on the programs and services they provide to families across Eastern Brandywine Hundred."
+    },
+    {
+     "date": "2026-08-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mtup5vyezc2v",
+     "text": "1/ Trump and his extremist Supreme Court are forging an unprecedented attack on democratic elections."
+    },
+    {
+     "date": "2026-08-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mtw74zz5yk2e",
+     "text": "1/ I am proud to have secured $2.6 million for the development of Delaware’s first Family Justice Center — a centralized space for victims of domestic violence, and related crime, to easily access support."
+    },
+    {
+     "date": "2026-08-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mtwttrky3c2z",
+     "text": "Dolly Parton was a selfless & tireless advocate for education & the arts, and a musician whose outsize impact is difficult to describe — in DE, her Imagination Library has helped families access books for years.\n\nMay we all strive to demonstrate the love & compassion she modeled throughout her life."
+    },
+    {
+     "date": "2026-08-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mtykyla6e224",
+     "text": "It can be hard enough to get ahead in today’s economy, let alone think about and plan for retirement. I’m proud that, in Sussex County, my office brought together so many incredible partners to connect Delawareans directly with the information and resources they need to plan for their futures!"
+    },
+    {
+     "date": "2026-08-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mu37rtz4l22q",
+     "text": "1/ It was a pleasure to visit with the Leadership Delaware Class of 2026 and share a bit about my work in Delaware and in Washington."
+    },
+    {
+     "date": "2026-08-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mu5nch2vvc2t",
+     "text": "Today, Lt. Gov. Kyle Evans Gay & I hosted a discussion with providers, advocates, and local leaders to talk about what it will take to lower costs for families, expand access to care, and recruit and retain the childcare workers our communities need."
+    },
+    {
+     "date": "2026-08-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mu5rdngfus2t",
+     "text": "1/ I toured Reed’s Refuge Center in Wilmington to learn more about their work supporting Delaware families through arts, music, life skills, and mentorship. Reed’s Refuge provides a haven for young people to express themselves freely and discover their potential."
+    },
+    {
+     "date": "2026-08-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mua74pwm222t",
+     "text": "1/ At the Leading Everyone to Empowerment Program (or LEEP) in Claymont, I met with participants in their Pathways to a Better Future program and learned more about their work preparing Delawareans for in-demand trades."
+    },
+    {
+     "date": "2026-08-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mug2efpthc2n",
+     "text": "1/ I was honored to join my neighbors in celebrating the the annual August Quarterly in Wilmington this weekend. This annual commemoration is the nation's longest-running celebration of African American religious liberty & a hallmark event for faith communities across Wilmington & all of Delaware."
+    },
+    {
+     "date": "2026-09-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3muhlwsenfs23",
+     "text": "1/ I toured the future Family Justice Center site in Georgetown, where a $2.6 million investment I helped secure will help bring legal assistance, counseling, advocacy, and other services together under one roof."
+    },
+    {
+     "date": "2026-09-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mukgpdv7ek2n",
+     "text": "1/ I hosted an informational session at the CHEER Community Center in Georgetown to connect older Delawareans with the information and resources they need to prepare for retirement."
+    },
+    {
+     "date": "2026-09-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mukspuy5gk23",
+     "text": "Congress is back in session this week. I enjoyed every minute of being hard at work back home in Delaware last month, and I am glad to be back in Washington securing wins for my neighbors and ensuring government is working for them. Here's a quick update on what I'm working on."
+    },
+    {
+     "date": "2026-09-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mumrvbfi7c23",
+     "text": "1/ I joined Easterseals Delaware & Maryland’s Eastern Shore for its 16th Annual Caregiver Conference in Dover to recognize the family and professional caregivers who support our neighbors every day."
+    },
+    {
+     "date": "2026-09-04",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mup5oupwn22l",
+     "text": "1/ I enjoyed celebrating the preservation of 89 acres of agricultural, forest, and marshland near Lewes alongside the Sussex County Land Trust and community partners."
+    },
+    {
+     "date": "2026-09-05",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3muro5ot5a22a",
+     "text": "1/ I was honored to join this year's 4th Annual Awards Celebration Honoring Black Women, where 125 women from across Delaware — including my friend and colleague Senator Lisa Blunt Rochester — were recognized for leadership and service in education, medicine, law, faith, and civic life."
+    },
+    {
+     "date": "2026-09-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3muwtvnhjfk27",
+     "text": "1/ On Labor Day, we honor the generations of working people and labor unions who have fought — and continued to fight — for rights we too often take for granted—safer workplaces, fair pay and benefits, and even the concept of a weekend."
+    },
+    {
+     "date": "2026-09-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3muznifzhok22",
+     "text": "When our neighbors are healthy, all of us benefit. Today in Georgetown, we celebrated $4 million in new federal investment that our congressional delegation secured for the La Red Health Center and their Re-Entry Program."
+    },
+    {
+     "date": "2026-09-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mv3wh7ahmk2k",
+     "text": "I visited W. L. Gore & Associates in Newark to tour its Capability Center & learn about advanced materials and technologies being developed right here in Delaware.\n\nI also enjoyed hearing directly from associates about their work and experiences. Thank you to the entire Gore team for welcoming me!"
+    },
+    {
+     "date": "2026-09-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mv4jg3aojs2f",
+     "text": "Happy birthday to my friend and colleague, @coons.senate.gov!  I am honored to stand alongside you in this work and proud that, together, we get to serve Delaware and deliver for our neighbors."
+    },
+    {
+     "date": "2026-09-10",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mv6pjoc3js2f",
+     "text": "1/ We should be supporting all parents, not pitting families against one another.\n\nThis is an insult to working families who, even with dual incomes, are barely scraping by and rely on what little they receive from these subsidies."
+    },
+    {
+     "date": "2026-09-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mvat2lyw6c2z",
+     "text": "Today marks 25 years since the September 11th attacks, the single deadliest terrorist attack on American soil in our nation's history."
+    },
+    {
+     "date": "2026-09-12",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mvbtbi7xoc23",
+     "text": "Shana Tova to everyone celebrating in Delaware and across the country! May the new year be sweet, peaceful, and full of joy."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mvkvzc5knk2d",
+     "text": "1/ During National Hispanic Heritage Month, we honor the Hispanic communities in Delaware and around the country.\n\nEven in the face of unprecedented adversity and attacks, Hispanic Americans' powerful contributions and rich culture continue to shape our country for the better."
+    },
+    {
+     "date": "2026-09-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mvnbkd35rk2f",
+     "text": "1/ I was honored to join colleagues, partners, and labor leaders from across local, state, and federal leadership to celebrate the official groundbreaking of the Delaware Container Terminal at the Port of Wilmington."
+    },
+    {
+     "date": "2026-09-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mvnwbv2z4224",
+     "text": "This is a clear rebuke of this president's reckless handling of the economy, which has driven up inflation and done nothing to address the affordability crisis facing working families in Delaware and everywhere."
+    },
+    {
+     "date": "2026-09-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mvpteqkpek24",
+     "text": "1/ This year's rates for the Delaware Health Insurance Marketplace have increased, on average, by double digit percentages, rate hikes that will make coverage much harder to access and afford."
+    },
+    {
+     "date": "2026-09-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mvsj7sggs22u",
+     "text": "Happy 79th birthday to the United States Air Force! Here in Delaware, Dover Air Force Base is a pillar of our state and powerful symbol of both the weight of sacrifice and the courage of service. Today and always, may God bless our troops and the United States of America."
+    },
+    {
+     "date": "2026-09-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mvtfwnpqjc23",
+     "text": "Instead of banning news outlets that report on his ineffective and corrupt presidency, perhaps Donald Trump should focus on being more effective, less corrupt, and maybe even following the First Amendment."
+    },
+    {
+     "date": "2026-09-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mvxk7d4zyc2h",
+     "text": "1/ I got to tour Nemours Children’s Health in Wilmington, where I heard directly from Delaware frontline providers on federal policy decisions impacting their services and pediatric research."
+    },
+    {
+     "date": "2026-09-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mvydavkzl62u",
+     "text": "I wish all those in Delaware and beyond a meaningful Yom Kippur and an easy fast, and may it bring peace and renewal for you and your loved ones.\n\nG’mar chatima tova."
+    },
+    {
+     "date": "2026-09-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mw2avtfso22s",
+     "text": "1/ I joined the State of Delaware and the Latin American Community Center (LACC) for the annual celebration of Hispanic Heritage Month."
+    },
+    {
+     "date": "2026-09-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mw4itlgvxk2s",
+     "text": "1/ I toured the New Castle facility of Hatching Time; an innovative, one-stop shop for chicken supplies and at-home poultry raising equipment."
+    },
+    {
+     "date": "2026-09-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mw5ffx774s2t",
+     "text": "Attention Delaware! If you’re seeking a nomination to our country’s prestigious service academies, our office is now taking applications.\nIt is my honor to support students in their efforts to serve our nation in uniform. For more information, go to mcbride.house.gov."
+    },
+    {
+     "date": "2026-09-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mw7buvujxs2t",
+     "text": "1/ I visited the Clarence Fraim Boys & Girls Club in Wilmington and heard about their role as a cornerstone of opportunity in our community."
+    },
+    {
+     "date": "2026-09-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mwbjbhm6dk25",
+     "text": "Survivors deserve access to care without barriers across our state. That is why I’m proud to have secured $2.6 million in federal funding to establish Family Justice Centers — which will offer critical services for survivors all in one place."
+    },
+    {
+     "date": "2026-09-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mwe6bt7nyk2v",
+     "text": "I joined the Delaware Credit Union Association in Georgetown to discuss expanding financial stability for Delawareans.\n\nI’m thankful for our local credit union leaders who are advocating for affordable housing and fair economic opportunities."
+    },
+    {
+     "date": "2026-09-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mwotddn32s2y",
+     "text": "Happy birthday to Delaware’s governor, @mattmeyerde.bsky.social! It's always a pleasure to work alongside you on behalf of the state we both love. I’m grateful for your friendship and partnership, and I hope you have a wonderful day!"
+    },
+    {
+     "date": "2026-09-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mwqtwgi7522y",
+     "text": "Trump is pouring your tax dollars into ads that blast lies and self-promotion across our screens and the country. All to district from the fact that his policies are failing the American people and driving up costs every single day."
+    },
+    {
+     "date": "2026-10-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mxcqy7q7yc2u",
+     "text": "Today marks three years since the horrors of October 7th, the largest attack on Jews since the Holocaust, took the lives of over a thousand people."
+    },
+    {
+     "date": "2026-10-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mxhlytixdc2j",
+     "text": "It was exciting to celebrate the construction of the University of Delaware’s new Securing American Biomanufacturing Research and Education (SABRE) Center alongside Dr. Kelvin Lee, a leader in our state's biopharmaceutical manufacturing industry."
+    },
+    {
+     "date": "2026-10-10",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mxju3dkkos2s",
+     "text": "Delawareans, are you ready to vote? TODAY is the final day to register to make sure your voice is heard!  \n \nEvery vote matters and helps shape our future in the First State. Learn more at ivote.de.gov."
+    },
+    {
+     "date": "2026-10-12",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mxouyen2t222",
+     "text": "This Indigenous Peoples' Day, we honor and recognize the Lenape and Nanticoke peoples, whose ancestral lands include Delaware, and whose resilience and contributions have long enriched our state."
+    },
+    {
+     "date": "2026-10-13",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mxr7uz4zxk22",
+     "text": "I joined Mayor John Carney alongside other state and local leaders to celebrate the new, affordable 0% mortgage homes Habitat for Humanity of New Castle County (HFHNCC) are constructing in Wilmington."
+    },
+    {
+     "date": "2026-10-13",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mxs553hyzs22",
+     "text": "I visited the Freeman Arts Pavilion, a newly completed venue that will bring educational arts experiences and world-class performances to Sussex County and surrounding regions."
+    },
+    {
+     "date": "2026-10-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mxudnyuccc2k",
+     "text": "Our office is still accepting applications for the Congressional App Challenge!\n\nThis annual competition gives Delaware middle & high school students interested in coding, computer science, & app development the opportunity to showcase their STEM skills.\n\nLearn more & apply at mcbride.house.gov!"
+    },
+    {
+     "date": "2026-10-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mxwuqij5zk2y",
+     "text": "What a way to start this beautiful October morning — at the Delaware Leadership Prayer Breakfast in Wilmington!\n\nI was grateful to join this annual gathering that brings Delawareans from across government, business, and faith communities together in the spirit of unity and hope."
+    },
+    {
+     "date": "2026-10-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3my3ocwktt22o",
+     "text": "October is National Retirement Security Month! So, I joined with my friend Treasurer Davis for some helpful tips on how to plan for retirement. It is never too late to start saving for your future, your way."
+    },
+    {
+     "date": "2026-10-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3my42jv43ss2k",
+     "text": "This blatant cozying up to Putin proves yet again that Trump is more than willing to throw Americans and our allies under the bus if it means appeasing his friend."
+    },
+    {
+     "date": "2026-10-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3myag3zm7ss2d",
+     "text": "🧵 Late Friday, my office was notified that a suspicious letter, similar to those containing an unknown substance received by other congressional offices, was en route to my Wilmington office. Thanks to the proactive efforts of the Wilmington Police Department & U.S. Capitol Police, my staff is safe."
+    },
+    {
+     "date": "2026-10-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3myb7cazck225",
+     "text": "It was an honor to join for  the 25th anniversary celebration of Sacred Heart Village I, the Ministry of Caring’s affordable senior housing community in Wilmington."
+    },
+    {
+     "date": "2026-10-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mycufks3ec25",
+     "text": "I visited Dover Pools, a family-owned, leading pool company in Central Delaware that recently celebrated its 50th anniversary."
+    },
+    {
+     "date": "2026-10-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3myks6nqfnk2i",
+     "text": "I'm proud of my friend and colleague @bluntrochester.senate.gov for asking important questions about how the NFL and the Eagles handled Jalen Hurts' blood clot diagnosis. Raising awareness, encouraging prevention, and demanding accountability can save lives."
+    },
+    {
+     "date": "2026-11-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/mcbride.house.gov/post/3mzfv24qri222",
+     "text": "Today is Election Day! Your vote is an opportunity to help shape Delaware and our country's future. If you haven't voted yet, find your polling place and make your voice heard! Go to ivote.de.gov and remind your friends and family to do the same."
+    }
+   ]
   }
  ]
 }
