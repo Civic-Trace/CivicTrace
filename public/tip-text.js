@@ -1,0 +1,12 @@
+// A plain hover text drawn as a card: "Title: first fact · next fact · next fact" becomes a bold title with one line per fact.
+// A short text with no " · " and no title stays one line. The same card on every chart, in the Parties page and in the profile.
+export function fillTipText(box,text){
+  const mk=(cls,x)=>{const e=document.createElement('div');e.className=cls;e.textContent=x;return e;};
+  const parts=String(text).split(' · ').map(s=>s.trim()).filter(Boolean);
+  if(!parts.length){box.textContent=text;return;}
+  const m=/^(.{1,60}?): (.+)$/.exec(parts[0]);
+  const title=m?m[1]:parts.length>1?parts[0]:null,lines=m?[m[2],...parts.slice(1)]:parts.length>1?parts.slice(1):parts;
+  box.classList.add('tip-lines');box.classList.remove('tip-card');box.replaceChildren();
+  if(title)box.append(mk('tt-t',title));
+  for(const l of lines)box.append(mk('tt-l',l));
+}

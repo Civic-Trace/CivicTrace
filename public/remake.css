@@ -3074,3 +3074,9 @@ tr.lost-head td { padding-top: 14px; }
 .tip-trade .nt-r{display:flex;justify-content:space-between;gap:14px;padding:6px 14px;border-bottom:1px solid var(--line-2)}.tip-trade .nt-r:last-child{border-bottom:0}
 .tip-trade .nt-k{font-size:.66rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);padding-top:2px;white-space:nowrap}
 .tip-trade .nt-v{text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+
+/* Plain hover text as a card (fillTipText): a bold title, then one line per fact. Short hovers stay short. */
+.tooltip.tip-lines,.pt-tip.tip-lines{background:var(--surface,#1c2128);color:var(--ink);border:1px solid var(--line-2);border-radius:10px;box-shadow:0 12px 32px rgba(0,0,0,.45);padding:9px 12px 10px;white-space:normal;font-size:.84rem;line-height:1.35;max-width:min(320px,calc(100vw - 20px))}
+.tip-lines .tt-t{font-family:var(--font-display);font-weight:700;font-size:.9rem;line-height:1.25;color:var(--ink)}
+.tip-lines .tt-t+.tt-l{margin-top:5px;padding-top:5px;border-top:1px solid var(--line-2)}
+.tip-lines .tt-l{color:var(--ink-2);font-size:.82rem}.tip-lines .tt-l+.tt-l{margin-top:2px}.tip-lines .tt-t:only-child{font-weight:600}
