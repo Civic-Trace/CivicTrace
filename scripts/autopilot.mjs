@@ -80,6 +80,9 @@ export const JOBS=[
   // data/legislation-queue.json for review (npm run bills:scan -- --list). No key needed.
   {key:'new-legislation',when:'day',what:'Legislation: new laws added to the Legislation tab; moving bills and roll calls queued for review',hours:2,
     steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/scan-legislation.mjs']];}},
+  // Roll calls on the bills the Legislation tab lists (since Dec. 24, 2026): who voted Yea or Nay, from the House Clerk and Voteview (no key),
+  // and which bills passed by voice vote. Shown on the tab only (public/law-votes.json); never counted toward a score.
+  {key:'law-votes',when:'day',what:'Legislation: roll calls and voice votes on the listed bills',hours:2,steps:[['scripts/build-law-votes.mjs']]},
   // The president's record, as often as each source publishes (since Dec. 10, 2026, the owner's call: daily wherever the
   // source allows). Laws, vetoes and orders: GovInfo's bill files and the Federal Register both update every weekday;
   // signed or vetoed scored bills count for Working Families First, the rest is saved for review (scripts/exec-actions.mjs).

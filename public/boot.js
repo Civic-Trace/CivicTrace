@@ -22,6 +22,8 @@ try {
   const execGifts=fetch('/exec-gifts.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const execHold=fetch('/exec-holdings.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const execMoney=fetch('/president-money.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  // Roll calls on the Legislation tab's bills that aren't saved key votes: shown there only, never scored (scripts/build-law-votes.mjs).
+  const lawVotes=fetch('/law-votes.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const voteParty=fetch('/vote-party.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const attendance=fetch('/attendance.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const getItDone=fetch('/get-it-done.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
@@ -85,6 +87,7 @@ try {
   {const {attachPresidentFiles}=await import('./scoring.js');const mm=await execMoney,hh=await execHold,gg=await execGifts;attachPresidentFiles(DATA.featured,{trades:window.EXEC_TRADES,money:mm,holdings:hh,gifts:gg});}
   {const ea=await execActions;window.EXEC_ACTIONS=ea;if(ea){const {attachExecActions}=await import('./scoring.js');attachExecActions(DATA.featured,ea);}}
   window.VOTE_PARTY=(await voteParty)?.votes||null;
+  window.LAW_VOTES=await lawVotes;
   window.ATTENDANCE=await attendance;
   window.GET_IT_DONE=await getItDone;
   window.ACROSS=await across;

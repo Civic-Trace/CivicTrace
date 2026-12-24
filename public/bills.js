@@ -48,8 +48,9 @@ export function billFamilies(data,scored=data.bills||[]){
     const e={...b,keys,work,votes:[],positions:[]};out.push(e);
     for(const k of keys)if(!keyOf.has(k))keyOf.set(k,e);
   }
-  for(const [list,chamber] of [[data.votes||[],'Senate'],[data.hvotes||[],'House']])for(const v of list){
-    const k=voteBill(v),e=k&&keyOf.get(k);if(e)e.votes.push({...v,chamber,billKey:k});}
+  // (data.lawVotes, public/law-votes.json: roll calls on listed bills that aren't saved key votes. Shown only, never scored.)
+  for(const [list,chamber] of [[data.votes||[],'Senate'],[data.hvotes||[],'House'],[data.lawVotes?.votes||[],'Senate'],[data.lawVotes?.hvotes||[],'House']])for(const v of list){
+    const k=v.lawBill||voteBill(v),e=k&&keyOf.get(k);if(e)e.votes.push({...v,chamber,billKey:k});}
   const wanted=wantedByVote(data);
   for(const e of out){
     e.votes.sort((a,b)=>String(b.date).localeCompare(String(a.date)));
