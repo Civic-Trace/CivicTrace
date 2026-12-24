@@ -359,6 +359,9 @@ export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(
   return ran;
 }
 
+// Why a git command failed. Git sometimes fails with nothing on stdout or stderr (it was stopped after its 10 minutes, was
+// killed, or is waiting for a sign-in it can't ask for here); the reminder then said only "failed:" with nothing after it (Dec. 24, 2026).
+export const gitWhy=r=>lastLine(r.err||r.out)||(r.error?.killed?`git was stopped after 10 minutes with no output. It may be waiting for a GitHub sign-in or stuck on a very large push; run "git push" in Terminal to see`:r.error?.signal?`git was stopped by ${r.error.signal}`:String(r.error?.message||'git gave no reason').split('\n')[0]);
 // The live site: with AUTO_PUSH=true the changed data and public files go up by themselves, every 4 hours and right after a job runs; otherwise a
 // reminder says how many are waiting. Only on the main branch, and a pull that conflicts is undone and reported.
 // A pull or push that failed because GitHub couldn't be reached (no internet, or the name didn't resolve), not because of
@@ -375,12 +378,12 @@ export async function liveSite(root,{auto=process.env.AUTO_PUSH==='true',notify,
   if(br.out!=='main'){remind(root,'live-site',`Automatic pushes only happen on the main branch; this copy is on ${br.out}.`,{notify});return files.length;}
   const n=files.length||ahead,waiting=`Automatic push waiting: GitHub couldn't be reached`;
   if(files.length){await git(root,['add','--','data','public']);
-    const c=await git(root,['commit','-m',`Automatic data update ${today}`]);if(c.error&&!/nothing to commit/.test(c.out+c.err)){remind(root,'live-site',`Automatic commit failed: ${lastLine(c.err||c.out)}`,{notify});return n;}}
+    const c=await git(root,['commit','-m',`Automatic data update ${today}`]);if(c.error&&!/nothing to commit/.test(c.out+c.err)){remind(root,'live-site',`Automatic commit failed: ${gitWhy(c)}`,{notify});return n;}}
   const p=await git(root,['pull','--no-rebase','--no-edit','--autostash']);
-  if(p.error&&offline(p.err||p.out)){remind(root,'live-site',`${waiting} (${lastLine(p.err||p.out)}). The data is committed here and goes up on the next try; nothing to do.`,{notify});return n;}
-  if(p.error){await git(root,['merge','--abort']);remind(root,'live-site',`Automatic push stopped: pulling GitHub's changes conflicted (${lastLine(p.err||p.out)}). Resolve it by hand, or ask Claude.`,{notify});return n;}
+  if(p.error&&offline(p.err||p.out)){remind(root,'live-site',`${waiting} (${gitWhy(p)}). The data is committed here and goes up on the next try; nothing to do.`,{notify});return n;}
+  if(p.error){await git(root,['merge','--abort']);remind(root,'live-site',`Automatic push stopped: pulling GitHub's changes conflicted (${gitWhy(p)}). Resolve it by hand, or ask Claude.`,{notify});return n;}
   const u=await git(root,['push']);
-  if(u.error&&offline(u.err||u.out)){remind(root,'live-site',`${waiting} (${lastLine(u.err||u.out)}). The data is committed here and goes up on the next try; nothing to do.`,{notify});return n;}
-  if(u.error){remind(root,'live-site',`Automatic push failed: ${lastLine(u.err||u.out)}`,{notify});return n;}
+  if(u.error&&offline(u.err||u.out)){remind(root,'live-site',`${waiting} (${gitWhy(u)}). The data is committed here and goes up on the next try; nothing to do.`,{notify});return n;}
+  if(u.error){remind(root,'live-site',`Automatic push failed: ${gitWhy(u)}`,{notify});return n;}
   clearReminder(root,'live-site');console.log(files.length?`Live site: pushed ${files.length} changed data file${files.length===1?'':'s'}.`:`Live site: pushed the data committed here earlier.`);return 0;
 }
