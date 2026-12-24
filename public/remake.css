@@ -3045,3 +3045,7 @@ tr.lost-head td { padding-top: 14px; }
 .pt-table tbody th{position:static}
 .pt-table thead th{z-index:3}
 .pt-table tr.pt-sec th .pt-sec-ic{display:inline-block;margin-right:.55em;font-size:1.05em;letter-spacing:0;text-transform:none;filter:none}
+/* Parties page: row titles and their notes in normal capitalization, titles bold; section titles keep their capitals. */
+.pt-table tbody th[scope=row]{text-transform:none;letter-spacing:0;font-weight:700;color:var(--ink)}
+.pt-table tbody th[scope=row] small{text-transform:none;letter-spacing:0;font-weight:400;color:var(--muted);font-size:.84rem}
+@media (max-width:640px){.pt-table tbody th[scope=row] small{font-size:.78rem}}
