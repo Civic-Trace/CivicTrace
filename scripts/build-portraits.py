@@ -31,7 +31,7 @@
 # Each photo's background is removed with MediaPipe selfie segmentation, and the face is found with MediaPipe face
 # detection so every portrait is framed the same way: same eye height, same distance between the eyes.
 #
-#   python3 -m venv .local/pv && .local/pv/bin/pip install mediapipe pillow opencv-python-headless numpy
+#   python3 -m venv .local/pv && .local/pv/bin/pip install mediapipe==0.10.35 pillow opencv-python-headless numpy
 #   .local/pv/bin/python scripts/build-portraits.py            downloads photos into .local/portraits/
 #   .local/pv/bin/python scripts/build-portraits.py --refresh  downloads them again
 #   .local/pv/bin/python scripts/build-portraits.py --only osborn,alme   rebuilds just those, keeping the rest
