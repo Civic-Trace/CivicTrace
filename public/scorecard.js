@@ -57,26 +57,22 @@ function arc(cx,cy,ro,ri,a0,a1){
 // Tracking Lobby Money under the funding overview: each tracker's PAC checks and gifts routed through it this cycle
 // (✕ took some, ✓ none, ? not read yet), and its super PACs' spending for or against them when there is some.
 const money=n=>n>=1e6?'$'+(n/1e6).toFixed(n>=1e7?1:2).replace(/\.0+$/,'')+'M':'$'+Math.round(n).toLocaleString('en-US');
-function lookoutRow(items,fx,y0,fw){
-  const MARK={took:['#e0535f','M-3.5-3.5l7 7M3.5-3.5l-7 7'],none:['#18a35f','M-4 0l3 3L4-3.5'],waiting:['#8b95a5','']},cw=(fw-52)/items.length,spW=items.length>6?18:items.length>5?23:28;
-  return `<path d="M${fx+1.5} ${y0}H${fx+fw-1.5}" stroke="#3a4250" stroke-width="1.5"/>
-    ${text('TRACKING LOBBY MONEY · PAC CHECKS AND GIFTS ROUTED THROUGH EACH, THIS CYCLE',fx+26,y0+22,{size:11,color:SUB_DARK,width:90,max:1,family:MONO})}
-    ${items.map((x,i)=>{const X=fx+26+i*cw,[c,d]=MARK[x.status]||MARK.waiting,o=x.superPac;
-      const sp=o&&(o.for>0||o.against>0)?['SUPER PAC:',o.for>0?money(o.for)+' FOR':'',o.against>0?money(o.against)+' AGAINST':''].filter(Boolean).join(' '):'';
-      const e=x.emoji,tx=X+(e?26:22);
-      const icon=e?`${text(e,X+9,y0+51,{size:19,width:4,anchor:'middle',family:SANS})}<circle cx="${X+16}" cy="${y0+52}" r="6" fill="${c}" stroke="#121519" stroke-width="1.5"/>${d?`<path d="${d}" transform="translate(${X+16} ${y0+52}) scale(.62)" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`:text('?',X+16,y0+55,{size:8,color:'#fff',weight:700,width:2,anchor:'middle',family:SANS})}`
-        :`<circle cx="${X+8}" cy="${y0+44}" r="8" fill="${c}"/>${d?`<path d="${d}" transform="translate(${X+8} ${y0+44})" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`:text('?',X+8,y0+48,{size:11,color:'#fff',weight:700,width:2,anchor:'middle',family:SANS})}`;
-      return `${icon}
-        ${text(String(x.card||x.name).toUpperCase(),tx,y0+49,{size:items.length>7?10:e?11:12,color:PAPER,weight:700,width:20,max:1,family:MONO})}
-        ${text(x.status==='waiting'?'NOT READ YET':money(x.total),tx,y0+71,{size:x.status==='waiting'?11:18,color:x.status==='waiting'?SUB_DARK:x.status==='took'?'#ff8a8a':'#5fe39a',weight:700,width:20,max:1,family:x.status==='waiting'?MONO:SANS})}
-        ${sp?text(sp,tx,y0+88,{size:9,color:SUB_DARK,width:spW,max:2,lineHeight:11,family:MONO}):''}`;}).join('')}`;
+/** Row 2, left: Tracking Lobby Money for the last 5 years as a column (each tracker's PAC checks and routed gifts since
+ * Jan. 1, 2021): a red ✕ and the total when the campaign took some, a green ✓ when none, a gray ? and "NOT READ YET" when the
+ * tracker's file hasn't been read. Unknown is not none. */
+function lookoutColumn(items,x0,y0,w,h){
+  const MARK={took:['#e0535f','M-3.5-3.5l7 7M3.5-3.5l-7 7'],none:['#18a35f','M-4 0l3 3L4-3.5'],waiting:['#8b95a5','']},rh=Math.min(44,Math.floor((h-96)/items.length));
+  return text('TRACKING LOBBY MONEY',x0+22,y0+34,{size:18,color:PAPER,weight:700,width:30,max:1,family:SANS})+text('LAST 5 YEARS · PAC CHECKS + ROUTED GIFTS',x0+22,y0+54,{size:10,color:SUB_DARK,width:50,max:1,family:MONO})+items.map((x,i)=>{
+    const y=y0+92+i*rh,[c,d]=MARK[x.status]||MARK.waiting;
+    return `<circle cx="${x0+34}" cy="${y-5}" r="9" fill="${c}"/>${d?`<path d="${d}" transform="translate(${x0+34} ${y-5}) scale(.8)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>`:text('?',x0+34,y-1,{size:11,color:'#fff',weight:700,width:2,anchor:'middle',family:SANS})}
+      ${text(String(x.card||x.name).toUpperCase(),x0+54,y,{size:12,color:PAPER,weight:700,width:24,max:1,family:MONO})}
+      ${text(x.status==='waiting'?'NOT READ YET':money(x.total),x0+w-20,y,{size:x.status==='waiting'?10:14,color:x.status==='waiting'?SUB_DARK:x.status==='took'?'#ff8a8a':'#5fe39a',weight:700,width:14,max:1,family:x.status==='waiting'?MONO:SANS,anchor:'end'})}`;}).join('');
 }
 /** Produce a standalone SVG containing no remote image links, scripts or foreignObject: a 1000 × 1250 card (an Instagram
  * post's 4:5) on the party's color, in boxes. Row 1: the photo; the name with state, party and chamber; the five grades
- * with bars. Row 2: Big Money Independence's Independence Bonuses and Reform Pledges as a checklist; six money boxes (Raised, Cash
+ * with bars. Row 2: Tracking Lobby Money for the last 5 years (a column) beside six money boxes (Raised, Cash
  * on hand, Spent; Net worth, Stocks held, Stock trades). Row 3, the funding overview: each source's share of what they
- * raised, the individuals' money by gift size, a donut, and Tracking Lobby Money (each tracker's PAC checks and routed
- * gifts this cycle). The research date and the reminder go in the bottom strip; without a campaign total, the evidence
+ * raised, the individuals' money by gift size, and a donut. The research date and the reminder go in the bottom strip; without a campaign total, the evidence
  * note takes row 3's place. A card without a checklist (basic profiles) or without net worth (a president) closes up
  * around what it has.
  * model: name, party, state, office, raised, cash, spent, period, wealth ({items: [{label, value, wait, sub}]}), lists
@@ -116,21 +112,8 @@ export function renderScorecardSvg(model,portraitDataUrl=''){
     ${text('FIVE GRADES',R.x+26,282,{size:24,color:INK,weight:700,width:30,family:SANS})}
     ${text('PERCENT · FROM REVIEWED RECORDS',R.x+530,280,{size:11,color:SUB,width:40,family:MONO,anchor:'end'})}
     ${gradeRows}`;
-  // Row 2, left: the bonuses and the pledges and bills, as a checklist (✓ earned, ✕ not, ? a record not read yet).
-  // (partly: a badge with two halves, one earned: No corporate PAC or lobby money, since Nov. 28, 2026, shows ½ and "1 OF 2")
-  const MARK={yes:['#18a35f','M-5 0l3.5 3.5L5-4'],no:['#e0535f','M-4-4l8 8M4-4l-8 8'],waiting:['#8b95a5',''],partly:['#c98500','']};
-  const lists=(Array.isArray(model.lists)?model.lists:[]).slice(0,2);
-  let ly=612;
-  const listSvg=lists.map(x=>{
-    const head=text(String(x.title||'').toUpperCase(),L.x+22,ly,{size:18,color:PAPER,weight:700,width:30,max:1,family:SANS});ly+=16;
-    const items=(Array.isArray(x.items)?x.items:[]);
-    const rows=items.length?items.map(it=>{
-      const [c,d]=MARK[it.status]||MARK.no,label=(it.emoji?it.emoji+' ':'')+String(it.label||'').toUpperCase()+(it.parts&&it.status==='partly'?` · ${it.parts.filter(p=>p.status==='yes').length} OF ${it.parts.length}`:''),LW=it.emoji?34:30,n=lines(label,LW,2).length,y=ly+18;ly+=n*17+10;
-      return `<circle cx="${L.x+34}" cy="${y-5}" r="11" fill="${c}"/>${d?`<path d="${d}" transform="translate(${L.x+34} ${y-5})" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`:text(it.status==='partly'?'½':'?',L.x+34,y,{size:14,color:'#fff',weight:700,width:2,anchor:'middle',family:SANS})}
-        ${text(label,L.x+56,y,{size:13,color:it.status==='yes'?PAPER:SUB_DARK,weight:it.status==='yes'?700:400,width:LW,max:2,lineHeight:17,family:MONO})}`;
-    }).join(''):(ly+=34,text(x.empty||'None on file',L.x+22,ly-8,{size:13,color:SUB_DARK,width:40,family:MONO}));
-    ly+=24;return head+rows;
-  }).join('');
+  // Row 2, left: Tracking Lobby Money, last 5 years (the bonuses and pledges checklist moved to the profile's breakdown, Dec. 24, 2026).
+  const TKc=Array.isArray(model.trackers)&&model.trackers.length?model.trackers:null;
   // Row 2, right (the whole width without a checklist): the money boxes, a light strip with the label over the number.
   const fitLines=(v,w)=>{const s=String(v);if(s.length*.6*32<=w)return {ls:[s],size:32};
     if(s.includes('–')){const [a,b]=s.split('–');return {ls:[a+'–',b],size:Math.min(30,Math.floor(w/(Math.max(a.length+1,b.length)*.6)))};}
@@ -138,22 +121,22 @@ export function renderScorecardSvg(model,portraitDataUrl=''){
   const short=t=>String(t||'').replace(/([A-Z][a-z]{2}) \d{1,2}, (\d{4})/g,'$1 $2'),end=String(model.period||'').split(/\s*–\s*/)[1]||'';
   const camp=[['Raised',model.raised,short(model.period)],['Cash on hand',model.cash,end?`as of ${end}`:''],['Spent',model.spent,short(model.period)]].map(([label,v,sub])=>{const a=amount(v);return {label,value:a,wait:a==='Not available',sub:a==='Not available'?'':sub};});
   const wealth=model.wealth&&Array.isArray(model.wealth.items)?model.wealth.items.slice(0,3):[];
-  const cells=[...camp,...wealth],area=lists.length?R:{x:L.x,w:W-56},cw=(area.w-24)/3,ch=155;
+  const cells=[...camp,...wealth],area=TKc?R:{x:L.x,w:W-56},cw=(area.w-24)/3,ch=TKc?190:155,dy=(ch-155)/2;
   const statsH=Math.ceil(cells.length/3)*(ch+16)-16;
   const stats=cells.map((c,i)=>{
     const x=area.x+(i%3)*(cw+12),y=568+Math.floor(i/3)*(ch+16),wait=!!c.wait||!c.value,{ls,size}=wait?{ls:[String(c.value||'Not read yet')],size:19}:fitLines(c.value,cw-28);
     return `${box(x,y,cw,ch,INK)}<path d="M${x+12} ${y+1.5}h${cw-24}a10.5 10.5 0 0 1 10.5 10.5v32h-${cw-1}v-32a10.5 10.5 0 0 1 10.5-10.5z" fill="${PAPER}"/><path d="M${x+1.5} ${y+44}H${x+cw-1.5}" stroke="${INK}" stroke-width="3"/>
       ${text(String(c.label).toUpperCase(),x+cw/2,y+29,{size:13,color:INK,weight:700,width:20,max:1,family:MONO,anchor:'middle'})}
-      ${ls.map((l,k)=>text(l,x+cw/2,y+(ls.length>1?80:94)+k*size*1.05,{size,color:wait?SUB_DARK:PAPER,weight:700,width:20,max:1,family:SANS,anchor:'middle'})).join('')}
-      ${text(c.sub||'',x+cw/2,y+136,{size:11,color:SUB_DARK,width:26,max:2,lineHeight:14,family:MONO,anchor:'middle'})}`;
+      ${ls.map((l,k)=>text(l,x+cw/2,y+dy+(ls.length>1?80:94)+k*size*1.05,{size,color:wait?SUB_DARK:PAPER,weight:700,width:20,max:1,family:SANS,anchor:'middle'})).join('')}
+      ${text(c.sub||'',x+cw/2,y+dy+136,{size:11,color:SUB_DARK,width:26,max:2,lineHeight:14,family:MONO,anchor:'middle'})}`;
   }).join('');
-  const row2=Math.max(statsH,lists.length?ly-568+6:0),listBox=lists.length?`${box(L.x,568,L.w,row2,INK)}${listSvg}`:'';
+  const row2=statsH,listBox=TKc?`${box(L.x,568,L.w,row2,INK)}${lookoutColumn(TKc,L.x,568,L.w,row2)}`:'';
   // The evidence note across the card, then the bottom strip.
-  const ny=568+row2+16,F=model.funding&&model.funding.total>0?model.funding:null,TK=Array.isArray(model.trackers)&&model.trackers.length?model.trackers:null,FH=TK?274:204;
+  const ny=568+row2+16,F=model.funding&&model.funding.total>0?model.funding:null,TK=Array.isArray(model.trackers)&&model.trackers.length?model.trackers:null,FH=204;
   const H=F?Math.max(1250,ny+FH+12+54):Math.max(1250,ny+196),by=H-54;
   let fund='';
   if(F){
-    const fx=L.x,fw=W-56,body=ny+44,cx=fx+fw-108,cy=body+(TK?75:80),ro=TK?60:66,ri=TK?38:42;
+    const fx=L.x,fw=W-56,body=ny+44,cx=fx+fw-108,cy=body+80,ro=66,ri=42;
     const part=k=>F.parts.find(p=>p.key===k)||{share:0,value:0},indiv=part('indiv');
     // The ring: the individuals' money by gift size (or in one piece), then each other source, from the top clockwise.
     const segs=[...(F.sizes&&indiv.value?F.sizes.map((z,i)=>({value:indiv.value*z.share,color:SIZE_SHADES[i]||SIZE_SHADES[5]})):[{value:indiv.value,color:SOURCE_COLORS.indiv}]),
@@ -172,7 +155,7 @@ export function renderScorecardSvg(model,portraitDataUrl=''){
       ${text(`WHERE THE ${amount(F.total)} CAME FROM${model.period?' · '+short(model.period):''} · FEC`,fx+fw-24,ny+28,{size:11,color:SUB,width:80,max:1,family:MONO,anchor:'end'})}
       ${text(`${pct(indiv.share)} INDIVIDUALS`,fx+26,body+48,{size:28,color:SOURCE_COLORS.indiv,weight:700,width:30,max:1,family:SANS})}
       ${chips}
-      ${others}${ring}${TK?lookoutRow(TK,fx,body+150,fw):''}
+      ${others}${ring}
       ${text(amount(F.total),cx,cy+2,{size:15,color:PAPER,weight:700,width:10,max:1,family:SANS,anchor:'middle'})}${text('RAISED',cx,cy+17,{size:9,color:SUB_DARK,width:10,max:1,family:MONO,anchor:'middle'})}`;
   }
   // (its words in the middle of the box, which fills the rest of the card)
@@ -184,7 +167,7 @@ export function renderScorecardSvg(model,portraitDataUrl=''){
     ${F?`${text(`CIVICTRACE · ${!model.reviewedAt?'':/not reviewed/i.test(model.reviewedAt)?'RESEARCH NOT REVIEWED YET':'RESEARCH REVIEWED: '+String(model.reviewedAt).toUpperCase()}`,28,by+32,{size:12,color:INK,weight:700,width:70,family:MONO})}${text('A GRADE IS NOT A CLEARANCE. MISSING DATA IS NOT ZERO.',972,by+32,{size:12,color:SUB,width:70,family:MONO,anchor:'end'})}`
       :`${text('CIVICTRACE',28,by+32,{size:13,color:INK,weight:700,width:30,family:MONO})}${text('FOLLOW THE EVIDENCE',972,by+32,{size:13,color:SUB,width:30,family:MONO,anchor:'end'})}`}`;
   const desc=[`Raised ${amount(model.raised)}, cash on hand ${amount(model.cash)}, spent ${amount(model.spent)}`,...(wealth.length?[wealth.map(x=>`${x.label} ${x.value||'Not read yet'}`).join(', ')]:[]),
-    ...lists.map(x=>`${x.title}: ${(x.items||[]).map(it=>`${it.label} (${it.status==='yes'?'yes':it.status==='partly'?`${it.parts.filter(p=>p.status==='yes').length} of ${it.parts.length}: ${it.why}`:it.status==='waiting'?'not read yet':'no'})`).join(', ')||x.empty||'none on file'}`),
+    ...(TKc?[`Tracking Lobby Money, last 5 years: ${TKc.map(x=>`${x.name} ${x.status==='waiting'?'not read yet':x.status==='took'?money(x.total):'none'}`).join(', ')}`]:[]),
     ...grades.map(g=>`${g.label}: ${g.value===null?'Not graded yet':gradeMark(g.value)+' '+pct1(g.value)}`)].join('. ');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="title desc">
     <title id="title">${xml(name)} — CivicTrace report card</title>
