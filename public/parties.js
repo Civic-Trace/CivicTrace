@@ -138,6 +138,9 @@ export function boxPlots(D,R,{unit='graded'}={}){
   const W=460,H=400,L=44,T=14,B=34,y=v=>H-B-v/100*(H-B-T),cx={D:L+(W-L)*.27,R:L+(W-L)*.73},bw=64;
   let o=`<svg class="pt-bp" viewBox="0 0 ${W} ${H}" role="img" aria-label="Box plots, Democrats and Republicans">`;
   for(const t of [0,25,50,75,100])o+=`<line x1="${L}" x2="${W-8}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="${L-8}" y="${y(t)+4}" text-anchor="end" font-size="11" fill="var(--ink-2)">${t}</text>`;
+  // All graded members of both parties together: one dotted line across the plot at their median.
+  const all=[...(D.pts||[]),...(R.pts||[])].map(p=>p[1]),ab=boxStats(all);
+  if(ab)o+=`<line x1="${L}" x2="${W-8}" y1="${y(ab.med)}" y2="${y(ab.med)}" stroke="var(--ink-2)" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round" tabindex="0" ${tip(`All of Congress (${ab.n} graded): median ${Math.round(ab.med*10)/10}, middle half ${Math.round(ab.q1)}–${Math.round(ab.q3)}`)}/><text x="${W-10}" y="${y(ab.med)-6}" text-anchor="end" font-size="11" fill="var(--ink)" stroke="var(--surface)" stroke-width="4" paint-order="stroke">Congress median ${Math.round(ab.med)}</text>`;
   for(const [g,d] of [['D',D],['R',R]]){
     const pts=d.pts||[],b=boxStats(pts.map(p=>p[1]));if(!b)continue;const x=cx[g],c=VAR[g];
     // A dot takes its own grade's color on the site (A+ teal-green through yellow and orange to F red); its party is the box and the label.
@@ -147,7 +150,7 @@ export function boxPlots(D,R,{unit='graded'}={}){
     o+=`<rect x="${x-bw/2}" y="${y(b.q3)}" width="${bw}" height="${Math.max(2,y(b.q1)-y(b.q3))}" rx="3" fill="${c}" fill-opacity=".12" pointer-events="stroke" stroke="${c}" stroke-width="2" tabindex="0" ${tip(`${NAME[g]}: median ${Math.round(b.med)} · middle half ${Math.round(b.q1)}–${Math.round(b.q3)} · typical range ${Math.round(b.lo)}–${Math.round(b.hi)} (${b.n} ${unit})`)}/><line x1="${x-bw/2}" x2="${x+bw/2}" y1="${y(b.med)}" y2="${y(b.med)}" stroke="var(--ink)" stroke-width="3" pointer-events="none"/>`;
     o+=`<text x="${x}" y="${H-10}" text-anchor="middle" font-size="13" font-weight="700" fill="${c}">${NAME[g]}</text>`;
   }
-  return o+'</svg>'+legend([['var(--ink)','Line: median. Box: middle half'],['var(--ink-2)','Whiskers: furthest member within 1.5 box-heights'],['transparent','Ring: outlier. Dot: one member, colored by their grade'],...[['A+','Ap'],['A','A'],['B','B'],['C','C'],['D','D'],['F','F']].map(([l,k])=>[GRADE_COLOR[k],l])]);
+  return o+'</svg>'+legend([['var(--ink)','Line: median. Box: middle half'],['var(--ink-2)','Whiskers: furthest member within 1.5 box-heights'],['var(--ink-2)','Dotted line: median of all graded members of Congress'],['transparent','Ring: outlier. Dot: one member, colored by their grade'],...[['A+','Ap'],['A','A'],['B','B'],['C','C'],['D','D'],['F','F']].map(([l,k])=>[GRADE_COLOR[k],l])]);
 }
 const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
 // Race: donuts, with the biggest share (White) in the middle.
