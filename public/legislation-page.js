@@ -20,7 +20,7 @@ export const AREA_ISSUES={'Government ethics':['governance'],'Government oversig
   'Health care':['healthcare'],'Social Security & Medicare':['economic'],'Foreign policy & defense':['foreign'],'Elections & voting':['electoral'],
   'Immigration & border':['immigration'],'Reproductive rights':['social'],'Civil rights':['social'],'Civil liberties':[],
   'Technology & industrial policy':['technology','economic'],'Guns & public safety':['guns'],'Infrastructure & transportation':['infrastructure','transportation'],
-  'Criminal justice & policing':['criminal'],Housing:['housing'],'Energy & environment':['environmental','infrastructure']};
+  'Criminal justice & policing':['criminal'],Housing:['housing'],'Native American affairs':['social'],'Sports & recreation':['economic'],'Consumer protection & commerce':['economic'],'Energy & environment':['environmental','infrastructure']};
 // (crypto is Technology, where the alignment questions put it)
 const CRYPTO=/crypto|stablecoin|digital asset/i;
 // [{id, name, icon, questions: [question text]}]. billQuestions: public/bill-questions.js; questions and categories:
@@ -43,7 +43,7 @@ const issueTip=i=>i.questions.length?`Coded to the question${i.questions.length=
 // A bill's issue chips; clicking one shows the bills under that issue (app.js).
 export const issueChips=b=>(b.issues||[]).length?`<div class="lg-issues">${b.issues.map(i=>`<button type="button" class="lg-issue" data-issue="${esc(i.id)}" title="${esc(issueTip(i))}" aria-label="${esc(`Show ${i.name} bills. ${issueTip(i)}`)}"><span aria-hidden="true">${i.icon}</span> ${esc(i.name)}</button>`).join('')}</div>`:'';
 export const STATUS=[['','Any status'],['law','Became law'],['passed','Passed one chamber'],['not','Didn\'t pass']];
-export const SORTS=[['money','Most money behind it'],['newest','Newest'],['pf','Working Families First score']];
+export const SORTS=[['newest','Newest to oldest'],['money','Most money behind it'],['pf','Working Families First score']];
 const TYPE={hr:'H.R.',s:'S.',hjres:'H.J.Res.',sjres:'S.J.Res.',hres:'H.Res.',sres:'S.Res.',hconres:'H.Con.Res.',sconres:'S.Con.Res.',samdt:'S.Amdt.',hamdt:'H.Amdt.'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 export const money=n=>!n?'$0':n>=1e6?`$${(n/1e6).toFixed(1)}M`:n>=1e4?`$${Math.round(n/1e3)}K`:`$${Math.round(n).toLocaleString('en-US')}`;
@@ -128,7 +128,7 @@ export function helpedVoted(bill,g){
 }
 // The bills a search, issue, status and sort pick out. bills: legislationModel(). A bill's other names ("aka": a popular
 // name like BAAJA, or the official title of a bill whose text was replaced) find it too (since Dec. 9, 2026).
-export function filterBills(bills,{q='',area='',issue='',status='',sort='money'}={}){
+export function filterBills(bills,{q='',area='',issue='',status='',sort='newest'}={}){
   const words=String(q).toLowerCase().split(/\s+/).filter(Boolean);
   const text=b=>[b.title,...(b.aka||[]),b.num,...(b.keys||[]),b.area,...(b.issues||[]).map(i=>i.name),b.summary,...b.sides.for.map(g=>g.org),...b.sides.against.map(g=>g.org)].join(' ').toLowerCase();
   const list=bills.filter(b=>(!area||b.area===area)&&(!issue||(b.issues||[]).some(i=>i.id===issue))&&(!status||b.st.key===status)&&words.every(w=>text(b).includes(w)));
@@ -168,7 +168,7 @@ export function gridHTML(bills,state={},{issues=issueChoices(bills)}={}){
     <div class="lg-filters"><input class="lg-in" id="lg-q" type="search" placeholder="Search by bill name, number, issue or group" aria-label="Search bills" value="${esc(state.q||'')}">
       <select class="lg-sel" data-lg="issue" aria-label="Issue"><option value="">All issues</option>${issues.map(i=>`<option value="${esc(i.id)}"${i.id===state.issue?' selected':''}>${i.icon} ${esc(i.name)} (${i.n})</option>`).join('')}</select>
       <select class="lg-sel" data-lg="status" aria-label="Status">${STATUS.map(([k,l])=>`<option value="${k}"${k===(state.status||'')?' selected':''}>${esc(l)}</option>`).join('')}</select>
-      <select class="lg-sel" data-lg="sort" aria-label="Sort">${SORTS.map(([k,l])=>`<option value="${k}"${k===(state.sort||'money')?' selected':''}>${esc(l)}</option>`).join('')}</select></div>
+      <select class="lg-sel" data-lg="sort" aria-label="Sort">${SORTS.map(([k,l])=>`<option value="${k}"${k===(state.sort||'newest')?' selected':''}>${esc(l)}</option>`).join('')}</select></div>
     <div class="grid hc-grid" id="lg-cards">${list.length?list.map(cardHTML).join(''):'<p class="muted">No bill matches.</p>'}</div></section>`;
 }
 

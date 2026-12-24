@@ -56,6 +56,7 @@ test('the bills, with their sides, money, status, votes and whether the lawmaker
   assert.deepEqual(filterBills(bills,{area:'Labor & workers'}).map(x=>x.id),['119-s-3']);
   assert.deepEqual(filterBills(bills,{sort:'money'}).map(x=>x.id),['119-hr-9','119-s-3']);
   assert.deepEqual(filterBills(bills,{sort:'newest'}).map(x=>x.id),['119-s-3','119-hr-9']);
+  assert.deepEqual(filterBills(bills,{}).map(x=>x.id),['119-s-3','119-hr-9'],'with no sort chosen the tab opens newest first');
 });
 
 test('a card: its number, status, link, votes, money and flags, with names escaped',()=>{

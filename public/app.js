@@ -5036,7 +5036,7 @@ function resultsLine(){
 // lawmakers on each side, the groups that wanted it passed or opposed it with their records and the money they put into
 // the races tracked here, whether the lawmakers each group helped voted its way, who gains, its sponsors here and the
 // lobbying on it. It replaces the Bills page (#bills links open it).
-let lgState={q:'',issue:'',status:'',sort:'money'},LG_BILLS=null;
+let lgState={q:'',issue:'',status:'',sort:'newest'},LG_BILLS=null;
 const lgBills=()=>LG_BILLS||(LG_BILLS=legislationModel(DATA,{scored:PVP_BILLS,voteParty:window.VOTE_PARTY,orgOf:k=>groupInfo(DATA,k).org,
   billQuestions:BILL_QUESTIONS,questions:QUESTIONS.questions,categories:QUESTIONS.categories}));
 const LG_DIR=new Map([...SENATE,...HOUSE].map(x=>[x.id,x]));

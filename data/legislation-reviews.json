@@ -1,4 +1,152 @@
 {
  "note": "Every decision on the new-legislation queue, so a decided item never comes back.",
- "decisions": []
+ "decisions": [
+  {
+   "key": "119-hr-2302|new|law",
+   "decision": "auto",
+   "rule": "Rule 3: became law",
+   "at": "2026-12-24",
+   "id": "119-hr-2302",
+   "title": "Shingle Springs Band of Miwok Indians Land Transfer Act of 2025",
+   "rolls": []
+  },
+  {
+   "key": "119-hr-2400|new|law",
+   "decision": "auto",
+   "rule": "Rule 3: became law",
+   "at": "2026-12-24",
+   "id": "119-hr-2400",
+   "title": "Pit River Land Transfer Act of 2026",
+   "rolls": []
+  },
+  {
+   "key": "119-hr-5254|new|law",
+   "decision": "auto",
+   "rule": "Rule 3: became law",
+   "at": "2026-12-24",
+   "id": "119-hr-5254",
+   "title": "Gateway Partnership Act",
+   "rolls": []
+  },
+  {
+   "key": "119-hr-7834|new|law",
+   "decision": "auto",
+   "rule": "Rule 3: became law",
+   "at": "2026-12-24",
+   "id": "119-hr-7834",
+   "title": "Safe Cloud Storage Act",
+   "rolls": []
+  },
+  {
+   "key": "119-hr-8454|new|law",
+   "decision": "auto",
+   "rule": "Rule 3: became law",
+   "at": "2026-12-24",
+   "id": "119-hr-8454",
+   "title": "To provide for the transfer of administrative jurisdiction over certain Federal land in the State of California, and for other purposes.",
+   "rolls": []
+  },
+  {
+   "key": "119-hr-185|new|law",
+   "decision": "auto",
+   "rule": "Rule 3: became law",
+   "at": "2026-12-24",
+   "id": "119-hr-185",
+   "title": "Epstein Files Transparency Act II",
+   "rolls": [
+    "H333",
+    "S316",
+    "H379"
+   ]
+  },
+  {
+   "key": "119-hr-4624|new|law",
+   "decision": "auto",
+   "rule": "Rule 3: became law",
+   "at": "2026-12-24",
+   "id": "119-hr-4624",
+   "title": "Muhammad Ali American Boxing Revival Act of 2026",
+   "rolls": []
+  },
+  {
+   "key": "119-hr-1520|new|law",
+   "decision": "auto",
+   "rule": "Rule 3: became law",
+   "at": "2026-12-24",
+   "id": "119-hr-1520",
+   "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+   "rolls": [
+    "S303",
+    "S304",
+    "S305"
+   ]
+  },
+  {
+   "key": "119-hr-973|new|law",
+   "decision": "auto",
+   "rule": "Rule 3: became law",
+   "at": "2026-12-24",
+   "id": "119-hr-973",
+   "title": "Setting Consumer Standards for Lithium-Ion Batteries Act",
+   "rolls": []
+  },
+  {
+   "key": "119-hr-1155|new|law",
+   "decision": "auto",
+   "rule": "Rule 3: became law",
+   "at": "2026-12-24",
+   "id": "119-hr-1155",
+   "title": "Recovery of Stolen Checks Act",
+   "rolls": []
+  },
+  {
+   "key": "119-hr-1190|new|law",
+   "decision": "auto",
+   "rule": "Rule 3: became law",
+   "at": "2026-12-24",
+   "id": "119-hr-1190",
+   "title": "Expanding Access to Capital for Rural Job Creators Act",
+   "rolls": []
+  },
+  {
+   "key": "119-hr-2478|new|law",
+   "decision": "auto",
+   "rule": "Rule 3: became law",
+   "at": "2026-12-24",
+   "id": "119-hr-2478",
+   "title": "Financial Exploitation Prevention Act of 2025",
+   "rolls": []
+  },
+  {
+   "key": "119-hr-5235|new|law",
+   "decision": "auto",
+   "rule": "Rule 3: became law",
+   "at": "2026-12-24",
+   "id": "119-hr-5235",
+   "title": "Skills-Based Federal Contracting Act of 2025",
+   "rolls": []
+  },
+  {
+   "key": "119-hr-9496|new|law",
+   "decision": "auto",
+   "rule": "Rule 3: became law",
+   "at": "2026-12-24",
+   "id": "119-hr-9496",
+   "title": "End Tax Penalties on American Hostages Act",
+   "rolls": []
+  },
+  {
+   "key": "119-hr-11270|new|moving",
+   "decision": "approved",
+   "at": "2026-12-24",
+   "id": "119-hr-11270",
+   "title": "Farm, Food, and National Security Act of 2026",
+   "rolls": [
+    "H355",
+    "S307",
+    "S315",
+    "S317"
+   ]
+  }
+ ]
 }

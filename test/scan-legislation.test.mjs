@@ -6,7 +6,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {billRecord,floorSteps} from '../scripts/build-bill-index.mjs';
-import {scanBills,namesOf,acronym,ruleOne,addToQueue,decide,applyApproved,entryOf,itemKey,rollUrl,stageOf,describe} from '../scripts/scan-legislation.mjs';
+import {autoApplyLaws,scanBills,namesOf,acronym,ruleOne,addToQueue,decide,applyApproved,entryOf,itemKey,rollUrl,stageOf,describe} from '../scripts/scan-legislation.mjs';
 import {billFamilies} from '../public/bills.js';
 import {filterBills,legislationModel} from '../public/legislation-page.js';
 
@@ -163,4 +163,17 @@ import * as awaitStatus from '../public/legislation-page.js';
 test('the queue files start out valid and empty',()=>{
   for(const f of ['data/legislation-queue.json','data/legislation-reviews.json']){
     const d=JSON.parse(fs.readFileSync(new URL('../'+f,import.meta.url),'utf8'));assert.ok(typeof d.note==='string',f);}
+});
+
+test('Rule 3: a law goes on the tab by itself, a bill still moving waits, and the enrolled name wins when a bill\'s text was replaced',()=>{
+  const law={kind:'new',id:'119-hr-1520',num:'H.R. 1520',congress:119,title:'Spending law',status:'law',law:'Public Law 119-163',date:'2026-12-12',links:{actions:'https://x.gov/a',status:'https://x.gov/s'},rolls:[]};
+  const moving={kind:'new',id:'119-hr-5',num:'H.R. 5',congress:119,title:'Still moving',status:'passed',steps:[],links:{actions:'https://x.gov/a',status:'https://x.gov/s'},rolls:[]};
+  const listed={kind:'update',id:'119-hr-9',site:'119-hr-9',num:'H.R. 9',title:'Listed',law:'Public Law 119-170',date:'2026-12-20',rolls:[{ch:'H',roll:7,date:'2026-12-01'}],links:{}};
+  const out=autoApplyLaws({items:[law,moving,listed].map((x,i)=>({...x,n:i+1}))},{decisions:[]},{billIndex:[{id:'119-hr-9',title:'Listed',status:'not',stage:'Passed the House'}]},'2026-12-24');
+  assert.deepEqual(out.research.billIndex.map(b=>[b.id,b.status]),[['119-hr-9','law'],['119-hr-1520','law']]);
+  assert.deepEqual(out.queue.items.map(x=>x.id),['119-hr-5','119-hr-9'],'the moving bill and the listed bill\'s new roll call still wait');
+  assert.equal(out.queue.items[1].law,undefined);
+  assert.deepEqual(out.reviews.decisions.map(d=>d.decision),['auto','auto']);
+  const names=namesOf({title:'To prohibit discrimination in organ transplants.',t:'hr',names:[{type:'Short Title(s) as Introduced',title:'Charlotte Woodward Act'},{type:'Short Titles from ENR (Enrolled) bill text',title:'Further Continuing Appropriations Act, 2027'},{type:'Short Titles for portions of this bill from ENR (Enrolled) bill text',title:'Legislative Branch Appropriations Act, 2027'}]});
+  assert.equal(names.headline,'Further Continuing Appropriations Act, 2027');
 });
