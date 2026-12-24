@@ -371,3 +371,10 @@ test('a saved "this copy is on <branch>" reminder is dropped at startup once the
   const left=JSON.parse(fs.readFileSync(path.join(root,REMINDERS),'utf8'));
   assert.deepEqual(Object.keys(left),['job:a'],'only that reminder goes; a failing job\'s stays');
 });
+
+test('a git failure with no output still gives a reason',async()=>{
+  const {gitWhy}=await import('../scripts/autopilot.mjs');
+  assert.equal(gitWhy({err:'',out:'',error:{killed:true}}).startsWith('git was stopped after 10 minutes'),true);
+  assert.equal(gitWhy({err:'',out:'',error:{message:'Command failed: git push\n'}}),'Command failed: git push');
+  assert.equal(gitWhy({err:'fatal: x\nrejected',out:'',error:{}}),'rejected');
+});
