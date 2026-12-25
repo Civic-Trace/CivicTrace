@@ -1770,9 +1770,17 @@ function qSaidWhere(x){
   if(/ post, \d{4} campaign$/.test(t))return t;
   const head=t.split(':')[0].trim()||'Statement';return /\b\d{4}\b/.test(head)?head:`${head}${x.date?`, ${qYear(x.date)}`:''}`;
 }
+// What a bill does, in a sentence, for its hover tooltip: the reason it was coded to the question. A bill coded automatically
+// as the same bill reintroduced ("Coded automatically: the same bill as 113-hr-4508, …") borrows the original's sentence.
+function billDefinition(why,metaQ){
+  let t=String(why||'');
+  const m=/^Coded automatically: the same bill as ([\w-]+)/.exec(t);
+  if(m)t=String(metaQ?.[m[1]]?.[1]||'');
+  return t.startsWith('Coded automatically')?'':t.trim();
+}
 // Every item behind a question, in order: statements, group ratings, carried-over acts, votes, then bills.
 function qItems(s,q,ev,meta){
-  const st=qstOf(s)[q.id]||{},out=[],link=(u,t)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`:t;
+  const st=qstOf(s)[q.id]||{},out=[],link=(u,t,tip)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener"${tip?` data-tip="${esc(tip)}"`:''}>${t}</a>`:t;
   for(const x of st.statements||[]){
     const quote=String(x.why||'').replace(/\s+/g,' ').trim(),where=link(x.src?.u,esc(qSaidWhere(x)));
     const tail=x.status==='cancelled'?qOff('not counted: a later vote went the other way'):`${qPill(q,x.side,st.statementPoints??QPOINTS.statement)}${x.status==='changed'?` ${qOff('changed position')}`:''}`;
@@ -1790,7 +1798,8 @@ function qItems(s,q,ev,meta){
   for(const {x:r,n,pts,credited} of grouped([...rows].sort((a,b)=>rank(a)-rank(b)),r=>`${r.what}|${r.family||r.title}|${r.side}`)){
     const what=r.what==='Voted Yea'?'Voted YES on':r.what==='Voted Nay'?'Voted NO on':r.what==='Voted'?'Voted on':r.what;
     const title=String(r.title||'').length>80&&r.why?r.why.replace(/\.$/,''):r.title;
-    out.push(`${times(n)}<span class="qt-k">${esc(what)}</span> ${link(r.url,esc(title))}${r.date?`, ${qYear(r.date)}`:''}${r.rollUrl?` <a class="qt-src" href="${esc(r.rollUrl)}" target="_blank" rel="noopener">roll call</a>`:''} ${credited?qPill(q,r.side,pts):qOff(`${q.sides[r.side]} · ${QREPEAT[r.repeat]||QREPEAT.bill}`)}`);
+    const def=billDefinition(r.why,meta?.[q.id]);
+    out.push(`${times(n)}<span class="qt-k">${esc(what)}</span> ${link(r.url,esc(title),def)}${r.date?`, ${qYear(r.date)}`:''}${r.rollUrl?` <a class="qt-src" href="${esc(r.rollUrl)}" target="_blank" rel="noopener">roll call</a>`:''} ${credited?qPill(q,r.side,pts):qOff(`${q.sides[r.side]} · ${QREPEAT[r.repeat]||QREPEAT.bill}`)}`);
   }
   return out;
 }
