@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "ivey",
  "name": "Glenn Ivey",
- "built": "2026-11-30",
+ "built": "2026-12-25",
  "sites": [
   "https://www.iveyforcongress.com/"
  ],
@@ -105,9 +105,8 @@
     "http://www.iveyforcongress.com/issues/protecting-our-seniors",
     "http://www.iveyforcongress.com/issues/immigration"
    ],
-   "unread": [
-    "the list of iveyforcongress.com's saved pages"
-   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -132,7 +131,464 @@
    "site": "https://www.iveyforcongress.com/",
    "saved": false,
    "pages": [],
-   "posts": []
+   "posts": [
+    {
+     "date": "2026-07-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mpkfaeps522e",
+     "text": "DOGE promised efficiency. Instead, they laid off thousands of dedicated public servants only to turn around and rehire many of them. \n\nThat’s not rightsizing the federal workforce. That’s a “dynamic” waste of taxpayer dollars. \n\n@democrats-appropriations.house.gov"
+    },
+    {
+     "date": "2026-07-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mpmkekfiyk2x",
+     "text": "Since coming into office, President Trump has done nothing to improve the economic fortunes of the American people. You know who he has looked out for? Himself and his billionaire friends."
+    },
+    {
+     "date": "2026-07-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mpmrmkn4w22x",
+     "text": "The people who keep Capitol Hill running deserve fair wages, good benefits, and a secure retirement.\nMy colleagues and I were proud to stand with UNITE HERE Local 23 as they continue fighting for a fair contract for the workers who serve meals, maintain our buildings, and support Congress every day."
+    },
+    {
+     "date": "2026-07-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mpp55zw2bs2l",
+     "text": "The fight to save BARC continues.\n \nPG County has joined the coalition fighting to protect this world class research institution. BARC supports jobs, food security, and groundbreaking research that can’t simply be moved elsewhere. We’ll keep fighting to keep BARC in Beltsville."
+    },
+    {
+     "date": "2026-07-04",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mpturtt6uk2e",
+     "text": "This Fourth of July, let’s celebrate how far we’ve come while recognizing the work still ahead.\n\nAs the Trump administration works to roll back years of progress, it’s up to all of us to protect the freedoms and opportunities generations before us fought to secure.\n\nHappy Fourth of July. 🇺🇸"
+    },
+    {
+     "date": "2026-07-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mqkwujadp225",
+     "text": "One year ago, Trump and House Republicans forced their \"One Big Beautiful Bill\" on the American people. Since then, an estimated 1.5 million children have lost access to food assistance because of SNAP cuts and stricter eligibility rules."
+    },
+    {
+     "date": "2026-07-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mqmpj33s222m",
+     "text": "It was great joining local leaders and students at the Prince George's County Youth Town Hall this weekend.\n\nThe next generation of leaders in Prince George's County is already making their voices heard, and our future is brighter because of it."
+    },
+    {
+     "date": "2026-07-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mqn6ygdtok22",
+     "text": "Since the beginning of the year, House Democrats have demanded that Republicans agree to reform DHS and ICE. Republicans have refused. \n\nIn the last week, ICE Agents have shot and killed two people: Lorenzo Salgado Araujo and Joan Sebastian Durán Guerrero.\n \nTheir families deserve answers."
+    },
+    {
+     "date": "2026-07-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mqngsb7wks22",
+     "text": "Todd Blanche is unfit to serve as the United States next Attorney General. I urge my Senate Colleagues to REJECT his nomination. ⬇️ this is why."
+    },
+    {
+     "date": "2026-07-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mqrhi4thhs2x",
+     "text": "I voted yes on the Massie Amendment. Here’s why."
+    },
+    {
+     "date": "2026-07-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mqu2hzyykk2b",
+     "text": "From mental health to food security to mentoring the next generation, I'm grateful for every opportunity to listen, learn, and lead.\n\nThese conversations help shape the work we're doing to create stronger, healthier communities."
+    },
+    {
+     "date": "2026-07-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mquiqv3usc2b",
+     "text": "🚨CODE PURPLE ALERT 🚨\nDue to smoke from the Canadian wildfires, Maryland is under a Code Purple Air Quality Alert.\n \nAt-risk populations if possible, should limit outdoor activity, keep windows closed, and monitor local air quality updates to help protect your health."
+    },
+    {
+     "date": "2026-07-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mquytn32kk2b",
+     "text": "Today marks 6 years since the passing of Congressman John Lewis, a towering figure of the Civil Rights Movement whose courage and unwavering commitment to justice changed our nation for the better."
+    },
+    {
+     "date": "2026-07-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mr6gsmqee22h",
+     "text": "The Trump administration painted itself into a corner and now the American people are paying the price.\n \nAn illegal war. Rising gas prices. Contradictory messaging. No clear strategy.\n \nAmerica deserves leadership grounded in law, credibility, and accountability."
+    },
+    {
+     "date": "2026-07-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mrahtvxwek2v",
+     "text": "It was great to join Reps. Hoyer and Ellzey at Fort Washington National Park to see firsthand the areas in need of restoration.\n\nWith the right investment, we can preserve this historic landmark’s legacy while creating a more immersive place that brings its history to life for future generations."
+    },
+    {
+     "date": "2026-07-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mrbmnvrghk2v",
+     "text": "House Republicans can find another $100 billion for war but not for families? They need to stop serving the president and start serving the American people. @dpcc.house.gov"
+    },
+    {
+     "date": "2026-07-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mrne57zd5s2p",
+     "text": "A big thank you to our incredible summer interns!\n\nI had a great time sitting down with them to hear about their experiences this summer and thank them for the important work they're doing on behalf of the people of Maryland's Fourth District."
+    },
+    {
+     "date": "2026-07-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mrnxqfofac2z",
+     "text": "No one is above the law.\n\nIf an ICE agent murders someone, they should be prosecuted to the fullest extent of the law just like anyone else. No badge should shield anyone from accountability."
+    },
+    {
+     "date": "2026-07-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mrpxhaidvs2z",
+     "text": "When evidence is withheld, justice is delayed.\n\nIn February, I led 57 of my colleagues in demanding that evidence in the killings of Renee Good and Alex Pretti be released to local and state prosecutors."
+    },
+    {
+     "date": "2026-07-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mrqhgyteuc2c",
+     "text": "Maryland is home to some of our nation's largest federal agencies and thousands of hardworking public servants. They, and every American worker, deserve a wage that keeps up with the cost of living.\n\nSeventeen years is long enough. It's time to raise the federal minimum wage."
+    },
+    {
+     "date": "2026-07-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mrsmzfyujk2c",
+     "text": "In honor of National Parks and Recreation Month, let’s recognize the value of our national parks and the role they play in preserving history and enriching communities.\n\nFt. Washington National Park is a treasure that deserves the investment needed to preserve it and unlock its full potential."
+    },
+    {
+     "date": "2026-07-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mrstpzidb22c",
+     "text": "The overwhelming majority of immigrants are doing exactly what every family hopes to do: work hard, raise their children, and contribute to their communities.\n \nWe cannot allow fear and political theater to justify policies that continue tearing families apart and costing innocent lives."
+    },
+    {
+     "date": "2026-07-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mrt76mm2ds2c",
+     "text": "More than 35k Marylanders have lost SNAP benefits because of changes enacted under H.R. 1.\n\nAt a time when families are already struggling with the rising cost of groceries, House Republicans should be joining Dems in fighting hunger and lowering costs, not making it harder to put food on the table."
+    },
+    {
+     "date": "2026-07-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mrvd3rv4r22c",
+     "text": "I've said from day one that Todd Blanche is not fit to serve as Attorney General.\n\nNow, even Senate Republicans are unable to advance his nomination.\n\nThe American people deserve an Attorney General whose allegiance is to the rule of law and the American people, not the President."
+    },
+    {
+     "date": "2026-07-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mrvqscjsh22c",
+     "text": "It was an honor to join CCI Health Services for their White Coat Ceremony.\n\nAs we recognize 60 years of Medicare and Medicaid, this moment is a reminder that expanding access to quality health care requires both a strong health care workforce and strong public health programs"
+    },
+    {
+     "date": "2026-07-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mrx7jqftlk2w",
+     "text": "Today, we celebrate and honor the 50th anniversary of Prince George’s County’s very own, Sugar Ray Leonard winning a Olympic Gold Medal at the 1976 games.\n\nSugar Ray’s journey is a testament to the talent and excellence that continues to define our community.\n\n#PGproud to call him one of our own. 🥊🥇"
+    },
+    {
+     "date": "2026-07-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mrxpu3qqes2w",
+     "text": "Trump promised to go after the “worst of the worst.”\n\nDetaining a Johns Hopkins public health researcher at BWI doesn’t make our communities safer. It sends a chilling message to the people who teach, research, heal, and serve that no one is safe under this administration."
+    },
+    {
+     "date": "2026-08-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3ms72kny23c2o",
+     "text": "I had a great week out in the community, meeting with Maryland Realtors, touring the IRS campus in New Carrollton, and stopping by the Black Books Matter Fest at National Harbor."
+    },
+    {
+     "date": "2026-08-04",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3msblysd6gk2o",
+     "text": "Todd Blanche just proved exactly why he cannot be Attorney General.\n\nThe settlement could only be amended through a written agreement. Instead, Blanche tried to reassure Republican senators with unsigned documents and social media posts that carried no legal force."
+    },
+    {
+     "date": "2026-08-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3msglupfq3k2i",
+     "text": "61 years ago, brave Americans crossed the Edmund Pettus Bridge and made the \"good trouble\" John Lewis called us to make.\n\nTheir courage led to the Voting Rights Act becoming law. Today, as voting rights face attacks by the President on down, we honor their legacy by defending every American's vote."
+    },
+    {
+     "date": "2026-08-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3msj5n27yzs22",
+     "text": "It was great to join the Beltsville community for National Night Out and present citations to retiring officers in recognition of their service. From the food trucks and helicopter landing to neighbors coming together, it was a wonderful evening showcasing what makes our community so special."
+    },
+    {
+     "date": "2026-08-12",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3msvdq7xras26",
+     "text": "I have said from the beginning that Todd Blanche is unfit to serve as Attorney General, and his confirmation does not change that."
+    },
+    {
+     "date": "2026-08-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mterjejch22n",
+     "text": "Nine months at sea. Families raising concerns about food, sanitation, and deteriorating mental health.\n \nPresident Trump’s response? “Not nearly long enough.”\n \nOur servicemembers have sacrificed enough. End this illegal war in Iran and bring them home."
+    },
+    {
+     "date": "2026-08-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mtmjrpi47s24",
+     "text": "The Trump administration is deporting Haitians to a country so dangerous U.S. commercial flights are banned from its capital. Some deportees were not even born there.\n \nSending people into danger to satisfy a punitive and inhumane immigration agenda is cruelty, not policy."
+    },
+    {
+     "date": "2026-08-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mtoqr7ezck24",
+     "text": "The national debt just hit $40 trillion.\n \nThe Trump Administration promised fiscal responsibility. Instead, they gave tax breaks to billionaires and poured billions into an illegal war in Iran.\n \nCongress answers to the American people. It’s time House Republicans acted like it."
+    },
+    {
+     "date": "2026-08-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mttuumvfsc22",
+     "text": "Students across Maryland head back to school tomorrow, and back-to-school costs are climbing. Families are feeling it everywhere from school supplies to the lunch table.\n\nParents should not have to keep paying more just to give their kids the basics they need to learn, grow, and succeed."
+    },
+    {
+     "date": "2026-08-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mtwhqq2w6c2n",
+     "text": "As the first day of school wraps up for PGCPS and MCPS, let’s remember it takes a strong community to help our students succeed.\n \nIt was great to see families, local vendors, and neighbors come together to start the school year strong!"
+    },
+    {
+     "date": "2026-08-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mtwyylyqok2e",
+     "text": "Donald Trump has plenty of time to draw up new maps, but apparently no time to lower costs for working families.\n \nHis tariffs were ruled illegal. Now he’s busy renaming the Gulf of Mexico, floating new names for the Strait of Hormuz, and threatening to turn Lake Ontario into “Lake America.”"
+    },
+    {
+     "date": "2026-08-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mu3c32ieuc2a",
+     "text": "I spent years as a prosecutor holding violent offenders accountable. But sweeping through our neighborhoods, spreading fear, and treating entire communities like suspects is not public safety."
+    },
+    {
+     "date": "2026-08-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mua6qrw5gc2k",
+     "text": "Trump is trying to restrict mail-in voting and force states to turn over voter rolls, raising serious questions about his intentions.\n\nMeanwhile, Trump voted by mail AGAIN this year.\n\nWe should be making it easier for eligible Americans to vote, not harder."
+    },
+    {
+     "date": "2026-08-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mud2vq5hy22t",
+     "text": "What an incredible morning.\n\nToday, the Nancy Grace Roman Space Telescope, proudly built and tested at NASA Goddard in Greenbelt, began its journey into deep space.\n\nI can’t wait to see what new questions Roman helps us answer about our universe."
+    },
+    {
+     "date": "2026-09-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3muhcoxcg4c2c",
+     "text": "Keeping the government open matters, especially for the thousands of federal workers and families who call Maryland home.\n \nBut that doesn’t mean giving Republicans a pass. We need to keep the government running while fighting to lower costs and hold the Trump Administration accountable. @npr.org"
+    },
+    {
+     "date": "2026-09-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3muhwki5tjc2c",
+     "text": "The March on Washington showed the power of people standing together and demanding better from their country.\n \n63 years later, that work continues. For our rights, our families, and our future, we’ve got to bring ’em out, raise our voices, and keep moving forward. @cbc.house.gov"
+    },
+    {
+     "date": "2026-09-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3muk4bocgqc2f",
+     "text": "Members of Congress know where the line is. We have a responsibility not to cross it.\n \nYoung staffers come to Capitol Hill hoping to make a difference and build their careers. They should never have to navigate misconduct from someone who holds power over them."
+    },
+    {
+     "date": "2026-09-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3muklkbtiuk2p",
+     "text": "Being there in person to watch the Nancy Grace Roman Telescope lift off was something I’ll never forget.\n\nI’m incredibly proud of the Goddard workforce and everyone who made this mission possible, and I’m excited to see what Roman helps us discover next."
+    },
+    {
+     "date": "2026-09-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3munbpqktu22k",
+     "text": "Data centers may be part of our future, but Maryland families should not be stuck footing the bill for Big Tech’s growth.\n \nIf these projects strain local resources or disrupt our communities, residents deserve a real say in what gets built and where."
+    },
+    {
+     "date": "2026-09-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3muxpzof2vs2a",
+     "text": "Sending prayers and love to Councilmember @willjawando.bsky.social  and his family, as he recovers from a heart attack. Wishing you a full and speedy recovery, Will. We need you back in the fight! ❤️\n\n- Glenn & @joleneivey.bsky.social"
+    },
+    {
+     "date": "2026-09-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3muzfbbmtck26",
+     "text": "Republicans promised to lower costs. Instead, families are paying more at the grocery store, including nearly 12% more for ground beef than around this time last year.\n@housedemocrats.bsky.social will continue to fight to lower the cost of groceries and make life more affordable for every American."
+    },
+    {
+     "date": "2026-09-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3muztposju22f",
+     "text": "Read my statement on the retirement of Smithsonian Secretary, Lonnie G. Bunch III."
+    },
+    {
+     "date": "2026-09-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mv4c5amgc22f",
+     "text": "I joined 260 current and former Members of Congress in a bipartisan effort, urging the Supreme Court to block President Trump’s attempt to exert control over mail-in voting.\n\nivey.house.gov/media/press-..."
+    },
+    {
+     "date": "2026-09-10",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mv74bzd64c2m",
+     "text": "Trump can’t stop breaking promises to the American people. After promising “tariff” and “DOGE” dividend checks that never came, he’s now promising $5,000 if Republicans win the midterms.\n\nThe American people are not for sale. Stop with the broken promises and lies. @groundwork.bsky.social"
+    },
+    {
+     "date": "2026-09-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mvb7rrci4s2r",
+     "text": "After nearly nine months in ICE detention, Tiago Sousa is finally home.\n\nICE kept him wrongfully detained, while he was denied necessary medical care.\n\nIt took a federal judge ordering his release for ICE to let him go.\n\nWelcome home, Tiago."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mvjeo2ed6s2r",
+     "text": "The Supreme Court rejected the Trump Admin’s attempt to enforce new mail-in voting restrictions ahead of the midterms.\n \nI joined the legal battle urging the Court to block these restrictions because the Constitution sets limits on presidential power over our elections.\n \nToday, those limits held."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mvjgjt3tss2f",
+     "text": "AI is advancing fast, and Congress cannot afford to move slowly.\n\nWe need guardrails that hold AI companies accountable when they put Americans at risk. At the same time, government needs to work with scientists and industry leaders on technological safeguards that can keep pace with the technology."
+    },
+    {
+     "date": "2026-09-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mvygk42nzc2b",
+     "text": "G’mar Chatima Tovah to all observing Yom Kippur. May this sacred day of reflection and renewal bring peace and meaning to you and your loved ones."
+    },
+    {
+     "date": "2026-09-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mw2qujmx6s25",
+     "text": "Restricting press access is already backfiring on the President. \n\nHe’s speaking but we can’t hear it because there isn’t a WH TV pool to capture his audio 🤦🏽‍♂️.\n\nAlthough, given what usually comes out of his mouth, maybe they’re doing us a favor."
+    },
+    {
+     "date": "2026-09-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mw4xds2uq22u",
+     "text": "Last week, I hosted Ad Astra: African Americans in Space Exploration at CBCF’s Annual Legislative Conference with Artemis II Captain Victor Glover, Dr. Jeanette Epps and DuVal graduate Kaitlin Rowe.\n \nA powerful conversation on space, education, faith and Black history."
+    },
+    {
+     "date": "2026-09-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mw5lvm7cjk2u",
+     "text": "Trump can't stop with the distractions. He's now banned CNN, MSNOW, and Politico from the White House.\n \nMeanwhile, Americans haven't forgotten about the economy.\n \nCongress must stay focused on working families while holding this Administration accountable."
+    },
+    {
+     "date": "2026-09-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mwb7a7b26223",
+     "text": "Maryland is building the Capital of Quantum right here in Prince George’s County.\n \nI joined Gov. Moore and partners to celebrate the opening of the new Discovery Center in College Park, home to Microsoft’s new quantum research center and space for the next generation of quantum startups."
+    },
+    {
+     "date": "2026-09-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mwbrsvt3zc2a",
+     "text": "If your vote didn’t matter, they wouldn’t be working so hard to block it.\n \nThis administration has attacked voting rights on all fronts b/c they know the tides are changing. This election is the most consequential one in recent times. \n \nKnow your rights. Make your voice heard. Show out and vote."
+    },
+    {
+     "date": "2026-09-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mwltbedrls2l",
+     "text": "Our young people aren’t just the leaders of tomorrow. They have a voice that matters right now.\n \nFrom DeMatha High School to Howard University, I enjoyed talking with the next generation of leaders and hearing directly from them.\n \nAlways glad to be on the move with our youth!"
+    },
+    {
+     "date": "2026-09-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mwm6yadacs2j",
+     "text": "I was glad to join UMD, Gov. Moore, Lt Gov. Miller, and other leaders for the Quantum World Congress conference right here in the Capital of Quantum- College Park, MD. \n \nThe conversations that we had last week made one thing clear: quantum technology is moving quickly, and Maryland is in 1st place."
+    },
+    {
+     "date": "2026-09-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mwomi5se3224",
+     "text": "Sickle Cell Awareness Month is a reminder that awareness must lead to action.\n \nYesterday at Children’s National, I joined Warriors and advocates to discuss new treatments and how our Congressional Sickle Cell Disease Caucus can keep driving progress."
+    },
+    {
+     "date": "2026-09-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mwp5vdjjrc24",
+     "text": "Hosting the Quantum World Congress at UMD showed just how much potential we have to lead the future of quantum.\n \nBut innovation can’t come at the expense of Maryland families. \n \nWe can lead in innovation without leaving Marylanders with the bill."
+    },
+    {
+     "date": "2026-10-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mwrmbjmnhk22",
+     "text": "Inspectors General are supposed to be independent watchdogs, not political appointees who can be pushed out for doing their jobs.\n \nThat’s why I introduced the Inspectors General Modernization Act to establish 10-year terms and require cause for removal."
+    },
+    {
+     "date": "2026-10-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mwtfbno33s2c",
+     "text": "Two years ago, we helped secure federal funding for Insulators Local 24 to expand workforce training. Yesterday, we saw that investment in action.\n \nDuring Maryland Economic Development Week, I joined the City of Laurel to celebrate Local 24 and the good-paying careers they’re building."
+    },
+    {
+     "date": "2026-10-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mwwe5htitc22",
+     "text": "I’ve been on the move recently, meeting with leaders across housing, health care and our military.\n\nNo matter the topic, these conversations help me stay connected to the issues affecting Marylanders and the people working on them every day."
+    },
+    {
+     "date": "2026-10-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mwwki3ujbc22",
+     "text": "AI isn’t taking a 7 week recess. Congress shouldn’t either.\n\nWe have bipartisan legislation on the table in the House to address the risks of AI. But we can’t debate it, improve it or pass it when Speaker Johnson sends the House home.\n\nWe should be in Washington doing our jobs, not running from it."
+    },
+    {
+     "date": "2026-10-05",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mx5pwv7knc2b",
+     "text": "Funny how quickly “rigged” mail-in voting became “SO IMPORTANT.”\n \nGuess the polls will do that to you."
+    },
+    {
+     "date": "2026-10-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mx7pbtca3c2e",
+     "text": "No American city or life is expendable. \n \nAbsolutely disgraceful."
+    },
+    {
+     "date": "2026-10-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mxa2yu7ohk2s",
+     "text": "Seniors are paying nearly $500 more in Medicare premiums. Now Trump wants to hand them $90 and call it a favor.\n \nMeanwhile, I met with healthcare and Medicaid leaders to hear what his cuts mean for patients and providers.\n \nOur seniors deserve lower costs, not a desperate midterm stunt."
+    },
+    {
+     "date": "2026-10-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mxcdmevfzc2w",
+     "text": "AI is changing everyday life for everyday people, yet they still don’t have a seat at the table.\n \nWe need real oversight and accountability that puts people first. Innovation cannot come at the expense of the people it’s supposed to serve."
+    },
+    {
+     "date": "2026-10-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mxcjw2czn22l",
+     "text": "Three years after the October 7 terrorist attacks on Israel, we remember the lives lost and all those whose lives have been shattered by the war that followed.\n\nWe must continue working to end the humanitarian crisis in Gaza and achieve a lasting peace for Israelis and Palestinians."
+    },
+    {
+     "date": "2026-10-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mxcu563cyc2k",
+     "text": "Happy National Space Week!\n \nWe toured facilities across FL’s Space Coast as part of the Nancy Grace Roman Telescope launch and saw firsthand the work driving America’s future in space.\n \nContinued investment in space exploration means new discoveries and new opportunities right here in Maryland."
+    },
+    {
+     "date": "2026-10-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mxdbs5zpgs27",
+     "text": "Our democracy depends on checks and balances, accountability, and leaders who respect the rule of law.\n \nWith so much at stake, this year's midterm elections are a critical moment for our country. The future of our democracy is on the line, and every voice deserves to be heard."
+    },
+    {
+     "date": "2026-10-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/ivey.house.gov/post/3mxhewk7s6k2z",
+     "text": "I am heartbroken by the death of Julián Curo-Churata, a Laurel resident, husband, and father who died in ICE custody far from his family. My prayers are with his loved ones.\n\nHis family deserves answers, and the American people deserve accountability and transparency."
+    }
+   ]
   }
  ]
 }

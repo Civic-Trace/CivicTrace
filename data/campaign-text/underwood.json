@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "underwood",
  "name": "Lauren Underwood",
- "built": "2026-11-30",
+ "built": "2026-12-24",
  "sites": [
   "https://www.underwoodforcongress.com/"
  ],
@@ -163,6 +163,16 @@
      "text": "Farm Team PAC\nFEC Deadline Approaching: Please chip in today to defend Lauren from GOP attacks!"
     }
    ],
+   "unread": [
+    "https://underwoodforcongress.com/issue/daca-immigration",
+    "https://underwoodforcongress.com/issue/national-security",
+    "https://underwoodforcongress.com/issue/preventing-gun-violence",
+    "https://underwoodforcongress.com/issue/reproductive-freedom",
+    "https://underwoodforcongress.com/issue/supporting-our-veterans",
+    "https://underwoodforcongress.com/press_release/brady-endorses-rep-lauren-underwood-for-re-election-an-informed-voice-with-a-proven-record"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -193,6 +203,8 @@
    "unread": [
     "the list of underwoodforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -223,7 +235,34 @@
    "unread": [
     "the list of underwoodforcongress.com's saved pages"
    ],
-   "posts": []
+   "cap": 30,
+   "tries": 1,
+   "posts": [
+    {
+     "date": "2026-09-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/underwood.house.gov/post/3mv3w6spf422t",
+     "text": "My bill to honor Staff Sergeant Jose Dueñez Jr., an extraordinary hero from our community, took an important step forward in the Senate. Read more >>> \n\nunderwood.house.gov/media/press-..."
+    },
+    {
+     "date": "2026-10-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/underwood.house.gov/post/3mxu5wx6erc2j",
+     "text": "As our health care system confronts the mess that Republicans created with their Big Ugly Bill, supporting our nurses and their education has never been important.   \n\nLearn more about my bill to train more nurses and lower costs >>> underwood.house.gov/media/press-..."
+    },
+    {
+     "date": "2026-10-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/underwood.house.gov/post/3mxwj5otltc2k",
+     "text": "Voting by mail is SAFE AND SECURE! Return your ballot early - set a goal to return it well before Halloween this year, or use one of the drop boxes throughout our community >> t.co/R9hmVZesWk"
+    },
+    {
+     "date": "2026-10-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/underwood.house.gov/post/3mxyy4w2po22f",
+     "text": "After months of frustration with the IRS, our team helped this family get her tax return in one week!! We are here to help, northern Illinois! If you need support with a federal agency visit underwood.house.gov"
+    }
+   ]
   }
  ]
 }

@@ -2,11 +2,12 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "baird",
  "name": "James R. Baird",
- "built": "2026-11-30",
+ "built": "2026-12-24",
  "sites": [
   "https://www.electjimbaird.com/"
  ],
  "years": [
+  2016,
   2018,
   2020,
   2022,
@@ -14,6 +15,14 @@
   2026
  ],
  "campaigns": [
+  {
+   "year": 2016,
+   "electionDay": "2016-11-08",
+   "site": "https://www.electjimbaird.com/",
+   "saved": false,
+   "pages": [],
+   "posts": []
+  },
   {
    "year": 2018,
    "electionDay": "2018-11-06",

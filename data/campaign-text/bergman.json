@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "bergman",
  "name": "Jack Bergman",
- "built": "2026-11-30",
+ "built": "2026-12-25",
  "sites": [
   "https://www.bergmanforcongress.com/"
  ],
@@ -68,8 +68,14 @@
     }
    ],
    "unread": [
-    "the list of bergmanforcongress.com's saved pages"
+    "https://bergmanforcongress.com/house-committee-blasts-va-over-troubled-543-million-tech-contract",
+    "https://bergmanforcongress.com/soo-locks-raised-as-issue-in-u-s-house-of-representatives",
+    "https://bergmanforcongress.com/house-committee-blasts-va-over-troubled-543-million-tech-contract/embed",
+    "https://bergmanforcongress.com/issues/embed",
+    "https://bergmanforcongress.com/soo-locks-raised-as-issue-in-u-s-house-of-representatives/embed"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -103,6 +109,8 @@
    "unread": [
     "the list of bergmanforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -133,6 +141,8 @@
    "unread": [
     "the list of bergmanforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -163,6 +173,8 @@
    "unread": [
     "the list of bergmanforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -193,6 +205,8 @@
    "unread": [
     "the list of bergmanforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   }
  ]

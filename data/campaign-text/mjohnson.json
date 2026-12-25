@@ -2,12 +2,13 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "mjohnson",
  "name": "Mike Johnson",
- "built": "2026-11-30",
+ "built": "2026-12-25",
  "sites": [
   "https://mikejohnsonforlouisiana.com/"
  ],
  "years": [
   2016,
+  2017,
   2018,
   2020,
   2022,
@@ -47,6 +48,15 @@
      "text": "## Proven Record\nNamed \"MVP for Business\" by the Louisiana Association of Business and Industry\nNamed “Business Champion” by the Southwest Louisiana Chamber of Commerce\nReceived “Family, Faith and Freedom” Award by the Family Research Council\nReceived \"Champion for the Faith\" Award by the Southern Baptist Convention\n\"A\" rated by the National Rifle Association\nEndorsed by Gun Owners of America\nEndorsed by Family Research Council Action\nEndorsed by The Conservative Leadership PAC\nEndorsed by the Bossier Parish Republican Party\nPerfect 100% voting record with Louisiana Right to LIfe\nPerfect 100% voting record with Louisiana Family Forum\nPerfect 100% voting record with Louisiana Sheriff's and Deputies' Association\n## Join our email List!"
     }
    ],
+   "posts": []
+  },
+  {
+   "year": 2017,
+   "electionDay": "2017-11-07",
+   "site": "https://mikejohnsonforlouisiana.com/",
+   "saved": false,
+   "error": "web.archive.org returned HTTP 429",
+   "pages": [],
    "posts": []
   },
   {
@@ -118,6 +128,8 @@
    "unread": [
     "the list of mikejohnsonforlouisiana.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -141,6 +153,8 @@
    "unread": [
     "the list of mikejohnsonforlouisiana.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -164,6 +178,8 @@
    "unread": [
     "the list of mikejohnsonforlouisiana.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -187,6 +203,8 @@
    "unread": [
     "the list of mikejohnsonforlouisiana.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   }
  ]

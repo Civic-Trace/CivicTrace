@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "pingree",
  "name": "Chellie Pingree",
- "built": "2026-11-30",
+ "built": "2026-12-25",
  "sites": [
   "https://www.chelliepingree.com/"
  ],
@@ -260,6 +260,8 @@
      "text": "Pingree Pledges to Continue Fighting for Maine in Congress\nTonight, Congresswoman Chellie Pingree was re-elected to the U.S. Congress for a sixth term. She won in a race among three candidates, which, for the first time in a federal general election, was decided using Ranked Choice Voting. Congresswoman Pingree, reacting to the news that she had been re-elected to a sixth term in the … Continue reading Pingree Pledges to Continue Fighting for Maine in Congress\n## HTML Embed\nCopy and paste this URL into your WordPress site to embed\nCopy and paste this code into your site to embed"
     }
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -308,7 +310,14 @@
      "text": "## Pingree Pledges to Continue Fighting for Maine in Congress\nNovember 7, 2018\nTonight, Congresswoman Chellie Pingree was re-elected to the U.S. Congress for a sixth term. She won in a race among three candidates, which, for the first time in a federal general election, was decided using Ranked Choice Voting.\nCongresswoman Pingree, reacting to the news that she had been re-elected to a sixth term in the U.S. Congress, released the following statement:\n“I’m so honored and grateful that the people of Maine’s first congressional district have given me the opportunity to continue representing them in Congress. During this campaign, I’ve heard time and again what really matters to the people of our state – access to quality affordable healthcare; protecting Social Security and Medicare from cuts; ensuring the economy works for everyone; and tackling the opioid crisis – and I pledge to keep fighting every day for our shared Maine values.”\n## Connect with Chellie"
     }
    ],
-   "posts": []
+   "posts": [
+    {
+     "date": "2026-11-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/pingree.house.gov/post/3mzggt72j222h",
+     "text": "This is insane.\n\nGoogle is threatening to cut access to Google Search in schools that ban students from using its AI.\n\nThis is extortion, plain and simple—especially when you consider that 90% of school districts rely on Google’s products (especially Chromebooks, Google Docs, and Google Classroom)."
+    }
+   ]
   }
  ]
 }

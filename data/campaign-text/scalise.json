@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "scalise",
  "name": "Steve Scalise",
- "built": "2026-11-30",
+ "built": "2026-12-25",
  "sites": [
   "https://www.stevescalise.com/"
  ],
@@ -188,6 +188,8 @@
     "https://act.stevescalise.com/priorities-survey-2022/clkn/https/act.stevescalise.com/priorities-survey-2022-1",
     "https://act.stevescalise.com/social-media-platform/clkn/https/act.stevescalise.com/social-media-platform-1"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -242,9 +244,39 @@
    "year": 2026,
    "electionDay": "2026-11-03",
    "site": "https://www.stevescalise.com/",
-   "saved": false,
-   "error": "web.archive.org returned HTTP 404",
-   "pages": [],
+   "saved": true,
+   "capture": {
+    "date": "2026-11-03",
+    "url": "https://web.archive.org/web/20261103124322/https://stevescalise.com/"
+   },
+   "pages": [
+    {
+     "url": "https://web.archive.org/web/20261103124322/https://stevescalise.com/",
+     "original": "https://stevescalise.com/",
+     "date": "2026-11-03",
+     "title": "Scalise for Congress",
+     "text": "## Steve Scalise is a hardworking, Conservative leader fighting for Louisiana families.\nSteve is working hard to promote fiscal discipline, create good-paying jobs, protect our freedoms, and get our economy back on track.\n## WHAT MATTERS TO YOU?\nSteve wants to know what problems you want fixed, what you think is working well, and how you would rate the job your government is doing.\n## My priority is...\nBUILDING THE WALL\nDRAINING THE SWAMP\nMAKING AMERICA SAFE\nWHAT PEOPLE ARE SAYING\n\"Focus on the solving the deficit and debt equation.\" - J\n\"Taking care of veterans should be paramount.\" - Carl\n\"The Louisiana Legend is doing a great job.\" - Olivier\n\"Keep up the good job you are doing. It is very comforting knowing we have you in Washington representing us. \" - Pat\n\"All parts of government need to act together for all of America without partisanship.\" - Anna\n\"Stand firm on constitutional principles.\" - Wayne\n\"The real strength of America is opportunity for all.\" - Paul\n\"We can use more good people like you.\" - Steven\n\"Keep fighting for us because no one else will.\" - Michael\n\"Defend our liberty, right to life, freedom rights, protect the border and stop illegal immigration! \" - Rosemary"
+    },
+    {
+     "url": "https://web.archive.org/web/20261103124350/https://stevescalise.com/your-priorities/",
+     "original": "https://stevescalise.com/your-priorities/",
+     "date": "2026-11-03",
+     "title": "Scalise for Congress | Your Priorities",
+     "text": "## MAKE YOUR VOICE HEARD\nRate your goverment\nTell Steve Scalise and other national Conservative leaders exactly what you want from your government.\nThe house's performance\nThe senate's performance\nPresident Biden's performance\nSteve Scalise's performance\nWhat's your top priority?\nIs the country heading in the right direction or down the wrong track?\nAre you better or worse off under President Joe Biden?\nWhat's the biggest problem you think we should be working on?\nWhat advice would you give Steve?\nBy providing your phone number, you are consenting to receive calls and texts, including automated calls and texts, to that number from Steve Scalise for Congress. MSG & Data rates may apply."
+    },
+    {
+     "url": "https://web.archive.org/web/20260215160654/https://engage.stevescalise.com/2026-gop-agenda-survey-ads/",
+     "original": "https://engage.stevescalise.com/2026-gop-agenda-survey-ads/",
+     "date": "2026-02-15",
+     "title": "Begin Survey →",
+     "text": "Please take 90 seconds to give your feedback on how to shape our 2026 GOP Agenda!\n1. On a scale of 1-10, with 1 being Very Unsatisfied and 10 being Very Satisfied, how would you rate House Republicans’ performance in 2025?\n1 10 5\n2. Why did you give your rating?\n3. What should House Republicans focus on the MOST in 2026?\nIf you selected 'something else' please specify below:\n4. Do you support mandating Voter ID in all 50 states to secure our elections?\n5. What is the most pressing issue in America right now?\n6. On a scale of 1-10, with 1 being Very Unsatisfied and 10 being Very Satisfied, how would you rate President Trump’s performance so far?\n1 10 5\n7. President Trump promised to campaign across America to help House Republicans win the 2026 Midterm elections. Do you want him to campaign in your state?\n8. Do you support President Trump and DOGE doubling down on waste, fraud, and abuse in our government?\n9. Do you plan to vote in the 2026 Midterm elections?\n10. Is there anything not mentioned in this Survey that you’d like to bring to the forefront of House Republican Leadership?\nCell Phone Number *\nPlease fill all the required fields!\nPlease accept terms and conditions to proceed\nPlease fill all the required fields!\n* By providing your phone number, you are consenting to receive calls and texts, including automated calls and texts, to that number from Team Scalise and Steve Scalise for Congress. I understand that clicking the submission for the above form constitutes as my signature. To opt-out from future messages, reply STOP to 75523. For more information, reply HELP to 75523. Also, to opt-out or receive additional information, you can call (504) 831-3105 or email info@stevescalise.com. Not all phone carriers are able to receive messages. Message frequency may vary. Message & data rates may apply. Our Privacy Policy can be found here. Our Terms & Conditions can be found here."
+    }
+   ],
+   "unread": [
+    "https://engage.stevescalise.com/republican-platform-2026"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   }
  ]

@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "sorensen",
  "name": "Eric Sorensen",
- "built": "2026-11-30",
+ "built": "2026-12-24",
  "sites": [
   "https://www.ericforillinois.com/"
  ],
@@ -67,6 +67,8 @@
    "unread": [
     "the list of ericforillinois.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -153,7 +155,298 @@
    "unread": [
     "the list of ericforillinois.com's saved pages"
    ],
-   "posts": []
+   "cap": 30,
+   "tries": 1,
+   "posts": [
+    {
+     "date": "2026-09-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mvij3567mc2r",
+     "text": "Our firefighters need to know that the equipment they depend on will work when they need it most.\n\nI was proud to stand with our brave first responders and announce a $1.5 million federal funding request to help East Moline Fire Department to do just that.\n\nAnd thanks for the truck tour…it was fire!"
+    },
+    {
+     "date": "2026-09-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mvixxwjvm22a",
+     "text": "It was an honor to join our community and send-off the first-ever Quad Cities Back the Blue flight!\n\nThank you to Greg Keller, the braintrust behind this effort, for your dedication to our local law enforcement and for allowing me to be a small part of the ceremony."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mvkudh7mjc2h",
+     "text": "Another day as you pay the price and this administration is failing.\n\nFarmers, who will begin their harvest shortly, can’t afford much more.\n\nI’m going to keep fighting to lower your cost at the pump and keep money in your pocket."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mvljdr6t2s2x",
+     "text": "I've talked with a lot of people about the price of gas this year! When people hear that year-round E-15 helps our farmers AND lowers the cost at the pump, it’s a no-brainer!\n\nThank you to everyone who paused their fill-up to speak with me and to NCGA for giving me the microphone."
+    },
+    {
+     "date": "2026-09-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mvniisyip224",
+     "text": "Team Sorensen was honored to attend Peoria Habitat for Humanity's McKinley House dedication and blessing.\n\nWith the help of $500,000 I secured in Washington, these homes will provide safe, stable housing for our neighbors on Peoria's Southside. Can't wait to see the completed project!"
+    },
+    {
+     "date": "2026-09-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mvo2gvdpxc2v",
+     "text": "A.I. can be an incredible tool, but it must have robust safeguards to ensure responsible development and risk mitigation.\n\nI'm calling on Speaker Johnson: keep the House in session until we can pass meaningful, bipartisan A.I. reforms to keep people safe before it's too late."
+    },
+    {
+     "date": "2026-09-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mvoboj3sps2v",
+     "text": "$25 million+. That's what my vote to pass bipartisan water infrastructure legislation could mean for clean water and flood protection here in Central and Northwestern Illinois.\n\nBut I'm going to keep fighting, because the work doesn't stop until there's shovels in the ground."
+    },
+    {
+     "date": "2026-09-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mvqdzfipxs2w",
+     "text": "During hurricane season, we rely on brave \"Hurricane Hunters\" to fly directly into storms to collect critical data.\n\nI am leading the way to protect their jobs, and make sure every tool is there for them. sorensen.house.gov/media/press-..."
+    },
+    {
+     "date": "2026-09-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mvs6lsfnbs2s",
+     "text": "Summer’s storms were devastating for so many families across Illinois.\n\nProud to join our delegation to support Gov. Pritzker’s request for federal support to help these people rebuild their lives.\n\nI will work diligently to get this Federal money home to help. www.cbsnews.com/chicago/news..."
+    },
+    {
+     "date": "2026-09-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mvsntwuomc2y",
+     "text": "Glad to host Illinois Members of @acscan.bsky.social for a discussion about our ongoing commitment to ending cancer as we know it.\n\nI was also glad to meet Jacob, a two-time cancer survivor from Silvis! His story is an inspiration to me, and it was an honor to welcome him to the Capitol."
+    },
+    {
+     "date": "2026-09-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mvuwkctwh226",
+     "text": "Happy #NationalAppChallengeDay!\n\nIL-17 students: the Congressional App Challenge is your chance to shine and contribute to the future of technology!\n\nCan't wait to see all the incredible submissions from our District. Visit sorensen.house.gov/helping-you/... to learn more!"
+    },
+    {
+     "date": "2026-09-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mw26ixaavc2s",
+     "text": "Great to be with the Association of Equipment Manufacturers in Washington to discuss our work together promoting free and fair trade, investing in our nation’s infrastructure, and supporting rural America.\n\nThank you for all you do!"
+    },
+    {
+     "date": "2026-09-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mw2tvjucn22h",
+     "text": "Team Sorensen was glad to attend the groundbreaking ceremony for the new Reagan Mass Transit District facility in Oregon!\n\nThis development will help strengthen transit services to residents across Ogle, Lee, Whiteside and Winnebago counties. Can't wait to see the finished site."
+    },
+    {
+     "date": "2026-09-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mw4riv7rz227",
+     "text": "Team Sorensen was a part of the ribbon cutting for Western Illinois University’s new Goldfarb Center for the Performing Arts. Named for former President Al Goldfarb—whose father was the only member of his family to survive the Holocaust.\n\nNow, his name will be a part of WIU forever."
+    },
+    {
+     "date": "2026-09-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mw6viasugc2e",
+     "text": "It was a late night when our veterans returned home from Washington on their Honor Flight.\n\nThere’s nothing more fulfilling than looking into the eyes of a veteran, shaking their hand and saying “Welcome Home.”"
+    },
+    {
+     "date": "2026-09-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mw7f3gtb3s2d",
+     "text": "Costs continue to skyrocket and Trump continues to ignore the plight of the American people. We must demand an immediate end to his reckless war with Iran so your costs come down.\n\nEnough is enough."
+    },
+    {
+     "date": "2026-09-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mwbwcnwtkc2f",
+     "text": "Great to be back in school! Many thanks to Ms. Castro’s 2nd Grade class at Eugene Field Elementary. I got to read a book about the change of seasons and every child promised they would do their homework!\n\nI am proud to support the potential of every student, no matter the hometown or zip code."
+    },
+    {
+     "date": "2026-09-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mwdwdtypic2n",
+     "text": "Attention all weather geeks! I am happy to kick off @eesionline.org’a briefing on Super El Niño today!\n\nIt's important we learn as much as we can about this seasonal forecast and the possibilities for severe weather.\n\nFollow along: www.eesi.org/briefings/vi..."
+    },
+    {
+     "date": "2026-09-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mwgn42wzjc2m",
+     "text": "Just one month left to submit your entries for the Congressional App Challenge!\n\nCan't wait to see all the amazing entries from middle- and high-school students from IL-17!\n\nLearn more: sorensen.house.gov/helping-you/..."
+    },
+    {
+     "date": "2026-09-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mwh7l7clz22y",
+     "text": "Awesome to be the first person to use the new EV fast-chargers at the East Moline Public Library.\n\nProud to drive my UAW, American-made Chevy Bolt and it’s so important to bring charging access to everyone, regardless if they have the ability to charge at home."
+    },
+    {
+     "date": "2026-09-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mwm5rb2vy22s",
+     "text": "Exciting news in Peoria!\n\nThe AmeriCorps National Civilian Community Corps is partnering with the Peoria Park District to help restore native habitats, improve park trails, and support local events.\n\nCan't wait to see the results!"
+    },
+    {
+     "date": "2026-09-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mwoa22fepc2g",
+     "text": "Glad to help break ground on Peoria Heights’ new water filtration plant.\n\nClean water is one of those things nobody thinks about until it’s gone, and I’m happy I could help bring federal funding home so this community has safe drinking water for the next 100 years."
+    },
+    {
+     "date": "2026-09-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mwqt65ubg22l",
+     "text": "Illinois Central College is one of Peoria’s crown jewels, setting our young people on paths to fulfilling, successful careers right here in Central Illinois.\n\nIt was a joy to tour their health sciences department & get an update on their incredible work (and get a quick check-up while I was at it!)"
+    },
+    {
+     "date": "2026-10-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mwtcwhdvr22i",
+     "text": "IL-17's bringing home some hardware!\n\nTeam Sorensen was proud to attend a ceremony celebrating the 2026 Airport of the Year Award Winners, three of which are right here in our District! illinois-department-of-transportation.prezly.com/idot-announc..."
+    },
+    {
+     "date": "2026-10-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mwtflf6dhs2c",
+     "text": "Big win for the workers at FCI Thomson! You deserve the safety and certainty provided by a union contract.\n\nGrateful to AFGE Local 4070 for your advocacy on behalf of our workers. Proud to be with you in the fight for everyone's collective bargaining rights."
+    },
+    {
+     "date": "2026-10-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mwwafjbak222",
+     "text": "Thank you to the brave men and women of the Illinois Army National Guard’s Readiness Center in Peoria for showing me around your facility."
+    },
+    {
+     "date": "2026-10-05",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mx5rcri2g22k",
+     "text": "High costs aren't only hurting our families, they're also squeezing local small businesses like Supermercado Monarca in East Moline.\n\nProud to stand beside Saul and his incredible team to discuss my work to lower costs and provide the relief our neighbors need and deserve."
+    },
+    {
+     "date": "2026-10-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mxbzcfpngk2h",
+     "text": "This Hispanic Heritage Month, I’m proud to recognize and celebrate the incredible history, rich culture, and ongoing contributions of the Hispanic community in America."
+    },
+    {
+     "date": "2026-10-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mxf5jeksck2l",
+     "text": "🚨Attention IL-17 Students and Parents🚨\n\nEach year, I have the honor and privilege of nominating young people from our district to our prestigious U.S. Service Academies. Are you or someone you know interested in applying?\n\nLearn more below! Applications close November 1st."
+    },
+    {
+     "date": "2026-10-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mxhepnvkr227",
+     "text": "Mike Ditka was Chicago football. Tough, loud and fiercely loyal to this city and this team.\n\nHe gave this young Bears fan the ‘85 championship and set a standard we’ve been chasing ever since.\n\nRest in peace, Coach. Thinking of his family and all of Bears Nation. 🐻⬇️"
+    },
+    {
+     "date": "2026-10-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mxhld2gknc27",
+     "text": "MCL Health is bringing high-quality healthcare to Operators, Carpenters, and Teamsters all across IL-17, and it was a pleasure to tour their new Rock Island facility and thank them for their dedicated work."
+    },
+    {
+     "date": "2026-10-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mxm6h6wtxs2h",
+     "text": "Today is #NationalComingOutDay, a time to celebrate and embrace our LGBTQ+ friends, neighbors and loved ones.\n\nWhether this is your 30th year celebrating, or maybe you're still not ready: know you are seen, heard and loved."
+    },
+    {
+     "date": "2026-10-13",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mxrw3elwhs2g",
+     "text": "There's still time to submit your entries for the Congressional App Challenge!\n\nCan't wait to see all the amazing things our IL-17 middle- and high-school students can create!\n\nLearn more: sorensen.house.gov/helping-you/..."
+    },
+    {
+     "date": "2026-10-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mxujty2hm223",
+     "text": "Team Sorensen was happy to attend a ribbon cutting ceremony for the Illinois Army National Guard’s new Field Maintenance Shop in Bloomington!\n\nGrateful to all our partners who helped make this project happen."
+    },
+    {
+     "date": "2026-10-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mxwknkqzes2f",
+     "text": "A “Diverging Diamond” is coming to IL-17! Soon, there will be no crossing traffic at the interchange of I-74 and John Deere Road. Instead, a more seamless flow of traffic that will keep us moving forward."
+    },
+    {
+     "date": "2026-10-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mxz3grcxgc26",
+     "text": "So excited for Rock Valley College and the new opportunities for people in Downtown Rockford.\n\nFrom automotive tech to law enforcement training, this is another example of doing it right in Rockford!"
+    },
+    {
+     "date": "2026-10-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3my3pog2vbs2a",
+     "text": "High School students: there's still time to submit your application for Congressional Nomination to one of our prestigious U.S. Service Academies.\n\nIt is an honor to be but a small part of this process, helping give #IL17's young people a chance to make their dreams come true.\n\nLearn more below!"
+    },
+    {
+     "date": "2026-10-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3myamd2shi222",
+     "text": "My office, like many Congressional offices across the country, received a suspicious envelope this morning.\n\nMy team has trained for all kinds of situations and I am happy to report everyone is safe."
+    },
+    {
+     "date": "2026-10-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mydxp2elrk2n",
+     "text": "Super cool news out of the AgLab in Peoria!\n\nUsing crickets to help farmers get the most out of their corn crops—a trend we can all hop on!\n\nRead more:"
+    },
+    {
+     "date": "2026-10-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3myg26fivbk2k",
+     "text": "Congratulations to Western Illinois University for being named one of the Midwest's best colleges for the 22nd time!\n\nWe are leading the way right here at home. Stoked for the national recognition! 🔗⬇️"
+    },
+    {
+     "date": "2026-10-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3myktdikk2c2y",
+     "text": "GOP cuts to SNAP and the high cost of food (because of fuel costs) are making things dire for thousands of people in our district.\n\nI am especially thankful to faith leaders in Peoria for sitting down with me to talk about the need."
+    },
+    {
+     "date": "2026-10-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mysfvgj35c23",
+     "text": "Community Health Care Clinic and their \"Mighty Nine\" are helping make doctors, dentists, and mental health services more accessible in McLean County.\n \nGreat to meet with their team, learn more about their mission, and discuss how we can work together to make healthcare accessible for everyone."
+    },
+    {
+     "date": "2026-10-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3myurvgrba22f",
+     "text": "Sprague’s Super Service on Route 66 in Normal is aces!\n\nHad a great time talking with Terri, who restored this building to its 1930s glory, and learning about the history of the national road."
+    },
+    {
+     "date": "2026-10-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3myxk2ptfq22c",
+     "text": "Always a good day when I can have lunch with my friend Bartonville Mayor Leon Ricca—especially at an amazing local spot like Jim's!\n\nThanks for taking the time Mayor, and I look forward to our continued work together."
+    },
+    {
+     "date": "2026-10-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3myzyw36luc2q",
+     "text": "Many thanks to the dozens of seniors at Westminster Village for speaking with me about how we fight to safeguard Social Security for them and for their children and grandchildren. \n\nThanks for having me!"
+    },
+    {
+     "date": "2026-10-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mz4izunayc2y",
+     "text": "Rock Island's West End was filled with joy as we cut the ribbon on the new Skip-a-Long Childhood Center!\n\nHead Start providers are essential for increasing education access, combating food insecurity, and giving children the chance to make their dreams come true."
+    },
+    {
+     "date": "2026-11-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mze2cbruvs2q",
+     "text": "Thank you to the Bloomington/Normal Police Chiefs and Sheriffs Group—especially TJ Jennings, President of the IL Drug Enforcement Officers, for letting me sit-in on your monthly meeting!"
+    },
+    {
+     "date": "2026-11-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repericsorensen.bsky.social/post/3mzg2l5v62s2n",
+     "text": "Today’s Election Day! Get out and make your voices heard!\n\nVisit www.elections.il.gov to check your registration and polling location."
+    }
+   ]
   }
  ]
 }

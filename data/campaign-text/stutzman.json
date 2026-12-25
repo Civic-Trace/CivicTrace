@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "stutzman",
  "name": "Marlin A. Stutzman",
- "built": "2026-11-30",
+ "built": "2026-12-24",
  "sites": [
   "https://www.stutzmanforcongress.com/",
   "https://www.marlinstutzman.com/",
@@ -38,6 +38,8 @@
    "unread": [
     "the list of marlinstutzman.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -134,6 +136,15 @@
      "text": "## Protect Our Families Against the Radical Liberal Agenda\nOur nation’s strength is grounded in the values Hoosiers live out each day, but our rights to personal conviction and faith are under assault.\n## Details\nOur nation's strength is grounded in the values Hoosiers live out every day, but our rights to personal conviction and faith are under assault like never before. Our children have been targeted by cultural humanists in our education system, in the media and by global elites. As a Christian husband, father, and legislator, I have brought our Hoosier values boldly to the center of the debates in Indianapolis and in Washington. I have authored laws that have protected marriage, the family and life at every stage, and I will continue to stand in defense of the Judeo-Christian values that made America great. I will never stop fighting the Marxist liberal agenda that threatens to destroy our history, our children, our future and our freedoms.\n## This is your America."
     }
    ],
+   "unread": [
+    "https://www.gomarlin.com/issues/healthcare-that-works",
+    "https://www.gomarlin.com/issues/medical-health-freedom",
+    "https://www.gomarlin.com/issues/backing-the-blue-supporting-our-law-enforcement-and-veterans",
+    "https://www.gomarlin.com/issues/american-sovereignty",
+    "https://www.gomarlin.com/issues/innovation-and-technology"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -210,6 +221,16 @@
      "text": "## Protect Our Families Against the Radical Liberal Agenda\nOur nation’s strength is grounded in the values Hoosiers live out each day, but our rights to personal conviction and faith are under assault.\n## Details\nOur nation's strength is grounded in the values Hoosiers live out every day, but our rights to personal conviction and faith are under assault like never before. Our children have been targeted by cultural humanists in our education system, in the media and by global elites. As a Christian husband, father, and legislator, I have brought our Hoosier values boldly to the center of the debates in Indianapolis and in Washington. I have authored laws that have protected marriage, the family and life at every stage, and I will continue to stand in defense of the Judeo-Christian values that made America great. I will never stop fighting the Marxist liberal agenda that threatens to destroy our history, our children, our future and our freedoms.\n## This is your America."
     }
    ],
+   "unread": [
+    "https://gomarlin.com/issues/healthcare-that-works",
+    "https://gomarlin.com/issues/medical-health-freedom",
+    "https://gomarlin.com/issues/backing-the-blue-supporting-our-law-enforcement-and-veterans",
+    "https://gomarlin.com/issues/american-sovereignty",
+    "https://gomarlin.com/issues/innovation-and-technology",
+    "https://www.gomarlin.com/.well-known/dnt-policy.txt"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   }
  ]

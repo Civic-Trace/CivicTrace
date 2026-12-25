@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "keating",
  "name": "William R. Keating",
- "built": "2026-11-30",
+ "built": "2026-12-25",
  "sites": [
   "https://www.billkeating.org/"
  ],
@@ -61,7 +61,32 @@
    "site": "https://www.billkeating.org/",
    "saved": false,
    "pages": [],
-   "posts": []
+   "posts": [
+    {
+     "date": "2026-07-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/keating.house.gov/post/3mqryp5nri72n",
+     "text": "How many people need to die at ICE’s hands before they - and this administration - are held accountable?\n\nhttps://loom.ly/HWmJTkM"
+    },
+    {
+     "date": "2026-07-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/keating.house.gov/post/3mqwdd6lr2m2n",
+     "text": "Yesterday afternoon, I visited the Plymouth County Correctional Facility again. And I can tell you that this administration’s inhumane polities are doing nothing to strengthen our borders or communities. In fact, ICE’s illegal actions make all of us less safe, as we saw this week in Biddeford."
+    },
+    {
+     "date": "2026-07-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/keating.house.gov/post/3mqxfsetq3e22",
+     "text": "Sending sincere condolences to the families of the two soldiers killed in Jordan and praying that the soldier still missing is found safe and soon."
+    },
+    {
+     "date": "2026-08-13",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/keating.house.gov/post/3msylgxd37q2b",
+     "text": "In April, I questioned Secretary Hegseth about the Ecuadorian boat strikes & US involvement in them. The Secretary accused me of making false accusations. Today’s Washington Post article proves otherwise. I am demanding an immediate investigation into this program & his remarks misleading Congress."
+    }
+   ]
   }
  ]
 }

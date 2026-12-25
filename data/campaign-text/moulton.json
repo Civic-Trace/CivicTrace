@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "moulton",
  "name": "Seth Moulton",
- "built": "2026-11-30",
+ "built": "2026-12-25",
  "sites": [
   "https://www.sethmoulton.com/"
  ],
@@ -57,6 +57,8 @@
    "unread": [
     "the list of sethmoulton.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -80,6 +82,8 @@
    "unread": [
     "the list of sethmoulton.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -113,6 +117,8 @@
    "unread": [
     "the list of sethmoulton.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -150,6 +156,8 @@
    "unread": [
     "the list of sethmoulton.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -187,6 +195,8 @@
    "unread": [
     "the list of sethmoulton.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -280,7 +290,460 @@
    "unread": [
     "the list of sethmoulton.com's saved pages"
    ],
-   "posts": []
+   "cap": 30,
+   "tries": 1,
+   "posts": [
+    {
+     "date": "2026-07-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mplyi3jojs2i",
+     "text": "Applications are officially open for U.S. Service Academy nominations from Rep. Moulton's office. Eligible MA-06 residents must apply by the accelerated deadline of September 30, 2026.\n\nLearn more and apply today: moulton.house.gov/services/mil..."
+    },
+    {
+     "date": "2026-07-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mpokq4zyfs26",
+     "text": "With the severe heat wave approaching our region, here’s a list of cooling centers around our district that constituents can visit to help beat the heat."
+    },
+    {
+     "date": "2026-07-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mpopejvs7c2h",
+     "text": "Rep. Moulton is leading members of the MA delegation who are fighting to keep politics out of science. \n\nToday, they urged OMB to reject proposed rule changes that would let political appointees influence federal research grants instead of relying on merit."
+    },
+    {
+     "date": "2026-07-04",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mpsz5lxurc27",
+     "text": "Happy Fourth of July from Team Moulton!"
+    },
+    {
+     "date": "2026-07-10",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mqcrywb4ws2o",
+     "text": "Our democracy works best when candidates compete for every vote. We need more voter choice, and helping state and local communities adopt ranked choice voting will help accomplish that.\n\nThat’s why Rep. Moulton is a proud cosponsor of the Voter Choice Act, introduced by @kellymorrisonmn.bsky.social"
+    },
+    {
+     "date": "2026-07-13",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mqjy5p4qns2j",
+     "text": "Trump is taking a page directly out of the authoritarian playbook again, simply because the NYT published a story on security concerns involving his Qatari-donated Air Force One that hurt his feelings. If only he cared as much about our national security as he did protecting his ego and his wealth."
+    },
+    {
+     "date": "2026-07-13",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mqkl5zqi3k2j",
+     "text": "Big corporations shouldn't be allowed to secretly weaponize your personal data just to jack up the price of your groceries.\n\nRep. Moulton is backing the SLASH Prices Act to force corporate transparency and ensure consumers can opt out of predatory pricing algorithms."
+    },
+    {
+     "date": "2026-07-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mqpdkhqmic2e",
+     "text": "Rep. Moulton, @congressmanraja.bsky.social, and @repyassansari.bsky.social led a letter to DHS and DOJ demanding answers on the diversion of critical counterterrorism, national security, and public safety resources toward large-scale civil immigration enforcement."
+    },
+    {
+     "date": "2026-07-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mqrmg44uks2e",
+     "text": "Four years ago today, 988 became a lifeline for millions of Americans. Since its launch, 988 has connected people in crisis with trained counselors more than 23 million times, helping save countless lives. No one should have to face their darkest moments alone."
+    },
+    {
+     "date": "2026-07-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mqud4kqznk2e",
+     "text": "Six years ago, we lost John R. Lewis. He dedicated his life to defending our democracy, and we honor his legacy today by continuing the fight to protect the right to vote for all Americans. Let’s keep making good trouble."
+    },
+    {
+     "date": "2026-07-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mr6bxpaoms24",
+     "text": "On Black Women Equal Pay Day, Rep. Moulton is proud to cosponsor H.Con.Res.81. Equal pay isn't just about fairness, it's about economic justice. It’s long past time we close the wage gap for Black women once and for all."
+    },
+    {
+     "date": "2026-07-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mrcwt5sibk2g",
+     "text": "Rep. Moulton is proud to sign Rep. Sylvia Garcia’s discharge petition to force a vote on the American Dream & Promise Act. Dreamers, TPS, and DED recipients deserve certainty, dignity, and a pathway to citizenship."
+    },
+    {
+     "date": "2026-07-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mrdnbl6v3k26",
+     "text": "Rep. Moulton signed onto a discharge petition from Rep. Raskin to force a vote on the No Carte Blanche Act to permanently block Trump’s effort to create the $1.8 billion taxpayer-funded slush fund, one of Trump’s most corrupt actions yet.\n\nRead more here: \nmoulton.house.gov/news/press-r..."
+    },
+    {
+     "date": "2026-07-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mrfvdfdayk2z",
+     "text": "No child should go hungry just because school is out. Rep. Moulton is proud to cosponsor the Summer Meals for Kids Act to make sure eligible families can count on nutritious meals all summer long.\n\nRead more here: moulton.house.gov/news/press-r..."
+    },
+    {
+     "date": "2026-07-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mrndfdya2s2u",
+     "text": "Rep. Moulton is proud to cosponsor the Right to IVF Act, legislation to establish a nationwide right to IVF services and expand coverage for servicemembers, veterans, and working families.\n\nRead more here: moulton.house.gov/news/press-releases/moulton-joins-original-cosponsor-right-ivf-act"
+    },
+    {
+     "date": "2026-07-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mrqn26oslk2c",
+     "text": "Children belong in safe, caring environments, not behind bars where their health and well being are put at risk. Rep. Moulton and over 100 House Democrats are urging the administration to close the Dilley detention center and put an end to the cruel and traumatic practice of family detention."
+    },
+    {
+     "date": "2026-07-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mrxbaccod22o",
+     "text": "The people who are losing the war of choice are going to eliminate the institutional knowledge of how to understand cultures and win wars. \nwww.cbsnews.com/news/dod-pen..."
+    },
+    {
+     "date": "2026-07-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mrxfdo5skk2o",
+     "text": "We work for you! From passport delays to federal agency issues, our office is ready to help you navigate it all. Call our office (978) 531-1669 or visit our website at moulton.house.gov today!"
+    },
+    {
+     "date": "2026-07-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mrxpsm5fck2x",
+     "text": "Did you know? Rep. Moulton has been a long-time champion of the G.I. Bill Restoration Act."
+    },
+    {
+     "date": "2026-08-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mrzmc5thnc2u",
+     "text": "Every family in MA-06 deserves a safe, affordable place to call home.\n\nRep. Moulton is fighting to bring major federal funding back to our district by securing key resources for local affordable housing, rental vouchers, homeless assistance, and legal help for families facing eviction."
+    },
+    {
+     "date": "2026-08-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3ms6zdf2rys2u",
+     "text": "In 2023, Rep. Moulton secured $1M in Community Project Funding for the Lynn Senior Center. This month, that vision became a reality for Lynn's 15,000 seniors."
+    },
+    {
+     "date": "2026-08-04",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3msb7lymbik2u",
+     "text": "Congressman Moulton introduced the NOEM Act in December to hold ICE and other immigration law enforcement accountable for constitutional violations.\n\nWe cannot accept the status quo and allow ICE to keep terrorizing our communities.\n\nThe message is clear: Abolish ICE AND prosecute ICE."
+    },
+    {
+     "date": "2026-08-04",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3msbhbvygmc2u",
+     "text": "Rep. Moulton introduced and passed the Faster Care for Veterans Act to bring the VA into the 21st century by requiring online self-scheduling for medical appointments."
+    },
+    {
+     "date": "2026-08-04",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3msbrcbyjfc2u",
+     "text": "For 236 years, the brave men and women of the U.S. Coast Guard have protected our shores and sacrificed their lives for our safety and freedom. Our office thanks them for their continued service and bravery."
+    },
+    {
+     "date": "2026-08-05",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3msdvobr6sk2s",
+     "text": "Rep. Moulton was honored with the Equal Rights Champion Award by the ERA Coalition and NOW for his co-sponsorship of H.J. Res. 80 to codify the Equal Rights Amendment.\n\nEquality isn't just symbolic. It is a necessity that must be solidified in our Constitution."
+    },
+    {
+     "date": "2026-08-05",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3msegdx47y224",
+     "text": "Congressman Moulton has been at the forefront of the charge to improve mental healthcare for veterans. Veterans represent just 7% of the U.S. population but 15% of all suicides. We have to do more for them to get them the care they deserve.\n\nHere is what Rep. Moulton is doing to lead the charge."
+    },
+    {
+     "date": "2026-08-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3msg6bgkw7c25",
+     "text": "61 years ago today, the crown jewel of the civil rights movement was signed into law: the Voting Rights Act. The law protecting democracy and racial equality is still needed, more so now than ever as the Trump Administration and right wing Supreme Court dismantle it."
+    },
+    {
+     "date": "2026-08-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3msgcv7qqt22n",
+     "text": "Whether it's delayed Social Security benefits, VA payments, IRS refunds, or other federal benefits, we're committed to making the federal government work for you."
+    },
+    {
+     "date": "2026-08-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3msgj5vedc22h",
+     "text": "Mental health matters. Especially for our men and women who sign up to serve our country."
+    },
+    {
+     "date": "2026-08-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3msiojnibt22h",
+     "text": "Every trip to the gas station adds up.\n\nSince the Iran War started, Americans have paid $55 billion and counting at the gas pump.\n\nThat’s an extra $477 per household because of Donald Trump’s new forever war in the Middle East.\n\nEnd. The. War."
+    },
+    {
+     "date": "2026-08-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3msiuz2ts322h",
+     "text": "Holding the executive branch accountable is a core responsibility of Congress.\n\nRep. Moulton has sent over 300 oversight letters to the Trump administration to ensure transparency, protect constitutional checks and balances, and defend the interests of Massachusetts families."
+    },
+    {
+     "date": "2026-08-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtbxgrvrtc2f",
+     "text": "Trump is losing the war. He knows it, and our allies know it too. He’s so desperate to find an exit strategy that he would rather align with yet another authoritarian dictator.\n\nHe will not hesitate to sacrifice our country’s security and values if it benefits him personally."
+    },
+    {
+     "date": "2026-08-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtcinpm2gc2v",
+     "text": "Did you know our office can help you with VA healthcare and benefits claims? If you are facing delays with disability claims, GI Bill benefits, or accessing VA medical care, our team is ready to support you.\n\nReach out to our office at 978-531-1669 or visit moulton.house.gov."
+    },
+    {
+     "date": "2026-08-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtebfk44222v",
+     "text": "On the anniversary of the 19th Amendment’s ratification, we honor the suffragists who fought to make our democracy more complete.\n\nOver a century later, the fight isn't over. We must protect and expand the right to vote for every American."
+    },
+    {
+     "date": "2026-08-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mter5sywks2t",
+     "text": "Rep. Moulton secured $2,200,000 in Community Project Funding for community development."
+    },
+    {
+     "date": "2026-08-18",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtezeo6vas2i",
+     "text": "5-to-1. That’s about how much the benefits of the North South Rail Link outweigh the investment costs of such a project.\n\nThis project is about more than transportation. It’s about driving economic investment in our region and allowing people to live and work anywhere in Greater Boston."
+    },
+    {
+     "date": "2026-08-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mthb2emdoc2s",
+     "text": "Rep. Moulton is proud to support the Plastic Pellet Free Waters Act. As the Trump Administration continues to weaken environmental protections across the board, we must do everything we can to protect our environment, push back on Trump, and keep our waterways clean."
+    },
+    {
+     "date": "2026-08-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtjaf44dvk2r",
+     "text": "Hardworking taxpayers shouldn’t have to wait years for the IRS to process their refunds.\n\nRep. Moulton is proud to cosponsor the RETURN Act, which requires the IRS to process refund claims within one year, explain its decisions, and pay interest on delayed payments."
+    },
+    {
+     "date": "2026-08-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtjgtxwxvs2r",
+     "text": "Did you know Rep. Moulton’s office can help you with Social Security and SSI benefits? If your benefit application is delayed, payments are missing, or you need assistance contacting the SSA, reach out to our office at 978-531-1669 or visit moulton.house.gov."
+    },
+    {
+     "date": "2026-08-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtjo5t3rys2f",
+     "text": "Happening now: Congressman Moulton is conducting an unannounced visit to the ICE field office in Burlington, MA.\n\nFollow here for more updates to come."
+    },
+    {
+     "date": "2026-08-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtjxkuf66s2w",
+     "text": "Congressman Moulton was allowed to tour after an unexplained 30+ minute delay by ICE.\n\nDuring that time, multiple vans were observed leaving the property, before Congressman Moulton was allowed to begin his oversight tour."
+    },
+    {
+     "date": "2026-08-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtlv2uufd22r",
+     "text": "Rep. Moulton secured $2,850,000 in Community Project Funding for education & workforce development."
+    },
+    {
+     "date": "2026-08-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtm3akhbmk2r",
+     "text": "There are fewer than 400 North Atlantic right whales left in the wild. Rep. Moulton continues to lead the national push for right whale conservation through key legislative efforts and yearly federal funding."
+    },
+    {
+     "date": "2026-08-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtmfjapykk2r",
+     "text": "When we provide access to affirming, evidence-based care, we can dramatically improve outcomes for LGBTQIA+ individuals. The Pride in Mental Health Act of 2025, which Rep. Moulton cosponsors, would give every young person the support they need to thrive without fear, stigma, or discrimination."
+    },
+    {
+     "date": "2026-08-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtmm4uvbt22s",
+     "text": "Trump and Republicans spent two years promising to lower costs. The reality? Healthcare costs are up, SNAP is cut, Walmart got $2.9B in tariff refunds, the debt passed $40T, and prices keep climbing. Rep. Moulton remains committed to holding them accountable and fighting for working families."
+    },
+    {
+     "date": "2026-08-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtovd5475s2d",
+     "text": "Splitting safe combination vaccines creates unnecessary obstacles for families and directly threatens children's lives with preventable, deadly diseases. We must keep vaccines accessible for all."
+    },
+    {
+     "date": "2026-08-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtpecvppgc2d",
+     "text": "MBTA rail ridership would see a nearly 6x increase with the North-South Rail Link, from 30.8 million riders today to 185.1 million. More people choosing transit will lead to fewer cars on the roads, and less traffic."
+    },
+    {
+     "date": "2026-08-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtqyatrxu22d",
+     "text": "A Concord farm's fuel costs are up 76% since Trump's war with Iran began. Across Massachusetts, families are paying more at the pump, the grocery store, and the farmers market — all because of Trump’s war with no plan and no end in sight."
+    },
+    {
+     "date": "2026-08-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mttiqcyqmc2d",
+     "text": "Today marks Ukraine’s Independence Day. Having visited Ukraine to assess the security situation firsthand, Congressman Seth Moulton continues to stand firmly with the Ukrainian people as they defend their sovereignty and democratic freedom against Russian aggression."
+    },
+    {
+     "date": "2026-08-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mttpojp3422d",
+     "text": "Grocery stores should not be run with hidden algorithms. Nor should they coordinate with their competitors to charge artificial prices. Rep. Moulton is proud to drive down food costs by cosponsoring the Fair Grocery Pricing Act."
+    },
+    {
+     "date": "2026-08-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mttxyexpgs2d",
+     "text": "In 2022, Rep. Moulton secured over $1M to bolster the North Shore Hunger Network and strengthen hunger relief across MA-06."
+    },
+    {
+     "date": "2026-08-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtu73ddz3c2d",
+     "text": "Renaming a ship honoring Doris Miller, a Black hero who earned the Navy Cross at Pearl Harbor, is an absolute disgrace. Erasing Miller’s legacy of bravery just to put Trump’s name on the hull is peak vanity. Veterans and service members deserve so much better than this blatant disrespect."
+    },
+    {
+     "date": "2026-08-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtw47tx3a22s",
+     "text": "If you’re dealing with tax issues with the IRS, our office can help you resolve them. Reach out to our office at 978-531-1669 or visit moulton.house.gov for assistance."
+    },
+    {
+     "date": "2026-08-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtwdbukmlk2s",
+     "text": "While Big Oil recorded $125 billion in profits, the average American family was hit with $604 in extra gas costs. Corporate profits shouldn’t come at the expense of working families paying $71.5 billion more at the pump."
+    },
+    {
+     "date": "2026-08-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtwk56eork2s",
+     "text": "Rep. Moulton secured $1,350,000 in Community Project Funding for Public Safety and Emergency Preparedness:\n\n$850,000 to Andover for Essex Street Railroad Crossing Safety Improvements.\n\n$500,000 for North Beverly Fire Station renovations and preservation."
+    },
+    {
+     "date": "2026-08-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtysaj63us22",
+     "text": "Rep. Moulton, Rep. Bacon, and Rep. Whitesides introduced the bipartisan No Insider Trading on National Security Act of 2026 to direct the Department of Defense Inspector General to investigate potential insider trading on prediction and energy markets tied to military operations."
+    },
+    {
+     "date": "2026-08-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mtyyyrv6ac22",
+     "text": "Rep. Moulton and Rep. Houlahan sent a letter to VA Secretary Collins demanding the immediate restoration of dedicated LGBTQIA+ veteran care infrastructure. Stripping away Care Coordinators and support networks puts vulnerable veterans at risk and undermines the promise to care for all who served."
+    },
+    {
+     "date": "2026-08-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mu2wnkicsk2g",
+     "text": "Trump is focused on picking fights with our allies and changing the names of lakes while Americans are struggling with the rising cost of groceries, housing, health care, and energy. Americans need a president who lowers costs instead of engaging in these childish games."
+    },
+    {
+     "date": "2026-08-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mu3jmg4ixc22",
+     "text": "Today, Rep. Moulton toured the Home Base National Center of Excellence to witness firsthand the incredible care that veterans and their families receive here."
+    },
+    {
+     "date": "2026-08-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mu3qdllqik2h",
+     "text": "If you are dealing with issues with Medicare, our office can help you resolve them. Reach out to our office at 978-531-1669 or visit moulton.house.gov for assistance."
+    },
+    {
+     "date": "2026-08-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mu65elal6s2z",
+     "text": "Rep. Moulton is proud to co-sponsor the SIMPLE Act, expanding access to more affordable income-driven repayment options for student loan borrowers. As the Trump administration makes higher education harder to afford, Congress should be making it easier for Americans to repay their loans."
+    },
+    {
+     "date": "2026-08-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mu6f5fpwc22z",
+     "text": "The North-South Rail Link could help drivers save $8 billion by switching from driving to transit, including savings on gas, tolls, and vehicle maintenance. Modernizing the region’s rail system would give people a more reliable alternative to driving while saving money and reducing congestion."
+    },
+    {
+     "date": "2026-08-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mua56gm24k2z",
+     "text": "Rep. Moulton is proud to cosponsor the Lainie Jones Comprehensive Cancer Survivorship Act of 2026. The cancer journey doesn’t end when active treatment finishes. This bill will expand care planning, protect pediatric survivors transitioning to adult care, and ensure support for all survivors."
+    },
+    {
+     "date": "2026-08-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mucmpcs2ek2m",
+     "text": "Rep. Moulton is proud to co-sponsor the Voting Systems Protection Act! This bill safeguards election integrity by requiring warrants & state oversight for federal access to voting gear, tough penalties for tampering, and a 120-day blackout window around elections."
+    },
+    {
+     "date": "2026-08-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mud65rjvwc2m",
+     "text": "Rep. Moulton is proud to cosponsor the Copay Fairness for Veterans Act! Veterans earned their care, and out-of-pocket costs shouldn't stand between them and essential preventive health services."
+    },
+    {
+     "date": "2026-08-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3muezubyyyk2m",
+     "text": "One of Rep. Moulton's proudest achievements in Congress was spearheading the legislation to create 988, the National Suicide & Crisis Lifeline.\n\nIf you or someone you know is struggling, support is just a call or text away. Dial 988 to reach free, confidential 24/7 help."
+    },
+    {
+     "date": "2026-08-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mufga52ues2m",
+     "text": "Read Rep. Moulton's most recent newsletter sent out to subscribers to learn what our office has been up to this August! Check it out here: moulton.house.gov/news/press-releases/newsletter-moulton-minutes-august-edition"
+    },
+    {
+     "date": "2026-09-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mvantjeoys2q",
+     "text": "25 years ago, our nation was changed forever.\n\nToday, we remember the victims, the families who lost loved ones, and the first responders and service members who answered the call in the days and years that followed.\n\nWe will never forget."
+    },
+    {
+     "date": "2026-09-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mvirl6qoe22w",
+     "text": "Our team will be hosting office hours this Wednesday! Staff will be available to meet with constituents on a first-come, first-served basis. No appointment necessary. We hope you can join us in Amesbury."
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mvkq3o5fwk2i",
+     "text": "Today is National Voter Registration Day! Make your voice heard by getting registered today at nationalvoterregistrationday.org"
+    },
+    {
+     "date": "2026-09-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mvlakpvecc2f",
+     "text": "Applications are still open for U.S. Service Academy nominations from Rep. Moulton’s office. Eligible MA-06 residents must apply by September 30, 2026."
+    },
+    {
+     "date": "2026-09-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mwbsddfw622s",
+     "text": "Our office is proud to announce this year's honorees for the 11th Annual Peter J. Gomes Service Award.\n\nThese five individuals set an example of service and commitment to community not just for MA-06, but for our entire country."
+    },
+    {
+     "date": "2026-10-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mxx5h2ymos2a",
+     "text": "Time to review your healthcare coverage! Medicare Open Enrollment begins today. \n\nCompare plans, check prescription drug coverage, and make updates through December 7 at Medicare.gov."
+    },
+    {
+     "date": "2026-10-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3myb2tqo4os2k",
+     "text": "Got an app idea? Submissions for the 2026 MA-06 Congressional App Challenge are officially open. If you're a middle or high school student in the district, submit your project by Oct. 26 at 9:00 PM ET at CongressionalAppChallenge.us."
+    },
+    {
+     "date": "2026-10-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/moulton.house.gov/post/3mz4emhskd22c",
+     "text": "Our 12th Annual Vets Town Hall is only 12 days away. We're proud to be joined by General Enoch Woodhouse, Tuskegee Airman and WWII veteran.\n\nJoin us on Veterans Day to hear firsthand reflections from our local service members. Open to all!\n\n11.11.26 at 6:30 PM\nAbbott Hall, Marblehead, MA"
+    }
+   ]
   }
  ]
 }
