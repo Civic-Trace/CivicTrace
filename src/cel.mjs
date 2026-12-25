@@ -22,9 +22,8 @@ export function celPart(rec,{minBills=CEL_MIN_BILLS}={}){
   return {complete:true,value:100*Math.min(1,ratio),ratio,les:les2,benchmark:bench2,bills,why:null};
 }
 
-// The Congress to read: the latest finished one the member has a row in, no earlier than `from`. The 118th (2023–24) is the
-// latest the Center has published. A member with only older rows (back in Congress after a break) uses Bills Advanced alone.
-export function celCongress(byCongress,{latest=118,from=118}={}){
+// The Congress to read: the latest one the member has a row in, however old (owner's call, Dec. 24, 2026: "even if the latest is 2018, put it as the latest"). The 118th (2023–24) is the latest the Center has published. The page must say which Congress it is.
+export function celCongress(byCongress,{latest=118,from=93}={}){
   for(let c=latest;c>=from;c--)if(byCongress?.[c])return {congress:c,rec:byCongress[c]};
   return null;
 }

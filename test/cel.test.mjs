@@ -20,11 +20,11 @@ test('a missing score, benchmark or row has no part (unknown is not zero)',()=>{
   assert.equal(celPart({les2:null,bench2:1,bills:20}).complete,false);
   assert.equal(celPart({les2:1,bench2:0,bills:20}).complete,false);
 });
-test('the Congress read is the latest finished one, never an older break',()=>{
+test('the Congress read is the latest one they have, however old',()=>{
   assert.equal(celCongress({118:{a:1},116:{a:2}}).congress,118);
-  assert.equal(celCongress({116:{a:2}}),null,'someone out of Congress in the 118th uses Bills Advanced alone');
-  assert.equal(celCongress({119:{a:9}}),null,'the 119th is not finished and not in the Center\'s file');
-  assert.equal(celCongress({116:{a:2}},{from:115}).congress,116);
+  assert.equal(celCongress({116:{a:2}}).congress,116);
+  assert.equal(celCongress({119:{a:9}}),null,'the 119th is not in the Center\'s file');
+  assert.equal(celCongress({116:{a:2}},{from:118}),null);
 });
 test('Bills Advanced is half the Center part and half the Advance Rate, either alone when the other has no record',()=>{
   assert.deepEqual(blendBillsAdvanced({complete:true,value:100},{complete:true,value:40}),{value:70,basis:'both'});
