@@ -140,3 +140,11 @@ test('the compass: economic left negative, authoritarian positive, half-weight q
   assert.equal(COMPASS_MIN_QUESTIONS,3);
   assert.deepEqual(compassFrom({e1:{s:1},a1:{s:1}},QS),{x:null,y:null,nx:1,ny:1});
 });
+
+test('recordRows names each row\'s family so a bill reintroduced in later Congresses can show as one line', async () => {
+  const {recordRows}=await import('../public/question-scores.js');
+  const meta={'119-hr-1':[0,null,'Algorithmic Accountability Act of 2025'],'117-hr-2':[0,null,'Algorithmic Accountability Act of 2022']};
+  const rows=recordRows([['119-hr-1','c','2025-06-25',0],['117-hr-2','c','2022-02-03',0]],meta);
+  assert.equal(rows[0].family,rows[1].family);
+  assert.equal(rows[0].family,'t:algorithmic accountability act');
+});

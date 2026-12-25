@@ -308,6 +308,6 @@ export function recordRows(items,metaQ={}){
   const list=(items||[]).map(([ref,kind,date,side])=>({ref,kind,date,side})),family=id=>familyOf(id,metaQ[id]?.[2]);
   const perBill=new Set(creditItems(list).map(x=>x.ref)),credited=new Set(creditItems(list,{family}).map(x=>x.ref));
   return list.map(x=>{const bill=billOf(x.ref),m=metaQ[bill]||[],roll=String(x.ref).split('#')[1]||null,link=billLink(bill),c=credited.has(x.ref);
-    return {...x,bill,credited:c,pts:c?QPOINTS[x.kind]||0:0,repeat:c?null:!perBill.has(x.ref)?'bill':isVoteKind(x.kind)?'congress':'reintroduced',what:KIND_LABEL[x.kind]||x.kind,
+    return {...x,bill,family:family(bill),credited:c,pts:c?QPOINTS[x.kind]||0:0,repeat:c?null:!perBill.has(x.ref)?'bill':isVoteKind(x.kind)?'congress':'reintroduced',what:KIND_LABEL[x.kind]||x.kind,
       billSide:m[0]??null,why:m[1]||null,title:m[2]||link.label,label:link.label,url:link.url,rollUrl:roll?rollUrl(roll):null};});
 }
