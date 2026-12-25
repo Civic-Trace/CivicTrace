@@ -1770,6 +1770,8 @@ function qSaidWhere(x){
   if(/ post, \d{4} campaign$/.test(t))return t;
   const head=t.split(':')[0].trim()||'Statement';return /\b\d{4}\b/.test(head)?head:`${head}${x.date?`, ${qYear(x.date)}`:''}`;
 }
+// A bill whose official title is long shows its short summary instead; bills with the same summary are one line.
+const qLongTitle=r=>String(r.title||'').length>80&&!!r.why;
 // What a bill does, in a sentence, for its hover tooltip: the reason it was coded to the question. A bill coded automatically
 // as the same bill reintroduced ("Coded automatically: the same bill as 113-hr-4508, …") borrows the original's sentence.
 function billDefinition(why,metaQ){
@@ -1795,9 +1797,9 @@ function qItems(s,q,ev,meta){
     out.push(`${times(n)}<span class="qt-k">${esc(label)}</span> ${link(it.src?.u,esc(it.title||''))}${it.date?`, ${qYear(it.date)}`:''} ${qPill(q,it.side,pts)}`);
   }
   const rows=recordRows(ev?.[q.id]||[],meta?.[q.id]||{}),rank=r=>r.kind==='s'||r.kind==='c'?1:0;
-  for(const {x:r,n,pts,credited} of grouped([...rows].sort((a,b)=>rank(a)-rank(b)),r=>`${r.what}|${r.family||r.title}|${r.side}`)){
+  for(const {x:r,n,pts,credited} of grouped([...rows].sort((a,b)=>rank(a)-rank(b)),r=>`${r.what}|${qLongTitle(r)?'w:'+r.why:r.family||r.title}|${r.side}`)){
     const what=r.what==='Voted Yea'?'Voted YES on':r.what==='Voted Nay'?'Voted NO on':r.what==='Voted'?'Voted on':r.what;
-    const title=String(r.title||'').length>80&&r.why?r.why.replace(/\.$/,''):r.title;
+    const title=qLongTitle(r)?r.why.replace(/\.$/,''):r.title;
     const def=billDefinition(r.why,meta?.[q.id]);
     out.push(`${times(n)}<span class="qt-k">${esc(what)}</span> ${link(r.url,esc(title),def)}${r.date?`, ${qYear(r.date)}`:''}${r.rollUrl?` <a class="qt-src" href="${esc(r.rollUrl)}" target="_blank" rel="noopener">roll call</a>`:''} ${credited?qPill(q,r.side,pts):qOff(`${q.sides[r.side]} · ${QREPEAT[r.repeat]||QREPEAT.bill}`)}`);
   }
