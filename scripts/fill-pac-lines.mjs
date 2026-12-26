@@ -101,6 +101,32 @@ export function pacLines(person,reports,records,data,committees={}){
   return {pac,added,unprocessed};
 }
 
+// A candidate's other authorized committees (since Dec. 26, 2026): the FEC's candidate totals, which the campaign money figures
+// use, add up every committee the candidate authorized, so PAC money in a second committee (Moore's new Senate committee,
+// C00954974, registered July 1, 2026, holds $270,600 of his PAC money) has to be read too. committees: the FEC's
+// candidate/{id}/committees results; a principal or authorized campaign committee other than the one already read, with
+// reports in a cycle the period touches. Leadership PACs and joint fundraisers (designations D, J) are not campaign money.
+export const otherAuthorized=(committees,main,cycles)=>[...new Set((committees||[])
+  .filter(c=>c.committee_id&&c.committee_id!==main&&['P','A'].includes(c.designation)&&(c.cycles||[]).some(y=>cycles.includes(y)))
+  .map(c=>c.committee_id))];
+// One profile's lines from several committees' reads (the first is the one it was filed under): each report is listed once
+// with the committee it came from, each check keeps its report's place in the combined list, and the totals are added up.
+export function mergePac(parts){
+  const [first]=parts;if(parts.length===1)return first.pac;
+  const filings=[],rows=[];
+  for(const {pac,cmte} of parts){
+    const off=filings.length;
+    for(const f of pac.filings)filings.push({...f,cmte});
+    for(const r of pac.rows)rows.push([r[0],r[1],r[2],r[3]+off]);
+  }
+  const subtotal=Math.round(filings.reduce((t,f)=>t+f.subtotal,0)*100)/100,retrieved=Math.round(rows.reduce((t,x)=>t+x[1],0)*100)/100;
+  const byCat=[...rows.reduce((m,x)=>m.set(x[2],(m.get(x[2])||0)+x[1]),new Map())].map(([k,v])=>[k,Math.round(v*100)/100]).sort((a,b)=>b[1]-a[1]);
+  const starts=filings.map(f=>f.start).sort(),ends=filings.map(f=>f.end).sort();
+  return {...first.pac,window:filings.length?`${mon(starts[0])} – ${mon(ends.at(-1))}`:'',filings,rows,subtotal,retrieved,
+    coverage:subtotal>0?Math.round(retrieved/subtotal*100):null,periodTotal:subtotal,byCat,nPacs:new Set(rows.map(x=>x[0])).size,
+    gap:parts.map(x=>x.pac.gap).join(' ')+` Read from ${parts.length} authorized committees: ${parts.map(x=>x.cmte).join(', ')}.`};
+}
+
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const file=new URL('../public/research.json',import.meta.url),raw=await fs.readFile(file,'utf8'),data=JSON.parse(raw);
   const check=process.argv.includes('--check'),only=(process.argv.find(a=>a.startsWith('--only='))||'').slice(7).split(',').filter(Boolean);
@@ -113,17 +139,28 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   let changed=0;
   for(const p of list){
     try{
-      const reports=[],records=[];
-      for(const cycle of cyclesIn(p.camp.start,p.camp.end)){
-        let url=`${FEC}committee/${p.fecCmte}/reports/?cycle=${cycle}&per_page=100&sort=-coverage_end_date`;
-        for(let page=1;url&&page<10;page++){const d=await get(url);reports.push(...(d.results||[]));url=d.pagination?.pages>page?`${FEC}committee/${p.fecCmte}/reports/?cycle=${cycle}&per_page=100&sort=-coverage_end_date&page=${page+1}`:null;}
-        url=`${FEC}schedules/schedule_a/?committee_id=${p.fecCmte}&two_year_transaction_period=${cycle}&line_number=F3-11C&per_page=100&sort=-contribution_receipt_date`;
-        for(let page=0;url&&page<100;page++){const d=await get(url);records.push(...(d.results||[]));url=fecNext(url,d);}
-      }
+      const cycles=cyclesIn(p.camp.start,p.camp.end);
+      const readCmte=async cmte=>{
+        const reports=[],records=[];
+        for(const cycle of cycles){
+          let url=`${FEC}committee/${cmte}/reports/?cycle=${cycle}&per_page=100&sort=-coverage_end_date`;
+          for(let page=1;url&&page<10;page++){const d=await get(url);reports.push(...(d.results||[]));url=d.pagination?.pages>page?`${FEC}committee/${cmte}/reports/?cycle=${cycle}&per_page=100&sort=-coverage_end_date&page=${page+1}`:null;}
+          url=`${FEC}schedules/schedule_a/?committee_id=${cmte}&two_year_transaction_period=${cycle}&line_number=F3-11C&per_page=100&sort=-contribution_receipt_date`;
+          for(let page=0;url&&page<100;page++){const d=await get(url);records.push(...(d.results||[]));url=fecNext(url,d);}
+        }
+        return {reports,records};
+      };
+      const mains=[p.fecCmte];
+      if(p.fecCand){const d=await get(`${FEC}candidate/${p.fecCand}/committees/?per_page=100`);mains.push(...otherAuthorized(d.results,p.fecCmte,cycles));}
+      const reads=[];for(const cmte of mains)reads.push({cmte,...await readCmte(cmte)});
       // The PACs not on file yet: their FEC registration, for their type.
-      const ids=[...new Set(records.map(r=>r.contributor_id).filter(id=>/^C\d{8}$/.test(id||'')&&!(data.pacCommittees||{})[id]))];
+      const ids=[...new Set(reads.flatMap(r=>r.records).map(r=>r.contributor_id).filter(id=>/^C\d{8}$/.test(id||'')&&!(data.pacCommittees||{})[id]))];
       const committees=ids.length?await lookupCommittees(ids,get):{};
-      const before=pacRead(p),{pac,added,unprocessed}=pacLines(p,reports,records,data,committees),total=Number(p.camp.pac);
+      const parts=[],addedAll=[],unprocessedAll=[];
+      for(const r of reads){const x=pacLines({...p,fecCmte:r.cmte},r.reports,r.records,data,committees);parts.push({pac:x.pac,cmte:r.cmte});addedAll.push(...x.added);unprocessedAll.push(...x.unprocessed);}
+      const pac=mergePac(parts),added=addedAll,unprocessed=unprocessedAll;
+      if(mains.length>1)console.log(`  also read ${mains.slice(1).join(', ')} (the candidate's other authorized committees)`);
+      const before=pacRead(p),total=Number(p.camp.pac);
       const share=x=>`${Math.round(x/total*100)}%`;
       console.log(`${p.id}: ${pac.filings.length} reports (${pac.window}), ${pac.rows.length} checks, $${Math.round(pac.retrieved).toLocaleString()} of the FEC's $${Math.round(total).toLocaleString()} PAC total (${share(pac.retrieved)}; was ${share(before)}); ${added.length} PACs added`);
       if(unprocessed.length)console.log(`  not processed by the FEC yet: ${unprocessed.map(f=>`${f.report} ($${Math.round(f.subtotal).toLocaleString()})`).join(', ')}; run this again in a few weeks`);
