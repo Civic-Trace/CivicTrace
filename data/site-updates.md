@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 26: 12 more of the president's orders coded.** One order making firing career federal workers easier now counts on that question, and eleven orders touching no question are saved as none. <!-- not news -->
 - **Dec. 25: 12 more of the president's orders coded.** Three new tariff orders on Canada and two Section 301 tariff memos (Brazil and 60 economies) now count on the tariffs question, and seven orders touching no question are saved as none. <!-- not news -->
 - **Dec. 24: The president's stocks and trades now show on his page.** His top row and card show stocks owned (at least $218.8 million), his 31,059 stock trades since 2017, and net worth as "Can't tell" with the reasons, since six of his debts have no top number on the form.
 - **Dec. 24: 7 more of the president's orders coded.** Seven Canada trade orders that change which products pay a duty, swap a duty for an import ban, or delay a start date are saved as touching no question. <!-- not news -->
