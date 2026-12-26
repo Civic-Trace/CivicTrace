@@ -67687,34 +67687,34 @@
             "report": "OCT Q 2026",
             "start": "2026-07-16",
             "end": "2026-09-30",
-            "filing": "2058153",
+            "filing": "2062202",
             "subtotal": 291080.69,
             "retrieved": 0,
             "n": 0,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2058153/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2062202/sa/11C"
           },
           {
             "report": "PRE-GENERAL 2026",
             "start": "2026-10-01",
             "end": "2026-10-14",
-            "filing": "2058267",
+            "filing": "2062215",
             "subtotal": 39936.75,
             "retrieved": 0,
             "n": 0,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2058267/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2062215/sa/11C"
           },
           {
             "report": "POST-GENERAL 2026",
             "start": "2026-10-15",
             "end": "2026-11-23",
-            "filing": "2059205",
+            "filing": "2062217",
             "subtotal": 150586.65,
             "retrieved": 0,
             "n": 0,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2059205/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2062217/sa/11C"
           }
         ],
         "rows": [
@@ -67886,7 +67886,7 @@
           ]
         ],
         "nPacs": 23,
-        "gap": "Every report from Jan 2025 to Nov 2026, from the FEC's processed PAC contributions (Schedule A, line 11C), read 2026-12-15 (npm run pacs:lines). Not processed by the FEC yet, so not itemized here: the OCT Q 2026 report ($291,081 from PACs), the PRE-GENERAL 2026 report ($39,937 from PACs), the POST-GENERAL 2026 report ($150,587 from PACs)."
+        "gap": "Every report from Jan 2025 to Nov 2026, from the FEC's processed PAC contributions (Schedule A, line 11C), read 2026-12-26 (npm run pacs:lines). Not processed by the FEC yet, so not itemized here: the OCT Q 2026 report ($291,081 from PACs), the PRE-GENERAL 2026 report ($39,937 from PACs), the POST-GENERAL 2026 report ($150,587 from PACs)."
       },
       "out": {
         "start": "2025-01-01",
@@ -119482,7 +119482,7 @@
         }
       },
       "pac": {
-        "window": "Jul 2026 – Oct 2026",
+        "window": "Jul 2026 – Nov 2026",
         "filings": [
           {
             "report": "OCT Q 2026",
@@ -119501,10 +119501,21 @@
             "end": "2026-10-14",
             "filing": "2038981",
             "subtotal": 48237.3,
+            "retrieved": 48237.3,
+            "n": 17,
+            "over": false,
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00955609/2038981/sa/11C"
+          },
+          {
+            "report": "POST-GENERAL 2026",
+            "start": "2026-10-15",
+            "end": "2026-11-23",
+            "filing": "2057760",
+            "subtotal": 66183.98,
             "retrieved": 0,
             "n": 0,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00955609/2038981/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00955609/2057760/sa/11C"
           }
         ],
         "rows": [
@@ -120041,28 +120052,130 @@
             31.25,
             "other",
             0
+          ],
+          [
+            908,
+            5000,
+            "lead",
+            1
+          ],
+          [
+            2365,
+            5000,
+            "other",
+            1
+          ],
+          [
+            1065,
+            5000,
+            "labor",
+            1
+          ],
+          [
+            914,
+            5000,
+            "lead",
+            1
+          ],
+          [
+            1040,
+            5000,
+            "ideo",
+            1
+          ],
+          [
+            3858,
+            5000,
+            "ideo",
+            1
+          ],
+          [
+            962,
+            4000,
+            "lead",
+            1
+          ],
+          [
+            3346,
+            2500,
+            "ideo",
+            1
+          ],
+          [
+            965,
+            2500,
+            "ideo",
+            1
+          ],
+          [
+            1055,
+            2500,
+            "lead",
+            1
+          ],
+          [
+            3854,
+            2000,
+            "ideo",
+            1
+          ],
+          [
+            3855,
+            2000,
+            "other",
+            1
+          ],
+          [
+            1708,
+            1000,
+            "lead",
+            1
+          ],
+          [
+            1799,
+            837.3,
+            "ideo",
+            1
+          ],
+          [
+            3856,
+            500,
+            "ideo",
+            1
+          ],
+          [
+            3324,
+            200,
+            "other",
+            1
+          ],
+          [
+            3857,
+            200,
+            "other",
+            1
           ]
         ],
-        "subtotal": 400543.55,
-        "retrieved": 352306.25,
-        "coverage": 88,
-        "periodTotal": 400543.55,
+        "subtotal": 466727.53,
+        "retrieved": 400543.55,
+        "coverage": 86,
+        "periodTotal": 466727.53,
         "byCat": [
           [
             "lead",
-            139500
+            157000
           ],
           [
             "labor",
-            105000
+            110000
           ],
           [
             "ideo",
-            47500
+            65837.3
           ],
           [
             "other",
-            45306.25
+            52706.25
           ],
           [
             "law",
@@ -120073,8 +120186,8 @@
             5000
           ]
         ],
-        "nPacs": 75,
-        "gap": "Every report from Jul 2026 to Oct 2026, from the FEC's processed PAC contributions (Schedule A, line 11C), read 2026-11-24 (npm run pacs:lines). Not processed by the FEC yet, so not itemized here: the PRE-GENERAL 2026 report ($48,237 from PACs)."
+        "nPacs": 91,
+        "gap": "Every report from Jul 2026 to Nov 2026, from the FEC's processed PAC contributions (Schedule A, line 11C), read 2026-12-26 (npm run pacs:lines). Not processed by the FEC yet, so not itemized here: the POST-GENERAL 2026 report ($66,184 from PACs)."
       },
       "out": {
         "start": "2025-01-01",
@@ -124326,7 +124439,7 @@
         }
       },
       "pac": {
-        "window": "Feb 2026 – Oct 2026",
+        "window": "Feb 2026 – Nov 2026",
         "filings": [
           {
             "report": "JUL Q 2026",
@@ -124367,10 +124480,21 @@
             "end": "2026-10-14",
             "filing": "2040157",
             "subtotal": 50500,
+            "retrieved": 50500,
+            "n": 12,
+            "over": false,
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00948901/2040157/sa/11C"
+          },
+          {
+            "report": "POST-GENERAL 2026",
+            "start": "2026-10-15",
+            "end": "2026-11-23",
+            "filing": "2059156",
+            "subtotal": 88650,
             "retrieved": 0,
             "n": 0,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00948901/2040157/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00948901/2059156/sa/11C"
           }
         ],
         "rows": [
@@ -124477,7 +124601,7 @@
             2
           ],
           [
-            1001,
+            951,
             5000,
             "labor",
             2
@@ -124631,36 +124755,108 @@
             1000,
             "other",
             2
+          ],
+          [
+            899,
+            5000,
+            "lead",
+            3
+          ],
+          [
+            908,
+            5000,
+            "lead",
+            3
+          ],
+          [
+            1027,
+            5000,
+            "ideo",
+            3
+          ],
+          [
+            1189,
+            5000,
+            "labor",
+            3
+          ],
+          [
+            2123,
+            5000,
+            "labor",
+            3
+          ],
+          [
+            895,
+            5000,
+            "lead",
+            3
+          ],
+          [
+            947,
+            5000,
+            "labor",
+            3
+          ],
+          [
+            1754,
+            5000,
+            "other",
+            3
+          ],
+          [
+            949,
+            5000,
+            "labor",
+            3
+          ],
+          [
+            382,
+            2500,
+            "lead",
+            3
+          ],
+          [
+            3859,
+            2000,
+            "lead",
+            3
+          ],
+          [
+            1032,
+            1000,
+            "labor",
+            3
           ]
         ],
-        "subtotal": 245500,
-        "retrieved": 195000,
-        "coverage": 79,
-        "periodTotal": 245500,
+        "subtotal": 334150,
+        "retrieved": 245500,
+        "coverage": 73,
+        "periodTotal": 334150,
         "byCat": [
           [
             "lead",
-            135500
-          ],
-          [
-            "other",
-            26000
+            155000
           ],
           [
             "labor",
-            20000
+            41000
+          ],
+          [
+            "other",
+            31000
           ],
           [
             "ideo",
-            8500
+            13500
           ],
           [
             "law",
             5000
           ]
         ],
-        "nPacs": 36,
-        "gap": "Every report from Feb 2026 to Oct 2026, from the FEC's processed PAC contributions (Schedule A, line 11C), read 2026-11-24 (npm run pacs:lines). Not processed by the FEC yet, so not itemized here: the PRE-GENERAL 2026 report ($50,500 from PACs)."
+        "nPacs": 48,
+        "gap": "Every report from Feb 2026 to Nov 2026, from the FEC's processed PAC contributions (Schedule A, line 11C), read 2026-12-26 (npm run pacs:lines). Not processed by the FEC yet, so not itemized here: the POST-GENERAL 2026 report ($88,650 from PACs)."
       },
       "out": {
         "start": "2025-01-01",
@@ -129021,10 +129217,54 @@
         }
       },
       "pac": {
-        "window": "Jan 2026 – Jun 2026",
+        "window": "Jan 2025 – Nov 2026",
         "filings": [
           {
-            "report": "APR Q 2026 (F3A)",
+            "report": "APR Q 2025",
+            "start": "2025-01-01",
+            "end": "2025-03-31",
+            "filing": "1887389",
+            "subtotal": 20000,
+            "retrieved": 20000,
+            "n": 5,
+            "over": false,
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00900431/1887389/sa/11C"
+          },
+          {
+            "report": "JUL Q 2025",
+            "start": "2025-04-01",
+            "end": "2025-06-30",
+            "filing": "1903195",
+            "subtotal": 12000,
+            "retrieved": 12000,
+            "n": 4,
+            "over": false,
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00900431/1903195/sa/11C"
+          },
+          {
+            "report": "OCT Q 2025",
+            "start": "2025-07-01",
+            "end": "2025-09-30",
+            "filing": "1921203",
+            "subtotal": 3000,
+            "retrieved": 3000,
+            "n": 2,
+            "over": false,
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00900431/1921203/sa/11C"
+          },
+          {
+            "report": "YEAR-END 2025",
+            "start": "2025-10-01",
+            "end": "2025-12-31",
+            "filing": "1943590",
+            "subtotal": 32000,
+            "retrieved": 32000,
+            "n": 12,
+            "over": false,
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00900431/1943590/sa/11C"
+          },
+          {
+            "report": "APR Q 2026",
             "start": "2026-01-01",
             "end": "2026-03-31",
             "filing": "1984896",
@@ -129038,462 +129278,1460 @@
             "report": "PRE-PRIMARY 2026",
             "start": "2026-04-01",
             "end": "2026-06-03",
-            "filing": "1982785",
-            "subtotal": 61765.67,
+            "filing": "2022629",
+            "subtotal": 17700.01,
             "retrieved": 17700.01,
             "n": 13,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00900431/1982785/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00900431/2022629/sa/11C"
           },
           {
             "report": "JUL Q 2026",
             "start": "2026-06-04",
             "end": "2026-06-30",
-            "filing": "1996964",
+            "filing": "2022630",
             "subtotal": 248174.76,
-            "retrieved": 248174.76,
-            "n": 36,
+            "retrieved": 95000,
+            "n": 34,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00900431/1996964/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00900431/2022630/sa/11C"
+          },
+          {
+            "report": "OCT Q 2026",
+            "start": "2026-07-01",
+            "end": "2026-09-30",
+            "filing": "2039970",
+            "subtotal": 273289.58,
+            "retrieved": 273289.58,
+            "n": 139,
+            "over": false,
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00900431/2039970/sa/11C"
+          },
+          {
+            "report": "PRE-GENERAL 2026",
+            "start": "2026-10-01",
+            "end": "2026-10-14",
+            "filing": "2053190",
+            "subtotal": 24364.35,
+            "retrieved": 0,
+            "n": 0,
+            "over": false,
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00900431/2053190/sa/11C"
+          },
+          {
+            "report": "POST-GENERAL 2026",
+            "start": "2026-10-15",
+            "end": "2026-11-23",
+            "filing": "2058592",
+            "subtotal": 138908.76,
+            "retrieved": 0,
+            "n": 0,
+            "over": false,
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00900431/2058592/sa/11C"
           }
         ],
         "rows": [
           [
-            2000,
-            1000,
-            "ag",
-            0
-          ],
-          [
-            1708,
-            2000,
-            "lead",
-            0
-          ],
-          [
-            1774,
-            2500,
-            "ideo",
-            0
-          ],
-          [
-            2978,
-            2500,
-            "other",
-            0
-          ],
-          [
-            1012,
-            1000,
-            "lead",
-            0
-          ],
-          [
-            2979,
+            1855,
             5000,
             "other",
             0
           ],
           [
-            1840,
-            5000,
-            "other",
-            0
-          ],
-          [
-            2988,
-            1000,
-            "other",
-            0
-          ],
-          [
-            903,
-            50,
-            "ideo",
-            0
-          ],
-          [
-            2971,
+            3606,
             5000,
             "ideo",
             0
           ],
           [
-            2914,
-            1000,
+            2566,
+            5000,
             "ideo",
             0
           ],
           [
-            2989,
-            2000,
-            "other",
-            0
-          ],
-          [
-            1873,
-            1000,
-            "other",
-            0
-          ],
-          [
-            1803,
-            2000,
-            "lead",
-            0
-          ],
-          [
-            1088,
-            2000,
-            "lead",
-            0
-          ],
-          [
-            2050,
-            2000,
-            "ag",
-            0
-          ],
-          [
-            1809,
-            1000,
-            "other",
-            0
-          ],
-          [
-            2990,
-            5000,
-            "other",
-            0
-          ],
-          [
-            2990,
-            5000,
-            "other",
-            0
-          ],
-          [
-            1061,
-            5000,
-            "labor",
-            1
-          ],
-          [
-            2991,
-            150,
-            "other",
-            1
-          ],
-          [
-            2992,
-            250,
-            "other",
-            1
-          ],
-          [
-            2993,
-            1000,
-            "other",
-            1
-          ],
-          [
-            1862,
-            1000,
+            3340,
+            3500,
             "ideo",
-            1
+            0
           ],
           [
-            1862,
+            3340,
             1500,
             "ideo",
-            1
+            0
           ],
           [
-            2994,
-            500,
+            2215,
+            5000,
             "other",
             1
           ],
           [
-            965,
-            0.01,
-            "ideo",
+            1855,
+            5000,
+            "other",
             1
           ],
           [
-            965,
-            2000,
-            "ideo",
-            1
-          ],
-          [
-            2995,
-            300,
+            3605,
+            1000,
             "lead",
             1
+          ],
+          [
+            3605,
+            1000,
+            "lead",
+            1
+          ],
+          [
+            3604,
+            2500,
+            "labor",
+            2
           ],
           [
             2996,
             500,
             "lead",
-            1
-          ],
-          [
-            2997,
-            500,
-            "lead",
-            1
-          ],
-          [
-            2918,
-            5000,
-            "ideo",
-            1
-          ],
-          [
-            2000,
-            1000,
-            "ag",
             2
+          ],
+          [
+            2979,
+            5000,
+            "other",
+            3
+          ],
+          [
+            2044,
+            5000,
+            "other",
+            3
+          ],
+          [
+            3603,
+            5000,
+            "lead",
+            3
+          ],
+          [
+            3274,
+            3500,
+            "ideo",
+            3
+          ],
+          [
+            1781,
+            2500,
+            "other",
+            3
           ],
           [
             1766,
-            1000,
-            "other",
-            2
-          ],
-          [
-            2998,
-            1000,
-            "other",
-            2
-          ],
-          [
-            2003,
-            5000,
-            "other",
-            2
-          ],
-          [
-            2323,
-            5000,
-            "other",
-            2
-          ],
-          [
-            1774,
             2500,
-            "ideo",
-            2
+            "other",
+            3
           ],
           [
-            1980,
+            1088,
             2000,
-            "other",
-            2
+            "lead",
+            3
           ],
           [
-            2012,
-            5000,
-            "other",
-            2
+            3602,
+            2000,
+            "lead",
+            3
           ],
           [
-            2978,
-            2500,
-            "other",
-            2
-          ],
-          [
-            1776,
-            5000,
-            "ideo",
-            2
-          ],
-          [
-            1776,
-            5000,
-            "ideo",
-            2
-          ],
-          [
-            2015,
-            5000,
-            "ideo",
-            2
-          ],
-          [
-            2017,
-            5000,
-            "other",
-            2
-          ],
-          [
-            2988,
-            1000,
-            "other",
-            2
-          ],
-          [
-            976,
-            1500,
-            "ideo",
-            2
-          ],
-          [
-            976,
-            1500,
-            "ideo",
-            2
-          ],
-          [
-            2999,
-            2500,
-            "other",
-            2
-          ],
-          [
-            3000,
-            53068.37,
-            "other",
-            2
-          ],
-          [
-            3001,
-            1000,
-            "other",
-            2
+            2072,
+            2000,
+            "lead",
+            3
           ],
           [
             1864,
             1000,
             "lead",
-            2
+            3
           ],
           [
-            1781,
-            2000,
-            "other",
-            2
+            976,
+            1000,
+            "ideo",
+            3
           ],
           [
-            2030,
-            2000,
+            3601,
+            500,
             "lead",
-            2
+            3
           ],
           [
-            2031,
+            2979,
             5000,
-            "lead",
-            2
+            "other",
+            4
           ],
           [
-            2032,
-            2000,
-            "lead",
-            2
+            2971,
+            5000,
+            "ideo",
+            4
           ],
           [
-            905,
+            2990,
+            5000,
+            "other",
+            4
+          ],
+          [
+            1840,
+            5000,
+            "other",
+            4
+          ],
+          [
+            2990,
+            5000,
+            "other",
+            4
+          ],
+          [
+            1120,
             2500,
-            "lead",
-            2
+            "ideo",
+            4
           ],
           [
-            3002,
+            2978,
+            2500,
+            "other",
+            4
+          ],
+          [
+            1706,
             2000,
             "other",
-            2
+            4
           ],
           [
-            1729,
-            1500,
+            1803,
+            2000,
             "lead",
-            2
+            4
+          ],
+          [
+            1708,
+            2000,
+            "lead",
+            4
+          ],
+          [
+            1088,
+            2000,
+            "lead",
+            4
+          ],
+          [
+            2989,
+            2000,
+            "other",
+            4
+          ],
+          [
+            1024,
+            1000,
+            "ideo",
+            4
+          ],
+          [
+            1873,
+            1000,
+            "other",
+            4
+          ],
+          [
+            2988,
+            1000,
+            "other",
+            4
+          ],
+          [
+            1809,
+            1000,
+            "other",
+            4
+          ],
+          [
+            1861,
+            1000,
+            "other",
+            4
+          ],
+          [
+            1012,
+            1000,
+            "lead",
+            4
+          ],
+          [
+            903,
+            50,
+            "ideo",
+            4
+          ],
+          [
+            1817,
+            5000,
+            "ideo",
+            5
+          ],
+          [
+            907,
+            5000,
+            "labor",
+            5
+          ],
+          [
+            965,
+            2000,
+            "ideo",
+            5
+          ],
+          [
+            1862,
+            1500,
+            "ideo",
+            5
+          ],
+          [
+            2993,
+            1000,
+            "other",
+            5
+          ],
+          [
+            1862,
+            1000,
+            "ideo",
+            5
+          ],
+          [
+            2997,
+            500,
+            "lead",
+            5
+          ],
+          [
+            3599,
+            500,
+            "other",
+            5
+          ],
+          [
+            2996,
+            500,
+            "lead",
+            5
+          ],
+          [
+            2995,
+            300,
+            "lead",
+            5
+          ],
+          [
+            2992,
+            250,
+            "other",
+            5
+          ],
+          [
+            3600,
+            150,
+            "other",
+            5
+          ],
+          [
+            965,
+            0.01,
+            "ideo",
+            5
+          ],
+          [
+            2015,
+            5000,
+            "ideo",
+            6
+          ],
+          [
+            1776,
+            5000,
+            "ideo",
+            6
+          ],
+          [
+            2012,
+            5000,
+            "other",
+            6
+          ],
+          [
+            2003,
+            5000,
+            "other",
+            6
           ],
           [
             898,
             5000,
             "lead",
-            2
+            6
           ],
           [
-            2038,
+            2017,
+            5000,
+            "other",
+            6
+          ],
+          [
+            2031,
+            5000,
+            "lead",
+            6
+          ],
+          [
+            2323,
+            5000,
+            "other",
+            6
+          ],
+          [
+            1776,
+            5000,
+            "ideo",
+            6
+          ],
+          [
+            994,
             5000,
             "labor",
-            2
+            6
           ],
           [
             993,
             5000,
             "lead",
-            2
-          ],
-          [
-            3003,
-            100106.39,
-            "other",
-            2
-          ],
-          [
-            2989,
-            2500,
-            "other",
-            2
+            6
           ],
           [
             2044,
             2500,
             "other",
-            2
+            6
+          ],
+          [
+            905,
+            2500,
+            "lead",
+            6
+          ],
+          [
+            2999,
+            2500,
+            "other",
+            6
+          ],
+          [
+            1120,
+            2500,
+            "ideo",
+            6
+          ],
+          [
+            2978,
+            2500,
+            "other",
+            6
+          ],
+          [
+            2989,
+            2500,
+            "other",
+            6
           ],
           [
             2045,
             2000,
             "lead",
-            2
+            6
+          ],
+          [
+            1844,
+            2000,
+            "other",
+            6
+          ],
+          [
+            2032,
+            2000,
+            "lead",
+            6
+          ],
+          [
+            1781,
+            2000,
+            "other",
+            6
+          ],
+          [
+            2030,
+            2000,
+            "lead",
+            6
+          ],
+          [
+            1980,
+            2000,
+            "other",
+            6
           ],
           [
             1738,
             1500,
             "other",
-            2
+            6
+          ],
+          [
+            1729,
+            1500,
+            "lead",
+            6
+          ],
+          [
+            976,
+            1500,
+            "ideo",
+            6
+          ],
+          [
+            976,
+            1500,
+            "ideo",
+            6
           ],
           [
             1811,
             1000,
             "other",
-            2
+            6
+          ],
+          [
+            1864,
+            1000,
+            "lead",
+            6
+          ],
+          [
+            2998,
+            1000,
+            "other",
+            6
+          ],
+          [
+            3001,
+            1000,
+            "other",
+            6
+          ],
+          [
+            1766,
+            1000,
+            "other",
+            6
+          ],
+          [
+            2988,
+            1000,
+            "other",
+            6
+          ],
+          [
+            1861,
+            1000,
+            "other",
+            6
+          ],
+          [
+            3137,
+            6488.02,
+            "other",
+            7
+          ],
+          [
+            2916,
+            5000,
+            "other",
+            7
+          ],
+          [
+            3860,
+            5000,
+            "lead",
+            7
+          ],
+          [
+            3861,
+            5000,
+            "labor",
+            7
+          ],
+          [
+            1028,
+            5000,
+            "labor",
+            7
+          ],
+          [
+            1800,
+            5000,
+            "other",
+            7
+          ],
+          [
+            3864,
+            5000,
+            "ideo",
+            7
+          ],
+          [
+            994,
+            5000,
+            "labor",
+            7
+          ],
+          [
+            2971,
+            5000,
+            "ideo",
+            7
+          ],
+          [
+            1947,
+            5000,
+            "other",
+            7
+          ],
+          [
+            3562,
+            5000,
+            "ideo",
+            7
+          ],
+          [
+            3865,
+            5000,
+            "ideo",
+            7
+          ],
+          [
+            970,
+            5000,
+            "lead",
+            7
+          ],
+          [
+            925,
+            5000,
+            "lead",
+            7
+          ],
+          [
+            3673,
+            5000,
+            "ideo",
+            7
+          ],
+          [
+            907,
+            5000,
+            "labor",
+            7
+          ],
+          [
+            3087,
+            5000,
+            "other",
+            7
+          ],
+          [
+            1031,
+            5000,
+            "labor",
+            7
+          ],
+          [
+            329,
+            5000,
+            "labor",
+            7
+          ],
+          [
+            1754,
+            5000,
+            "other",
+            7
+          ],
+          [
+            1784,
+            5000,
+            "other",
+            7
+          ],
+          [
+            2946,
+            5000,
+            "other",
+            7
+          ],
+          [
+            1817,
+            5000,
+            "ideo",
+            7
+          ],
+          [
+            2215,
+            5000,
+            "other",
+            7
+          ],
+          [
+            958,
+            3000,
+            "ideo",
+            7
+          ],
+          [
+            2983,
+            3000,
+            "other",
+            7
+          ],
+          [
+            1173,
+            2500,
+            "ideo",
+            7
+          ],
+          [
+            2044,
+            2500,
+            "other",
+            7
+          ],
+          [
+            905,
+            2500,
+            "lead",
+            7
+          ],
+          [
+            2071,
+            2500,
+            "lead",
+            7
+          ],
+          [
+            3001,
+            2500,
+            "other",
+            7
+          ],
+          [
+            982,
+            2500,
+            "health",
+            7
+          ],
+          [
+            965,
+            2500,
+            "ideo",
+            7
+          ],
+          [
+            3001,
+            2500,
+            "other",
+            7
+          ],
+          [
+            3614,
+            2500,
+            "ideo",
+            7
+          ],
+          [
+            2912,
+            2500,
+            "other",
+            7
+          ],
+          [
+            1750,
+            2500,
+            "other",
+            7
+          ],
+          [
+            1852,
+            2500,
+            "other",
+            7
+          ],
+          [
+            1815,
+            2500,
+            "other",
+            7
+          ],
+          [
+            1054,
+            2500,
+            "ideo",
+            7
+          ],
+          [
+            3126,
+            2500,
+            "lead",
+            7
+          ],
+          [
+            983,
+            2500,
+            "law",
+            7
+          ],
+          [
+            983,
+            2500,
+            "law",
+            7
+          ],
+          [
+            903,
+            2500,
+            "ideo",
+            7
+          ],
+          [
+            1831,
+            2500,
+            "other",
+            7
+          ],
+          [
+            3584,
+            2000,
+            "ideo",
+            7
+          ],
+          [
+            1844,
+            2000,
+            "other",
+            7
+          ],
+          [
+            3611,
+            2000,
+            "lead",
+            7
+          ],
+          [
+            1748,
+            2000,
+            "other",
+            7
+          ],
+          [
+            3863,
+            2000,
+            "ideo",
+            7
+          ],
+          [
+            1861,
+            2000,
+            "other",
+            7
+          ],
+          [
+            3094,
+            2000,
+            "lead",
+            7
+          ],
+          [
+            3179,
+            2000,
+            "lead",
+            7
+          ],
+          [
+            1803,
+            2000,
+            "lead",
+            7
+          ],
+          [
+            3100,
+            2000,
+            "lead",
+            7
+          ],
+          [
+            2023,
+            2000,
+            "other",
+            7
+          ],
+          [
+            1895,
+            2000,
+            "lead",
+            7
+          ],
+          [
+            2908,
+            2000,
+            "lead",
+            7
+          ],
+          [
+            3335,
+            2000,
+            "lead",
+            7
+          ],
+          [
+            3339,
+            1500,
+            "other",
+            7
+          ],
+          [
+            1878,
+            1500,
+            "other",
+            7
+          ],
+          [
+            1746,
+            1500,
+            "other",
+            7
+          ],
+          [
+            3667,
+            1250,
+            "ideo",
+            7
+          ],
+          [
+            3085,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            3089,
+            1000,
+            "ideo",
+            7
+          ],
+          [
+            1756,
+            1000,
+            "other",
+            7
+          ],
+          [
+            3091,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            3685,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            3092,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            2976,
+            1000,
+            "other",
+            7
+          ],
+          [
+            2897,
+            1000,
+            "other",
+            7
+          ],
+          [
+            1810,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            2047,
+            1000,
+            "other",
+            7
+          ],
+          [
+            1088,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            2049,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            3011,
+            1000,
+            "other",
+            7
+          ],
+          [
+            2013,
+            1000,
+            "other",
+            7
+          ],
+          [
+            2009,
+            1000,
+            "other",
+            7
+          ],
+          [
+            3221,
+            1000,
+            "ideo",
+            7
+          ],
+          [
+            3182,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            2027,
+            1000,
+            "other",
+            7
+          ],
+          [
+            2947,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            1728,
+            1000,
+            "other",
+            7
+          ],
+          [
+            1890,
+            1000,
+            "other",
+            7
+          ],
+          [
+            3590,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            1738,
+            1000,
+            "other",
+            7
+          ],
+          [
+            3097,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            3593,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            1706,
+            1000,
+            "other",
+            7
+          ],
+          [
+            1012,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            3656,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            988,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            2954,
+            1000,
+            "other",
+            7
+          ],
+          [
+            1763,
+            1000,
+            "other",
+            7
+          ],
+          [
+            3090,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            1884,
+            1000,
+            "other",
+            7
+          ],
+          [
+            3122,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            1756,
+            1000,
+            "other",
+            7
+          ],
+          [
+            1706,
+            1000,
+            "other",
+            7
+          ],
+          [
+            1706,
+            1000,
+            "other",
+            7
+          ],
+          [
+            1741,
+            1000,
+            "other",
+            7
+          ],
+          [
+            3128,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            1873,
+            1000,
+            "other",
+            7
+          ],
+          [
+            2998,
+            1000,
+            "other",
+            7
+          ],
+          [
+            1767,
+            1000,
+            "other",
+            7
+          ],
+          [
+            3660,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            3203,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            1746,
+            1000,
+            "other",
+            7
+          ],
+          [
+            903,
+            1000,
+            "ideo",
+            7
+          ],
+          [
+            3166,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            999,
+            1000,
+            "ideo",
+            7
+          ],
+          [
+            2939,
+            1000,
+            "other",
+            7
+          ],
+          [
+            1873,
+            1000,
+            "other",
+            7
+          ],
+          [
+            1732,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            1852,
+            1000,
+            "other",
+            7
+          ],
+          [
+            1263,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            3619,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            2049,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            1024,
+            1000,
+            "ideo",
+            7
+          ],
+          [
+            1873,
+            1000,
+            "other",
+            7
+          ],
+          [
+            2947,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            3586,
+            750,
+            "lead",
+            7
+          ],
+          [
+            3870,
+            641.43,
+            "ideo",
+            7
+          ],
+          [
+            3869,
+            594.25,
+            "other",
+            7
+          ],
+          [
+            1799,
+            550.13,
+            "ideo",
+            7
+          ],
+          [
+            3626,
+            500,
+            "lead",
+            7
+          ],
+          [
+            2996,
+            500,
+            "lead",
+            7
+          ],
+          [
+            3105,
+            500,
+            "ideo",
+            7
+          ],
+          [
+            2988,
+            500,
+            "other",
+            7
+          ],
+          [
+            3867,
+            500,
+            "other",
+            7
+          ],
+          [
+            1838,
+            434.04,
+            "ideo",
+            7
+          ],
+          [
+            3868,
+            300,
+            "labor",
+            7
+          ],
+          [
+            3586,
+            250,
+            "lead",
+            7
+          ],
+          [
+            3866,
+            200,
+            "other",
+            7
+          ],
+          [
+            3862,
+            100,
+            "ideo",
+            7
+          ],
+          [
+            2996,
+            100,
+            "lead",
+            7
+          ],
+          [
+            2025,
+            50,
+            "ideo",
+            7
+          ],
+          [
+            903,
+            50,
+            "ideo",
+            7
+          ],
+          [
+            2025,
+            31.71,
+            "ideo",
+            7
           ]
         ],
-        "subtotal": 355990.43,
-        "retrieved": 311924.77,
-        "coverage": 87.6,
-        "periodTotal": 422990.43,
+        "subtotal": 815487.46,
+        "retrieved": 499039.59,
+        "coverage": 61,
+        "periodTotal": 815487.46,
         "byCat": [
           [
             "other",
-            225074.76
+            216682.27
           ],
           [
             "ideo",
-            38550.01
+            116157.32
           ],
           [
             "lead",
-            34300
+            115900
           ],
           [
             "labor",
-            10000
+            42800
           ],
           [
-            "ag",
-            4000
+            "law",
+            5000
+          ],
+          [
+            "health",
+            2500
           ]
         ],
-        "nPacs": 58
+        "nPacs": 169,
+        "gap": "Every report from Jan 2025 to Nov 2026, from the FEC's processed PAC contributions (Schedule A, line 11C), read 2026-12-26 (npm run pacs:lines). Not processed by the FEC yet, so not itemized here: the PRE-GENERAL 2026 report ($24,364 from PACs), the POST-GENERAL 2026 report ($138,909 from PACs)."
       },
       "out": {
         "start": "2025-01-01",
@@ -143135,7 +144373,7 @@
           ]
         ],
         "nPacs": 157,
-        "gap": "Every report from Apr 2025 to Nov 2026, from the FEC's processed PAC contributions (Schedule A, line 11C), read 2026-12-15 (npm run pacs:lines). Not processed by the FEC yet, so not itemized here: the PRE-GENERAL 2026 report ($59,500 from PACs), the POST-GENERAL 2026 report ($141,550 from PACs)."
+        "gap": "Every report from Apr 2025 to Nov 2026, from the FEC's processed PAC contributions (Schedule A, line 11C), read 2026-12-26 (npm run pacs:lines). Not processed by the FEC yet, so not itemized here: the PRE-GENERAL 2026 report ($59,500 from PACs), the POST-GENERAL 2026 report ($141,550 from PACs)."
       },
       "out": {
         "start": "2025-01-01",
@@ -148183,7 +149421,7 @@
           ]
         ],
         "nPacs": 16,
-        "gap": "Every report from Jul 2025 to Nov 2026, from the FEC's processed PAC contributions (Schedule A, line 11C), read 2026-12-15 (npm run pacs:lines). Not processed by the FEC yet, so not itemized here: the OCT Q 2026 report ($204,243 from PACs), the PRE-GENERAL 2026 report ($50,798 from PACs), the POST-GENERAL 2026 report ($121,883 from PACs)."
+        "gap": "Every report from Jul 2025 to Nov 2026, from the FEC's processed PAC contributions (Schedule A, line 11C), read 2026-12-26 (npm run pacs:lines). Not processed by the FEC yet, so not itemized here: the OCT Q 2026 report ($204,243 from PACs), the PRE-GENERAL 2026 report ($50,798 from PACs), the POST-GENERAL 2026 report ($121,883 from PACs)."
       },
       "out": {
         "start": "2025-01-01",
@@ -404950,7 +406188,24 @@
     "NATIONAL COUNCIL OF AGRICULTURAL EMPLOYERS (AG EMPLOYER LABOR PAC)",
     "VDC DEMOCRAT GROUP",
     "THE NONPROFIT ALLIANCE PAC INC. (TNPA PAC)",
-    "COBALT ADVOCATES FEDERAL POLITICAL ACTION"
+    "COBALT ADVOCATES FEDERAL POLITICAL ACTION",
+    "HARRY DUNN'S DEMOCRACY DEFENDERS",
+    "EQUALITYMAINE PAC",
+    "WEST LA DEMOCRATIC CLUB",
+    "DEMOCRATIC COUNCIL OF MARTHAS VINEYARD PAC",
+    "CAPA21- FEDERAL",
+    "LATZ4KANSAS",
+    "PROGRESSIVES ADVANCING UNITED LEADERSHIP PAC",
+    "DISTRICT COUNCIL 37, AFSCME PUBLIC EMPLOYEES ORGANIZED FOR POL & LEG EQUALITY (DC37PEOPLE)",
+    "ZINC COLLECTIVE PAC (FORMERLY DIGIDEMS PAC)",
+    "STRONG FLOOR NO CEILING ACTION PAC",
+    "UP PAC",
+    "STAND UP PAC",
+    "FRIENDS OF JEWEL JOHNSON",
+    "DEMOCRATIC WOMEN OF WESTPORT",
+    "THEATRICAL PROTECTIVE UNION LOCAL NO ONE IATSE NEW YORK CITY STAGEHANDS PAC INC",
+    "PIERMONT UNITED",
+    "VOICE PAC"
   ],
   "pacOrient": {
     "8": "Electoral reform (cross-partisan)",
@@ -423564,7 +424819,24 @@
     "C00863647",
     null,
     "C00699702",
-    "C00803155"
+    "C00803155",
+    "C00937573",
+    null,
+    "C00407007",
+    null,
+    "C00564690",
+    "C00952135",
+    "C00508010",
+    "C00149211",
+    "C00767749",
+    "C00938688",
+    "C00630699",
+    "C00872879",
+    null,
+    "C00403824",
+    "C00325639",
+    null,
+    "C00832758"
   ],
   "pacCommittees": {
     "C00003806": [
@@ -438488,6 +439760,84 @@
       "N",
       "U",
       "W"
+    ],
+    "C00937573": [
+      "HARRY DUNN'S DEMOCRACY DEFENDERS",
+      "N",
+      "U",
+      null
+    ],
+    "C00407007": [
+      "WEST LA DEMOCRATIC CLUB",
+      "N",
+      "U",
+      null
+    ],
+    "C00564690": [
+      "CAPA21- FEDERAL",
+      "W",
+      "U",
+      null
+    ],
+    "C00952135": [
+      "LATZ4KANSAS",
+      "S",
+      "P",
+      null
+    ],
+    "C00508010": [
+      "PROGRESSIVES ADVANCING UNITED LEADERSHIP PAC",
+      "N",
+      "D",
+      null
+    ],
+    "C00149211": [
+      "DISTRICT COUNCIL 37 AFSCME PUBLIC EMPLOYEES ORGANIZED FOR POL & LEG EQUALITY (DC37PEOPLE)",
+      "Q",
+      "U",
+      "L"
+    ],
+    "C00767749": [
+      "ZINC COLLECTIVE PAC",
+      "O",
+      "U",
+      null
+    ],
+    "C00938688": [
+      "STRONG FLOOR NO CEILING ACTION PAC",
+      "N",
+      "U",
+      null
+    ],
+    "C00630699": [
+      "UP PAC",
+      "V",
+      "U",
+      null
+    ],
+    "C00872879": [
+      "STAND UP PAC",
+      "Q",
+      "U",
+      null
+    ],
+    "C00403824": [
+      "DEMOCRATIC WOMEN OF WESTPORT",
+      "N",
+      "U",
+      "M"
+    ],
+    "C00325639": [
+      "THEATRICAL PROTECTIVE UNION LOCAL NO ONE IATSE NEW YORK CITY STAGEHANDS PAC INC",
+      "Q",
+      "U",
+      "L"
+    ],
+    "C00832758": [
+      "VOICE PAC",
+      "N",
+      "U",
+      null
     ]
   },
   "pacTypesAsOf": "2026-12-11"
