@@ -91951,7 +91951,7 @@
         }
       },
       "pac": {
-        "window": "Jan 2025 – Oct 2026",
+        "window": "Jan 2025 – Nov 2026",
         "filings": [
           {
             "report": "APR Q 2025",
@@ -91962,7 +91962,8 @@
             "retrieved": 53015,
             "n": 16,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/1973379/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/1973379/sa/11C",
+            "cmte": "C00720375"
           },
           {
             "report": "JUL Q 2025",
@@ -91973,7 +91974,8 @@
             "retrieved": 24000,
             "n": 14,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/1973380/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/1973380/sa/11C",
+            "cmte": "C00720375"
           },
           {
             "report": "OCT Q 2025",
@@ -91984,7 +91986,8 @@
             "retrieved": 108000,
             "n": 34,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/1973384/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/1973384/sa/11C",
+            "cmte": "C00720375"
           },
           {
             "report": "YEAR-END 2025",
@@ -91995,7 +91998,8 @@
             "retrieved": 81208,
             "n": 28,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/1986737/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/1986737/sa/11C",
+            "cmte": "C00720375"
           },
           {
             "report": "APR Q 2026",
@@ -92006,7 +92010,8 @@
             "retrieved": 124441.8,
             "n": 39,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/1986741/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/1986741/sa/11C",
+            "cmte": "C00720375"
           },
           {
             "report": "PRE-PRIMARY 2026",
@@ -92017,7 +92022,8 @@
             "retrieved": 70639.11,
             "n": 20,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/1999035/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/1999035/sa/11C",
+            "cmte": "C00720375"
           },
           {
             "report": "PRE-RUNOFF 2026",
@@ -92028,7 +92034,8 @@
             "retrieved": 150471.5,
             "n": 36,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/1999036/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/1999036/sa/11C",
+            "cmte": "C00720375"
           },
           {
             "report": "JUL Q 2026",
@@ -92039,29 +92046,104 @@
             "retrieved": 269586.92,
             "n": 75,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/2020525/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/2020525/sa/11C",
+            "cmte": "C00720375"
           },
           {
             "report": "OCT Q 2026",
             "start": "2026-07-01",
             "end": "2026-09-30",
-            "filing": "2023111",
+            "filing": "2061989",
             "subtotal": 18000,
             "retrieved": 18000,
             "n": 8,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/2023111/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/2061989/sa/11C",
+            "cmte": "C00720375"
           },
           {
             "report": "PRE-GENERAL 2026",
             "start": "2026-10-01",
             "end": "2026-10-14",
-            "filing": "2036135",
+            "filing": "2061991",
             "subtotal": 5000,
             "retrieved": 0,
             "n": 0,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/2036135/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/2061991/sa/11C",
+            "cmte": "C00720375"
+          },
+          {
+            "report": "POST-GENERAL 2026",
+            "start": "2026-10-15",
+            "end": "2026-11-23",
+            "filing": "2061992",
+            "subtotal": 10000,
+            "retrieved": 0,
+            "n": 0,
+            "over": false,
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00720375/2061992/sa/11C",
+            "cmte": "C00720375"
+          },
+          {
+            "report": "OCT Q 2026",
+            "start": "2026-07-01",
+            "end": "2026-09-30",
+            "filing": "2023174",
+            "subtotal": 151000,
+            "retrieved": 151000,
+            "n": 43,
+            "over": false,
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00954974/2023174/sa/11C",
+            "cmte": "C00954974"
+          },
+          {
+            "report": "PRE-GENERAL 2026",
+            "start": "2026-10-01",
+            "end": "2026-10-14",
+            "filing": "2036042",
+            "subtotal": 33500,
+            "retrieved": 0,
+            "n": 0,
+            "over": false,
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00954974/2036042/sa/11C",
+            "cmte": "C00954974"
+          },
+          {
+            "report": "POST-GENERAL 2026",
+            "start": "2026-10-15",
+            "end": "2026-11-23",
+            "filing": "2052411",
+            "subtotal": 86100,
+            "retrieved": 0,
+            "n": 0,
+            "over": false,
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00954974/2052411/sa/11C",
+            "cmte": "C00954974"
+          },
+          {
+            "report": "JUL Q 2026",
+            "start": "2026-04-01",
+            "end": "2026-06-30",
+            "filing": "1993530",
+            "subtotal": 0,
+            "retrieved": 0,
+            "n": 0,
+            "over": false,
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00903518/1993530/sa/11C",
+            "cmte": "C00903518"
+          },
+          {
+            "report": "TERMINATION 2026",
+            "start": "2026-07-01",
+            "end": "2026-09-30",
+            "filing": "2020839",
+            "subtotal": 0,
+            "retrieved": 0,
+            "n": 0,
+            "over": false,
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00903518/2020839/sa/11C",
+            "cmte": "C00903518"
           }
         ],
         "rows": [
@@ -93684,20 +93766,278 @@
             1000,
             "other",
             8
+          ],
+          [
+            3441,
+            5000,
+            "other",
+            11
+          ],
+          [
+            504,
+            5000,
+            "lead",
+            11
+          ],
+          [
+            504,
+            5000,
+            "lead",
+            11
+          ],
+          [
+            659,
+            5000,
+            "insur",
+            11
+          ],
+          [
+            2473,
+            5000,
+            "other",
+            11
+          ],
+          [
+            476,
+            5000,
+            "lead",
+            11
+          ],
+          [
+            42,
+            5000,
+            "finance",
+            11
+          ],
+          [
+            55,
+            5000,
+            "lead",
+            11
+          ],
+          [
+            490,
+            5000,
+            "oil",
+            11
+          ],
+          [
+            2602,
+            5000,
+            "other",
+            11
+          ],
+          [
+            3874,
+            5000,
+            "other",
+            11
+          ],
+          [
+            105,
+            5000,
+            "other",
+            11
+          ],
+          [
+            659,
+            5000,
+            "insur",
+            11
+          ],
+          [
+            105,
+            5000,
+            "other",
+            11
+          ],
+          [
+            1520,
+            5000,
+            "other",
+            11
+          ],
+          [
+            490,
+            5000,
+            "oil",
+            11
+          ],
+          [
+            45,
+            5000,
+            "defense",
+            11
+          ],
+          [
+            1284,
+            5000,
+            "other",
+            11
+          ],
+          [
+            2407,
+            5000,
+            "other",
+            11
+          ],
+          [
+            222,
+            5000,
+            "lead",
+            11
+          ],
+          [
+            542,
+            5000,
+            "lead",
+            11
+          ],
+          [
+            32,
+            5000,
+            "health",
+            11
+          ],
+          [
+            2476,
+            3000,
+            "other",
+            11
+          ],
+          [
+            995,
+            2500,
+            "ag",
+            11
+          ],
+          [
+            722,
+            2500,
+            "other",
+            11
+          ],
+          [
+            2427,
+            2500,
+            "law",
+            11
+          ],
+          [
+            293,
+            2500,
+            "retail",
+            11
+          ],
+          [
+            1966,
+            2500,
+            "transport",
+            11
+          ],
+          [
+            823,
+            2500,
+            "other",
+            11
+          ],
+          [
+            3515,
+            2500,
+            "other",
+            11
+          ],
+          [
+            160,
+            2500,
+            "other",
+            11
+          ],
+          [
+            777,
+            2500,
+            "other",
+            11
+          ],
+          [
+            606,
+            2500,
+            "other",
+            11
+          ],
+          [
+            264,
+            2500,
+            "oil",
+            11
+          ],
+          [
+            3226,
+            2500,
+            "insur",
+            11
+          ],
+          [
+            3871,
+            1000,
+            "other",
+            11
+          ],
+          [
+            441,
+            1000,
+            "insur",
+            11
+          ],
+          [
+            3480,
+            1000,
+            "other",
+            11
+          ],
+          [
+            3872,
+            1000,
+            "other",
+            11
+          ],
+          [
+            3873,
+            1000,
+            "other",
+            11
+          ],
+          [
+            606,
+            1000,
+            "other",
+            11
+          ],
+          [
+            1179,
+            1000,
+            "law",
+            11
+          ],
+          [
+            1966,
+            1000,
+            "transport",
+            11
           ]
         ],
-        "subtotal": 904597.83,
-        "retrieved": 899362.33,
-        "coverage": 99,
-        "periodTotal": 904597.83,
+        "subtotal": 1185197.83,
+        "retrieved": 1050362.33,
+        "coverage": 89,
+        "periodTotal": 1185197.83,
         "byCat": [
           [
             "other",
-            348889.47
+            416889.47
           ],
           [
             "lead",
-            162500
+            192500
           ],
           [
             "ideo",
@@ -93705,42 +94045,50 @@
           ],
           [
             "ag",
-            122000
+            124500
           ],
           [
             "insur",
-            26000
+            39500
           ],
           [
             "finance",
-            23500
+            28500
+          ],
+          [
+            "oil",
+            28500
           ],
           [
             "manuf",
             18500
           ],
           [
-            "oil",
-            16000
+            "transport",
+            11000
+          ],
+          [
+            "health",
+            10000
           ],
           [
             "tech",
             10000
           ],
           [
-            "realestate",
-            8500
+            "law",
+            9500
           ],
           [
-            "transport",
-            7500
+            "realestate",
+            8500
           ],
           [
             "labor",
             7000
           ],
           [
-            "law",
+            "retail",
             6000
           ],
           [
@@ -93748,20 +94096,16 @@
             5000
           ],
           [
-            "health",
+            "defense",
             5000
-          ],
-          [
-            "retail",
-            3500
           ],
           [
             "pharma",
             1000
           ]
         ],
-        "nPacs": 157,
-        "gap": "Every report from Jan 2025 to Oct 2026, from the FEC's processed PAC contributions (Schedule A, line 11C), read 2026-11-24 (npm run pacs:lines). Not processed by the FEC yet, so not itemized here: the PRE-GENERAL 2026 report ($5,000 from PACs)."
+        "nPacs": 180,
+        "gap": "Every report from Jan 2025 to Nov 2026, from the FEC's processed PAC contributions (Schedule A, line 11C), read 2026-12-26 (npm run pacs:lines). Not processed by the FEC yet, so not itemized here: the PRE-GENERAL 2026 report ($5,000 from PACs), the POST-GENERAL 2026 report ($10,000 from PACs). Every report from Jan 2025 to Nov 2026, from the FEC's processed PAC contributions (Schedule A, line 11C), read 2026-12-26 (npm run pacs:lines). Not processed by the FEC yet, so not itemized here: the PRE-GENERAL 2026 report ($33,500 from PACs), the POST-GENERAL 2026 report ($86,100 from PACs). Every report from Jan 2025 to Nov 2026, from the FEC's processed PAC contributions (Schedule A, line 11C), read 2026-12-26 (npm run pacs:lines). Read from 3 authorized committees: C00720375, C00954974, C00903518."
       },
       "out": {
         "start": "2025-01-01",
@@ -94838,6 +95182,19 @@
           "n": 1
         },
         {
+          "key": "aba",
+          "org": "American Bankers Association",
+          "status": "done",
+          "pac": 5000,
+          "pacN": 1,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [],
+          "agree": 0,
+          "n": 0
+        },
+        {
           "key": "icba",
           "org": "Independent Community Bankers of America",
           "status": "done",
@@ -94862,6 +95219,108 @@
           "compared": [],
           "agree": 0,
           "n": 0
+        },
+        {
+          "key": "nfib",
+          "org": "National Federation of Independent Business",
+          "status": "done",
+          "pac": 2500,
+          "pacN": 1,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [
+            {
+              "voteId": "h-119-2-216",
+              "short": "Faster Labor Contracts Act",
+              "date": "2026-06-09",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "inferred",
+              "inferred": true,
+              "questions": [
+                "union-rights"
+              ]
+            },
+            {
+              "voteId": "h-119-1-349",
+              "short": "Lower Health Care Premiums for All Americans Act",
+              "date": "2025-12-17",
+              "chamber": "House",
+              "wanted": "Yea",
+              "cast": "Yea",
+              "match": true,
+              "basis": "scorecard",
+              "scoredAs": "House key vote 'Lower Health Care Premiums for All Americans Act (H.R. 6703)', 'NFIB supported H.R. 6703' (the report gives no roll-call number). Matches House Roll Call 349, Dec. 17, 2025 (passage).",
+              "src": {
+                "t": "NFIB How Congress Voted, 119th Congress Pre-Election Report: House key vote H.R. 6703",
+                "u": "https://www.nfib.com/wp-content/uploads/2026/09/HCV-119-Pre-Election-Digital.pdf"
+              }
+            },
+            {
+              "voteId": "h-119-1-332",
+              "short": "Protect America's Workforce Act",
+              "date": "2025-12-11",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "inferred",
+              "inferred": true,
+              "questions": [
+                "union-rights"
+              ]
+            },
+            {
+              "voteId": "h-119-1-190",
+              "short": "One Big Beautiful Bill Act (final)",
+              "date": "2025-07-03",
+              "chamber": "House",
+              "wanted": "Yea",
+              "cast": "Yea",
+              "match": true,
+              "basis": "scorecard",
+              "scoredAs": "House key vote 'Motion on Working Families Tax Cuts (H.R. 1)', 'NFIB supported H.R.1' (the report gives no roll-call number). Key-vote notice of July 2, 2025 urges members 'to support the Senate amendment to H.R. 1'. Matches House Roll Call 190, July 3, 2025 (motion to concur).",
+              "src": {
+                "t": "NFIB How Congress Voted, 119th Congress Pre-Election Report: House key vote 'Motion on Working Families Tax Cuts'",
+                "u": "https://www.nfib.com/wp-content/uploads/2026/09/HCV-119-Pre-Election-Digital.pdf"
+              }
+            },
+            {
+              "voteId": "h-119-1-145",
+              "short": "One Big Beautiful Bill Act (House passage)",
+              "date": "2025-05-22",
+              "chamber": "House",
+              "wanted": "Yea",
+              "cast": "Yea",
+              "match": true,
+              "basis": "scorecard",
+              "scoredAs": "House key vote 'Working Families Tax Cuts (H.R. 1)', 'NFIB supported H.R.1' (the report gives no roll-call number). Key-vote letter of May 21, 2025: 'A vote in favor of the One Big Beautiful Bill Act will be considered an NFIB key vote'. Matches House Roll Call 145, May 22, 2025 (passage).",
+              "src": {
+                "t": "NFIB How Congress Voted, 119th Congress Pre-Election Report: House key vote H.R. 1",
+                "u": "https://www.nfib.com/wp-content/uploads/2026/09/HCV-119-Pre-Election-Digital.pdf"
+              }
+            },
+            {
+              "voteId": "h-117-1-070",
+              "short": "PRO Act (2021 House passage)",
+              "date": "2021-03-09",
+              "chamber": "House",
+              "wanted": "Nay",
+              "cast": "Nay",
+              "match": true,
+              "basis": "key_vote_alert",
+              "scoredAs": "NFIB Key Vote letter in opposition to the PRO Act of 2021 (Mar. 9, 2021): \"NFIB strongly opposes H.R. 842, the PRO Act of 2021. NFIB will consider the legislation an NFIB Key Vote for the 117th Congress.\"",
+              "src": {
+                "t": "NFIB Key Vote letter in opposition to the PRO Act of 2021 (Mar. 9, 2021)",
+                "u": "https://assets.nfib.com/nfibcom/03-09-21-NFIB-Key-Vote-letter-in-opposition-to-the-PRO-Act-of-2021.pdf"
+              }
+            }
+          ],
+          "agree": 4,
+          "n": 4
         },
         {
           "key": "mba",
@@ -121051,8 +121510,8 @@
           "key": "ppaf",
           "org": "Planned Parenthood Action Fund",
           "status": "done",
-          "pac": 0,
-          "pacN": 0,
+          "pac": 837.3,
+          "pacN": 1,
           "for": 1237063.9,
           "against": 0,
           "spenders": [
@@ -131434,8 +131893,8 @@
           "key": "lcv",
           "org": "League of Conservation Voters",
           "status": "done",
-          "pac": 50,
-          "pacN": 1,
+          "pac": 3600,
+          "pacN": 4,
           "for": 1060191.67,
           "against": 0,
           "spenders": [
@@ -131464,8 +131923,8 @@
           "key": "ppaf",
           "org": "Planned Parenthood Action Fund",
           "status": "done",
-          "pac": 0,
-          "pacN": 0,
+          "pac": 550.13,
+          "pacN": 1,
           "for": 251542.53,
           "against": 0,
           "spenders": [
@@ -131479,8 +131938,8 @@
           "key": "jstreet",
           "org": "J Street",
           "status": "done",
-          "pac": 0,
-          "pacN": 0,
+          "pac": 6488.02,
+          "pacN": 1,
           "routed": 116071.83,
           "routedN": 252,
           "for": 0,
@@ -131539,8 +131998,8 @@
           "key": "aft",
           "org": "American Federation of Teachers",
           "status": "done",
-          "pac": 5000,
-          "pacN": 1,
+          "pac": 10000,
+          "pacN": 2,
           "for": 0,
           "against": 0,
           "spenders": [],
@@ -131552,8 +132011,8 @@
           "key": "nea",
           "org": "National Education Association",
           "status": "done",
-          "pac": 5000,
-          "pacN": 1,
+          "pac": 10000,
+          "pacN": 2,
           "for": 0,
           "against": 0,
           "spenders": [],
@@ -131565,8 +132024,34 @@
           "key": "giffords",
           "org": "Giffords",
           "status": "done",
+          "pac": 4000,
+          "pacN": 3,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [],
+          "agree": 0,
+          "n": 0
+        },
+        {
+          "key": "ara",
+          "org": "Alliance for Retired Americans",
+          "status": "done",
           "pac": 3000,
-          "pacN": 2,
+          "pacN": 1,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [],
+          "agree": 0,
+          "n": 0
+        },
+        {
+          "key": "rffa",
+          "org": "Reproductive Freedom for All (formerly NARAL Pro-Choice America)",
+          "status": "done",
+          "pac": 2500,
+          "pacN": 1,
           "for": 0,
           "against": 0,
           "spenders": [],
@@ -131578,8 +132063,21 @@
           "key": "nrdc",
           "org": "Natural Resources Defense Council",
           "status": "done",
-          "pac": 1000,
-          "pacN": 1,
+          "pac": 2000,
+          "pacN": 2,
+          "for": 0,
+          "against": 0,
+          "spenders": [],
+          "compared": [],
+          "agree": 0,
+          "n": 0
+        },
+        {
+          "key": "hrc",
+          "org": "Human Rights Campaign",
+          "status": "done",
+          "pac": 81.71,
+          "pacN": 2,
           "for": 0,
           "against": 0,
           "spenders": [],
@@ -406205,7 +406703,11 @@
     "DEMOCRATIC WOMEN OF WESTPORT",
     "THEATRICAL PROTECTIVE UNION LOCAL NO ONE IATSE NEW YORK CITY STAGEHANDS PAC INC",
     "PIERMONT UNITED",
-    "VOICE PAC"
+    "VOICE PAC",
+    "RHEEM MANUFACTURING COMPANY POLITICAL ACTION COMMITTEE (RHEE",
+    "MERCEDES-BENZ NORTH AMERICA CORPORATION US EMPLOYEES PAC",
+    "HANCOCK WHITNEY BANK PAC",
+    "POLARIS INDUSTRIES POLITICAL PARTICIPATION PROGRAM"
   ],
   "pacOrient": {
     "8": "Electoral reform (cross-partisan)",
@@ -424836,7 +425338,11 @@
     "C00403824",
     "C00325639",
     null,
-    "C00832758"
+    "C00832758",
+    "C00828012",
+    "C00611897",
+    "C00938035",
+    "C00279497"
   ],
   "pacCommittees": {
     "C00003806": [
@@ -439838,6 +440344,30 @@
       "N",
       "U",
       null
+    ],
+    "C00828012": [
+      "RHEEM MANUFACTURING COMPANY POLITICAL ACTION COMMITTEE (RHEEM PAC)",
+      "N",
+      "U",
+      "C"
+    ],
+    "C00611897": [
+      "MERCEDES-BENZ NORTH AMERICA CORPORATION US EMPLOYEES PAC",
+      "N",
+      "B",
+      "C"
+    ],
+    "C00938035": [
+      "HANCOCK WHITNEY BANK PAC",
+      "N",
+      "U",
+      "C"
+    ],
+    "C00279497": [
+      "POLARIS INDUSTRIES POLITICAL PARTICIPATION PROGRAM",
+      "Q",
+      "B",
+      "C"
     ]
   },
   "pacTypesAsOf": "2026-12-11"
