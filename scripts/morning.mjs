@@ -19,6 +19,7 @@ import {execFile} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {runDue,dueJobs,JOBS,STATE,remind,clearReminder,runStep} from './autopilot.mjs';
 import {waiting} from './find-promises-ai.mjs';
+import {morningNote} from './trust-gaps.mjs';
 
 export const SHARED=['.local','.build','node_modules','.dev.vars','efd-downloads'];
 export const DERIVED=[['scripts/build-funders.mjs'],['scripts/build-promises.mjs'],['scripts/score-coverage.mjs']];
@@ -120,6 +121,7 @@ export async function morning(root,{from,push=true,sources=true,branch,today=new
   const keys=state?dueJobs(state,now()).map(j=>j.key):[];
   if(!state)R.notes.push('Autopilot has never run on this computer, so it just switched on and nothing was due (start npm start once).');
   if(!process.env.ANTHROPIC_API_KEY){const w=waiting();if(w.documents)R.notes.push(`${w.documents} saved statements from ${w.people} people are ready for a Claude batch (the promise finder). In a Claude session say: "Run the promise finder on the next 5 people."`);}
+  try{const g=morningNote();if(g)R.notes.push(g);}catch{/* the report still goes out */}
   const plan=[...keys.map(k=>({key:k,what:JOBS.find(j=>j.key===k).what,job:true})),{key:'news',what:'Latest updates cards rebuilt',steps:[NEWS]}];
   for(const item of plan){
     const t0=now();log(`Morning: ${item.key}…`);let failure=null;

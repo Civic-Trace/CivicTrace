@@ -41,7 +41,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     p.qst=personStances(QS.people?.[p.bioguide]||null,p.evidence||{},{ratings:ratings[p.id]||null,questions:Q.questions,said:said[p.id]||null,state:state[p.id]||null});
     let x;try{x=scorer.six(p,ctx);}catch(e){console.error(`${p.id}: ${e.message}`);continue;}
     rows.push({id:p.id,name:p.name,party:p.party||null,state:p.state||null,chamber:p.chamber||null,
-      kind:p.office?'president':reviewed.has(p.id)?(p.cand?'candidate':'reviewed'):electIds.has(p.id)?'member-elect':p.chamber==='S'?'senator':'house',scores:coverageOf(x)});
+      stances:Object.keys(p.qst||{}).filter(q=>p.qst[q]?.s!=null).sort(),kind:p.office?'president':reviewed.has(p.id)?(p.cand?'candidate':'reviewed'):electIds.has(p.id)?'member-elect':p.chamber==='S'?'senator':'house',scores:coverageOf(x)});
   }
   const totals=Object.fromEntries(SCORES.map(([k])=>[k,{graded:rows.filter(r=>r.scores[k].graded===true).length,not:rows.filter(r=>r.scores[k].graded===false).length}]));
   fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify({about:'Who has each grade and who doesn\'t yet, with the evidence behind each, worked out as the page does (scripts/score-coverage.mjs). Big Money Independence: npm run bmi:why on the computer running npm start.',built:today,totals,people:rows})+'\n');
