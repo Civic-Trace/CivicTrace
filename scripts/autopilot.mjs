@@ -25,7 +25,7 @@ export const STATE='.local/autopilot.json',REMINDERS='.local/reminders.json',TIM
 // The jobs failing right now, with the end of each one's output (since Dec. 9, 2026): in data/ so AUTO_PUSH takes it to
 // GitHub, where the daily auto-fix task reads it. Only jobs that are failing are listed; a job that succeeds is taken off.
 export const FAILURES='data/autopilot-failures.json';
-const FEC=new Set(['corporate-pacs','superpac-races','outside','money','bundled','campaign-sites','legal','pac-types']);
+const FEC=new Set(['corporate-pacs','superpac-races','outside','money','bundled','campaign-sites','legal','pac-types','pac-lines']);
 export const JOBS=[
   // How often (since Dec. 10, 2026, the owner's call): daily wherever the source can change daily, otherwise as soon as
   // the source publishes. Daily: Voteview's roll calls, Congress.gov and GovInfo's bill files, press releases and posts,
@@ -197,7 +197,10 @@ export const JOBS=[
   // name that points to a tracker or by size. Writes data/superpac-gaps.json for the owner to look at; nothing is counted from it.
   {key:'superpac-gaps',when:'month',what:'super PACs that are on no tracker\'s list (the gap check)',wait:30,hours:2,steps:[['scripts/superpac-gaps.mjs']]},
   {key:'labor-pacs',when:'year',what:'the union committees for Pro-Union',steps:[['scripts/build-labor-pacs.mjs']]},
-  {key:'pac-lines',when:'election-december',day:15,what:'PAC lines from the post-election reports',hours:4,steps:[['scripts/fill-pac-lines.mjs']]},
+  // Weekly (since Dec. 26, 2026, the owner's call): the PAC lines of every profile under the 80% bar, read from the FEC's processed
+  // reports (the FEC takes a few weeks to process a filing, so a profile can need several passes), then each group's PAC gifts rebuilt
+  // from them. A profile already at 80% is skipped, so a pass with nothing to read costs no calls. Needs FEC_API_KEY.
+  {key:'pac-lines',when:'week',day:4,hour:7,needs:'FEC_API_KEY',what:'Big Money Independence: PAC lines for the profiles under 80% read, and the funders rebuilt',wait:60,hours:4,steps:[['scripts/fill-pac-lines.mjs'],['scripts/build-funders.mjs']]},
   {key:'campaign-sites',when:'election-december',day:1,what:'campaign websites from the Wayback Machine',hours:48,
     steps:now=>[['scripts/collect-campaign-text.mjs','--everyone','--from',String(now.getFullYear()-4),'--pages','8']]},
   // Weekly (since Dec. 22, 2026): campaign pages the Wayback Machine was too slow for (--finish: only campaigns with pages "not read" or
