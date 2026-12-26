@@ -2,7 +2,7 @@
 // processed PAC contributions (Schedule A, line 11C).
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {pacLines,thin,cyclesIn,sectorOf} from '../scripts/fill-pac-lines.mjs';
+import {pacLines,thin,cyclesIn,sectorOf,otherAuthorized,mergePac} from '../scripts/fill-pac-lines.mjs';
 
 const person=()=>({id:'x',fecCmte:'C00000001',camp:{start:'2025-01-01',end:'2026-10-14',pac:100000},pac:{rows:[[0,5000,'lead',0]]}});
 const data=()=>({pacNames:['Blue Hen Federal PAC','ACME CORP PAC'],pacIds:[null,'C00000099'],pacCommittees:{C00000099:['ACME CORP PAC','Q','B','C']},members:[person()]});
@@ -49,4 +49,20 @@ test('an amended report whose processed rows still carry the earlier version\'s 
   const {pac,unprocessed}=pacLines(p,reps,records,d);
   assert.deepEqual(pac.filings.map(f=>[f.report,f.filing,f.n,f.retrieved]),[['JUL Q 2026','200',2,40000]]);
   assert.equal(unprocessed.length,0);assert.match(pac.filings[0].url,/\/200\/sa\/11C/);
+});
+
+test('a candidate\'s other authorized committees are read too (Moore: C00954974 holds $270,600 of the $1,185,198)',()=>{
+  const list=[{committee_id:'C00954974',designation:'P',cycles:[2026]},{committee_id:'C00720375',designation:'A',cycles:[2020,2026]},
+    {committee_id:'C00903518',designation:'A',cycles:[2026]},{committee_id:'C00111111',designation:'D',cycles:[2026]},{committee_id:'C00222222',designation:'A',cycles:[2020]}];
+  assert.deepEqual(otherAuthorized(list,'C00720375',[2026]),['C00954974','C00903518'],'not the one already read, a leadership PAC, or one with no report in the period\'s cycles');
+  assert.deepEqual(otherAuthorized(undefined,'C1',[2026]),[]);
+  const d=data(),p=d.members[0];
+  const a=pacLines(p,reports,[rec(101,'ACME CORP PAC','C00000099',10000)],d,{}),
+    b=pacLines({...p,fecCmte:'C00000002'},[rep('Q3','2026-07-01','2026-09-30',700,30000)],[rec(700,'ACME CORP PAC','C00000099',30000)],d,{});
+  const m=mergePac([{pac:a.pac,cmte:'C00000001'},{pac:b.pac,cmte:'C00000002'}]);
+  assert.equal(m.retrieved,40000);assert.equal(m.subtotal,a.pac.subtotal+30000);
+  assert.deepEqual(m.rows.map(r=>[r[1],m.filings[r[3]].cmte]),[[10000,'C00000001'],[30000,'C00000002']],'each check stays with its own committee\'s report');
+  assert.deepEqual(m.byCat,[['other',40000]].map(([k,v])=>[m.byCat[0][0],v]));
+  assert.match(m.gap,/2 authorized committees: C00000001, C00000002/);
+  assert.equal(mergePac([{pac:a.pac,cmte:'C00000001'}]),a.pac,'one committee: unchanged');
 });
