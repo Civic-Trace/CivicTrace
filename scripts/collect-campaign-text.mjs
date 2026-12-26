@@ -31,6 +31,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import {DatabaseSync} from 'node:sqlite';
+import {Worker} from 'node:worker_threads';
 import {requestSource} from '../src/sources.mjs';
 import {ownDomain,sameName} from '../src/feeds.mjs';
 
@@ -228,14 +229,30 @@ export function wayback(env,{wait=1000,cache=CACHE,timeout=30000}={}){
   };
 }
 const captured=ts=>`${ts.slice(0,4)}-${ts.slice(4,6)}-${ts.slice(6,8)}`;
+// Reading a page's text and links runs in a thread with a time limit (since Dec. 26, 2026): a page that makes the text patterns
+// run for minutes (a huge or broken page) froze a whole run with no word. After PARSE_MS the thread is stopped, the page is
+// listed as unreadable (not read, not tried again) and the run goes on. Returns null when it gave up.
+export const PARSE_MS=20000;
+let parser=null;
+export function guarded(fn,args,ms=PARSE_MS){
+  if(!parser){parser=new Worker(new URL('./page-parse-worker.mjs',import.meta.url));parser.unref();}
+  const w=parser;
+  return new Promise((resolve,reject)=>{
+    const done=m=>{clearTimeout(t);w.off('error',err);resolve(m.result??null);};
+    const err=e=>{clearTimeout(t);w.off('message',done);if(parser===w)parser=null;reject(e);};
+    const t=setTimeout(()=>{w.off('message',done);w.off('error',err);if(parser===w)parser=null;w.terminate();resolve(null);},ms);
+    w.once('message',done);w.once('error',err);w.postMessage({fn,args});
+  });
+}
 // One campaign: the site as it stood on election day of `year`, its issue pages, as text.
 export async function readCampaign(wb,site,year,{pages:max=12}={}){
   const day=electionDay(year);let home=await wb.last(site.root,`${year}-01-01`,day);
   if(!home)return {year,electionDay:day,site:site.root,saved:false,pages:[]};
-  let html=await wb.page(home),homeText=pageText(html);
+  const unreadable=[],text=async(h,url)=>(await guarded('pageText',[h]))||(unreadable.push(url),{title:'',text:''}),links=async(h,base,opts)=>(await guarded('issueLinks',[h,base,opts]))||[];
+  let html=await wb.page(home),homeText=await text(html,home.original);
   // A last copy that is only a donate or vote reminder: the one from three weeks before, if it says more.
   if(homeText.text.length<600)try{const earlier=await wb.last(site.root,`${year}-01-01`,new Date(Date.parse(day)-21*86400000).toISOString().slice(0,10));
-    if(earlier&&earlier.ts!==home.ts){const h2=await wb.page(earlier),t2=pageText(h2);if(t2.text.length>homeText.text.length){home=earlier;html=h2;homeText=t2;}}}
+    if(earlier&&earlier.ts!==home.ts){const h2=await wb.page(earlier),t2=await text(h2,earlier.original);if(t2.text.length>homeText.text.length){home=earlier;html=h2;homeText=t2;}}}
   catch(e){if(!retryable(e))throw e;}
   const pages=[{url:`https://web.archive.org/web/${home.ts}/${home.original}`,original:home.original,date:captured(home.ts),...homeText}];
   // The pages to read: the address on file if it is a page, then the homepage's links, then the pages under an
@@ -246,7 +263,7 @@ export async function readCampaign(wb,site,year,{pages:max=12}={}){
   const unread=[];
   let saved=[];try{saved=await wb.issuePages(site.host,`${year-1}-01-01`,day);}catch(e){if(!retryable(e))throw e;saved=null;}
   if(saved===null){saved=[];unread.push(`the list of ${site.host}'s saved pages`);}
-  const linked=issueLinks(html,home.original),listed=savedIssuePages(saved,home.original);
+  const linked=await links(html,home.original),listed=savedIssuePages(saved,home.original);
   const queue=[...(site.page&&!NOT_ISSUE.test(site.page)?[{url:site.page}]:[]),...linked,...listed.filter(l=>!linked.some(x=>pageKey(x.url)===pageKey(l.url)))],seen=new Set([pageKey(home.original)]),missing=[];
   while(queue.length&&pages.length<=max){
     const {url}=queue.shift(),key=pageKey(url);if(seen.has(key))continue;seen.add(key);
@@ -255,10 +272,10 @@ export async function readCampaign(wb,site,year,{pages:max=12}={}){
     try{cap=await wb.last(url,`${year-1}-01-01`,day);if(cap)h=await wb.page(cap);}
     catch(e){if(!retryable(e))throw e;unread.push(url);continue;}
     if(!cap){missing.push(url);continue;}
-    pages.push({url:`https://web.archive.org/web/${cap.ts}/${cap.original}`,original:cap.original,date:captured(cap.ts),...pageText(h)});
-    const under=indexPath(url);if(under)queue.unshift(...issueLinks(h,cap.original,{under}).filter(l=>!seen.has(pageKey(l.url))));
+    pages.push({url:`https://web.archive.org/web/${cap.ts}/${cap.original}`,original:cap.original,date:captured(cap.ts),...await text(h,cap.original)});
+    const under=indexPath(url);if(under)queue.unshift(...(await links(h,cap.original,{under})).filter(l=>!seen.has(pageKey(l.url))));
   }
-  return {year,electionDay:day,site:site.root,saved:true,capture:{date:captured(home.ts),url:pages[0].url},pages:dropRepeated(pages).filter(p=>p.text),...(missing.length?{notSaved:missing}:{}),...(unread.length?{unread}:{}),cap:max,...(queue.length?{more:true}:{})};
+  return {year,electionDay:day,site:site.root,saved:true,capture:{date:captured(home.ts),url:pages[0].url},pages:dropRepeated(pages).filter(p=>p.text),...(missing.length?{notSaved:missing}:{}),...(unread.length?{unread}:{}),...(unreadable.length?{unreadable:[...new Set(unreadable)]}:{}),cap:max,...(queue.length?{more:true}:{})};
 }
 // --finish (since Dec. 22, 2026, the weekly autopilot job): go back only to campaigns that are unfinished: pages not read
 // (the Wayback Machine too slow) or more pages waiting than the cap allowed. Whatever is read is kept, so only new pages
