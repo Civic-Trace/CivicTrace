@@ -294,3 +294,13 @@ test('--finish: people tried before and failed go after the ones nobody has trie
   assert.deepEqual(triedLast(['a','b','c','d','e'].map(id=>({id})),p=>tries[p.id]).map(p=>p.id),['b','d','e','c','a']);
 });
 
+
+test('a page that makes the text patterns run for ages is given up on, and the next page still reads',async()=>{
+  const {guarded}=await import('../scripts/collect-campaign-text.mjs');
+  const heavy='<html><body>'+'<a href="/issues/x">issue '.repeat(40000)+'</body></html>';// anchors never closed: each one scans to the end
+  const t0=Date.now();
+  assert.equal(await guarded('issueLinks',[heavy,'https://a.com/'],700),null,'gave up');
+  assert.ok(Date.now()-t0<5000,'quickly');
+  const ok=await guarded('pageText',['<html><title>T</title><body><h2>Jobs</h2><p>I will fight for good jobs in every county of this state.</p></body></html>'],15000);
+  assert.equal(ok.title,'T');assert.match(ok.text,/good jobs/);
+});
