@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "gillibrand",
  "name": "Kirsten E. Gillibrand",
- "built": "2026-12-24",
+ "built": "2026-12-25",
  "claims": [
   {
    "claim": "“President Trump’s tariffs are costing New York households an estimated $4,200 annually.”",
@@ -125,7 +125,7 @@
    "url": "https://www.factcheck.org/2019/04/gillibrands-inaccurate-equal-pay-claim/"
   },
   {
-   "claim": "For Cabinet posts, “I have the best voting record against Trump nominees of anyone else running for president”",
+   "claim": "For Cabinet posts, \"I have the best voting record against Trump nominees of anyone else running for president\"",
    "claimant": "Kirsten Gillibrand",
    "date": "2019-03-29",
    "publisher": "PolitiFact",
@@ -149,7 +149,7 @@
    "url": "https://politifact.com/factchecks/2019/mar/02/kirsten-gillibrand/gillibrand-raises-issue-racial-disparity-maternal/"
   },
   {
-   "claim": "“Studies even show that when women go to Congress they get more things done - more bipartisan effort, more bills passed.”",
+   "claim": "“Studies even show that when women go to Congress they get more things done – more bipartisan effort, more bills passed.”",
    "claimant": "Kirsten Gillibrand",
    "date": "2018-11-17",
    "publisher": "PolitiFact",
@@ -194,15 +194,15 @@
    "date": "2016-08-12",
    "publisher": "FactCheck.org",
    "rating": "Out of Context",
-   "url": "https://www.factcheck.org/2016/08/groundhog-friday-5/"
+   "url": "https://www.factcheck.org/2016/09/groundhog-friday-13/"
   },
   {
-   "claim": "“Donald Trump actually stood on a debate stage and said that wages are ‘too high.’”",
+   "claim": "\"We are the only industrialized nation that doesn't guarantee workers paid family leave.\"",
    "claimant": "Kirsten Gillibrand",
-   "date": "2016-08-12",
-   "publisher": "FactCheck.org",
-   "rating": "Out of Context",
-   "url": "https://www.factcheck.org/2016/09/groundhog-friday-13/"
+   "date": "2016-07-26",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2016/jul/26/kirsten-gillibrand/yes-us-only-industrialized-nation-without-paid-fam/"
   }
  ]
 }

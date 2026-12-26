@@ -1,6 +1,6 @@
 {
  "about": "Every sitting member's (and each full profile's) latest annual financial disclosures as the refresh read them (src/schedules.mjs): earned income, positions held outside government, agreements, gifts and paid travel, from the newest two reports read. Written by npm run disclosures:export; matched by scripts/match-conflicts.mjs.",
- "built": "2026-12-25",
+ "built": "2026-12-26",
  "people": {
   "ossoff": {
    "name": "Jon Ossoff",
@@ -46540,6 +46540,51 @@
       }
      ],
      "positions": [],
+     "agreements": [],
+     "gifts": [],
+     "travel": []
+    }
+   ]
+  },
+  "tedford": {
+   "name": "Mark Tedford",
+   "chamber": "H",
+   "reports": [
+    {
+     "year": 2026,
+     "filed": "2026-09-29",
+     "type": "C",
+     "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026/10082984.pdf",
+     "income": [
+      {
+       "source": "Tedford Insurance",
+       "type": "Salary",
+       "amounts": [
+        450000,
+        450000
+       ],
+       "text": "Tedford Insurance Salary $450,000.00 $450,000.00"
+      },
+      {
+       "source": "State of Oklahoma State Legislator",
+       "amounts": [
+        48000,
+        48000
+       ],
+       "text": "State of Oklahoma State Legislator $48,000.00 $48,000.00"
+      }
+     ],
+     "positions": [
+      {
+       "org": "Boardmember Home Church",
+       "text": "Boardmember Home Church"
+      },
+      {
+       "position": "Board member",
+       "org": "Soldier's Wish State Legislator State of Oklahoma Boardmember Triad Bank, NA",
+       "text": "Board member Soldier's Wish State Legislator State of Oklahoma Boardmember Triad Bank, NA"
+      }
+     ],
      "agreements": [],
      "gifts": [],
      "travel": []

@@ -1,8 +1,19 @@
 {
- "about": "Statements of Administration Policy (the White House's formal positions on bills), from the American Presidency Project, with the position read from each statement's words (Rule 1: veto threat or \"opposes\" is oppose, \"supports\" is support, both or neither waits for a reviewer). Counted for Working Families First, Ideology and Effectiveness (scripts/exec-statements.mjs). readFrom: how far back they have all been read.",
- "built": "2026-12-24",
+ "about": "Statements of Administration Policy (the White House's formal positions on bills), from the American Presidency Project, with the position read from each statement's words (Rule 1: veto threat or \"opposes\" is oppose, \"supports\" is support, both or neither waits for a reviewer). Counted for Working Families First, Ideology and Productivity (scripts/exec-statements.mjs). readFrom: how far back they have all been read.",
+ "built": "2026-12-26",
  "readFrom": "2013-01-20",
  "statements": [
+  {
+   "person": "trump",
+   "date": "2026-12-14",
+   "title": "Statement of Administration Policy: S. 3321 - Fair Access for Individuals to Receive Leave Act",
+   "bills": [
+    "119-s-3321"
+   ],
+   "pos": "support",
+   "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-s-3321-fair-access-for-individuals-receive-leave-act",
+   "excerpt": "STATEMENT OF ADMINISTRATION POLICY (House) (Sen. Ernst, R-IA, and one cosponsor) The Administration strongly supports passage of S. 3321, the Fair Access for Individuals to Receive Leave Act (FAIR Leave Act). Under the Family and Medical Leave Act (FMLA) of 1993, married parents who work for the sam"
+  },
   {
    "person": "trump",
    "date": "2026-12-10",

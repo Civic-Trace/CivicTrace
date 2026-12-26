@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "johnson",
  "name": "Ron Johnson",
- "built": "2026-12-24",
+ "built": "2026-12-25",
  "claims": [
   {
    "claim": "Says in his three election campaigns, the early polls were \"wildly incorrect, all three times.\"",
@@ -11,14 +11,6 @@
    "publisher": "PolitiFact",
    "rating": "Mostly True",
    "url": "https://politifact.com/factchecks/2024/jun/05/ron-johnson/ron-johnson-said-people-shouldnt-trust-early-polli/"
-  },
-  {
-   "claim": "\"Every Senate Democrat has voted to support unlimited abortions up to the moment of birth.”",
-   "claimant": "Ron Johnson",
-   "date": "2024-04-15",
-   "publisher": "PolitiFact",
-   "rating": "False",
-   "url": "https://politifact.com/factchecks/2024/may/17/ron-johnson/johnson-falls-short-with-claim-on-democrats-backin/"
   },
   {
    "claim": "Democrats have also used alternate slates of electors \"repeatedly in all kinds of different states.\"",
@@ -355,6 +347,14 @@
    "publisher": "PolitiFact",
    "rating": "False",
    "url": "https://politifact.com/factchecks/2016/nov/04/ron-johnson/debunking-ron-johnson-claim-obamacare-had-no-impac/"
+  },
+  {
+   "claim": "Says Russ Feingold \"got paid $8,000 a lecture at Stanford University.\"",
+   "claimant": "Ron Johnson",
+   "date": "2016-11-02",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2016/nov/02/ron-johnson/ron-johnson-opponent-russ-feingold-got-paid-8000-l/"
   },
   {
    "claim": "Ron Johnson says he got a law passed so fans can watch Green Bay Packers, not Minnesota Vikings",

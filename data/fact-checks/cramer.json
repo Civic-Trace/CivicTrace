@@ -2,10 +2,10 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "cramer",
  "name": "Kevin Cramer",
- "built": "2026-12-24",
+ "built": "2026-12-25",
  "claims": [
   {
-   "claim": "“The standard of voting in North Dakota is the easiest in the country.”",
+   "claim": "\"The standard of voting in North Dakota is the easiest in the country.\"",
    "claimant": "Kevin Cramer",
    "date": "2018-10-23",
    "publisher": "PolitiFact",

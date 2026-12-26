@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "dingell",
  "name": "Debbie Dingell",
- "built": "2026-11-30",
+ "built": "2026-12-25",
  "sites": [
   "https://www.debbiedingellforcongress.com/"
  ],
@@ -43,6 +43,8 @@
    "unread": [
     "the list of debbiedingellforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -84,6 +86,8 @@
    "unread": [
     "the list of debbiedingellforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -114,6 +118,8 @@
    "unread": [
     "the list of debbiedingellforcongress.com's saved pages"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -217,7 +223,8 @@
      "text": "## Group 22"
     }
    ],
-   "posts": []
+   "posts": [],
+   "tries": 1
   },
   {
    "year": 2026,
@@ -247,7 +254,148 @@
    "unread": [
     "the list of debbiedingellforcongress.com's saved pages"
    ],
-   "posts": []
+   "cap": 30,
+   "tries": 1,
+   "posts": [
+    {
+     "date": "2026-10-01",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3mwtcbw2obs2l",
+     "text": "Michiganders are feeling the pressure of rising energy prices.  We need policies that lower costs for working men and women — not ones that hand Big Tech a blank check while asking Michiganders to pick up the tab.\nbridgemi.com/guest-commen..."
+    },
+    {
+     "date": "2026-10-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3mwvklozjkc2a",
+     "text": "Chinese automakers sell vehicles worldwide at artificially low prices, relying on slave labor and subsidies.   Let’s call it what it is: a strategy to destroy America’s auto industry and the 10 million workers holding it up.\nwww.washingtonpost.com/opinions/202..."
+    },
+    {
+     "date": "2026-10-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3mwwafsxm6k2s",
+     "text": "Innovation cannot come at the cost of people’s livelihoods and having their voices heard in the decision-making process.\n\nThat’s why I’m working on a federal framework for data centers that would establish guardrails for their development.\nthesuntimesnews.com/dingell-prop..."
+    },
+    {
+     "date": "2026-10-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3mwxzlslyk22y",
+     "text": "Looking forward to a great game against Minnesota today in the 100th Little Brown Jug game. Let’s keep the trophy in Ann Arbor! Go Blue!"
+    },
+    {
+     "date": "2026-10-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3mx675dac2s2d",
+     "text": "I hear from Michiganders who are afraid about what data centers being developed in their communities will mean for them. \n\nThat is why I am working on federal guardrails that ensure people have a seat at the table in the decision-making process.\nwww.cnn.com/2026/10/05/u..."
+    },
+    {
+     "date": "2026-10-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3mxa6fsypck2g",
+     "text": "President Trump is living in a bubble.\n\nPeople have real concerns about what data centers could do to their communities. We need federal guardrails that make sure people are heard and they are not forced to foot the bill for these projects."
+    },
+    {
+     "date": "2026-10-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3mxcdzrenrs2l",
+     "text": "We need answers and accountability from United Airlines. \n\nNo woman should have to put up with this — I don’t care if it’s on a plane, train, in the workplace, or anywhere else.\nnews.bgov.com/bloomberg-go..."
+    },
+    {
+     "date": "2026-10-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3mxctrsb7522m",
+     "text": "People deserve to have their voices heard in any discussion on proposed data centers.\n\nI am working on a data center Bill of Rights to ensure people have a seat at the table in the decision-making process and are not footing the check for any projects in their communities."
+    },
+    {
+     "date": "2026-10-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3mxeg3udug22o",
+     "text": "If a community chooses to build a data center, it should be the companies the bear the costs — not hardworking families."
+    },
+    {
+     "date": "2026-10-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3mxhlrw5lec2n",
+     "text": "President Trump’s attempts to interfere with the Fed and fire Lisa Cook are nothing more than a political witch hunt. Lisa was cleared of these baseless allegations, and this is yet another attempt by the president to push the limits of his power. Our economy needs steady stewardship, not politics."
+    },
+    {
+     "date": "2026-10-12",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3mxowso4wfk25",
+     "text": "Happy Indigenous Peoples’ Day! \n\nToday we celebrate the rich histories, cultures, and contributions of Indigenous communities across our country."
+    },
+    {
+     "date": "2026-10-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3mxtolv5ln22h",
+     "text": "66 years ago today, President Kennedy delivered a speech to students on the steps of the Michigan Union that would inspire the creation of the Peace Corps. Since then, thousands of homes have been built, children have been taught, and lives have been saved through their work."
+    },
+    {
+     "date": "2026-10-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3mxtx3gcnus2h",
+     "text": "Always enjoy spending time with students at the University Michigan. \n\nWith these young leaders ready to make their mark, I am confident Michigan’s future will be bright."
+    },
+    {
+     "date": "2026-10-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3mxykyssoyk2d",
+     "text": "My thoughts and prayers are with Congressman Krishnamoorthi, the people of Aurora, and Hindu and Indian American communities across the country in the wake of this horrific attempted attack."
+    },
+    {
+     "date": "2026-10-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3mxyvcwa2h22d",
+     "text": "Stopped by Alpha House’s 31st Annual Gimmie Shelter. Everyone deserves a safe, permanent place to call home, and I will continue working to expand families’ access to the support and resources they need."
+    },
+    {
+     "date": "2026-10-17",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3my345tgwkc2k",
+     "text": "It’s homecoming at UM! Cheering on the Wolverines as they play Penn State here in Ann Arbor. Go Blue!"
+    },
+    {
+     "date": "2026-10-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3myd6w3nzjs2d",
+     "text": "Today’s ICE enforcement activity in Canton near a school resulted in a school lockdown and understandably caused fear and concern throughout the community. The local police department was not notified in advance."
+    },
+    {
+     "date": "2026-10-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3myfeuzbxp22h",
+     "text": "My Ann Arbor office received a suspicious letter yesterday, consistent with reports from other congressional offices. Because we knew what to expect, it was not opened in our office, and local law enforcement and the FBI are handling."
+    },
+    {
+     "date": "2026-10-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3myn63mfq3s2z",
+     "text": "It’s game day! Excited to watch the Wolverines take on the reigning national champion, Indiana. Today also marks a historic milestone: Michigan’s 800th game as a Big Ten member. Go Blue!"
+    },
+    {
+     "date": "2026-10-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3myn66kajws2z",
+     "text": "Ran into David Hogg at the UM tailgates. Always great to cheer on the Wolverines with people working to make a difference. Go Blue!"
+    },
+    {
+     "date": "2026-10-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3myugnyavws25",
+     "text": "Reminder! The deadline to submit comments on the proposed framework for my Data Center Bill of Rights is this Friday, October 30. Please email your comments to DingellComments@mail.house.gov."
+    },
+    {
+     "date": "2026-10-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3mz4kaljj722e",
+     "text": "Ann Arbor Fire Station #4 is now open—and it was named in honor of the city’s first woman firefighter, Mindy Kerr! Grateful for the work Mindy and all of Michigan’s firefighters do to keep our communities safe."
+    },
+    {
+     "date": "2026-11-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/debbiedingell.house.gov/post/3mzeg3xjlqc2k",
+     "text": "There’s not enough Diet Coke in the world to make this Monday go by any faster."
+    }
+   ]
   }
  ]
 }

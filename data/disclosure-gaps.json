@@ -1,10 +1,10 @@
 {
  "about": "Sitting members with no financial disclosure read yet, and why (scripts/disclosure-gaps.mjs). Nothing here changes a score.",
- "built": "2026-12-22",
+ "built": "2026-12-26",
  "counts": {
   "scanned": 25,
   "senate": 8,
-  "readable": 10
+  "readable": 1
  },
  "people": [
   {
@@ -94,17 +94,6 @@
    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116167.pdf"
   },
   {
-   "id": "hill",
-   "name": "J. French Hill",
-   "chamber": "H",
-   "state": "AR",
-   "why": "readable",
-   "note": "The report has text; the refresh should read it",
-   "doc": "10076109",
-   "year": 2025,
-   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076109.pdf"
-  },
-  {
    "id": "gosar",
    "name": "Paul A. Gosar",
    "chamber": "H",
@@ -171,17 +160,6 @@
    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116209.pdf"
   },
   {
-   "id": "correa",
-   "name": "J. Luis Correa",
-   "chamber": "H",
-   "state": "CA",
-   "why": "readable",
-   "note": "The report has text; the refresh should read it",
-   "doc": "10077252",
-   "year": 2025,
-   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077252.pdf"
-  },
-  {
    "id": "bilirakis",
    "name": "Gus M. Bilirakis",
    "chamber": "H",
@@ -191,39 +169,6 @@
    "doc": "9116162",
    "year": 2025,
    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116162.pdf"
-  },
-  {
-   "id": "steube",
-   "name": "W. Gregory Steube",
-   "chamber": "H",
-   "state": "FL",
-   "why": "readable",
-   "note": "The report has text; the refresh should read it",
-   "doc": "10075309",
-   "year": 2025,
-   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075309.pdf"
-  },
-  {
-   "id": "mcbath",
-   "name": "Lucy McBath",
-   "chamber": "H",
-   "state": "GA",
-   "why": "readable",
-   "note": "The report has text; the refresh should read it",
-   "doc": "10074842",
-   "year": 2025,
-   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074842.pdf"
-  },
-  {
-   "id": "feenstra",
-   "name": "Randy Feenstra",
-   "chamber": "H",
-   "state": "IA",
-   "why": "readable",
-   "note": "The report has text; the refresh should read it",
-   "doc": "10076528",
-   "year": 2025,
-   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076528.pdf"
   },
   {
    "id": "quigley",
@@ -303,17 +248,6 @@
    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116295.pdf"
   },
   {
-   "id": "pou",
-   "name": "Nellie Pou",
-   "chamber": "H",
-   "state": "NJ",
-   "why": "readable",
-   "note": "The report has text; the refresh should read it",
-   "doc": "10077198",
-   "year": 2025,
-   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077198.pdf"
-  },
-  {
    "id": "titus",
    "name": "Dina Titus",
    "chamber": "H",
@@ -380,28 +314,6 @@
    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116196.pdf"
   },
   {
-   "id": "ellzey",
-   "name": "Jake Ellzey",
-   "chamber": "H",
-   "state": "TX",
-   "why": "readable",
-   "note": "The report has text; the refresh should read it",
-   "doc": "10075218",
-   "year": 2025,
-   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075218.pdf"
-  },
-  {
-   "id": "fletcher",
-   "name": "Lizzie Fletcher",
-   "chamber": "H",
-   "state": "TX",
-   "why": "readable",
-   "note": "The report has text; the refresh should read it",
-   "doc": "10076222",
-   "year": 2025,
-   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076222.pdf"
-  },
-  {
    "id": "mccaul",
    "name": "Michael T. McCaul",
    "chamber": "H",
@@ -424,28 +336,6 @@
    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116275.pdf"
   },
   {
-   "id": "vindman",
-   "name": "Eugene Simon Vindman",
-   "chamber": "H",
-   "state": "VA",
-   "why": "readable",
-   "note": "The report has text; the refresh should read it",
-   "doc": "10074947",
-   "year": 2025,
-   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074947.pdf"
-  },
-  {
-   "id": "griffith",
-   "name": "H. Morgan Griffith",
-   "chamber": "H",
-   "state": "VA",
-   "why": "readable",
-   "note": "The report has text; the refresh should read it",
-   "doc": "10078018",
-   "year": 2025,
-   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078018.pdf"
-  },
-  {
    "id": "gmoore",
    "name": "Gwen Moore",
    "chamber": "H",
@@ -455,6 +345,17 @@
    "doc": "9116164",
    "year": 2025,
    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116164.pdf"
+  },
+  {
+   "id": "tedford",
+   "name": "Mark Tedford",
+   "chamber": "H",
+   "state": "OK",
+   "why": "readable",
+   "note": "The report has text; the refresh should read it",
+   "doc": "10082984",
+   "year": 2026,
+   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026/10082984.pdf"
   }
  ]
 }

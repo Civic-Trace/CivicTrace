@@ -2,15 +2,25 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "mcdonaldrivet",
  "name": "Kristen McDonald Rivet",
- "built": "2026-11-30",
+ "built": "2026-12-25",
  "sites": [
   "https://www.kristenmcdonaldrivet.com/"
  ],
  "years": [
+  2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://www.kristenmcdonaldrivet.com/",
+   "saved": false,
+   "error": "web.archive.org returned HTTP 429",
+   "pages": [],
+   "posts": []
+  },
   {
    "year": 2024,
    "electionDay": "2024-11-05",
@@ -85,6 +95,58 @@
      "text": "## Keeping Mid-Michigan Families Safe\nEvery family deserves to be and feel safe. I am proud to be endorsed by Genesee County Sheriff Chris Swanson and Prosecutor David Leyton, who know I stand with law enforcement to keep communities safe.\nIn the State Senate, I helped increase funding to put more law enforcement officers on our streets and for training and retention of our law enforcement officers. I championed common-sense gun violence prevention, including passing legislation to require safe gun storage around minors, implement universal background checks, and allow courts to temporarily remove guns from people who are judged to be an extreme risk to themselves or others.\nIn Congress, I will continue to stand with law enforcement and fight to make sure our police departments have the resources they need to keep Mid-Michigan communities safe . I will help secure federal grants to put more cops on the beat, increase training opportunities, and secure the right tools to help law enforcement officials do their jobs. I will stand up for common-sense reforms that address gun violence while protecting our second amendment rights, and make sure we make proper investments in housing, education, mental health services, and addiction counseling to address the root causes of crime.\n## If you've saved your information with ActBlue Express before, your donation will go through immediately."
     }
    ],
+   "unread": [
+    "https://kristenmcdonaldrivet.com/priority/supporting-michigan-farmers",
+    "https://kristenmcdonaldrivet.com/priority/protecting-our-environment-great-lakes",
+    "https://kristenmcdonaldrivet.com/priority/common-sense-immigration-reform",
+    "https://kristenmcdonaldrivet.com/priority/ensuring-quality-education-for-every-child",
+    "https://kristenmcdonaldrivet.com/record",
+    "https://kristenmcdonaldrivet.com/michigan-fraternal-order-of-police-endorses-democrat-in-key-congressional-race/embed",
+    "https://kristenmcdonaldrivet.com/priorities/embed",
+    "https://kristenmcdonaldrivet.com/priorities/mcdonaldrivet_kristen_firstonly_signature",
+    "https://kristenmcdonaldrivet.com/priorities/noun-accept-1727505",
+    "https://kristenmcdonaldrivet.com/priorities/noun-completed-4250572",
+    "https://kristenmcdonaldrivet.com/priorities/noun-up-arrow-1096470",
+    "https://kristenmcdonaldrivet.com/priorities/noun-upload-4846457",
+    "https://kristenmcdonaldrivet.com/priorities/pribg",
+    "https://kristenmcdonaldrivet.com/priorities/pribg2",
+    "https://kristenmcdonaldrivet.com/priority/safeguarding-our-freedoms-improving-democracy",
+    "https://kristenmcdonaldrivet.com/priority/common-sense-immigration-reform/embed",
+    "https://kristenmcdonaldrivet.com/priority/creating-good-jobs-in-mid-michigan/embed",
+    "https://kristenmcdonaldrivet.com/priority/creating-good-jobs-in-mid-michigan/i1-2",
+    "https://kristenmcdonaldrivet.com/priority/creating-good-jobs-in-mid-michigan/i14",
+    "https://kristenmcdonaldrivet.com/priority/creating-good-jobs-in-mid-michigan/i2-2",
+    "https://kristenmcdonaldrivet.com/priority/creating-good-jobs-in-mid-michigan/i3-2",
+    "https://kristenmcdonaldrivet.com/priority/creating-good-jobs-in-mid-michigan/ilarge2",
+    "https://kristenmcdonaldrivet.com/priority/ensuring-quality-education-for-every-child/embed",
+    "https://kristenmcdonaldrivet.com/priority/ensuring-quality-education-for-every-child/i4-2",
+    "https://kristenmcdonaldrivet.com/priority/ensuring-quality-education-for-every-child/i5-2",
+    "https://kristenmcdonaldrivet.com/priority/ensuring-quality-education-for-every-child/i6-2",
+    "https://kristenmcdonaldrivet.com/priority/ensuring-quality-education-for-every-child/i7-2",
+    "https://kristenmcdonaldrivet.com/priority/ensuring-quality-education-for-every-child/ilarge6",
+    "https://kristenmcdonaldrivet.com/priority/fighting-for-seniors-protecting-social-security/embed",
+    "https://kristenmcdonaldrivet.com/priority/fighting-for-seniors-protecting-social-security/ilarge4",
+    "https://kristenmcdonaldrivet.com/priority/fighting-for-seniors-protecting-social-security/image-3",
+    "https://kristenmcdonaldrivet.com/priority/keeping-mid-michigan-families-safe/embed",
+    "https://kristenmcdonaldrivet.com/priority/keeping-mid-michigan-families-safe/safe",
+    "https://kristenmcdonaldrivet.com/priority/lowering-costs/embed",
+    "https://kristenmcdonaldrivet.com/priority/lowering-costs/i15",
+    "https://kristenmcdonaldrivet.com/priority/making-healthcare-accessible-affordable/embed",
+    "https://kristenmcdonaldrivet.com/priority/making-healthcare-accessible-affordable/i10-2",
+    "https://kristenmcdonaldrivet.com/priority/making-healthcare-accessible-affordable/i11-2",
+    "https://kristenmcdonaldrivet.com/priority/making-healthcare-accessible-affordable/i12-2",
+    "https://kristenmcdonaldrivet.com/priority/making-healthcare-accessible-affordable/ilarge3",
+    "https://kristenmcdonaldrivet.com/priority/protecting-abortion-rights/embed",
+    "https://kristenmcdonaldrivet.com/priority/protecting-our-environment-great-lakes/embed",
+    "https://kristenmcdonaldrivet.com/priority/protecting-our-environment-great-lakes/ilarge1",
+    "https://kristenmcdonaldrivet.com/priority/safeguarding-our-freedoms-improving-democracy/embed",
+    "https://kristenmcdonaldrivet.com/priority/supporting-michigan-farmers/embed",
+    "https://kristenmcdonaldrivet.com/priority/supporting-michigan-farmers/i3",
+    "https://kristenmcdonaldrivet.com/priority/supporting-michigan-farmers/i8-2",
+    "https://kristenmcdonaldrivet.com/priority/supporting-michigan-farmers/ilarge5b"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -154,6 +216,29 @@
      "text": "October 8, 2024\n## Michigan Fraternal Order of Police endorses Democrat in key congressional race\nWith less than a month until Election Day, state Sen. Kristen McDonald Rivet is showcasing her record on public safety as she secures an endorsement from one of the state’s oldest law enforcement unions.\nThe Michigan Fraternal Order of Police (FOP) announced on Tuesday it would endorse McDonald Rivet in Michigan’s 8th Congressional District — one of the most competitive in the county — pointing to her work to support law enforcement in previous offices.\n“As a dedicated leader with a proven track record of advocacy and community engagement, Kristen embodies the qualities we need in our representatives,” Michigan Fraternal Order of Police President Michael Sauger said in a statement.\nMcDonald Rivet is set to face Paul Junge, a Trump-endorsed former prosecutor and U.S. Citizenship and Immigration Services appointee, on election day, as both candidates seek to fill the seat left open by retiring U.S. Rep. Dan Kildee (D-Flint).\nWith more than 10,000 members, the Michigan Fraternal Order of Police was founded in 1939 as the state lodge of the national Fraternal Order of Police, which announced its endorsement of former President Donald Trump in September.\nAlongside the Michigan Fraternal Order of Police, McDonald Rivet’s campaign also secured endorsements from the Michigan Corrections Organization, the Michigan Professional Fire Fighters Union, Genesee County Sheriff Chris Swanson and Genesee County Prosecutor David Leyton, appearing with Swanson and Leyton in an ad launched Tuesday where they noted her support for increased law enforcement funding in the Legislature.\n“Keeping our communities safe has been and always will be a top priority for me, and I am honored to have the FOP in my corner,” McDonald Rivet said in a statement. “I will always stand by our police officers and fight to get them the resources, tools, and training they need to keep us safe.”"
     }
    ],
+   "unread": [
+    "https://kristenmcdonaldrivet.com/priorities/mcdonaldrivet_kristen_firstonly_signature",
+    "https://kristenmcdonaldrivet.com/priorities/noun-accept-1727505",
+    "https://kristenmcdonaldrivet.com/priorities/noun-completed-4250572",
+    "https://kristenmcdonaldrivet.com/priorities/noun-up-arrow-1096470",
+    "https://kristenmcdonaldrivet.com/priorities/noun-upload-4846457",
+    "https://kristenmcdonaldrivet.com/priorities/pribg",
+    "https://kristenmcdonaldrivet.com/priorities/pribg2",
+    "https://kristenmcdonaldrivet.com/priority/creating-good-jobs-in-mid-michigan",
+    "https://kristenmcdonaldrivet.com/priority/ensuring-quality-education-for-every-child",
+    "https://kristenmcdonaldrivet.com/priority/fighting-for-seniors-protecting-social-security",
+    "https://kristenmcdonaldrivet.com/priority/keeping-mid-michigan-families-safe",
+    "https://kristenmcdonaldrivet.com/priority/lowering-costs",
+    "https://kristenmcdonaldrivet.com/priority/making-healthcare-accessible-affordable",
+    "https://kristenmcdonaldrivet.com/priority/protecting-abortion-rights",
+    "https://kristenmcdonaldrivet.com/priority/protecting-our-environment-great-lakes",
+    "https://kristenmcdonaldrivet.com/priority/safeguarding-our-freedoms-improving-democracy",
+    "https://kristenmcdonaldrivet.com/priority/supporting-michigan-farmers",
+    "https://kristenmcdonaldrivet.com/priority/working-with-both-parties-to-get-stuff-done/i16",
+    "https://kristenmcdonaldrivet.com/priority/working-with-both-parties-to-get-stuff-done/ii7"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   }
  ]

@@ -2,16 +2,25 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "thanedar",
  "name": "Shri Thanedar",
- "built": "2026-11-30",
+ "built": "2026-12-25",
  "sites": [
   "https://www.shriforcongress.com/"
  ],
  "years": [
+  2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.shriforcongress.com/",
+   "saved": false,
+   "pages": [],
+   "posts": []
+  },
   {
    "year": 2022,
    "electionDay": "2022-11-08",
@@ -86,6 +95,11 @@
      "text": "## Priorities-gallery\nNo responses yet\n## PRIORITIES\n## CAMPAIGN MEDIA\n## MEET SHRI"
     }
    ],
+   "unread": [
+    "https://shriforcongress.com/priorities-gallery-4"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -169,6 +183,8 @@
      "text": "## Priorities- Gallery\nNo responses yet\n## PRIORITIES\n## CAMPAIGN MEDIA\n## MEET SHRI"
     }
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -192,7 +208,322 @@
    "unread": [
     "the list of shriforcongress.com's saved pages"
    ],
-   "posts": []
+   "cap": 30,
+   "tries": 1,
+   "posts": [
+    {
+     "date": "2026-07-06",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mpyznzdiak2v",
+     "text": "If you lost power over the weekend, or are still being impacted by power outages, you might be eligible for a credit from DTE. \n \nThis credit isn't near enough for many in my district, I'll keep fighting for lower rates and better reliability.\n\nwww.wxyz.com/news/what-to..."
+    },
+    {
+     "date": "2026-07-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mq2unfhjzs2v",
+     "text": "TODAY: Excited to speak with you all!"
+    },
+    {
+     "date": "2026-07-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mq3fwqiabc2k",
+     "text": "Excited to welcome my CHS colleagues Rep. Bennie G. Thompson and Rep. Lou Correa to Detroit for a field visit!"
+    },
+    {
+     "date": "2026-07-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mq3mawosis2w",
+     "text": "Just visited the Ambassador Bridge, the only commercial crossing from our region to Canada, with @benniethompson.bsky.social and Rep. Lou Correa\n \nThe Gordie Howe Bridge will create more jobs and increase US-Canada trade. But due to Trump's corruption, it's still closed. He must open it ASAP."
+    },
+    {
+     "date": "2026-07-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mq5pbh5dvs2w",
+     "text": "MI-13, I’m working to get answers from DTE and fighting to hold them accountable."
+    },
+    {
+     "date": "2026-07-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mq5wrf4i2c2x",
+     "text": "It was great seeing so many of my constituents in our town hall yesterday! Thank you to my colleagues Reps. @benniethompson.bsky.social and Lou Correa for joining. \n \nI will always fight against Trump's intimidation and for our voting rights!"
+    },
+    {
+     "date": "2026-07-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mq6cbz46rk22",
+     "text": "Trump, open the Gordie Howe Bridge now."
+    },
+    {
+     "date": "2026-07-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mqajkelgrc2a",
+     "text": "Instead of bringing jobs to Michigan, Trump prioritizes his MAGA donors."
+    },
+    {
+     "date": "2026-07-10",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mqce7h546k2p",
+     "text": "This makes it more clear that ICE is a bunch of thugs. ICE needs to be abolished & all involved should be prosecuted!\n\nwww.nytimes.com/2026/07/09/u..."
+    },
+    {
+     "date": "2026-07-10",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mqci4ubzvs27",
+     "text": "Trump makes his priorities clear. He would rather take away your right to vote than help you afford a home."
+    },
+    {
+     "date": "2026-07-13",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mqjqqofmsc2n",
+     "text": "Trump, don't make my district's bridge another failed deal. Open the bridge now."
+    },
+    {
+     "date": "2026-07-13",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mqk2uw3qsk26",
+     "text": "Apply to join our team this fall! Applications are due July 17, 2026. For more information visit our website."
+    },
+    {
+     "date": "2026-07-13",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mqk44n7po22u",
+     "text": "This marks the second ICE-involved fatality in a week. Trump's thugs are out of control. \n \nWe need to abolish and and prosecute these goons.\n\nwww.cnn.com/2026/07/13/u..."
+    },
+    {
+     "date": "2026-07-14",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mqmaqy6br227",
+     "text": "I will continue holding this administration accountable, and keeping fighting for the people of MI-13."
+    },
+    {
+     "date": "2026-07-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mqowxv3yec2z",
+     "text": "MI-13, there's a heat wave coming. Find a cooling center near you.\n\nwww.waynecountymi.gov/Government/D...\n\ndetroitmi.gov/news/city-de..."
+    },
+    {
+     "date": "2026-07-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mqpl7oiwjc2o",
+     "text": "Sending my condolences my friend Rep. Dingell. We are so sorry for your loss, and will keep you and your family in our thoughts."
+    },
+    {
+     "date": "2026-07-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mqpujsgzwk2o",
+     "text": "Oh look, another thing Trump is putting his face on. \n\nwww.nytimes.com/2026/07/15/u..."
+    },
+    {
+     "date": "2026-07-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mqrnrhznkc2y",
+     "text": "We cannot gamble with the Great Lakes. I will keep fighting to stop Line 5."
+    },
+    {
+     "date": "2026-07-16",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mqs5fqnvfc2o",
+     "text": "Detroit has some of the worst air quality in the world right now, stay safe!"
+    },
+    {
+     "date": "2026-07-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mr3lwqgqos2f",
+     "text": "Line 5 is a disaster for our Great Lakes."
+    },
+    {
+     "date": "2026-07-20",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mr3ozzpa7s2d",
+     "text": "You can’t have strong commodity markets without strong consumer protections that builds consumer confidence. Proud to introduce the bipartisan Customer Property Protection Act with Rep. Kat Cammack to ensure Americans are protected in the event their commodity broker goes bankrupt."
+    },
+    {
+     "date": "2026-07-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mr6l3yxqlk2k",
+     "text": "I'm proud to bring money back to EVERY municipality for the first time since the 1960's."
+    },
+    {
+     "date": "2026-07-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mr6u765lj22k",
+     "text": "This continuing resolution allows BILLIONS for border patrol with NO REFORMS. I’m voting HELL NO."
+    },
+    {
+     "date": "2026-07-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mrb7l5kcdk2k",
+     "text": "Your money should be used to make life more affordable, and I will fight for a budget that does so."
+    },
+    {
+     "date": "2026-07-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mrdr776mrc2j",
+     "text": "Happy National Intern Day! We are so thankful for Kathryn, Sarika, Quin, Jack, Anjana, Sydney, and David for all of their hard work."
+    },
+    {
+     "date": "2026-07-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mrg3zdc3ls2g",
+     "text": "The Gordie Howe Bridge means more Michigan jobs, increased US-Canada commerce, faster travel times, and lower toll costs for US and Canadians. Looking forward to its opening!"
+    },
+    {
+     "date": "2026-07-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mrnimfrprc2q",
+     "text": "At long last, the Gordie Howe International Bridge is finally open! This groundbreaking development will spur economic growth, create good-paying jobs, and strengthen the valuable relationship between the United States and Canada."
+    },
+    {
+     "date": "2026-07-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mrnsflgipk2v",
+     "text": "Excited to finally get this bridge open!"
+    },
+    {
+     "date": "2026-07-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mrppii2myk2v",
+     "text": "ICE's hiring process is a complete joke."
+    },
+    {
+     "date": "2026-07-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mrqnjvlfi22m",
+     "text": "Proud that despite Trump's delays and games, the Gordie Howe Bridge has finally opened!"
+    },
+    {
+     "date": "2026-07-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mrsjbs4nkc2s",
+     "text": "While President Trump and House Republicans are choosing billionaire donors over your pocketbooks, I will always fight to bring down your costs!"
+    },
+    {
+     "date": "2026-07-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mrv5iygbhk2v",
+     "text": "ICE is corrupt and inhumane. It must be abolished now."
+    },
+    {
+     "date": "2026-07-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mrxowpsqbs2r",
+     "text": "ICE’s treatment of Americans is unacceptable. I promise to hold them accountable for its murders and disgusting actions against our community."
+    },
+    {
+     "date": "2026-08-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mst7beck6k2w",
+     "text": "I wrote to Blue Cross Blue Shield of Michigan urging them to reverse this policy restricting lifesaving mental health care.\n \nEveryone deserves access to the care they need."
+    },
+    {
+     "date": "2026-08-19",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mtgzoihb7s2a",
+     "text": "No one should have to pay outrageous prices for basic necessities. My Stop ICE Price Gouging Act would stop private detention companies from overcharging for essentials."
+    },
+    {
+     "date": "2026-08-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mu6ahq5xkc2o",
+     "text": "61 years ago, Dr. Martin Luther King Jr. and over 200,000 people marched on Washington to demand civil and economic rights for all. While progress has been made, our fundamental freedoms are still in danger, and we cannot stop fighting until their goals are finally achieved."
+    },
+    {
+     "date": "2026-08-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mufwtokn3c22",
+     "text": "For 62 years, SNAP has helped hungry families put food on the table. But thanks to the GOP's so-called \"Big Beautiful Bill” – roughly 5 million Americans have been kicked off SNAP, all to give tax handouts to billionaires and big corporations."
+    },
+    {
+     "date": "2026-09-04",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mupng7lt5s2i",
+     "text": "Proud to have secured over $1 million for University of Detroit Mercy! This is an important investment for our students and in Michigan’s future."
+    },
+    {
+     "date": "2026-09-04",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3muptq6qa3k2p",
+     "text": "Heartbroken to see severe storms hit our community yesterday afternoon. If you need emergency shelter, call 866-313-2520. If you are a DTE customer that has a power outage, call 877-447-4747\n\nwww.clickondetroit.com/news/local/2..."
+    },
+    {
+     "date": "2026-09-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3muztlnt3q22o",
+     "text": "Are you a Detroit resident who needs free home repairs? Check out these great programs from the City of Detroit here: \n \nApplications are open from 8 a.m. Sept. 9 to 5 p.m. Sept. 22.\n\nwww.freep.com/story/news/l..."
+    },
+    {
+     "date": "2026-09-09",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mv47ebl55k2z",
+     "text": "While you pay higher prices for everything from gas to groceries because of the Iran war, President Trump gained millions in his energy stocks since he started this war. We need an executive and congressional stock trading ban now.\n\nwww.cnbc.com/2026/09/09/t..."
+    },
+    {
+     "date": "2026-09-10",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mv6wxk5cos2o",
+     "text": "Trump's racism continues. This kind of hate against Sikhs is completely unacceptable, but has become the norm for Trump."
+    },
+    {
+     "date": "2026-09-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mvb6otdr4c27",
+     "text": "Today marks a quarter of a century since the horrific attacks of 9/11, a day that forever changed our nation’s history.\n\nLet us remember the victims of the attack, their families, and the indelible impacts on survivors."
+    },
+    {
+     "date": "2026-09-11",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mvbi7nfw5k2d",
+     "text": "Hours after getting an almost $75 million rate hike, DTE wants to hike your rates again as we enter the fall months. It's unacceptable, and I will continue to fight to take on DTE and other bad actors in Congress. \n\nwww.detroitnews.com/story/busine..."
+    },
+    {
+     "date": "2026-09-12",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mvc6gmwdxc27",
+     "text": "Wishing a meaningful Rosh Hashanah to the Jewish community in #MI13. Shana Tova!"
+    },
+    {
+     "date": "2026-09-21",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mvzuv7peq222",
+     "text": "Wishing a meaningful Yom Kippur and an easy fast to those observing in #MI13 and across the country. G’mar Chatimah Tovah!"
+    },
+    {
+     "date": "2026-10-07",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mxcrnlizjs2e",
+     "text": "Never Again."
+    },
+    {
+     "date": "2026-10-08",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mxeu6apxsk2r",
+     "text": "I’m proud to have earned an A from Defend The Vote Action Fund for my record of fighting corruption, protecting voting rights, and standing up for #MI13 \n\nCorruption has high costs: I’ll keep working to hold powerful interests accountable and ensure our democracy works for all."
+    },
+    {
+     "date": "2026-10-10",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mxi74g2w7k2f",
+     "text": "My statement on President Trump’s latest attack on our immigrant communities."
+    },
+    {
+     "date": "2026-10-13",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mxrek3daoc2y",
+     "text": "For years, MAGA has attacked Rep. Omar, with yesterday's politically motivated raid on her home the latest example. I stand with Rep. Omar against these political attacks."
+    },
+    {
+     "date": "2026-10-15",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3mxwndvpsss2d",
+     "text": "Heartbroken to hear that Congressman Krishnamoorthi and his family were targeted by an attempted mass shooting while worshipping. Congress must fight the horrifying rise in anti-Hindu attacks: everyone should be able to practice their faith without fear."
+    },
+    {
+     "date": "2026-10-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/thanedar.house.gov/post/3myx5k42ep22d",
+     "text": "Dolores Huerta was a tireless champion for workers here in America and all around the world.\n \nI'm saddened to hear about her passing, but her incredible legacy will live forever.\nwww.nbcnews.com/news/obituar..."
+    }
+   ]
   }
  ]
 }

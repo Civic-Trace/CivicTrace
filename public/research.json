@@ -67615,7 +67615,7 @@
         }
       },
       "pac": {
-        "window": "Jan 2025 – Nov 2026",
+        "window": "Jan 2025 – Dec 2026",
         "filings": [
           {
             "report": "JUL Q 2025",
@@ -67626,7 +67626,8 @@
             "retrieved": 5000,
             "n": 1,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2005714/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2005714/sa/11C",
+            "cmte": "C00902668"
           },
           {
             "report": "OCT Q 2025",
@@ -67637,7 +67638,8 @@
             "retrieved": 5000,
             "n": 1,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2005716/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2005716/sa/11C",
+            "cmte": "C00902668"
           },
           {
             "report": "YEAR-END 2025",
@@ -67648,7 +67650,8 @@
             "retrieved": 21825,
             "n": 5,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2005717/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2005717/sa/11C",
+            "cmte": "C00902668"
           },
           {
             "report": "APR Q 2026",
@@ -67659,7 +67662,8 @@
             "retrieved": 7000,
             "n": 4,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2005719/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2005719/sa/11C",
+            "cmte": "C00902668"
           },
           {
             "report": "JUL Q 2026",
@@ -67670,7 +67674,8 @@
             "retrieved": 30815.27,
             "n": 11,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2026985/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2026985/sa/11C",
+            "cmte": "C00902668"
           },
           {
             "report": "PRE-PRIMARY 2026",
@@ -67681,7 +67686,8 @@
             "retrieved": 4000,
             "n": 2,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2027035/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2027035/sa/11C",
+            "cmte": "C00902668"
           },
           {
             "report": "OCT Q 2026",
@@ -67692,7 +67698,8 @@
             "retrieved": 0,
             "n": 0,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2062202/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2062202/sa/11C",
+            "cmte": "C00902668"
           },
           {
             "report": "PRE-GENERAL 2026",
@@ -67703,7 +67710,8 @@
             "retrieved": 0,
             "n": 0,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2062215/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2062215/sa/11C",
+            "cmte": "C00902668"
           },
           {
             "report": "POST-GENERAL 2026",
@@ -67714,7 +67722,44 @@
             "retrieved": 0,
             "n": 0,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2062217/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00902668/2062217/sa/11C",
+            "cmte": "C00902668"
+          },
+          {
+            "report": "OCT Q 2026",
+            "start": "2026-09-17",
+            "end": "2026-09-30",
+            "filing": "2027204",
+            "subtotal": 0,
+            "retrieved": 0,
+            "n": 0,
+            "over": false,
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00961805/2027204/sa/11C",
+            "cmte": "C00961805"
+          },
+          {
+            "report": "PRE-GENERAL 2026",
+            "start": "2026-10-01",
+            "end": "2026-10-14",
+            "filing": "2039649",
+            "subtotal": 0,
+            "retrieved": 0,
+            "n": 0,
+            "over": false,
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00961805/2039649/sa/11C",
+            "cmte": "C00961805"
+          },
+          {
+            "report": "TERMINATION 2026",
+            "start": "2026-10-15",
+            "end": "2026-12-03",
+            "filing": "2058158",
+            "subtotal": 0,
+            "retrieved": 0,
+            "n": 0,
+            "over": false,
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00961805/2058158/sa/11C",
+            "cmte": "C00961805"
           }
         ],
         "rows": [
@@ -67886,7 +67931,7 @@
           ]
         ],
         "nPacs": 23,
-        "gap": "Every report from Jan 2025 to Nov 2026, from the FEC's processed PAC contributions (Schedule A, line 11C), read 2026-12-26 (npm run pacs:lines). Not processed by the FEC yet, so not itemized here: the OCT Q 2026 report ($291,081 from PACs), the PRE-GENERAL 2026 report ($39,937 from PACs), the POST-GENERAL 2026 report ($150,587 from PACs)."
+        "gap": "Every report from Jan 2025 to Nov 2026, from the FEC's processed PAC contributions (Schedule A, line 11C), read 2026-12-26 (npm run pacs:lines). Not processed by the FEC yet, so not itemized here: the OCT Q 2026 report ($291,081 from PACs), the PRE-GENERAL 2026 report ($39,937 from PACs), the POST-GENERAL 2026 report ($150,587 from PACs). Every report from Jan 2025 to Nov 2026, from the FEC's processed PAC contributions (Schedule A, line 11C), read 2026-12-26 (npm run pacs:lines). Read from 2 authorized committees: C00902668, C00961805."
       },
       "out": {
         "start": "2025-01-01",

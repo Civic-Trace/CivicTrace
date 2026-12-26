@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "ossoff",
  "name": "Jon Ossoff",
- "built": "2026-12-24",
+ "built": "2026-12-25",
  "claims": [
   {
    "claim": "Says David Perdue “hasn't held a single public town hall meeting in six years” and “sells four meetings a year and a retreat on a private island for a $7,500 corporate PAC check.”",
@@ -45,7 +45,7 @@
    "url": "https://politifact.com/factchecks/2017/jun/07/jon-ossoff/jon-ossoffs-mostly-true-claim-karen-handel-led-eff/"
   },
   {
-   "claim": "In the federal government, “there’s $16 billion in duplicate programs” that can be cut.",
+   "claim": "In the federal government, \"there’s $16 billion in duplicate programs\" that can be cut.",
    "claimant": "Jon Ossoff",
    "date": "2017-04-27",
    "publisher": "PolitiFact",

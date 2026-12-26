@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "warren",
  "name": "Elizabeth Warren",
- "built": "2026-12-24",
+ "built": "2026-12-25",
  "claims": [
   {
    "claim": "“If every one of the 340 million people in America paid a new $35 copay to visit the doctor, that still wouldn’t be enough to cover how much Meta would get from just one tax break in Donald Trump's ‘Big Beautiful Bill.’\"",
@@ -157,14 +157,6 @@
    "url": "https://politifact.com/factchecks/2019/oct/16/elizabeth-warren/warren-wades-debate-health-care-costs-and-bankrupt/"
   },
   {
-   "claim": "\"If Trump tries to lie in a TV ad, most networks will refuse to air it. But Facebook just cashes Trump’s checks.\"",
-   "claimant": "Elizabeth Warren",
-   "date": "2019-10-10",
-   "publisher": "PolitiFact",
-   "rating": "Mostly False",
-   "url": "https://politifact.com/factchecks/2019/oct/15/elizabeth-warren/phony-facebook-ad-warren-said-most-tv-networks-wil/"
-  },
-  {
    "claim": "\"I was in the United States Senate when 54 senators said let’s do background checks, let’s get rid of assault weapons, and with 54 senators, it failed because of the filibuster.\"",
    "claimant": "Elizabeth Warren",
    "date": "2019-09-13",
@@ -269,14 +261,6 @@
    "url": "https://politifact.com/article/2019/jul/11/does-us-womens-soccer-team-bring-more-revenue-get/"
   },
   {
-   "claim": "Speaking of the financial crisis that gained traction in 2007, \"I talked about it to anyone who would listen, a crisis is coming.\"",
-   "claimant": "Elizabeth Warren",
-   "date": "2019-04-30",
-   "publisher": "PolitiFact",
-   "rating": "True",
-   "url": "https://politifact.com/factchecks/2019/apr/30/elizabeth-warren/elizabeth-warren-says-she-warned-about-financial-c/"
-  },
-  {
    "claim": "Mergers and integration in agribusiness \"squeeze\" family farms, and \"the result is that farmers are getting a record-low amount of every dollar Americans spend on food.\"",
    "claimant": "Elizabeth Warren",
    "date": "2019-04-04",
@@ -325,7 +309,7 @@
    "url": "https://politifact.com/article/2018/oct/15/elizabeth-warrens-dna-test-what-it-can-and-cant-te/"
   },
   {
-   "claim": "The facts behind Elizabeth Warren, her claimed Native American ties and Trump’s ‘Pocahontas’ insult",
+   "claim": "The facts behind Elizabeth Warren, her claimed Native American ties and Trump's 'Pocahontas' insult",
    "claimant": "Elizabeth Warren",
    "date": "2017-12-01",
    "publisher": "PolitiFact",
