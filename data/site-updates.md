@@ -4,7 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
-- **Dec. 27: 9 more of the president's orders coded.** One order funding psychedelic mental-health programs now counts on mental health funding, one order barring DEI in federal contracts counts on ending DEI hiring, and seven orders touching no question are saved as none. <!-- not news -->
+- **Dec. 27: 14 more of the president's orders coded.** One order funding psychedelic mental-health programs now counts on mental health funding, one order barring DEI in federal contracts counts on ending DEI hiring, and twelve orders touching no question are saved as none. <!-- not news -->
 - **Dec. 26: 12 more of the president's orders coded.** One order making firing career federal workers easier now counts on that question, and eleven orders touching no question are saved as none. <!-- not news -->
 - **Dec. 25: 12 more of the president's orders coded.** Three new tariff orders on Canada and two Section 301 tariff memos (Brazil and 60 economies) now count on the tariffs question, and seven orders touching no question are saved as none. <!-- not news -->
 - **Dec. 27: Five failing jobs hardened against a flaky connection.** A dropped download no longer crashes the PAC and tracker job, the president's FEC read waits out a short outage, and the Pulse, Open States and saved-answers jobs stop early or give up on a stuck request instead of running to their time limit. <!-- not news -->
