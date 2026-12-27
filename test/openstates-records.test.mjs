@@ -159,3 +159,14 @@ test('a former legislator is found in Open States\' list of retired legislators,
   r=await readPerson(f.os,P('Jamie Raskin',{stateLeg:'MD',stateLegYears:[2007,2016]}));
   assert.ok(r.queue&&!r.record);assert.match(r.queue.reason,/namesake/);
 });
+
+test('when Open States gives no answer to 3 requests in a row, the run stops instead of waiting out the rest',async()=>{
+  let n=0;
+  const env={OPENSTATES_API_KEY:'k',fetch:async()=>{n++;throw new DOMException('The operation was aborted due to timeout','TimeoutError');}};
+  const os=client(env,{pause:0,sleep:async()=>{}});
+  await assert.rejects(os.get('/people?a=1'),/timeout|aborted/i);await assert.rejects(os.get('/people?a=2'),/timeout|aborted/i);
+  await assert.rejects(os.get('/people?a=3'),e=>e.unreachable===true);
+  assert.equal(n,12,'4 tries each for the first three requests');
+  const ok=client({OPENSTATES_API_KEY:'k',fetch:async()=>json({results:[]})},{pause:0,sleep:async()=>{}});
+  assert.deepEqual(await ok.get('/people'),{results:[]});
+});

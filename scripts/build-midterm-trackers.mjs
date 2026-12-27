@@ -46,6 +46,7 @@ import {readIeRecords,latestVersions,seatOf,isoDate,download,partyOf} from './bu
 import {xlsxSheets,unzip} from './xlsx.mjs';
 import {TRACKERS,isOwnSuperPac} from '../public/trackers.js';
 import {FUNDED_CUTOFF} from '../public/midterm-trackers.js';
+import {transient} from '../src/sources.mjs';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const BASE=process.env.FEC_BULK_BASE||'https://www.fec.gov/files/bulk-downloads';
@@ -243,6 +244,8 @@ export function zipFirstEntry(source){
     if(head.readUInt32LE(0)!==0x04034b50)return cb(new Error('not a zip file'));
     const start=30+head.readUInt16LE(26)+head.readUInt16LE(28);if(head.length<start)return cb();
     started=true;cb(null,head.subarray(start));}});
+  // pipe() doesn't pass errors on: a connection cut mid-download used to end the whole job with an uncaught 'error' event.
+  source.on('error',e=>strip.destroy(e));
   strip.on('error',e=>inflate.destroy(e));
   inflate.on('end',()=>source.destroy());
   source.pipe(strip).pipe(inflate);
@@ -261,11 +264,22 @@ async function buildFunded(year,records,results,{dir,refresh,log}){
   const receipts=new Map();for(const l of zipText(await download(path.join(dir,`webk${yy}.zip`),`${BASE}/${year}/webk${yy}.zip`,refresh)).split('\n')){const v=l.split('|');if(v[0])receipts.set(v[0],Number(v[5])||0);}
   const spend=superPacSpending(records,{types,...results}),matchers=fundedMatchers(),gifts=[];
   for(const f of ['oth','indiv']){
-    let n=0;log(`  ${year}: reading ${f}${yy}.zip from the FEC (gifts to the ${spend.size} super PACs that spent; ${f==='indiv'?'several GB, ':''}not saved)…`);
-    for await(const line of remoteZipLines(`${BASE}/${year}/${f}${yy}.zip`)){
-      if(++n%10_000_000===0)log(`    ${(n/1e6).toFixed(0)}M lines…`);
-      const cm=line.slice(0,line.indexOf('|'));if(!spend.has(cm))continue;
-      const g=giftOf(line);if(!g)continue;const m=giftTracker(g,matchers);if(m)gifts.push({cmte:g.cmte,amount:g.amount,...m});
+    // A dropped connection reads the file again from its start (up to 3 tries, a minute apart); this file's gifts are cleared each time.
+    for(let attempt=1;;attempt++){
+      const mark=gifts.length;let n=0;log(`  ${year}: reading ${f}${yy}.zip from the FEC (gifts to the ${spend.size} super PACs that spent; ${f==='indiv'?'several GB, ':''}not saved)…`);
+      try{
+        for await(const line of remoteZipLines(`${BASE}/${year}/${f}${yy}.zip`)){
+          if(++n%10_000_000===0)log(`    ${(n/1e6).toFixed(0)}M lines…`);
+          const cm=line.slice(0,line.indexOf('|'));if(!spend.has(cm))continue;
+          const g=giftOf(line);if(!g)continue;const m=giftTracker(g,matchers);if(m)gifts.push({cmte:g.cmte,amount:g.amount,...m});
+        }
+        break;
+      }catch(e){
+        gifts.length=mark;
+        if(attempt>=3||!transient(e))throw e;
+        log(`  ${year}: ${f}${yy}.zip was cut off after ${n.toLocaleString('en-US')} lines (${e.message}); starting it again in a minute.`);
+        await new Promise(r=>setTimeout(r,60_000));
+      }
     }
   }
   return fundedTrackers(spend,{gifts,receipts,keys:matchers.map(m=>m.t.key),people:results.people,names:results.names,parties:results.parties});

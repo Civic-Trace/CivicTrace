@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import {compactRow,mergeEntries,otherPerson,pickOfficial,pulseGet,why,oneLine} from '../scripts/pulse-congress.mjs';
+import {compactRow,mergeEntries,otherPerson,pickOfficial,pulseGet,why,oneLine,readOrder,noAnswer,GIVE_UP_AFTER} from '../scripts/pulse-congress.mjs';
 import {statementsOf,topIssues,hashWords,linkKey} from '../scripts/top-issues.mjs';
 import {wordsKey,rowsOf,nextOf,totalOf,officialOf,sameName} from '../scripts/pulse.mjs';
 
@@ -78,4 +78,15 @@ test('a dropped connection or an error page is one readable line, not a crash or
     const bad=await pulseGet('/x','k',{fetchFn:async()=>new Response('{\n  "error": "boom"\n}',{status:500}),wait:async()=>{}});
     assert.equal(bad.status,500);assert.equal(bad.error,'{ "error": "boom" }');
   }finally{console.log=quiet;}
+});
+
+test('a run that was stopped goes on with the people read longest ago, never-read first, not from "a" again',()=>{
+  const checked={adams:'2026-12-26',abbott:'2026-12-24',zeldin:'2026-12-24',newbie:undefined,bean:'2026-12-25'};
+  const order=readOrder(Object.keys(checked).map(id=>({id})),id=>checked[id]).map(p=>p.id);
+  assert.deepEqual(order,['newbie','abbott','zeldin','bean','adams']);
+});
+test('a person Pulse never answered for is told apart from a refusal, and the run gives up after a few in a row',()=>{
+  assert.ok(noAnswer('bean: statements 0 no answer after 4 tries: fetch failed (read ETIMEDOUT)'));
+  assert.ok(!noAnswer('bean: statements 500 server error'));assert.ok(!noAnswer('bean: name search 429 rate limited'));
+  assert.ok(GIVE_UP_AFTER>=3&&GIVE_UP_AFTER<=10);
 });
