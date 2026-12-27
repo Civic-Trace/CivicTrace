@@ -82,19 +82,22 @@ export function toBill(b,id,state){
 // A paced client: Open States' free plan allows a few requests a minute and a few hundred a day, so each request waits,
 // and a refusal for the day's allowance stops the run (what was read is kept; the rest goes next run).
 export function client(env,{pause=6500,budget=450,sleep=ms=>new Promise(r=>setTimeout(r,ms))}={}){
-  let used=0,last=0;
+  let used=0,last=0,down=0;
   const c={env,get used(){return used;},left:()=>budget-used,
     async get(pathAndQuery){
       if(used>=budget)throw Object.assign(new SourceError('request budget for this run used'),{budget:true});
       const wait=last+pause-Date.now();if(wait>0)await sleep(wait);
       for(let tries=0;;tries++){
         last=Date.now();used++;
-        try{return await requestSource(API+pathAndQuery,env,{timeout:60000});}
+        try{const d=await requestSource(API+pathAndQuery,env,{timeout:60000});down=0;return d;}
         catch(e){
           if(e.statusCode===429&&tries<2&&e.retryAfter&&e.retryAfter<=90_000){await sleep(e.retryAfter+500);continue;}
           if(e.statusCode===429)throw Object.assign(e,{limited:true});
           // A timeout or a 5xx (Open States answers 502 under load) is tried again, 5, 10, then 20 seconds later.
           if(tries<3&&(transient(e)||e.statusCode>=500)){await sleep(5000*2**tries);continue;}
+          // 3 requests in a row that got no answer even after their tries: Open States can't be reached from here. The run stops
+          // instead of waiting out every remaining request (the Dec. 25-26, 2026 runs sat until their 3-hour limit).
+          if(transient(e)&&++down>=3)throw Object.assign(new SourceError('Open States is not answering'),{unreachable:true});
           throw e;}
       }}};
   return c;
@@ -110,7 +113,7 @@ async function sessionsOf(os,state){
       for(const j of list(d?.results)){const m=String(j.id||'').match(/state:(\w\w)\//)||String(j.url||'').match(/state:(\w\w)\//);if(!m)continue;
         all[m[1].toUpperCase()]=list(j.legislative_sessions).map(x=>({identifier:String(x.identifier),start:Number(String(x.start_date||'').slice(0,4))||null,end:Number(String(x.end_date||'').slice(0,4))||null}))
           .sort((x,y)=>(y.start||0)-(x.start||0));}}
-    catch(e){if(e.budget||e.limited)throw e;}
+    catch(e){if(e.budget||e.limited||e.unreachable)throw e;}
     sessionsCache.set(os,all);
   }
   return all[state.toUpperCase()]||[];
@@ -159,7 +162,7 @@ export async function findCandidates(os,p){
     if(found.size)break;
   }
   if(!found.size){
-    try{for(const c of await retiredCandidates(os,p))found.set(c.id,c);}catch(e){if(e.budget||e.limited)throw e;}
+    try{for(const c of await retiredCandidates(os,p))found.set(c.id,c);}catch(e){if(e.budget||e.limited||e.unreachable)throw e;}
   }
   if(!found.size){
     const y=p.stateLegYears,all=await sessionsOf(os,state);
@@ -250,7 +253,7 @@ async function main(){
   if(dry){for(const p of todo)console.log(`  ${p.id.padEnd(16)} ${p.stateLeg} ${p.stateLegYears?.join('–')||'years unknown'}${builtOf(p.id)?` (record built ${builtOf(p.id)})`:''}`);return;}
   const os=client(process.env,{budget:Number(arg('--budget',450)),pause:Number(arg('--pause-ms',6500))});
   const queue=read(QUEUE)||{about:'Everyone scripts/openstates-records.mjs would not pick silently: no Open States match, several, or one whose bills fall outside the years served. Nothing is written for them (they show "Waiting"). Set "openstates" (the ocd-person ID) on the person in data/config.json to settle one; its entry is then removed here.',updated:null,people:{}};
-  const today=new Date().toISOString().slice(0,10);let wrote=0,queued=0,stopped=null;const failed=[];
+  const today=new Date().toISOString().slice(0,10);let wrote=0,queued=0,stopped=null,unreachable=false;const failed=[];
   for(const p of todo){
     try{
       const r=await readPerson(os,p,{today});
@@ -263,12 +266,13 @@ async function main(){
         console.log(`  ${p.id.padEnd(16)} ${r.record.bills.length} bills${r.record.partial?' (first '+PAGE_CAP*10+' only)':''}${r.dropped?`, ${r.dropped} left out (no sponsorship naming them)`:''}`);
       }else{queue.people[p.id]={name:p.name,state:p.stateLeg,years:p.stateLegYears||null,at:today,...r.queue};queued++;console.log(`  ${p.id.padEnd(16)} queued: ${r.queue.reason}`);}
     }catch(e){
+      if(e.unreachable){stopped='Open States is not answering from this computer';unreachable=true;break;}
       if(e.budget||e.limited){stopped=e.limited?'Open States refused: its allowance is used up':'this run\'s request budget is used up';break;}
       failed.push(p.id);console.log(`  ${p.id.padEnd(16)} not read: ${e.message}`);
     }
   }
   queue.updated=today;fs.writeFileSync(path.join(ROOT,QUEUE),JSON.stringify(queue,null,1)+'\n');
   console.log(`Open States: ${wrote} records written, ${queued} queued for a decision, ${failed.length} not read (will be tried again)${stopped?`; stopped early: ${stopped}`:''}. ${os.used} requests used.`);
-  if(failed.length&&!wrote&&!queued)process.exit(1);
+  if(unreachable||(failed.length&&!wrote&&!queued))process.exit(1);
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)await main();

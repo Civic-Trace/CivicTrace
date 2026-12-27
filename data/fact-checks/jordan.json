@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "jordan",
  "name": "Jim Jordan",
- "built": "2026-12-25",
+ "built": "2026-12-26",
  "claims": [
   {
    "claim": "Dr. Anthony Fauci pressured virologists to change their minds on the origin of COVID-19 in exchange for a $9 million grant.",
@@ -37,11 +37,11 @@
    "url": "https://www.factcheck.org/2022/01/jim-jordans-beef-with-jan-6-committee/"
   },
   {
-   "claim": "\"Democrats objected to more states in 2017 than we did last week, but somehow we’re wrong.\"",
+   "claim": "80 million Americans, half the electorate, have doubts about the election.",
    "claimant": "Jim Jordan",
    "date": "2021-01-14",
    "publisher": "PolitiFact",
-   "rating": "Misleading on two counts",
+   "rating": "Close, unclear meaning",
    "url": "https://politifact.com/article/2021/jan/13/fact-checking-house-impeachment-debate-about-trump/"
   },
   {
