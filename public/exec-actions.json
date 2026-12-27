@@ -1,6 +1,6 @@
 {
  "about": "What a president's signatures, vetoes and the White House's formal positions add to the scores (approved rules, Dec. 15, 2026): \"scored\" the signed or vetoed bills Working Families First scores, \"statements\" the White House's positions on those bills, \"ideology\" the items on the bills coded to alignment questions. From the bill index (GovInfo) and scripts/exec-statements.mjs. Written by scripts/exec-actions.mjs every day.",
- "built": "2026-12-26",
+ "built": "2026-12-27",
  "people": {
   "trump": {
    "scored": [
@@ -374,6 +374,16 @@
      "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-181-directing-the-removal-united-states-armed"
     },
     {
+     "question": "tariffs",
+     "bill": "memo-2026-15274",
+     "kind": "signed",
+     "date": "2026-07-23",
+     "side": 0,
+     "title": "Actions by the United States in the Investigations Under Section 301 of the Trade Act of 1974 of the Acts, Policies, and Practices of 60 Economies Related to the Failure of Each Economy To Impose and Effectively Enforce a Prohibition on the Importation of Goods Produced With Forced Labor",
+     "law": null,
+     "url": "https://www.federalregister.gov/documents/2026/07/28/2026-15274/actions-by-the-united-states-in-the-investigations-under-section-301-of-the-trade-act-of-1974-of-the"
+    },
+    {
      "question": "war-powers",
      "bill": "119-sjres-180",
      "kind": "wh",
@@ -422,6 +432,46 @@
      "title": "Statement of Administration Policy: H.R. 7008 - Stop Insider Trading Act",
      "law": null,
      "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hr-7008-stop-insider-trading-act"
+    },
+    {
+     "question": "tariffs",
+     "bill": "proc-11046",
+     "kind": "signed",
+     "date": "2026-07-20",
+     "side": 0,
+     "title": "Imposing Additional Duties To Offset Canadian Discrimination Against the Commerce of the United States With Respect to Alcoholic Beverages",
+     "law": null,
+     "url": "https://www.federalregister.gov/documents/2026/07/23/2026-14991/imposing-additional-duties-to-offset-canadian-discrimination-against-the-commerce-of-the-united"
+    },
+    {
+     "question": "tariffs",
+     "bill": "proc-11047",
+     "kind": "signed",
+     "date": "2026-07-20",
+     "side": 0,
+     "title": "Imposing Additional Duties To Offset Canadian Discrimination Against the Commerce of the United States With Respect to Dairy",
+     "law": null,
+     "url": "https://www.federalregister.gov/documents/2026/07/23/2026-14992/imposing-additional-duties-to-offset-canadian-discrimination-against-the-commerce-of-the-united"
+    },
+    {
+     "question": "tariffs",
+     "bill": "proc-11048",
+     "kind": "signed",
+     "date": "2026-07-20",
+     "side": 0,
+     "title": "Imposing Additional Duties To Offset Canadian Discrimination Against the Commerce of the United States With Respect to Motor Vehicles",
+     "law": null,
+     "url": "https://www.federalregister.gov/documents/2026/07/23/2026-14997/imposing-additional-duties-to-offset-canadian-discrimination-against-the-commerce-of-the-united"
+    },
+    {
+     "question": "tariffs",
+     "bill": "memo-2026-14654",
+     "kind": "signed",
+     "date": "2026-07-15",
+     "side": 0,
+     "title": "Action by the United States in the Investigation Under Section 301 of the Trade Act of 1974 of Brazil's Acts, Policies, and Practices Related to Digital Trade and Electronic Payment Services; Unfair, Preferential Tariffs; Anti-Corruption Enforcement; Intellectual Property Protection; Ethanol Market Access; and Illegal Deforestation",
+     "law": null,
+     "url": "https://www.federalregister.gov/documents/2026/07/20/2026-14654/action-by-the-united-states-in-the-investigation-under-section-301-of-the-trade-act-of-1974-of"
     },
     {
      "question": "permanent-dst",
@@ -512,6 +562,16 @@
      "title": "Statement of Administration Policy: S. 2 - Secure America Act",
      "law": null,
      "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-s-2-secure-america-act"
+    },
+    {
+     "question": "fire-civil-servants",
+     "bill": "eo-14410",
+     "kind": "signed",
+     "date": "2026-06-03",
+     "side": 0,
+     "title": "Implementing Schedule Policy/Career in the Excepted Service",
+     "law": null,
+     "url": "https://www.federalregister.gov/documents/2026/06/10/2026-11594/implementing-schedule-policycareer-in-the-excepted-service"
     },
     {
      "question": "war-powers",
@@ -664,6 +724,16 @@
      "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-124-directing-the-removal-united-states-armed"
     },
     {
+     "question": "mental-health-funding",
+     "bill": "eo-14401",
+     "kind": "signed",
+     "date": "2026-04-18",
+     "side": 0,
+     "title": "Accelerating Medical Treatments for Serious Mental Illness",
+     "law": null,
+     "url": "https://www.federalregister.gov/documents/2026/04/22/2026-07907/accelerating-medical-treatments-for-serious-mental-illness"
+    },
+    {
      "question": "war-powers",
      "bill": "119-hconres-40",
      "kind": "wh",
@@ -752,6 +822,16 @@
      "title": "Adjusting Imports of Pharmaceuticals and Pharmaceutical Ingredients Into the United States",
      "law": null,
      "url": "https://www.federalregister.gov/documents/2026/04/09/2026-06956/adjusting-imports-of-pharmaceuticals-and-pharmaceutical-ingredients-into-the-united-states"
+    },
+    {
+     "question": "end-dei-hiring",
+     "bill": "eo-14398",
+     "kind": "signed",
+     "date": "2026-03-26",
+     "side": 0,
+     "title": "Addressing DEI Discrimination by Federal Contractors",
+     "law": null,
+     "url": "https://www.federalregister.gov/documents/2026/03/31/2026-06286/addressing-dei-discrimination-by-federal-contractors"
     },
     {
      "question": "war-powers",
