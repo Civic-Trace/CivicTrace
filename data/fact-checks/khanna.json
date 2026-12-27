@@ -2,16 +2,8 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "khanna",
  "name": "Ro Khanna",
- "built": "2026-12-25",
+ "built": "2026-12-26",
  "claims": [
-  {
-   "claim": "When Donald Trump was president, \"I disagreed with a lot of his policies, but I voted to raise the debt ceiling. I voted to pay our bills.\"",
-   "claimant": "Rep. Ro Khanna",
-   "date": "2023-05-02",
-   "publisher": "FactCheck.org",
-   "rating": "Spins the Facts",
-   "url": "https://www.factcheck.org/2023/05/khanna-voted-for-and-against-raising-debt-limit-during-trump-era/"
-  },
   {
    "claim": "The U.S. \"trade deficit with China has gone from about $80 billion a year in the 1990s to $400 billion a year.”",
    "claimant": "Ro Khanna",

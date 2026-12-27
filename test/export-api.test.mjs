@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import {exportApi,peopleIds,WHOLE} from '../scripts/export-api.mjs';
+import {exportApi,peopleIds,fetchText,WHOLE} from '../scripts/export-api.mjs';
 
 test('api export: saves each answer as a file, lists what was missing, never writes an empty file',async()=>{
   const out=await fs.mkdtemp(path.join(os.tmpdir(),'api-'));
@@ -28,4 +28,13 @@ test('api export: asks for every person on the site, once',async()=>{
   const ids=await peopleIds(async f=>JSON.parse(await fs.readFile(new URL('../'+f,import.meta.url),'utf8')));
   assert.ok(ids.length>=600&&new Set(ids).size===ids.length,`${ids.length} people`);
   assert.ok(ids.includes('ossoff')&&ids.includes('murkowski'));
+});
+
+test('a request that never answers is given up on, and that answer is listed as missing, not waited for forever',async()=>{
+  const hang=(u,{signal})=>new Promise((_,rej)=>signal.addEventListener('abort',()=>rej(signal.reason)));
+  await assert.rejects(fetchText('http://x/api/profile?id=a',{fetchFn:hang,timeoutMs:20}),e=>e.name==='TimeoutError');
+  const ok=await fetchText('http://x/api/ticker',{fetchFn:async()=>new Response('{"a":1}'),timeoutMs:1000});
+  assert.deepEqual(ok,{ok:true,status:200,text:'{"a":1}'});
+  const r=await exportApi({base:'http://x',ids:['a'],out:await fs.mkdtemp(path.join(os.tmpdir(),'api-')),get:u=>fetchText(u,{fetchFn:hang,timeoutMs:20}),concurrency:2});
+  assert.equal(r.files.length,0);assert.equal(r.missing.length,WHOLE.length+2);
 });

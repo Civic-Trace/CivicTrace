@@ -16,6 +16,13 @@ export async function peopleIds(read){
   for(const [f,k] of [['public/senate.json','senators'],['public/house.json','members'],['public/members-elect.json','members']]){try{const j=await read(f);for(const p of j[k]||[])if(p.id)ids.add(p.id);}catch{}}
   return [...ids].sort();
 }
+// One answer from the local site, given up on after timeoutMs (5 minutes) so one stuck request can't hold the whole export until the
+// job's time limit (deploy-saved was stopped at 2 hours in the middle of this step on Dec. 26, 2026). A timeout is a missing answer.
+export async function fetchText(u,{fetchFn=fetch,timeoutMs=300_000}={}){
+  const ac=new AbortController(),timer=setTimeout(()=>ac.abort(new DOMException('The operation was aborted due to timeout','TimeoutError')),timeoutMs);
+  try{const r=await fetchFn(u,{headers:{Accept:'application/json'},signal:ac.signal});return {ok:r.ok,status:r.status,text:await r.text()};}
+  finally{clearTimeout(timer);}
+}
 // get(url) -> {ok,status,text}. Returns a report; a missing answer is listed, never written as an empty file.
 export async function exportApi({base,ids,out,get,concurrency=4}){
   const files=[],missing=[];
@@ -33,7 +40,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const arg=(k,d)=>{const i=process.argv.indexOf(k);return i>=0?process.argv[i+1]:d;};
   const base=arg('--base','http://127.0.0.1:8787'),out=path.resolve(root,arg('--out','.local/api-saved'));
   const ids=await peopleIds(async f=>JSON.parse(await fs.readFile(path.join(root,f),'utf8')));
-  const get=async u=>{const r=await fetch(u,{headers:{Accept:'application/json'}});return {ok:r.ok,status:r.status,text:await r.text()};};
+  const get=u=>fetchText(u);
   try{await get(`${base}/api/ticker`);}catch{console.error(`Nothing answers at ${base}. Start the site with npm start in another window first.`);process.exit(1);}
   const {files,missing}=await exportApi({base,ids,out,get});
   const mb=n=>(n/1e6).toFixed(1)+' MB',sum=k=>files.filter(f=>!k||f.kind===k).reduce((t,f)=>t+f.bytes,0),gz=files.reduce((t,f)=>t+f.gz,0);

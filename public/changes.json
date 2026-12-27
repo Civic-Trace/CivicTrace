@@ -1,7 +1,439 @@
 {
  "about": "Numbers pages show that changed in the last 14 days because new outside data came in, for the red dots (public/changes.js). Written by scripts/build-changes.mjs.",
- "built": "2026-12-25T20:25:14.406Z",
+ "built": "2026-12-27T19:32:27.941Z",
  "entries": [
+  {
+   "id": "*",
+   "key": "trackers",
+   "tab": null,
+   "from": "tracker numbers changed",
+   "to": "tracker numbers changed",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "bonamici",
+   "key": "across",
+   "tab": "showsup",
+   "from": "96.8%",
+   "to": "96.5%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "bonamici",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "85.3%",
+   "to": "85.1%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "clarke",
+   "key": "across",
+   "tab": "showsup",
+   "from": "59.9%",
+   "to": "60.4%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "clarke",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "79.0%",
+   "to": "79.1%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "crane",
+   "key": "across",
+   "tab": "showsup",
+   "from": "55.3%",
+   "to": "53.7%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "crane",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "86.9%",
+   "to": "86.5%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "ddavis",
+   "key": "across",
+   "tab": "showsup",
+   "from": "94.9%",
+   "to": "90.1%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "ddavis",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "72.1%",
+   "to": "70.9%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "delauro",
+   "key": "across",
+   "tab": "showsup",
+   "from": "84.3%",
+   "to": "89.6%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "delauro",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "91.2%",
+   "to": "92.5%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "desaulnier",
+   "key": "across",
+   "tab": "showsup",
+   "from": "57.6%",
+   "to": "57.1%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "desaulnier",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "61.8%",
+   "to": "61.7%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "dexter",
+   "key": "across",
+   "tab": "showsup",
+   "from": "70.8%",
+   "to": "70.6%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "dexter",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "91.1%",
+   "to": "91.0%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "friedman",
+   "key": "across",
+   "tab": "showsup",
+   "from": "100.0%",
+   "to": "97.1%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "friedman",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "99.2%",
+   "to": "98.5%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "frost",
+   "key": "across",
+   "tab": "showsup",
+   "from": "63.3%",
+   "to": "63.0%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "fwilson",
+   "key": "across",
+   "tab": "showsup",
+   "from": "53.8%",
+   "to": "53.1%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "fwilson",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "22.0%",
+   "to": "21.8%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "gill",
+   "key": "across",
+   "tab": "showsup",
+   "from": "17.8%",
+   "to": "17.3%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "gill",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "71.4%",
+   "to": "69.9%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "grijalva",
+   "key": "across",
+   "tab": "showsup",
+   "from": "43.8%",
+   "to": "44.8%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "grijalva",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "38.7%",
+   "to": "38.9%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "hjohnson",
+   "key": "across",
+   "tab": "showsup",
+   "from": "57.0%",
+   "to": "55.0%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "hjohnson",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "74.6%",
+   "to": "74.1%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "horsford",
+   "key": "across",
+   "tab": "showsup",
+   "from": "79.6%",
+   "to": "77.4%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "horsford",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "58.5%",
+   "to": "57.6%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "huffman",
+   "key": "across",
+   "tab": "showsup",
+   "from": "74.3%",
+   "to": "72.9%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "huffman",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "88.8%",
+   "to": "88.5%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "magaziner",
+   "key": "across",
+   "tab": "showsup",
+   "from": "86.8%",
+   "to": "85.6%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "magaziner",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "86.3%",
+   "to": "86.0%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "mejia",
+   "key": "across",
+   "tab": "showsup",
+   "from": "81.4%",
+   "to": "62.9%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "mejia",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "91.6%",
+   "to": "83.1%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "messmer",
+   "key": "across",
+   "tab": "showsup",
+   "from": "71.1%",
+   "to": "70.8%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "messmer",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "78.9%",
+   "to": "78.8%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "moore",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "0.0%",
+   "to": "3.5%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "norton",
+   "key": "across",
+   "tab": "showsup",
+   "from": "38.7%",
+   "to": "39.0%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "ogles",
+   "key": "across",
+   "tab": "showsup",
+   "from": "15.9%",
+   "to": "15.7%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "ogles",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "37.0%",
+   "to": "36.8%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "rmccormick",
+   "key": "across",
+   "tab": "showsup",
+   "from": "68.8%",
+   "to": "69.8%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "rmccormick",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "90.3%",
+   "to": "90.6%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "rmoore",
+   "key": "across",
+   "tab": "showsup",
+   "from": "48.7%",
+   "to": "50.7%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "rmoore",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "60.5%",
+   "to": "61.0%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "scholten",
+   "key": "across",
+   "tab": "showsup",
+   "from": "97.5%",
+   "to": "98.1%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "scholten",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "96.3%",
+   "to": "96.5%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "sgarcia",
+   "key": "across",
+   "tab": "showsup",
+   "from": "62.0%",
+   "to": "61.8%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "sgarcia",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "87.5%",
+   "to": "87.4%",
+   "at": "2026-12-27T19:32:27.941Z",
+   "date": "2026-12-27"
+  },
   {
    "id": "adams",
    "key": "across",
@@ -107,15 +539,6 @@
    "tab": "showsup",
    "from": "95.4%",
    "to": "95.5%",
-   "at": "2026-12-25T20:25:14.406Z",
-   "date": "2026-12-25"
-  },
-  {
-   "id": "bonamici",
-   "key": "across",
-   "tab": "showsup",
-   "from": "96.8%",
-   "to": "96.7%",
    "at": "2026-12-25T20:25:14.406Z",
    "date": "2026-12-25"
   },
@@ -255,29 +678,11 @@
    "date": "2026-12-25"
   },
   {
-   "id": "crane",
-   "key": "showsup",
-   "tab": "showsup",
-   "from": "86.9%",
-   "to": "86.8%",
-   "at": "2026-12-25T20:25:14.406Z",
-   "date": "2026-12-25"
-  },
-  {
    "id": "crawford",
    "key": "across",
    "tab": "showsup",
    "from": "97.8%",
    "to": "97.7%",
-   "at": "2026-12-25T20:25:14.406Z",
-   "date": "2026-12-25"
-  },
-  {
-   "id": "ddavis",
-   "key": "across",
-   "tab": "showsup",
-   "from": "94.9%",
-   "to": "94.8%",
    "at": "2026-12-25T20:25:14.406Z",
    "date": "2026-12-25"
   },
@@ -291,38 +696,11 @@
    "date": "2026-12-25"
   },
   {
-   "id": "desaulnier",
-   "key": "across",
-   "tab": "showsup",
-   "from": "57.6%",
-   "to": "58.3%",
-   "at": "2026-12-25T20:25:14.406Z",
-   "date": "2026-12-25"
-  },
-  {
-   "id": "desaulnier",
-   "key": "showsup",
-   "tab": "showsup",
-   "from": "61.8%",
-   "to": "62.0%",
-   "at": "2026-12-25T20:25:14.406Z",
-   "date": "2026-12-25"
-  },
-  {
    "id": "devans",
    "key": "across",
    "tab": "showsup",
    "from": "80.8%",
    "to": "80.7%",
-   "at": "2026-12-25T20:25:14.406Z",
-   "date": "2026-12-25"
-  },
-  {
-   "id": "dexter",
-   "key": "across",
-   "tab": "showsup",
-   "from": "70.8%",
-   "to": "70.7%",
    "at": "2026-12-25T20:25:14.406Z",
    "date": "2026-12-25"
   },
@@ -480,15 +858,6 @@
    "date": "2026-12-25"
   },
   {
-   "id": "frost",
-   "key": "across",
-   "tab": "showsup",
-   "from": "63.3%",
-   "to": "63.1%",
-   "at": "2026-12-25T20:25:14.406Z",
-   "date": "2026-12-25"
-  },
-  {
    "id": "fulcher",
    "key": "across",
    "tab": "showsup",
@@ -512,15 +881,6 @@
    "tab": "showsup",
    "from": "36.1%",
    "to": "36.0%",
-   "at": "2026-12-25T20:25:14.406Z",
-   "date": "2026-12-25"
-  },
-  {
-   "id": "fwilson",
-   "key": "across",
-   "tab": "showsup",
-   "from": "53.8%",
-   "to": "53.7%",
    "at": "2026-12-25T20:25:14.406Z",
    "date": "2026-12-25"
   },
@@ -584,24 +944,6 @@
    "tab": "showsup",
    "from": "79.9%",
    "to": "79.8%",
-   "at": "2026-12-25T20:25:14.406Z",
-   "date": "2026-12-25"
-  },
-  {
-   "id": "grijalva",
-   "key": "across",
-   "tab": "showsup",
-   "from": "43.8%",
-   "to": "44.3%",
-   "at": "2026-12-25T20:25:14.406Z",
-   "date": "2026-12-25"
-  },
-  {
-   "id": "grijalva",
-   "key": "showsup",
-   "tab": "showsup",
-   "from": "38.7%",
-   "to": "38.8%",
    "at": "2026-12-25T20:25:14.406Z",
    "date": "2026-12-25"
   },
@@ -674,15 +1016,6 @@
    "tab": "showsup",
    "from": "86.3%",
    "to": "86.2%",
-   "at": "2026-12-25T20:25:14.406Z",
-   "date": "2026-12-25"
-  },
-  {
-   "id": "hjohnson",
-   "key": "across",
-   "tab": "showsup",
-   "from": "57.0%",
-   "to": "56.9%",
    "at": "2026-12-25T20:25:14.406Z",
    "date": "2026-12-25"
   },
@@ -921,33 +1254,6 @@
    "date": "2026-12-25"
   },
   {
-   "id": "mejia",
-   "key": "across",
-   "tab": "showsup",
-   "from": "81.4%",
-   "to": "81.3%",
-   "at": "2026-12-25T20:25:14.406Z",
-   "date": "2026-12-25"
-  },
-  {
-   "id": "mejia",
-   "key": "showsup",
-   "tab": "showsup",
-   "from": "91.6%",
-   "to": "91.5%",
-   "at": "2026-12-25T20:25:14.406Z",
-   "date": "2026-12-25"
-  },
-  {
-   "id": "messmer",
-   "key": "across",
-   "tab": "showsup",
-   "from": "71.1%",
-   "to": "70.9%",
-   "at": "2026-12-25T20:25:14.406Z",
-   "date": "2026-12-25"
-  },
-  {
    "id": "meuser",
    "key": "across",
    "tab": "showsup",
@@ -1007,15 +1313,6 @@
    "tab": "showsup",
    "from": "75.7%",
    "to": "75.6%",
-   "at": "2026-12-25T20:25:14.406Z",
-   "date": "2026-12-25"
-  },
-  {
-   "id": "norton",
-   "key": "across",
-   "tab": "showsup",
-   "from": "38.7%",
-   "to": "38.8%",
    "at": "2026-12-25T20:25:14.406Z",
    "date": "2026-12-25"
   },
@@ -1191,24 +1488,6 @@
    "date": "2026-12-25"
   },
   {
-   "id": "rmccormick",
-   "key": "across",
-   "tab": "showsup",
-   "from": "68.8%",
-   "to": "68.7%",
-   "at": "2026-12-25T20:25:14.406Z",
-   "date": "2026-12-25"
-  },
-  {
-   "id": "rmoore",
-   "key": "across",
-   "tab": "showsup",
-   "from": "48.7%",
-   "to": "48.6%",
-   "at": "2026-12-25T20:25:14.406Z",
-   "date": "2026-12-25"
-  },
-  {
    "id": "rose",
    "key": "across",
    "tab": "showsup",
@@ -1286,15 +1565,6 @@
    "tab": "showsup",
    "from": "93.9%",
    "to": "93.8%",
-   "at": "2026-12-25T20:25:14.406Z",
-   "date": "2026-12-25"
-  },
-  {
-   "id": "sgarcia",
-   "key": "across",
-   "tab": "showsup",
-   "from": "62.0%",
-   "to": "61.9%",
    "at": "2026-12-25T20:25:14.406Z",
    "date": "2026-12-25"
   },
@@ -1596,15 +1866,6 @@
    "date": "2026-12-24"
   },
   {
-   "id": "bonamici",
-   "key": "showsup",
-   "tab": "showsup",
-   "from": "85.3%",
-   "to": "85.2%",
-   "at": "2026-12-24T09:03:10.760Z",
-   "date": "2026-12-24"
-  },
-  {
    "id": "boozman",
    "key": "newtrades",
    "tab": "unbought",
@@ -1812,15 +2073,6 @@
    "date": "2026-12-24"
   },
   {
-   "id": "gill",
-   "key": "showsup",
-   "tab": "showsup",
-   "from": "71.4%",
-   "to": "70.0%",
-   "at": "2026-12-24T09:03:10.760Z",
-   "date": "2026-12-24"
-  },
-  {
    "id": "gthompson",
    "key": "lawmaking",
    "tab": "showsup",
@@ -1880,15 +2132,6 @@
    "tab": "showsup",
    "from": "25.2%",
    "to": "24.5%",
-   "at": "2026-12-24T09:03:10.760Z",
-   "date": "2026-12-24"
-  },
-  {
-   "id": "horsford",
-   "key": "showsup",
-   "tab": "showsup",
-   "from": "58.5%",
-   "to": "58.2%",
    "at": "2026-12-24T09:03:10.760Z",
    "date": "2026-12-24"
   },
@@ -2078,15 +2321,6 @@
    "tab": "showsup",
    "from": "25.8%",
    "to": "25.6%",
-   "at": "2026-12-24T09:03:10.760Z",
-   "date": "2026-12-24"
-  },
-  {
-   "id": "ogles",
-   "key": "showsup",
-   "tab": "showsup",
-   "from": "37.0%",
-   "to": "36.9%",
    "at": "2026-12-24T09:03:10.760Z",
    "date": "2026-12-24"
   },

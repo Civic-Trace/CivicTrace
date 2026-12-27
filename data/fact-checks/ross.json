@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "ross",
  "name": "Deborah K. Ross",
- "built": "2026-12-25",
+ "built": "2026-12-26",
  "claims": [
   {
    "claim": "\"Sen. (Richard) Burr voted no on the Violence Against Women Act.\"",
@@ -11,6 +11,14 @@
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2016/oct/18/deborah-ross/nc-senate-race-democrat-deborah-ross-ad-against-go/"
+  },
+  {
+   "claim": "Says in Washington, D.C., Sen. Richard Burr \"took millions from special interests, went there and cashed in, voted to cut (his) own taxes and raise taxes on working folks.\"",
+   "claimant": "Deborah Ross",
+   "date": "2016-10-12",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2016/aug/25/deborah-ross/attack-ad-hits-sen-richard-burr-votes-cut-taxes-mi/"
   }
  ]
 }
