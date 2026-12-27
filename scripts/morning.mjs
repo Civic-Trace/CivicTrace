@@ -121,7 +121,7 @@ export async function morning(root,{from,push=true,sources=true,branch,today=new
   const keys=state?dueJobs(state,now()).map(j=>j.key):[];
   if(!state)R.notes.push('Autopilot has never run on this computer, so it just switched on and nothing was due (start npm start once).');
   if(!process.env.ANTHROPIC_API_KEY){const w=waiting();if(w.documents)R.notes.push(`${w.documents} saved statements from ${w.people} people are ready for a Claude batch (the promise finder). In a Claude session say: "Run the promise finder on the next 5 people."`);}
-  try{const g=morningNote();if(g)R.notes.push(g);}catch{/* the report still goes out */}
+  try{const g=await morningNote();if(g)R.notes.push(g);}catch{/* the report still goes out */}
   const plan=[...keys.map(k=>({key:k,what:JOBS.find(j=>j.key===k).what,job:true})),{key:'news',what:'Latest updates cards rebuilt',steps:[NEWS]}];
   for(const item of plan){
     const t0=now();log(`Morning: ${item.key}…`);let failure=null;
