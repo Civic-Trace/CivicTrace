@@ -305,3 +305,12 @@ test('Executive Action: orders split from laws, so no order is counted twice; th
   assert.deepEqual(r.parts.filter(p=>p.key!=='cci').map(p=>[p.key,p.value,p.weight]),[['action',0,0.5],['exec',100,0.5]]);
   const few=peopleFirst(leg,{index:null,why:'waiting'},pvpScore(act(2,'people')));assert.equal(few.raw,0,'under 3 scored orders the part drops out');
 });
+
+test('president money: an FEC page that times out is asked again, not fatal',async()=>{
+  const {get}=await import('../scripts/president-money.mjs');
+  let calls=0;const waits=[];
+  const fetch=async()=>{calls++;if(calls<=3)throw new DOMException('The operation was aborted due to timeout','TimeoutError');
+    return new Response(JSON.stringify({results:[{ok:1}],pagination:{}}),{status:200,headers:{'content-type':'application/json'}});};
+  const d=await get('https://api.open.fec.gov/v1/committee/C1/totals/',{env:{FEC_API_KEY:'x',fetch},sleep:async ms=>{waits.push(ms);}});
+  assert.equal(calls,4);assert.deepEqual(waits,[10000,20000,40000],'10, 20, 40 seconds between tries');assert.equal(d.results[0].ok,1);
+});

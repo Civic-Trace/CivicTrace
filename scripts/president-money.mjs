@@ -74,10 +74,12 @@ export function publicMoney(file){
   return out;
 }
 
-async function get(url){
+// A timeout or a dropped connection is asked again up to 6 times, 10 seconds apart and doubling (10, 20, 40, 80, 160): a
+// short outage on the computer's connection (which ended the Dec. 26, 2026 run on the 2024 PAC lines) no longer stops the read.
+export async function get(url,{env=process.env,sleep=ms=>new Promise(r=>setTimeout(r,ms))}={}){
   for(let k=0;;k++){
-    try{return await withRetry(()=>requestSource(url,process.env,{timeout:90000}));}
-    catch(e){if(gateway(e)&&k<5){await new Promise(r=>setTimeout(r,5000*(k+1)));continue;}throw e;}
+    try{return await withRetry(()=>requestSource(url,env,{timeout:90000}),{tries:6,pause:10000,sleep});}
+    catch(e){if(gateway(e)&&k<5){await sleep(5000*(k+1));continue;}throw e;}
   }
 }
 async function all(url,keep=()=>true,cap=1500){
@@ -135,7 +137,8 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     if(only&&cy!==only)continue;
     // 2016 and 2020 are over: read once and kept (the FEC's report for them is final).
     if(!only&&cy<2024&&file.cycles[cy]){console.log(`${cy}: already read (${file.cycles[cy].read}); kept.`);continue;}
-    const b=await readCycle(cy);file.cycles[cy]=b;
+    let b;try{b=await readCycle(cy);}catch(e){console.error(`Error: ${cy} couldn't be read from the FEC (${e?.name||'Error'}: ${e?.message||e}). Nothing was changed for ${cy}; the cycles already saved are kept. Run it again.`);process.exit(1);}
+    file.cycles[cy]=b;
     console.log(`${cy}: ${b.committee}, raised $${Math.round(b.totals.receipts).toLocaleString('en-US')}, ${b.pacLines.length} PAC lines, ${b.transfers.length} transfer lines`);
     fs.mkdirSync(path.join(ROOT,'data'),{recursive:true});fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify(file,null,1)+'\n');
     fs.writeFileSync(path.join(ROOT,'public/president-money.json'),JSON.stringify(publicMoney(file),null,1)+'\n');
