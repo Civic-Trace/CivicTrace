@@ -1,10 +1,10 @@
 {
  "about": "Commitments found in collected statements, linked to the bill each is about and what the person did on it, waiting for review (npm run promises:review). Nothing here counts on the site until it is reviewed. From scripts/find-promises.mjs.",
- "built": "2026-12-26",
+ "built": "2026-12-27",
  "since": 2016,
  "counts": {
-  "statements": 146753,
-  "commitments": 10067,
+  "statements": 146752,
+  "commitments": 10066,
   "linked": 589,
   "onFile": 28,
   "decided": 410,

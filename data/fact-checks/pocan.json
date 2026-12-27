@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "pocan",
  "name": "Mark Pocan",
- "built": "2026-12-25",
+ "built": "2026-12-26",
  "claims": [
   {
    "claim": "“We passed 27 bills last year, which is the fewest since the Depression.”",
@@ -125,12 +125,20 @@
    "url": "https://politifact.com/factchecks/2017/jun/23/mark-pocan/mark-pocan-claim-seven-years-later-scott-walker-ha/"
   },
   {
-   "claim": "In Congress, \"on the Democratic side of the room, you’ve got men and women of all different races; on the other side, you’ve got a bunch of white men in dark suits, all over 55 or so.\"",
+   "claim": "In Congress, “on the Democratic side of the room, you’ve got men and women of all different races; on the other side, you’ve got a bunch of white men in dark suits, all over 55 or so.”",
    "claimant": "Mark Pocan",
    "date": "2017-04-28",
    "publisher": "PolitiFact",
    "rating": "Mostly True",
    "url": "https://politifact.com/factchecks/2017/apr/28/mark-pocan/congress-democrats-have-women-and-minorities-repub/"
+  },
+  {
+   "claim": "\"There is no legal basis\" for Donald Trump's \"missile strike against Syrian military assets.\"",
+   "claimant": "Mark Pocan",
+   "date": "2017-04-07",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2017/apr/07/mark-pocan/mark-pocan-wrongly-claims-donald-trump-had-no-lega/"
   },
   {
    "claim": "Under \"Trumpcare,\" the Republican replacement for Obamacare, \"$600 billion worth of tax breaks will go to the wealthiest in this country.\"",
@@ -139,14 +147,6 @@
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2017/mar/21/mark-pocan/americas-wealthiest-get-600-billion-tax-breaks-rep/"
-  },
-  {
-   "claim": "Says Donald Trump's first 17 Cabinet appointments \"have a net worth of more than a third of America.\"",
-   "claimant": "Mark Pocan",
-   "date": "2016-12-30",
-   "publisher": "PolitiFact",
-   "rating": "Mostly True",
-   "url": "https://politifact.com/factchecks/2016/dec/30/mark-pocan/do-17-picks-donald-trumps-cabinet-have-higher-net/"
   }
  ]
 }
