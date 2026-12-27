@@ -147,6 +147,16 @@ test('the donor files are read as they download: the first file in a zip, past i
   assert.equal(Buffer.concat(chunks).toString(),text);
 });
 
+test('a download that drops halfway is an error the caller can catch, not a crash of the whole job',async()=>{
+  const text='C1|a\nC2|b\n',data=zlib.deflateRawSync(Buffer.from(text)),name=Buffer.from('itcont.txt');
+  const head=Buffer.alloc(30);head.writeUInt32LE(0x04034b50,0);head.writeUInt16LE(8,8);head.writeUInt16LE(name.length,26);
+  const zip=Buffer.concat([head,name,data]);
+  // like fetch's body when the connection is cut: some bytes, then an error on the stream itself
+  const dropped=new Readable({read(){}});dropped.push(zip.subarray(0,40));
+  setTimeout(()=>dropped.destroy(new TypeError('terminated')),20);
+  await assert.rejects(async()=>{for await(const c of zipFirstEntry(dropped));},/terminated/);
+});
+
 test('the file the page reads: every House and Senate election from 2018 to 2026, with the numbers checked against the FEC files',()=>{
   const d=JSON.parse(read('public/midterm-trackers.json'));
   assert.deepEqual(ELECTIONS,[2026,2024,2022,2020,2018],'presidential years included (approved 2026-11-26)');

@@ -67,6 +67,15 @@ export function pickOfficial(p,byBio,hits=[]){
   if(fed.length===1&&p.kind!=='member-elect')return {o:fed[0],match:'name (federal)'};
   return {o:null,match:ok.length>1?'ambiguous':'none',candidates:ok.map(h=>`${h.name} (${h.level||h.chamber||'?'})`)};
 }
+// Who to read first: the people read longest ago (or never), so a run that is stopped at its time limit goes on from there next
+// time instead of starting at "a" again (the Dec. 25-26, 2026 runs both stopped among the B's while Pulse was timing out).
+export function readOrder(people,checkedOf){
+  return [...people].sort((a,b)=>String(checkedOf(a.id)||'').localeCompare(String(checkedOf(b.id)||''))||a.id.localeCompare(b.id));
+}
+// After this many people in a row whose reads got no answer at all from Pulse, the run stops (it is down or unreachable from here):
+// each unanswered person costs about 4 minutes of waiting, which used to fill the whole two hours.
+export const GIVE_UP_AFTER=6;
+export const noAnswer=msg=>/no answer after \d+ tries/.test(String(msg||''));
 const shiftDays=(d,n)=>new Date(Date.parse(d)+n*864e5).toISOString().slice(0,10);
 
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
@@ -110,8 +119,15 @@ async function main(){
   const people=sitePeople().filter(p=>!only||only.has(p.id));
   console.log(`${people.length} people with a Top 3 card; Pulse lists ${byBio.size} federal officials with a bioguide ID.`);
   const tally={found:0,none:0,ambiguous:0,added:0,other:0,future:0,filterFailed:0},failed=[];
-  for(const p of people)try{
-    const file=path.join(ROOT,DIR,`${p.id}.json`);let old=null;try{old=JSON.parse(fs.readFileSync(file,'utf8'));}catch{}
+  const savedOf=id=>{try{return JSON.parse(fs.readFileSync(path.join(ROOT,DIR,`${id}.json`),'utf8'));}catch{return null;}};
+  let silent=0,gaveUp=false,skippedToday=0;
+  for(const p of readOrder(people,id=>savedOf(id)?.checked)){
+    if(silent>=GIVE_UP_AFTER){gaveUp=true;break;}
+    const before=failed.length;
+    try{
+    const file=path.join(ROOT,DIR,`${p.id}.json`);const old=savedOf(p.id);
+    // Read already today (a run that was stopped and started again): left for tomorrow, unless --fresh or --only.
+    if(!fresh&&!only&&old?.checked===today&&old?.subsV===SUBS_VERSION){skippedToday++;continue;}
     let hits=[];
     if(!(p.bioguide&&byBio.has(p.bioguide))&&p.name&&p.state){const r=await get(`/officials?${new URLSearchParams({q:namesOf(p).last||'',state:p.state,limit:'25'})}`,key);
       // A search that failed isn't "not in Pulse": left as it was, and counted below.
@@ -142,11 +158,16 @@ async function main(){
     fs.writeFileSync(file,JSON.stringify({id:p.id,pulse:{id:m.o.id,name:m.o.name},match:m.match,checked:today,since:SINCE,subsV:SUBS_VERSION,more,statements})+'\n');
     console.log(`${p.id.padEnd(18)} ${String(statements.length).padStart(4)} with a main issue (${m.match})${other?`, ${other} rows named someone else, left out`:''}${more?', more than 20 pages, the rest next run':''}`);
   }catch(e){const w=e?.stack?String(e.stack).split('\n').find(l=>/^\s+at /.test(l))?.trim():'';failed.push(`${p.id}: ${why(e)}`);console.log(`${p.id.padEnd(18)} not read: ${why(e)}${w?` (${w})`:''}`);}
+    finally{silent=failed.length>before&&noAnswer(failed.at(-1))?silent+1:(failed.length>before?silent:0);}
+  }
+  if(skippedToday)console.log(`${skippedToday} people already read today were left for tomorrow.`);
+  if(gaveUp){console.error(`Error: Pulse gave no answer for ${GIVE_UP_AFTER} people in a row, so the run stopped early (what was read is kept; the rest goes next run, oldest first).`);}
   console.log(`\nFound ${tally.found}; ${tally.none} not in Pulse, ${tally.ambiguous} with two or more possible matches (left out). ${tally.added} new statements with a main issue saved in ${DIR}/.`);
   if(tally.other)console.log(`${tally.other} rows named someone else and were left out.`);
   if(tally.filterFailed)console.log(`Warning: ${tally.filterFailed} pages had other kinds of statements than asked for; they were left out.`);
   if(failed.length)console.log(`${failed.length} not read this time (kept as they were, read again next run). First: ${failed[0]}`);
   // Most people failing is a problem with Pulse or the key, not with a few records: the job shows it as failed.
+  if(gaveUp)process.exit(1);
   if(failed.length&&failed.length>=Math.max(5,people.length/4)){console.error(`Error: ${failed.length} of ${people.length} people couldn't be read from Pulse. First: ${failed[0]}`);process.exit(1);}
   console.log('Next: npm run top-issues');
 }

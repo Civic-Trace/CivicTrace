@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 27: Five failing jobs hardened against a flaky connection.** A dropped download no longer crashes the PAC and tracker job, the president's FEC read waits out a short outage, and the Pulse, Open States and saved-answers jobs stop early or give up on a stuck request instead of running to their time limit. <!-- not news -->
 - **Dec. 24: The president's stocks and trades now show on his page.** His top row and card show stocks owned (at least $218.8 million), his 31,059 stock trades since 2017, and net worth as "Can't tell" with the reasons, since six of his debts have no top number on the form.
 - **Dec. 24: 7 more of the president's orders coded.** Seven Canada trade orders that change which products pay a duty, swap a duty for an import ban, or delay a start date are saved as touching no question. <!-- not news -->
 - **Dec. 24: 3 more of the president's orders coded.** The quartz and polysilicon import duties are coded for higher tariffs, and the beef quota increase is coded against them. <!-- not news -->
