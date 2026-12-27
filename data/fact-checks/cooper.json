@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "cooper",
  "name": "Roy Cooper",
- "built": "2026-12-24",
+ "built": "2026-12-25",
  "claims": [
   {
    "claim": "Georgia has “almost 100,000 more (COVID-19) cases, almost twice as many deaths and almost 600 more nursing home deaths than North Carolina.”",
@@ -51,14 +51,6 @@
    "publisher": "PolitiFact",
    "rating": "Mostly False",
    "url": "https://politifact.com/factchecks/2018/jun/07/roy-cooper/school-supply-funding-cooper-leaves-out-important/"
-  },
-  {
-   "claim": "Half of proposed tax breaks would go to the \"wealthiest 1 percent.\"",
-   "claimant": "Roy Cooper",
-   "date": "2017-12-05",
-   "publisher": "PolitiFact",
-   "rating": "Half True",
-   "url": "https://politifact.com/factchecks/2017/dec/05/roy-cooper/nc-governor-cherry-picks-stats-showing-tax-breaks/"
   },
   {
    "claim": "House Bill 330 \"grants immunity from liability to motorists who strike protesters.\"",

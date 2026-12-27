@@ -2,7 +2,7 @@
  "about": "What this person said that the local refresh collected (floor speeches in their own words, press releases, Bluesky and Threads posts), keeping only the sentences that name an alignment question's search phrases, for tagging to the questions (data/question-statements.json). From scripts/export-statements.mjs.",
  "person": "hickenlooper",
  "name": "John W. Hickenlooper",
- "built": "2026-12-24",
+ "built": "2026-12-25",
  "since": 2016,
  "counts": {
   "floor": 3,
@@ -11,6 +11,15 @@
   "threads": 0
  },
  "statements": [
+  {
+   "date": "2026-12-23",
+   "source": "bluesky",
+   "where": "Bluesky post",
+   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3n5dwyqzdac2i",
+   "sentences": [
+    "We’re going to end the war in Iran, reverse disastrous healthcare cuts, and lower costs for Americans."
+   ]
+  },
   {
    "date": "2026-12-21",
    "source": "bluesky",
@@ -202,15 +211,6 @@
    "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3mzjbfyodi22z",
    "sentences": [
     "→ Make Big Tech foot the bill for data centers"
-   ]
-  },
-  {
-   "date": "2026-11-02",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3mzc7omczg225",
-   "sentences": [
-    "A big step forward for affordable housing in Colorado!"
    ]
   },
   {

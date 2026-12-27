@@ -2,7 +2,7 @@
  "about": "What this person said that the local refresh collected (floor speeches in their own words, press releases, Bluesky and Threads posts), keeping only the sentences that name an alignment question's search phrases, for tagging to the questions (data/question-statements.json). From scripts/export-statements.mjs.",
  "person": "mgp",
  "name": "Marie Gluesenkamp Perez",
- "built": "2026-12-24",
+ "built": "2026-12-25",
  "since": 2016,
  "counts": {
   "floor": 1,
@@ -12,6 +12,15 @@
  },
  "statements": [
   {
+   "date": "2026-12-23",
+   "source": "press",
+   "where": "Press release: Reps. Gluesenkamp Perez and MassieIntroduce Bipartisan &#8220;Freedom to Fix Act&#8221;to Protect Americans’ Right to Repair",
+   "url": "https://gluesenkampperez.house.gov/posts/reps-gluesenkamp-perez-and-massieintroduce-bipartisan-freedom-to-fix-actto-protect-americans-right-to-repair",
+   "sentences": [
+    "Gluesenkamp Perez and MassieIntroduce Bipartisan &#8220;Freedom to Fix Act&#8221;to Protect Americans’ Right to Repair."
+   ]
+  },
+  {
    "date": "2026-12-17",
    "source": "press",
    "where": "Press release: Rep. Marie Gluesenkamp Perez Statement on NDAA Vote",
@@ -19,15 +28,6 @@
    "sentences": [
     "The American people have made it clear that they oppose the war in Iran.",
     "This war has put our men and women in uniform in harm&#8217;s way, raised prices on groceries and diesel, and failed to make o…"
-   ]
-  },
-  {
-   "date": "2026-10-28",
-   "source": "press",
-   "where": "Press release: Rep. Gluesenkamp Perez Introduces Legislation to Ban the Import of Russian Oil",
-   "url": "https://gluesenkampperez.house.gov/posts/rep-gluesenkamp-perez-introduces-legislation-to-ban-the-import-of-russian-oil",
-   "sentences": [
-    "Marie Gluesenkamp Perez (WA-03), Brian Fitzpatrick (PA-01), and Don Bacon (NE-02) introduced the Ronald Reagan Peace Through Strength Act to block the President’s deal to buy Russian oil and affirm support for Ukraine."
    ]
   },
   {

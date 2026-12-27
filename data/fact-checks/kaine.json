@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "kaine",
  "name": "Tim Kaine",
- "built": "2026-12-24",
+ "built": "2026-12-25",
  "claims": [
   {
    "claim": "“New Haven, Conn., had to issue bonds for a bridge after using funds for that bridge to pay for a police misconduct settlement.\"",
@@ -125,20 +125,20 @@
    "url": "https://politifact.com/factchecks/2016/aug/07/tim-kaine/tim-kaine-says-he-hasnt-changed-his-position-trans/"
   },
   {
-   "claim": "Florida retirees and families \"lost tens of thousands of dollars\" in deposits on failed Trump condo projects, but he \"pocketed their money and walked away.\"",
-   "claimant": "Tim Kaine",
-   "date": "2016-07-29",
-   "publisher": "PolitiFact",
-   "rating": "Half True",
-   "url": "https://politifact.com/factchecks/2016/jul/29/tim-kaine/did-trump-bail-building-condos-florida/"
-  },
-  {
    "claim": "\"John McCain’s chief economic adviser during the ’08 race … estimated that Trump’s promises would cause America to lose 3.5 million jobs.\"",
    "claimant": "Tim Kaine",
    "date": "2016-07-28",
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2016/jul/28/tim-kaine/dnc-tim-kaine-says-even-republicans-think-donald-t/"
+  },
+  {
+   "claim": "Independent analysts \"found that Trump's tax plan, given to the wealthy and big corporations, would rack up $30 trillion in debt.\"",
+   "claimant": "Tim Kaine",
+   "date": "2016-07-28",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://www.politifact.com/factchecks/2016/jul/27/tim-kaine/tim-kaine-says-donald-trumps-plan-would-add-30-tri/"
   },
   {
    "claim": "British voters \"under 50, especially millennials, overwhelmingly voted to stay,\" in the European Union. \"It was older voters who voted to leave.\"",

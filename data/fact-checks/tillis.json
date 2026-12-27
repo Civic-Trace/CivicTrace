@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "tillis",
  "name": "Thom Tillis",
- "built": "2026-12-24",
+ "built": "2026-12-25",
  "claims": [
   {
    "claim": "On supporting marriage rights for same-sex couples.",
@@ -27,14 +27,6 @@
    "publisher": "PolitiFact",
    "rating": "False",
    "url": "https://politifact.com/factchecks/2020/aug/19/thom-tillis/no-cunningham-has-not-been-silent-defunding-police/"
-  },
-  {
-   "claim": "Says Democratic opponents Cal Cunningham and Erica Smith support sanctuary policies.",
-   "claimant": "Thom Tillis",
-   "date": "2020-01-10",
-   "publisher": "PolitiFact",
-   "rating": "Half True",
-   "url": "https://politifact.com/factchecks/2020/jan/22/thom-tillis/thom-tillis-says-cunningham-and-smith-support-sanc/"
   },
   {
    "claim": "Position on Trump’s national emergency declaration for border wall funding",

@@ -2,12 +2,25 @@
  "about": "What this member said on the floor, from the Congressional Record: their own words only, and of those the sentences that name an alignment question's phrases or make a commitment. Written by npm run record:collect (scripts/collect-record.mjs).",
  "person": "ddavis",
  "name": "Danny K. Davis",
- "built": "2026-12-19",
+ "built": "2026-12-25",
  "counts": {
-  "speeches": 30,
-  "sentences": 177
+  "speeches": 31,
+  "sentences": 181
  },
  "statements": [
+  {
+   "date": "2026-12-24",
+   "source": "floor",
+   "where": "Floor speech, Congressional Record: EXPRESSING GRATITUDE TO CHAIRMAN RICHIE NEAL OF THE WAYS AND MEANS COMMITTEE AND THE INCREDIBLE STAFF OF THE WORKER & FAMILY SUPPORT SUBCOMMITTEE",
+   "title": "EXPRESSING GRATITUDE TO CHAIRMAN RICHIE NEAL OF THE WAYS AND MEANS COMMITTEE AND THE INCREDIBLE STAFF OF THE WORKER & FAMILY SUPPORT SUBCOMMITTEE",
+   "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-24/html/CREC-2026-12-24-pt1-PgE1469-3.htm",
+   "sentences": [
+    "Morna has worked tirelessly to protect foster youth, kinship caregivers, the unemployed, individuals in need of the Temporary Assistance to Needy Families, workers in need of comprehensive paid family and medical leave, and working parents in need of child care.",
+    "She helped permanently increase guaranteed funding for child care and helped expand evidence-based home visiting to support more families with young children.",
+    "Kim uses her experience in the executive branch and in state agencies to advance policies to help vulnerable workers achieve quality careers in the health professions, to keep children safe at home, and to help youth who enter foster care.",
+    "I am grateful to Morna and Kim for their expertise and professionalism as we partnered on the Worker & Family Support Subcommittee, and I appreciate the unending assistance of each of the Committee staff who helped with my interests in health, tax, trade, oversight, and Social Security."
+   ]
+  },
   {
    "date": "2026-12-17",
    "source": "floor",

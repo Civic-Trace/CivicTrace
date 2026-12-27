@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "baldwin",
  "name": "Tammy Baldwin",
- "built": "2026-12-24",
+ "built": "2026-12-25",
  "claims": [
   {
    "claim": "“When I worked on the Affordable Care Act, I wrote the amendment that allows all young people to stay on their parents’ health insurance until they turn 26. Overnight, millions of young Americans got health care.”",
@@ -141,14 +141,6 @@
    "url": "https://politifact.com/factchecks/2018/aug/17/tammy-baldwin/sen-tammy-baldwins-claim-about-trump-administratio/"
   },
   {
-   "claim": "Says that \"when federal bureaucrats wanted to prohibit the use of wooden cheese boards, which help make tens of millions of pounds of cheese a year\" she \"stepped in, helped eliminate the regulations.\"",
-   "claimant": "Tammy Baldwin",
-   "date": "2018-06-08",
-   "publisher": "PolitiFact",
-   "rating": "Mostly True",
-   "url": "https://politifact.com/factchecks/2018/jun/07/tammy-baldwin/us-sen-tammy-baldwins-very-cheesy-ad-cuts-mustard/"
-  },
-  {
    "claim": "Says 97 percent of gun owners support universal background checks.",
    "claimant": "Tammy Baldwin",
    "date": "2018-03-02",
@@ -171,6 +163,14 @@
    "publisher": "PolitiFact",
    "rating": "Mostly False",
    "url": "https://politifact.com/factchecks/2017/may/24/tammy-baldwin/photo-id-law-caused-200000-drop-wisconsin-voter-tu/"
+  },
+  {
+   "claim": "Says that except for Donald Trump, \"every other major party nominee\" for the past 40 years has released their tax returns.",
+   "claimant": "Tammy Baldwin",
+   "date": "2016-09-28",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/article/2016/oct/03/donald-trump-tax-returns-factsheet/"
   },
   {
    "claim": "Says that except for Donald Trump, \"every other major party nominee\" for the past 40 years has released their tax returns.",

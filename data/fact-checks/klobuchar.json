@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "klobuchar",
  "name": "Amy Klobuchar",
- "built": "2026-12-24",
+ "built": "2026-12-25",
  "claims": [
   {
    "claim": "People with insurance through the Affordable Care Act will see a “75% increase in premiums starting Nov. 1” if enhanced subsidies are not extended, including “twice as much in the rural areas.”",
@@ -77,11 +77,11 @@
    "url": "https://politifact.com/factchecks/2020/feb/20/amy-klobuchar/amy-klobuchar-says-majority-trump-voters-hunters-w/"
   },
   {
-   "claim": "\"You have 64 public health mental health beds in the state of Iowa.\"",
+   "claim": "\"The Affordable Care Act is now 10 points more popular than the president of the United States.\"",
    "claimant": "Amy Klobuchar",
    "date": "2020-01-23",
    "publisher": "PolitiFact",
-   "rating": "Correct",
+   "rating": "Roughly right",
    "url": "https://politifact.com/article/2020/jan/23/stump-speech-analyzer-amy-klobuchar/"
   },
   {
@@ -131,6 +131,14 @@
    "publisher": "PolitiFact",
    "rating": "Wrong wording",
    "url": "https://politifact.com/article/2019/jun/27/fact-checking-democratic-debate-miami-night-1/"
+  },
+  {
+   "claim": "\"We’ve had a 30% increase in suicides in this country in just 15 years.\"",
+   "claimant": "Amy Klobuchar",
+   "date": "2019-05-20",
+   "publisher": "PolitiFact",
+   "rating": "True",
+   "url": "https://politifact.com/factchecks/2019/may/20/amy-klobuchar/yes-us-suicides-have-risen-30-past-decade-and-half/"
   },
   {
    "claim": "Education Secretary Betsy DeVos \"has tried to defund special education.\"",
