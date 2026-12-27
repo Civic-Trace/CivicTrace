@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {gaps,unreadCampaignPages,ideologyGaps,campaignState,morningNote} from '../scripts/trust-gaps.mjs';
+import {gaps,unreadCampaignPages,ideologyGaps,campaignState,morningNote,closeOrder} from '../scripts/trust-gaps.mjs';
 
 const person=(id,what,why='')=>({id,name:id,kind:'house',scores:{word:{graded:false,what,why}}});
 const run=(people,o={})=>gaps({coverage:{people},promises:{people:o.promises||{}},promiseQueue:{items:o.queue||[]},extractQueue:{items:[]},claimQueue:{items:o.claims||[]},
@@ -14,7 +14,7 @@ test('a queued vote claim does not close a promise gap',()=>{
   assert.equal(r[0].next,'none');
 });
 test('a queued promise that covers the gap goes to review; unread documents go to a read',()=>{
-  assert.equal(run([person('b','6 decided of 7 promises found, 0 checked claims')],{queue:[{person:'b',kind:'promise'}]})[0].next,'review');
+  assert.equal(run([person('b','6 decided of 7 promises found, 0 checked claims')],{queue:[{person:'b',kind:'promise',draft:{assessment:'consistent'}}]})[0].next,'review');
   assert.equal(run([person('b','0 decided of 0 promises found, 0 checked claims')],{unread:4})[0].next,'read');
 });
 test('promises still waiting on votes come before a read when they would close the gap',()=>{
@@ -42,4 +42,14 @@ test('campaign state: unknown build date is null, never a count of none',()=>{
   assert.deepEqual(campaignState([{}, {built:'2026-12-01',campaigns:[{unread:['x']}]}]),{people:2,withUnread:1,built:'2026-12-01'});
   assert.equal(campaignState([]).built,null);
 });
-test('morning note: nothing without a coverage file',()=>{assert.equal(morningNote({coverage:null}),null);});
+test('morning note: nothing without a coverage file',async()=>{assert.equal(await morningNote({coverage:null}),null);});
+
+test('queued items the finder could not draft a verdict for are no step for a person',()=>{
+  const queue=[{person:'b',kind:'promise',draft:{assessment:'unclear'}},{person:'b',kind:'promise',draft:{assessment:'pending'}}];
+  assert.equal(run([person('b','6 decided of 7 promises found, 0 checked claims')],{queue})[0].queued,0);
+  assert.equal(run([person('b','6 decided of 7 promises found, 0 checked claims')],{queue:[{person:'b',kind:'promise',draft:{assessment:'consistent'}}]})[0].next,'review');
+});
+test('close order: fewest promises needed first, least text first, and not those only waiting on votes',()=>{
+  const rows=[{id:'a',next:'read',needPromises:2},{id:'b',next:'read',needPromises:1},{id:'c',next:'read',needPromises:1},{id:'d',next:'votes',needPromises:1},{id:'e',next:'read',needPromises:0}];
+  assert.deepEqual(closeOrder(rows,{a:5,b:900,c:20}),['c','b','a']);
+});

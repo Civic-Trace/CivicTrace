@@ -13,6 +13,8 @@
 //   npm run promises:ai -- --dry-run       count what is waiting to be read and estimate the cost; no key, no calls, nothing saved
 //   npm run promises:ai -- --people 5      read at most 5 people this run (default 25)
 //   npm run promises:ai -- --only abiggs   only that person
+//   npm run promises:ai -- --batch 5 --close   the people closest to a Trustworthy grade first (npm run trust:gaps): short of 7 decided promises, with text to read,
+//                                           and not already closed by promises that only wait on votes; the least text first among equals
 //   npm run promises:ai -- --campaign      also read the saved campaign websites (default: speeches, releases and posts only)
 // Which documents were read is kept in data/promise-finder-state.json, so each is read once. A call that fails leaves its
 // documents unread for the next run; a missing key stops the run ("not checked"), never "no pledges".
@@ -87,6 +89,12 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const questions=readIf('public/questions.json').questions;
   const todo=config.people.map(p=>({id:p.id,docs:pendingDocs(p.id,state,{campaign})})).filter(x=>x.docs.length&&(!only||x.id===only)).sort((a,b)=>b.docs.length-a.docs.length);
   const chars=todo.reduce((n,x)=>n+x.docs.reduce((k,d)=>k+Math.min(d.text.length,MAX_CHARS),0),0);
+  if(flag('--close')){
+    const {gaps,load,closeOrder}=await import('./trust-gaps.mjs'),d=load(),chars=Object.fromEntries(todo.map(x=>[x.id,x.docs.reduce((k,y)=>k+Math.min(y.text.length,MAX_CHARS),0)]));
+    const rank=new Map(closeOrder(gaps({...d,pendingOf:(id)=>todo.find(x=>x.id===id)?.docs.length||0,finder:state}),chars).map((id,i)=>[id,i]));
+    for(let i=todo.length-1;i>=0;i--)if(!rank.has(todo[i].id))todo.splice(i,1);
+    todo.sort((a,b)=>rank.get(a.id)-rank.get(b.id));
+  }
   const thisRun=todo.slice(0,max),runChars=thisRun.reduce((n,x)=>n+x.docs.reduce((k,d)=>k+Math.min(d.text.length,MAX_CHARS),0),0);
   const est=c=>`about ${Math.round(c/4/1000)}k input tokens`;
   console.log(`${todo.length} people have unread statements (${todo.reduce((n,x)=>n+x.docs.length,0)} documents, ${est(chars)}). This run reads ${thisRun.length} people: ${est(runChars)}.`);
