@@ -517,6 +517,37 @@
    "found": "2026-12-27"
   },
   {
+   "person": "boyle",
+   "claim": "In 2015, I voted against the Iran nuclear agreement because I disagreed with the strategy of decoupling Iran’s nuclear threat from its other malign activities.",
+   "date": "2018-10-17",
+   "url": "https://web.archive.org/web/20181017172905/https://voteboyle.com/2018/08/30/philadelphia-inquirer-trump-weakens-america-by-overlooking-north-korean-human-rights-issues/",
+   "where": "Campaign website, 2018: Philadelphia Inquirer: Trump Weakens America by Overlooking North Korean Human Rights Issues – Brendan F. Boyle | U.S. Congress",
+   "bill": "114-hr-3461",
+   "named": "the Iran nuclear agreement",
+   "titles": [
+    "To approve the Joint Comprehensive Plan of Action, signed at Vienna on July 14, 2015, relating to the nuclear program of Iran."
+   ],
+   "said": "Nay",
+   "record": {
+    "text": "Voted no on passage of H.R. 3461 (114th Congress; House, September 11, 2015).",
+    "url": "https://voteview.com/rollcall/RH1140491",
+    "votes": [
+     {
+      "bill": "114-hr-3461",
+      "chamber": "H",
+      "roll": 491,
+      "date": "2015-09-11",
+      "cast": "Nay",
+      "url": "https://voteview.com/rollcall/RH1140491"
+     }
+    ]
+   },
+   "matches": true,
+   "why": "Their final votes match what they said.",
+   "linkedBy": "claude",
+   "found": "2026-12-27"
+  },
+  {
    "person": "brown",
    "claim": "Sherrod voted for the bipartisan Workforce Innovation And Opportunity Act, which created job training programs for Ohioans of all abilities.",
    "date": "2018-10-17",
@@ -927,8 +958,8 @@
    "why": "queued for review"
   },
   "boyle|https://web.archive.org/web/20181017172905/https://voteboyle.com/2018/08/30/philadelphia-inquirer-trump-weakens-america-by-overlooking-north-korean-human-rights-issues/|In 2015, I voted against the Iran nuclear agreement because I disagreed with the strategy of decoupling Iran’s nuclear threat from its other malign activities.": {
-   "at": "2026-12-22",
-   "why": "not a claim about their own vote on one bill in Congress: several votes on the Iran deal, cannot tell which"
+   "at": "2026-12-27",
+   "why": "queued for review"
   },
   "brown|https://www.govinfo.gov/app/details/CREC-2021-08-05/CREC-2021-08-05-pt1-PgS5894-3|I voted against every single trade agreement that came in front of me until 2 years ago, and that is because Rich Trumka played a major role in changing NAFTA, in changing the USMCA, the United States-Mexico- Canada Agreement, and put in language that Senator Wyden and I worked on that will put workers at the center.": {
    "at": "2026-12-22",
