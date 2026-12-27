@@ -17,7 +17,6 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import {TRUSTWORTHY} from '../public/six-scores.js';
-import {pendingDocs,STATE} from './find-promises-ai.mjs';
 import {statementCandidates,campaignDocs,collectedDocs} from './question-statements.mjs';
 import {IDEOLOGY_FIRM} from '../public/six-scores.js';
 
@@ -37,7 +36,8 @@ export function gaps({coverage,promises,promiseQueue,extractQueue,claimQueue,fin
     const decided=num(w.what,/(\d+) decided/),found=num(w.what,/of (\d+) promises? found/)||decided,claims=num(w.what,/(\d+) checked claims?/),fc=num(w.why,/(\d+) (?:from fact-checkers|fact-checked)/)||num(w.why,/, (\d+) from fact-checkers/);
     const mine=promises.people?.[p.id]||[];
     const waitingOnVotes=mine.filter(x=>x.status==='not-tested'||x.status==='no-action').length;
-    const queued=promiseQueue.items.filter(i=>i.person===p.id&&i.kind==='promise').length+extractQueue.items.filter(i=>i.person===p.id).length;
+    // Only a queued item the finder drafted a verdict for could become a decided promise; "unclear" and "no vote yet" items are left alone on purpose (unknown is not none), so they are no step for a person.
+    const queued=promiseQueue.items.filter(i=>i.person===p.id&&i.kind==='promise'&&['consistent','contradiction','partial'].includes(i.draft?.assessment)).length+extractQueue.items.filter(i=>i.person===p.id).length;
     const claimsQueued=claimQueue.items.filter(i=>i.person===p.id).length;
     const unreadDocs=pendingOf(p.id,finder),unreadPages=unreadCampaignPages(campaignOf(p.id));
     const needPromises=Math.max(0,F.promises-decided),needClaims=Math.max(0,F.claims-claims);
@@ -72,18 +72,26 @@ export function ideologyGaps({coverage,questions,candidatesOf,interviewItems=[]}
 }
 const ISTEP={tag:'tag the stances in their saved statements (npm run statements:find -- --queue <id>); enough to reach the minimum',
   partial:'tagging what is saved helps but won\'t reach the minimum alone (needs bills, state records, group ratings or interviews too)',none:'nothing saved names an issue they have no stance on'};
-const load=()=>({coverage:readIf('data/score-coverage.json'),promises:readIf('public/promises.json')||{people:{}},promiseQueue:readIf('data/promise-queue.json')||{items:[]},
-  extractQueue:readIf('data/promise-extractions-queue.json')||{items:[]},claimQueue:readIf('data/claim-check-queue.json')||{items:[]},finder:readIf(STATE),
-  campaignOf:id=>readIf(`data/campaign-text/${id}.json`),pendingOf:(id,st)=>pendingDocs(id,st,{campaign:true}).length});
+export const load=()=>({coverage:readIf('data/score-coverage.json'),promises:readIf('public/promises.json')||{people:{}},promiseQueue:readIf('data/promise-queue.json')||{items:[]},
+  extractQueue:readIf('data/promise-extractions-queue.json')||{items:[]},claimQueue:readIf('data/claim-check-queue.json')||{items:[]},
+  campaignOf:id=>readIf(`data/campaign-text/${id}.json`)});
 const STEP={review:'a person approves what is queued (npm run review:desk)',votes:'wait for the votes and actions the promises are about',
   read:'Claude reads the saved statements (npm run promises:ai -- --batch 5 --campaign)',collect:'finish the campaign pages (npm run campaign:collect -- --finish)',none:'nothing saved is left to read'};
 
 // One line for the morning report (cheap: no sentence search). null when score-coverage.json isn't saved.
-export function morningNote(d=load(),questions=readIf('public/questions.json')?.questions||[]){
+export async function morningNote(d=load(),questions=readIf('public/questions.json')?.questions||[]){
   if(!d.coverage)return null;
+  if(!d.pendingOf){const {pendingDocs,STATE}=await import('./find-promises-ai.mjs');d.finder=readIf(STATE);d.pendingOf=(id,st)=>pendingDocs(id,st,{campaign:true}).length;}
   const t=gaps(d),close=t.filter(r=>r.decided>0&&r.needPromises<=2),read=close.filter(r=>r.next==='read').length,rev=t.filter(r=>r.next==='review').length;
   const i=ideologyGaps({coverage:d.coverage,questions,candidatesOf:()=>[]}),near=i.filter(r=>r.needQuestions<=3&&r.needCategories<=1).length;
   return `Gaps (npm run trust:gaps): ${t.length} people have no Trustworthy grade, ${close.length} of them within 2 decided promises (${read} with saved statements Claude hasn't read${rev?`, ${rev} with promises waiting for approval`:''}). ${i.length} have no Ideology placement, ${near} of them within 3 questions and 1 category.`;
+}
+
+// The people for a promise-finder batch when it is asked to take the closest to a grade first (npm run promises:ai -- --batch 5 --close):
+// short of the minimum, with saved statements to read, and not already closed by promises that only wait on votes. Fewest decided
+// promises still needed first; of those, the least text to read first. rows: gaps(); chars: {id: characters unread}.
+export function closeOrder(rows,chars={}){
+  return rows.filter(r=>r.next==='read'&&r.needPromises>0).sort((a,b)=>a.needPromises-b.needPromises||(chars[a.id]??0)-(chars[b.id]??0)).map(r=>r.id);
 }
 
 // Campaign websites: what the saved files here show. The Wayback Machine's slow or refused pages (HTTP 429) are listed in a
@@ -97,6 +105,8 @@ export function campaignState(files){
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const args=process.argv.slice(2),who=(args.find(a=>a.startsWith('--who='))||'').slice(6),d=load(),onlyIdeology=args.includes('--ideology');
   if(!d.coverage){console.log('data/score-coverage.json is missing: run npm run coverage:scores first.');process.exit(1);}
+  // find-promises-ai.mjs is loaded here, not at the top, because it loads this file for --close.
+  const {pendingDocs,STATE}=await import('./find-promises-ai.mjs');d.finder=readIf(STATE);d.pendingOf=(id,st)=>pendingDocs(id,st,{campaign:true}).length;
   const rows=gaps(d),pick=who?rows.filter(r=>r.id===who):args.includes('--close')?rows.filter(r=>r.needPromises<=3&&r.found>=r.decided&&r.decided>0):rows;
   if(args.includes('--json')){console.log(JSON.stringify(onlyIdeology?ideologyRows():pick,null,1));process.exit(0);}
   function ideologyRows(){
