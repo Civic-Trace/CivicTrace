@@ -258,8 +258,8 @@ test('a site listed as not theirs (another candidate with the same name) is neve
   for(const id of ['scholten','salinas'])assert.deepEqual(people.find(p=>p.id===id).notCampaignSites,['https://jasonminnicozzi.com/'],'a North Carolina state senate candidate');
 });
 
-test('--finish: only unfinished campaigns are read again, and one is given up on after 4 tries', async()=>{
-  const {unfinished,FINISH_TRIES}=await import('../scripts/collect-campaign-text.mjs');
+test('--finish: only unfinished campaigns are read again, and nobody is ever given up on', async()=>{
+  const {unfinished}=await import('../scripts/collect-campaign-text.mjs');
   const pages=n=>Array.from({length:n},()=>({text:'x'}));
   const base={site:'https://a.com/',saved:true};
   assert.equal(unfinished({...base,pages:pages(5)},30),false,'read in full');
@@ -269,9 +269,9 @@ test('--finish: only unfinished campaigns are read again, and one is given up on
   assert.equal(unfinished({...base,pages:pages(7)},30),false,'old file under the cap');
   assert.equal(unfinished({...base,pages:pages(13),cap:12,more:false},30),false,'cap hit but nothing left');
   assert.equal(unfinished({...base,pages:pages(31),cap:30,more:true},30),false,'already read up to 30');
-  assert.equal(unfinished({...base,pages:pages(5),unread:['x'],gaveUp:true},30),false,'given up on');
+  assert.equal(unfinished({...base,pages:pages(5),unread:['x'],tries:99},30),true,'tried many times, still pending');
+  assert.equal(unfinished({...base,pages:pages(5),unread:['x'],gaveUp:true},30),true,'old give-up marks no longer exclude anyone');
   assert.equal(unfinished({...base,error:'boom',pages:[]},30),false,'errors are the normal run\'s');
-  assert.equal(FINISH_TRIES,4);
 });
 
 test('a campaign read again keeps the pages saved before when the Wayback Machine fails or finds less',async()=>{
