@@ -19,6 +19,7 @@ import {promiseWords} from './build-promises.mjs';
 import {campaignDocs,collectedDocs,campaignOf} from './question-statements.mjs';
 import {plain,merge,CODED} from './accept-statements.mjs';
 import {inQuote} from './auto-statements.mjs';
+import {markRead} from './find-promises-ai.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 export const QUEUE='data/promise-extractions-queue.json',INPUT='.local/promise-extractions.json',REPORT='.local/promise-extractions-report.md';
@@ -93,6 +94,10 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const file=pos[0]||INPUT,input=readIf(file);
   if(!input||!Array.isArray(input.extractions)){console.log(`Not checked: ${file} is missing or has no "extractions" list.`);process.exit(1);}
   const r=queueExtractions(input.extractions,{dry:flag('--dry-run')});console.log(r.report);
+  // "read" lists people Claude read whether or not a pledge came of it; everyone with an extraction counts as read too.
+  // Their saved text as it is now is marked read, so they are picked again only when new text arrives.
+  const readIds=[...new Set([...(Array.isArray(input.read)?input.read:[]),...input.extractions.map(e=>e?.person)].filter(Boolean))];
+  if(!flag('--dry-run')&&readIds.length){const n=markRead(readIds);console.log(`Marked read: ${n.people} people, ${n.documents} saved documents (they come up again only with new text).`);}
 }
 // Check extractions and add what passes to the queue (and the report), unless dry. Returns {queue,left,report}.
 export function queueExtractions(extractions,{dry=false}={}){

@@ -39,6 +39,18 @@ export function pendingDocs(id,state,{campaign=false}={}){
     .filter(d=>d.url&&/^\d{4}-\d{2}-\d{2}/.test(String(d.date||''))&&d.text);
   const seen=new Set();return all.filter(d=>{const k=docKey(d);if(done.has(k)||seen.has(k))return false;seen.add(k);return true;});
 }
+// Mark everything saved now (statements and campaign pages) for these people as read, and save the state file.
+export function markRead(ids,{write=true}={}){
+  const state=readIf(STATE)||{about:'Which saved documents the promise finder (npm run promises:ai) has read, so each is read once.',people:{}};
+  let documents=0,people=0;
+  for(const id of ids){
+    if(!config.people.some(p=>p.id===id))continue;
+    const keys=pendingDocs(id,state,{campaign:true}).map(docKey);if(!keys.length)continue;
+    const st=(state.people[id]||={done:[]});st.done=[...new Set([...(st.done||[]),...keys])];documents+=keys.length;people++;
+  }
+  if(write&&documents)fs.writeFileSync(path.join(root,STATE),JSON.stringify(state,null,1));
+  return {people,documents,state};
+}
 // How many people and documents wait for a read (for the morning report).
 export function waiting(){const st=readIf(STATE);const t=config.people.map(p=>pendingDocs(p.id,st).length).filter(Boolean);return {people:t.length,documents:t.reduce((a,b)=>a+b,0)};}
 // Documents in batches of at most MAX_CHARS (a long one is cut to fit; its quote check still runs on the saved page).

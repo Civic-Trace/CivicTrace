@@ -29,7 +29,7 @@ The weekly job counts the speeches, press releases and posts nobody has read yet
 1. Merge origin/main first. Run `npm run promises:ai -- --dry-run` and say how many people and documents wait.
 2. Run `npm run promises:ai -- --batch 5`. It prints the questions and each person's unread statements with their link and date, and remembers the batch in `.local/promise-batch.json`. Read it all.
 3. Pick pledges by the rules below, exactly as for one person. Save `.local/promise-extractions.json` (same format as above, each item's `url` copied from the `===` line of the document the quote is in).
-4. Run `npm run promises:ai -- --finish`. It checks every quote, queues what passes, and marks the batch read. If it says "Not checked", say so; the batch stays unread.
+4. Run `npm run promises:ai -- --finish`. (The nightly task instead saves `.local/promise-extractions.json` as `{"extractions":[...],"read":["<id>",...]}` with every person it read, even those with no pledges, and runs `node scripts/promise-extractions.mjs`. That marks their saved text read; commit and push `data/promise-finder-state.json`.) It checks every quote, queues what passes, and marks the batch read. If it says "Not checked", say so; the batch stays unread.
 5. Report as in step 7 above. A person with no pledges in their statements still counts as read: say "read, nothing qualified", never "no promises exist".
 
 ## Rules
