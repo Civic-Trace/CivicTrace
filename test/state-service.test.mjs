@@ -79,10 +79,10 @@ test('no bills read is "Waiting", never a clean record',()=>{
   for(const w of [waitingNote('A',[2003,2007]),waitingNote('A',null),waitingNote('A',[2020,2024],{read:true})])assert.match(w.body,/not a clean record/);
 });
 
-test('on real data: 231 members in office, every one in the config, and Moore\'s record picks what the hand review couldn\'t find',()=>{
+test('on real data: 232 members in office, every one in the config, and Moore\'s record picks what the hand review couldn\'t find',()=>{
   const svc=read('../public/state-service.json'),config=read('../data/config.json'),by=Object.fromEntries(config.people.map(p=>[p.id,p]));
   const P=Object.entries(svc.people);
-  assert.equal(P.length,231);
+  assert.equal(P.length,232);
   for(const [id,s] of P){const p=by[id];assert.ok(p?.inOffice,`${id} is in office`);assert.equal(p.bioguide,s.bioguide,`${id}: same Bioguide ID`);
     assert.equal(p.state,s.state,`${id} served in the state they represent (a member who didn't would need a look)`);
     assert.ok(p.stateLeg===s.state,`${id}: the config's legislature agrees`);}
