@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 28: 14 more of the president's orders coded.** A 10 percent temporary import surcharge counts for the tariffs question, the order ending the emergency-law tariffs counts against it, and twelve orders touching no question are saved as none. <!-- not news -->
 - **Dec. 27: 14 more of the president's orders coded.** One order funding psychedelic mental-health programs now counts on mental health funding, one order barring DEI in federal contracts counts on ending DEI hiring, and twelve orders touching no question are saved as none. <!-- not news -->
 - **Dec. 26: 12 more of the president's orders coded.** One order making firing career federal workers easier now counts on that question, and eleven orders touching no question are saved as none. <!-- not news -->
 - **Dec. 25: 12 more of the president's orders coded.** Three new tariff orders on Canada and two Section 301 tariff memos (Brazil and 60 economies) now count on the tariffs question, and seven orders touching no question are saved as none. <!-- not news -->
