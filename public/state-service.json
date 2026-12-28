@@ -1,6 +1,6 @@
 {
  "about": "State or territorial legislature service of the members in office, from Wikidata's \"position held\" matched by Bioguide ID (scripts/state-service.mjs). A member not listed is not known to have served, not known not to have.",
- "read": "2026-12-21",
+ "read": "2026-12-28",
  "people": {
   "abiggs": {
    "bioguide": "B001302",
@@ -333,6 +333,19 @@
    "src": {
     "t": "Wikidata (position held)",
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DB001317"
+   }
+  },
+  "brown": {
+   "bioguide": "B000944",
+   "state": "OH",
+   "chambers": [
+    "Ohio House of Representatives"
+   ],
+   "from": 1975,
+   "to": 1983,
+   "src": {
+    "t": "Wikidata (position held)",
+    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DB000944"
    }
   },
   "brownley": {
