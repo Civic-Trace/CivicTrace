@@ -535,7 +535,7 @@ export function unbought(person,{sizes=null,pacRows=null,earmarks=[],snapshot=nu
       why:held.unreadable?'their latest annual report can\'t be read automatically (filed on paper)':held.value==null?'their annual disclosure isn\'t read yet':held.blindTrust?'holdings are in a blind trust':held.count===0?'none on their latest report':`${held.count} on their latest report`}];
   for(const b of bonusItems)b.points=b.status==='yes'?b.max:0;
   const bonus=bonusItems.reduce((t,b)=>t+b.points,0);
-  const pledgeItems=pl.map(p=>({...p,status:p.points?'yes':'no',why:p.via==='pledge'?'signed the pledge':p.via==='bill'?`${p.how||'cosponsored'} ${p.title||p.bill}`:p.via==='broken'?'pledge reviewed as broken, and no bill':'no pledge or (co)sponsored bill on file'}));
+  const pledgeItems=pl.map(p=>({...p,status:p.points?'yes':'no',why:p.via==='pledge'?'public pledge':p.via==='bill'?`${p.how||'cosponsored'} ${p.title||p.bill}`:p.via==='broken'?'pledge reviewed as broken, and no bill':'no pledge or (co)sponsored bill on file'}));
   const pledgePts=pledgeItems.reduce((t,p)=>t+p.points,0);
   const list=items=>items.map(b=>`${b.status==='yes'?'✓':b.status==='waiting'?'…':'✕'} ${b.label}${b.status==='yes'?` +${b.points}`:''} (${b.why})`).join(' · ');
   const parts=[
