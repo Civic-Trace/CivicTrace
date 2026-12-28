@@ -39,3 +39,13 @@ test('promise finder on autopilot: no key is a quiet note, not a failure; a batc
   const run=(...a)=>execFileSync(process.execPath,['scripts/find-promises-ai.mjs',...a],{env:{...process.env,ANTHROPIC_API_KEY:''},encoding:'utf8'});
   assert.match(run(),/Ready for a Claude batch|Nothing new/);   // exit 0
 });
+
+import config from '../data/config.json' with {type:'json'};
+import {markRead,pendingDocs as pendingDocs2} from '../scripts/find-promises-ai.mjs';
+test('markRead: a person read with nothing found is not picked again until new text',()=>{
+  const id=config.people.find(p=>pendingDocs2(p.id,null,{campaign:true}).length)?.id;
+  assert.ok(id);
+  const r=markRead([id,'not-a-person'],{write:false});
+  assert.equal(r.people,1);
+  assert.equal(pendingDocs2(id,r.state,{campaign:true}).length,0);
+});
