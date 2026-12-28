@@ -133,6 +133,14 @@ button, a, summary { transition: background-color .15s ease, border-color .15s e
 .home-search > input { width: 100%; }
 .home-search-options { right: 0; min-width: 0; max-height: min(60vh, 420px); overflow-y: auto; }
 .home-search-empty { padding: 10px 12px; color: var(--muted); font-size: .85rem; }
+.geo-title { font-weight: 600; color: var(--text, inherit); }
+.geo-note { margin: 6px 8px; padding: 8px 10px; border-left: 3px solid #e0b23c; background: rgba(224,178,60,.1); border-radius: 6px; font-size: .82rem; line-height: 1.4; }
+.geo-lookup { display: block; padding: 8px 12px 10px; font-size: .85rem; }
+.geo-nobody { padding: 8px 12px; color: var(--muted); }
+.geo-nobody small { display: block; font-size: .78rem; }
+.geo-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 12px 10px; }
+.geo-pick { border: 1px solid var(--border, #3a3f4d); border-radius: 99px; background: transparent; color: inherit; padding: 4px 12px; font: inherit; font-size: .85rem; cursor: pointer; }
+.geo-pick:hover, .geo-pick:focus-visible { background: var(--surface-2); }
 .home-search-opt[aria-selected="true"] { background: var(--surface-2); }
 input, select { font-family: inherit; }
 .search input, select, .live-filter input, .live-filter select { background: #181c23; color: var(--ink); border: 1px solid var(--line-2); border-radius: 9px; padding: 11px 13px; min-height: 44px; }
