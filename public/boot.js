@@ -46,6 +46,8 @@ try {
   const stateService=fetch('/state-service.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Each profile's promises to voters and whether they kept them (scripts/build-promises.mjs), for Trustworthy.
   const promises=fetch('/promises.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  // Every company PAC check since each corporate-PAC pledge, from the FEC bulk files (scripts/pledge-corporate-checks.mjs).
+  const pledgeFile=fetch('/pledge-corporate-checks.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const corporatePacs=fetch('/corporate-pacs.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Each member's tracker money over the last three cycles, for the Tiers page's "Last 6 years" (scripts/build-corporate-pacs.mjs).
   const trackerHistory=fetch('/tracker-history.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
@@ -95,6 +97,7 @@ try {
   window.TRUTH=(await truth)||{people:{}};
   window.GROUP_RATINGS=await groupRatings;
   window.CORP_PACS=await corporatePacs;
+  window.PLEDGE_FILE=await pledgeFile;
   window.TRACKER_HISTORY=await trackerHistory;
   window.SUPER_PAC_RACES=await superPacRaces;
   window.NEWS=await news;
