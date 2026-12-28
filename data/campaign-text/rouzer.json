@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "rouzer",
  "name": "David Rouzer",
- "built": "2026-11-30",
+ "built": "2026-12-28",
  "sites": [
   "https://www.davidrouzer.com/"
  ],
@@ -401,6 +401,17 @@
      "text": "## Second Amendment\nI am a proud member of the NRA, and a strong supporter of our Second Amendment rights. The Second Amendment is about much more than the right to hunt, as some seem to suggest. It is about protecting ourselves from enemies foreign and domestic.\nI am a proud member of the NRA, and a strong supporter of our Second Amendment rights."
     }
    ],
+   "notSaved": [
+    "https://davidrouzer.com/node"
+   ],
+   "unread": [
+    "https://davidrouzer.com/issues/veterans",
+    "https://davidrouzer.com/issues/immigration-border-security",
+    "https://davidrouzer.com/issues/education",
+    "https://davidrouzer.com/issues/healthcare"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -505,6 +516,19 @@
      "text": "## Second Amendment\nI am a proud member of the NRA, and a strong supporter of our Second Amendment rights. The Second Amendment is about much more than the right to hunt, as some seem to suggest. It is about protecting ourselves from enemies foreign and domestic.\nI am a proud member of the NRA, and a strong supporter of our Second Amendment rights.\nI Want to Join David's Team on"
     }
    ],
+   "unread": [
+    "https://www.davidrouzer.com/issues/veterans",
+    "https://www.davidrouzer.com/issues/immigration-border-security",
+    "https://www.davidrouzer.com/issues/education",
+    "https://www.davidrouzer.com/issues/healthcare",
+    "https://davidrouzer.com/rouzer-supports-plan-reform-tax-code",
+    "https://davidrouzer.com/congressmen-address-continued-water-issues-va-clinic/embed",
+    "https://davidrouzer.com/congressmen-plan-protect-port-wilmington/embed",
+    "https://davidrouzer.com/rouzer-supports-plan-reform-tax-code/embed",
+    "https://davidrouzer.com/the-issues/embed"
+   ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   },
   {
@@ -536,8 +560,12 @@
     "https://davidrouzer.com/Issues"
    ],
    "unread": [
-    "the list of davidrouzer.com's saved pages"
+    "https://davidrouzer.com/congressmen-address-continued-water-issues-va-clinic",
+    "https://davidrouzer.com/congressmen-plan-protect-port-wilmington",
+    "https://davidrouzer.com/rouzer-supports-plan-reform-tax-code"
    ],
+   "cap": 30,
+   "tries": 1,
    "posts": []
   }
  ]

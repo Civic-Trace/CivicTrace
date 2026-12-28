@@ -2,12 +2,364 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "mckinney",
  "name": "Donavan McKinney",
- "built": "2026-12-21",
+ "built": "2026-12-28",
  "counts": {
-  "bills": 1325,
-  "votes": 508
+  "bills": 1345,
+  "votes": 513
  },
  "bills": [
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB 5046",
+   "title": "Civil procedure: foreclosure; recording of deed; modify. Amends secs. 3232 & 3240 of 1961 PA 236 (MCL 600.3232 & 600.3240).",
+   "role": null,
+   "date": "2026-12-17",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5046",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-06-24",
+     "motion": "House Third Reading: Given Immediate Effect Roll Call #251",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-12-17",
+     "motion": "House Third Reading: Roll Call #446",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MI-HB5046-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB 5973",
+   "title": "Individual income tax: deductions; sunset on deductions for contributions to a first-time home buyer savings account; extend. Amends sec. 30 of 1967 PA 281 (MCL 206.30). TIE BAR WITH: HB 5967'26",
+   "role": null,
+   "date": "2026-12-17",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-5973",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-12-02",
+     "motion": "House Third Reading: Given Immediate Effect Roll Call #393",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-12-17",
+     "motion": "House Third Reading: Roll Call #440",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MI-HB5973-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB 6456",
+   "title": "Individual income tax: other; sunset and maximum account limit for first-time home buyer accounts; modify and increase. Amends secs. 5 & 11 of 2022 PA 6 (MCL 565.1005 & 565.1011).",
+   "role": null,
+   "date": "2026-12-17",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6456",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-12-02",
+     "motion": "House Third Reading: Given Immediate Effect Roll Call #392",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2026-12-17",
+     "motion": "House Third Reading: Roll Call #441",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MI-HB6456-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6574",
+   "title": "Higher education: financial aid; Michigan reconnect program; modify. Amends title and secs. 11, 15, 16 & 18 of 2020 PA 68 (MCL 390.1711 et seq.).",
+   "role": "sponsor",
+   "date": "2026-12-17",
+   "url": "https://legiscan.com/MI/bill/HB6574/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6574-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6575",
+   "title": "Higher education: financial aid; Michigan reconnect program; modify. Amends title and sec. 1 of 2020 PA 84 (MCL 390.1701). TIE BAR WITH: HB 6574'26",
+   "role": "sponsor",
+   "date": "2026-12-17",
+   "url": "https://legiscan.com/MI/bill/HB6575/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6575-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6576",
+   "title": "Environmental protection: recycling and waste utilization; packaging reduction and recycling requirements; create. Amends 1994 PA 451 (MCL 324.101 - 324.90106) by adding pt. 177.",
+   "role": "sponsor",
+   "date": "2026-12-17",
+   "url": "https://legiscan.com/MI/bill/HB6576/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6576-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6577",
+   "title": "Corrections: prisoners; prisoner visitation rights; revise. Amends secs. 1 & 2 of 1859 PA 185 (MCL 800.291 & 800.292) & adds sec. 1a.",
+   "role": "sponsor",
+   "date": "2026-12-17",
+   "url": "https://legiscan.com/MI/bill/HB6577/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6577-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6578",
+   "title": "Trade: business regulation; charge for processing debit cards; prohibit under certain circumstances. Amends sec. 3 of 1976 PA 331 (MCL 445.903).",
+   "role": "sponsor",
+   "date": "2026-12-17",
+   "url": "https://legiscan.com/MI/bill/HB6578/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6578-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6579",
+   "title": "Taxation: administration; certain conditions on interest payments; provide for. Amends sec. 30 of 1941 PA 122 (MCL 205.30).",
+   "role": "sponsor",
+   "date": "2026-12-17",
+   "url": "https://legiscan.com/MI/bill/HB6579/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6579-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6580",
+   "title": "Criminal procedure: sentencing; delayed sentencing; expand. Amends sec. 1, ch. XI of 1927 PA 175 (MCL 771.1) & adds sec. 1a to ch. XI.",
+   "role": "sponsor",
+   "date": "2026-12-17",
+   "url": "https://legiscan.com/MI/bill/HB6580/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6580-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6581",
+   "title": "Environmental protection: other; climate resiliency corps; create. Creates new act.",
+   "role": "sponsor",
+   "date": "2026-12-17",
+   "url": "https://legiscan.com/MI/bill/HB6581/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6581-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6582",
+   "title": "Corporate income tax: revenue distribution; earmark to support grant, fellowship, and internship programs offered by the Michigan Space Grant Consortium; provide for. Amends sec. 695 of 1967 PA 281 (MCL 206.695).",
+   "role": "sponsor",
+   "date": "2026-12-17",
+   "url": "https://legiscan.com/MI/bill/HB6582/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6582-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6583",
+   "title": "Economic development: Michigan strategic fund; compliance with the Uyghur forced labor prevention act and prohibition on using child labor or forced labor ; provide for. Amends sec. 4 of 1984 PA 270 (MCL 125.2004) & adds sec. 7c.",
+   "role": "sponsor",
+   "date": "2026-12-17",
+   "url": "https://legiscan.com/MI/bill/HB6583/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6583-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6584",
+   "title": "Trade: data security; data security breach policy; require each state agency to have. Amends sec. 287 of 1984 PA 431 (MCL 18.1287).",
+   "role": "sponsor",
+   "date": "2026-12-17",
+   "url": "https://legiscan.com/MI/bill/HB6584/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6584-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6585",
+   "title": "State agencies (proposed): other; the diversity, equity, and inclusion office; establish within the department of civil rights. Creates new act.",
+   "role": "sponsor",
+   "date": "2026-12-17",
+   "url": "https://legiscan.com/MI/bill/HB6585/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6585-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6586",
+   "title": "State management: funds; 3-year pilot program to provide guaranteed monthly payments to certain eligible individuals; create. Amends sec. 14g of 1939 PA 280 (MCL 400.14g).",
+   "role": "sponsor",
+   "date": "2026-12-17",
+   "url": "https://legiscan.com/MI/bill/HB6586/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6586-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6587",
+   "title": "Trade: business practices; collection of personal information by scanning a machine-readable state-issued driver license or state-issued identification card; regulate. Amends sec. 3 of 1976 PA 331 (MCL 445.903) & adds sec. 3j.",
+   "role": "sponsor",
+   "date": "2026-12-17",
+   "url": "https://legiscan.com/MI/bill/HB6587/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6587-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6588",
+   "title": "Insurance: property and casualty; certain factors in establishing rates and premiums; prohibit. Amends secs. 2111 & 2153 of 1956 PA 218 (MCL 500.2111 & 500.2153).",
+   "role": "sponsor",
+   "date": "2026-12-17",
+   "url": "https://legiscan.com/MI/bill/HB6588/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6588-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6589",
+   "title": "Environmental protection: air pollution; emergency affirmative defense provisions; repeal. Amends secs. 5506 & 5523 of 1994 PA 451 (MCL 324.5506 & 324.5523) & repeals sec. 5527 of 1994 PA 451 (MCL 324.5527).",
+   "role": "sponsor",
+   "date": "2026-12-17",
+   "url": "https://legiscan.com/MI/bill/HB6589/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6589-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HB6590",
+   "title": "Highways: signs; criteria for permitting a directional sign on a highway for a military facility; modify. Amends sec. 7b of 1972 PA 106 (MCL 252.307b).",
+   "role": "sponsor",
+   "date": "2026-12-17",
+   "url": "https://legiscan.com/MI/bill/HB6590/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HB6590-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "HJRCC",
+   "title": "Education: other; right to literacy; provide for. Amends the state constitution by adding sec. 29 to art. I.",
+   "role": "sponsor",
+   "date": "2026-12-17",
+   "url": "https://legiscan.com/MI/bill/HJRCC/2025",
+   "source": "LegiScan",
+   "votes": [],
+   "key": "MI-HJRCC-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "SB 692",
+   "title": "Transportation: authorities; reference to the Michigan election law in the regional transit authority act; modify. Amends sec. 10 of 2012 PA 387 (MCL 124.550).",
+   "role": null,
+   "date": "2026-12-16",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0692",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-12-16",
+     "motion": "House Third Reading: Passed Roll Call #407",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "MI-SB692-2025"
+  },
+  {
+   "state": "MI",
+   "session": "103rd Legislature",
+   "year": "2025",
+   "identifier": "SB 704",
+   "title": "Marihuana: other; cannabis regulatory agency; allow to operate a marihuana reference laboratory and to collect, transport, possess, test, and perform research with marihuana. Amends sec. 7 of 2018 IL 1 (MCL 333.27957).",
+   "role": null,
+   "date": "2026-12-16",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0704",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2026-12-16",
+     "motion": "House Third Reading: Given Immediate Effect Roll Call #432",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MI-SB704-2025"
+  },
   {
    "state": "MI",
    "session": "2025-2026",
@@ -202,46 +554,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "MI-HB6567-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "HB 5973",
-   "title": "Individual income tax: deductions; sunset on deductions for contributions to a first-time home buyer savings account; extend. Amends sec. 30 of 1967 PA 281 (MCL 206.30). TIE BAR WITH: HB 5967'26",
-   "role": null,
-   "date": "2026-12-02",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-5973",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-12-02",
-     "motion": "House Third Reading: Given Immediate Effect Roll Call #393",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-HB5973-2025"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "HB 6456",
-   "title": "Individual income tax: other; sunset and maximum account limit for first-time home buyer accounts; modify and increase. Amends secs. 5 & 11 of 2022 PA 6 (MCL 565.1005 & 565.1011).",
-   "role": null,
-   "date": "2026-12-02",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6456",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-12-02",
-     "motion": "House Third Reading: Given Immediate Effect Roll Call #392",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-HB6456-2025"
   },
   {
    "state": "MI",
@@ -1349,26 +1661,6 @@
    "source": "Open States",
    "votes": [],
    "key": "MI-HR338-2026"
-  },
-  {
-   "state": "MI",
-   "session": "103rd Legislature",
-   "year": "2025",
-   "identifier": "HB 5046",
-   "title": "Civil procedure: foreclosure; recording of deed; modify. Amends secs. 3232 & 3240 of 1961 PA 236 (MCL 600.3232 & 600.3240).",
-   "role": null,
-   "date": "2026-06-24",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5046",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2026-06-24",
-     "motion": "House Third Reading: Given Immediate Effect Roll Call #251",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MI-HB5046-2025"
   },
   {
    "state": "MI",

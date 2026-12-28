@@ -1,6 +1,6 @@
 {
  "about": "Which groups were for and against each MD bill on the records of the legislators profiled here, from the state's own public records; each group once a bill (its latest), Undecided left out. Written by npm run state:positions (scripts/collect-state-positions.mjs); scored by npm run state:pvp.",
- "built": "2026-12-22",
+ "built": "2026-12-28",
  "source": "Maryland General Assembly, Committee Testimony and Witness Signup (mgaleg.maryland.gov)",
  "bills": {
   "MD-HB1-2022": [
@@ -77438,48 +77438,6 @@
     null
    ]
   ],
-  "MD-SB348-2022": [
-   [
-    "Environmental Policy Innovation Center",
-    "for",
-    null
-   ],
-   [
-    "Hannon Armstrong",
-    "for",
-    null
-   ],
-   [
-    "Maryland Catholic Conference",
-    "for",
-    null
-   ],
-   [
-    "Maryland Department of the Environment",
-    "for",
-    null
-   ],
-   [
-    "Maryland League of Conservation Voters",
-    "for",
-    null
-   ],
-   [
-    "Maryland Municipal League",
-    "for",
-    null
-   ],
-   [
-    "MLC Climate Justice Wing",
-    "for",
-    null
-   ],
-   [
-    "The Nature Conservancy",
-    "for",
-    null
-   ]
-  ],
   "MD-SB348-2023": [
    [
     "Anne Arundel County Public Library",
@@ -83270,38 +83228,6 @@
    ],
    [
     "MCCPTA",
-    "for",
-    null
-   ]
-  ],
-  "MD-SB422-2022": [
-   [
-    "AFSCME",
-    "for",
-    null
-   ],
-   [
-    "Capitol Strategies, LLC",
-    "for",
-    null
-   ],
-   [
-    "Maryland Legislative Coalition",
-    "for",
-    null
-   ],
-   [
-    "Maryland Motor Truck Association",
-    "for",
-    null
-   ],
-   [
-    "Maryland Retailers Association",
-    "for",
-    null
-   ],
-   [
-    "Transportation Association of Maryland",
     "for",
     null
    ]
@@ -99741,93 +99667,6 @@
     null
    ]
   ],
-  "MD-SB630-2022": [
-   [
-    "AIA Maryland",
-    "for",
-    null
-   ],
-   [
-    "Alliance for National & Community Resilience",
-    "for",
-    null
-   ],
-   [
-    "Anne Arundel County",
-    "for",
-    null
-   ],
-   [
-    "Chesapeake Bay Foundation",
-    "for",
-    null
-   ],
-   [
-    "Chesapeake Climate Action Network",
-    "for",
-    null
-   ],
-   [
-    "City of Salisbury",
-    "for",
-    null
-   ],
-   [
-    "Climate Justice Wing of the Maryland Legislative Coalition",
-    "for",
-    null
-   ],
-   [
-    "Howard County Government",
-    "for",
-    null
-   ],
-   [
-    "Maryland Association of Counties (MACo)",
-    "for",
-    null
-   ],
-   [
-    "Maryland Emergency Management Association",
-    "for",
-    null
-   ],
-   [
-    "Maryland Food System Resiliency Council",
-    "for",
-    null
-   ],
-   [
-    "Maryland Legislative Coalition",
-    "for",
-    null
-   ],
-   [
-    "Maryland Municipal League",
-    "for",
-    null
-   ],
-   [
-    "Rural Maryland Council",
-    "for",
-    null
-   ],
-   [
-    "Senator",
-    "for",
-    null
-   ],
-   [
-    "The Nature Conservancy",
-    "for",
-    null
-   ],
-   [
-    "University of Maryland Center for Environmental Science",
-    "for",
-    null
-   ]
-  ],
   "MD-SB632-2020": [
    [
     "Maryland Citizens Health Initiative",
@@ -107886,68 +107725,6 @@
     null
    ]
   ],
-  "MD-SB791-2022": [
-   [
-    "Baltimore County Government",
-    "for",
-    null
-   ],
-   [
-    "Compass Advocacy",
-    "for",
-    null
-   ],
-   [
-    "Eastern Shore Land Conservancy",
-    "for",
-    null
-   ],
-   [
-    "Forever Maryland Foundation",
-    "for",
-    null
-   ],
-   [
-    "Maryland Association of Counties (MACo)",
-    "for",
-    null
-   ],
-   [
-    "Maryland Catholic Conference",
-    "for",
-    null
-   ],
-   [
-    "Maryland Catholics for Our Common Home",
-    "for",
-    null
-   ],
-   [
-    "Maryland Forestry Foundation",
-    "for",
-    null
-   ],
-   [
-    "Maryland Legislative Coalition",
-    "for",
-    null
-   ],
-   [
-    "Maryland Realtors",
-    "against",
-    null
-   ],
-   [
-    "MD Sierra Club",
-    "for",
-    null
-   ],
-   [
-    "The Nature Conservancy",
-    "for",
-    null
-   ]
-  ],
   "MD-SB791-2023": [
    [
     "American Speech-Language-Hearing Association",
@@ -112828,20 +112605,40 @@
     null
    ]
   ],
-  "MD-SB9-2022": [
+  "MD-SB9-2021": [
    [
-    "Greater Baltimore Committee",
+    "AFSCME",
     "for",
     null
    ],
    [
-    "Montgomery County Chamber of Commerce",
+    "Coppin State University",
+    "against",
+    null
+   ],
+   [
+    "Maryland State and DC AFL-CIO",
     "for",
     null
    ],
    [
-    "Senator Chris West",
+    "Office of the Baltimore County Executive",
     "for",
+    null
+   ],
+   [
+    "Strong Future Maryland",
+    "for",
+    null
+   ],
+   [
+    "University of Maryland, Baltimore",
+    "against",
+    null
+   ],
+   [
+    "University System of Maryland",
+    "against",
     null
    ]
   ],

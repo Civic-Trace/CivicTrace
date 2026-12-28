@@ -2,47 +2,41 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "fallon",
  "name": "Pat Fallon",
- "built": "2026-12-21",
+ "built": "2026-12-28",
  "counts": {
   "bills": 1677,
-  "votes": 1744
+  "votes": 1626
  },
  "bills": [
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB1584",
+   "identifier": "HB 1584",
    "title": "Relating to health benefit plan coverage of prescription drugs for stage-four advanced, metastatic cancer.",
    "role": "cosponsor",
    "date": "2019-06-15",
-   "url": "https://legiscan.com/TX/bill/HB1584/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB1584/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB1584-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB4428",
+   "identifier": "HB 4428",
    "title": "Relating to the application for and expiration of a license to carry a handgun.",
    "role": "sponsor",
    "date": "2019-06-15",
-   "url": "https://legiscan.com/TX/bill/HB4428/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB4428/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2019-05-22",
-     "motion": "Three day rule suspended",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-05-22",
-     "motion": "Read 3rd time",
-     "option": "no",
-     "result": "fail"
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
     }
    ],
    "key": "TX-HB4428-2019"
@@ -62,30 +56,24 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB1177",
+   "identifier": "HB 1177",
    "title": "Relating to carrying a handgun during a state of disaster.",
    "role": "cosponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB1177/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB1177/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2019-05-17",
-     "motion": "Rules suspended-Regular order of business",
+     "date": "2019-05-19",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2019-05-17",
-     "motion": "Read 2nd time & passed to 3rd reading",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-26",
-     "motion": "Senate adopts conference committee report",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -94,36 +82,24 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB1399",
+   "identifier": "HB 1399",
    "title": "Relating to the creation and storage of DNA records for a person arrested for certain felony offenses.",
    "role": "cosponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB1399/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB1399/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2019-05-22",
-     "motion": "Rules suspended-Regular order of business",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2019-05-22",
-     "motion": "Vote recorded in Journal",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-22",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-22",
-     "motion": "Read 3rd time",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -132,114 +108,89 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB1548",
+   "identifier": "HB 1548",
    "title": "Relating to the operation of golf carts, neighborhood electric vehicles, and off-highway vehicles; authorizing fees.",
    "role": "cosponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB1548/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB1548/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB1548-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB1850",
+   "identifier": "HB 1850",
    "title": "Relating to the availability of certain voter information.",
    "role": "sponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB1850/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB1850/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB1850-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB2402",
+   "identifier": "HB 2402",
    "title": "Relating to the eligibility of certain events to receive funding through the Major Events Reimbursement Program.",
    "role": "sponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB2402/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-05-16",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-16",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/86/HB2402/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HB2402-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB2424",
+   "identifier": "HB 2424",
    "title": "Relating to the creation of a micro-credential certification program for public school educator continuing education.",
    "role": "sponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB2424/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB2424/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB2424-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB2446",
+   "identifier": "HB 2446",
    "title": "Relating to the availability of certain information regarding firefighters, volunteer firefighters, emergency medical services personnel, and fire safety inspectors and the certification and training for fire safety inspectors.",
    "role": "sponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB2446/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB2446/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB2446-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB3231",
+   "identifier": "HB 3231",
    "title": "Relating to the regulation of firearms, air guns, knives, ammunition, or firearm or air gun supplies or accessories by a county or municipality.",
    "role": "sponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB3231/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB3231/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2019-05-22",
-     "motion": "Rules suspended-Regular order of business",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2019-05-22",
-     "motion": "Vote recorded in Journal",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-22",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-22",
-     "motion": "Read 3rd time",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -248,42 +199,18 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB3557",
+   "identifier": "HB 3557",
    "title": "Relating to civil and criminal liability for engaging in certain conduct involving a critical infrastructure facility; creating criminal offenses.",
    "role": "cosponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB3557/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB3557/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2019-05-20",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-20",
-     "motion": "Vote recorded in Journal",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-20",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-20",
      "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-26",
-     "motion": "Senate adopts conference committee report",
      "option": "yes",
      "result": "pass"
     }
@@ -292,36 +219,24 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB4347",
+   "identifier": "HB 4347",
    "title": "Relating to the authority of certain municipalities to use certain tax revenue for hotel and convention center projects and other qualified projects.",
    "role": "cosponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB4347/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB4347/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2019-05-21",
-     "motion": "Rules suspended-Regular order of business",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2019-05-21",
-     "motion": "Vote recorded in Journal",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-21",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-21",
-     "motion": "Read 3rd time",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -330,176 +245,157 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB4544",
+   "identifier": "HB 4544",
    "title": "Relating to municipal control of coyotes.",
    "role": "sponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB4544/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB4544/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB4544-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB4668",
+   "identifier": "HB 4668",
    "title": "Relating to the creation of the Howe Municipal Utility District No. 1; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
    "role": "sponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB4668/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB4668/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB4668-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB4672",
+   "identifier": "HB 4672",
    "title": "Relating to the powers and duties of the Collin County Municipal Utility District No. 2; providing authority to issue bonds and impose fees and taxes.",
    "role": "sponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB4672/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB4672/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB4672-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB4704",
+   "identifier": "HB 4704",
    "title": "Relating to the creation of the Double M Municipal Utility District of Grayson County; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
    "role": "sponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB4704/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB4704/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB4704-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB4706",
+   "identifier": "HB 4706",
    "title": "Relating to the creation of the North Celina Municipal Management District No. 3; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
    "role": "sponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB4706/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-05-21",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-21",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-21",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/86/HB4706/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HB4706-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB4709",
+   "identifier": "HB 4709",
    "title": "Relating to the creation of the Grayson County Municipal Utility District No. 1; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
    "role": "sponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB4709/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB4709/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB4709-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB4719",
+   "identifier": "HB 4719",
    "title": "Relating to the creation of the La La Ranch Municipal Utility District of Denton County; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
    "role": "sponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB4719/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB4719/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB4719-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB4720",
+   "identifier": "HB 4720",
    "title": "Relating to the creation of the Burns Branch Municipal Utility District No. 1 of Denton County; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
    "role": "sponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB4720/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB4720/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB4720-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB4725",
+   "identifier": "HB 4725",
    "title": "Relating to the powers and duties of the Morningstar Ranch Municipal Utility District No. 2 of Parker County; providing authority to impose a tax and issue bonds.",
    "role": "sponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB4725/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB4725/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB4725-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB4741",
+   "identifier": "HB 4741",
    "title": "Relating to the creation of the Grayson County Municipal Utility District No. 5; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
    "role": "sponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB4741/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB4741/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB4741-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB616",
+   "identifier": "HB 616",
    "title": "Relating to reimbursement for a certain portion of a forensic medical examination of a sexual assault survivor and for the evidence collection kit required for the examination.",
    "role": "cosponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HB616/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB616/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB616-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HCR174",
+   "identifier": "HCR 174",
    "title": "Paying tribute to Kenneth E. Stumpf on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
    "role": "sponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/HCR174/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HCR174/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HCR174-2019"
   },
@@ -518,227 +414,89 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB1230",
+   "identifier": "SB 1230",
    "title": "Relating to the reporting of private school educator misconduct.",
    "role": "cosponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/SB1230/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB1230/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SB1230-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB31",
+   "identifier": "SB 31",
    "title": "Relating to establishing a guardianship abuse, fraud, and exploitation deterrence program.",
    "role": "cosponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/SB31/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB31/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SB31-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB719",
+   "identifier": "SB 719",
    "title": "Relating to increasing the punishment for certain conduct constituting the offense of murder and providing for the prosecution of that conduct as capital murder.",
    "role": "sponsor",
    "date": "2019-06-14",
-   "url": "https://legiscan.com/TX/bill/SB719/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB719/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SB719-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB6",
+   "identifier": "SB 6",
    "title": "Relating to emergency and disaster management, response, and recovery.",
    "role": "cosponsor",
    "date": "2019-06-13",
-   "url": "https://legiscan.com/TX/bill/SB6/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB6/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SB6-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB7",
+   "identifier": "SB 7",
    "title": "Relating to flood planning, mitigation, and infrastructure projects.",
    "role": "cosponsor",
    "date": "2019-06-13",
-   "url": "https://legiscan.com/TX/bill/SB7/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB7/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SB7-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB2",
+   "identifier": "SB 2",
    "title": "Relating to ad valorem taxation; authorizing fees.",
    "role": "cosponsor",
    "date": "2019-06-12",
-   "url": "https://legiscan.com/TX/bill/SB2/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB2/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2019-04-15",
-     "motion": "Rules suspended-Regular order of business",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2019-04-15",
-     "motion": "Amendment to amendment tabled",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Amendment to amendment fails of adoption",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Amendment to amendment fails of adoption",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Amendment to amendment fails of adoption",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Amendment to amendment fails of adoption",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Amendment to amendment fails of adoption",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Amendment to amendment fails of adoption",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Amendment to amendment fails of adoption",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Amendment to amendment fails of adoption",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Amendment to amendment fails of adoption",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Amendment to amendment fails of adoption",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Amendment to amendment fails of adoption",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Amendment to amendment fails of adoption",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Amendment to amendment fails of adoption",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Amendment to amendment fails of adoption",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Amendment to amendment fails of adoption",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Amendment to amendment fails of adoption",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Amendment to amendment fails of adoption",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Amendment to amendment fails of adoption",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Amendment adopted as amended",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Record vote",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-15",
-     "motion": "Vote recorded in Journal",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-25",
-     "motion": "Senate adopts conference committee report",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -747,42 +505,18 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB1791",
+   "identifier": "HB 1791",
    "title": "Relating to the carrying of handguns by license holders on property owned or leased by a governmental entity.",
    "role": "sponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/HB1791/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB1791/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2019-05-21",
-     "motion": "Three day rule suspended",
-     "option": "no",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-21",
-     "motion": "Read 3rd time",
-     "option": "no",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-21",
-     "motion": "Read 2nd time & passed to 3rd reading",
-     "option": "no",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-21",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-21",
-     "motion": "Read 3rd time",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -791,345 +525,282 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB1815",
+   "identifier": "HB 1815",
    "title": "Relating to the deadline for filing an application for an allocation of the value of certain property for ad valorem tax purposes.",
    "role": "sponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/HB1815/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB1815/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB1815-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB2526",
+   "identifier": "HB 2526",
    "title": "Relating to criteria for admission of certain students into public schools.",
    "role": "sponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/HB2526/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB2526/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB2526-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB2828",
+   "identifier": "HB 2828",
    "title": "Relating to the exception of certain information related to the humane disposition by a municipality or county of an animal from required disclosure under the public information law.",
    "role": "sponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/HB2828/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB2828/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB2828-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB3436",
+   "identifier": "HB 3436",
    "title": "Relating to the creation of the Celina Municipal Management District No. 3; providing authority to issue bonds and impose assessments, fees, and taxes.",
    "role": "sponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/HB3436/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB3436/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB3436-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB4195",
+   "identifier": "HB 4195",
    "title": "Relating to photographs on certain state-issued identification cards.",
    "role": "sponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/HB4195/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB4195/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB4195-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB4631",
+   "identifier": "HB 4631",
    "title": "Relating to the creation of the Grayson County Municipal Utility District No. 2; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
    "role": "sponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/HB4631/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB4631/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB4631-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB4642",
+   "identifier": "HB 4642",
    "title": "Relating to the powers and duties of the Rolling V Ranch Water Control and Improvement District No. 1 of Wise County.",
    "role": "sponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/HB4642/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB4642/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB4642-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB4645",
+   "identifier": "HB 4645",
    "title": "Relating to the creation of the Grayson County Municipal Utility District No. 3; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
    "role": "sponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/HB4645/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB4645/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB4645-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB88",
+   "identifier": "HB 88",
    "title": "Relating to an election ballot.",
    "role": "sponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/HB88/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB88/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB88-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB1200",
+   "identifier": "SB 1200",
    "title": "Relating to the authority of certain military spouses to engage in a business or occupation in this state.",
    "role": "cosponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/SB1200/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB1200/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SB1200-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB1494",
+   "identifier": "SB 1494",
    "title": "Relating to the confidentiality of personal information of certain employees and contractors of the Department of Family and Protective Services and of certain elected officials.",
    "role": "cosponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/SB1494/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB1494/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SB1494-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB18",
+   "identifier": "SB 18",
    "title": "Relating to the protection of expressive activities at public institutions of higher education.",
    "role": "cosponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/SB18/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-05-25",
-     "motion": "Senate adopts conference committee report",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/86/SB18/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-SB18-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB1876",
+   "identifier": "SB 1876",
    "title": "Relating to a request for binding arbitration to appeal appraisal review board orders involving two or more contiguous tracts of land.",
    "role": "sponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/SB1876/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-05-02",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-02",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/86/SB1876/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-SB1876-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB1928",
+   "identifier": "SB 1928",
    "title": "Relating to a certificate of merit in certain actions against certain licensed or registered professionals.",
    "role": "sponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/SB1928/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB1928/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SB1928-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB1978",
+   "identifier": "SB 1978",
    "title": "Relating to the protection of membership in, affiliation with, and support provided to religious organizations.",
    "role": "cosponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/SB1978/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB1978/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2019-05-15",
-     "motion": "Amendment fails of adoption",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-05-15",
-     "motion": "Amendment amended",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-05-15",
-     "motion": "Amendment adopted as amended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-15",
-     "motion": "Amendment fails of adoption",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-15",
-     "motion": "Amendment fails of adoption",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-15",
-     "motion": "Record vote",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
      "date": "2019-05-16",
-     "motion": "Read 3rd time",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2019-05-23",
-     "motion": "Senate concurs in House amendment(s)",
+     "date": "2019-05-15",
+     "motion": "other",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2019-05-15",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
+    },
+    {
+     "date": "2019-05-15",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-05-15",
+     "motion": "other",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2019-05-15",
+     "motion": "other",
+     "option": "no",
+     "result": "fail"
     }
    ],
    "key": "TX-SB1978-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB2015",
+   "identifier": "SB 2015",
    "title": "Relating to the issuance of pediatric cancer research specialty license plates.",
    "role": "sponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/SB2015/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-23",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-23",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/86/SB2015/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-SB2015-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB2286",
+   "identifier": "SB 2286",
    "title": "Relating to the creation and operations of health care provider participation programs in certain counties.",
    "role": "sponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/SB2286/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB2286/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SB2286-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB2293",
+   "identifier": "SB 2293",
    "title": "Relating to the applicability of certain laws to and admission procedures for open-enrollment charter schools.",
    "role": "sponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/SB2293/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB2293/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2019-05-01",
-     "motion": "Rules suspended-Regular order of business",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2019-05-01",
-     "motion": "Read 2nd time & passed to engrossment",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-01",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-01",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-23",
-     "motion": "Senate concurs in House amendment(s)",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -1138,101 +809,70 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB2530",
+   "identifier": "SB 2530",
    "title": "Relating to the creation of the Van Alstyne Municipal Utility District No. 2 of Collin County; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
    "role": "sponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/SB2530/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB2530/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SB2530-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB2535",
+   "identifier": "SB 2535",
    "title": "Relating to the powers and duties of the Lakehaven Municipal Utility District; providing authority to issue bonds; providing authority to impose a tax.",
    "role": "sponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/SB2535/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB2535/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SB2535-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB8",
+   "identifier": "SB 8",
    "title": "Relating to state and regional flood planning.",
    "role": "sponsor",
    "date": "2019-06-10",
-   "url": "https://legiscan.com/TX/bill/SB8/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB8/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SB8-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB4663",
+   "identifier": "HB 4663",
    "title": "Relating to the authority of the Parker County Hospital District to employ physicians.",
    "role": "sponsor",
    "date": "2019-06-07",
-   "url": "https://legiscan.com/TX/bill/HB4663/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-05-20",
-     "motion": "Three day rule suspended",
-     "option": "no",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/86/HB4663/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HB4663-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB1189",
+   "identifier": "SB 1189",
    "title": "Relating to certain deceptive advertising of legal services.",
    "role": "sponsor",
    "date": "2019-06-07",
-   "url": "https://legiscan.com/TX/bill/SB1189/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB1189/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2019-04-11",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-11",
-     "motion": "Amendment fails of adoption",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-11",
-     "motion": "Record vote",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-11",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-11",
-     "motion": "Read 3rd time",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -1241,74 +881,56 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB14",
+   "identifier": "SB 14",
    "title": "Relating to broadband service or facilities provided by an electric cooperative.",
    "role": "cosponsor",
    "date": "2019-06-07",
-   "url": "https://legiscan.com/TX/bill/SB14/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB14/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SB14-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB22",
+   "identifier": "SB 22",
    "title": "Relating to prohibiting certain transactions between a governmental entity and an abortion provider or affiliate of the provider.",
    "role": "sponsor",
    "date": "2019-06-07",
-   "url": "https://legiscan.com/TX/bill/SB22/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB22/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2019-04-01",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-01",
-     "motion": "Amendment tabled",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-01",
-     "motion": "Amendment fails of adoption",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-01",
-     "motion": "Record vote",
-     "option": "yes",
-     "result": "pass"
+     "motion": "other",
+     "option": "no",
+     "result": "fail"
     },
     {
      "date": "2019-04-02",
-     "motion": "Rules suspended-Regular order of business",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2019-04-02",
-     "motion": "Read 3rd time",
+     "date": "2019-04-01",
+     "motion": "other",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2019-04-01",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2019-05-24",
-     "motion": "Senate concurs in House amendment(s)",
-     "option": "no",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-24",
-     "motion": "Senate concurs in House amendment(s)",
-     "option": "no",
+     "date": "2019-04-01",
+     "motion": "passage",
+     "option": "yes",
      "result": "pass"
     }
    ],
@@ -1316,183 +938,157 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB30",
+   "identifier": "SB 30",
    "title": "Relating to ballot language requirements for a proposition seeking voter approval for the issuance of bonds.",
    "role": "cosponsor",
    "date": "2019-06-07",
-   "url": "https://legiscan.com/TX/bill/SB30/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-11",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-11",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/86/SB30/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-SB30-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB2859",
+   "identifier": "HB 2859",
    "title": "Relating to the exemption from ad valorem taxation of precious metal held in a precious metal depository located in this state.",
    "role": "sponsor",
    "date": "2019-06-05",
-   "url": "https://legiscan.com/TX/bill/HB2859/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-05-20",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-20",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/86/HB2859/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HB2859-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB1543",
+   "identifier": "HB 1543",
    "title": "Relating to methods to enhance the enforcement of the collection of the use tax due on certain off-highway vehicles purchased outside this state; providing a civil penalty.",
    "role": "sponsor",
    "date": "2019-06-02",
-   "url": "https://legiscan.com/TX/bill/HB1543/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB1543/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB1543-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB1789",
+   "identifier": "HB 1789",
    "title": "Relating to the authority of certain local governmental entities to enter into an agreement to create a mutual aid law enforcement task force.",
    "role": "sponsor",
    "date": "2019-06-02",
-   "url": "https://legiscan.com/TX/bill/HB1789/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB1789/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB1789-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB3233",
+   "identifier": "HB 3233",
    "title": "Relating to the Judicial Campaign Fairness Act.",
    "role": "sponsor",
    "date": "2019-06-02",
-   "url": "https://legiscan.com/TX/bill/HB3233/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-05-19",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-19",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/86/HB3233/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HB3233-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB111",
+   "identifier": "HB 111",
    "title": "Relating to public school policy and training for public school employees addressing the prevention of sexual abuse, sex trafficking, and other maltreatment of certain children.",
    "role": "sponsor",
    "date": "2019-05-31",
-   "url": "https://legiscan.com/TX/bill/HB111/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB111/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB111-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB2329",
+   "identifier": "HB 2329",
    "title": "Relating to the dissolution of the North Montague County Water Supply District.",
    "role": "sponsor",
    "date": "2019-05-31",
-   "url": "https://legiscan.com/TX/bill/HB2329/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB2329/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB2329-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB4638",
+   "identifier": "HB 4638",
    "title": "Relating to the creation of the Bear Creek Ranch Municipal Utility District No. 1 of Parker County; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
    "role": "sponsor",
    "date": "2019-05-31",
-   "url": "https://legiscan.com/TX/bill/HB4638/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB4638/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB4638-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB674",
+   "identifier": "HB 674",
    "title": "Relating to soliciting from school districts served by a regional education service center certain information in conjunction with the annual evaluation of the center.",
    "role": "sponsor",
    "date": "2019-05-28",
-   "url": "https://legiscan.com/TX/bill/HB674/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB674/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB674-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SR843",
+   "identifier": "SJR 24",
+   "title": "Proposing a constitutional amendment relating to the appropriation of the net revenue received from the imposition of state sales and use taxes on sporting goods.",
+   "role": "cosponsor",
+   "date": "2019-05-28",
+   "url": "https://openstates.org/tx/bills/86/SJR24/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SJR24-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SR 843",
    "title": "Recognizing Patsy Spaw for her loyalty and service to the Texas Senate.",
    "role": "sponsor",
    "date": "2019-05-27",
-   "url": "https://legiscan.com/TX/bill/SR843/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SR843/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SR843-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB886",
+   "identifier": "HB 886",
    "title": "Relating to the Muenster Hospital District.",
    "role": "sponsor",
    "date": "2019-05-25",
-   "url": "https://legiscan.com/TX/bill/HB886/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB886/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB886-2019"
   },
@@ -1537,112 +1133,107 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB746",
+   "identifier": "SB 746",
    "title": "Relating to certain procedures associated with voter approval of municipal annexation.",
    "role": "sponsor",
    "date": "2019-05-25",
-   "url": "https://legiscan.com/TX/bill/SB746/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-16",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-16",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/86/SB746/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-SB746-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SR832",
+   "identifier": "SR 832",
    "title": "In memory of Walton Richard Garner.",
    "role": "sponsor",
    "date": "2019-05-25",
-   "url": "https://legiscan.com/TX/bill/SR832/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SR832/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SR832-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB2458",
+   "identifier": "HB 2458",
    "title": "Relating to the operation and administration of the Texas Bullion Depository.",
    "role": "sponsor",
    "date": "2019-05-24",
-   "url": "https://legiscan.com/TX/bill/HB2458/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB2458/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB2458-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB2597",
+   "identifier": "HB 2597",
    "title": "Relating to designating May 17 as Diffuse Intrinsic Pontine Glioma Awareness Day.",
    "role": "sponsor",
    "date": "2019-05-24",
-   "url": "https://legiscan.com/TX/bill/HB2597/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB2597/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB2597-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB347",
+   "identifier": "HB 347",
    "title": "Relating to consent annexation requirements.",
    "role": "cosponsor",
    "date": "2019-05-24",
-   "url": "https://legiscan.com/TX/bill/HB347/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB347/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2019-05-08",
-     "motion": "Rules suspended-Regular order of business",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2019-05-08",
-     "motion": "FA1 Lucio",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-08",
-     "motion": "Record vote",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-08",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-08",
-     "motion": "Read 3rd time",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
    ],
    "key": "TX-HB347-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "HJR 38",
+   "title": "Proposing a constitutional amendment prohibiting the imposition of an individual income tax.",
+   "role": "sponsor",
+   "date": "2019-05-24",
+   "url": "https://openstates.org/tx/bills/86/HJR38/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HJR38-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "HJR 95",
+   "title": "Proposing a constitutional amendment authorizing the legislature to exempt from ad valorem taxation precious metal held in a precious metal depository located in this state.",
+   "role": "sponsor",
+   "date": "2019-05-24",
+   "url": "https://openstates.org/tx/bills/86/HJR95/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HJR95-2019"
   },
   {
    "state": "TX",
@@ -1666,14 +1257,14 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB1828",
+   "identifier": "HB 1828",
    "title": "Relating to prohibiting the sale and purchase of certain aquatic products; creating a criminal offense; increasing a criminal penalty.",
    "role": "sponsor",
    "date": "2019-05-23",
-   "url": "https://legiscan.com/TX/bill/HB1828/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB1828/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB1828-2019"
   },
@@ -1757,14 +1348,14 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB2550",
+   "identifier": "SB 2550",
    "title": "Relating to the creation of the Bear Creek Ranch Municipal Utility District No. 1 of Parker County; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
    "role": "sponsor",
    "date": "2019-05-23",
-   "url": "https://legiscan.com/TX/bill/SB2550/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB2550/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SB2550-2019"
   },
@@ -1962,27 +1553,40 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB1565",
+   "identifier": "HB 613",
+   "title": "Relating to the date of the election for trustees of an independent school district.",
+   "role": "sponsor",
+   "date": "2019-05-22",
+   "url": "https://openstates.org/tx/bills/86/HB613/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB613-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1565",
    "title": "Relating to the medical authorization required to release protected health information in a health care liability claim.",
    "role": "sponsor",
    "date": "2019-05-22",
-   "url": "https://legiscan.com/TX/bill/SB1565/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB1565/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SB1565-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB2004",
+   "identifier": "HB 2004",
    "title": "Relating to the dismissal of certain actions relating to Medicaid fraud.",
    "role": "sponsor",
    "date": "2019-05-21",
-   "url": "https://legiscan.com/TX/bill/HB2004/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB2004/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB2004-2019"
   },
@@ -2054,99 +1658,55 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB852",
+   "identifier": "HB 852",
    "title": "Relating to information a municipality may consider in determining the amount of certain building permit and inspection fees.",
    "role": "sponsor",
    "date": "2019-05-21",
-   "url": "https://legiscan.com/TX/bill/HB852/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-05-08",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-08",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-08",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-08",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/86/HB852/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HB852-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HJR38",
-   "title": "Proposing a constitutional amendment prohibiting the imposition of an individual income tax.",
+   "identifier": "SB 10",
+   "title": "Relating to the creation of the Texas Mental Health Care Consortium.",
    "role": "sponsor",
    "date": "2019-05-21",
-   "url": "https://legiscan.com/TX/bill/HJR38/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-05-20",
-     "motion": "Amendment fails of adoption",
-     "option": "no",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-20",
-     "motion": "Record vote",
-     "option": "no",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-20",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-20",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-HJR38-2019"
+   "url": "https://openstates.org/tx/bills/86/SB10/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB10-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HJR95",
-   "title": "Proposing a constitutional amendment authorizing the legislature to exempt from ad valorem taxation precious metal held in a precious metal depository located in this state.",
+   "identifier": "SB 1850",
+   "title": "Relating to used and scrap tire handlers.",
+   "role": "cosponsor",
+   "date": "2019-05-21",
+   "url": "https://openstates.org/tx/bills/86/SB1850/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB1850-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1874",
+   "title": "Relating to the timely filing of reports of political contributions and expenditures; increasing a criminal penalty.",
    "role": "sponsor",
    "date": "2019-05-21",
-   "url": "https://legiscan.com/TX/bill/HJR95/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-05-20",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-HJR95-2019"
+   "url": "https://openstates.org/tx/bills/86/SB1874/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB1874-2019"
   },
   {
    "state": "TX",
@@ -2173,19 +1733,6 @@
     }
    ],
    "key": "TX-SB21-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SJR24",
-   "title": "Proposing a constitutional amendment relating to the appropriation of the net revenue received from the imposition of state sales and use taxes on sporting goods.",
-   "role": "cosponsor",
-   "date": "2019-05-21",
-   "url": "https://legiscan.com/TX/bill/SJR24/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SJR24-2019"
   },
   {
    "state": "TX",
@@ -2257,19 +1804,6 @@
    "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
-   "identifier": "SB1874",
-   "title": "Relating to the timely filing of reports of political contributions and expenditures; increasing a criminal penalty.",
-   "role": "sponsor",
-   "date": "2019-05-20",
-   "url": "https://legiscan.com/TX/bill/SB1874/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB1874-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
    "identifier": "HB 98",
    "title": "Relating to civil and criminal liability for the unlawful disclosure of intimate visual material.",
    "role": null,
@@ -2285,6 +1819,39 @@
     }
    ],
    "key": "TX-HB98-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1663",
+   "title": "Relating to the removal, relocation, alteration, or construction of certain monuments or memorials located on public property; providing civil penalties.",
+   "role": "cosponsor",
+   "date": "2019-05-19",
+   "url": "https://openstates.org/tx/bills/86/SB1663/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2019-05-07",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1663-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 2202",
+   "title": "Relating to the administration of the Jobs and Education for Texans (JET) Grant Program.",
+   "role": "sponsor",
+   "date": "2019-05-19",
+   "url": "https://openstates.org/tx/bills/86/SB2202/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB2202-2019"
   },
   {
    "state": "TX",
@@ -2328,16 +1895,231 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HB81",
+   "identifier": "HB 81",
    "title": "Relating to the disclosure under the public information law of certain information related to parades, concerts, or other entertainment events open to the general public that are paid for with public funds.",
    "role": "cosponsor",
    "date": "2019-05-17",
-   "url": "https://legiscan.com/TX/bill/HB81/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HB81/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB81-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1033",
+   "title": "Relating to information regarding perinatal palliative care and prohibiting discriminatory abortions; creating an administrative penalty, a civil remedy, and a criminal offense.",
+   "role": "cosponsor",
+   "date": "2019-05-17",
+   "url": "https://openstates.org/tx/bills/86/SB1033/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2019-05-07",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1033-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1568",
+   "title": "Relating to organized election fraud activity; imposing a civil penalty.",
+   "role": "sponsor",
+   "date": "2019-05-17",
+   "url": "https://openstates.org/tx/bills/86/SB1568/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2019-04-16",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1568-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1691",
+   "title": "Relating to expedited processing of certain applications for a license to carry a handgun; waiving a fee.",
+   "role": "sponsor",
+   "date": "2019-05-17",
+   "url": "https://openstates.org/tx/bills/86/SB1691/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB1691-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 2042",
+   "title": "Relating to a study by the Texas Education Agency of career and technology education programs.",
+   "role": "sponsor",
+   "date": "2019-05-17",
+   "url": "https://openstates.org/tx/bills/86/SB2042/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB2042-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 2285",
+   "title": "Relating to challenges by school districts and open-enrollment charter schools to accountability determinations.",
+   "role": "sponsor",
+   "date": "2019-05-17",
+   "url": "https://openstates.org/tx/bills/86/SB2285/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB2285-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 2485",
+   "title": "Relating to a prohibition against certain local regulation of certain employment benefits provided by private employers.",
+   "role": "cosponsor",
+   "date": "2019-05-17",
+   "url": "https://openstates.org/tx/bills/86/SB2485/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2019-04-11",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB2485-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 2486",
+   "title": "Relating to a prohibition against certain local regulation of the scheduling and overtime compensation practices of private employers.",
+   "role": "cosponsor",
+   "date": "2019-05-17",
+   "url": "https://openstates.org/tx/bills/86/SB2486/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2019-04-16",
+     "motion": "other",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2019-04-16",
+     "motion": "other",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2019-04-16",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-17",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-16",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB2486-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 2487",
+   "title": "Relating to a prohibition against certain local regulation of employment leave provided by private employers.",
+   "role": "cosponsor",
+   "date": "2019-05-17",
+   "url": "https://openstates.org/tx/bills/86/SB2487/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2019-04-11",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB2487-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 2488",
+   "title": "Relating to the authority of a political subdivision to adopt or enforce certain regulations regarding whether a private employer may obtain, consider, or take employment action based on an employment applicant's or employee's criminal history record information.",
+   "role": "cosponsor",
+   "date": "2019-05-17",
+   "url": "https://openstates.org/tx/bills/86/SB2488/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2019-04-17",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-16",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB2488-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 652",
+   "title": "Relating to procedures and requirements for the issuance of certificates of obligation.",
+   "role": "cosponsor",
+   "date": "2019-05-17",
+   "url": "https://openstates.org/tx/bills/86/SB652/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2019-04-24",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-25",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB652-2019"
   },
   {
    "state": "TX",
@@ -2401,6 +2183,104 @@
   },
   {
    "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1260",
+   "title": "Relating to applicability to military service members of minimum age policies imposed by commercial lodging establishments.",
+   "role": "sponsor",
+   "date": "2019-05-16",
+   "url": "https://openstates.org/tx/bills/86/SB1260/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2019-05-15",
+     "motion": "Read 3rd time",
+     "option": "no",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1260-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1261",
+   "title": "Relating to the eligibility of a person to serve as the chief appraiser for an appraisal district.",
+   "role": "cosponsor",
+   "date": "2019-05-16",
+   "url": "https://openstates.org/tx/bills/86/SB1261/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB1261-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1913",
+   "title": "Relating to authorizing certain cities to change the date on which their general election for officers is held.",
+   "role": "cosponsor",
+   "date": "2019-05-16",
+   "url": "https://openstates.org/tx/bills/86/SB1913/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB1913-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 2219",
+   "title": "Relating to the notice required before the issuance of certain debt obligations by political subdivisions.",
+   "role": "cosponsor",
+   "date": "2019-05-16",
+   "url": "https://openstates.org/tx/bills/86/SB2219/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2019-04-30",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-30",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB2219-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 422",
+   "title": "Relating to the authority of a municipality to impose a fine or fee in certain areas in the municipality's extraterritorial jurisdiction.",
+   "role": "cosponsor",
+   "date": "2019-05-16",
+   "url": "https://openstates.org/tx/bills/86/SB422/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB422-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 686",
+   "title": "Relating to personal financial literacy courses for high school students in public schools.",
+   "role": "cosponsor",
+   "date": "2019-05-16",
+   "url": "https://openstates.org/tx/bills/86/SB686/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB686-2019"
+  },
+  {
+   "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
    "identifier": "HB 18",
@@ -2461,29 +2341,49 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB1260",
-   "title": "Relating to applicability to military service members of minimum age policies imposed by commercial lodging establishments.",
-   "role": "sponsor",
+   "identifier": "SB 2381",
+   "title": "Relating to the places where certain knives are prohibited.",
+   "role": "cosponsor",
    "date": "2019-05-15",
-   "url": "https://legiscan.com/TX/bill/SB1260/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB2381/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2019-05-15",
-     "motion": "Three day rule suspended",
-     "option": "no",
+     "date": "2019-04-29",
+     "motion": "passage",
+     "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2019-05-15",
-     "motion": "Read 3rd time",
-     "option": "no",
+     "date": "2019-04-25",
+     "motion": "passage",
+     "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "TX-SB1260-2019"
+   "key": "TX-SB2381-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 452",
+   "title": "Relating to the authority of general-law municipalities to impose term limits on the members of their governing bodies.",
+   "role": "sponsor",
+   "date": "2019-05-15",
+   "url": "https://openstates.org/tx/bills/86/SB452/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2019-04-08",
+     "motion": "other",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "TX-SB452-2019"
   },
   {
    "state": "TX",
@@ -2497,6 +2397,161 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-SR740-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "HJR 12",
+   "title": "Proposing a constitutional amendment authorizing the legislature to increase the maximum bond amount authorized for the Cancer Prevention and Research Institute of Texas.",
+   "role": "cosponsor",
+   "date": "2019-05-14",
+   "url": "https://openstates.org/tx/bills/86/HJR12/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HJR12-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 2373",
+   "title": "Relating to certain deceptive trade practices by interactive computer services.",
+   "role": "cosponsor",
+   "date": "2019-05-14",
+   "url": "https://openstates.org/tx/bills/86/SB2373/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2019-04-24",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-24",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-25",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB2373-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1048",
+   "title": "Relating to an independent school district holding elections on the November uniform election date and to the ballot for certain independent school district elections.",
+   "role": "sponsor",
+   "date": "2019-05-13",
+   "url": "https://openstates.org/tx/bills/86/SB1048/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB1048-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 13",
+   "title": "Relating to restrictions on lobbying; creating a criminal offense.",
+   "role": "cosponsor",
+   "date": "2019-05-13",
+   "url": "https://openstates.org/tx/bills/86/SB13/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB13-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1569",
+   "title": "Relating to the use of public money and resources by employees of an independent school district to distribute a communication that advocates for or opposes a political measure, candidate, or party; creating a criminal offense.",
+   "role": "sponsor",
+   "date": "2019-05-13",
+   "url": "https://openstates.org/tx/bills/86/SB1569/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2019-04-17",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-17",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-17",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1569-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 466",
+   "title": "Relating to the eligibility of persons finally convicted of a felony to run for certain public offices.",
+   "role": "sponsor",
+   "date": "2019-05-13",
+   "url": "https://openstates.org/tx/bills/86/SB466/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2019-04-23",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-17",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-17",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB466-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 629",
+   "title": "Relating to the availability of certain school district or open-enrollment charter school financial information on certain districts' or schools' Internet websites.",
+   "role": "sponsor",
+   "date": "2019-05-13",
+   "url": "https://openstates.org/tx/bills/86/SB629/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2019-05-07",
+     "motion": "Read 3rd time",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB629-2019"
   },
   {
    "state": "TX",
@@ -2539,27 +2594,40 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HJR12",
-   "title": "Proposing a constitutional amendment authorizing the legislature to increase the maximum bond amount authorized for the Cancer Prevention and Research Institute of Texas.",
-   "role": "cosponsor",
+   "identifier": "SB 2045",
+   "title": "Relating to the authority of certain local governmental entities to enter into an agreement to create a mutual aid law enforcement task force.",
+   "role": "sponsor",
    "date": "2019-05-10",
-   "url": "https://legiscan.com/TX/bill/HJR12/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB2045/",
+   "source": "Open States",
    "votes": [],
-   "key": "TX-HJR12-2019"
+   "key": "TX-SB2045-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB2532",
+   "identifier": "SB 2046",
+   "title": "Relating to the photograph on certain forms of state-issued identification.",
+   "role": "sponsor",
+   "date": "2019-05-10",
+   "url": "https://openstates.org/tx/bills/86/SB2046/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB2046-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 2532",
    "title": "Relating to the creation of the Grayson County Municipal Utility District No. 1; granting a limited power of eminent domain; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
    "role": "sponsor",
    "date": "2019-05-10",
-   "url": "https://legiscan.com/TX/bill/SB2532/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB2532/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SB2532-2019"
   },
@@ -2604,118 +2672,68 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB1033",
-   "title": "Relating to information regarding perinatal palliative care and prohibiting discriminatory abortions; creating an administrative penalty, a civil remedy, and a criminal offense.",
-   "role": "cosponsor",
-   "date": "2019-05-07",
-   "url": "https://legiscan.com/TX/bill/SB1033/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-05-07",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-07",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB1033-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB1663",
-   "title": "Relating to the removal, relocation, alteration, or construction of certain monuments or memorials located on public property; providing civil penalties.",
-   "role": "cosponsor",
-   "date": "2019-05-07",
-   "url": "https://legiscan.com/TX/bill/SB1663/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-05-07",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-07",
-     "motion": "FA1 Creighton",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-07",
-     "motion": "Amendment fails of adoption",
-     "option": "no",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-07",
-     "motion": "FA5 Seliger",
-     "option": "no",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-07",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-07",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB1663-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB1913",
-   "title": "Relating to authorizing certain cities to change the date on which their general election for officers is held.",
-   "role": "cosponsor",
-   "date": "2019-05-07",
-   "url": "https://legiscan.com/TX/bill/SB1913/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB1913-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB629",
-   "title": "Relating to the availability of certain school district or open-enrollment charter school financial information on certain districts' or schools' Internet websites.",
+   "identifier": "SB 849",
+   "title": "Relating to requirements for new or increased municipal fees.",
    "role": "sponsor",
+   "date": "2019-05-10",
+   "url": "https://openstates.org/tx/bills/86/SB849/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB849-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1693",
+   "title": "Relating to designating November 7 as Victims of Communism Day.",
+   "role": "sponsor",
+   "date": "2019-05-09",
+   "url": "https://openstates.org/tx/bills/86/SB1693/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB1693-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1455",
+   "title": "Relating to the state virtual school network; changing a fee.",
+   "role": "cosponsor",
    "date": "2019-05-07",
-   "url": "https://legiscan.com/TX/bill/SB629/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB1455/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2019-05-07",
-     "motion": "Three day rule suspended",
+     "date": "2019-04-23",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2019-05-07",
-     "motion": "Read 3rd time",
+     "date": "2019-04-23",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "TX-SB629-2019"
+   "key": "TX-SB1455-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1993",
+   "title": "Relating to civil and criminal liability for engaging in certain conduct involving a critical infrastructure facility; creating criminal offenses.",
+   "role": "cosponsor",
+   "date": "2019-05-07",
+   "url": "https://openstates.org/tx/bills/86/SB1993/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB1993-2019"
   },
   {
    "state": "TX",
@@ -2745,14 +2763,104 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SR694",
+   "identifier": "SB 1190",
+   "title": "Relating to the residence address of a voter for purposes of a response to a confirmation notice sent by the voter registrar.",
+   "role": "cosponsor",
+   "date": "2019-05-06",
+   "url": "https://openstates.org/tx/bills/86/SB1190/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2019-04-30",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-30",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-30",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-05-01",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1190-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1309",
+   "title": "Relating to the assessment and collection of ad valorem taxes imposed by a school district.",
+   "role": "cosponsor",
+   "date": "2019-05-06",
+   "url": "https://openstates.org/tx/bills/86/SB1309/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2019-05-02",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-05-02",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1309-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 933",
+   "title": "Relating to the creation of the office of inspector general at the Texas Education Agency to investigate the administration of public education.",
+   "role": "sponsor",
+   "date": "2019-05-06",
+   "url": "https://openstates.org/tx/bills/86/SB933/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB933-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SCR 1",
+   "title": "Claiming sovereignty under the Tenth Amendment to the U.S. Constitution over all powers not otherwise enumerated and granted to the federal government by the U.S. Constitution, serving notice to the federal government to halt and reverse certain mandates, and providing that certain federal legislat…",
+   "role": "cosponsor",
+   "date": "2019-05-06",
+   "url": "https://openstates.org/tx/bills/86/SCR1/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SCR1-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SR 694",
    "title": "Recognizing the participants in the Texas A&M University Agricultural and Natural Resources Policy Internship Program and Public Policy Internship Program.",
    "role": "sponsor",
    "date": "2019-05-06",
-   "url": "https://legiscan.com/TX/bill/SR694/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SR694/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SR694-2019"
   },
@@ -2768,6 +2876,19 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-HB3225-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1431",
+   "title": "Relating to the eligibility of certain events to receive funding through the Major Events Reimbursement Program.",
+   "role": "sponsor",
+   "date": "2019-05-03",
+   "url": "https://openstates.org/tx/bills/86/SB1431/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB1431-2019"
   },
   {
    "state": "TX",
@@ -2788,19 +2909,6 @@
     }
    ],
    "key": "TX-SB2243-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB2285",
-   "title": "Relating to challenges by school districts and open-enrollment charter schools to accountability determinations.",
-   "role": "sponsor",
-   "date": "2019-05-03",
-   "url": "https://legiscan.com/TX/bill/SB2285/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB2285-2019"
   },
   {
    "state": "TX",
@@ -2857,41 +2965,16 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB1309",
-   "title": "Relating to the assessment and collection of ad valorem taxes imposed by a school district.",
-   "role": "cosponsor",
+   "identifier": "SB 1133",
+   "title": "Relating to prohibiting public schools from owning, leasing, or having a business interest in certain entities and real property associated with those entities.",
+   "role": "sponsor",
    "date": "2019-05-02",
-   "url": "https://legiscan.com/TX/bill/SB1309/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-05-02",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-02",
-     "motion": "Vote recorded in Journal",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-02",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-05-02",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB1309-2019"
+   "url": "https://openstates.org/tx/bills/86/SB1133/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB1133-2019"
   },
   {
    "state": "TX",
@@ -2912,19 +2995,6 @@
     }
    ],
    "key": "TX-SB429-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB933",
-   "title": "Relating to the creation of the office of inspector general at the Texas Education Agency to investigate the administration of public education.",
-   "role": "sponsor",
-   "date": "2019-05-02",
-   "url": "https://legiscan.com/TX/bill/SB933/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB933-2019"
   },
   {
    "state": "TX",
@@ -2961,42 +3031,16 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB1133",
-   "title": "Relating to prohibiting public schools from owning, leasing, or having a business interest in certain entities and real property associated with those entities.",
+   "identifier": "SB 1899",
+   "title": "Relating to the dismissal of certain actions relating to Medicaid fraud.",
    "role": "sponsor",
    "date": "2019-05-01",
-   "url": "https://legiscan.com/TX/bill/SB1133/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB1899/",
+   "source": "Open States",
    "votes": [],
-   "key": "TX-SB1133-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB1190",
-   "title": "Relating to the residence address of a voter for purposes of a response to a confirmation notice sent by the voter registrar.",
-   "role": "cosponsor",
-   "date": "2019-05-01",
-   "url": "https://legiscan.com/TX/bill/SB1190/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-30",
-     "motion": "FA1 Bettencourt",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-30",
-     "motion": "Record vote",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB1190-2019"
+   "key": "TX-SB1899-2019"
   },
   {
    "state": "TX",
@@ -3050,51 +3094,6 @@
     }
    ],
    "key": "TX-SB1122-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB2202",
-   "title": "Relating to the administration of the Jobs and Education for Texans (JET) Grant Program.",
-   "role": "sponsor",
-   "date": "2019-04-30",
-   "url": "https://legiscan.com/TX/bill/SB2202/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB2202-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB2219",
-   "title": "Relating to the notice required before the issuance of certain debt obligations by political subdivisions.",
-   "role": "cosponsor",
-   "date": "2019-04-30",
-   "url": "https://legiscan.com/TX/bill/SB2219/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-30",
-     "motion": "Vote recorded in Journal",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-30",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-30",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB2219-2019"
   },
   {
    "state": "TX",
@@ -3170,6 +3169,32 @@
   },
   {
    "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1225",
+   "title": "Relating to requirements for certain petitions requesting an election and ballot propositions.",
+   "role": "cosponsor",
+   "date": "2019-04-29",
+   "url": "https://openstates.org/tx/bills/86/SB1225/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2019-04-24",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-25",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1225-2019"
+  },
+  {
+   "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
    "identifier": "SB 2138",
@@ -3190,112 +3215,55 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB2381",
-   "title": "Relating to the places where certain knives are prohibited.",
-   "role": "cosponsor",
-   "date": "2019-04-29",
-   "url": "https://legiscan.com/TX/bill/SB2381/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-25",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-25",
-     "motion": "Read 2nd time & passed to engrossment",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-29",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-29",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB2381-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB686",
-   "title": "Relating to personal financial literacy courses for high school students in public schools.",
-   "role": "cosponsor",
-   "date": "2019-04-29",
-   "url": "https://legiscan.com/TX/bill/SB686/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB686-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB1261",
-   "title": "Relating to the eligibility of a person to serve as the chief appraiser for an appraisal district.",
-   "role": "cosponsor",
+   "identifier": "SB 552",
+   "title": "Relating to notice of a property owner's rights relating to the examination or survey of property by an entity with eminent domain authority.",
+   "role": "sponsor",
    "date": "2019-04-26",
-   "url": "https://legiscan.com/TX/bill/SB1261/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB552/",
+   "source": "Open States",
    "votes": [],
-   "key": "TX-SB1261-2019"
+   "key": "TX-SB552-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HCR141",
+   "identifier": "SB 553",
+   "title": "Relating to the acquisition of certain real property in conjunction with the acquisition of real property for a public use through eminent domain procedures.",
+   "role": "sponsor",
+   "date": "2019-04-26",
+   "url": "https://openstates.org/tx/bills/86/SB553/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB553-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 555",
+   "title": "Relating to the qualification of land for appraisal for ad valorem tax purposes as agricultural land and the liability for the additional tax imposed on such land if the use of the land changes as a result of a condemnation.",
+   "role": "sponsor",
+   "date": "2019-04-26",
+   "url": "https://openstates.org/tx/bills/86/SB555/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB555-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "HCR 141",
    "title": "Commending artist George Skypeck for donating his painting The Spirit of the Alamo Lives On to the State of Texas.",
    "role": "sponsor",
    "date": "2019-04-25",
-   "url": "https://legiscan.com/TX/bill/HCR141/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HCR141/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HCR141-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB1225",
-   "title": "Relating to requirements for certain petitions requesting an election and ballot propositions.",
-   "role": "cosponsor",
-   "date": "2019-04-25",
-   "url": "https://legiscan.com/TX/bill/SB1225/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-24",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "no",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-24",
-     "motion": "Read 2nd time & passed to engrossment",
-     "option": "no",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-25",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB1225-2019"
   },
   {
    "state": "TX",
@@ -3325,86 +3293,120 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB1691",
-   "title": "Relating to expedited processing of certain applications for a license to carry a handgun; waiving a fee.",
+   "identifier": "SCR 31",
+   "title": "Paying tribute to James C. McCloughan on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
    "role": "sponsor",
    "date": "2019-04-25",
-   "url": "https://legiscan.com/TX/bill/SB1691/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SCR31/",
+   "source": "Open States",
    "votes": [],
-   "key": "TX-SB1691-2019"
+   "key": "TX-SCR31-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB2373",
-   "title": "Relating to certain deceptive trade practices by interactive computer services.",
-   "role": "cosponsor",
+   "identifier": "SCR 34",
+   "title": "Paying tribute to Gary B. Beikirch on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
+   "role": "sponsor",
    "date": "2019-04-25",
-   "url": "https://legiscan.com/TX/bill/SB2373/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-24",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-24",
-     "motion": "Vote recorded in Journal",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-25",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-25",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB2373-2019"
+   "url": "https://openstates.org/tx/bills/86/SCR34/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SCR34-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB652",
-   "title": "Relating to procedures and requirements for the issuance of certificates of obligation.",
-   "role": "cosponsor",
+   "identifier": "SCR 35",
+   "title": "Paying tribute to Melvin Morris on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
+   "role": "sponsor",
    "date": "2019-04-25",
-   "url": "https://legiscan.com/TX/bill/SB652/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-24",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-25",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-25",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB652-2019"
+   "url": "https://openstates.org/tx/bills/86/SCR35/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SCR35-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SCR 38",
+   "title": "Paying tribute to Charles Chris Hagemeister on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
+   "role": "sponsor",
+   "date": "2019-04-25",
+   "url": "https://openstates.org/tx/bills/86/SCR38/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SCR38-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SCR 39",
+   "title": "Paying tribute to Clarence Eugene Sasser on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
+   "role": "sponsor",
+   "date": "2019-04-25",
+   "url": "https://openstates.org/tx/bills/86/SCR39/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SCR39-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SCR 40",
+   "title": "Paying tribute to Ronald E. Rosser on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
+   "role": "sponsor",
+   "date": "2019-04-25",
+   "url": "https://openstates.org/tx/bills/86/SCR40/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SCR40-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SCR 42",
+   "title": "Paying tribute to Donald E. Ballard on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
+   "role": "sponsor",
+   "date": "2019-04-25",
+   "url": "https://openstates.org/tx/bills/86/SCR42/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SCR42-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SCR 46",
+   "title": "Paying tribute to Hiroshi H. Miyamura on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
+   "role": "sponsor",
+   "date": "2019-04-25",
+   "url": "https://openstates.org/tx/bills/86/SCR46/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SCR46-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SCR 49",
+   "title": "Paying tribute to Allen James Lynch on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
+   "role": "sponsor",
+   "date": "2019-04-25",
+   "url": "https://openstates.org/tx/bills/86/SCR49/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SCR49-2019"
   },
   {
    "state": "TX",
@@ -3425,19 +3427,6 @@
     }
    ],
    "key": "TX-SB1293-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB13",
-   "title": "Relating to restrictions on lobbying; creating a criminal offense.",
-   "role": "cosponsor",
-   "date": "2019-04-24",
-   "url": "https://legiscan.com/TX/bill/SB13/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB13-2019"
   },
   {
    "state": "TX",
@@ -3522,44 +3511,6 @@
    "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
-   "identifier": "SB1455",
-   "title": "Relating to the state virtual school network; changing a fee.",
-   "role": "cosponsor",
-   "date": "2019-04-23",
-   "url": "https://legiscan.com/TX/bill/SB1455/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-23",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-23",
-     "motion": "Vote recorded in Journal",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-23",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-23",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB1455-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
    "identifier": "SB 1995",
    "title": "Relating to the review of certain occupational licensing rules by the office of the governor.",
    "role": null,
@@ -3578,16 +3529,67 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB2042",
-   "title": "Relating to a study by the Texas Education Agency of career and technology education programs.",
+   "identifier": "SB 2201",
+   "title": "Relating to local goals for public education and governance of local school districts.",
    "role": "sponsor",
    "date": "2019-04-23",
-   "url": "https://legiscan.com/TX/bill/SB2042/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB2201/",
+   "source": "Open States",
    "votes": [],
-   "key": "TX-SB2042-2019"
+   "key": "TX-SB2201-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 2203",
+   "title": "Relating to equal parenting orders in suits affecting the parent-child relationship.",
+   "role": "sponsor",
+   "date": "2019-04-23",
+   "url": "https://openstates.org/tx/bills/86/SB2203/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB2203-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 23",
+   "title": "Relating to enforcement of the rights of a living child born after an abortion; creating a civil cause of action; creating a criminal offense.",
+   "role": "cosponsor",
+   "date": "2019-04-23",
+   "url": "https://openstates.org/tx/bills/86/SB23/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2019-04-09",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-08",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2019-04-08",
+     "motion": "other",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2019-04-08",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB23-2019"
   },
   {
    "state": "TX",
@@ -3619,96 +3621,6 @@
    "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
-   "identifier": "SB466",
-   "title": "Relating to the eligibility of persons finally convicted of a felony to run for certain public offices.",
-   "role": "sponsor",
-   "date": "2019-04-23",
-   "url": "https://legiscan.com/TX/bill/SB466/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-17",
-     "motion": "Vote recorded in Journal",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-23",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-23",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB466-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB1569",
-   "title": "Relating to the use of public money and resources by employees of an independent school district to distribute a communication that advocates for or opposes a political measure, candidate, or party; creating a criminal offense.",
-   "role": "sponsor",
-   "date": "2019-04-17",
-   "url": "https://legiscan.com/TX/bill/SB1569/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-17",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-17",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-17",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB1569-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB1693",
-   "title": "Relating to designating November 7 as Victims of Communism Day.",
-   "role": "sponsor",
-   "date": "2019-04-17",
-   "url": "https://legiscan.com/TX/bill/SB1693/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB1693-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB1850",
-   "title": "Relating to used and scrap tire handlers.",
-   "role": "cosponsor",
-   "date": "2019-04-17",
-   "url": "https://legiscan.com/TX/bill/SB1850/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB1850-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
    "identifier": "SB 205",
    "title": "Relating to the use of information from the lists of noncitizens and nonresidents excused or disqualified from jury service.",
    "role": null,
@@ -3730,64 +3642,6 @@
     }
    ],
    "key": "TX-SB205-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB2486",
-   "title": "Relating to a prohibition against certain local regulation of the scheduling and overtime compensation practices of private employers.",
-   "role": "cosponsor",
-   "date": "2019-04-17",
-   "url": "https://legiscan.com/TX/bill/SB2486/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-16",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB2486-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB2488",
-   "title": "Relating to the authority of a political subdivision to adopt or enforce certain regulations regarding whether a private employer may obtain, consider, or take employment action based on an employment applicant's or employee's criminal history record information.",
-   "role": "cosponsor",
-   "date": "2019-04-17",
-   "url": "https://legiscan.com/TX/bill/SB2488/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-16",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-16",
-     "motion": "Read 2nd time & passed to engrossment",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-17",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-17",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB2488-2019"
   },
   {
    "state": "TX",
@@ -3889,29 +3743,16 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB1568",
-   "title": "Relating to organized election fraud activity; imposing a civil penalty.",
+   "identifier": "SB 1224",
+   "title": "Relating to the election date for the authorization of the issuance of bonds.",
    "role": "sponsor",
    "date": "2019-04-16",
-   "url": "https://legiscan.com/TX/bill/SB1568/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-16",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-16",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB1568-2019"
+   "url": "https://openstates.org/tx/bills/86/SB1224/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB1224-2019"
   },
   {
    "state": "TX",
@@ -3937,32 +3778,6 @@
    "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
-   "identifier": "SB849",
-   "title": "Relating to requirements for new or increased municipal fees.",
-   "role": "sponsor",
-   "date": "2019-04-16",
-   "url": "https://legiscan.com/TX/bill/SB849/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-16",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-16",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB849-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
    "identifier": "SB 9",
    "title": "Relating to election integrity; increasing criminal penalties; creating criminal offenses; creating civil penalties.",
    "role": null,
@@ -3981,202 +3796,31 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SR586",
+   "identifier": "SR 586",
    "title": "Recognizing Jacki Pick for her achievements in broadcasting.",
    "role": "sponsor",
    "date": "2019-04-15",
-   "url": "https://legiscan.com/TX/bill/SR586/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SR586/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SR586-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB1048",
-   "title": "Relating to an independent school district holding elections on the November uniform election date and to the ballot for certain independent school district elections.",
-   "role": "sponsor",
-   "date": "2019-04-11",
-   "url": "https://legiscan.com/TX/bill/SB1048/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-11",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-11",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB1048-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB2485",
-   "title": "Relating to a prohibition against certain local regulation of certain employment benefits provided by private employers.",
-   "role": "cosponsor",
-   "date": "2019-04-11",
-   "url": "https://legiscan.com/TX/bill/SB2485/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-11",
-     "motion": "Amendment fails of adoption",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-11",
-     "motion": "Record vote",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-11",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-11",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB2485-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB2487",
-   "title": "Relating to a prohibition against certain local regulation of employment leave provided by private employers.",
-   "role": "cosponsor",
-   "date": "2019-04-11",
-   "url": "https://legiscan.com/TX/bill/SB2487/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-11",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2019-04-11",
-     "motion": "Amendment fails of adoption",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-11",
-     "motion": "Record vote",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-11",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-11",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB2487-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB422",
-   "title": "Relating to the authority of a municipality to impose a fine or fee in certain areas in the municipality's extraterritorial jurisdiction.",
-   "role": "cosponsor",
-   "date": "2019-04-11",
-   "url": "https://legiscan.com/TX/bill/SB422/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-11",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-11",
-     "motion": "Amendment fails of adoption",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-11",
-     "motion": "Vote recorded in Journal",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-11",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-11",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB422-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "HB613",
-   "title": "Relating to the date of the election for trustees of an independent school district.",
-   "role": "sponsor",
-   "date": "2019-04-10",
-   "url": "https://legiscan.com/TX/bill/HB613/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB613-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB1891",
+   "identifier": "SB 1891",
    "title": "Relating to a limit on the rate of growth of certain appropriations.",
    "role": "sponsor",
-   "date": "2019-04-09",
-   "url": "https://legiscan.com/TX/bill/SB1891/2019",
-   "source": "LegiScan",
+   "date": "2019-04-11",
+   "url": "https://openstates.org/tx/bills/86/SB1891/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2019-04-09",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-09",
-     "motion": "Read 3rd time",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -4185,53 +3829,55 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB23",
-   "title": "Relating to enforcement of the rights of a living child born after an abortion; creating a civil cause of action; creating a criminal offense.",
+   "identifier": "SB 899",
+   "title": "Relating to prohibiting the sale and purchase of certain aquatic products; creating a criminal offense; increasing a criminal penalty.",
+   "role": "sponsor",
+   "date": "2019-04-11",
+   "url": "https://openstates.org/tx/bills/86/SB899/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB899-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SR 555",
+   "title": "Recognizing Gary P. Nunn for his contributions to music.",
+   "role": "sponsor",
+   "date": "2019-04-10",
+   "url": "https://openstates.org/tx/bills/86/SR555/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SR555-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SR 559",
+   "title": "Recognizing Friends of the Governor's Mansion on the occasion of its 40th anniversary.",
+   "role": "sponsor",
+   "date": "2019-04-10",
+   "url": "https://openstates.org/tx/bills/86/SR559/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SR559-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 15",
+   "title": "Relating to a prohibition against certain local regulation of private employers.",
    "role": "cosponsor",
    "date": "2019-04-09",
-   "url": "https://legiscan.com/TX/bill/SB23/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-08",
-     "motion": "Amendment tabled",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-08",
-     "motion": "Point of order sustained",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-08",
-     "motion": "Amendment tabled",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-08",
-     "motion": "Point of order sustained",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-09",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-09",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB23-2019"
+   "url": "https://openstates.org/tx/bills/86/SB15/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB15-2019"
   },
   {
    "state": "TX",
@@ -4274,61 +3920,16 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SR558",
+   "identifier": "SR 558",
    "title": "In memory of Julius E. Fambry.",
    "role": "sponsor",
    "date": "2019-04-09",
-   "url": "https://legiscan.com/TX/bill/SR558/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SR558/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SR558-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SR559",
-   "title": "Recognizing Friends of the Governor's Mansion on the occasion of its 40th anniversary.",
-   "role": "sponsor",
-   "date": "2019-04-09",
-   "url": "https://legiscan.com/TX/bill/SR559/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SR559-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB452",
-   "title": "Relating to the authority of general-law municipalities to impose term limits on the members of their governing bodies.",
-   "role": "sponsor",
-   "date": "2019-04-08",
-   "url": "https://legiscan.com/TX/bill/SB452/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-08",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-08",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-08",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB452-2019"
   },
   {
    "state": "TX",
@@ -4342,19 +3943,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-SR550-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SR555",
-   "title": "Recognizing Gary P. Nunn for his contributions to music.",
-   "role": "sponsor",
-   "date": "2019-04-08",
-   "url": "https://legiscan.com/TX/bill/SR555/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SR555-2019"
   },
   {
    "state": "TX",
@@ -4375,19 +3963,6 @@
     }
    ],
    "key": "TX-SB421-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB555",
-   "title": "Relating to the qualification of land for appraisal for ad valorem tax purposes as agricultural land and the liability for the additional tax imposed on such land if the use of the land changes as a result of a condemnation.",
-   "role": "sponsor",
-   "date": "2019-04-04",
-   "url": "https://legiscan.com/TX/bill/SB555/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB555-2019"
   },
   {
    "state": "TX",
@@ -4417,6 +3992,19 @@
   },
   {
    "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 762",
+   "title": "Relating to wages and employment benefits.",
+   "role": "cosponsor",
+   "date": "2019-04-04",
+   "url": "https://openstates.org/tx/bills/86/SB762/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB762-2019"
+  },
+  {
+   "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
    "identifier": "HCR100",
@@ -4443,27 +4031,27 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HCR102",
+   "identifier": "HCR 102",
    "title": "Paying tribute to Gary George Wetzel on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
    "role": "sponsor",
    "date": "2019-04-02",
-   "url": "https://legiscan.com/TX/bill/HCR102/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HCR102/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HCR102-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HCR103",
+   "identifier": "HCR 103",
    "title": "Paying tribute to Harold A. Fritz on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
    "role": "sponsor",
    "date": "2019-04-02",
-   "url": "https://legiscan.com/TX/bill/HCR103/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HCR103/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HCR103-2019"
   },
@@ -4482,53 +4070,53 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HCR105",
+   "identifier": "HCR 105",
    "title": "Paying tribute to Hiroshi H. Miyamura on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
    "role": "sponsor",
    "date": "2019-04-02",
-   "url": "https://legiscan.com/TX/bill/HCR105/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HCR105/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HCR105-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HCR106",
+   "identifier": "HCR 106",
    "title": "Paying tribute to James C. McCloughan on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
    "role": "sponsor",
    "date": "2019-04-02",
-   "url": "https://legiscan.com/TX/bill/HCR106/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HCR106/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HCR106-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HCR107",
+   "identifier": "HCR 107",
    "title": "Paying tribute to James Allen Taylor on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
    "role": "sponsor",
    "date": "2019-04-02",
-   "url": "https://legiscan.com/TX/bill/HCR107/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HCR107/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HCR107-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HCR108",
+   "identifier": "HCR 108",
    "title": "Paying tribute to John P. Baca on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
    "role": "sponsor",
    "date": "2019-04-02",
-   "url": "https://legiscan.com/TX/bill/HCR108/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HCR108/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HCR108-2019"
   },
@@ -4547,27 +4135,27 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HCR110",
+   "identifier": "HCR 110",
    "title": "Paying tribute to Michael John Fitzmaurice on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
    "role": "sponsor",
    "date": "2019-04-02",
-   "url": "https://legiscan.com/TX/bill/HCR110/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HCR110/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HCR110-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HCR111",
+   "identifier": "HCR 111",
    "title": "Paying tribute to Michael Edwin Thornton on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
    "role": "sponsor",
    "date": "2019-04-02",
-   "url": "https://legiscan.com/TX/bill/HCR111/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HCR111/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HCR111-2019"
   },
@@ -4677,14 +4265,14 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HCR96",
+   "identifier": "HCR 96",
    "title": "Paying tribute to Charles Chris Hagemeister on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
    "role": "sponsor",
    "date": "2019-04-02",
-   "url": "https://legiscan.com/TX/bill/HCR96/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HCR96/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HCR96-2019"
   },
@@ -4703,14 +4291,14 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "HCR98",
+   "identifier": "HCR 98",
    "title": "Paying tribute to Donald E. Ballard on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
    "role": "sponsor",
    "date": "2019-04-02",
-   "url": "https://legiscan.com/TX/bill/HCR98/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/HCR98/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HCR98-2019"
   },
@@ -4729,40 +4317,103 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SR535",
+   "identifier": "SR 535",
    "title": "Declaring the crisis at the Texas-Mexico International Border an emergency and requesting Congress to adopt a budget that fully funds all means necessary to fully secure the Texas-Mexico International Border.",
    "role": "sponsor",
    "date": "2019-04-02",
-   "url": "https://legiscan.com/TX/bill/SR535/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SR535/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2019-04-02",
-     "motion": "Motion to suspend rules fails",
+     "motion": "other",
      "option": "no",
      "result": "fail"
     },
     {
      "date": "2019-04-02",
-     "motion": "Adopted as amended",
+     "motion": "other",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2019-04-02",
+     "motion": "other",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2019-04-02",
+     "motion": "other",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2019-04-02",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
+    },
+    {
+     "date": "2019-04-02",
+     "motion": "other",
+     "option": "no",
+     "result": "fail"
     }
    ],
    "key": "TX-SR535-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SR470",
+   "identifier": "SJR 23",
+   "title": "Proposing a constitutional amendment prohibiting the imposition of an individual income tax.",
+   "role": "sponsor",
+   "date": "2019-04-01",
+   "url": "https://openstates.org/tx/bills/86/SJR23/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SJR23-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 3",
+   "title": "Relating to additional funding to school districts for classroom teacher and librarian salaries.",
+   "role": "cosponsor",
+   "date": "2019-03-28",
+   "url": "https://openstates.org/tx/bills/86/SB3/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB3-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 554",
+   "title": "Relating to establishing actual progress for the purposes of determining the right to repurchase real property from a condemning entity.",
+   "role": "sponsor",
+   "date": "2019-03-28",
+   "url": "https://openstates.org/tx/bills/86/SB554/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB554-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SR 470",
    "title": "Recognizing March 26 and 27, 2019, as Collin County Days.",
    "role": "sponsor",
    "date": "2019-03-27",
-   "url": "https://legiscan.com/TX/bill/SR470/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SR470/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SR470-2019"
   },
@@ -4781,79 +4432,261 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB552",
-   "title": "Relating to notice of a property owner's rights relating to the examination or survey of property by an entity with eminent domain authority.",
+   "identifier": "SB 2204",
+   "title": "Relating to declarant control of a property owners' association board.",
    "role": "sponsor",
-   "date": "2019-03-26",
-   "url": "https://legiscan.com/TX/bill/SB552/2019",
-   "source": "LegiScan",
+   "date": "2019-03-21",
+   "url": "https://openstates.org/tx/bills/86/SB2204/",
+   "source": "Open States",
    "votes": [],
-   "key": "TX-SB552-2019"
+   "key": "TX-SB2204-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB553",
-   "title": "Relating to the acquisition of certain real property in conjunction with the acquisition of real property for a public use through eminent domain procedures.",
+   "identifier": "SB 2226",
+   "title": "Relating to the time period for conducting early voting at a temporary branch early voting polling place.",
    "role": "sponsor",
-   "date": "2019-03-25",
-   "url": "https://legiscan.com/TX/bill/SB553/2019",
-   "source": "LegiScan",
+   "date": "2019-03-21",
+   "url": "https://openstates.org/tx/bills/86/SB2226/",
+   "source": "Open States",
    "votes": [],
-   "key": "TX-SB553-2019"
+   "key": "TX-SB2226-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB554",
-   "title": "Relating to establishing actual progress for the purposes of determining the right to repurchase real property from a condemning entity.",
+   "identifier": "SB 2229",
+   "title": "Relating to criminal liability for engaging in certain conduct involving a critical infrastructure facility; increasing criminal penalties.",
+   "role": "sponsor",
+   "date": "2019-03-21",
+   "url": "https://openstates.org/tx/bills/86/SB2229/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB2229-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 2288",
+   "title": "Relating to a prohibition against the knowing employment of persons not lawfully present in the United States and the suspension of licenses held by certain employers for the knowing employment of those persons; authorizing a fee.",
+   "role": "sponsor",
+   "date": "2019-03-21",
+   "url": "https://openstates.org/tx/bills/86/SB2288/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB2288-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 2358",
+   "title": "Relating to per capita funding by population of each local mental health authority.",
+   "role": "sponsor",
+   "date": "2019-03-21",
+   "url": "https://openstates.org/tx/bills/86/SB2358/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB2358-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 2386",
+   "title": "Relating to indicators of achievement under the public school accountability system.",
+   "role": "sponsor",
+   "date": "2019-03-21",
+   "url": "https://openstates.org/tx/bills/86/SB2386/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB2386-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 2420",
+   "title": "Relating to the authority of certain municipalities to pledge certain tax revenue for the payment of obligations related to hotel projects.",
+   "role": "sponsor",
+   "date": "2019-03-21",
+   "url": "https://openstates.org/tx/bills/86/SB2420/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB2420-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1924",
+   "title": "Relating to the authority of certain municipalities to pledge certain tax revenue for the payment of obligations related to hotel projects.",
    "role": "sponsor",
    "date": "2019-03-19",
-   "url": "https://legiscan.com/TX/bill/SB554/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-03-19",
-     "motion": "Three day rule suspended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-03-19",
-     "motion": "Read 3rd time",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB554-2019"
+   "url": "https://openstates.org/tx/bills/86/SB1924/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB1924-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SR386",
+   "identifier": "SB 1927",
+   "title": "Relating to the regulation of firearms, air guns, knives, ammunition, or firearm or air gun supplies or accessories by a county or municipality.",
+   "role": "sponsor",
+   "date": "2019-03-19",
+   "url": "https://openstates.org/tx/bills/86/SB1927/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB1927-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1988",
+   "title": "Relating to causes of action for withholding payments of the proceeds from the sale of oil and gas production.",
+   "role": "sponsor",
+   "date": "2019-03-19",
+   "url": "https://openstates.org/tx/bills/86/SB1988/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB1988-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SJR 62",
+   "title": "Proposing a constitutional amendment relating to the authorization to exempt from ad valorem taxation precious metals.",
+   "role": "sponsor",
+   "date": "2019-03-19",
+   "url": "https://openstates.org/tx/bills/86/SJR62/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SJR62-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1875",
+   "title": "Relating to fees for picking up or dropping off passengers at an airport.",
+   "role": "sponsor",
+   "date": "2019-03-18",
+   "url": "https://openstates.org/tx/bills/86/SB1875/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB1875-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1890",
+   "title": "Relating to authorizing certain projects to be undertaken by economic development corporations.",
+   "role": "sponsor",
+   "date": "2019-03-18",
+   "url": "https://openstates.org/tx/bills/86/SB1890/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB1890-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SJR 61",
+   "title": "Proposing a constitutional amendment prohibiting the taking of property by eminent domain for the purpose of transferring the property to a private entity.",
+   "role": "sponsor",
+   "date": "2019-03-18",
+   "url": "https://openstates.org/tx/bills/86/SJR61/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SJR61-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1418",
+   "title": "Relating to the early voting period.",
+   "role": "sponsor",
+   "date": "2019-03-14",
+   "url": "https://openstates.org/tx/bills/86/SB1418/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB1418-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1522",
+   "title": "Relating to the suspension of annuity payments for certain former legislators engaged in lobbying activities.",
+   "role": "sponsor",
+   "date": "2019-03-14",
+   "url": "https://openstates.org/tx/bills/86/SB1522/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB1522-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1566",
+   "title": "Relating to the elections for which countywide polling places may be used.",
+   "role": "sponsor",
+   "date": "2019-03-14",
+   "url": "https://openstates.org/tx/bills/86/SB1566/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB1566-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 1592",
+   "title": "Relating to the authority of an appraisal district to use public money for lobbying activity.",
+   "role": "sponsor",
+   "date": "2019-03-14",
+   "url": "https://openstates.org/tx/bills/86/SB1592/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB1592-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SR 386",
    "title": "In memory of Julius E. Fambry.",
    "role": "sponsor",
    "date": "2019-03-13",
-   "url": "https://legiscan.com/TX/bill/SR386/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SR386/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SR386-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SR50",
+   "identifier": "SR 50",
    "title": "Recognizing Senator José Menéndez on the occasion of his 50th birthday.",
    "role": "sponsor",
    "date": "2019-03-11",
-   "url": "https://legiscan.com/TX/bill/SR50/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SR50/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SR50-2019"
   },
@@ -4869,58 +4702,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-SB2160-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB2201",
-   "title": "Relating to local goals for public education and governance of local school districts.",
-   "role": "sponsor",
-   "date": "2019-03-08",
-   "url": "https://legiscan.com/TX/bill/SB2201/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB2201-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB2203",
-   "title": "Relating to equal parenting orders in suits affecting the parent-child relationship.",
-   "role": "sponsor",
-   "date": "2019-03-08",
-   "url": "https://legiscan.com/TX/bill/SB2203/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB2203-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB2204",
-   "title": "Relating to declarant control of a property owners' association board.",
-   "role": "sponsor",
-   "date": "2019-03-08",
-   "url": "https://legiscan.com/TX/bill/SB2204/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB2204-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB2226",
-   "title": "Relating to the time period for conducting early voting at a temporary branch early voting polling place.",
-   "role": "sponsor",
-   "date": "2019-03-08",
-   "url": "https://legiscan.com/TX/bill/SB2226/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB2226-2019"
   },
   {
    "state": "TX",
@@ -4952,19 +4733,6 @@
    "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
-   "identifier": "SB2229",
-   "title": "Relating to criminal liability for engaging in certain conduct involving a critical infrastructure facility; increasing criminal penalties.",
-   "role": "sponsor",
-   "date": "2019-03-08",
-   "url": "https://legiscan.com/TX/bill/SB2229/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB2229-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
    "identifier": "SB2230",
    "title": "Relating to a central database containing information about violent offenders.",
    "role": "sponsor",
@@ -4991,19 +4759,6 @@
    "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
-   "identifier": "SB2288",
-   "title": "Relating to a prohibition against the knowing employment of persons not lawfully present in the United States and the suspension of licenses held by certain employers for the knowing employment of those persons; authorizing a fee.",
-   "role": "sponsor",
-   "date": "2019-03-08",
-   "url": "https://legiscan.com/TX/bill/SB2288/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB2288-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
    "identifier": "SB2289",
    "title": "Relating to the drug testing of certain persons seeking benefits under the Temporary Assistance for Needy Families (TANF) program.",
    "role": "sponsor",
@@ -5012,19 +4767,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-SB2289-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB2358",
-   "title": "Relating to per capita funding by population of each local mental health authority.",
-   "role": "sponsor",
-   "date": "2019-03-08",
-   "url": "https://legiscan.com/TX/bill/SB2358/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB2358-2019"
   },
   {
    "state": "TX",
@@ -5043,19 +4785,6 @@
    "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
-   "identifier": "SB2386",
-   "title": "Relating to indicators of achievement under the public school accountability system.",
-   "role": "sponsor",
-   "date": "2019-03-08",
-   "url": "https://legiscan.com/TX/bill/SB2386/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB2386-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
    "identifier": "SB2419",
    "title": "Relating to trauma-informed care for children in the conservatorship of the Department of Family and Protective Services, trauma-informed care training for certain department employees, and the establishment of the Trauma-Informed Care Task Force.",
    "role": "sponsor",
@@ -5064,19 +4793,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-SB2419-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB2420",
-   "title": "Relating to the authority of certain municipalities to pledge certain tax revenue for the payment of obligations related to hotel projects.",
-   "role": "sponsor",
-   "date": "2019-03-08",
-   "url": "https://legiscan.com/TX/bill/SB2420/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB2420-2019"
   },
   {
    "state": "TX",
@@ -5108,19 +4824,6 @@
    "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
-   "identifier": "SB1875",
-   "title": "Relating to fees for picking up or dropping off passengers at an airport.",
-   "role": "sponsor",
-   "date": "2019-03-07",
-   "url": "https://legiscan.com/TX/bill/SB1875/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB1875-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
    "identifier": "SB1888",
    "title": "Relating to regulation of short-term rental units by municipalities; authorizing a civil penalty.",
    "role": "sponsor",
@@ -5147,19 +4850,6 @@
    "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
-   "identifier": "SB1890",
-   "title": "Relating to authorizing certain projects to be undertaken by economic development corporations.",
-   "role": "sponsor",
-   "date": "2019-03-07",
-   "url": "https://legiscan.com/TX/bill/SB1890/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB1890-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
    "identifier": "SB1898",
    "title": "Relating to designating May 17 as Diffuse Intrinsic Pontine Glioma Awareness Day.",
    "role": "sponsor",
@@ -5168,19 +4858,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-SB1898-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB1899",
-   "title": "Relating to the dismissal of certain actions relating to Medicaid fraud.",
-   "role": "sponsor",
-   "date": "2019-03-07",
-   "url": "https://legiscan.com/TX/bill/SB1899/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB1899-2019"
   },
   {
    "state": "TX",
@@ -5238,19 +4915,6 @@
    "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
-   "identifier": "SB1924",
-   "title": "Relating to the authority of certain municipalities to pledge certain tax revenue for the payment of obligations related to hotel projects.",
-   "role": "sponsor",
-   "date": "2019-03-07",
-   "url": "https://legiscan.com/TX/bill/SB1924/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB1924-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
    "identifier": "SB1925",
    "title": "Relating to late payment fees charged by a municipally owned water utility.",
    "role": "sponsor",
@@ -5277,19 +4941,6 @@
    "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
-   "identifier": "SB1927",
-   "title": "Relating to the regulation of firearms, air guns, knives, ammunition, or firearm or air gun supplies or accessories by a county or municipality.",
-   "role": "sponsor",
-   "date": "2019-03-07",
-   "url": "https://legiscan.com/TX/bill/SB1927/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB1927-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
    "identifier": "SB1929",
    "title": "Relating to the duties of the secretary of state relating to voter registration.",
    "role": "sponsor",
@@ -5298,32 +4949,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-SB1929-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB1988",
-   "title": "Relating to causes of action for withholding payments of the proceeds from the sale of oil and gas production.",
-   "role": "sponsor",
-   "date": "2019-03-07",
-   "url": "https://legiscan.com/TX/bill/SB1988/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB1988-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB1993",
-   "title": "Relating to civil and criminal liability for engaging in certain conduct involving a critical infrastructure facility; creating criminal offenses.",
-   "role": "cosponsor",
-   "date": "2019-03-07",
-   "url": "https://legiscan.com/TX/bill/SB1993/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB1993-2019"
   },
   {
    "state": "TX",
@@ -5381,32 +5006,6 @@
    "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
-   "identifier": "SB2045",
-   "title": "Relating to the authority of certain local governmental entities to enter into an agreement to create a mutual aid law enforcement task force.",
-   "role": "sponsor",
-   "date": "2019-03-07",
-   "url": "https://legiscan.com/TX/bill/SB2045/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB2045-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB2046",
-   "title": "Relating to the photograph on certain forms of state-issued identification.",
-   "role": "sponsor",
-   "date": "2019-03-07",
-   "url": "https://legiscan.com/TX/bill/SB2046/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB2046-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
    "identifier": "SCR23",
    "title": "Urging Congress to designate the Butterfield Overland Trail as a National Historic Trail.",
    "role": "sponsor",
@@ -5415,32 +5014,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-SCR23-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SJR61",
-   "title": "Proposing a constitutional amendment prohibiting the taking of property by eminent domain for the purpose of transferring the property to a private entity.",
-   "role": "sponsor",
-   "date": "2019-03-07",
-   "url": "https://legiscan.com/TX/bill/SJR61/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SJR61-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SJR62",
-   "title": "Proposing a constitutional amendment relating to the authorization to exempt from ad valorem taxation precious metals.",
-   "role": "sponsor",
-   "date": "2019-03-07",
-   "url": "https://legiscan.com/TX/bill/SJR62/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SJR62-2019"
   },
   {
    "state": "TX",
@@ -5472,32 +5045,6 @@
    "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
-   "identifier": "SB10",
-   "title": "Relating to the creation of the Texas Mental Health Care Consortium.",
-   "role": "sponsor",
-   "date": "2019-03-05",
-   "url": "https://legiscan.com/TX/bill/SB10/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB10-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB1522",
-   "title": "Relating to the suspension of annuity payments for certain former legislators engaged in lobbying activities.",
-   "role": "sponsor",
-   "date": "2019-03-05",
-   "url": "https://legiscan.com/TX/bill/SB1522/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB1522-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
    "identifier": "SB1523",
    "title": "Relating to the use of state funds for enforcement of commercial motor vehicle electronic logging device requirements.",
    "role": "sponsor",
@@ -5506,19 +5053,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-SB1523-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB1566",
-   "title": "Relating to the elections for which countywide polling places may be used.",
-   "role": "sponsor",
-   "date": "2019-03-05",
-   "url": "https://legiscan.com/TX/bill/SB1566/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB1566-2019"
   },
   {
    "state": "TX",
@@ -5537,32 +5071,6 @@
    "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
-   "identifier": "SB1592",
-   "title": "Relating to the authority of an appraisal district to use public money for lobbying activity.",
-   "role": "sponsor",
-   "date": "2019-03-05",
-   "url": "https://legiscan.com/TX/bill/SB1592/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB1592-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB1431",
-   "title": "Relating to the eligibility of certain events to receive funding through the Major Events Reimbursement Program.",
-   "role": "sponsor",
-   "date": "2019-03-04",
-   "url": "https://legiscan.com/TX/bill/SB1431/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB1431-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
    "identifier": "SB1432",
    "title": "Relating to eliminating distinctions in the application of consent annexation requirements.",
    "role": "sponsor",
@@ -5574,29 +5082,16 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB3",
-   "title": "Relating to additional funding to school districts for classroom teacher and librarian salaries.",
+   "identifier": "SB 312",
+   "title": "Relating to the sale of ale and beer by certain brewers and manufacturers to ultimate consumers for consumption off the brewers' or manufacturers' premises.",
    "role": "cosponsor",
    "date": "2019-03-04",
-   "url": "https://legiscan.com/TX/bill/SB3/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SB312/",
+   "source": "Open States",
    "votes": [],
-   "key": "TX-SB3-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB1418",
-   "title": "Relating to the early voting period.",
-   "role": "sponsor",
-   "date": "2019-03-01",
-   "url": "https://legiscan.com/TX/bill/SB1418/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB1418-2019"
+   "key": "TX-SB312-2019"
   },
   {
    "state": "TX",
@@ -5613,16 +5108,42 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SB1224",
-   "title": "Relating to the election date for the authorization of the issuance of bonds.",
+   "identifier": "SB 715",
+   "title": "Relating to an exemption from sales and use taxes for firearms and hunting supplies for a limited period.",
    "role": "sponsor",
-   "date": "2019-02-27",
-   "url": "https://legiscan.com/TX/bill/SB1224/2019",
-   "source": "LegiScan",
+   "date": "2019-03-01",
+   "url": "https://openstates.org/tx/bills/86/SB715/",
+   "source": "Open States",
    "votes": [],
-   "key": "TX-SB1224-2019"
+   "key": "TX-SB715-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 718",
+   "title": "Relating to equal opportunity for access by home-schooled students to University Interscholastic League sponsored activities; authorizing a fee.",
+   "role": "sponsor",
+   "date": "2019-03-01",
+   "url": "https://openstates.org/tx/bills/86/SB718/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB718-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 953",
+   "title": "Relating to the cancellation of a person's voter registration on notice that the person has acknowledged that the person is not a citizen.",
+   "role": "sponsor",
+   "date": "2019-03-01",
+   "url": "https://openstates.org/tx/bills/86/SB953/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB953-2019"
   },
   {
    "state": "TX",
@@ -5639,14 +5160,14 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SR280",
+   "identifier": "SR 280",
    "title": "Welcoming You Lead to the State Capitol.",
    "role": "sponsor",
    "date": "2019-02-27",
-   "url": "https://legiscan.com/TX/bill/SR280/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SR280/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SR280-2019"
   },
@@ -5704,27 +5225,27 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SR258",
+   "identifier": "SR 258",
    "title": "Recognizing February 19, 2019, as Tarleton State University Day.",
    "role": "sponsor",
    "date": "2019-02-25",
-   "url": "https://legiscan.com/TX/bill/SR258/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SR258/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SR258-2019"
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SR259",
+   "identifier": "SR 259",
    "title": "Recognizing February 25, 2019, as Parker County Day.",
    "role": "sponsor",
    "date": "2019-02-25",
-   "url": "https://legiscan.com/TX/bill/SR259/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SR259/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SR259-2019"
   },
@@ -5758,19 +5279,6 @@
    "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
-   "identifier": "SB953",
-   "title": "Relating to the cancellation of a person's voter registration on notice that the person has acknowledged that the person is not a citizen.",
-   "role": "sponsor",
-   "date": "2019-02-21",
-   "url": "https://legiscan.com/TX/bill/SB953/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB953-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
    "identifier": "SB954",
    "title": "Relating to jointly holding elections on uniform election dates.",
    "role": "sponsor",
@@ -5779,6 +5287,19 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-SB954-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SR 202",
+   "title": "Recognizing February 18 through 20, 2019, as Denton County Days.",
+   "role": "sponsor",
+   "date": "2019-02-20",
+   "url": "https://openstates.org/tx/bills/86/SR202/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SR202-2019"
   },
   {
    "state": "TX",
@@ -5792,32 +5313,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-SR217-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB899",
-   "title": "Relating to prohibiting the sale and purchase of certain aquatic products; creating a criminal offense; increasing a criminal penalty.",
-   "role": "sponsor",
-   "date": "2019-02-19",
-   "url": "https://legiscan.com/TX/bill/SB899/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB899-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SR202",
-   "title": "Recognizing February 18 through 20, 2019, as Denton County Days.",
-   "role": "sponsor",
-   "date": "2019-02-19",
-   "url": "https://legiscan.com/TX/bill/SR202/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SR202-2019"
   },
   {
    "state": "TX",
@@ -5844,6 +5339,32 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-SB862-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 413",
+   "title": "Relating to registration of a motor vehicle alleged to have been involved in a violation detected by a photographic traffic signal enforcement system.",
+   "role": "cosponsor",
+   "date": "2019-02-14",
+   "url": "https://openstates.org/tx/bills/86/SB413/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB413-2019"
+  },
+  {
+   "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 482",
+   "title": "Relating to the verification of citizenship of an applicant for voter registration.",
+   "role": "sponsor",
+   "date": "2019-02-14",
+   "url": "https://openstates.org/tx/bills/86/SB482/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB482-2019"
   },
   {
    "state": "TX",
@@ -5912,42 +5433,16 @@
   },
   {
    "state": "TX",
-   "session": "86th Legislature Regular Session",
+   "session": "86",
    "year": "2019",
-   "identifier": "SR193",
+   "identifier": "SR 193",
    "title": "Welcoming members of Leadership Gainesville to the State Capitol.",
    "role": "sponsor",
    "date": "2019-02-13",
-   "url": "https://legiscan.com/TX/bill/SR193/2019",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/86/SR193/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-SR193-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB15",
-   "title": "Relating to a prohibition against certain local regulation of private employers.",
-   "role": "cosponsor",
-   "date": "2019-02-12",
-   "url": "https://legiscan.com/TX/bill/SB15/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB15-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB762",
-   "title": "Relating to wages and employment benefits.",
-   "role": "cosponsor",
-   "date": "2019-02-12",
-   "url": "https://legiscan.com/TX/bill/SB762/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB762-2019"
   },
   {
    "state": "TX",
@@ -5974,32 +5469,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-SB714-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB715",
-   "title": "Relating to an exemption from sales and use taxes for firearms and hunting supplies for a limited period.",
-   "role": "sponsor",
-   "date": "2019-02-08",
-   "url": "https://legiscan.com/TX/bill/SB715/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB715-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB718",
-   "title": "Relating to equal opportunity for access by home-schooled students to University Interscholastic League sponsored activities; authorizing a fee.",
-   "role": "sponsor",
-   "date": "2019-02-08",
-   "url": "https://legiscan.com/TX/bill/SB718/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB718-2019"
   },
   {
    "state": "TX",
@@ -6081,6 +5550,19 @@
   },
   {
    "state": "TX",
+   "session": "86",
+   "year": "2019",
+   "identifier": "SB 226",
+   "title": "Relating to maintaining certain monuments and memorials and the names of certain public institutions; providing civil penalties.",
+   "role": "sponsor",
+   "date": "2019-02-01",
+   "url": "https://openstates.org/tx/bills/86/SB226/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB226-2019"
+  },
+  {
+   "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
    "identifier": "SB576",
@@ -6117,19 +5599,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-SR79-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB482",
-   "title": "Relating to the verification of citizenship of an applicant for voter registration.",
-   "role": "sponsor",
-   "date": "2019-01-28",
-   "url": "https://legiscan.com/TX/bill/SB482/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB482-2019"
   },
   {
    "state": "TX",
@@ -6200,19 +5669,6 @@
    "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
-   "identifier": "SB413",
-   "title": "Relating to registration of a motor vehicle alleged to have been involved in a violation detected by a photographic traffic signal enforcement system.",
-   "role": "cosponsor",
-   "date": "2019-01-22",
-   "url": "https://legiscan.com/TX/bill/SB413/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB413-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
    "identifier": "SJR29",
    "title": "Proposing a constitutional amendment to limit the time that a person may serve as a member of the Texas Legislature.",
    "role": "sponsor",
@@ -6221,19 +5677,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-SJR29-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB312",
-   "title": "Relating to the sale of ale and beer by certain brewers and manufacturers to ultimate consumers for consumption off the brewers' or manufacturers' premises.",
-   "role": "cosponsor",
-   "date": "2019-01-07",
-   "url": "https://legiscan.com/TX/bill/SB312/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB312-2019"
   },
   {
    "state": "TX",
@@ -6291,19 +5734,6 @@
    "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
-   "identifier": "SCR31",
-   "title": "Paying tribute to James C. McCloughan on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
-   "role": "sponsor",
-   "date": null,
-   "url": "https://legiscan.com/TX/bill/SCR31/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SCR31-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
    "identifier": "SCR32",
    "title": "Paying tribute to Britt K. Slabinski on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
    "role": "sponsor",
@@ -6325,32 +5755,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-SCR33-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SCR34",
-   "title": "Paying tribute to Gary B. Beikirch on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
-   "role": "sponsor",
-   "date": null,
-   "url": "https://legiscan.com/TX/bill/SCR34/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SCR34-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SCR35",
-   "title": "Paying tribute to Melvin Morris on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
-   "role": "sponsor",
-   "date": null,
-   "url": "https://legiscan.com/TX/bill/SCR35/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SCR35-2019"
   },
   {
    "state": "TX",
@@ -6382,45 +5786,6 @@
    "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
-   "identifier": "SCR38",
-   "title": "Paying tribute to Charles Chris Hagemeister on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
-   "role": "sponsor",
-   "date": null,
-   "url": "https://legiscan.com/TX/bill/SCR38/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SCR38-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SCR39",
-   "title": "Paying tribute to Clarence Eugene Sasser on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
-   "role": "sponsor",
-   "date": null,
-   "url": "https://legiscan.com/TX/bill/SCR39/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SCR39-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SCR40",
-   "title": "Paying tribute to Ronald E. Rosser on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
-   "role": "sponsor",
-   "date": null,
-   "url": "https://legiscan.com/TX/bill/SCR40/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SCR40-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
    "identifier": "SCR41",
    "title": "Paying tribute to Robert J. Modrzejewski on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
    "role": "sponsor",
@@ -6429,19 +5794,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-SCR41-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SCR42",
-   "title": "Paying tribute to Donald E. Ballard on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
-   "role": "sponsor",
-   "date": null,
-   "url": "https://legiscan.com/TX/bill/SCR42/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SCR42-2019"
   },
   {
    "state": "TX",
@@ -6486,19 +5838,6 @@
    "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
-   "identifier": "SCR46",
-   "title": "Paying tribute to Hiroshi H. Miyamura on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
-   "role": "sponsor",
-   "date": null,
-   "url": "https://legiscan.com/TX/bill/SCR46/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SCR46-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
    "identifier": "SCR47",
    "title": "Paying tribute to Gary George Wetzel on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
    "role": "sponsor",
@@ -6520,19 +5859,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-SCR48-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SCR49",
-   "title": "Paying tribute to Allen James Lynch on the occasion of the 2019 Medal of Honor Host City Weekend in Gainesville.",
-   "role": "sponsor",
-   "date": null,
-   "url": "https://legiscan.com/TX/bill/SCR49/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SCR49-2019"
   },
   {
    "state": "TX",
@@ -6564,32 +5890,6 @@
    "state": "TX",
    "session": "86th Legislature Regular Session",
    "year": "2019",
-   "identifier": "SJR23",
-   "title": "Proposing a constitutional amendment prohibiting the imposition of an individual income tax.",
-   "role": "sponsor",
-   "date": "2018-12-19",
-   "url": "https://legiscan.com/TX/bill/SJR23/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SJR23-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SB226",
-   "title": "Relating to maintaining certain monuments and memorials and the names of certain public institutions; providing civil penalties.",
-   "role": "sponsor",
-   "date": "2018-12-07",
-   "url": "https://legiscan.com/TX/bill/SB226/2019",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB226-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
    "identifier": "SB63",
    "title": "Relating to the creation of the Texas Mental Health Care Consortium.",
    "role": "sponsor",
@@ -6598,32 +5898,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-SB63-2019"
-  },
-  {
-   "state": "TX",
-   "session": "86th Legislature Regular Session",
-   "year": "2019",
-   "identifier": "SCR1",
-   "title": "Claiming sovereignty under the Tenth Amendment to the U.S. Constitution over all powers not otherwise enumerated and granted to the federal government by the U.S. Constitution, serving notice to the federal government to halt and reverse certain mandates, and providing that certain federal legislation be prohibited or repealed.",
-   "role": "cosponsor",
-   "date": "2018-11-12",
-   "url": "https://legiscan.com/TX/bill/SCR1/2019",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2019-04-29",
-     "motion": "Rules suspended-Regular order of business",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2019-04-29",
-     "motion": "Adopted",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SCR1-2019"
   },
   {
    "state": "TX",
