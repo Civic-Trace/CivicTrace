@@ -97,7 +97,7 @@ export const JOBS=[
   // year's report is read: scripts/oge-report.mjs downloads a new annual report and reads it with Tesseract (on the owner's Mac).
   {key:'exec-oge-reports',when:'days:1',what:'President: holdings and gifts from the OGE 278e text on file',steps:[['scripts/oge-report.mjs'],['scripts/build-exec-holdings.mjs'],['scripts/build-exec-gifts.mjs']],hours:3},
   // PolitiFact's promise trackers change whenever a promise is re-rated; two pages a day.
-  {key:'president-money',when:'days:7',what:'President: campaign money by cycle, for Big Money Independence',steps:[['scripts/president-money.mjs']]},
+  {key:'president-money',when:'days:7',what:'President: campaign money by cycle, for Big Money Independence',hours:6,steps:[['scripts/president-money.mjs']]},
   {key:'trackers',when:'days:1',what:'Trustworthy: the president\'s PolitiFact promise-tracker counts',steps:[['scripts/refresh-trackers.mjs']]},
   // Court dockets naming the president (CourtListener, daily; needs COURTLISTENER_API_TOKEN) and the yearly OGE 278e
   // (looked for daily in May and June, monthly otherwise). Saved as leads for review.

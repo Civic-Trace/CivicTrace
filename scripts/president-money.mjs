@@ -92,6 +92,27 @@ async function all(url,keep=()=>true,cap=1500){
   return rows;
 }
 
+// The transfer lines are read a month at a time (24 months a cycle). Each finished month is kept in .local/ so a run that the
+// autopilot's time limit stops (the Dec. 26 to 28, 2026 failures stopped at 2 hours on the 2024 transfers) picks up at the next
+// unread month instead of starting over. A kept file is used for 2 days at most; after that the read starts fresh.
+const progressFile=c=>path.join(ROOT,'.local',`president-money-${c}.json`);
+export function loadProgress(f,committee,today){
+  if(!f||f.committee!==committee||!f.day||(Date.parse(today)-Date.parse(f.day))/864e5>2)return {day:today,months:{}};
+  return {day:f.day,months:f.months||{}};
+}
+export async function readTransfers(cycle,base,committee,{pull=all,today=new Date().toISOString().slice(0,10),file=progressFile(cycle)}={}){
+  const st=loadProgress(readIf(path.relative(ROOT,file)),committee,today),rows=[];
+  for(let y=cycle-1;y<=cycle;y++)for(let m=1;m<=12;m++){
+    // A wide search by line number makes the FEC time out, so the transfers are read a month at a time.
+    const k=`${y}-${String(m).padStart(2,'0')}`,a=`${k}-01`,b=new Date(Date.UTC(y,m,0)).toISOString().slice(0,10);
+    if(!st.months[k]){st.months[k]=await pull(`${base}&line_number=F3P-12&min_date=${a}&max_date=${b}`,r=>r.committee_id===committee);
+      fs.mkdirSync(path.dirname(file),{recursive:true});fs.writeFileSync(file,JSON.stringify({committee,day:st.day,months:st.months}));}
+    rows.push(...st.months[k]);
+  }
+  try{fs.unlinkSync(file);}catch{}
+  return rows;
+}
+
 export async function readCycle(cycle,{log=console.log,today=new Date().toISOString().slice(0,10)}={}){
   const cm=await get(`${FEC}candidate/${CANDIDATE}/committees/?cycle=${cycle}&designation=P&per_page=20`).catch(()=>({results:[]}));
   const committee=cm.results?.[0]?.committee_id||KNOWN[cycle];if(!committee)throw new Error(`No principal committee for ${CANDIDATE} in ${cycle}`);
@@ -104,12 +125,7 @@ export async function readCycle(cycle,{log=console.log,today=new Date().toISOStr
   log(`${cycle}: reading PAC lines…`);
   const pacRows=await all(`${base}&contributor_type=committee`,r=>r.committee_id===committee);
   log(`${cycle}: reading transfers…`);
-  // A wide search by line number makes the FEC time out, so the transfers are read a month at a time.
-  const transferRows=[];
-  for(let y=cycle-1;y<=cycle;y++)for(let m=1;m<=12;m++){
-    const a=`${y}-${String(m).padStart(2,'0')}-01`,b=new Date(Date.UTC(y,m,0)).toISOString().slice(0,10);
-    transferRows.push(...await all(`${base}&line_number=F3P-12&min_date=${a}&max_date=${b}`,r=>r.committee_id===committee));
-  }
+  const transferRows=await readTransfers(cycle,base,committee,{today});
   const block=cycleBlock({cycle,committee,totals,bySize,pacRows,transferRows,today});
   // Each joint fundraising committee's own totals and gift sizes for the cycle, found by name.
   block.jfcs=[];
