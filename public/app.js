@@ -39,7 +39,7 @@ import {trackerAboutHTML,trackerPanel as aboutPanel} from './tracker-about.js';
 import {TRACKERS,TRACKER,LOBBIES,CAUSES,CAUSE_COUNT,researchPacLines,mergePacLines,trackerMoney,lookouts,trackerSuperPacs,ownSuperPacSpending,helpToWin,fecName,ELECTION_LABEL,pacsOf,routedBy,donorAmounts,bulkUnread,LOBBY_COUNT,ofTracker} from './trackers.js';
 import {rangeText} from './net-worth.js';
 import {wealthTimeline,headerWealth} from './wealth-timeline.js';
-import {pledgeCheck} from './pledges.js';
+import {pledgeCheck,moneyBroken,refundedPacMoney,normPacName} from './pledges.js';
 import {holdingsLead,reviewedHoldingsSummary,assetKind} from './holdings.js';
 import {splitFlap} from './split-flap.js';
 import {scoreCalc} from './score-calc.js';
@@ -2201,7 +2201,14 @@ function earmarkRows(s){
 // d: the refresh's records for them (RecordLive.disclosure), when the page has them: the No lobby money bonus then reads
 // the FEC's latest PAC checks too, as Tracking Lobby Money does beside it, so both give the same figure.
 function unboughtInputs(s,d=null){
-  let pacRows=[];for(const [i,amount] of (s.pac?.rows||[])){const t=pacTypeOf(DATA,i);if(t&&amount>0)pacRows.push({kind:t.kind,amount});}
+  // A check the pledge entry records as refunded isn't their PAC money (Dec. 28, 2026).
+  const refunds=refundedPacMoney(s);
+  let pacRows=[];for(const [i,amount0] of (s.pac?.rows||[])){const t=pacTypeOf(DATA,i);let amount=amount0;const k=normPacName((DATA.pacNames||[])[i]);if(refunds[k]>0){const take=Math.min(amount,refunds[k]);amount-=take;refunds[k]-=take;}if(t&&amount>0)pacRows.push({kind:t.kind,amount});}
+  // The FEC bulk file counts corporate PAC checks the itemized lines may not show. With a refund recorded, whatever it
+  // shows beyond the refunded money and the corporate lines still itemized stays counted, so a refund never clears a
+  // check that is unexplained (Ossoff: $7,750 in the file, $5,000 refunded, $2,750 still counted).
+  const refundedNow=(s.statements||[]).flatMap(x=>x.pledge?.refunded||[]).reduce((t,r)=>t+(Number(r.amount)||0),0);
+  if(refundedNow>0){const bc=Number(window.CORP_PACS?.kinds?.[s.id]?.corporate)||0,ic=pacRows.filter(r=>r.kind==='corporate').reduce((t,r)=>t+r.amount,0),extra=bc-refundedNow-ic;if(extra>0)pacRows.push({kind:'corporate',amount:extra});}
   // Each kind's whole-cycle total from the FEC bulk files (public/corporate-pacs.json): a basic profile's PAC mix, and a
   // reviewed profile's when its reviewed lines cover under UNBOUGHT.pacCoverage of its PAC money (some reports not
   // itemized here). Without it, those lines are marked as a sample and the PAC part waits (since Nov. 20, 2026).
@@ -2212,7 +2219,7 @@ function unboughtInputs(s,d=null){
     // the bulk mix only when it is this campaign's money: 80–120% of its PAC total (a House member's Senate run can carry
     // both campaigns' totals, and a campaign whose committees aren't matched carries too little)
     const bs=bulk.reduce((t,r)=>t+r.amount,0);if(bs>=UNBOUGHT.pacCoverage*total&&bs<=1.2*total)pacRows=bulk;else pacSampled={read,window:s.pac?.window||null};}
-  return {pacRows,pacSampled,earmarks:earmarkRows(s).map(r=>({group:r.group,amount:r.amount})),pledges:unboughtPledges(s,DATA.billIndex||[]),inCongress:inCongressNow(s),lobby:lobbyOf(s,d)};
+  return {pacRows,pacSampled,earmarks:earmarkRows(s).map(r=>({group:r.group,amount:r.amount})),pledges:unboughtPledges(s,DATA.billIndex||[],{moneyBroken:moneyBroken(DATA,s)}),inCongress:inCongressNow(s),lobby:lobbyOf(s,d)};
 }
 // Sitting in Congress now (the Senate and House directories), so filing stock trade reports. A candidate, a member-elect
 // or a former member isn't, and Big Money Independence doesn't wait on trade reports for them.
@@ -4976,6 +4983,8 @@ function pledgeBlock(s,x){
     body=points([
       [corp?'Company PACs':'Ideological PACs',`${n?`${fmtFull(c.totals.after)} from ${n} contribution${n===1?'':'s'} ${when}`:`none ${when}`}${corp?'. These are PACs the FEC records as sponsored by a corporation.':'. These are PACs in this app\'s "ideological, single-issue and advocacy" sector, assigned from their names.'}${n?pacList(c.counted.after):''}`],
       c.totals.during?['In the report covering the pledge date',`${fmtFull(c.totals.during)}. A report can't be split by day, so it is shown here and decides nothing.`]:null,
+      c.totals.political?['Candidate and party committees',`${fmtFull(c.totals.political)} ${when}. Listed, not counted: by name these are a candidate's, party's or local club's committees, not a company's.`]:null,
+      c.undatedBefore?['Date of the pledge',`${fmtFull(c.undatedBefore)} from company PACs came before ${fmtDate(c.since)}, but that date is only the day the pledge was seen on their website, so it may have been made earlier. The check waits.`]:null,
       c.totals.beside?['Trade and membership groups\' PACs',`${fmtFull(c.totals.beside)} ${when}. Listed, not counted: they are funded by a group's members, not by one company.`]:null,
       c.totals.unknown?['No FEC type on file yet',`${fmtFull(c.totals.unknown)} from ${c.unknown.after.length+c.unknown.during.length} contribution${c.unknown.after.length+c.unknown.during.length===1?'':'s'} ${when}. These PACs haven't been matched to their FEC registration yet, so a company's PAC can't be told apart from a trade group's.`]:null,
       ...c.bundled.map(b=>[`Bundled through ${esc(b.org)}`,`${fmtFull(b.amount)} ${b.when==='undated'?'(the months weren\'t saved, so it decides nothing)':b.when==='during'?'in the month of the pledge (decides nothing)':b.when}. <a href="${esc(b.src)}" target="_blank" rel="noopener">FEC ↗</a>`]),

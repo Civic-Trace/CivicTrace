@@ -158728,7 +158728,8 @@
           "assessment": "unclear",
           "note": "No direct corporate PAC contributions were reported; part of her PAC money came through committees funded partly by corporate PACs, which the pledge does not explicitly cover.",
           "pledge": {
-            "kind": "corporate-pac"
+            "kind": "corporate-pac",
+            "dated": false
           }
         },
         {

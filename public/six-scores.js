@@ -330,9 +330,9 @@ const PLEDGE_KINDS=[['corporate-pac','Take no corporate PAC money'],['lobbying',
 // Their pledge and bill points: per category, a pledge counts (one reviewed as broken doesn't; it counts as broken in
 // Trustworthy), otherwise a bill on it they sponsored or cosponsored, otherwise nothing. The corporate-PAC pledge
 // (UNBOUGHT.bonus.corporatePacPledge) has no bill; it was listed under Bonuses until Nov. 26, 2026, for the same +1.
-export function unboughtPledges(person,billIndex=[]){
+export function unboughtPledges(person,billIndex=[],{moneyBroken=null}={}){
   return PLEDGE_KINDS.map(([kind,label])=>{
-    const items=(person?.statements||[]).filter(s=>s.pledge?.kind===kind),broken=items.some(s=>s.assessment==='contradiction'),took=items.some(s=>s.assessment!=='contradiction');
+    const items=(person?.statements||[]).filter(s=>s.pledge?.kind===kind),broken=items.some(s=>s.assessment==='contradiction')||!!moneyBroken?.has(kind),took=items.some(s=>s.assessment!=='contradiction')&&!moneyBroken?.has(kind);
     const onBill=b=>(b.cosponsors||[]).find(c=>c.person===person?.id)||(ownSponsorship(person,[b.id,...(b.versions||[])])?{sponsor:true}:null);
     const bill=kind==='corporate-pac'?null:(billIndex||[]).find(b=>(b.reform||[]).includes(kind)&&onBill(b));
     const points=took?(kind==='corporate-pac'?UNBOUGHT.bonus.corporatePacPledge:UNBOUGHT.pledge):bill?UNBOUGHT.pledge:0;
@@ -535,7 +535,7 @@ export function unbought(person,{sizes=null,pacRows=null,earmarks=[],snapshot=nu
       why:held.unreadable?'their latest annual report can\'t be read automatically (filed on paper)':held.value==null?'their annual disclosure isn\'t read yet':held.blindTrust?'holdings are in a blind trust':held.count===0?'none on their latest report':`${held.count} on their latest report`}];
   for(const b of bonusItems)b.points=b.status==='yes'?b.max:0;
   const bonus=bonusItems.reduce((t,b)=>t+b.points,0);
-  const pledgeItems=pl.map(p=>({...p,status:p.points?'yes':'no',why:p.via==='pledge'?'public pledge':p.via==='bill'?`${p.how||'cosponsored'} ${p.title||p.bill}`:p.via==='broken'?'pledge reviewed as broken, and no bill':'no pledge or (co)sponsored bill on file'}));
+  const pledgeItems=pl.map(p=>({...p,status:p.points?'yes':'no',why:p.via==='pledge'?'public pledge':p.via==='bill'?`${p.how||'cosponsored'} ${p.title||p.bill}`:p.via==='broken'?(p.kind==='corporate-pac'?'corporate PAC money came in after the pledge, or the pledge was reviewed as broken':'pledge reviewed as broken, and no bill'):'no pledge or (co)sponsored bill on file'}));
   const pledgePts=pledgeItems.reduce((t,p)=>t+p.points,0);
   const list=items=>items.map(b=>`${b.status==='yes'?'✓':b.status==='waiting'?'…':'✕'} ${b.label}${b.status==='yes'?` +${b.points}`:''} (${b.why})`).join(' · ');
   const parts=[
