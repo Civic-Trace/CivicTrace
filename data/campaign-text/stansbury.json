@@ -2,17 +2,28 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "stansbury",
  "name": "Melanie A. Stansbury",
- "built": "2026-11-30",
+ "built": "2026-12-28",
  "sites": [
   "https://melaniefornm.com/"
  ],
  "years": [
+  2018,
   2020,
   2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://melaniefornm.com/",
+   "saved": false,
+   "error": "web.archive.org returned HTTP 429",
+   "pages": [],
+   "posts": [],
+   "tries": 1
+  },
   {
    "year": 2020,
    "electionDay": "2020-11-03",

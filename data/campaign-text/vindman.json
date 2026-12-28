@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "vindman",
  "name": "Eugene Simon Vindman",
- "built": "2026-12-01",
+ "built": "2026-12-28",
  "sites": [
   "https://vindmanforcongress.com/"
  ],
@@ -105,7 +105,146 @@
      "text": "\"use strict\";(self.webpackChunkvindman_for_congress=self.webpackChunkvindman_for_congress||[]).push([[530],{7094:function(e,t,a){var n=a(7294);const o=[{name:\"Protecting Abortion Rights and IVF\",description:n.createElement(\"div\",{className:\"space-y-2\"},n.createElement(\"p\",null,\"It is unconscionable that because of extreme politicians, my teenage daughter has fewer rights than her mother or grandmother – rights that women fought for generations to secure.\"),n.createElement(\"p\",null,\"In Congress, I will fight to make sure that the rights of women and girls in Virginia are never dependent on politicians in Richmond or Washington, and I will stop any attempt to ban reproductive healthcare including abortion, IVF, or contraceptives in the Commonwealth.\"),n.createElement(\"p\",null,\"I will restore the protections of Roe nationwide by passing the Women's Health Protection Act, guarantee funding to care providers, and fight to ensure that servicewomen never have to worry about accessing reproductive healthcare no matter where they are stationed.\"))},{name:\"Defending our Democracy and Protecting Voting Rights\",description:n.createElement(\"div\",{className:\"space-y-2\"},n.createElement(\"p\",null,\"I decided to run for this seat because I deeply believe that the future of our democracy is hanging in the balance. If we don’t win this district and flip the House in November our country will face existential threats to our democracy.\"),n.createElement(\"p\",null,\"Yet stopping MAGA extremists this November is just the first step. When I’m elected I will work to pass the John Lewis Voting Rights Act and strengthen protections for election workers so that anyone who threatens a poll volunteer or election official in an attempt to undermine our vote is held accountable.\"))},{name:\"Stopping Project 2025 and Schedule F\",description:n.createElement(\"div\",{className:\"space-y-2\"},n.createElement(\"p\",null,\"The MAGA movement has made their intentions clear: if they take full control of the Federal Government they will fire thousands and install loyalists into our civil service.\"),n.createElement(\"p\",null,\"If their scheme for Schedule F is enacted, thousands of Virginians will lose their jobs. Many more government contractors and others would be affected and our local economy would be devastated.\"))},{name:\"Fighting for Our Military Community\",description:n.createElement(\"div\",{className:\"space-y-2\"},n.createElement(\"p\",null,\"As an Iraq War Veteran who served in uniform for over 25 years, I have seen firsthand the toll that service takes on our servicemembers and their families, during and after the time they served. As I travel the district talking with Veterans, or when I stop by my local VFW Post, I hear directly about the issues our Military community is facing.\"),n.createElement(\"p\",null,\"In Congress, I will fight to improve the Department of Veterans Affairs to ensure every Veteran is able to access world-class healthcare including mental healthcare to end the epidemic of suicide that takes the lives of thousands of Veterans each year.\"),n.createElement(\"p\",null,\"I will work across the aisle to make sure our Veterans and military spouses have access to good jobs and the resources to transition into civilian life. As the husband of an Army Reserve Soldier and civil servant who supports our active-duty men and women, I know the importance of improving our infrastructure to make it easier for public servants to commute or work effectively remotely.\"))},{name:\"Strengthening Our Schools\",description:n.createElement(\"div\",{className:\"space-y-2\"},n.createElement(\"p\",null,\"As a product of public schools and the proud father of two kids in public schools, I recognize how critical investment in our public education is to ensure that every child can succeed.\"),n.createElement(\"p\",null,\"I believe the needs of students are best known at the local level, but Congress has an important role to play in ensuring that every community has the resources necessary to deliver high-quality public education.\"))},{name:\"Combatting Book Bans\",description:n.createElement(\"div\",{className:\"space-y-2\"},n.createElement(\"p\",null,\"In too many of our communities across the 7th district, including most recently Spotsylvania, Madison, and King George, we have seen direct attacks by MAGA extremists on our children’s education, with local officials attempting to ban, and even burn books. Students must be allowed to learn without extreme politicians imposing views that do not align with Virginia values.\"))},{name:\"Growing Our Economy from the Middle Out\",description:n.createElement(\"div\",{className:\"space-y-2\"},n.createElement(\"p\",null,\"As our country continues to recover from the pandemic we must address the constraints that held the middle class back for too long.\"),n.createElement(\"p\",null,\"In Congress, I will proudly co-sponsor the PRO Act to empower workers with the right to collectively bargain. Growing up in a Labor family I witnessed the critical role that Unions have always played in building and growing the middle class.\"),n.createElement(\"p\",null,\"In addition to empowering workers, I will work to eliminate business practices that stifle innovation, hurt small businesses, and increase costs for consumers.\"))},{name:\"Building A Holistic Transportation System\",description:n.createElement(\"div\",{className:\"space-y-2\"},n.createElement(\"p\",null,\"We must strive to build a holistic transportation system across the Region, from the Piedmont to the Potomac. These efforts will include improving I-95 to reduce congestion; expanding the Metro light rail, VRE, and Amtrak systems; and investing in local transportation infrastructure.\"),n.createElement(\"p\",null,\"In Congress, I will always empower local leaders and community stakeholders to address the unique needs of our communities, instead of simply requiring them to implement federal mandates.\"))},{name:\"Growing Our Agricultural Base\",description:n.createElement(\"div\",{className:\"space-y-2\"},n.createElement(\"p\",null,\"Farmers play a critical role in our economy, society, and national security. America’s independent food supply is the backbone of our economy, and we must work to defend and strengthen this vital industry.\"),n.createElement(\"p\",null,\"As the next member of Congress for Virginia’s Seventh District, I will work to provide resources for farmers, sustain them during hard times, and ensure that family farms get the support that they deserve.\"))},{name:\"Expanding Access to Rural Broadband\",description:n.createElement(\"div\",{className:\"space-y-2\"},n.createElement(\"p\",null,\"One of the most pressing concerns I hear as I travel across the district and talk with voters in rural communities is the desperate need to expand rural broadband.\"),n.createElement(\"p\",null,\"We must invest in our rural communities so that kids don’t have to do their homework before school in a McDonald's parking lot, patients can access telehealth options, and folks can work remotely from home in their own communities. In Congress, I will work to invest in the critical broadband infrastructure necessary to end this rural inequity.\"))},{name:\"Improving Access to Rural Healthcare\",description:n.createElement(\"div\",{className:\"space-y-2\"},n.createElement(\"p\",null,\"In the past decades, we have seen rural hospitals close across the country. In Virginia, almost a third of rural hospitals are operating at a loss, putting their future at risk.\"),n.createElement(\"p\",null,\"In Congress, I will work to provide direct funding to keep these essential healthcare centers open. We must provide more flexible options to access care, including urgent care and mobile clinics. Meeting these needs requires addressing worker shortages by providing direct incentives to rural healthcare workers so they will stay in rural health settings or move to areas that need people trained in the medical field.\"),n.createElement(\"p\",null,\"Folks who grew up in rural communities should not feel they need to leave those areas simply because they cannot access good healthcare. We also want those considering moving into rural communities to have confidence that they will have access to robust healthcare.\"))},{name:\"Maintaining America's Leadership in the World\",description:n.createElement(\"div\",{className:\"space-y-2\"},n.createElement(\"p\",null,\"In a time of rising global instability, America must maintain its role as the leader of the rules-based order that our grandparents fought a world war to build.\"),n.createElement(\"p\",null,\"In Eastern Europe that means supporting Ukraine as they repel Putin’s invasion, strengthening NATO, and working with our European allies to make sure Russia’s aggression does not go unchecked.\"),n.createElement(\"p\",null,\"In the Middle East, and Africa we must continue to deepen our partnerships and support our allies as they face threats from autocratic regimes.\"),n.createElement(\"p\",null,\"In Asia, we must vigorously continue to pursue our economic and strategic interests by strengthening our relationships with regional powers and checking increasingly assertive actions by our regional competitors.\"),n.createElement(\"p\",null,\"Maintaining our active role on the world stage helps ensure peace, and protects the homeland from future threats, all while helping the American worker and consumer.\"))},{name:\"Innovation and Emerging Technology\",description:n.createElement(\"div\",{className:\"space-y-2\"},n.createElement(\"p\",null,\"For its entire history, America has stood at the forefront of technological change. These emerging fields bring fantastic opportunities and improve Americans' lives. We must continue to support technological revolutions but always be cognizant of such changes in consumers and workers. We need an approach that allows American innovation to flourish but protects consumers and businesses and makes clear what the rules are. These technologies also have significant implications for national security.\"),n.createElement(\"p\",null,\"AI has the potential to fuel our economic growth for the coming decades but also presents a host of dangers. It is important that Congress and regulators understand the technology and create an environment that allows for innovation to flourish while also having clear rules for the road, ensuring strong consumer protections to prevent this technology from being abused and safeguard our national security.\"))},{name:\"Blockchain and Crypto Technologies\",description:n.createElement(\"div\",{className:\"space-y-2\"},n.createElement(\"p\",null,\"The idea of the blockchain solves a really important problem in the digital and physical economy- trust. An immutable public ledger has already shown itself to be a valuable technology in areas ranging from shipping around the world all the way down to a new way of doing finance. Defining the rules of the road for these technologies will allow for the technology to thrive, drive growth, protect consumers and preserve national security.\"))}];t.Z=o},5377:function(e,t,a){var n=a(7294);t.Z=e=>{let{children:t}=e;return n.createElement(\"div\",{className:\"bg-white text-themeBlack\"},n.createElement(\"div\",{className:\"mx-auto max-w-4xl space-y-4 px-6 py-12 lg:py-24\"},t))}},9402:function(e,t,a){a.r(t),a.d(t,{Head:function(){return c}});var n=a(7294),o=a(2059),r=a(208),s=a(5377),i=a(8032),l=a(7094);t.default=e=>{let{data:t}=e;return n.createElement(r.Z,null,n.createElement(\"div\",{id:\"home-about\",className:\"relative overflow-hidden\"},n.createElement(\"div\",{className:\"absolute h-full w-full\"},n.createElement(i.S,{src:\"../images/Guns.jpg\",alt:\"Vindman for Congress\",placeholder:\"blurred\",className:\"h-full w-full\",objectPosition:\"absolute\",imgClassName:\"h-full w-full object-cover\",layout:\"fullWidth\",role:\"presentation\",\"aria-hidden\":\"true\",__imageData:a(671)})),n.createElement(\"div\",{className:\"absolute h-full w-full bg-gradient-to-t from-themeDblue/50 via-transparent to-themeDblue\"}),n.createElement(\"div\",{className:\"relative mx-auto max-w-3xl px-8 pt-32 lg:pt-64 pb-6\"},n.createElement(\"div\",{className:\"flex flex-col items-center gap-2 text-balance text-center drop-shadow-lg\"},n.createElement(\"span\",{className:\"text-xl uppercase tracking-wide\"},\"Vindman for Congress\"),n.createElement(\"h1\",{className:\"font-display text-4xl font-black uppercase lg:text-6xl\"},\"On the Issues\")))),n.createElement(s.Z,null,n.createElement(\"div\",{className:\"space-y-3 italic font-bold\"},n.createElement(\"p\",null,\"“My family came to the United States as refugees. We fled the authoritarian Soviet Union in search of American freedom. I served for 25 years in the U.S. Army to protect the values of this great country and preserve the American way of life.\"),n.createElement(\"p\",null,\"– Now I’m running to represent our community, defend our rights and freedoms, and make sure that every family has the same opportunities to thrive that my family had.”\")),n.createElement(\"div\",{className:\"py-6\"},n.createElement(\"ul\",{className:\"space-y-3\"},l.Z.map((e=>n.createElement(\"li\",{id:e.name,key:e.name,className:\"flex flex-col gap-3 border p-6\"},n.createElement(\"h3\",{className:\"font-bold font-display uppercase text-2xl\"},e.name),e.description)))))))};const c=()=>n.createElement(o.p,{title:\"Eugene Vindman on the Issues\",pathname:\"/issues/\"})},671:function(e){e.exports=JSON.parse('{\"layout\":\"fullWidth\",\"placeholder\":{\"fallback\":\"data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wgARCAANABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAECBP/EABQBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhADEAAAAXOOhQhP/8QAGxAAAgIDAQAAAAAAAAAAAAAAAQIAAxETIjL/2gAIAQEAAQUCNrQ5m0S89p5ZAx//xAAUEQEAAAAAAAAAAAAAAAAAAAAQ/9oACAEDAQE/AT//xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAgBAgEBPwFH/8QAHBAAAQMFAAAAAAAAAAAAAAAAAAECEBETITFh/9oACAEBAAY/AsuOzc2pU//EABsQAQADAQADAAAAAAAAAAAAAAEAESFRMWFx/9oACAEBAAE/ISF4XU119Cbo+RqJT5LbtHYneLyf/9oADAMBAAIAAwAAABAr7//EABYRAAMAAAAAAAAAAAAAAAAAAAABEf/aAAgBAwEBPxBqFP/EABYRAQEBAAAAAAAAAAAAAAAAAAARAf/aAAgBAgEBPxCap//EABsQAQEAAgMBAAAAAAAAAAAAAAERACExQVFx/9oACAEBAAE/ENfAf2mFwPldpmgUQqnWTNYFj213nIe0HC2YILsNQuf/2Q==\"},\"images\":{\"fallback\":{\"src\":\"/static/00694c2396ebfd5cf34f1e3117f87907/3d42c/Guns.jpg\",\"srcSet\":\"/static/00694c2396ebfd5cf34f1e3117f87907/84519/Guns.jpg 750w,\\\\n/static/00694c2396ebfd5cf34f1e3117f87907/09f70/Guns.jpg 1080w,\\\\n/static/00694c2396ebfd5cf34f1e3117f87907/354f9/Guns.jpg 1366w,\\\\n/static/00694c2396ebfd5cf34f1e3117f87907/3d42c/Guns.jpg 1600w\",\"sizes\":\"100vw\"},\"sources\":[{\"srcSet\":\"/static/00694c2396ebfd5cf34f1e3117f87907/59596/Guns.webp 750w,\\\\n/static/00694c2396ebfd5cf34f1e3117f87907/45939/Guns.webp 1080w,\\\\n/static/00694c2396ebfd5cf34f1e3117f87907/c8710/Guns.webp 1366w,\\\\n/static/00694c2396ebfd5cf34f1e3117f87907/5236b/Guns.webp 1600w\",\"type\":\"image/webp\",\"sizes\":\"100vw\"}]},\"width\":1,\"height\":0.625}')}}]);"
     }
    ],
-   "posts": []
+   "posts": [
+    {
+     "date": "2026-10-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3myi6anzxns27",
+     "text": "I’m announcing $4.7 million in grants supporting educational programs in more than 90 national parks across the country — including right here in Virginia.\n\nFredericksburg and Spotsylvania National Military Park will use these funds to help students learn about the history of our public lands."
+    },
+    {
+     "date": "2026-10-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3myifw5br6s2e",
+     "text": "I visited DroneTrace to learn more about their work in drone research.\n\nAs drones play an increasingly important role in our national security, it’s great to see the cutting-edge work happening right here in VA-07.\n\nThank you to the DroneTrace team for taking the time to share your work!"
+    },
+    {
+     "date": "2026-10-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3mykjch7vhs2e",
+     "text": "Rey from my team joined Stafford High School for its Centennial Homecoming Football Game.\n\nI’m honored to recognize Stafford High School’s century-long legacy by commemorating this milestone in the Congressional Record. \n\nHere’s to another 100 years of excellence."
+    },
+    {
+     "date": "2026-10-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3myknlfv54s2e",
+     "text": "Families are already paying too much for groceries. The last thing they need is for stores to use their personal information to charge them even more.\n\nI'm introducing legislation to protect consumers' privacy and ensure hardworking Americans get a fair price at checkout."
+    },
+    {
+     "date": "2026-10-23",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3myksgvnguc2e",
+     "text": "Secretary Hegseth told me himself that the Department of Defense prepared for every possible outcome of going to war with Iran.\n\nTrump and Hegseth knew exactly what could happen. They chose this path anyway.\n\nOur troops are paying the price for a war they chose to start without a plan to finish."
+    },
+    {
+     "date": "2026-10-24",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3mymsjb3l322k",
+     "text": "My American Cost of Living Defense Act will expose corporate practices that may be driving up costs and help hold powerful corporations accountable.\n\nIt's time to put consumers first and bring down costs for hardworking Americans."
+    },
+    {
+     "date": "2026-10-25",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3mypdujr6es24",
+     "text": "Struggling with a federal agency, program, or benefit?    Our casework team may be able to help. Don't hesitate to reach out to my office — that's what we're here for.       📞 (703) 987-2180     💻 vindman.house.gov"
+    },
+    {
+     "date": "2026-10-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3myrwr4mt4c2v",
+     "text": "Today is the last day to apply to the 2026 Congressional App Challenge! \n \nI hope every Seventh District student interested in coding, computer science, and app design will participate. Ready to put your skills to the test? \n \nLearn more below ⬇️"
+    },
+    {
+     "date": "2026-10-26",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3mysi4l2dvk2v",
+     "text": "It was great to join Beth Sholom Temple in celebrating 90 years of Jewish life, faith, and community in the Fredericksburg area.\n\nI’m proud to commemorate this milestone and honor the congregation’s lasting legacy with an entry in the Congressional Record.\n\nMazel tov on 90 years!"
+    },
+    {
+     "date": "2026-10-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3myug2hw3oc2a",
+     "text": "Since January 2025, my office has returned more than $10 MILLION in backlogged tax refunds, VA benefits, Social Security checks, and more to residents of the Seventh District.\n\nAre you having an issue with a federal agency? Please contact our office."
+    },
+    {
+     "date": "2026-10-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3myujz257fs2a",
+     "text": "Orange County is home to Goodwin Cattle Farm, a fifth-generation, family-owned and operated cattle farm with deep roots in our community.\n\nAs the only Virginian on the House Agriculture Committee, I'm always proud to recognize the hardworking farmers who help keep Virginia agriculture strong!"
+    },
+    {
+     "date": "2026-10-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3myus7taefk2a",
+     "text": "It was great to tour Stryten Energy, a leading manufacturer of energy storage solutions serving the transportation, motive, stationary, and military sectors — based right here in Ruckersville!\n\nThank you to the Stryten Energy team for showcasing your innovation and expertise."
+    },
+    {
+     "date": "2026-10-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3myuzjbxeys2a",
+     "text": "I had the opportunity to tour Empowerhouse, an organization doing incredible work to support survivors of domestic violence in our region.\n\nI’m grateful for the dedicated staff and advocates who work to make sure survivors receive the support and resources they need to heal and rebuild their lives."
+    },
+    {
+     "date": "2026-10-27",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3myv4i7zmfk2a",
+     "text": "On Sunday, I joined the congregation at Ramoth Baptist Church for a Sunday service.\n\nI’m grateful for Ramoth Baptist's continued commitment to bringing the Stafford community together. Thank you for all you do to serve and support our neighbors!"
+    },
+    {
+     "date": "2026-10-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3myx32ev7zk2a",
+     "text": "On National First Responders Day, we honor the police officers, firefighters, EMTs, paramedics, and 911 dispatchers who work around the clock to keep our communities safe.\n\nI’m grateful to the first responders who serve Virginia’s Seventh District."
+    },
+    {
+     "date": "2026-10-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3myxgx2ak3c2r",
+     "text": "Had a great time joining Long & Foster for their Chili Cook-Off and seeing our community come together for some friendly competition, great food, and even better company.\n\nThanks to everyone who helped make this wonderful event possible!"
+    },
+    {
+     "date": "2026-10-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3myxkzsr4ek2r",
+     "text": "It was an honor to recognize the brave men and women of our Armed Forces today at the Prince William Chamber Foundation’s annual Salute to the Armed Forces luncheon.\n \nIn Congress, I will continue working to ensure our nation lives up to its promises to those who have given so much in its defense."
+    },
+    {
+     "date": "2026-10-28",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3myxnnnuyxs2r",
+     "text": "Dolores Huerta was a labor leader, civil rights icon, and lifelong champion for workers’ rights, social justice, and equality.\n \nMy thoughts are with her family, loved ones, and all those who are inspired by her legacy."
+    },
+    {
+     "date": "2026-10-29",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3myzplqu6ec2w",
+     "text": "I've heard from thousands of Virginians who are fed up with skyrocketing utility bills and being forced to subsidize massive data centers.\n\nThat’s why I’m leading the charge to put ratepayers first and ensure that data center companies pay their fair share of their growing electricity demands."
+    },
+    {
+     "date": "2026-10-30",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3mz43nsj5722w",
+     "text": "I’m leading legislation to prohibit large grocery retailers from using consumers’ personal information, facial recognition technology, and other surveillance tools to charge shoppers different prices for the same groceries."
+    },
+    {
+     "date": "2026-10-31",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3mz6ikrlhtc2w",
+     "text": "⏰ Virginia: Daylight Savings Time ends tomorrow.\n \nMake sure you remember to set your clocks back an hour and enjoy the extra hour of rest!"
+    },
+    {
+     "date": "2026-11-02",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3mzdndiir5s2w",
+     "text": "TOMORROW is Election Day! \n\nOur democracy is strongest when we all make our voices heard. \n\nEvery vote matters, and every Virginian has a role to play in shaping the future of our Commonwealth and our country."
+    },
+    {
+     "date": "2026-11-03",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repvindman.bsky.social/post/3mzgdjenq6s2q",
+     "text": "VIRGINIA: Today is Election Day!\n\nHead to the polls and make your voice heard.   \n\nVisit elections.virginia.gov to confirm your polling location and find answers to FAQs."
+    }
+   ]
   }
  ]
 }

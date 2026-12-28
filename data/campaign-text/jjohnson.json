@@ -2,15 +2,42 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "jjohnson",
  "name": "Julie Johnson",
- "built": "2026-12-02",
+ "built": "2026-12-28",
  "sites": [
   "https://juliejohnsonforcongress.com/"
  ],
  "years": [
+  2018,
+  2020,
+  2022,
   2024,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://juliejohnsonforcongress.com/",
+   "saved": false,
+   "pages": [],
+   "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://juliejohnsonforcongress.com/",
+   "saved": false,
+   "pages": [],
+   "posts": []
+  },
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://juliejohnsonforcongress.com/",
+   "saved": false,
+   "pages": [],
+   "posts": []
+  },
   {
    "year": 2024,
    "electionDay": "2024-11-05",
@@ -44,7 +71,14 @@
    "site": "https://juliejohnsonforcongress.com/",
    "saved": false,
    "pages": [],
-   "posts": []
+   "posts": [
+    {
+     "date": "2026-07-22",
+     "source": "bluesky",
+     "url": "https://bsky.app/profile/repjuliejohnson.bsky.social/post/3mrb5vgmqm22j",
+     "text": "Republicans are calling today’s vote a ban on insider trading. But in the last few pages of this bill is Trump’s voter suppression act. He knows republicans can’t win in Nov on their ideas, so they have to make sure YOU don’t vote. We need to make it easier to vote, not harder. I'll be voting NO."
+    }
+   ]
   }
  ]
 }
