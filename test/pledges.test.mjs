@@ -147,3 +147,8 @@ test('the FEC script sorts corporate checks by their date and cancels a refunded
   assert.equal(r.checks.find(c=>c.cid==='C3').refunded,true);
   assert.equal(classifyChecks({receipts,refunds:[{cid:'C3',amount:1000,date:'2026-03-01'}],cmtes,since:'2026-01-01'}).totals.refunded,0,'a smaller refund does not cancel a larger check');
 });
+test('the FEC script reads a negative check from a PAC as its own refund',()=>{
+  const cmtes={C1:['ACME CORP PAC','Q','B','C']};
+  const r=classifyChecks({receipts:[{cid:'C1',amount:2500,date:'2026-02-01'},{cid:'C1',amount:-2500,date:'2026-03-01'},{cid:'C1',amount:1000,date:'2026-04-01'}],cmtes,since:'2026-01-01'});
+  assert.deepEqual(r.totals,{before:0,during:0,after:1000,refunded:2500});
+});
