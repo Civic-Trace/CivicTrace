@@ -17,10 +17,10 @@ test('every part has a meaning and a why, in plain words',()=>{
     for(const [k,[what,why,example]] of Object.entries(PART_MEANING[score])){
       assert.match(example,/^[A-Z].+[."]$/,`${score}.${k} has an example`);assert.ok(example.length<=200,`${score}.${k} example stays short`);
       assert.match(what,/^[A-Z].+\.$/,`${score}.${k}`);assert.match(why,/^[A-Z].+\.$/,`${score}.${k}`);
-      assert.ok(what.length<=130&&why.length<=100,`${score}.${k} stays short`);
+      assert.ok(what.length<=140&&why.length<=125,`${score}.${k} stays short`);
     }
   }
-  assert.equal(PART_MEANING.showsup.attendance[1],'You can\'t represent anyone on a vote you skip.');
+  assert.equal(PART_MEANING.showsup.attendance[1],'You can\'t represent anyone on a vote you skip, so missing votes means missing the job.');
 });
 
 test('one row builder: the name with its meaning on hover, the value, and the details',()=>{

@@ -6047,3 +6047,9 @@ route();
 (()=>{let q=false;
   new MutationObserver(()=>{if(q)return;q=true;requestAnimationFrame(()=>{q=false;const a=document.getElementById('app');if(a)hoverTips(a);});})
     .observe(document.getElementById('app')||document.body,{childList:true,subtree:true});})();
+// A part's hover card near the bottom of the screen opens above its row when it doesn't fit below and does fit above
+// (Dec. 28, 2026: the cards got a little taller with their longer text).
+(()=>{const flip=e=>{const n=e.target.closest?.('.st2-part-n');if(!n)return;const tip=n.querySelector('.st2-tip');if(!tip)return;
+  tip.classList.remove('st2-tip-up');const r=n.getBoundingClientRect(),h=tip.offsetHeight;
+  if(r.bottom+12+h>innerHeight&&r.top-12-h>=70)tip.classList.add('st2-tip-up');};
+  document.addEventListener('mouseover',flip);document.addEventListener('focusin',flip);})();

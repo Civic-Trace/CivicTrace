@@ -22,10 +22,11 @@ Called **People First** until Dec. 2, 2026. Its code key is still `peoplefirst`.
 
 **What the tab shows:** each scored action and which side it took, plus Corporation Compromised: how far they side with their business funders, as a number from 0 to 100. Under it, the bills their business donors lobbied on, the side they took on each, and which donors lobbied (directly or through a coalition).
 
-**Each part in plain words** (the breakdown's rows: shown when a part's name is hovered, or on a phone at the top of its row once it's opened; `PART_MEANING` in `public/six-scores.js`):
+**Each part in plain words** (the breakdown's rows: shown when a part's name is hovered, or on a phone at the top of its row once it's opened; `PART_MEANING` in `public/six-scores.js`; each section is 15 to 20 words, Dec. 28, 2026):
 
-- **Legislative Action:** How often their votes and bills favor working people over the wealthy and corporations. *Why: It shows whose side they take when the two want different things.*
-- **Corporation Compromised:** How closely their votes follow their business funders' positions and the bills those funders lobbied on. *Why: Siding with your funders over your voters is the warning sign this looks for.*
+- **Legislative Action:** Measures how often their votes and bills favor working people over the wealthy and corporations. *Why: It shows whose side they take when working families and wealthy interests want different things.* Example: Voting to raise the minimum wage favors workers. Voting for a big-corporation tax break favors the other side.
+- **Corporation Compromised:** Measures how closely their votes follow their business funders' positions and the bills those funders lobbied on. *Why: Siding with the businesses that fund you over the voters you serve is the warning sign this looks for.* Example: Their top funders are drug companies, and they vote the drug-industry way on pricing more than their party does.
+- **Executive Action** (a president's only)**:** Measures how often a president's executive orders favor working people over the wealthy and corporations. *Why: Presidents use much of their power through orders instead of signed bills, so orders show whose side they take.* Example: An order ending federal workers' bargaining rights counts against working people. One raising contractors' minimum wage counts for them.
 
 **How it's calculated:**
 

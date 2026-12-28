@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {UNBOUGHT_MEANING,unbought} from '../public/six-scores.js';
+import {UNBOUGHT_MEANING,PART_MEANING,unbought} from '../public/six-scores.js';
 
 const read=f=>fs.readFileSync(new URL(f,import.meta.url),'utf8');
 const app=read('../public/app.js'),css=read('../public/remake.css');
@@ -14,14 +14,21 @@ test('every part of the score has a meaning and a why, each one short sentence o
   assert.deepEqual(Object.keys(UNBOUGHT_MEANING),keys,'none missing, none extra');
   for(const [k,[what,why,example]] of Object.entries(UNBOUGHT_MEANING)){
     assert.match(example,/^[A-Z].+[."]$/,`${k} has an example`);assert.ok(example.length<=200,`${k} example stays short`);
-    assert.match(what,/^(Points for|Points off for|Extra points for|One extra point for) .+\.$/,k);
+    assert.match(what,/^[A-Z].+\.$/,k);
     assert.match(why,/^[A-Z].+\.$/,k);
     assert.ok(what.length<=260&&why.length<=200,`${k} stays short enough for the box`);
   }
-  assert.equal(UNBOUGHT_MEANING.donor[0],'Points for money from small gifts ($200 or less). Checks of $2,000+ count for little.');
+  assert.equal(UNBOUGHT_MEANING.donor[0],'Gives points for campaign money raised in gifts of $200 or less. Checks of $2,000 or more count for little.');
   assert.ok(UNBOUGHT_MEANING.trades[1].endsWith('even when no one has shown they did.'),'a chance to use inside information, not a charge of insider trading');
   assert.match(UNBOUGHT_MEANING.trades[1],/inside information.*insider trading/,'names insider information and insider trading (Dec. 2, 2026)');
   assert.match(UNBOUGHT_MEANING.trades[0],/isn\'t proof of insider trading/);
+});
+
+test('every card\'s What it measures, Why it matters and Example is 15 to 20 words (Dec. 28, 2026)',()=>{
+  const cards=[...Object.entries(UNBOUGHT_MEANING).map(([k,v])=>[`big.${k}`,v]),...Object.entries(PART_MEANING).flatMap(([s,m])=>Object.entries(m).map(([k,v])=>[`${s}.${k}`,v]))];
+  assert.equal(cards.length,26);
+  for(const [k,v] of cards){assert.equal(v.length,3,`${k} has what, why and example`);
+    v.forEach((text,i)=>{const n=text.trim().split(/\s+/).length;assert.ok(n>=15&&n<=20,`${k} ${['what','why','example'][i]} is ${n} words`);});}
 });
 
 test('in a box inside the part\'s name, hidden until it\'s hovered; read out to screen readers either way',()=>{

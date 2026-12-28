@@ -8,11 +8,11 @@
 
 **What the tab shows:** the breakdown, a **Bills Advanced** card (the Center's score, waiting for its permission, and Bills Advanced as a bar against their party's typical rate), a **Working Across the Aisle** card (two bars against the typical member of their chamber), missed votes by year with any excused absences, and their sponsored and cosponsored bills.
 
-**Each part in plain words** (the breakdown's rows: shown when a part's name is hovered, or on a phone at the top of its row once it's opened; `PART_MEANING` in `public/six-scores.js`):
+**Each part in plain words** (the breakdown's rows: shown when a part's name is hovered, or on a phone at the top of its row once it's opened; `PART_MEANING` in `public/six-scores.js`; each section is 15 to 20 words, Dec. 28, 2026):
 
-- **Attendance:** How many of their roll-call votes they actually cast. *Why: You can't represent anyone on a vote you skip.*
-- **Bills Advanced:** How far the bills they sponsor get, compared with others in their party. *Why: Writing a bill is easy; getting it through committee and passed is the job.*
-- **Working Across the Aisle:** How often their bills win cosponsors from the other party, and how often they back the other party's bills. *Why: Most laws need votes from both parties to pass.*
+- **Attendance:** Measures the share of their roll-call votes they actually cast. Each 1% missed costs 5 points of this part. *Why: You can't represent anyone on a vote you skip, so missing votes means missing the job.* Example: Missing 2% of votes scores 90 on this part. Skipping a vote for a campaign trip is a missed vote.
+- **Bills Advanced:** Compares how far their sponsored bills advance with the typical rate for others in their party. *Why: Writing a bill is easy. Getting it through committee and passed is the real job of a lawmaker.* Example: Bills that move through committee and get votes score well. Bills left stuck in committee do not.
+- **Working Across the Aisle:** Measures how often their bills win cross-party cosponsors, and how often they cosponsor the other party's bills. *Why: Most laws need votes from both parties to pass, so working with the other side is part of the job.* Example: A Republican who cosponsors a Democrat's bill is reaching across. So is a Democrat whose bill wins a Republican cosponsor.
 
 **How it's calculated:**
 
