@@ -2,15 +2,25 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "conaway",
  "name": "Herbert C. Conaway, Jr.",
- "built": "2026-11-30",
+ "built": "2026-12-28",
  "sites": [
   "https://herbforcongress.com/"
  ],
  "years": [
+  2023,
   2024,
+  2025,
   2026
  ],
  "campaigns": [
+  {
+   "year": 2023,
+   "electionDay": "2023-11-07",
+   "site": "https://herbforcongress.com/",
+   "saved": false,
+   "pages": [],
+   "posts": []
+  },
   {
    "year": 2024,
    "electionDay": "2024-11-05",
@@ -50,6 +60,15 @@
      "text": "## UPDATE\nVoters over 40 first need to read, then need to see on the go, then need to see that Dr. Herb Conaway is the only candidate in the race who has the experience passing progressive legislation. As a doctor, Herb knows politicians have no place in the exam room. That’s why he’ll continue to stand up to MAGA extremists and protect abortion rights in Congress.\nHerb is a former Air Force officer who served as a primary care physician before becoming the first Black Assemblyman from South Jersey.\nAs chair of the Health Committee, Herb has been one of the most effective and instrumental legislators in the State Assembly and a leader in fighting to protect abortion rights. Herb has helped pass more than 300 bills into law, including enshrining the constitutional right to an abortion in New Jersey statute&sup1;, and stood up to Chris Christie and extremist Republicans to restore funding to Planned Parenthood&sup2;.\nFor a more comprehensive list of Dr. Conaway's accomplishments as one of the most effective legislators in the NJ Assembly please visit:\n1 S49/A6260 -The Freedom of Reproductive Choice Act) from the 2020-2021 session https://www.njleg.state.nj.us/bill-search/2020/S49\n2 S120/A2134 https://www.njleg.state.nj.us/bill-search/2018/S120\n## VIDEO"
     }
    ],
+   "posts": []
+  },
+  {
+   "year": 2025,
+   "electionDay": "2025-11-04",
+   "site": "https://herbforcongress.com/",
+   "saved": false,
+   "error": "web.archive.org returned HTTP 429",
+   "pages": [],
    "posts": []
   },
   {

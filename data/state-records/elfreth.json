@@ -2,26 +2,26 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "elfreth",
  "name": "Sarah Elfreth",
- "built": "2026-12-21",
+ "built": "2026-12-28",
  "counts": {
-  "bills": 1626,
-  "votes": 1822
+  "bills": 1622,
+  "votes": 1743
  },
  "bills": [
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB1095",
+   "identifier": "SB 1095",
    "title": "Workgroup on Home Detention Monitoring",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-16",
-   "url": "https://legiscan.com/MD/bill/SB1095/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB1095/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-15",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-03",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -30,24 +30,24 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB1099",
+   "identifier": "SB 1099",
    "title": "Emergency Services - Automated External Defibrillator and Naloxone Co-Location Initiative - Requirements for Public Buildings",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-16",
-   "url": "https://legiscan.com/MD/bill/SB1099/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB1099/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-18",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-04",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2024-04-08",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-26",
+     "motion": "Bill is on Third Reading for Final Passage.",
      "option": "yes",
      "result": "pass"
     }
@@ -56,18 +56,18 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB181",
+   "identifier": "SB 181",
    "title": "Qualifying Nonprofit Organizations - Training and Reentry Services - Funding",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-16",
-   "url": "https://legiscan.com/MD/bill/SB181/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB181/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-02-29",
-     "motion": "Third Reading Passed",
+     "date": "2024-02-19",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -76,18 +76,18 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB439",
+   "identifier": "SB 439",
    "title": "Family Law - Victims of Domestic Violence Program - Certification and Grant Fund",
    "role": "sponsor",
    "date": "2024-05-16",
-   "url": "https://legiscan.com/MD/bill/SB439/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB439/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-14",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-01",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -96,24 +96,24 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB440",
+   "identifier": "SB 440",
    "title": "Income Tax Credit - Venison Donation",
    "role": "sponsor",
    "date": "2024-05-16",
-   "url": "https://legiscan.com/MD/bill/SB440/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB440/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-02-29",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-26",
+     "motion": "Bill is on Third Reading for Final Passage.",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2024-04-08",
-     "motion": "Third Reading Passed",
+     "date": "2024-02-19",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -122,18 +122,18 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB470",
+   "identifier": "SB 470",
    "title": "Growing Apprenticeships and the Public Safety Workforce (GAPS) Act",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-16",
-   "url": "https://legiscan.com/MD/bill/SB470/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB470/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-18",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-04",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -142,18 +142,18 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB473",
+   "identifier": "SB 473",
    "title": "Economic Development - Entrepreneurial Innovation Programs - Establishment (Pava LaPere Legacy of Innovation Act of 2024)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-16",
-   "url": "https://legiscan.com/MD/bill/SB473/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB473/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-18",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-06",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -162,24 +162,24 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB475",
+   "identifier": "SB 475",
    "title": "Center for Firearm Violence Prevention and Intervention - Establishment",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-16",
-   "url": "https://legiscan.com/MD/bill/SB475/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB475/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-14",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-19",
+     "motion": "On third reading",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2024-04-04",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-01",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -188,24 +188,24 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB574",
+   "identifier": "SB 574",
    "title": "Sales and Use Tax Exemption - Aircraft Parts and Equipment - Repeal of Reporting Requirement and Extension of Sunset",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-16",
-   "url": "https://legiscan.com/MD/bill/SB574/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB574/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-02-20",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-22",
+     "motion": "Bill is on Third Reading for Final Passage.",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2024-04-05",
-     "motion": "Third Reading Passed",
+     "date": "2024-02-12",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -214,18 +214,18 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB578",
+   "identifier": "SB 578",
    "title": "Professional and Volunteer Firefighter Innovative Cancer Screening Technologies Program - Funding",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-16",
-   "url": "https://legiscan.com/MD/bill/SB578/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB578/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-02-20",
-     "motion": "Third Reading Passed",
+     "date": "2024-02-12",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -234,18 +234,18 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB580",
+   "identifier": "SB 580",
    "title": "Sales and Use Tax - Nonprofit Organizations Maintaining Memorials - Exemption",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-16",
-   "url": "https://legiscan.com/MD/bill/SB580/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB580/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-02-20",
-     "motion": "Third Reading Passed",
+     "date": "2024-02-12",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -254,18 +254,18 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB614",
+   "identifier": "SB 614",
    "title": "Maryland Medical Assistance Program and Health Insurance - Coverage for Prostheses (So Every Body Can Move Act)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-16",
-   "url": "https://legiscan.com/MD/bill/SB614/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB614/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-18",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-04",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -274,18 +274,18 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB822",
+   "identifier": "SB 822",
    "title": "Income Tax - Subtraction Modification - State Law Enforcement Officers",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-16",
-   "url": "https://legiscan.com/MD/bill/SB822/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB822/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-14",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-01",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -294,24 +294,24 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB905",
+   "identifier": "SB 905",
    "title": "Public Safety – Extreme Risk Protective Orders – Review of Court Records",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-16",
-   "url": "https://legiscan.com/MD/bill/SB905/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB905/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-18",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-22",
+     "motion": "Bill is on Third Reading for Final Passage.",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2024-04-05",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-06",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -320,24 +320,24 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB975",
+   "identifier": "SB 975",
    "title": "Maryland Department of Health - Reproductive Health Care Clinic Security Grant Program - Establishment (Supporting Reproductive Health Care Clinics Act)",
    "role": "sponsor",
    "date": "2024-05-16",
-   "url": "https://legiscan.com/MD/bill/SB975/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB975/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-04-04",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-19",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2024-04-08",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-27",
+     "motion": "Bill is on Third Reading for Final Passage.",
      "option": "yes",
      "result": "pass"
     }
@@ -346,24 +346,24 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB1074",
+   "identifier": "SB 1074",
    "title": "Agriculture - Food Processing Residuals Utilization Permit - Establishment",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-09",
-   "url": "https://legiscan.com/MD/bill/SB1074/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB1074/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-18",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-04",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2024-04-05",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-22",
+     "motion": "Bill is on Third Reading for Final Passage.",
      "option": "yes",
      "result": "pass"
     }
@@ -372,18 +372,18 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB1144",
+   "identifier": "SB 1144",
    "title": "Clean Water Commerce Account - Contracts for the Purchase of Environmental Outcomes",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-09",
-   "url": "https://legiscan.com/MD/bill/SB1144/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB1144/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-04-05",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-22",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -392,24 +392,24 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB472",
+   "identifier": "SB 472",
    "title": "State Government - Permits, Licenses, and Certificates - Processing (Transparent Government Act of 2024)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-09",
-   "url": "https://legiscan.com/MD/bill/SB472/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB472/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-14",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-19",
+     "motion": "On third reading",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2024-04-04",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-01",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -418,24 +418,24 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB482",
+   "identifier": "SB 482",
    "title": "Governor's Office for Children - Engaging Neighborhoods, Organizations, Unions, Governments, and Households (ENOUGH) Grant Program (ENOUGH Act of 2024)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-09",
-   "url": "https://legiscan.com/MD/bill/SB482/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB482/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-15",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-25",
+     "motion": "Bill is on Third Reading for Final Passage.",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2024-04-08",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-03",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -444,24 +444,24 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB547",
+   "identifier": "SB 547",
    "title": "Wildlife - Traveling Animal Acts - Prohibition",
    "role": "sponsor",
    "date": "2024-05-09",
-   "url": "https://legiscan.com/MD/bill/SB547/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB547/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-01",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-21",
+     "motion": "Bill is on Third Reading for Final Passage.",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2024-04-05",
-     "motion": "Third Reading Passed",
+     "date": "2024-02-20",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -470,24 +470,24 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB589",
+   "identifier": "SB 589",
    "title": "Tri-County Council for Southern Maryland - Southern Maryland Agricultural Development Commission - Funding",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-09",
-   "url": "https://legiscan.com/MD/bill/SB589/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB589/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-14",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-01",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2024-04-05",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-22",
+     "motion": "Bill is on Third Reading for Final Passage.",
      "option": "yes",
      "result": "pass"
     }
@@ -496,18 +496,18 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB604",
+   "identifier": "SB 604",
    "title": "Judges' Retirement System - Special Death Benefit",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-09",
-   "url": "https://legiscan.com/MD/bill/SB604/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB604/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-14",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-01",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -516,18 +516,18 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB653",
+   "identifier": "SB 653",
    "title": "Standing - Environmental and Natural Resources Protection Proceedings (Clean Water Justice Act of 2024)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-09",
-   "url": "https://legiscan.com/MD/bill/SB653/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB653/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-04-03",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-17",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -536,18 +536,18 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB674",
+   "identifier": "SB 674",
    "title": "Abandoned or Sunken Vessels and Waterway Improvement Fund Grants",
    "role": "sponsor",
    "date": "2024-05-09",
-   "url": "https://legiscan.com/MD/bill/SB674/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB674/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-15",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-03",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -556,24 +556,24 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB783",
+   "identifier": "SB 783",
    "title": "Public Utilities - Solar Energy Systems and Programs, Maryland Strategic Energy Investment Fund, and Prevailing Wage (Brighter Tomorrow Act)",
    "role": "sponsor",
    "date": "2024-05-09",
-   "url": "https://legiscan.com/MD/bill/SB783/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB783/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-04-03",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-17",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2024-04-08",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-26",
+     "motion": "Bill is on Third Reading for Final Passage.",
      "option": "yes",
      "result": "pass"
     }
@@ -582,24 +582,24 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB818",
+   "identifier": "SB 818",
    "title": "Information Technology - Artificial Intelligence - Policies and Procedures (Artificial Intelligence Governance Act of 2024)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-09",
-   "url": "https://legiscan.com/MD/bill/SB818/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB818/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-15",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-22",
+     "motion": "Bill is on Third Reading for Final Passage.",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2024-04-05",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-03",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -608,18 +608,18 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB879",
+   "identifier": "SB 879",
    "title": "Shellfish Aquaculture - Harvest Hours",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-09",
-   "url": "https://legiscan.com/MD/bill/SB879/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB879/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-07",
-     "motion": "Third Reading Passed",
+     "date": "2024-02-24",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -628,18 +628,18 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB897",
+   "identifier": "SB 897",
    "title": "Income Tax Subtraction Modification – Death Benefits – Law Enforcement Officers and Fire Fighters",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-05-09",
-   "url": "https://legiscan.com/MD/bill/SB897/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB897/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-14",
-     "motion": "Third Reading Passed",
+     "date": "2024-02-29",
+     "motion": "On Third Reading                                                                                  (Emerg)",
      "option": "yes",
      "result": "pass"
     }
@@ -648,24 +648,24 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB969",
+   "identifier": "SB 969",
    "title": "Watershed, Stream, and Floodplain Restoration - Chesapeake and Atlantic Coastal Bays Restoration and Stream and Floodplain Restoration Funding (Whole Watershed Act)",
    "role": "sponsor",
    "date": "2024-05-09",
-   "url": "https://legiscan.com/MD/bill/SB969/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB969/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-18",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-19",
+     "motion": "On third reading",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2024-04-04",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-06",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -674,24 +674,44 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB1107",
-   "title": "Housing and Community Development - Study on the Establishment of a Homeless Shelter Licensing Program",
-   "role": "cosponsor",
-   "date": "2024-04-25",
-   "url": "https://legiscan.com/MD/bill/SB1107/2024",
-   "source": "LegiScan",
+   "identifier": "SJ 1",
+   "title": "Affirming the Federal Equal Rights Amendment",
+   "role": "sponsor",
+   "date": "2024-05-09",
+   "url": "https://openstates.org/md/bills/2024/SJ1/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-18",
-     "motion": "Third Reading Passed",
+     "date": "2024-02-25",
+     "motion": "On Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MD-SJ1-2024"
+  },
+  {
+   "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 1107",
+   "title": "Housing and Community Development - Study on the Establishment of a Homeless Shelter Licensing Program",
+   "role": "sponsor",
+   "date": "2024-04-25",
+   "url": "https://openstates.org/md/bills/2024/SB1107/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-03-22",
+     "motion": "Bill is on Third Reading for Final Passage.",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2024-04-05",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-06",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -700,18 +720,18 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB1178",
+   "identifier": "SB 1178",
    "title": "Higher Education - Douglas J. J. Peters Veterans of the Afghanistan and Iraq Conflicts Scholarship - Repeal of Service Terminal Date",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-04-25",
-   "url": "https://legiscan.com/MD/bill/SB1178/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB1178/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-14",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-01",
+     "motion": "On Third Reading                                                                                    (Emerg)",
      "option": "yes",
      "result": "pass"
     }
@@ -720,18 +740,18 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB430",
+   "identifier": "SB 430",
    "title": "Community Health and Safety Works Grant Program and Fund - Establishment",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-04-25",
-   "url": "https://legiscan.com/MD/bill/SB430/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB430/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-02-15",
-     "motion": "Third Reading Passed",
+     "date": "2024-02-10",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -740,24 +760,24 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB434",
+   "identifier": "SB 434",
    "title": "Education - State Library Resource Center - Funding",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-04-25",
-   "url": "https://legiscan.com/MD/bill/SB434/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB434/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-02-29",
-     "motion": "Third Reading Passed",
+     "date": "2024-02-19",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2024-04-06",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-23",
+     "motion": "Bill is on Third Reading for Final Passage.",
      "option": "yes",
      "result": "pass"
     }
@@ -766,56 +786,56 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB738",
+   "identifier": "SB 738",
    "title": "Freedom to Read Act",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-04-25",
-   "url": "https://legiscan.com/MD/bill/SB738/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB738/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-12",
-     "motion": "Floor Amendment 273022/1 (Senator Ready) Rejected",
+     "date": "2024-02-27",
+     "motion": "Floor Amendment Ready /863729/1",
      "option": "no",
      "result": "fail"
     },
     {
-     "date": "2024-03-12",
-     "motion": "Floor Amendment 863729/1 (Senator Ready) Rejected",
+     "date": "2024-03-21",
+     "motion": "Bill is on Third Reading for Final Passage.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2024-03-01",
+     "motion": "On Third Reading                                                                                      (Emerg)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2024-02-27",
+     "motion": "Floor Amendment Ready /273022/1",
      "option": "no",
      "result": "fail"
-    },
-    {
-     "date": "2024-03-14",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2024-04-05",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
     }
    ],
    "key": "MD-SB738-2024"
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB108",
+   "identifier": "SB 108",
    "title": "Income Tax - Subtraction Modification - Police Auxiliary and Reserve Volunteers",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-04-09",
-   "url": "https://legiscan.com/MD/bill/SB108/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB108/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-02-08",
-     "motion": "Third Reading Passed",
+     "date": "2024-02-05",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -824,18 +844,18 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB425",
+   "identifier": "SB 425",
    "title": "Maryland Meals for Achievement In-Classroom Breakfast Program - Alterations (Maryland Meals for Achievement Flexibility Act of 2024)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-04-09",
-   "url": "https://legiscan.com/MD/bill/SB425/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB425/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-02-27",
-     "motion": "Third Reading Passed",
+     "date": "2024-02-17",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -844,18 +864,18 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB476",
+   "identifier": "SB 476",
    "title": "Workers' Compensation - Occupational Disease Presumptions - First Responders (Caring for Public Employees in the Safety Professions - CAPES Act)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-04-09",
-   "url": "https://legiscan.com/MD/bill/SB476/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB476/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-14",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-01",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -864,18 +884,18 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB477",
+   "identifier": "SB 477",
    "title": "Time to Serve Act of 2024",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-04-09",
-   "url": "https://legiscan.com/MD/bill/SB477/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB477/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-14",
-     "motion": "Third Reading Passed",
+     "date": "2024-02-29",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -884,24 +904,24 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB478",
+   "identifier": "SB 478",
    "title": "Families Serve Act of 2024",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-04-09",
-   "url": "https://legiscan.com/MD/bill/SB478/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB478/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-14",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-26",
+     "motion": "Bill is on Third Reading for Final Passage.",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2024-04-08",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-01",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -910,24 +930,24 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB480",
+   "identifier": "SB 480",
    "title": "Protecting Election Officials Act of 2024",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-04-09",
-   "url": "https://legiscan.com/MD/bill/SB480/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB480/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-03-08",
-     "motion": "Third Reading Passed",
+     "date": "2024-02-25",
+     "motion": "On Third Reading                                                                                  (Emerg)",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2024-04-04",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-19",
+     "motion": "On third reading",
      "option": "yes",
      "result": "pass"
     }
@@ -1536,6 +1556,26 @@
   },
   {
    "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 858",
+   "title": "Revenge Porn - Civil Action and Reporting Requirement",
+   "role": "sponsor",
+   "date": "2024-04-08",
+   "url": "https://openstates.org/md/bills/2024/SB858/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-03-03",
+     "motion": "On Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MD-SB858-2024"
+  },
+  {
+   "state": "MD",
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "SB 891",
@@ -1663,26 +1703,6 @@
     }
    ],
    "key": "MD-SB991-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SJ1",
-   "title": "Affirming the Federal Equal Rights Amendment",
-   "role": "cosponsor",
-   "date": "2024-04-08",
-   "url": "https://legiscan.com/MD/bill/SJ1/2024",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2024-03-08",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SJ1-2024"
   },
   {
    "state": "MD",
@@ -2838,6 +2858,39 @@
   },
   {
    "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 479",
+   "title": "Motor Vehicles - Work Zone Speed Control Systems - Revisions (Maryland Road Worker Protection Act of 2024)",
+   "role": "sponsor",
+   "date": "2024-04-04",
+   "url": "https://openstates.org/md/bills/2024/SB479/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-03-18",
+     "motion": "On Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MD-SB479-2024"
+  },
+  {
+   "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 758",
+   "title": "Criminal Law - Sexual Crimes - Definition of Consent and Repeal of Force",
+   "role": "sponsor",
+   "date": "2024-04-04",
+   "url": "https://openstates.org/md/bills/2024/SB758/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB758-2024"
+  },
+  {
+   "state": "MD",
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "SB 777",
@@ -3646,26 +3699,6 @@
    "state": "MD",
    "session": "2024 Regular Session",
    "year": "2024",
-   "identifier": "SB479",
-   "title": "Motor Vehicles - Work Zone Speed Control Systems - Revisions (Maryland Road Worker Protection Act of 2024)",
-   "role": "cosponsor",
-   "date": "2024-04-03",
-   "url": "https://legiscan.com/MD/bill/SB479/2024",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2024-04-03",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB479-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
    "identifier": "SB 577",
    "title": "Income Tax - Opportunity for Filers to Register to Make Anatomical Gift",
    "role": null,
@@ -3784,23 +3817,63 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB471",
+   "identifier": "SB 471",
    "title": "Criminal Procedure - Victim Compensation - Alterations (Victim Compensation Reform Act of 2024)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2024-04-02",
-   "url": "https://legiscan.com/MD/bill/SB471/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB471/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-04-02",
-     "motion": "Third Reading Passed",
+     "date": "2024-03-16",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
    ],
    "key": "MD-SB471-2024"
+  },
+  {
+   "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 796",
+   "title": "Maryland Disability Service Animal Program - Established",
+   "role": "sponsor",
+   "date": "2024-04-02",
+   "url": "https://openstates.org/md/bills/2024/SB796/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-03-03",
+     "motion": "On Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MD-SB796-2024"
+  },
+  {
+   "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 932",
+   "title": "Maryland Agricultural BMP Priority Environmental Stewardship Program - Established",
+   "role": "sponsor",
+   "date": "2024-04-01",
+   "url": "https://openstates.org/md/bills/2024/SB932/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-03-14",
+     "motion": "On Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MD-SB932-2024"
   },
   {
    "state": "MD",
@@ -4032,26 +4105,6 @@
    "state": "MD",
    "session": "2024 Regular Session",
    "year": "2024",
-   "identifier": "SB932",
-   "title": "Maryland Agricultural BMP Priority Environmental Stewardship Program - Established",
-   "role": "sponsor",
-   "date": "2024-03-29",
-   "url": "https://legiscan.com/MD/bill/SB932/2024",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2024-03-29",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB932-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
    "identifier": "HB 204",
    "title": "Education – Coaches – Mental Health Training",
    "role": null,
@@ -4167,6 +4220,44 @@
     }
    ],
    "key": "MD-HB678-2024"
+  },
+  {
+   "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 784",
+   "title": "Comprehensive Community Safety Funding Act",
+   "role": "sponsor",
+   "date": "2024-03-28",
+   "url": "https://openstates.org/md/bills/2024/SB784/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-03-03",
+     "motion": "Motion To Special Order by Senator Hershey",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2024-03-03",
+     "motion": "Floor Amendment Carozza /303322/1",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2024-03-04",
+     "motion": "On Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2024-03-03",
+     "motion": "by Senator Ready /333121/1",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "MD-SB784-2024"
   },
   {
    "state": "MD",
@@ -4310,6 +4401,26 @@
   },
   {
    "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 419",
+   "title": "Therapeutic Child Care Grant Program - Funding - Alterations",
+   "role": "sponsor",
+   "date": "2024-03-27",
+   "url": "https://openstates.org/md/bills/2024/SB419/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-02-29",
+     "motion": "On Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MD-SB419-2024"
+  },
+  {
+   "state": "MD",
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "SB 537",
@@ -4327,6 +4438,46 @@
     }
    ],
    "key": "MD-SB537-2024"
+  },
+  {
+   "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 1094",
+   "title": "State Lakes Protection and Restoration Fund - Extension",
+   "role": "sponsor",
+   "date": "2024-03-20",
+   "url": "https://openstates.org/md/bills/2024/SB1094/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-03-04",
+     "motion": "On Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MD-SB1094-2024"
+  },
+  {
+   "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 414",
+   "title": "Education - Maryland Council on Economic Education - Funding",
+   "role": "sponsor",
+   "date": "2024-03-20",
+   "url": "https://openstates.org/md/bills/2024/SB414/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-02-08",
+     "motion": "On Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MD-SB414-2024"
   },
   {
    "state": "MD",
@@ -4407,26 +4558,6 @@
     }
    ],
    "key": "MD-SB1076-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SB1094",
-   "title": "State Lakes Protection and Restoration Fund - Extension",
-   "role": "cosponsor",
-   "date": "2024-03-18",
-   "url": "https://legiscan.com/MD/bill/SB1094/2024",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2024-03-18",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB1094-2024"
   },
   {
    "state": "MD",
@@ -4587,44 +4718,6 @@
     }
    ],
    "key": "MD-SB740-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SB784",
-   "title": "Comprehensive Community Safety Funding Act",
-   "role": "sponsor",
-   "date": "2024-03-18",
-   "url": "https://legiscan.com/MD/bill/SB784/2024",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2024-03-15",
-     "motion": "Floor Amendment 333121/1 (Senator Ready) Rejected",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2024-03-15",
-     "motion": "Motion Special Order until 3/18 (Senator Hershey) Rejected",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2024-03-15",
-     "motion": "Floor Amendment 303322/1 (Senator Carozza) Rejected",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2024-03-18",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB784-2024"
   },
   {
    "state": "MD",
@@ -4850,46 +4943,6 @@
    "state": "MD",
    "session": "2024 Regular Session",
    "year": "2024",
-   "identifier": "SB796",
-   "title": "Maryland Disability Service Animal Program - Established",
-   "role": "cosponsor",
-   "date": "2024-03-15",
-   "url": "https://legiscan.com/MD/bill/SB796/2024",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2024-03-15",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB796-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SB858",
-   "title": "Revenge Porn - Civil Action and Reporting Requirement",
-   "role": "cosponsor",
-   "date": "2024-03-15",
-   "url": "https://legiscan.com/MD/bill/SB858/2024",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2024-03-15",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB858-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
    "identifier": "SB 960",
    "title": "Maryland Clean Energy Center - Climate Technology Founder's Fund",
    "role": null,
@@ -5070,26 +5123,6 @@
    "state": "MD",
    "session": "2024 Regular Session",
    "year": "2024",
-   "identifier": "SB419",
-   "title": "Therapeutic Child Care Grant Program - Funding - Alterations",
-   "role": "cosponsor",
-   "date": "2024-03-14",
-   "url": "https://legiscan.com/MD/bill/SB419/2024",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2024-03-14",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB419-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
    "identifier": "SB 450",
    "title": "Baltimore County - Speed Monitoring Systems - Residential Districts and Mailing of Citations",
    "role": null,
@@ -5265,6 +5298,19 @@
     }
    ],
    "key": "MD-SB883-2024"
+  },
+  {
+   "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 755",
+   "title": "Maryland Department of Emergency Management - Office of Domestic Terrorism Response",
+   "role": "sponsor",
+   "date": "2024-03-13",
+   "url": "https://openstates.org/md/bills/2024/SB755/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB755-2024"
   },
   {
    "state": "MD",
@@ -5688,6 +5734,19 @@
   },
   {
    "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 869",
+   "title": "Property Tax - Improvements on Agricultural Land - Assessment",
+   "role": "sponsor",
+   "date": "2024-02-26",
+   "url": "https://openstates.org/md/bills/2024/SB869/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB869-2024"
+  },
+  {
+   "state": "MD",
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "SB 113",
@@ -5848,18 +5907,18 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB169",
+   "identifier": "SB 169",
    "title": "Green and Renewable Energy for Nonprofit Organizations Loan Program and Fund",
-   "role": "cosponsor",
-   "date": "2024-02-13",
-   "url": "https://legiscan.com/MD/bill/SB169/2024",
-   "source": "LegiScan",
+   "role": "sponsor",
+   "date": "2024-02-14",
+   "url": "https://openstates.org/md/bills/2024/SB169/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-02-13",
-     "motion": "Third Reading Passed",
+     "date": "2024-02-08",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -5868,23 +5927,88 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB414",
-   "title": "Education - Maryland Council on Economic Education - Funding",
-   "role": "cosponsor",
+   "identifier": "SB 484",
+   "title": "Land Use - Affordable Housing - Zoning Density and Permitting (Housing Expansion and Affordability Act of 2024)",
+   "role": "sponsor",
    "date": "2024-02-13",
-   "url": "https://legiscan.com/MD/bill/SB414/2024",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2024/SB484/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB484-2024"
+  },
+  {
+   "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 893",
+   "title": "Environment - Siting Requirements for Crematories and Crematory Incinerators - Areas III and IV",
+   "role": "sponsor",
+   "date": "2024-02-13",
+   "url": "https://openstates.org/md/bills/2024/SB893/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB893-2024"
+  },
+  {
+   "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 642",
+   "title": "Maryland Beverage Container Recycling Refund and Litter Reduction Program",
+   "role": "sponsor",
+   "date": "2024-02-09",
+   "url": "https://openstates.org/md/bills/2024/SB642/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB642-2024"
+  },
+  {
+   "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 645",
+   "title": "Maryland Trails Advisory Committee and the Maryland Office of Trails - Establishment (Great Maryland Trails Act)",
+   "role": "sponsor",
+   "date": "2024-02-09",
+   "url": "https://openstates.org/md/bills/2024/SB645/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2024-02-13",
+     "date": "2023-03-20",
      "motion": "Third Reading Passed",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "MD-SB414-2024"
+   "key": "MD-SB645-2024"
+  },
+  {
+   "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 823",
+   "title": "State Personnel - Collective Bargaining - Faculty, Part-Time Faculty, Post Doctoral Associates, and Graduate Assistants",
+   "role": "sponsor",
+   "date": "2024-02-09",
+   "url": "https://openstates.org/md/bills/2024/SB823/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-03-17",
+     "motion": "Third Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-04-10",
+     "motion": "Third Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MD-SB823-2024"
   },
   {
    "state": "MD",
@@ -5928,68 +6052,88 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB823",
-   "title": "State Personnel - Collective Bargaining - Faculty, Part-Time Faculty, Post Doctoral Associates, and Graduate Assistants",
-   "role": "cosponsor",
-   "date": "2024-02-02",
-   "url": "https://legiscan.com/MD/bill/SB823/2024",
-   "source": "LegiScan",
+   "identifier": "SB 546",
+   "title": "Environment - State Wetlands - Shoreline Stabilization Measures",
+   "role": "sponsor",
+   "date": "2024-02-07",
+   "url": "https://openstates.org/md/bills/2024/SB546/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2023-03-17",
      "motion": "Third Reading Passed",
      "option": "yes",
      "result": "pass"
-    },
-    {
-     "date": "2023-04-10",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
     }
    ],
-   "key": "MD-SB823-2024"
+   "key": "MD-SB546-2024"
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB869",
-   "title": "Property Tax - Improvements on Agricultural Land - Assessment",
-   "role": "cosponsor",
-   "date": "2024-02-02",
-   "url": "https://legiscan.com/MD/bill/SB869/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MD-SB869-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SB893",
-   "title": "Environment - Siting Requirements for Crematories and Crematory Incinerators - Areas III and IV",
-   "role": "cosponsor",
-   "date": "2024-02-02",
-   "url": "https://legiscan.com/MD/bill/SB893/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MD-SB893-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SB958",
+   "identifier": "SB 958",
    "title": "Responding to Emergency Needs From Extreme Weather (RENEW) Act of 2024",
-   "role": "cosponsor",
-   "date": "2024-02-02",
-   "url": "https://legiscan.com/MD/bill/SB958/2024",
-   "source": "LegiScan",
+   "role": "sponsor",
+   "date": "2024-02-07",
+   "url": "https://openstates.org/md/bills/2024/SB958/",
+   "source": "Open States",
    "votes": [],
    "key": "MD-SB958-2024"
+  },
+  {
+   "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 757",
+   "title": "State Information Technology - Prohibited Applications and Websites",
+   "role": "sponsor",
+   "date": "2024-02-06",
+   "url": "https://openstates.org/md/bills/2024/SB757/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB757-2024"
+  },
+  {
+   "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 481",
+   "title": "Renters' Rights and Stabilization Act of 2024",
+   "role": "sponsor",
+   "date": "2024-02-05",
+   "url": "https://openstates.org/md/bills/2024/SB481/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB481-2024"
+  },
+  {
+   "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 431",
+   "title": "Workers' Compensation - Occupational Disease Presumption - Long COVID (Home of the Brave Act of 2024)",
+   "role": "sponsor",
+   "date": "2024-02-02",
+   "url": "https://openstates.org/md/bills/2024/SB431/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB431-2024"
+  },
+  {
+   "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 483",
+   "title": "Maryland Community Investment Corporation - Establishment (Housing and Community Development Financing Act of 2024)",
+   "role": "sponsor",
+   "date": "2024-02-02",
+   "url": "https://openstates.org/md/bills/2024/SB483/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB483-2024"
   },
   {
    "state": "MD",
@@ -6013,226 +6157,82 @@
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB755",
-   "title": "Maryland Department of Emergency Management - Office of Domestic Terrorism Response",
-   "role": "cosponsor",
-   "date": "2024-02-01",
-   "url": "https://legiscan.com/MD/bill/SB755/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MD-SB755-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SB757",
-   "title": "State Information Technology - Prohibited Applications and Websites",
-   "role": "cosponsor",
-   "date": "2024-02-01",
-   "url": "https://legiscan.com/MD/bill/SB757/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MD-SB757-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SB758",
-   "title": "Criminal Law - Sexual Crimes - Definition of Consent and Repeal of Force",
-   "role": "cosponsor",
-   "date": "2024-02-01",
-   "url": "https://legiscan.com/MD/bill/SB758/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MD-SB758-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SB642",
-   "title": "Maryland Beverage Container Recycling Refund and Litter Reduction Program",
-   "role": "cosponsor",
-   "date": "2024-01-29",
-   "url": "https://legiscan.com/MD/bill/SB642/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MD-SB642-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SB645",
-   "title": "Maryland Trails Advisory Committee and the Maryland Office of Trails - Establishment (Great Maryland Trails Act)",
-   "role": "sponsor",
-   "date": "2024-01-29",
-   "url": "https://legiscan.com/MD/bill/SB645/2024",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-20",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB645-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SB545",
-   "title": "Primary and Secondary Education - Public School Employees - Salaries",
-   "role": "sponsor",
-   "date": "2024-01-25",
-   "url": "https://legiscan.com/MD/bill/SB545/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MD-SB545-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SB546",
-   "title": "Environment - State Wetlands - Shoreline Stabilization Measures",
-   "role": "sponsor",
-   "date": "2024-01-25",
-   "url": "https://legiscan.com/MD/bill/SB546/2024",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-17",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB546-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SB443",
-   "title": "End-of-Life Option Act (The Honorable Elijah E. Cummings and the Honorable Shane E. Pendergrass Act)",
-   "role": "cosponsor",
-   "date": "2024-01-22",
-   "url": "https://legiscan.com/MD/bill/SB443/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MD-SB443-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SB481",
-   "title": "Renters' Rights and Stabilization Act of 2024",
-   "role": "cosponsor",
-   "date": "2024-01-22",
-   "url": "https://legiscan.com/MD/bill/SB481/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MD-SB481-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SB483",
-   "title": "Maryland Community Investment Corporation - Establishment (Housing and Community Development Financing Act of 2024)",
-   "role": "cosponsor",
-   "date": "2024-01-22",
-   "url": "https://legiscan.com/MD/bill/SB483/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MD-SB483-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SB484",
-   "title": "Land Use - Affordable Housing - Zoning Density and Permitting (Housing Expansion and Affordability Act of 2024)",
-   "role": "cosponsor",
-   "date": "2024-01-22",
-   "url": "https://legiscan.com/MD/bill/SB484/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MD-SB484-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SB431",
-   "title": "Workers' Compensation - Occupational Disease Presumption - Long COVID (Home of the Brave Act of 2024)",
-   "role": "cosponsor",
-   "date": "2024-01-19",
-   "url": "https://legiscan.com/MD/bill/SB431/2024",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MD-SB431-2024"
-  },
-  {
-   "state": "MD",
-   "session": "2024 Regular Session",
-   "year": "2024",
-   "identifier": "SB386",
+   "identifier": "SB 386",
    "title": "County Boards of Education - Student Members - Voting Rights and Participation in Executive Sessions",
-   "role": "cosponsor",
-   "date": "2024-01-17",
-   "url": "https://legiscan.com/MD/bill/SB386/2024",
-   "source": "LegiScan",
+   "role": "sponsor",
+   "date": "2024-01-25",
+   "url": "https://openstates.org/md/bills/2024/SB386/",
+   "source": "Open States",
    "votes": [],
    "key": "MD-SB386-2024"
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB346",
+   "identifier": "SB 545",
+   "title": "Primary and Secondary Education - Public School Employees - Salaries",
+   "role": "sponsor",
+   "date": "2024-01-25",
+   "url": "https://openstates.org/md/bills/2024/SB545/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB545-2024"
+  },
+  {
+   "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 443",
+   "title": "End-of-Life Option Act (The Honorable Elijah E. Cummings and the Honorable Shane E. Pendergrass Act)",
+   "role": "sponsor",
+   "date": "2024-01-23",
+   "url": "https://openstates.org/md/bills/2024/SB443/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB443-2024"
+  },
+  {
+   "state": "MD",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "SB 346",
    "title": "Income Tax - Subtraction Modification - Military Retirement Income (Keep Our Heroes Home Act)",
    "role": "sponsor",
-   "date": "2024-01-15",
-   "url": "https://legiscan.com/MD/bill/SB346/2024",
-   "source": "LegiScan",
+   "date": "2024-01-18",
+   "url": "https://openstates.org/md/bills/2024/SB346/",
+   "source": "Open States",
    "votes": [],
    "key": "MD-SB346-2024"
   },
   {
    "state": "MD",
-   "session": "2024 Regular Session",
+   "session": "2024",
    "year": "2024",
-   "identifier": "SB49",
+   "identifier": "SB 49",
    "title": "Restrictions on Use - Solar Collector Systems - Alteration",
    "role": "sponsor",
-   "date": "2024-01-10",
-   "url": "https://legiscan.com/MD/bill/SB49/2024",
-   "source": "LegiScan",
+   "date": "2024-01-18",
+   "url": "https://openstates.org/md/bills/2024/SB49/",
+   "source": "Open States",
    "votes": [],
    "key": "MD-SB49-2024"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB217",
+   "identifier": "SB 217",
    "title": "Transit - Commuter Bus Service - Procurement",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-19",
-   "url": "https://legiscan.com/MD/bill/SB217/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB217/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2023-02-16",
+     "date": "2024-02-22",
      "motion": "Third Reading Passed",
      "option": "yes",
      "result": "pass"
@@ -6242,60 +6242,40 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB142",
+   "identifier": "SB 142",
    "title": "University System of Maryland - Board of Regents - Student Member Grant",
    "role": "sponsor",
    "date": "2023-05-16",
-   "url": "https://legiscan.com/MD/bill/SB142/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-02-16",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB142/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB142-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB148",
+   "identifier": "SB 148",
    "title": "Victim Services Programs - Supplementing Federal Funding and Support (Victim Services Stabilization Act)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-16",
-   "url": "https://legiscan.com/MD/bill/SB148/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-02-16",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-07",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB148/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB148-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB185",
+   "identifier": "SB 185",
    "title": "Maryland State Police Gun Center - Firearms Surrendered Under Final Protective Orders",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-16",
-   "url": "https://legiscan.com/MD/bill/SB185/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB185/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2023-03-13",
@@ -6308,14 +6288,14 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB280",
+   "identifier": "SB 280",
    "title": "Child Care Providers - Registration and Licensing - Exemptions",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-16",
-   "url": "https://legiscan.com/MD/bill/SB280/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB280/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2023-03-09",
@@ -6334,34 +6314,27 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB289",
+   "identifier": "SB 289",
    "title": "Higher Education - Veterans of the Afghanistan and Iraq Conflicts Scholarship - Altering Name of Scholarship",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-16",
-   "url": "https://legiscan.com/MD/bill/SB289/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-02-24",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB289/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB289-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB292",
+   "identifier": "SB 292",
    "title": "Criminal Law - Victims of Child Sex Trafficking and Human Trafficking - Safe Harbor and Service Response",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-16",
-   "url": "https://legiscan.com/MD/bill/SB292/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB292/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2023-03-20",
@@ -6374,34 +6347,27 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB32",
+   "identifier": "SB 32",
    "title": "Property Tax - Exemption for Dwellings of Disabled Veterans - Application",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-16",
-   "url": "https://legiscan.com/MD/bill/SB32/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-02-06",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB32/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB32-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB350",
+   "identifier": "SB 350",
    "title": "Early Childhood Development - Child Care Scholarship Program - Alterations",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-16",
-   "url": "https://legiscan.com/MD/bill/SB350/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB350/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2023-03-20",
@@ -6420,132 +6386,79 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB414",
+   "identifier": "SB 414",
    "title": "Commission to Advance and Strengthen Fire Fighting and Emergency Medical Services Within Maryland",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-16",
-   "url": "https://legiscan.com/MD/bill/SB414/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-16",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB414/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB414-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB426",
+   "identifier": "SB 426",
    "title": "University System of Maryland - Board of Regents - Quasi-Endowment Funds",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-16",
-   "url": "https://legiscan.com/MD/bill/SB426/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-13",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-10",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB426/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB426-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB559",
+   "identifier": "SB 559",
    "title": "Education - Maryland Meals for Achievement In-Classroom Breakfast Program - Annual Appropriation",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-16",
-   "url": "https://legiscan.com/MD/bill/SB559/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-17",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB559/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB559-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB580",
+   "identifier": "SB 580",
    "title": "Public Safety - Officer and Community Wellness Training Grant Fund",
    "role": "sponsor",
    "date": "2023-05-16",
-   "url": "https://legiscan.com/MD/bill/SB580/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-20",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-06",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB580/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB580-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB611",
+   "identifier": "SB 611",
    "title": "Office of the Attorney General - Environmental and Natural Resources Crimes Unit - Establishment",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-16",
-   "url": "https://legiscan.com/MD/bill/SB611/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-17",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-10",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB611/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB611-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB622",
+   "identifier": "SB 622",
    "title": "Medicaid Waiver Programs – Waitlist and Registry Reduction (End the Wait Act)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-16",
-   "url": "https://legiscan.com/MD/bill/SB622/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB622/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2023-03-17",
@@ -6558,37 +6471,36 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB756",
+   "identifier": "SB 756",
    "title": "Access to Counsel in Evictions - Funding",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-16",
-   "url": "https://legiscan.com/MD/bill/SB756/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-17",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB756/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB756-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB840",
+   "identifier": "SB 840",
    "title": "Public Safety - Protecting Against Hate Crimes Grant Fund - Establishment",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-16",
-   "url": "https://legiscan.com/MD/bill/SB840/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB840/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2023-03-20",
+     "date": "2024-03-15",
+     "motion": "Third Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2024-04-08",
      "motion": "Third Reading Passed",
      "option": "yes",
      "result": "pass"
@@ -6598,43 +6510,30 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB841",
+   "identifier": "SB 841",
    "title": "Local School Systems - Student Field Trips - Funding",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-16",
-   "url": "https://legiscan.com/MD/bill/SB841/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-20",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-10",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB841/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB841-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB553",
+   "identifier": "SB 553",
    "title": "Income Tax - Subtraction Modification for Military Retirement Income (Keep Our Heroes Home Act)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-12",
-   "url": "https://legiscan.com/MD/bill/SB553/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB553/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2023-03-20",
+     "date": "2024-02-29",
      "motion": "Third Reading Passed",
      "option": "yes",
      "result": "pass"
@@ -6644,34 +6543,27 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB554",
+   "identifier": "SB 554",
    "title": "Maryland National Guard - Tricare Premium Reimbursement Program - Establishment (Health Care for Heroes Act of 2023)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-12",
-   "url": "https://legiscan.com/MD/bill/SB554/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-16",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB554/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB554-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB141",
+   "identifier": "SB 141",
    "title": "Income Tax - Subtraction Modification for Adoption Expenses - Alterations",
    "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB141/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB141/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2023-02-09",
@@ -6684,25 +6576,19 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB162",
+   "identifier": "SB 162",
    "title": "Maryland Aviation Commission - Duties, Composition, and Member Orientation",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB162/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB162/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2023-03-20",
+     "date": "2024-03-01",
      "motion": "Third Reading Passed",
      "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-07",
-     "motion": "Third Reading Passed",
-     "option": "absent",
      "result": "pass"
     }
    ],
@@ -6710,34 +6596,27 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB167",
+   "identifier": "SB 167",
    "title": "Maryland State Arts Council - Funding",
    "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB167/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-02-24",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB167/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB167-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB222",
+   "identifier": "SB 222",
    "title": "Environment - Statewide Recycling Needs Assessment and Producer Responsibility for Packaging Materials",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB222/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB222/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2023-03-17",
@@ -6756,14 +6635,14 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB24",
+   "identifier": "SB 24",
    "title": "Department of Transportation - Financing and Commission on Transportation Revenue and Infrastructure Needs (State and Federal Transportation Funding Act)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB24/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB24/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2023-03-20",
@@ -6782,141 +6661,82 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB282",
+   "identifier": "SB 282",
    "title": "Maryland Forestry Education Fund - Establishment",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB282/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-02-21",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB282/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB282-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB312",
+   "identifier": "SB 312",
    "title": "Tax Clinics for Low-Income Marylanders - Funding - Repeal of Sunset",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB312/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-02-21",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB312/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB312-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB327",
+   "identifier": "SB 327",
    "title": "Hunting, Wildlife Conservation, and Outdoor Recreation - Funding, Promotion, Management, Licenses, Permits, and Stamps",
    "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB327/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-17",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-06",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB327/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB327-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB422",
+   "identifier": "SB 422",
    "title": "Natural Resources - Black Bass Conservation Fund - Establishment",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB422/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-17",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-06",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB422/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB422-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB452",
+   "identifier": "SB 452",
    "title": "Film Production Activity Income Tax Credit - Alterations and Maryland Entertainment Council",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB452/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-20",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-10",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB452/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB452-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB469",
+   "identifier": "SB 469",
    "title": "Task Force to Study Solar Incentives",
    "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB469/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB469/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2023-03-10",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-07",
+     "date": "2024-03-14",
      "motion": "Third Reading Passed",
      "option": "yes",
      "result": "pass"
@@ -6926,69 +6746,43 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB470",
+   "identifier": "SB 470",
    "title": "Natural Resources - Land Conservation - Establishment of Goals and Programs (Maryland the Beautiful Act)",
    "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB470/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-20",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-10",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB470/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB470-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB471",
+   "identifier": "SB 471",
    "title": "Sediment Control Plans, Discharge Permits for Stormwater Associated With Construction Activity, and Notice and Comment Requirements",
    "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB471/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-16",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-10",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB471/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB471-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB526",
+   "identifier": "SB 526",
    "title": "Natural Resources - Forest Preservation and Retention",
    "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB526/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB526/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2023-03-30",
+     "date": "2022-03-21",
      "motion": "Third Reading Passed",
      "option": "yes",
      "result": "pass"
@@ -6998,17 +6792,17 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB549",
+   "identifier": "SB 549",
    "title": "Economic Development – Build Our Future Grant Pilot Program and Fund (Innovation Economy Infrastructure Act of 2023)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB549/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB549/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2023-03-20",
+     "date": "2024-03-14",
      "motion": "Third Reading Passed",
      "option": "yes",
      "result": "pass"
@@ -7018,43 +6812,30 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB550",
+   "identifier": "SB 550",
    "title": "Financial Regulation - Maryland Community Investment Venture Fund - Establishment (Access to Banking Act)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB550/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-16",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-10",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB550/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB550-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB61",
+   "identifier": "SB 61",
    "title": "Property Tax Credit - Public Safety Officer",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB61/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB61/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2023-02-06",
+     "date": "2022-03-04",
      "motion": "Third Reading Passed",
      "option": "yes",
      "result": "pass"
@@ -7064,69 +6845,43 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB650",
+   "identifier": "SB 650",
    "title": "Public Safety - State Disaster Recovery Fund",
    "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB650/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-20",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-10",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB650/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB650-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB660",
+   "identifier": "SB 660",
    "title": "Office of the Comptroller – Taxpayer Advocate Division",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB660/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-20",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-10",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB660/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB660-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB699",
+   "identifier": "SB 699",
    "title": "Maryland Technology Development Corporation - Equitech Growth Fund and Commission",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB699/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB699/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2023-03-20",
+     "date": "2024-03-15",
      "motion": "Third Reading Passed",
      "option": "yes",
      "result": "pass"
@@ -7136,54 +6891,40 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB922",
+   "identifier": "SB 922",
    "title": "Maryland Construction Education and Innovation Fund - Funding - Alteration",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB922/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-20",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB922/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB922-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB968",
+   "identifier": "SB 968",
    "title": "Income Tax - Captive Real Estate Investment Trusts - Alterations",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-08",
-   "url": "https://legiscan.com/MD/bill/SB968/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-22",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB968/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB968-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB139",
+   "identifier": "SB 139",
    "title": "State Police Retirement System and Law Enforcement Officers' Pension System - Deferred Retirement Option Program - Alterations",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-03",
-   "url": "https://legiscan.com/MD/bill/SB139/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB139/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2023-02-24",
@@ -7196,17 +6937,23 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB3",
+   "identifier": "SB 3",
    "title": "9–8–8 Trust Fund – Funding",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-03",
-   "url": "https://legiscan.com/MD/bill/SB3/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB3/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2023-01-30",
+     "date": "2022-03-10",
+     "motion": "Third Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2022-04-09",
      "motion": "Third Reading Passed",
      "option": "yes",
      "result": "pass"
@@ -7216,23 +6963,17 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB346",
+   "identifier": "SB 346",
    "title": "Maryland Sign Language Interpreters Act",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-03",
-   "url": "https://legiscan.com/MD/bill/SB346/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB346/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2023-03-17",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-06",
+     "date": "2022-03-29",
      "motion": "Third Reading Passed",
      "option": "yes",
      "result": "pass"
@@ -7242,21 +6983,15 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB460",
+   "identifier": "SB 460",
    "title": "Maryland Medical Assistance Program – Gender–Affirming Treatment (Trans Health Equity Act)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-03",
-   "url": "https://legiscan.com/MD/bill/SB460/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB460/",
+   "source": "Open States",
    "votes": [
-    {
-     "date": "2023-03-20",
-     "motion": "Floor Amendment 993529/1 (Senator Mautz) Rejected",
-     "option": "no",
-     "result": "fail"
-    },
     {
      "date": "2023-03-20",
      "motion": "Third Reading Passed",
@@ -7268,54 +7003,40 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB472",
+   "identifier": "SB 472",
    "title": "City of Annapolis - Alcoholic Beverages - Art Establishment",
    "role": "sponsor",
    "date": "2023-05-03",
-   "url": "https://legiscan.com/MD/bill/SB472/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-10",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB472/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB472-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB493",
+   "identifier": "SB 493",
    "title": "Commission to Study Trauma Center Funding in Maryland",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-03",
-   "url": "https://legiscan.com/MD/bill/SB493/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-17",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB493/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB493-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB584",
+   "identifier": "SB 584",
    "title": "Public Health - Parkinson's Disease - Advisory Committee and Website",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-03",
-   "url": "https://legiscan.com/MD/bill/SB584/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB584/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2023-03-20",
@@ -7334,17 +7055,17 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB624",
+   "identifier": "SB 624",
    "title": "Income Tax - Automated External Defibrillator Tax Credit (Joe Sheya Act)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-03",
-   "url": "https://legiscan.com/MD/bill/SB624/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB624/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2023-03-17",
+     "date": "2024-03-07",
      "motion": "Third Reading Passed",
      "option": "yes",
      "result": "pass"
@@ -7354,23 +7075,17 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB649",
+   "identifier": "SB 649",
    "title": "State Government - Regulation Procedures and the Maryland Register",
    "role": "sponsor",
    "date": "2023-05-03",
-   "url": "https://legiscan.com/MD/bill/SB649/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB649/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2023-03-17",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-10",
+     "date": "2022-03-16",
      "motion": "Third Reading Passed",
      "option": "yes",
      "result": "pass"
@@ -7380,51 +7095,15 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB798",
+   "identifier": "SB 798",
    "title": "Declaration of Rights - Right to Reproductive Freedom",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-03",
-   "url": "https://legiscan.com/MD/bill/SB798/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB798/",
+   "source": "Open States",
    "votes": [
-    {
-     "date": "2023-03-09",
-     "motion": "Favorable Adopted",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-03-10",
-     "motion": "Floor Amendment 263724/1 (Senator Hershey) Rejected",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2023-03-10",
-     "motion": "Floor Amendment 223629/1 (Senator Mautz) Rejected",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2023-03-10",
-     "motion": "Floor Amendment 273829/1 (Senator Simonaire) Rejected",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2023-03-10",
-     "motion": "Floor Amendment 973426/1 (Senator Simonaire) Rejected",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2023-03-10",
-     "motion": "Floor Amendment 203721/1 (Senator Ready) Rejected",
-     "option": "no",
-     "result": "fail"
-    },
     {
      "date": "2023-03-14",
      "motion": "Third Reading Passed",
@@ -7436,63 +7115,43 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB90",
+   "identifier": "SB 90",
    "title": "Commercial Law - Consumer Protection - Telephone Solicitation (Stop the Spam Calls Act of 2023)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-05-03",
-   "url": "https://legiscan.com/MD/bill/SB90/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-17",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-07",
-     "motion": "Third Reading Passed",
-     "option": "absent",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB90/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB90-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB205",
+   "identifier": "SB 205",
    "title": "Education - Libraries - Funding",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-04-24",
-   "url": "https://legiscan.com/MD/bill/SB205/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-02-06",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB205/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB205-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB244",
+   "identifier": "SB 244",
    "title": "Correctional Officers’ Retirement System – Special Death Benefits – Applicability",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-04-24",
-   "url": "https://legiscan.com/MD/bill/SB244/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB244/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2023-02-24",
+     "date": "2024-03-14",
      "motion": "Third Reading Passed",
      "option": "yes",
      "result": "pass"
@@ -7502,14 +7161,14 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB368",
+   "identifier": "SB 368",
    "title": "Law Enforcement Officers' Pension System - Membership - Emergency Medical Technicians",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-04-24",
-   "url": "https://legiscan.com/MD/bill/SB368/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB368/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2023-03-13",
@@ -7522,37 +7181,19 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB379",
+   "identifier": "SB 379",
    "title": "Election Law - Ballot Issuance, Processing, and Reporting Procedures and 2024 Primary Date",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-04-24",
-   "url": "https://legiscan.com/MD/bill/SB379/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB379/",
+   "source": "Open States",
    "votes": [
-    {
-     "date": "2023-03-10",
-     "motion": "Floor Amendment 893724/1 (Senator Ready) Rejected",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2023-03-10",
-     "motion": "Floor Amendment 703826/1 (Senator Ready) Rejected",
-     "option": "no",
-     "result": "fail"
-    },
     {
      "date": "2023-03-14",
      "motion": "Third Reading Passed",
      "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-07",
-     "motion": "Third Reading Passed",
-     "option": "absent",
      "result": "pass"
     }
    ],
@@ -7560,54 +7201,40 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB424",
+   "identifier": "SB 424",
    "title": "Eligible Projects - Procurement of Construction Materials (Buy Clean Maryland Act)",
    "role": "sponsor",
    "date": "2023-04-24",
-   "url": "https://legiscan.com/MD/bill/SB424/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-04-06",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB424/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB424-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB425",
+   "identifier": "SB 425",
    "title": "Maryland Historic Trust - Historic Preservation Loan Fund - Qualified Cooperating Nonprofit Organizations - Transfers",
    "role": "sponsor",
    "date": "2023-04-24",
-   "url": "https://legiscan.com/MD/bill/SB425/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-13",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB425/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB425-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB454",
+   "identifier": "SB 454",
    "title": "State Police Retirement System, Law Enforcement Officers' Pension System, and Judges' Retirement System - Surviving Spouse Benefit - Same-Sex Spouses",
    "role": "sponsor",
    "date": "2023-04-24",
-   "url": "https://legiscan.com/MD/bill/SB454/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB454/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2023-03-16",
@@ -7620,69 +7247,43 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB551",
+   "identifier": "SB 551",
    "title": "Department of Service and Civic Innovation and Maryland Corps Program Service Year Option Pathways - Established (Serving Every Region Through Vocational Exploration Act of 2023)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-04-24",
-   "url": "https://legiscan.com/MD/bill/SB551/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-17",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-10",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB551/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB551-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB695",
+   "identifier": "SB 695",
    "title": "State Retirement and Pension System - Military Service Credit",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-04-24",
-   "url": "https://legiscan.com/MD/bill/SB695/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-20",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB695/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB695-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB959",
+   "identifier": "SB 959",
    "title": "Higher Education - Maryland 529 Program - Reform",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-04-24",
-   "url": "https://legiscan.com/MD/bill/SB959/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB959/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2023-04-07",
-     "motion": "Third Reading Passed",
-     "option": "absent",
-     "result": "pass"
-    },
-    {
-     "date": "2023-04-10",
+     "date": "2024-03-15",
      "motion": "Third Reading Passed",
      "option": "yes",
      "result": "pass"
@@ -7692,17 +7293,17 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB974",
+   "identifier": "SB 974",
    "title": "State-Owned Nursing Homes - Deficiencies, Citations, and Fines - Contractor Reporting Requirements",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-04-24",
-   "url": "https://legiscan.com/MD/bill/SB974/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB974/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2023-04-06",
+     "date": "2024-03-15",
      "motion": "Third Reading Passed",
      "option": "yes",
      "result": "pass"
@@ -7712,48 +7313,28 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB174",
+   "identifier": "SB 174",
    "title": "Sales and Use Tax Exemption - Redevelopment Areas in Baltimore County - Sunset Extension",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-04-11",
-   "url": "https://legiscan.com/MD/bill/SB174/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-02-09",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB174/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB174-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB842",
+   "identifier": "SB 842",
    "title": "Maryland Holocaust Remembrance Day",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-04-11",
-   "url": "https://legiscan.com/MD/bill/SB842/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-16",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2023-03-31",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB842/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB842-2023"
   },
   {
@@ -8414,6 +7995,19 @@
   },
   {
    "state": "MD",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "SB 640",
+   "title": "Sales and Use Tax - Electricity for Agricultural Purposes - Exemption",
+   "role": "sponsor",
+   "date": "2023-04-10",
+   "url": "https://openstates.org/md/bills/2023/SB640/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB640-2023"
+  },
+  {
+   "state": "MD",
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "SB 760",
@@ -8535,6 +8129,19 @@
     }
    ],
    "key": "MD-SB950-2023"
+  },
+  {
+   "state": "MD",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "SB 260",
+   "title": "Maryland Paint Stewardship",
+   "role": "sponsor",
+   "date": "2023-04-07",
+   "url": "https://openstates.org/md/bills/2023/SB260/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB260-2023"
   },
   {
    "state": "MD",
@@ -8824,48 +8431,15 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB260",
-   "title": "Maryland Paint Stewardship",
-   "role": "cosponsor",
-   "date": "2023-04-06",
-   "url": "https://legiscan.com/MD/bill/SB260/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-04-05",
-     "motion": "Floor Amendment 223927/1 (Senator Ready) Rejected",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2023-04-06",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB260-2023"
-  },
-  {
-   "state": "MD",
-   "session": "2023 Regular Session",
-   "year": "2023",
-   "identifier": "SB311",
+   "identifier": "SB 311",
    "title": "Nonpublic Education - Placements of Children With Disabilities - Teacher Salaries (Teacher Pay Parity Act)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-04-06",
-   "url": "https://legiscan.com/MD/bill/SB311/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-04-06",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB311/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB311-2023"
   },
   {
@@ -8896,22 +8470,15 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB547",
+   "identifier": "SB 547",
    "title": "Office of Statewide Broadband - Study of Broadband Expansion Incentives",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-04-06",
-   "url": "https://legiscan.com/MD/bill/SB547/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-04-06",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/md/bills/2023/SB547/",
+   "source": "Open States",
+   "votes": [],
    "key": "MD-SB547-2023"
   },
   {
@@ -9316,17 +8883,17 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB613",
+   "identifier": "SB 613",
    "title": "Electricity - Community Solar Energy Generating Systems Program and Property Taxes",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-04-05",
-   "url": "https://legiscan.com/MD/bill/SB613/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB613/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2023-04-05",
+     "date": "2022-04-08",
      "motion": "Third Reading Passed",
      "option": "yes",
      "result": "pass"
@@ -9473,6 +9040,19 @@
     }
    ],
    "key": "MD-SB324-2023"
+  },
+  {
+   "state": "MD",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "SB 643",
+   "title": "Housing - Community Development Program Act - Funding",
+   "role": "sponsor",
+   "date": "2023-04-04",
+   "url": "https://openstates.org/md/bills/2023/SB643/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB643-2023"
   },
   {
    "state": "MD",
@@ -10028,6 +9608,26 @@
   },
   {
    "state": "MD",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "SB 508",
+   "title": "Hemp Farming Program - Consumable Hemp Products",
+   "role": "sponsor",
+   "date": "2023-03-28",
+   "url": "https://openstates.org/md/bills/2023/SB508/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-03-17",
+     "motion": "Third Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MD-SB508-2023"
+  },
+  {
+   "state": "MD",
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "SB 927",
@@ -10045,6 +9645,65 @@
     }
    ],
    "key": "MD-SB927-2023"
+  },
+  {
+   "state": "MD",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "SB 482",
+   "title": "Janet L. Hoffman Loan Assistance Repayment Program - Mental Health Professionals in Public Schools",
+   "role": "sponsor",
+   "date": "2023-03-23",
+   "url": "https://openstates.org/md/bills/2023/SB482/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB482-2023"
+  },
+  {
+   "state": "MD",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "SB 866",
+   "title": "Special Vehicle Registration Plates - Chesapeake Bay Trust and Maryland Agricultural Education Foundation - Appropriation",
+   "role": "sponsor",
+   "date": "2023-03-22",
+   "url": "https://openstates.org/md/bills/2023/SB866/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB866-2023"
+  },
+  {
+   "state": "MD",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "SB 735",
+   "title": "Workgroup to Study the Wages of Education Support Professionals",
+   "role": "sponsor",
+   "date": "2023-03-21",
+   "url": "https://openstates.org/md/bills/2023/SB735/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-03-20",
+     "motion": "Third Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MD-SB735-2023"
+  },
+  {
+   "state": "MD",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "SB 791",
+   "title": "Primary and Secondary Education - Public School Employees - Job Duties",
+   "role": "sponsor",
+   "date": "2023-03-21",
+   "url": "https://openstates.org/md/bills/2023/SB791/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB791-2023"
   },
   {
    "state": "MD",
@@ -10210,26 +9869,6 @@
    "state": "MD",
    "session": "2023 Regular Session",
    "year": "2023",
-   "identifier": "SB735",
-   "title": "Workgroup to Study the Wages of Education Support Professionals",
-   "role": "cosponsor",
-   "date": "2023-03-20",
-   "url": "https://legiscan.com/MD/bill/SB735/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-20",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB735-2023"
-  },
-  {
-   "state": "MD",
-   "session": "2023 Regular Session",
-   "year": "2023",
    "identifier": "SB 746",
    "title": "Mobile and Manufactured Homes - Relocation Plans and Sales of Communities (Manufactured Housing Modernization Act of 2023)",
    "role": null,
@@ -10390,26 +10029,6 @@
    "state": "MD",
    "session": "2023 Regular Session",
    "year": "2023",
-   "identifier": "SB508",
-   "title": "Hemp Farming Program - Consumable Hemp Products",
-   "role": "sponsor",
-   "date": "2023-03-17",
-   "url": "https://legiscan.com/MD/bill/SB508/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-17",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB508-2023"
-  },
-  {
-   "state": "MD",
-   "session": "2023 Regular Session",
-   "year": "2023",
    "identifier": "SB 511",
    "title": "Health and Human Services Transportation Improvement Act of 2023",
    "role": null,
@@ -10445,6 +10064,19 @@
     }
    ],
    "key": "MD-SB518-2023"
+  },
+  {
+   "state": "MD",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "SB 52",
+   "title": "Supplemental Nutrition Assistance Programs – Waiver – Diapers and Menstrual Hygiene Products",
+   "role": "sponsor",
+   "date": "2023-03-17",
+   "url": "https://openstates.org/md/bills/2023/SB52/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB52-2023"
   },
   {
    "state": "MD",
@@ -10510,26 +10142,6 @@
    "state": "MD",
    "session": "2023 Regular Session",
    "year": "2023",
-   "identifier": "SB640",
-   "title": "Sales and Use Tax - Electricity for Agricultural Purposes - Exemption",
-   "role": "cosponsor",
-   "date": "2023-03-17",
-   "url": "https://legiscan.com/MD/bill/SB640/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-17",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB640-2023"
-  },
-  {
-   "state": "MD",
-   "session": "2023 Regular Session",
-   "year": "2023",
    "identifier": "SB 641",
    "title": "Law Enforcement Officers’ Pension System – City of Bowie Police Department – Transfers and Purchases of Service",
    "role": null,
@@ -10545,26 +10157,6 @@
     }
    ],
    "key": "MD-SB641-2023"
-  },
-  {
-   "state": "MD",
-   "session": "2023 Regular Session",
-   "year": "2023",
-   "identifier": "SB643",
-   "title": "Housing - Community Development Program Act - Funding",
-   "role": "cosponsor",
-   "date": "2023-03-17",
-   "url": "https://legiscan.com/MD/bill/SB643/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-17",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB643-2023"
   },
   {
    "state": "MD",
@@ -10610,26 +10202,6 @@
    "state": "MD",
    "session": "2023 Regular Session",
    "year": "2023",
-   "identifier": "SB791",
-   "title": "Primary and Secondary Education - Public School Employees - Job Duties",
-   "role": "sponsor",
-   "date": "2023-03-17",
-   "url": "https://legiscan.com/MD/bill/SB791/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-17",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB791-2023"
-  },
-  {
-   "state": "MD",
-   "session": "2023 Regular Session",
-   "year": "2023",
    "identifier": "SB 806",
    "title": "Maryland Health Benefit Exchange and Maryland Department of Health - Health Care and Dental Care Coverage for Undocumented Immigrants - Report",
    "role": null,
@@ -10645,26 +10217,6 @@
     }
    ],
    "key": "MD-SB806-2023"
-  },
-  {
-   "state": "MD",
-   "session": "2023 Regular Session",
-   "year": "2023",
-   "identifier": "SB866",
-   "title": "Special Vehicle Registration Plates - Chesapeake Bay Trust and Maryland Agricultural Education Foundation - Appropriation",
-   "role": "cosponsor",
-   "date": "2023-03-17",
-   "url": "https://legiscan.com/MD/bill/SB866/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-17",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB866-2023"
   },
   {
    "state": "MD",
@@ -10748,23 +10300,23 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB482",
-   "title": "Janet L. Hoffman Loan Assistance Repayment Program - Mental Health Professionals in Public Schools",
-   "role": "cosponsor",
+   "identifier": "SB 336",
+   "title": "Waterway Incident Notification System (WINS) Workgroup",
+   "role": "sponsor",
    "date": "2023-03-16",
-   "url": "https://legiscan.com/MD/bill/SB482/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB336/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2023-03-16",
+     "date": "2024-02-15",
      "motion": "Third Reading Passed",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "MD-SB482-2023"
+   "key": "MD-SB336-2023"
   },
   {
    "state": "MD",
@@ -10830,26 +10382,6 @@
    "state": "MD",
    "session": "2023 Regular Session",
    "year": "2023",
-   "identifier": "SB336",
-   "title": "Waterway Incident Notification System (WINS) Workgroup",
-   "role": "cosponsor",
-   "date": "2023-03-15",
-   "url": "https://legiscan.com/MD/bill/SB336/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-15",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB336-2023"
-  },
-  {
-   "state": "MD",
-   "session": "2023 Regular Session",
-   "year": "2023",
    "identifier": "SB 693",
    "title": "Transportation - Assaults on Public Transit Operators - Report",
    "role": null,
@@ -10905,6 +10437,19 @@
     }
    ],
    "key": "MD-SB731-2023"
+  },
+  {
+   "state": "MD",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "SB 359",
+   "title": "Community College Tuition and Residency Waivers - Funding",
+   "role": "sponsor",
+   "date": "2023-03-13",
+   "url": "https://openstates.org/md/bills/2023/SB359/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB359-2023"
   },
   {
    "state": "MD",
@@ -10968,6 +10513,19 @@
   },
   {
    "state": "MD",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "SB 867",
+   "title": "Vehicle Laws – Special and Commemorative Registration Plate – Maryland Heroes",
+   "role": "sponsor",
+   "date": "2023-03-13",
+   "url": "https://openstates.org/md/bills/2023/SB867/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB867-2023"
+  },
+  {
+   "state": "MD",
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "SB 135",
@@ -11005,26 +10563,6 @@
     }
    ],
    "key": "MD-SB257-2023"
-  },
-  {
-   "state": "MD",
-   "session": "2023 Regular Session",
-   "year": "2023",
-   "identifier": "SB867",
-   "title": "Vehicle Laws – Special and Commemorative Registration Plate – Maryland Heroes",
-   "role": "cosponsor",
-   "date": "2023-03-10",
-   "url": "https://legiscan.com/MD/bill/SB867/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-03-10",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB867-2023"
   },
   {
    "state": "MD",
@@ -11088,6 +10626,19 @@
   },
   {
    "state": "MD",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "SB 938",
+   "title": "Primary and Secondary Education – School Safety and Student Well–Being – Examination of Policies",
+   "role": "sponsor",
+   "date": "2023-03-09",
+   "url": "https://openstates.org/md/bills/2023/SB938/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB938-2023"
+  },
+  {
+   "state": "MD",
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "SB 249",
@@ -11148,6 +10699,26 @@
   },
   {
    "state": "MD",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "SB 348",
+   "title": "Education - State Library Resource Center - Funding",
+   "role": "sponsor",
+   "date": "2023-03-07",
+   "url": "https://openstates.org/md/bills/2023/SB348/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-02-20",
+     "motion": "Third Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MD-SB348-2023"
+  },
+  {
+   "state": "MD",
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "SB 435",
@@ -11165,6 +10736,58 @@
     }
    ],
    "key": "MD-SB435-2023"
+  },
+  {
+   "state": "MD",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "SB 893",
+   "title": "Maryland Educator Shortage Act of 2023",
+   "role": "sponsor",
+   "date": "2023-03-07",
+   "url": "https://openstates.org/md/bills/2023/SB893/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB893-2023"
+  },
+  {
+   "state": "MD",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "SB 70",
+   "title": "Income Tax - Subtraction Modification - State Law Enforcement Officers",
+   "role": "sponsor",
+   "date": "2023-03-06",
+   "url": "https://openstates.org/md/bills/2023/SB70/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-02-22",
+     "motion": "Third Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2024-04-05",
+     "motion": "Third Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MD-SB70-2023"
+  },
+  {
+   "state": "MD",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "SB 94",
+   "title": "Income Tax - Subtraction Modification - Public Safety Volunteers",
+   "role": "sponsor",
+   "date": "2023-03-06",
+   "url": "https://openstates.org/md/bills/2023/SB94/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB94-2023"
   },
   {
    "state": "MD",
@@ -11228,6 +10851,26 @@
   },
   {
    "state": "MD",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "SB 536",
+   "title": "State Government - Forms - Veterans' Benefits",
+   "role": "sponsor",
+   "date": "2023-02-27",
+   "url": "https://openstates.org/md/bills/2023/SB536/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-03-18",
+     "motion": "Third Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MD-SB536-2023"
+  },
+  {
+   "state": "MD",
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "SB 263",
@@ -11265,46 +10908,6 @@
     }
    ],
    "key": "MD-SB276-2023"
-  },
-  {
-   "state": "MD",
-   "session": "2023 Regular Session",
-   "year": "2023",
-   "identifier": "SB348",
-   "title": "Education - State Library Resource Center - Funding",
-   "role": "cosponsor",
-   "date": "2023-02-24",
-   "url": "https://legiscan.com/MD/bill/SB348/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-02-24",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB348-2023"
-  },
-  {
-   "state": "MD",
-   "session": "2023 Regular Session",
-   "year": "2023",
-   "identifier": "SB359",
-   "title": "Community College Tuition and Residency Waivers - Funding",
-   "role": "cosponsor",
-   "date": "2023-02-24",
-   "url": "https://legiscan.com/MD/bill/SB359/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-02-24",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB359-2023"
   },
   {
    "state": "MD",
@@ -11348,6 +10951,39 @@
   },
   {
    "state": "MD",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "SB 475",
+   "title": "Workgroup on the Maryland 529 Prepaid College Trust Program",
+   "role": "sponsor",
+   "date": "2023-02-20",
+   "url": "https://openstates.org/md/bills/2023/SB475/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2022-03-18",
+     "motion": "Third Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MD-SB475-2023"
+  },
+  {
+   "state": "MD",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "SB 837",
+   "title": "Education – Curriculum – Study of the Holocaust (Educate to Stop the Hate Act)",
+   "role": "sponsor",
+   "date": "2023-02-20",
+   "url": "https://openstates.org/md/bills/2023/SB837/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB837-2023"
+  },
+  {
+   "state": "MD",
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "SB 69",
@@ -11365,19 +11001,6 @@
     }
    ],
    "key": "MD-SB69-2023"
-  },
-  {
-   "state": "MD",
-   "session": "2023 Regular Session",
-   "year": "2023",
-   "identifier": "SB938",
-   "title": "Primary and Secondary Education – School Safety and Student Well–Being – Examination of Policies",
-   "role": "cosponsor",
-   "date": "2023-02-17",
-   "url": "https://legiscan.com/MD/bill/SB938/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MD-SB938-2023"
   },
   {
    "state": "MD",
@@ -11441,56 +11064,29 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB52",
-   "title": "Supplemental Nutrition Assistance Programs – Waiver – Diapers and Menstrual Hygiene Products",
+   "identifier": "SB 845",
+   "title": "End–of–Life Option Act (The Honorable Elijah E. Cummings and the Honorable Shane E. Pendergrass Act)",
    "role": "sponsor",
-   "date": "2023-02-16",
-   "url": "https://legiscan.com/MD/bill/SB52/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-02-16",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB52-2023"
-  },
-  {
-   "state": "MD",
-   "session": "2023 Regular Session",
-   "year": "2023",
-   "identifier": "SB94",
-   "title": "Income Tax - Subtraction Modification - Public Safety Volunteers",
-   "role": "cosponsor",
-   "date": "2023-02-16",
-   "url": "https://legiscan.com/MD/bill/SB94/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-02-16",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB94-2023"
-  },
-  {
-   "state": "MD",
-   "session": "2023 Regular Session",
-   "year": "2023",
-   "identifier": "SB893",
-   "title": "Maryland Educator Shortage Act of 2023",
-   "role": "cosponsor",
-   "date": "2023-02-13",
-   "url": "https://legiscan.com/MD/bill/SB893/2023",
-   "source": "LegiScan",
+   "date": "2023-02-14",
+   "url": "https://openstates.org/md/bills/2023/SB845/",
+   "source": "Open States",
    "votes": [],
-   "key": "MD-SB893-2023"
+   "key": "MD-SB845-2023"
+  },
+  {
+   "state": "MD",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "SB 225",
+   "title": "Environment - Publicly Owned Treatment Works - PFAS Monitoring",
+   "role": "sponsor",
+   "date": "2023-02-13",
+   "url": "https://openstates.org/md/bills/2023/SB225/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB225-2023"
   },
   {
    "state": "MD",
@@ -11514,126 +11110,40 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB548",
+   "identifier": "SB 548",
    "title": "Maryland Energy Administration - Energy Programs - Modifications (Clean Transportation and Energy Act)",
-   "role": "cosponsor",
-   "date": "2023-02-06",
-   "url": "https://legiscan.com/MD/bill/SB548/2023",
-   "source": "LegiScan",
+   "role": "sponsor",
+   "date": "2023-02-08",
+   "url": "https://openstates.org/md/bills/2023/SB548/",
+   "source": "Open States",
    "votes": [],
    "key": "MD-SB548-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB630",
+   "identifier": "SB 630",
    "title": "Department of Transportation – Heads of Business Units – Appointment and Senate Confirmation",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2023-02-06",
-   "url": "https://legiscan.com/MD/bill/SB630/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB630/",
+   "source": "Open States",
    "votes": [],
    "key": "MD-SB630-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB70",
-   "title": "Income Tax - Subtraction Modification - State Law Enforcement Officers",
-   "role": "cosponsor",
-   "date": "2023-02-06",
-   "url": "https://legiscan.com/MD/bill/SB70/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2023-02-06",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB70-2023"
-  },
-  {
-   "state": "MD",
-   "session": "2023 Regular Session",
-   "year": "2023",
-   "identifier": "SB837",
-   "title": "Education – Curriculum – Study of the Holocaust (Educate to Stop the Hate Act)",
-   "role": "cosponsor",
-   "date": "2023-02-06",
-   "url": "https://legiscan.com/MD/bill/SB837/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MD-SB837-2023"
-  },
-  {
-   "state": "MD",
-   "session": "2023 Regular Session",
-   "year": "2023",
-   "identifier": "SB845",
-   "title": "End–of–Life Option Act (The Honorable Elijah E. Cummings and the Honorable Shane E. Pendergrass Act)",
-   "role": "cosponsor",
-   "date": "2023-02-06",
-   "url": "https://legiscan.com/MD/bill/SB845/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MD-SB845-2023"
-  },
-  {
-   "state": "MD",
-   "session": "2023 Regular Session",
-   "year": "2023",
-   "identifier": "SB475",
-   "title": "Workgroup on the Maryland 529 Prepaid College Trust Program",
-   "role": "cosponsor",
-   "date": "2023-02-03",
-   "url": "https://legiscan.com/MD/bill/SB475/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2022-03-18",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB475-2023"
-  },
-  {
-   "state": "MD",
-   "session": "2023 Regular Session",
-   "year": "2023",
-   "identifier": "SB536",
-   "title": "State Government - Forms - Veterans' Benefits",
-   "role": "cosponsor",
-   "date": "2023-02-03",
-   "url": "https://legiscan.com/MD/bill/SB536/2023",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2024-03-18",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB536-2023"
-  },
-  {
-   "state": "MD",
-   "session": "2023 Regular Session",
-   "year": "2023",
-   "identifier": "SB417",
+   "identifier": "SB 417",
    "title": "Environment – State Wetlands – Shoreline Restoration",
    "role": "sponsor",
    "date": "2023-02-02",
-   "url": "https://legiscan.com/MD/bill/SB417/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB417/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2022-03-18",
@@ -11646,92 +11156,79 @@
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB418",
+   "identifier": "SB 418",
    "title": "Property Tax - Agricultural Land and Improvements - Assessment",
    "role": "sponsor",
    "date": "2023-02-02",
-   "url": "https://legiscan.com/MD/bill/SB418/2023",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2023/SB418/",
+   "source": "Open States",
    "votes": [],
    "key": "MD-SB418-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB364",
+   "identifier": "SB 364",
    "title": "Property Tax Credit – Dwellings of Public Safety Officers – Retired Personnel",
    "role": "sponsor",
-   "date": "2023-01-30",
-   "url": "https://legiscan.com/MD/bill/SB364/2023",
-   "source": "LegiScan",
+   "date": "2023-02-01",
+   "url": "https://openstates.org/md/bills/2023/SB364/",
+   "source": "Open States",
    "votes": [],
    "key": "MD-SB364-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB247",
+   "identifier": "SB 247",
    "title": "State Personnel – Collective Bargaining – Faculty, Part–Time Faculty, and Graduate Assistants",
-   "role": "cosponsor",
-   "date": "2023-01-25",
-   "url": "https://legiscan.com/MD/bill/SB247/2023",
-   "source": "LegiScan",
+   "role": "sponsor",
+   "date": "2023-01-28",
+   "url": "https://openstates.org/md/bills/2023/SB247/",
+   "source": "Open States",
    "votes": [],
    "key": "MD-SB247-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB225",
-   "title": "Environment - Publicly Owned Treatment Works - PFAS Monitoring",
-   "role": "sponsor",
-   "date": "2023-01-23",
-   "url": "https://legiscan.com/MD/bill/SB225/2023",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MD-SB225-2023"
-  },
-  {
-   "state": "MD",
-   "session": "2023 Regular Session",
-   "year": "2023",
-   "identifier": "SB238",
+   "identifier": "SB 238",
    "title": "Public High Schools – Financial Literacy – Curriculum, Graduation Requirement, and Professional Development",
-   "role": "cosponsor",
-   "date": "2023-01-23",
-   "url": "https://legiscan.com/MD/bill/SB238/2023",
-   "source": "LegiScan",
+   "role": "sponsor",
+   "date": "2023-01-25",
+   "url": "https://openstates.org/md/bills/2023/SB238/",
+   "source": "Open States",
    "votes": [],
    "key": "MD-SB238-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB169",
+   "identifier": "SB 169",
    "title": "Commercial Law – Consumer Protection – Biometric Data Privacy",
-   "role": "cosponsor",
-   "date": "2023-01-20",
-   "url": "https://legiscan.com/MD/bill/SB169/2023",
-   "source": "LegiScan",
+   "role": "sponsor",
+   "date": "2023-01-21",
+   "url": "https://openstates.org/md/bills/2023/SB169/",
+   "source": "Open States",
    "votes": [],
    "key": "MD-SB169-2023"
   },
   {
    "state": "MD",
-   "session": "2023 Regular Session",
+   "session": "2023",
    "year": "2023",
-   "identifier": "SB9",
+   "identifier": "SB 9",
    "title": "State Personnel – Executive Branch Service Contracts – Policy, Certification, and Notification",
    "role": "sponsor",
-   "date": "2023-01-11",
-   "url": "https://legiscan.com/MD/bill/SB9/2023",
-   "source": "LegiScan",
+   "date": "2023-01-12",
+   "url": "https://openstates.org/md/bills/2023/SB9/",
+   "source": "Open States",
    "votes": [],
    "key": "MD-SB9-2023"
   },
@@ -11789,18 +11286,18 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB410",
+   "identifier": "SB 410",
    "title": "Teachers' Retirement and Pension Systems - Reemployment",
    "role": "sponsor",
    "date": "2022-05-29",
-   "url": "https://legiscan.com/MD/bill/SB410/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB410/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-02-22",
-     "motion": "Third Reading Passed",
+     "date": "2022-02-17",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -11809,18 +11306,18 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB411",
+   "identifier": "SB 411",
    "title": "Maryland Senator Edward J. Kasemeyer College Investment Plan – State Matching Contribution – Age of Account Holder",
    "role": "sponsor",
    "date": "2022-05-29",
-   "url": "https://legiscan.com/MD/bill/SB411/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB411/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-02-24",
-     "motion": "Third Reading Passed",
+     "date": "2022-02-19",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -11855,24 +11352,24 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB501",
+   "identifier": "SB 501",
    "title": "Maryland Higher Education Commission - Procedures and Operations - Alterations",
    "role": "sponsor",
    "date": "2022-05-29",
-   "url": "https://legiscan.com/MD/bill/SB501/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB501/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-03-17",
-     "motion": "Third Reading Passed",
+     "date": "2022-04-02",
+     "motion": "On third reading",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2022-04-11",
-     "motion": "Third Reading Passed",
+     "date": "2022-03-05",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -11881,24 +11378,24 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB510",
+   "identifier": "SB 510",
    "title": "Anne Arundel County Board of Education – Member Compensation",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2022-05-29",
-   "url": "https://legiscan.com/MD/bill/SB510/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB510/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-03-04",
-     "motion": "Third Reading Passed",
+     "date": "2022-03-29",
+     "motion": "On third reading",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2022-04-09",
-     "motion": "Third Reading Passed",
+     "date": "2022-02-24",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -11993,44 +11490,18 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB9",
-   "title": "Procurement - Minority Business Enterprises - Study",
-   "role": "cosponsor",
-   "date": "2022-05-29",
-   "url": "https://legiscan.com/MD/bill/SB9/2022",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2022-03-21",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2022-04-09",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB9-2022"
-  },
-  {
-   "state": "MD",
-   "session": "2022 Regular Session",
-   "year": "2022",
-   "identifier": "SB353",
+   "identifier": "SB 353",
    "title": "Health Insurance - Prescription Insulin Drugs - Limits on Copayment and Coinsurance (Insulin Cost Reduction Act)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2022-05-27",
-   "url": "https://legiscan.com/MD/bill/SB353/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB353/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-03-10",
-     "motion": "Third Reading Passed",
+     "date": "2022-02-28",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -12039,24 +11510,24 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB14",
+   "identifier": "SB 14",
    "title": "Sustainable Maryland Program and Fund - Establishment",
    "role": "sponsor",
    "date": "2022-05-16",
-   "url": "https://legiscan.com/MD/bill/SB14/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB14/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-03-17",
-     "motion": "Third Reading Passed",
+     "date": "2022-04-02",
+     "motion": "On third reading",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2022-04-11",
-     "motion": "Third Reading Passed",
+     "date": "2022-03-05",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -12085,18 +11556,18 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB458",
+   "identifier": "SB 458",
    "title": "Maryland Teachers and State Employees Supplemental Retirement Plans - Use of Minority Business Enterprises",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2022-05-16",
-   "url": "https://legiscan.com/MD/bill/SB458/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB458/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-03-10",
-     "motion": "Third Reading Passed",
+     "date": "2022-02-28",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -12153,26 +11624,6 @@
    "state": "MD",
    "session": "2022 Regular Session",
    "year": "2022",
-   "identifier": "SB630",
-   "title": "Maryland Department of Emergency Management - Office of Resilience",
-   "role": "cosponsor",
-   "date": "2022-05-16",
-   "url": "https://legiscan.com/MD/bill/SB630/2022",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2022-03-18",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB630-2022"
-  },
-  {
-   "state": "MD",
-   "session": "2022 Regular Session",
-   "year": "2022",
    "identifier": "SB636",
    "title": "Maryland Department of Health - Waiver Programs - Waitlist and Registry Reduction (End the Wait Act)",
    "role": "cosponsor",
@@ -12211,24 +11662,24 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB847",
+   "identifier": "SB 847",
    "title": "Libraries – Capital Projects – State Share Adjustments",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2022-05-16",
-   "url": "https://legiscan.com/MD/bill/SB847/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB847/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-03-21",
-     "motion": "Third Reading Passed",
+     "date": "2022-03-29",
+     "motion": "On third reading",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2022-04-09",
-     "motion": "Third Reading Passed",
+     "date": "2022-03-10",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -12257,18 +11708,18 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB1005",
+   "identifier": "SB 1005",
    "title": "State Retirement and Pension System - Divestment From Russia",
    "role": "sponsor",
    "date": "2022-05-12",
-   "url": "https://legiscan.com/MD/bill/SB1005/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB1005/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-03-17",
-     "motion": "Third Reading Passed",
+     "date": "2022-03-05",
+     "motion": "On Third Reading                                                                                (Emerg)",
      "option": "yes",
      "result": "pass"
     }
@@ -12323,18 +11774,18 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB394",
+   "identifier": "SB 394",
    "title": "Statewide Targeted Overdose Prevention (STOP) Act of 2022",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2022-05-12",
-   "url": "https://legiscan.com/MD/bill/SB394/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB394/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-03-17",
-     "motion": "Third Reading Passed",
+     "date": "2022-03-05",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -12363,18 +11814,18 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB536",
+   "identifier": "SB 536",
    "title": "Income Tax - Film Production Activity Tax Credit - Digital Animation Projects",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2022-05-12",
-   "url": "https://legiscan.com/MD/bill/SB536/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB536/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-02-24",
-     "motion": "Third Reading Passed",
+     "date": "2022-02-19",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -12403,24 +11854,24 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB611",
+   "identifier": "SB 611",
    "title": "State Board of Dental Examiners - Training and Disciplinary Processes - Revisions",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2022-05-12",
-   "url": "https://legiscan.com/MD/bill/SB611/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB611/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-03-04",
-     "motion": "Third Reading Passed",
+     "date": "2022-02-24",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2022-04-05",
-     "motion": "Third Reading Passed",
+     "date": "2022-03-24",
+     "motion": "On third reading",
      "option": "yes",
      "result": "pass"
     }
@@ -12429,23 +11880,43 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB740",
+   "identifier": "SB 740",
    "title": "Public Health - Parkinson's Disease Registry Advisory Committee - Established",
    "role": "sponsor",
    "date": "2022-05-12",
-   "url": "https://legiscan.com/MD/bill/SB740/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB740/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-04-06",
-     "motion": "Third Reading Passed",
+     "date": "2022-03-25",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
    ],
    "key": "MD-SB740-2022"
+  },
+  {
+   "state": "MD",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SJ 11",
+   "title": "Solidarity With the Government and People of Ukraine",
+   "role": "sponsor",
+   "date": "2022-05-12",
+   "url": "https://openstates.org/md/bills/2022/SJ11/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2022-03-10",
+     "motion": "On Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MD-SJ11-2022"
   },
   {
    "state": "MD",
@@ -12477,32 +11948,6 @@
    "state": "MD",
    "session": "2022 Regular Session",
    "year": "2022",
-   "identifier": "SB348",
-   "title": "Conservation Finance Act",
-   "role": "sponsor",
-   "date": "2022-04-21",
-   "url": "https://legiscan.com/MD/bill/SB348/2022",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2022-03-10",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2022-04-05",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB348-2022"
-  },
-  {
-   "state": "MD",
-   "session": "2022 Regular Session",
-   "year": "2022",
    "identifier": "SB357",
    "title": "Adult Protective Services - Workgroup to Study Best Practices for a Vulnerable Adult Registry in Maryland",
    "role": "cosponsor",
@@ -12527,24 +11972,24 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB378",
+   "identifier": "SB 378",
    "title": "Tri-County Council for Southern Maryland - Funding for Southern Maryland Agricultural Development Commission",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2022-04-21",
-   "url": "https://legiscan.com/MD/bill/SB378/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB378/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-02-22",
-     "motion": "Third Reading Passed",
+     "date": "2022-04-01",
+     "motion": "On third reading",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2022-04-11",
-     "motion": "Third Reading Passed",
+     "date": "2022-02-17",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -12553,18 +11998,18 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB381",
+   "identifier": "SB 381",
    "title": "Natural Resources - Wildlife Trafficking Prevention",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2022-04-21",
-   "url": "https://legiscan.com/MD/bill/SB381/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB381/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-03-04",
-     "motion": "Third Reading Passed",
+     "date": "2022-02-24",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -12639,18 +12084,18 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB585",
+   "identifier": "SB 585",
    "title": "Public Safety - Warrants and Absconding",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2022-04-21",
-   "url": "https://legiscan.com/MD/bill/SB585/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB585/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-03-14",
-     "motion": "Third Reading Passed",
+     "date": "2022-03-02",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -12659,18 +12104,18 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB109",
+   "identifier": "SB 109",
    "title": "Vehicle Excise Tax - Exemption - Active Duty Military",
    "role": "sponsor",
    "date": "2022-04-12",
-   "url": "https://legiscan.com/MD/bill/SB109/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB109/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2022-02-08",
-     "motion": "Third Reading Passed",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -13673,24 +13118,24 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB541",
+   "identifier": "SB 541",
    "title": "Natural Resources - Maryland Park Service and State Parks - Alterations (Great Maryland Outdoors Act)",
    "role": "sponsor",
    "date": "2022-04-09",
-   "url": "https://legiscan.com/MD/bill/SB541/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB541/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-03-14",
-     "motion": "Third Reading Passed",
+     "date": "2022-03-19",
+     "motion": "On third reading",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2022-03-31",
-     "motion": "Third Reading Passed",
+     "date": "2022-03-02",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -14352,26 +13797,6 @@
     }
    ],
    "key": "MD-SB977-2022"
-  },
-  {
-   "state": "MD",
-   "session": "2022 Regular Session",
-   "year": "2022",
-   "identifier": "SJ11",
-   "title": "Solidarity With the Government and People of Ukraine",
-   "role": "cosponsor",
-   "date": "2022-04-08",
-   "url": "https://legiscan.com/MD/bill/SJ11/2022",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2022-03-21",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SJ11-2022"
   },
   {
    "state": "MD",
@@ -15067,24 +14492,24 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB316",
+   "identifier": "SB 316",
    "title": "Sales and Use Tax - Diapers and Baby Products - Exemption",
    "role": "sponsor",
    "date": "2022-04-01",
-   "url": "https://legiscan.com/MD/bill/SB316/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB316/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-03-29",
-     "motion": "Third Reading Passed",
+     "date": "2022-03-16",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2022-04-01",
-     "motion": "Third Reading Passed",
+     "date": "2022-03-22",
+     "motion": "On third reading",
      "option": "yes",
      "result": "pass"
     }
@@ -15159,18 +14584,18 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB598",
+   "identifier": "SB 598",
    "title": "Income Tax – Work Opportunity Tax Credit",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2022-04-01",
-   "url": "https://legiscan.com/MD/bill/SB598/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB598/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-03-29",
-     "motion": "Third Reading Passed",
+     "date": "2022-03-16",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -15849,18 +15274,18 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB130",
+   "identifier": "SB 130",
    "title": "Income Tax Subtraction Modification – Military and Public Safety Retirement Income",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2022-03-29",
-   "url": "https://legiscan.com/MD/bill/SB130/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB130/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-03-29",
-     "motion": "Third Reading Passed",
+     "date": "2022-03-17",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -16009,6 +15434,26 @@
   },
   {
    "state": "MD",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 540",
+   "title": "Higher Education - Transfer Platform - Established (Transfer With Success Act 2.0)",
+   "role": "sponsor",
+   "date": "2022-03-23",
+   "url": "https://openstates.org/md/bills/2022/SB540/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2022-03-04",
+     "motion": "On Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MD-SB540-2022"
+  },
+  {
+   "state": "MD",
    "session": "2022 Regular Session",
    "year": "2022",
    "identifier": "SB 516",
@@ -16089,6 +15534,26 @@
   },
   {
    "state": "MD",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 393",
+   "title": "Economic Development - Project Restore Program and Fund",
+   "role": "sponsor",
+   "date": "2022-03-21",
+   "url": "https://openstates.org/md/bills/2022/SB393/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2022-03-05",
+     "motion": "On Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MD-SB393-2022"
+  },
+  {
+   "state": "MD",
    "session": "2022 Regular Session",
    "year": "2022",
    "identifier": "SB542",
@@ -16129,18 +15594,18 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB682",
+   "identifier": "SB 682",
    "title": "Maryland Medical Assistance Program - Gender-Affirming Treatment (Trans Health Equity Act of 2022)",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2022-03-21",
-   "url": "https://legiscan.com/MD/bill/SB682/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB682/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-03-21",
-     "motion": "Third Reading Passed",
+     "date": "2022-03-08",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -16249,24 +15714,24 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB1010",
+   "identifier": "SB 1010",
    "title": "Motor Fuel Taxes - Tax-Free Period",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2022-03-18",
-   "url": "https://legiscan.com/MD/bill/SB1010/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB1010/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-03-16",
-     "motion": "Floor Amendment 733429/1 (Senator Hough) Rejected",
+     "date": "2022-03-04",
+     "motion": "Floor Amendment Hough /733429/1",
      "option": "yes",
      "result": "fail"
     },
     {
-     "date": "2022-03-17",
-     "motion": "Third Reading Passed",
+     "date": "2022-03-05",
+     "motion": "On Third Reading                                                                                (Emerg)",
      "option": "yes",
      "result": "pass"
     }
@@ -16295,18 +15760,18 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB492",
+   "identifier": "SB 492",
    "title": "Environment - Discharge Permits - Inspections and Administrative Continuations",
-   "role": "cosponsor",
+   "role": "sponsor",
    "date": "2022-03-18",
-   "url": "https://legiscan.com/MD/bill/SB492/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB492/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2022-03-18",
-     "motion": "Third Reading Passed",
+     "date": "2022-03-07",
+     "motion": "On Third Reading",
      "option": "yes",
      "result": "pass"
     }
@@ -16577,26 +16042,6 @@
    "state": "MD",
    "session": "2022 Regular Session",
    "year": "2022",
-   "identifier": "SB393",
-   "title": "Economic Development - Project Restore Program and Fund",
-   "role": "cosponsor",
-   "date": "2022-03-17",
-   "url": "https://legiscan.com/MD/bill/SB393/2022",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2022-03-17",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB393-2022"
-  },
-  {
-   "state": "MD",
-   "session": "2022 Regular Session",
-   "year": "2022",
    "identifier": "SB 46",
    "title": "Housing and Community Development - Programs and Projects - Requirements",
    "role": null,
@@ -16798,26 +16243,6 @@
     }
    ],
    "key": "MD-SB387-2022"
-  },
-  {
-   "state": "MD",
-   "session": "2022 Regular Session",
-   "year": "2022",
-   "identifier": "SB540",
-   "title": "Higher Education - Transfer Platform - Established (Transfer With Success Act 2.0)",
-   "role": "sponsor",
-   "date": "2022-03-16",
-   "url": "https://legiscan.com/MD/bill/SB540/2022",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2022-03-16",
-     "motion": "Third Reading Passed",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "MD-SB540-2022"
   },
   {
    "state": "MD",
@@ -17173,6 +16598,19 @@
   },
   {
    "state": "MD",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 783",
+   "title": "Constitutional Amendment - Environmental Rights",
+   "role": "sponsor",
+   "date": "2022-02-14",
+   "url": "https://openstates.org/md/bills/2022/SB783/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB783-2022"
+  },
+  {
+   "state": "MD",
    "session": "2022 Regular Session",
    "year": "2022",
    "identifier": "SB961",
@@ -17186,14 +16624,14 @@
   },
   {
    "state": "MD",
-   "session": "2022 Regular Session",
+   "session": "2022",
    "year": "2022",
-   "identifier": "SB921",
+   "identifier": "SB 921",
    "title": "Food Supplement Benefits - Students - Eligibility (SNAP for Students)",
    "role": "sponsor",
    "date": "2022-02-11",
-   "url": "https://legiscan.com/MD/bill/SB921/2022",
-   "source": "LegiScan",
+   "url": "https://openstates.org/md/bills/2022/SB921/",
+   "source": "Open States",
    "votes": [],
    "key": "MD-SB921-2022"
   },
@@ -17379,6 +16817,19 @@
   },
   {
    "state": "MD",
+   "session": "2022",
+   "year": "2022",
+   "identifier": "SB 658",
+   "title": "Transportation - Maryland Aviation Infrastructure Impacts Commission",
+   "role": "sponsor",
+   "date": "2022-02-08",
+   "url": "https://openstates.org/md/bills/2022/SB658/",
+   "source": "Open States",
+   "votes": [],
+   "key": "MD-SB658-2022"
+  },
+  {
+   "state": "MD",
    "session": "2022 Regular Session",
    "year": "2022",
    "identifier": "SB776",
@@ -17389,45 +16840,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "MD-SB776-2022"
-  },
-  {
-   "state": "MD",
-   "session": "2022 Regular Session",
-   "year": "2022",
-   "identifier": "SB783",
-   "title": "Constitutional Amendment - Environmental Rights",
-   "role": "cosponsor",
-   "date": "2022-02-07",
-   "url": "https://legiscan.com/MD/bill/SB783/2022",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MD-SB783-2022"
-  },
-  {
-   "state": "MD",
-   "session": "2022 Regular Session",
-   "year": "2022",
-   "identifier": "SB791",
-   "title": "Natural Resources - Land Conservation - Establishment of Goals and Programs (Maryland the Beautiful Act)",
-   "role": "sponsor",
-   "date": "2022-02-07",
-   "url": "https://legiscan.com/MD/bill/SB791/2022",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MD-SB791-2022"
-  },
-  {
-   "state": "MD",
-   "session": "2022 Regular Session",
-   "year": "2022",
-   "identifier": "SB658",
-   "title": "Transportation - Maryland Aviation Infrastructure Impacts Commission",
-   "role": "cosponsor",
-   "date": "2022-02-04",
-   "url": "https://legiscan.com/MD/bill/SB658/2022",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MD-SB658-2022"
   },
   {
    "state": "MD",
@@ -17567,19 +16979,6 @@
     }
    ],
    "key": "MD-SB462-2022"
-  },
-  {
-   "state": "MD",
-   "session": "2022 Regular Session",
-   "year": "2022",
-   "identifier": "SB422",
-   "title": "Education – Jobs That Require Driving – Requirements (Drivers Education for Good Jobs Act of 2022)",
-   "role": "cosponsor",
-   "date": "2022-01-26",
-   "url": "https://legiscan.com/MD/bill/SB422/2022",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "MD-SB422-2022"
   },
   {
    "state": "MD",
@@ -19857,6 +19256,32 @@
     }
    ],
    "key": "MD-SB786-2021"
+  },
+  {
+   "state": "MD",
+   "session": "2021 Regular Session",
+   "year": "2021",
+   "identifier": "SB 9",
+   "title": "State Employees - Collective Bargaining - Applicability, Bargaining Processes, and Memorandums of Understanding",
+   "role": null,
+   "date": "2021-04-07",
+   "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/SB0009?ys=2021RS",
+   "source": "LegiScan",
+   "votes": [
+    {
+     "date": "2021-03-18",
+     "motion": "Third Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-04-07",
+     "motion": "Third Reading Passed",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "MD-SB9-2021"
   },
   {
    "state": "MD",

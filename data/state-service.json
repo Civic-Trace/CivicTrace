@@ -1,6 +1,6 @@
 {
  "about": "Each member in office whose Wikidata entry (matched by Bioguide ID) lists a seat in a state or territorial legislature: the state, the chambers (H lower, S upper) and the first and last year of the seats. Read by npm run state:service -- --wikidata; the site file is public/state-service.json.",
- "read": "2026-12-21",
+ "read": "2026-12-28",
  "rows": [
   {
    "bioguide": "A000369",
@@ -36,6 +36,13 @@
    "chambers": "S",
    "from": 2014,
    "to": 2020
+  },
+  {
+   "bioguide": "B000944",
+   "state": "OH",
+   "chambers": "H",
+   "from": 1975,
+   "to": 1983
   },
   {
    "bioguide": "B001230",

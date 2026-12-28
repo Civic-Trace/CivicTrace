@@ -2,12 +2,44 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "fine",
  "name": "Randy Fine",
- "built": "2026-12-21",
+ "built": "2026-12-28",
  "counts": {
-  "bills": 846,
-  "votes": 998
+  "bills": 910,
+  "votes": 1073
  },
  "bills": [
+  {
+   "state": "FL",
+   "session": "2025B",
+   "year": "2025",
+   "identifier": "SB 2B",
+   "title": "Immigration",
+   "role": "cosponsor",
+   "date": "2025-07-17",
+   "url": "https://openstates.org/fl/bills/2025B/SB2B/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2025-01-27",
+     "motion": "Favorable with Committee Substitute",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-01-28",
+     "motion": "AA - 953310, Amendment, Second Reading",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2025-01-28",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-SB2B-2025"
+  },
   {
    "state": "FL",
    "session": "2025 Regular Session",
@@ -33,6 +65,182 @@
     }
    ],
    "key": "FL-S0118-2025"
+  },
+  {
+   "state": "FL",
+   "session": "2025",
+   "year": "2025",
+   "identifier": "SB 118",
+   "title": "Regulation of Presidential Libraries",
+   "role": "cosponsor",
+   "date": "2025-06-24",
+   "url": "https://openstates.org/fl/bills/2025/SB118/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2025-02-18",
+     "motion": "Favorable",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-03-19",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-SB118-2025"
+  },
+  {
+   "state": "FL",
+   "session": "2025",
+   "year": "2025",
+   "identifier": "SB 1674",
+   "title": "Unrated Bonds",
+   "role": "cosponsor",
+   "date": "2025-04-24",
+   "url": "https://openstates.org/fl/bills/2025/SB1674/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-SB1674-2025"
+  },
+  {
+   "state": "FL",
+   "session": "2025",
+   "year": "2025",
+   "identifier": "SB 100",
+   "title": "Display of Flags by Governmental Entities",
+   "role": "sponsor",
+   "date": "2025-04-07",
+   "url": "https://openstates.org/fl/bills/2025/SB100/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2025-02-11",
+     "motion": "Favorable",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-03-25",
+     "motion": "Favorable",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-SB100-2025"
+  },
+  {
+   "state": "FL",
+   "session": "2025",
+   "year": "2025",
+   "identifier": "SB 1328",
+   "title": "Public Employee Collective Bargaining",
+   "role": "sponsor",
+   "date": "2025-04-07",
+   "url": "https://openstates.org/fl/bills/2025/SB1328/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-SB1328-2025"
+  },
+  {
+   "state": "FL",
+   "session": "2025",
+   "year": "2025",
+   "identifier": "SB 1694",
+   "title": "Prohibited Preferences in Government Contracting",
+   "role": "sponsor",
+   "date": "2025-04-07",
+   "url": "https://openstates.org/fl/bills/2025/SB1694/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-SB1694-2025"
+  },
+  {
+   "state": "FL",
+   "session": "2025",
+   "year": "2025",
+   "identifier": "SB 1698",
+   "title": "Certificates of Completion",
+   "role": "sponsor",
+   "date": "2025-04-07",
+   "url": "https://openstates.org/fl/bills/2025/SB1698/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-SB1698-2025"
+  },
+  {
+   "state": "FL",
+   "session": "2025",
+   "year": "2025",
+   "identifier": "SB 244",
+   "title": "Postsecondary Education",
+   "role": "sponsor",
+   "date": "2025-04-07",
+   "url": "https://openstates.org/fl/bills/2025/SB244/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-SB244-2025"
+  },
+  {
+   "state": "FL",
+   "session": "2025",
+   "year": "2025",
+   "identifier": "SB 826",
+   "title": "Service of Process",
+   "role": "sponsor",
+   "date": "2025-04-07",
+   "url": "https://openstates.org/fl/bills/2025/SB826/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-SB826-2025"
+  },
+  {
+   "state": "FL",
+   "session": "2025",
+   "year": "2025",
+   "identifier": "SB 94",
+   "title": "Sales or Transfers of Firearms to Persons Under 21 Years of Age",
+   "role": "sponsor",
+   "date": "2025-04-07",
+   "url": "https://openstates.org/fl/bills/2025/SB94/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-SB94-2025"
+  },
+  {
+   "state": "FL",
+   "session": "2025",
+   "year": "2025",
+   "identifier": "SJR 1756",
+   "title": "Succession to Office of Governor, Auditing, and Government Efficiency",
+   "role": "sponsor",
+   "date": "2025-04-07",
+   "url": "https://openstates.org/fl/bills/2025/SJR1756/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2025-03-18",
+     "motion": "Favorable",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-SJR1756-2025"
+  },
+  {
+   "state": "FL",
+   "session": "2025",
+   "year": "2025",
+   "identifier": "SB 814",
+   "title": "Weapons or Firearms at School-sponsored Events or on School Property",
+   "role": "sponsor",
+   "date": "2025-03-25",
+   "url": "https://openstates.org/fl/bills/2025/SB814/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-SB814-2025"
   },
   {
    "state": "FL",
@@ -126,6 +334,19 @@
     }
    ],
    "key": "FL-S7012-2025"
+  },
+  {
+   "state": "FL",
+   "session": "2025",
+   "year": "2025",
+   "identifier": "SR 1684",
+   "title": "Condemning Students for Justice in Palestine",
+   "role": "sponsor",
+   "date": "2025-03-19",
+   "url": "https://openstates.org/fl/bills/2025/SR1684/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-SR1684-2025"
   },
   {
    "state": "FL",
@@ -259,6 +480,19 @@
   },
   {
    "state": "FL",
+   "session": "2025",
+   "year": "2025",
+   "identifier": "SB 90",
+   "title": "Postsecondary Out-of-state Fee Waivers",
+   "role": "sponsor",
+   "date": "2025-02-18",
+   "url": "https://openstates.org/fl/bills/2025/SB90/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-SB90-2025"
+  },
+  {
+   "state": "FL",
    "session": "2025 Third Special Session",
    "year": "2025",
    "identifier": "S0004",
@@ -285,6 +519,64 @@
   },
   {
    "state": "FL",
+   "session": "2025C",
+   "year": "2025",
+   "identifier": "SB 2C",
+   "title": "Immigration",
+   "role": "cosponsor",
+   "date": "2025-02-14",
+   "url": "https://openstates.org/fl/bills/2025C/SB2C/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2025-02-12",
+     "motion": "Favorable",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-02-13",
+     "motion": "A - 682278, Amendment, Second Reading",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2025-02-13",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-SB2C-2025"
+  },
+  {
+   "state": "FL",
+   "session": "2025C",
+   "year": "2025",
+   "identifier": "SB 4C",
+   "title": "Immigration",
+   "role": "cosponsor",
+   "date": "2025-02-14",
+   "url": "https://openstates.org/fl/bills/2025C/SB4C/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2025-02-12",
+     "motion": "Favorable",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2025-02-13",
+     "motion": "Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-SB4C-2025"
+  },
+  {
+   "state": "FL",
    "session": "2025 Third Special Session",
    "year": "2025",
    "identifier": "S0006",
@@ -302,6 +594,26 @@
     }
    ],
    "key": "FL-S0006-2025"
+  },
+  {
+   "state": "FL",
+   "session": "2025C",
+   "year": "2025",
+   "identifier": "SM 6C",
+   "title": "Secretary of Homeland Security",
+   "role": "cosponsor",
+   "date": "2025-02-13",
+   "url": "https://openstates.org/fl/bills/2025C/SM6C/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2025-02-12",
+     "motion": "Favorable",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-SM6C-2025"
   },
   {
    "state": "FL",
@@ -367,6 +679,26 @@
    "source": "LegiScan",
    "votes": [],
    "key": "FL-S0090-2025"
+  },
+  {
+   "state": "FL",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "HB 165",
+   "title": "Sampling of Beach Waters and Public Bathing Spaces",
+   "role": "cosponsor",
+   "date": "2024-07-10",
+   "url": "https://openstates.org/fl/bills/2024/HB165/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-03-04",
+     "motion": "Passage, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB165-2024"
   },
   {
    "state": "FL",
@@ -460,6 +792,52 @@
   },
   {
    "state": "FL",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "HB 1109",
+   "title": "Security for Jewish Day Schools and Preschools",
+   "role": "sponsor",
+   "date": "2024-06-25",
+   "url": "https://openstates.org/fl/bills/2024/HB1109/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-02-22",
+     "motion": "Passage, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB1109-2024"
+  },
+  {
+   "state": "FL",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "HB 187",
+   "title": "Antisemitism",
+   "role": "sponsor",
+   "date": "2024-06-25",
+   "url": "https://openstates.org/fl/bills/2024/HB187/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-01-18",
+     "motion": "Passage, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2024-02-29",
+     "motion": "Passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB187-2024"
+  },
+  {
+   "state": "FL",
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "H0931",
@@ -518,6 +896,52 @@
   },
   {
    "state": "FL",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "HB 1317",
+   "title": "Patriotic Organizations",
+   "role": "cosponsor",
+   "date": "2024-04-19",
+   "url": "https://openstates.org/fl/bills/2024/HB1317/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-03-07",
+     "motion": "Passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2024-02-22",
+     "motion": "Passage, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB1317-2024"
+  },
+  {
+   "state": "FL",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "HB 931",
+   "title": "School Chaplains",
+   "role": "cosponsor",
+   "date": "2024-04-19",
+   "url": "https://openstates.org/fl/bills/2024/HB931/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-02-22",
+     "motion": "Passage, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB931-2024"
+  },
+  {
+   "state": "FL",
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "H1227",
@@ -541,6 +965,32 @@
     }
    ],
    "key": "FL-H1227-2024"
+  },
+  {
+   "state": "FL",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "HB 1227",
+   "title": "Tuskegee Airmen Commemoration Day",
+   "role": "cosponsor",
+   "date": "2024-04-12",
+   "url": "https://openstates.org/fl/bills/2024/HB1227/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-02-22",
+     "motion": "Cosponsorship, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2024-02-22",
+     "motion": "Passage, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB1227-2024"
   },
   {
    "state": "FL",
@@ -605,6 +1055,70 @@
     }
    ],
    "key": "FL-H0703-2024"
+  },
+  {
+   "state": "FL",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "HCR 693",
+   "title": "Congressional Term Limits",
+   "role": "cosponsor",
+   "date": "2024-04-02",
+   "url": "https://openstates.org/fl/bills/2024/HCR693/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-01-09",
+     "motion": "D - 164385, Adoption, Second Reading",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2024-01-09",
+     "motion": "Adoption, Second Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2024-01-09",
+     "motion": "A - 944965, Adoption, Second Reading",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "FL-HCR693-2024"
+  },
+  {
+   "state": "FL",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "HCR 703",
+   "title": "Balanced Federal Budget",
+   "role": "cosponsor",
+   "date": "2024-04-02",
+   "url": "https://openstates.org/fl/bills/2024/HCR703/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-01-09",
+     "motion": "D - 902329, Adoption, Second Reading",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2024-01-09",
+     "motion": "A - 270563, Adoption, Second Reading",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2024-01-09",
+     "motion": "Adoption, Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HCR703-2024"
   },
   {
    "state": "FL",
@@ -892,6 +1406,145 @@
     }
    ],
    "key": "FL-H7089-2024"
+  },
+  {
+   "state": "FL",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "HB 1223",
+   "title": "Minimum Age for Firearm Purchase or Transfer",
+   "role": "cosponsor",
+   "date": "2024-03-08",
+   "url": "https://openstates.org/fl/bills/2024/HB1223/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-03-01",
+     "motion": "Passage, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB1223-2024"
+  },
+  {
+   "state": "FL",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "HB 1269",
+   "title": "Potency for Adult Personal Use of Marijuana",
+   "role": "sponsor",
+   "date": "2024-03-08",
+   "url": "https://openstates.org/fl/bills/2024/HB1269/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-02-15",
+     "motion": "Favorable With Committee Substitute (Health & Human Services Committee)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB1269-2024"
+  },
+  {
+   "state": "FL",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "HB 1421",
+   "title": "Independent Hospital Districts",
+   "role": "sponsor",
+   "date": "2024-03-08",
+   "url": "https://openstates.org/fl/bills/2024/HB1421/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-03-04",
+     "motion": "Passage, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB1421-2024"
+  },
+  {
+   "state": "FL",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "HB 1431",
+   "title": "International Drug Reference Pricing",
+   "role": "sponsor",
+   "date": "2024-03-08",
+   "url": "https://openstates.org/fl/bills/2024/HB1431/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-HB1431-2024"
+  },
+  {
+   "state": "FL",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "HB 1541",
+   "title": "Transparency in Social Media",
+   "role": "sponsor",
+   "date": "2024-03-08",
+   "url": "https://openstates.org/fl/bills/2024/HB1541/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-03-01",
+     "motion": "Passage, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB1541-2024"
+  },
+  {
+   "state": "FL",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "HB 471",
+   "title": "Valuation of Timeshare Units",
+   "role": "sponsor",
+   "date": "2024-03-08",
+   "url": "https://openstates.org/fl/bills/2024/HB471/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-02-22",
+     "motion": "Passage, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB471-2024"
+  },
+  {
+   "state": "FL",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "HB 739",
+   "title": "North Brevard County Hospital District, Brevard County",
+   "role": "sponsor",
+   "date": "2024-03-08",
+   "url": "https://openstates.org/fl/bills/2024/HB739/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-HB739-2024"
+  },
+  {
+   "state": "FL",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "HB 901",
+   "title": "Display of Flags by Governmental Entities",
+   "role": "sponsor",
+   "date": "2024-03-08",
+   "url": "https://openstates.org/fl/bills/2024/HB901/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-HB901-2024"
   },
   {
    "state": "FL",
@@ -1419,6 +2072,26 @@
   },
   {
    "state": "FL",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "HB 1271",
+   "title": "Individuals with Disabilities",
+   "role": "sponsor",
+   "date": "2024-03-05",
+   "url": "https://openstates.org/fl/bills/2024/HB1271/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-02-22",
+     "motion": "Favorable With Committee Substitute (Health & Human Services Committee)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB1271-2024"
+  },
+  {
+   "state": "FL",
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "S 1082",
@@ -1834,6 +2507,44 @@
     }
    ],
    "key": "FL-H621-2024"
+  },
+  {
+   "state": "FL",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "HB 1",
+   "title": "Online Protections for Minors",
+   "role": "cosponsor",
+   "date": "2024-03-01",
+   "url": "https://openstates.org/fl/bills/2024/HB1/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-02-22",
+     "motion": "Passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2024-01-23",
+     "motion": "A - 010849, Adoption, Second Reading",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2024-01-23",
+     "motion": "A - 160583, Adoption, Second Reading",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2024-01-24",
+     "motion": "Passage, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB1-2024"
   },
   {
    "state": "FL",
@@ -2457,6 +3168,19 @@
   },
   {
    "state": "FL",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "HR 8045",
+   "title": "Israel Day at the Capitol",
+   "role": "sponsor",
+   "date": "2024-02-08",
+   "url": "https://openstates.org/fl/bills/2024/HR8045/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-HR8045-2024"
+  },
+  {
+   "state": "FL",
    "session": "2024 Regular Session",
    "year": "2024",
    "identifier": "H8045",
@@ -2487,6 +3211,26 @@
     }
    ],
    "key": "FL-H7009-2024"
+  },
+  {
+   "state": "FL",
+   "session": "2024",
+   "year": "2024",
+   "identifier": "HR 1209",
+   "title": "Disassociation from Council on American-Islamic Relations",
+   "role": "sponsor",
+   "date": "2024-02-01",
+   "url": "https://openstates.org/fl/bills/2024/HR1209/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2024-02-01",
+     "motion": "Adoption, Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HR1209-2024"
   },
   {
    "state": "FL",
@@ -2662,6 +3406,58 @@
   },
   {
    "state": "FL",
+   "session": "2023C",
+   "year": "2023",
+   "identifier": "HB 3C",
+   "title": "Family Empowerment Scholarship Program",
+   "role": "cosponsor",
+   "date": "2023-11-14",
+   "url": "https://openstates.org/fl/bills/2023C/HB3C/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-11-07",
+     "motion": "Passage, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-11-06",
+     "motion": "Favorable (Appropriations Committee)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB3C-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023C",
+   "year": "2023",
+   "identifier": "HB 7C",
+   "title": "Security Grants",
+   "role": "sponsor",
+   "date": "2023-11-14",
+   "url": "https://openstates.org/fl/bills/2023C/HB7C/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-11-06",
+     "motion": "Favorable With Committee Substitute (Appropriations Committee)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-11-07",
+     "motion": "Passage, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB7C-2023"
+  },
+  {
+   "state": "FL",
    "session": "2023 Third Special Session",
    "year": "2023",
    "identifier": "H 9",
@@ -2679,6 +3475,26 @@
     }
    ],
    "key": "FL-H9-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023C",
+   "year": "2023",
+   "identifier": "HR 11C",
+   "title": "Support for Israel and Condemning Hamas and Anti-Semitism",
+   "role": "sponsor",
+   "date": "2023-11-07",
+   "url": "https://openstates.org/fl/bills/2023C/HR11C/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-11-07",
+     "motion": "Adoption, Second Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HR11C-2023"
   },
   {
    "state": "FL",
@@ -2768,6 +3584,32 @@
   },
   {
    "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HJR 31",
+   "title": "Partisan Elections for Members of District School Boards",
+   "role": "cosponsor",
+   "date": "2023-06-21",
+   "url": "https://openstates.org/fl/bills/2023/HJR31/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-03-14",
+     "motion": "Favorable (Education & Employment Committee)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-03-31",
+     "motion": "Passage, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HJR31-2023"
+  },
+  {
+   "state": "FL",
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "H0551",
@@ -2850,6 +3692,88 @@
   },
   {
    "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 1069",
+   "title": "Education",
+   "role": "cosponsor",
+   "date": "2023-05-18",
+   "url": "https://openstates.org/fl/bills/2023/HB1069/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-03-30",
+     "motion": "A - 568053, Adoption, Second Reading",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2023-03-30",
+     "motion": "A - 618355, Adoption, Second Reading",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2023-03-23",
+     "motion": "Favorable (Education & Employment Committee)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-03-15",
+     "motion": "Favorable With Committee Substitute (Education Quality Subcommittee)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-03-31",
+     "motion": "Passage, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-03-30",
+     "motion": "A - 244077, Adoption, Second Reading",
+     "option": "no",
+     "result": "fail"
+    }
+   ],
+   "key": "FL-HB1069-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 551",
+   "title": "Required African-American Instruction",
+   "role": "sponsor",
+   "date": "2023-05-18",
+   "url": "https://openstates.org/fl/bills/2023/HB551/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-04-20",
+     "motion": "Passage, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-03-15",
+     "motion": "Favorable With Committee Substitute (Education Quality Subcommittee)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-03-31",
+     "motion": "Favorable (Education & Employment Committee)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB551-2023"
+  },
+  {
+   "state": "FL",
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "H0477",
@@ -2873,6 +3797,32 @@
     }
    ],
    "key": "FL-H0477-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 477",
+   "title": "Term Limits for District School Board Members",
+   "role": "cosponsor",
+   "date": "2023-05-10",
+   "url": "https://openstates.org/fl/bills/2023/HB477/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-03-17",
+     "motion": "Passage, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-03-08",
+     "motion": "Favorable (Education & Employment Committee)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB477-2023"
   },
   {
    "state": "FL",
@@ -2952,6 +3902,151 @@
     }
    ],
    "key": "FL-H1543-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 1223",
+   "title": "Public PreK-12 Educational Institution and Instruction Requirements",
+   "role": "cosponsor",
+   "date": "2023-05-05",
+   "url": "https://openstates.org/fl/bills/2023/HB1223/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-HB1223-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 1543",
+   "title": "Minimum Age for Firearm Purchase or Transfer",
+   "role": "cosponsor",
+   "date": "2023-05-05",
+   "url": "https://openstates.org/fl/bills/2023/HB1543/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-04-28",
+     "motion": "Passage, Third Reading",
+     "option": "not voting",
+     "result": "pass"
+    },
+    {
+     "date": "2023-04-28",
+     "motion": "D - 010837, Adoption, Second Reading",
+     "option": "not voting",
+     "result": "fail"
+    }
+   ],
+   "key": "FL-HB1543-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 289",
+   "title": "9/11 Heroes' Day",
+   "role": "cosponsor",
+   "date": "2023-05-05",
+   "url": "https://openstates.org/fl/bills/2023/HB289/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-03-15",
+     "motion": "Favorable With Committee Substitute (Education Quality Subcommittee)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB289-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 451",
+   "title": "Valuation of Timeshare Units",
+   "role": "sponsor",
+   "date": "2023-05-05",
+   "url": "https://openstates.org/fl/bills/2023/HB451/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-HB451-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 669",
+   "title": "Improvements to Real Property",
+   "role": "sponsor",
+   "date": "2023-05-05",
+   "url": "https://openstates.org/fl/bills/2023/HB669/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-HB669-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 7071",
+   "title": "Contaminated Site Rehabilitation Tax Credit",
+   "role": "sponsor",
+   "date": "2023-05-05",
+   "url": "https://openstates.org/fl/bills/2023/HB7071/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-04-21",
+     "motion": "Favorable (Appropriations Committee)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB7071-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 7073",
+   "title": "Elimination of State Tax Exemptions",
+   "role": "sponsor",
+   "date": "2023-05-05",
+   "url": "https://openstates.org/fl/bills/2023/HB7073/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-04-21",
+     "motion": "Favorable (Appropriations Committee)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB7073-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HM 581",
+   "title": "Prohibit Use of SNAP Benefits to Purchase Soft Drinks and Noncarbonated Beverages with Equivalent Nutritional Value",
+   "role": "sponsor",
+   "date": "2023-05-05",
+   "url": "https://openstates.org/fl/bills/2023/HM581/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-03-17",
+     "motion": "Favorable (Health & Human Services Committee)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HM581-2023"
   },
   {
    "state": "FL",
@@ -3657,6 +4752,72 @@
   },
   {
    "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 269",
+   "title": "Public Nuisances",
+   "role": "sponsor",
+   "date": "2023-05-02",
+   "url": "https://openstates.org/fl/bills/2023/HB269/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-04-20",
+     "motion": "Passage, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-04-20",
+     "motion": "Cosponsorship, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB269-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 999",
+   "title": "Postsecondary Educational Institutions",
+   "role": "cosponsor",
+   "date": "2023-05-02",
+   "url": "https://openstates.org/fl/bills/2023/HB999/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-04-19",
+     "motion": "Favorable With Amendment(s) (Education & Employment Committee)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB999-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HM 189",
+   "title": "Balancing the Federal Budget",
+   "role": "cosponsor",
+   "date": "2023-05-02",
+   "url": "https://openstates.org/fl/bills/2023/HM189/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-02-21",
+     "motion": "Favorable (Appropriations Committee)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HM189-2023"
+  },
+  {
+   "state": "FL",
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "S 110",
@@ -3854,6 +5015,65 @@
     }
    ],
    "key": "FL-S892-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 1403",
+   "title": "Protections of Medical Conscience",
+   "role": "cosponsor",
+   "date": "2023-05-01",
+   "url": "https://openstates.org/fl/bills/2023/HB1403/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-04-10",
+     "motion": "Favorable With Committee Substitute (Health & Human Services Committee)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB1403-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 1615",
+   "title": "Grants for Nonprofit Organization Safety",
+   "role": "sponsor",
+   "date": "2023-05-01",
+   "url": "https://openstates.org/fl/bills/2023/HB1615/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-HB1615-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 1617",
+   "title": "Immigration",
+   "role": "cosponsor",
+   "date": "2023-05-01",
+   "url": "https://openstates.org/fl/bills/2023/HB1617/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-HB1617-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 221",
+   "title": "Sales of Firearms and Ammunition",
+   "role": "cosponsor",
+   "date": "2023-05-01",
+   "url": "https://openstates.org/fl/bills/2023/HB221/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-HB221-2023"
   },
   {
    "state": "FL",
@@ -4090,6 +5310,39 @@
   },
   {
    "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 1421",
+   "title": "Gender Clinical Interventions",
+   "role": "sponsor",
+   "date": "2023-04-18",
+   "url": "https://openstates.org/fl/bills/2023/HB1421/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-03-27",
+     "motion": "Favorable With Committee Substitute (Health & Human Services Committee)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB1421-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 1423",
+   "title": "Protection of Children",
+   "role": "sponsor",
+   "date": "2023-04-18",
+   "url": "https://openstates.org/fl/bills/2023/HB1423/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-HB1423-2023"
+  },
+  {
+   "state": "FL",
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "H 1297",
@@ -4304,6 +5557,32 @@
   },
   {
    "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 543",
+   "title": "Public Safety",
+   "role": "cosponsor",
+   "date": "2023-04-03",
+   "url": "https://openstates.org/fl/bills/2023/HB543/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-03-23",
+     "motion": "A - 780607, Adoption, Second Reading",
+     "option": "no",
+     "result": "fail"
+    },
+    {
+     "date": "2023-03-24",
+     "motion": "Passage, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB543-2023"
+  },
+  {
+   "state": "FL",
    "session": "2023 Regular Session",
    "year": "2023",
    "identifier": "H 1169",
@@ -4413,6 +5692,38 @@
     }
    ],
    "key": "FL-H0001-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 1",
+   "title": "Education",
+   "role": "cosponsor",
+   "date": "2023-03-28",
+   "url": "https://openstates.org/fl/bills/2023/HB1/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2023-03-17",
+     "motion": "Passage, Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-03-08",
+     "motion": "Favorable With Committee Substitute (Education & Employment Committee)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2023-03-10",
+     "motion": "Favorable With Amendment(s) (Education Quality Subcommittee)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "FL-HB1-2023"
   },
   {
    "state": "FL",
@@ -4625,6 +5936,19 @@
    "source": "LegiScan",
    "votes": [],
    "key": "FL-H0669-2023"
+  },
+  {
+   "state": "FL",
+   "session": "2023",
+   "year": "2023",
+   "identifier": "HB 245",
+   "title": "Offenses Committed Against Religious Service Participants",
+   "role": "sponsor",
+   "date": "2023-02-02",
+   "url": "https://openstates.org/fl/bills/2023/HB245/",
+   "source": "Open States",
+   "votes": [],
+   "key": "FL-HB245-2023"
   },
   {
    "state": "FL",

@@ -2,12 +2,38 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "ellzey",
  "name": "Jake Ellzey",
- "built": "2026-12-21",
+ "built": "2026-12-28",
  "counts": {
   "bills": 461,
-  "votes": 447
+  "votes": 367
  },
  "bills": [
+  {
+   "state": "TX",
+   "session": "871",
+   "year": "2021",
+   "identifier": "HB 2",
+   "title": "Relating to rules for setting the amount of bail, to the release of certain defendants on a monetary bond or personal bond, to related duties of certain officers taking bail bonds and of a magistrate in a criminal case, to charitable bail organizations, and to the reporting of information pertainin…",
+   "role": "cosponsor",
+   "date": "2021-07-17",
+   "url": "https://openstates.org/tx/bills/871/HB2/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB2-2021"
+  },
+  {
+   "state": "TX",
+   "session": "871",
+   "year": "2021",
+   "identifier": "HB 3",
+   "title": "Relating to election integrity and security, including by preventing fraud in the conduct of elections in this state; increasing criminal penalties; creating criminal offenses.",
+   "role": "cosponsor",
+   "date": "2021-07-17",
+   "url": "https://openstates.org/tx/bills/871/HB3/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB3-2021"
+  },
   {
    "state": "TX",
    "session": "87th Legislature 1st Special",
@@ -23,161 +49,148 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature 1st Special",
+   "session": "871",
    "year": "2021",
-   "identifier": "HB241",
+   "identifier": "HB 20",
+   "title": "Relating to complaint procedures and disclosure requirements for and censorship of users' expressions by social media platforms.",
+   "role": "cosponsor",
+   "date": "2021-07-13",
+   "url": "https://openstates.org/tx/bills/871/HB20/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB20-2021"
+  },
+  {
+   "state": "TX",
+   "session": "871",
+   "year": "2021",
+   "identifier": "HB 241",
    "title": "Relating to a forensic audit of 2020 election results in certain counties.",
    "role": "cosponsor",
    "date": "2021-07-12",
-   "url": "https://legiscan.com/TX/bill/HB241/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/871/HB241/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB241-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature 1st Special",
+   "session": "871",
    "year": "2021",
-   "identifier": "HB181",
-   "title": "Relating to the definition of abuse of a child.",
-   "role": "cosponsor",
-   "date": "2021-07-09",
-   "url": "https://legiscan.com/TX/bill/HB181/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB181-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature 1st Special",
-   "year": "2021",
-   "identifier": "HB187",
-   "title": "Relating to requiring public school students to compete in interscholastic athletic competitions based on biological sex.",
-   "role": "cosponsor",
-   "date": "2021-07-09",
-   "url": "https://legiscan.com/TX/bill/HB187/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB187-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature 1st Special",
-   "year": "2021",
-   "identifier": "HB210",
-   "title": "Relating to protection of persons from participation in a health care service for reasons of conscience; providing a civil remedy; authorizing disciplinary action.",
-   "role": "cosponsor",
-   "date": "2021-07-09",
-   "url": "https://legiscan.com/TX/bill/HB210/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB210-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature 1st Special",
-   "year": "2021",
-   "identifier": "HB217",
-   "title": "Relating to the required inclusion of a person's sex on a birth certificate and prohibited change of sex on the birth certificate of certain minors.",
-   "role": "sponsor",
-   "date": "2021-07-09",
-   "url": "https://legiscan.com/TX/bill/HB217/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB217-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature 1st Special",
-   "year": "2021",
-   "identifier": "HB122",
-   "title": "Relating to the allocation and deposit of certain surplus state revenue to the property tax relief fund for use in reducing school district maintenance and operations ad valorem taxes.",
-   "role": "cosponsor",
-   "date": "2021-07-08",
-   "url": "https://legiscan.com/TX/bill/HB122/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB122-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature 1st Special",
-   "year": "2021",
-   "identifier": "HB124",
-   "title": "Relating to the Texas Free Enterprise and Antitrust Act of 1983.",
-   "role": "cosponsor",
-   "date": "2021-07-08",
-   "url": "https://legiscan.com/TX/bill/HB124/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB124-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature 1st Special",
-   "year": "2021",
-   "identifier": "HB100",
-   "title": "Relating to practices and procedures for an early voting ballot voted by mail.",
-   "role": "cosponsor",
-   "date": "2021-07-07",
-   "url": "https://legiscan.com/TX/bill/HB100/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB100-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature 1st Special",
-   "year": "2021",
-   "identifier": "HB2",
-   "title": "Relating to rules for setting the amount of bail, to the release of certain defendants on a monetary bond or personal bond, to related duties of certain officers taking bail bonds and of a magistrate in a criminal case, to charitable bail organizations, and to the reporting of information pertaining to bail bonds.",
-   "role": "cosponsor",
-   "date": "2021-07-07",
-   "url": "https://legiscan.com/TX/bill/HB2/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB2-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature 1st Special",
-   "year": "2021",
-   "identifier": "HB3",
-   "title": "Relating to election integrity and security, including by preventing fraud in the conduct of elections in this state; increasing criminal penalties; creating criminal offenses.",
-   "role": "cosponsor",
-   "date": "2021-07-07",
-   "url": "https://legiscan.com/TX/bill/HB3/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB3-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature 1st Special",
-   "year": "2021",
-   "identifier": "HB85",
+   "identifier": "HB 85",
    "title": "Relating to a one-time supplemental payment of benefits under the Teacher Retirement System of Texas.",
    "role": "cosponsor",
-   "date": "2021-07-07",
-   "url": "https://legiscan.com/TX/bill/HB85/2021",
-   "source": "LegiScan",
+   "date": "2021-07-12",
+   "url": "https://openstates.org/tx/bills/871/HB85/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB85-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "871",
    "year": "2021",
-   "identifier": "HB1069",
+   "identifier": "HB 122",
+   "title": "Relating to the allocation and deposit of certain surplus state revenue to the property tax relief fund for use in reducing school district maintenance and operations ad valorem taxes.",
+   "role": "cosponsor",
+   "date": "2021-07-09",
+   "url": "https://openstates.org/tx/bills/871/HB122/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB122-2021"
+  },
+  {
+   "state": "TX",
+   "session": "871",
+   "year": "2021",
+   "identifier": "HB 181",
+   "title": "Relating to the definition of abuse of a child.",
+   "role": "cosponsor",
+   "date": "2021-07-09",
+   "url": "https://openstates.org/tx/bills/871/HB181/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB181-2021"
+  },
+  {
+   "state": "TX",
+   "session": "871",
+   "year": "2021",
+   "identifier": "HB 187",
+   "title": "Relating to requiring public school students to compete in interscholastic athletic competitions based on biological sex.",
+   "role": "cosponsor",
+   "date": "2021-07-09",
+   "url": "https://openstates.org/tx/bills/871/HB187/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB187-2021"
+  },
+  {
+   "state": "TX",
+   "session": "871",
+   "year": "2021",
+   "identifier": "HB 210",
+   "title": "Relating to protection of persons from participation in a health care service for reasons of conscience; providing a civil remedy; authorizing disciplinary action.",
+   "role": "cosponsor",
+   "date": "2021-07-09",
+   "url": "https://openstates.org/tx/bills/871/HB210/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB210-2021"
+  },
+  {
+   "state": "TX",
+   "session": "871",
+   "year": "2021",
+   "identifier": "HB 217",
+   "title": "Relating to the required inclusion of a person's sex on a birth certificate and prohibited change of sex on the birth certificate of certain minors.",
+   "role": "sponsor",
+   "date": "2021-07-09",
+   "url": "https://openstates.org/tx/bills/871/HB217/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB217-2021"
+  },
+  {
+   "state": "TX",
+   "session": "871",
+   "year": "2021",
+   "identifier": "HB 100",
+   "title": "Relating to practices and procedures for an early voting ballot voted by mail.",
+   "role": "cosponsor",
+   "date": "2021-07-08",
+   "url": "https://openstates.org/tx/bills/871/HB100/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB100-2021"
+  },
+  {
+   "state": "TX",
+   "session": "871",
+   "year": "2021",
+   "identifier": "HB 124",
+   "title": "Relating to the Texas Free Enterprise and Antitrust Act of 1983.",
+   "role": "cosponsor",
+   "date": "2021-07-08",
+   "url": "https://openstates.org/tx/bills/871/HB124/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB124-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 1069",
    "title": "Relating to the carrying of a handgun by certain first responders.",
    "role": "cosponsor",
    "date": "2021-06-18",
-   "url": "https://legiscan.com/TX/bill/HB1069/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB1069/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-05-07",
-     "motion": "Read 3rd time RV#862",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -186,30 +199,24 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB1500",
+   "identifier": "HB 1500",
    "title": "Relating to authority of the governor and certain political subdivisions to regulate firearms, ammunition, knives, air guns, explosives, and combustibles and certain associated businesses during certain disasters and emergencies.",
    "role": "cosponsor",
    "date": "2021-06-18",
-   "url": "https://legiscan.com/TX/bill/HB1500/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB1500/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-04-15",
-     "motion": "RV#281",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "Record vote RV#282",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-04-16",
-     "motion": "Read 3rd time RV#299",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -218,24 +225,24 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB1802",
+   "identifier": "HB 1802",
    "title": "Relating to a study on the use of alternative therapies for treating post-traumatic stress disorder.",
    "role": "cosponsor",
    "date": "2021-06-18",
-   "url": "https://legiscan.com/TX/bill/HB1802/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB1802/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-05-06",
-     "motion": "Read 3rd time RV#826",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-05-28",
-     "motion": "House concurs in Senate amendment(s) RV#1578",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -244,24 +251,18 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB4584",
+   "identifier": "HB 4584",
    "title": "Relating to the creation of the Sterrett Road Municipal Management District; providing authority to issue bonds; providing authority to impose assessments, fees, and taxes.",
    "role": "sponsor",
    "date": "2021-06-18",
-   "url": "https://legiscan.com/TX/bill/HB4584/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB4584/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2021-05-14",
-     "motion": "Read 3rd time RV#1090",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
      "date": "2021-05-28",
-     "motion": "House concurs in Senate amendment(s) RV#1706",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -270,24 +271,24 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB525",
+   "identifier": "HB 525",
    "title": "Relating to the protection of religious organizations.",
    "role": "cosponsor",
    "date": "2021-06-18",
-   "url": "https://legiscan.com/TX/bill/HB525/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB525/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2021-05-13",
-     "motion": "Read 3rd time RV#1033",
+     "date": "2021-05-29",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2021-05-29",
-     "motion": "House concurs in Senate amendment(s) RV#1718",
+     "date": "2021-05-13",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -296,50 +297,37 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HCR5",
+   "identifier": "HCR 5",
    "title": "Directing the Texas Facilities Commission to name the building being constructed on the east side of North Congress Avenue between 16th and 17th Streets the Barbara Jordan Building.",
    "role": "cosponsor",
    "date": "2021-06-18",
-   "url": "https://legiscan.com/TX/bill/HCR5/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-14",
-     "motion": "Adopted RV#1201",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/87/HCR5/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HCR5-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "SB1588",
+   "identifier": "SB 1588",
    "title": "Relating to the powers and duties of certain property owners' associations.",
    "role": "cosponsor",
    "date": "2021-06-18",
-   "url": "https://legiscan.com/TX/bill/SB1588/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/SB1588/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2021-05-19",
-     "motion": "Amended RV#1260",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
      "date": "2021-05-20",
-     "motion": "Amended RV#1270",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2021-05-30",
-     "motion": "House adopts conference committee report RV#1731",
+     "date": "2021-05-19",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -348,18 +336,18 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "SB237",
+   "identifier": "SB 237",
    "title": "Relating to the issuance of a citation for a criminal trespass offense punishable as a Class B misdemeanor.",
    "role": "sponsor",
    "date": "2021-06-18",
-   "url": "https://legiscan.com/TX/bill/SB237/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/SB237/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-05-20",
-     "motion": "Read 3rd time RV#1287",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -368,42 +356,30 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB1239",
+   "identifier": "HB 1239",
    "title": "Relating to the prohibited suspension of laws protecting religious freedom and prohibited closure of places of worship.",
    "role": "cosponsor",
    "date": "2021-06-16",
-   "url": "https://legiscan.com/TX/bill/HB1239/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB1239/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-04-08",
-     "motion": "Amendment fails of adoption RV#126",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-08",
-     "motion": "Amendment fails of adoption RV#127",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-08",
-     "motion": "Statement(s) of vote recorded in Journal RV#128",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-04-09",
-     "motion": "Read 3rd time RV#134",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-05-28",
-     "motion": "House concurs in Senate amendment(s) RV#1554",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -412,24 +388,24 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB1280",
+   "identifier": "HB 1280",
    "title": "Relating to prohibition of abortion; providing a civil penalty; creating a criminal offense.",
    "role": "cosponsor",
    "date": "2021-06-16",
-   "url": "https://legiscan.com/TX/bill/HB1280/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB1280/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-05-05",
-     "motion": "Point of order sustained (amendment) RV#777",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-05-06",
-     "motion": "Read 3rd time RV#793",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -438,24 +414,24 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB1322",
+   "identifier": "HB 1322",
    "title": "Relating to a summary of a rule proposed by a state agency.",
    "role": "sponsor",
    "date": "2021-06-16",
-   "url": "https://legiscan.com/TX/bill/HB1322/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB1322/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-04-14",
-     "motion": "Read 3rd time RV#202",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-05-18",
-     "motion": "House concurs in Senate amendment(s) RV#1241",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -464,31 +440,31 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB19",
+   "identifier": "HB 19",
    "title": "Relating to civil liability of a commercial motor vehicle owner or operator, including the effect that changes to that liability have on commercial automobile insurance.",
    "role": "cosponsor",
    "date": "2021-06-16",
-   "url": "https://legiscan.com/TX/bill/HB19/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB19/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-04-29",
-     "motion": "Amended RV#578",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-05-28",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-04-30",
-     "motion": "Read 3rd time RV#588",
+     "motion": "passage",
      "option": "absent",
-     "result": "pass"
-    },
-    {
-     "date": "2021-05-28",
-     "motion": "House concurs in Senate amendment(s) RV#1550",
-     "option": "yes",
      "result": "pass"
     }
    ],
@@ -496,150 +472,24 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB1927",
-   "title": "Relating to provisions governing the carrying of a firearm by a person who is 21 years of age or older and not otherwise prohibited by state or federal law from possessing the firearm and to other provisions related to the carrying, possessing, transporting, or storing of a firearm or other weapon; creating criminal offenses.",
+   "identifier": "HB 1927",
+   "title": "Relating to provisions governing the carrying of a firearm by a person who is 21 years of age or older and not otherwise prohibited by state or federal law from possessing the firearm and to other provisions related to the carrying, possessing, transporting, or storing of a firearm or other weapon;…",
    "role": "cosponsor",
    "date": "2021-06-16",
-   "url": "https://legiscan.com/TX/bill/HB1927/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB1927/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-04-15",
-     "motion": "Amendment fails of adoption RV#260",
-     "option": "absent",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "Amendment fails of adoption RV#261",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "Amendment fails of adoption RV#262",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "Amendment fails of adoption RV#263",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "Amendment fails of adoption RV#264",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "Amendment fails of adoption RV#265",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "Amendment fails of adoption RV#266",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "Statement of Leg. Intent Recorded in Journal RV#267",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "Amendment fails of adoption RV#268",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "Amendment fails of adoption RV#269",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "Amendment fails of adoption RV#270",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "Amendment fails of adoption RV#271",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "Amendment fails of adoption RV#272",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "Amendment fails of adoption RV#273",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "Rule 11, Section 2 RV#274",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "Amendment fails of adoption RV#275",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "RV#276",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "RV#276 RV#277",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "Amendment fails of adoption RV#278",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "RV#279",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-04-15",
-     "motion": "Record vote RV#280",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-04-16",
-     "motion": "Amended RV#298",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-05-23",
-     "motion": "House adopts conference committee report RV#1335",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -648,24 +498,24 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB2497",
+   "identifier": "HB 2497",
    "title": "Relating to the establishment and duties of the Texas 1836 Project.",
    "role": "cosponsor",
    "date": "2021-06-16",
-   "url": "https://legiscan.com/TX/bill/HB2497/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB2497/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-05-05",
-     "motion": "Read 3rd time RV#743",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-05-28",
-     "motion": "House concurs in Senate amendment(s) RV#1650",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -674,36 +524,24 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB2622",
+   "identifier": "HB 2622",
    "title": "Relating to the enforcement of certain federal laws regulating firearms, firearm accessories, and firearm ammunition within the State of Texas.",
    "role": "cosponsor",
    "date": "2021-06-16",
-   "url": "https://legiscan.com/TX/bill/HB2622/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB2622/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-04-29",
-     "motion": "Amendment fails of adoption RV#561",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-29",
-     "motion": "Amendment fails of adoption RV#562",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-29",
-     "motion": "Statement(s) of vote recorded in Journal RV#563",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-04-30",
-     "motion": "Read 3rd time RV#587",
+     "motion": "passage",
      "option": "absent",
      "result": "pass"
     }
@@ -712,38 +550,31 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB911",
+   "identifier": "HB 911",
    "title": "Relating to the issuance of specially marked driver's licenses and personal identification certificates to veterans.",
    "role": "sponsor",
    "date": "2021-06-16",
-   "url": "https://legiscan.com/TX/bill/HB911/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-11",
-     "motion": "Read 3rd time RV#951",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/87/HB911/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HB911-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "SB623",
+   "identifier": "SB 623",
    "title": "Relating to the investigation and punishment of certain sexual offenses, to protective orders issued on the basis of certain sexual offenses, to crime victims' compensation, and to the establishment of a state sexual offense prevention and response program for the Texas Military Department.",
    "role": "cosponsor",
    "date": "2021-06-16",
-   "url": "https://legiscan.com/TX/bill/SB623/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/SB623/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-05-24",
-     "motion": "Read 3rd time RV#1366",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -752,24 +583,18 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "SB797",
+   "identifier": "SB 797",
    "title": "Relating to the display of the national motto in public schools and institutions of higher education.",
    "role": "cosponsor",
    "date": "2021-06-16",
-   "url": "https://legiscan.com/TX/bill/SB797/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/SB797/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-05-25",
-     "motion": "Amendment fails of adoption RV#1447",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-05-25",
-     "motion": "Amendment fails of adoption RV#1448",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -778,64 +603,50 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "SCR12",
-   "title": "Claiming sovereignty under the Tenth Amendment to the U.S. Constitution over all powers not otherwise enumerated and granted to the federal government by the U.S. Constitution, serving notice to the federal government to halt and reverse certain mandates, and providing that certain federal legislation be prohibited or repealed.",
+   "identifier": "SCR 12",
+   "title": "Claiming sovereignty under the Tenth Amendment to the U.S. Constitution over all powers not otherwise enumerated and granted to the federal government by the U.S. Constitution, serving notice to the federal government to halt and reverse certain mandates, and providing that certain federal legislat…",
    "role": "cosponsor",
    "date": "2021-06-16",
-   "url": "https://legiscan.com/TX/bill/SCR12/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-20",
-     "motion": "Adopted RV#1294",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/87/SCR12/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-SCR12-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB1321",
+   "identifier": "HB 1321",
    "title": "Relating to the designation of a portion of State Highway 198 in Henderson County as the Deputy Sheriff Tony Ogburn and Deputy Sheriff Paul Habelt Memorial Highway.",
    "role": "sponsor",
    "date": "2021-06-15",
-   "url": "https://legiscan.com/TX/bill/HB1321/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-08",
-     "motion": "Read 3rd time RV#898",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/87/HB1321/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HB1321-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB246",
+   "identifier": "HB 246",
    "title": "Relating to the prosecution of the criminal offense of improper relationship between educator and student.",
    "role": "sponsor",
    "date": "2021-06-15",
-   "url": "https://legiscan.com/TX/bill/HB246/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB246/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-05-05",
-     "motion": "Amended RV#750",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-05-28",
-     "motion": "House concurs in Senate amendment(s) RV#1635",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -844,18 +655,18 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB2633",
+   "identifier": "HB 2633",
    "title": "Relating to resources provided to human trafficking victims and the establishment of the trafficked persons grant program.",
    "role": "cosponsor",
    "date": "2021-06-15",
-   "url": "https://legiscan.com/TX/bill/HB2633/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB2633/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-05-07",
-     "motion": "Read 3rd time RV#883",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -864,30 +675,24 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB2681",
+   "identifier": "HB 2681",
    "title": "Relating to public school elective courses providing academic study of the Bible offered to certain students.",
    "role": "cosponsor",
    "date": "2021-06-15",
-   "url": "https://legiscan.com/TX/bill/HB2681/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB2681/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2021-05-14",
-     "motion": "Passed RV#1180",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-05-14",
-     "motion": "Read 3rd time RV#1182",
+     "date": "2021-05-28",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2021-05-28",
-     "motion": "House concurs in Senate amendment(s) RV#1677",
+     "date": "2021-05-14",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -896,18 +701,18 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB3833",
+   "identifier": "HB 3833",
    "title": "Relating to the appraisal of certain real property for ad valorem tax purposes.",
    "role": "cosponsor",
    "date": "2021-06-15",
-   "url": "https://legiscan.com/TX/bill/HB3833/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB3833/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-05-08",
-     "motion": "Read 3rd time RV#901",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -996,24 +801,24 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB4",
+   "identifier": "HB 4",
    "title": "Relating to the provision and delivery of certain health care services in this state, including services under Medicaid and other public benefits programs, using telecommunications or information technology and to reimbursement for some of those services.",
    "role": "cosponsor",
    "date": "2021-06-15",
-   "url": "https://legiscan.com/TX/bill/HB4/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB4/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-04-15",
-     "motion": "Read 3rd time RV#227",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-05-28",
-     "motion": "House concurs in Senate amendment(s) RV#1615",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -1022,72 +827,24 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB5",
+   "identifier": "HB 5",
    "title": "Relating to the expansion of broadband services to certain areas.",
    "role": "cosponsor",
    "date": "2021-06-15",
-   "url": "https://legiscan.com/TX/bill/HB5/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB5/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-04-08",
-     "motion": "2-Ashby RV#118",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-04-08",
-     "motion": "RV#119",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-04-08",
-     "motion": "RV#120",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-04-08",
-     "motion": "RV#121",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-04-08",
-     "motion": "RV#121 RV#122",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-04-08",
-     "motion": "Rule 11, Section 2 RV#123",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-04-08",
-     "motion": "Amendment fails of adoption RV#124",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-08",
-     "motion": "Statement(s) of vote recorded in Journal RV#125",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-04-09",
-     "motion": "Amended RV#133",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-05-28",
-     "motion": "House adopts conference committee report RV#1623",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -1096,24 +853,18 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB885",
+   "identifier": "HB 885",
    "title": "Relating to the requirements for a junior college district to receive approval from the Texas Higher Education Coordinating Board to offer baccalaureate degree programs.",
    "role": "sponsor",
    "date": "2021-06-15",
-   "url": "https://legiscan.com/TX/bill/HB885/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB885/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2021-04-13",
-     "motion": "Read 3rd time RV#171",
-     "option": "absent",
-     "result": "pass"
-    },
-    {
      "date": "2021-05-28",
-     "motion": "House concurs in Senate amendment(s) RV#1555",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -1122,68 +873,41 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB957",
+   "identifier": "HB 957",
    "title": "Relating to local, state, and federal regulation of firearm suppressors.",
    "role": "cosponsor",
    "date": "2021-06-15",
-   "url": "https://legiscan.com/TX/bill/HB957/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "Read 3rd time RV#680",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/87/HB957/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HB957-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HCR25",
+   "identifier": "HCR 25",
    "title": "Expressing support for full funding of the U.S. Army's Future Vertical Lift program, including the Future Long-Range Assault Aircraft and Future Attack Reconnaissance Aircraft.",
    "role": "cosponsor",
    "date": "2021-06-14",
-   "url": "https://legiscan.com/TX/bill/HCR25/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-04-16",
-     "motion": "Adopted RV#295",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/87/HCR25/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HCR25-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HCR51",
+   "identifier": "HCR 51",
    "title": "Urging the United States Congress to pass the I am Vanessa Guillén Act.",
    "role": "cosponsor",
    "date": "2021-06-14",
-   "url": "https://legiscan.com/TX/bill/HCR51/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-04-21",
-     "motion": "Adopted as amended RV#390",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-05-28",
-     "motion": "House concurs in Senate amendment(s) RV#1657",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/87/HCR51/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HCR51-2021"
   },
   {
@@ -1208,18 +932,18 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "SB282",
+   "identifier": "SB 282",
    "title": "Relating to a prohibition against the appropriation of money to settle or pay a sexual harassment claim made against certain members of the executive, legislative, or judicial branch of state government and to a prohibition against the use of other public money to settle such a claim.",
    "role": "cosponsor",
    "date": "2021-06-14",
-   "url": "https://legiscan.com/TX/bill/SB282/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/SB282/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-05-23",
-     "motion": "Amended RV#1306",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -1228,38 +952,31 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "SB763",
+   "identifier": "SB 763",
    "title": "Relating to the creation of the urban air mobility advisory committee.",
    "role": "cosponsor",
    "date": "2021-06-14",
-   "url": "https://legiscan.com/TX/bill/SB763/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-11",
-     "motion": "Read 3rd time RV#951",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/87/SB763/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-SB763-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "SB1336",
+   "identifier": "SB 1336",
    "title": "Relating to a limit on the rate of growth of certain appropriations.",
    "role": "cosponsor",
    "date": "2021-06-08",
-   "url": "https://legiscan.com/TX/bill/SB1336/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/SB1336/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-05-26",
-     "motion": "Read 3rd time RV#1502",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -1268,24 +985,24 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB1677",
+   "identifier": "HB 1677",
    "title": "Relating to the establishment of a Texas Police Service Animals Memorial Monument in the Capitol Complex.",
    "role": "sponsor",
    "date": "2021-06-07",
-   "url": "https://legiscan.com/TX/bill/HB1677/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB1677/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-04-07",
-     "motion": "Read 3rd time RV#99",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2021-05-24",
-     "motion": "House concurs in Senate amendment(s) RV#1341",
+     "date": "2021-05-23",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -1294,90 +1011,63 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "SCR3",
+   "identifier": "SCR 3",
    "title": "Condemning China's practice of involuntary organ harvesting.",
    "role": "sponsor",
    "date": "2021-06-07",
-   "url": "https://legiscan.com/TX/bill/SCR3/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-20",
-     "motion": "Adopted RV#1295",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/87/SCR3/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-SCR3-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB2748",
+   "identifier": "HB 2748",
    "title": "Relating to the enforcement of commercial motor vehicle safety standards in certain municipalities.",
    "role": "sponsor",
    "date": "2021-06-04",
-   "url": "https://legiscan.com/TX/bill/HB2748/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-11",
-     "motion": "Read 3rd time RV#951",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/87/HB2748/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HB2748-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB3721",
+   "identifier": "HB 3721",
    "title": "Relating to the inclusion of information for reporting suspicious activity to the Department of Public Safety on certain human trafficking signs or notices.",
    "role": "sponsor",
    "date": "2021-06-04",
-   "url": "https://legiscan.com/TX/bill/HB3721/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-04-16",
-     "motion": "Read 3rd time RV#297",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/87/HB3721/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HB3721-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB574",
+   "identifier": "HB 574",
    "title": "Relating to the creation of criminal offenses involving elections.",
    "role": "cosponsor",
    "date": "2021-06-03",
-   "url": "https://legiscan.com/TX/bill/HB574/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB574/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-04-15",
-     "motion": "Amended RV#287",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-04-16",
-     "motion": "Read 3rd time RV#305",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-05-18",
-     "motion": "House concurs in Senate amendment(s) RV#1238",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -1386,78 +1076,30 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB1900",
+   "identifier": "HB 1900",
    "title": "Relating to municipalities that adopt budgets that defund municipal police departments.",
    "role": "cosponsor",
    "date": "2021-06-01",
-   "url": "https://legiscan.com/TX/bill/HB1900/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB1900/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2021-04-29",
-     "motion": "Amendment fails of adoption RV#560",
-     "option": "no",
-     "result": "fail"
-    },
-    {
      "date": "2021-05-06",
-     "motion": "Amendment fails of adoption RV#833",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-05-06",
-     "motion": "Amendment fails of adoption RV#834",
-     "option": "absent",
-     "result": "fail"
-    },
-    {
-     "date": "2021-05-06",
-     "motion": "Amendment fails of adoption RV#835",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-05-06",
-     "motion": "Amendment fails of adoption RV#836",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-05-06",
-     "motion": "Amended RV#837",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-05-07",
-     "motion": "Amendment fails of adoption RV#844",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-05-07",
-     "motion": "Amendment fails of adoption RV#845",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-05-07",
-     "motion": "Amendment fails of adoption RV#846",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-05-07",
-     "motion": "Point of order withdrawn RV#847",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-05-28",
-     "motion": "House concurs in Senate amendment(s) RV#1603",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -1466,18 +1108,18 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB2366",
+   "identifier": "HB 2366",
    "title": "Relating to criminal conduct that endangers law enforcement; creating a criminal offense and increasing a criminal penalty.",
    "role": "sponsor",
    "date": "2021-06-01",
-   "url": "https://legiscan.com/TX/bill/HB2366/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB2366/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-04-30",
-     "motion": "Read 3rd time RV#597",
+     "motion": "passage",
      "option": "absent",
      "result": "pass"
     }
@@ -1486,42 +1128,24 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB9",
+   "identifier": "HB 9",
    "title": "Relating to the criminal punishment and conditions of community supervision for the offense of obstructing a highway or other passageway; increasing a criminal penalty.",
    "role": "cosponsor",
    "date": "2021-06-01",
-   "url": "https://legiscan.com/TX/bill/HB9/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB9/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2021-04-27",
-     "motion": "Amendment fails of adoption RV#468",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-27",
-     "motion": "Amendment fails of adoption RV#469",
-     "option": "no",
-     "result": "fail"
-    },
-    {
      "date": "2021-05-05",
-     "motion": "Amendment fails of adoption RV#771",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-05-05",
-     "motion": "Statement(s) of vote recorded in Journal RV#772",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-05-06",
-     "motion": "Read 3rd time RV#790",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -1530,68 +1154,134 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR1295",
+   "identifier": "HR 1295",
    "title": "Commemorating Memorial Day 2021 in Ellis and Henderson Counties.",
    "role": "sponsor",
    "date": "2021-05-31",
-   "url": "https://legiscan.com/TX/bill/HR1295/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR1295/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR1295-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR1296",
+   "identifier": "HR 1296",
    "title": "Congratulating Ennis High School assistant football coach Paul Willingham on receiving a 2021 High School Broyles Award.",
    "role": "sponsor",
    "date": "2021-05-31",
-   "url": "https://legiscan.com/TX/bill/HR1296/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR1296/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR1296-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR1297",
+   "identifier": "HR 1297",
    "title": "In memory of Andrew Lopez Jr. of Red Oak.",
    "role": "sponsor",
    "date": "2021-05-31",
-   "url": "https://legiscan.com/TX/bill/HR1297/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR1297/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR1297-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR1298",
+   "identifier": "HR 1298",
    "title": "In memory of Aaron Jacob Woodall of Waxahachie.",
    "role": "sponsor",
    "date": "2021-05-31",
-   "url": "https://legiscan.com/TX/bill/HR1298/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR1298/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR1298-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR1299",
+   "identifier": "HR 1299",
    "title": "In memory of Danny Lee Knight Sr. of Waxahachie.",
    "role": "sponsor",
    "date": "2021-05-31",
-   "url": "https://legiscan.com/TX/bill/HR1299/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR1299/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR1299-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "SB 1776",
+   "title": "Relating to the inclusion of an elective course on the founding principles of the United States in the curriculum for public high school students and the posting of the founding documents of the United States in public school buildings.",
+   "role": "cosponsor",
+   "date": "2021-05-31",
+   "url": "https://openstates.org/tx/bills/87/SB1776/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2021-05-11",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB1776-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "SB 14",
+   "title": "Relating to the regulation by a municipality or county of certain employment benefits and policies.",
+   "role": "cosponsor",
+   "date": "2021-05-30",
+   "url": "https://openstates.org/tx/bills/87/SB14/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2021-05-26",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB14-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "SB 7",
+   "title": "Relating to election integrity and security, including by preventing fraud in the conduct of elections in this state; increasing criminal penalties; creating criminal offenses.",
+   "role": "cosponsor",
+   "date": "2021-05-30",
+   "url": "https://openstates.org/tx/bills/87/SB7/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2021-05-06",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-05-07",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-SB7-2021"
   },
   {
    "state": "TX",
@@ -2267,44 +1957,31 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "SB1093",
+   "identifier": "SB 1093",
    "title": "Relating to the administration of a veterans treatment court program.",
    "role": "sponsor",
    "date": "2021-05-28",
-   "url": "https://legiscan.com/TX/bill/SB1093/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-11",
-     "motion": "Read 3rd time RV#951",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/87/SB1093/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-SB1093-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB1057",
+   "identifier": "HB 1057",
    "title": "Relating to designating November 7 as Victims of Communism Day.",
    "role": "cosponsor",
    "date": "2021-05-26",
-   "url": "https://legiscan.com/TX/bill/HB1057/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB1057/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2021-04-14",
-     "motion": "Read 2nd time RV#213",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
      "date": "2021-04-15",
-     "motion": "Read 3rd time RV#237",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -2313,29 +1990,95 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB33",
+   "identifier": "HB 15",
+   "title": "Relating to the creation of the Texas brain university research initiative.",
+   "role": "cosponsor",
+   "date": "2021-05-26",
+   "url": "https://openstates.org/tx/bills/87/HB15/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2021-04-28",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-04-27",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB15-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 2308",
+   "title": "Relating to procedures in certain suits affecting the parent-child relationship filed by the Department of Family and Protective Services.",
+   "role": "cosponsor",
+   "date": "2021-05-26",
+   "url": "https://openstates.org/tx/bills/87/HB2308/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2021-05-05",
+     "motion": "passage",
+     "option": "absent",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2308-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 33",
    "title": "Relating to measures to facilitate the award of postsecondary course credit leading to workforce credentialing based on military experience, education, and training and to prepare veterans for employment in certain industries.",
    "role": "sponsor",
    "date": "2021-05-26",
-   "url": "https://legiscan.com/TX/bill/HB33/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB33/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-04-01",
-     "motion": "Read 3rd time RV#78",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-05-12",
-     "motion": "House concurs in Senate amendment(s) RV#1011",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
    ],
    "key": "TX-HB33-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 448",
+   "title": "Relating to the provision of certain eminent domain information to property owners through a landowner's bill of rights.",
+   "role": "cosponsor",
+   "date": "2021-05-26",
+   "url": "https://openstates.org/tx/bills/87/HB448/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2021-05-04",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB448-2021"
   },
   {
    "state": "TX",
@@ -2759,14 +2502,34 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR1154",
+   "identifier": "HB 2554",
+   "title": "Relating to the operation by a school district of a vocational education program to provide eligible high school students with vocational and educational training under a plan for the issuance of a high school diploma and the application of certain student-based allotments under the public school f…",
+   "role": "cosponsor",
+   "date": "2021-05-25",
+   "url": "https://openstates.org/tx/bills/87/HB2554/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2021-05-14",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2554-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HR 1154",
    "title": "Congratulating the cast and crew of the Waxahachie High School drama department on being nominated for nine Dallas Summer Musicals awards.",
    "role": "sponsor",
    "date": "2021-05-25",
-   "url": "https://legiscan.com/TX/bill/HR1154/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR1154/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR1154-2021"
   },
@@ -2789,6 +2552,19 @@
     }
    ],
    "key": "TX-SB112-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "SB 12",
+   "title": "Relating to complaint procedures and disclosure requirements for social media platforms and to the censorship of users' expressions by an interactive computer service.",
+   "role": "cosponsor",
+   "date": "2021-05-25",
+   "url": "https://openstates.org/tx/bills/87/SB12/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB12-2021"
   },
   {
    "state": "TX",
@@ -2878,42 +2654,28 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB2586",
+   "identifier": "HB 2586",
    "title": "Relating to an annual audit of the independent organization certified for the ERCOT power region.",
    "role": "cosponsor",
    "date": "2021-05-24",
-   "url": "https://legiscan.com/TX/bill/HB2586/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-04-09",
-     "motion": "Read 3rd time RV#147",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/87/HB2586/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HB2586-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB2749",
+   "identifier": "HB 2749",
    "title": "Relating to the enforcement of commercial motor vehicle safety standards in certain counties.",
    "role": "sponsor",
    "date": "2021-05-24",
-   "url": "https://legiscan.com/TX/bill/HB2749/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-04-23",
-     "motion": "Read 3rd time RV#417",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/87/HB2749/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HB2749-2021"
   },
   {
@@ -2938,18 +2700,18 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "SB1265",
+   "identifier": "SB 1265",
    "title": "Relating to the eligibility of the National Hot Rod Association Fall Nationals at the Texas Motorplex for funding under the Major Events Reimbursement Program.",
    "role": "sponsor",
    "date": "2021-05-24",
-   "url": "https://legiscan.com/TX/bill/SB1265/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/SB1265/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-05-06",
-     "motion": "Read 3rd time RV#785",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -3218,6 +2980,19 @@
   },
   {
    "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "SB 247",
+   "title": "Relating to discrimination against or burdening certain constitutional rights of an applicant for or holder of a license to practice law in this state.",
+   "role": "cosponsor",
+   "date": "2021-05-21",
+   "url": "https://openstates.org/tx/bills/87/SB247/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB247-2021"
+  },
+  {
+   "state": "TX",
    "session": "87th Legislature Regular Session",
    "year": "2021",
    "identifier": "HB 1544",
@@ -3304,36 +3079,70 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "SB8",
+   "identifier": "HB 316",
+   "title": "Relating to the advertising and labeling of certain food products.",
+   "role": "cosponsor",
+   "date": "2021-05-19",
+   "url": "https://openstates.org/tx/bills/87/HB316/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2021-05-11",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB316-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 408",
+   "title": "Relating to the administration of a veterans treatment court program.",
+   "role": "sponsor",
+   "date": "2021-05-19",
+   "url": "https://openstates.org/tx/bills/87/HB408/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB408-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HCR 52",
+   "title": "Claiming sovereignty under the Tenth Amendment to the U.S. Constitution over all powers not otherwise enumerated and granted to the federal government by the U.S. Constitution, serving notice to the federal government to halt and reverse certain mandates, and providing that certain federal legislat…",
+   "role": "cosponsor",
+   "date": "2021-05-19",
+   "url": "https://openstates.org/tx/bills/87/HCR52/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HCR52-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "SB 8",
    "title": "Relating to abortion, including abortions after detection of an unborn child's heartbeat; authorizing a private civil right of action.",
    "role": "cosponsor",
    "date": "2021-05-19",
-   "url": "https://legiscan.com/TX/bill/SB8/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/SB8/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-05-05",
-     "motion": "RV#760",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-05-05",
-     "motion": "RV#761",
-     "option": "absent",
-     "result": "pass"
-    },
-    {
-     "date": "2021-05-05",
-     "motion": "Amendment withdrawn RV#762",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-05-06",
-     "motion": "Read 3rd time RV#784",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -3342,22 +3151,15 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "SJR27",
+   "identifier": "SJR 27",
    "title": "Proposing a constitutional amendment to prohibit this state or a political subdivision of this state from prohibiting or limiting religious services of religious organizations.",
    "role": "cosponsor",
    "date": "2021-05-19",
-   "url": "https://legiscan.com/TX/bill/SJR27/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-11",
-     "motion": "Adopted RV#990",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/87/SJR27/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-SJR27-2021"
   },
   {
@@ -3382,22 +3184,15 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HJR125",
+   "identifier": "HJR 125",
    "title": "Proposing a constitutional amendment to allow the surviving spouse of a person who is disabled to receive a limitation on the school district ad valorem taxes on the spouse's residence homestead if the spouse is 55 years of age or older at the time of the person's death.",
    "role": "sponsor",
    "date": "2021-05-18",
-   "url": "https://legiscan.com/TX/bill/HJR125/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-04-12",
-     "motion": "Adopted RV#155",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
+   "url": "https://openstates.org/tx/bills/87/HJR125/",
+   "source": "Open States",
+   "votes": [],
    "key": "TX-HJR125-2021"
   },
   {
@@ -3542,6 +3337,26 @@
   },
   {
    "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 2746",
+   "title": "Relating to the punishment for the criminal offense of use of laser pointers; increasing a criminal penalty.",
+   "role": "sponsor",
+   "date": "2021-05-17",
+   "url": "https://openstates.org/tx/bills/87/HB2746/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2021-05-14",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2746-2021"
+  },
+  {
+   "state": "TX",
    "session": "87th Legislature Regular Session",
    "year": "2021",
    "identifier": "HB 105",
@@ -3682,23 +3497,23 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB2554",
-   "title": "Relating to the operation by a school district of a vocational education program to provide eligible high school students with vocational and educational training under a plan for the issuance of a high school diploma and the application of certain student-based allotments under the public school finance system.",
+   "identifier": "HB 2275",
+   "title": "Relating to the creation and uses of the critical infrastructure resiliency fund and the eligibility of certain water-related projects for state financial assistance.",
    "role": "cosponsor",
    "date": "2021-05-14",
-   "url": "https://legiscan.com/TX/bill/HB2554/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB2275/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2021-05-14",
-     "motion": "Read 3rd time RV#1108",
+     "date": "2021-05-13",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "TX-HB2554-2021"
+   "key": "TX-HB2275-2021"
   },
   {
    "state": "TX",
@@ -3739,26 +3554,6 @@
     }
    ],
    "key": "TX-HB2740-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB2746",
-   "title": "Relating to the punishment for the criminal offense of use of laser pointers; increasing a criminal penalty.",
-   "role": "sponsor",
-   "date": "2021-05-14",
-   "url": "https://legiscan.com/TX/bill/HB2746/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-14",
-     "motion": "Read 3rd time RV#1106",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-HB2746-2021"
   },
   {
    "state": "TX",
@@ -4502,23 +4297,49 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB2275",
-   "title": "Relating to the creation and uses of the critical infrastructure resiliency fund and the eligibility of certain water-related projects for state financial assistance.",
+   "identifier": "HB 1173",
+   "title": "Relating to prohibited logistical support by a governmental entity for procurement of an abortion or the services of an abortion provider.",
    "role": "cosponsor",
    "date": "2021-05-13",
-   "url": "https://legiscan.com/TX/bill/HB2275/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB1173/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB1173-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 1424",
+   "title": "Relating to protection of persons from participation in a health care service for reasons of conscience; providing a civil remedy; authorizing disciplinary action.",
+   "role": "cosponsor",
+   "date": "2021-05-13",
+   "url": "https://openstates.org/tx/bills/87/HB1424/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB1424-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 1683",
+   "title": "Relating to the enforcement of certain federal laws regulating oil and gas operations within the State of Texas.",
+   "role": "sponsor",
+   "date": "2021-05-13",
+   "url": "https://openstates.org/tx/bills/87/HB1683/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2021-05-13",
-     "motion": "Amended RV#1027",
+     "date": "2021-05-11",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "TX-HB2275-2021"
+   "key": "TX-HB1683-2021"
   },
   {
    "state": "TX",
@@ -4582,18 +4403,57 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB7",
+   "identifier": "HB 4442",
+   "title": "Relating to the regulation of oil and gas waste; imposing a fee.",
+   "role": "sponsor",
+   "date": "2021-05-13",
+   "url": "https://openstates.org/tx/bills/87/HB4442/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB4442-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 571",
+   "title": "Relating to the establishment of a bundled-pricing program to reduce certain health care costs in the state employees group benefits program.",
+   "role": "cosponsor",
+   "date": "2021-05-13",
+   "url": "https://openstates.org/tx/bills/87/HB571/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB571-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 59",
+   "title": "Relating to the elimination of school district maintenance and operations ad valorem taxes and the creation of a joint interim committee on the elimination of those taxes.",
+   "role": "cosponsor",
+   "date": "2021-05-13",
+   "url": "https://openstates.org/tx/bills/87/HB59/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB59-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 7",
    "title": "Relating to the computation of the replenishment ratio used to determine an employer's unemployment compensation contribution tax rate.",
    "role": "cosponsor",
    "date": "2021-05-13",
-   "url": "https://legiscan.com/TX/bill/HB7/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB7/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-04-01",
-     "motion": "Read 3rd time RV#70",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -4619,6 +4479,58 @@
     }
    ],
    "key": "TX-SB1263-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "SB 207",
+   "title": "Relating to recovery of medical or health care expenses in civil actions.",
+   "role": "cosponsor",
+   "date": "2021-05-13",
+   "url": "https://openstates.org/tx/bills/87/SB207/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB207-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 1399",
+   "title": "Relating to professional liability insurance coverage for and prohibitions on the provision to certain children of procedures and treatments for gender transitioning, gender reassignment, or gender dysphoria.",
+   "role": "cosponsor",
+   "date": "2021-05-12",
+   "url": "https://openstates.org/tx/bills/87/HB1399/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB1399-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 2087",
+   "title": "Relating to mandatory arbitration for certain municipal fire departments and employee bargaining agents.",
+   "role": "cosponsor",
+   "date": "2021-05-12",
+   "url": "https://openstates.org/tx/bills/87/HB2087/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB2087-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 3940",
+   "title": "Relating to discrimination against or burdening certain constitutional rights of an applicant for or holder of a license to practice law in this state.",
+   "role": "cosponsor",
+   "date": "2021-05-12",
+   "url": "https://openstates.org/tx/bills/87/HB3940/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB3940-2021"
   },
   {
    "state": "TX",
@@ -4724,26 +4636,6 @@
    "state": "TX",
    "session": "87th Legislature Regular Session",
    "year": "2021",
-   "identifier": "HB1683",
-   "title": "Relating to the enforcement of certain federal laws regulating oil and gas operations within the State of Texas.",
-   "role": "sponsor",
-   "date": "2021-05-11",
-   "url": "https://legiscan.com/TX/bill/HB1683/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-11",
-     "motion": "Read 3rd time RV#954",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-HB1683-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
    "identifier": "HB 2242",
    "title": "Relating to illness or injury leave of absence for county and municipal firefighters, police officers, and emergency medical services personnel.",
    "role": null,
@@ -4822,6 +4714,19 @@
   },
   {
    "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 2637",
+   "title": "Relating to the creation of the urban air mobility advisory committee.",
+   "role": "cosponsor",
+   "date": "2021-05-11",
+   "url": "https://openstates.org/tx/bills/87/HB2637/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB2637-2021"
+  },
+  {
+   "state": "TX",
    "session": "87th Legislature Regular Session",
    "year": "2021",
    "identifier": "HB 2709",
@@ -4882,23 +4787,16 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB316",
-   "title": "Relating to the advertising and labeling of certain food products.",
+   "identifier": "HB 3367",
+   "title": "Relating to the powers and duties of certain property owners' associations.",
    "role": "cosponsor",
    "date": "2021-05-11",
-   "url": "https://legiscan.com/TX/bill/HB316/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-11",
-     "motion": "Read 3rd time RV#970",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-HB316-2021"
+   "url": "https://openstates.org/tx/bills/87/HB3367/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB3367-2021"
   },
   {
    "state": "TX",
@@ -5102,27 +5000,40 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR884",
+   "identifier": "HJR 72",
+   "title": "Proposing a constitutional amendment to prohibit this state or a political subdivision of this state from prohibiting or limiting religious services of religious organizations.",
+   "role": "cosponsor",
+   "date": "2021-05-11",
+   "url": "https://openstates.org/tx/bills/87/HJR72/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HJR72-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HR 884",
    "title": "Congratulating the Midlothian Heritage High School girls' soccer team on winning the 2021 UIL 4A state championship.",
    "role": "sponsor",
    "date": "2021-05-11",
-   "url": "https://legiscan.com/TX/bill/HR884/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR884/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR884-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR991",
+   "identifier": "HR 991",
    "title": "Commending the community leaders, health care professionals, organizations, and volunteers of Ellis County for their efforts during the COVID-19 pandemic.",
    "role": "sponsor",
    "date": "2021-05-11",
-   "url": "https://legiscan.com/TX/bill/HR991/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR991/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR991-2021"
   },
@@ -5141,40 +5052,40 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR993",
+   "identifier": "HR 993",
    "title": "Honoring the Malakoff Independent School District for its service to area youth.",
    "role": "sponsor",
    "date": "2021-05-11",
-   "url": "https://legiscan.com/TX/bill/HR993/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR993/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR993-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR994",
+   "identifier": "HR 994",
    "title": "Honoring the Trinidad Independent School District for its service to area youth.",
    "role": "sponsor",
    "date": "2021-05-11",
-   "url": "https://legiscan.com/TX/bill/HR994/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR994/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR994-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR995",
+   "identifier": "HR 995",
    "title": "Honoring the Palmer Independent School District for its service to area youth.",
    "role": "sponsor",
    "date": "2021-05-11",
-   "url": "https://legiscan.com/TX/bill/HR995/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR995/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR995-2021"
   },
@@ -5193,14 +5104,14 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR997",
+   "identifier": "HR 997",
    "title": "Commemorating the heritage of Henderson County and honoring the county's current leadership.",
    "role": "sponsor",
    "date": "2021-05-11",
-   "url": "https://legiscan.com/TX/bill/HR997/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR997/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR997-2021"
   },
@@ -5326,6 +5237,79 @@
   },
   {
    "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 1776",
+   "title": "Relating to the inclusion of an elective course on the founding principles of the United States in the curriculum for public high school students and the posting of the founding documents of the United States in public school buildings.",
+   "role": "cosponsor",
+   "date": "2021-05-10",
+   "url": "https://openstates.org/tx/bills/87/HB1776/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB1776-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 2557",
+   "title": "Relating to a school security volunteer program in certain counties.",
+   "role": "cosponsor",
+   "date": "2021-05-10",
+   "url": "https://openstates.org/tx/bills/87/HB2557/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2021-04-28",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB2557-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 3039",
+   "title": "Relating to the electronic transmission of certain notices provided by the Railroad Commission of Texas.",
+   "role": "sponsor",
+   "date": "2021-05-10",
+   "url": "https://openstates.org/tx/bills/87/HB3039/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2021-04-29",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB3039-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 764",
+   "title": "Relating to the academic assessment of public school students.",
+   "role": "cosponsor",
+   "date": "2021-05-10",
+   "url": "https://openstates.org/tx/bills/87/HB764/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2021-05-07",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB764-2021"
+  },
+  {
+   "state": "TX",
    "session": "87th Legislature Regular Session",
    "year": "2021",
    "identifier": "HB 1014",
@@ -5346,30 +5330,30 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB1195",
+   "identifier": "HB 1195",
    "title": "Relating to the franchise tax treatment of certain loans and grants made under the federal Coronavirus Aid, Relief, and Economic Security Act.",
    "role": "cosponsor",
    "date": "2021-05-08",
-   "url": "https://legiscan.com/TX/bill/HB1195/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB1195/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2021-03-31",
-     "motion": "Amended RV#65",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-04-01",
-     "motion": "Read 3rd time RV#72",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2021-04-23",
-     "motion": "House concurs in Senate amendment(s) RV#418",
+     "motion": "passage",
      "option": "yes",
      "result": "pass"
     }
@@ -6178,23 +6162,16 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB764",
-   "title": "Relating to the academic assessment of public school students.",
+   "identifier": "HB 6",
+   "title": "Relating to election integrity and security, including by preventing fraud in the conduct of elections in this state; increasing criminal penalties; creating criminal offenses.",
    "role": "cosponsor",
    "date": "2021-05-07",
-   "url": "https://legiscan.com/TX/bill/HB764/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-07",
-     "motion": "Read 3rd time RV#874",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-HB764-2021"
+   "url": "https://openstates.org/tx/bills/87/HB6/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB6-2021"
   },
   {
    "state": "TX",
@@ -6378,6 +6355,19 @@
   },
   {
    "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 2132",
+   "title": "Relating to the eligibility of the National Hot Rod Association Fall Nationals at the Texas Motorplex for funding under the Major Events Reimbursement Program.",
+   "role": "sponsor",
+   "date": "2021-05-05",
+   "url": "https://openstates.org/tx/bills/87/HB2132/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB2132-2021"
+  },
+  {
+   "state": "TX",
    "session": "87th Legislature Regular Session",
    "year": "2021",
    "identifier": "HB 2136",
@@ -6398,125 +6388,105 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB2308",
-   "title": "Relating to procedures in certain suits affecting the parent-child relationship filed by the Department of Family and Protective Services.",
-   "role": "cosponsor",
-   "date": "2021-05-05",
-   "url": "https://legiscan.com/TX/bill/HB2308/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-05",
-     "motion": "Read 3rd time RV#757",
-     "option": "absent",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-HB2308-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HR811",
+   "identifier": "HR 811",
    "title": "Honoring the Waxahachie Independent School District for its service to area youth.",
    "role": "sponsor",
    "date": "2021-05-05",
-   "url": "https://legiscan.com/TX/bill/HR811/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR811/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR811-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR812",
+   "identifier": "HR 812",
    "title": "Honoring the Midlothian Independent School District for its service to area youth.",
    "role": "sponsor",
    "date": "2021-05-05",
-   "url": "https://legiscan.com/TX/bill/HR812/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR812/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR812-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR813",
+   "identifier": "HR 813",
    "title": "Honoring Ennis ISD for its service to area youth.",
    "role": "sponsor",
    "date": "2021-05-05",
-   "url": "https://legiscan.com/TX/bill/HR813/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR813/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR813-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR814",
+   "identifier": "HR 814",
    "title": "Honoring the Red Oak Independent School District for its service to area youth.",
    "role": "sponsor",
    "date": "2021-05-05",
-   "url": "https://legiscan.com/TX/bill/HR814/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR814/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR814-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR815",
+   "identifier": "HR 815",
    "title": "Honoring Ferris ISD for its service to area youth.",
    "role": "sponsor",
    "date": "2021-05-05",
-   "url": "https://legiscan.com/TX/bill/HR815/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR815/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR815-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR816",
+   "identifier": "HR 816",
    "title": "Honoring Maypearl ISD for its service to area youth.",
    "role": "sponsor",
    "date": "2021-05-05",
-   "url": "https://legiscan.com/TX/bill/HR816/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR816/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR816-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR817",
+   "identifier": "HR 817",
    "title": "Honoring Italy ISD for its service to area youth.",
    "role": "sponsor",
    "date": "2021-05-05",
-   "url": "https://legiscan.com/TX/bill/HR817/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR817/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR817-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR818",
+   "identifier": "HR 818",
    "title": "Honoring Milford ISD for its service to area youth.",
    "role": "sponsor",
    "date": "2021-05-05",
-   "url": "https://legiscan.com/TX/bill/HR818/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR818/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR818-2021"
   },
@@ -6584,26 +6554,6 @@
    "state": "TX",
    "session": "87th Legislature Regular Session",
    "year": "2021",
-   "identifier": "HB20",
-   "title": "Relating to rules for fixing the amount of bail, to the release of certain defendants on a bail bond or personal bond, to related duties of certain officers taking bail bonds and of a magistrate in a criminal case, to charitable bail organizations, and to the reporting of information pertaining to bail bonds.",
-   "role": "cosponsor",
-   "date": "2021-05-04",
-   "url": "https://legiscan.com/TX/bill/HB20/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "Read 3rd time RV#651",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-HB20-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
    "identifier": "HB 2468",
    "title": "Relating to programs established and funded under the Texas emissions reduction plan.",
    "role": null,
@@ -6639,26 +6589,6 @@
     }
    ],
    "key": "TX-HB2702-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB448",
-   "title": "Relating to the provision of certain eminent domain information to property owners through a landowner's bill of rights.",
-   "role": "cosponsor",
-   "date": "2021-05-04",
-   "url": "https://legiscan.com/TX/bill/HB448/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-04",
-     "motion": "Amended RV#669",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-HB448-2021"
   },
   {
    "state": "TX",
@@ -6702,14 +6632,53 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR802",
+   "identifier": "HB 1291",
+   "title": "Relating to notice of the right to object to participation in an abortion procedure for health care personnel of a hospital or health care facility.",
+   "role": "cosponsor",
+   "date": "2021-05-03",
+   "url": "https://openstates.org/tx/bills/87/HB1291/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB1291-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 13",
+   "title": "Relating to the establishment of the Texas Energy Disaster Reliability Council.",
+   "role": "cosponsor",
+   "date": "2021-05-03",
+   "url": "https://openstates.org/tx/bills/87/HB13/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2021-03-30",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2021-03-31",
+     "motion": "passage",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "TX-HB13-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HR 802",
    "title": "In memory of George Reid Simmons of Waxahachie.",
    "role": "sponsor",
    "date": "2021-05-03",
-   "url": "https://legiscan.com/TX/bill/HR802/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR802/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR802-2021"
   },
@@ -6728,107 +6697,120 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR804",
+   "identifier": "HR 804",
    "title": "Congratulating the Waxahachie High School boys' basketball team on its success during the 2020-2021 season.",
    "role": "sponsor",
    "date": "2021-05-03",
-   "url": "https://legiscan.com/TX/bill/HR804/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR804/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR804-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR805",
+   "identifier": "HR 805",
    "title": "Congratulating the Waxahachie High School Cherokee Charmers precision dance and drill team.",
    "role": "sponsor",
    "date": "2021-05-03",
-   "url": "https://legiscan.com/TX/bill/HR805/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR805/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR805-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR806",
+   "identifier": "HR 806",
    "title": "Congratulating Lonnie Gaylor on being selected as one of the top 100 Texas high school basketball coaches of all time by the UIL.",
    "role": "sponsor",
    "date": "2021-05-03",
-   "url": "https://legiscan.com/TX/bill/HR806/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR806/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR806-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR807",
+   "identifier": "HR 807",
    "title": "Congratulating the Ennis High School football team on a successful 2020 season.",
    "role": "sponsor",
    "date": "2021-05-03",
-   "url": "https://legiscan.com/TX/bill/HR807/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR807/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR807-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR808",
+   "identifier": "HR 808",
    "title": "In memory of Patricia Ann King of Kemp.",
    "role": "sponsor",
    "date": "2021-05-03",
-   "url": "https://legiscan.com/TX/bill/HR808/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR808/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR808-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR809",
+   "identifier": "HR 809",
    "title": "In memory of Pedro Piñon of Waxahachie.",
    "role": "sponsor",
    "date": "2021-05-03",
-   "url": "https://legiscan.com/TX/bill/HR809/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR809/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR809-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR810",
+   "identifier": "HR 810",
    "title": "Congratulating Ellis County Constable Terry Nay on his retirement.",
    "role": "sponsor",
    "date": "2021-05-03",
-   "url": "https://legiscan.com/TX/bill/HR810/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR810/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR810-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "SB247",
-   "title": "Relating to discrimination against or burdening certain constitutional rights of an applicant for or holder of a license to practice law in this state.",
+   "identifier": "HB 1515",
+   "title": "Relating to abortion, including abortions after detection of an unborn child's heartbeat; authorizing a private civil right of action.",
    "role": "cosponsor",
-   "date": "2021-05-03",
-   "url": "https://legiscan.com/TX/bill/SB247/2021",
-   "source": "LegiScan",
+   "date": "2021-04-30",
+   "url": "https://openstates.org/tx/bills/87/HB1515/",
+   "source": "Open States",
    "votes": [],
-   "key": "TX-SB247-2021"
+   "key": "TX-HB1515-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 1655",
+   "title": "Relating to restrictions on the age of persons employed by or allowed on the premises of a sexually oriented business; creating a criminal offense.",
+   "role": "cosponsor",
+   "date": "2021-04-30",
+   "url": "https://openstates.org/tx/bills/87/HB1655/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB1655-2021"
   },
   {
    "state": "TX",
@@ -6854,26 +6836,6 @@
    "state": "TX",
    "session": "87th Legislature Regular Session",
    "year": "2021",
-   "identifier": "HB3039",
-   "title": "Relating to the electronic transmission of certain notices provided by the Railroad Commission of Texas.",
-   "role": "sponsor",
-   "date": "2021-04-29",
-   "url": "https://legiscan.com/TX/bill/HB3039/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-04-29",
-     "motion": "Read 3rd time RV#551",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-HB3039-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
    "identifier": "SB 1438",
    "title": "Relating to the effect of a disaster on the calculation of certain tax rates and the procedure for adoption of a tax rate by a taxing unit.",
    "role": null,
@@ -6892,47 +6854,16 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB15",
-   "title": "Relating to the creation of the Texas brain university research initiative.",
+   "identifier": "HB 1219",
+   "title": "Relating to the dissolution by petition of a municipal management district.",
    "role": "cosponsor",
    "date": "2021-04-28",
-   "url": "https://legiscan.com/TX/bill/HB15/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-04-27",
-     "motion": "RV#464",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-04-27",
-     "motion": "Amendment fails of adoption RV#465",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-27",
-     "motion": "Amendment fails of adoption RV#466",
-     "option": "yes",
-     "result": "fail"
-    },
-    {
-     "date": "2021-04-27",
-     "motion": "Statement(s) of vote recorded in Journal RV#467",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-04-28",
-     "motion": "Read 3rd time RV#480",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-HB15-2021"
+   "url": "https://openstates.org/tx/bills/87/HB1219/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB1219-2021"
   },
   {
    "state": "TX",
@@ -6996,43 +6927,16 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB2557",
-   "title": "Relating to a school security volunteer program in certain counties.",
+   "identifier": "SB 394",
+   "title": "Relating to abortion complication reporting and the regulation of drug-induced abortion procedures, providers, and facilities; creating a criminal offense.",
    "role": "cosponsor",
    "date": "2021-04-28",
-   "url": "https://legiscan.com/TX/bill/HB2557/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-04-28",
-     "motion": "Read 3rd time RV#502",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-HB2557-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "SB1776",
-   "title": "Relating to the inclusion of an elective course on the founding principles of the United States in the curriculum for public high school students and the posting of the founding documents of the United States in public school buildings.",
-   "role": "cosponsor",
-   "date": "2021-04-28",
-   "url": "https://legiscan.com/TX/bill/SB1776/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-11",
-     "motion": "Amended RV#987",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB1776-2021"
+   "url": "https://openstates.org/tx/bills/87/SB394/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-SB394-2021"
   },
   {
    "state": "TX",
@@ -7096,6 +7000,58 @@
   },
   {
    "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 2337",
+   "title": "Relating to abortion complication reporting and the regulation of drug-induced abortion procedures, providers, and facilities; creating a criminal offense.",
+   "role": "cosponsor",
+   "date": "2021-04-26",
+   "url": "https://openstates.org/tx/bills/87/HB2337/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB2337-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 3190",
+   "title": "Relating to the waiting period for a divorce on the grounds of insupportability.",
+   "role": "cosponsor",
+   "date": "2021-04-26",
+   "url": "https://openstates.org/tx/bills/87/HB3190/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB3190-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 446",
+   "title": "Relating to increasing the criminal penalty for the offense of criminal mischief involving the damage or destruction of a public monument.",
+   "role": "cosponsor",
+   "date": "2021-04-26",
+   "url": "https://openstates.org/tx/bills/87/HB446/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB446-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HCR 44",
+   "title": "Directing the governor to posthumously award the Texas Legislative Medal of Honor to 1st Lieutenant Andrew Jackson Lummus Jr.",
+   "role": "sponsor",
+   "date": "2021-04-26",
+   "url": "https://openstates.org/tx/bills/87/HCR44/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HCR44-2021"
+  },
+  {
+   "state": "TX",
    "session": "87th Legislature Regular Session",
    "year": "2021",
    "identifier": "HB 1953",
@@ -7153,6 +7109,19 @@
     }
    ],
    "key": "TX-HB2430-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 3021",
+   "title": "Relating to sales and use tax revenue of municipalities that adopt budgets that defund municipal police departments.",
+   "role": "cosponsor",
+   "date": "2021-04-23",
+   "url": "https://openstates.org/tx/bills/87/HB3021/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB3021-2021"
   },
   {
    "state": "TX",
@@ -7216,6 +7185,19 @@
   },
   {
    "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 1911",
+   "title": "Relating to provisions governing the carrying of a handgun by certain unlicensed persons and to other provisions related to the carrying, possessing, transporting, or storing of a firearm; providing criminal penalties.",
+   "role": "cosponsor",
+   "date": "2021-04-22",
+   "url": "https://openstates.org/tx/bills/87/HB1911/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB1911-2021"
+  },
+  {
+   "state": "TX",
    "session": "87th Legislature Regular Session",
    "year": "2021",
    "identifier": "HB 275",
@@ -7236,6 +7218,32 @@
   },
   {
    "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 3214",
+   "title": "Relating to a cost-of-living adjustment applicable to certain benefits paid by the Teacher Retirement System of Texas.",
+   "role": "cosponsor",
+   "date": "2021-04-22",
+   "url": "https://openstates.org/tx/bills/87/HB3214/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB3214-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 3507",
+   "title": "Relating to a one-time supplemental payment of benefits under the Teacher Retirement System of Texas.",
+   "role": "cosponsor",
+   "date": "2021-04-22",
+   "url": "https://openstates.org/tx/bills/87/HB3507/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB3507-2021"
+  },
+  {
+   "state": "TX",
    "session": "87th Legislature Regular Session",
    "year": "2021",
    "identifier": "HB 8",
@@ -7253,6 +7261,19 @@
     }
    ],
    "key": "TX-HB8-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HR 10",
+   "title": "Condemning China's practice of involuntary organ harvesting.",
+   "role": "sponsor",
+   "date": "2021-04-22",
+   "url": "https://openstates.org/tx/bills/87/HR10/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HR10-2021"
   },
   {
    "state": "TX",
@@ -7296,6 +7317,19 @@
   },
   {
    "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 3803",
+   "title": "Relating to the adoption of a certain plumbing code by the Texas State Board of Plumbing Examiners.",
+   "role": "cosponsor",
+   "date": "2021-04-21",
+   "url": "https://openstates.org/tx/bills/87/HB3803/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB3803-2021"
+  },
+  {
+   "state": "TX",
    "session": "87th Legislature Regular Session",
    "year": "2021",
    "identifier": "HB 1284",
@@ -7316,16 +7350,68 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "SB207",
-   "title": "Relating to recovery of medical or health care expenses in civil actions.",
+   "identifier": "HB 2133",
+   "title": "Relating to the authority of certain counties to restrict sex offenders from child safety zones in certain portions of the unincorporated area of the county.",
+   "role": "sponsor",
+   "date": "2021-04-20",
+   "url": "https://openstates.org/tx/bills/87/HB2133/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB2133-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 4042",
+   "title": "Relating to requiring public school students to participate in interscholastic athletic activities based on biological sex.",
    "role": "cosponsor",
    "date": "2021-04-20",
-   "url": "https://legiscan.com/TX/bill/SB207/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HB4042/",
+   "source": "Open States",
    "votes": [],
-   "key": "TX-SB207-2021"
+   "key": "TX-HB4042-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 4138",
+   "title": "Relating to the movement of certain vehicles transporting steel products made in the United States; authorizing a fee.",
+   "role": "sponsor",
+   "date": "2021-04-20",
+   "url": "https://openstates.org/tx/bills/87/HB4138/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB4138-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HCR 14",
+   "title": "Claiming sovereignty under the Tenth Amendment to the U.S. Constitution over all powers not otherwise enumerated and granted to the federal government by the U.S. Constitution, serving notice to the federal government to halt and reverse certain mandates, and providing that certain federal legislat…",
+   "role": "cosponsor",
+   "date": "2021-04-20",
+   "url": "https://openstates.org/tx/bills/87/HCR14/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HCR14-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 3205",
+   "title": "Relating to increasing the criminal penalty for committing certain offenses while wearing a mask or military-style gear.",
+   "role": "sponsor",
+   "date": "2021-04-19",
+   "url": "https://openstates.org/tx/bills/87/HB3205/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB3205-2021"
   },
   {
    "state": "TX",
@@ -7549,66 +7635,66 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR508",
+   "identifier": "HR 508",
    "title": "Commending Officer Austin Rollins of the Waxahachie Police Department for rescuing a motorist following a traffic accident.",
    "role": "sponsor",
    "date": "2021-04-14",
-   "url": "https://legiscan.com/TX/bill/HR508/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR508/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR508-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR520",
+   "identifier": "HR 520",
    "title": "In memory of Larry James York of Palmer.",
    "role": "sponsor",
    "date": "2021-04-14",
-   "url": "https://legiscan.com/TX/bill/HR520/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR520/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR520-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR521",
+   "identifier": "HR 521",
    "title": "In memory of Jimmy Keith McCurdy of Waxahachie.",
    "role": "sponsor",
    "date": "2021-04-14",
-   "url": "https://legiscan.com/TX/bill/HR521/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR521/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR521-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR522",
+   "identifier": "HR 522",
    "title": "In memory of Richard Charles Harris of Waxahachie.",
    "role": "sponsor",
    "date": "2021-04-14",
-   "url": "https://legiscan.com/TX/bill/HR522/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR522/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR522-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR523",
+   "identifier": "HR 523",
    "title": "In memory of Debbie Jean Box of Waxahachie.",
    "role": "sponsor",
    "date": "2021-04-14",
-   "url": "https://legiscan.com/TX/bill/HR523/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR523/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR523-2021"
   },
@@ -7640,54 +7726,29 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR526",
+   "identifier": "HR 526",
    "title": "In memory of Melvin Ray Kannady of Ferris.",
    "role": "sponsor",
    "date": "2021-04-14",
-   "url": "https://legiscan.com/TX/bill/HR526/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR526/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR526-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "SB14",
-   "title": "Relating to the regulation by a municipality or county of certain employment benefits and policies.",
+   "identifier": "HB 1569",
+   "title": "Relating to regulation by a property owners' association of certain religious displays.",
    "role": "cosponsor",
    "date": "2021-04-13",
-   "url": "https://legiscan.com/TX/bill/SB14/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-25",
-     "motion": "Amendment fails of adoption RV#1493",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-05-25",
-     "motion": "Amendment fails of adoption RV#1494",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-05-25",
-     "motion": "Amendment fails of adoption RV#1495",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-05-26",
-     "motion": "Amendment withdrawn RV#1510",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB14-2021"
+   "url": "https://openstates.org/tx/bills/87/HB1569/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB1569-2021"
   },
   {
    "state": "TX",
@@ -7704,14 +7765,14 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR510",
+   "identifier": "HR 510",
    "title": "In memory of Melode Seremet of Midlothian.",
    "role": "sponsor",
    "date": "2021-04-12",
-   "url": "https://legiscan.com/TX/bill/HR510/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR510/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR510-2021"
   },
@@ -7759,26 +7820,6 @@
    "state": "TX",
    "session": "87th Legislature Regular Session",
    "year": "2021",
-   "identifier": "HB408",
-   "title": "Relating to the administration of a veterans treatment court program.",
-   "role": "sponsor",
-   "date": "2021-04-09",
-   "url": "https://legiscan.com/TX/bill/HB408/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-04-09",
-     "motion": "Read 3rd time RV#132",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-HB408-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
    "identifier": "HB 1033",
    "title": "Relating to prescription drug price disclosure; authorizing a fee; providing an administrative penalty.",
    "role": null,
@@ -7794,6 +7835,32 @@
     }
    ],
    "key": "TX-HB1033-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 2587",
+   "title": "Relating to the censorship of users' expressions by an interactive computer service.",
+   "role": "cosponsor",
+   "date": "2021-04-08",
+   "url": "https://openstates.org/tx/bills/87/HB2587/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB2587-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 3275",
+   "title": "Relating to the exclusion of the operation of certain vehicles used to transport property from commercial driver's license requirements.",
+   "role": "sponsor",
+   "date": "2021-04-08",
+   "url": "https://openstates.org/tx/bills/87/HB3275/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB3275-2021"
   },
   {
    "state": "TX",
@@ -7817,29 +7884,42 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR426",
+   "identifier": "HR 426",
    "title": "In memory of Kirven Wayne White of Waxahachie.",
    "role": "sponsor",
    "date": "2021-04-07",
-   "url": "https://legiscan.com/TX/bill/HR426/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR426/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR426-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HR427",
+   "identifier": "HR 427",
    "title": "Congratulating Waxahachie High School soccer coach Jason Venable on his 500th career victory.",
    "role": "sponsor",
    "date": "2021-04-07",
-   "url": "https://legiscan.com/TX/bill/HR427/2021",
-   "source": "LegiScan",
+   "url": "https://openstates.org/tx/bills/87/HR427/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HR427-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 1617",
+   "title": "Relating to recovery of medical or health care expenses in civil actions.",
+   "role": "cosponsor",
+   "date": "2021-04-06",
+   "url": "https://openstates.org/tx/bills/87/HB1617/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB1617-2021"
   },
   {
    "state": "TX",
@@ -7883,945 +7963,510 @@
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "SB12",
-   "title": "Relating to complaint procedures and disclosure requirements for social media platforms and to the censorship of users' expressions by an interactive computer service.",
-   "role": "cosponsor",
-   "date": "2021-04-01",
-   "url": "https://legiscan.com/TX/bill/SB12/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB12-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "SB7",
-   "title": "Relating to election integrity and security, including by preventing fraud in the conduct of elections in this state; increasing criminal penalties; creating criminal offenses.",
-   "role": "cosponsor",
-   "date": "2021-04-01",
-   "url": "https://legiscan.com/TX/bill/SB7/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-05-06",
-     "motion": "Amendment fails of adoption RV#838",
-     "option": "no",
-     "result": "fail"
-    },
-    {
-     "date": "2021-05-07",
-     "motion": "Amended RV#841",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-05-07",
-     "motion": "Read 3rd time RV#848",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-SB7-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB13",
-   "title": "Relating to the establishment of the Texas Energy Disaster Reliability Council.",
-   "role": "cosponsor",
-   "date": "2021-03-31",
-   "url": "https://legiscan.com/TX/bill/HB13/2021",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2021-03-30",
-     "motion": "Statement of Leg. Intent Recorded in Journal RV#54",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2021-03-31",
-     "motion": "Read 3rd time RV#62",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "TX-HB13-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "SB394",
-   "title": "Relating to abortion complication reporting and the regulation of drug-induced abortion procedures, providers, and facilities; creating a criminal offense.",
-   "role": "cosponsor",
-   "date": "2021-03-30",
-   "url": "https://legiscan.com/TX/bill/SB394/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-SB394-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HR185",
-   "title": "Paying tribute to the legacy of pioneering aviator and native Texan Bessie Coleman.",
-   "role": "sponsor",
-   "date": "2021-03-18",
-   "url": "https://legiscan.com/TX/bill/HR185/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HR185-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB1515",
-   "title": "Relating to abortion, including abortions after detection of an unborn child's heartbeat; authorizing a private civil right of action.",
-   "role": "cosponsor",
-   "date": "2021-03-12",
-   "url": "https://legiscan.com/TX/bill/HB1515/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB1515-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB4138",
-   "title": "Relating to the movement of certain vehicles transporting steel products made in the United States; authorizing a fee.",
-   "role": "sponsor",
-   "date": "2021-03-12",
-   "url": "https://legiscan.com/TX/bill/HB4138/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB4138-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB4195",
-   "title": "Relating to unlawful employment practices with respect to the exercise of the right of free speech, right to petition, and right of association.",
-   "role": "sponsor",
-   "date": "2021-03-12",
-   "url": "https://legiscan.com/TX/bill/HB4195/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB4195-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB4366",
-   "title": "Relating to federal election practices and procedures.",
-   "role": "cosponsor",
-   "date": "2021-03-12",
-   "url": "https://legiscan.com/TX/bill/HB4366/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB4366-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB4442",
-   "title": "Relating to the regulation of oil and gas waste; imposing a fee.",
-   "role": "sponsor",
-   "date": "2021-03-12",
-   "url": "https://legiscan.com/TX/bill/HB4442/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB4442-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB4500",
-   "title": "Relating to the protection of expressive rights of student organizations at public institutions of higher education.",
-   "role": "cosponsor",
-   "date": "2021-03-12",
-   "url": "https://legiscan.com/TX/bill/HB4500/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB4500-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB6",
-   "title": "Relating to election integrity and security, including by preventing fraud in the conduct of elections in this state; increasing criminal penalties; creating criminal offenses.",
-   "role": "cosponsor",
-   "date": "2021-03-12",
-   "url": "https://legiscan.com/TX/bill/HB6/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB6-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB3724",
-   "title": "Relating to rate change proceedings for certain water and sewer utilities.",
-   "role": "sponsor",
-   "date": "2021-03-11",
-   "url": "https://legiscan.com/TX/bill/HB3724/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB3724-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB3803",
-   "title": "Relating to the adoption of a certain plumbing code by the Texas State Board of Plumbing Examiners.",
-   "role": "cosponsor",
-   "date": "2021-03-11",
-   "url": "https://legiscan.com/TX/bill/HB3803/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB3803-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB3940",
-   "title": "Relating to discrimination against or burdening certain constitutional rights of an applicant for or holder of a license to practice law in this state.",
-   "role": "cosponsor",
-   "date": "2021-03-11",
-   "url": "https://legiscan.com/TX/bill/HB3940/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB3940-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB4042",
-   "title": "Relating to requiring public school students to participate in interscholastic athletic activities based on biological sex.",
-   "role": "cosponsor",
-   "date": "2021-03-11",
-   "url": "https://legiscan.com/TX/bill/HB4042/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB4042-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB3507",
-   "title": "Relating to a one-time supplemental payment of benefits under the Teacher Retirement System of Texas.",
-   "role": "cosponsor",
-   "date": "2021-03-10",
-   "url": "https://legiscan.com/TX/bill/HB3507/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB3507-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB3508",
-   "title": "Relating to the investigation and prosecution of certain criminal offenses against persons, property, and public order; increasing criminal penalties.",
-   "role": "sponsor",
-   "date": "2021-03-10",
-   "url": "https://legiscan.com/TX/bill/HB3508/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB3508-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB3275",
-   "title": "Relating to the exclusion of the operation of certain vehicles used to transport property from commercial driver's license requirements.",
-   "role": "sponsor",
-   "date": "2021-03-09",
-   "url": "https://legiscan.com/TX/bill/HB3275/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB3275-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB3310",
-   "title": "Relating to the acquisition of necessary real property for the construction of a high-speed rail project.",
-   "role": "sponsor",
-   "date": "2021-03-09",
-   "url": "https://legiscan.com/TX/bill/HB3310/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB3310-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB3311",
-   "title": "Relating to the composition of the statewide passenger rail system coordinated by the Texas Department of Transportation.",
-   "role": "sponsor",
-   "date": "2021-03-09",
-   "url": "https://legiscan.com/TX/bill/HB3311/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB3311-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB3367",
-   "title": "Relating to the powers and duties of certain property owners' associations.",
-   "role": "cosponsor",
-   "date": "2021-03-09",
-   "url": "https://legiscan.com/TX/bill/HB3367/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB3367-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB1911",
-   "title": "Relating to provisions governing the carrying of a handgun by certain unlicensed persons and to other provisions related to the carrying, possessing, transporting, or storing of a firearm; providing criminal penalties.",
-   "role": "cosponsor",
-   "date": "2021-03-08",
-   "url": "https://legiscan.com/TX/bill/HB1911/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB1911-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB3070",
-   "title": "Relating to the amount of the exemption from ad valorem taxation to which certain disabled veterans and the surviving spouses and children of certain veterans are entitled.",
-   "role": "sponsor",
-   "date": "2021-03-08",
-   "url": "https://legiscan.com/TX/bill/HB3070/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB3070-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB3190",
-   "title": "Relating to the waiting period for a divorce on the grounds of insupportability.",
-   "role": "cosponsor",
-   "date": "2021-03-08",
-   "url": "https://legiscan.com/TX/bill/HB3190/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB3190-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB3205",
-   "title": "Relating to increasing the criminal penalty for committing certain offenses while wearing a mask or military-style gear.",
-   "role": "sponsor",
-   "date": "2021-03-08",
-   "url": "https://legiscan.com/TX/bill/HB3205/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB3205-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB3214",
-   "title": "Relating to a cost-of-living adjustment applicable to certain benefits paid by the Teacher Retirement System of Texas.",
-   "role": "cosponsor",
-   "date": "2021-03-08",
-   "url": "https://legiscan.com/TX/bill/HB3214/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB3214-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HJR124",
-   "title": "Proposing a constitutional amendment authorizing the legislature to increase the amount of the exemption from ad valorem taxation of property owned by certain disabled veterans and the surviving spouses and children of certain veterans.",
-   "role": "sponsor",
-   "date": "2021-03-08",
-   "url": "https://legiscan.com/TX/bill/HJR124/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HJR124-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB3021",
-   "title": "Relating to sales and use tax revenue of municipalities that adopt budgets that defund municipal police departments.",
-   "role": "cosponsor",
-   "date": "2021-03-05",
-   "url": "https://legiscan.com/TX/bill/HB3021/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB3021-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB2900",
-   "title": "Relating to provisions governing the carrying of a firearm by a person who is not otherwise prohibited by state or federal law from possessing the firearm and to other provisions related to the carrying, possessing, transporting, or storing of a firearm; making conforming changes.",
-   "role": "cosponsor",
-   "date": "2021-03-04",
-   "url": "https://legiscan.com/TX/bill/HB2900/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB2900-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB2693",
-   "title": "Relating to the provision of and professional liability insurance coverage for gender transitioning or gender reassignment medical procedures and treatments for certain children.",
-   "role": "cosponsor",
-   "date": "2021-03-03",
-   "url": "https://legiscan.com/TX/bill/HB2693/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB2693-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB2747",
-   "title": "Relating to increasing the criminal penalty for participating in a riot.",
-   "role": "sponsor",
-   "date": "2021-03-03",
-   "url": "https://legiscan.com/TX/bill/HB2747/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB2747-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HCR52",
-   "title": "Claiming sovereignty under the Tenth Amendment to the U.S. Constitution over all powers not otherwise enumerated and granted to the federal government by the U.S. Constitution, serving notice to the federal government to halt and reverse certain mandates, and providing that certain federal legislation be prohibited or repealed.",
-   "role": "cosponsor",
-   "date": "2021-03-03",
-   "url": "https://legiscan.com/TX/bill/HCR52/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HCR52-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB2587",
-   "title": "Relating to the censorship of users' expressions by an interactive computer service.",
-   "role": "cosponsor",
-   "date": "2021-03-02",
-   "url": "https://legiscan.com/TX/bill/HB2587/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB2587-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB2637",
-   "title": "Relating to the creation of the urban air mobility advisory committee.",
-   "role": "cosponsor",
-   "date": "2021-03-02",
-   "url": "https://legiscan.com/TX/bill/HB2637/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB2637-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB2461",
-   "title": "Relating to pretrial procedures and criminal punishment for conduct that occurs during a riot; increasing criminal penalties.",
-   "role": "sponsor",
-   "date": "2021-03-01",
-   "url": "https://legiscan.com/TX/bill/HB2461/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB2461-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB2337",
-   "title": "Relating to abortion complication reporting and the regulation of drug-induced abortion procedures, providers, and facilities; creating a criminal offense.",
-   "role": "cosponsor",
-   "date": "2021-02-25",
-   "url": "https://legiscan.com/TX/bill/HB2337/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB2337-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB2087",
-   "title": "Relating to mandatory arbitration for certain municipal fire departments and employee bargaining agents.",
-   "role": "cosponsor",
-   "date": "2021-02-23",
-   "url": "https://legiscan.com/TX/bill/HB2087/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB2087-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB2131",
-   "title": "Relating to the retention of instruments recorded in the property records of a county.",
-   "role": "sponsor",
-   "date": "2021-02-23",
-   "url": "https://legiscan.com/TX/bill/HB2131/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB2131-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB2132",
-   "title": "Relating to the eligibility of the National Hot Rod Association Fall Nationals at the Texas Motorplex for funding under the Major Events Reimbursement Program.",
-   "role": "sponsor",
-   "date": "2021-02-23",
-   "url": "https://legiscan.com/TX/bill/HB2132/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB2132-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB2133",
-   "title": "Relating to the authority of certain counties to restrict sex offenders from child safety zones in certain portions of the unincorporated area of the county.",
-   "role": "sponsor",
-   "date": "2021-02-23",
-   "url": "https://legiscan.com/TX/bill/HB2133/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB2133-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB2135",
-   "title": "Relating to enhancing the criminal penalty for aggravated assault committed in or on school property or on a passenger transportation vehicle of a primary or secondary school.",
-   "role": "sponsor",
-   "date": "2021-02-23",
-   "url": "https://legiscan.com/TX/bill/HB2135/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB2135-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HCR44",
-   "title": "Directing the governor to posthumously award the Texas Legislative Medal of Honor to 1st Lieutenant Andrew Jackson Lummus Jr.",
-   "role": "sponsor",
-   "date": "2021-02-23",
-   "url": "https://legiscan.com/TX/bill/HCR44/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HCR44-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB1776",
-   "title": "Relating to the inclusion of an elective course on the founding principles of the United States in the curriculum for public high school students and the posting of the founding documents of the United States in public school buildings.",
-   "role": "cosponsor",
-   "date": "2021-02-10",
-   "url": "https://legiscan.com/TX/bill/HB1776/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB1776-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB1655",
-   "title": "Relating to restrictions on the age of persons employed by or allowed on the premises of a sexually oriented business; creating a criminal offense.",
-   "role": "cosponsor",
-   "date": "2021-02-08",
-   "url": "https://legiscan.com/TX/bill/HB1655/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB1655-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB1684",
-   "title": "Relating to pretrial procedures, conditions for community supervision, and criminal punishment for conduct endangering the public safety; creating a criminal offense and increasing criminal penalties.",
-   "role": "cosponsor",
-   "date": "2021-02-08",
-   "url": "https://legiscan.com/TX/bill/HB1684/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB1684-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB1617",
-   "title": "Relating to recovery of medical or health care expenses in civil actions.",
-   "role": "cosponsor",
-   "date": "2021-02-05",
-   "url": "https://legiscan.com/TX/bill/HB1617/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB1617-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB1569",
-   "title": "Relating to regulation by a property owners' association of certain religious displays.",
-   "role": "cosponsor",
-   "date": "2021-02-03",
-   "url": "https://legiscan.com/TX/bill/HB1569/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB1569-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB1458",
-   "title": "Relating to the separation based on biological sex of athletics teams sponsored by a public school or institution of higher education.",
-   "role": "cosponsor",
-   "date": "2021-01-28",
-   "url": "https://legiscan.com/TX/bill/HB1458/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB1458-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB1399",
-   "title": "Relating to professional liability insurance coverage for and prohibitions on the provision to certain children of procedures and treatments for gender transitioning, gender reassignment, or gender dysphoria.",
-   "role": "cosponsor",
-   "date": "2021-01-27",
-   "url": "https://legiscan.com/TX/bill/HB1399/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB1399-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB1424",
-   "title": "Relating to protection of persons from participation in a health care service for reasons of conscience; providing a civil remedy; authorizing disciplinary action.",
-   "role": "cosponsor",
-   "date": "2021-01-27",
-   "url": "https://legiscan.com/TX/bill/HB1424/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB1424-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HJR72",
-   "title": "Proposing a constitutional amendment to prohibit this state or a political subdivision of this state from prohibiting or limiting religious services of religious organizations.",
-   "role": "cosponsor",
-   "date": "2021-01-25",
-   "url": "https://legiscan.com/TX/bill/HJR72/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HJR72-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB1291",
-   "title": "Relating to notice of the right to object to participation in an abortion procedure for health care personnel of a hospital or health care facility.",
-   "role": "cosponsor",
-   "date": "2021-01-22",
-   "url": "https://legiscan.com/TX/bill/HB1291/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB1291-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB1265",
-   "title": "Relating to creating the criminal offense of obstructing or interfering with a first responder or an emergency vehicle.",
-   "role": "cosponsor",
-   "date": "2021-01-21",
-   "url": "https://legiscan.com/TX/bill/HB1265/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB1265-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB1218",
-   "title": "Relating to the display of the national motto in public schools and institutions of higher education.",
-   "role": "cosponsor",
-   "date": "2021-01-20",
-   "url": "https://legiscan.com/TX/bill/HB1218/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB1218-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB1219",
-   "title": "Relating to the dissolution by petition of a municipal management district.",
-   "role": "cosponsor",
-   "date": "2021-01-20",
-   "url": "https://legiscan.com/TX/bill/HB1219/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB1219-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB1166",
-   "title": "Relating to the selection of the chief appraiser of an appraisal district; authorizing a fee.",
-   "role": "cosponsor",
-   "date": "2021-01-19",
-   "url": "https://legiscan.com/TX/bill/HB1166/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB1166-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB1167",
-   "title": "Relating to the selection and administration of an appraisal review board; authorizing a fee.",
-   "role": "cosponsor",
-   "date": "2021-01-19",
-   "url": "https://legiscan.com/TX/bill/HB1167/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB1167-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB1168",
-   "title": "Relating to the selection of the board of directors of an appraisal district; authorizing a fee.",
-   "role": "cosponsor",
-   "date": "2021-01-19",
-   "url": "https://legiscan.com/TX/bill/HB1168/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB1168-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB1173",
-   "title": "Relating to prohibited logistical support by a governmental entity for procurement of an abortion or the services of an abortion provider.",
-   "role": "cosponsor",
-   "date": "2021-01-19",
-   "url": "https://legiscan.com/TX/bill/HB1173/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB1173-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB1094",
-   "title": "Relating to authorizing certain persons to carry a handgun without a license.",
-   "role": "cosponsor",
-   "date": "2021-01-13",
-   "url": "https://legiscan.com/TX/bill/HB1094/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB1094-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB919",
-   "title": "Relating to the enforcement of certain federal laws regulating firearms, firearm accessories, and firearm ammunition within the State of Texas.",
-   "role": "cosponsor",
-   "date": "2020-12-30",
-   "url": "https://legiscan.com/TX/bill/HB919/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB919-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB901",
+   "identifier": "HB 901",
    "title": "Relating to the acquisition of real property by an entity with eminent domain authority.",
    "role": "cosponsor",
-   "date": "2020-12-22",
-   "url": "https://legiscan.com/TX/bill/HB901/2021",
-   "source": "LegiScan",
+   "date": "2021-03-30",
+   "url": "https://openstates.org/tx/bills/87/HB901/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB901-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB892",
-   "title": "Relating to the right of certain facility residents to designate an essential caregiver for in-person visitation.",
-   "role": "cosponsor",
-   "date": "2020-12-21",
-   "url": "https://legiscan.com/TX/bill/HB892/2021",
-   "source": "LegiScan",
+   "identifier": "HB 4195",
+   "title": "Relating to unlawful employment practices with respect to the exercise of the right of free speech, right to petition, and right of association.",
+   "role": "sponsor",
+   "date": "2021-03-29",
+   "url": "https://openstates.org/tx/bills/87/HB4195/",
+   "source": "Open States",
    "votes": [],
-   "key": "TX-HB892-2021"
+   "key": "TX-HB4195-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HCR14",
-   "title": "Claiming sovereignty under the Tenth Amendment to the U.S. Constitution over all powers not otherwise enumerated and granted to the federal government by the U.S. Constitution, serving notice to the federal government to halt and reverse certain mandates, and providing that certain federal legislation be prohibited or repealed.",
+   "identifier": "HB 4366",
+   "title": "Relating to federal election practices and procedures.",
    "role": "cosponsor",
-   "date": "2020-12-21",
-   "url": "https://legiscan.com/TX/bill/HCR14/2021",
-   "source": "LegiScan",
+   "date": "2021-03-29",
+   "url": "https://openstates.org/tx/bills/87/HB4366/",
+   "source": "Open States",
    "votes": [],
-   "key": "TX-HCR14-2021"
+   "key": "TX-HB4366-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB825",
-   "title": "Relating to the removal of a fee for the issuance of an original, duplicate, modified, or renewed license to carry a handgun.",
+   "identifier": "HB 4500",
+   "title": "Relating to the protection of expressive rights of student organizations at public institutions of higher education.",
    "role": "cosponsor",
-   "date": "2020-12-14",
-   "url": "https://legiscan.com/TX/bill/HB825/2021",
-   "source": "LegiScan",
+   "date": "2021-03-29",
+   "url": "https://openstates.org/tx/bills/87/HB4500/",
+   "source": "Open States",
    "votes": [],
-   "key": "TX-HB825-2021"
+   "key": "TX-HB4500-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB796",
-   "title": "Relating to certain defenses to prosecution involving the justifiable use of force or threat of force.",
+   "identifier": "HB 1094",
+   "title": "Relating to authorizing certain persons to carry a handgun without a license.",
    "role": "cosponsor",
-   "date": "2020-12-10",
-   "url": "https://legiscan.com/TX/bill/HB796/2021",
-   "source": "LegiScan",
+   "date": "2021-03-26",
+   "url": "https://openstates.org/tx/bills/87/HB1094/",
+   "source": "Open States",
    "votes": [],
-   "key": "TX-HB796-2021"
+   "key": "TX-HB1094-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB749",
+   "identifier": "HB 2900",
+   "title": "Relating to provisions governing the carrying of a firearm by a person who is not otherwise prohibited by state or federal law from possessing the firearm and to other provisions related to the carrying, possessing, transporting, or storing of a firearm; making conforming changes.",
+   "role": "cosponsor",
+   "date": "2021-03-26",
+   "url": "https://openstates.org/tx/bills/87/HB2900/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB2900-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 749",
    "title": "Relating to the use by a political subdivision of public funds for lobbying activities.",
    "role": "cosponsor",
-   "date": "2020-12-07",
-   "url": "https://legiscan.com/TX/bill/HB749/2021",
-   "source": "LegiScan",
+   "date": "2021-03-26",
+   "url": "https://openstates.org/tx/bills/87/HB749/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB749-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB737",
+   "identifier": "HB 3508",
+   "title": "Relating to the investigation and prosecution of certain criminal offenses against persons, property, and public order; increasing criminal penalties.",
+   "role": "sponsor",
+   "date": "2021-03-22",
+   "url": "https://openstates.org/tx/bills/87/HB3508/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB3508-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 3724",
+   "title": "Relating to rate change proceedings for certain water and sewer utilities.",
+   "role": "sponsor",
+   "date": "2021-03-22",
+   "url": "https://openstates.org/tx/bills/87/HB3724/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB3724-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 3070",
+   "title": "Relating to the amount of the exemption from ad valorem taxation to which certain disabled veterans and the surviving spouses and children of certain veterans are entitled.",
+   "role": "sponsor",
+   "date": "2021-03-19",
+   "url": "https://openstates.org/tx/bills/87/HB3070/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB3070-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 3310",
+   "title": "Relating to the acquisition of necessary real property for the construction of a high-speed rail project.",
+   "role": "sponsor",
+   "date": "2021-03-19",
+   "url": "https://openstates.org/tx/bills/87/HB3310/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB3310-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 3311",
+   "title": "Relating to the composition of the statewide passenger rail system coordinated by the Texas Department of Transportation.",
+   "role": "sponsor",
+   "date": "2021-03-19",
+   "url": "https://openstates.org/tx/bills/87/HB3311/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB3311-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 22",
+   "title": "Relating to accommodating a voter unable to enter a polling place.",
+   "role": "cosponsor",
+   "date": "2021-03-18",
+   "url": "https://openstates.org/tx/bills/87/HB22/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB22-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HR 185",
+   "title": "Paying tribute to the legacy of pioneering aviator and native Texan Bessie Coleman.",
+   "role": "sponsor",
+   "date": "2021-03-18",
+   "url": "https://openstates.org/tx/bills/87/HR185/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HR185-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 2693",
+   "title": "Relating to the provision of and professional liability insurance coverage for gender transitioning or gender reassignment medical procedures and treatments for certain children.",
+   "role": "cosponsor",
+   "date": "2021-03-17",
+   "url": "https://openstates.org/tx/bills/87/HB2693/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB2693-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 2747",
+   "title": "Relating to increasing the criminal penalty for participating in a riot.",
+   "role": "sponsor",
+   "date": "2021-03-17",
+   "url": "https://openstates.org/tx/bills/87/HB2747/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB2747-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 2461",
+   "title": "Relating to pretrial procedures and criminal punishment for conduct that occurs during a riot; increasing criminal penalties.",
+   "role": "sponsor",
+   "date": "2021-03-16",
+   "url": "https://openstates.org/tx/bills/87/HB2461/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB2461-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 2131",
+   "title": "Relating to the retention of instruments recorded in the property records of a county.",
+   "role": "sponsor",
+   "date": "2021-03-15",
+   "url": "https://openstates.org/tx/bills/87/HB2131/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB2131-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 2135",
+   "title": "Relating to enhancing the criminal penalty for aggravated assault committed in or on school property or on a passenger transportation vehicle of a primary or secondary school.",
+   "role": "sponsor",
+   "date": "2021-03-15",
+   "url": "https://openstates.org/tx/bills/87/HB2135/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB2135-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 737",
    "title": "Relating to military toll discount programs.",
    "role": "cosponsor",
-   "date": "2020-12-04",
-   "url": "https://legiscan.com/TX/bill/HB737/2021",
-   "source": "LegiScan",
+   "date": "2021-03-15",
+   "url": "https://openstates.org/tx/bills/87/HB737/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB737-2021"
   },
   {
    "state": "TX",
-   "session": "87th Legislature Regular Session",
+   "session": "87",
    "year": "2021",
-   "identifier": "HB694",
+   "identifier": "HJR 124",
+   "title": "Proposing a constitutional amendment authorizing the legislature to increase the amount of the exemption from ad valorem taxation of property owned by certain disabled veterans and the surviving spouses and children of certain veterans.",
+   "role": "sponsor",
+   "date": "2021-03-15",
+   "url": "https://openstates.org/tx/bills/87/HJR124/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HJR124-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 1684",
+   "title": "Relating to pretrial procedures, conditions for community supervision, and criminal punishment for conduct endangering the public safety; creating a criminal offense and increasing criminal penalties.",
+   "role": "cosponsor",
+   "date": "2021-03-09",
+   "url": "https://openstates.org/tx/bills/87/HB1684/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB1684-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 434",
+   "title": "Relating to the curriculum requirements for public high school students.",
+   "role": "cosponsor",
+   "date": "2021-03-09",
+   "url": "https://openstates.org/tx/bills/87/HB434/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB434-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 892",
+   "title": "Relating to the right of certain facility residents to designate an essential caregiver for in-person visitation.",
+   "role": "cosponsor",
+   "date": "2021-03-09",
+   "url": "https://openstates.org/tx/bills/87/HB892/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB892-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 1458",
+   "title": "Relating to the separation based on biological sex of athletics teams sponsored by a public school or institution of higher education.",
+   "role": "cosponsor",
+   "date": "2021-03-05",
+   "url": "https://openstates.org/tx/bills/87/HB1458/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB1458-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 1166",
+   "title": "Relating to the selection of the chief appraiser of an appraisal district; authorizing a fee.",
+   "role": "cosponsor",
+   "date": "2021-03-04",
+   "url": "https://openstates.org/tx/bills/87/HB1166/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB1166-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 1167",
+   "title": "Relating to the selection and administration of an appraisal review board; authorizing a fee.",
+   "role": "cosponsor",
+   "date": "2021-03-04",
+   "url": "https://openstates.org/tx/bills/87/HB1167/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB1167-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 1168",
+   "title": "Relating to the selection of the board of directors of an appraisal district; authorizing a fee.",
+   "role": "cosponsor",
+   "date": "2021-03-04",
+   "url": "https://openstates.org/tx/bills/87/HB1168/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB1168-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 1218",
+   "title": "Relating to the display of the national motto in public schools and institutions of higher education.",
+   "role": "cosponsor",
+   "date": "2021-03-04",
+   "url": "https://openstates.org/tx/bills/87/HB1218/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB1218-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 1265",
+   "title": "Relating to creating the criminal offense of obstructing or interfering with a first responder or an emergency vehicle.",
+   "role": "cosponsor",
+   "date": "2021-03-04",
+   "url": "https://openstates.org/tx/bills/87/HB1265/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB1265-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 529",
+   "title": "Relating to the limitation on increases in the appraised value of a residence homestead for ad valorem taxation.",
+   "role": "cosponsor",
+   "date": "2021-03-01",
+   "url": "https://openstates.org/tx/bills/87/HB529/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB529-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 694",
    "title": "Relating to the issuance of a citation for a criminal trespass offense punishable as a Class B misdemeanor.",
    "role": "sponsor",
-   "date": "2020-12-02",
-   "url": "https://legiscan.com/TX/bill/HB694/2021",
-   "source": "LegiScan",
+   "date": "2021-03-01",
+   "url": "https://openstates.org/tx/bills/87/HB694/",
+   "source": "Open States",
    "votes": [],
    "key": "TX-HB694-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 796",
+   "title": "Relating to certain defenses to prosecution involving the justifiable use of force or threat of force.",
+   "role": "cosponsor",
+   "date": "2021-03-01",
+   "url": "https://openstates.org/tx/bills/87/HB796/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB796-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 825",
+   "title": "Relating to the removal of a fee for the issuance of an original, duplicate, modified, or renewed license to carry a handgun.",
+   "role": "cosponsor",
+   "date": "2021-03-01",
+   "url": "https://openstates.org/tx/bills/87/HB825/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB825-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 919",
+   "title": "Relating to the enforcement of certain federal laws regulating firearms, firearm accessories, and firearm ammunition within the State of Texas.",
+   "role": "cosponsor",
+   "date": "2021-03-01",
+   "url": "https://openstates.org/tx/bills/87/HB919/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB919-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HJR 31",
+   "title": "Proposing a constitutional amendment to authorize the legislature to set a lower limit on the maximum appraised value of a residence homestead for ad valorem taxation.",
+   "role": "cosponsor",
+   "date": "2021-03-01",
+   "url": "https://openstates.org/tx/bills/87/HJR31/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HJR31-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 335",
+   "title": "Relating to the cancellation of a person's voter registration on notice that the person has acknowledged that the person is not a citizen; providing a civil penalty; creating a criminal offense.",
+   "role": "cosponsor",
+   "date": "2021-02-25",
+   "url": "https://openstates.org/tx/bills/87/HB335/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB335-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 61",
+   "title": "Relating to the signature required on an application for voter registration or for a ballot to be voted by mail.",
+   "role": "cosponsor",
+   "date": "2021-02-25",
+   "url": "https://openstates.org/tx/bills/87/HB61/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB61-2021"
+  },
+  {
+   "state": "TX",
+   "session": "87",
+   "year": "2021",
+   "identifier": "HB 68",
+   "title": "Relating to the definition of abuse of a child.",
+   "role": "cosponsor",
+   "date": "2021-02-25",
+   "url": "https://openstates.org/tx/bills/87/HB68/",
+   "source": "Open States",
+   "votes": [],
+   "key": "TX-HB68-2021"
   },
   {
    "state": "TX",
@@ -8840,84 +8485,6 @@
    "state": "TX",
    "session": "87th Legislature Regular Session",
    "year": "2021",
-   "identifier": "HB571",
-   "title": "Relating to the establishment of a bundled-pricing program to reduce certain health care costs in the state employees group benefits program.",
-   "role": "cosponsor",
-   "date": "2020-11-13",
-   "url": "https://legiscan.com/TX/bill/HB571/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB571-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB529",
-   "title": "Relating to the limitation on increases in the appraised value of a residence homestead for ad valorem taxation.",
-   "role": "cosponsor",
-   "date": "2020-11-12",
-   "url": "https://legiscan.com/TX/bill/HB529/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB529-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HJR31",
-   "title": "Proposing a constitutional amendment to authorize the legislature to set a lower limit on the maximum appraised value of a residence homestead for ad valorem taxation.",
-   "role": "cosponsor",
-   "date": "2020-11-12",
-   "url": "https://legiscan.com/TX/bill/HJR31/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HJR31-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HR10",
-   "title": "Condemning China's practice of involuntary organ harvesting.",
-   "role": "sponsor",
-   "date": "2020-11-12",
-   "url": "https://legiscan.com/TX/bill/HR10/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HR10-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB434",
-   "title": "Relating to the curriculum requirements for public high school students.",
-   "role": "cosponsor",
-   "date": "2020-11-10",
-   "url": "https://legiscan.com/TX/bill/HB434/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB434-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB446",
-   "title": "Relating to increasing the criminal penalty for the offense of criminal mischief involving the damage or destruction of a public monument.",
-   "role": "cosponsor",
-   "date": "2020-11-10",
-   "url": "https://legiscan.com/TX/bill/HB446/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB446-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
    "identifier": "HB515",
    "title": "Relating to the reimbursement and payment of claims by certain health benefit plan issuers for telemedicine medical services and telehealth services.",
    "role": "cosponsor",
@@ -8931,19 +8498,6 @@
    "state": "TX",
    "session": "87th Legislature Regular Session",
    "year": "2021",
-   "identifier": "HB22",
-   "title": "Relating to accommodating a voter unable to enter a polling place.",
-   "role": "cosponsor",
-   "date": "2020-11-09",
-   "url": "https://legiscan.com/TX/bill/HB22/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB22-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
    "identifier": "HB25",
    "title": "Relating to a prohibition on the distribution of an application form for an early voting ballot.",
    "role": "cosponsor",
@@ -8952,58 +8506,6 @@
    "source": "LegiScan",
    "votes": [],
    "key": "TX-HB25-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB335",
-   "title": "Relating to the cancellation of a person's voter registration on notice that the person has acknowledged that the person is not a citizen; providing a civil penalty; creating a criminal offense.",
-   "role": "cosponsor",
-   "date": "2020-11-09",
-   "url": "https://legiscan.com/TX/bill/HB335/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB335-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB59",
-   "title": "Relating to the elimination of school district maintenance and operations ad valorem taxes and the creation of a joint interim committee on the elimination of those taxes.",
-   "role": "cosponsor",
-   "date": "2020-11-09",
-   "url": "https://legiscan.com/TX/bill/HB59/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB59-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB61",
-   "title": "Relating to the signature required on an application for voter registration or for a ballot to be voted by mail.",
-   "role": "cosponsor",
-   "date": "2020-11-09",
-   "url": "https://legiscan.com/TX/bill/HB61/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB61-2021"
-  },
-  {
-   "state": "TX",
-   "session": "87th Legislature Regular Session",
-   "year": "2021",
-   "identifier": "HB68",
-   "title": "Relating to the definition of abuse of a child.",
-   "role": "cosponsor",
-   "date": "2020-11-09",
-   "url": "https://legiscan.com/TX/bill/HB68/2021",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "TX-HB68-2021"
   }
  ]
 }

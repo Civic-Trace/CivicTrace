@@ -2,10 +2,10 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "correa",
  "name": "J. Luis Correa",
- "built": "2026-12-21",
+ "built": "2026-12-28",
  "counts": {
-  "bills": 978,
-  "votes": 1133
+  "bills": 1178,
+  "votes": 1404
  },
  "bills": [
   {
@@ -20329,6 +20329,4385 @@
    "source": "LegiScan",
    "votes": [],
    "key": "CA-AB67-2009"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1316",
+   "title": "Commercial leaseholds.",
+   "role": "sponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB1316/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-05-27",
+     "motion": "AB 1316 CORREA THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1316-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1380",
+   "title": "Liability:  health care providers.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB1380/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-06-02",
+     "motion": "AB 1380 MR. SPEAKER THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1380-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1556",
+   "title": "Redevelopment:  El Toro Marine Corps Air Station.",
+   "role": "sponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB1556/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-05-20",
+     "motion": "AB 1556 MADDOX THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1556-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1737",
+   "title": "Sales and use taxes:  exemptions:  mobilehome.",
+   "role": "sponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB1737/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-AB1737-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1783",
+   "title": "Personal income taxes:  qualified small business stock.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB1783/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-AB1783-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1829",
+   "title": "Public Employees' Retirement System.",
+   "role": "sponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB1829/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-04-12",
+     "motion": "Do pass and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1829-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1864",
+   "title": "Vehicles:  Department of Motor Vehicles:  records:  confidentiality.",
+   "role": "sponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB1864/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-04-24",
+     "motion": "Do pass and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1864-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1885",
+   "title": "Vehicles:  speed limits.",
+   "role": "sponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB1885/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-05-18",
+     "motion": "AB 1885 CORREA THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-04-10",
+     "motion": "Do pass and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1885-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2",
+   "title": "Personal income tax:  exclusions:  educational assistance programs.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB2/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-06-04",
+     "motion": "AB 2 ALQUIST THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2027",
+   "title": "Sex offender registration: sergeants-at-arms.",
+   "role": "sponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB2027/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-04-27",
+     "motion": "CONSENT CALENDAR SECOND DAY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2027-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2030",
+   "title": "Deferred Retirement Option Program.",
+   "role": "sponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB2030/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-04-12",
+     "motion": "Do pass and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-05-30",
+     "motion": "AB 2030 CORREA THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2030-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2268",
+   "title": "Income taxes:  credit:  long-term care.",
+   "role": "sponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB2268/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-AB2268-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2271",
+   "title": "Urban revitalization.",
+   "role": "sponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB2271/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-06-01",
+     "motion": "AB 2271 CORREA THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2271-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2277",
+   "title": "Instructional minutes:  reduction:  parental notification.",
+   "role": "sponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB2277/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-AB2277-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2413",
+   "title": "Community colleges:  financial aid:  outreach program.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB2413/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-AB2413-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2521",
+   "title": "Traffic safety.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB2521/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-04-24",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2521-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2574",
+   "title": "Vehicles:  driver's license:  selective service registration.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB2574/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-04-25",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-04-10",
+     "motion": "Do pass as amended and be re-referred to the Committee on Veterans Affairs.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2574-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2590",
+   "title": "Education:  United States armed forces  retired officers and retired noncommissioned officers:  bonus.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB2590/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-04-04",
+     "motion": "Do pass as amended and be re-referred to the Committee on Education.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-04-12",
+     "motion": "Do pass and re-refer to Committee on Appropriations with recommendation: To Consent Calendar.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2590-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2615",
+   "title": "Public employees' retirement:  special death benefits.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB2615/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-04-12",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2615-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2745",
+   "title": "Public retirement fund investments:  national security.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB2745/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-05-03",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2745-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2934",
+   "title": "Redevelopment:  Tustin  Marine Corps Air Station.",
+   "role": "sponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB2934/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-05-25",
+     "motion": "CONSENT CALENDAR SECOND DAY",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-05-08",
+     "motion": "Do pass and re-refer to Committee on Appropriations with recommendation: To Consent Calendar.",
+     "option": "not voting",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2934-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 148",
+   "title": "Relative to Sexual Assault Awareness Month.",
+   "role": "sponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/ACR148/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-04-27",
+     "motion": "CONSENT CALENDAR SECOND DAY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR148-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 27",
+   "title": "Relative to the American Red Cross.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/ACR27/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR27-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 42",
+   "title": "Relative to California Earth Day 1999.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/ACR42/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-04-22",
+     "motion": "CONSENT CALENDAR SECOND DAY",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-04-22",
+     "motion": "ACR 42 STROM-MARTIN THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR42-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 63",
+   "title": "Relative to Affordable Housing Week.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/ACR63/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR63-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 66",
+   "title": "Relative to military awards and decorations.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/ACR66/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR66-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AJR 30",
+   "title": "Human rights: genocide.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AJR30/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-AJR30-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AJR 37",
+   "title": "International trade:  import of steel slabs.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AJR37/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-04-24",
+     "motion": "AJR 37 LONGVILLE THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR37-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AJR 68",
+   "title": "Convention on the Elimination of All Forms of Discrimination Against Women.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/AJR68/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-08-28",
+     "motion": "AJR 68 ROMERO THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR68-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 126",
+   "title": "Redevelopment:  Tustin Marine Corps Air Station.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/SB126/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-08-31",
+     "motion": "SB 126 MOTION",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-08-31",
+     "motion": "SB 126 THIRD READING W/O REFERENCE TO FILE BY CORREA",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-08-31",
+     "motion": "SB 126 POLANCO THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB126-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 1439",
+   "title": "Native American curriculum.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/SB1439/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-08-23",
+     "motion": "SB 1439 ALPERT THIRD READING BY CARDENAS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-06-07",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1439-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 1626",
+   "title": "Telecommunications:  Internet access.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/SB1626/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-SB1626-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 1637",
+   "title": "Property tax revenue shifts: limitation.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/SB1637/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-08-28",
+     "motion": "SB 1637 BURTON 3RD READING URGENCY BY LONGVILLE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1637-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 1661",
+   "title": "Income and bank and corporation taxes:  credit:  child care facilities.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/SB1661/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-06-16",
+     "motion": "SB 1661 B. & F. R. THIRD READING W/O REFERENCE TO FILE BY CARDENAS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1661-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 170",
+   "title": "Property tax revenue allocations:  property tax revenue shifts:  single-county transit districts.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/SB170/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-06-14",
+     "motion": "Do pass and be re-referred to the Committee on Public Safety.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB170-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 582",
+   "title": "After school programs.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/SB582/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-01-19",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB582-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SJR 23",
+   "title": "Relative to Indian Gaming.",
+   "role": "cosponsor",
+   "date": "2000-11-30",
+   "url": "https://openstates.org/ca/bills/19992000/SJR23/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-SJR23-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2486",
+   "title": "Public libraries:  resources for youths.",
+   "role": "cosponsor",
+   "date": "2000-09-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB2486/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-08-30",
+     "motion": "AB 2486 WASHINGTON CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-05-31",
+     "motion": "AB 2486 WASHINGTON THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2486-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 429",
+   "title": "State Teachers' Retirement System:  supplemental benefits.",
+   "role": "sponsor",
+   "date": "2000-09-30",
+   "url": "https://openstates.org/ca/bills/19992000/AB429/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-08-31",
+     "motion": "AB 429 CORREA CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-05-12",
+     "motion": "Do pass and re-refer to Committee on Appropriations with recommendation: To Consent Calendar.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-06-01",
+     "motion": "CONSENT CALENDAR SECOND DAY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB429-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 1362",
+   "title": "Disabled veterans' exemption.",
+   "role": "cosponsor",
+   "date": "2000-09-30",
+   "url": "https://openstates.org/ca/bills/19992000/SB1362/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-08-25",
+     "motion": "SB 1362 POOCHIGIAN THIRD READING BY BREWER",
+     "option": "not voting",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1362-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2111",
+   "title": "Red imported fire ants.",
+   "role": "cosponsor",
+   "date": "2000-09-29",
+   "url": "https://openstates.org/ca/bills/19992000/AB2111/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-05-31",
+     "motion": "AB 2111 CAMPBELL 3RD READING URGENCY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2111-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2518",
+   "title": "Crime prevention:  drug endangered children.",
+   "role": "cosponsor",
+   "date": "2000-09-29",
+   "url": "https://openstates.org/ca/bills/19992000/AB2518/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-08-31",
+     "motion": "AB 2518 WASHINGTON S PEC. CONSENT CALENDAR CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-06-01",
+     "motion": "AB 2518 WASHINGTON AMENDMENTS BY OLBERG LAY ON THE TABLE",
+     "option": "not voting",
+     "result": "pass"
+    },
+    {
+     "date": "2000-05-31",
+     "motion": "AB 2518 WASHINGTON 3RD READING URGENCY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2518-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 1327",
+   "title": "Employees:  inspection of personnel records by employees.",
+   "role": "cosponsor",
+   "date": "2000-09-29",
+   "url": "https://openstates.org/ca/bills/19992000/SB1327/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-08-21",
+     "motion": "SB 1327 ESCUTIA THIRD READING BY KUEHL",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1327-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 1889",
+   "title": "Internet:  licensee information.",
+   "role": "cosponsor",
+   "date": "2000-09-29",
+   "url": "https://openstates.org/ca/bills/19992000/SB1889/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-06-20",
+     "motion": "Do pass and be re-referred to the Committee on Information Technology to Consent Calendar.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-08-25",
+     "motion": "SB 1889 FIGUEROA THIRD READING BY CORBETT",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1889-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1735",
+   "title": "Pupil services.",
+   "role": "cosponsor",
+   "date": "2000-09-28",
+   "url": "https://openstates.org/ca/bills/19992000/AB1735/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-05-31",
+     "motion": "AB 1735 THOMSON THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-03-29",
+     "motion": "Do pass and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-08-30",
+     "motion": "AB 1735 THOMSON CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1735-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2167",
+   "title": "Tissue donations.",
+   "role": "cosponsor",
+   "date": "2000-09-28",
+   "url": "https://openstates.org/ca/bills/19992000/AB2167/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-05-25",
+     "motion": "AB 2167 GALLEGOS THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-08-25",
+     "motion": "AB 2167 GALLEGOS CONCURRENCE",
+     "option": "not voting",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2167-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2313",
+   "title": "Education:  gifted and talented pupils.",
+   "role": "sponsor",
+   "date": "2000-09-27",
+   "url": "https://openstates.org/ca/bills/19992000/AB2313/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-08-31",
+     "motion": "AB 2313 CORREA SPEC. CONSENT CALENDAR FIRST DAY CONCURRENCE",
+     "option": "not voting",
+     "result": "pass"
+    },
+    {
+     "date": "2000-05-31",
+     "motion": "AB 2313 CORREA THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-03-29",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2313-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2059",
+   "title": "Peace officers:  welfare fraud investigators.",
+   "role": "cosponsor",
+   "date": "2000-09-26",
+   "url": "https://openstates.org/ca/bills/19992000/AB2059/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-05-11",
+     "motion": "AB 2059 VINCENT THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-08-22",
+     "motion": "SPEC. CONSENT CALENDAR SECOND DAY CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2059-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 77",
+   "title": "Small business development corporations.",
+   "role": "cosponsor",
+   "date": "2000-09-26",
+   "url": "https://openstates.org/ca/bills/19992000/AB77/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-08-31",
+     "motion": "AB 77 CARDENAS CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-06-03",
+     "motion": "AB 77 CARDENAS THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB77-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 193",
+   "title": "Vehicles:  special breast cancer treatment license plates.",
+   "role": "cosponsor",
+   "date": "2000-09-26",
+   "url": "https://openstates.org/ca/bills/19992000/SB193/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-06-21",
+     "motion": "Do pass and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-08-10",
+     "motion": "CONSENT CALENDAR SECOND DAY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB193-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2256",
+   "title": "Licensing:  manufactured homes and mobilehomes.",
+   "role": "sponsor",
+   "date": "2000-09-20",
+   "url": "https://openstates.org/ca/bills/19992000/AB2256/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-05-18",
+     "motion": "CONSENT CALENDAR SECOND DAY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2256-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1009",
+   "title": "Public employees' retirement:  purchasing power protection.",
+   "role": "sponsor",
+   "date": "2000-09-19",
+   "url": "https://openstates.org/ca/bills/19992000/AB1009/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-05-12",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-06-04",
+     "motion": "AB 1009 CORREA THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-08-07",
+     "motion": "AB 1009 CORREA CONCURRENCE URGENCY ADDED",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1009-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1792",
+   "title": "Vehicles:  disabled persons' parking: violations:  fines and penalties.",
+   "role": "cosponsor",
+   "date": "2000-09-19",
+   "url": "https://openstates.org/ca/bills/19992000/AB1792/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-03-27",
+     "motion": "Do pass as amended and be re-referred to the Committee on Public Safety.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-08-31",
+     "motion": "AB 1792 VILLARAIGOSA SPEC. CONSENT CALEND AR CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-05-31",
+     "motion": "AB 1792 VILLARAIGOSA THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1792-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 183",
+   "title": "Relative to a sister state relationship with the State of Jalisco, Mexico/RelaciÃ³n de hermandad con el Estado de Jalisco, México.",
+   "role": "cosponsor",
+   "date": "2000-09-18",
+   "url": "https://openstates.org/ca/bills/19992000/ACR183/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-08-24",
+     "motion": "CONSENT CALENDAR SECOND DAY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR183-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 184",
+   "title": "Relative to Demonstration Projects under the State Children's Health Insurance Program.",
+   "role": "cosponsor",
+   "date": "2000-09-18",
+   "url": "https://openstates.org/ca/bills/19992000/ACR184/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-09-01",
+     "motion": "ACR 184 CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-08-25",
+     "motion": "ACR 184 MR. SPEAKER THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR184-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 185",
+   "title": "Relative to Native American tribal rights.",
+   "role": "cosponsor",
+   "date": "2000-09-18",
+   "url": "https://openstates.org/ca/bills/19992000/ACR185/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-08-31",
+     "motion": "ACR 185 BY BATTIN W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR185-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 8",
+   "title": "Relative to California Hispanic Heritage Month.",
+   "role": "cosponsor",
+   "date": "2000-09-18",
+   "url": "https://openstates.org/ca/bills/19992000/ACR8/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR8-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AJR 69",
+   "title": "Relative to national forest lands.",
+   "role": "cosponsor",
+   "date": "2000-09-18",
+   "url": "https://openstates.org/ca/bills/19992000/AJR69/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-08-21",
+     "motion": "AJR 69 AANESTAD THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR69-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 288",
+   "title": "IHSS program:  administration.",
+   "role": "cosponsor",
+   "date": "2000-09-14",
+   "url": "https://openstates.org/ca/bills/19992000/SB288/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-08-26",
+     "motion": "CONSENT CALENDAR SECOND DAY",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-08-25",
+     "motion": "SB 288 PEACE CONSENT CALENDAR SECOND DAY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB288-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 862",
+   "title": "Mobilehome parks:  landscaping:  driveways.",
+   "role": "sponsor",
+   "date": "2000-09-13",
+   "url": "https://openstates.org/ca/bills/19992000/AB862/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-05-25",
+     "motion": "AB 862 CORREA THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-08-30",
+     "motion": "AB 862 CORREA CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-06-12",
+     "motion": "AB 862 CORREA CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB862-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 1644",
+   "title": "Student financial aid: Ortiz-Pacheco-Poochigian-Vasconcellos Cal Grant Program.",
+   "role": "cosponsor",
+   "date": "2000-09-12",
+   "url": "https://openstates.org/ca/bills/19992000/SB1644/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-06-15",
+     "motion": "SB 1644 3RD READING URGENCY W/O REFERENCE TO FILE BY DUCHENY",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-08-28",
+     "motion": "SB 1644 ORTIZ 3RD READING URGENCY BY REYES",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-07-06",
+     "motion": "SB 1644 3RD READING URGENCY W/O REFERENCE TO FILE BY PACHECO, ROD",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1644-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 1688",
+   "title": "Education.",
+   "role": "cosponsor",
+   "date": "2000-09-12",
+   "url": "https://openstates.org/ca/bills/19992000/SB1688/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-06-22",
+     "motion": "SB 1688 POLANCO SPECIAL ORDER THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-06-16",
+     "motion": "SB 1688 POLANCO 3RD READING URGENCY BY ALQUIST",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "CA-SB1688-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SCR 76",
+   "title": "Relative to Elias Cortez and the Department of Information Technology staff.",
+   "role": "cosponsor",
+   "date": "2000-09-12",
+   "url": "https://openstates.org/ca/bills/19992000/SCR76/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-SCR76-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SJR 27",
+   "title": "Relative to California-Latin America air service.",
+   "role": "cosponsor",
+   "date": "2000-09-12",
+   "url": "https://openstates.org/ca/bills/19992000/SJR27/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-07-06",
+     "motion": "SJR 27 POLANCO THIRD READING W/O REFERENCE TO FILE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-06-12",
+     "motion": "From committee: Be adopted. To third reading.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SJR27-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1975",
+   "title": "Professional personnel:  psychologists: waiver of licensure.",
+   "role": "cosponsor",
+   "date": "2000-09-08",
+   "url": "https://openstates.org/ca/bills/19992000/AB1975/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-05-11",
+     "motion": "CONSENT CALENDAR SECOND DAY",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-08-24",
+     "motion": "SPEC. CONSENT CALENDAR SECOND DAY CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1975-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 172",
+   "title": "Relative to Walk to School Day 2000.",
+   "role": "cosponsor",
+   "date": "2000-09-05",
+   "url": "https://openstates.org/ca/bills/19992000/ACR172/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR172-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1742",
+   "title": "Limitations of Actions.",
+   "role": "sponsor",
+   "date": "2000-08-25",
+   "url": "https://openstates.org/ca/bills/19992000/AB1742/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-03-16",
+     "motion": "AB 1742 CORREA THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-08-18",
+     "motion": "AB 1742 CORREA SPEC. CONSENT CALENDAR SECOND DAY CONCURRENCE",
+     "option": "not voting",
+     "result": "pass"
+    },
+    {
+     "date": "2000-08-18",
+     "motion": "SPEC. CONSENT CALENDAR SECOND DAY CONCURRENCE",
+     "option": "not voting",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1742-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1937",
+   "title": "Retirement:  benefits.",
+   "role": "sponsor",
+   "date": "2000-08-25",
+   "url": "https://openstates.org/ca/bills/19992000/AB1937/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-05-03",
+     "motion": "Do pass as amended, to Consent Calendar.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-08-10",
+     "motion": "SPEC. CONSENT CALENDAR SECOND DAY CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-05-15",
+     "motion": "CONSENT CALENDAR SECOND DAY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1937-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SJR 25",
+   "title": "Filipino veterans of World War II:  veterans' benefits.",
+   "role": "cosponsor",
+   "date": "2000-08-25",
+   "url": "https://openstates.org/ca/bills/19992000/SJR25/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-08-07",
+     "motion": "SJR 25 SOLIS THIRD READING BY TORLAKSON",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-06-27",
+     "motion": "From committee: Be adopted. To third reading.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SJR25-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 984",
+   "title": "State holidays:  Cesar Chavez Day.",
+   "role": "cosponsor",
+   "date": "2000-08-21",
+   "url": "https://openstates.org/ca/bills/19992000/SB984/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-05-03",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-08-10",
+     "motion": "SB 984 THIRD READING W/O REFERENCE TO FILE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB984-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2885",
+   "title": "Supplemental local law enforcement funding.",
+   "role": "cosponsor",
+   "date": "2000-08-07",
+   "url": "https://openstates.org/ca/bills/19992000/AB2885/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-06-16",
+     "motion": "AB 2885 CARDENAS CONCURRENCE URGENCY ADDED",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-05-23",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-05-26",
+     "motion": "AB 2885 BUDGET THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2885-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1349",
+   "title": "Public records:  disclosure of victim information.",
+   "role": "sponsor",
+   "date": "2000-07-24",
+   "url": "https://openstates.org/ca/bills/19992000/AB1349/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-07-06",
+     "motion": "AB 1349 CORREA CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-01-26",
+     "motion": "CONSENT CALENDAR SECOND DAY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1349-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2263",
+   "title": "Self-service storage facilities.",
+   "role": "sponsor",
+   "date": "2000-07-21",
+   "url": "https://openstates.org/ca/bills/19992000/AB2263/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-05-18",
+     "motion": "AB 2263 CORREA THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-05-02",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-07-06",
+     "motion": "AB 2263 CORREA CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2263-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1817",
+   "title": "County employees' disability retirement: blood-borne diseases.",
+   "role": "sponsor",
+   "date": "2000-07-19",
+   "url": "https://openstates.org/ca/bills/19992000/AB1817/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-05-22",
+     "motion": "AB 1817 CORREA THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-05-03",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1817-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1774",
+   "title": "Personal income and bank and corporation taxes:  deductions:  net operating losses.",
+   "role": "cosponsor",
+   "date": "2000-07-10",
+   "url": "https://openstates.org/ca/bills/19992000/AB1774/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-06-22",
+     "motion": "AB 1774 LEMPERT CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-05-30",
+     "motion": "AB 1774 LEMPERT THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1774-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2871",
+   "title": "Income taxes:  credit:  long-term care.",
+   "role": "sponsor",
+   "date": "2000-07-10",
+   "url": "https://openstates.org/ca/bills/19992000/AB2871/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-06-22",
+     "motion": "AB 2871 BUDGET CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-06-16",
+     "motion": "AB 2871 CORREA CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-05-23",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-05-26",
+     "motion": "AB 2871 BUDGET THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2871-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 465",
+   "title": "Personal income taxes:  bank and corporation taxes:  research and development.",
+   "role": "cosponsor",
+   "date": "2000-07-10",
+   "url": "https://openstates.org/ca/bills/19992000/AB465/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-06-02",
+     "motion": "AB 465 NAKANO THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-06-02",
+     "motion": "AB 465 NAKANO AMEND BY PESCETTI LAY ON THE TABLE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-06-22",
+     "motion": "AB 465 NAKANO CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB465-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 511",
+   "title": "Taxation.",
+   "role": "cosponsor",
+   "date": "2000-07-10",
+   "url": "https://openstates.org/ca/bills/19992000/AB511/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-06-29",
+     "motion": "AB 511 CONCURRENCE W/O REFERENCE TO FILE BY CUNNEEN",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-06-03",
+     "motion": "AB 511 WAYNE THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-05-13",
+     "motion": "AB 511 WAYNE THIRD READING",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "CA-AB511-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2875",
+   "title": "Primary care clinics:  grants.",
+   "role": "cosponsor",
+   "date": "2000-07-07",
+   "url": "https://openstates.org/ca/bills/19992000/AB2875/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-05-23",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-05-26",
+     "motion": "AB 2875 BUDGET THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-06-16",
+     "motion": "AB 2875 CEDILLO CONCURRENCE",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "CA-AB2875-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AJR 40",
+   "title": "Relative to special education funding.",
+   "role": "cosponsor",
+   "date": "2000-07-06",
+   "url": "https://openstates.org/ca/bills/19992000/AJR40/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-04-24",
+     "motion": "CONSENT CALENDAR SECOND DAY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR40-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2879",
+   "title": "Income Taxes:  credit:  teacher retention.",
+   "role": "cosponsor",
+   "date": "2000-07-05",
+   "url": "https://openstates.org/ca/bills/19992000/AB2879/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-06-16",
+     "motion": "AB 2879 JACKSON CONCURRENCE",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2000-05-23",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-06-22",
+     "motion": "AB 2879 JACKSON CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-05-26",
+     "motion": "AB 2879 BUDGET THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2879-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 1643",
+   "title": "Teachers' salaries.",
+   "role": "cosponsor",
+   "date": "2000-07-05",
+   "url": "https://openstates.org/ca/bills/19992000/SB1643/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-06-22",
+     "motion": "SB 1643 O'CONNELL 3RD READING URGENCY BY CALDERON",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-06-16",
+     "motion": "SB 1643 3RD READING URGENCY W/O REFERENCE TO FILE BY CALDERON",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "CA-SB1643-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 1656",
+   "title": "Housing.",
+   "role": "cosponsor",
+   "date": "2000-07-05",
+   "url": "https://openstates.org/ca/bills/19992000/SB1656/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-06-16",
+     "motion": "SB 1656 ALARCON THIRD READING W/O REFERENCE TO FILE BY MIGDEN",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1656-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 1683",
+   "title": "Instructional programs.",
+   "role": "cosponsor",
+   "date": "2000-07-05",
+   "url": "https://openstates.org/ca/bills/19992000/SB1683/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-06-16",
+     "motion": "SB 1683 B. & F. R. 3RD READING URGENCY W/O REFERENCE TO FILE BY DUCHENY",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-06-22",
+     "motion": "SB 1683 ESCUTIA 3RD READING URGENCY BY REYES",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1683-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 1689",
+   "title": "Advanced placement program.",
+   "role": "cosponsor",
+   "date": "2000-07-05",
+   "url": "https://openstates.org/ca/bills/19992000/SB1689/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-06-15",
+     "motion": "SB 1689 ESCUTIA 3RD READING URGENCY BY DUCHENY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1689-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 1664",
+   "title": "Franchise and income tax laws:  seniors' tax assistance:  full value:  property tax equivalent.",
+   "role": "cosponsor",
+   "date": "2000-07-03",
+   "url": "https://openstates.org/ca/bills/19992000/SB1664/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-06-15",
+     "motion": "SB 1664 KARNETTE 3RD READING URGENCY BY CARDENAS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1664-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 2305",
+   "title": "Veterans' Bond Act of 2000.",
+   "role": "cosponsor",
+   "date": "2000-06-29",
+   "url": "https://openstates.org/ca/bills/19992000/AB2305/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-04-04",
+     "motion": "Do pass as amended and be re-referred to the Committee on Insurance.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-05-30",
+     "motion": "AB 2305 DUTRA 3RD READING URGENCY",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-06-29",
+     "motion": "AB 2305 CONCURRENCE W/O REFERENCE TO FILE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2305-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AJR 64",
+   "title": "Relative to condemning show trials of thirteen Iranian Jews.",
+   "role": "cosponsor",
+   "date": "2000-06-16",
+   "url": "https://openstates.org/ca/bills/19992000/AJR64/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-05-18",
+     "motion": "AJR 64 KUEHL THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR64-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 128",
+   "title": "California Veterans Day:  November 11, 2000.",
+   "role": "cosponsor",
+   "date": "2000-06-13",
+   "url": "https://openstates.org/ca/bills/19992000/ACR128/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR128-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 155",
+   "title": "Relative to the end of the Vietnam War.",
+   "role": "cosponsor",
+   "date": "2000-06-13",
+   "url": "https://openstates.org/ca/bills/19992000/ACR155/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-05-01",
+     "motion": "Be adopted as amended.",
+     "option": "not voting",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR155-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 809",
+   "title": "Vehicles:  smog impact fee: refunds.",
+   "role": "cosponsor",
+   "date": "2000-06-08",
+   "url": "https://openstates.org/ca/bills/19992000/AB809/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-06-03",
+     "motion": "AB 809 STROM-MARTIN THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-05-30",
+     "motion": "AB 809 LOWENTHAL CONCURRENCE URGENCY ADDED",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-04-12",
+     "motion": "Do pass and be re-referred to the Committee on Natural Resources to Consent Calendar.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB809-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 215",
+   "title": "Vehicles:  smog impact fee:  refunds.",
+   "role": "cosponsor",
+   "date": "2000-06-08",
+   "url": "https://openstates.org/ca/bills/19992000/SB215/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-05-25",
+     "motion": "SB 215 KARNETTE 3RD READING URGENCY BY LOWENTHAL",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-01-24",
+     "motion": "Do pass and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB215-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 130",
+   "title": "Relative to school crossing guards.",
+   "role": "cosponsor",
+   "date": "2000-06-02",
+   "url": "https://openstates.org/ca/bills/19992000/ACR130/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR130-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 158",
+   "title": "Relative to Cinco de Mayo.",
+   "role": "cosponsor",
+   "date": "2000-06-02",
+   "url": "https://openstates.org/ca/bills/19992000/ACR158/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR158-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AJR 54",
+   "title": "Relative to East Timorese refugees.",
+   "role": "cosponsor",
+   "date": "2000-06-02",
+   "url": "https://openstates.org/ca/bills/19992000/AJR54/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-04-24",
+     "motion": "AJR 54 ALQUIST THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR54-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SCR 81",
+   "title": "Relative to Day of the Teacher.",
+   "role": "cosponsor",
+   "date": "2000-06-02",
+   "url": "https://openstates.org/ca/bills/19992000/SCR81/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-SCR81-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AJR 50",
+   "title": "Relative to the United Colors of Benetton.",
+   "role": "cosponsor",
+   "date": "2000-05-23",
+   "url": "https://openstates.org/ca/bills/19992000/AJR50/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-03-13",
+     "motion": "AJR 50 BAUGH THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-05-22",
+     "motion": "AJR 50 BAUGH CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR50-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 984",
+   "title": "Mobilehomes and manufactured housing: registration decals.",
+   "role": "sponsor",
+   "date": "2000-05-19",
+   "url": "https://openstates.org/ca/bills/19992000/AB984/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-01-18",
+     "motion": "CONSENT CALENDAR SECOND DAY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB984-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 123",
+   "title": "Relative to Stroke Awareness Month.",
+   "role": "cosponsor",
+   "date": "2000-05-18",
+   "url": "https://openstates.org/ca/bills/19992000/ACR123/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR123-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SCR 75",
+   "title": "Relative to Friedreich's Ataxia Awareness Day.",
+   "role": "cosponsor",
+   "date": "2000-05-18",
+   "url": "https://openstates.org/ca/bills/19992000/SCR75/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-SCR75-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 153",
+   "title": "Relative to California Holocaust Memorial Week.",
+   "role": "cosponsor",
+   "date": "2000-05-15",
+   "url": "https://openstates.org/ca/bills/19992000/ACR153/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-05-11",
+     "motion": "ACR 153 DAVIS CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR153-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 159",
+   "title": "Relative to the independence of Israel.",
+   "role": "cosponsor",
+   "date": "2000-05-15",
+   "url": "https://openstates.org/ca/bills/19992000/ACR159/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-05-11",
+     "motion": "ACR 159 MR. SPEAKER CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR159-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SCR 62",
+   "title": "Relative to California Day of Remembrance of the Armenian Genocide.",
+   "role": "cosponsor",
+   "date": "2000-05-11",
+   "url": "https://openstates.org/ca/bills/19992000/SCR62/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-04-24",
+     "motion": "SCR 62 POOCHIGIAN THIRD READING BY KALOOGIAN",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR62-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 119",
+   "title": "Merchant Marine Remembrance Week.",
+   "role": "cosponsor",
+   "date": "2000-05-10",
+   "url": "https://openstates.org/ca/bills/19992000/ACR119/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR119-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 938",
+   "title": "Escheat:  military awards.",
+   "role": "cosponsor",
+   "date": "2000-05-05",
+   "url": "https://openstates.org/ca/bills/19992000/AB938/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-06-01",
+     "motion": "AB 938 REYES THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-04-24",
+     "motion": "AB 938 DUTRA CONCURRENCE URGENCY ADDED",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB938-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 124",
+   "title": "Relative to Gold Star Mothers Week.",
+   "role": "cosponsor",
+   "date": "2000-05-01",
+   "url": "https://openstates.org/ca/bills/19992000/ACR124/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-04-27",
+     "motion": "ACR 124 HAVICE CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR124-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 151",
+   "title": "Relative to Cesar Chavez.",
+   "role": "cosponsor",
+   "date": "2000-05-01",
+   "url": "https://openstates.org/ca/bills/19992000/ACR151/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-04-27",
+     "motion": "ACR 151 VILLARAIGOSA CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR151-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 152",
+   "title": "Relative to California Earth Day.",
+   "role": "cosponsor",
+   "date": "2000-04-24",
+   "url": "https://openstates.org/ca/bills/19992000/ACR152/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR152-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 137",
+   "title": "Relative to Child Internet Safety Week.",
+   "role": "cosponsor",
+   "date": "2000-04-19",
+   "url": "https://openstates.org/ca/bills/19992000/ACR137/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-04-10",
+     "motion": "ACR 137 DUTRA THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR137-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 44",
+   "title": "Relative to California Peace Officers' Memorial Day.",
+   "role": "cosponsor",
+   "date": "2000-04-19",
+   "url": "https://openstates.org/ca/bills/19992000/ACR44/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR44-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SCR 68",
+   "title": "Relative to Lupus Alert Day.",
+   "role": "cosponsor",
+   "date": "2000-04-03",
+   "url": "https://openstates.org/ca/bills/19992000/SCR68/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-SCR68-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SCR 4",
+   "title": "Women's History Month and International Women's Day.",
+   "role": "cosponsor",
+   "date": "2000-03-31",
+   "url": "https://openstates.org/ca/bills/19992000/SCR4/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-SCR4-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 95",
+   "title": "Relative to the federal decennial census.",
+   "role": "cosponsor",
+   "date": "2000-03-06",
+   "url": "https://openstates.org/ca/bills/19992000/ACR95/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR95-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 129",
+   "title": "Relative to Spay Day 2000.",
+   "role": "cosponsor",
+   "date": "2000-03-01",
+   "url": "https://openstates.org/ca/bills/19992000/ACR129/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR129-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 31",
+   "title": "Relative to National Boys and Girls Club Week.",
+   "role": "cosponsor",
+   "date": "2000-03-01",
+   "url": "https://openstates.org/ca/bills/19992000/ACR31/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-04-12",
+     "motion": "ACR 31 MACHADO THIRD READING COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-02-28",
+     "motion": "ACR 31 MACHADO CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR31-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 121",
+   "title": "Relative to the Sesquicentennial Anniversary of California's Admission into the Union.",
+   "role": "cosponsor",
+   "date": "2000-02-22",
+   "url": "https://openstates.org/ca/bills/19992000/ACR121/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR121-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 125",
+   "title": "Relative to California Neighborhood and Community Parks Month.",
+   "role": "cosponsor",
+   "date": "2000-02-22",
+   "url": "https://openstates.org/ca/bills/19992000/ACR125/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR125-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 107",
+   "title": "Relative to Dr. Martin Luther King, Jr. Day.",
+   "role": "cosponsor",
+   "date": "2000-02-16",
+   "url": "https://openstates.org/ca/bills/19992000/ACR107/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-01-14",
+     "motion": "ACR 107 WRIGHT THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR107-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 13",
+   "title": "Relative to Black History Month.",
+   "role": "cosponsor",
+   "date": "2000-02-16",
+   "url": "https://openstates.org/ca/bills/19992000/ACR13/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-02-16",
+     "motion": "ACR 13 WRIGHT THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR13-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "HR 44",
+   "title": "Relative to adjournment of the Assembly to meet in Sacramento.",
+   "role": "cosponsor",
+   "date": "2000-02-16",
+   "url": "https://openstates.org/ca/bills/19992000/HR44/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-HR44-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SCR 59",
+   "title": "Relative to mental health reform.",
+   "role": "cosponsor",
+   "date": "2000-02-09",
+   "url": "https://openstates.org/ca/bills/19992000/SCR59/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-01-31",
+     "motion": "SCR 59 THIRD READING W/O REFERENCE TO FILE BY THOMSON",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR59-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "HR 43",
+   "title": "Relative to the crash of Alaska Airlines Flight 261.",
+   "role": "cosponsor",
+   "date": "2000-02-07",
+   "url": "https://openstates.org/ca/bills/19992000/HR43/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-HR43-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 114",
+   "title": "Relative to Charles M. Schulz Day.",
+   "role": "cosponsor",
+   "date": "2000-02-04",
+   "url": "https://openstates.org/ca/bills/19992000/ACR114/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR114-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 116",
+   "title": "Relative to Rosa Parks Day.",
+   "role": "cosponsor",
+   "date": "2000-02-04",
+   "url": "https://openstates.org/ca/bills/19992000/ACR116/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR116-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1089",
+   "title": "School facilities.",
+   "role": "sponsor",
+   "date": "2000-02-03",
+   "url": "https://openstates.org/ca/bills/19992000/AB1089/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-AB1089-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1501",
+   "title": "Health care service plans:  hysterectomies.",
+   "role": "sponsor",
+   "date": "2000-02-03",
+   "url": "https://openstates.org/ca/bills/19992000/AB1501/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-AB1501-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1647",
+   "title": "Highways.",
+   "role": "cosponsor",
+   "date": "2000-02-03",
+   "url": "https://openstates.org/ca/bills/19992000/AB1647/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-04-19",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1647-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 1664",
+   "title": "Property taxes:  veterans exemption.",
+   "role": "cosponsor",
+   "date": "2000-02-03",
+   "url": "https://openstates.org/ca/bills/19992000/AB1664/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-01-11",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1664-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 983",
+   "title": "Amusement rides.",
+   "role": "sponsor",
+   "date": "2000-02-03",
+   "url": "https://openstates.org/ca/bills/19992000/AB983/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-AB983-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 101",
+   "title": "California National Guard:  fire support professionals:  fire season of 1999.",
+   "role": "cosponsor",
+   "date": "2000-01-25",
+   "url": "https://openstates.org/ca/bills/19992000/ACR101/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-01-14",
+     "motion": "ACR 101 DICKERSON THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR101-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 102",
+   "title": "California Department of Forestry and Fire Protection:  firefighting professionals:  fire season of 1999.",
+   "role": "cosponsor",
+   "date": "2000-01-25",
+   "url": "https://openstates.org/ca/bills/19992000/ACR102/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-01-14",
+     "motion": "ACR 102 DICKERSON THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR102-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 103",
+   "title": "California Conservation Corps: firefighters:  fire season of 1999.",
+   "role": "cosponsor",
+   "date": "2000-01-25",
+   "url": "https://openstates.org/ca/bills/19992000/ACR103/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-01-14",
+     "motion": "ACR 103 DICKERSON THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR103-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "ACR 104",
+   "title": "California Youth Authority: firefighters:  fire season of 1999.",
+   "role": "cosponsor",
+   "date": "2000-01-25",
+   "url": "https://openstates.org/ca/bills/19992000/ACR104/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-01-14",
+     "motion": "ACR 104 DICKERSON THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR104-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AJR 38",
+   "title": "Human rights:  Sudan.",
+   "role": "cosponsor",
+   "date": "2000-01-25",
+   "url": "https://openstates.org/ca/bills/19992000/AJR38/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2000-01-24",
+     "motion": "AJR 38 KALOOGIAN CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-01-14",
+     "motion": "AJR 38 KALOOGIAN THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2000-01-14",
+     "motion": "AJR 38 KALOOGIAN THIRD READING COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR38-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 204",
+   "title": "Red imported fire ants.",
+   "role": "cosponsor",
+   "date": "2000-01-10",
+   "url": "https://openstates.org/ca/bills/19992000/SB204/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-09-10",
+     "motion": "SB 204 LEWIS 3RD READING URGENCY W/O REFERENCE TO FILE BY CAMPBELL",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB204-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "SB 343",
+   "title": "Family school partnerships.",
+   "role": "cosponsor",
+   "date": "2000-01-10",
+   "url": "https://openstates.org/ca/bills/19992000/SB343/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-09-08",
+     "motion": "SB 343 HUGHES THIRD READING BY SOTO",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-06-30",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB343-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "2000",
+   "identifier": "AB 428",
+   "title": "Retirement.",
+   "role": "sponsor",
+   "date": "2000-01-03",
+   "url": "https://openstates.org/ca/bills/19992000/AB428/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-04-07",
+     "motion": "Do pass and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-06-01",
+     "motion": "AB 428 CORREA THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB428-2000"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AB 1318",
+   "title": "Transportation:  federal-aid highway funds: nonfederal share.",
+   "role": "cosponsor",
+   "date": "1999-10-10",
+   "url": "https://openstates.org/ca/bills/19992000/AB1318/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-08-30",
+     "motion": "AB 1318 BATES CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-05-27",
+     "motion": "AB 1318 BATES THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-04-19",
+     "motion": "Do pass and re-refer to Committee on Appropriations with recommendation: To Consent Calendar.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1318-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AB 1319",
+   "title": "Early Intervention for School Success Program.",
+   "role": "sponsor",
+   "date": "1999-10-10",
+   "url": "https://openstates.org/ca/bills/19992000/AB1319/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-04-21",
+     "motion": "Do pass and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-06-03",
+     "motion": "AB 1319 CORREA THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1319-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AB 1545",
+   "title": "Health practitioners.",
+   "role": "sponsor",
+   "date": "1999-10-10",
+   "url": "https://openstates.org/ca/bills/19992000/AB1545/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-09-10",
+     "motion": "AB 1545 CORREA CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-05-27",
+     "motion": "AB 1545 CORREA THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1545-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AB 936",
+   "title": "Health care coverage:  Medicare supplement coverage.",
+   "role": "cosponsor",
+   "date": "1999-10-10",
+   "url": "https://openstates.org/ca/bills/19992000/AB936/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-09-02",
+     "motion": "AB 936 REYES CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-05-10",
+     "motion": "AB 936 REYES THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB936-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "SB 630",
+   "title": "Veterans' homes.",
+   "role": "cosponsor",
+   "date": "1999-10-10",
+   "url": "https://openstates.org/ca/bills/19992000/SB630/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-08-23",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-09-10",
+     "motion": "SB 630 DUNN 3RD READING URGENCY W/O REFERENCE TO FILE BY CORREA",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB630-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "SB 638",
+   "title": "English learners.",
+   "role": "cosponsor",
+   "date": "1999-10-10",
+   "url": "https://openstates.org/ca/bills/19992000/SB638/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-06-30",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-09-03",
+     "motion": "SB 638 ALPERT THIRD READING BY ALQUIST",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB638-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "SB 733",
+   "title": "California State University:  Kenneth L. Maddy Institute.",
+   "role": "cosponsor",
+   "date": "1999-10-10",
+   "url": "https://openstates.org/ca/bills/19992000/SB733/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-09-09",
+     "motion": "SB 733 POOCHIGIAN 3RD READING URGENCY BY ASHBURN",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB733-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AB 850",
+   "title": "Amusement rides:  safety.",
+   "role": "cosponsor",
+   "date": "1999-10-04",
+   "url": "https://openstates.org/ca/bills/19992000/AB850/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-06-02",
+     "motion": "AB 850 TORLAKSON THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-09-07",
+     "motion": "AB 850 TORLAKSON CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB850-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "SB 400",
+   "title": "Public Employees' Retirement System:  benefits.",
+   "role": "cosponsor",
+   "date": "1999-09-29",
+   "url": "https://openstates.org/ca/bills/19992000/SB400/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-07-14",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-09-10",
+     "motion": "SB 400 ORTIZ THIRD READING BY CORREA",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB400-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AB 12",
+   "title": "Health care coverage:  second opinions.",
+   "role": "cosponsor",
+   "date": "1999-09-28",
+   "url": "https://openstates.org/ca/bills/19992000/AB12/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-05-27",
+     "motion": "AB 12 DAVIS THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-09-10",
+     "motion": "AB 12 DAVIS CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB12-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AB 1218",
+   "title": "Vehicles:  right-of-way:  yielding: transit buses.",
+   "role": "cosponsor",
+   "date": "1999-09-27",
+   "url": "https://openstates.org/ca/bills/19992000/AB1218/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-05-27",
+     "motion": "AB 1218 KEELEY THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-08-30",
+     "motion": "AB 1218 KEELEY CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-04-19",
+     "motion": "Do pass and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1218-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AJR 36",
+   "title": "Relative to the Americans with Disabilities Act.",
+   "role": "cosponsor",
+   "date": "1999-09-27",
+   "url": "https://openstates.org/ca/bills/19992000/AJR36/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-09-10",
+     "motion": "AJR 36 HAVICE THIRD READING W/O REFERENCE TO FILE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR36-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AB 18",
+   "title": "Bond:  parks, water, and coastal protection act.",
+   "role": "cosponsor",
+   "date": "1999-09-22",
+   "url": "https://openstates.org/ca/bills/19992000/AB18/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-09-03",
+     "motion": "AB 18 MR. SPEAKER CONCURRENCE W/O REFERENCE TO FILE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-06-21",
+     "motion": "AB 18 MR. SPEAKER 3RD READING URGENCY W/O REFERENCE TO FILE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-09-03",
+     "motion": "AB 18 SUSPEND THE RULES BY SHELLEY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB18-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "SCR 49",
+   "title": "Relative to Breast Cancer Awareness Month and Breast Exam and Mammography Awareness Day.",
+   "role": "cosponsor",
+   "date": "1999-09-21",
+   "url": "https://openstates.org/ca/bills/19992000/SCR49/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-09-10",
+     "motion": "CONSENT CALENDAR SECOND DAY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR49-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 84",
+   "title": "Relative to the Officer James Rapozo Memorial Freeway.",
+   "role": "cosponsor",
+   "date": "1999-09-20",
+   "url": "https://openstates.org/ca/bills/19992000/ACR84/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR84-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 88",
+   "title": "Relative to Rett Syndrome Awareness Month.",
+   "role": "cosponsor",
+   "date": "1999-09-20",
+   "url": "https://openstates.org/ca/bills/19992000/ACR88/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR88-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AB 1499",
+   "title": "Elder and dependent abuse reporting: training.",
+   "role": "cosponsor",
+   "date": "1999-09-16",
+   "url": "https://openstates.org/ca/bills/19992000/AB1499/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-05-25",
+     "motion": "AB 1499 LOWENTHAL THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-08-26",
+     "motion": "AB 1499 LOWENTHAL CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1499-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 91",
+   "title": "Relative to Mexican Independence Week.",
+   "role": "cosponsor",
+   "date": "1999-09-15",
+   "url": "https://openstates.org/ca/bills/19992000/ACR91/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR91-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AJR 21",
+   "title": "Relative to child sexual abuse.",
+   "role": "cosponsor",
+   "date": "1999-09-14",
+   "url": "https://openstates.org/ca/bills/19992000/AJR21/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-09-08",
+     "motion": "SPEC. CONSENT CALENDAR SECOND DAY CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-07-08",
+     "motion": "AJR 21 RUNNER THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR21-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "HR 37",
+   "title": "Relative to Independence Day for the Republic of El Salvador.",
+   "role": "sponsor",
+   "date": "1999-09-10",
+   "url": "https://openstates.org/ca/bills/19992000/HR37/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-09-10",
+     "motion": "HR 37 CORREA CONSENT CALENDAR FIRST DAY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-HR37-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 81",
+   "title": "Relative to California Grown Certified Farmers' Market Month.",
+   "role": "cosponsor",
+   "date": "1999-09-03",
+   "url": "https://openstates.org/ca/bills/19992000/ACR81/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR81-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 87",
+   "title": "Relative to the 1999 earthquake in Turkey.",
+   "role": "cosponsor",
+   "date": "1999-09-03",
+   "url": "https://openstates.org/ca/bills/19992000/ACR87/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR87-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AJR 18",
+   "title": "Medicare coverage of prescription drugs.",
+   "role": "cosponsor",
+   "date": "1999-09-03",
+   "url": "https://openstates.org/ca/bills/19992000/AJR18/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-06-24",
+     "motion": "AJR 18 REYES THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR18-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AB 1395",
+   "title": "Public works: prevailing wages.",
+   "role": "sponsor",
+   "date": "1999-09-02",
+   "url": "https://openstates.org/ca/bills/19992000/AB1395/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-05-20",
+     "motion": "AB 1395 CORREA THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1395-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "SCR 8",
+   "title": "Relative to a sister state relationship with the State of Paraná, Brazil.",
+   "role": "cosponsor",
+   "date": "1999-09-02",
+   "url": "https://openstates.org/ca/bills/19992000/SCR8/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-SCR8-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 77",
+   "title": "Relative to Truck Driver Appreciation Week.",
+   "role": "cosponsor",
+   "date": "1999-08-26",
+   "url": "https://openstates.org/ca/bills/19992000/ACR77/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR77-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AB 1115",
+   "title": "Education.",
+   "role": "cosponsor",
+   "date": "1999-08-23",
+   "url": "https://openstates.org/ca/bills/19992000/AB1115/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-04-21",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-06-16",
+     "motion": "AB 1115 STROM-MARTIN CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-05-10",
+     "motion": "AB 1115 BUDGET 3RD READING URGENCY BY DUCHENY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1115-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 78",
+   "title": "Relative to the North Valley Jewish Community Center Tragedy.",
+   "role": "cosponsor",
+   "date": "1999-08-23",
+   "url": "https://openstates.org/ca/bills/19992000/ACR78/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR78-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "HR 33",
+   "title": "Relative to genocide.",
+   "role": "cosponsor",
+   "date": "1999-08-23",
+   "url": "https://openstates.org/ca/bills/19992000/HR33/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-HR33-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AJR 19",
+   "title": "Relative to a just and peaceful resolution of the situation in Cyprus.",
+   "role": "cosponsor",
+   "date": "1999-08-19",
+   "url": "https://openstates.org/ca/bills/19992000/AJR19/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-08-16",
+     "motion": "AJR 19 PAPAN CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-06-15",
+     "motion": "AJR 19 PAPAN THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR19-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "SJR 4",
+   "title": "Relative to Human Rights.",
+   "role": "cosponsor",
+   "date": "1999-07-16",
+   "url": "https://openstates.org/ca/bills/19992000/SJR4/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-06-14",
+     "motion": "SJR 4 SOLIS THIRD READING BY JACKSON",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SJR4-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AB 1289",
+   "title": "Personal income taxes:  health insurance deduction.",
+   "role": "cosponsor",
+   "date": "1999-07-13",
+   "url": "https://openstates.org/ca/bills/19992000/AB1289/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-04-21",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-06-16",
+     "motion": "AB 1289 BAUGH THIRD READING W/O REFERENCE TO FILE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1289-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 55",
+   "title": "Relative to Fibromyalgia Awareness Month.",
+   "role": "cosponsor",
+   "date": "1999-07-09",
+   "url": "https://openstates.org/ca/bills/19992000/ACR55/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-07-06",
+     "motion": "ACR 55 OLBERG CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR55-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AB 1102",
+   "title": "Environmental protection.",
+   "role": "cosponsor",
+   "date": "1999-07-06",
+   "url": "https://openstates.org/ca/bills/19992000/AB1102/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-05-10",
+     "motion": "AB 1102 BUDGET 3RD READING URGENCY BY DUCHENY",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-06-16",
+     "motion": "AB 1102 JACKSON CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-04-21",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1102-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AB 1118",
+   "title": "Postsecondary education:  systemwide fees: Graduate Assumption Program of Loans for Education.",
+   "role": "cosponsor",
+   "date": "1999-07-06",
+   "url": "https://openstates.org/ca/bills/19992000/AB1118/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-05-10",
+     "motion": "AB 1118 BUDGET 3RD READING URGENCY BY DUCHENY",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-06-16",
+     "motion": "AB 1118 REYES CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-04-21",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1118-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AB 1120",
+   "title": "Personal income taxes:  qualified small business stock.",
+   "role": "cosponsor",
+   "date": "1999-07-06",
+   "url": "https://openstates.org/ca/bills/19992000/AB1120/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-06-16",
+     "motion": "AB 1120 HAVICE CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-04-21",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-05-10",
+     "motion": "AB 1120 BUDGET 3RD READING URGENCY BY DUCHENY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1120-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AB 1113",
+   "title": "School safety.",
+   "role": "cosponsor",
+   "date": "1999-07-01",
+   "url": "https://openstates.org/ca/bills/19992000/AB1113/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-04-21",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-05-10",
+     "motion": "AB 1113 BUDGET 3RD READING URGENCY BY DUCHENY",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-06-16",
+     "motion": "AB 1113 FLOREZ CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1113-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 64",
+   "title": "Relative to Juneteenth, Emancipation Day.",
+   "role": "cosponsor",
+   "date": "1999-06-17",
+   "url": "https://openstates.org/ca/bills/19992000/ACR64/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR64-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "SCR 5",
+   "title": "Relative to a sister state relationship with the State of Baja California, Mexico/relaciÃ³n de hermandad con el Estado de Baja California, Mexico.",
+   "role": "cosponsor",
+   "date": "1999-06-08",
+   "url": "https://openstates.org/ca/bills/19992000/SCR5/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-03-11",
+     "motion": "SCR 5 KELLEY THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR5-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "SCR 35",
+   "title": "Relative to the Remembrance Memorial for California Korean War Veterans.",
+   "role": "cosponsor",
+   "date": "1999-06-02",
+   "url": "https://openstates.org/ca/bills/19992000/SCR35/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-SCR35-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AJR 9",
+   "title": "Social Security:  mandatory coverage.",
+   "role": "sponsor",
+   "date": "1999-05-26",
+   "url": "https://openstates.org/ca/bills/19992000/AJR9/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-03-22",
+     "motion": "AJR 9 CORREA THIRD READING COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-03-22",
+     "motion": "AJR 9 CORREA THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-03-17",
+     "motion": "From committee: Be adopted. To third reading.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR9-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 54",
+   "title": "Relative to Day of the Teacher.",
+   "role": "cosponsor",
+   "date": "1999-05-17",
+   "url": "https://openstates.org/ca/bills/19992000/ACR54/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-05-10",
+     "motion": "ACR 54 STROM-MARTIN THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR54-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 1",
+   "title": "Relative to the Vic Fazio Yolo Wildlife Area, the Phil and Marilyn Isenberg Sandhill Crane Reserve, and the Kenneth L. Maddy Equine Analytical Chemistry Laboratory.",
+   "role": "cosponsor",
+   "date": "1999-05-12",
+   "url": "https://openstates.org/ca/bills/19992000/ACR1/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-05-10",
+     "motion": "ACR 1 THOMSON CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-03-25",
+     "motion": "ACR 1 THOMSON THIRD READING COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-03-25",
+     "motion": "ACR 1 THOMSON THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR1-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 26",
+   "title": "Relative to California SAFE KIDS Week.",
+   "role": "cosponsor",
+   "date": "1999-05-12",
+   "url": "https://openstates.org/ca/bills/19992000/ACR26/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-05-10",
+     "motion": "ACR 26 WAYNE CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-04-08",
+     "motion": "ACR 26 WAYNE THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-04-08",
+     "motion": "ACR 26 WAYNE THIRD READING COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR26-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 46",
+   "title": "Relative to skin cancer and melanoma awareness.",
+   "role": "cosponsor",
+   "date": "1999-05-10",
+   "url": "https://openstates.org/ca/bills/19992000/ACR46/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-04-29",
+     "motion": "ACR 46 GALLEGOS THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR46-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "SCR 6",
+   "title": "Relative to Cinco de Mayo.",
+   "role": "cosponsor",
+   "date": "1999-05-07",
+   "url": "https://openstates.org/ca/bills/19992000/SCR6/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-04-29",
+     "motion": "CONSENT CALENDAR SECOND DAY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR6-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 20",
+   "title": "Armenian Genocide:  Day of Remembrance.",
+   "role": "cosponsor",
+   "date": "1999-05-03",
+   "url": "https://openstates.org/ca/bills/19992000/ACR20/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-04-15",
+     "motion": "ACR 20 KALOOGIAN THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR20-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 32",
+   "title": "Relative to the Japanese YWCA in San Francisco.",
+   "role": "cosponsor",
+   "date": "1999-05-03",
+   "url": "https://openstates.org/ca/bills/19992000/ACR32/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-04-26",
+     "motion": "ACR 32 HONDA THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR32-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 34",
+   "title": "Relative to children.",
+   "role": "cosponsor",
+   "date": "1999-05-03",
+   "url": "https://openstates.org/ca/bills/19992000/ACR34/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-04-15",
+     "motion": "ACR 34 CEDILLO THIRD READING COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR34-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 36",
+   "title": "Relative to Older Californians Month.",
+   "role": "cosponsor",
+   "date": "1999-05-03",
+   "url": "https://openstates.org/ca/bills/19992000/ACR36/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-04-12",
+     "motion": "ACR 36 WAYNE THIRD READING COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR36-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "SB 264",
+   "title": "Instructional materials.",
+   "role": "cosponsor",
+   "date": "1999-04-22",
+   "url": "https://openstates.org/ca/bills/19992000/SB264/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-03-17",
+     "motion": "Do pass as amended and re-refer to Committee on Appropriations with recommendation: To Consent Calendar.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-04-08",
+     "motion": "SB 264 SCHIFF 3RD READING URGENCY BY KEELEY",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB264-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 21",
+   "title": "Relative to California Holocaust Memorial Week.",
+   "role": "cosponsor",
+   "date": "1999-04-20",
+   "url": "https://openstates.org/ca/bills/19992000/ACR21/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-04-12",
+     "motion": "ACR 21 DAVIS THIRD READING COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR21-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 7",
+   "title": "Relative to child abuse and neglect.",
+   "role": "cosponsor",
+   "date": "1999-04-14",
+   "url": "https://openstates.org/ca/bills/19992000/ACR7/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-04-12",
+     "motion": "ACR 7 BATTIN CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-03-18",
+     "motion": "ACR 7 BATTIN THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR7-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AJR 11",
+   "title": "Relative to United States Army Staff Sergeant Andrew A. Ramirez, Staff Sergeant Christopher J. Stone, and Specialist Steven M. Gonzales.",
+   "role": "cosponsor",
+   "date": "1999-04-13",
+   "url": "https://openstates.org/ca/bills/19992000/AJR11/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-04-05",
+     "motion": "AJR 11 ROMERO THIRD READING W/O REFERENCE TO FILE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-04-08",
+     "motion": "AJR 11 ROMERO CONCURRENCE W/O REFERENCE TO FILE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-04-05",
+     "motion": "AJR 11 ROMERO THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR11-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000 Special Session 1",
+   "year": "1999",
+   "identifier": "SB 2",
+   "title": "Education accountability:  high school exit examination.",
+   "role": "cosponsor",
+   "date": "1999-03-29",
+   "url": "https://openstates.org/ca/bills/19992000%20Special%20Session%201/SB2/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-03-22",
+     "motion": "SB 2 O'CONNELL THIRD READING",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-03-10",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB2-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "SCR 23",
+   "title": "Relative to Absolutely Incredible Kids Day.",
+   "role": "cosponsor",
+   "date": "1999-03-26",
+   "url": "https://openstates.org/ca/bills/19992000/SCR23/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-03-18",
+     "motion": "SCR 23 THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR23-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "HR 17",
+   "title": "Relative to the American Red Cross.",
+   "role": "cosponsor",
+   "date": "1999-03-25",
+   "url": "https://openstates.org/ca/bills/19992000/HR17/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-03-25",
+     "motion": "HR 17 STROM-MARTIN THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-HR17-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 6",
+   "title": "Agriculture:  frost damage.",
+   "role": "cosponsor",
+   "date": "1999-03-24",
+   "url": "https://openstates.org/ca/bills/19992000/ACR6/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-03-22",
+     "motion": "ACR 6 REYES CONCURRENCE W/O REFERENCE TO FILE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-02-08",
+     "motion": "ACR 6 THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR6-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "SCR 20",
+   "title": "Relative to adult education.",
+   "role": "cosponsor",
+   "date": "1999-03-18",
+   "url": "https://openstates.org/ca/bills/19992000/SCR20/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-03-11",
+     "motion": "SCR 20 THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR20-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 15",
+   "title": "Relative to a Day of Remembrance.",
+   "role": "cosponsor",
+   "date": "1999-03-04",
+   "url": "https://openstates.org/ca/bills/19992000/ACR15/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-02-19",
+     "motion": "ACR 15 HONDA THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR15-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 12",
+   "title": "Relative to the Honorable Robert K. Puglia.",
+   "role": "cosponsor",
+   "date": "1999-02-24",
+   "url": "https://openstates.org/ca/bills/19992000/ACR12/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-02-23",
+     "motion": "ACR 12 STEINBERG CONCURRENCE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-02-12",
+     "motion": "ACR 12 STEINBERG THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR12-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "AJR 1",
+   "title": "Relative to cold storms in California.",
+   "role": "cosponsor",
+   "date": "1999-02-01",
+   "url": "https://openstates.org/ca/bills/19992000/AJR1/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-01-04",
+     "motion": "AJR 1 FLOREZ THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-01-04",
+     "motion": "AJR 1 FLOREZ THIRD READING W/O REFERENCE TO FILE",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "1999-01-28",
+     "motion": "AJR 1 FLOREZ CONCURRENCE",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "CA-AJR1-1999"
+  },
+  {
+   "state": "CA",
+   "session": "19992000",
+   "year": "1999",
+   "identifier": "ACR 3",
+   "title": "Relative to Dr. Martin Luther King, Jr. Day.",
+   "role": "cosponsor",
+   "date": "1999-01-20",
+   "url": "https://openstates.org/ca/bills/19992000/ACR3/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "1999-01-15",
+     "motion": "ACR 3 WESSON THIRD READING W/O REFERENCE TO FILE COAUTHORS",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR3-1999"
   }
  ]
 }

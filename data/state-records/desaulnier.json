@@ -2,10 +2,10 @@
  "about": "The state legislature bills this person sponsored or cosponsored, with their votes on them, from Open States and LegiScan as the local refresh collected them, and (with --legiscan, since Dec. 2, 2026) the other bills on the issue questions they voted on (role null), with the votes that decided them. Written by npm run state:export (scripts/export-state-records.mjs); matched to the alignment questions with npm run state:acts.",
  "person": "desaulnier",
  "name": "Mark DeSaulnier",
- "built": "2026-12-21",
+ "built": "2026-12-28",
  "counts": {
-  "bills": 976,
-  "votes": 1331
+  "bills": 1068,
+  "votes": 1492
  },
  "bills": [
   {
@@ -723,26 +723,6 @@
     }
    ],
    "key": "CA-AB1522-2013"
-  },
-  {
-   "state": "CA",
-   "session": "2013-2014 Session",
-   "year": "2013",
-   "identifier": "AB 278",
-   "title": "California Global Warming Solutions Act of 2006: Low",
-   "role": null,
-   "date": "2014-08-29",
-   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_278&sess=1314&house=A",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2014-08-29",
-     "motion": "Assembly 3rd Reading AB278 Gatto By Pavley",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-AB278-2013"
   },
   {
    "state": "CA",
@@ -2263,26 +2243,6 @@
     }
    ],
    "key": "CA-ACR149-2013"
-  },
-  {
-   "state": "CA",
-   "session": "2013-2014 Session",
-   "year": "2013",
-   "identifier": "ACR 163",
-   "title": "Bebe Moore Campbell National Minority Mental Health",
-   "role": null,
-   "date": "2014-08-18",
-   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=acr_163&sess=1314&house=A",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2014-08-18",
-     "motion": "Assembly 3rd Reading ACR163 Ridley-Thomas By Beall",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-ACR163-2013"
   },
   {
    "state": "CA",
@@ -6706,26 +6666,6 @@
    "state": "CA",
    "session": "2013-2014 Session",
    "year": "2013",
-   "identifier": "SCR 67",
-   "title": "School Attendance Awareness Month.",
-   "role": null,
-   "date": "2013-09-03",
-   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=scr_67&sess=1314&house=S",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2013-09-03",
-     "motion": "Senate 3rd Reading SCR67 Liu",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-SCR67-2013"
-  },
-  {
-   "state": "CA",
-   "session": "2013-2014 Session",
-   "year": "2013",
    "identifier": "SB 161",
    "title": "Stop-loss insurance coverage.",
    "role": null,
@@ -9460,24 +9400,24 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB411",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 411",
    "title": "Home Care Services Act of 2012.",
-   "role": "sponsor",
+   "role": "cosponsor",
    "date": "2012-09-30",
-   "url": "https://legiscan.com/CA/bill/SB411/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB411/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2011-04-13",
-     "motion": "Do pass as amended, and re-refer to the Committee on Public Safety",
+     "date": "2011-06-02",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2011-06-02",
-     "motion": "Senate 3rd Reading SB411 Price",
+     "date": "2011-04-13",
+     "motion": "Do pass as amended, and re-refer to the Committee on Public Safety.",
      "option": "yes",
      "result": "pass"
     },
@@ -9488,124 +9428,124 @@
      "result": "pass"
     }
    ],
-   "key": "CA-SB411-2011"
+   "key": "CA-SB411-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB878",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 878",
    "title": "Office of the Transportation Inspector General.",
    "role": "sponsor",
    "date": "2012-09-30",
-   "url": "https://legiscan.com/CA/bill/SB878/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB878/",
+   "source": "Open States",
    "votes": [
     {
+     "date": "2012-08-30",
+     "motion": "From committee: That the Assembly Amendments be concurred in.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-09-01",
+     "motion": "Unfinished Business SB878 DeSaulnier Concurrence",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
      "date": "2012-01-10",
-     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations.",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2012-01-26",
-     "motion": "Senate 3rd Reading SB878 DeSaulnier",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2012-08-30",
-     "motion": "From committee:  That the Assembly Amendments be concurred in",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2012-08-31",
-     "motion": "Unfinished Business SB878 DeSaulnier Concurrence",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-SB878-2011"
+   "key": "CA-SB878-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB970",
-   "title": "Health Care Reform Eligibility, Enrollment, and",
-   "role": "sponsor",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 970",
+   "title": "Health Care Reform Eligibility, Enrollment, and Retention Planning Act: coordination with other programs.",
+   "role": "cosponsor",
    "date": "2012-09-30",
-   "url": "https://legiscan.com/CA/bill/SB970/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB970/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2012-04-11",
-     "motion": "Do pass as amended, and re-refer to the Committee on \tAppropriations",
+     "date": "2012-08-30",
+     "motion": "Unfinished Business SB970 De León Concurrence",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2012-05-31",
-     "motion": "Senate 3rd Reading SB970 De León",
+     "motion": "3rd Reading SB970 De León",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2012-08-29",
-     "motion": "Unfinished Business SB970 De León Concurrence",
+     "date": "2012-04-11",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations.",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-SB970-2011"
+   "key": "CA-SB970-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1117",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1117",
    "title": "Passenger rail: planning.",
    "role": "sponsor",
    "date": "2012-09-29",
-   "url": "https://legiscan.com/CA/bill/SB1117/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB1117/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2012-04-24",
-     "motion": "Do pass as amended, and re-refer to the Committee on \tAppropriations",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
      "date": "2012-05-30",
-     "motion": "Senate 3rd Reading SB1117 DeSaulnier",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2012-08-29",
+     "date": "2012-08-30",
      "motion": "Unfinished Business SB1117 DeSaulnier Concurrence",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-04-24",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations.",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-SB1117-2011"
+   "key": "CA-SB1117-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB955",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 955",
    "title": "Public employees' retirement: pension fund management.",
-   "role": "sponsor",
+   "role": "cosponsor",
    "date": "2012-09-29",
-   "url": "https://legiscan.com/CA/bill/SB955/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB955/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2012-04-19",
-     "motion": "Senate 3rd Reading SB955 Pavley",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     },
@@ -9616,120 +9556,120 @@
      "result": "pass"
     }
    ],
-   "key": "CA-SB955-2011"
+   "key": "CA-SB955-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1366",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1366",
    "title": "Firearms: lost or stolen: reports.",
    "role": "sponsor",
    "date": "2012-09-28",
-   "url": "https://legiscan.com/CA/bill/SB1366/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB1366/",
+   "source": "Open States",
    "votes": [
-    {
-     "date": "2012-05-14",
-     "motion": "Senate 3rd Reading SB1366 DeSaulnier",
-     "option": "yes",
-     "result": "pass"
-    },
     {
      "date": "2012-08-23",
      "motion": "Unfinished Business SB1366 DeSaulnier Concurrence",
      "option": "yes",
      "result": "pass"
+    },
+    {
+     "date": "2012-05-14",
+     "motion": "3rd Reading ",
+     "option": "yes",
+     "result": "pass"
     }
    ],
-   "key": "CA-SB1366-2011"
+   "key": "CA-SB1366-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1568",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1568",
    "title": "Pupils: foster children: educational placement.",
    "role": "sponsor",
    "date": "2012-09-26",
-   "url": "https://legiscan.com/CA/bill/SB1568/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB1568/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2012-05-31",
-     "motion": "Special Consent #12 SB1568 DeSaulnier",
+     "date": "2012-09-01",
+     "motion": "Unfinished Business SB1568 DeSaulnier By Wolk Concurrence",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2012-08-31",
-     "motion": "Unfinished Business SB1568 DeSaulnier Concurrence",
+     "date": "2012-05-31",
+     "motion": "Special Consent #12 ",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-SB1568-2011"
+   "key": "CA-SB1568-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "AB1551",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "AB 1551",
    "title": "Housing.",
-   "role": "sponsor",
+   "role": "cosponsor",
    "date": "2012-09-25",
-   "url": "https://legiscan.com/CA/bill/AB1551/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/AB1551/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2012-08-28",
-     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations.",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2012-08-31",
-     "motion": "Assembly 3rd Reading AB1551 Torres Urgency Clause",
+     "motion": "3rd Reading (Urgency Clause)",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-AB1551-2011"
+   "key": "CA-AB1551-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "AB2610",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "AB 2610",
    "title": "Tenants: foreclosure and unlawful detainer.",
-   "role": "sponsor",
+   "role": "cosponsor",
    "date": "2012-09-25",
-   "url": "https://legiscan.com/CA/bill/AB2610/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/AB2610/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2012-08-23",
-     "motion": "Assembly 3rd Reading AB2610 Skinner By Hancock",
+     "motion": "3rd Reading AB2610 Skinner By Hancock",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-AB2610-2011"
+   "key": "CA-AB2610-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1474",
-   "title": "Grand jury proceedings: Attorney General: powers and",
-   "role": "sponsor",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1474",
+   "title": "Grand jury proceedings: Attorney General: powers and duties.",
+   "role": "cosponsor",
    "date": "2012-09-25",
-   "url": "https://legiscan.com/CA/bill/SB1474/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB1474/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2012-05-30",
-     "motion": "Senate 3rd Reading SB1474 Hancock",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     },
@@ -9740,7 +9680,7 @@
      "result": "pass"
     }
    ],
-   "key": "CA-SB1474-2011"
+   "key": "CA-SB1474-2012"
   },
   {
    "state": "CA",
@@ -9776,25 +9716,25 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1381",
-   "title": "Mental retardation: change of term to intellectual",
-   "role": "sponsor",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1381",
+   "title": "Mental retardation: change of term to intellectual disability.",
+   "role": "cosponsor",
    "date": "2012-09-22",
-   "url": "https://legiscan.com/CA/bill/SB1381/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB1381/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2012-03-28",
-     "motion": "Do pass as amended",
-     "option": "nv",
+     "date": "2012-04-12",
+     "motion": "3rd Reading ",
+     "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2012-04-12",
-     "motion": "Senate 3rd Reading SB1381 Pavley",
-     "option": "yes",
+     "date": "2012-03-28",
+     "motion": "Do pass as amended.",
+     "option": "other",
      "result": "pass"
     },
     {
@@ -9804,66 +9744,60 @@
      "result": "pass"
     },
     {
-     "date": "2012-08-31",
-     "motion": "Unfinished Business SB1381 Pavley Concurrence",
+     "date": "2012-09-01",
+     "motion": "Unfinished Business SB1381 Pavley By Rubio Concurrence",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-SB1381-2011"
+   "key": "CA-SB1381-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1538",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1538",
    "title": "Health care: mammograms.",
-   "role": "sponsor",
+   "role": "cosponsor",
    "date": "2012-09-22",
-   "url": "https://legiscan.com/CA/bill/SB1538/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB1538/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2012-04-18",
-     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-08-30",
+     "motion": "Unfinished Business ",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2012-05-29",
-     "motion": "Senate 3rd Reading SB1538 Simitian",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2012-08-29",
-     "motion": "Unfinished Business SB1538 Simitian",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-SB1538-2011"
+   "key": "CA-SB1538-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1571",
-   "title": "Personal income taxes: voluntary contribution: School",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1571",
+   "title": "Personal income taxes: voluntary contribution: School Supplies for Homeless Children Fund.",
    "role": "sponsor",
    "date": "2012-09-22",
-   "url": "https://legiscan.com/CA/bill/SB1571/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB1571/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2012-04-25",
-     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2012-05-29",
-     "motion": "Senate 3rd Reading SB1571 DeSaulnier",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations.",
      "option": "yes",
      "result": "pass"
     },
@@ -9872,107 +9806,113 @@
      "motion": "Unfinished Business SB1571 DeSaulnier Concurrence",
      "option": "yes",
      "result": "pass"
+    },
+    {
+     "date": "2012-05-29",
+     "motion": "3rd Reading ",
+     "option": "yes",
+     "result": "pass"
     }
    ],
-   "key": "CA-SB1571-2011"
+   "key": "CA-SB1571-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "AB1616",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "AB 1616",
    "title": "Food safety: cottage food operations.",
-   "role": "sponsor",
+   "role": "cosponsor",
    "date": "2012-09-21",
-   "url": "https://legiscan.com/CA/bill/AB1616/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/AB1616/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2012-06-27",
-     "motion": "Do pass as amended, and re-refer to the Committee on \tAppropriations",
+     "date": "2012-08-31",
+     "motion": "3rd Reading AB1616 Gatto By DeSaulnier",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2012-08-30",
-     "motion": "Assembly 3rd Reading AB1616 Gatto By DeSaulnier",
+     "date": "2012-06-27",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations.",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-AB1616-2011"
+   "key": "CA-AB1616-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB803",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 803",
    "title": "California Youth Leadership Project.",
    "role": "sponsor",
    "date": "2012-09-19",
-   "url": "https://legiscan.com/CA/bill/SB803/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB803/",
+   "source": "Open States",
    "votes": [
-    {
-     "date": "2011-04-27",
-     "motion": "Do pass, but re-refer to the Committee on Rules",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2012-01-26",
-     "motion": "Senate 3rd Reading SB803 DeSaulnier",
-     "option": "yes",
-     "result": "pass"
-    },
     {
      "date": "2012-08-23",
      "motion": "Unfinished Business SB803 DeSaulnier Concurrence",
      "option": "yes",
      "result": "pass"
+    },
+    {
+     "date": "2011-04-27",
+     "motion": "Do pass, but re-refer to the Committee on Rules.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-01-26",
+     "motion": "3rd Reading ",
+     "option": "yes",
+     "result": "pass"
     }
    ],
-   "key": "CA-SB803-2011"
+   "key": "CA-SB803-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "ACR163",
-   "title": "California Vietnam Veterans Memorial.",
-   "role": "sponsor",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "ACR 163",
+   "title": "Relative to the 25th anniversary of the California Vietnam Veterans Memorial.",
+   "role": "cosponsor",
    "date": "2012-09-18",
-   "url": "https://legiscan.com/CA/bill/ACR163/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/ACR163/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2012-08-29",
-     "motion": "Assembly 3rd Reading ACR163 Cook",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-ACR163-2011"
+   "key": "CA-ACR163-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "AJR45",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "AJR 45",
    "title": "Firearms: assault weapons.",
-   "role": "sponsor",
+   "role": "cosponsor",
    "date": "2012-09-18",
-   "url": "https://legiscan.com/CA/bill/AJR45/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/AJR45/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2012-08-30",
-     "motion": "Assembly 3rd Reading AJR45 Feuer By DeSaulnier",
+     "date": "2012-08-31",
+     "motion": "3rd Reading AJR45 Feuer By DeSaulnier",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-AJR45-2011"
+   "key": "CA-AJR45-2012"
   },
   {
    "state": "CA",
@@ -10008,64 +9948,64 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SCR98",
-   "title": "United States Constitution.",
-   "role": "sponsor",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SCR 98",
+   "title": "Relative to the United States Constitution.",
+   "role": "cosponsor",
    "date": "2012-09-10",
-   "url": "https://legiscan.com/CA/bill/SCR98/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SCR98/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2012-08-21",
-     "motion": "Senate 3rd Reading SCR98 Lieu",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-SCR98-2011"
+   "key": "CA-SCR98-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "AB1964",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "AB 1964",
    "title": "Discrimination in employment: reasonable accommodations.",
-   "role": "sponsor",
+   "role": "cosponsor",
    "date": "2012-09-08",
-   "url": "https://legiscan.com/CA/bill/AB1964/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/AB1964/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2012-08-27",
-     "motion": "Assembly 3rd Reading AB1964 Yamada By Corbett",
+     "date": "2012-08-28",
+     "motion": "3rd Reading AB1964 Yamada By Corbett",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-AB1964-2011"
+   "key": "CA-AB1964-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1102",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1102",
    "title": "State transportation improvement program.",
    "role": "sponsor",
    "date": "2012-09-07",
-   "url": "https://legiscan.com/CA/bill/SB1102/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB1102/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2012-03-27",
-     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "date": "2012-05-03",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2012-05-03",
-     "motion": "Senate 3rd Reading SB1102 DeSaulnier",
+     "date": "2012-03-27",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations.",
      "option": "yes",
      "result": "pass"
     },
@@ -10076,7 +10016,7 @@
      "result": "pass"
     }
    ],
-   "key": "CA-SB1102-2011"
+   "key": "CA-SB1102-2012"
   },
   {
    "state": "CA",
@@ -10109,6 +10049,45 @@
     }
    ],
    "key": "CA-SB192-2011"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "AB 1500",
+   "title": "Corporation taxes: apportionment: single sales factor: Middle Class Scholarship Fund.",
+   "role": "cosponsor",
+   "date": "2012-09-01",
+   "url": "https://openstates.org/ca/bills/20112012/AB1500/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2012-08-16",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-09-01",
+     "motion": "3rd Reading AB1500 John A. Pérez By Rubio Urgency Clause",
+     "option": "yes",
+     "result": "fail"
+    }
+   ],
+   "key": "CA-AB1500-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "AB 1501",
+   "title": "Student financial aid: Middle Class Scholarship Program.",
+   "role": "cosponsor",
+   "date": "2012-09-01",
+   "url": "https://openstates.org/ca/bills/20112012/AB1501/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-AB1501-2012"
   },
   {
    "state": "CA",
@@ -10244,67 +10223,67 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SCR90",
-   "title": "Tuskegee Airmen Highway.",
-   "role": "sponsor",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SCR 90",
+   "title": "Relative to the Tuskegee Airmen Highway.",
+   "role": "cosponsor",
    "date": "2012-08-31",
-   "url": "https://legiscan.com/CA/bill/SCR90/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SCR90/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2012-06-12",
-     "motion": "Be adopted and be placed on the Consent Calendar",
+     "motion": "Be adopted and be placed on the Consent Calendar.",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2012-06-18",
-     "motion": "Consent Calendar 2nd SCR90 Anderson",
+     "motion": "Consent Calendar 2nd ",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2012-08-29",
+     "date": "2012-08-30",
      "motion": "Unfinished Business SCR90 Anderson Concurrence",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-SCR90-2011"
+   "key": "CA-SCR90-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SCR97",
-   "title": "Senator Dave Cox Memorial Interchange.",
-   "role": "sponsor",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SCR 97",
+   "title": "Relative to the Senator Dave Cox Memorial Interchange.",
+   "role": "cosponsor",
    "date": "2012-08-31",
-   "url": "https://legiscan.com/CA/bill/SCR97/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SCR97/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2012-06-26",
-     "motion": "Be adopted, but re-refer to the Committee on Appropriations \tRecommend Consent",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
      "date": "2012-08-09",
-     "motion": "Consent Calendar 2nd SCR97 Gaines",
+     "motion": "Consent Calendar 2nd ",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2012-08-29",
+     "date": "2012-08-30",
      "motion": "Unfinished Business SCR97 Gaines Concurrence",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-06-26",
+     "motion": "Be adopted, but re-refer to the Committee on Appropriations Recommend Consent.",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-SCR97-2011"
+   "key": "CA-SCR97-2012"
   },
   {
    "state": "CA",
@@ -10409,6 +10388,26 @@
     }
    ],
    "key": "CA-SB1394-2011"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1473",
+   "title": "Tenants: foreclosure and unlawful detainer.",
+   "role": "cosponsor",
+   "date": "2012-08-30",
+   "url": "https://openstates.org/ca/bills/20112012/SB1473/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2012-05-31",
+     "motion": "3rd Reading ",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1473-2012"
   },
   {
    "state": "CA",
@@ -10618,24 +10617,50 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SCR79",
-   "title": "Honorable Jenny Oropeza Memorial Overcrossing.",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 616",
+   "title": "Controlled substances: reporting.",
    "role": "sponsor",
    "date": "2012-08-29",
-   "url": "https://legiscan.com/CA/bill/SCR79/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB616/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2012-05-08",
-     "motion": "Do pass and be placed on the Consent Calendar",
+     "date": "2012-01-10",
+     "motion": "Do pass and be placed on the Consent Calendar.",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2012-05-25",
-     "motion": "Consent Calendar 2nd SCR79 Lieu",
+     "date": "2012-01-17",
+     "motion": "Consent Calendar 2nd ",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-13",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB616-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SCR 79",
+   "title": "Relative to the Honorable Jenny Oropeza Memorial Highway.",
+   "role": "cosponsor",
+   "date": "2012-08-29",
+   "url": "https://openstates.org/ca/bills/20112012/SCR79/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2012-05-08",
+     "motion": "Do pass and be placed on the Consent Calendar.",
      "option": "yes",
      "result": "pass"
     },
@@ -10644,9 +10669,15 @@
      "motion": "Unfinished Business SCR79 Lieu Concurrence",
      "option": "yes",
      "result": "pass"
+    },
+    {
+     "date": "2012-05-25",
+     "motion": "Consent Calendar 2nd ",
+     "option": "yes",
+     "result": "pass"
     }
    ],
-   "key": "CA-SCR79-2011"
+   "key": "CA-SCR79-2012"
   },
   {
    "state": "CA",
@@ -10790,6 +10821,26 @@
   },
   {
    "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "AB 1411",
+   "title": "Economic development: enterprise zones.",
+   "role": "cosponsor",
+   "date": "2012-08-27",
+   "url": "https://openstates.org/ca/bills/20112012/AB1411/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2011-07-05",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1411-2012"
+  },
+  {
+   "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
    "identifier": "AB 2041",
@@ -10807,6 +10858,19 @@
     }
    ],
    "key": "CA-AB2041-2011"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "AB 826",
+   "title": "Medi-Cal: managed care plan tax: Healthy Families Program transition: skilled nursing facility and managed care plan charges.",
+   "role": "cosponsor",
+   "date": "2012-08-27",
+   "url": "https://openstates.org/ca/bills/20112012/AB826/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-AB826-2012"
   },
   {
    "state": "CA",
@@ -10882,18 +10946,70 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SCR84",
-   "title": "California Coastal Protection Week.",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1472",
+   "title": "Real property: blight.",
+   "role": "cosponsor",
+   "date": "2012-08-27",
+   "url": "https://openstates.org/ca/bills/20112012/SB1472/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2012-04-17",
+     "motion": "Do pass, but re-refer to the Committee on Judiciary.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-05-03",
+     "motion": "3rd Reading ",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1472-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 301",
+   "title": "Medi-Cal: managed care plan tax: Healthy Families Program transition: skilled nursing facility and managed care plan charges.",
    "role": "sponsor",
+   "date": "2012-08-27",
+   "url": "https://openstates.org/ca/bills/20112012/SB301/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2011-04-14",
+     "motion": "Consent Calendar 2nd ",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-03-29",
+     "motion": "Do pass as amended. To Consent Calendar.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB301-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SCR 84",
+   "title": "Relative to California Coastal Protection Week.",
+   "role": "cosponsor",
    "date": "2012-08-24",
-   "url": "https://legiscan.com/CA/bill/SCR84/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SCR84/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2012-05-14",
-     "motion": "Senate 3rd Reading SCR84 Kehoe",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     },
@@ -10904,7 +11020,7 @@
      "result": "pass"
     }
    ],
-   "key": "CA-SCR84-2011"
+   "key": "CA-SCR84-2012"
   },
   {
    "state": "CA",
@@ -11266,6 +11382,52 @@
   },
   {
    "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1494",
+   "title": "County employees' retirement: Contra Costa County.",
+   "role": "sponsor",
+   "date": "2012-08-21",
+   "url": "https://openstates.org/ca/bills/20112012/SB1494/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2012-05-14",
+     "motion": "3rd Reading ",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1494-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SCA 4",
+   "title": "A resolution to propose to the people of the State of California an amendment to the Constitution of the State, by amending Section 8 of Article II thereof, relating to initiatives.",
+   "role": "sponsor",
+   "date": "2012-08-21",
+   "url": "https://openstates.org/ca/bills/20112012/SCA4/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2012-08-21",
+     "motion": "3rd Reading SCA4 DeSaulnier",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2012-08-21",
+     "motion": "3rd Reading SCA4 DeSaulnier Reconsider",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCA4-2012"
+  },
+  {
+   "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
    "identifier": "SCR 81",
@@ -11478,81 +11640,87 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "AB391",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "AB 391",
    "title": "Secondhand dealers and pawnbrokers: electronic reporting.",
-   "role": "sponsor",
+   "role": "cosponsor",
    "date": "2012-08-17",
-   "url": "https://legiscan.com/CA/bill/AB391/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/AB391/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2011-06-22",
-     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations.",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2012-06-14",
-     "motion": "Assembly 3rd Reading AB391 Pan Urgency Clause",
+     "motion": "3rd Reading AB391 Pan By Yee Urgency Clause",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2012-07-02",
-     "motion": "Assembly 3rd Reading AB391 Pan Urgency Clause",
+     "motion": "3rd Reading AB391 Pan By Yee Urgency Clause",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-AB391-2011"
+   "key": "CA-AB391-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SJR10",
-   "title": "Firearms trafficking.",
-   "role": "sponsor",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 186",
+   "title": "The Controller.",
+   "role": "cosponsor",
    "date": "2012-08-16",
-   "url": "https://legiscan.com/CA/bill/SJR10/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB186/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2012-02-02",
-     "motion": "Senate 3rd Reading SJR10 De León",
+     "date": "2011-03-16",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations.",
      "option": "yes",
      "result": "pass"
     },
+    {
+     "date": "2011-06-02",
+     "motion": "3rd Reading ",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB186-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SJR 10",
+   "title": "Relative to firearms trafficking.",
+   "role": "cosponsor",
+   "date": "2012-08-16",
+   "url": "https://openstates.org/ca/bills/20112012/SJR10/",
+   "source": "Open States",
+   "votes": [
     {
      "date": "2012-08-13",
      "motion": "Unfinished Business SJR10 De León Concurrence",
      "option": "yes",
      "result": "pass"
-    }
-   ],
-   "key": "CA-SJR10-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "AB1500",
-   "title": "Corporation taxes: apportionment: single sales factor:",
-   "role": "sponsor",
-   "date": "2012-08-13",
-   "url": "https://legiscan.com/CA/bill/AB1500/2011",
-   "source": "LegiScan",
-   "votes": [
+    },
     {
-     "date": "2012-09-01",
-     "motion": "Assembly 3rd Reading AB1500 John A. Pérez Urgency Clause",
+     "date": "2012-02-02",
+     "motion": "3rd Reading SJR10 De León",
      "option": "yes",
-     "result": "fail"
+     "result": "pass"
     }
    ],
-   "key": "CA-AB1500-2011"
+   "key": "CA-SJR10-2012"
   },
   {
    "state": "CA",
@@ -11728,122 +11896,162 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SCR91",
-   "title": "Scleroderma Awareness Month.",
-   "role": "sponsor",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SCR 91",
+   "title": "Relative to Scleroderma Awareness Month.",
+   "role": "cosponsor",
    "date": "2012-08-09",
-   "url": "https://legiscan.com/CA/bill/SCR91/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SCR91/",
+   "source": "Open States",
    "votes": [
-    {
-     "date": "2012-06-25",
-     "motion": "Special Consent #13 SCR91 Runner",
-     "option": "yes",
-     "result": "pass"
-    },
     {
      "date": "2012-08-06",
      "motion": "Unfinished Business SCR91 Runner Concurrence",
-     "option": "nv",
+     "option": "other",
+     "result": "pass"
+    },
+    {
+     "date": "2012-06-25",
+     "motion": "Special Consent #13 ",
+     "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-SCR91-2011"
+   "key": "CA-SCR91-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "AB1916",
-   "title": "State parks: operating agreements: Mount Diablo State",
-   "role": "sponsor",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 952",
+   "title": "Public postsecondary education: employee compensation.",
+   "role": "cosponsor",
+   "date": "2012-08-08",
+   "url": "https://openstates.org/ca/bills/20112012/SB952/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2012-05-21",
+     "motion": "3rd Reading (Urgency Clause)",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB952-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "AB 2408",
+   "title": "Taxation: deductions: net operating loss carrybacks.",
+   "role": "cosponsor",
+   "date": "2012-08-07",
+   "url": "https://openstates.org/ca/bills/20112012/AB2408/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2012-07-03",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2408-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "AB 1916",
+   "title": "State parks: operating agreements: Mount Diablo State Park.",
+   "role": "cosponsor",
    "date": "2012-07-17",
-   "url": "https://legiscan.com/CA/bill/AB1916/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/AB1916/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2012-06-28",
-     "motion": "Consent Calendar 2nd AB1916 Buchanan",
+     "motion": "Consent Calendar 2nd ",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-AB1916-2011"
+   "key": "CA-AB1916-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "AJR22",
-   "title": "Campaign finance reform.",
-   "role": "sponsor",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "AJR 22",
+   "title": "Relative to campaign finance reform.",
+   "role": "cosponsor",
    "date": "2012-07-12",
-   "url": "https://legiscan.com/CA/bill/AJR22/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/AJR22/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2012-07-05",
-     "motion": "Assembly 3rd Reading AJR22 Wieckowski By Leno",
+     "motion": "3rd Reading AJR22 Wieckowski By Leno",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-AJR22-2011"
+   "key": "CA-AJR22-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "AB278",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "AB 278",
    "title": "Mortgages and deeds of trust: foreclosure.",
-   "role": "sponsor",
+   "role": "cosponsor",
    "date": "2012-07-11",
-   "url": "https://legiscan.com/CA/bill/AB278/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/AB278/",
+   "source": "Open States",
    "votes": [
-    {
-     "date": "2012-04-19",
-     "motion": "Assembly 3rd Reading AB278 Hill By Vargas",
-     "option": "yes",
-     "result": "pass"
-    },
     {
      "date": "2012-07-02",
      "motion": "Conference Reports AB278 Eng By Leno",
      "option": "yes",
      "result": "pass"
+    },
+    {
+     "date": "2012-04-19",
+     "motion": "3rd Reading AB278 Hill By Vargas",
+     "option": "yes",
+     "result": "pass"
     }
    ],
-   "key": "CA-AB278-2011"
+   "key": "CA-AB278-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB900",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 900",
    "title": "Mortgages and deeds of trust: foreclosure.",
-   "role": "sponsor",
+   "role": "cosponsor",
    "date": "2012-07-11",
-   "url": "https://legiscan.com/CA/bill/SB900/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB900/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2011-05-19",
-     "motion": "Senate 3rd Reading SB900 Steinberg",
-     "option": "nv",
+     "motion": "3rd Reading ",
+     "option": "other",
      "result": "pass"
     },
     {
-     "date": "2012-04-30",
-     "motion": "Unfinished Business SB900 Leno Concurrence",
-     "option": "no",
-     "result": "fail"
+     "date": "2012-07-02",
+     "motion": "Conference Reports ",
+     "option": "yes",
+     "result": "pass"
     },
     {
      "date": "2012-07-02",
-     "motion": "Conference Reports SB900 Leno",
+     "motion": "Conference Reports ",
      "option": "yes",
      "result": "pass"
     },
@@ -11854,63 +12062,57 @@
      "result": "pass"
     },
     {
-     "date": "2012-07-02",
-     "motion": "Conference Reports SB900 Leno",
-     "option": "yes",
-     "result": "pass"
+     "date": "2012-04-30",
+     "motion": "Unfinished Business SB900 Leno Concurrence",
+     "option": "no",
+     "result": "fail"
     }
    ],
-   "key": "CA-SB900-2011"
+   "key": "CA-SB900-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1388",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1388",
    "title": "Parking: parking meters.",
    "role": "sponsor",
    "date": "2012-07-09",
-   "url": "https://legiscan.com/CA/bill/SB1388/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB1388/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2012-03-27",
-     "motion": "Do pass as amended. To Consent Calendar",
+     "date": "2012-04-12",
+     "motion": "Consent Calendar 2nd ",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2012-04-12",
-     "motion": "Consent Calendar 2nd SB1388 DeSaulnier",
+     "date": "2012-03-27",
+     "motion": "Do pass as amended. To Consent Calendar.",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2012-06-25",
-     "motion": "Special Consent #13 SB1388 DeSaulnier",
+     "motion": "Special Consent #13 ",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-SB1388-2011"
+   "key": "CA-SB1388-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SJR15",
-   "title": "Harbor Maintenance Tax: Harbor Maintenance Trust Fund",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SJR 15",
+   "title": "Harbor Maintenance Tax: Harbor Maintenance Trust Fund surplus.",
    "role": "sponsor",
    "date": "2012-07-06",
-   "url": "https://legiscan.com/CA/bill/SJR15/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SJR15/",
+   "source": "Open States",
    "votes": [
-    {
-     "date": "2012-03-27",
-     "motion": "Do pass and be placed on the Consent Calendar",
-     "option": "yes",
-     "result": "pass"
-    },
     {
      "date": "2012-04-12",
      "motion": "Consent Calendar 2nd SJR15 DeSaulnier",
@@ -11922,9 +12124,67 @@
      "motion": "Special Consent #14 SJR15 DeSaulnier",
      "option": "yes",
      "result": "pass"
+    },
+    {
+     "date": "2012-03-27",
+     "motion": "Do pass and be placed on the Consent Calendar.",
+     "option": "yes",
+     "result": "pass"
     }
    ],
-   "key": "CA-SJR15-2011"
+   "key": "CA-SJR15-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1545",
+   "title": "Bay Area toll bridges.",
+   "role": "sponsor",
+   "date": "2012-07-02",
+   "url": "https://openstates.org/ca/bills/20112012/SB1545/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2012-05-10",
+     "motion": "3rd Reading (Urgency Clause)",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-03-27",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1545-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 575",
+   "title": "Smoking in the workplace.",
+   "role": "sponsor",
+   "date": "2012-06-28",
+   "url": "https://openstates.org/ca/bills/20112012/SB575/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2011-04-13",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-06-02",
+     "motion": "3rd Reading ",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB575-2012"
   },
   {
    "state": "CA",
@@ -12028,18 +12288,18 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SCR47",
-   "title": "Health in All Policies.",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SCR 47",
+   "title": "Relative to Health in All Policies.",
    "role": "sponsor",
    "date": "2012-06-21",
-   "url": "https://legiscan.com/CA/bill/SCR47/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SCR47/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2011-08-22",
-     "motion": "Senate 3rd Reading SCR47 DeSaulnier",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     },
@@ -12050,33 +12310,59 @@
      "result": "pass"
     }
    ],
-   "key": "CA-SCR47-2011"
+   "key": "CA-SCR47-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SCR86",
-   "title": "California Peace Officers' Memorial Day.",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 776",
+   "title": "State and local workforce investment boards: funding.",
    "role": "sponsor",
-   "date": "2012-06-11",
-   "url": "https://legiscan.com/CA/bill/SCR86/2011",
-   "source": "LegiScan",
+   "date": "2012-06-15",
+   "url": "https://openstates.org/ca/bills/20112012/SB776/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2012-05-03",
-     "motion": "W/O REF. TO FILE SCR86 Correa",
-     "option": "nv",
+     "date": "2011-04-27",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations.",
+     "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2012-06-07",
-     "motion": "Unfinished Business SCR86 Correa",
+     "date": "2011-06-01",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-SCR86-2011"
+   "key": "CA-SB776-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SCR 86",
+   "title": "Relative to the California Peace Officers' Memorial Day.",
+   "role": "cosponsor",
+   "date": "2012-06-11",
+   "url": "https://openstates.org/ca/bills/20112012/SCR86/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2012-06-07",
+     "motion": "Unfinished Business ",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-05-03",
+     "motion": "W/O REF. TO FILE ",
+     "option": "other",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR86-2012"
   },
   {
    "state": "CA",
@@ -12100,23 +12386,35 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1473",
-   "title": "Tenants: foreclosure and unlawful detainer.",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1220",
+   "title": "Housing Opportunity and Market Stabilization (HOMeS) Trust Fund Act of 2012.",
    "role": "sponsor",
    "date": "2012-05-31",
-   "url": "https://legiscan.com/CA/bill/SB1473/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB1220/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2012-05-31",
-     "motion": "Senate 3rd Reading SB1473 Hancock",
+     "date": "2012-04-25",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations.",
      "option": "yes",
      "result": "pass"
+    },
+    {
+     "date": "2012-04-24",
+     "motion": "Do pass, but re-refer to the Committee on Governance and Finance.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2012-05-31",
+     "motion": "3rd Reading ",
+     "option": "yes",
+     "result": "fail"
     }
    ],
-   "key": "CA-SB1473-2011"
+   "key": "CA-SB1220-2012"
   },
   {
    "state": "CA",
@@ -12163,19 +12461,6 @@
     }
    ],
    "key": "CA-SCR64-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "AB1501",
-   "title": "Student financial aid: Middle Class Scholarship Program.",
-   "role": "sponsor",
-   "date": "2012-05-30",
-   "url": "https://legiscan.com/CA/bill/AB1501/2011",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "CA-AB1501-2011"
   },
   {
    "state": "CA",
@@ -12261,26 +12546,6 @@
    "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
-   "identifier": "AB2408",
-   "title": "Taxation: deductions: net operating loss carrybacks.",
-   "role": "sponsor",
-   "date": "2012-05-29",
-   "url": "https://legiscan.com/CA/bill/AB2408/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2012-07-03",
-     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-AB2408-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
    "identifier": "SB 1427",
    "title": "State contracts: electronic goods: bid preference for",
    "role": null,
@@ -12319,109 +12584,102 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "ACR139",
-   "title": "Foster Care Month.",
-   "role": "sponsor",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "ACR 139",
+   "title": "Relative to Foster Care Month.",
+   "role": "cosponsor",
    "date": "2012-05-24",
-   "url": "https://legiscan.com/CA/bill/ACR139/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/ACR139/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2012-05-21",
-     "motion": "W/O REF. TO FILE ACR139 Beall",
+     "motion": "W/O REF. TO FILE ",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-ACR139-2011"
+   "key": "CA-ACR139-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB952",
-   "title": "Public postsecondary education: employee compensation.",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1149",
+   "title": "Bay Area Regional Commission.",
    "role": "sponsor",
    "date": "2012-05-21",
-   "url": "https://legiscan.com/CA/bill/SB952/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB1149/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2012-05-21",
-     "motion": "Senate 3rd Reading SB952 Alquist Urgency Clause",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-SB952-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SCR67",
-   "title": "Food Allergy Awareness Week.",
-   "role": "sponsor",
-   "date": "2012-05-21",
-   "url": "https://legiscan.com/CA/bill/SCR67/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2012-05-03",
-     "motion": "W/O REF. TO FILE SCR67 Huff",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-SCR67-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1494",
-   "title": "County employees' retirement: Contra Costa County.",
-   "role": "sponsor",
-   "date": "2012-05-14",
-   "url": "https://legiscan.com/CA/bill/SB1494/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2012-05-14",
-     "motion": "Senate 3rd Reading SB1494 DeSaulnier",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-SB1494-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1545",
-   "title": "Bay Area toll bridges.",
-   "role": "sponsor",
-   "date": "2012-05-10",
-   "url": "https://legiscan.com/CA/bill/SB1545/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2012-03-27",
-     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "date": "2012-05-09",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations.",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2012-05-10",
-     "motion": "Senate 3rd Reading SB1545 DeSaulnier Urgency Clause",
+     "date": "2012-05-08",
+     "motion": "Do pass, but re-refer to the Committee on Rules.",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-SB1545-2011"
+   "key": "CA-SB1149-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SCR 67",
+   "title": "Relative to Food Allergy Awareness Week.",
+   "role": "cosponsor",
+   "date": "2012-05-21",
+   "url": "https://openstates.org/ca/bills/20112012/SCR67/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2012-05-03",
+     "motion": "W/O REF. TO FILE ",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR67-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1337",
+   "title": "Zone 7 Water Agency Act.",
+   "role": "sponsor",
+   "date": "2012-05-07",
+   "url": "https://openstates.org/ca/bills/20112012/SB1337/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2012-04-25",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1337-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1338",
+   "title": "Abortion.",
+   "role": "cosponsor",
+   "date": "2012-05-07",
+   "url": "https://openstates.org/ca/bills/20112012/SB1338/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-SB1338-2012"
   },
   {
    "state": "CA",
@@ -12465,44 +12723,18 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1472",
-   "title": "Real property: blight.",
-   "role": "sponsor",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SCR 69",
+   "title": "Relative to California Autism Awareness Month.",
+   "role": "cosponsor",
    "date": "2012-05-03",
-   "url": "https://legiscan.com/CA/bill/SB1472/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2012-04-17",
-     "motion": "Do pass, but re-refer to the Committee on Judiciary",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2012-05-03",
-     "motion": "Senate 3rd Reading SB1472 Pavley",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-SB1472-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SCR69",
-   "title": "California Autism Awareness Month.",
-   "role": "sponsor",
-   "date": "2012-05-03",
-   "url": "https://legiscan.com/CA/bill/SCR69/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SCR69/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2012-03-29",
-     "motion": "W/O REF. TO FILE SCR69 Pavley",
+     "motion": "W/O REF. TO FILE ",
      "option": "yes",
      "result": "pass"
     },
@@ -12513,7 +12745,27 @@
      "result": "pass"
     }
    ],
-   "key": "CA-SCR69-2011"
+   "key": "CA-SCR69-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1505",
+   "title": "California Keep Our Promises Act: corporation taxes: apportionment: single sales factor.",
+   "role": "sponsor",
+   "date": "2012-04-26",
+   "url": "https://openstates.org/ca/bills/20112012/SB1505/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2012-04-11",
+     "motion": "Do pass as amended, and re-refer to the Committee on Veterans Affairs.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1505-2012"
   },
   {
    "state": "CA",
@@ -12537,160 +12789,172 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SCR60",
-   "title": "California Teen Safe Driving Week.",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1467",
+   "title": "Business investment: tax credits.",
+   "role": "sponsor",
+   "date": "2012-04-18",
+   "url": "https://openstates.org/ca/bills/20112012/SB1467/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-SB1467-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1470",
+   "title": "Mortgages and deeds of trust: foreclosure.",
+   "role": "cosponsor",
+   "date": "2012-04-17",
+   "url": "https://openstates.org/ca/bills/20112012/SB1470/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-SB1470-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 1471",
+   "title": "Mortgages and deeds of trust: foreclosure.",
+   "role": "sponsor",
+   "date": "2012-04-17",
+   "url": "https://openstates.org/ca/bills/20112012/SB1471/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-SB1471-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "AB 2425",
+   "title": "Mortgages and deeds of trust: foreclosure.",
+   "role": "cosponsor",
+   "date": "2012-04-16",
+   "url": "https://openstates.org/ca/bills/20112012/AB2425/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-AB2425-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SCR 60",
+   "title": "Relative to California Teen Safe Driving Week.",
    "role": "sponsor",
    "date": "2012-04-04",
-   "url": "https://legiscan.com/CA/bill/SCR60/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SCR60/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2012-02-02",
-     "motion": "W/O REF. TO FILE SCR60 DeSaulnier",
+     "motion": "W/O REF. TO FILE ",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-SCR60-2011"
+   "key": "CA-SCR60-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "AB2425",
-   "title": "Mortgages and deeds of trust: foreclosure.",
-   "role": "sponsor",
-   "date": "2012-02-24",
-   "url": "https://legiscan.com/CA/bill/AB2425/2011",
-   "source": "LegiScan",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SR 26",
+   "title": "Relative to Prescription Drug Abuse Awareness Month",
+   "role": "cosponsor",
+   "date": "2012-03-29",
+   "url": "https://openstates.org/ca/bills/20112012/SR26/",
+   "source": "Open States",
    "votes": [],
-   "key": "CA-AB2425-2011"
+   "key": "CA-SR26-2012"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1337",
-   "title": "Zone 7 Water Agency Act.",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 334",
+   "title": "Elections: statewide ballot pamphlet.",
    "role": "sponsor",
-   "date": "2012-02-24",
-   "url": "https://legiscan.com/CA/bill/SB1337/2011",
-   "source": "LegiScan",
+   "date": "2012-03-01",
+   "url": "https://openstates.org/ca/bills/20112012/SB334/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2012-04-25",
-     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-SB1337-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1338",
-   "title": "Abortion.",
-   "role": "sponsor",
-   "date": "2012-02-24",
-   "url": "https://legiscan.com/CA/bill/SB1338/2011",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "CA-SB1338-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1467",
-   "title": "Business investment: tax credits.",
-   "role": "sponsor",
-   "date": "2012-02-24",
-   "url": "https://legiscan.com/CA/bill/SB1467/2011",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "CA-SB1467-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1470",
-   "title": "Mortgages and deeds of trust: foreclosure.",
-   "role": "sponsor",
-   "date": "2012-02-24",
-   "url": "https://legiscan.com/CA/bill/SB1470/2011",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "CA-SB1470-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1471",
-   "title": "Mortgages and deeds of trust: foreclosure.",
-   "role": "sponsor",
-   "date": "2012-02-24",
-   "url": "https://legiscan.com/CA/bill/SB1471/2011",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "CA-SB1471-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1505",
-   "title": "California Keep Our Promises Act: corporation taxes:",
-   "role": "sponsor",
-   "date": "2012-02-24",
-   "url": "https://legiscan.com/CA/bill/SB1505/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2012-04-11",
-     "motion": "Do pass as amended, and re-refer to the Committee on Veterans \tAffairs",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-SB1505-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1220",
-   "title": "Housing Opportunity and Market Stabilization (HOMeS)",
-   "role": "sponsor",
-   "date": "2012-02-23",
-   "url": "https://legiscan.com/CA/bill/SB1220/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2012-04-24",
-     "motion": "Do pass, but re-refer to the Committee on Governance and Finance",
+     "date": "2011-06-01",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2012-04-25",
-     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "date": "2011-09-10",
+     "motion": "Unfinished Supp 1 SB334 DeSaulnier Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB334-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 450",
+   "title": "Redevelopment.",
+   "role": "cosponsor",
+   "date": "2012-03-01",
+   "url": "https://openstates.org/ca/bills/20112012/SB450/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2011-04-05",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations.",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2012-05-31",
-     "motion": "Senate 3rd Reading SB1220 DeSaulnier",
+     "date": "2011-06-02",
+     "motion": "Special Consent #4 ",
      "option": "yes",
-     "result": "fail"
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-09",
+     "motion": "Unfinished Business SB450 Lowenthal Concurrence",
+     "option": "yes",
+     "result": "pass"
     }
    ],
-   "key": "CA-SB1220-2011"
+   "key": "CA-SB450-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 448",
+   "title": "Elections.",
+   "role": "sponsor",
+   "date": "2012-02-29",
+   "url": "https://openstates.org/ca/bills/20112012/SB448/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2011-05-09",
+     "motion": "3rd Reading ",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-08-18",
+     "motion": "Unfinished Business SB448 DeSaulnier Concurrence",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB448-2012"
   },
   {
    "state": "CA",
@@ -12714,29 +12978,61 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB1149",
-   "title": "Bay Area Regional Commission.",
-   "role": "sponsor",
-   "date": "2012-02-21",
-   "url": "https://legiscan.com/CA/bill/SB1149/2011",
-   "source": "LegiScan",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "AB 30",
+   "title": "Health facilities: security plans.",
+   "role": "cosponsor",
+   "date": "2012-02-01",
+   "url": "https://openstates.org/ca/bills/20112012/AB30/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-AB30-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 810",
+   "title": "Singleâ€'payer health care coverage.",
+   "role": "cosponsor",
+   "date": "2012-02-01",
+   "url": "https://openstates.org/ca/bills/20112012/SB810/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2012-05-08",
-     "motion": "Do pass, but re-refer to the Committee on Rules",
+     "date": "2012-01-26",
+     "motion": "3rd Reading SB810 Leno Reconsider",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2012-05-09",
-     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations",
+     "date": "2012-01-26",
+     "motion": "3rd Reading ",
+     "option": "yes",
+     "result": "fail"
+    },
+    {
+     "date": "2011-05-04",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations.",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-SB1149-2011"
+   "key": "CA-SB810-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 394",
+   "title": "Healthy Schools Act of 2012.",
+   "role": "sponsor",
+   "date": "2012-01-31",
+   "url": "https://openstates.org/ca/bills/20112012/SB394/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-SB394-2012"
   },
   {
    "state": "CA",
@@ -12760,14 +13056,27 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "AJR23",
-   "title": "Economic development.",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "SB 906",
+   "title": "Defendants: incarceration.",
    "role": "sponsor",
+   "date": "2012-01-31",
+   "url": "https://openstates.org/ca/bills/20112012/SB906/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-SB906-2012"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2012",
+   "identifier": "AJR 23",
+   "title": "Relative to economic development.",
+   "role": "cosponsor",
    "date": "2012-01-26",
-   "url": "https://legiscan.com/CA/bill/AJR23/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/AJR23/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2012-01-26",
@@ -12776,7 +13085,7 @@
      "result": "pass"
     }
    ],
-   "key": "CA-AJR23-2011"
+   "key": "CA-AJR23-2012"
   },
   {
    "state": "CA",
@@ -12797,38 +13106,6 @@
     }
    ],
    "key": "CA-SB172-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB616",
-   "title": "Controlled substances: reporting.",
-   "role": "sponsor",
-   "date": "2012-01-17",
-   "url": "https://legiscan.com/CA/bill/SB616/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2011-04-13",
-     "motion": "Do pass as amended, and re-refer to the Committee on \tAppropriations",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2012-01-10",
-     "motion": "Do pass and be placed on the Consent Calendar",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2012-01-17",
-     "motion": "Consent Calendar 2nd SB616 DeSaulnier",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-SB616-2011"
   },
   {
    "state": "CA",
@@ -12870,36 +13147,36 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SB15",
+   "identifier": "SB 15",
    "title": "State budget.",
    "role": "sponsor",
    "date": "2011-10-09",
-   "url": "https://legiscan.com/CA/bill/SB15/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB15/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2011-03-30",
-     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "date": "2011-05-12",
+     "motion": "Do pass as amended.",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2011-05-12",
-     "motion": "Do pass as amended",
+     "date": "2011-09-09",
+     "motion": "Unfinished Business SB15 DeSaulnier Concurrence",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2011-05-31",
-     "motion": "Senate 3rd Reading SB15 DeSaulnier",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2011-09-08",
-     "motion": "Unfinished Business SB15 DeSaulnier Concurrence",
+     "date": "2011-03-30",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations.",
      "option": "yes",
      "result": "pass"
     }
@@ -12908,18 +13185,18 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SB201",
+   "identifier": "SB 201",
    "title": "Flexible purpose corporations.",
    "role": "sponsor",
    "date": "2011-10-09",
-   "url": "https://legiscan.com/CA/bill/SB201/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB201/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2011-06-01",
-     "motion": "Senate 3rd Reading SB201 DeSaulnier",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     },
@@ -12934,24 +13211,24 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SB507",
+   "identifier": "SB 507",
    "title": "Property taxation: change in ownership statement.",
    "role": "sponsor",
    "date": "2011-10-09",
-   "url": "https://legiscan.com/CA/bill/SB507/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB507/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2011-04-27",
-     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations.",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2011-05-31",
-     "motion": "Senate 3rd Reading SB507 DeSaulnier",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     },
@@ -12966,30 +13243,30 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SB536",
-   "title": "Property tax revenue allocations: public utilities:",
+   "identifier": "SB 536",
+   "title": "Property tax revenue allocations: public utilities: qualified property: City of Oakley.",
    "role": "sponsor",
    "date": "2011-10-09",
-   "url": "https://legiscan.com/CA/bill/SB536/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB536/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2011-04-06",
-     "motion": "Do pass as amended, and re-refer to the Committee on \tAppropriations",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations.",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2011-05-19",
-     "motion": "Senate 3rd Reading SB536 DeSaulnier Urgency Clause",
+     "motion": "3rd Reading (Urgency Clause)",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2011-09-09",
-     "motion": "Unfinished Business SB536 DeSaulnier Concurrence",
+     "date": "2011-09-10",
+     "motion": "Unfinished Business SB536 DeSaulnier Urgency Clause Concurrence",
      "option": "yes",
      "result": "pass"
     }
@@ -12998,25 +13275,25 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SB583",
-   "title": "Personal income tax: voluntary contributions: ALS/Lou",
-   "role": "sponsor",
+   "identifier": "SB 583",
+   "title": "Personal income tax: voluntary contributions: ALS/Lou Gehrig's Disease Research Fund.",
+   "role": "cosponsor",
    "date": "2011-10-09",
-   "url": "https://legiscan.com/CA/bill/SB583/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB583/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2011-04-27",
-     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations.",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2011-05-19",
-     "motion": "Senate 3rd Reading SB583 Vargas",
-     "option": "nv",
+     "motion": "3rd Reading ",
+     "option": "other",
      "result": "pass"
     }
    ],
@@ -13024,36 +13301,36 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SB644",
-   "title": "West Contra Costa Healthcare District: certificates of",
-   "role": "sponsor",
+   "identifier": "SB 644",
+   "title": "West Contra Costa Healthcare District: certificates of participation: lien.",
+   "role": "cosponsor",
    "date": "2011-10-09",
-   "url": "https://legiscan.com/CA/bill/SB644/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB644/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2011-03-23",
-     "motion": "Do pass",
-     "option": "nv",
+     "date": "2011-03-29",
+     "motion": "3rd Reading ",
+     "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2011-03-29",
-     "motion": "Senate 3rd Reading SB644 Hancock",
+     "date": "2011-03-23",
+     "motion": "Do pass.",
+     "option": "other",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-07",
+     "motion": "Unfinished Business SB644 Hancock Urgency Clause Concurrence",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2011-09-02",
-     "motion": "From committee:  That the Assembly Amendments be concurred in",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2011-09-07",
-     "motion": "Unfinished Business SB644 Hancock Concurrence",
+     "motion": "From committee: That the Assembly Amendments be concurred in.",
      "option": "yes",
      "result": "pass"
     }
@@ -13062,29 +13339,29 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SB946",
-   "title": "Health care coverage: mental illness: pervasive",
-   "role": "sponsor",
+   "identifier": "SB 946",
+   "title": "Health care coverage: mental illness: pervasive developmental disorder or autism: public health.",
+   "role": "cosponsor",
    "date": "2011-10-09",
-   "url": "https://legiscan.com/CA/bill/SB946/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB946/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2011-05-04",
-     "motion": "Do pass as amended, and re-refer to the Committee on \tAppropriations",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
      "date": "2011-06-02",
-     "motion": "Special Consent #4 SB946 Committee on Health (Hernandez)",
+     "motion": "Special Consent #4 SB946 Committee on Health",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2011-09-09",
+     "date": "2011-05-04",
+     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-09-10",
      "motion": "W/O REF. TO FILE SB946 Steinberg Concurrence",
      "option": "yes",
      "result": "pass"
@@ -13094,18 +13371,18 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SB429",
-   "title": "Before and after school programs: After School Education",
+   "identifier": "SB 429",
+   "title": "Before and after school programs: After School Education and Safety Program: supplemental grants.",
    "role": "sponsor",
    "date": "2011-10-08",
-   "url": "https://legiscan.com/CA/bill/SB429/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB429/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2011-06-01",
-     "motion": "Senate 3rd Reading SB429 DeSaulnier",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     },
@@ -13120,23 +13397,23 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SB567",
+   "identifier": "SB 567",
    "title": "Recycling: plastic products.",
    "role": "sponsor",
    "date": "2011-10-08",
-   "url": "https://legiscan.com/CA/bill/SB567/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB567/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2011-06-01",
-     "motion": "Senate 3rd Reading SB567 DeSaulnier",
+     "date": "2011-06-02",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2011-09-08",
+     "date": "2011-09-09",
      "motion": "Unfinished Business SB567 DeSaulnier Concurrence",
      "option": "yes",
      "result": "pass"
@@ -13146,55 +13423,29 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SB334",
-   "title": "Elections: statewide ballot pamphlet.",
-   "role": "sponsor",
-   "date": "2011-10-07",
-   "url": "https://legiscan.com/CA/bill/SB334/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2011-06-01",
-     "motion": "Senate 3rd Reading SB334 DeSaulnier",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2011-09-09",
-     "motion": "Unfinished Supp 1 SB334 DeSaulnier Concurrence",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-SB334-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB734",
+   "identifier": "SB 734",
    "title": "State and local workforce investment boards: funding.",
    "role": "sponsor",
    "date": "2011-10-06",
-   "url": "https://legiscan.com/CA/bill/SB734/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB734/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2011-05-03",
-     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations.",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2011-06-02",
-     "motion": "Senate 3rd Reading SB734 Price",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2011-09-09",
+     "date": "2011-09-10",
      "motion": "Unfinished Supp 1 SB734 DeSaulnier Concurrence",
      "option": "yes",
      "result": "pass"
@@ -13204,55 +13455,23 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SB450",
-   "title": "Redevelopment.",
-   "role": "sponsor",
-   "date": "2011-10-04",
-   "url": "https://legiscan.com/CA/bill/SB450/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2011-04-05",
-     "motion": "Do pass as amended, and re-refer to the Committee on \tAppropriations",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2011-06-02",
-     "motion": "Special Consent #4 SB450 Lowenthal",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2011-09-08",
-     "motion": "Unfinished Business SB450 Lowenthal Concurrence",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-SB450-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB360",
-   "title": "Controlled Substance Utilization Review and Evaluation",
+   "identifier": "SB 360",
+   "title": "Controlled Substance Utilization Review and Evaluation System.",
    "role": "sponsor",
    "date": "2011-10-02",
-   "url": "https://legiscan.com/CA/bill/SB360/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB360/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2011-06-02",
-     "motion": "Special Consent #4 SB360 DeSaulnier",
+     "motion": "Special Consent #4 ",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2011-09-09",
+     "date": "2011-09-10",
      "motion": "Unfinished Supp 1 SB360 DeSaulnier Concurrence",
      "option": "yes",
      "result": "pass"
@@ -13262,24 +13481,24 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SB551",
+   "identifier": "SB 551",
    "title": "State property: tidelands transfer: City of Pittsburg.",
    "role": "sponsor",
    "date": "2011-10-02",
-   "url": "https://legiscan.com/CA/bill/SB551/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB551/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2011-06-02",
-     "motion": "Special Consent #4 SB551 DeSaulnier",
+     "date": "2011-09-09",
+     "motion": "Unfinished Business SB551 DeSaulnier Concurrence",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2011-09-08",
-     "motion": "Unfinished Business SB551 DeSaulnier Concurrence",
+     "date": "2011-06-02",
+     "motion": "Special Consent #4 ",
      "option": "yes",
      "result": "pass"
     }
@@ -13346,30 +13565,30 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SB565",
+   "identifier": "SB 565",
    "title": "Transportation.",
    "role": "sponsor",
    "date": "2011-09-26",
-   "url": "https://legiscan.com/CA/bill/SB565/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB565/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2011-03-29",
-     "motion": "Do pass and be placed on the Consent Calendar",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2011-04-07",
-     "motion": "Consent Calendar 2nd SB565 DeSaulnier",
+     "motion": "Do pass and be placed on the Consent Calendar.",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2011-08-30",
      "motion": "Unfinished Business SB565 DeSaulnier Concurrence",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-07",
+     "motion": "Consent Calendar 2nd ",
      "option": "yes",
      "result": "pass"
     }
@@ -13442,18 +13661,18 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "ACR81",
-   "title": "Ovarian Cancer Awareness Month.",
-   "role": "sponsor",
+   "identifier": "ACR 81",
+   "title": "Relative to Ovarian Cancer Awareness Month.",
+   "role": "cosponsor",
    "date": "2011-09-22",
-   "url": "https://legiscan.com/CA/bill/ACR81/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/ACR81/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2011-09-08",
-     "motion": "W/O REF. TO FILE ACR81 Skinner",
+     "date": "2011-09-09",
+     "motion": "W/O REF. TO FILE ",
      "option": "yes",
      "result": "pass"
     }
@@ -13462,24 +13681,24 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "AB348",
+   "identifier": "AB 348",
    "title": "Highways: Safety Enhancement-Double Fine Zone.",
-   "role": "sponsor",
+   "role": "cosponsor",
    "date": "2011-09-21",
-   "url": "https://legiscan.com/CA/bill/AB348/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/AB348/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2011-07-05",
-     "motion": "Do pass as amended",
+     "date": "2011-08-29",
+     "motion": "3rd Reading AB348 Buchanan By DeSaulnier",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2011-08-29",
-     "motion": "Assembly 3rd Reading AB348 Buchanan By DeSaulnier",
+     "date": "2011-07-05",
+     "motion": "Do pass as amended.",
      "option": "yes",
      "result": "pass"
     }
@@ -13520,24 +13739,24 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SB608",
-   "title": "Prison Industry Authority: nonprofit organizations:",
+   "identifier": "SB 608",
+   "title": "Prison Industry Authority: nonprofit organizations: prison-made goods.",
    "role": "sponsor",
    "date": "2011-09-21",
-   "url": "https://legiscan.com/CA/bill/SB608/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB608/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2011-05-09",
-     "motion": "Senate 3rd Reading SB608 DeSaulnier",
+     "date": "2011-08-30",
+     "motion": "Unfinished Business SB608 DeSaulnier Concurrence",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2011-08-30",
-     "motion": "Unfinished Business SB608 DeSaulnier Concurrence",
+     "date": "2011-05-09",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     }
@@ -13960,32 +14179,6 @@
    "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
-   "identifier": "SB448",
-   "title": "Elections.",
-   "role": "sponsor",
-   "date": "2011-09-06",
-   "url": "https://legiscan.com/CA/bill/SB448/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2011-05-09",
-     "motion": "Senate 3rd Reading SB448 DeSaulnier",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2011-08-18",
-     "motion": "Unfinished Business SB448 DeSaulnier Concurrence",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-SB448-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
    "identifier": "SB562",
    "title": "Housing omnibus bill.",
    "role": "sponsor",
@@ -14137,6 +14330,26 @@
     }
    ],
    "key": "CA-AB165-2011"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2011",
+   "identifier": "AB 52",
+   "title": "Health care coverage: rate approval.",
+   "role": "cosponsor",
+   "date": "2011-09-01",
+   "url": "https://openstates.org/ca/bills/20112012/AB52/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2011-07-06",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB52-2011"
   },
   {
    "state": "CA",
@@ -14716,6 +14929,32 @@
   },
   {
    "state": "CA",
+   "session": "20112012",
+   "year": "2011",
+   "identifier": "AB 46",
+   "title": "Local government: cities.",
+   "role": "cosponsor",
+   "date": "2011-08-29",
+   "url": "https://openstates.org/ca/bills/20112012/AB46/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2011-08-29",
+     "motion": "3rd Reading AB46 John A. Pérez By Wolk",
+     "option": "other",
+     "result": "fail"
+    },
+    {
+     "date": "2011-06-22",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB46-2011"
+  },
+  {
+   "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
    "identifier": "AB 564",
@@ -14753,6 +14992,32 @@
     }
    ],
    "key": "CA-AB841-2011"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2011",
+   "identifier": "SB 517",
+   "title": "High-Speed Rail Authority.",
+   "role": "cosponsor",
+   "date": "2011-08-25",
+   "url": "https://openstates.org/ca/bills/20112012/SB517/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2011-06-01",
+     "motion": "3rd Reading ",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-04-26",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB517-2011"
   },
   {
    "state": "CA",
@@ -14916,24 +15181,24 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SCR21",
-   "title": "Martinez Police Sergeant Paul Starzyk Memorial",
+   "identifier": "SCR 21",
+   "title": "Relative to the Martinez Police Sergeant Paul Starzyk Memorial Overcrossing.",
    "role": "sponsor",
    "date": "2011-08-18",
-   "url": "https://legiscan.com/CA/bill/SCR21/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SCR21/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2011-04-05",
-     "motion": "Be adopted, but re-refer to the Committee on Appropriations \tRecommend Consent",
+     "date": "2011-05-09",
+     "motion": "Consent Calendar 2nd ",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2011-05-09",
-     "motion": "Consent Calendar 2nd SCR21 DeSaulnier",
+     "date": "2011-04-05",
+     "motion": "Be adopted, but re-refer to the Committee on Appropriations Recommend Consent.",
      "option": "yes",
      "result": "pass"
     },
@@ -14948,24 +15213,24 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SB272",
+   "identifier": "SB 272",
    "title": "Leave of absence: organ donation.",
    "role": "sponsor",
    "date": "2011-08-01",
-   "url": "https://legiscan.com/CA/bill/SB272/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB272/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2011-05-11",
-     "motion": "Do pass",
+     "motion": "Do pass.",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2011-05-27",
-     "motion": "Senate 3rd Reading SB272 DeSaulnier",
+     "motion": "3rd Reading ",
      "option": "yes",
      "result": "pass"
     }
@@ -15074,6 +15339,19 @@
   },
   {
    "state": "CA",
+   "session": "20112012",
+   "year": "2011",
+   "identifier": "ACA 6",
+   "title": "A resolution to propose to the people of the State of California an amendment to the Constitution of the State, by amending Section 8 of Article II thereof, relating to initiatives.",
+   "role": "cosponsor",
+   "date": "2011-07-14",
+   "url": "https://openstates.org/ca/bills/20112012/ACA6/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACA6-2011"
+  },
+  {
+   "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
    "identifier": "SB 614",
@@ -15100,24 +15378,24 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SCR20",
-   "title": "California Safe Digging Month.",
+   "identifier": "SCR 20",
+   "title": "Relative to California Safe Digging Month.",
    "role": "sponsor",
    "date": "2011-07-14",
-   "url": "https://legiscan.com/CA/bill/SCR20/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SCR20/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2011-03-21",
-     "motion": "W/O REF. TO FILE SCR20 DeSaulnier",
+     "motion": "W/O REF. TO FILE ",
      "option": "yes",
      "result": "pass"
     },
     {
      "date": "2011-07-11",
-     "motion": "Special Consent #6 SCR20 DeSaulnier",
+     "motion": "Special Consent #6 ",
      "option": "yes",
      "result": "pass"
     }
@@ -15146,24 +15424,24 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SB373",
+   "identifier": "SB 373",
    "title": "Retirement: Contra Costa County.",
    "role": "sponsor",
    "date": "2011-07-08",
-   "url": "https://legiscan.com/CA/bill/SB373/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SB373/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2011-04-25",
-     "motion": "Consent Calendar 2nd SB373 DeSaulnier",
+     "date": "2011-06-27",
+     "motion": "Unfinished Business ",
      "option": "yes",
      "result": "pass"
     },
     {
-     "date": "2011-06-27",
-     "motion": "Unfinished Business SB373 DeSaulnier",
+     "date": "2011-04-25",
+     "motion": "Consent Calendar 2nd ",
      "option": "yes",
      "result": "pass"
     }
@@ -15198,18 +15476,18 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SCR39",
-   "title": "Scleroderma Awareness Month.",
-   "role": "sponsor",
+   "identifier": "SCR 39",
+   "title": "Relative to Scleroderma Awareness Month.",
+   "role": "cosponsor",
    "date": "2011-07-07",
-   "url": "https://legiscan.com/CA/bill/SCR39/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SCR39/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2011-05-27",
-     "motion": "W/O REF. TO FILE SCR39 Runner",
+     "motion": "W/O REF. TO FILE ",
      "option": "yes",
      "result": "pass"
     }
@@ -15218,18 +15496,18 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SJR6",
-   "title": "Survivors of torture.",
-   "role": "sponsor",
+   "identifier": "SJR 6",
+   "title": "Relative to survivors of torture.",
+   "role": "cosponsor",
    "date": "2011-07-07",
-   "url": "https://legiscan.com/CA/bill/SJR6/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SJR6/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2011-05-09",
-     "motion": "Senate 3rd Reading SJR6 Kehoe",
+     "motion": "3rd Reading SJR6 Kehoe",
      "option": "yes",
      "result": "pass"
     },
@@ -15290,6 +15568,32 @@
   },
   {
    "state": "CA",
+   "session": "20112012",
+   "year": "2011",
+   "identifier": "SB 662",
+   "title": "Public services.",
+   "role": "sponsor",
+   "date": "2011-06-28",
+   "url": "https://openstates.org/ca/bills/20112012/SB662/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2011-06-02",
+     "motion": "Special Consent #4 ",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2011-05-04",
+     "motion": "Do pass, but re-refer to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB662-2011"
+  },
+  {
+   "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
    "identifier": "SJR 7",
@@ -15330,23 +15634,23 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "AB52",
-   "title": "Health care coverage: rate approval.",
-   "role": "sponsor",
-   "date": "2011-06-02",
-   "url": "https://legiscan.com/CA/bill/AB52/2011",
-   "source": "LegiScan",
+   "identifier": "SCA 5",
+   "title": "A resolution to propose to the people of the State of California an amendment to the Constitution of the State, by amending Section 4 of, and by adding Section 4.5 to, Article XIIIA thereof, by amending Section 2 of Article XIIIC thereof, and by amending Section 3 of Article XIIID thereof, relating…",
+   "role": "cosponsor",
+   "date": "2011-06-21",
+   "url": "https://openstates.org/ca/bills/20112012/SCA5/",
+   "source": "Open States",
    "votes": [
     {
-     "date": "2011-07-06",
-     "motion": "Do pass, but re-refer to the Committee on Appropriations",
+     "date": "2011-04-27",
+     "motion": "Be adopted, but re-refer to the Committee on Elections and Constitutional Amendments.",
      "option": "yes",
      "result": "pass"
     }
    ],
-   "key": "CA-AB52-2011"
+   "key": "CA-SCA5-2011"
   },
   {
    "state": "CA",
@@ -15367,32 +15671,6 @@
     }
    ],
    "key": "CA-SB184-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB186",
-   "title": "The Controller.",
-   "role": "sponsor",
-   "date": "2011-06-02",
-   "url": "https://legiscan.com/CA/bill/SB186/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2011-03-16",
-     "motion": "Do pass as amended, and re-refer to the Committee on Appropriations",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2011-06-02",
-     "motion": "Senate 3rd Reading SB186 Kehoe",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-SB186-2011"
   },
   {
    "state": "CA",
@@ -15484,58 +15762,6 @@
    "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
-   "identifier": "SB575",
-   "title": "Smoking in the workplace.",
-   "role": "sponsor",
-   "date": "2011-06-02",
-   "url": "https://legiscan.com/CA/bill/SB575/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2011-04-13",
-     "motion": "Do pass, but re-refer to the Committee on Appropriations",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2011-06-02",
-     "motion": "Senate 3rd Reading SB575 DeSaulnier",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-SB575-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB662",
-   "title": "Public services.",
-   "role": "sponsor",
-   "date": "2011-06-02",
-   "url": "https://legiscan.com/CA/bill/SB662/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2011-05-04",
-     "motion": "Do pass, but re-refer to the Committee on Appropriations",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2011-06-02",
-     "motion": "Special Consent #4 SB662 DeSaulnier",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-SB662-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
    "identifier": "SB 119",
    "title": "Emergency youth shelter facilities.",
    "role": null,
@@ -15571,32 +15797,6 @@
     }
    ],
    "key": "CA-SB252-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB517",
-   "title": "High-Speed Rail Authority.",
-   "role": "sponsor",
-   "date": "2011-06-01",
-   "url": "https://legiscan.com/CA/bill/SB517/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2011-04-26",
-     "motion": "Do pass, but re-refer to the Committee on Appropriations",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2011-06-01",
-     "motion": "Senate 3rd Reading SB517 Lowenthal",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-SB517-2011"
   },
   {
    "state": "CA",
@@ -15702,32 +15902,6 @@
    "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
-   "identifier": "SB776",
-   "title": "State and local workforce investment boards: funding.",
-   "role": "sponsor",
-   "date": "2011-06-01",
-   "url": "https://legiscan.com/CA/bill/SB776/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2011-04-27",
-     "motion": "Do pass, but re-refer to the Committee on Appropriations",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2011-06-01",
-     "motion": "Senate 3rd Reading SB776 DeSaulnier",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-SB776-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
    "identifier": "SB 309",
    "title": "Child day care facilities: schoolage child care centers:",
    "role": null,
@@ -15828,39 +16002,6 @@
    "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
-   "identifier": "AB1411",
-   "title": "Economic development: enterprise zones.",
-   "role": "sponsor",
-   "date": "2011-05-26",
-   "url": "https://legiscan.com/CA/bill/AB1411/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2011-07-05",
-     "motion": "Do pass as amended, and re-refer to the Committee on \tAppropriations",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-AB1411-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "AB826",
-   "title": "Medi-Cal: managed care plan tax: Healthy Families",
-   "role": "sponsor",
-   "date": "2011-05-19",
-   "url": "https://legiscan.com/CA/bill/AB826/2011",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "CA-AB826-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
    "identifier": "SCR 44",
    "title": "Foster Care Month 2011.",
    "role": null,
@@ -15919,44 +16060,31 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "AB46",
-   "title": "Local government: cities.",
-   "role": "sponsor",
-   "date": "2011-04-28",
-   "url": "https://legiscan.com/CA/bill/AB46/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2011-06-22",
-     "motion": "Do pass as amended",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2011-08-29",
-     "motion": "Assembly 3rd Reading AB46 John A. Pérez By Wolk",
-     "option": "nv",
-     "result": "fail"
-    }
-   ],
-   "key": "CA-AB46-2011"
+   "identifier": "SB 729",
+   "title": "Mortgages and deeds of trust: foreclosure.",
+   "role": "cosponsor",
+   "date": "2011-05-05",
+   "url": "https://openstates.org/ca/bills/20112012/SB729/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-SB729-2011"
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SCR22",
-   "title": "California Peace Officers' Memorial Day.",
-   "role": "sponsor",
-   "date": "2011-04-28",
-   "url": "https://legiscan.com/CA/bill/SCR22/2011",
-   "source": "LegiScan",
+   "identifier": "SCR 22",
+   "title": "Relative to California Peace Officers' Memorial Day.",
+   "role": "cosponsor",
+   "date": "2011-05-05",
+   "url": "https://openstates.org/ca/bills/20112012/SCR22/",
+   "source": "Open States",
    "votes": [
     {
      "date": "2011-04-28",
-     "motion": "W/O REF. TO FILE SCR22 Correa",
+     "motion": "W/O REF. TO FILE ",
      "option": "yes",
      "result": "pass"
     }
@@ -16007,32 +16135,6 @@
    "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
-   "identifier": "SB301",
-   "title": "Medi-Cal: managed care plan tax: Healthy Families",
-   "role": "sponsor",
-   "date": "2011-04-14",
-   "url": "https://legiscan.com/CA/bill/SB301/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2011-03-29",
-     "motion": "Do pass as amended. To Consent Calendar",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2011-04-14",
-     "motion": "Consent Calendar 2nd SB301 DeSaulnier",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-SB301-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
    "identifier": "SB 90",
    "title": "Health: hospitals: Medi-Cal.",
    "role": null,
@@ -16048,6 +16150,19 @@
     }
    ],
    "key": "CA-SB90-2011"
+  },
+  {
+   "state": "CA",
+   "session": "20112012",
+   "year": "2011",
+   "identifier": "SCR 2",
+   "title": "Relative to the Constitutional Convention.",
+   "role": "sponsor",
+   "date": "2011-04-07",
+   "url": "https://openstates.org/ca/bills/20112012/SCR2/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-SCR2-2011"
   },
   {
    "state": "CA",
@@ -16089,6 +16204,26 @@
   },
   {
    "state": "CA",
+   "session": "20112012",
+   "year": "2011",
+   "identifier": "SR 9",
+   "title": "Relative to California Teen Safe Driving Week",
+   "role": "sponsor",
+   "date": "2011-03-03",
+   "url": "https://openstates.org/ca/bills/20112012/SR9/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2011-03-03",
+     "motion": "W/O REF. TO FILE SR9 DeSaulnier",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SR9-2011"
+  },
+  {
+   "state": "CA",
    "session": "2011-2012 Session",
    "year": "2011",
    "identifier": "SBX 11",
@@ -16115,179 +16250,16 @@
   },
   {
    "state": "CA",
-   "session": "2011-2012 Session",
+   "session": "20112012",
    "year": "2011",
-   "identifier": "SB729",
-   "title": "Mortgages and deeds of trust: foreclosure.",
-   "role": "sponsor",
+   "identifier": "SR 6",
+   "title": "Relative to National Engineers Week",
+   "role": "cosponsor",
    "date": "2011-02-18",
-   "url": "https://legiscan.com/CA/bill/SB729/2011",
-   "source": "LegiScan",
+   "url": "https://openstates.org/ca/bills/20112012/SR6/",
+   "source": "Open States",
    "votes": [],
-   "key": "CA-SB729-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB810",
-   "title": "Single-payer health care coverage.",
-   "role": "sponsor",
-   "date": "2011-02-18",
-   "url": "https://legiscan.com/CA/bill/SB810/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2011-05-04",
-     "motion": "Do pass as amended, and re-refer to the Committee on \tAppropriations",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2012-01-26",
-     "motion": "Senate 3rd Reading SB810 Leno Reconsider",
-     "option": "yes",
-     "result": "pass"
-    },
-    {
-     "date": "2012-01-26",
-     "motion": "Senate 3rd Reading SB810 Leno",
-     "option": "yes",
-     "result": "fail"
-    }
-   ],
-   "key": "CA-SB810-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB906",
-   "title": "Defendants: incarceration.",
-   "role": "sponsor",
-   "date": "2011-02-18",
-   "url": "https://legiscan.com/CA/bill/SB906/2011",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "CA-SB906-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SR9",
-   "title": "Relative to California Teen Safe Driving Week",
-   "role": "sponsor",
-   "date": "2011-02-17",
-   "url": "https://legiscan.com/CA/bill/SR9/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2011-03-03",
-     "motion": "W/O REF. TO FILE SR9 DeSaulnier",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-SR9-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SB394",
-   "title": "Healthy Schools Act of 2012.",
-   "role": "sponsor",
-   "date": "2011-02-16",
-   "url": "https://legiscan.com/CA/bill/SB394/2011",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "CA-SB394-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "AB30",
-   "title": "Health facilities: security plans.",
-   "role": "sponsor",
-   "date": "2010-12-06",
-   "url": "https://legiscan.com/CA/bill/AB30/2011",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "CA-AB30-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "ACA6",
-   "title": "Initiative measures: funding source.",
-   "role": "sponsor",
-   "date": "2010-12-06",
-   "url": "https://legiscan.com/CA/bill/ACA6/2011",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "CA-ACA6-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SCA4",
-   "title": "Initiative measures: funding source.",
-   "role": "sponsor",
-   "date": "2010-12-06",
-   "url": "https://legiscan.com/CA/bill/SCA4/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2012-08-21",
-     "motion": "Senate 3rd Reading SCA4 DeSaulnier",
-     "option": "yes",
-     "result": "fail"
-    },
-    {
-     "date": "2012-08-21",
-     "motion": "Senate 3rd Reading SCA4 DeSaulnier Reconsider",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-SCA4-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SCA5",
-   "title": "Taxation: educational entities: parcel tax.",
-   "role": "sponsor",
-   "date": "2010-12-06",
-   "url": "https://legiscan.com/CA/bill/SCA5/2011",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2011-04-27",
-     "motion": "Be adopted, but re-refer to the Committee on Elections and \tConstitutional Amendments",
-     "option": "yes",
-     "result": "pass"
-    }
-   ],
-   "key": "CA-SCA5-2011"
-  },
-  {
-   "state": "CA",
-   "session": "2011-2012 Session",
-   "year": "2011",
-   "identifier": "SCR2",
-   "title": "Constitutional Convention.",
-   "role": "sponsor",
-   "date": "2010-12-06",
-   "url": "https://legiscan.com/CA/bill/SCR2/2011",
-   "source": "LegiScan",
-   "votes": [],
-   "key": "CA-SCR2-2011"
+   "key": "CA-SR6-2011"
   },
   {
    "state": "CA",
@@ -19974,26 +19946,6 @@
    "state": "CA",
    "session": "2009-2010 Session",
    "year": "2009",
-   "identifier": "AB 45",
-   "title": "Distributed generation: small wind energy systems.",
-   "role": null,
-   "date": "2009-09-04",
-   "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_45&sess=0910&house=A",
-   "source": "LegiScan",
-   "votes": [
-    {
-     "date": "2009-09-04",
-     "motion": "Assembly 3rd Reading AB45 Blakeslee By Simitian",
-     "option": "yes",
-     "result": "fail"
-    }
-   ],
-   "key": "CA-AB45-2009"
-  },
-  {
-   "state": "CA",
-   "session": "2009-2010 Session",
-   "year": "2009",
    "identifier": "AB 244",
    "title": "Health care coverage: mental health services.",
    "role": null,
@@ -21546,6 +21498,2292 @@
    "source": "LegiScan",
    "votes": [],
    "key": "CA-SCR3-2009"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 1064",
+   "title": "Energy: self-generation incentive program.",
+   "role": "cosponsor",
+   "date": "2008-11-30",
+   "url": "https://openstates.org/ca/bills/20072008/AB1064/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-05-31",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-06-05",
+     "motion": "AB 1064 LIEBER Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1064-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 1077",
+   "title": "State Air Resources Board: plug-in hybrid electric vehicles.",
+   "role": "cosponsor",
+   "date": "2008-11-30",
+   "url": "https://openstates.org/ca/bills/20072008/AB1077/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-06-05",
+     "motion": "AB 1077 LIEBER Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-05-31",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-04-09",
+     "motion": "Do pass and be re-referred to the Committee on Utilities and Commerce.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1077-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 1275",
+   "title": "Domestic violence, child abuse and neglect, and family violence: certified copies of vital records: fees.",
+   "role": "sponsor",
+   "date": "2008-11-30",
+   "url": "https://openstates.org/ca/bills/20072008/AB1275/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-05-29",
+     "motion": "AB 1275 DE SAULNIER Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-05-23",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1275-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 1446",
+   "title": "Pupils: truancy.",
+   "role": "sponsor",
+   "date": "2008-11-30",
+   "url": "https://openstates.org/ca/bills/20072008/AB1446/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-01-29",
+     "motion": "AB 1446 DE SAULNIER Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-01-24",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1446-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 1586",
+   "title": "University of California and California State University: career technical education courses.",
+   "role": "sponsor",
+   "date": "2008-11-30",
+   "url": "https://openstates.org/ca/bills/20072008/AB1586/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-01-29",
+     "motion": "AB 1586 DE SAULNIER Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-01-24",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1586-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 1779",
+   "title": "Personal information: security breaches.",
+   "role": "cosponsor",
+   "date": "2008-11-30",
+   "url": "https://openstates.org/ca/bills/20072008/AB1779/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-04-21",
+     "motion": "AB 1779 JONES Consent Calendar Second Day",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-04-09",
+     "motion": "Do pass, to Consent Calendar.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1779-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 1939",
+   "title": "Vehicles: document preparation charges.",
+   "role": "sponsor",
+   "date": "2008-11-30",
+   "url": "https://openstates.org/ca/bills/20072008/AB1939/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-05-05",
+     "motion": "AB 1939 DE SAULNIER Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-04-07",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1939-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008 Special Session 4",
+   "year": "2008",
+   "identifier": "AB 2",
+   "title": "Enforcement of judgments: homestead exemptions.",
+   "role": "cosponsor",
+   "date": "2008-11-30",
+   "url": "https://openstates.org/ca/bills/20072008%20Special%20Session%204/AB2/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-AB2-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 2324",
+   "title": "Tidelands and submerged lands: City of Pittsburg.",
+   "role": "sponsor",
+   "date": "2008-11-30",
+   "url": "https://openstates.org/ca/bills/20072008/AB2324/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-04-16",
+     "motion": "Amend, and do pass as amended and be re-referred to the Committee on Appropriations with the recommendation: To Consent Calendar.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-05-14",
+     "motion": "Do pass, to Consent Calendar.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-05-22",
+     "motion": "AB 2324 DE SAULNIER Consent Calendar Second Day Regular Session",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2324-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 2441",
+   "title": "Oil spill prevention and response: regulations: tugboat escorts: hazardous materials.",
+   "role": "cosponsor",
+   "date": "2008-11-30",
+   "url": "https://openstates.org/ca/bills/20072008/AB2441/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-05-22",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-05-28",
+     "motion": "AB 2441 LIEBER Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2441-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 251",
+   "title": "Corporations: distributions.",
+   "role": "sponsor",
+   "date": "2008-11-30",
+   "url": "https://openstates.org/ca/bills/20072008/AB251/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-05-07",
+     "motion": "AB 251 DE SAULNIER Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB251-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 2655",
+   "title": "Indoor air pollution: heavy-duty vehicle crankcase emissions.",
+   "role": "sponsor",
+   "date": "2008-11-30",
+   "url": "https://openstates.org/ca/bills/20072008/AB2655/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-04-14",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2655-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 2712",
+   "title": "Marine Life Management Act: marine fisheries: forage species.",
+   "role": "cosponsor",
+   "date": "2008-11-30",
+   "url": "https://openstates.org/ca/bills/20072008/AB2712/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-AB2712-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 2872",
+   "title": "Local government finance.",
+   "role": "cosponsor",
+   "date": "2008-11-30",
+   "url": "https://openstates.org/ca/bills/20072008/AB2872/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-04-16",
+     "motion": "Do pass and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2872-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 2896",
+   "title": "Vehicles: special license plates.",
+   "role": "cosponsor",
+   "date": "2008-11-30",
+   "url": "https://openstates.org/ca/bills/20072008/AB2896/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-04-14",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2896-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 2912",
+   "title": "Oil spill prevention and response: nonmarine waters.",
+   "role": "cosponsor",
+   "date": "2008-11-30",
+   "url": "https://openstates.org/ca/bills/20072008/AB2912/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-AB2912-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "ACR 77",
+   "title": "60th anniversary of Mendez v. Westminster.",
+   "role": "cosponsor",
+   "date": "2008-11-30",
+   "url": "https://openstates.org/ca/bills/20072008/ACR77/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-09-12",
+     "motion": "ACR 77 COTO Consent Calendar Second Day Regular Session",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-09-07",
+     "motion": "Be adopted, to Consent Calendar.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR77-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "ACR 79",
+   "title": "Relative to the investments of the University of California.",
+   "role": "cosponsor",
+   "date": "2008-11-30",
+   "url": "https://openstates.org/ca/bills/20072008/ACR79/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-05-22",
+     "motion": "From committee: Be adopted. To third reading.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-05-28",
+     "motion": "ACR 79 ANDERSON Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR79-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AJR 6",
+   "title": "Severe freezing conditions of January 2007.",
+   "role": "cosponsor",
+   "date": "2008-11-30",
+   "url": "https://openstates.org/ca/bills/20072008/AJR6/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-02-20",
+     "motion": "AJR6 NAVA Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR6-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "SB 830",
+   "title": "Public schools: partnership academies.",
+   "role": "cosponsor",
+   "date": "2008-11-30",
+   "url": "https://openstates.org/ca/bills/20072008/SB830/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-SB830-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 2504",
+   "title": "Sacramento-San Joaquin Delta: tourism and marketing plan.",
+   "role": "sponsor",
+   "date": "2008-09-30",
+   "url": "https://openstates.org/ca/bills/20072008/AB2504/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-08-18",
+     "motion": "AB 2504 DE SAULNIER Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-05-28",
+     "motion": "AB 2504 DE SAULNIER Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-05-22",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2504-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 2922",
+   "title": "Air pollution: penalties: fuel containers.",
+   "role": "sponsor",
+   "date": "2008-09-30",
+   "url": "https://openstates.org/ca/bills/20072008/AB2922/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-05-19",
+     "motion": "AB 2922 DE SAULNIER Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-04-30",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-04-14",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-08-12",
+     "motion": "AB 2922 DE SAULNIER Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2922-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 2991",
+   "title": "Air pollution: research.",
+   "role": "cosponsor",
+   "date": "2008-09-30",
+   "url": "https://openstates.org/ca/bills/20072008/AB2991/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-04-23",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-05-08",
+     "motion": "AB 2991 NUNEZ Assembly Third Reading By DE SAULNIER",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2991-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "SB 375",
+   "title": "Transportation planning: travel demand models: sustainable communities strategy: environmental review.",
+   "role": "cosponsor",
+   "date": "2008-09-30",
+   "url": "https://openstates.org/ca/bills/20072008/SB375/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-07-09",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-08-25",
+     "motion": "SB 375 Steinberg Senate Third Reading By DE SAULNIER",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-08-07",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-08-19",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB375-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 2031",
+   "title": "Oil spill prevention and response.",
+   "role": "cosponsor",
+   "date": "2008-09-29",
+   "url": "https://openstates.org/ca/bills/20072008/AB2031/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-05-22",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-05-28",
+     "motion": "AB 2031 HANCOCK Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-08-28",
+     "motion": "AB 2031 HANCOCK Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2031-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 2032",
+   "title": "Oil spill prevention and response: fees.",
+   "role": "cosponsor",
+   "date": "2008-09-29",
+   "url": "https://openstates.org/ca/bills/20072008/AB2032/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-05-22",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-05-28",
+     "motion": "AB 2032 HANCOCK Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-08-19",
+     "motion": "AB 2032 HANCOCK Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2032-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 2547",
+   "title": "Oil spill prevention and response.",
+   "role": "cosponsor",
+   "date": "2008-09-29",
+   "url": "https://openstates.org/ca/bills/20072008/AB2547/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-08-29",
+     "motion": "AB 2547 Leno Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-05-28",
+     "motion": "AB 2547 LENO Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-05-22",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2547-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 1754",
+   "title": "Community colleges: grade changing policies.",
+   "role": "cosponsor",
+   "date": "2008-09-28",
+   "url": "https://openstates.org/ca/bills/20072008/AB1754/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-04-09",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-04-21",
+     "motion": "AB 1754 HAYASHI Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-08-18",
+     "motion": "AB 1754 HAYASHI Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1754-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 2105",
+   "title": "Elder and dependent adult abuse.",
+   "role": "sponsor",
+   "date": "2008-09-28",
+   "url": "https://openstates.org/ca/bills/20072008/AB2105/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-08-12",
+     "motion": "AB 2105 DE SAULNIER Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-05-28",
+     "motion": "AB 2105 DE SAULNIER Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-05-22",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2105-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 2594",
+   "title": "Redevelopment: affordable housing.",
+   "role": "cosponsor",
+   "date": "2008-09-28",
+   "url": "https://openstates.org/ca/bills/20072008/AB2594/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-05-19",
+     "motion": "AB 2594 MULLIN Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-08-28",
+     "motion": "AB 2594 MULLIN Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2594-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 2757",
+   "title": "Coding system for educational institutions.",
+   "role": "sponsor",
+   "date": "2008-09-28",
+   "url": "https://openstates.org/ca/bills/20072008/AB2757/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-08-28",
+     "motion": "AB 2757 DE SAULNIER Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-05-01",
+     "motion": "AB 2757 DE SAULNIER Consent Calendar Second Day Regular Session",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-04-23",
+     "motion": "Do pass, to Consent Calendar.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2757-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "SB 890",
+   "title": "Pupils: Early Commitment to College program.",
+   "role": "cosponsor",
+   "date": "2008-09-28",
+   "url": "https://openstates.org/ca/bills/20072008/SB890/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-08-07",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-08-13",
+     "motion": "SB 890 Scott Senate Third Reading By PORTANTINO",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB890-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 1972",
+   "title": "Solid waste: plastic bags: food and beverage containers.",
+   "role": "sponsor",
+   "date": "2008-09-27",
+   "url": "https://openstates.org/ca/bills/20072008/AB1972/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-04-14",
+     "motion": "AB 1972 DE SAULNIER Consent Calendar Second Day Regular Session",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-08-13",
+     "motion": "AB 1972 DE SAULNIER Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1972-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 842",
+   "title": "Regional plans: traffic reduction.",
+   "role": "cosponsor",
+   "date": "2008-09-27",
+   "url": "https://openstates.org/ca/bills/20072008/AB842/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-01-24",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-08-29",
+     "motion": "AB 842 Jones Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-01-28",
+     "motion": "AB 842 JONES Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB842-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 642",
+   "title": "Design-build: counties, cities, and special districts.",
+   "role": "cosponsor",
+   "date": "2008-09-26",
+   "url": "https://openstates.org/ca/bills/20072008/AB642/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-01-24",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-01-16",
+     "motion": "Do pass and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-01-29",
+     "motion": "AB 642 WOLK Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-08-12",
+     "motion": "AB 642 WOLK Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB642-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "ACR 134",
+   "title": "Relative to Legislative Task Force on Summer and Intersession Enrichment.",
+   "role": "sponsor",
+   "date": "2008-09-19",
+   "url": "https://openstates.org/ca/bills/20072008/ACR134/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-08-31",
+     "motion": "ACR 134 DE SAULNIER Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-07-14",
+     "motion": "ACR 134 DE SAULNIER Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-07-02",
+     "motion": "From committee: Be adopted. To third reading.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR134-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AJR 36",
+   "title": "Relative to reported human rights abuses of the Hmong in Laos and Thailand.",
+   "role": "cosponsor",
+   "date": "2008-09-19",
+   "url": "https://openstates.org/ca/bills/20072008/AJR36/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-08-29",
+     "motion": "AJR 36 JONES Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR36-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "ACR 21",
+   "title": "University of California: academic partnerships.",
+   "role": "cosponsor",
+   "date": "2008-09-05",
+   "url": "https://openstates.org/ca/bills/20072008/ACR21/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-04-12",
+     "motion": "ACR 21 PORTANTINO Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-08-15",
+     "motion": "ACR 21 PORTANTINO Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-03-28",
+     "motion": "Be adopted as amended.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR21-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AJR 65",
+   "title": "Relative to Filipino communities.",
+   "role": "cosponsor",
+   "date": "2008-09-05",
+   "url": "https://openstates.org/ca/bills/20072008/AJR65/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-06-26",
+     "motion": "AJR 65 FURUTANI Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR65-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "SCR 122",
+   "title": "Relative to the National Senior Games.",
+   "role": "cosponsor",
+   "date": "2008-08-11",
+   "url": "https://openstates.org/ca/bills/20072008/SCR122/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-08-07",
+     "motion": "SCR 122 Simitian Special Consent Calendar 2nd Day Regular Session",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR122-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "SCR 85",
+   "title": "Relative to the Pacific bluefin tuna.",
+   "role": "cosponsor",
+   "date": "2008-08-07",
+   "url": "https://openstates.org/ca/bills/20072008/SCR85/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-07-14",
+     "motion": "SCR 85 Kuehl Senate Third Reading By DE SAULNIER",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-07-02",
+     "motion": "From committee: Be adopted. To third reading.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR85-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 2949",
+   "title": "Involuntary deposits: abandoned pets.",
+   "role": "sponsor",
+   "date": "2008-08-04",
+   "url": "https://openstates.org/ca/bills/20072008/AB2949/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-05-22",
+     "motion": "AB 2949 DE SAULNIER Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-07-15",
+     "motion": "AB 2949 DE SAULNIER Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2949-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AJR 49",
+   "title": "California gray whales: assessment: protected status.",
+   "role": "cosponsor",
+   "date": "2008-07-23",
+   "url": "https://openstates.org/ca/bills/20072008/AJR49/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-07-14",
+     "motion": "AJR 49 NAVA Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-04-24",
+     "motion": "AJR 49 NAVA Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-04-16",
+     "motion": "Be adopted as amended.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR49-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 2010",
+   "title": "Affiliate clinics: provisional licenses.",
+   "role": "sponsor",
+   "date": "2008-07-10",
+   "url": "https://openstates.org/ca/bills/20072008/AB2010/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-04-21",
+     "motion": "AB 2010 DE SAULNIER Consent Calendar Second Day Regular Session",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-04-09",
+     "motion": "Do pass, to Consent Calendar.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB2010-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AJR 45",
+   "title": "Mortgage loans: federal conforming and FHA mortgage loan limits.",
+   "role": "cosponsor",
+   "date": "2008-07-08",
+   "url": "https://openstates.org/ca/bills/20072008/AJR45/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-05-08",
+     "motion": "AJR 45 COTO Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-06-30",
+     "motion": "AJR 45 COTO Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR45-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "SB 1137",
+   "title": "Residential mortgage loans: foreclosure procedures.",
+   "role": "cosponsor",
+   "date": "2008-07-08",
+   "url": "https://openstates.org/ca/bills/20072008/SB1137/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-06-18",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-06-30",
+     "motion": "SB 1137 Perata Third Reading Urgency By LIEU",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB1137-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "ACR 108",
+   "title": "Hate Crimes Awareness Month.",
+   "role": "cosponsor",
+   "date": "2008-07-03",
+   "url": "https://openstates.org/ca/bills/20072008/ACR108/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-06-26",
+     "motion": "ACR 108 ENG Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR108-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "HR 31",
+   "title": "Relative to the 4th of July.",
+   "role": "cosponsor",
+   "date": "2008-07-03",
+   "url": "https://openstates.org/ca/bills/20072008/HR31/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-HR31-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "ACR 135",
+   "title": "Relative to Asian and Pacific Islander American Heritage Month.",
+   "role": "cosponsor",
+   "date": "2008-05-28",
+   "url": "https://openstates.org/ca/bills/20072008/ACR135/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR135-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "SCR 72",
+   "title": "California Girls and Women in Sports Day: February 6, 2008.",
+   "role": "cosponsor",
+   "date": "2008-05-28",
+   "url": "https://openstates.org/ca/bills/20072008/SCR72/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-04-01",
+     "motion": "From committee: Be adopted. To third reading.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR72-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "ACR 130",
+   "title": "Relative to Cinco de Mayo Week.",
+   "role": "cosponsor",
+   "date": "2008-05-12",
+   "url": "https://openstates.org/ca/bills/20072008/ACR130/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR130-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "ACR 100",
+   "title": "Relative to California Museum Month.",
+   "role": "cosponsor",
+   "date": "2008-04-21",
+   "url": "https://openstates.org/ca/bills/20072008/ACR100/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-04-03",
+     "motion": "From committee: Be adopted. To third reading.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR100-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "SCR 76",
+   "title": "Relative to California Fitness Month.",
+   "role": "cosponsor",
+   "date": "2008-04-18",
+   "url": "https://openstates.org/ca/bills/20072008/SCR76/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-03-24",
+     "motion": "From committee: Be adopted. To third reading.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR76-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "ACR 92",
+   "title": "Relative to Multiple Sclerosis Awareness Week.",
+   "role": "cosponsor",
+   "date": "2008-04-16",
+   "url": "https://openstates.org/ca/bills/20072008/ACR92/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR92-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AJR 22",
+   "title": "Hurricane Katrina: disaster relief: Gulf Coast Civic Works Act.",
+   "role": "cosponsor",
+   "date": "2008-04-04",
+   "url": "https://openstates.org/ca/bills/20072008/AJR22/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-04-01",
+     "motion": "AJR 22 LIEBER Concurrence in Senate Amendments By BEALL",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-09-10",
+     "motion": "AJR 22 LIEBER Assembly Third Reading By COTO",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR22-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "ACR 97",
+   "title": "Relative to the centennial celebration of Allensworth.",
+   "role": "cosponsor",
+   "date": "2008-03-10",
+   "url": "https://openstates.org/ca/bills/20072008/ACR97/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-02-28",
+     "motion": "ACR 97 PARRA Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2008-02-25",
+     "motion": "From committee: Be adopted. To third reading.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR97-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "ACR 95",
+   "title": "Relative to a Day of Remembrance.",
+   "role": "cosponsor",
+   "date": "2008-03-03",
+   "url": "https://openstates.org/ca/bills/20072008/ACR95/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-02-12",
+     "motion": "From committee: Be adopted. To third reading.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR95-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AJR 33",
+   "title": "Relative to a commemorative stamp recognizing the Nisei (Japanese American) veterans of World War II.",
+   "role": "cosponsor",
+   "date": "2008-02-13",
+   "url": "https://openstates.org/ca/bills/20072008/AJR33/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-01-22",
+     "motion": "AJR 33 ENG Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR33-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "ACR 81",
+   "title": "Relative to Dr. Martin Luther King, Jr., Day.",
+   "role": "cosponsor",
+   "date": "2008-02-05",
+   "url": "https://openstates.org/ca/bills/20072008/ACR81/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2008-01-14",
+     "motion": "Be adopted as amended.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR81-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 1367",
+   "title": "Alcoholism and drug abuse counselors.",
+   "role": "sponsor",
+   "date": "2008-02-01",
+   "url": "https://openstates.org/ca/bills/20072008/AB1367/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-AB1367-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 255",
+   "title": "Air pollution: Clean Air and Energy Independence Fund: smog abatement fee.",
+   "role": "cosponsor",
+   "date": "2008-02-01",
+   "url": "https://openstates.org/ca/bills/20072008/AB255/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-03-26",
+     "motion": "Do pass as amended and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB255-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 751",
+   "title": "Income and corporation tax credits: research and development.",
+   "role": "cosponsor",
+   "date": "2008-02-01",
+   "url": "https://openstates.org/ca/bills/20072008/AB751/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-AB751-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 1617",
+   "title": "Tobacco products.",
+   "role": "sponsor",
+   "date": "2008-01-14",
+   "url": "https://openstates.org/ca/bills/20072008/AB1617/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-05-29",
+     "motion": "AB 1617 DE SAULNIER Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-05-16",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-09-12",
+     "motion": "AB 1617 DeSaulnier Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1617-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 43",
+   "title": "Genderâ€'neutral marriage.",
+   "role": "cosponsor",
+   "date": "2008-01-14",
+   "url": "https://openstates.org/ca/bills/20072008/AB43/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-05-31",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-06-05",
+     "motion": "AB 43 LENO Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB43-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 45",
+   "title": "Oakland Unified School District: governance.",
+   "role": "cosponsor",
+   "date": "2008-01-14",
+   "url": "https://openstates.org/ca/bills/20072008/AB45/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-06-05",
+     "motion": "AB 45 SWANSON Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-05-31",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-09-10",
+     "motion": "AB 45 SWANSON Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB45-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2008",
+   "identifier": "AB 665",
+   "title": "Growth management.",
+   "role": "sponsor",
+   "date": "2008-01-14",
+   "url": "https://openstates.org/ca/bills/20072008/AB665/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-05-16",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-05-29",
+     "motion": "AB 665 DE SAULNIER Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-09-12",
+     "motion": "AB 665 DeSaulnier Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB665-2008"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "AB 1470",
+   "title": "Solar energy: Solar Water Heating and Efficiency Act of 2007.",
+   "role": "cosponsor",
+   "date": "2007-10-12",
+   "url": "https://openstates.org/ca/bills/20072008/AB1470/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-09-12",
+     "motion": "AB 1470 HUFFMAN Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-05-31",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-06-06",
+     "motion": "AB 1470 HUFFMAN Assembly Third Reading Amend By TRAN Set #1 Motion to Lay on the Table",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-06-06",
+     "motion": "AB 1470 HUFFMAN Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1470-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "AB 1291",
+   "title": "Antigang violence parenting classes.",
+   "role": "cosponsor",
+   "date": "2007-10-11",
+   "url": "https://openstates.org/ca/bills/20072008/AB1291/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-09-11",
+     "motion": "AB 1291 Mendoza Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-05-31",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-06-06",
+     "motion": "AB 1291 MENDOZA Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1291-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "AB 1612",
+   "title": "Vehicles: hazardous materials: permits.",
+   "role": "cosponsor",
+   "date": "2007-10-11",
+   "url": "https://openstates.org/ca/bills/20072008/AB1612/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-05-02",
+     "motion": "Do pass, to Consent Calendar.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-09-12",
+     "motion": "Senate amendments be concurred in.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-05-10",
+     "motion": "AB 1612 NAVA Consent Calendar Second Day Regular Session",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-04-23",
+     "motion": "Do pass and re-refer to Committee on Appropriations with recommendation: To Consent Calendar.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-09-12",
+     "motion": "AB 1612 Nava Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1612-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "AB 28",
+   "title": "Personal income taxes: contributions: California Breast Cancer Research Fund.",
+   "role": "cosponsor",
+   "date": "2007-10-11",
+   "url": "https://openstates.org/ca/bills/20072008/AB28/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-04-12",
+     "motion": "AB 28 HUFFMAN Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-03-28",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB28-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "AB 1531",
+   "title": "Vehicles: disabled parking.",
+   "role": "sponsor",
+   "date": "2007-10-10",
+   "url": "https://openstates.org/ca/bills/20072008/AB1531/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-05-31",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-09-12",
+     "motion": "AB 1531 DeSaulnier Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-06-06",
+     "motion": "AB 1531 DE SAULNIER Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-04-23",
+     "motion": "Do pass and be re-referred to the Committee on Appropriations.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1531-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "AB 1187",
+   "title": "Sturgeon: abalone: lobster: Centrarchidae: penalties.",
+   "role": "sponsor",
+   "date": "2007-10-08",
+   "url": "https://openstates.org/ca/bills/20072008/AB1187/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-04-25",
+     "motion": "Do pass as amended, to Consent Calendar.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-09-12",
+     "motion": "AB 1187 DeSaulnier Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-05-03",
+     "motion": "AB 1187 DE SAULNIER Consent Calendar Second Day Regular Session",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1187-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "AB 384",
+   "title": "Firefighters.",
+   "role": "cosponsor",
+   "date": "2007-09-29",
+   "url": "https://openstates.org/ca/bills/20072008/AB384/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-09-10",
+     "motion": "AB 384 PORTANTINO Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-05-31",
+     "motion": "AB 384 PORTANTINO Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-05-23",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB384-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "AJR 18",
+   "title": "Legal permanent residents: United States citizenship.",
+   "role": "cosponsor",
+   "date": "2007-09-25",
+   "url": "https://openstates.org/ca/bills/20072008/AJR18/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-04-09",
+     "motion": "AJR 18 SOLORIO Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-09-07",
+     "motion": "AJR 18 SOLORIO Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR18-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "ACR 11",
+   "title": "Relative to Domestic Violence Awareness Month.",
+   "role": "cosponsor",
+   "date": "2007-09-21",
+   "url": "https://openstates.org/ca/bills/20072008/ACR11/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-08-30",
+     "motion": "Be adopted as amended.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR11-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "ACR 66",
+   "title": "Hydrocephalus Awareness Month.",
+   "role": "cosponsor",
+   "date": "2007-09-21",
+   "url": "https://openstates.org/ca/bills/20072008/ACR66/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-08-27",
+     "motion": "From committee: Be adopted. To third reading.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR66-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "SJR 13",
+   "title": "Relative to the César Estrada Chávez Study Act of 2007.",
+   "role": "cosponsor",
+   "date": "2007-09-18",
+   "url": "https://openstates.org/ca/bills/20072008/SJR13/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-09-05",
+     "motion": "SJR 13 Alquist Senate Third Reading By COTO",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SJR13-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "AJR 23",
+   "title": "No Child Left Behind Act of 2001: reauthorization.",
+   "role": "cosponsor",
+   "date": "2007-09-12",
+   "url": "https://openstates.org/ca/bills/20072008/AJR23/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-06-25",
+     "motion": "AJR 23 HANCOCK Consent Calendar Second Day",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-09-05",
+     "motion": "AJR 23 HANCOCK Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR23-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "SB 353",
+   "title": "Protective orders: companion animals.",
+   "role": "cosponsor",
+   "date": "2007-09-11",
+   "url": "https://openstates.org/ca/bills/20072008/SB353/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-07-12",
+     "motion": "SB 353 Kuehl Senate Third Reading By MA",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-06-27",
+     "motion": "Do pass.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SB353-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "AB 104",
+   "title": "Criminal records: city attorneys.",
+   "role": "cosponsor",
+   "date": "2007-07-20",
+   "url": "https://openstates.org/ca/bills/20072008/AB104/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-03-28",
+     "motion": "Do pass as amended.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-04-12",
+     "motion": "AB 104 SOLORIO Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB104-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "AB 1323",
+   "title": "Tuberculosis testing.",
+   "role": "sponsor",
+   "date": "2007-07-02",
+   "url": "https://openstates.org/ca/bills/20072008/AB1323/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-05-10",
+     "motion": "AB 1323 DE SAULNIER Consent Calendar Second Day Regular Session",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AB1323-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "ACR 60",
+   "title": "Relative to Flag Day.",
+   "role": "cosponsor",
+   "date": "2007-06-25",
+   "url": "https://openstates.org/ca/bills/20072008/ACR60/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-06-11",
+     "motion": "From committee: Be adopted. To third reading.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR60-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "ACR 48",
+   "title": "Relative to the Fort Tejon earthquake of 1857.",
+   "role": "cosponsor",
+   "date": "2007-06-08",
+   "url": "https://openstates.org/ca/bills/20072008/ACR48/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR48-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "SCR 42",
+   "title": "Relative to Autism Awareness Month.",
+   "role": "cosponsor",
+   "date": "2007-06-01",
+   "url": "https://openstates.org/ca/bills/20072008/SCR42/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-SCR42-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "ACR 50",
+   "title": "Relative to Asian and Pacific Islander American Heritage Month.",
+   "role": "cosponsor",
+   "date": "2007-05-29",
+   "url": "https://openstates.org/ca/bills/20072008/ACR50/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-05-03",
+     "motion": "From committee: Be adopted. To third reading.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR50-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "ACR 43",
+   "title": "Relative to Cinco de Mayo Week.",
+   "role": "cosponsor",
+   "date": "2007-05-21",
+   "url": "https://openstates.org/ca/bills/20072008/ACR43/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-05-03",
+     "motion": "From committee: Be adopted. To third reading.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR43-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "SCR 31",
+   "title": "Relative to Healthy Communities Awareness Month.",
+   "role": "cosponsor",
+   "date": "2007-05-15",
+   "url": "https://openstates.org/ca/bills/20072008/SCR31/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-04-26",
+     "motion": "Be adopted, to Consent Calendar.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-SCR31-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "HR 12",
+   "title": "Relative to Louis J. Papan.",
+   "role": "cosponsor",
+   "date": "2007-05-03",
+   "url": "https://openstates.org/ca/bills/20072008/HR12/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-HR12-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "ACR 1",
+   "title": "Relative to California Holocaust Memorial Week.",
+   "role": "cosponsor",
+   "date": "2007-04-30",
+   "url": "https://openstates.org/ca/bills/20072008/ACR1/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-04-09",
+     "motion": "From committee: Be adopted. To third reading.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR1-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "AJR 15",
+   "title": "Armenian Genocide: Day of Remembrance.",
+   "role": "cosponsor",
+   "date": "2007-04-25",
+   "url": "https://openstates.org/ca/bills/20072008/AJR15/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-03-26",
+     "motion": "From committee: Be adopted. To third reading.",
+     "option": "yes",
+     "result": "pass"
+    },
+    {
+     "date": "2007-04-09",
+     "motion": "AJR 15 KREKORIAN Assembly Third Reading",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-AJR15-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "ACR 23",
+   "title": "Relative to EntrepreneurshipWeek.",
+   "role": "cosponsor",
+   "date": "2007-03-19",
+   "url": "https://openstates.org/ca/bills/20072008/ACR23/",
+   "source": "Open States",
+   "votes": [],
+   "key": "CA-ACR23-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "ACR 14",
+   "title": "Relative to the Lunar New Year 4704 celebration.",
+   "role": "cosponsor",
+   "date": "2007-02-27",
+   "url": "https://openstates.org/ca/bills/20072008/ACR14/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-02-09",
+     "motion": "From committee: Be adopted. To third reading.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR14-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "ACR 16",
+   "title": "Relative to a Day of Remembrance.",
+   "role": "cosponsor",
+   "date": "2007-02-27",
+   "url": "https://openstates.org/ca/bills/20072008/ACR16/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-02-09",
+     "motion": "From committee: Be adopted. To third reading.",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR16-2007"
+  },
+  {
+   "state": "CA",
+   "session": "20072008",
+   "year": "2007",
+   "identifier": "ACR 3",
+   "title": "Relative to Korean-American Day.",
+   "role": "cosponsor",
+   "date": "2007-01-30",
+   "url": "https://openstates.org/ca/bills/20072008/ACR3/",
+   "source": "Open States",
+   "votes": [
+    {
+     "date": "2007-01-29",
+     "motion": "ACR3 TORRICO Concurrence in Senate Amendments",
+     "option": "yes",
+     "result": "pass"
+    }
+   ],
+   "key": "CA-ACR3-2007"
   }
  ]
 }
