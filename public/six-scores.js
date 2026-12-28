@@ -253,7 +253,7 @@ export const UNBOUGHT_MEANING={
     'Lawmakers get inside information first. Trading in office could profit from it, which would be insider trading, even when no one has shown they did.'],
   bonuses:['Extra points for three things: no corporate PAC money (+5), no tracked-lobby money like Big Pharma or Big Oil (+5), no individual stocks (+1).',
     'Fewer money ties means less pull on their votes.'],
-  pledges:['One extra point for each of four reforms they back by pledge or bill: no corporate PAC money, a ban on ex-member lobbying, a stock-trading ban, overturning Citizens United. Broken pledges don\'t count.',
+  pledges:['One extra point for each of five reforms they back: no corporate PAC money, a lobbying ban, a stock-trading ban, overturning Citizens United, or making secret donors public. Broken pledges don\'t count.',
     'Shows they\'ll limit money\'s influence, themselves included.'],
 };
 // The other graded scores' parts in plain words, and why each is good or bad (Nov. 29, 2026; shown when a part's name is
@@ -326,7 +326,7 @@ for(const [score,m] of Object.entries(MEANING_EXAMPLE))if(score!=='big')for(cons
 export const UNBOUGHT_PAC_GROUP={corporate:'corporate',lobbyist:'lobbyist',trade:'trade',membership:'trade',cooperative:'trade',
   leadership:'political',party:'political',candidate:'political',unconnected:'ideological',labor:'union',joint:'other',other:'other'};
 export const UNBOUGHT_PAC_LABEL={corporate:'Corporate',lobbyist:'Lobbyist',trade:'Trade, membership and cooperative',political:'Political (leadership, party, candidate)',ideological:'Ideological',union:'Union and labor',other:'Other and unclassified'};
-const PLEDGE_KINDS=[['corporate-pac','Take no corporate PAC money'],['lobbying','Ban lobbying by former members'],['stock-trading','Ban congressional stock trading'],['citizens-united','Overturn Citizens United']];
+const PLEDGE_KINDS=[['corporate-pac','Take no corporate PAC money'],['lobbying','Ban lobbying by former members'],['stock-trading','Ban congressional stock trading'],['citizens-united','Overturn Citizens United'],['dark-money','Make secret donors public']];
 // Their pledge and bill points: per category, a pledge counts (one reviewed as broken doesn't; it counts as broken in
 // Trustworthy), otherwise a bill on it they sponsored or cosponsored, otherwise nothing. The corporate-PAC pledge
 // (UNBOUGHT.bonus.corporatePacPledge) has no bill; it was listed under Bonuses until Nov. 26, 2026, for the same +1.
