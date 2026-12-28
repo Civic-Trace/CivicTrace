@@ -16,12 +16,13 @@ const BASE='https://www2.census.gov/geo/docs/maps-data/data/rel2020/cd-sld/';
 const FILES={zcta:'tab20_cd11920_zcta520_natl.txt',county:'tab20_cd11920_county20_natl.txt'};
 export const SLIVER=10000, SMALL=0.05;
 const FIPS={'01':'AL','02':'AK','04':'AZ','05':'AR','06':'CA','08':'CO','09':'CT','10':'DE','11':'DC','12':'FL','13':'GA','15':'HI','16':'ID','17':'IL','18':'IN','19':'IA','20':'KS','21':'KY','22':'LA','23':'ME','24':'MD','25':'MA','26':'MI','27':'MN','28':'MS','29':'MO','30':'MT','31':'NE','32':'NV','33':'NH','34':'NJ','35':'NM','36':'NY','37':'NC','38':'ND','39':'OH','40':'OK','41':'OR','42':'PA','44':'RI','45':'SC','46':'SD','47':'TN','48':'TX','49':'UT','50':'VT','51':'VA','53':'WA','54':'WV','55':'WI','56':'WY','60':'AS','66':'GU','69':'MP','72':'PR','78':'VI'};
-// States whose House map for Nov. 2026 is new, or can't be confirmed either way (checked Dec. 28, 2026 against NCSL/Stateline
-// of June 1 and Wikipedia's page on the 2025-26 redistricting). From Jan. 3, 2027 the page shows only the senators and an
-// address lookup for these, because the 2024 districts in the Census files may no longer be theirs.
-//   confirmed new map: AL CA FL LA NC OH TN TX UT.   sources disagree or outcome unknown: MO (in effect per NCSL in June, blocked
-//   and rejected by voters per Wikipedia later), MD (no outcome found), VA (amendment voided; kept in case of a later map).
-export const REDRAWN=['AL','CA','FL','LA','MD','MO','NC','OH','TN','TX','UT','VA'];
+// States whose House map for Nov. 2026 is new (checked Dec. 28, 2026 against NCSL/Stateline, Wikipedia's page on the 2025-26
+// redistricting, and the trackers at revaddress.com (updated Dec. 23) and policymap.com (updated Dec. 14)). From Jan. 3, 2027
+// the page shows only the senators and an address lookup for these, because the 2024 districts in the Census files may no
+// longer be theirs. Alabama's lines are the 2023 plan the Supreme Court allowed back, which differ from 2024.
+//   Not on the list, on purpose: MO (new map used in the August primary only; voters rejected it Nov. 3 and the general election
+//   ran on the 2022 lines), VA (amendment voided May 8; the 2021 map was used), MD (Nov. 3 question changed the standards, drew no map).
+export const REDRAWN=['AL','CA','FL','LA','NC','OH','TN','TX','UT'];
 // "SSDD" -> "ST<district>": 00 is at large and 98 a delegate's seat, both 0, as the site writes them.
 export const seatOf=g=>{const st=FIPS[g.slice(0,2)];if(!st)return null;const d=Number(g.slice(2));return `${st}${d===98||d===0?0:d}`;};
 

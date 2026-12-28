@@ -12,7 +12,7 @@ const STATE_NAMES={AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'Calif
 export const stateName=st=>STATE_NAMES[st]||st;
 const NAME_TO_ST=Object.fromEntries(Object.entries(STATE_NAMES).map(([k,v])=>[v.replace(/^the /,'').toLowerCase(),k]));
 const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim();
-const SUFFIX=/\b(county|parish|borough|census area|municipality|city and borough)\b/;
+const SUFFIX=/\b(county|parish|borough|census area|municipality|city and borough|city)\b/;
 const seatParts=c=>{const m=/^([A-Z]{2})(\d+)$/.exec(c);return m?{st:m[1],d:Number(m[2])}:null;};
 const split=v=>{const [a='',b='']=String(v).split('|');return {main:a?a.split(','):[],small:b?b.split(','):[]};};
 export const afterSwitch=(now=new Date())=>now>=new Date(SWITCH_AT);
@@ -24,9 +24,10 @@ export function parseGeoQuery(q){
   if(/^\d{1,4}$/.test(raw)||/^\d{5,}/.test(raw))return /^\d{1,4}$/.test(raw)?{kind:'zip-partial'}:null;
   let n=norm(raw),st=null;
   // "Harris County, TX" / "Harris County Texas": a state name or abbreviation after the county.
-  const m=/^(.*?\b(?:county|parish|borough|census area|municipality|city and borough))\s*(?:,|\s)\s*([a-z ]+)$/.exec(n);
+  const m=/^(.*?\b(?:county|parish|borough|census area|municipality|city and borough|city))\s*(?:,|\s)\s*([a-z ]+)$/.exec(n);
   if(m){const tail=m[2].trim(),abbr=tail.toUpperCase();st=NAME_TO_ST[tail]||(STATE_NAMES[abbr]?abbr:null);if(st)n=m[1];}
-  if(!SUFFIX.test(n))return null;
+  // An independent city ("Richmond city, VA") only with its state: "city" alone is too common in a name search.
+  if(!SUFFIX.test(n)||(/\bcity$/.test(n)&&!/\b(county|parish|borough|area|municipality|city and borough)$/.test(n)&&!st))return null;
   return {kind:'county',name:n,st};
 }
 
