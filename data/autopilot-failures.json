@@ -1,15 +1,6 @@
 {
  "note": "Autopilot jobs failing on the computer that runs npm start, written by scripts/autopilot.mjs. Empty when every job is working.",
  "jobs": {
-  "pulse-congress": {
-   "what": "Trustworthy: press releases and newsletters for the top 3 issues (America's Political Pulse)",
-   "failures": 5,
-   "since": "2026-12-25T09:20:42.624Z",
-   "lastFailedAt": "2026-12-27T22:28:06.468Z",
-   "error": "stopped after 2 hours, its time limit (it was still working:   Pulse didn't answer (fetch failed (read ECONNRESET)); trying again)",
-   "step": "scripts/pulse-congress.mjs",
-   "log": "castro              214 with a main issue (bioguide)\ncgoldman             25 with a main issue (bioguide)\nchu                 244 with a main issue (bioguide)\ncisneros             94 with a main issue (bioguide)\nclark               284 with a main issue (bioguide)\nclarke              126 with a main issue (bioguide)\nabiggs              151 with a main issue (bioguide)\nadams               169 with a main issue (bioguide)\naderholt            138 with a main issue (bioguide)\naguilar             150 with a main issue (bioguide)\naharris             147 with a main issue (bioguide)\nalford              192 with a main issue (bioguide)\nallen               180 with a main issue (bioguide)\nalsobrooks          129 with a main issue (bioguide)\n  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again\namo                 154 with a main issue (bioguide)\namodei               57 with a main issue (bioguide)\nansari              113 with a main issue (bioguide)\narrington           266 with a main issue (bioguide)\nascott               73 with a main issue (bioguide)\nasmith              146 with a main issue (bioguide)\nauchincloss          73 with a main issue (bioguide)\n  Pulse didn't answer (The operation was aborted due to timeout); trying again\n  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again\nbabin               116 with a main issue (bioguide)\nbacon               174 with a main issue (bioguide)\nbaird               109 with a main issue (bioguide)\nbalderson            58 with a main issue (bioguide)\nbaldwin             536 with a main issue (bioguide)\nbalint              202 with a main issue (bioguide)\nbanks               295 with a main issue (bioguide)\nbarr                126 with a main issue (bioguide)\nbarragan            269 with a main issue (bioguide)\nbarrasso            377 with a main issue (bioguide)\nbaumgartner         154 with a main issue (bioguide)\nbean                200 with a main issue (bioguide)\nbeatty              137 with a main issue (bioguide)\nbegich               42 with a main issue (bioguide)\nbell                 91 with a main issue (bioguide)\n  Pulse didn't answer (fetch failed (read ECONNRESET)); trying again"
-  },
   "president-money": {
    "what": "President: campaign money by cycle, for Big Money Independence",
    "failures": 3,
@@ -20,5 +11,5 @@
    "log": "2016: already read (2026-12-18); kept.\n2020: already read (2026-12-18); kept.\n2024: the FEC lists no principal committee for the cycle; using C00828541\n2024: reading PAC lines…\n2024: reading transfers…"
   }
  },
- "updated": "2026-12-28T02:30:23.124Z"
+ "updated": "2026-12-28T04:58:33.945Z"
 }
