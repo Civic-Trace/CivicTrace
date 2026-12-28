@@ -1,6 +1,6 @@
 {
  "about": "What a president's signatures, vetoes and the White House's formal positions add to the scores (approved rules, Dec. 15, 2026): \"scored\" the signed or vetoed bills Working Families First scores, \"statements\" the White House's positions on those bills, \"ideology\" the items on the bills coded to alignment questions. From the bill index (GovInfo) and scripts/exec-statements.mjs. Written by scripts/exec-actions.mjs every day.",
- "built": "2026-12-27",
+ "built": "2026-12-28",
  "people": {
   "trump": {
    "scored": [
@@ -922,6 +922,26 @@
      "title": "Statement of Administration Policy: Senate Amendment to H.R. 6644 - 21st Century ROAD to Housing Act",
      "law": null,
      "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-senate-amendment-hr-6644-21st-century-road-housing-act"
+    },
+    {
+     "question": "tariffs",
+     "bill": "proc-11012",
+     "kind": "signed",
+     "date": "2026-02-20",
+     "side": 0,
+     "title": "Imposing a Temporary Import Surcharge To Address Fundamental International Payments Problems",
+     "law": null,
+     "url": "https://www.federalregister.gov/documents/2026/02/25/2026-03824/imposing-a-temporary-import-surcharge-to-address-fundamental-international-payments-problems"
+    },
+    {
+     "question": "tariffs",
+     "bill": "eo-14389",
+     "kind": "signed",
+     "date": "2026-02-20",
+     "side": 1,
+     "title": "Ending Certain Tariff Actions",
+     "law": null,
+     "url": "https://www.federalregister.gov/documents/2026/02/25/2026-03832/ending-certain-tariff-actions"
     },
     {
      "question": "voter-id",
