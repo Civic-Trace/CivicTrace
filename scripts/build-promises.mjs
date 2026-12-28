@@ -17,7 +17,7 @@
 //                chamber acted on the question (activityIndex: every member's question evidence). It counts the same as
 //                broken; the reason says whether they have said anything on it since.
 //   unclear      some actions each way (often a bill that mixed several things): a reviewer decides
-//   (kept also: rule joined-this-congress, rule B; not-tested also: rule no-record, rule A, when nobody else in their chamber acted either)
+//   (kept also: rule joined-this-congress, rules B and B2; not-tested also: rule no-record, rule A, when nobody else in their chamber acted either)
 //   no-action    in office, nothing on it yet, and the grace months haven't run out (the date they do is shown)
 //   not-tested   not in Congress (a candidate, a member-elect, or out of office) while the promise could be acted on
 //                or only one bill on it since the promise, every action on it the same way (rule one-bill)
@@ -138,6 +138,14 @@ export function judge(promise,acts,office,{today,grace=GRACE_MONTHS,review=null,
     // One bill isn't enough to call it either way (from the Nov. 18, 2026 audit: 13 promises were "kept" on a single
     // vote): with every action on one bill going the same way, it waits for a second bill. A reviewer can still settle it.
     const bills=new Set(counted.map(a=>a[1].split('#')[0]));
+    // Rule B2 (since Dec. 28, 2026, the owner's call): Rule B for a promise with one bill since it was made. When they
+    // sponsored or cosponsored at least 2 bills on its side since this Congress began (that bill counts) and none the other
+    // way, it is kept. Federal bills only; votes don't count, only putting their name on a bill. Kept only, never broken.
+    if(bills.size<2&&!no.length&&today){
+      const since=congressStart(today),inC=acts.filter(a=>a[3]>=since&&!String(a[1]).startsWith('state:')),
+        joined=new Set(inC.filter(a=>a[4]===sideOf.get(a[0])&&(a[2]==='s'||a[2]==='c')).map(a=>a[1].split('#')[0]));
+      if(joined.size>=JOINED_MIN&&!inC.some(a=>a[4]!==sideOf.get(a[0])))
+        return {...base,status:'kept',rule:'joined-this-congress',why:`Only one bill since the promise, but they sponsored or cosponsored ${joined.size} bills on its side since ${fmt(since)}, the start of this Congress, and none went against it.`};}
     if(bills.size<2&&(!no.length||!yes.length)){const one=counted[0];
       return {...base,status:'not-tested',rule:'one-bill',why:`Only one bill since the promise, and ${after.length===1?'their action on it':`all ${after.length} of their actions on it`} went ${no.length?'against it':'its way'} (${fmt(one[3])}). One bill isn't enough to call it ${no.length?'broken':'kept'}: it's decided once a second bill on it comes up.`};}
     if(!no.length)return {...base,status:'kept',rule:'all-for',why:all('its way')};

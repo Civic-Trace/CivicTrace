@@ -82,6 +82,12 @@ test('no action: allegedly broken after 6 months in office while others acted; w
   assert.notEqual(judge(p2,[...joined,act('2025-07-01',1,'119-hr-9','c')],o2,{today,activity:()=>3}).rule,'joined-this-congress','a bill the other way blocks it');
   assert.notEqual(judge(p2,[act('2025-06-10',0,'119-hr-18#H1','y'),act('2025-06-11',0,'119-hr-3868#H2','y')],o2,{today,activity:()=>3}).rule,'joined-this-congress','votes alone do not count');
   assert.notEqual(judge(p2,[act('2023-06-10',0,'118-hr-18','c'),act('2023-06-11',0,'118-hr-3868','c')],o2,{today,activity:()=>3}).rule,'joined-this-congress','an earlier Congress does not count');
+  // Rule B2: one bill since the promise, but 2+ bills joined this Congress on its side (that one counts) and none against: kept.
+  const one=[act('2026-04-01',0,'119-s-55','c'),act('2025-03-01',0,'119-s-7','s')];
+  assert.deepEqual([judge(p2,one,o2,{today}).status,judge(p2,one,o2,{today}).rule],['kept','joined-this-congress']);
+  assert.equal(judge(p2,[one[0]],o2,{today}).rule,'one-bill','one bill joined is still one bill');
+  assert.equal(judge(p2,[...one,act('2025-05-01',1,'119-s-9','c')],o2,{today}).rule,'one-bill','a bill the other way blocks it');
+  assert.equal(judge(p2,[act('2026-04-01',0,'119-s-55#S1','y'),act('2025-03-01',0,'119-s-7#S2','y')],o2,{today}).rule,'one-bill','votes alone do not join');
   const fresh=judge({date:'2026-08-01',qs:promise.qs},[],office,{today});
   assert.deepEqual([fresh.status,fresh.deadline],['no-action','2027-02-01']);
   assert.equal(judge({...promise,date:'2026-10-01'},[],{from:null,to:null,current:false,takes:true},{today}).status,'not-tested','a member-elect');
