@@ -1,15 +1,420 @@
 {
  "about": "Numbers pages show that changed in the last 14 days because new outside data came in, for the red dots (public/changes.js). Written by scripts/build-changes.mjs.",
- "built": "2026-12-27T19:32:27.941Z",
+ "built": "2026-12-28T06:47:35.289Z",
  "entries": [
   {
-   "id": "*",
-   "key": "trackers",
-   "tab": null,
-   "from": "tracker numbers changed",
-   "to": "tracker numbers changed",
-   "at": "2026-12-27T19:32:27.941Z",
-   "date": "2026-12-27"
+   "id": "budzinski",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "81.1%",
+   "to": "79.8%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "carbajal",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "72.2%",
+   "to": "71.7%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "cloud",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "21.1%",
+   "to": "22.2%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "cotton",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "15.0%",
+   "to": "17.3%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "cotton",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "45.9%",
+   "to": "47.0%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "emmer",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "12.8%",
+   "to": "12.9%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "figures",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "84.2%",
+   "to": "83.1%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "gillen",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "76.1%",
+   "to": "79.8%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "gottheimer",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "70.5%",
+   "to": "70.9%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "gray",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "76.6%",
+   "to": "80.0%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "gthompson",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "13.2%",
+   "to": "13.3%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "guthrie",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "11.8%",
+   "to": "12.3%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "harder",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "86.0%",
+   "to": "83.6%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "hill",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "13.0%",
+   "to": "13.1%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "hurd",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "13.0%",
+   "to": "13.5%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "jcarter",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "0.0%",
+   "to": "13.5%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "jordan",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "14.7%",
+   "to": "14.6%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "jwilson",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "0.0%",
+   "to": "13.5%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "landsman",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "78.9%",
+   "to": "79.8%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "liccardo",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "75.0%",
+   "to": "74.6%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "magaziner",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "89.5%",
+   "to": "88.9%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "maloy",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "0.0%",
+   "to": "13.5%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "mann",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "0.0%",
+   "to": "13.5%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "mcbath",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "84.9%",
+   "to": "88.4%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "mcbride",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "86.8%",
+   "to": "84.7%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "mcdonaldrivet",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "84.6%",
+   "to": "67.2%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "menendez",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "81.9%",
+   "to": "86.1%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "mkelly",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "13.6%",
+   "to": "13.7%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "nmoran",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "15.2%",
+   "to": "15.1%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "obernolte",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "0.0%",
+   "to": "15.2%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "olszewski",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "93.0%",
+   "to": "88.0%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "panetta",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "77.6%",
+   "to": "76.2%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "pettersen",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "76.8%",
+   "to": "74.6%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "reschenthaler",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "14.9%",
+   "to": "15.0%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "rgarcia",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "93.0%",
+   "to": "89.5%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "rouzer",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "13.6%",
+   "to": "13.7%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "rulli",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "24.7%",
+   "to": "25.0%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "sessions",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "0.0%",
+   "to": "13.5%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "sewell",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "72.8%",
+   "to": "72.5%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "steube",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "14.7%",
+   "to": "14.6%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "suozzi",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "72.9%",
+   "to": "72.1%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "sykes",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "93.0%",
+   "to": "88.9%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "timmons",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "0.0%",
+   "to": "13.5%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "tran",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "81.9%",
+   "to": "82.5%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "vindman",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "78.9%",
+   "to": "77.7%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "warner",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "92.5%",
+   "to": "92.6%",
+   "at": "2026-12-28T06:47:35.289Z",
+   "date": "2026-12-28"
   },
   {
    "id": "bonamici",
@@ -1943,15 +2348,6 @@
    "tab": "showsup",
    "from": "79.3%",
    "to": "79.1%",
-   "at": "2026-12-24T09:03:10.760Z",
-   "date": "2026-12-24"
-  },
-  {
-   "id": "cotton",
-   "key": "lawmaking",
-   "tab": "showsup",
-   "from": "15.0%",
-   "to": "14.9%",
    "at": "2026-12-24T09:03:10.760Z",
    "date": "2026-12-24"
   },
