@@ -279,12 +279,12 @@ export async function readCampaign(wb,site,year,{pages:max=12}={}){
 }
 // --finish (since Dec. 22, 2026, the weekly autopilot job): go back only to campaigns that are unfinished: pages not read
 // (the Wayback Machine too slow) or more pages waiting than the cap allowed. Whatever is read is kept, so only new pages
-// cost a request. A campaign is tried FINISH_TRIES times, then given up on: it stays as it is, its unread pages listed as
-// "not read" (gaveUp), and is not asked for again. `more` and `cap` are written by readCampaign; older files without them
-// count as capped when they hold 8 or more pages.
-export const FINISH_TRIES=4;
+// cost a request. Since Dec. 28, 2026 nobody is ever given up on: a campaign that could not be read stays pending (its unread
+// pages listed as "not read", never as a clean or empty record) and is asked for again every run until it is read. `tries`
+// only orders the work: campaigns tried before go after the ones nobody has tried. `more` and `cap` are written by
+// readCampaign; older files without them count as capped when they hold 8 or more pages.
 export function unfinished(c,max){
-  if(!c||!c.site||c.error||c.gaveUp)return false;
+  if(!c||!c.site||c.error)return false;
   if(c.unread?.length)return true;
   // Files from before `cap` was written: the Dec. 1 autopilot run used 8 (up to 9 pages with the homepage, fewer once repeated
   // lines are dropped), a run by hand 12 (13), so 8 or more pages may mean cut off.
@@ -305,10 +305,11 @@ export function keepRead(prev,next){
 }
 // When the Wayback Machine stops answering (since Dec. 22, 2026) the run waits and goes on rather than stopping: a campaign
 // that trips it waits PAUSE_MINUTES (20; CAMPAIGN_PAUSE_MINUTES) and is tried again, twice at most, never faster than the usual
-// one request a second; one that still fails is skipped (kept as it was, tried again next run, counted as a try for --finish)
-// and the run goes on; the run stops only when STOP_AFTER campaigns in a row have been skipped, which means the archive is
-// really down.
-export const PAUSES_PER_CAMPAIGN=2,STOP_AFTER=3;
+// one request a second; one that still fails is skipped (kept as it was, tried again) and the run goes on. Since Dec. 28, 2026 the
+// run never quits for this: when STOP_AFTER campaigns in a row have been skipped the archive is really down, so it waits
+// LONG_PAUSE times as long, and after the last person it goes back to everyone skipped (waiting between rounds), until all are
+// read or CAMPAIGN_MAX_HOURS (10) have passed. Whatever is read is saved as it goes.
+export const PAUSES_PER_CAMPAIGN=2,STOP_AFTER=3,LONG_PAUSE=3;
 // With --finish, the people whose campaigns have been tried before and failed go after the ones nobody has tried, so a
 // stubborn site doesn't hold up the rest. Stable otherwise. triesOf(person): the most tries among their unfinished campaigns.
 export const triedLast=(people,triesOf)=>people.map((p,i)=>({p,i,t:triesOf(p)||0})).sort((a,b)=>a.t-b.t||a.i-b.i).map(x=>x.p);
@@ -428,24 +429,30 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   console.log(`Reading the campaign websites of ${people.length} people from the Wayback Machine (about one page a second; pages read before are kept)…`);
   // A campaign read before (homepage and pages, or a sure answer that nothing was saved) is kept as it is; one that
   // failed or left pages unread is read again. --redo reads everything again.
-  const redo=process.argv.includes('--redo'),finish=process.argv.includes('--finish'),tally={read:0,kept:0,failed:0,partial:0},failed=[];
-  let down=null,skippedInARow=0;
+  const redo=process.argv.includes('--redo'),finish=process.argv.includes('--finish'),tally={read:0,kept:0},failed=new Map();
+  let skippedInARow=0;
   const pauseMs=(Number(env.CAMPAIGN_PAUSE_MINUTES)||20)*60000;
   const readPatient=async(site,year)=>{
     for(let paused=0;;paused++){
       try{const r=await readCampaign(wb,site,year,{pages:max});skippedInARow=0;return r;}
       catch(e){
         if(e.name!=='WaybackDown')throw e;
-        if(paused>=PAUSES_PER_CAMPAIGN){if(++skippedInARow>=STOP_AFTER){e.fatal=true;}throw e;}
+        if(paused>=PAUSES_PER_CAMPAIGN){
+          if(++skippedInARow>=STOP_AFTER){console.log(`    ${skippedInARow} campaigns in a row skipped: waiting ${Math.round(pauseMs*LONG_PAUSE/60000)} minutes, then going on…`);await sleep(pauseMs*LONG_PAUSE);wb.reset();skippedInARow=0;}
+          throw e;}
         console.log(`    The Wayback Machine isn't answering; waiting ${Math.round(pauseMs/60000)} minutes, then trying ${site.host} ${year} again (${paused+1} of ${PAUSES_PER_CAMPAIGN})…`);
         await sleep(pauseMs);wb.reset();
       }
     }
   };
-  if(finish)people.splice(0,people.length,...triedLast(people,p=>{try{return Math.max(0,...JSON.parse(fs.readFileSync(path.join(OUT,`${p.id}.json`),'utf8')).campaigns.filter(c=>unfinished(c,max)).map(c=>c.tries||0));}catch{return 0;}}));
-  let n=0;
-  people: for(const p of people){
-    n++;if(people.length>50&&n%25===0)console.log(`  … ${n} of ${people.length}`);
+  // People with campaigns tried before and not finished go after the ones nobody has tried (a stubborn site holds nobody up).
+  people.splice(0,people.length,...triedLast(people,p=>{try{return Math.max(0,...JSON.parse(fs.readFileSync(path.join(OUT,`${p.id}.json`),'utf8')).campaigns.filter(c=>c.site&&(c.error||c.unread?.length||unfinished(c,max))).map(c=>c.tries||1));}catch{return 0;}}));
+  const deadline=Date.now()+(Number(env.CAMPAIGN_MAX_HOURS)||10)*3600000;let timeUp=false,queue=[...people];
+  for(let sweep=1;;sweep++){
+  const again=new Set();let n=0;
+  people: for(const p of queue){
+    if(Date.now()>deadline){timeUp=true;break;}
+    n++;if(queue.length>50&&n%25===0)console.log(`  … ${n} of ${queue.length}`);
     const out=path.join(OUT,`${p.id}.json`);let before=null;try{before=JSON.parse(fs.readFileSync(out,'utf8'));}catch{}
     const fec=await fecs.facts(p);
     // The FEC didn't answer in full: the sites and years found before stand in for its answer.
@@ -456,7 +463,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     for(const u of given)if(!campaignSite(u))skipped.push(`${p.id}: ${u}`);
     const fecYears=fecBusy?[...new Set([...(fec?.years||[]),...(before?.years||[])])]:fec?.years;
     const years=campaignYears({fecYears,chamber:p.chamber,seat:p.seat,inOffice:p.inOffice,cycle:config.cycle,since:p.since,stateLegYears:p.stateLegYears,stateLeg:p.stateLeg},from,to),campaigns=[];
-    const done=new Map((redo?[]:before?.campaigns||[]).filter(c=>c.site&&!c.error&&(finish?!unfinished(c,max):!c.unread||c.gaveUp)).map(c=>[`${c.year} ${c.site}`,c]));
+    const done=new Map((redo?[]:before?.campaigns||[]).filter(c=>c.site&&!c.error&&(finish?!unfinished(c,max):!c.unread)).map(c=>[`${c.year} ${c.site}`,c]));
     // Posts saved before are never dropped (since Dec. 23, 2026): what the database holds now is added to them, by link. (Before, a
     // database that no longer held someone's posts replaced the saved ones with none.)
     const savedPosts=year=>(before?.campaigns||[]).filter(c=>c.year===year).flatMap(c=>c.posts||[]);
@@ -475,14 +482,16 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
       const was=done.get(`${year} ${site.root}`);
       if(was){campaigns.push({...was,posts:posts(year,was.posts)});tally.kept++;continue;}
       try{const prev=(before?.campaigns||[]).find(k=>k.year===year&&k.site===site.root),read=await readPatient(site,year),c=keepRead(prev,read);
-        if(finish&&prev){c.tries=(prev.tries||0)+1;if(c.unread&&c.tries>=FINISH_TRIES){c.gaveUp=true;c.note=`${c.unread.length} page${c.unread.length===1?'':'s'} not read after ${c.tries} tries`;}}
-        if(c.saved||sites.size===1){c.posts=posts(year,c.posts);campaigns.push(c);}tally.read++;if(c.unread){tally.partial++;failed.push(`${p.id} ${year} (${c.unread.length} page${c.unread.length===1?'':'s'})`);}}
-      catch(e){if(e.name==='WaybackDown'&&e.fatal){down=e;break people;}
+        if(c.unread?.length)c.tries=(prev?.tries||0)+1;else{delete c.tries;delete c.gaveUp;delete c.note;}
+        if(c.saved||sites.size===1){c.posts=posts(year,c.posts);campaigns.push(c);}tally.read++;
+        if(c.unread?.length){failed.set(`${p.id} ${year}`,{text:`${p.id} ${year} (${c.unread.length} page${c.unread.length===1?'':'s'})`,partial:true});again.add(p.id);}else failed.delete(`${p.id} ${year}`);}
+      catch(e){
         const prev=(before?.campaigns||[]).find(k=>k.year===year&&k.site===site.root);
         // A failed read keeps what was saved before (and counts as a try for --finish).
         const kept=prev?.saved?{...prev,posts:posts(year,prev.posts)}:null;
-        if(kept&&finish){kept.tries=(prev.tries||0)+1;if(kept.tries>=FINISH_TRIES){kept.gaveUp=true;kept.note=kept.unread?.length?`${kept.unread.length} page${kept.unread.length===1?'':'s'} not read after ${kept.tries} tries`:`not read again after ${kept.tries} tries`;}}
-        campaigns.push(kept?kept:{year,electionDay:electionDay(year),site:site.root,saved:false,error:e.message,pages:[],posts:posts(year)});tally.failed++;failed.push(`${p.id} ${year}`);}
+        if(kept){kept.tries=(prev.tries||0)+1;delete kept.gaveUp;delete kept.note;}
+        campaigns.push(kept?kept:{year,electionDay:electionDay(year),site:site.root,saved:false,error:e.message,pages:[],posts:posts(year),tries:(prev?.tries||0)+1});
+        failed.set(`${p.id} ${year}`,{text:`${p.id} ${year}`,partial:false});if(e.name==='WaybackDown'||retryable(e))again.add(p.id);}
     }
     const kept=keepEarlier(before,{from,to,years,sites:[...sites.values()].map(s=>s.root),campaigns,not});
     if(!kept.campaigns.length)continue;
@@ -495,13 +504,18 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     summary.push(`  ${p.id.padEnd(14)} ${years.join(', ')||'no election years'}: ${parts.length?parts.join('; '):'no saved copy before an election day'}`);
     console.log(summary.at(-1));
   }
+  if(timeUp||!again.size)break;
+  console.log(`\nRound ${sweep} done; ${again.size} ${again.size===1?'person has':'people have'} campaigns the Wayback Machine was too slow for. Waiting ${Math.round(pauseMs/60000)} minutes, then trying those again…`);
+  await sleep(pauseMs);wb.reset();skippedInARow=0;queue=queue.filter(p=>again.has(p.id));
+  }
   const files=fs.readdirSync(OUT).filter(f=>f.endsWith('.json')).length;
   console.log(`\nWrote data/campaign-text/ (${files} people).`);
   if(noSite.length)console.log(`No campaign website found for ${noSite.length}: ${noSite.join(', ')}. Add one as "campaignSite" (or older ones as "campaignSites": [...]) in data/config.json${env.FEC_API_KEY?'':', or add FEC_API_KEY to .dev.vars so the FEC\'s can be used'}.`);
   if(fecWait.length)console.log(`The FEC didn't answer in full for ${fecWait.length} (its allowance is 1,000 requests an hour, shared with npm start), so they were read with the sites found before, or left as they were: ${fecWait.join(', ')}. Run npm run campaign:collect again in an hour: what the FEC did answer is kept, so it asks only about these.`);
   if(skipped.length)console.log(`Not campaign sites, so not read (official .gov sites and social media pages): ${skipped.join('; ')}.`);
-  if(down)console.log(`\nStopped: ${down.message} for ${STOP_AFTER} campaigns in a row, even after waiting, so it is down or busy. Everyone listed above is saved; run npm run campaign:collect again later and it carries on from there.`);
-  console.log(`\nCampaigns: ${tally.read} read now, ${tally.kept} kept from before, ${tally.failed} failed${tally.partial?`, ${tally.partial} with pages not read yet`:''}.`);
-  if(failed.length)console.log(`The Wayback Machine was too slow or busy for: ${failed.join('; ')}. Run npm run campaign:collect again later: it reads only these again.`);
+  const left=[...failed.values()],nFailed=left.filter(x=>!x.partial).length,nPartial=left.length-nFailed;
+  if(timeUp)console.log(`\nStopped after ${Number(env.CAMPAIGN_MAX_HOURS)||10} hours (CAMPAIGN_MAX_HOURS). Everyone read is saved; run npm run campaign:collect again and it carries on from there.`);
+  console.log(`\nCampaigns: ${tally.read} read now, ${tally.kept} kept from before, ${nFailed} not read yet${nPartial?`, ${nPartial} with pages not read yet`:''}. Nobody is dropped: a campaign not read stays pending, never as an empty record.`);
+  if(left.length)console.log(`The Wayback Machine was too slow or busy for: ${left.map(x=>x.text).join('; ')}. Run npm run campaign:collect again later: it reads only these again.`);
   console.log('\nCommit and push data/campaign-text/ so the promises in it can be checked.');
 }
