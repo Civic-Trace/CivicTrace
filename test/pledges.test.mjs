@@ -180,3 +180,9 @@ test('the pledge check reads the FEC file: company checks after the pledge count
   const p={id:'x',statements:[x]};
   assert.equal(unboughtPledges(p,[],{moneyBroken:moneyBroken({pledgeFile:file},p)}).find(q=>q.kind==='corporate-pac').points,0);
 });
+
+test('a donation platform\'s PAC (Democracy Engine) never counts as a company\'s',()=>{
+  const file={through:'2026-09-30',people:[{id:'x',checks:[{pac:'DEMOCRACY ENGINE, INC., PAC',cid:'C00468314',amount:250,date:'2026-05-01',refunded:false,tp:'N',org:'C',conn:'DEMOCRACY ENGINE, INC.'}]}]};
+  const r=pledgeCheck({pledgeFile:file},{id:'x'},{assessment:'consistent',said:said('2026-03-26'),pledge:{kind:'corporate-pac'}});
+  assert.equal(r.outcome,'kept');assert.equal(r.after,0);
+});

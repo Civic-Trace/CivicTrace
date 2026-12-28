@@ -52,7 +52,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   if(!cycles.size)cycles.add(2026);
   const byPerson=new Map(people.map(({p})=>[p.id,{receipts:[],cmtes:{}}]));
   for(const cy of [...cycles].sort()){
-    const yy=String(cy).slice(2),cm=await download(`cm${yy}.zip`,cy,dir,false,Infinity),pas2=await download(`pas2${yy}.zip`,cy,dir,false,Infinity);
+    const yy=String(cy).slice(2),old=cy<2026?Infinity:undefined,cm=await download(`cm${yy}.zip`,cy,dir,false,old),pas2=await download(`pas2${yy}.zip`,cy,dir,false,old);
     const rec=new Map(),candOf=new Map();
     for await(const line of lines(cm.file,'cm.txt')){const c=line.split('|'),k=committeeKind(line);if(k){rec.set(k[0],[c[1],c[9],c[8],c[12],c[13]||'']);if(k[3])candOf.set(k[0],k[3]);}}
     const want=new Map();for(const {p} of people){want.set(p.camp.cmteId,p.id);const cand=candOf.get(p.camp.cmteId);if(cand)want.set(cand,p.id);}

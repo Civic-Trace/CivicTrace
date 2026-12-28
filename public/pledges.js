@@ -132,11 +132,15 @@ function billCheck(data,s,x){
 //   - and not from the last RECENT_DAYS before the last full quarter's reports (a refund may still come: waits).
 // "pledge.notCompany" on the entry (committee IDs) takes a PAC out by hand. Anything that waits never breaks the pledge.
 export const RECENT_DAYS=30;
+// PACs that never count as a company's for a pledge, by FEC committee ID (the owner's call, Dec. 28, 2026): Democracy Engine's
+// PAC, a platform that processes political donations rather than a company giving for influence. Any other platform's PAC
+// that turns up is raised with the owner first, not added here.
+export const PLATFORM_PACS={C00468314:'Democracy Engine, Inc., PAC (donation platform)'};
 const addDays=(d,n)=>new Date(Date.parse(d)+n*864e5).toISOString().slice(0,10);
 function fileMoneyCheck(file,s,x){
   const e=(file?.people||[]).find(p=>p.id===s.id);if(!e||!Array.isArray(e.checks))return null;
   const since=pledgeSince(x),cutoff=file.through?addDays(file.through,-RECENT_DAYS):null;
-  const refunds=(x.pledge.refunded||[]).map(r=>({n:norm(r.pac),amt:Number(r.amount)||0})),notCompany=new Set(x.pledge.notCompany||[]);
+  const refunds=(x.pledge.refunded||[]).map(r=>({n:norm(r.pac),amt:Number(r.amount)||0})),notCompany=new Set([...(x.pledge.notCompany||[]),...Object.keys(PLATFORM_PACS)]);
   const B={counted:{after:[],during:[],before:[]},unknown:{after:[],during:[]},political:[],refunded:[]},why=[];
   for(const c of e.checks){
     if(notCompany.has(c.cid))continue;
