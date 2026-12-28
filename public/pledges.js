@@ -9,6 +9,8 @@
 //   stock-trading       back a ban on members' stock trading  ┐ research.json billIndex entries tagged "reform": their
 //   lobbying            back a lobbying ban for former members├ sponsors and cosponsors (npm run bills:cosponsors), the
 //   citizens-united     back overturning Citizens United      ┘ person's own sponsored bills, and their votes
+//   dark-money          make secret donors public (disclosure of who funds election spending). Statement only: no bill is
+//                       tagged for it, so a bill (such as the DISCLOSE Act) earns nothing until both parties are on one
 // Money counts by FEC report: a report that starts on or after the pledge date is "after"; one that ends before it is
 // "before"; the report covering the pledge date can't be split, so it is shown apart and decides nothing.
 import {billKey,billKeyFromText} from './grades.js';
@@ -19,7 +21,8 @@ export const PLEDGE_KINDS={
   'single-issue-pac':{label:'Refuse single-issue and ideological PAC money',money:true},
   'stock-trading':{label:'Ban members\' stock trading'},
   'lobbying':{label:'Ban lobbying by former members of Congress'},
-  'citizens-united':{label:'Overturn Citizens United'}};
+  'citizens-united':{label:'Overturn Citizens United'},
+  'dark-money':{label:'Make secret donors public'}};
 export const OUTCOMES={
   kept:'Kept, by the records on file',
   'not-kept':'Money on file after the pledge',

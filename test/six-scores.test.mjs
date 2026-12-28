@@ -56,7 +56,7 @@ const trades={covered:true,rows:Array.from({length:10},(_,i)=>({traded:`2025-0${
 const bills=[{id:'119-hr-1',reform:['stock-trading'],cosponsors:[{person:'m'}]}];
 test('Big Money Independence: their published formula, with the House weights',()=>{
   const pledges=unboughtPledges(member,bills);
-  assert.deepEqual(pledges.map(p=>[p.kind,p.points,p.via]),[['corporate-pac',0,null],['lobbying',0,null],['stock-trading',1,'bill'],['citizens-united',0,null]]);
+  assert.deepEqual(pledges.map(p=>[p.kind,p.points,p.via]),[['corporate-pac',0,null],['lobbying',0,null],['stock-trading',1,'bill'],['citizens-united',0,null],['dark-money',0,null]]);
   // A reform bill they introduced counts like one they cosponsored, even when the bill's own sponsor list doesn't have them.
   const own=unboughtPledges({...member,bills:[{congress:118,num:'H.R. 7'}]},[{id:'119-hr-2',versions:['118-hr-7'],reform:['lobbying']}]);
   assert.deepEqual([own[1].points,own[1].via,own[1].how],[1,'bill','sponsored']);
@@ -138,7 +138,7 @@ test('No lobby money (Nov. 26, 2026): +5 for nothing from any tracked lobby, apa
   // The pledge: under Pledges and bills now, for the same +1, and no longer a bonus.
   const pl=unboughtPledges({...member,statements:[{pledge:{kind:'corporate-pac'},assessment:'consistent'}]},[]);
   const p=unbought(member,{sizes,pacRows:[{kind:'labor',amount:100_000}],snapshot:base[1],trades:{covered:true,rows:[]},pledges:pl,lobby:null});
-  assert.deepEqual(p.pledgeItems.map(x=>[x.label,x.points]),[['Take no corporate PAC money',UNBOUGHT.bonus.corporatePacPledge],['Ban lobbying by former members',0],['Ban congressional stock trading',0],['Overturn Citizens United',0]]);
+  assert.deepEqual(p.pledgeItems.map(x=>[x.label,x.points]),[['Take no corporate PAC money',UNBOUGHT.bonus.corporatePacPledge],['Ban lobbying by former members',0],['Ban congressional stock trading',0],['Overturn Citizens United',0],['Make secret donors public',0]]);
   assert.ok(!p.bonusItems.some(x=>/pledge/i.test(x.label)));assert.equal(p.parts.find(x=>x.key==='pledges').points,1);
 });
 
@@ -283,4 +283,16 @@ test('Ethics Record: trade parts with no trades read say why, and waiting stays 
   }
   const few=Array.from({length:3},()=>({traded:'2025-03-01',filed:'2025-03-20',asset:'stock',amount:'$1,001 - $15,000'}));
   assert.deepEqual(st(base,{rows:few,covered:true}).map(x=>x[0]),[null,null],'1 to 4 trades keep their own wording');
+});
+
+test('Make secret donors public (Dec. 27, 2026): a dated statement earns the point, a bill alone does not, a broken one does not',()=>{
+  const said=a=>({...member,statements:[{topic:'Dark money and campaign disclosure',said:{date:'2026-03-04'},assessment:a,pledge:{kind:'dark-money'}}]});
+  const pick=(m,b=[])=>unboughtPledges(m,b).find(p=>p.kind==='dark-money');
+  assert.deepEqual([pick(said('consistent')).points,pick(said('consistent')).via],[1,'pledge']);
+  assert.equal(pick(said('unclear')).points,1,'an unreviewed or unclear statement still counts, like the other pledges');
+  const broken=pick(said('contradiction'));assert.deepEqual([broken.points,broken.via],[0,'broken']);
+  // The DISCLOSE Act has no Republican cosponsors, so it is not tagged for this pledge: even a tagged-looking cosponsorship
+  // under another kind earns nothing here.
+  assert.equal(pick(member,[{id:'119-hr-7802',reform:[],cosponsors:[{person:'m'}]}]).points,0);
+  assert.equal(pick(member).points,0);
 });

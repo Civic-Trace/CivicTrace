@@ -75174,7 +75174,10 @@
             "u": "https://newhampshirebulletin.com/2026/09/03/pappas-is-making-campaign-finance-part-of-his-us-senate-bid-his-opponents-cry-hypocrisy/"
           },
           "assessment": "consistent",
-          "note": "He sponsored the disclosure bill he describes. The bill has not advanced, and critics point to non-corporate PAC money, which his pledge does not cover."
+          "note": "He sponsored the disclosure bill he describes. The bill has not advanced, and critics point to non-corporate PAC money, which his pledge does not cover.",
+          "pledge": {
+            "kind": "dark-money"
+          }
         },
         {
           "topic": "Congressional stock trading",
