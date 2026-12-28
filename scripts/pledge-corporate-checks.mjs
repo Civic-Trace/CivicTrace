@@ -42,13 +42,15 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const key=process.env.FEC_API_KEY;if(!key){console.error('FEC_API_KEY is not set (put it in .dev.vars, see .dev.vars.example).');process.exit(1);}
   const research=JSON.parse(fs.readFileSync(path.join(ROOT,'public/research.json'),'utf8'));
   const url=(p,q)=>`https://api.open.fec.gov/v1/${p}?${key==='header'?'':`api_key=${encodeURIComponent(key)}&`}${new URLSearchParams(q)}`;
-  const get=async u=>{for(let t=0;t<6;t++){const r=await fetch(u,{headers:key==='header'?{}:{}});if(r.ok)return r.json();if(r.status===429||r.status>=500){await sleep(4000*(t+1));continue;}throw new Error(`${r.status} ${u.replace(/api_key=[^&]+/,'api_key=…')}`);}throw new Error('FEC kept refusing '+u.replace(/api_key=[^&]+/,'api_key=…'));};
+  // Each request gives up after 60 seconds and is asked again (a slow FEC query once hung for 5 minutes and killed the run).
+  const get=async u=>{for(let t=0;t<6;t++){let r;try{r=await fetch(u,{signal:AbortSignal.timeout(60000)});}catch(e){console.log(`    (no answer, asking again ${t+1} of 6)`);await sleep(3000*(t+1));continue;}if(r.ok)return r.json();if(r.status===429||r.status>=500){await sleep(4000*(t+1));continue;}throw new Error(`${r.status} ${u.replace(/api_key=[^&]+/,'api_key=…')}`);}throw new Error('FEC kept refusing '+u.replace(/api_key=[^&]+/,'api_key=…'));};
   // Schedule A / B, keyset-paged (100 a page).
-  async function pages(p,q){const out=[];let last={};for(let n=0;n<200;n++){const j=await get(url(p,{...q,per_page:100,...last}));out.push(...(j.results||[]));const li=j.pagination?.last_indexes;if(!li||!(j.results||[]).length)break;last=li;await sleep(300);}return out;}
+  async function pages(p,q){console.log(`    reading ${p.replace('schedules/','')} ${q.two_year_transaction_period}…`);const out=[];let last={};for(let n=0;n<200;n++){const j=await get(url(p,{...q,per_page:100,...last}));out.push(...(j.results||[]));const li=j.pagination?.last_indexes;if(!li||!(j.results||[]).length)break;last=li;await sleep(300);}return out;}
   const cmteCache={};
   async function cmte(cid){if(cmteCache[cid])return cmteCache[cid];const j=await get(url(`committee/${cid}/`,{}));const c=(j.results||[])[0];await sleep(300);return cmteCache[cid]=c?[c.name,c.committee_type,c.designation,c.organization_type]:null;}
   const people=[...research.members,...research.cands,...(research.featured||[])];
   const rows=[];
+  console.log('Reading the FEC for each person with a corporate-PAC pledge (the file is saved after each person)…');
   for(const p of people){
     const x=(p.statements||[]).find(s=>s.pledge?.kind==='corporate-pac');if(!x||!p.camp?.cmteId)continue;
     const since=pledgeSince(x),from=Math.max(2018,Number((since||x.said?.date||'2025').slice(0,4)));
@@ -63,6 +65,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     const cmtes={};for(const cid of new Set(receipts.map(r=>r.cid)))cmtes[cid]=await cmte(cid);
     const res=classifyChecks({receipts,refunds,cmtes,since,dated:x.pledge.dated!==false});
     rows.push({id:p.id,name:p.name,pledge:x.said?.date||null,since,dated:x.pledge.dated!==false,committee:p.camp.cmteId,periods,...res});
+    fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify({about:'Corporate PAC checks and refunds for people with a corporate-PAC pledge, from the FEC (scripts/pledge-corporate-checks.mjs). Not used by any score.',built:new Date().toISOString().slice(0,10),people:rows},null,1)+'\n');
     const t=res.totals;console.log(`${p.name.padEnd(22)} since ${since||'always'}: before $${t.before.toLocaleString()}, during $${t.during.toLocaleString()}, after $${t.after.toLocaleString()}, refunded $${t.refunded.toLocaleString()}`);
     for(const c of res.checks)console.log(`    ${c.when.padEnd(6)} ${c.date} ${c.pac}: $${c.amount.toLocaleString()}${c.refunded?' (refunded)':''}`);
   }
