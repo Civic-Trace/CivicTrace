@@ -29,7 +29,7 @@ test('a corporate-PAC pledge counts only PACs the FEC records as a company\'s, a
   const x={assessment:'consistent',said:said('2026-03-26'),pledge:{kind:'corporate-pac'}};
   const r=pledgeCheck(base,s,x);
   assert.equal(r.outcome,'not-kept');assert.equal(r.after,5000);
-  assert.deepEqual(r.totals,{after:5000,during:2500,before:1000,beside:4000,unknown:0},'the trade association is listed beside it, not counted');
+  assert.deepEqual(r.totals,{after:5000,during:2500,before:1000,beside:4000,unknown:0,political:0},'the trade association is listed beside it, not counted');
   assert.equal(r.counted.after[0].type,'Corporate PAC');assert.equal(r.counted.after[0].url,'u2');
   assert.equal(r.conflict,true,'a reviewed "consistent" with company PAC money after the pledge is flagged');
   // Refunded checks named in the pledge come off.
@@ -102,4 +102,48 @@ test('the money pledges on file are tagged, checked, and never change the Promis
   assert.ok(!D.billIndex.find(b=>b.id==='119-hr-7008').issue,'the Stop Insider Trading Act still stays out of Your match');
   // The Promise score reads only the reviewed verdicts.
   for(const {person} of all){const strip=person.statements.map(({pledge,...x})=>x);assert.deepEqual(promiseScore(person.statements),promiseScore(strip));}
+});
+
+// Rules 1 to 4 (Dec. 28, 2026).
+import {looksPolitical,moneyBroken,refundedPacMoney} from '../public/pledges.js';
+import {unboughtPledges} from '../public/six-scores.js';
+test('Rule 2: plain candidate, party and club committees are not company PACs; other names stay unknown',()=>{
+  for(const n of ['FRIENDS OF MICHELLE HARRIS','Citizens for Michelle Harris','COMMITTEE TO ELECT JEFF GOLDEN','VDC DEMOCRAT GROUP','SALUDA COUNTY DEMOCRATIC PARTY','Northern Beaufort Democratic Club','DEMOCRATS OF SUN CITY','FAYETTE COUNTY DEMOCRATIC CENTRAL COMMITTEE','JULIE MORRISON FOR STATE SENATE','RHODA PIERCE CAMPAIGN COMMITTEE'])assert.equal(looksPolitical(n),true,n);
+  for(const n of ['PIERMONT UNITED','Cortlandt 2025','HEALTH CARE COUNCIL OF ILLINOIS PAC','Acme Corp PAC','CROKE FOR ILLINOIS'])assert.equal(looksPolitical(n),false,n);
+  const names={...base,pacNames:[...base.pacNames,'FRIENDS OF JANE DOE'],pacIds:[...base.pacIds,null]};
+  const x={assessment:'consistent',said:said('2026-03-26'),pledge:{kind:'corporate-pac'}};
+  const r=pledgeCheck(names,{id:'x',pac:{filings,rows:[[6,500,'manuf',1],[2,5000,'labor',1]]}},x);
+  assert.equal(r.outcome,'kept');assert.equal(r.totals.political,500);assert.equal(r.totals.unknown,0);
+  assert.equal(pledgeCheck(names,{id:'x',pac:{filings,rows:[[4,500,'manuf',1]]}},x).outcome,'waiting','an unnamed fund still waits');
+});
+test('Rule 1: company PAC money after the pledge, not refunded, takes the +1 away',()=>{
+  const st=(pledge)=>({assessment:'partial',said:said('2026-03-26'),pledge});
+  const p={id:'x',pac:{filings,rows:[[0,3000,'manuf',1]]},statements:[st({kind:'corporate-pac'})]};
+  assert.deepEqual([...moneyBroken(base,p)],['corporate-pac']);
+  let u=unboughtPledges(p,[],{moneyBroken:moneyBroken(base,p)}).find(q=>q.kind==='corporate-pac');
+  assert.equal(u.points,0);assert.equal(u.via,'broken');
+  assert.equal(unboughtPledges(p,[]).find(q=>q.kind==='corporate-pac').points,1,'without the records check it still counts');
+  const refunded={...p,statements:[st({kind:'corporate-pac',refunded:[{pac:'Acme Corp PAC',amount:3000}]})]};
+  assert.equal(moneyBroken(base,refunded).size,0,'a refunded check does not break it');
+  assert.deepEqual(refundedPacMoney(refunded),{'acme corp pac':3000});
+  const before={...p,pac:{filings,rows:[[0,3000,'manuf',2]]}};
+  assert.equal(moneyBroken(base,before).size,0,'money before the pledge does not break it');
+});
+test('Rule 4: a pledge dated only by the day a web page was seen waits when company PAC money is before that day',()=>{
+  const s={id:'x',pac:{filings,rows:[[0,2000,'manuf',2]]}};
+  const x={assessment:'unclear',said:said('2026-03-26'),pledge:{kind:'corporate-pac',dated:false}};
+  const r=pledgeCheck(base,s,x);
+  assert.equal(r.outcome,'waiting');assert.equal(r.undatedBefore,2000);
+  assert.equal(pledgeCheck(base,s,{...x,pledge:{kind:'corporate-pac'}}).outcome,'kept');
+});
+
+import {classifyChecks} from '../scripts/pledge-corporate-checks.mjs';
+test('the FEC script sorts corporate checks by their date and cancels a refunded one',()=>{
+  const cmtes={C1:['ACME CORP PAC','Q','B','C'],C2:['TEAMSTERS','Q','B','L'],C3:['PEANUT SHELLERS','Q','B','C']};
+  const receipts=[{cid:'C1',amount:5000,date:'2025-12-10'},{cid:'C2',amount:5000,date:'2026-01-02'},{cid:'C3',amount:3000,date:'2026-02-01'},{cid:'C1',amount:1000,date:'2026-05-01'},{cid:'C9',amount:100,date:'2026-05-01'}];
+  const r=classifyChecks({receipts,refunds:[{cid:'C3',amount:3000,date:'2026-03-01'}],cmtes,since:'2026-01-01'});
+  assert.deepEqual(r.totals,{before:5000,during:0,after:1000,refunded:3000},'the union PAC is not corporate; the refunded check is out');
+  assert.deepEqual(r.unknown,['C9']);
+  assert.equal(r.checks.find(c=>c.cid==='C3').refunded,true);
+  assert.equal(classifyChecks({receipts,refunds:[{cid:'C3',amount:1000,date:'2026-03-01'}],cmtes,since:'2026-01-01'}).totals.refunded,0,'a smaller refund does not cancel a larger check');
 });

@@ -35,6 +35,12 @@ export const OUTCOMES={
 export const BESIDE_CORPORATE=['trade','membership','cooperative'];
 // Sectors this app assigns from a PAC's name that can't be a company's PAC, for PACs with no FEC type on file.
 const NOT_COMPANY=new Set(['lead','labor','ideo','tribal']);
+// Names that are plainly a candidate's, a party's or a local club's committee, not a company's: "Friends of …",
+// "Committee to Elect …", "… for State Senate", "Democratic Party / Club / Central Committee". A PAC with no FEC type on
+// file whose name reads like this is not a corporate PAC, so it no longer leaves a corporate-PAC check waiting (Rule 2,
+// Dec. 28, 2026). A name that fits none of these stays unknown.
+const POLITICAL_NAME=/^(friends (of|for)\b|citizens for\b|committee to elect\b|re-?elect\b|elect\b|democrats? of\b|.+ for (congress|senate|state senate|state house|governor|mayor|city council|the \d+(st|nd|rd|th) ward)\b|.+\bcampaign committee\b|.*\b(democrat(ic|s)?|republicans?)\b.*\b(party|club|committee|organization|org|group|caucus|women)\b|.*\b(central committee|regular democratic org)\b)/i;
+export const looksPolitical=name=>POLITICAL_NAME.test(String(name||'').trim());
 const norm=v=>String(v||'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
 const cents=n=>Math.round(n*100)/100;
 // The dates a set of reports covers: {start, end, n}, or null when there are none.
@@ -52,7 +58,7 @@ export const pledgeSince=x=>x.pledge&&'since' in x.pledge?x.pledge.since:(/^\d{4
 function moneyCheck(data,s,x){
   const kind=x.pledge.kind,since=pledgeSince(x),typed=Array.isArray(data.pacIds),pac=s.pac||{};
   const refunded=new Set((x.pledge.refunded||[]).map(r=>norm(r.pac)));
-  const buckets={counted:{after:[],during:[],before:[]},beside:{after:[],during:[]},unknown:{after:[],during:[]},refunded:[]};
+  const buckets={counted:{after:[],during:[],before:[]},beside:{after:[],during:[]},unknown:{after:[],during:[]},political:[],refunded:[]};
   for(const [i,amt,cat,fi] of pac.rows||[]){
     const name=(data.pacNames||[])[i],f=(pac.filings||[])[fi],when=reportTiming(f,since),t=pacTypeOf(data,i);
     const row={name,amount:amt||0,report:f?.report||null,start:f?.start||null,end:f?.end||null,url:f?.url||null,type:t?.label||null};
@@ -60,7 +66,7 @@ function moneyCheck(data,s,x){
     if(kind==='corporate-pac'){
       if(t?.kind==='corporate')buckets.counted[when].push(row);
       else if(t&&BESIDE_CORPORATE.includes(t.kind)){if(when!=='before')buckets.beside[when].push(row);}
-      else if(!t&&!NOT_COMPANY.has(cat)){if(when!=='before')buckets.unknown[when].push(row);}
+      else if(!t&&!NOT_COMPANY.has(cat)){if(when!=='before'){if(looksPolitical(name))buckets.political.push(row);else buckets.unknown[when].push(row);}}
     }else if(cat==='ideo')buckets.counted[when].push(row);
   }
   const sum=l=>cents(l.reduce((t,r)=>t+r.amount,0));
@@ -81,9 +87,13 @@ function moneyCheck(data,s,x){
   else if(after>0)outcome='not-kept';
   // A PAC after the pledge with no FEC type on file could be a company's, so the check waits for the PAC types.
   else if(kind==='corporate-pac'&&buckets.unknown.after.length)outcome='waiting';
+  // Rule 4 (Dec. 28, 2026): a pledge dated only by the day a web page was seen ("dated": false) may have been made
+  // earlier, so company PAC money before that day can't be called "before the pledge".
+  else if(kind==='corporate-pac'&&x.pledge.dated===false&&buckets.counted.before.length)outcome='waiting';
   else outcome='kept';
   return {kind,since,typed,outcome,after:cents(after),counted:buckets.counted,beside:buckets.beside,unknown:buckets.unknown,refunded:buckets.refunded,bundled,
-    totals:{after:sum(buckets.counted.after),during:sum(buckets.counted.during),before:sum(buckets.counted.before),beside:sum([...buckets.beside.after,...buckets.beside.during]),unknown:sum([...buckets.unknown.after,...buckets.unknown.during])},
+    totals:{after:sum(buckets.counted.after),during:sum(buckets.counted.during),before:sum(buckets.counted.before),beside:sum([...buckets.beside.after,...buckets.beside.during]),unknown:sum([...buckets.unknown.after,...buckets.unknown.during]),political:sum(buckets.political)},
+    undatedBefore:kind==='corporate-pac'&&x.pledge.dated===false?sum(buckets.counted.before):0,
     reports:(pac.filings||[]).length,span:span((pac.filings||[]).filter(f=>reportTiming(f,since)==='after'))};
 }
 
@@ -132,3 +142,20 @@ export function allPledges(data){
     for(const x of s.statements||[]){const check=pledgeCheck(data,s,x);if(check)out.push({person:s,statement:x,check});}
   return out;
 }
+
+// Rule 1 (Dec. 28, 2026): a corporate-PAC pledge is broken when a PAC the FEC records as a company's gave money after
+// the pledge date and it wasn't refunded (outcome "not-kept"). Then the person doesn't get the +1 in Reform Pledges.
+// Returns the pledge kinds broken by the records for this person (the reviewed verdict is not touched).
+export function moneyBroken(data,person){
+  const out=new Set();
+  for(const x of person?.statements||[]){if(x.pledge?.kind!=='corporate-pac')continue;const c=pledgeCheck(data,person,x);if(c?.outcome==='not-kept')out.add('corporate-pac');}
+  return out;
+}
+// Rule 3 (Dec. 28, 2026): PAC checks a pledge entry records as refunded, as {normalized PAC name: dollars}, so the score
+// leaves them out of the person's PAC money too.
+export function refundedPacMoney(person){
+  const out={};
+  for(const x of person?.statements||[])for(const r of x.pledge?.refunded||[]){const k=norm(r.pac);if(k)out[k]=(out[k]||0)+(Number(r.amount)||0);}
+  return out;
+}
+export const normPacName=norm;
