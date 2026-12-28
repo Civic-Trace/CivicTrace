@@ -267,7 +267,7 @@ export const PART_MEANING={
     truth:['Counts their claims as rated by fact-checkers, plus what they say about their votes, checked against roll calls.',
       'What they say only helps you judge them if it is true, and fact-checks and roll calls test that.']},
   word:{
-    kept:['Promises they backed with votes or bills, on at least two bills, with nothing afterward going against it.',
+    kept:['Promises they backed by voting for, sponsoring or cosponsoring bills on that issue, with little or nothing going against it.',
       'Doing what you told voters you would do is the whole point of making a promise.'],
     partly:['Promises they acted on only in part, such as backing a version that goes partway. Each counts half.',
       'Getting part of the way still means something to voters, but less than keeping the whole promise.'],
