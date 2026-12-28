@@ -383,6 +383,812 @@
     "status": "read-by-claude",
     "read": "2026-12-22"
    }
+  },
+  "mrogers": {
+   "9116167": {
+    "doc": "9116167",
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116167.pdf",
+    "pages": 9,
+    "assets": {
+     "items": [
+      {
+       "name": "Venture Properties, LLC (41% owner; commercial rental property: 1204 Quintard Ave, 1310 Quintard Ave, 123 E 13th St, Anniston AL)",
+       "value": null,
+       "owner": null,
+       "page": 2,
+       "quote": "Venture Properties, LLC 41% Owner - 1204/1310 Quintard Ave, 123 E 13th St, Anniston AL - Commercial Rental Property"
+      },
+      {
+       "name": "Retirement System of Alabama",
+       "value": "Value undetermined",
+       "owner": "SP",
+       "page": 3,
+       "quote": "SP Retirement System Ala - (Value Undetermined)"
+      },
+      {
+       "name": "Noble Bank stock (spelling uncertain)",
+       "value": null,
+       "owner": "SP",
+       "page": 3,
+       "quote": "SP Nobla Bank Stock"
+      },
+      {
+       "name": "Southern Company stock",
+       "value": null,
+       "owner": "SP",
+       "page": 3,
+       "quote": "SP So. Company Stock"
+      },
+      {
+       "name": "Capital Dev LLC (20% owner)",
+       "value": null,
+       "owner": null,
+       "page": 3,
+       "quote": "Capital Dev LLC 20% owner"
+      },
+      {
+       "name": "Initial Investment, LLC (50% owner; marked out of business)",
+       "value": null,
+       "owner": null,
+       "page": 3,
+       "quote": "Initial Investment, LLC 50% owner - Out of Business"
+      },
+      {
+       "name": "1126 Snow St, Oxford AL (commercial rental property)",
+       "value": null,
+       "owner": null,
+       "page": 3,
+       "quote": "(1) 1126 Snow St Oxford AL"
+      },
+      {
+       "name": "Second Oxford AL property (street name hard to read)",
+       "value": null,
+       "owner": null,
+       "page": 3,
+       "quote": "(2) 12 ?Cullers, Oxford AL"
+      },
+      {
+       "name": "Alfa Life Insurance (whole life)",
+       "value": null,
+       "owner": null,
+       "page": 3,
+       "quote": "ALFA Life Ins. (whole)"
+      },
+      {
+       "name": "Alfa Life Insurance (whole life)",
+       "value": null,
+       "owner": "SP",
+       "page": 3,
+       "quote": "SP ALFA Life Ins. (whole)"
+      }
+     ]
+    },
+    "income": {
+     "items": [
+      {
+       "source": "State of Alabama Retirement System",
+       "type": "Spouse Pension",
+       "amount": "N/A",
+       "page": 5,
+       "quote": "State of Alabama Retirement System - Spouse Pension - N/A"
+      },
+      {
+       "source": "State of Alabama Judicial System",
+       "type": "Spouse Salary",
+       "amount": "N/A",
+       "page": 5,
+       "quote": "State of Alabama Judicial System - Spouse Salary - N/A"
+      },
+      {
+       "source": "Alabama Power Retirement Plan",
+       "type": "Spouse Pension",
+       "amount": "N/A",
+       "page": 5,
+       "quote": "Alabama Power Retirement Plan - Spouse Pension - N/A"
+      }
+     ]
+    },
+    "liabilities": {
+     "items": [
+      {
+       "name": "Shellpoint Mtg. Co",
+       "type": "Mortgage on primary residence",
+       "owner": "JT",
+       "incurred": "12/2021",
+       "value": "$500,001 - $1,000,000",
+       "page": 6,
+       "quote": "JT Shellpoint Mtg. Co  Dec 2021  Mtg on the Primary Residence"
+      },
+      {
+       "name": "Congressional Fed. CU",
+       "type": "Mortgage on AL 2nd residence (handwritten: Sold in March 2025)",
+       "owner": "JT",
+       "incurred": "01/2016",
+       "value": "$100,001 - $250,000",
+       "page": 6,
+       "quote": "JT Congressional Fed. CU  Jan 2016  Mtg on AL 2nd Residence  Sold in March 2025"
+      },
+      {
+       "name": "Fifth Third Bank",
+       "type": "Auto loan",
+       "owner": null,
+       "incurred": "09/2024",
+       "value": "$10,001 - $15,000",
+       "page": 6,
+       "quote": "Fifth Third Bank  Sept 2024  Auto Loan"
+      }
+     ]
+    },
+    "positions": {
+     "items": [
+      {
+       "name": "Venture Properties, LLC",
+       "position": "Member-Manager (uncompensated)",
+       "page": 6,
+       "quote": "Member-Manager  Venture Properties, LLC  Uncompensated"
+      },
+      {
+       "name": "Initial Investments, LLC",
+       "position": "Member-Manager (uncompensated)",
+       "page": 6,
+       "quote": "Member-Manager  Initial Investments, LLC  Uncompensated"
+      },
+      {
+       "name": "Capital Development, LLC",
+       "position": "Member (uncompensated)",
+       "page": 6,
+       "quote": "Member  Capital Development, LLC  Uncompensated"
+      }
+     ]
+    },
+    "agreements": {
+     "none": true,
+     "page": 7
+    },
+    "gifts": {
+     "none": true,
+     "page": 7
+    },
+    "travel": {
+     "none": true,
+     "page": 8
+    },
+    "transactions": null,
+    "notes": "Handwritten form. Page 1 answers No to Q B (securities/real estate transactions) but page 4 lists a sale of Initial Investments, LLC dated 10-21-25, so transactions are left unread (null). Asset value ranges were not read: the ticked boxes on pages 2-3 do not line up clearly with the columns. Several handwritten names (Noble Bank, the second Oxford property) are best readings.",
+    "status": "read-by-claude",
+    "read": "2026-12-28"
+   }
+  },
+  "bilirakis": {
+   "9116162": {
+    "doc": "9116162",
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116162.pdf",
+    "pages": 10,
+    "assets": {
+     "items": [
+      {
+       "name": "Prudential Whole Life",
+       "value": null,
+       "owner": "JT",
+       "page": 2,
+       "quote": "JT Prudential Whole Life"
+      },
+      {
+       "name": "Bank of America checking",
+       "value": null,
+       "owner": "JT",
+       "page": 2,
+       "quote": "JT Bnk of America checking"
+      },
+      {
+       "name": "Walt Disney stock",
+       "value": null,
+       "owner": null,
+       "page": 2,
+       "quote": "Walt Disney Stock"
+      },
+      {
+       "name": "Florida pension account (value undetermined)",
+       "value": "Value undetermined",
+       "owner": null,
+       "page": 2,
+       "quote": "FL Dept Pension Acct (worse self-directed) - undetermined"
+      },
+      {
+       "name": "Oracle Corp stock",
+       "value": "$1,001 - $15,000",
+       "owner": null,
+       "page": 3,
+       "quote": "Oracle Corp Stock"
+      },
+      {
+       "name": "Ford Motor stock",
+       "value": "$1,001 - $15,000",
+       "owner": null,
+       "page": 3,
+       "quote": "Ford Motor Stock"
+      },
+      {
+       "name": "GE Vernova stock",
+       "value": "$1,001 - $15,000",
+       "owner": null,
+       "page": 3,
+       "quote": "GE Stock (Vernova)"
+      },
+      {
+       "name": "Wells Fargo savings",
+       "value": "$1,001 - $15,000",
+       "owner": null,
+       "page": 3,
+       "quote": "Wells Fargo Savings"
+      },
+      {
+       "name": "Florida Prepaid Tuition account",
+       "value": "$1,001 - $15,000",
+       "owner": null,
+       "page": 3,
+       "quote": "FL Prepaid Tuition Acct"
+      },
+      {
+       "name": "2021 Volkswagen Passat",
+       "value": "$1,001 - $15,000",
+       "owner": null,
+       "page": 3,
+       "quote": "2021 Volkswagen Passat"
+      },
+      {
+       "name": "Congressional Credit Union checking account",
+       "value": "$1,001 - $15,000",
+       "owner": null,
+       "page": 3,
+       "quote": "Congressional Credit Union Checking Acct"
+      }
+     ]
+    },
+    "income": {
+     "items": [
+      {
+       "source": "University of South Florida (USF)",
+       "type": "Teaching fee (approved)",
+       "amount": "$5,000.00",
+       "page": 5,
+       "quote": "University of South Florida (USF) teaching fee (approved) $5,000.00"
+      },
+      {
+       "source": "St. Petersburg College (SPC)",
+       "type": "Teaching fee (approved)",
+       "amount": "$2,370.00",
+       "page": 5,
+       "quote": "St. Petersburg College (SPC) teaching fee (approved) $2370.00"
+      },
+      {
+       "source": "FL defined pension payments",
+       "type": "Pension (started 6/1/25)",
+       "amount": "$4,200.00",
+       "page": 5,
+       "quote": "Defined Pension Pymnts FL Retirement based on yrs of service - Pension started 6/1/25 - $4,200.00"
+      },
+      {
+       "source": "AIG Retirement Acct (USF)",
+       "type": "Distribution (retirement account cashed in)",
+       "amount": "$12,000.00",
+       "page": 5,
+       "quote": "AIG Retirement Acct (USF) Distribution - Retirement Acct cashed in - $12,000.00"
+      }
+     ]
+    },
+    "liabilities": {
+     "items": [
+      {
+       "name": "Prudential",
+       "type": "Loan on life insurance",
+       "owner": null,
+       "incurred": "1/2014",
+       "value": "$15,001 - $50,000",
+       "page": 9,
+       "quote": "Prudential 1/2014 Loan on Life Insurance"
+      },
+      {
+       "name": "Wells Fargo",
+       "type": "Personal residence",
+       "owner": "JT",
+       "incurred": "7/30/2019",
+       "value": "$250,001 - $500,000",
+       "page": 9,
+       "quote": "JT Wells Fargo 7/30/2019 Personal Residence"
+      },
+      {
+       "name": "Sallie Mae",
+       "type": "Son's student loan (see note 1)",
+       "owner": null,
+       "incurred": "8/2014",
+       "value": "$100,001 - $250,000",
+       "page": 9,
+       "quote": "Sallie Mae 8/2014 Sons student loan (see note 1)"
+      },
+      {
+       "name": "US DOE",
+       "type": "Son's student loan (see note 1)",
+       "owner": null,
+       "incurred": "8/2017",
+       "value": "$100,001 - $250,000",
+       "page": 9,
+       "quote": "US DOE 8/2017 Sons student loan (see note 1)"
+      },
+      {
+       "name": "Bank of America credit card",
+       "type": "Credit card",
+       "owner": null,
+       "incurred": "12/31/22",
+       "value": "$10,001 - $15,000",
+       "page": 9,
+       "quote": "Bank of America credit card 12/31/22 Credit card"
+      },
+      {
+       "name": "Congressional Credit Union",
+       "type": "Line of credit",
+       "owner": null,
+       "incurred": "1/5/24",
+       "value": "$15,001 - $50,000",
+       "page": 9,
+       "quote": "Congressional Credit Union 1/5/24 Line of credit"
+      }
+     ]
+    },
+    "positions": {
+     "items": [
+      {
+       "name": "Newport Richey Marine Institute (non-profit)",
+       "position": "Advisory (uncompensated)",
+       "page": 9,
+       "quote": "Advisory - Newport Richey Marine Institute (non-profit/uncompensated)"
+      },
+      {
+       "name": "Lighthouse for the Blind, Pinellas (non-profit)",
+       "position": "Advisory (uncompensated)",
+       "page": 9,
+       "quote": "Advisory - Lighthouse for the Blind Pinellas (non-profit/uncompensated)"
+      },
+      {
+       "name": "Great Children's Fund, All Children's Hospital (non-profit)",
+       "position": "Advisory, Honorary Chair (uncompensated)",
+       "page": 9,
+       "quote": "Advisory (Honorary Chair) - Great Children's Fund All Children's Hospital (non-profit/uncompensated)"
+      },
+      {
+       "name": "Vet. Legacy Bilirakis Archives, SPC (non-profit)",
+       "position": "Advisory, Honorary Chair (uncompensated)",
+       "page": 9,
+       "quote": "Advisory (Honorary Chair) - Vet. Legacy Bilirakis Archives, SPC (non-profit/uncompensated)"
+      }
+     ]
+    },
+    "agreements": {
+     "items": [
+      {
+       "name": "Gus Michael Bilirakis and State of FL Defined Pension Plan (not self-directed)",
+       "date": "11/1998",
+       "terms": "Entered 1998; benefit paid on retirement age based on years of service; on 4/14/25 asked to start monthly payments of $600 per month",
+       "page": 7,
+       "quote": "11/1998 Gus Michael Bilirakis + State of FL Defined Pension Plan (not self-directed)"
+      }
+     ]
+    },
+    "gifts": {
+     "none": true,
+     "page": 7
+    },
+    "travel": {
+     "none": true,
+     "page": 6
+    },
+    "transactions": {
+     "items": [
+      {
+       "name": "GE Vernova (GEV)",
+       "date": "1/27/25",
+       "type": null,
+       "amount": null,
+       "owner": null,
+       "page": 4,
+       "quote": "GE Vernova (GEV) 1/27/25"
+      }
+     ]
+    },
+    "notes": "Scan is partly degraded. Page 2 asset rows are speckled: its first row is unreadable and left out, and its value ranges were not read (null). Page 3 value ranges are taken from the C column marks. The sale/purchase type and amount on page 4 were not read. File page numbers are used; the printed page numbers on this PDF are out of order (for example the travel page is file page 6, printed 8).",
+    "status": "read-by-claude",
+    "read": "2026-12-28"
+   }
+  },
+  "matsui": {
+   "9116163": {
+    "doc": "9116163",
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116163.pdf",
+    "pages": 13,
+    "assets": null,
+    "income": {
+     "none": true,
+     "page": 8
+    },
+    "liabilities": {
+     "items": [
+      {
+       "name": "American Express",
+       "type": "Credit card",
+       "owner": "JT",
+       "incurred": "12/25",
+       "value": "$50,001 - $100,000",
+       "page": 9,
+       "quote": "JT American Express 12/25 Credit Card"
+      },
+      {
+       "name": "Capital One",
+       "type": "Credit card",
+       "owner": null,
+       "incurred": "12/25",
+       "value": "$15,001 - $50,000",
+       "page": 9,
+       "quote": "Capital One 12/25 Credit Card"
+      }
+     ]
+    },
+    "positions": {
+     "items": [
+      {
+       "name": "Smithsonian Board of Regents",
+       "position": "Regent",
+       "page": 9,
+       "quote": "Regent - Smithsonian Board of Regents"
+      },
+      {
+       "name": "Smithsonian National Museum of American History",
+       "position": "Advisory Board Member",
+       "page": 9,
+       "quote": "Advisory Board Member - Smithsonian National Museum of American History"
+      },
+      {
+       "name": "Smithsonian National Museum of African American History and Culture",
+       "position": "Member of Advisory Council",
+       "page": 9,
+       "quote": "Member of Advisory Council - Smithsonian National Museum of African American History and Culture"
+      },
+      {
+       "name": "Greater Sacramento Economic Council",
+       "position": "At large Director (advisory in nature)",
+       "page": 9,
+       "quote": "At large Director (advisory in nature) - Greater Sacramento Economic Council"
+      }
+     ]
+    },
+    "agreements": {
+     "none": true,
+     "page": 10
+    },
+    "gifts": {
+     "none": true,
+     "page": 10
+    },
+    "travel": {
+     "none": true,
+     "page": 11
+    },
+    "transactions": null,
+    "notes": "Assets (pages 2-4) and transactions (pages 5-7) are very long brokerage-style lists (several hundred lines in small print, partly degraded) and were not read this week, so both stay null (unknown, not none). Page 1 answers Yes to both. Earned income (Schedule C) is empty and page 1 says No. The filer's note on page 13 says the spouse's charitable remainder trust distributions are reported as income on the assets pages, not Schedule C.",
+    "status": "read-by-claude",
+    "read": "2026-12-28"
+   }
+  },
+  "sherman": {
+   "9116209": {
+    "doc": "9116209",
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116209.pdf",
+    "pages": 16,
+    "assets": {
+     "items": [
+      {
+       "name": "California State Legislators' Retirement pension (defined benefit, from service on the CA Board of Equalization)",
+       "value": "$100,001 - $250,000",
+       "owner": null,
+       "page": 3,
+       "quote": "CA State Legislators Retirement Pension from service on CA Board of Equalization - value estimated (defined benefit pension)"
+      },
+      {
+       "name": "US Savings Bonds (TIPS and I-series), interest earned not received",
+       "value": "$250,001 - $500,000",
+       "owner": null,
+       "page": 3,
+       "quote": "US Savings Bond (TIPS and I-Series) interest earned not received"
+      },
+      {
+       "name": "Bank of America bank account",
+       "value": "$1,001 - $15,000",
+       "owner": null,
+       "page": 2,
+       "quote": "Bank of America Bank Account"
+      },
+      {
+       "name": "Value of CPA practice equipment, including furniture",
+       "value": "$1 - $1,000",
+       "owner": null,
+       "page": 4,
+       "quote": "Value of CPA Practice Equipment including furniture"
+      },
+      {
+       "name": "Congressional Federal Credit Union, Rayburn Building",
+       "value": "$1,001 - $15,000",
+       "owner": null,
+       "page": 4,
+       "quote": "Congressional Federal Credit Union Rayburn Building"
+      },
+      {
+       "name": "U.S. Bank, Los Angeles CA",
+       "value": "$15,001 - $50,000",
+       "owner": null,
+       "page": 4,
+       "quote": "U.S. Bank Los Angeles, CA"
+      },
+      {
+       "name": "Vanguard TIPS Fund (IRA)",
+       "value": null,
+       "owner": null,
+       "page": 5,
+       "quote": "Vanguard TIPS Fund (IRA) PO Box 105433 Atlanta GA 30348"
+      },
+      {
+       "name": "Vanguard Total Stock Market Index Admiral",
+       "value": null,
+       "owner": null,
+       "page": 5,
+       "quote": "Vanguard Total Stock Market Index Admiral"
+      },
+      {
+       "name": "Wescom Credit Union (first account)",
+       "value": "$15,001 - $50,000",
+       "owner": null,
+       "page": 6,
+       "quote": "Wescom Credit Union (First Account) 5000 Van Nuys Blvd Sherman Oaks CA"
+      },
+      {
+       "name": "Wescom Credit Union (second account)",
+       "value": "$15,001 - $50,000",
+       "owner": null,
+       "page": 6,
+       "quote": "Wescom Credit Union (Second Account)"
+      },
+      {
+       "name": "Wescom Credit Union (third account)",
+       "value": "$1,001 - $15,000",
+       "owner": null,
+       "page": 6,
+       "quote": "Wescom Credit Union (Third Account)"
+      },
+      {
+       "name": "Wescom Credit Union (fourth account)",
+       "value": "$1,001 - $15,000",
+       "owner": null,
+       "page": 7,
+       "quote": "Wescom Credit Union (Fourth Account)"
+      },
+      {
+       "name": "Gabelli Dividend and Income Trust (spelling as printed: Gabbelli)",
+       "value": null,
+       "owner": null,
+       "page": 8,
+       "quote": "Gabbelli Dividend and Income Trust"
+      },
+      {
+       "name": "Merrill Lynch / Bank of America cash and money market account",
+       "value": null,
+       "owner": null,
+       "page": 8,
+       "quote": "Merrill Lynch Bank of America Cash and Money Market Account"
+      },
+      {
+       "name": "Walt Disney Company stock",
+       "value": null,
+       "owner": null,
+       "page": 8,
+       "quote": "Walt Disney Company Stock"
+      },
+      {
+       "name": "Procter & Gamble Corporation stock",
+       "value": null,
+       "owner": null,
+       "page": 9,
+       "quote": "Procter & Gamble Corporation Stock"
+      },
+      {
+       "name": "Verizon Communications Inc stock",
+       "value": null,
+       "owner": null,
+       "page": 9,
+       "quote": "Verizon Communications Inc Stock"
+      },
+      {
+       "name": "Vanguard Mid Cap Growth ETF",
+       "value": null,
+       "owner": null,
+       "page": 9,
+       "quote": "Vanguard Mid Cap Growth ETF"
+      },
+      {
+       "name": "Vanguard 500 Index Fund",
+       "value": null,
+       "owner": null,
+       "page": 9,
+       "quote": "Vanguard 500 Index Fund"
+      },
+      {
+       "name": "iShares 0-5 Year TIPS ETF",
+       "value": null,
+       "owner": null,
+       "page": 9,
+       "quote": "I Shares 0-5 Year TIPS ETF"
+      },
+      {
+       "name": "Vanguard Growth ETF",
+       "value": null,
+       "owner": null,
+       "page": 9,
+       "quote": "Vanguard Growth ETF"
+      },
+      {
+       "name": "529 account for dependent children: Molly, iShares 0-5 Year TIPS ETF",
+       "value": null,
+       "owner": "DC",
+       "page": 10,
+       "quote": "529 Accounts for Dependent Children - Molly iShares 0-5 Year TIPS ETF"
+      },
+      {
+       "name": "529 account for dependent children: Lucy, iShares 0-5 Year TIPS ETF",
+       "value": null,
+       "owner": "DC",
+       "page": 10,
+       "quote": "Lucy iShares 0-5 Year TIPS ETF"
+      },
+      {
+       "name": "529 account for dependent children: Naomi, iShares 0-5 Year TIPS ETF",
+       "value": null,
+       "owner": "DC",
+       "page": 10,
+       "quote": "Naomi iShares 0-5 Year TIPS ETF"
+      }
+     ]
+    },
+    "income": {
+     "items": [
+      {
+       "source": "California Legislators' Retirement System (gross, before tax deductions; defined benefit pension)",
+       "type": "Annuity",
+       "amount": "$38,894",
+       "page": 12,
+       "quote": "CA Legislators Retirement System Income (gross income, before tax deductions) (defined benefit pension) - Annuity - 38,894"
+      },
+      {
+       "source": "United States Government (spouse)",
+       "type": "Spouse salary",
+       "amount": "Not required",
+       "page": 12,
+       "quote": "United States Government - Spouse Salary - Not Required"
+      }
+     ]
+    },
+    "agreements": {
+     "items": [
+      {
+       "name": "Myself and the State of California",
+       "date": "11/2014",
+       "terms": "Participation in CA State Legislators Retirement Pension (defined benefit pension)",
+       "page": 13,
+       "quote": "11/2014 Myself and the State of California - Participation in CA State Legislators Retirement Pension (Defined Benefit Pension)"
+      }
+     ]
+    },
+    "gifts": {
+     "none": true,
+     "page": 13
+    },
+    "travel": {
+     "none": true,
+     "page": 1
+    },
+    "liabilities": {
+     "none": true,
+     "page": 1
+    },
+    "positions": {
+     "none": true,
+     "page": 1
+    },
+    "transactions": {
+     "items": [
+      {
+       "name": "Vanguard Total Stock Market Index Admiral (dividend reinvestment purchase)",
+       "date": "3/27/25",
+       "type": "Purchase",
+       "amount": "$2,769",
+       "owner": null,
+       "page": 14,
+       "quote": "3/27/25 - $2769 (Purchases - Reinvestment Dividends)"
+      },
+      {
+       "name": "Vanguard Total Stock Market Index Admiral (dividend reinvestment purchase)",
+       "date": "6/30/25",
+       "type": "Purchase",
+       "amount": "$2,575",
+       "owner": null,
+       "page": 14,
+       "quote": "6/30/25 - $2575"
+      },
+      {
+       "name": "Vanguard Total Stock Market Index Admiral (dividend reinvestment purchase)",
+       "date": "9/29/25",
+       "type": "Purchase",
+       "amount": "$2,564",
+       "owner": null,
+       "page": 14,
+       "quote": "9?29/25 - $2564"
+      },
+      {
+       "name": "Vanguard Total Stock Market Index Admiral (dividend reinvestment purchase)",
+       "date": "12/19/25",
+       "type": "Purchase",
+       "amount": "$2,696",
+       "owner": null,
+       "page": 14,
+       "quote": "12/19/25 - $2696"
+      },
+      {
+       "name": "Vanguard TIPS Fund IRA (dividend reinvestment purchase)",
+       "date": "3/31/25",
+       "type": "Purchase",
+       "amount": "$438",
+       "owner": null,
+       "page": 15,
+       "quote": "3/31/25 - $438 (Purchases - Dividend Reinvestments)"
+      },
+      {
+       "name": "Vanguard TIPS Fund IRA (dividend reinvestment purchase)",
+       "date": "6/30/25",
+       "type": "Purchase",
+       "amount": "$1,802",
+       "owner": null,
+       "page": 15,
+       "quote": "6/30/25 - $1802"
+      },
+      {
+       "name": "Vanguard TIPS Fund IRA (dividend reinvestment purchase)",
+       "date": "9/30/25",
+       "type": "Purchase",
+       "amount": "$1,844",
+       "owner": null,
+       "page": 15,
+       "quote": "9/30/25 - $1844"
+      },
+      {
+       "name": "Vanguard TIPS Fund IRA (dividend reinvestment purchase)",
+       "date": "12/17/25",
+       "type": "Purchase",
+       "amount": "$3,824",
+       "owner": null,
+       "page": 15,
+       "quote": "12/17/25 - $3824"
+      },
+      {
+       "name": "US Treasury Bond (I Series)",
+       "date": "3/3/25",
+       "type": "Purchase",
+       "amount": null,
+       "owner": null,
+       "page": 11,
+       "quote": "US Treasury Bond (I Series) 3/3/25"
+      }
+     ]
+    },
+    "notes": "Scan is degraded and pages 2 and 5 are upside down. Value ranges are given only where the ticked box lined up clearly with a column letter (pages 2-4, 6, 7); on pages 5 and 8-10 they were not read (null). Page 1 answers No to liabilities, positions, gifts and travel and there are no schedule pages for them, so those are recorded as none on page 1, as in earlier reads. The filer's notes (page 16) say two homes are not listed because they have no mortgage or rental income, and that non-interest loans to family are not listed.",
+    "status": "read-by-claude",
+    "read": "2026-12-28"
+   }
   }
  }
 }
