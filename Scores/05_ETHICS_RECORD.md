@@ -13,13 +13,13 @@ Called **Plays by the Rules (and Above Board until Nov. 11, 2026)** until Dec. 2
 
 **What the tab shows:** the four parts, every legal case ranked most serious first, and the trade checks.
 
-**Each part in plain words** (the breakdown's rows: shown when a part's name is hovered, or on a phone at the top of its row once it's opened; `PART_MEANING` in `public/six-scores.js`):
+**Each part in plain words** (the breakdown's rows: shown when a part's name is hovered, or on a phone at the top of its row once it's opened; `PART_MEANING` in `public/six-scores.js`; each section is 15 to 20 words, Dec. 28, 2026):
 
-- **Outside Income & Conflicts:** Points off for outside pay, board seats or job deals from groups with business before their committees. *Why: Money from those groups can pull their votes away from the public.*
-- **Gifts & Travel:** Points off for gifts and paid trips from groups with business before them. *Why: Gifts buy goodwill, which is why the rules limit them.*
-- **Trade Conflicts:** Points off for stock trades in industries their committees oversee, near related votes, or in donors' companies. *Why: Those are the trades where inside knowledge could pay off.*
-- **Stock Disclosure Dodger:** Points off for filing their stock trade and annual reports late or not at all. *Why: Late reports keep trades hidden until it's too late to ask about them.*
-- **Legal Trouble:** Points off for cases against them: findings, open investigations and allegations, with old closed cases counting less. *Why: Lawmakers should follow the laws they write.*
+- **Outside Income & Conflicts:** Takes points off for outside pay, board seats or job deals from groups with business before their committees. *Why: Money from groups that need something from their committees can pull their votes away from the public.* Example: A banking-committee member who takes a paid seat on a bank's board loses points for it.
+- **Gifts & Travel:** Takes points off for gifts and paid trips from groups with business before their committees. *Why: Gifts buy goodwill, which is why rules limit what lawmakers can accept from people who want something.* Example: A paid resort trip from a lobbying trade group counts. Coffee with a constituent does not.
+- **Trade Conflicts:** Takes points off for trades in industries their committees oversee, near related votes, or in donors' companies. *Why: Those are the trades where inside knowledge could pay off, because lawmakers may know what is coming first.* Example: An energy-committee member buys oil shares two weeks before a drilling vote, which costs points.
+- **Stock Disclosure Dodger:** Takes points off for filing stock trade reports or annual reports late, or not filing them at all. *Why: Late reports keep trades hidden until it is too late for anyone to ask about them.* Example: A stock trade reported eight months past the 45-day deadline loses points. A trade filed on time costs nothing.
+- **Legal Trouble:** Takes points off for cases against them: findings, open investigations and allegations. Older closed cases count less. *Why: Lawmakers write the laws, so they should follow them. A confirmed finding counts more than an allegation.* Example: A late-filing FEC fine is a confirmed finding. An undecided complaint is an allegation and counts less.
 
 **Examples in each part (since Dec. 4, 2026, the owner's call, as Trustworthy lists its promises and claims):** opening a part in the Score breakdown shows its own rows, and opening a row shows a card for each example, the first 3 and then "Show all N". A row with none says so.
 - **Outside Income & Conflicts:** *From interested organizations* (each with its amount, who was paid, the report link, and why it has business before their committees) and *No business before their committees* (listed on the report, not counted), then Lobbyist Overlap, Contracts for Donors and Foreign Agent, which read "not matched yet" until they are.

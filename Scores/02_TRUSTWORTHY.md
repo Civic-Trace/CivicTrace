@@ -35,15 +35,15 @@ Called **Keeps Their Word** until Dec. 2, 2026. Its code key is still `word`.
 
 Since Dec. 2, 2026 the promises and claims are listed in the Score breakdown: opening Kept, Partially kept, Broken or Allegedly broken shows that verdict's promises; Not counted yet groups its promises by why (waiting for review, unclear, not yet due, waiting for a second bill, waiting for something to vote on, reviewed but not counted, not in office, listed but not scored); and each Truthful Statements rating shows its claims. Each row shows its first 3, then Show all.
 
-**Each part in plain words** (shown when a part's name is hovered, or on a phone at the top of its row once it's opened; `PART_MEANING` in `public/six-scores.js`):
+**Each part in plain words** (shown when a part's name is hovered, or on a phone at the top of its row once it's opened; `PART_MEANING` in `public/six-scores.js`; each section is 15 to 20 words, Dec. 28, 2026):
 
-- **Campaign Promises Kept:** Their promises to voters, in their own words or implied by the backing they ran on, checked against what they did afterward. *Why: Voters choose people on what they say they will do.*
-- **Truthful Statements:** Their claims as rated by independent fact-checkers, and what they say about how they voted checked against the roll calls. *Why: You can only judge someone by what they say if what they say is true.*
-- **Kept:** Promises they followed through on with their votes or bills. *Why: Doing what you told voters is the whole point of a promise.*
-- **Partially kept:** Promises they acted on only in part; each counts half. *Why: Getting part of the way still means something, but less than keeping it.*
-- **Broken:** Promises their own votes went against. *Why: Voters were told one thing and got the opposite.*
-- **Allegedly broken:** Promises to act where they did nothing for a long time while others acted; counted the same as broken. *Why: Doing nothing on a promise can break it as surely as voting against it.*
-- **Not counted yet:** Promises a reviewer still has to decide, ones with no action or test yet, and vague ones. *Why: A promise only counts once the record settles it.*
+- **Campaign Promises Kept:** Checks the promises they made to voters, stated or implied, against what they did afterward. *Why: Voters choose candidates based on what they say they will do, so following through is the test.* Example: A candidate promised an insulin price cap, then voted for one. Their promise is checked against that vote.
+- **Truthful Statements:** Counts their claims as rated by fact-checkers, plus what they say about their votes, checked against roll calls. *Why: What they say only helps you judge them if it is true, and fact-checks and roll calls test that.* Example: They say a bill 'cut taxes for everyone' and a fact-checker rates the claim False. That scores low.
+- **Kept:** Promises they backed with votes or bills, on at least two bills, with nothing afterward going against it. *Why: Doing what you told voters you would do is the whole point of making a promise.* Example: Promised voters to back an insulin cap, then voted for it and cosponsored a second bill on it.
+- **Partially kept:** Promises they acted on only in part, such as backing a version that goes partway. Each counts half. *Why: Getting part of the way still means something to voters, but less than keeping the whole promise.* Example: Promised lower drug costs, then backed a bill that lowers prices on one kind of drug.
+- **Broken:** Promises their own votes went against, on at least two bills. Each one lowers their score. *Why: Voters were told one thing and got the opposite, which is what a broken promise is.* Example: Promised voters to back an insulin cap, then voted against it on two different bills.
+- **Allegedly broken:** Promises they did nothing on for six months or more in office while others acted. Counts as broken once confirmed. *Why: Doing nothing on a promise for months, while others act, can break it as surely as voting against it.* Example: Promised to act on childcare costs, then six months of nothing while colleagues acted on the issue.
+- **Not counted yet:** Promises a reviewer still has to decide, with no action or test yet, or too vague to test. *Why: A promise only counts toward their score once the record, such as votes and bills, settles it.* Example: A vague promise like "I will fight for families" can't be tested, so it isn't counted.
 
 **How it's calculated:**
 
