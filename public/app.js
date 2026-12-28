@@ -4,6 +4,7 @@ import {coverageRow,coverageHTML,reviewLabel,sourceLine} from './coverage.js';
 import {newlyGraded,showDot} from './first-graded.js';
 import {changeDots,decorate as decorateChanges} from './change-dots.js';
 import {mountConsistency} from './consistency.js';
+import {parseGeoQuery,resolve as geoResolve,ADDRESS_LOOKUP} from './geo-lookup.js';
 import {moneyMapBlock,bundledBox,moneyMap,pacKindsInner} from './money-map.js';
 import {topDonorsCard} from './top-donors.js';
 import {mountLegislation} from './legislation.js';
@@ -855,7 +856,7 @@ function statusOf(s){
 const BY_BIO={S:new Map(SENATE.filter(m=>m.bioguide).map(m=>[m.bioguide,m])),H:new Map(HOUSE.filter(m=>m.bioguide).map(m=>[m.bioguide,m]))};
 const seatKey=(state,district)=>`${state}-${Number(district)||0}`;
 const raceSeat=r=>{const m=/^H-([A-Z]{2})-(\w+)$/.exec(r?.id||'');return m?seatKey(m[1],m[2]):null;};
-let TAKEN=null,WON=null;
+let TAKEN=null,WON=null,GEO_DATA=null;
 const takenSeats=()=>TAKEN||(TAKEN=new Set(ALL.concat(BASIC_LIST).filter(s=>{const st=statusOf(s);return st.has('new')&&st.chamber==='H';}).map(s=>raceSeat(raceFor(s)[0])).filter(Boolean)));
 const houseSeats=()=>window.HOUSE_SEATS?.seats||null;
 const wonHouseSeat=id=>{const seats=houseSeats();if(!seats)return false;WON||=new Set(Object.values(seats).map(x=>x.id).filter(Boolean));return WON.has(id);};
@@ -1099,7 +1100,7 @@ function renderHome(){
     </div>
     ${FEATURED.length?`<aside class="hero-side" aria-label="Featured profile"><h2 class="sr-only">Featured profile</h2>${FEATURED.map(featuredCard).join('')}</aside>`:''}
     <div class="toolbar">
-      <div class="search home-search"><input id="q" type="search" placeholder="Search by name, state or district" aria-label="Search members" autocomplete="off" role="combobox" aria-autocomplete="list" aria-haspopup="listbox" aria-expanded="false" aria-controls="home-search-options"><div class="hdd-menu home-search-options" id="home-search-options" role="listbox" aria-label="Available politicians" hidden></div></div>
+      <div class="search home-search"><input id="q" type="search" placeholder="Search by name, state, district, ZIP or county" aria-label="Search members" autocomplete="off" role="combobox" aria-autocomplete="list" aria-haspopup="listbox" aria-expanded="false" aria-controls="home-search-options"><div class="hdd-menu home-search-options" id="home-search-options" role="listbox" aria-label="Available politicians" hidden></div></div>
     </div>
   </section>
   <section class="upd" id="home-updates" aria-label="Latest updates" hidden></section>
@@ -1126,8 +1127,35 @@ function renderHome(){
   const matchesSearch=(s,value)=>{const q=searchNormalize(value);if(!q)return true;const text=searchNormalize(searchFields(s).join(' '));return text.includes(q)||text.replace(/\s/g,'').includes(q.replace(/\s/g,''));};
   const suggestionOptions=()=>[...suggestions.querySelectorAll('.home-search-opt')];
   const closeSuggestions=()=>{suggestions.hidden=true;activeSuggestion=-1;input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant');};
+  // A ZIP or county (public/geo-lookup.js): the people for that place, the loaded file fetched the first time it's needed.
+  let geoIds=null,geoSeq=0;
+  const geoCtx=()=>({data:GEO_DATA,house:(st,d)=>HOUSE.find(x=>x.state===st&&(Number(x.district)||0)===d)||null,
+    lost:(st,d)=>(window.HOUSE_INFO?.lost||[]).find(x=>x.state===st&&(Number(x.district)||0)===d&&x.name)||null,
+    senators:st=>SENATE.filter(x=>x.state===st),seats:houseSeats()});
+  const geoHTML=r=>{
+    if(r.kind==='hint'||r.kind==='notfound')return `<div class="home-search-empty geo-msg" role="option" aria-disabled="true">${esc(r.text)}${r.lookup?` <a href="${ADDRESS_LOOKUP}" target="_blank" rel="noopener">Look up your address ↗</a>`:''}</div>`;
+    if(r.kind==='pick')return `<div class="home-search-empty geo-msg" role="option" aria-disabled="true">${esc(r.title)}</div><div class="geo-chips">${r.states.map(x=>`<button type="button" class="geo-pick" data-q="${esc(x.query)}">${esc(x.name)}</button>`).join('')}</div>`;
+    const person=p=>p.id?`<button type="button" role="option" tabindex="-1" class="hdd-opt home-search-opt" id="home-search-option-${esc(p.id)}" data-person="${esc(p.id)}" aria-selected="false"><span class="hdd-ck" aria-hidden="true">↗</span><span>${esc(p.name)}<small>${esc(`${p.party?partyName(p.party)+' · ':''}${p.sub}`)}</small></span><span class="hdd-n">Open profile</span></button>`
+      :`<div class="geo-nobody"><span>${esc(p.name)}<small>${esc(`${p.party?partyName(p.party)+' · ':''}${p.sub}`)}</small></span></div>`;
+    return `<div class="home-search-empty geo-title" role="presentation">${esc(r.title)}</div>${r.notes.map(n=>`<div class="geo-note" role="note">${esc(n)}</div>`).join('')}${r.lookup?`<a class="geo-lookup" href="${ADDRESS_LOOKUP}" target="_blank" rel="noopener">Look up your street address (House.gov) ↗</a>`:''}${r.people.map(person).join('')}`;
+  };
+  const geoSearch=value=>{
+    const seq=++geoSeq,q=parseGeoQuery(value);
+    const show=r=>{if(seq!==geoSeq||input.value.trim()!==String(value).trim())return;
+      geoIds=new Set(r.kind==='result'?r.people.map(p=>p.id).filter(Boolean):[]);
+      suggestions.innerHTML=geoHTML(r);activeSuggestion=-1;suggestions.hidden=false;input.setAttribute('aria-expanded','true');input.removeAttribute('aria-activedescendant');
+      clearTimeout(searchRenderTimer);draw(value,true);};
+    if(GEO_DATA)return show(geoResolve(value,geoCtx())||{kind:'notfound',text:'Nothing found.'});
+    if(q.kind==='zip-partial')return show(geoResolve(value,{data:{zips:{},counties:[],redrawn:[]}}));
+    suggestions.innerHTML='<div class="home-search-empty" role="option" aria-disabled="true">Looking up…</div>';suggestions.hidden=false;
+    fetch('/geo-lookup.json').then(r=>r.ok?r.json():Promise.reject(new Error('geo'))).then(d=>{GEO_DATA=d;show(geoResolve(value,geoCtx()));})
+      .catch(()=>{if(seq===geoSeq)suggestions.innerHTML='<div class="home-search-empty" role="option" aria-disabled="true">The ZIP and county list didn\'t load. Try again in a moment.</div>';});
+  };
+  suggestions.addEventListener('click',e=>{const b=e.target.closest('.geo-pick');if(b){input.value=b.dataset.q;input.focus();updateSuggestions(b.dataset.q);}});
   const updateSuggestions=value=>{
-    const q=String(value||'').trim().toLowerCase();if(!q){closeSuggestions();return;}
+    const q=String(value||'').trim().toLowerCase();if(!q){geoIds=null;closeSuggestions();return;}
+    if(parseGeoQuery(q)){geoSearch(String(value).trim());return;}
+    geoIds=null;geoSeq++;
     const found=ALL.concat(BASIC_LIST).filter(s=>matchesSearch(s,q)).sort((a,b)=>{
       const rank=s=>{const names=[s.name,s.short||''].map(x=>String(x||'').toLowerCase()),places=[s.state||'',s.stateName||'',s.district||''].map(x=>String(x||'').toLowerCase());
         const seat=String(s.seat||(s.chamber==='H'&&s.district!=null?`${s.state||''}-${s.district}`:'' )).toLowerCase();
@@ -1162,12 +1190,13 @@ function renderHome(){
   });
   input.addEventListener('blur',()=>setTimeout(closeSuggestions,100));
   document.addEventListener('click',e=>{if(search.isConnected&&!search.contains(e.target))closeSuggestions();});
-  const draw=q=>{
+  const draw=(q,geo)=>{
     q=(q||'').trim().toLowerCase();
-    const list=eligible().filter(s=>!q||searchText(s).includes(q)||matchesSearch(s,q));
+    if(parseGeoQuery(q)&&!geo){if(geoIds)geo=true;else return;}
+    const list=geo&&geoIds?eligible().filter(s=>geoIds.has(s.id)):eligible().filter(s=>!q||searchText(s).includes(q)||matchesSearch(s,q));
     $('#profile-count').textContent=`${list.length} profiles · reviewed and basic coverage labeled`;
     homeCards(cards,list);
-    updateSuggestions(q);
+    if(!geo)updateSuggestions(q);
   };
   draw('');
   input.addEventListener('input',e=>{
