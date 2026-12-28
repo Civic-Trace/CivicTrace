@@ -40,6 +40,8 @@ export {reportTiming};
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const key=process.env.FEC_API_KEY;if(!key){console.error('FEC_API_KEY is not set (put it in .dev.vars, see .dev.vars.example).');process.exit(1);}
+  // --from=2025 reads only 2025 on (the big campaigns' older years are slow at the FEC).
+  const FROM=Number((process.argv.find(a=>a.startsWith('--from='))||'').slice(7))||0;
   const research=JSON.parse(fs.readFileSync(path.join(ROOT,'public/research.json'),'utf8'));
   const url=(p,q)=>`https://api.open.fec.gov/v1/${p}?${key==='header'?'':`api_key=${encodeURIComponent(key)}&`}${new URLSearchParams(q)}`;
   // Each request gives up after 60 seconds and is asked again (a slow FEC query once hung for 5 minutes and killed the run).
@@ -53,13 +55,13 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   console.log('Reading the FEC for each person with a corporate-PAC pledge (the file is saved after each person)…');
   for(const p of people){
     const x=(p.statements||[]).find(s=>s.pledge?.kind==='corporate-pac');if(!x||!p.camp?.cmteId)continue;
-    const since=pledgeSince(x),from=Math.max(2018,Number((since||x.said?.date||'2025').slice(0,4)));
+    const since=pledgeSince(x),from=Math.max(2018,FROM,Number((since||x.said?.date||'2025').slice(0,4)));
     const periods=[];for(let y=from%2?from+1:from;y<=2026;y+=2)periods.push(y);if(!periods.length)periods.push(2026);
     const receipts=[],refunds=[];
     for(const per of periods){
-      for(const r of await pages('schedules/schedule_a/',{committee_id:p.camp.cmteId,two_year_transaction_period:per,contributor_type:'committee',sort:'contribution_receipt_date'}))
+      for(const r of await pages('schedules/schedule_a/',{committee_id:p.camp.cmteId,two_year_transaction_period:per,line_number:'F3-11C'}))
         if(r.contributor_id&&!r.memo_code&&r.contribution_receipt_amount>0)receipts.push({cid:r.contributor_id,name:r.contributor_name,amount:r.contribution_receipt_amount,date:(r.contribution_receipt_date||'').slice(0,10)});
-      for(const r of await pages('schedules/schedule_b/',{committee_id:p.camp.cmteId,two_year_transaction_period:per,disbursement_description:'REFUND',sort:'disbursement_date'}))
+      for(const r of await pages('schedules/schedule_b/',{committee_id:p.camp.cmteId,two_year_transaction_period:per,disbursement_description:'REFUND'}))
         if(r.recipient_committee_id)refunds.push({cid:r.recipient_committee_id,amount:r.disbursement_amount,date:(r.disbursement_date||'').slice(0,10)});
     }
     const cmtes={};for(const cid of new Set(receipts.map(r=>r.cid)))cmtes[cid]=await cmte(cid);
