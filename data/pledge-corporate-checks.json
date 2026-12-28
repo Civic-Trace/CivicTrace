@@ -1,0 +1,601 @@
+{
+ "about": "Corporate PAC checks for people with a corporate-PAC pledge, from the FEC bulk files pas2 and cm (scripts/pledge-corporate-checks.mjs). Not used by any score.",
+ "built": "2026-12-28",
+ "people": [
+  {
+   "id": "ossoff",
+   "name": "Jon Ossoff",
+   "pledge": "2020-07-09",
+   "since": "2020-07-09",
+   "dated": true,
+   "committee": "C00718866",
+   "checks": [
+    {
+     "pac": "TRUIST FINANCIAL CORPORATION FEDERAL PAC (FORMERLY SUNTRUST BANKS, INC. POLITICAL ACTION COMMITTEE)",
+     "cid": "C00386524",
+     "amount": 5000,
+     "date": "2020-11-09",
+     "when": "after",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "WINDSTREAM HOLDINGS II, LLC POLITICAL ACTION COMMITTEE",
+     "cid": "C00425975",
+     "amount": 2500,
+     "date": "2022-02-11",
+     "when": "after",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "DELL TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
+     "cid": "C00369751",
+     "amount": 5000,
+     "date": "2025-01-16",
+     "when": "after",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "DEMOCRACY ENGINE, INC., PAC",
+     "cid": "C00468314",
+     "amount": 250,
+     "date": "2025-04-30",
+     "when": "after",
+     "refunded": false,
+     "undatedPledge": false
+    },
+    {
+     "pac": "CITIZENS FINANCIAL GROUP, INC. POLITICAL ACTION COMMITTEE (CITIZENS PAC)",
+     "cid": "C00307249",
+     "amount": 2500,
+     "date": "2025-09-24",
+     "when": "after",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "AMERICAN PEANUT SHELLERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+     "cid": "C00214148",
+     "amount": 5000,
+     "date": "2025-10-21",
+     "when": "after",
+     "refunded": false,
+     "undatedPledge": false
+    },
+    {
+     "pac": "LUMEN TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
+     "cid": "C00419911",
+     "amount": 1500,
+     "date": "2026-05-27",
+     "when": "after",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "DUANE MORRIS GOVERNMENT COMMITTEE",
+     "cid": "C00364133",
+     "amount": 2500,
+     "date": "2026-09-23",
+     "when": "after",
+     "refunded": false,
+     "undatedPledge": false
+    }
+   ],
+   "totals": {
+    "before": 0,
+    "during": 0,
+    "after": 7750,
+    "refunded": 16500
+   },
+   "unknown": []
+  },
+  {
+   "id": "booker",
+   "name": "Cory A. Booker",
+   "pledge": "2018-02-13",
+   "since": "2018-02-13",
+   "dated": true,
+   "committee": "C00540500",
+   "checks": [
+    {
+     "pac": "BARCLAYS GROUP US INC. POLITICAL ACTION COMMITTEE",
+     "cid": "C00448852",
+     "amount": 5000,
+     "date": "2018-01-04",
+     "when": "before",
+     "refunded": false,
+     "undatedPledge": false
+    },
+    {
+     "pac": "BARCLAYS GROUP US INC. POLITICAL ACTION COMMITTEE",
+     "cid": "C00448852",
+     "amount": 500,
+     "date": "2018-01-04",
+     "when": "before",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "CONDUENT INCORPORATED POLITICAL ACTION COMMITTEE (CNDT PAC)",
+     "cid": "C00629527",
+     "amount": 5000,
+     "date": "2018-01-31",
+     "when": "before",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "CONDUENT INCORPORATED POLITICAL ACTION COMMITTEE (CNDT PAC)",
+     "cid": "C00629527",
+     "amount": 5000,
+     "date": "2018-01-31",
+     "when": "before",
+     "refunded": false,
+     "undatedPledge": false
+    },
+    {
+     "pac": "SELECT MEDICAL CORPORATION PAC",
+     "cid": "C00546119",
+     "amount": 2500,
+     "date": "2018-02-02",
+     "when": "before",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "THE CENTER FOR INTERNATIONAL EDUCATION, INC POLITICAL ACTION COMMITTEE",
+     "cid": "C00659508",
+     "amount": 1500,
+     "date": "2018-02-05",
+     "when": "before",
+     "refunded": false,
+     "undatedPledge": false
+    },
+    {
+     "pac": "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY FEDERAL POLITICAL ACTION COMMITTEE (STATE FARM FEDERAL PAC)",
+     "cid": "C00544817",
+     "amount": 500,
+     "date": "2018-02-07",
+     "when": "before",
+     "refunded": false,
+     "undatedPledge": false
+    },
+    {
+     "pac": "THE ACXIOM LLC ASSOCIATES PAC",
+     "cid": "C00350835",
+     "amount": 2000,
+     "date": "2018-02-07",
+     "when": "before",
+     "refunded": false,
+     "undatedPledge": false
+    },
+    {
+     "pac": "UNITED PARCEL SERVICE INC. PAC",
+     "cid": "C00064766",
+     "amount": 500,
+     "date": "2018-02-08",
+     "when": "before",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "BEST BUY CO., INC. EMPLOYEE POLITICAL FORUM",
+     "cid": "C00405076",
+     "amount": 1000,
+     "date": "2018-02-26",
+     "when": "after",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "TOYOTA MOTOR NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (TOYOTA/LEXUS PAC)",
+     "cid": "C00542365",
+     "amount": 2000,
+     "date": "2018-03-01",
+     "when": "after",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "COGNIZANT TECHNOLOGY SOLUTIONS CORPORATION POLITICAL ACTION COMMITTEE (COGNIZANT PAC)",
+     "cid": "C00485979",
+     "amount": 2500,
+     "date": "2018-09-24",
+     "when": "after",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "VMWARE, INC. POLITICAL ACTION COMMITTEE (VMWARE PAC)",
+     "cid": "C00477299",
+     "amount": 2500,
+     "date": "2019-04-17",
+     "when": "after",
+     "refunded": false,
+     "undatedPledge": false
+    },
+    {
+     "pac": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+     "cid": "C00284885",
+     "amount": 5000,
+     "date": "2019-04-30",
+     "when": "after",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "LYONDELL CHEMICAL COMPANY PAC",
+     "cid": "C00306175",
+     "amount": 1000,
+     "date": "2019-08-08",
+     "when": "after",
+     "refunded": false,
+     "undatedPledge": false
+    },
+    {
+     "pac": "WINSTEAD PC POLITICAL ACTION COMMITTEE",
+     "cid": "C00194555",
+     "amount": 500,
+     "date": "2020-03-05",
+     "when": "after",
+     "refunded": false,
+     "undatedPledge": false
+    },
+    {
+     "pac": "WINSTEAD PC POLITICAL ACTION COMMITTEE",
+     "cid": "C00194555",
+     "amount": 500,
+     "date": "2020-06-05",
+     "when": "after",
+     "refunded": false,
+     "undatedPledge": false
+    },
+    {
+     "pac": "PHILLIPS 66 PAC",
+     "cid": "C00513549",
+     "amount": 2500,
+     "date": "2020-08-11",
+     "when": "after",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "PRIME POLICY GROUP LLC/BURSON-MARSTELLER POLITICAL ACTION COMMITTEE",
+     "cid": "C00201863",
+     "amount": 1000,
+     "date": "2020-10-26",
+     "when": "after",
+     "refunded": false,
+     "undatedPledge": false
+    },
+    {
+     "pac": "LIBERTY MEDIA CORPORATION PAC AKA LIBERTY MEDIA PAC",
+     "cid": "C00508101",
+     "amount": 1000,
+     "date": "2020-10-27",
+     "when": "after",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "PRINCETON COMMUNITY DEMOCRATIC ORGANIZATION - HEADQUARTERS FUND",
+     "cid": "C00620948",
+     "amount": 750,
+     "date": "2020-11-10",
+     "when": "after",
+     "refunded": false,
+     "undatedPledge": false
+    },
+    {
+     "pac": "PRINCETON COMMUNITY DEMOCRATIC ORGANIZATION - HEADQUARTERS FUND",
+     "cid": "C00620948",
+     "amount": 1000,
+     "date": "2020-11-10",
+     "when": "after",
+     "refunded": false,
+     "undatedPledge": false
+    },
+    {
+     "pac": "FARMERS GROUP, INC., FARMERS INSURANCE EXCHANGE, FIRE INSURANCE EXCHANGE AND TRUCK INSURANCE EXCHANGE POLITICAL ACTION COMMITTEE AKA FARMERS INSURANCE PAC",
+     "cid": "C00135681",
+     "amount": 2500,
+     "date": "2022-09-12",
+     "when": "after",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "THE WINNER'S CIRCLE POLITICAL ACTION COMMITTEE",
+     "cid": "C00627125",
+     "amount": 2000,
+     "date": "2023-02-25",
+     "when": "after",
+     "refunded": false,
+     "undatedPledge": false
+    },
+    {
+     "pac": "GREENBERG TRAURIG, P.A. PAC",
+     "cid": "C00266585",
+     "amount": 2500,
+     "date": "2023-09-20",
+     "when": "after",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "UNIVERSAL MUSIC GROUP EMPLOYEE ACTION FUND",
+     "cid": "C00392464",
+     "amount": 1000,
+     "date": "2023-12-11",
+     "when": "after",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "SERVICE CORPORATION INTERNATIONAL PAC",
+     "cid": "C00173096",
+     "amount": 500,
+     "date": "2024-10-29",
+     "when": "after",
+     "refunded": false,
+     "undatedPledge": false
+    },
+    {
+     "pac": "MONDELEZ INTERNATIONAL, INC. PAC",
+     "cid": "C00529073",
+     "amount": 1000,
+     "date": "2026-03-19",
+     "when": "after",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "PROG HOLDINGS, INC., POLITICAL ACTION COMMITTEE (PRG PAC)",
+     "cid": "C00808683",
+     "amount": 500,
+     "date": "2026-06-12",
+     "when": "after",
+     "refunded": false,
+     "undatedPledge": false
+    }
+   ],
+   "totals": {
+    "before": 14000,
+    "during": 0,
+    "after": 10250,
+    "refunded": 29500
+   },
+   "unknown": []
+  },
+  {
+   "id": "elsayed",
+   "name": "Abdul El-Sayed",
+   "pledge": "2026-07-07",
+   "since": null,
+   "dated": true,
+   "committee": "C00902668",
+   "checks": [],
+   "totals": {
+    "before": 0,
+    "during": 0,
+    "after": 0,
+    "refunded": 0
+   },
+   "unknown": []
+  },
+  {
+   "id": "stratton",
+   "name": "Juliana Stratton",
+   "pledge": "2025-11-13",
+   "since": null,
+   "dated": true,
+   "committee": "C00903252",
+   "checks": [
+    {
+     "pac": "MARQUIS MASTER SC, INC. PAC (MARQUIS PAC)",
+     "cid": "C00816728",
+     "amount": 5000,
+     "date": "2025-06-09",
+     "when": "after",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "TAFT STETTINIUS & HOLLISTER LLP POLITICAL ACTION COMMITTEE",
+     "cid": "C00824425",
+     "amount": 2500,
+     "date": "2025-06-11",
+     "when": "after",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "ATLAS AIR WORLDWIDE HOLDINGS, INC. POLITICAL ACTION COMMITTEE",
+     "cid": "C00478099",
+     "amount": 2500,
+     "date": "2026-05-01",
+     "when": "after",
+     "refunded": true,
+     "undatedPledge": false
+    },
+    {
+     "pac": "CONAGRA BRANDS, INC. GOOD GOVERNMENT ASSOCIATION",
+     "cid": "C00087874",
+     "amount": 2500,
+     "date": "2026-05-27",
+     "when": "after",
+     "refunded": false,
+     "undatedPledge": false
+    },
+    {
+     "pac": "UNITED STATES STEEL CORPORATION POLITICAL ACTION COMMITTEE",
+     "cid": "C00030676",
+     "amount": 5000,
+     "date": "2026-09-23",
+     "when": "after",
+     "refunded": false,
+     "undatedPledge": false
+    }
+   ],
+   "totals": {
+    "before": 0,
+    "during": 0,
+    "after": 7500,
+    "refunded": 10000
+   },
+   "unknown": []
+  },
+  {
+   "id": "conley",
+   "name": "Cait Conley",
+   "pledge": "2026-05-05",
+   "since": "2026-05-05",
+   "dated": true,
+   "committee": "C00900431",
+   "checks": [
+    {
+     "pac": "DUANE MORRIS GOVERNMENT COMMITTEE",
+     "cid": "C00364133",
+     "amount": 1000,
+     "date": "2026-01-06",
+     "when": "before",
+     "refunded": false,
+     "undatedPledge": false
+    }
+   ],
+   "totals": {
+    "before": 1000,
+    "during": 0,
+    "after": 0,
+    "refunded": 0
+   },
+   "unknown": []
+  },
+  {
+   "id": "andrews",
+   "name": "Annie Andrews",
+   "pledge": "2026-07-12",
+   "since": "2026-07-12",
+   "dated": true,
+   "committee": "C00906024",
+   "checks": [],
+   "totals": {
+    "before": 0,
+    "during": 0,
+    "after": 0,
+    "refunded": 0
+   },
+   "unknown": []
+  },
+  {
+   "id": "villegas",
+   "name": "Randy Villegas",
+   "pledge": "2026-11-13",
+   "since": "2026-11-13",
+   "dated": true,
+   "committee": "C00902379",
+   "checks": [],
+   "totals": {
+    "before": 0,
+    "during": 0,
+    "after": 0,
+    "refunded": 0
+   },
+   "unknown": []
+  },
+  {
+   "id": "tronegarriott",
+   "name": "Sarah Trone Garriott",
+   "pledge": "2026-11-13",
+   "since": "2026-11-13",
+   "dated": true,
+   "committee": "C00904086",
+   "checks": [],
+   "totals": {
+    "before": 0,
+    "during": 0,
+    "after": 0,
+    "refunded": 0
+   },
+   "unknown": []
+  },
+  {
+   "id": "lawrence",
+   "name": "William Lawrence",
+   "pledge": "2026-08-05",
+   "since": "2026-08-05",
+   "dated": true,
+   "committee": "C00916809",
+   "checks": [],
+   "totals": {
+    "before": 0,
+    "during": 0,
+    "after": 0,
+    "refunded": 0
+   },
+   "unknown": []
+  },
+  {
+   "id": "cognetti",
+   "name": "Paige Cognetti",
+   "pledge": "2026-10-05",
+   "since": "2026-10-05",
+   "dated": false,
+   "committee": "C00918151",
+   "checks": [
+    {
+     "pac": "DUANE MORRIS GOVERNMENT COMMITTEE",
+     "cid": "C00364133",
+     "amount": 1000,
+     "date": "2026-06-02",
+     "when": "before",
+     "refunded": false,
+     "undatedPledge": true
+    },
+    {
+     "pac": "ERIE INDEMNITY COMPANY PAC - FEDERAL",
+     "cid": "C00153577",
+     "amount": 2000,
+     "date": "2026-08-19",
+     "when": "before",
+     "refunded": true,
+     "undatedPledge": true
+    },
+    {
+     "pac": "AMALGAMATED BANK PAC",
+     "cid": "C00379693",
+     "amount": 1000,
+     "date": "2026-09-25",
+     "when": "before",
+     "refunded": false,
+     "undatedPledge": true
+    }
+   ],
+   "totals": {
+    "before": 2000,
+    "during": 0,
+    "after": 0,
+    "refunded": 2000
+   },
+   "unknown": []
+  },
+  {
+   "id": "ojeda",
+   "name": "Richard Ojeda",
+   "pledge": "2026-11-13",
+   "since": "2026-11-13",
+   "dated": true,
+   "committee": "C00896357",
+   "checks": [],
+   "totals": {
+    "before": 0,
+    "during": 0,
+    "after": 0,
+    "refunded": 0
+   },
+   "unknown": []
+  }
+ ]
+}
