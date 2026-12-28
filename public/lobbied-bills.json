@@ -1,6 +1,6 @@
 {
  "about": "Who lobbied on each scored Working Families First bill (LDA.gov reports, and coalitions' listed members), kept when the name matches a profile's top business donor. See scripts/build-lobbied-bills.mjs and public/lobbied.js.",
- "built": "2026-12-10",
+ "built": "2026-12-28",
  "bills": {
   "119-hr-1": {
    "reports": 12054,
@@ -129,6 +129,10 @@
     ],
     [
      "AMERICAN BANKERS ASSOCIATION",
+     null
+    ],
+    [
+     "AMERICAN BEVERAGE ASSOCIATION",
      null
     ],
     [
@@ -428,10 +432,6 @@
      null
     ],
     [
-     "BIOGEN",
-     null
-    ],
-    [
      "BIOMARIN PHARMACEUTICAL INC.",
      null
     ],
@@ -628,6 +628,10 @@
      null
     ],
     [
+     "CLEARWAY ENERGY GROUP",
+     null
+    ],
+    [
      "CMS ENERGY CORP",
      null
     ],
@@ -649,10 +653,6 @@
     ],
     [
      "COMMERCIAL SPACE FEDERATION",
-     null
-    ],
-    [
-     "COMPETITIVE CARRIERS ASSOCIATION",
      null
     ],
     [
@@ -685,10 +685,6 @@
     ],
     [
      "CORE NATURAL RESOURCES, INC.",
-     null
-    ],
-    [
-     "CORECIVIC",
      null
     ],
     [
@@ -1616,14 +1612,6 @@
      null
     ],
     [
-     "NATIONAL GRID",
-     null
-    ],
-    [
-     "NATIONAL GRID USA",
-     null
-    ],
-    [
      "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
      null
     ],
@@ -1825,14 +1813,6 @@
     ],
     [
      "PFIZER, INC.",
-     null
-    ],
-    [
-     "PHARMACEUTICAL CARE MANAGEMENT ASSOCIATION",
-     null
-    ],
-    [
-     "PHARMACEUTICAL CARE MANAGEMENT ASSOCIATION (PCMA)",
      null
     ],
     [
@@ -2044,27 +2024,11 @@
      null
     ],
     [
-     "SIEMENS ENERGY",
-     null
-    ],
-    [
-     "SIEMENS ENERGY, INC",
-     null
-    ],
-    [
-     "SIEMENS ENERGY, INC.",
-     null
-    ],
-    [
      "SIERRA NEVADA COMPANY, LLC",
      null
     ],
     [
      "SIERRA NEVADA CORPORATION",
-     null
-    ],
-    [
-     "SLM CORPORATION",
      null
     ],
     [
@@ -2089,6 +2053,10 @@
     ],
     [
      "SPACE EXPLORATION TECHNOLOGIES",
+     null
+    ],
+    [
+     "ST SHARED SERVICES LLC DBA KEENOVA THERAPEUTICS",
      null
     ],
     [
@@ -2189,10 +2157,6 @@
     ],
     [
      "THE HOME DEPOT, INC.",
-     null
-    ],
-    [
-     "THE INTERNET & TELEVISION ASSN (FORMERLY NTL CABLE & TELECOMMUNICATIONS ASSN)",
      null
     ],
     [
@@ -2539,6 +2503,10 @@
      null
     ],
     [
+     "AMERICAN BEVERAGE ASSOCIATION",
+     null
+    ],
+    [
      "AMERICAN BUS ASSOCIATION",
      null
     ],
@@ -2779,10 +2747,6 @@
      null
     ],
     [
-     "BIOGEN INC",
-     null
-    ],
-    [
      "BIOMARIN PHARMACEUTICAL INC.",
      null
     ],
@@ -2968,10 +2932,6 @@
     ],
     [
      "COMCAST CORPORATION",
-     null
-    ],
-    [
-     "COMPETITIVE CARRIERS ASSOCIATION",
      null
     ],
     [
@@ -3727,14 +3687,6 @@
      null
     ],
     [
-     "NATIONAL GRID",
-     null
-    ],
-    [
-     "NATIONAL GRID USA",
-     null
-    ],
-    [
      "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
      "CRANE COALITION (INFORMAL COALITION)"
     ],
@@ -4087,10 +4039,6 @@
      null
     ],
     [
-     "SLM CORPORATION",
-     null
-    ],
-    [
      "SMALL BUSINESS INVESTOR ALLIANCE",
      null
     ],
@@ -4100,6 +4048,10 @@
     ],
     [
      "SOLAR ENERGY INDUSTRIES ASSOCIATION",
+     null
+    ],
+    [
+     "ST SHARED SERVICES LLC DBA KEENOVA THERAPEUTICS",
      null
     ],
     [
@@ -4335,10 +4287,6 @@
      null
     ],
     [
-     "VOYA SERVICES COMPANY",
-     null
-    ],
-    [
      "WALGREEN CO.",
      null
     ],
@@ -4539,6 +4487,10 @@
     ],
     [
      "AMERICAN BANKERS ASSOCIATION",
+     null
+    ],
+    [
+     "AMERICAN BEVERAGE ASSOCIATION",
      null
     ],
     [
@@ -4822,14 +4774,6 @@
      null
     ],
     [
-     "BIOGEN",
-     null
-    ],
-    [
-     "BIOGEN, INC.",
-     null
-    ],
-    [
      "BIOMARIN PHARMACEUTICAL INC.",
      null
     ],
@@ -4887,6 +4831,10 @@
     ],
     [
      "BOSTON SCIENTIFIC CORPORATION",
+     null
+    ],
+    [
+     "BOYD GAMING CORPORATION",
      null
     ],
     [
@@ -5066,10 +5014,6 @@
      null
     ],
     [
-     "COMPETITIVE CARRIERS ASSOCIATION",
-     null
-    ],
-    [
      "CONOCOPHILLIPS",
      null
     ],
@@ -5103,10 +5047,6 @@
     ],
     [
      "CORE NATURAL RESOURCES, INC.",
-     null
-    ],
-    [
-     "CORECIVIC",
      null
     ],
     [
@@ -5147,10 +5087,6 @@
     ],
     [
      "DAIRY FARMERS OF AMERICA INC",
-     null
-    ],
-    [
-     "DARLING INGREDIENTS INC",
      null
     ],
     [
@@ -5934,18 +5870,6 @@
      null
     ],
     [
-     "NATIONAL GRID",
-     null
-    ],
-    [
-     "NATIONAL GRID USA",
-     null
-    ],
-    [
-     "NATIONAL GRID USA SERVICE COMPANY, INC. D/B/A NATIONAL GRID",
-     null
-    ],
-    [
      "NATIONAL GROCERS ASSOCIATION",
      null
     ],
@@ -6142,14 +6066,6 @@
      null
     ],
     [
-     "PHARMACEUTICAL CARE MANAGEMENT ASSOCIATION",
-     null
-    ],
-    [
-     "PHARMACEUTICAL CARE MANAGEMENT ASSOCIATION (PCMA)",
-     null
-    ],
-    [
      "PHARMACEUTICAL RESEARCH & MANUFACTURERS OF AMERICA INC",
      null
     ],
@@ -6203,10 +6119,6 @@
     ],
     [
      "PRUDENTIAL FINANCIAL, INC.",
-     null
-    ],
-    [
-     "PTC THERAPEUTICS INC.",
      null
     ],
     [
@@ -6346,10 +6258,6 @@
      null
     ],
     [
-     "SIEMENS ENERGY, INC",
-     null
-    ],
-    [
      "SIERRA NEVADA CORPORATION",
      null
     ],
@@ -6422,10 +6330,6 @@
      null
     ],
     [
-     "TECO ENERGY",
-     null
-    ],
-    [
      "TENASKA",
      null
     ],
@@ -6487,10 +6391,6 @@
     ],
     [
      "THE HOME DEPOT",
-     null
-    ],
-    [
-     "THE INTERNET & TELEVISION ASSN (FORMERLY NTL CABLE & TELECOMMUNICATIONS ASSN)",
      null
     ],
     [
@@ -7045,14 +6945,6 @@
      null
     ],
     [
-     "BIOGEN",
-     null
-    ],
-    [
-     "BIOGEN, INC.",
-     null
-    ],
-    [
      "BIOTECHNOLOGY INNOVATION ORGANIZATION",
      null
     ],
@@ -7086,6 +6978,10 @@
     ],
     [
      "BOOZ ALLEN HAMILTON INC.",
+     null
+    ],
+    [
+     "BRIDGESTONE AMERICAS INC",
      null
     ],
     [
@@ -7202,10 +7098,6 @@
     ],
     [
      "CONSUMER HEALTHCARE PRODUCTS ASSOCIATION",
-     null
-    ],
-    [
-     "CORECIVIC",
      null
     ],
     [
@@ -7733,14 +7625,6 @@
      null
     ],
     [
-     "NATIONAL GRID",
-     null
-    ],
-    [
-     "NATIONAL GRID USA",
-     null
-    ],
-    [
      "NATIONAL GROCERS ASSOCIATION",
      null
     ],
@@ -8021,6 +7905,10 @@
      null
     ],
     [
+     "ST SHARED SERVICES LLC DBA KEENOVA THERAPEUTICS",
+     null
+    ],
+    [
      "SWEDISH MATCH NORTH AMERICA",
      null
     ],
@@ -8061,10 +7949,6 @@
      null
     ],
     [
-     "TECO ENERGY",
-     null
-    ],
-    [
      "TENASKA, INC.",
      null
     ],
@@ -8078,10 +7962,6 @@
     ],
     [
      "THE BOEING COMPANY",
-     null
-    ],
-    [
-     "THE INTERNET & TELEVISION ASSN (FORMERLY NTL CABLE & TELECOMMUNICATIONS ASSN)",
      null
     ],
     [
@@ -8518,10 +8398,6 @@
      null
     ],
     [
-     "COMPETITIVE CARRIERS ASSOCIATION",
-     null
-    ],
-    [
      "ENVELOPE MANUFACTURERS ASSOCIATION",
      null
     ],
@@ -8856,10 +8732,6 @@
      null
     ],
     [
-     "CORECIVIC",
-     null
-    ],
-    [
      "CROPLIFE AMERICA",
      null
     ],
@@ -9096,10 +8968,6 @@
      null
     ],
     [
-     "NATIONAL GRID USA",
-     null
-    ],
-    [
      "NATIONAL THOROUGHBRED RACING ASSOCIATION",
      null
     ],
@@ -9121,14 +8989,6 @@
     ],
     [
      "OSHKOSH CORPORATION",
-     null
-    ],
-    [
-     "PHARMACEUTICAL CARE MANAGEMENT ASSOCIATION",
-     null
-    ],
-    [
-     "PHARMACEUTICAL CARE MANAGEMENT ASSOCIATION (PCMA)",
      null
     ],
     [
@@ -9360,6 +9220,10 @@
     ],
     [
      "BOEING COMPANY",
+     null
+    ],
+    [
+     "BRIDGESTONE AMERICAS INC",
      null
     ],
     [

@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "khanna",
  "name": "Ro Khanna",
- "built": "2026-12-26",
+ "built": "2026-12-27",
  "claims": [
   {
    "claim": "The U.S. \"trade deficit with China has gone from about $80 billion a year in the 1990s to $400 billion a year.”",
