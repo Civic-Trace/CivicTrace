@@ -314,3 +314,18 @@ test('president money: an FEC page that times out is asked again, not fatal',asy
   const d=await get('https://api.open.fec.gov/v1/committee/C1/totals/',{env:{FEC_API_KEY:'x',fetch},sleep:async ms=>{waits.push(ms);}});
   assert.equal(calls,4);assert.deepEqual(waits,[10000,20000,40000],'10, 20, 40 seconds between tries');assert.equal(d.results[0].ok,1);
 });
+
+test('president money: transfers stopped part-way resume at the next unread month, and a finished read clears the kept file',async()=>{
+  const {readTransfers}=await import('../scripts/president-money.mjs');
+  const os=await import('node:os'),fs=await import('node:fs'),path=await import('node:path');
+  const file=path.join(fs.mkdtempSync(path.join(os.tmpdir(),'pm-')),'p.json');
+  const asked=[];let boom=true;
+  const pull=async(url,keep)=>{asked.push(url);if(boom&&asked.length===6)throw new Error('stopped');return [{committee_id:'C1',n:asked.length}].filter(keep);};
+  await assert.rejects(readTransfers(2024,'B','C1',{pull,file,today:'2026-12-28'}));
+  assert.equal(asked.length,6);assert.equal(JSON.parse(fs.readFileSync(file,'utf8')).months['2023-05'].length,1,'five months kept');
+  boom=false;asked.length=0;
+  const rows=await readTransfers(2024,'B','C1',{pull,file,today:'2026-12-29'});
+  assert.equal(asked.length,19,'24 months minus the 5 kept');assert.equal(rows.length,24);assert.ok(!fs.existsSync(file),'cleared when done');
+  fs.writeFileSync(file,JSON.stringify({committee:'C1',day:'2026-12-20',months:{'2023-01':[{x:1}]}}));asked.length=0;
+  await readTransfers(2024,'B','C1',{pull,file,today:'2026-12-28'});assert.equal(asked.length,24,'a week-old file is ignored');
+});
