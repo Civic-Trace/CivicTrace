@@ -202,15 +202,22 @@ export function wayback(env,{wait=1000,cache=CACHE,timeout=30000}={}){
     // Forget the run of failures (after waiting, the archive may be answering again).
     reset(){failedInARow=0;slowSites.clear();},
     // The last saved copy of a page from `from` through `to` (YYYY-MM-DD): {ts, original} or null.
+    // A normal copy (status 200) is used when there is one. Without it, the last redirect (301, 302) or revisit ("-", a copy the
+    // archive kept as "same as before") is used (since Dec. 29, 2026): sites like bernie.org, capitoforsenate.com and
+    // jimmypanettaforcongress.com were saved only as redirects to their newer address, and every campaign of theirs read as "nothing
+    // saved". The page is fetched following the redirect, so what is read is the page they led to.
     async last(page,from,to){
-      // (An answer with no saved copy can be empty rather than an empty list.)
-      const t=await listing(`https://web.archive.org/cdx/search/cdx?url=${encodeURIComponent(page)}&from=${stamp(from)}&to=${stamp(to)}&filter=statuscode:200&fl=timestamp,original&output=json&limit=-1&fastLatest=true`);
-      let d=null;try{d=t&&t.trim()?JSON.parse(t):null;}catch{d=null;}
-      const row=Array.isArray(d)?d.slice(1).at(-1):null;
-      return row&&/^\d{14}$/.test(row[0])?{ts:row[0],original:row[1]}:null;
+      const ask=async status=>{
+        // (An answer with no saved copy can be empty rather than an empty list.)
+        const t=await listing(`https://web.archive.org/cdx/search/cdx?url=${encodeURIComponent(page)}&from=${stamp(from)}&to=${stamp(to)}&filter=statuscode:${status}&fl=timestamp,original&output=json&limit=-1&fastLatest=true`);
+        let d=null;try{d=t&&t.trim()?JSON.parse(t):null;}catch{d=null;}
+        const row=Array.isArray(d)?d.slice(1).at(-1):null;
+        return row&&/^\d{14}$/.test(row[0])?{ts:row[0],original:row[1]}:null;
+      };
+      return (await ask('200'))||(await ask('(-|301|302)'));
     },
-    // What the saved copies of a page were, when none came back as a normal page (status 200): {status: count}, e.g. {"301":4,"-":2}
-    // ("-" is a revisit: a copy the archive kept as "same as before"). Only to say why nothing was read; null when none at all.
+    // What the saved copies of a page were, when none could be read: {status: count}, e.g. {"404":4,"-":2}. Only to say why nothing was
+    // read; null when none at all.
     async statuses(page,from,to){
       const t=await listing(`https://web.archive.org/cdx/search/cdx?url=${encodeURIComponent(page)}&from=${stamp(from)}&to=${stamp(to)}&fl=statuscode&output=json&limit=300`);
       let d=null;try{d=t&&t.trim()?JSON.parse(t):null;}catch{d=null;}

@@ -102,6 +102,20 @@ test('one campaign read from the Wayback Machine: the last copy before election 
   fs.rmSync(cache,{recursive:true,force:true});
 });
 
+test('a site saved only as a redirect or revisit is read from that copy',async()=>{
+  const cache=fs.mkdtempSync(path.join(os.tmpdir(),'wayback-'));
+  const asked=[];
+  const fetch=async u=>{u=new URL(String(u));
+    if(u.pathname==='/cdx/search/cdx'&&u.searchParams.get('matchType')==='domain')return new Response('',{status:200});
+    if(u.pathname==='/cdx/search/cdx'){const f=u.searchParams.get('filter');asked.push(f);
+      return f==='statuscode:200'?new Response('',{status:200}):Response.json([['timestamp','original'],['20201101120000','https://redirected.com/']]);}
+    return new Response('<html><body><h1>Redirected For Senate</h1><p>'+'We will protect working families and lower the cost of health care for every family in the state. '.repeat(8)+'</p></body></html>',{status:200});};
+  const c=await readCampaign(wayback({fetch},{wait:0,cache}),campaignSite('redirected.com'),2020);
+  assert.equal(c.saved,true);assert.match(c.pages[0].text,/working families/);
+  assert.equal(asked[0],'statuscode:200');assert.match(asked[1],/301/);
+  fs.rmSync(cache,{recursive:true,force:true});
+});
+
 test('no normal copy: the statuses of the copies the archive does have are reported, not "nothing saved"',async()=>{
   const cache=fs.mkdtempSync(path.join(os.tmpdir(),'wayback-'));
   const fetch=async u=>{u=new URL(String(u));
