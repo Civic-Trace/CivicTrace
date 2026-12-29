@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "baldwin",
  "name": "Tammy Baldwin",
- "built": "2026-12-28",
+ "built": "2026-12-29",
  "claims": [
   {
    "claim": "“When I worked on the Affordable Care Act, I wrote the amendment that allows all young people to stay on their parents’ health insurance until they turn 26. Overnight, millions of young Americans got health care.”",
@@ -147,14 +147,6 @@
    "publisher": "PolitiFact",
    "rating": "Mostly True",
    "url": "https://politifact.com/factchecks/2018/mar/02/tammy-baldwin/mostly-target-claim-97-percent-gun-owners-support/"
-  },
-  {
-   "claim": "“My Buy America reform passed the Senate with bipartisan support. But when it got to the House, the foreign steel companies bought Washington lobbyists to kill it. [House Speaker] Paul Ryan and [Senate Majority Leader] Mitch McConnell gave them what they wanted, and American workers were left behind again.”",
-   "claimant": "Tammy Baldwin",
-   "date": "2017-08-08",
-   "publisher": "FactCheck.org",
-   "rating": "Spins",
-   "url": "https://www.factcheck.org/2017/08/buy-america-spin/"
   },
   {
    "claim": "\"Voter turnout in 2016 was reduced by approx. 200,000 votes because of WI’s photo ID laws.\"",

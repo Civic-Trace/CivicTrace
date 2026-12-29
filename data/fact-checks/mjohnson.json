@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "mjohnson",
  "name": "Mike Johnson",
- "built": "2026-12-28",
+ "built": "2026-12-29",
  "claims": [
   {
    "claim": "\"We are not cutting SNAP. We're working in the elements of fraud, waste and abuse.\"",
@@ -77,11 +77,11 @@
    "url": "https://www.factcheck.org/2023/11/irs-funding-cut-doesnt-offset-israel-aid-in-gop-bill/"
   },
   {
-   "claim": "“Prices have increased over 17% in the last two years.”",
+   "claim": "“In the time it’s going to take me to deliver this speech, we’ll go up another $20 million in debt.”",
    "claimant": "Mike Johnson",
    "date": "2023-10-26",
    "publisher": "PolitiFact",
-   "rating": "Half True",
+   "rating": "Mostly True",
    "url": "https://politifact.com/factchecks/2023/oct/26/mike-johnson/have-prices-increased-by-over-17-in-two-years/"
   },
   {

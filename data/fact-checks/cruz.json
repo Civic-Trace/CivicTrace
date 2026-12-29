@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "cruz",
  "name": "Ted Cruz",
- "built": "2026-12-28",
+ "built": "2026-12-29",
  "claims": [
   {
    "claim": "Democrats are “dishonestly sending around a video from 2017” claiming it was an Oct. 18 ‘No Kings’ rally in Boston.",
@@ -27,6 +27,14 @@
    "publisher": "PolitiFact",
    "rating": "Mostly False",
    "url": "https://politifact.com/factchecks/2022/oct/28/ted-cruz/ted-cruzs-misleading-claim-that-only-democratic-ci/"
+  },
+  {
+   "claim": "In 2013, under a Democratic Senate, \"a majority of the Senate voted in favor of\" gun-related legislation sponsored by Republican Sens. Chuck Grassley and Ted Cruz, “but the Democrats filibustered it.”",
+   "claimant": "Ted Cruz",
+   "date": "2022-05-26",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2022/may/27/ted-cruz/ted-cruz-spins-partisan-blame-failure-gun-legislat/"
   },
   {
    "claim": "“We know from past experiences that the most effective tool for keeping kids safe is armed law enforcement on the campus.”",
@@ -245,7 +253,7 @@
    "url": "https://politifact.com/factchecks/2018/mar/09/ted-cruz/did-obama-cut-300-million-school-safety-not-really/"
   },
   {
-   "claim": "\"I have consistently opposed shutdowns.\"",
+   "claim": "“I have consistently opposed shutdowns.”",
    "claimant": "Ted Cruz",
    "date": "2018-01-23",
    "publisher": "PolitiFact",
@@ -333,6 +341,14 @@
    "url": "https://politifact.com/factchecks/2016/oct/09/ted-cruz/false-ted-cruz-claim-hillary-clinton-backs-unlimit/"
   },
   {
+   "claim": "If \"Congress fails to act, the Obama administration intends to give away control of the internet to an international body akin to the United Nations.\"",
+   "claimant": "Ted Cruz",
+   "date": "2016-09-14",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2016/sep/14/ted-cruz/ted-cruz-incorrect-about-obama-giving-control-inte/"
+  },
+  {
    "claim": "\"Here, we have Thanksgiving, we have Christmas, we have the 4th of July. Every year in Iran, they celebrate Death to America day.\"",
    "claimant": "Ted Cruz",
    "date": "2016-07-21",
@@ -357,12 +373,12 @@
    "url": "https://politifact.com/article/2015/dec/11/war-words-fight-over-radical-islamic-terrorism/"
   },
   {
-   "claim": "Says Donald Trump thinks \"a grown man pretending to be a woman (should) be allowed to use the women's restroom.\"",
+   "claim": "Says President Barack Obama \"will not utter the words ‘radical Islamic terrorism’ and as matter of policy, nobody in the administration will say the words ‘radical Islamic terrorism.’\"",
    "claimant": "Ted Cruz",
-   "date": "2016-04-25",
+   "date": "2016-06-13",
    "publisher": "PolitiFact",
-   "rating": "Mostly False",
-   "url": "https://politifact.com/factchecks/2016/apr/25/ted-cruz/cruz-attack-ad-trump-distorts-transgender-bathroom/"
+   "rating": "True",
+   "url": "https://politifact.com/article/2016/aug/15/donald-trumps-speech-about-fighting-radical-islami/"
   },
   {
    "claim": "\"Poll after poll after poll shows me beating Hillary.\"",
@@ -371,6 +387,14 @@
    "publisher": "PolitiFact",
    "rating": "Mostly False",
    "url": "https://politifact.com/factchecks/2016/apr/11/ted-cruz/national-surveys-show-ted-cruz-isnt-beating-hillar/"
+  },
+  {
+   "claim": "Says a company that got tax breaks from the state later \"laid off 100 Ohioans, even as its CEO cut a half-million-dollar check to Kasich’s super PAC.\"",
+   "claimant": "Ted Cruz",
+   "date": "2016-04-13",
+   "publisher": "PolitiFact",
+   "rating": "Mostly True",
+   "url": "https://politifact.com/factchecks/2016/apr/12/ted-cruz/ted-cruz-ad-revisits-controversy-kasichs-governors/"
   },
   {
    "claim": "\"The polling shows over and over again that, unlike Donald Trump, that with me as the nominee, we beat Hillary Clinton.\"",

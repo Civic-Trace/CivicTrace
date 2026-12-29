@@ -2,14 +2,14 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "ocasiocortez",
  "name": "Alexandria Ocasio-Cortez",
- "built": "2026-12-28",
+ "built": "2026-12-29",
  "claims": [
   {
-   "claim": "\"Just a few weeks ago, every single House Republican voted to cut Medicaid in this country. ...They voted to cut $880 billion from the committee that governs Medicaid.\"",
+   "claim": "\"Not paying a living wage is actually a form of corporate welfare, too, because these big companies like Walmart and Amazon often rely on food stamp programs and public coffers to cover the wages that they won't pay to people.\"",
    "claimant": "U.S. Rep. Alexandria Ocasio-Cortez, D-N.Y.",
    "date": "2025-03-21",
    "publisher": "PolitiFact",
-   "rating": "This requires context. The House Republican budget plan adopted Feb. 25 opens the door to slashing Medicaid, even though it doesn’t name the program. But it would require Senate buy-in.",
+   "rating": "Data supports this claim in a 2020 report from the Government Accountability Office.",
    "url": "https://politifact.com/article/2025/mar/21/fact-check-bernie-sanders-and-ocasio-cortezs-fight/"
   },
   {
@@ -69,6 +69,14 @@
    "url": "https://politifact.com/article/2019/jun/20/alexandria-ocasio-cortez-compared-migrant-camps-co/"
   },
   {
+   "claim": "Says Amazon is \"paying full-time employees so little that they require gov food assistance.\"",
+   "claimant": "Alexandria Ocasio-Cortez",
+   "date": "2019-06-17",
+   "publisher": "PolitiFact",
+   "rating": "Half True",
+   "url": "https://politifact.com/factchecks/2019/jun/21/alexandria-ocasio-cortez/fact-checking-alexandria-ocasio-cortez-amazon-star/"
+  },
+  {
    "claim": "\"They had to amend the Constitution of the United States to make sure Roosevelt did not get reelected.”",
    "claimant": "Alexandria Ocasio-Cortez",
    "date": "2019-04-02",
@@ -77,7 +85,7 @@
    "url": "https://www.factcheck.org/2019/04/ocasio-cortez-gets-fdr-history-lesson-wrong/"
   },
   {
-   "claim": "\"70 percent of Americans believe in improved and expanded Medicare for All.\"",
+   "claim": "“70 percent of Americans believe in improved and expanded Medicare for All.”",
    "claimant": "Alexandria Ocasio-Cortez",
    "date": "2019-02-06",
    "publisher": "PolitiFact",
@@ -117,36 +125,12 @@
    "url": "https://www.factcheck.org/2018/08/the-cost-of-medicare-for-all/"
   },
   {
-   "claim": "“Just last year we gave the military a $700 billion budget increase, which they didn’t even ask for.”",
-   "claimant": "Alexandria Ocasio-Cortez",
-   "date": "2018-08-01",
-   "publisher": "PolitiFact",
-   "rating": "False",
-   "url": "https://politifact.com/factchecks/2018/aug/01/alexandria-ocasio-cortez/alexandria-ocasio-cortez-defense-budget/"
-  },
-  {
-   "claim": "In New York City, \"for every one person experiencing homelessness here, there are about three vacant apartments.\"",
-   "claimant": "Alexandria Ocasio-Cortez",
-   "date": "2018-07-25",
-   "publisher": "PolitiFact",
-   "rating": "Mostly True",
-   "url": "https://politifact.com/factchecks/2018/jul/25/alexandria-ocasio-cortez/ocasio-cortez-new-york-city-there-are-3-vacant-apa/"
-  },
-  {
-   "claim": "\"Unemployment is low because everyone has two jobs.\"",
+   "claim": "\"Unemployment is low because everyone has two jobs. Unemployment is low because people are working 60, 70, 80 hours a week and can barely feed their family.\"",
    "claimant": "Alexandria Ocasio-Cortez",
    "date": "2018-07-18",
-   "publisher": "FactCheck.org",
-   "rating": "False",
-   "url": "https://www.factcheck.org/2018/07/ocasio-cortez-wrong-on-cause-of-low-unemployment/"
-  },
-  {
-   "claim": "“ICE is required to fill 34,000 beds with detainees every single night and that number has only been increasing since 2009.”",
-   "claimant": "Alexandria Ocasio-Cortez",
-   "date": "2018-07-06",
    "publisher": "PolitiFact",
-   "rating": "False",
-   "url": "https://politifact.com/factchecks/2018/jul/06/alexandria-ocasio-cortez/alexandria-ocasio-cortez-misrepresents-ices-detent/"
+   "rating": "Pants on Fire",
+   "url": "https://politifact.com/factchecks/2018/jul/18/alexandria-ocasio-cortez/alexandria-ocasio-cortez-wrong-several-counts-abou/"
   }
  ]
 }

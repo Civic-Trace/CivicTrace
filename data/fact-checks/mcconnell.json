@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "mcconnell",
  "name": "Mitch McConnell",
- "built": "2026-12-28",
+ "built": "2026-12-29",
  "claims": [
   {
    "claim": "President Biden’s student loan forgiveness plan is a “wildly unfair redistribution of wealth toward higher-earning people.”",
@@ -53,14 +53,6 @@
    "url": "https://politifact.com/factchecks/2021/jan/08/mitch-mcconnell/mitch-mcconnell-says-accurately-joe-bidens-win-was/"
   },
   {
-   "claim": "Democrat Amy McGrath, a U.S. Senate candidate from Kentucky, supports abortion “even in the 9th month.”",
-   "claimant": "Mitch McConnell",
-   "date": "2020-05-22",
-   "publisher": "FactCheck.org",
-   "rating": "She Supports Current Laws",
-   "url": "https://www.factcheck.org/2020/05/dueling-ads-in-the-kentucky-senate-race/"
-  },
-  {
    "claim": "“Clearly, the Obama administration did not leave any kind of game plan for something like this.”",
    "claimant": "Mitch McConnell",
    "date": "2020-05-11",
@@ -69,7 +61,7 @@
    "url": "https://politifact.com/factchecks/2020/may/14/mitch-mcconnell/evidence-counters-mcconnell-claim-obama-team-left/"
   },
   {
-   "claim": "Says NC absentee voters have \"no way\" to know if ballots are delivered",
+   "claim": "Says NC absentee voters have “no way” to know if ballots are delivered",
    "claimant": "Mitch McConnell",
    "date": "2019-03-07",
    "publisher": "PolitiFact",
@@ -85,7 +77,7 @@
    "url": "https://politifact.com/article/2019/feb/08/democrats-seek-expand-voting-access-2020-election/"
   },
   {
-   "claim": "“The bottom line is clear: Under the policies of this unified Republican government, American workers, families, and business owners are achieving economic growth that is unmatched in recent memory. … More than 1 million new jobs have been created just since we passed tax reform last December.”",
+   "claim": "\"The bottom line is clear: Under the policies of this unified Republican government, American workers, families, and business owners are achieving economic growth that is unmatched in recent memory. … More than 1 million new jobs have been created just since we passed tax reform last December.\"",
    "claimant": "Mitch McConnell",
    "date": "2018-06-05",
    "publisher": "PolitiFact",
@@ -109,11 +101,11 @@
    "url": "https://politifact.com/factchecks/2017/feb/03/mitch-mcconnell/democrats-didnt-object-neil-gorsuchs-2006-confirma/"
   },
   {
-   "claim": "In 2010, Clinton \"said Iran could enrich uranium. In 2014 she said she’s always argued against it.\"",
+   "claim": "Hillary Clinton \"lied about why her parents named her Hillary.\"",
    "claimant": "Mitch McConnell",
    "date": "2016-07-20",
    "publisher": "PolitiFact",
-   "rating": "Mostly False",
+   "rating": "Half True",
    "url": "https://politifact.com/article/2016/jul/19/fact-checking-second-night-2016-republican-nationa/"
   },
   {

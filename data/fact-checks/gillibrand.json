@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "gillibrand",
  "name": "Kirsten E. Gillibrand",
- "built": "2026-12-28",
+ "built": "2026-12-29",
  "claims": [
   {
    "claim": "“President Trump’s tariffs are costing New York households an estimated $4,200 annually.”",
@@ -149,7 +149,7 @@
    "url": "https://politifact.com/factchecks/2019/mar/02/kirsten-gillibrand/gillibrand-raises-issue-racial-disparity-maternal/"
   },
   {
-   "claim": "“Studies even show that when women go to Congress they get more things done – more bipartisan effort, more bills passed.”",
+   "claim": "“Studies even show that when women go to Congress they get more things done - more bipartisan effort, more bills passed.”",
    "claimant": "Kirsten Gillibrand",
    "date": "2018-11-17",
    "publisher": "PolitiFact",
@@ -181,7 +181,7 @@
    "url": "https://politifact.com/factchecks/2017/jun/15/kirsten-gillibrand/gillibrand-claim-ignores-cost-paid-leave-program/"
   },
   {
-   "claim": "The Keystone XL pipeline \"doesn’t even have any oil for America.\"",
+   "claim": "The Keystone XL pipeline “doesn’t even have any oil for America.”",
    "claimant": "Kirsten Gillibrand",
    "date": "2017-04-17",
    "publisher": "PolitiFact",

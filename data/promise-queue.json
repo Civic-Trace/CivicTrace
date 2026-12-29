@@ -1,10 +1,10 @@
 {
  "about": "Commitments found in collected statements, linked to the bill each is about and what the person did on it, waiting for review (npm run promises:review). Nothing here counts on the site until it is reviewed. From scripts/find-promises.mjs.",
- "built": "2026-12-28",
+ "built": "2026-12-29",
  "since": 2016,
  "counts": {
-  "statements": 146765,
-  "commitments": 10067,
+  "statements": 146716,
+  "commitments": 10069,
   "linked": 589,
   "onFile": 28,
   "decided": 410,
@@ -932,14 +932,6 @@
    "confidence": "medium",
    "also": [
     {
-     "text": "Next Congress, we will urgently work to pass a ban on Congressional stock trading to make it clear that we work for YOU, not for our own pocketbooks.",
-     "date": "2026-11-27",
-     "src": {
-      "t": "Bluesky post (@jayapal.house.gov)",
-      "u": "https://bsky.app/profile/jayapal.house.gov/post/3n3cnzod5r225"
-     }
-    },
-    {
      "text": "And in three weeks, when we have a Democratic Speaker of the House, we will pass a real stock trading ban.",
      "date": "2026-12-09",
      "src": {
@@ -1012,14 +1004,14 @@
    "person": "merkley",
    "bill": "119-hr-2347",
    "side": "oppose",
-   "kind": "promise",
+   "kind": "stance",
    "said": {
-    "text": "I will vote against the bill before us today, but I look forward to working with my colleagues to get permitting reform right.",
-    "date": "2026-11-09",
+    "text": "This is why I oppose the BAAJA permitting reform bill.",
+    "date": "2026-11-11",
     "source": "bluesky",
     "src": {
      "t": "Bluesky post (@merkley.senate.gov)",
-     "u": "https://bsky.app/profile/merkley.senate.gov/post/3mzvrbmhyfc2a"
+     "u": "https://bsky.app/profile/merkley.senate.gov/post/3n22ruv4ym225"
     }
    },
    "link": {
@@ -1031,34 +1023,6 @@
     ]
    },
    "did": [
-    {
-     "kind": "vote",
-     "key": "119-hr-2347",
-     "date": "2026-11-09",
-     "question": "On Cloture on the Motion to Proceed",
-     "what": "A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
-     "measure": "H.R. 2347",
-     "chamber": "S",
-     "congress": 119,
-     "session": 2,
-     "number": 257,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00257.htm",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "119-hr-2347",
-     "date": "2026-11-10",
-     "question": "On the Motion to Proceed",
-     "what": "A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
-     "measure": "H.R. 2347",
-     "chamber": "S",
-     "congress": 119,
-     "session": 2,
-     "number": 258,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00258.htm",
-     "vote": "Nay"
-    },
     {
      "kind": "vote",
      "key": "119-hr-2347",
@@ -1140,14 +1104,6 @@
    ],
    "confidence": "medium",
    "also": [
-    {
-     "text": "This is why I oppose the BAAJA permitting reform bill.",
-     "date": "2026-11-11",
-     "src": {
-      "t": "Bluesky post (@merkley.senate.gov)",
-      "u": "https://bsky.app/profile/merkley.senate.gov/post/3n22ruv4ym225"
-     }
-    },
     {
      "text": "This is why I oppose the BAAJA permitting reform bill.",
      "date": "2026-11-16",

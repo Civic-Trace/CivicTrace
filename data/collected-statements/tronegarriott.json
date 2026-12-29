@@ -2,12 +2,12 @@
  "about": "What this person said that the local refresh collected (floor speeches in their own words, press releases, Bluesky and Threads posts), keeping only the sentences that name an alignment question's search phrases, for tagging to the questions (data/question-statements.json). From scripts/export-statements.mjs.",
  "person": "tronegarriott",
  "name": "Sarah Trone Garriott",
- "built": "2026-12-28",
+ "built": "2026-12-29",
  "since": 2016,
  "counts": {
   "floor": 0,
   "press": 0,
-  "bluesky": 29,
+  "bluesky": 28,
   "threads": 0
  },
  "statements": [
@@ -269,15 +269,6 @@
    "url": "https://bsky.app/profile/sarahforiowa.bsky.social/post/3mxhyub2wic2w",
    "sentences": [
     "This costly war with Iran and reckless tariffs are rising prices across the board for Iowa families and farmers, like Dan in Winterset."
-   ]
-  },
-  {
-   "date": "2026-10-07",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/sarahforiowa.bsky.social/post/3mxcvyykzhk2g",
-   "sentences": [
-    "Trump Super PACs and Corporate PACs pay for Zach Nunn’s elections, and then he rewards them in office."
    ]
   }
  ]

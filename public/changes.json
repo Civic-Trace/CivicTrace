@@ -1,7 +1,88 @@
 {
  "about": "Numbers pages show that changed in the last 14 days because new outside data came in, for the red dots (public/changes.js). Written by scripts/build-changes.mjs.",
- "built": "2026-12-28T06:47:35.289Z",
+ "built": "2026-12-29T08:06:15.401Z",
  "entries": [
+  {
+   "id": "cammack",
+   "key": "ideology",
+   "tab": "ideology",
+   "from": "+86",
+   "to": "+87",
+   "at": "2026-12-29T08:06:15.401Z",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "desaulnier",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "44.0%",
+   "to": "43.7%",
+   "at": "2026-12-29T08:06:15.401Z",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "desaulnier",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "61.8%",
+   "to": "61.6%",
+   "at": "2026-12-29T08:06:15.401Z",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "edwards",
+   "key": "ideology",
+   "tab": "ideology",
+   "from": "+78",
+   "to": "+72",
+   "at": "2026-12-29T08:06:15.401Z",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "huffman",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "98.9%",
+   "to": "98.6%",
+   "at": "2026-12-29T08:06:15.401Z",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "huffman",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "88.8%",
+   "to": "88.3%",
+   "at": "2026-12-29T08:06:15.401Z",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "leepa",
+   "key": "across",
+   "tab": "showsup",
+   "from": "35.0%",
+   "to": "34.8%",
+   "at": "2026-12-29T08:06:15.401Z",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "panetta",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "65.5%",
+   "to": "65.3%",
+   "at": "2026-12-29T08:06:15.401Z",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "panetta",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "84.2%",
+   "to": "84.1%",
+   "at": "2026-12-29T08:06:15.401Z",
+   "date": "2026-12-29"
+  },
   {
    "id": "budzinski",
    "key": "peoplefirst",
@@ -516,15 +597,6 @@
    "date": "2026-12-27"
   },
   {
-   "id": "desaulnier",
-   "key": "showsup",
-   "tab": "showsup",
-   "from": "61.8%",
-   "to": "61.7%",
-   "at": "2026-12-27T19:32:27.941Z",
-   "date": "2026-12-27"
-  },
-  {
    "id": "dexter",
    "key": "across",
    "tab": "showsup",
@@ -665,15 +737,6 @@
    "tab": "showsup",
    "from": "74.3%",
    "to": "72.9%",
-   "at": "2026-12-27T19:32:27.941Z",
-   "date": "2026-12-27"
-  },
-  {
-   "id": "huffman",
-   "key": "showsup",
-   "tab": "showsup",
-   "from": "88.8%",
-   "to": "88.5%",
    "at": "2026-12-27T19:32:27.941Z",
    "date": "2026-12-27"
   },
@@ -1529,15 +1592,6 @@
    "tab": "showsup",
    "from": "91.7%",
    "to": "91.6%",
-   "at": "2026-12-25T20:25:14.406Z",
-   "date": "2026-12-25"
-  },
-  {
-   "id": "leepa",
-   "key": "across",
-   "tab": "showsup",
-   "from": "35.0%",
-   "to": "34.9%",
    "at": "2026-12-25T20:25:14.406Z",
    "date": "2026-12-25"
   },

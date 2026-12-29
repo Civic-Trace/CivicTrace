@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "rosen",
  "name": "Jacky Rosen",
- "built": "2026-12-28",
+ "built": "2026-12-29",
  "claims": [
   {
    "claim": "Sam Brown was against the Border Protection Act \"before he could have even read it\" and the bill \"is endorsed by the Border Patrol union.\"",
@@ -27,6 +27,14 @@
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2018/aug/16/jacky-rosen/would-heller-cut-social-security-or-medicare-pay-t/"
+  },
+  {
+   "claim": "Says Dean Heller \"has voted for a GOP bill that funded efforts to revive Yucca Mountain.\"",
+   "claimant": "Jacky Rosen",
+   "date": "2018-05-14",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2018/may/14/jacky-rosen/rosen-misleads-heller-yucca-mountain-vote/"
   },
   {
    "claim": "\"Danny Tarkanian … wants to defund Planned Parenthood and would outlaw a woman's right to choose, even in cases of rape or incest.\"",

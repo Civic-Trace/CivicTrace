@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "johnson",
  "name": "Ron Johnson",
- "built": "2026-12-28",
+ "built": "2026-12-29",
  "claims": [
   {
    "claim": "Says in his three election campaigns, the early polls were \"wildly incorrect, all three times.\"",
@@ -11,6 +11,14 @@
    "publisher": "PolitiFact",
    "rating": "Mostly True",
    "url": "https://politifact.com/factchecks/2024/jun/05/ron-johnson/ron-johnson-said-people-shouldnt-trust-early-polli/"
+  },
+  {
+   "claim": "\"Every Senate Democrat has voted to support unlimited abortions up to the moment of birth.”",
+   "claimant": "Ron Johnson",
+   "date": "2024-04-15",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2024/may/17/ron-johnson/johnson-falls-short-with-claim-on-democrats-backin/"
   },
   {
    "claim": "Democrats have also used alternate slates of electors \"repeatedly in all kinds of different states.\"",
@@ -301,6 +309,14 @@
    "url": "https://www.factcheck.org/2018/06/more-bogus-border-claims/"
   },
   {
+   "claim": "“We have laws on the books where people can walk right up to our ports of entry, say ‘I have a credible fear of persecution,’ and we bring them in. We don’t send them back.”",
+   "claimant": "Ron Johnson",
+   "date": "2018-04-27",
+   "publisher": "PolitiFact",
+   "rating": "Mostly False",
+   "url": "https://politifact.com/factchecks/2018/apr/27/ron-johnson/sen-ron-johnson-says-people-walk-us-border-say-few/"
+  },
+  {
    "claim": "About 1.1 million people legally enter the U.S. each year as permanent residents -- \"65 percent of that is some kind of chain migration; 22 percent is diversity lottery, ‘asyling,’ refugees; only about 14, 15 percent has anything to do with work.\"",
    "claimant": "Ron Johnson",
    "date": "2018-02-02",
@@ -317,9 +333,9 @@
    "url": "https://politifact.com/factchecks/2017/jun/30/ron-johnson/ron-johnson-offers-credible-projection-federal-deb/"
   },
   {
-   "claim": "The GOP’s Obamacare replacement would reduce subsidies that help lower-income people buy health insurance, but also \"expand the entitlement\" by giving subsidies to higher-income people \"that Obamacare never helped.\"",
+   "claim": "The GOP’s Obamacare replacement would reduce subsidies that help lower-income people buy health insurance, but also “expand the entitlement” by giving subsidies to higher-income people “that Obamacare never helped.”",
    "claimant": "Ron Johnson",
-   "date": "2017-03-23",
+   "date": "2017-03-21",
    "publisher": "PolitiFact",
    "rating": "True",
    "url": "https://politifact.com/factchecks/2017/mar/23/ron-johnson/gop-obamacare-replacement-cuts-aid-lower-income-pe/"
@@ -371,14 +387,6 @@
    "publisher": "PolitiFact",
    "rating": "True",
    "url": "https://politifact.com/factchecks/2016/sep/07/ron-johnson/feingold-broke-promise-fund-campaign-primarily-sta/"
-  },
-  {
-   "claim": "\" ‘What difference, at this point, does it make?' I am the guy that got under her skin and provoked that infamous response from Hillary Clinton by asking a pretty simple question, 'Why didn't you just pick up the phone and call the survivors’ (of the Benghazi attack)?\"",
-   "claimant": "Ron Johnson",
-   "date": "2016-07-20",
-   "publisher": "PolitiFact",
-   "rating": "Mostly True",
-   "url": "https://politifact.com/article/2016/jul/19/fact-checking-second-night-2016-republican-nationa/"
   },
   {
    "claim": "\" ‘What difference, at this point, does it make?' I am the guy that got under her skin and provoked that infamous response from Hillary Clinton by asking a pretty simple question, 'Why didn't you just pick up the phone and call the survivors’ (of the Benghazi attack)?\"",
