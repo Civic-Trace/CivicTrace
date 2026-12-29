@@ -152,3 +152,37 @@ test('the FEC script reads a negative check from a PAC as its own refund',()=>{
   const r=classifyChecks({receipts:[{cid:'C1',amount:2500,date:'2026-02-01'},{cid:'C1',amount:-2500,date:'2026-03-01'},{cid:'C1',amount:1000,date:'2026-04-01'}],cmtes,since:'2026-01-01'});
   assert.deepEqual(r.totals,{before:0,during:0,after:1000,refunded:2500});
 });
+
+// Corporate-PAC pledges read the FEC bulk-file results when they have the person (Dec. 28, 2026).
+test('the pledge check reads the FEC file: company checks after the pledge count; refunded, recent, political and unclear ones never break it',()=>{
+  const ck=(pac,amount,date,extra={})=>({pac,cid:'C'+pac.length,amount,date,refunded:false,tp:'Q',org:'C',conn:'SPONSOR',...extra});
+  const file={through:'2026-09-30',people:[{id:'x',checks:[
+    ck('ACME CORP PAC',2500,'2026-05-27'),                                   // counts
+    ck('OLD CORP PAC',1000,'2026-01-01'),                                    // before the pledge
+    ck('RETURNED CORP PAC',5000,'2026-06-01',{refunded:true}),               // the PAC reported a refund
+    ck('PRINCETON COMMUNITY DEMOCRATIC ORGANIZATION - HEADQUARTERS FUND',750,'2026-06-02'), // a local party group
+    ck('NEW CORP PAC',5000,'2026-09-23'),                                    // too recent: could still be returned
+    ck("THE WINNER'S CIRCLE PAC",2000,'2026-06-03',{tp:'N',conn:''})         // no sponsor named
+  ]}]};
+  const s={id:'x'},x={assessment:'consistent',said:said('2026-03-26'),pledge:{kind:'corporate-pac'}};
+  const r=pledgeCheck({pledgeFile:file},s,x);
+  assert.equal(r.outcome,'not-kept');assert.equal(r.after,2500);assert.equal(r.totals.before,1000);assert.equal(r.totals.political,750);
+  assert.equal(r.totals.unknown,7000);assert.equal(r.refunded.length,1);assert.equal(r.waitingWhy.length,2);
+  // Without the counting check, what waits makes it wait, never broken.
+  const w=pledgeCheck({pledgeFile:{...file,people:[{id:'x',checks:file.people[0].checks.slice(1)}]}},s,x);
+  assert.equal(w.outcome,'waiting');assert.equal(w.after,0);
+  // The entry's own recorded refund and a hand "not a company" both take a check out.
+  assert.equal(pledgeCheck({pledgeFile:file},s,{...x,pledge:{kind:'corporate-pac',refunded:[{pac:'ACME CORP',amount:2500}]}}).outcome,'waiting');
+  assert.equal(pledgeCheck({pledgeFile:file},s,{...x,pledge:{kind:'corporate-pac',notCompany:['C13']}}).totals.after,0);
+  // A person the file doesn't have is checked the old way.
+  assert.equal(pledgeCheck({pledgeFile:file},{id:'y'},x).source,undefined);
+  // The score's +1 goes only on "not-kept".
+  const p={id:'x',statements:[x]};
+  assert.equal(unboughtPledges(p,[],{moneyBroken:moneyBroken({pledgeFile:file},p)}).find(q=>q.kind==='corporate-pac').points,0);
+});
+
+test('a donation platform\'s PAC (Democracy Engine) never counts as a company\'s',()=>{
+  const file={through:'2026-09-30',people:[{id:'x',checks:[{pac:'DEMOCRACY ENGINE, INC., PAC',cid:'C00468314',amount:250,date:'2026-05-01',refunded:false,tp:'N',org:'C',conn:'DEMOCRACY ENGINE, INC.'}]}]};
+  const r=pledgeCheck({pledgeFile:file},{id:'x'},{assessment:'consistent',said:said('2026-03-26'),pledge:{kind:'corporate-pac'}});
+  assert.equal(r.outcome,'kept');assert.equal(r.after,0);
+});

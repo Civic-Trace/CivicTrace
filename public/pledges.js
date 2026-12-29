@@ -122,10 +122,49 @@ function billCheck(data,s,x){
   return {kind,outcome,actions,bills:entries.map(b=>({id:b.id,title:b.title})),forBills:forBills.size,againstBills:againstBills.size};
 }
 
+// Corporate-PAC pledges read the FEC's own bulk files when public/pledge-corporate-checks.json has the person (since
+// Dec. 28, 2026, scripts/pledge-corporate-checks.mjs): every company PAC check since the pledge year with its date,
+// where the profile's PAC lines are partial. A check counts against the pledge when it is
+//   - from a PAC the FEC registers with a corporation as sponsor (public/pac-types.js pacKind),
+//   - not refunded (the PAC reported a refund, or the pledge entry records one with its FEC link),
+//   - after the pledge date, and not from a committee whose name is plainly a candidate's, party's or club's,
+//   - not from a nonconnected PAC with no sponsor named (can't tell what company: waits),
+//   - and not from the last RECENT_DAYS before the last full quarter's reports (a refund may still come: waits).
+// "pledge.notCompany" on the entry (committee IDs) takes a PAC out by hand. Anything that waits never breaks the pledge.
+export const RECENT_DAYS=30;
+// PACs that never count as a company's for a pledge, by FEC committee ID (the owner's call, Dec. 28, 2026): Democracy Engine's
+// PAC, a platform that processes political donations rather than a company giving for influence. Any other platform's PAC
+// that turns up is raised with the owner first, not added here.
+export const PLATFORM_PACS={C00468314:'Democracy Engine, Inc., PAC (donation platform)'};
+const addDays=(d,n)=>new Date(Date.parse(d)+n*864e5).toISOString().slice(0,10);
+function fileMoneyCheck(file,s,x){
+  const e=(file?.people||[]).find(p=>p.id===s.id);if(!e||!Array.isArray(e.checks))return null;
+  const since=pledgeSince(x),cutoff=file.through?addDays(file.through,-RECENT_DAYS):null;
+  const refunds=(x.pledge.refunded||[]).map(r=>({n:norm(r.pac),amt:Number(r.amount)||0})),notCompany=new Set([...(x.pledge.notCompany||[]),...Object.keys(PLATFORM_PACS)]);
+  const B={counted:{after:[],during:[],before:[]},unknown:{after:[],during:[]},political:[],refunded:[]},why=[];
+  for(const c of e.checks){
+    if(notCompany.has(c.cid))continue;
+    const when=!since?'after':c.date<since?'before':c.date===since?'during':'after';
+    const row={name:c.pac,amount:c.amount,report:c.date,start:null,end:null,url:null,type:'Corporate PAC'};
+    if(c.refunded||refunds.some(r=>r.n&&norm(c.pac).startsWith(r.n)&&c.amount<=r.amt)){B.refunded.push(row);continue;}
+    if(looksPolitical(c.pac)){if(when!=='before')B.political.push(row);continue;}
+    if(when==='before'){B.counted.before.push(row);continue;}
+    if(c.tp==='N'&&!c.conn){B.unknown[when].push(row);why.push(`${c.pac} ($${Math.round(c.amount).toLocaleString('en-US')}): a nonconnected PAC with no sponsoring company named, so it can't be called a company's yet`);continue;}
+    if(cutoff&&c.date>cutoff){B.unknown[when].push(row);why.push(`${c.pac} ($${Math.round(c.amount).toLocaleString('en-US')}, ${c.date}): too recent, the PAC could still return it`);continue;}
+    B.counted[when].push(row);
+  }
+  const sum=l=>cents(l.reduce((t,r)=>t+r.amount,0)),after=sum(B.counted.after);
+  const undatedBefore=x.pledge.dated===false?sum(B.counted.before):0;
+  const outcome=after>0?'not-kept':(B.unknown.after.length||B.unknown.during.length)?'waiting':undatedBefore>0?'waiting':'kept';
+  return {kind:'corporate-pac',since,typed:true,outcome,after,counted:B.counted,beside:{after:[],during:[]},unknown:B.unknown,refunded:B.refunded,bundled:[],source:'fec-file',waitingWhy:why,
+    totals:{after,during:sum(B.counted.during),before:sum(B.counted.before),beside:0,unknown:sum([...B.unknown.after,...B.unknown.during]),political:sum(B.political)},undatedBefore,reports:0,span:null};
+}
+
 // The records on file for one tagged statement, or null when it isn't a pledge.
 export function pledgeCheck(data,s,x){
   if(!x?.pledge||!PLEDGE_KINDS[x.pledge.kind])return null;
-  const r=PLEDGE_KINDS[x.pledge.kind].money?moneyCheck(data,s,x):billCheck(data,s,x);
+  const fileFirst=x.pledge.kind==='corporate-pac'?fileMoneyCheck(data.pledgeFile||globalThis.PLEDGE_FILE,s,x):null;
+  const r=fileFirst||(PLEDGE_KINDS[x.pledge.kind].money?moneyCheck(data,s,x):billCheck(data,s,x));
   r.label=PLEDGE_KINDS[r.kind].label;r.outcomeLabel=OUTCOMES[r.outcome];
   r.conflict=conflictWith(x.assessment,r.outcome);
   return r;
