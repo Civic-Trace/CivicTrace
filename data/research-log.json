@@ -443,7 +443,87 @@
    "action": "Confirm the swearing-in on fec.gov, and watch for new closed enforcement cases in the next monthly legal:check.",
    "query": "FEC enforcement settlement fine campaign December 2026",
    "status": "new"
+  },
+  {
+   "run": "2026-12-28-daily",
+   "found": "2026-12-29",
+   "url": "https://247wallst.com/investing/2026/12/25/new-nancy-pelosi-a-congresswoman-just-disclosed-3013-stock-trades-at-once",
+   "title": "A congresswoman just disclosed 3,013 stock trades at once",
+   "publisher": "24/7 Wall St.",
+   "author": "Omor Ibne Ehsan",
+   "published": "2026-12-25",
+   "source_type": "news",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "Reports that Rep. Lucy McBath signed a periodic transaction report on Dec. 22 listing more than 3,000 trades, mostly in her husband's accounts, the oldest from 2019, with nearly all reported after the STOCK Act's 45-day deadline. Her office says an outside adviser manages the accounts, the trades were not being captured in her reports, and the error is corrected. The article reports no ruling or fine. Another outlet's summary of the same filing gives a much smaller trade count, so the figures are unconfirmed.",
+   "people": [
+    {
+     "id": "mcbath",
+     "name": "Lucy McBath",
+     "as_written": "Rep. Lucy McBath",
+     "state": "GA"
+    }
+   ],
+   "topics": [
+    "ethics",
+    "money"
+   ],
+   "scores": [
+    "ethics"
+   ],
+   "touches": [
+    {
+     "id": "mcbath",
+     "score": "ethics",
+     "grade": "graded"
+    }
+   ],
+   "significance": "high",
+   "rationale": "A very large batch of late stock-trade reports by a graded member bears on the stock-trading part of the Ethics Record.",
+   "action": "Open McBath's Dec. 22 periodic transaction report on the House Clerk's disclosure site, count the trades and how many were filed past 45 days, and compare with the stock-trading figures on her profile; the two outlets disagree on the totals. Check whether any ethics body has opened a matter.",
+   "query": "Washington Sun Lucy McBath stock trades STOCK Act late disclosure",
+   "status": "new"
+  },
+  {
+   "run": "2026-12-28-daily",
+   "found": "2026-12-29",
+   "url": "https://headlineusa.com/dem-darling-kept-stock-holdings-under-wraps-for-years",
+   "title": "Dem darling kept stock holdings under wraps for years",
+   "publisher": "Headline USA",
+   "author": "Luis Cornelio",
+   "published": "2026-12-28",
+   "source_type": "news",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "Follow-on coverage of the McBath late filing, crediting the Washington Sun's Dec. 24 report. It says no investigation or penalty is reported and that her office says she complies with all disclosure requirements.",
+   "people": [
+    {
+     "id": "mcbath",
+     "name": "Lucy McBath",
+     "as_written": "Rep. Lucy McBath",
+     "state": "GA"
+    }
+   ],
+   "topics": [
+    "ethics"
+   ],
+   "scores": [
+    "ethics"
+   ],
+   "touches": [
+    {
+     "id": "mcbath",
+     "score": "ethics",
+     "grade": "graded"
+    }
+   ],
+   "significance": "low",
+   "rationale": "Repeats the same disclosure story from a partisan-leaning outlet; background only.",
+   "action": "None beyond the McBath record check.",
+   "related": "https://247wallst.com/investing/2026/12/25/new-nancy-pelosi-a-congresswoman-just-disclosed-3013-stock-trades-at-once",
+   "query": "Washington Sun Lucy McBath stock trades STOCK Act late disclosure",
+   "status": "new"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-29"
 }
