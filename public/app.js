@@ -4846,12 +4846,14 @@ const billScoreBadge=b=>b.status==='scored'?`<b class="${b.score>0?'gr-A':'gr-F'
 // A group's name with the dotted underline and the same hover card used everywhere else (orgName + ORGS.group).
 const sideOrg=g=>{const n=BILL_GROUPS[g]?.org||g;return orgName(n,ORGS.group(g)||ORGS.about(n,"group",true),undefined,g);};
 const sideItem=p=>`${sideOrg(p.group)} ${POS_WORD[p.pos]}`;
-// "Why the bill scores this way": two bullets, "Who gains" and "Who took a side", each with its reasons written next to it.
+// "Why the bill scores this way": "Who gains" and "Who took a side" each as a heading with bullets under it. Under
+// "Who took a side" the bullets are "Opposed:" and "Supported:", each listing its groups.
 function billWhyShort(b){
   const gainItems=[b.gains&&`${esc(b.gains.by)}: ${esc(GAINS_STEPS[b.gains.step].toLowerCase())}`,b.access&&`access (${esc(b.access.by)}): ${esc(ACCESS_STEPS[b.access.step].toLowerCase())}`].filter(Boolean);
-  const li=[gainItems.length&&`<b>Who gains (${signed(b.gainsPart)}):</b> ${gainItems.join('; ')}.`,
-    b.sides?.length&&`<b>Who took a side (${signed(b.sidesPart)}):</b> ${b.sides.map(sideItem).join(', ')}.`].filter(Boolean);
-  return li.length?`<ul class="list why-list">${li.map(x=>`<li>${x}</li>`).join('')}</ul>`:'';
+  const side=pos=>{const g=(b.sides||[]).filter(p=>p.pos===pos).map(p=>sideOrg(p.group));return g.length?`<b>${pos==='oppose'?'Opposed':'Supported'}:</b> ${g.join(', ')}`:'';};
+  const block=(head,items)=>`<div class="why-h"><b>${head}</b></div><ul class="list why-list">${items.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+  const sides=['oppose','support'].map(side).filter(Boolean);
+  return [gainItems.length&&block(`Who gains (${signed(b.gainsPart)}):`,gainItems),sides.length&&block(`Who took a side (${signed(b.sidesPart)}):`,sides)].filter(Boolean).join('');
 }
 function billsBlock(bills){
   if(!bills.length)return '';

@@ -3140,3 +3140,4 @@ tr.lost-head td { padding-top: 14px; }
 
 /* "Why the bill scores this way": who gains / who took a side as short bullet lists. */
 .why-list{margin:2px 0 0;padding-left:1.1rem}.why-list li{margin:1px 0}
+.why-h{margin:0}.why-h:not(:first-child){margin-top:6px}
