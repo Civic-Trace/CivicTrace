@@ -208,8 +208,12 @@ export const JOBS=[
     steps:now=>[['scripts/collect-campaign-text.mjs','--everyone','--from',String(now.getFullYear()-4),'--pages','8']]},
   // Weekly (since Dec. 22, 2026): campaign pages the Wayback Machine was too slow for (--finish: only campaigns with pages "not read" or
   // more pages than the cap, up to 30 pages each; never given up on, shown as not read until read; nothing to do once caught up).
+  // It stops itself after 5 hours (CAMPAIGN_MAX_HOURS), before the 6-hour limit kills it: it used to default to 10 hours, so a slow
+  // Wayback Machine got it killed and counted as a failure (Dec. 28, 2026). What it read is saved; the next week carries on.
+  // It stops itself after 5 hours (CAMPAIGN_MAX_HOURS), before the 6-hour limit kills it: it used to default to 10 hours, so a slow
+  // Wayback Machine got it killed and counted as a failure (Dec. 28, 2026). What it read is saved; the next week carries on.
   // It can't run beside a hand-started collect-campaign-text run (autopilot waits while one is running).
-  {key:'campaign-sites-retry',when:'week',day:0,hour:3,what:'campaign websites: pages the Wayback Machine was too slow for',hours:6,
+  {key:'campaign-sites-retry',when:'week',day:0,hour:3,what:'campaign websites: pages the Wayback Machine was too slow for',hours:6,env:{CAMPAIGN_MAX_HOURS:'5'},env:{CAMPAIGN_MAX_HOURS:'5'},
     steps:now=>[['scripts/collect-campaign-text.mjs','--everyone','--from',String(now.getFullYear()-4),'--pages','30','--finish']]},
   {key:'new-congress',when:'new-congress',what:'the House and the Senate as the new Congress sits',steps:[['scripts/build-house.mjs'],['scripts/build-senate.mjs']]},
 ];
@@ -263,8 +267,8 @@ export function errorLine(s){
 const took=ms=>{const m=Math.round(ms/60000);return m<60?`${m} min`:`${Math.floor(m/60)} h ${m%60} min`;};
 
 // A step, in its own process: node with the flags the scripts need, the environment npm start has (.dev.vars).
-export const runStep=(root,[script,...args],hours=2)=>new Promise(done=>execFile(process.execPath,['--no-warnings=ExperimentalWarning',path.join(root,script),...args],
-  {cwd:root,timeout:hours*3600_000,maxBuffer:256*1024*1024},(error,stdout,stderr)=>done({error,out:String(stdout||''),err:String(stderr||'')})));
+export const runStep=(root,[script,...args],hours=2,env={})=>new Promise(done=>execFile(process.execPath,['--no-warnings=ExperimentalWarning',path.join(root,script),...args],
+  {cwd:root,env:{...process.env,...env},timeout:hours*3600_000,maxBuffer:256*1024*1024},(error,stdout,stderr)=>done({error,out:String(stdout||''),err:String(stderr||'')})));
 const git=(root,args)=>new Promise(done=>execFile('git',args,{cwd:root,timeout:10*60_000,maxBuffer:64*1024*1024},(error,stdout,stderr)=>done({error,out:String(stdout||'').trim(),err:String(stderr||'').trim()})));
 
 // Reminders: kept in a file, printed, and on a Mac a notification, each at most once a day.
@@ -330,7 +334,7 @@ export function clearReminder(root,key){const file=path.join(root,REMINDERS),all
 // One run: every job that's due, in order. run(step, hours) is runStep unless a test gives its own.
 // Is a script already running on this computer (pgrep, on a Mac or Linux)?
 export const scriptRunning=script=>new Promise(done=>execFile('pgrep',['-f',path.basename(script)],(error,stdout)=>done(!error&&String(stdout).trim().split('\n').some(p=>Number(p)!==process.pid))));
-export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(root,step,hours),running=scriptRunning,sleep=ms=>new Promise(z=>setTimeout(z,ms)),log=console.log,notify,only}={}){
+export async function runDue(root,{now=()=>new Date(),run=(step,hours,env)=>runStep(root,step,hours,env),running=scriptRunning,sleep=ms=>new Promise(z=>setTimeout(z,ms)),log=console.log,notify,only}={}){
   const file=path.join(root,STATE);let state=readJSON(file,null);
   if(!state){state=seed(now());writeJSON(file,state);log('Autopilot: on. Monthly, quarterly and yearly upkeep will run here when each is due.');return [];}
   const jobs=dueJobs(state,now()).filter(j=>!only||j.key===only),ran=[],logs={};let fecJustRan=false;
@@ -347,7 +351,7 @@ export async function runDue(root,{now=()=>new Date(),run=(step,hours)=>runStep(
     if(job.wait&&fecJustRan){log(`Autopilot: waiting ${job.wait} minutes for the FEC's hourly allowance before ${job.key}…`);await sleep(job.wait*60_000);}
     log(`Autopilot: ${job.key} (${job.what})…`);const t0=now();let failed=null;
     const stepMs=[];
-    for(const step of steps){const t1=now(),r=await run(step,job.hours||2);stepMs.push([step[0].replace(/^scripts\//,''),now()-t1,!r.error]);if(r.error){failed=r.error.killed?`stopped after ${job.hours||2} hours, its time limit (it was still working: ${lastLine(r.out)||'no output'})`:(errorLine(r.err)||lastLine(r.out)||String(r.error.message).split('\n')[0]);logs[job.key]={step:step.join(' '),log:logTail(r)||String(r.error.message||'').slice(0,2000)};break;}}
+    for(const step of steps){const t1=now(),r=await run(step,job.hours||2,job.env);stepMs.push([step[0].replace(/^scripts\//,''),now()-t1,!r.error]);if(r.error){failed=r.error.killed?`stopped after ${job.hours||2} hours, its time limit (it was still working: ${lastLine(r.out)||'no output'})`:(errorLine(r.err)||lastLine(r.out)||String(r.error.message).split('\n')[0]);logs[job.key]={step:step.join(' '),log:logTail(r)||String(r.error.message||'').slice(0,2000)};break;}}
     const st=state[job.key]||{};
     // How long each step took, kept in .local/job-times.jsonl (npm run jobs:times prints them).
     try{fs.mkdirSync(path.join(root,'.local'),{recursive:true});fs.appendFileSync(path.join(root,TIMES),JSON.stringify({job:job.key,at:t0.toISOString(),ms:now()-t0,ok:!failed,steps:stepMs})+'\n');}catch{}

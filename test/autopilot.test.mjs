@@ -379,3 +379,16 @@ test('a git failure with no output still gives a reason',async()=>{
   assert.equal(gitWhy({err:'',out:'',error:{message:'Command failed: git push\n'}}),'Command failed: git push');
   assert.equal(gitWhy({err:'fatal: x\nrejected',out:'',error:{}}),'rejected');
 });
+
+// Dec. 29, 2026: the weekly campaign-sites retry was killed at its 6-hour limit on Dec. 28 because the script's own stop time
+// defaulted to 10 hours. The job now tells the script to stop at 5 hours, so it ends cleanly with what it read saved.
+test('the campaign-sites retry stops itself before its time limit',async()=>{
+  const job=JOBS.find(j=>j.key==='campaign-sites-retry');
+  assert.ok(Number(job.env?.CAMPAIGN_MAX_HOURS)<job.hours,'the script stops before autopilot kills it');
+  const root=tmp(),seen=[];
+  const o={sleep:async()=>{},log:()=>{},notify:false,running:async()=>false};
+  await runDue(root,{...o,now:()=>d('2026-12-20'),run:async()=>({out:'ok'})});
+  await runDue(root,{now:()=>new Date('2026-12-28T12:00:00'),sleep:async()=>{},log:()=>{},notify:false,running:async()=>false,only:'campaign-sites-retry',
+    run:async(step,hours,env)=>{seen.push(env);return {out:'ok'};}});
+  assert.equal(seen[0]?.CAMPAIGN_MAX_HOURS,'5');
+});
