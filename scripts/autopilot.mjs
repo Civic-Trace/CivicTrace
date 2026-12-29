@@ -109,6 +109,9 @@ export const JOBS=[
   // ones are read by the disclosure-reader plugin; this only keeps the list and the reasons current.
   {key:'disclosure-gaps',when:'days:7',what:'Ethics: which disclosures are unread and why',hours:1,steps:[['scripts/disclosure-gaps.mjs']]},
   {key:'corporate-pacs',when:'days:7',what:'PAC checks, trackers and seating charts (FEC bulk files)',hours:10,steps:[['scripts/build-corporate-pacs.mjs'],['scripts/build-business-donors.mjs'],['scripts/build-lobbied-bills.mjs','--offline']]},
+  // Since Dec. 28, 2026: every company PAC check since each corporate-PAC pledge, for the pledge check on the profiles (FEC bulk
+  // files, no key; the current cycle's are fetched again after a week, the older ones kept).
+  {key:'pledge-checks',when:'days:7',what:'Corporate-PAC pledges: every company PAC check since each pledge (FEC bulk files)',hours:2,steps:[['scripts/pledge-corporate-checks.mjs']]},
   // Since Dec. 22, 2026: the sides business funders are inferred to take on votes with no stated position (from their own sourced
   // record on the same question), written into research.json, then every profile's funders rebuilt from them.
   {key:'infer-positions',when:'days:7',what:'Corporation Compromised: inferred funder positions',hours:1,steps:[['scripts/infer-positions.mjs','--write'],['scripts/build-funders.mjs']]},
