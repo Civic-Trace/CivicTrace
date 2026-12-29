@@ -1,6 +1,6 @@
 {
  "about": "What a president's signatures, vetoes and the White House's formal positions add to the scores (approved rules, Dec. 15, 2026): \"scored\" the signed or vetoed bills Working Families First scores, \"statements\" the White House's positions on those bills, \"ideology\" the items on the bills coded to alignment questions. From the bill index (GovInfo) and scripts/exec-statements.mjs. Written by scripts/exec-actions.mjs every day.",
- "built": "2026-12-28",
+ "built": "2026-12-29",
  "people": {
   "trump": {
    "scored": [
@@ -824,6 +824,16 @@
      "url": "https://www.federalregister.gov/documents/2026/04/09/2026-06956/adjusting-imports-of-pharmaceuticals-and-pharmaceutical-ingredients-into-the-united-states"
     },
     {
+     "question": "tariffs",
+     "bill": "proc-11021",
+     "kind": "signed",
+     "date": "2026-04-02",
+     "side": 0,
+     "title": "Strengthening Actions Taken To Adjust Imports of Aluminum, Steel, and Copper Into the United States",
+     "law": null,
+     "url": "https://www.federalregister.gov/documents/2026/04/09/2026-06960/strengthening-actions-taken-to-adjust-imports-of-aluminum-steel-and-copper-into-the-united-states"
+    },
+    {
      "question": "end-dei-hiring",
      "bill": "eo-14398",
      "kind": "signed",
@@ -962,6 +972,46 @@
      "title": "Establishing an America First Arms Transfer Strategy",
      "law": null,
      "url": "https://www.federalregister.gov/documents/2026/02/11/2026-02814/establishing-an-america-first-arms-transfer-strategy"
+    },
+    {
+     "question": "tariffs",
+     "bill": "eo-14382",
+     "kind": "signed",
+     "date": "2026-02-06",
+     "side": 0,
+     "title": "Addressing Threats to the United States by the Government of Iran",
+     "law": null,
+     "url": "https://www.federalregister.gov/documents/2026/02/11/2026-02813/addressing-threats-to-the-united-states-by-the-government-of-iran"
+    },
+    {
+     "question": "tariffs",
+     "bill": "eo-14384",
+     "kind": "signed",
+     "date": "2026-02-06",
+     "side": 1,
+     "title": "Modifying Duties To Address Threats to the United States by the Government of the Russian Federation",
+     "law": null,
+     "url": "https://www.federalregister.gov/documents/2026/02/11/2026-02818/modifying-duties-to-address-threats-to-the-united-states-by-the-government-of-the-russian-federation"
+    },
+    {
+     "question": "tariffs",
+     "bill": "proc-11010",
+     "kind": "signed",
+     "date": "2026-02-06",
+     "side": 1,
+     "title": "Ensuring Affordable Beef for the American Consumer",
+     "law": null,
+     "url": "https://www.federalregister.gov/documents/2026/02/13/2026-03050/ensuring-affordable-beef-for-the-american-consumer"
+    },
+    {
+     "question": "tariffs",
+     "bill": "eo-14380",
+     "kind": "signed",
+     "date": "2026-01-29",
+     "side": 0,
+     "title": "Addressing Threats to the United States by the Government of Cuba",
+     "law": null,
+     "url": "https://www.federalregister.gov/documents/2026/02/03/2026-02250/addressing-threats-to-the-united-states-by-the-government-of-cuba"
     },
     {
      "question": "war-powers",
