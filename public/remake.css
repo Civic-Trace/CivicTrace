@@ -3137,3 +3137,7 @@ tr.lost-head td { padding-top: 14px; }
 .tip-year .nt-d{margin-top:4px;color:var(--ink-2);font-size:.82rem}.tip-year .nt-d b{font-weight:700}.tip-year .nt-d b.nt-c{color:var(--ink);font-size:inherit}
 .tip-year .nt-ft{padding:7px 14px 8px;border-top:1px solid var(--line-2);color:var(--muted);font-size:.74rem}
 .tip-lines .tt-l b.tt-who{color:var(--ink)}
+
+/* "Why the bill scores this way": who gains / who took a side as short bullet lists. */
+.why-h{margin:0}.why-h:not(:first-child){margin-top:6px}
+.why-list{margin:2px 0 0;padding-left:1.1rem}.why-list li{margin:1px 0}

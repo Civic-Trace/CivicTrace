@@ -4843,10 +4843,15 @@ const POS_WORD={support:'supported',oppose:'opposed'};
 const signed=n=>n==null?'—':`${n>0?'+':n<0?'−':''}${Math.abs(n)}`;
 const srcLink=x=>x?.src?` <a href="${esc(x.src.u)}" target="_blank" rel="noopener">${esc(x.src.t)} ↗</a>`:'';
 const billScoreBadge=b=>b.status==='scored'?`<b class="${b.score>0?'gr-A':'gr-F'}">${signed(b.score)}</b>`:`<span class="muted">Not scored</span>`;
-const sidesText=b=>(b.sides||[]).map(p=>`${esc(BILL_GROUPS[p.group]?.org||p.group)} ${POS_WORD[p.pos]}`).join(', ');
+// A group's name with the dotted underline and the same hover card used everywhere else (orgName + ORGS.group).
+const sideOrg=g=>{const n=BILL_GROUPS[g]?.org||g;return orgName(n,ORGS.group(g)||ORGS.about(n,"group",true),undefined,g);};
+const sideItem=p=>`${sideOrg(p.group)} ${POS_WORD[p.pos]}`;
+// "Why the bill scores this way": who gains and who took a side, each as a short bulleted list.
 function billWhyShort(b){
-  return [(b.gains||b.access)&&`<b>Who gains (${signed(b.gainsPart)}):</b> ${[b.gains&&`${esc(b.gains.by)}: ${esc(GAINS_STEPS[b.gains.step].toLowerCase())}`,b.access&&`access (${esc(b.access.by)}): ${esc(ACCESS_STEPS[b.access.step].toLowerCase())}`].filter(Boolean).join('; ')}.`,
-    b.sides?.length&&`<b>Who took a side (${signed(b.sidesPart)}):</b> ${sidesText(b)}.`].filter(Boolean).join(' ');
+  const gainItems=[b.gains&&`${esc(b.gains.by)}: ${esc(GAINS_STEPS[b.gains.step].toLowerCase())}`,b.access&&`access (${esc(b.access.by)}): ${esc(ACCESS_STEPS[b.access.step].toLowerCase())}`].filter(Boolean);
+  const block=(head,items)=>`<div class="why-h"><b>${head}</b></div><ul class="list why-list">${items.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+  return [gainItems.length&&block(`Who gains (${signed(b.gainsPart)}):`,gainItems),
+    b.sides?.length&&block(`Who took a side (${signed(b.sidesPart)}):`,b.sides.map(sideItem))].filter(Boolean).join('');
 }
 function billsBlock(bills){
   if(!bills.length)return '';
@@ -4859,7 +4864,7 @@ function billsBlock(bills){
       return `<tr><td>${u?`<a href="${u}" target="_blank" rel="noopener">${esc(b.title)}</a>`:esc(b.title)}<div class="small muted">${esc(billLabel(b.id))}${b.versions?.length?`; also ${b.versions.map(k=>esc(billLabel(k))).join(', ')}`:''}</div>${who.length?`<div class="small"><b>Sponsors and cosponsors here:</b> ${who.join(', ')}</div>`:''}${b.stated?.length?`<div class="small"><b>Said so publicly</b> (half a vote each)${['support','oppose'].map(pos=>{const l=b.stated.filter(st=>st.pos===pos).map(st=>`${byId[st.person]?`<a href="#${st.person}-pvp">${esc(byId[st.person].short||byId[st.person].name)}</a>`:esc(st.person)}${st.src?` <a href="${esc(st.src.u)}" target="_blank" rel="noopener" title="${esc(st.src.t)}">↗</a>`:''}`);return l.length?` · <b>${pos==='support'?'for':'against'}:</b> ${l.join(', ')}`:'';}).join('')}</div>`:''}</td>
       <td class="r">${billScoreBadge(b)}${b.status!=='scored'?`<div class="small muted">${esc(BILL_STATUS[b.status]||'')}</div>`:''}</td>
       <td class="small">${b.gains||b.access?`<b>${signed(b.gainsPart)}</b>${b.gains?`<div><b>Money (${signed(b.moneyPart)}):</b> ${esc(GAINS_STEPS[b.gains.step])}. ${esc(b.gains.why)}${srcLink(b.gains)}</div>`:''}${b.access?`<div><b>Access (${signed(b.accessPart)}):</b> ${esc(ACCESS_STEPS[b.access.step])}. ${esc(b.access.why)}${srcLink(b.access)}</div>`:''}`:'<span class="muted">No who-gains study on file.</span>'}</td>
-      <td class="small">${b.sides?.length?`<b>${signed(b.sidesPart)}</b><ul class="list">${b.sides.map(p=>`<li><b>${esc(BILL_GROUPS[p.group]?.org||p.group)} ${POS_WORD[p.pos]}</b> (${BILL_GROUPS[p.group]?.side==='worker'?'worker side':'business side'}${p.date?', '+esc(p.date):''}). ${esc(p.why)}${srcLink(p)}</li>`).join('')}</ul>`:'<span class="muted">No group positions on file.</span>'}</td>
+      <td class="small">${b.sides?.length?`<b>${signed(b.sidesPart)}</b><ul class="list">${b.sides.map(p=>`<li><b>${sideItem(p)}</b> (${BILL_GROUPS[p.group]?.side==='worker'?'worker side':'business side'}${p.date?', '+esc(p.date):''}). ${esc(p.why)}${srcLink(p)}</li>`).join('')}</ul>`:'<span class="muted">No group positions on file.</span>'}</td>
       <td class="small"><div data-lob="${esc(b.id)}"><span class="muted">Lobbying: checking…</span></div>${b.context?.cbo?`<div><b>CBO:</b> ${esc(b.context.cbo.why)}${srcLink(b.context.cbo)}</div>`:''}${b.context?.note?`<div><b>Note:</b> ${esc(b.context.note.why)}${srcLink(b.context.note)}</div>`:''}${b.context?.whiteHouse?`<div><b>White House:</b> ${esc(POS_WORD[b.context.whiteHouse.pos]||b.context.whiteHouse.pos)}. ${esc(b.context.whiteHouse.why||'')}${srcLink(b.context.whiteHouse)}</div>`:''}</td></tr>`;}).join('')}</tbody></table></div>
     <p class="small muted"><b>Bills that didn't pass</b> count too: sponsoring or cosponsoring one counts like a yes vote, a cited public statement counts half, and a bill counts once across its versions. Cosponsors come from Congress.gov. <b>Lobbying</b> comes from LDA.gov reports that name the bill, in the two years of its Congress. A report says a client lobbied on the bill, not which side it was on, so it's shown here and never scored. Unions are counted by the client's name.</p></div>`;
 }
