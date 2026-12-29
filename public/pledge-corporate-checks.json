@@ -1,6 +1,6 @@
 {
  "about": "Corporate PAC checks for people with a corporate-PAC pledge, from the FEC bulk files pas2 and cm (scripts/pledge-corporate-checks.mjs). The pledge check reads it (public/pledges.js); through is the last quarter end whose reports have had time to be filed.",
- "built": "2026-12-28",
+ "built": "2026-12-29",
  "through": "2026-09-30",
  "people": [
   {
@@ -315,6 +315,17 @@
      "conn": "PHILLIPS 66"
     },
     {
+     "pac": "MCGUIREWOODS FEDERAL PAC",
+     "cid": "C00225342",
+     "amount": 1000,
+     "date": "2020-10-16",
+     "when": "after",
+     "refunded": true,
+     "tp": "Q",
+     "org": "C",
+     "conn": "NONE"
+    },
+    {
      "pac": "PRIME POLICY GROUP LLC/BURSON-MARSTELLER POLITICAL ACTION COMMITTEE",
      "cid": "C00201863",
      "amount": 1000,
@@ -440,7 +451,7 @@
     "before": 14000,
     "during": 0,
     "after": 10250,
-    "refunded": 29500
+    "refunded": 30500
    },
    "unknown": []
   },

@@ -4,6 +4,7 @@
  "name": "Keith Self",
  "built": "2026-12-29",
  "sites": [
+  "https://keithself.com/",
   "https://selfforcongress.com/"
  ],
  "years": [
@@ -15,10 +16,22 @@
   {
    "year": 2022,
    "electionDay": "2022-11-08",
-   "site": "https://selfforcongress.com/",
+   "site": "https://keithself.com/",
    "saved": false,
+   "error": "web.archive.org returned HTTP 429",
    "pages": [],
-   "posts": []
+   "posts": [],
+   "tries": 1
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://keithself.com/",
+   "saved": false,
+   "error": "web.archive.org returned HTTP 429",
+   "pages": [],
+   "posts": [],
+   "tries": 1
   },
   {
    "year": 2024,
@@ -26,15 +39,20 @@
    "site": "https://selfforcongress.com/",
    "saved": false,
    "pages": [],
+   "otherCopies": {
+    "301": 1
+   },
    "posts": []
   },
   {
    "year": 2026,
    "electionDay": "2026-11-03",
-   "site": "https://selfforcongress.com/",
+   "site": "https://keithself.com/",
    "saved": false,
+   "error": "web.archive.org returned HTTP 429",
    "pages": [],
-   "posts": []
+   "posts": [],
+   "tries": 1
   }
  ]
 }

@@ -4,6 +4,7 @@
  "name": "Elijah Crane",
  "built": "2026-12-29",
  "sites": [
+  "https://eliforarizona.com/",
   "https://elicraneforcongress.com/"
  ],
  "years": [
@@ -15,10 +16,22 @@
   {
    "year": 2022,
    "electionDay": "2022-11-08",
-   "site": "https://elicraneforcongress.com/",
+   "site": "https://eliforarizona.com/",
    "saved": false,
+   "error": "web.archive.org returned HTTP 429",
    "pages": [],
-   "posts": []
+   "posts": [],
+   "tries": 1
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://eliforarizona.com/",
+   "saved": false,
+   "error": "web.archive.org returned HTTP 429",
+   "pages": [],
+   "posts": [],
+   "tries": 1
   },
   {
    "year": 2024,
@@ -26,15 +39,20 @@
    "site": "https://elicraneforcongress.com/",
    "saved": false,
    "pages": [],
+   "otherCopies": {
+    "301": 4
+   },
    "posts": []
   },
   {
    "year": 2026,
    "electionDay": "2026-11-03",
-   "site": "https://elicraneforcongress.com/",
+   "site": "https://eliforarizona.com/",
    "saved": false,
+   "error": "web.archive.org returned HTTP 429",
    "pages": [],
-   "posts": []
+   "posts": [],
+   "tries": 1
   }
  ]
 }

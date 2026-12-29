@@ -4,6 +4,7 @@
  "name": "George Latimer",
  "built": "2026-12-29",
  "sites": [
+  "https://latimerforny.com/",
   "https://latimerforcongress.com/"
  ],
  "years": [
@@ -13,12 +14,14 @@
  ],
  "campaigns": [
   {
-   "year": 2016,
-   "electionDay": "2016-11-08",
-   "site": "https://latimerforcongress.com/",
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://latimerforny.com/",
    "saved": false,
+   "error": "web.archive.org returned HTTP 429",
    "pages": [],
-   "posts": []
+   "posts": [],
+   "tries": 1
   },
   {
    "year": 2024,
@@ -26,15 +29,21 @@
    "site": "https://latimerforcongress.com/",
    "saved": false,
    "pages": [],
+   "otherCopies": {
+    "302": 5,
+    "403": 2
+   },
    "posts": []
   },
   {
    "year": 2026,
    "electionDay": "2026-11-03",
-   "site": "https://latimerforcongress.com/",
+   "site": "https://latimerforny.com/",
    "saved": false,
+   "error": "web.archive.org returned HTTP 429",
    "pages": [],
-   "posts": []
+   "posts": [],
+   "tries": 1
   }
  ]
 }

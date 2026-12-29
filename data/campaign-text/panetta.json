@@ -4,6 +4,7 @@
  "name": "Jimmy Panetta",
  "built": "2026-12-29",
  "sites": [
+  "https://www.jimmypanetta.com/",
   "https://jimmypanettaforcongress.com/"
  ],
  "years": [
@@ -25,7 +26,18 @@
     "url": "https://web.archive.org/web/20161029001209/http://www.jimmypanettaforcongress.com/"
    },
    "pages": [],
+   "cap": 30,
    "posts": []
+  },
+  {
+   "year": 2018,
+   "electionDay": "2018-11-06",
+   "site": "https://www.jimmypanetta.com/",
+   "saved": false,
+   "error": "web.archive.org returned HTTP 429",
+   "pages": [],
+   "posts": [],
+   "tries": 1
   },
   {
    "year": 2018,
@@ -37,7 +49,18 @@
     "url": "https://web.archive.org/web/20180102113939/https://www.jimmypanettaforcongress.com/"
    },
    "pages": [],
+   "cap": 30,
    "posts": []
+  },
+  {
+   "year": 2020,
+   "electionDay": "2020-11-03",
+   "site": "https://www.jimmypanetta.com/",
+   "saved": false,
+   "error": "web.archive.org returned HTTP 429",
+   "pages": [],
+   "posts": [],
+   "tries": 1
   },
   {
    "year": 2020,
@@ -45,7 +68,22 @@
    "site": "https://jimmypanettaforcongress.com/",
    "saved": false,
    "pages": [],
+   "otherCopies": {
+    "301": 4,
+    "502": 1,
+    "-": 1
+   },
    "posts": []
+  },
+  {
+   "year": 2022,
+   "electionDay": "2022-11-08",
+   "site": "https://www.jimmypanetta.com/",
+   "saved": false,
+   "error": "web.archive.org returned HTTP 429",
+   "pages": [],
+   "posts": [],
+   "tries": 1
   },
   {
    "year": 2022,
@@ -53,7 +91,21 @@
    "site": "https://jimmypanettaforcongress.com/",
    "saved": false,
    "pages": [],
+   "otherCopies": {
+    "301": 1,
+    "-": 3
+   },
    "posts": []
+  },
+  {
+   "year": 2024,
+   "electionDay": "2024-11-05",
+   "site": "https://www.jimmypanetta.com/",
+   "saved": false,
+   "error": "web.archive.org returned HTTP 429",
+   "pages": [],
+   "posts": [],
+   "tries": 1
   },
   {
    "year": 2024,
@@ -61,15 +113,20 @@
    "site": "https://jimmypanettaforcongress.com/",
    "saved": false,
    "pages": [],
+   "otherCopies": {
+    "301": 1
+   },
    "posts": []
   },
   {
    "year": 2026,
    "electionDay": "2026-11-03",
-   "site": "https://jimmypanettaforcongress.com/",
+   "site": "https://www.jimmypanetta.com/",
    "saved": false,
+   "error": "web.archive.org returned HTTP 429",
    "pages": [],
-   "posts": []
+   "posts": [],
+   "tries": 1
   }
  ]
 }
