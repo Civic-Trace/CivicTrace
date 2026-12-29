@@ -2168,7 +2168,7 @@
         "feed": null
       },
       "stateLeg": "IA",
-      "campaignSite": null,
+      "campaignSite": "https://joniernst.com/",
       "openstates": null,
       "legiscan": null,
       "stateLegYears": [
@@ -4793,7 +4793,10 @@
         "feed": "https://www.sanders.senate.gov/rss"
       },
       "stateLeg": null,
-      "campaignSite": null,
+      "campaignSite": "https://berniesanders.com/",
+      "campaignSites": [
+        "https://www.bernie.org/"
+      ],
       "openstates": null,
       "legiscan": null,
       "stateLegYears": null
@@ -5064,7 +5067,11 @@
         "feed": null
       },
       "stateLeg": "WV",
-      "campaignSite": null,
+      "campaignSite": "https://shelleymoorecapito.com/",
+      "campaignSites": [
+        "https://capitoforwv.com/",
+        "https://capitoforsenate.com/"
+      ],
       "openstates": null,
       "legiscan": null,
       "stateLegYears": [
@@ -5803,7 +5810,10 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://eliforarizona.com/",
+      "campaignSites": [
+        "https://elicraneforcongress.com/"
+      ],
       "openstates": null,
       "legiscan": null
     },
@@ -6761,7 +6771,10 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://www.jimmypanetta.com/",
+      "campaignSites": [
+        "https://jimmypanettaforcongress.com/"
+      ],
       "openstates": null,
       "legiscan": null
     },
@@ -14294,7 +14307,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://www.king-hinds.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -16569,7 +16582,10 @@
         2005,
         2017
       ],
-      "campaignSite": "https://latimerforcongress.com/",
+      "campaignSite": "https://latimerforny.com/",
+      "campaignSites": [
+        "https://latimerforcongress.com/"
+      ],
       "openstates": null,
       "legiscan": null,
       "stateLegFrom": "state-service"
@@ -17029,7 +17045,10 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://davetaylorforcongress.com/",
+      "notCampaignSites": [
+        "https://www.davetaylorforcongrss.com/"
+      ],
       "openstates": null,
       "legiscan": null
     },
@@ -19346,7 +19365,10 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://keithself.com/",
+      "notCampaignSites": [
+        "https://selfforcongress.com/"
+      ],
       "openstates": null,
       "legiscan": null
     },
@@ -19644,7 +19666,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://www.mccaulforcongress.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -23113,7 +23135,8 @@
         2023
       ],
       "openstates": null,
-      "legiscan": null
+      "legiscan": null,
+      "campaignSite": "https://www.chuckforwyoming.com/"
     },
     {
       "id": "tedford",
