@@ -18,26 +18,20 @@
    "electionDay": "2018-11-06",
    "site": "https://berniesanders.com/",
    "saved": false,
+   "error": "web.archive.org returned HTTP 429",
    "pages": [],
-   "otherCopies": {
-    "301": 168,
-    "302": 93,
-    "-": 39
-   },
-   "posts": []
+   "posts": [],
+   "tries": 1
   },
   {
    "year": 2018,
    "electionDay": "2018-11-06",
    "site": "https://www.bernie.org/",
    "saved": false,
+   "error": "web.archive.org returned HTTP 429",
    "pages": [],
-   "otherCopies": {
-    "301": 6,
-    "302": 11,
-    "-": 6
-   },
-   "posts": []
+   "posts": [],
+   "tries": 1
   },
   {
    "year": 2024,
@@ -47,19 +41,17 @@
    "error": "web.archive.org returned HTTP 429",
    "pages": [],
    "posts": [],
-   "tries": 6
+   "tries": 7
   },
   {
    "year": 2024,
    "electionDay": "2024-11-05",
    "site": "https://www.bernie.org/",
    "saved": false,
+   "error": "web.archive.org returned HTTP 429",
    "pages": [],
-   "otherCopies": {
-    "301": 8,
-    "-": 2
-   },
-   "posts": []
+   "posts": [],
+   "tries": 1
   },
   {
    "year": 2026,
@@ -69,18 +61,17 @@
    "error": "web.archive.org returned HTTP 429",
    "pages": [],
    "posts": [],
-   "tries": 6
+   "tries": 7
   },
   {
    "year": 2026,
    "electionDay": "2026-11-03",
    "site": "https://www.bernie.org/",
    "saved": false,
+   "error": "web.archive.org returned HTTP 429",
    "pages": [],
-   "otherCopies": {
-    "301": 3
-   },
-   "posts": []
+   "posts": [],
+   "tries": 1
   }
  ]
 }

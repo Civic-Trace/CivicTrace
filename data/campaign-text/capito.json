@@ -20,13 +20,10 @@
    "electionDay": "2020-11-03",
    "site": "https://capitoforsenate.com/",
    "saved": false,
+   "error": "web.archive.org returned HTTP 429",
    "pages": [],
-   "otherCopies": {
-    "301": 5,
-    "302": 1,
-    "-": 2
-   },
-   "posts": []
+   "posts": [],
+   "tries": 1
   },
   {
    "year": 2026,
@@ -36,29 +33,27 @@
    "error": "web.archive.org returned HTTP 429",
    "pages": [],
    "posts": [],
-   "tries": 6
+   "tries": 7
   },
   {
    "year": 2026,
    "electionDay": "2026-11-03",
    "site": "https://capitoforwv.com/",
    "saved": false,
+   "error": "web.archive.org returned HTTP 429",
    "pages": [],
-   "otherCopies": {
-    "301": 1
-   },
-   "posts": []
+   "posts": [],
+   "tries": 1
   },
   {
    "year": 2026,
    "electionDay": "2026-11-03",
    "site": "https://capitoforsenate.com/",
    "saved": false,
+   "error": "web.archive.org returned HTTP 429",
    "pages": [],
-   "otherCopies": {
-    "301": 3
-   },
-   "posts": []
+   "posts": [],
+   "tries": 1
   }
  ]
 }

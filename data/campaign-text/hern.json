@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "hern",
  "name": "Kevin Hern",
- "built": "2026-12-22",
+ "built": "2026-12-29",
  "sites": [
   "https://hernforsenate.com/",
   "https://hernforcongress.com/"
@@ -379,7 +379,7 @@
     "https://hernforcongress.com/issue/standing-up-for-conservative-values/embed"
    ],
    "cap": 30,
-   "tries": 1,
+   "tries": 2,
    "posts": []
   },
   {
@@ -483,7 +483,7 @@
     "https://hernforsenate.com/issue/support-our-veterans"
    ],
    "cap": 30,
-   "tries": 1,
+   "tries": 2,
    "posts": []
   },
   {
@@ -581,8 +581,23 @@
      "text": "Conservative for Congress\n## Healthcare Reform\nKevin supports repealing Obamacare, and favors replacing it with a health care reform that lowers costs and improves services for patients.\nHe believes that health care decisions should be made between patients and their doctors, not by government bureaucrats. Health care policy must be focused on solutions that actually make care more affordable and accessible instead of expanding the size of the federal government.\nKevin believes Obamacare will ultimately result in higher cost of care, less access to care, and he believes it reduces the choice of care. The best quality and choice of care is given through a free-market driven healthcare system. It is that type of free-market system Americans appreciate about our options in healthcare, not federal government over-regulation. Kevin has lived this out by creating self-insured programs in his company and he will take those innovative solutions to Congress.\n## Support Kevin\n\" * \" indicates required fields\nThis field is for validation purposes and should be left unchanged.\nBy providing your phone number, you are opting in to receive fundraising solicitations via text from House Conservatives Victory Fund and Kevin Hern for Congress. Text HELP for help, STOP to end. Message & data rates may apply. Message frequency varies.\nHern for Congress\n9521-B Riverside Pkwy, #350\nTulsa, OK 74137"
     }
    ],
-   "posts": [],
-   "tries": 1
+   "unread": [
+    "https://hernforcongress.com/issue/immigration",
+    "https://hernforcongress.com/issue/protect-2nd-amendment-rights",
+    "https://hernforcongress.com/issue/protect-freedom-of-speech",
+    "https://hernforcongress.com/issue/protect-life",
+    "https://hernforcongress.com/issue/protect-religious-liberty",
+    "https://hernforcongress.com/issue/put-americans-back-to-work",
+    "https://hernforcongress.com/issue/second-amendment",
+    "https://hernforcongress.com/issue/secure-the-border",
+    "https://hernforcongress.com/issue/shake-up-washington",
+    "https://hernforcongress.com/issue/standing-up-for-conservative-values",
+    "https://hernforcongress.com/issue/support-a-balanced-budget",
+    "https://hernforcongress.com/issue/support-our-veterans"
+   ],
+   "cap": 30,
+   "tries": 2,
+   "posts": []
   }
  ]
 }

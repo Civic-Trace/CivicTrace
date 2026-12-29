@@ -21,7 +21,7 @@
    "error": "web.archive.org returned HTTP 429",
    "pages": [],
    "posts": [],
-   "tries": 6
+   "tries": 7
   },
   {
    "year": 2024,
@@ -31,18 +31,17 @@
    "error": "web.archive.org returned HTTP 429",
    "pages": [],
    "posts": [],
-   "tries": 6
+   "tries": 7
   },
   {
    "year": 2024,
    "electionDay": "2024-11-05",
    "site": "https://elicraneforcongress.com/",
    "saved": false,
+   "error": "web.archive.org returned HTTP 429",
    "pages": [],
-   "otherCopies": {
-    "301": 4
-   },
-   "posts": []
+   "posts": [],
+   "tries": 1
   },
   {
    "year": 2026,
@@ -52,7 +51,7 @@
    "error": "web.archive.org returned HTTP 429",
    "pages": [],
    "posts": [],
-   "tries": 6
+   "tries": 7
   }
  ]
 }

@@ -418581,7 +418581,7 @@
     }
   ],
   "bundled": {
-    "asOf": "2026-12-22",
+    "asOf": "2026-12-29",
     "conduits": {
       "cfg": [
         "C00432260"
@@ -418714,8 +418714,8 @@
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00441949&recipient_committee_id=C00718866&two_year_transaction_period=2026"
         },
         "fec:C00139659": {
-          "routed": 5576,
-          "n": 19,
+          "routed": 6626,
+          "n": 23,
           "direct": 0,
           "byMonth": {
             "2025-05": 150,
@@ -418730,6 +418730,7 @@
             "2026-06": 2036,
             "2026-08": 300,
             "2026-09": 250,
+            "2026-10": 1050,
             "2026-12": 30
           },
           "cycles": [
@@ -418741,8 +418742,8 @@
               "n": 91
             },
             "2026": {
-              "routed": 5576,
-              "n": 19
+              "routed": 6626,
+              "n": 23
             }
           },
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00139659&recipient_committee_id=C00718866&two_year_transaction_period=2026"
@@ -419445,19 +419446,20 @@
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00797670&recipient_committee_id=C00410761&two_year_transaction_period=2026"
         },
         "fec:C00632133": {
-          "routed": 11000,
-          "n": 4,
+          "routed": 13360,
+          "n": 5,
           "direct": 0,
           "byMonth": {
-            "2026-09": 11000
+            "2026-09": 11000,
+            "2026-10": 2360
           },
           "cycles": [
             2026
           ],
           "byCycle": {
             "2026": {
-              "routed": 11000,
-              "n": 4
+              "routed": 13360,
+              "n": 5
             }
           },
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00632133&recipient_committee_id=C00410761&two_year_transaction_period=2026"
@@ -419850,7 +419852,7 @@
         "fec:C00139659": {
           "routed": 9425,
           "n": 26,
-          "direct": 0,
+          "direct": 5000,
           "byMonth": {
             "2025-10": 5800,
             "2025-11": 1000,
@@ -420580,20 +420582,21 @@
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00679191&recipient_committee_id=C00896670&two_year_transaction_period=2026"
         },
         "fec:C00632133": {
-          "routed": 11020,
-          "n": 8,
+          "routed": 21380,
+          "n": 12,
           "direct": 0,
           "byMonth": {
             "2026-07": 10520,
-            "2026-09": 500
+            "2026-09": 500,
+            "2026-10": 10360
           },
           "cycles": [
             2026
           ],
           "byCycle": {
             "2026": {
-              "routed": 11020,
-              "n": 8
+              "routed": 21380,
+              "n": 12
             }
           },
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00632133&recipient_committee_id=C00896670&two_year_transaction_period=2026"
@@ -420957,20 +420960,21 @@
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00193433&recipient_committee_id=C00901678&two_year_transaction_period=2026"
         },
         "fec:C00632133": {
-          "routed": 13577,
-          "n": 8,
+          "routed": 23937,
+          "n": 12,
           "direct": 0,
           "byMonth": {
             "2026-08": 5410,
-            "2026-09": 8167
+            "2026-09": 8167,
+            "2026-10": 10360
           },
           "cycles": [
             2026
           ],
           "byCycle": {
             "2026": {
-              "routed": 13577,
-              "n": 8
+              "routed": 23937,
+              "n": 12
             }
           },
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00632133&recipient_committee_id=C00901678&two_year_transaction_period=2026"
@@ -420997,19 +421001,20 @@
       },
       "ager": {
         "fec:C00632133": {
-          "routed": 12687,
-          "n": 7,
+          "routed": 23047,
+          "n": 11,
           "direct": 0,
           "byMonth": {
-            "2026-09": 12687
+            "2026-09": 12687,
+            "2026-10": 10360
           },
           "cycles": [
             2026
           ],
           "byCycle": {
             "2026": {
-              "routed": 12687,
-              "n": 7
+              "routed": 23047,
+              "n": 11
             }
           },
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00632133&recipient_committee_id=C00914119&two_year_transaction_period=2026"
@@ -421037,19 +421042,20 @@
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00441949&recipient_committee_id=C00933366&two_year_transaction_period=2026"
         },
         "fec:C00632133": {
-          "routed": 16167,
-          "n": 7,
+          "routed": 26527,
+          "n": 11,
           "direct": 0,
           "byMonth": {
-            "2026-09": 16167
+            "2026-09": 16167,
+            "2026-10": 10360
           },
           "cycles": [
             2026
           ],
           "byCycle": {
             "2026": {
-              "routed": 16167,
-              "n": 7
+              "routed": 26527,
+              "n": 11
             }
           },
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00632133&recipient_committee_id=C00933366&two_year_transaction_period=2026"
@@ -421200,19 +421206,20 @@
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00574970&recipient_committee_id=C00919985&two_year_transaction_period=2026"
         },
         "fec:C00632133": {
-          "routed": 11000,
-          "n": 4,
+          "routed": 20360,
+          "n": 7,
           "direct": 0,
           "byMonth": {
-            "2026-09": 11000
+            "2026-09": 11000,
+            "2026-10": 9360
           },
           "cycles": [
             2026
           ],
           "byCycle": {
             "2026": {
-              "routed": 11000,
-              "n": 4
+              "routed": 20360,
+              "n": 7
             }
           },
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00632133&recipient_committee_id=C00919985&two_year_transaction_period=2026"
@@ -421329,22 +421336,23 @@
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00786830&recipient_committee_id=C00844993&two_year_transaction_period=2026"
         },
         "fec:C00632133": {
-          "routed": 19720,
-          "n": 12,
+          "routed": 26720,
+          "n": 14,
           "direct": 0,
           "byMonth": {
             "2026-03": 1710,
             "2026-04": 3500,
             "2026-08": 14010,
-            "2026-09": 500
+            "2026-09": 500,
+            "2026-10": 7000
           },
           "cycles": [
             2026
           ],
           "byCycle": {
             "2026": {
-              "routed": 19720,
-              "n": 12
+              "routed": 26720,
+              "n": 14
             }
           },
           "src": "https://www.fec.gov/data/disbursements/?data_type=processed&committee_id=C00632133&recipient_committee_id=C00844993&two_year_transaction_period=2026"
