@@ -102,6 +102,16 @@ test('one campaign read from the Wayback Machine: the last copy before election 
   fs.rmSync(cache,{recursive:true,force:true});
 });
 
+test('no normal copy: the statuses of the copies the archive does have are reported, not "nothing saved"',async()=>{
+  const cache=fs.mkdtempSync(path.join(os.tmpdir(),'wayback-'));
+  const fetch=async u=>{u=new URL(String(u));
+    if(u.searchParams.get('filter'))return new Response('',{status:200});
+    return Response.json([['statuscode'],['301'],['301'],['-']]);};
+  const c=await readCampaign(wayback({fetch},{wait:0,cache}),campaignSite('redirects.com'),2020);
+  assert.deepEqual([c.saved,c.pages,c.otherCopies],[false,[],{'301':2,'-':1}]);
+  fs.rmSync(cache,{recursive:true,force:true});
+});
+
 test('the FEC: every campaign of theirs, House and Senate, with its years and committee website, only with a key',async()=>{
   assert.equal(await fecFacts({fecCmte:'C1',fecCand:'S1'},{}),null);
   const env={FEC_API_KEY:'k',fetch:async u=>{u=new URL(String(u));

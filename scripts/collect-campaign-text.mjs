@@ -209,6 +209,15 @@ export function wayback(env,{wait=1000,cache=CACHE,timeout=30000}={}){
       const row=Array.isArray(d)?d.slice(1).at(-1):null;
       return row&&/^\d{14}$/.test(row[0])?{ts:row[0],original:row[1]}:null;
     },
+    // What the saved copies of a page were, when none came back as a normal page (status 200): {status: count}, e.g. {"301":4,"-":2}
+    // ("-" is a revisit: a copy the archive kept as "same as before"). Only to say why nothing was read; null when none at all.
+    async statuses(page,from,to){
+      const t=await listing(`https://web.archive.org/cdx/search/cdx?url=${encodeURIComponent(page)}&from=${stamp(from)}&to=${stamp(to)}&fl=statuscode&output=json&limit=300`);
+      let d=null;try{d=t&&t.trim()?JSON.parse(t):null;}catch{d=null;}
+      const rows=Array.isArray(d)?d.slice(1).map(r=>String(r[0])):[];
+      if(!rows.length)return null;
+      const n={};for(const c of rows)n[c]=(n[c]||0)+1;return n;
+    },
     // Every page of a site saved from `from` through `to` whose address looks like it is about positions. This search of
     // the whole site is the Wayback Machine's slowest answer; once it fails for a site, it isn't asked again for that site
     // in this run (null: not read), and the pages linked from the homepage are still read.
@@ -247,7 +256,12 @@ export function guarded(fn,args,ms=PARSE_MS){
 // One campaign: the site as it stood on election day of `year`, its issue pages, as text.
 export async function readCampaign(wb,site,year,{pages:max=12}={}){
   const day=electionDay(year);let home=await wb.last(site.root,`${year}-01-01`,day);
-  if(!home)return {year,electionDay:day,site:site.root,saved:false,pages:[]};
+  if(!home){
+    // Nothing saved as a normal page. Say what was saved instead (redirects, revisits), so "no copy at all" and "copies the script
+    // can't read" are told apart; a failed lookup here leaves it out.
+    let other=null;try{other=await wb.statuses(site.root,`${year}-01-01`,day);}catch(e){if(!retryable(e))throw e;}
+    return {year,electionDay:day,site:site.root,saved:false,pages:[],...(other?{otherCopies:other}:{})};
+  }
   const unreadable=[],text=async(h,url)=>(await guarded('pageText',[h]))||(unreadable.push(url),{title:'',text:''}),links=async(h,base,opts)=>(await guarded('issueLinks',[h,base,opts]))||[];
   let html=await wb.page(home),homeText=await text(html,home.original);
   // A last copy that is only a donate or vote reminder: the one from three weeks before, if it says more.
@@ -483,7 +497,8 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
       if(was){campaigns.push({...was,posts:posts(year,was.posts)});tally.kept++;continue;}
       try{const prev=(before?.campaigns||[]).find(k=>k.year===year&&k.site===site.root),read=await readPatient(site,year),c=keepRead(prev,read);
         if(c.unread?.length)c.tries=(prev?.tries||0)+1;else{delete c.tries;delete c.gaveUp;delete c.note;}
-        if(c.saved||sites.size===1){c.posts=posts(year,c.posts);campaigns.push(c);}tally.read++;
+        if(c.otherCopies)console.log(`    ${p.id} ${year} ${site.host}: no normal copy, but the archive has copies with these statuses (status: count; - is a revisit): ${Object.entries(c.otherCopies).map(([k,v])=>`${k}: ${v}`).join(', ')}`);
+        if(c.saved||c.otherCopies||sites.size===1){c.posts=posts(year,c.posts);campaigns.push(c);}tally.read++;
         if(c.unread?.length){failed.set(`${p.id} ${year}`,{text:`${p.id} ${year} (${c.unread.length} page${c.unread.length===1?'':'s'})`,partial:true});again.add(p.id);}else failed.delete(`${p.id} ${year}`);}
       catch(e){
         const prev=(before?.campaigns||[]).find(k=>k.year===year&&k.site===site.root);
