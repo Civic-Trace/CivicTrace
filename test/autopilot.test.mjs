@@ -27,8 +27,8 @@ test('when each kind of job is due',()=>{
   assert.ok(!isDue(job('lobbying'),{at:d('2026-11-29').toISOString()},d('2027-01-20')));
   assert.ok(isDue(job('new-congress'),{at:d('2026-11-29').toISOString()},d('2027-01-03')),'Jan. 3 of an odd year');
   assert.ok(!isDue(job('new-congress'),{at:d('2027-01-03').toISOString()},d('2028-06-01')),'not again until 2029');
-  assert.ok(isDue(job('pac-lines'),{at:d('2026-11-29').toISOString()},d('2026-12-15')),'weekly, as the FEC processes filings');
-  assert.ok(!isDue(job('pac-lines'),{at:d('2026-12-15').toISOString()},d('2026-12-16')),'not twice in a week');
+  assert.ok(isDue(job('pac-lines'),{at:d('2026-11-29').toISOString()},d('2026-12-15')),'daily, as the FEC processes filings');
+  assert.ok(!isDue(job('pac-lines'),{at:d('2026-12-16').toISOString()},d('2026-12-16')),'not twice in a day');
   assert.deepEqual(job('pac-lines').steps.map(s=>s[0]),['scripts/fill-pac-lines.mjs','scripts/build-funders.mjs'],'the funders are rebuilt from the new lines');
   assert.ok(isDue(job('ratings'),{at:d('2026-11-29').toISOString()},d('2026-12-01')),'scorecards each month');
   assert.ok(isDue(job('senate-reports'),{at:d('2026-11-26').toISOString()},d('2026-11-27')),'every day');
