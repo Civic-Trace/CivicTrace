@@ -1,6 +1,6 @@
 {
  "about": "Every law signed, bill vetoed and order issued in each president's terms (scripts/exec-actions.mjs). \"coded\" lists the signed or vetoed bills coded to an Ideology question (they count, public/exec-actions.json \"ideology\").",
- "built": "2026-12-28",
+ "built": "2026-12-30",
  "people": {
   "trump": {
    "name": "Donald J. Trump",
@@ -16,12 +16,26 @@
    ],
    "unreadCongresses": [],
    "counts": {
-    "signed": 952,
+    "signed": 954,
     "vetoed": 13,
     "unsigned": 0,
     "orders": 1461
    },
    "laws": [
+    {
+     "bill": "119-hr-8481",
+     "kind": "signed",
+     "date": "2026-12-28",
+     "law": null,
+     "title": "Kayleigh’s Law Act of 2026"
+    },
+    {
+     "bill": "119-hr-9237",
+     "kind": "signed",
+     "date": "2026-12-28",
+     "law": null,
+     "title": "Major Richard Star Take Care of America’s Veterans Act"
+    },
     {
      "bill": "119-hr-11270",
      "kind": "signed",

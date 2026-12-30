@@ -1,6 +1,6 @@
 {
  "about": "Executive orders, proclamations and memoranda not coded yet, oldest first, for the executive-order coding skill. A code is saved in data/exec-order-codes.json only after a reviewer approves it.",
- "built": "2026-12-28",
+ "built": "2026-12-30",
  "people": {
   "trump": [
    {
@@ -4085,13 +4085,6 @@
     "url": "https://www.federalregister.gov/documents/2026/01/15/2026-00831/safeguarding-venezuelan-oil-revenue-for-the-good-of-the-american-and-venezuelan-people"
    },
    {
-    "id": "proc-11001",
-    "type": "proclamation",
-    "title": "Adjusting Imports of Processed Critical Minerals and Their Derivative Products Into The United States",
-    "signed": "2026-01-14",
-    "url": "https://www.federalregister.gov/documents/2026/01/20/2026-01045/adjusting-imports-of-processed-critical-minerals-and-their-derivative-products-into-the-united"
-   },
-   {
     "id": "proc-11002",
     "type": "proclamation",
     "title": "Adjusting Imports of Semiconductors, Semiconductor Manufacturing Equipment, and Their Derivative Products Into the United States",
@@ -4104,104 +4097,6 @@
     "title": "Establishing a Second Emergency Board To Investigate Disputes Between the Long Island Rail Road Company and Certain of Its Employees Represented by Certain Labor Organizations",
     "signed": "2026-01-14",
     "url": "https://www.federalregister.gov/documents/2026/01/20/2026-01061/establishing-a-second-emergency-board-to-investigate-disputes-between-the-long-island-rail-road"
-   },
-   {
-    "id": "eo-14375",
-    "type": "executive_order",
-    "title": "Designating the Board of Peace as a Public International Organization Entitled To Enjoy Certain Privileges, Exemptions, and Immunities",
-    "signed": "2026-01-16",
-    "url": "https://www.federalregister.gov/documents/2026/01/22/2026-01271/designating-the-board-of-peace-as-a-public-international-organization-entitled-to-enjoy-certain"
-   },
-   {
-    "id": "proc-11004",
-    "type": "proclamation",
-    "title": "Martin Luther King, Jr., Federal Holiday, 2026",
-    "signed": "2026-01-19",
-    "url": "https://www.federalregister.gov/documents/2026/01/23/2026-01423/martin-luther-king-jr-federal-holiday-2026"
-   },
-   {
-    "id": "eo-14377",
-    "type": "executive_order",
-    "title": "Addressing State and Local Failures To Rebuild Los Angeles After Wildfire Disasters",
-    "signed": "2026-01-23",
-    "url": "https://www.federalregister.gov/documents/2026/01/29/2026-01871/addressing-state-and-local-failures-to-rebuild-los-angeles-after-wildfire-disasters"
-   },
-   {
-    "id": "eo-14378",
-    "type": "executive_order",
-    "title": "Continuance of the Federal Emergency Management Agency Review Council",
-    "signed": "2026-01-23",
-    "url": "https://www.federalregister.gov/documents/2026/01/29/2026-01872/continuance-of-the-federal-emergency-management-agency-review-council"
-   },
-   {
-    "id": "proc-11007",
-    "type": "proclamation",
-    "title": "Year of Celebration and Rededication, 2026",
-    "signed": "2026-01-29",
-    "url": "https://www.federalregister.gov/documents/2026/02/03/2026-02248/year-of-celebration-and-rededication-2026"
-   },
-   {
-    "id": "eo-14379",
-    "type": "executive_order",
-    "title": "Addressing Addiction Through the Great American Recovery Initiative",
-    "signed": "2026-01-29",
-    "url": "https://www.federalregister.gov/documents/2026/02/03/2026-02249/addressing-addiction-through-the-great-american-recovery-initiative"
-   },
-   {
-    "id": "eo-14380",
-    "type": "executive_order",
-    "title": "Addressing Threats to the United States by the Government of Cuba",
-    "signed": "2026-01-29",
-    "url": "https://www.federalregister.gov/documents/2026/02/03/2026-02250/addressing-threats-to-the-united-states-by-the-government-of-cuba"
-   },
-   {
-    "id": "eo-14381",
-    "type": "executive_order",
-    "title": "Celebrating American Greatness With American Motor Racing",
-    "signed": "2026-01-30",
-    "url": "https://www.federalregister.gov/documents/2026/02/04/2026-02292/celebrating-american-greatness-with-american-motor-racing"
-   },
-   {
-    "id": "proc-11009",
-    "type": "proclamation",
-    "title": "Unleashing American Commercial Fishing in the Atlantic",
-    "signed": "2026-02-06",
-    "url": "https://www.federalregister.gov/documents/2026/02/11/2026-02812/unleashing-american-commercial-fishing-in-the-atlantic"
-   },
-   {
-    "id": "eo-14382",
-    "type": "executive_order",
-    "title": "Addressing Threats to the United States by the Government of Iran",
-    "signed": "2026-02-06",
-    "url": "https://www.federalregister.gov/documents/2026/02/11/2026-02813/addressing-threats-to-the-united-states-by-the-government-of-iran"
-   },
-   {
-    "id": "eo-14384",
-    "type": "executive_order",
-    "title": "Modifying Duties To Address Threats to the United States by the Government of the Russian Federation",
-    "signed": "2026-02-06",
-    "url": "https://www.federalregister.gov/documents/2026/02/11/2026-02818/modifying-duties-to-address-threats-to-the-united-states-by-the-government-of-the-russian-federation"
-   },
-   {
-    "id": "eo-14385",
-    "type": "executive_order",
-    "title": "Protecting the National Security and Welfare of the United States and Its Citizens From Criminal Actors and Other Public Safety Threats",
-    "signed": "2026-02-06",
-    "url": "https://www.federalregister.gov/documents/2026/02/11/2026-02819/protecting-the-national-security-and-welfare-of-the-united-states-and-its-citizens-from-criminal"
-   },
-   {
-    "id": "proc-11010",
-    "type": "proclamation",
-    "title": "Ensuring Affordable Beef for the American Consumer",
-    "signed": "2026-02-06",
-    "url": "https://www.federalregister.gov/documents/2026/02/13/2026-03050/ensuring-affordable-beef-for-the-american-consumer"
-   },
-   {
-    "id": "proc-11021",
-    "type": "proclamation",
-    "title": "Strengthening Actions Taken To Adjust Imports of Aluminum, Steel, and Copper Into the United States",
-    "signed": "2026-04-02",
-    "url": "https://www.federalregister.gov/documents/2026/04/09/2026-06960/strengthening-actions-taken-to-adjust-imports-of-aluminum-steel-and-copper-into-the-united-states"
    }
   ]
  }
