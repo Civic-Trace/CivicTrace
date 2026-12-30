@@ -3201,3 +3201,7 @@ tr.lost-head td { padding-top: 14px; }
 .mc-tip-m { color: #9aa3b2; margin-top: 3px; }
 .mc-card .cmp-b { cursor: pointer; }
 .mc-card .cmp-b:hover, .mc-card .cmp-b:focus { fill-opacity: .95; outline: none; stroke-width: 2; }
+
+/* The issue headings in the rating group menu: bold, black, all caps, on a light band so they read on a dark or light menu. */
+.mc-sel optgroup { font-weight: 800; color: #000; background: #d9dde3; text-transform: uppercase; font-style: normal; }
+.mc-sel option { font-weight: 400; }

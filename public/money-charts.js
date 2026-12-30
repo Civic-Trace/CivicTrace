@@ -39,11 +39,13 @@ export const GROUP_NOTES={
 
 import {ISSUE_ORDER} from './rating-groups.js';
 export const LOBBY_ISSUE={union:'Labor',environment:'Environment',aipac:'Israel, Palestine & Iran',crypto:'Crypto & tech'};
+// An icon for each issue row of the Rating Groups page (the lobby tabs' own icons where an issue is a lobby's).
+export const ISSUE_EMOJI={'Overall':'⭐','Taxes & spending':'💰','Labor':'👷','Guns':'🔫','Abortion':'🤰','Environment':'🌳','Civil rights':'✊','Immigration':'🛂','Seniors':'👵','Family & religion':'⛪','Money in politics':'🗳️','Animal welfare':'🐾','Crypto & tech':'🤑','Israel, Palestine & Iran':'🇮🇱','Policing':'👮','Marijuana':'🌿','Bipartisanship':'🤝','Foreign policy':'🌎','Other':'📋'};
 const LEAN_WORD={liberal:'Liberal',conservative:'Conservative',none:'Nonpartisan'};
 // The rating group menu, in the Rating Groups page's issue rows (the current lobby's own issue first), each group tagged with its lean.
 export function groupOptions(groups,lobby,selected){
   const first=LOBBY_ISSUE[lobby],issues=[...new Set(groups.map(g=>g.issue||'Other'))].sort((a,b)=>(a===first?-1:b===first?1:0)||((ISSUE_ORDER.indexOf(a)+1||99)-(ISSUE_ORDER.indexOf(b)+1||99)));
-  return issues.map(i=>`<optgroup label="${esc(i)}${i===first?' (this lobby)':''}">${groups.filter(g=>(g.issue||'Other')===i).map(g=>`<option value="${esc(g.key)}"${g.key===selected?' selected':''}>${esc(g.label)} · ${LEAN_WORD[g.lean]||LEAN_WORD.none}${g.flat?' (little spread)':''}</option>`).join('')}</optgroup>`).join('');
+  return issues.map(i=>`<optgroup label="${ISSUE_EMOJI[i]||'📋'} ${esc(i.toUpperCase())}${i===first?' (THIS LOBBY)':''}">${groups.filter(g=>(g.issue||'Other')===i).map(g=>`<option value="${esc(g.key)}"${g.key===selected?' selected':''}>${esc(g.label)} · ${LEAN_WORD[g.lean]||LEAN_WORD.none}${g.flat?' (little spread)':''}</option>`).join('')}</optgroup>`).join('');
 }
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const compact=n=>n>=1e6?'$'+(Math.round(n/1e5)/10)+'M':n>=1e3?'$'+(Math.round(n/100)/10)+'K':'$'+Math.round(n);
