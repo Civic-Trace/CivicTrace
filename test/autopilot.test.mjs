@@ -392,3 +392,9 @@ test('the campaign-sites retry stops itself before its time limit',async()=>{
     run:async(step,hours,env)=>{seen.push(env);return {out:'ok'};}});
   assert.equal(seen[0]?.CAMPAIGN_MAX_HOURS,'5');
 });
+
+test('no job in autopilot.mjs sets a key twice (a repeated env: was merged in by hand once)',async()=>{
+  const fs=await import('node:fs');
+  const src=fs.readFileSync(new URL('../scripts/autopilot.mjs',import.meta.url),'utf8');
+  assert.doesNotMatch(src,/\benv:\{[^}]*\},\s*env:/);
+});

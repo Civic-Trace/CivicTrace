@@ -3177,7 +3177,7 @@ tr.lost-head td { padding-top: 14px; }
 .mc-sel { font: inherit; font-size: .84rem; background: var(--surface, var(--bg)); color: var(--ink); border: 1px solid var(--line-2); border-radius: 8px; padding: 6px 8px; max-width: 100%; min-width: 0; }
 .mc-nums { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 8px 0; font-size: .9rem; color: var(--ink-2); }
 .mc-n { font-size: 1.12rem; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
-.mc-wait, .mc-warn { border-left: 3px solid #e0a63a; background: var(--surface-2, transparent); padding: 8px 12px; border-radius: 0 10px 10px 0; font-size: .82rem; color: var(--ink-2); margin: 6px 0; }
+.mc-wait { border-left: 3px solid #e0a63a; background: var(--surface-2, transparent); padding: 8px 12px; border-radius: 0 10px 10px 0; font-size: .82rem; color: var(--ink-2); margin: 6px 0; }
 .mc-about { border-left: 3px solid #e0a63a; background: var(--surface-2, transparent); padding: 8px 12px; border-radius: 0 10px 10px 0; font-size: .82rem; color: var(--ink-2); margin: 6px 0; }
 .mc-about summary { cursor: pointer; list-style-position: inside; } .mc-hint { color: var(--muted); font-size: .76rem; margin-left: 4px; }
 .mc-about p { margin: 6px 0 0; }

@@ -27,7 +27,7 @@ import BILL_QUESTIONS from './bill-questions.js';
 import {MAINSTREAM_ISSUES,issueMarks,issueSources,issueTally,hasEvidence,MARK_ICON,MARK_WORD} from './mainstream-issues.js';
 import {topRatedCard} from './top-rated.js';
 import {careerBoxPlotHTML} from './career-boxplot.js';
-import {mountMoneyCharts,positiveStats,MIN_OWN_POINTS,averageRecord} from './money-charts.js';
+import {mountMoneyCharts,positiveStats,MIN_OWN_POINTS,averageRecord,ratingNewer} from './money-charts.js';
 import {billInfluenceHTML} from './bill-influence.js';
 import {voiceLines,unreadLines,legislationModel,gridHTML,cardHTML as lgCardHTML,issueChips,filterBills,helpedVoted,pfText,money as lgMoney,ordinal,normVote,leanTag as groupLeanTag,leanLegendHTML} from './legislation-page.js';
 import {sizeParts,sizeShare} from './donor-sizes.js';
@@ -302,7 +302,7 @@ const cmOf=i=>IE.cm[i];
 // plain name, for a name that is also a link.
 const orgTip=(name,kind,inner)=>tipSpan((n,k)=>ORGS.about(n,k,true),name,kind,inner);
 const ORGS=window.ORGS=makeOrgs(DATA,()=>({groupLean:window.GROUP_LEAN,pacLean:window.PAC_LEAN,ratings:window.GROUP_RATINGS}));
-const mmFor=s=>({bundled:DATA.bundled?.people?.[s.id],groups:{...Object.fromEntries((DATA.groupPos||[]).map(g=>[g.key,g.org])),...(DATA.bundled?.names||{})},categories:DATA.categories||{},pacNames:DATA.pacNames||[],pacType:i=>pacTypeOf(DATA,i),about:(n,k)=>ORGS.about(n,k,true),bulkKinds:x=>window.CORP_PACS?.kinds?.[x.id],bulkCorp:x=>window.CORP_PACS?.pacs?.[x.id],bulkThrough:window.CORP_PACS?.through});
+const mmFor=s=>({bundled:DATA.bundled?.people?.[s.id],groups:{...Object.fromEntries((DATA.groupPos||[]).map(g=>[g.key,g.org])),...(DATA.bundled?.names||{})},categories:DATA.categories||{},pacNames:DATA.pacNames||[],pacType:i=>pacTypeOf(DATA,i),about:(n,k)=>ORGS.about(n,k,true),bulkKinds:x=>window.CORP_PACS?.kinds?.[x.id],bulkCorp:x=>window.CORP_PACS?.pacs?.[x.id],bulkThrough:window.CORP_PACS?.through,bulkFrom:x=>window.CORP_PACS?.kindsFrom?.[x.id]});
 const orgName=(name,about,inner,group)=>{const g=group?` data-group="${esc(group)}"`:'';return about?`<span class="org"${g} data-tip="${esc(`${name}: ${about}`)}">${inner??esc(name)}</span>`:g?`<span${g}>${inner??esc(name)}</span>`:(inner??esc(name));};
 const candName=id=>IE.cands[id]||id;
 // A "Provisional" label that explains itself (Dec. 9, 2026): the reason shows on hover, keyboard focus and tap (see provTips).
@@ -3965,10 +3965,11 @@ function summaryHTML(s){
 let RATING_INDEX=null;
 function ratingIndex(){
   if(RATING_INDEX)return RATING_INDEX;
-  const sitting=[...SENATE,...HOUSE.filter(x=>!x.delegate)],party=Object.fromEntries(sitting.map(m=>[m.id,m.party])),by={},meta={};
+  const sitting=[...SENATE,...HOUSE.filter(x=>!x.delegate)],party=Object.fromEntries(sitting.map(m=>[m.id,m.party])),by={},meta={},seenRow={};
   for(const [id,list] of Object.entries(window.GROUP_RATINGS?.people||{}))for(const r of list||[]){
-    const n=r.score==null||r.score===''?NaN:Number(r.score);if(!Number.isFinite(n)||(by[r.group]||{})[id]!=null)continue;
-    (by[r.group]??={})[id]=n;meta[r.group]??={org:r.org||window.GROUP_RATINGS?.groups?.[r.group]?.org||r.group,year:r.year};}
+    const n=r.score==null||r.score===''?NaN:Number(r.score);if(!Number.isFinite(n))continue;
+    const seen=((by[r.group]??={})[id]!=null)?seenRow[r.group+'|'+id]:null;if(seen&&!ratingNewer(seen,r))continue;seenRow[r.group+'|'+id]=r;
+    by[r.group][id]=n;meta[r.group]??={org:r.org||window.GROUP_RATINGS?.groups?.[r.group]?.org||r.group,year:r.year};if(ratingNewer(meta[r.group],r))meta[r.group].year=r.year;}
   const med=a=>{a=a.slice().sort((x,y)=>x-y);return a.length?a[Math.floor(a.length/2)]:null;},near=(a,m)=>a.length?a.filter(x=>Math.abs(x-m)<=10).length/a.length:0;
   const groups=[];
   for(const [k,scores] of Object.entries(by)){

@@ -218,10 +218,8 @@ export const JOBS=[
   // more pages than the cap, up to 30 pages each; never given up on, shown as not read until read; nothing to do once caught up).
   // It stops itself after 5 hours (CAMPAIGN_MAX_HOURS), before the 6-hour limit kills it: it used to default to 10 hours, so a slow
   // Wayback Machine got it killed and counted as a failure (Dec. 28, 2026). What it read is saved; the next week carries on.
-  // It stops itself after 5 hours (CAMPAIGN_MAX_HOURS), before the 6-hour limit kills it: it used to default to 10 hours, so a slow
-  // Wayback Machine got it killed and counted as a failure (Dec. 28, 2026). What it read is saved; the next week carries on.
   // It can't run beside a hand-started collect-campaign-text run (autopilot waits while one is running).
-  {key:'campaign-sites-retry',when:'week',day:0,hour:3,what:'campaign websites: pages the Wayback Machine was too slow for',hours:6,env:{CAMPAIGN_MAX_HOURS:'5'},env:{CAMPAIGN_MAX_HOURS:'5'},
+  {key:'campaign-sites-retry',when:'week',day:0,hour:3,what:'campaign websites: pages the Wayback Machine was too slow for',hours:6,env:{CAMPAIGN_MAX_HOURS:'5'},
     steps:now=>[['scripts/collect-campaign-text.mjs','--everyone','--from',String(now.getFullYear()-4),'--pages','30','--finish']]},
   {key:'new-congress',when:'new-congress',what:'the House and the Senate as the new Congress sits',steps:[['scripts/build-house.mjs'],['scripts/build-senate.mjs']]},
 ];

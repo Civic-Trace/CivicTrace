@@ -60,3 +60,13 @@ test('Corporate PAC donors card for a basic profile: names once saved, the old w
   const shown=moneyMapBlock(s,{...o,bulkCorp:()=>[['C1','HUMANA INC. POLITICAL ACTION COMMITTEE',10000],['C2','DOW INC. PAC',5000]],v2:true});
   assert.match(shown,/from 2 corporate PACs/);assert.match(shown,/\$15,000/);assert.match(shown,/Nov 19, 2026/);assert.doesNotMatch(shown,/No PAC lines read yet/);
 });
+
+test('kinds read from a campaign\'s own filed reports are labeled that way, not as the FEC bulk files',async()=>{
+  const {campaignPeriodSources,withCampaignPeriod}=await import('../scripts/campaign-kinds.mjs');
+  const file={members:{z:{start:'2025-01-01',end:'2025-12-31',kinds:{corporate:900}},b:{kinds:{labor:5}}}};
+  const kinds=withCampaignPeriod({b:{labor:5,corporate:1}},file);
+  assert.deepEqual(campaignPeriodSources(kinds,file),{z:{start:'2025-01-01',end:'2025-12-31'}});
+  const m={ins:[{k:'pac',a:900}],pacKinds:[],pacLead:0};
+  const html=pacKindsInner(m,{id:'z'},{bulkKinds:()=>kinds.z,bulkThrough:'2026-11-19',bulkFrom:()=>({start:'2025-01-01',end:'2025-12-31'})});
+  assert.match(html,/own filed reports show from Jan 1, 2025 to Dec 31, 2025/);assert.doesNotMatch(html,/from the FEC's bulk files/);assert.doesNotMatch(html,/through Nov 19/);
+});

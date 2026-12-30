@@ -155,7 +155,11 @@ function fileMoneyCheck(file,s,x){
   }
   const sum=l=>cents(l.reduce((t,r)=>t+r.amount,0)),after=sum(B.counted.after);
   const undatedBefore=x.pledge.dated===false?sum(B.counted.before):0;
-  const outcome=after>0?'not-kept':(B.unknown.after.length||B.unknown.during.length)?'waiting':undatedBefore>0?'waiting':'kept';
+  // A pledge made on or after the last date the file can see (its reports through, less the days a refund may still come) has no
+  // checks to read yet: that is "waiting", never "kept" (unknown is not none).
+  const unseen=!!(since&&cutoff&&since>=cutoff);
+  if(unseen&&after<=0)why.push(`the pledge (${since}) is after the last FEC reports read (through ${file.through}), so no check since can be seen yet`);
+  const outcome=after>0?'not-kept':(B.unknown.after.length||B.unknown.during.length)?'waiting':undatedBefore>0||unseen?'waiting':'kept';
   return {kind:'corporate-pac',since,typed:true,outcome,after,counted:B.counted,beside:{after:[],during:[]},unknown:B.unknown,refunded:B.refunded,bundled:[],source:'fec-file',waitingWhy:why,
     totals:{after,during:sum(B.counted.during),before:sum(B.counted.before),beside:0,unknown:sum([...B.unknown.after,...B.unknown.during]),political:sum(B.political)},undatedBefore,reports:0,span:null};
 }
