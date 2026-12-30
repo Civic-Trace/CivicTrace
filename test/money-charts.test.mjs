@@ -29,7 +29,7 @@ test('bubbles: people at about the same money and score in one party merge, part
   const b=bubbles(pts,g);
   assert.equal(b.length,3);assert.deepEqual(b.map(x=>x.n).sort((x,y)=>y-x),[12,1,1]);
   const svg=chartSvg({S:600,st:{m:61000,max:570500,n:94},points:pts,me:null,yLabel:'Score',moneyLabel:'Money'});
-  assert.match(svg,/\$61,000 \(median\)/);assert.match(svg,/\$570\.5K \(most\)/);assert.match(svg,/>12<\/text>/);
+  assert.match(svg,/\$61,000<tspan[^>]*>\(median\)/);assert.match(svg,/\$570\.5K<tspan[^>]*>\(most\)/);assert.match(svg,/>12<\/text>/);
 });
 const ctxFor=(over={})=>({person:{id:'me',name:'Pat Jones',party:'D'},chamber:'S',members:[{id:'me',name:'Pat Jones',party:'D'},{id:'a',name:'A',party:'R'},{id:'b',name:'B',party:'D'}],groups:[{key:'iaff',short:'IAFF',label:'IAFF (119th Congress)',flat:false},{key:'lcv',short:'LCV',label:'LCV (2025)',flat:true,dem:97,rep:1}],
   amount:(k,p,id)=>({me:5000,a:0,b:null})[id]??null,stats:()=>({m:5000,max:9000,n:2}),record:(k,id)=>({me:{score:90},a:{score:10},b:{score:80}})[id]||null,group:(g,id)=>({me:70,a:20})[id]??null,portrait:()=>null,...over});
@@ -74,4 +74,14 @@ test('every dot carries the people in it so hovering can name them', async()=>{
   const b=bubbles([{id:'a',name:'A',party:'D',money:50,score:90},{id:'b',name:'B',party:'D',money:50,score:90},{id:'c',name:'C',party:'R',money:900,score:5}],g);
   assert.equal(b.reduce((n,o)=>n+o.list.length,0),3);
   assert.deepEqual(b.find(o=>o.n===2).list.map(p=>p.id).sort(),['a','b']);
+});
+
+test('one card: a Score side switch, and the title follows the side', async()=>{
+  const {cardHTML,cardState,cardTitle}=await import('../public/money-charts.js');
+  const ctx={person:{id:'x',name:'A B',party:'D'},chamber:'S',members:[],amount:()=>null,stats:()=>null,record:()=>null,group:()=>null,groups:[{key:'iaff',label:'IAFF',short:'IAFF'}],portrait:()=>null};
+  const rec=cardHTML({...cardState('record'),mode:'record'},ctx),grp=cardHTML({...cardState('group'),mode:'group',group:'iaff'},ctx);
+  assert.match(rec,/<h3>Lobby Money vs Voting Record<\/h3>/);assert.match(grp,/<h3>Lobby Money vs Rating Groups<\/h3>/);
+  for(const h of [rec,grp]){assert.match(h,/data-mc-side="record"/);assert.match(h,/data-mc-side="group"/);}
+  assert.doesNotMatch(rec,/data-mc-group/);assert.match(grp,/data-mc-group/);
+  assert.equal(cardTitle.record,'Lobby Money vs Voting Record');
 });
