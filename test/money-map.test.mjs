@@ -176,3 +176,43 @@ test('a PAC refund nets against the gifts in its kind, so the kinds add up to th
   assert.ok(!k.kinds.some(x=>x.k==='oil'),'a kind that nets to nothing or less is not drawn');
   assert.ok(k.kinds.every(x=>x.pacs.every(p=>p.a>0)),'a committee whose refunds exceed its gifts in the window is not listed');
 });
+
+// Line widths: every line is drawn against one scale (the larger of money in and money out), so the lines going into the
+// campaign, and the lines coming out of it, each fit inside the line space meant for everything the campaign handled.
+// Before this, widths were scaled to what was raised, so a campaign sitting on more cash than it raised drew lines
+// several times too wide (Schumer: raised $1.2M, $7.9M in the bank, $2.6M spent).
+test('money map line widths: the lines in and the lines out each add up to no more than the line width allowed, for every profile and period',()=>{
+  const periods=JSON.parse(fs.readFileSync(new URL('../public/money-periods.json',import.meta.url),'utf8'));
+  const widths=svg=>[...svg.matchAll(/<path d="[^"]*" style="[^"]*stroke-width:([\d.]+)[^"]*" marker-end/g)].map(x=>Number(x[1]));
+  const check=(label,m)=>{
+    for(const [name,svg,max] of [['wide',mapSVG(m),LAYOUT.LINE],['phone',mapSVGTall(m),TALL.LINE]]){
+      const w=widths(svg),inW=w.slice(0,m.ins.length),outW=w.slice(m.ins.length);
+      // (2px is the thinnest line drawn, so a long run of tiny kinds can add a few pixels past the limit)
+      const slack=2*Math.max(inW.length,outW.length);
+      assert.ok(inW.reduce((a,b)=>a+b,0)<=max+slack,`${label} ${name}: lines in ${inW}`);
+      assert.ok(outW.reduce((a,b)=>a+b,0)<=max+slack,`${label} ${name}: lines out ${outW}`);
+    }
+  };
+  let checked=0;
+  for(const s of people){
+    const m=moneyMap(s,opts(s));if(!m)continue;check(s.id,m);checked++;
+    for(const p of ['five','career']){const e=periods.people?.[s.id]?.[p];if(!e)continue;
+      const m2=moneyMap({...s,camp:{...s.camp,...e,missing:false,lumped:true,src:null}},opts(s));if(m2){check(`${s.id}/${p}`,m2);checked++;}}
+  }
+  // Every campaign on file, as the FEC totals the site keeps for it (data/seed/campaign.jsonl), including Schumer's.
+  const seed=fs.readFileSync(new URL('../data/seed/campaign.jsonl',import.meta.url),'utf8').trim().split('\n').map(l=>JSON.parse(l).snapshot);
+  let seeded=0;
+  for(const c of seed){
+    const m=moneyMap({id:c.committee,camp:{...c,cmteId:c.committee,indiv:c.individual}},{});if(!m)continue;
+    check(`seed ${c.committee}`,m);seeded++;
+  }
+  assert.ok(seeded>=400,`${seeded} seeded campaigns checked`);
+  assert.ok(seed.some(c=>c.committee==='C00346312'),'Schumer\'s committee is in the seed');
+  assert.ok(checked>=50,`${checked} maps checked`);
+  // The case that was broken: raised far less than the cash it holds.
+  const s0=people.find(p=>moneyMap(p,opts(p)));
+  const m=moneyMap({...s0,camp:{...s0.camp,lumped:false,receipts:1.2e6,indiv:1.2e6,itemized:1.2e6,unitemized:0,pac:0,party:0,transfers:0,candidate:0,loans:0,other:0,disbursements:2.6e6,cash:7.9e6,debts:0}},opts(s0));
+  check('schumer-shaped',m);
+  const w=widths(mapSVG(m));
+  assert.ok(Math.max(...w.slice(m.ins.length))<LAYOUT.LINE*0.8,`cash line ${w}`);
+});
