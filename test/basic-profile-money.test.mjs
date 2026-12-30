@@ -1,0 +1,62 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import {openDatabase} from '../scripts/sqlite.mjs';
+import {addFinance,statement,feedSignature} from '../src/refresh.mjs';
+import {bulkPacKinds,pacKindsInner} from '../public/money-map.js';
+
+const migration=await fs.readFile(new URL('../migrations/0001_initial.sql',import.meta.url),'utf8');
+function database(){const db=openDatabase(':memory:');db.exec(migration);db.exec(`INSERT INTO metadata VALUES ('initialized','test fixture'),('feeds','${feedSignature()}')`);return db;}
+const job=async(db,id)=>{const r=await statement(db,'SELECT args FROM jobs WHERE id=?',id).first();return r&&JSON.parse(r.args);};
+
+test('a basic profile gets its gifts-by-state check once its committee is found, and it follows a new committee',async()=>{
+  const db=database(),p={id:'schumer',state:'NY'};
+  await addFinance(db,p,'C00100001',2026);
+  assert.deepEqual(await job(db,'donor-states:schumer'),{committee:'C00100001',cycle:2026,state:'NY'});
+  assert.ok(await job(db,'campaign:schumer'));
+  await addFinance(db,p,'C00100002',2026);
+  assert.equal((await job(db,'donor-states:schumer')).committee,'C00100002');
+});
+test('no committee found: no gifts-by-state check (unknown, not none)',async()=>{
+  const db=database();await addFinance(db,{id:'x',state:'NY'},null,2026);
+  assert.equal(await job(db,'donor-states:x'),null);
+});
+test('a person whose committee the config names keeps the feed\'s own check, untouched',async()=>{
+  const db=database();await addFinance(db,{id:'y',state:'NY',fecCmte:'C00100009'},'C00100009',2026);
+  assert.equal(await job(db,'donor-states:y'),null); // the feed plans it for them
+});
+
+test('bulk kinds: sorted, leadership/party/candidate left out, nothing for no money',()=>{
+  const l=bulkPacKinds({corporate:128500,labor:20000,leadership:5000,party:900,candidate:100,trade:0,lobbyist:7375});
+  assert.deepEqual(l.map(x=>x.k),['corporate','labor','lobbyist']);
+  assert.equal(l[0].align,'profit');assert.equal(l[1].align,'people');
+  assert.equal(bulkPacKinds({}),null);assert.equal(bulkPacKinds({leadership:5}),null);assert.equal(bulkPacKinds(undefined),null);
+});
+const m={ins:[{k:'pac',a:162875}],pacKinds:[],pacLead:0};
+test('PACs by kind for a basic profile: boxes and a dated note, not "no PAC lines read"',()=>{
+  const html=pacKindsInner(m,{id:'schumer'},{bulkKinds:()=>({corporate:128500,labor:20000}),bulkThrough:'2026-11-19'});
+  assert.match(html,/Corporate PACs/);assert.match(html,/\$128,500/);assert.match(html,/Nov 19, 2026/);assert.match(html,/reported giving/);
+  assert.doesNotMatch(html,/No PAC lines read/);
+  assert.equal((html.match(/class="pk-tile /g)||[]).length,2);
+});
+test('no bulk figures and no lines: still says nothing was read; a profile with lines never uses the bulk mix',()=>{
+  assert.match(pacKindsInner(m,{id:'z'},{bulkKinds:()=>undefined}),/No PAC lines read/);
+  const withLines={id:'q',pac:{rows:[[0,100,'tech']]}};
+  assert.doesNotMatch(pacKindsInner(m,withLines,{bulkKinds:()=>({corporate:5})}),/reported giving/);
+});
+
+import {corporateLines} from '../scripts/build-corporate-pacs.mjs';
+import {moneyMapBlock} from '../public/money-map.js';
+test('corporate PAC lines per member: netted, largest first, no zero or negative lines, only known members',()=>{
+  const names=new Map([['C1','HUMANA INC. POLITICAL ACTION COMMITTEE'],['C2','DOW INC. PAC']]),byCand=new Map([['S1','schumer']]);
+  const l=corporateLines([{cand:'S1',cmte:'C2',amount:5000},{cand:'S1',cmte:'C1',amount:10000},{cand:'S1',cmte:'C1',amount:-2000},{cand:'S1',cmte:'C3',amount:3000},{cand:'S1',cmte:'C3',amount:-3000},{cand:'S9',cmte:'C1',amount:1}],names,byCand);
+  assert.deepEqual(l,{schumer:[['C1','HUMANA INC. POLITICAL ACTION COMMITTEE',8000],['C2','DOW INC. PAC',5000]]});
+});
+const camp={receipts:1159716,unitemized:261547,itemized:418840,pac:162875,other:316453,disbursements:2629917,cash:7853430,end:'2026-09-30',start:'2025-01-01',cmte:'Friends of Schumer',cmteId:'C0'};
+test('Corporate PAC donors card for a basic profile: names once saved, the old wording until then',()=>{
+  const s={id:'schumer',camp},o={bulkKinds:()=>({corporate:128500}),bulkThrough:'2026-11-19',periods:null};
+  const waiting=moneyMapBlock(s,{...o,bulkCorp:()=>undefined,v2:true});
+  assert.match(waiting,/No PAC lines read yet/);
+  const shown=moneyMapBlock(s,{...o,bulkCorp:()=>[['C1','HUMANA INC. POLITICAL ACTION COMMITTEE',10000],['C2','DOW INC. PAC',5000]],v2:true});
+  assert.match(shown,/from 2 corporate PACs/);assert.match(shown,/\$15,000/);assert.match(shown,/Nov 19, 2026/);assert.doesNotMatch(shown,/No PAC lines read yet/);
+});

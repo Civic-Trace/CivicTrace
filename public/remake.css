@@ -3146,6 +3146,10 @@ tr.lost-head td { padding-top: 14px; }
 /* "Why the bill scores this way": who gains / who took a side as short bullet lists. */
 .why-list{margin:2px 0 0;padding-left:1.1rem}.why-list li{margin:1px 0}
 .why-h{margin:0}.why-h:not(:first-child){margin-top:6px}
+/* PACs by kind for a basic profile: the kinds' dollars as a plain list under the boxes (a small box can hide its label). */
+.pk-bulk-key { list-style: none; margin: 4px 0 8px; padding: 0; }
+.pk-bulk-key li { display: flex; justify-content: space-between; gap: 12px; padding: 3px 0; border-top: 1px solid var(--line-2); }
+
 
 /* Tracking Lobby Money amounts colored against the median (Dec. 30, 2026): amber above, green at or below. */
 .lookouts .lk-hi { color: #f0b24a; }
