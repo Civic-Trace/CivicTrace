@@ -220,6 +220,16 @@ export function normalizeCampaign(r,committee,cycle) {
   return {id:committee,committee,cycle,start,end,receipts,cash:money(r.last_cash_on_hand_end_period),debts:money(r.last_debts_owed_by_committee),disbursements:money(r.disbursements),individual:money(r.individual_contributions),itemized:money(r.individual_itemized_contributions),unitemized:money(r.individual_unitemized_contributions),transfers:money(r.transfers_from_other_authorized_committee),self:(money(r.candidate_contribution)||0)+(money(r.loans_made_by_candidate)||0),pac:money(r.other_political_committee_contributions),party:money(r.political_party_committee_contributions),candidate:money(r.candidate_contribution),loans:money(r.loans),source:`https://www.fec.gov/data/committee/${committee}/?cycle=${cycle}`};
 }
 
+// A candidate with several authorized committees (Moore: three): the FEC's candidate totals across all of them, with the
+// money moved between their own committees left out of receipts and disbursements so it is not counted twice (Dec. 30, 2026).
+export function normalizeCandidateCampaign(r,committee,candidate,cycle) {
+  if(!r||r.candidate_id!==candidate||Number(r.cycle)!==Number(cycle))throw new SourceError('Candidate totals do not match the requested candidate and cycle');
+  const inn=money(r.transfers_from_other_authorized_committee)||0,out=money(r.transfers_to_other_authorized_committee)||0;
+  const base=normalizeCampaign({...r,committee_id:committee},committee,cycle);
+  return {...base,receipts:Math.round((base.receipts-inn)*100)/100,disbursements:base.disbursements==null?null:Math.round((base.disbursements-out)*100)/100,transfers:0,
+    internalTransfers:{in:inn,out},totalsFrom:'candidate',candidateId:candidate,source:`https://www.fec.gov/data/candidate/${candidate}/?cycle=${cycle}`};
+}
+
 export function normalizeTransaction(r,kind,args) {
   if(!r.sub_id)throw new SourceError('Transaction identifier missing');
   if(kind==='pac'&&r.committee_id!==args.committee)throw new SourceError('Wrong recipient committee in FEC response');
@@ -292,6 +302,13 @@ export function normalizeVote(document,args,people) {
 
 export async function fetchPage(job,env,config) {
   const a=JSON.parse(job.args),through=(job.started_at||new Date().toISOString()).slice(0,10);
+  if(job.kind==='campaign'&&a.totals==='candidate'&&a.candidate){
+    const d=await requestSource(api(`candidate/${a.candidate}/totals/`,{cycle:a.cycle,election_full:'false',per_page:20}),env);
+    if(!Array.isArray(d.results))throw new SourceError('Campaign results missing');
+    const rows=d.results.filter(r=>r.candidate_id===a.candidate&&Number(r.cycle)===Number(a.cycle));
+    if(rows.length!==1)throw new SourceError('Candidate totals need review: expected one result');
+    return {rows:[normalizeCandidateCampaign(rows[0],a.committee,a.candidate,a.cycle)],next:null};
+  }
   if(job.kind==='campaign'){
     const url=api(`committee/${a.committee}/totals/`,{cycle:a.cycle,per_page:100});const d=await requestSource(url,env);
     if(!Array.isArray(d.results))throw new SourceError('Campaign results missing');

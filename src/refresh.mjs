@@ -23,7 +23,7 @@ export const statement=(db,sql,...args)=>db.prepare(sql).bind(...args);
 export async function addJob(db,id,kind,subject,args,due=0) {
   await statement(db,'INSERT OR IGNORE INTO jobs (id,kind,subject,args,next_due) VALUES (?,?,?,?,?)',id,kind,subject,JSON.stringify(args),due).run();
 }
-const financeJobs=(p,committee,cycle)=>['campaign','pac'].map(kind=>({id:`${kind}:${p.id}`,kind,subject:p.id,args:{committee,cycle}}));
+const financeJobs=(p,committee,cycle)=>['campaign','pac'].map(kind=>({id:`${kind}:${p.id}`,kind,subject:p.id,args:{committee,cycle,...(kind==='campaign'&&p.totalsFrom==='candidate'&&p.fecCand?{totals:'candidate',candidate:p.fecCand}:{})}}));
 // A person's campaign totals and PAC money once their committee check has found the committee. Since Dec. 20, 2026 a
 // check already there moves to the committee and cycle found (a new cycle, or a new principal committee for it),
 // unless data/config.json names the committee (fecCmte).
