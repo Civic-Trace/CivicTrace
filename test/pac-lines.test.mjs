@@ -96,3 +96,32 @@ test('a report read from the filed copy is itemized, flagged, and no longer wait
   const {pac,unprocessed}=pacLines(p,rs,rows,d,{},new Set(['300']));
   assert.equal(unprocessed.length,0);assert.equal(pac.retrieved,3600);assert.equal(pac.filings[0].raw,true);assert.match(pac.gap,/filed report itself/);
 });
+
+// Since Dec. 30, 2026: PAC money by type for members whose campaign committee became a PAC (scripts/campaign-period-pacs.mjs).
+import {campaignPeriod,formOf,isCampaignForm,summaryPac,latestReports,withCampaignPeriod} from '../scripts/campaign-period-pacs.mjs';
+const filing=(form,total,rows)=>{const hdr=Array(60).fill('');hdr[0]=form;hdr[36]=String(total);return ['HDR\x1cFEC\x1c8.5',hdr.join('\x1c'),...rows].join('\r\n');};
+const R=(file,type,s,e,y)=>({file_number:file,report_type:type,report_year:y,coverage_start_date:s,coverage_end_date:e});
+test('a report\'s form and PAC total are read from the filed report; reports are kept once, newest version',()=>{
+  const t=filing('F3N',3500,[sa('1','ACME CORP PAC','20250301','3500.00','C00000099')]);
+  assert.equal(formOf(t),'F3N');assert.ok(isCampaignForm('F3N')&&isCampaignForm('F3A'));assert.ok(!isCampaignForm('F3XN'));assert.equal(summaryPac(t),3500);
+  assert.deepEqual(latestReports([R(1,'Q1','2025-01-01','2025-03-31',2025),R(3,'Q1','2025-01-01','2025-03-31',2025),R(2,'Q2','2025-04-01','2025-06-30',2025),R(9,'Q4','2024-10-01','2024-12-31',2024)],'2025-01-01').map(r=>r.file_number),[3,2]);
+});
+test('the campaign period ends with the first PAC report, counts each report\'s checks by the giver\'s kind, and needs every report to add up',async()=>{
+  const files={1:filing('F3N',4000,[sa('a','ACME CORP PAC','20250301','3500.00','C00000099'),sa('b','ActBlue','20250301','3500.00','C00401224','X'),sa('c','A friend','20250302','500.00','')]),
+    2:filing('F3N',1000,[sa('d','NEW UNION PAC','20250501','1000.00','C00000077')]),
+    3:filing('F3XN',50000,[sa('e','ACME CORP PAC','20260101','50000.00','C00000099')])};
+  const reps=[R(1,'Q1','2025-01-01','2025-03-31',2025),R(2,'Q2','2025-04-01','2025-06-30',2025),R(3,'Q1','2026-01-01','2026-03-31',2026)];
+  const kindOf=id=>({C00000099:'corporate',C00000077:'labor'})[id];
+  const x=await campaignPeriod('C00000001',reps,async f=>files[f],kindOf,'2025-01-01');
+  assert.ok(x.ok);assert.equal(x.end,'2025-06-30');assert.equal(x.retrieved,5000);assert.equal(x.subtotal,5000);assert.equal(x.nChecks,3);
+  assert.deepEqual(x.kinds,{corporate:3500,other:500,labor:1000},'the memo row left out; no committee ID is "other"');
+  assert.equal(x.switchedAfter.start,'2026-01-01');
+  const bad=await campaignPeriod('C00000001',reps,async f=>f===2?filing('F3N',9999,[sa('d','NEW UNION PAC','20250501','1000.00','C00000077')]):files[f],kindOf,'2025-01-01');
+  assert.ok(!bad.ok);assert.match(bad.why,/add up/);
+  const odd=await campaignPeriod('C00000001',[reps[0],reps[2],R(4,'Q2','2026-04-01','2026-06-30',2026)],async f=>f===4?files[1]:files[f],kindOf,'2025-01-01');
+  assert.ok(!odd.ok);assert.match(odd.why,/unclear/);
+});
+test('the bulk files\' kinds are kept; a member they show nothing for gets the campaign-period kinds',()=>{
+  const k=withCampaignPeriod({a:{corporate:5},b:{}},{members:{a:{kinds:{trade:9}},b:{kinds:{trade:9}},c:{kinds:{labor:2}},d:{kinds:{}}}});
+  assert.deepEqual(k,{a:{corporate:5},b:{trade:9},c:{labor:2}});
+});

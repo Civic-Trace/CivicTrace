@@ -1,0 +1,8 @@
+{
+  "about": "Sitting members whose campaign committee later became a PAC, so the FEC's candidate files show no campaign money for the cycle (found Dec. 30, 2026 from the FEC's committee history and filed reports; Zinke's committee filed campaign reports through year-end 2025, Julie Johnson's and Watson Coleman's through the second quarter of 2026). scripts/campaign-period-pacs.mjs reads each one's campaign-period PAC checks. Everton Blair Jr. (C00901157) is not listed: the FEC shows only a PAC for them, not confirmed as a former campaign committee.",
+  "members": {
+    "zinke": "C00778159",
+    "jjohnson": "C00843003",
+    "watsoncoleman": "C00558437"
+  }
+}
