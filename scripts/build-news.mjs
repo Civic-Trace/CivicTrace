@@ -210,7 +210,7 @@ async function trackerChecks(dir,cycle){
   const names=new Map(),cmteCand=new Map(),keysOf=new Map(),out=[];
   for await(const line of lines(cm,'cm.txt')){const k=committeeKind(line);if(!k)continue;names.set(k[0],k[2]);if(k[3])cmteCand.set(k[0],k[3]);}
   for await(const line of lines(pas2,'itpas2.txt')){
-    const x=committeeCheck(line,cmteCand);if(!x||!byCand.has(x.cand))continue;
+    const x=committeeCheck(line,cmteCand,byCand);if(!x||!byCand.has(x.cand))continue;
     if(!keysOf.has(x.cmte))keysOf.set(x.cmte,trackersOf(x.cmte,names.get(x.cmte)).filter(lobbyKey));
     const keys=keysOf.get(x.cmte);if(keys.length)out.push({cmte:x.cmte,pac:names.get(x.cmte)||x.cmte,id:byCand.get(x.cand),amount:x.amount,date:mdy(x.date),keys});
   }

@@ -123,3 +123,16 @@ test('Booker: NORPAC\'s check that was also read as a forwarded gift in the same
   assert.equal(Math.round(n(five).a),13200);
   assert.equal(Math.round(n(career).a),57227+0+0-0,'2014 check $4,827 + 2018 $39,200 + 2024 $13,200, each once, with the 2018 and 2024 forwarded readings the same payments');
 });
+
+test('The last 5 years: a group\'s "EARMARK" check lines are its passed-on gifts, counted once (J Street to Biss: $34,219 in both)',()=>{
+  const s={id:'t1',camp:{receipts:1e6,pac:100000}};
+  const o=(em)=>({bundled:{jstreet:{byCycle:{2026:{routed:211665,n:365}}}},groups:{jstreet:'J Street'},conduits:{jstreet:['C00441949']},period:'five',
+    periods:{people:{t1:{five:[['C00441949','J STREET PAC',39219,{2026:39219},...(em?[{2026:34219}]:[])]]}}}});
+  const r=topDonors(s,o(true)).tiers[0].list[0];
+  assert.equal(r.a,216665,'211,665 passed on + the $5,000 check that isn\'t an earmark');
+  assert.match(r.parts,/\$5,000 PAC checks/);
+  // the same cycle with its passed-on gifts not read: the earmark lines stay in its checks, nothing dropped
+  const un=topDonors(s,{...o(true),bundled:{}}).tiers[0].list[0];assert.equal(un.a,39219);
+  // an older file without the earmark split keeps the old test (the same amount in the same cycle)
+  assert.equal(topDonors(s,o(false)).tiers[0].list[0].a,250884);
+});

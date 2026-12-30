@@ -111,8 +111,11 @@ export function cardBmi(own,{chamber,job=null,cycle=config.cycle,officialFrom=nu
   const official=['trades-house','trades-senate'].filter(k=>own[k]),unread=official.flatMap(k=>own[k].unread||[]);
   const {why,asOf,readable,readWhy,paperFiled}=tradeCoverage(sec,job,unread);
   const lists=TRADE_KINDS.map(k=>own[k]?.rows).filter(Boolean),since=`${Number(cycle)-1}-01-01`;
-  const rows=lists.length?mergeTrades(lists,[],{},{officialFrom}).slice(0,1500).filter(t=>t.official&&String(t.traded||'')>=since).map(t=>[t.traded,t.low??null,t.high??null,t.amount??null]):[];
-  return {sizes,snapshot,trades:{rows,covered:!why,why,...(asOf?{asOf}:{}),...(why&&readable?{readable,paperFiled}:{}),...(why&&!readable&&readWhy!==why?{readWhy}:{})}};
+  const merged=lists.length?mergeTrades(lists,[],{},{officialFrom}).filter(t=>t.official):[];
+  const rows=merged.slice(0,1500).filter(t=>String(t.traded||'')>=since).map(t=>[t.traded,t.low??null,t.high??null,t.amount??null]);
+  // all: how many official trades they have in any year. The home card's Ethics Record is only the profile's grade when it is
+  // 0 (its trade parts have nothing to read); with any trade the grade needs the trades' companies and filing dates.
+  return {sizes,snapshot,trades:{rows,all:merged.length,covered:!why,why,...(asOf?{asOf}:{}),...(why&&readable?{readable,paperFiled}:{}),...(why&&!readable&&readWhy!==why?{readWhy}:{})}};
 }
 export async function getCardWealth(env){
   const kinds=[...ANNUAL_KINDS,...TRADE_KINDS,'donor-sizes'];

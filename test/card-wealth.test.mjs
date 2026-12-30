@@ -38,7 +38,7 @@ test('Big Money Independence on the cards: the records the profile reads, trimme
   const b=cardBmi(own,{chamber:'S',job,cycle:2026,officialFrom:'2016-01-01'});
   assert.deepEqual(Object.keys(b.sizes).sort(),['brackets','end','notSorted','start'],'past cycles left out');
   assert.deepEqual(b.snapshot.assets.map(a=>a.name),['Apple Inc. (AAPL)','Microsoft Corp'],'stocks only');
-  assert.deepEqual(b.trades,{rows:[['2025-03-01',1001,15000,null]],covered:true,why:null},'this cycle\'s official trades');
+  assert.deepEqual(b.trades,{rows:[['2025-03-01',1001,15000,null]],all:2,covered:true,why:null},'this cycle\'s official trades, and how many in any year');
   assert.match(cardBmi(own,{chamber:'S',job:{status:'ready',stale:true},cycle:2026}).trades.why,/hasn't finished/);
   // A complete read stays counted for two weeks while the daily re-read waits, runs or fails, with the day it was read.
   const day=n=>new Date(Date.now()-n*864e5).toISOString();
