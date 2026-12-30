@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "self",
  "name": "Keith Self",
- "built": "2026-12-29",
+ "built": "2026-12-30",
  "sites": [
   "https://keithself.com/",
   "https://selfforcongress.com/"
@@ -21,7 +21,7 @@
    "error": "web.archive.org returned HTTP 429",
    "pages": [],
    "posts": [],
-   "tries": 6
+   "tries": 7
   },
   {
    "year": 2024,
@@ -31,18 +31,17 @@
    "error": "web.archive.org returned HTTP 429",
    "pages": [],
    "posts": [],
-   "tries": 6
+   "tries": 7
   },
   {
    "year": 2024,
    "electionDay": "2024-11-05",
    "site": "https://selfforcongress.com/",
    "saved": false,
+   "error": "web.archive.org returned HTTP 429",
    "pages": [],
-   "otherCopies": {
-    "301": 1
-   },
-   "posts": []
+   "posts": [],
+   "tries": 1
   },
   {
    "year": 2026,
@@ -52,7 +51,7 @@
    "error": "web.archive.org returned HTTP 429",
    "pages": [],
    "posts": [],
-   "tries": 6
+   "tries": 7
   }
  ]
 }
