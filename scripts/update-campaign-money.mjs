@@ -36,7 +36,10 @@ export function campFromTotals(r,old){
   if(old?.end&&!old.missing&&end<old.end)return {problem:`the FEC's latest totals end ${end}, before the ${old.end} figures on file`};
   // The same report again is nothing new, unless candidate totals on file still count the transfers twice.
   const stale=all&&!old.internalTransfers;
-  if(old?.end&&!old.missing&&end===old.end&&!stale)return {same:true};
+  // An amended report keeps the same end date but changes the figures (Mendoza's and Conley's PAC money, Dec. 30, 2026):
+  // the FEC's figures are taken when any of the main ones differ by more than a dollar.
+  const amended=!!old?.end&&!old.missing&&end===old.end&&!stale&&[['receipts',receipts],['indiv',n(r.individual_contributions)],['pac',n(r.other_political_committee_contributions)],['party',n(r.political_party_committee_contributions)]].some(([k,v])=>v!=null&&old[k]!=null&&Math.abs(v-old[k])>1);
+  if(old?.end&&!old.missing&&end===old.end&&!stale&&!amended)return {same:true};
   // Within a cycle, money raised only adds up; clearly less than on file means another committee or period.
   const onFile=old?.receipts==null?null:stale?old.receipts-(old.transfers||0):old.receipts;
   if(onFile&&!old.missing&&receipts<onFile*0.98)return {problem:`the FEC's latest totals show ${Math.round(receipts).toLocaleString('en-US')} raised, less than the ${Math.round(onFile).toLocaleString('en-US')} on file`};
@@ -48,7 +51,7 @@ export function campFromTotals(r,old){
   const researchNote=old?.researchNote||(old?.note&&!old.missing?{through:old.end,text:old.note}:null);
   const from=old?.totalsFrom==='candidate'?"the FEC's candidate totals (all of the candidate's authorized committees)":"the FEC's committee totals";
   const spent=n(r.disbursements);
-  return {camp:{...old,...(researchNote?{researchNote}:{}),...(internal?{internalTransfers:{in:cents(internal.in),out:cents(internal.out)}}:{}),receipts:cents(receipts),indiv:cents(indiv),itemized:cents(n(r.individual_itemized_contributions)),unitemized:cents(n(r.individual_unitemized_contributions)),
+  return {amended,camp:{...old,...(researchNote?{researchNote}:{}),...(internal?{internalTransfers:{in:cents(internal.in),out:cents(internal.out)}}:{}),receipts:cents(receipts),indiv:cents(indiv),itemized:cents(n(r.individual_itemized_contributions)),unitemized:cents(n(r.individual_unitemized_contributions)),
     party:cents(party),pac:cents(pac),transfers:cents(transfers),candidate:cents(candidate),loans:cents(candLoans),
     disbursements:cents(spent==null?null:all?spent-internal.out:spent),cash:cents(n(r.last_cash_on_hand_end_period)),debts:cents(n(r.last_debts_owed_by_committee)),
     start,end,missing:false,note:`Figures from ${from} through ${end}${internal?`, leaving out ${money(internal.in)} moved between those committees`:''} (npm run money:update).`,other:Math.max(0,other),loansKnown:candLoans!=null,self,selfShare:receipts?Math.round(self/receipts*1000)/10:0}};
@@ -58,7 +61,8 @@ export function nomineeFromTotals(r,old){
   const receipts=n(r?.receipts),through=day(r?.coverage_end_date);
   if(receipts==null||!through)return {problem:'the FEC totals have no receipts or reporting date'};
   if(old?.through&&through<old.through)return {problem:`the FEC's latest totals end ${through}, before the ${old.through} figures on file`};
-  if(old?.through===through)return {same:true};
+  // The same end date with different receipts is an amended report: the FEC's figures are taken.
+  if(old?.through===through&&!(old.receipts!=null&&Math.abs(receipts-old.receipts)>1))return {same:true};
   // First figures for someone who had none: the note saying they weren't found no longer applies.
   return {nominee:{...old,receipts:cents(receipts),cash:cents(n(r.last_cash_on_hand_end_period)),through,...(old?.receipts==null?{campNote:''}:{})}};
 }
@@ -96,6 +100,8 @@ export async function updateMoney(research,totals,{cycle=config.cycle,progress=(
     const u=campFromTotals(r,old);
     if(u.problem){lines.push(`CHECK ${p.name}: ${u.problem}; left as is`);continue;}
     if(u.same){lines.push(`SAME  ${p.name}: already through ${old.end}`);continue;}
+    if(u.amended){p.camp=u.camp;changed++;
+      lines.push(`NEW   ${p.name}: amended report, still through ${old.end}; raised ${money(old.receipts)} → ${money(u.camp.receipts)}, PACs ${money(old.pac)} → ${money(u.camp.pac)}`);continue;}
     if(all&&!old.internalTransfers&&old.end===u.camp.end){p.camp=u.camp;changed++;
       lines.push(`NEW   ${p.name}: still through ${old.end}; raised ${money(old.receipts)} → ${money(u.camp.receipts)}, leaving out ${money(u.camp.internalTransfers.in)} moved between the candidate's own committees`);continue;}
     // Almost nothing raised over months can mean the campaign moved to a new principal committee (a House member's
