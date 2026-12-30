@@ -2636,11 +2636,11 @@ function lookoutsBox(s,inp){
   const rivalsLine=x=>{const v=spentOf(x);if(!v?.h)return '';const riv=helpRivals(v.h.rows.rivals);if(!riv.length)return '';
     const parts=[v.h.forThem>0?`${sm(v.h.forThem)} for them`:'',...riv.slice(0,2).map(r=>`${sm(r.amount)} against ${esc(r.name)} (${(ELECTION_LABEL[r.ele]||r.ele).toLowerCase()})`)].filter(Boolean);
     return `<span class="lk-sp">${parts.join(' + ')}${riv.length>2?` + ${riv.length-2} more`:''}</span>`;};
-  const row=x=>{const t=TRACKER[x.key],cause=!!t?.cause,mark=x.status==='took'?(cause?'●':'✕'):x.status==='none'?(cause?'○':'✓'):'…',said=x.status==='took'?'took some':x.status==='none'?'none':'not read yet';
+  const row=x=>{const t=TRACKER[x.key],cause=!!t?.cause,st=shown(x),mark=st==='took'?(cause?'●':'✕'):st==='none'?(cause?'○':'✓'):'…',said=st==='took'?'took some':st==='none'?'none':'not read yet';
     const split=cause&&x.routed>0?`<span class="lk-sp">${x.pac>0?`<b class="num">${fmtFull(x.pac)}</b> in PAC checks · `:''}<b class="num">${fmtFull(x.routed)}</b> passed on by ${esc(routedBy(t))}</span>`:'';
-    return `<li class="lk-${x.status}${cause?' lk-cause':''}"><span class="lk-mark" aria-hidden="true">${mark}</span><button type="button" class="lk-name" data-tracker-open="${x.key}">${esc(x.name)}${TRACKER[x.key]?.icon?`&nbsp;<span class="lk-ic" aria-hidden="true">${TRACKER[x.key].icon}</span>`:''}<span class="sr-only">: ${said}</span></button>
-      <span class="lk-amt">${x.status==='waiting'?'<span class="muted">not read yet</span>':`<b class="num">${fmtFull(x.total)}</b>`}${x.employees>0?`<small>+ ${fmtFull(x.employees)} from employees</small>`:''}</span>${spentCell(x)}${split}${rivalsLine(x)}${tierTag(x)}</li>`;};
-  const cols='<div class="lk-cols" aria-hidden="true"><span></span><span>Gave the campaign</span><span>Super PACs spent</span></div>';
+    return `<li class="lk-${st}${cause?' lk-cause':''}"><span class="lk-mark" aria-hidden="true">${mark}</span><button type="button" class="lk-name" data-tracker-open="${x.key}">${esc(x.name)}${TRACKER[x.key]?.icon?`&nbsp;<span class="lk-ic" aria-hidden="true">${TRACKER[x.key].icon}</span>`:''}<span class="sr-only">: ${said}</span></button>
+      <span class="lk-per">${LK_PERIODS.map(([p,l])=>`<span><span class="lk-pl">${l}</span>${periodCell(x,p)}</span>`).join('')}</span>${split}${rivalsLine(x)}${tierTag(x)}</li>`;};
+  const cols='';
   // On wide screens (since Nov. 28, 2026) a table: the lobbies across the top (icon, short name, mark), and down the side
   // what each gave the campaign, what its super PACs spent, and the career rank (a link to Top Recipients; "None"
   // when no cycle since 1979 shows any, "Not ranked yet" where that group's career totals aren't worked out). What went
@@ -2648,29 +2648,34 @@ function lookoutsBox(s,inp){
   const SHORT={aipac:'Pro-Israel',pharma:'Pharma',insurers:'Insurers + PBMs',oil:'Oil',tech:'Tech + AI',crypto:'Crypto',defense:'Defense',wallstreet:'Wall Street',union:'Union',environment:'Environment',peace:'Peace / Two-State'};
   const careerCell=x=>{const r=memberCareer(s,x.key);if(!r)return `<span class="lkx-wait" title="${esc(`Career totals from ${x.name} aren't worked out yet`)}">Not ranked yet</span>`;const c=r.row;
     return c.club==='none'?`<a class="lkx-car none" href="#career-${x.key}" title="${esc(`No checks or passed-on gifts from ${x.name} in any cycle since 1979`)}">✓ None</a>`:`<a class="lkx-car" href="#career-${x.key}" title="${esc(`Career total ${fmtFull(c.total)}, ranked among ${r.of} ${r.chamber==='S'?'senators':'House members'}`)}">#${c.rank}<small>of ${r.of}</small></a>`;};
-  const careerTotalCell=x=>{const r=memberCareer(s,x.key);if(!r)return `<span class="muted" title="${esc(`Career totals from ${x.name} aren't worked out yet`)}">not read yet</span>`;return `<b class="num">${fmtFull(r.row.club==='none'?0:r.row.total)}</b>`;};
+  // The three periods the Trackers page uses (Dec. 30, 2026, the owner's call): career total, the last 5 years, the 2026
+  // midterm election (the newest cycle). Each is the lobby's PAC checks, passed-on gifts and ads for the member from
+  // public/tracker-history.json; "not read yet" (never $0) when that file can't answer for this lobby or person.
+  const LK_PERIODS=[['career','Career total'],['five','Last 5 years'],['cycle','2026 Midterm election']];
+  const periodAmt=(x,p)=>{if(!careerDone(x.key))return null;const c=careerAmount(histOf(p),x.key,s.id);return c?c.total:null;};
+  // The mark on the card (Dec. 30, 2026, the owner's call): took some if ANY of the three rows shows money (or the period picked
+  // does), none only when every row is read and $0. Display only: the score's own mark (x.status) is untouched.
+  const shown=x=>{const v=LK_PERIODS.map(([p])=>periodAmt(x,p));return v.some(a=>a>0)||x.status==='took'?'took':v.every(a=>a===0)&&x.status==='none'?'none':'waiting';};
+  const periodCell=(x,p)=>{const v=periodAmt(x,p);return v===null?`<span class="muted" title="${esc(`${x.name}'s totals for ${PERIOD_WORDS[p]} aren't read yet`)}">not read yet</span>`:`<b class="num">${fmtFull(v)}</b>`;};
   const grid=(list)=>{const notes=list.map(x=>{const t=TRACKER[x.key],r=rivalsLine(x),sp=t?.cause&&x.routed>0?`${x.pac>0?`${fmtFull(x.pac)} in PAC checks · `:''}${fmtFull(x.routed)} passed on by ${esc(routedBy(t))}`:'';
       return r||sp?`<li><b>${esc(SHORT[x.key]||x.name)}:</b> ${[sp,r.replace(/<[^>]+>/g,'')].filter(Boolean).join(' · ')}</li>`:'';}).join('');
-    const head=x=>{const t=TRACKER[x.key],cause=!!t?.cause,mark=x.status==='took'?(cause?'●':'✕'):x.status==='none'?(cause?'○':'✓'):'…';
-      return `<th scope="col" class="lk-${x.status}${cause?' lk-cause':''}"><button type="button" class="lkx-h" data-tracker-open="${x.key}"><span class="lkx-ic" aria-hidden="true">${t?.emoji||''}</span><span class="lkx-n">${esc(SHORT[x.key]||x.name)}</span><span class="lk-mark" aria-hidden="true">${mark}</span></button></th>`;};
+    const head=x=>{const t=TRACKER[x.key],cause=!!t?.cause,st=shown(x),mark=st==='took'?(cause?'●':'✕'):st==='none'?(cause?'○':'✓'):'…';
+      return `<th scope="col" class="lk-${st}${cause?' lk-cause':''}"><button type="button" class="lkx-h" data-tracker-open="${x.key}"><span class="lkx-ic" aria-hidden="true">${t?.emoji||''}</span><span class="lkx-n">${esc(SHORT[x.key]||x.name)}</span><span class="lk-mark" aria-hidden="true">${mark}</span></button></th>`;};
     return `<div class="lkx-wrap"><table class="lkx"><thead><tr><th scope="col"><span class="sr-only">Measure</span></th>${list.map(head).join('')}</tr></thead><tbody>
-      <tr><th scope="row">Career total</th>${list.map(x=>`<td>${careerTotalCell(x)}</td>`).join('')}</tr>
-      <tr><th scope="row">Gave the campaign</th>${list.map(x=>`<td>${x.status==='waiting'?'<span class="muted">not read yet</span>':`<b class="num">${fmtFull(x.total)}</b>`}${x.employees>0?`<small>+ ${fmtFull(x.employees)} employees</small>`:''}</td>`).join('')}</tr>
-      <tr><th scope="row">Super PACs spent</th>${list.map(x=>`<td>${spentCell(x)}</td>`).join('')}</tr>
+      ${LK_PERIODS.map(([p,l])=>`<tr><th scope="row">${l}</th>${list.map(x=>`<td>${periodCell(x,p)}</td>`).join('')}</tr>`).join('')}
       <tr><th scope="row">Career rank</th>${list.map(x=>`<td>${careerCell(x)}</td>`).join('')}</tr></tbody></table></div>${notes?`<ul class="lkx-notes small muted">${notes}</ul>`:''}`;};
   // The cause groups, under their own heading that opens and closes (closed at first), with how many took some.
-  const C=lookouts(inp,CAUSES),cTook=C.filter(x=>x.status==='took').length,cWait=C.filter(x=>x.status==='waiting').length;
+  const C=lookouts(inp,CAUSES),cTook=C.filter(x=>shown(x)==='took').length,cWait=C.filter(x=>shown(x)==='waiting').length;
   const causes=C.length?`<details class="lk-causes-d" data-keep="causes"><summary><h4>Cause groups</h4><span class="small muted">${cTook} of ${C.length} took some${cWait?` · ${cWait} not read yet`:''}</span></summary>
       <p class="small muted">Union, environmental and peace groups, followed the same way. Shown only: not part of the No lobby money bonus, and ● means they took some, not a mark against them.</p>
       <div class="lkx-only">${grid(C)}</div><div class="lk-rows-only">${cols}<ul class="lk-list lk-causes">${C.map(row).join('')}</ul></div></details>`:'';
-  return `<div class="mm-panel lookouts st2-card" id="u-lookouts"><header class="st2-ch"><span class="st2-ico" aria-hidden="true">⚑</span><div><h3>Tracking Lobby Money</h3><p>What each lobby gave the campaign, and what its own super PACs spent</p></div></header><div class="lkx-only">${grid(lookouts(inp))}</div><div class="lk-rows-only">${cols}<ul class="lk-list">${lookouts(inp).map(row).join('')}</ul></div>${causes}
-    <details class="lk-key" data-keep="key"><summary><h4>How to read this</h4></summary><p class="small muted">What each lobby gave the campaign, ${esc(inp.label)}, and what the ones with super PACs spent on the race this cycle.</p>
+  return `<div class="mm-panel lookouts st2-card" id="u-lookouts"><header class="st2-ch"><span class="st2-ico" aria-hidden="true">⚑</span><div><h3>Tracking Lobby Money</h3><p>What each lobby gave the campaign: over their career, the last 5 years, and the 2026 midterm election, with their career rank</p></div></header><div class="lkx-only">${grid(lookouts(inp))}</div><div class="lk-rows-only">${cols}<ul class="lk-list">${lookouts(inp).map(row).join('')}</ul></div>${causes}
+    <details class="lk-key" data-keep="key"><summary><h4>How to read this</h4></summary><p class="small muted">What each lobby gave the campaign in three periods. The mark under each name is for ${esc(inp.label)}.</p>
       <ul class="list small">
-        <li><b>Gave the campaign: <span class="lk-mark lk-took">✕</span> took some · <span class="lk-mark lk-none">✓</span> none · <span class="lk-mark lk-waiting">…</span> not read yet</b><br>PAC checks and gifts the group collected and passed on. For the Pro-Israel Lobby, its named donors' own checks too. Only this sets the mark.</li>
-        <li><b>+ from employees</b><br>Gifts from people who work in that industry, shown apart as the smaller number. They don't change the mark.</li>
-        <li><b>Super PACs spent: <span class="lk-for">+</span> to help them win · <span class="lk-against">−</span> against them · <span class="muted">—</span> none of its own</b> <span class="muted">(${esc(LOBBIES.filter(t=>t.superPacs.length).map(t=>t.name).join(', '))} and the cause groups run super PACs)</span><br>What the group's own super PACs spent this cycle: for them and against their opponents in a race they were in, or against them. It never changes the mark: the campaign doesn't take that money. With another period picked it shows — (these are this cycle's figures).</li>
-        <li><b>Career total</b><br>All the checks and passed-on gifts from that lobby to their campaigns in every cycle read, since 1979 ($0 where none). It doesn't change with the period picked.</li>
+        <li><b>Career total · Last 5 years · 2026 Midterm election</b><br>Everything the lobby gave their campaigns in that period: PAC checks, gifts it collected and passed on, and (where read) the ads and mail its committees paid for them. Career total counts every cycle since 1979, the last 5 years is the three cycles since Jan. 1, 2021, and the 2026 Midterm election is the 2025–26 cycle. <b>not read yet</b> means that period hasn't been worked out for that lobby, which is not the same as $0.</li>
+        <li><b>The mark under each name: <span class="lk-mark lk-took">✕</span> took some · <span class="lk-mark lk-none">✓</span> none · <span class="lk-mark lk-waiting">…</span> not read yet</b><br>✕ if any of the three rows shows money from the group. ✓ only when every period is read and $0. Only the period picked (${esc(inp.label)}) feeds the score's No lobby money bonus.</li>
         <li><b>Career rank</b><br>Where their career total from that lobby ranks among senators or House members (#1 took the most). <b>None</b>: no checks or passed-on gifts in any cycle since 1979. <b>Not ranked yet</b>: that group's career totals aren't worked out yet.</li>
+        <li><b>+ from employees</b> and <b>super PACs</b><br>Gifts from people who work in an industry, and what a group's own super PACs spent on the race, show in the tracker's own panel below. They never change the mark.</li>
       </ul><p class="small muted">More in each tracker below.</p></details></div>`;
 }
 // The open/close sections that stay open when their box is drawn again (details[data-keep]).
