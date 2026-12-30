@@ -27,6 +27,7 @@ import BILL_QUESTIONS from './bill-questions.js';
 import {MAINSTREAM_ISSUES,issueMarks,issueSources,issueTally,hasEvidence,MARK_ICON,MARK_WORD} from './mainstream-issues.js';
 import {topRatedCard} from './top-rated.js';
 import {careerBoxPlotHTML} from './career-boxplot.js';
+import {mountMoneyCharts,positiveStats,MIN_OWN_POINTS} from './money-charts.js';
 import {billInfluenceHTML} from './bill-influence.js';
 import {voiceLines,unreadLines,legislationModel,gridHTML,cardHTML as lgCardHTML,issueChips,filterBills,helpedVoted,pfText,money as lgMoney,ordinal,normVote,leanTag as groupLeanTag,leanLegendHTML} from './legislation-page.js';
 import {sizeParts,sizeShare} from './donor-sizes.js';
@@ -2660,8 +2661,8 @@ function lookoutsBox(s,inp){
   // this lobby in this period, amber above the median, green at or below it. $0 and "not read yet" stay uncolored. A neutral
   // comparison, not a verdict. A member who is in neither chamber's list (a member-elect) has nothing to compare with.
   const chOf=SENATE.some(x=>x.id===s.id)?'S':HOUSE.some(x=>x.id===s.id)?'H':null,chWho=chOf==='S'?'senators':'House members';
-  const medianOf=(key,p)=>{if(!chOf)return null;const mk=`${key}:${chOf}:${p}`;if(!MEDIAN_CACHE.has(mk)){const v=careerOf(key,chOf,p).rows.map(r=>r.total).filter(t=>t>0).sort((a,b)=>a-b),n=v.length;
-      MEDIAN_CACHE.set(mk,n?{m:n%2?v[(n-1)/2]:(v[n/2-1]+v[n/2])/2,n}:null);}return MEDIAN_CACHE.get(mk);};
+  const medianOf=(key,p)=>{if(!chOf)return null;const mk=`${key}:${chOf}:${p}`;if(!MEDIAN_CACHE.has(mk)){const st=positiveStats(careerOf(key,chOf,p).rows.map(r=>r.total));
+      MEDIAN_CACHE.set(mk,st?{m:st.m,n:st.n}:null);}return MEDIAN_CACHE.get(mk);};
   const periodCell=(x,p)=>{const v=periodAmt(x,p);if(v===null)return `<span class="muted" title="${esc(`${x.name}'s totals for ${PERIOD_WORDS[p]} aren't read yet`)}">not read yet</span>`;
     const md=v>0?medianOf(x.key,p):null;if(!md)return `<b class="num">${fmtFull(v)}</b>`;const hi=v>md.m;
     return `<b class="num ${hi?'lk-hi':'lk-lo'}" title="${esc(`${hi?'Above':'At or below'} the median of ${fmtFull(Math.round(md.m))} among the ${md.n} ${chWho} who took money from ${x.name} in ${PERIOD_WORDS[p]}`)}">${fmtFull(v)}</b>`;};
@@ -3947,6 +3948,41 @@ function summaryHTML(s){
   const right=topIssuesCard(s.id,window.TOP_ISSUES,cats)+topRatedCard(window.GROUP_RATINGS?.people?.[s.id],{about:key=>ORGS.rating(key)});
   return `<section class="overview-summary" id="summary"><div class="overview-summary-head"><h2>Their Record at a Glance</h2><p class="intro">Who funds ${esc(s.short||s.name)}, what they talk about, who rates them, and where they say they stand. Shown, not graded.</p></div><div class="sum-grid">${left}<div class="sum-col">${right}</div></div><div id="mi-host"></div></section>`;
 }
+// The two charts at the bottom of the Overview (public/money-charts.js): lobby money against a voting record, and against any rating group.
+// The median they draw is the Tracking Lobby Money card's (positiveStats over the same chamber rows).
+let RATING_INDEX=null;
+function ratingIndex(){
+  if(RATING_INDEX)return RATING_INDEX;
+  const sitting=[...SENATE,...HOUSE.filter(x=>!x.delegate)],party=Object.fromEntries(sitting.map(m=>[m.id,m.party])),by={},meta={};
+  for(const [id,list] of Object.entries(window.GROUP_RATINGS?.people||{}))for(const r of list||[]){
+    const n=r.score==null||r.score===''?NaN:Number(r.score);if(!Number.isFinite(n)||(by[r.group]||{})[id]!=null)continue;
+    (by[r.group]??={})[id]=n;meta[r.group]??={org:r.org||window.GROUP_RATINGS?.groups?.[r.group]?.org||r.group,year:r.year};}
+  const med=a=>{a=a.slice().sort((x,y)=>x-y);return a.length?a[Math.floor(a.length/2)]:null;},near=(a,m)=>a.length?a.filter(x=>Math.abs(x-m)<=10).length/a.length:0;
+  const groups=[];
+  for(const [k,scores] of Object.entries(by)){
+    const d=[],r=[];let n=0;for(const m of sitting)if(scores[m.id]!=null){n++;if(m.party==='D')d.push(scores[m.id]);else if(m.party==='R')r.push(scores[m.id]);}
+    if(n<400)continue;
+    const md=med(d),mr=med(r),flat=md!=null&&mr!=null&&Math.abs(md-mr)>=50&&near(d,md)>=.9&&near(r,mr)>=.9;
+    groups.push({key:k,short:meta[k].org,label:`${meta[k].org} (${meta[k].year?String(meta[k].year).replace(/^119th Congress.*$/,'119th Congress'):'year not recorded'})`,flat,dem:md==null?null:Math.round(md),rep:mr==null?null:Math.round(mr)});}
+  groups.sort((a,b)=>a.short.localeCompare(b.short));
+  return RATING_INDEX={by,groups};
+}
+function lobbyChartCtx(s){
+  const ch=SENATE.some(x=>x.id===s.id)?'S':HOUSE.some(x=>x.id===s.id&&!x.delegate)?'H':null,list=ch?tierMembers(ch):[],bio=Object.fromEntries(list.map(m=>[m.id,m.bioguide])),idx=ratingIndex();
+  const rows=(key,p)=>careerDone(key)?careerOf(key,ch,p):null;
+  return {person:{id:s.id,name:s.name,party:s.party},chamber:ch,members:list.map(m=>({id:m.id,name:m.name,party:m.party})),groups:idx.groups,
+    noChart:!ch&&HOUSE.some(x=>x.id===s.id&&x.delegate)?'No chart: delegates have no vote on the floor, so their record is not compared here.':'',
+    amount:(key,p,id)=>{const r=rows(key,p);const c=r?r.byId[id]:null;return c?c.total:null;},
+    stats:(key,p)=>{const r=rows(key,p);return r?positiveStats(r.rows.map(x=>x.total)):null;},
+    record:(key,id)=>{const rec=CHART_LOBBIES_REC[key];if(!rec)return null;
+      if(rec.group){const v=idx.by[rec.group]?.[id];return v==null?null:{score:Math.round(v)};}
+      const q=QSTANCES.people?.[bio[id]]?.[rec.own];if(!q)return {score:null,points:0};const pts=Math.round((q[0]+q[1])*10)/10;
+      return pts>=MIN_OWN_POINTS?{score:Math.round(100*q[0]/pts),points:pts}:{score:null,points:pts};},
+    group:(g,id)=>idx.by[g]?.[id]??null,
+    portrait:id=>PORTRAITS[id]?`/${PORTRAITS[id].file}`:null};
+}
+const CHART_LOBBIES_REC={union:{group:'aflcio'},environment:{group:'lcv'},aipac:{own:'support-israel'},crypto:{group:'standwithcrypto'}};
+function mountLobbyCharts(s,host){if(!host||s.office)return;try{mountMoneyCharts(host,lobbyChartCtx(s));}catch(e){host.innerHTML='<p class="small muted">The lobby money charts could not be drawn.</p>';}}
 function paneOverview(s,pane){
   const pr=SCORER.promises(s),v=personPvp(s),e=personEthics(s);
   const highlights=[
@@ -3954,8 +3990,8 @@ function paneOverview(s,pane){
     ['Votes and bills',`${v.n} scored actions for Working Families First. ${evidenceOf(s).label}.`,'ideology','Positions, votes and bills'],
     ['Ethics Record',e.finding||e.open||e.closed||e.allegation?`${e.finding} findings, ${e.open} open and ${e.closed} closed investigations, and ${e.allegation} unresolved allegation${e.allegation===1?'':'s'}, in checked records.`:`No confirmed findings, investigations or allegations located in checked sources. This is not a clearance.`,'aboveboard','Conflicts, disclosures and legal records']
   ];
-  pane.innerHTML=`<div class="overview-summary-head"><h2>Three things to know</h2><p class="intro">A quick summary. Open a finding or a grade for its evidence.</p></div><div class="overview-highlights">${highlights.map(([title,body,route,label])=>`<article class="overview-highlight"><h3>${title}</h3><p>${esc(body)}</p><a href="#${s.id}-${route}">${label} →</a></article>`).join('')}</div>${summaryHTML(s)}<div class="overview-links"><a href="#${s.id}-unbought">Campaign money and the money map</a><a href="#${s.id}-ideology">Issue positions & Your Match</a><a href="#${s.id}-showsup">Votes missed and bills moved</a>${s.basic?'':`<a href="#${s.id}-sources">Sources & coverage</a>`}<a href="#method">Methodology</a><a href="#method-log">Score history</a></div><p class="small muted overview-asof">Research snapshot: ${esc(DATA.asof)}. Financial records and source updates keep their own dates.</p>`;
-  mountMainstream(s,pane.querySelector('#mi-host'));hoverTips(pane);
+  pane.innerHTML=`<div class="overview-summary-head"><h2>Three things to know</h2><p class="intro">A quick summary. Open a finding or a grade for its evidence.</p></div><div class="overview-highlights">${highlights.map(([title,body,route,label])=>`<article class="overview-highlight"><h3>${title}</h3><p>${esc(body)}</p><a href="#${s.id}-${route}">${label} →</a></article>`).join('')}</div>${summaryHTML(s)}<div class="overview-links"><a href="#${s.id}-unbought">Campaign money and the money map</a><a href="#${s.id}-ideology">Issue positions & Your Match</a><a href="#${s.id}-showsup">Votes missed and bills moved</a>${s.basic?'':`<a href="#${s.id}-sources">Sources & coverage</a>`}<a href="#method">Methodology</a><a href="#method-log">Score history</a></div><p class="small muted overview-asof">Research snapshot: ${esc(DATA.asof)}. Financial records and source updates keep their own dates.</p>${s.office?'':'<section class="mc-row" id="mc-row" aria-label="Lobby money charts"></section>'}`;
+  mountMainstream(s,pane.querySelector('#mi-host'));hoverTips(pane);mountLobbyCharts(s,pane.querySelector('#mc-row'));
 }
 
 function integrityPreviewShell(s){return `<section class="integrity-preview chart" aria-labelledby="integrity-title"><div class="kicker">PROVISIONAL METHODOLOGY · CALIBRATION PENDING</div><h2 id="integrity-title">Integrity <span class="integrity-pill">Provisional</span></h2>${gradeRule('integ')}<div data-integrity-content><p class="small muted">Checking reviewed evidence and official filing coverage…</p></div><p class="small muted">The interface is consolidated; this does not mean the methodology is calibrated. <a href="#method-integrity">Formula and coverage limits</a>.</p></section>`;}
