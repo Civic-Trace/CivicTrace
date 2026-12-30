@@ -188,6 +188,19 @@ export function trackerTotals(checks,byCand,routed={},donors={}){
   }
   return out;
 }
+// Each member's corporate PACs that gave, largest first: [committee ID, name, dollars] (refunds netted, none at or under $0),
+// so a basic profile's Corporate PAC donors card can list them (checks: {cand, cmte, amount} of corporate PACs;
+// names: committee ID -> name). Since Dec. 30, 2026.
+export function corporateLines(checks,names,byCand){
+  const by={};
+  for(const x of checks){const id=byCand.get(x.cand);if(!id)continue;const o=by[id]||(by[id]=new Map());o.set(x.cmte,(o.get(x.cmte)||0)+x.amount);}
+  const out={};
+  for(const [id,m] of Object.entries(by)){
+    const l=[...m].map(([c,a])=>[c,names.get(c)||c,Math.round(a*100)/100]).filter(r=>r[2]>0).sort((a,b)=>b[2]-a[2]||a[1].localeCompare(b[1]));
+    if(l.length)out[id]=l;
+  }
+  return out;
+}
 // The members, by candidate ID: every senator and every House member with one.
 // elect: the newly elected ({id, fecCand}: public/members-elect.json, and the candidates with full profiles who won), so
 // the seating charts, which show each chamber from Jan. 3, 2027, color their seats too (since Nov. 19, 2026). A sitting
@@ -577,7 +590,7 @@ async function main(argv){
   const out={about:'Corporate PAC money to each sitting member of Congress this cycle, from FEC bulk files. See scripts/build-corporate-pacs.mjs.',
     built:new Date().toISOString().slice(0,10),cycle,through:through||null,
     sources:[{file:path.basename(cm.file),downloaded:cm.downloaded,url:`${BASE}/${cycle}/cm${yy}.zip`},{file:path.basename(pas2.file),downloaded:pas2.downloaded,url:`${BASE}/${cycle}/pas2${yy}.zip`}],
-    people,trackers,routed:{method:'payments',...routedIn,aipac:aipacIn,groups:[...readOk],kept:Object.keys(kept),failed:[...failed].filter(k=>!(k in kept))},kinds:withCampaignPeriod(kindTotals(byKind,byCand),readJson('data/campaign-period-pacs.json')),earmarks};
+    people,pacs:corporateLines(checks,names,byCand),trackers,routed:{method:'payments',...routedIn,aipac:aipacIn,groups:[...readOk],kept:Object.keys(kept),failed:[...failed].filter(k=>!(k in kept))},kinds:withCampaignPeriod(kindTotals(byKind,byCand),readJson('data/campaign-period-pacs.json')),earmarks};
   fs.writeFileSync(path.join(ROOT,'public','corporate-pacs.json'),JSON.stringify(out));
   console.log(`Wrote public/corporate-pacs.json: ${vals.length} members read, ${vals.filter(v=>v[0]>0).length} took corporate PAC money, ${vals.filter(v=>!v[0]).length} took none (${checks.length} checks, through ${through||'?'}).`);
   for(const t of TRACKERS)console.log(`  ${t.name}: ${Object.keys(trackers[t.key]).length} took some`);

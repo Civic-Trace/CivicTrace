@@ -44,3 +44,19 @@ test('no bulk figures and no lines: still says nothing was read; a profile with 
   const withLines={id:'q',pac:{rows:[[0,100,'tech']]}};
   assert.doesNotMatch(pacKindsInner(m,withLines,{bulkKinds:()=>({corporate:5})}),/reported giving/);
 });
+
+import {corporateLines} from '../scripts/build-corporate-pacs.mjs';
+import {moneyMapBlock} from '../public/money-map.js';
+test('corporate PAC lines per member: netted, largest first, no zero or negative lines, only known members',()=>{
+  const names=new Map([['C1','HUMANA INC. POLITICAL ACTION COMMITTEE'],['C2','DOW INC. PAC']]),byCand=new Map([['S1','schumer']]);
+  const l=corporateLines([{cand:'S1',cmte:'C2',amount:5000},{cand:'S1',cmte:'C1',amount:10000},{cand:'S1',cmte:'C1',amount:-2000},{cand:'S1',cmte:'C3',amount:3000},{cand:'S1',cmte:'C3',amount:-3000},{cand:'S9',cmte:'C1',amount:1}],names,byCand);
+  assert.deepEqual(l,{schumer:[['C1','HUMANA INC. POLITICAL ACTION COMMITTEE',8000],['C2','DOW INC. PAC',5000]]});
+});
+const camp={receipts:1159716,unitemized:261547,itemized:418840,pac:162875,other:316453,disbursements:2629917,cash:7853430,end:'2026-09-30',start:'2025-01-01',cmte:'Friends of Schumer',cmteId:'C0'};
+test('Corporate PAC donors card for a basic profile: names once saved, the old wording until then',()=>{
+  const s={id:'schumer',camp},o={bulkKinds:()=>({corporate:128500}),bulkThrough:'2026-11-19',periods:null};
+  const waiting=moneyMapBlock(s,{...o,bulkCorp:()=>undefined,v2:true});
+  assert.match(waiting,/No PAC lines read yet/);
+  const shown=moneyMapBlock(s,{...o,bulkCorp:()=>[['C1','HUMANA INC. POLITICAL ACTION COMMITTEE',10000],['C2','DOW INC. PAC',5000]],v2:true});
+  assert.match(shown,/from 2 corporate PACs/);assert.match(shown,/\$15,000/);assert.match(shown,/Nov 19, 2026/);assert.doesNotMatch(shown,/No PAC lines read yet/);
+});
