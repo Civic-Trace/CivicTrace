@@ -302,7 +302,7 @@ const cmOf=i=>IE.cm[i];
 // plain name, for a name that is also a link.
 const orgTip=(name,kind,inner)=>tipSpan((n,k)=>ORGS.about(n,k,true),name,kind,inner);
 const ORGS=window.ORGS=makeOrgs(DATA,()=>({groupLean:window.GROUP_LEAN,pacLean:window.PAC_LEAN,ratings:window.GROUP_RATINGS}));
-const mmFor=s=>({bundled:DATA.bundled?.people?.[s.id],groups:{...Object.fromEntries((DATA.groupPos||[]).map(g=>[g.key,g.org])),...(DATA.bundled?.names||{})},categories:DATA.categories||{},pacNames:DATA.pacNames||[],pacType:i=>pacTypeOf(DATA,i),about:(n,k)=>ORGS.about(n,k,true),bulkKinds:x=>window.CORP_PACS?.kinds?.[x.id],bulkCorp:x=>window.CORP_PACS?.pacs?.[x.id],bulkThrough:window.CORP_PACS?.through});
+const mmFor=s=>({bundled:DATA.bundled?.people?.[s.id],groups:{...Object.fromEntries((DATA.groupPos||[]).map(g=>[g.key,g.org])),...(DATA.bundled?.names||{})},categories:DATA.categories||{},pacNames:DATA.pacNames||[],pacType:i=>pacTypeOf(DATA,i),about:(n,k)=>ORGS.about(n,k,true),bulkKinds:x=>window.CORP_PACS?.kinds?.[x.id],bulkCorp:x=>window.CORP_PACS?.pacs?.[x.id],bulkThrough:window.CORP_PACS?.through,bulkFrom:x=>window.CORP_PACS?.kindsFrom?.[x.id]});
 const orgName=(name,about,inner,group)=>{const g=group?` data-group="${esc(group)}"`:'';return about?`<span class="org"${g} data-tip="${esc(`${name}: ${about}`)}">${inner??esc(name)}</span>`:g?`<span${g}>${inner??esc(name)}</span>`:(inner??esc(name));};
 const candName=id=>IE.cands[id]||id;
 // A "Provisional" label that explains itself (Dec. 9, 2026): the reason shows on hover, keyboard focus and tap (see provTips).

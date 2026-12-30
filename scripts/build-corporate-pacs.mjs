@@ -65,7 +65,7 @@ import readline from 'node:readline';
 import {spawn} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {pacKind} from '../public/pac-types.js';
-import {withCampaignPeriod} from './campaign-kinds.mjs';
+import {withCampaignPeriod,campaignPeriodSources} from './campaign-kinds.mjs';
 import {writeSuperPacRaces} from './build-super-pac-races.mjs';
 import {writeMidtermTrackers,ELECTIONS} from './build-midterm-trackers.mjs';
 import {TRACKERS,TRACKER,isTrackerPac,isNamedDonor} from '../public/trackers.js';
@@ -587,10 +587,11 @@ async function main(argv){
   // kept from the last file.
   if(ELECTIONS.includes(Number(cycle))){try{await writeMidtermTrackers({years:[Number(cycle)],dir,refresh});}
     catch(e){console.warn(`Couldn't build public/midterm-trackers.json (${e.message}); the last file is kept. Try again with npm run superpacs:midterms.`);}}
+  const campaignFile=readJson('data/campaign-period-pacs.json'),allKinds=withCampaignPeriod(kindTotals(byKind,byCand),campaignFile);
   const out={about:'Corporate PAC money to each sitting member of Congress this cycle, from FEC bulk files. See scripts/build-corporate-pacs.mjs.',
     built:new Date().toISOString().slice(0,10),cycle,through:through||null,
     sources:[{file:path.basename(cm.file),downloaded:cm.downloaded,url:`${BASE}/${cycle}/cm${yy}.zip`},{file:path.basename(pas2.file),downloaded:pas2.downloaded,url:`${BASE}/${cycle}/pas2${yy}.zip`}],
-    people,pacs:corporateLines(checks,names,byCand),trackers,routed:{method:'payments',...routedIn,aipac:aipacIn,groups:[...readOk],kept:Object.keys(kept),failed:[...failed].filter(k=>!(k in kept))},kinds:withCampaignPeriod(kindTotals(byKind,byCand),readJson('data/campaign-period-pacs.json')),earmarks};
+    people,pacs:corporateLines(checks,names,byCand),trackers,routed:{method:'payments',...routedIn,aipac:aipacIn,groups:[...readOk],kept:Object.keys(kept),failed:[...failed].filter(k=>!(k in kept))},kinds:allKinds,kindsFrom:campaignPeriodSources(allKinds,campaignFile),earmarks};
   fs.writeFileSync(path.join(ROOT,'public','corporate-pacs.json'),JSON.stringify(out));
   console.log(`Wrote public/corporate-pacs.json: ${vals.length} members read, ${vals.filter(v=>v[0]>0).length} took corporate PAC money, ${vals.filter(v=>!v[0]).length} took none (${checks.length} checks, through ${through||'?'}).`);
   for(const t of TRACKERS)console.log(`  ${t.name}: ${Object.keys(trackers[t.key]).length} took some`);
