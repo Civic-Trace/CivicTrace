@@ -90,7 +90,7 @@ test('the rating group menu is grouped by issue, the lobby\'s own issue first, e
   const {groupOptions}=await import('../public/money-charts.js');
   const groups=[{key:'a',label:'A (2025)',issue:'Environment',lean:'liberal'},{key:'b',label:'B (2025)',issue:'Labor',lean:'liberal',flat:true},{key:'c',label:'C (2025)',issue:'Labor',lean:'none'},{key:'d',label:'D',issue:'Crypto & tech',lean:'conservative'}];
   const html=groupOptions(groups,'union','c');
-  assert.ok(html.indexOf('Labor (this lobby)')<html.indexOf('label="Environment"'));
-  assert.ok(html.indexOf('label="Environment"')<html.indexOf('label="Crypto &amp; tech"'));
+  assert.ok(html.indexOf('LABOR (THIS LOBBY)')<html.indexOf('ENVIRONMENT"'));
+  assert.ok(html.indexOf('ENVIRONMENT"')<html.indexOf('CRYPTO &amp; TECH"'));
   assert.match(html,/value="c" selected>C \(2025\) · Nonpartisan/);assert.match(html,/B \(2025\) · Liberal \(little spread\)/);assert.match(html,/D · Conservative/);
 });
