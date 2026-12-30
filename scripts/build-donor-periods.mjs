@@ -18,7 +18,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {normName} from './build-funders.mjs';
 import {sectorOf} from './fill-pac-lines.mjs';
-import {committeeKind,committeeCheck,membersByCandidate,careerIds,careerCycles,lines,download} from './build-corporate-pacs.mjs';
+import {committeeKind,committeeCheck,isEarmark,membersByCandidate,careerIds,careerCycles,lines,download} from './build-corporate-pacs.mjs';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const SKIP=new Set(['leadership','candidate','party','joint']),SITES=new Set(['C00401224','C00694323']);
@@ -29,12 +29,14 @@ const iso=dt=>/^\d{8}$/.test(dt||'')?`${dt.slice(4)}-${dt.slice(0,2)}-${dt.slice
 // totals: {committee id: dollars} -> the committees in the top PLACES places by amount (ties kept whole) plus the keep set.
 // byCycle: {committee id: {cycle: dollars}}; a kept committee carries its dollars by cycle as a fourth item, so the card can tell a
 // check it also read as a forwarded gift (the same amount in the same cycle) from a separate one.
-export function topPlaces(totals,names,keep=new Set(),places=PLACES,byCycle=null){
+// earmarks: {committee id: {cycle: dollars}}, the part of a kept committee's checks that are lines saying "EARMARK" (an individual's gift
+// the group passed on, the same payments its passed-on gifts count), a fifth item, so the card counts them once (Dec. 30, 2026).
+export function topPlaces(totals,names,keep=new Set(),places=PLACES,byCycle=null,earmarks=null){
   const rows=Object.entries(totals).map(([k,a])=>[k,Math.round(a*100)/100]).filter(([,a])=>a>0)
     .sort((a,b)=>b[1]-a[1]||(names[a[0]]||'').localeCompare(names[b[0]]||''));
   const out=[],seen=[];
   for(const r of rows){if(!seen.includes(r[1])){if(seen.length>=places&&!keep.has(r[0]))continue;if(seen.length<places)seen.push(r[1]);}
-    if(seen.includes(r[1])||keep.has(r[0])){const row=[r[0],names[r[0]]||r[0],r[1]];if(keep.has(r[0])&&byCycle?.[r[0]])row.push(byCycle[r[0]]);out.push(row);}}
+    if(seen.includes(r[1])||keep.has(r[0])){const row=[r[0],names[r[0]]||r[0],r[1]];if(keep.has(r[0])&&byCycle?.[r[0]]){row.push(byCycle[r[0]]);if(earmarks?.[r[0]])row.push(earmarks[r[0]]);}out.push(row);}}
   return out;
 }
 
@@ -45,7 +47,7 @@ async function main(){
   const {both}=careerIds(byCand,hist.linked);
   const keep=new Set(Object.values(research.bundled?.conduits||{}).flat().concat(Object.keys(research.bundled?.names||{}).filter(k=>k.startsWith('fec:')).map(k=>k.slice(4))));
   const cycle=Math.max(...(hist.cycles||[2026])),cycles=careerCycles(cycle),dir=path.join(ROOT,'.local','fec-bulk');fs.mkdirSync(dir,{recursive:true});
-  const per={},names={},tuple={},kindOf={},all={},lead={};let through='';
+  const per={},names={},tuple={},kindOf={},all={},lead={},earm={};let through='';
   const withCamp=new Set([...(research.members||[]),...(research.cands||[])].filter(p=>Number(p.camp?.receipts)>0).map(p=>p.id));const today=new Date().toISOString().slice(0,10);
   for(const cy of cycles){
     const yy=String(cy).slice(2),age=cy>=cycle-2?7*86400000:Infinity;
@@ -59,6 +61,7 @@ async function main(){
         if(kd==='leadership'||kd==='candidate')((lead[m]??={})[cy]??=0,lead[m][cy]+=x.amount);else{const o=((all[m]??={})[cy]??={});o[x.cmte]=(o[x.cmte]||0)+x.amount;}}
       if(!kd||SKIP.has(kd)||SITES.has(x.cmte)||/\bnominee\b/i.test(names[x.cmte]||''))continue;
       const o=((per[m]??={})[cy]??={});o[x.cmte]=(o[x.cmte]||0)+x.amount;
+      if(keep.has(x.cmte)&&isEarmark(l)){const e=(((earm[m]??={})[x.cmte]??={}));e[cy]=(e[cy]||0)+x.amount;}
       const d=iso(x.date);if(d>through&&d<=today)through=d;
     }
     console.log(`${cy} read`);
@@ -67,7 +70,8 @@ async function main(){
   for(const [m,byc] of Object.entries(per)){
     const sum=cys=>{const t={};for(const c of cys)for(const [k,a] of Object.entries(byc[c]||{}))t[k]=(t[k]||0)+a;return t;};
     const split=cys=>{const t={};for(const c of cys)for(const [k,a] of Object.entries(byc[c]||{}))if(keep.has(k)&&Math.abs(a)>=0.005)(t[k]??={})[c]=Math.round(a*100)/100;return t;};
-    people[m]={five:topPlaces(sum(FIVE),names,keep,PLACES,split(FIVE)),career:topPlaces(sum(cycles),names,keep,PLACES,split(cycles))};
+    const em=cys=>{const r={};for(const [k,byc] of Object.entries(earm[m]||{})){const e={};for(const c of cys)if(byc[c]&&Math.abs(byc[c])>=0.005)e[c]=Math.round(byc[c]*100)/100;if(Object.keys(e).length)r[k]=e;}return r;};
+    people[m]={five:topPlaces(sum(FIVE),names,keep,PLACES,split(FIVE),em(FIVE)),career:topPlaces(sum(cycles),names,keep,PLACES,split(cycles),em(cycles))};
   }
   // Sectors: the one a PAC has on the reviewed profiles, else from its FEC type and name.
   const known=new Map();for(const p of [...(research.members||[]),...(research.cands||[]),...(research.featured||[])])for(const r of p.pac?.rows||[])if(r[2])known.set(normName(research.pacNames[r[0]]),r[2]);

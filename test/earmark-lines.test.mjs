@@ -25,3 +25,12 @@ test('without the group read, or for another giver, an earmark line stays in the
 test('the cycle\'s refund of an earmark is left out with it',()=>{
   assert.equal(committeeCheck(line(AIPAC,{amount:-6,text:'VOID: REFUNDED EARMARK OF HOWARD WELINSKY. TRANSMITTED BY CHECK/EFT'}),null,null,new Set([AIPAC])),null);
 });
+
+test('donor periods: a kept committee carries its earmark dollars by cycle as a fifth item',async()=>{
+  const {topPlaces}=await import('../scripts/build-donor-periods.mjs');
+  const names={C1:'J STREET PAC',C2:'SOME PAC'},keep=new Set(['C1']);
+  const rows=topPlaces({C1:39219,C2:5000},names,keep,3,{C1:{2026:39219}},{C1:{2026:34219}});
+  assert.deepEqual(rows[0],['C1','J STREET PAC',39219,{2026:39219},{2026:34219}]);
+  assert.deepEqual(rows[1],['C2','SOME PAC',5000],'a PAC that isn\'t a group is unchanged');
+  assert.deepEqual(topPlaces({C1:1},names,keep,3,{C1:{2026:1}})[0],['C1','J STREET PAC',1,{2026:1}],'no earmarks: the row is as before');
+});

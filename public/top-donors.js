@@ -57,14 +57,18 @@ function periodDonors(s,{bundled,groups,conduits,period,periods,idName}){
   const base={receipts:num(c.receipts),pacTotal:num(c.pac),period,pacLines:true,leadOut:0,window:null};
   if(!Array.isArray(mine))return {...base,unread:true,tiers:[],donors:0};
   const cys=period==='five'?FIVE_CYCLES:null,inP=y=>!cys||cys.includes(Number(y));
-  const own=new Map(mine.map(([id,name,a,by])=>[id,{name,a,by}])),donors=[],seen=new Set();
+  const own=new Map(mine.map(([id,name,a,by,em])=>[id,{name,a,by,em}])),donors=[],seen=new Set();
   for(const [k,v] of Object.entries(bundled||{})){
     let routed=0,n=0;for(const [y,x] of Object.entries(v?.byCycle||{}))if(inP(y)){routed+=num(x?.routed);n+=num(x?.n);}
     const ids=k.startsWith('fec:')?[k.slice(4)]:(conduits[k]||[]);
     // Its own checks, except a check in a cycle where the same amount was also read as a gift it forwarded (one payment, counted once).
     let direct=0;for(const i of ids){const e=own.get(i);if(!e)continue;
       if(!e.by){direct+=e.a;continue;}
-      for(const [y,amt] of Object.entries(e.by))if(!(Math.abs(amt-num(v?.byCycle?.[y]?.routed))<0.5&&num(v?.byCycle?.[y]?.routed)>0))direct+=amt;}
+      // The check lines that say "EARMARK" (e.em) are those same forwarded gifts: in a cycle where its passed-on gifts were read they aren't also its checks
+      // (J Street to Biss, 2026: $34,219 of "EARMARKED BY ..." lines are in both). Without e.em (an older file) the same amount in the same cycle is the test.
+      for(const [y,amt] of Object.entries(e.by)){const r=num(v?.byCycle?.[y]?.routed);
+        if(e.em)direct+=r>0?amt-num(e.em[y]):amt;
+        else if(!(Math.abs(amt-r)<0.5&&r>0))direct+=amt;}}
     const a=routed+direct;if(!(a>0))continue;
     ids.forEach(i=>seen.add(i));
     donors.push({name:niceName(groups[k]||k),a,kind:'Group that passes on gifts',group:true,n,
