@@ -562,6 +562,14 @@ const TAB_ALIAS={effectiveness:['showsup'],productivity:['showsup'],record:['ide
 // The split-flap reveal plays once each time a profile is opened from somewhere else; the id of the profile whose Overview
 // has already flipped is kept until the visitor leaves profiles, so tab switches don't replay it.
 let flapSeen=null,flapOn=false;
+// A person's old FEC candidate ID, or a stub made from a candidate ID, to the page that is theirs (since Dec. 30, 2026).
+const OLD_IDS={H8VA02111:'luria'};
+function aliasOf(id){
+  if(!id)return null;
+  if(OLD_IDS[id]&&byId[OLD_IDS[id]])return OLD_IDS[id];
+  if(byId[id]||!BASIC[id])return null;
+  const own=Object.values(byId).find(x=>x.fecCand===id&&x.id!==id);return own?own.id:null;
+}
 function route(){
   resizers=[];tip.classList.remove('show');
   const h=(location.hash||'#home').slice(1);
@@ -570,6 +578,8 @@ function route(){
   // The 2028 presidential race page (#race-2028, since Dec. 9, 2026; public/race-2028.js) and its Congressional races map
   // (#race-2028-congress; public/race-2028-congress.js): their addresses have digits after the dash.
   const m=lgm?['',  'legislation',lgm[1]]:h==='race-2028'?['','race2028']:h==='race-2028-congress'?['','race2028congress']:h==='rating-groups'?['','ratinggroups']:/^rating-groups-grades(?:-[a-z0-9]+)?$/.test(h)?['','ratinggroups',h.replace(/^rating-groups-grades-?/,'')||null,'grades']:h.match(/^([a-zA-Z0-9]+)(?:-([a-z]+))?$/)||[];
+  // An old or duplicate candidate ID opens the person's own page (Luria's 2020 ID; a stub for someone who has a named profile).
+  const to=aliasOf(m[1]);if(to){location.replace('#'+to+(m[2]?'-'+m[2]:''));return;}
   const current=byId[m[1]]||BASIC[m[1]];
   if(!current)flapSeen=null;
   document.body.dataset.party=current?(['D','R'].includes(current.party)?current.party:'I'):'';
