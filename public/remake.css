@@ -3205,3 +3205,6 @@ tr.lost-head td { padding-top: 14px; }
 /* The issue headings in the rating group menu: bold, black, all caps, on a light band so they read on a dark or light menu. */
 .mc-sel optgroup { font-weight: 800; color: #000; background: #d9dde3; text-transform: uppercase; font-style: normal; }
 .mc-sel option { font-weight: 400; }
+
+/* A rating group in the Nonpartisan column with no stated reason: "no side set", in the same muted gray as "not read yet" (Dec. 30, 2026) */
+.rg-chip .rg-nos { color: var(--muted); font-weight: 400; font-size: .85em; }

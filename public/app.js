@@ -1,3 +1,4 @@
+import {pacNoteKind} from './pac-note.js';
 import {mountRankings,mountStocks,officialData} from './explore-finance.js';
 import {rankingsHTML} from './rankings.js';
 import {coverageRow,coverageHTML,reviewLabel,sourceLine} from './coverage.js';
@@ -357,6 +358,19 @@ function outFlags(s){
 function campLine(s){return s.camp.missing?'<span class="muted">not yet reported</span>':`${fmt$(s.camp.receipts)} <span class="small muted">${shortPer(s.camp.end)}</span>`}
 const forLabel=s=>s.out.multi?'Supporting '+s.short:'For '+s.short;
 const agLabel=s=>s.out.multi?'Opposing '+s.short:'Against '+s.short;
+// A note where the PAC figure may be too low, decided from the campaign's own FEC totals (Dec. 30, 2026). No number or score changes.
+//  - Transfers in: 20% or more of receipts and at least $100,000 came from other committees the campaign controls (joint fundraising
+//    committees among them). Whatever PACs gave through them is booked as those transfers, not as PAC money, and its PAC share isn't known.
+//  - Party line: $250,000 or more filed as political party committee money, more than the PAC line. Some of it may be PAC checks filed
+//    under the party line, which only the campaign's own reports can show.
+function pacNote(s){
+  const c=s.camp,k=pacNoteKind(c);if(!k)return '';
+  const m=v=>fmtFull(v);
+  const text=k==='transfers'
+    ?`${m(c.transfers)} of the ${m(c.receipts)} raised (${Math.round(c.transfers/c.receipts*100)}%) came in as transfers from other committees ${esc(s.short)}'s campaign works with, such as joint fundraising committees. PAC checks that went through those committees are booked as transfers, not as PAC money, and the reports don't say how much of it was PAC money, so the PAC figure here may be incomplete.`
+    :`${m(c.party)} is filed as money from political party committees, more than the ${m(c.pac)} filed as PAC money. Some of it may be PAC checks filed under the party line, which only ${esc(s.short)}'s campaign can confirm, so the PAC figure here may be low. We count it as filed.`;
+  return `<div class="note pac-note" data-pac-note="${k}" style="margin:0 0 8px"><b>PAC money may be incomplete.</b> ${text}</div>`;
+}
 function fundingPanels(s){
   const c=s.camp,o=s.out;
   const comp=c.missing?'':`<ul class="kvl">
@@ -4190,7 +4204,7 @@ function paneFinance(s,pane){
   ${c.itemized==null?'<p class="small muted" style="margin:8px 0 0">The itemized/unitemized split is not available for this committee.</p>':''}`}
   <h2 id="f-pac" style="margin-top:28px">${term('pac','PAC contributions to the campaign')}</h2>
   <p class="small muted" style="margin:4px 0 10px">Part of campaign funds raised. Each row is one contribution, as listed on FEC Schedule A, line 11C.</p>
-  ${pacCoverage(s)}
+  ${pacNote(s)}${pacCoverage(s)}
   <details class="data-disclosure" data-chart-refresh><summary>PAC sectors and FEC types</summary>${pacSectors(s)}${pacKinds(s)}</details>
   <div id="pachost"></div>
   ${conduitBlock(s)}
