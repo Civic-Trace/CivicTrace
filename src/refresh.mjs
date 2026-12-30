@@ -23,7 +23,7 @@ export const statement=(db,sql,...args)=>db.prepare(sql).bind(...args);
 export async function addJob(db,id,kind,subject,args,due=0) {
   await statement(db,'INSERT OR IGNORE INTO jobs (id,kind,subject,args,next_due) VALUES (?,?,?,?,?)',id,kind,subject,JSON.stringify(args),due).run();
 }
-const financeJobs=(p,committee,cycle)=>['campaign','pac'].map(kind=>({id:`${kind}:${p.id}`,kind,subject:p.id,args:{committee,cycle}}));
+const financeJobs=(p,committee,cycle)=>['campaign','pac'].map(kind=>({id:`${kind}:${p.id}`,kind,subject:p.id,args:{committee,cycle,...(kind==='campaign'&&p.totalsFrom==='candidate'&&p.fecCand?{totals:'candidate',candidate:p.fecCand}:{})}}));
 // A person's campaign totals and PAC money once their committee check has found the committee. Since Dec. 20, 2026 a
 // check already there moves to the committee and cycle found (a new cycle, or a new principal committee for it),
 // unless data/config.json names the committee (fecCmte).
@@ -261,11 +261,21 @@ async function removeDeparted(db){
     await statement(db,'DELETE FROM jobs WHERE id=?',j.id).run();
   }
 }
+// A person the config marks totalsFrom "candidate" (Moore: three authorized committees) reads the FEC's candidate totals.
+// A campaign job already in the database keeps the arguments it was made with, so they are moved here, and the job is
+// due again so the new figures arrive on the next run (Dec. 30, 2026).
+export async function ensureCandidateTotals(db,people=config.people) {
+  for(const p of people.filter(x=>x.totalsFrom==='candidate'&&x.fecCand&&x.fecCmte)){
+    const job=await statement(db,'SELECT args FROM jobs WHERE id=?',`campaign:${p.id}`).first();if(!job)continue;
+    const args=JSON.parse(job.args);if(args.totals==='candidate'&&args.candidate===p.fecCand)continue;
+    await statement(db,"UPDATE jobs SET args=?,next_due=0,status=CASE WHEN status='blocked' THEN status ELSE 'pending' END WHERE id=?",JSON.stringify({...args,totals:'candidate',candidate:p.fecCand}),`campaign:${p.id}`).run();
+  }
+}
 export async function initialize(db,seed=null) {
   // INSERT OR IGNORE preserves checkpoints and dates between restarts/deployments.
   const initialized=await statement(db,"SELECT value FROM metadata WHERE key='initialized'").first();
   // Returns how many records came from the seed.
-  if(initialized){await ensureFeeds(db);await ensureScope(db);return seed?mergeSeed(db,seed):0;}
+  if(initialized){await ensureFeeds(db);await ensureScope(db);await ensureCandidateTotals(db);return seed?mergeSeed(db,seed):0;}
   const c=config;
   for(const j of startJobs(c))await addJob(db,j.id,j.kind,j.subject,j.args);
   for(const p of c.people)await addPerson(db,p,c);
