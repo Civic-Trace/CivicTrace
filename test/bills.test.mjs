@@ -38,7 +38,7 @@ test('families gather the votes and positions: researched first, then bill sides
   const F=billFamilies(D,makeScorer(D).bills),by=id=>F.find(e=>e.id===id);
   const rfma=by('117-hr-8404');
   assert.equal(rfma.status,'law');assert.equal(rfma.votes[0].id,'117-2-362');
-  assert.deepEqual(rfma.positions.filter(p=>p.from==='research').map(p=>`${p.group}:${p.pos}`),['heritage:oppose','aclu:support','hrc:support']);
+  assert.deepEqual(rfma.positions.filter(p=>p.from==='research').map(p=>`${p.group}:${p.pos}`),['heritage:oppose','aclu:support','hrc:support','aflcio:support']);
   assert.ok(rfma.positions.some(p=>p.group==='lcv'&&p.pos==='support'&&p.from==='scorecard'),'LCV\'s scorecard position comes from the funder research');
   const save=by('119-hr-22');assert.ok(save.keys.includes('118-hr-8281'));
   assert.equal(new Set(save.positions.map(p=>p.group)).size,save.positions.length,'one position per group');
