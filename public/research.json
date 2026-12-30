@@ -428361,6 +428361,54 @@
             "u": "https://www.advocate.com/politics/republicans-pass-unpopular-big-beautiful-bill"
           },
           "date": "2025-05-22"
+        },
+        {
+          "group": "chamber",
+          "pos": "support",
+          "why": "The U.S. Chamber sent House members a key vote letter urging passage of H.R. 1.",
+          "quote": "The U.S. Chamber of Commerce strongly supports the One Big Beautiful Bill Act, which would permanently extend many of President Trump’s pro-growth tax reforms, curb excessive federal spending, and advance important regulatory reforms.",
+          "kind": "letter",
+          "src": {
+            "t": "U.S. Chamber Key Vote Letter on H.R. 1, the One Big Beautiful Bill Act",
+            "u": "https://uschamber.com/improving-government/u-s-chamber-key-vote-letter-on-h-r-1-the-one-big-beautiful-bill-act"
+          },
+          "date": "2025-05-21"
+        },
+        {
+          "group": "nfib",
+          "pos": "support",
+          "why": "NFIB told House members it supports H.R. 1 and will count a yes vote as a key vote for the 119th Congress.",
+          "quote": "On behalf of NFIB, the nation’s leading small business advocacy organization, I write in support of H.R. 1, the One Big Beautiful Bill Act.",
+          "kind": "key-vote-alert",
+          "src": {
+            "t": "NFIB Key Vote Letter: One Big Beautiful Bill",
+            "u": "https://nfib.com/wp-content/uploads/2025/05/NFIB-Key-Vote-Letter-One-Big-Beautiful-Bill.pdf"
+          },
+          "date": "2025-05-21"
+        },
+        {
+          "group": "afp",
+          "pos": "support",
+          "why": "Americans for Prosperity issued a key vote alert urging a yes vote on final passage and said it would be scored.",
+          "quote": "I urge you to support final passage of H.R. 1, The One Big Beautiful Bill Act, a critical step towards delivering meaningful economic relief to the American people",
+          "kind": "key-vote-alert",
+          "src": {
+            "t": "Key Vote Alert: Vote YES on Final Passage of H.R. 1 - The One Big Beautiful Bill Act",
+            "u": "https://americansforprosperity.org/key-vote-alert/key-vote-alert-vote-yes-on-final-passage-of-h-r-1-the-one-big-beautiful-bill-act/"
+          },
+          "date": "2025-07-01"
+        },
+        {
+          "group": "aflcio",
+          "pos": "oppose",
+          "why": "The AFL-CIO scorecard lists the House vote on H.R. 1 as bad for working people.",
+          "quote": "Working people opposed this bill that would enact devastating cuts to Medicaid, SNAP, and other important social safety programs to provide tax-cuts to the rich.",
+          "kind": "scorecard",
+          "src": {
+            "t": "H.R. 1, One Big Beautiful Bill Act",
+            "u": "https://aflcio.org/scorecard/votes/2025/house/hr-1-one-big-beautiful-bill-act"
+          },
+          "date": "2025-05-22"
         }
       ]
     },
@@ -428385,6 +428433,30 @@
           "src": {
             "t": "The Daily Signal: Trump's Rescissions Package Becomes First Heritage Action Key Vote of Session (June 12, 2025)",
             "u": "https://www.dailysignal.com/2025/06/12/heritage-action-scores-trumps-rescissions-package-key-vote/"
+          },
+          "date": "2025-06-12"
+        },
+        {
+          "group": "afp",
+          "pos": "support",
+          "why": "Americans for Prosperity urged senators to vote yes on the rescissions package and said the vote would be scored.",
+          "quote": "I urge you to support HR 4, the Rescissions Act of 2025, a critical step towards delivering meaningful relief to taxpayers and right-sizing the federal government",
+          "kind": "key-vote-alert",
+          "src": {
+            "t": "Key Vote Alert: Vote YES on HR 4: Rescissions Act of 2025",
+            "u": "https://americansforprosperity.org/key-vote-alert/kva-vote-yes-on-hr-4-rescissions-act-of-2025/"
+          },
+          "date": "2025-07-15"
+        },
+        {
+          "group": "aflcio",
+          "pos": "oppose",
+          "why": "The AFL-CIO scorecard lists the House vote on the Rescissions Act as bad for working people.",
+          "quote": "Working people opposed this bill that would gut foreign assistance programs and eliminating all federal support for public broadcasting.",
+          "kind": "scorecard",
+          "src": {
+            "t": "H.R. 4, Rescissions Act of 2025",
+            "u": "https://aflcio.org/scorecard/votes/2025/house/hr-4-rescissions-act-2025"
           },
           "date": "2025-06-12"
         }
@@ -428581,6 +428653,18 @@
             "t": "The Advocate: HRC on the SAVE Act",
             "u": "https://www.advocate.com/politics/national/hrc-trump-save-act-desperate"
           }
+        },
+        {
+          "group": "aflcio",
+          "pos": "oppose",
+          "why": "The AFL-CIO wrote House members to oppose the SAVE Act, saying proof-of-citizenship rules would suppress voter registration.",
+          "quote": "On behalf of the 63 affiliated unions of the AFL-CIO, I write to express our strong opposition to H.R. 22, the Safeguard American Voter Eligibility (SAVE) Act.",
+          "kind": "letter",
+          "src": {
+            "t": "Letter Opposing Legislation that Would Suppress Voter Turnout",
+            "u": "https://aflcio.org/about/advocacy/legislative-alerts/letter-opposing-legislation-would-suppress-voter-turnout"
+          },
+          "date": "2025-02-12"
         }
       ]
     },
