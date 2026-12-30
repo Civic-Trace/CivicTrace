@@ -99,3 +99,9 @@ test('the home page draws its cards a batch at a time, and the page stays put as
   assert.match(css,/\.hc-more, \.hc-more ~ \*, body > footer \{ overflow-anchor: none; \}/);
   assert.ok(!app.includes('Three primary grades: Your Match, Integrity, and Working Families First'));
 });
+
+test('an old or duplicate candidate ID opens the person\'s own page (Luria\'s 2020 ID)',()=>{
+  const app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
+  assert.match(app,/const OLD_IDS=\{H8VA02111:'luria'\}/);
+  assert.match(app,/const to=aliasOf\(m\[1\]\);if\(to\)\{location\.replace\(/);
+});
