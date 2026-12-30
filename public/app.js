@@ -27,7 +27,7 @@ import BILL_QUESTIONS from './bill-questions.js';
 import {MAINSTREAM_ISSUES,issueMarks,issueSources,issueTally,hasEvidence,MARK_ICON,MARK_WORD} from './mainstream-issues.js';
 import {topRatedCard} from './top-rated.js';
 import {careerBoxPlotHTML} from './career-boxplot.js';
-import {mountMoneyCharts,positiveStats,MIN_OWN_POINTS} from './money-charts.js';
+import {mountMoneyCharts,positiveStats,MIN_OWN_POINTS,averageRecord} from './money-charts.js';
 import {billInfluenceHTML} from './bill-influence.js';
 import {voiceLines,unreadLines,legislationModel,gridHTML,cardHTML as lgCardHTML,issueChips,filterBills,helpedVoted,pfText,money as lgMoney,ordinal,normVote,leanTag as groupLeanTag,leanLegendHTML} from './legislation-page.js';
 import {sizeParts,sizeShare} from './donor-sizes.js';
@@ -3975,13 +3975,14 @@ function lobbyChartCtx(s){
     amount:(key,p,id)=>{const r=rows(key,p);const c=r?r.byId[id]:null;return c?c.total:null;},
     stats:(key,p)=>{const r=rows(key,p);return r?positiveStats(r.rows.map(x=>x.total)):null;},
     record:(key,id)=>{const rec=CHART_LOBBIES_REC[key];if(!rec)return null;
+      if(rec.avg)return averageRecord(rec.avg,g=>idx.by[g]?.[id]);
       if(rec.group){const v=idx.by[rec.group]?.[id];return v==null?null:{score:Math.round(v)};}
       const q=QSTANCES.people?.[bio[id]]?.[rec.own];if(!q)return {score:null,points:0};const pts=Math.round((q[0]+q[1])*10)/10;
       return pts>=MIN_OWN_POINTS?{score:Math.round(100*q[0]/pts),points:pts}:{score:null,points:pts};},
     group:(g,id)=>idx.by[g]?.[id]??null,
     portrait:id=>PORTRAITS[id]?`/${PORTRAITS[id].file}`:null};
 }
-const CHART_LOBBIES_REC={union:{group:'aflcio'},environment:{group:'lcv'},aipac:{own:'support-israel'},crypto:{group:'standwithcrypto'}};
+const CHART_LOBBIES_REC={union:{avg:'union'},environment:{avg:'environment'},aipac:{own:'support-israel'},crypto:{avg:'crypto'}};
 function mountLobbyCharts(s,host){if(!host||s.office)return;try{mountMoneyCharts(host,lobbyChartCtx(s));}catch(e){host.innerHTML='<p class="small muted">The lobby money charts could not be drawn.</p>';}}
 function paneOverview(s,pane){
   const pr=SCORER.promises(s),v=personPvp(s),e=personEthics(s);

@@ -94,3 +94,15 @@ test('the rating group menu is grouped by issue, the lobby\'s own issue first, e
   assert.ok(html.indexOf('ENVIRONMENT"')<html.indexOf('CRYPTO &amp; TECH"'));
   assert.match(html,/value="c" selected>C \(2025\) · Nonpartisan/);assert.match(html,/B \(2025\) · Liberal \(little spread\)/);assert.match(html,/D · Conservative/);
 });
+
+test('the Voting Record is the average of the lobby\'s own-side groups; a group that rates the other way is flipped; unread groups are left out', async()=>{
+  const {averageRecord,RECORD_GROUPS}=await import('../public/money-charts.js');
+  const env=averageRecord('environment',g=>({lcv:97,centeraction:100,aea:0})[g]);
+  assert.equal(env.n,3);assert.equal(env.score,99);assert.ok(env.parts.find(p=>p.org==='American Energy Alliance').flip);
+  assert.equal(averageRecord('environment',g=>({lcv:20,centeraction:0,aea:100})[g]).score,7);
+  assert.equal(averageRecord('union',g=>({aflcio:33,cwa:25})[g]).score,29);
+  const one=averageRecord('union',g=>g==='aflcio'?100:null);assert.equal(one.n,1);assert.equal(one.score,100);
+  assert.equal(averageRecord('union',()=>null),null);
+  assert.ok(!RECORD_GROUPS.union.some(d=>['iaff','nfib','nea'].includes(d.g)));
+  assert.deepEqual(RECORD_GROUPS.crypto.map(d=>d.g),['standwithcrypto']);
+});
