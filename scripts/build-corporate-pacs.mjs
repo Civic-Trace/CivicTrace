@@ -93,12 +93,19 @@ export function committeeKind(line){
 // (P80003023), and Ricketts's got $565,494 coded to IDs that appear in no candidate file. The check still went to the member's
 // own principal or authorized committee, so when the ID on the line isn't one the caller counts but the committee
 // it was paid to (OTHER_ID) is a counted candidate's own, the check counts for that candidate (Dec. 30, 2026 audit).
-export function committeeCheck(line,cmteCand=null,known=null){
+//
+// passedOn (optional): committee IDs whose forwarded gifts are counted apart (their Schedule B payments are read as "passed-on
+// gifts"). A line from one of them that says "EARMARK" is one of those gifts, an individual's money the PAC only passed
+// on, so it isn't also counted as the PAC's own check (it was counted twice, Dec. 30, 2026 audit: J Street's 62 lines
+// "EARMARKED BY ..." to Biss, $34,219, match 62 of its 366 Schedule B payments by date, amount and donor).
+export const isEarmark=line=>/earmark/i.test(String(line).split('|')[20]||'');
+export function committeeCheck(line,cmteCand=null,known=null,passedOn=null){
   const c=String(line).split('|');
   if(c.length<22)return null;
   if(c[5]!=='24K'&&c[5]!=='24Z')return null;          // direct or in-kind contributions only, not outside spending
   if(c[19])return null;                               // memo line: detail of another entry, not new money
   const amount=Number(c[14]);if(!Number.isFinite(amount)||amount===0)return null;
+  if(passedOn?.has(c[0])&&/earmark/i.test(c[20]||''))return null;
   let cand=/^[HSP]\d[A-Z0-9]+$/.test(c[16]||'')?c[16]:cmteCand?.get(c[15])||null;if(!cand)return null;
   if(known&&!known.has(cand)){const to=cmteCand?.get(c[15]);if(to&&known.has(to))cand=to;}
   return {cand,cmte:c[0],amount,date:c[13]};
@@ -439,6 +446,17 @@ export async function careerHistory({cycle,dir,refresh=false,byCand,through='',l
     const yy=String(cy).slice(2),age=recent.has(cy)?WEEK:Infinity;
     const cm=await download(`cm${yy}.zip`,cy,dir,refresh,age),pas2=await download(`pas2${yy}.zip`,cy,dir,refresh,age),names=new Map(),kinds=new Map(),cmteCand=new Map(),keysOf=new Map(),checks=[],ies=[],opps=[],raceOf=new Map(),inRace=new Map(),partyOf=new Map(),seen=new Set(),opposedRows=[],listed=new Set();
     for await(const line of lines(cm.file,'cm.txt')){const k=committeeKind(line);if(!k)continue;names.set(k[0],k[2]);kinds.set(k[0],k[1]);if(k[3])cmteCand.set(k[0],k[3]);}
+    // AIPAC's passed-on gifts in an earlier cycle since 2022, from its payments that cycle.
+    if(cy>=AIPAC_FROM&&cy<cycle&&apiKey){
+      try{
+        const cacheDir=path.join(ROOT,'.local','fec-conduits',String(cy));fs.mkdirSync(cacheDir,{recursive:true});
+        const rows=await conduitPayments(AIPAC_PAC,cy,{dir:cacheDir,refresh,label:`AIPAC (${cy-1}–${cy})`,maxAge:Infinity});
+        got[cy]=Object.fromEntries(Object.entries(paymentTotals(rows,cmteCand,both)).map(([id,v])=>[id,v.routed]));
+      }catch(e){log(`AIPAC's ${cy-1}–${cy} payments couldn't all be read (${e.message}); the pages read so far are saved for the next run.`);}
+    }
+    // Where AIPAC's passed-on gifts count for this cycle (read now, or kept from the last file), its PAC's own "EARMARK" lines are
+    // those gifts and aren't counted again as checks.
+    const passedOn=cy>=AIPAC_FROM&&(got[cy]??prev?.routed?.aipac?.[cy])?new Set([AIPAC_PAC]):null;
     // The races of the cycle: only candidates who ran in this election (the cn file's election year is this cycle's) and
     // raised at least $25,000 from individuals (the weball file), which a retired incumbent still on file doesn't, so a senator not up this cycle, or one who retired but is
     // still on file, is never counted as a rival. A cycle whose files can't be read counts no opposed spending.
@@ -460,7 +478,7 @@ export async function careerHistory({cycle,dir,refresh=false,byCand,through='',l
         continue;
       }
       {const cd=String(line).split('|')[16];if(both.has(cd))seen.add(cd);}
-      const x=committeeCheck(line,cmteCand,both),ie=x?null:independentSupport(line);const y=x||ie;if(!y||!both.has(y.cand))continue;
+      const x=committeeCheck(line,cmteCand,both,passedOn),ie=x?null:independentSupport(line);const y=x||ie;if(!y||!both.has(y.cand))continue;
       if(!keysOf.has(y.cmte))keysOf.set(y.cmte,trackersOf(y.cmte,names.get(y.cmte),kinds.get(y.cmte)));
       // Corporate PACs' checks are a career total too (Dec. 16, 2026): the key 'corporate' beside any tracker keys.
       const corp=!!x&&kinds.get(y.cmte)==='corporate',keys=corp?[...keysOf.get(y.cmte),'corporate']:keysOf.get(y.cmte);if(!keys.length)continue;(x?checks:ies).push({...y,keys:x?keys:keys.filter(k=>k!=='corporate')});
@@ -479,14 +497,6 @@ export async function careerHistory({cycle,dir,refresh=false,byCand,through='',l
     sums.add(checks,cy);ieSums.add(ies,cy);oppSums.add(opps,cy);
     // The last three cycles on their own, for the Last 5 years and This election cycle switch (Dec. 18, 2026).
     if(recent.has(cy))byCycle[cy]=cycleTotals(checks,ies,opps,both,cy);
-    // AIPAC's passed-on gifts in an earlier cycle since 2022, from its payments that cycle.
-    if(cy>=AIPAC_FROM&&cy<cycle&&apiKey){
-      try{
-        const cacheDir=path.join(ROOT,'.local','fec-conduits',String(cy));fs.mkdirSync(cacheDir,{recursive:true});
-        const rows=await conduitPayments(AIPAC_PAC,cy,{dir:cacheDir,refresh,label:`AIPAC (${cy-1}–${cy})`,maxAge:Infinity});
-        got[cy]=Object.fromEntries(Object.entries(paymentTotals(rows,cmteCand,both)).map(([id,v])=>[id,v.routed]));
-      }catch(e){log(`AIPAC's ${cy-1}–${cy} payments couldn't all be read (${e.message}); the pages read so far are saved for the next run.`);}
-    }
     if(cy%10===0||cy===cycle)log(`  Career totals: read through ${cy-1}–${cy}.`);
   }
   const named=await namedDonors({cycles,byCand:both,prev:prevDonors,apiKey,dir:donorDir,refresh,get,log});
@@ -548,7 +558,7 @@ async function main(argv){
     const x=committeeCheck(line,cmteCand,byCand);if(!x||!byCand.has(x.cand))continue;
     if(!keysOf.has(x.cmte))keysOf.set(x.cmte,trackersOf(x.cmte,names.get(x.cmte),kinds.get(x.cmte)));
     const keys=keysOf.get(x.cmte),corp=kinds.get(x.cmte)==='corporate';byKind.push({cand:x.cand,kind:kinds.get(x.cmte)||'other',amount:x.amount});if(!corp&&!keys.length)continue;
-    if(corp)checks.push(x);if(keys.length)tracked.push({...x,keys});
+    if(corp)checks.push(x);if(keys.length)tracked.push({...x,keys,earmark:isEarmark(line)});
     const d=iso(x.date);if(d>through&&d<=today)through=d;
   }
   const people=corporateTotals(checks,byCand),vals=Object.values(people);
@@ -584,7 +594,11 @@ async function main(argv){
     routedNow:aipacIn?routed:null,prev:prevHistory?.routed?prevHistory:null,prevDonors:prevHistory,apiKey:!!process.env.FEC_API_KEY});
   // This cycle's totals for each tracker, with the Pro-Israel Lobby's named donors' checks this cycle.
   const donorsNow={};for(const [id,cys] of Object.entries(history.donors?.aipac||{})){const v=Object.values(cys[cycle]||{}).reduce((s,x)=>s+(Number(x)||0),0);if(v)donorsNow[id]=Math.round(v*100)/100;}
-  const trackers=trackerTotals(tracked,byCand,routedBy,donorsNow);
+  // A group's earmark lines are one or the other, never both: its passed-on gifts (read from its payments) or its PAC's checks.
+  // Only a tracker's groups, and only when they were read this time or kept from the last file (a group that couldn't be read
+  // keeps its earmark lines in its checks, so that money isn't dropped; the total is about the same either way).
+  const routedKeys=new Set(TRACKERS.flatMap(x=>x.routed)),passedOn=new Set(conduits.filter(c=>routedKeys.has(c.key)&&(readOk.has(c.key)||c.key in kept)).map(c=>c.cmte));
+  const trackers=trackerTotals(tracked.filter(x=>!(x.earmark&&passedOn.has(x.cmte))),byCand,routedBy,donorsNow);
   fs.writeFileSync(path.join(ROOT,'public','tracker-history.json'),JSON.stringify(history));
   const allDonors=TRACKERS.flatMap(t=>t.donors||[]),missingDonors=allDonors.filter(d=>!history.donorKeys.includes(d.key));
   if(allDonors.length)console.log(`Named donors: ${history.donorKeys.length} of ${allDonors.length} read${missingDonors.length?` (not read: ${missingDonors.map(d=>d.name).join(', ')}${process.env.FEC_API_KEY?'':'; they need the FEC key in .dev.vars'})`:''}.`);
