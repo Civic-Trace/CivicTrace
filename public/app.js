@@ -2656,7 +2656,16 @@ function lookoutsBox(s,inp){
   // The mark on the card (Dec. 30, 2026, the owner's call): took some if ANY of the three rows shows money (or the period picked
   // does), none only when every row is read and $0. Display only: the score's own mark (x.status) is untouched.
   const shown=x=>{const v=LK_PERIODS.map(([p])=>periodAmt(x,p));return v.some(a=>a>0)||x.status==='took'?'took':v.every(a=>a===0)&&x.status==='none'?'none':'waiting';};
-  const periodCell=(x,p)=>{const v=periodAmt(x,p);return v===null?`<span class="muted" title="${esc(`${x.name}'s totals for ${PERIOD_WORDS[p]} aren't read yet`)}">not read yet</span>`:`<b class="num">${fmtFull(v)}</b>`;};
+  // Colored against the median (Dec. 30, 2026, the owner's call): among the senators (or House members) who took something from
+  // this lobby in this period, amber above the median, green at or below it. $0 and "not read yet" stay uncolored. A neutral
+  // comparison, not a verdict. A member who is in neither chamber's list (a member-elect) has nothing to compare with.
+  const chOf=SENATE.some(x=>x.id===s.id)?'S':HOUSE.some(x=>x.id===s.id)?'H':null,chWho=chOf==='S'?'senators':'House members';
+  const medianOf=(key,p)=>{if(!chOf)return null;const mk=`${key}:${chOf}:${p}`;if(!MEDIAN_CACHE.has(mk)){const v=careerOf(key,chOf,p).rows.map(r=>r.total).filter(t=>t>0).sort((a,b)=>a-b),n=v.length;
+      MEDIAN_CACHE.set(mk,n?{m:n%2?v[(n-1)/2]:(v[n/2-1]+v[n/2])/2,n}:null);}return MEDIAN_CACHE.get(mk);};
+  const periodCell=(x,p)=>{const v=periodAmt(x,p);if(v===null)return `<span class="muted" title="${esc(`${x.name}'s totals for ${PERIOD_WORDS[p]} aren't read yet`)}">not read yet</span>`;
+    const md=v>0?medianOf(x.key,p):null;if(!md)return `<b class="num">${fmtFull(v)}</b>`;const hi=v>md.m;
+    return `<b class="num ${hi?'lk-hi':'lk-lo'}" title="${esc(`${hi?'Above':'At or below'} the median of ${fmtFull(Math.round(md.m))} among the ${md.n} ${chWho} who took money from ${x.name} in ${PERIOD_WORDS[p]}`)}">${fmtFull(v)}</b>`;};
+  const medianKey=chOf?`<p class="lk-medkey small muted">Color, among ${chWho} who took something from that lobby in that period: <b class="lk-hi">above the median</b> · <b class="lk-lo">at or below it</b> · white: $0 or not read yet.</p>`:'';
   const grid=(list)=>{const notes=list.map(x=>{const t=TRACKER[x.key],r=rivalsLine(x),sp=t?.cause&&x.routed>0?`${x.pac>0?`${fmtFull(x.pac)} in PAC checks · `:''}${fmtFull(x.routed)} passed on by ${esc(routedBy(t))}`:'';
       return r||sp?`<li><b>${esc(SHORT[x.key]||x.name)}:</b> ${[sp,r.replace(/<[^>]+>/g,'')].filter(Boolean).join(' · ')}</li>`:'';}).join('');
     const head=x=>{const t=TRACKER[x.key],cause=!!t?.cause,st=shown(x),mark=st==='took'?(cause?'●':'✕'):st==='none'?(cause?'○':'✓'):'…';
@@ -2669,10 +2678,10 @@ function lookoutsBox(s,inp){
   const causes=C.length?`<details class="lk-causes-d" data-keep="causes"><summary><h4>Cause groups</h4><span class="small muted">${cTook} of ${C.length} took some${cWait?` · ${cWait} not read yet`:''}</span></summary>
       <p class="small muted">Union, environmental and peace groups, followed the same way. Shown only: not part of the No lobby money bonus, and ● means they took some, not a mark against them.</p>
       <div class="lkx-only">${grid(C)}</div><div class="lk-rows-only">${cols}<ul class="lk-list lk-causes">${C.map(row).join('')}</ul></div></details>`:'';
-  return `<div class="mm-panel lookouts st2-card" id="u-lookouts"><header class="st2-ch"><span class="st2-ico" aria-hidden="true">⚑</span><div><h3>Tracking Lobby Money</h3><p>What each lobby gave the campaign: over their career, the last 5 years, and the 2026 midterm election, with their career rank</p></div></header><div class="lkx-only">${grid(lookouts(inp))}</div><div class="lk-rows-only">${cols}<ul class="lk-list">${lookouts(inp).map(row).join('')}</ul></div>${causes}
+  return `<div class="mm-panel lookouts st2-card" id="u-lookouts"><header class="st2-ch"><span class="st2-ico" aria-hidden="true">⚑</span><div><h3>Tracking Lobby Money</h3><p>What each lobby gave the campaign: over their career, the last 5 years, and the 2026 midterm election, with their career rank</p></div></header><div class="lkx-only">${grid(lookouts(inp))}</div><div class="lk-rows-only">${cols}<ul class="lk-list">${lookouts(inp).map(row).join('')}</ul></div>${medianKey}${causes}
     <details class="lk-key" data-keep="key"><summary><h4>How to read this</h4></summary><p class="small muted">What each lobby gave the campaign in three periods. The mark under each name is for ${esc(inp.label)}.</p>
       <ul class="list small">
-        <li><b>Career total · Last 5 years · 2026 Midterm election</b><br>Everything the lobby gave their campaigns in that period: PAC checks, gifts it collected and passed on, and (where read) the ads and mail its committees paid for them. Career total counts every cycle since 1979, the last 5 years is the three cycles since Jan. 1, 2021, and the 2026 Midterm election is the 2025–26 cycle. <b>not read yet</b> means that period hasn't been worked out for that lobby, which is not the same as $0.</li>
+        <li><b>Career total · Last 5 years · 2026 Midterm election</b><br>Everything the lobby gave their campaigns in that period: PAC checks, gifts it collected and passed on, and (where read) the ads and mail its committees paid for them. Career total counts every cycle since 1979, the last 5 years is the three cycles since Jan. 1, 2021, and the 2026 Midterm election is the 2025–26 cycle. <b>not read yet</b> means that period hasn't been worked out for that lobby, which is not the same as $0. An amount in <span class="lk-hi">amber</span> is above the median, in <span class="lk-lo">green</span> at or below it, among the senators (or House members) who took something from that lobby in that period. It compares, it doesn't judge.</li>
         <li><b>The mark under each name: <span class="lk-mark lk-took">✕</span> took some · <span class="lk-mark lk-none">✓</span> none · <span class="lk-mark lk-waiting">…</span> not read yet</b><br>✕ if any of the three rows shows money from the group. ✓ only when every period is read and $0. Only the period picked (${esc(inp.label)}) feeds the score's No lobby money bonus.</li>
         <li><b>Career rank</b><br>Where their career total from that lobby ranks among senators or House members (#1 took the most). <b>None</b>: no checks or passed-on gifts in any cycle since 1979. <b>Not ranked yet</b>: that group's career totals aren't worked out yet.</li>
         <li><b>+ from employees</b> and <b>super PACs</b><br>Gifts from people who work in an industry, and what a group's own super PACs spent on the race, show in the tracker's own panel below. They never change the mark.</li>
@@ -3193,7 +3202,7 @@ let tierCh='H',tierParty='',tierStatus='';const tierOpen=new Set();
 // No Status menu since Nov. 19, 2026: the members who lost in 2026 were taken off the site (data/removed.json).
 const TIER_STATUS=[['','All','Every sitting member']];
 const tierMembers=c=>c==='S'?SENATE:HOUSE.filter(x=>!x.delegate);
-const CAREER_CACHE=new Map();
+const CAREER_CACHE=new Map(),MEDIAN_CACHE=new Map();
 function careerOf(key,c,p=periodNow()){const k=`${key}:${c}:${p}`;if(!CAREER_CACHE.has(k))CAREER_CACHE.set(k,chamberCareer(histOf(p),key,tierMembers(c)));return CAREER_CACHE.get(k);}
 // The Pro-Israel Lobby's career waits for AIPAC's passed-on gifts in every cycle since 2022, which are most of its money,
 // and for the named donors' checks (the page says so).

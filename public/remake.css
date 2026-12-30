@@ -3146,3 +3146,11 @@ tr.lost-head td { padding-top: 14px; }
 /* "Why the bill scores this way": who gains / who took a side as short bullet lists. */
 .why-list{margin:2px 0 0;padding-left:1.1rem}.why-list li{margin:1px 0}
 .why-h{margin:0}.why-h:not(:first-child){margin-top:6px}
+
+/* Tracking Lobby Money amounts colored against the median (Dec. 30, 2026): amber above, green at or below. */
+.lookouts .lk-hi { color: #f0b24a; }
+.lookouts .lk-lo { color: #5fcf8a; }
+:root[data-theme=light] .lookouts .lk-hi { color: #9a6200; }
+:root[data-theme=light] .lookouts .lk-lo { color: #1a7f45; }
+.lk-medkey { margin: 10px 0 0; }
+.lk-medkey b { font-family: var(--font-mono); }
