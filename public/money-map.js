@@ -84,6 +84,9 @@ export function moneyMap(s,{bundled=null,groups={},categories={},pacNames=[],pac
 // The diagram, as SVG: money in on the left, the campaign in the middle, money out on the right, and outside groups'
 // own spending below, dashed. Circle area and line width are to scale; amounts too small to see are drawn at the
 // smallest size.
+// Line widths share one scale: the larger of what came in and what went out, so the outgoing lines can't outgrow the
+// campaign circle when a campaign spent or holds more than it raised this period (Schumer: raised $1.2M, $7.9M cash).
+export const lineScale=m=>Math.max(m.receipts||0,(m.outs||[]).reduce((t,n)=>t+n.a,0))||1;
 export const LAYOUT={W:1080,RMAX:70,RMIN:12,CX:540,CR:112,LX:250,RX:830,GAP:14,SLOT:58,LINE:46};
 const ariaOf=m=>`${m.cmte} raised ${short$(m.receipts)}: ${m.ins.map(n=>`${n.label} ${short$(n.a)}`).join(', ')}. ${m.outs.map(n=>`${n.label} ${short$(n.a)}`).join(', ')}.${m.side.length?` ${m.side.map(n=>`${n.label} ${short$(n.a)}`).join(', ')}.`:''}`;
 // The same map for phones (from the Nov. 18, 2026 audit: on a phone the wide map left The Campaign and Money Out off
@@ -96,7 +99,7 @@ export function mapSVGTall(m){
   const {W,RMAX,RMIN,PX,CX,CR,LANE,GAP,SLOT,LINE}=TALL;
   const ins=m.ins.map(n=>({...n})),outs=m.outs.map(n=>({...n})),side=m.side.map(n=>({...n}));
   const maxA=Math.max(1,...ins.map(n=>n.a),...outs.map(n=>n.a),...side.map(n=>n.a));
-  const rad=a=>Math.max(RMIN,RMAX*Math.sqrt(a/maxA)),width=a=>Math.max(2,LINE*a/m.receipts);
+  const rad=a=>Math.max(RMIN,RMAX*Math.sqrt(a/maxA)),width=a=>Math.max(2,LINE*a/lineScale(m));
   const f=v=>Math.round(v*10)/10;
   const t=(x,y,str,style,anchor='start')=>`<text x="${f(x)}" y="${f(y)}" text-anchor="${anchor}" style="${style}">${esc(str)}</text>`;
   const T={label:'font:700 14px var(--font-display);fill:var(--ink)',amount:'font:500 13px var(--font-mono);fill:var(--ink)',sub:'font:400 12px var(--font-body);fill:var(--muted)',head:'font:500 11px var(--font-mono);letter-spacing:.08em;fill:var(--muted)'};
@@ -147,7 +150,7 @@ export function mapSVG(m){
   const {W,RMAX,RMIN,CX,CR,LX,RX,GAP,SLOT,LINE}=LAYOUT;
   const ins=m.ins.map(n=>({...n})),outs=m.outs.map(n=>({...n})),side=m.side.map(n=>({...n}));
   const maxA=Math.max(1,...ins.map(n=>n.a),...outs.map(n=>n.a),...side.map(n=>n.a));
-  const rad=a=>Math.max(RMIN,RMAX*Math.sqrt(a/maxA)),width=a=>Math.max(2,LINE*a/m.receipts);
+  const rad=a=>Math.max(RMIN,RMAX*Math.sqrt(a/maxA)),width=a=>Math.max(2,LINE*a/lineScale(m));
   const stack=list=>{let h=0;for(const n of list){n.r=rad(n.a);n.h=Math.max(2*n.r,SLOT);h+=n.h+GAP;}return Math.max(0,h-GAP);};
   const lh=stack(ins),rh=stack(outs),col=Math.max(lh,rh,2*CR+20),top=36,cy=top+col/2,mainH=top+col+24;
   const bandH=side.length?Math.max(...side.map(n=>2*rad(n.a)))+114:0,H=Math.round(mainH+bandH+10);
