@@ -928,14 +928,15 @@ const histOf=(p=periodNow())=>periodHistory(window.TRACKER_HISTORY,p);
 const periodShort={career:'career',five:'last 5 years',cycle:'this cycle'};
 function periodSwitch(attr,cls=''){return periodReady()?`<div class="cg-seg seats-viewseg ${cls}" role="group" aria-label="Time period">${PERIODS.map(([k,l])=>`<button type="button" ${attr}="${k}" aria-pressed="${k===periodNow()}">${l==='This election cycle'?'This election cycle (2025–26)':l}</button>`).join('')}</div>`:'';}
 // How much a member took (dollars), from the FEC bulk files (public/corporate-pacs.json); null when not on file there.
-// A lobby's maps show the CAREER total (Dec. 15, 2026, the owner's call), counted the way TrackAIPAC counts it: the group's PAC
-// checks to the member's campaigns in every cycle, the gifts it passed on, and the ads and mail its committees paid for
-// them (independent expenditures), from public/tracker-history.json. null when that file hasn't worked the lobby out, and
-// then the map falls back to this cycle's checks, said so on the hover card.
+// A lobby's maps show the same total as the Tracking Lobby Money card and Top Recipients (Dec. 30, 2026, the owner's call: one count
+// everywhere): the group's PAC checks to the member's campaigns in every cycle, the gifts it passed on, and the named donors'
+// own checks (careerAmount), from public/tracker-history.json. The ads and mail its committees paid for or against (independent
+// expenditures) never go to the campaign: the hover shows them as their own line, outside the total. null when that file hasn't
+// worked the lobby out, and then the map falls back to this cycle's checks, said so on the hover card.
 function careerMap(m,by){
   const h=histOf();if((by!=='corporate'&&!TRACKER[by])||!h?.people?.[m.id]||!careerDone(by))return null;
   const c=careerAmount(h,by,m.id);if(!c)return null;
-  return {...c,total:c.pac+c.routed+c.ie+c.against};
+  return c;
 }
 function seatAmount(m,by){
   const cm=careerMap(m,by);if(cm)return cm.total;
@@ -957,9 +958,11 @@ function corporateOf(m){
 function seatCareer(m,by){
   const cm=careerMap(m,by);if(!cm)return '';
   const m$=n=>n>=1e6?`$${(n/1e6).toFixed(2)}M`:n>=1e4?`$${Math.round(n/1e3)}K`:`$${Math.round(n).toLocaleString('en-US')}`;
-  const parts=[by!=='corporate'&&cm.pac>0&&`checks ${m$(cm.pac)}`,cm.routed>0&&`passed-on gifts ${m$(cm.routed)}`,cm.ie>0&&`ads for them ${m$(cm.ie)}`,cm.against>0&&`ads against their primary opponents ${m$(cm.against)}`].filter(Boolean);
+  const parts=[by!=='corporate'&&cm.pac>0&&`checks ${m$(cm.pac)}`,cm.routed>0&&`passed-on gifts ${m$(cm.routed)}`,cm.donors>0&&`named donors ${m$(cm.donors)}`].filter(Boolean);
   const cyc=window.CORP_PACS?.cycle;
-  return parts.join(' · ')+(cm.total>0&&cyc&&periodNow()==='career'?`${parts.length?' · ':''}${cyc}: ${m$(seatThisCycle(m,by))}`:'');
+  // Ads and mail the group's committees paid for or against: not money to the campaign, so not in the total.
+  const ads=[cm.ie>0&&`for them ${m$(cm.ie)}`,cm.against>0&&`against their primary opponents ${m$(cm.against)}`].filter(Boolean);
+  return parts.join(' · ')+(cm.total>0&&cyc&&periodNow()==='career'?`${parts.length?' · ':''}${cyc}: ${m$(seatThisCycle(m,by))}`:'')+(ads.length?`${parts.length||cm.total>0?'\n':''}Ads, not in the total: ${ads.join(' · ')}`:'');
 }
 // This cycle's checks, for the hover card (from the corporate-PAC file), 0 when none.
 function seatThisCycle(m,by){
@@ -1030,7 +1033,7 @@ function seatCharts(by){
     :`Checks from the PACs of ${ofTracker(t)} (its Tracker's list)`;
   // A lobby's maps count the career (Dec. 15, 2026): say what the number is made of.
   const hist=window.TRACKER_HISTORY,careerOn=(!!t||by==='corporate')&&!!hist?.trackers&&careerDone(by);
-  const careerSaid=careerOn&&!t?`Career totals: PAC checks from groups a corporation sponsors to the member's campaigns in every cycle since ${hist.cycles[0]-1}, from the FEC${hist.through?` (through ${fmtDate(hist.through)})`:''}. Hover a seat for this cycle's own figure`:careerOn?`Career totals, counted the way TrackAIPAC counts them: checks from ${pacsOf(t)} to the member's campaigns in every cycle since ${hist.cycles[0]-1}${t.routed.length?`, the gifts ${routedBy(t)} collected from donors and passed on (since 2022)`:''}, the ads and mail its committees paid for in their favor, and the ads and mail they paid against the member's primary opponents (independent expenditures, which never go to the campaign), from the FEC${hist.through?` (through ${fmtDate(hist.through)})`:''}. ${t.donors?.length?`The ${t.donors.length} named donors' own checks aren't in the number.`:''} Hover a seat for this cycle's own figure`:'';
+  const careerSaid=careerOn&&!t?`Career totals: PAC checks from groups a corporation sponsors to the member's campaigns in every cycle since ${hist.cycles[0]-1}, from the FEC${hist.through?` (through ${fmtDate(hist.through)})`:''}. Hover a seat for this cycle's own figure`:careerOn?`Career totals: checks from ${pacsOf(t)} to the member's campaigns in every cycle since ${hist.cycles[0]-1}${t.routed.length?`, the gifts ${routedBy(t)} collected from donors and passed on (since 2022)`:''}${t.donors?.length?`, and the ${t.donors.length} named donors' own checks`:''}, the same total as the Tracking Lobby Money card and Top Recipients, from the FEC${hist.through?` (through ${fmtDate(hist.through)})`:''}. The ads and mail its committees paid for or against (independent expenditures, which never go to the campaign) are on the hover card, apart from the total. Hover a seat for this cycle's own figure`:'';
   const pn=periodNow(),careerSaid2=pn==='career'?careerSaid:careerSaid.replace(/^Career totals/,PERIODS.find(x=>x[0]===pn)[1]).replace(/in every cycle since \d+/g,`in ${PERIOD_WORDS[pn]}`).replace(/\.\s+Hover a seat for this cycle's own figure/,'. The Career total button counts every cycle since '+(hist?.cycles?.[0]-1)+'. Hover a seat for the exact figure').replace(/\(since 2022\)/,'');
   const said=careerOn?careerSaid2:cp&&t&&bulkUnread(cp,by)?`${counted}, this cycle. The FEC's files on hand were read before Big Pharma and Health Insurers + PBMs became two trackers (Nov. 18, 2026), so only the full profiles are colored until the next npm run corporate:pacs`
     :cp?`${counted}, ${cyc}, from the FEC${thru}${t&&t.routed.length&&!cp.routed?.[by]?`. The gifts ${routedBy(t)} passed on aren't all counted yet (they need the FEC key in .dev.vars, and a run that reads every one of them)`:''}`
@@ -1066,7 +1069,7 @@ function seatsBlock(){
     const el=e.target.closest?.('.seats [data-tip-name]');if(!el){if(on)hide();return;}if(el===on)return;hide();
     if(!tip){tip=document.createElement('div');tip.className='seats-tip';tip.setAttribute('role','tooltip');document.body.append(tip);}
     const t=el.querySelector('title');if(t){held=t;t.parentNode.removeChild(t);}on=el;
-    const p=el.dataset.tipParty;tip.innerHTML=`<b>${esc(el.dataset.tipName)}${p?` (${esc(p)})`:''}</b>${el.dataset.tipAmt?`<span${/\((career|last 5 years|this cycle)\)$/.test(el.dataset.tipAmt)?' class="seats-tip-career"':''}>${esc(el.dataset.tipAmt)}</span>`:''}${el.dataset.tipCareer?`<span>${esc(el.dataset.tipCareer)}</span>`:''}`;tip.hidden=false;
+    const p=el.dataset.tipParty;tip.innerHTML=`<b>${esc(el.dataset.tipName)}${p?` (${esc(p)})`:''}</b>${el.dataset.tipAmt?`<span${/\((career|last 5 years|this cycle)\)$/.test(el.dataset.tipAmt)?' class="seats-tip-career"':''}>${esc(el.dataset.tipAmt)}</span>`:''}${el.dataset.tipCareer?el.dataset.tipCareer.split('\n').map(x=>`<span>${esc(x)}</span>`).join(''):''}`;tip.hidden=false;
   });
   document.addEventListener('mousemove',e=>{if(!on||!tip)return;const w=tip.offsetWidth,h=tip.offsetHeight;
     tip.style.left=Math.min(e.clientX+14,window.innerWidth-w-8)+'px';tip.style.top=(e.clientY-h-12<4?e.clientY+18:e.clientY-h-12)+'px';});
@@ -2659,7 +2662,7 @@ function lookoutsBox(s,inp){
   const careerCell=x=>{const r=memberCareer(s,x.key);if(!r)return `<span class="lkx-wait" title="${esc(`Career totals from ${x.name} aren't worked out yet`)}">Not ranked yet</span>`;const c=r.row;
     return c.club==='none'?`<a class="lkx-car none" href="#career-${x.key}" title="${esc(`No checks or passed-on gifts from ${x.name} in any cycle since 1979`)}">✓ None</a>`:`<a class="lkx-car" href="#career-${x.key}" title="${esc(`Career total ${fmtFull(c.total)}, ranked among ${r.of} ${r.chamber==='S'?'senators':'House members'}`)}">#${c.rank}<small>of ${r.of}</small></a>`;};
   // The three periods the Trackers page uses (Dec. 30, 2026, the owner's call): career total, the last 5 years, the 2026
-  // midterm election (the newest cycle). Each is the lobby's PAC checks, passed-on gifts and ads for the member from
+  // midterm election (the newest cycle). Each is the lobby's PAC checks, passed-on gifts and named donors' checks to the member from
   // public/tracker-history.json; "not read yet" (never $0) when that file can't answer for this lobby or person.
   const LK_PERIODS=[['career','Career total'],['five','Last 5 years'],['cycle','2026 Midterm election']];
   const periodAmt=(x,p)=>{if(!careerDone(x.key))return null;const c=careerAmount(histOf(p),x.key,s.id);return c?c.total:null;};
@@ -2691,7 +2694,7 @@ function lookoutsBox(s,inp){
   return `<div class="mm-panel lookouts st2-card" id="u-lookouts"><header class="st2-ch"><span class="st2-ico" aria-hidden="true">⚑</span><div><h3>Tracking Lobby Money</h3><p>What each lobby gave the campaign: over their career, the last 5 years, and the 2026 midterm election, with their career rank</p></div></header><div class="lkx-only">${grid(lookouts(inp))}</div><div class="lk-rows-only">${cols}<ul class="lk-list">${lookouts(inp).map(row).join('')}</ul></div>${medianKey}${causes}
     <details class="lk-key" data-keep="key"><summary><h4>How to read this</h4></summary><p class="small muted">What each lobby gave the campaign in three periods. The mark under each name is for ${esc(inp.label)}.</p>
       <ul class="list small">
-        <li><b>Career total · Last 5 years · 2026 Midterm election</b><br>Everything the lobby gave their campaigns in that period: PAC checks, gifts it collected and passed on, and (where read) the ads and mail its committees paid for them. Career total counts every cycle since 1979, the last 5 years is the three cycles since Jan. 1, 2021, and the 2026 Midterm election is the 2025–26 cycle. <b>not read yet</b> means that period hasn't been worked out for that lobby, which is not the same as $0. An amount in <span class="lk-hi">amber</span> is above the median, in <span class="lk-lo">green</span> at or below it, among the senators (or House members) who took something from that lobby in that period. It compares, it doesn't judge.</li>
+        <li><b>Career total · Last 5 years · 2026 Midterm election</b><br>Everything the lobby gave their campaigns in that period: PAC checks, gifts it collected and passed on, and its named donors' own checks (where read). The ads and mail its committees paid for or against someone never go to the campaign, so they aren't counted. Career total counts every cycle since 1979, the last 5 years is the three cycles since Jan. 1, 2021, and the 2026 Midterm election is the 2025–26 cycle. <b>not read yet</b> means that period hasn't been worked out for that lobby, which is not the same as $0. An amount in <span class="lk-hi">amber</span> is above the median, in <span class="lk-lo">green</span> at or below it, among the senators (or House members) who took something from that lobby in that period. It compares, it doesn't judge.</li>
         <li><b>The mark under each name: <span class="lk-mark lk-took">✕</span> took some · <span class="lk-mark lk-none">✓</span> none · <span class="lk-mark lk-waiting">…</span> not read yet</b><br>✕ if any of the three rows shows money from the group. ✓ only when every period is read and $0. Only the period picked (${esc(inp.label)}) feeds the score's No lobby money bonus.</li>
         <li><b>Career rank</b><br>Where their career total from that lobby ranks among senators or House members (#1 took the most). <b>None</b>: no checks or passed-on gifts in any cycle since 1979. <b>Not ranked yet</b>: that group's career totals aren't worked out yet.</li>
         <li><b>+ from employees</b> and <b>super PACs</b><br>Gifts from people who work in an industry, and what a group's own super PACs spent on the race, show in the tracker's own panel below. They never change the mark.</li>
@@ -3261,7 +3264,7 @@ function renderCareer(key){
       ${periodSwitch('data-ti-period','ti-periodseg')}
       ${ddMenus([['p','Party',tierParty,[['','All parties'],['D','Democrats'],['R','Republicans'],['I','Independents']].map(([k,l])=>[k,l,'',cnt(k,tierStatus)])]])}`;
     const aip=t.key==='aipac';
-    $('#ti-note').innerHTML=`Every dollar each ${CH}'s campaigns have taken from ${esc(t.name)}, across ${PERIOD_WORDS[periodNow()]}, ranked. ${periodNow()!=='career'?`Counted the same way as the career total (checks, passed-on gifts, ads for and against), from the last ${splitCycles(h,periodNow()).length===1?'cycle':'three cycles'} the file keeps (${splitCycles(h,periodNow()).map(cycleSpan).join(', ')}). `:''}${aip?`That's the pro-Israel PACs' checks since ${h.cycles[0]-1} (AIPAC's, NORPAC, JACPAC, the RJC's and the rest of its list), under every candidate ID they've used, plus checks from the Adelsons and AIPAC's 20 biggest super PAC donors and the gifts AIPAC bundled since 2022. Not J Street.`:`${periodNow()==='career'?`The FEC's files go back to ${h.cycles[0]-1}, and every`:'Every'} candidate ID they've used counts, so a senator's House races count too.`} Super PAC money isn't counted, since campaigns never touch it. FEC data${h.through?` through ${esc(fmtDate(h.through))}`:''}; filters narrow the list, and ranks stay among all ${T.read} ${CHS}. <b>Taking money isn't proof a vote was bought.</b>`;
+    $('#ti-note').innerHTML=`Every dollar each ${CH}'s campaigns have taken from ${esc(t.name)}, across ${PERIOD_WORDS[periodNow()]}, ranked. ${periodNow()!=='career'?`Counted the same way as the career total (checks, passed-on gifts, named donors), from the last ${splitCycles(h,periodNow()).length===1?'cycle':'three cycles'} the file keeps (${splitCycles(h,periodNow()).map(cycleSpan).join(', ')}). `:''}${aip?`That's the pro-Israel PACs' checks since ${h.cycles[0]-1} (AIPAC's, NORPAC, JACPAC, the RJC's and the rest of its list), under every candidate ID they've used, plus checks from the Adelsons and AIPAC's 20 biggest super PAC donors and the gifts AIPAC bundled since 2022. Not J Street.`:`${periodNow()==='career'?`The FEC's files go back to ${h.cycles[0]-1}, and every`:'Every'} candidate ID they've used counts, so a senator's House races count too.`} Super PAC money isn't counted, since campaigns never touch it. FEC data${h.through?` through ${esc(fmtDate(h.through))}`:''}; filters narrow the list, and ranks stay among all ${T.read} ${CHS}. <b>Taking money isn't proof a vote was bought.</b>`;
     const short=n=>n>=1e6?`$${(n/1e6).toFixed(2)}M`:n>=1e3?`$${Math.round(n/1e3)}K`:`$${Math.round(n)}`;
     $('#ti-scale').innerHTML=colorRange?`<div class="cc-scale" role="img" aria-label="Continuous amount scale from ${short(colorRange.max)} in dark reddish brown to ${short(colorRange.min)} in pink"><span>Dark reddish brown · ${short(colorRange.max)}</span><i aria-hidden="true"></i><span>Pink · ${short(colorRange.min)}</span></div>`:'';
     const row=(r,k)=>{const s=tierWho(r.m),years=r.first?(r.first===r.last?cycleSpan(r.first):`${r.first-1}–${r.last}`):'';

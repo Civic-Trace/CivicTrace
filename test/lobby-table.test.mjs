@@ -50,3 +50,17 @@ test('a home card shows the static Ethics Record only for someone with no trades
   // the Rankings page waits for the disclosure snapshot instead of using the static number
   assert.match(app,/function ethicsFor\(s,fin,d\)\{[\s\S]*?if\(!fin\)return \{\.\.\.sixOf\(s\)\.aboveboard,pct:null/);
 });
+
+test('one career total everywhere: the maps count checks, passed-on gifts and named donors like the card, and show ads apart (Dec. 30, 2026)',()=>{
+  const app=read('../public/app.js');
+  const cm=app.slice(app.indexOf('function careerMap('),app.indexOf('function seatAmount('));
+  assert.doesNotMatch(cm,/c\.ie|c\.against/,'ads are not in the total');
+  assert.match(cm,/return c;/);
+  const sc=app.slice(app.indexOf('function seatCareer('),app.indexOf('// This cycle\'s checks, for the hover card'));
+  assert.match(sc,/named donors \$\{m\$\(cm\.donors\)\}/);
+  assert.match(sc,/Ads, not in the total:/);
+  // no page says the ads are part of the number
+  assert.doesNotMatch(app,/ads for and against\), from the last/);
+  assert.doesNotMatch(app,/and \(where read\) the ads and mail its committees paid for them/);
+  assert.doesNotMatch(app,/the ads and mail its committees paid for in their favor/);
+});
