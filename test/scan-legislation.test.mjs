@@ -6,7 +6,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {billRecord,floorSteps} from '../scripts/build-bill-index.mjs';
-import {clipSummary,autoApplyLaws,scanBills,namesOf,acronym,ruleOne,addToQueue,decide,applyApproved,entryOf,itemKey,rollUrl,stageOf,describe} from '../scripts/scan-legislation.mjs';
+import {lawOf,clipSummary,autoApplyLaws,scanBills,namesOf,acronym,ruleOne,addToQueue,decide,applyApproved,entryOf,itemKey,rollUrl,stageOf,describe} from '../scripts/scan-legislation.mjs';
 import {billFamilies} from '../public/bills.js';
 import {filterBills,legislationModel} from '../public/legislation-page.js';
 
@@ -184,4 +184,21 @@ test('a long summary is cut at a full sentence, or else at a whole word, never m
   const longOne='word '.repeat(300),c=clipSummary(longOne);
   assert.ok(c.endsWith('word …')&&c.length<=602);
   assert.equal(clipSummary('Short.'),'Short.');
+});
+
+test('a signing recorded as "Signed by President" before its Public Law number is added reads as signed, number not recorded yet, never "Public Law undefined"',()=>{
+  const steps=floorSteps([{actionDate:'2026-12-28',text:'Signed by President.',type:'BecameLaw'}]);
+  assert.equal(steps[0].what,'law');assert.equal(steps[0].law,undefined);
+  assert.deepEqual(lawOf(steps[0]),{lawPending:true,date:'2026-12-28'});
+  assert.deepEqual(lawOf({what:'law',law:'119-163',date:'2026-12-12'}),{law:'Public Law 119-163',date:'2026-12-12'});
+  const item={kind:'new',id:'119-hr-9237',num:'H.R. 9237',congress:119,title:'A veterans act',status:'law',lawPending:true,date:'2026-12-28',links:{actions:'https://x.gov/a',status:'https://x.gov/s'},rolls:[]};
+  const e=entryOf(item);
+  assert.equal(e.status,'law');assert.equal(e.lawPending,true);assert.equal(e.law,undefined);assert.match(e.note,/Public Law number yet/);
+  const out=autoApplyLaws({items:[{...item,n:1}]},{decisions:[]},{billIndex:[]},'2026-12-30');
+  assert.equal(JSON.stringify(out.research).includes('undefined'),false);
+  assert.equal(out.research.billIndex[0].lawPending,true);
+  // a bill already on the tab as not passed becomes "signed, number pending"
+  const up={kind:'update',id:'119-hr-1',site:'119-hr-1',num:'H.R. 1',title:'T',lawPending:true,date:'2026-12-28',rolls:[],links:{}};
+  const o2=autoApplyLaws({items:[{...up,n:1}]},{decisions:[]},{billIndex:[{id:'119-hr-1',title:'T',status:'not',stage:'Passed the House'}]},'2026-12-30');
+  assert.deepEqual([o2.research.billIndex[0].status,o2.research.billIndex[0].lawPending,o2.research.billIndex[0].law],['law',true,undefined]);
 });

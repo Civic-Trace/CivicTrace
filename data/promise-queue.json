@@ -1,10 +1,10 @@
 {
  "about": "Commitments found in collected statements, linked to the bill each is about and what the person did on it, waiting for review (npm run promises:review). Nothing here counts on the site until it is reviewed. From scripts/find-promises.mjs.",
- "built": "2026-12-29",
+ "built": "2026-12-30",
  "since": 2016,
  "counts": {
-  "statements": 146716,
-  "commitments": 10069,
+  "statements": 146739,
+  "commitments": 10071,
   "linked": 589,
   "onFile": 28,
   "decided": 410,
@@ -728,7 +728,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 8.63,
+    "score": 8.62,
     "words": [
      "permitting",
      "energy"
@@ -782,7 +782,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 12.81,
+    "score": 12.8,
     "words": [
      "permitting",
      "reform",
@@ -845,7 +845,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 8.63,
+    "score": 8.62,
     "words": [
      "permitting",
      "energy"
@@ -1135,7 +1135,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 8.45,
+    "score": 8.44,
     "words": [
      "nuclear",
      "energy"
@@ -1189,7 +1189,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 13.45,
+    "score": 13.44,
     "words": [
      "speed",
      "nuclear",
@@ -1244,7 +1244,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 8.45,
+    "score": 8.44,
     "words": [
      "nuclear",
      "energy"
@@ -2491,7 +2491,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 9.54,
+    "score": 9.52,
     "words": [
      "border"
     ]
@@ -2598,7 +2598,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 12.64,
+    "score": 12.61,
     "words": [
      "border",
      "security"
@@ -2788,7 +2788,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 12.36,
+    "score": 12.35,
     "words": [
      "supplemental",
      "funding",
@@ -5606,7 +5606,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 17.56,
+    "score": 17.55,
     "words": [
      "received",
      "nuclear",
@@ -8561,7 +8561,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 9.54,
+    "score": 9.52,
     "words": [
      "border"
     ],
@@ -8618,7 +8618,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 12.92,
+    "score": 12.91,
     "words": [
      "israel",
      "security"
@@ -11046,7 +11046,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 8.1,
+    "score": 8.09,
     "words": [
      "retirement",
      "security"
@@ -11440,7 +11440,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 17.92,
+    "score": 17.91,
     "words": [
      "israel",
      "objecting",
@@ -11516,7 +11516,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 27.81,
+    "score": 27.8,
     "words": [
      "infrastructure",
      "permitting",
