@@ -55,7 +55,7 @@ test('Ossoff: the example map',()=>{
   const s=people.find(p=>p.id==='ossoff'),m=moneyMap(s,opts(s)),c=s.camp;
   assert.deepEqual(m.ins.map(n=>[n.label,short$(n.a),share(n.a,m.receipts)]),[['Small donors',c.unitemized],['Larger donors',c.itemized],['Joint fundraising',c.transfers],['PACs',c.pac],['Party committees',c.party],['Other receipts',c.other]].map(([l,a])=>[l,short$(a),share(a,c.receipts)]));
   assert.ok(m.ins.every(n=>n.a>0)&&m.receipts>100e6,'a Senate race this size');
-  assert.deepEqual(m.outs.map(n=>[n.label,short$(n.a)]),[['Spent so far',short$(c.disbursements)],['Cash on hand',short$(c.cash)]]);
+  assert.deepEqual(m.outs.map(n=>[n.label,short$(n.a)]),[['Spent so far',short$(c.disbursements)],['Money left',short$(c.cash)]]);
   assert.deepEqual(m.side.map(n=>n.label),['Outside groups for them','Outside groups against them']);
   // J Street first (the largest); any other group the FEC shows forwarding gifts to the campaign is listed by its name.
   assert.deepEqual([m.bundled[0].who,m.bundled[0].routed],['J Street',309639.01]);
