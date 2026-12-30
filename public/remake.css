@@ -945,6 +945,8 @@ input, select { accent-color: var(--accent); }
 .mm-diagram { max-width: 100%; overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 8px 8px; }
 .mm-diagram svg { display: block; width: 100%; min-width: 760px; height: auto; }
 /* Phones and narrow windows get the stacked map (public/money-map.js mapSVGTall), so nothing sits off the side. */
+.mm-hit { outline: none; }
+.mm-hit:focus-visible { outline: 2px solid var(--ink-2); outline-offset: -2px; }
 .mm-diagram svg.mm-tall { display: none; min-width: 0; max-width: 440px; margin: 0 auto; }
 @media (max-width: 820px) {
   .mm-diagram svg.mm-wide { display: none; }

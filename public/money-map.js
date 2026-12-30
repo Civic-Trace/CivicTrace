@@ -69,7 +69,7 @@ export function moneyMap(s,{bundled=null,groups={},categories={},pacNames=[],pac
     ins:SOURCES.map(x=>({...x,...(lump&&x.k==='large'?{label:'Individual donors',sub:'not split by gift size yet'}:{}),a:parts[x.k]})).filter(x=>x.a>0),
     // (raised minus the parts named: what the FEC's totals leave unsorted, normally nothing)
     unsorted:Math.max(0,num(c.receipts)-Object.values(parts).reduce((a,b)=>a+b,0)),
-    outs:[{k:'spent',label:'Spent so far',sub:`through ${day(c.end)}`,a:num(c.disbursements),color:'--s3'},{k:'cash',label:'Cash on hand',sub:`on ${day(c.end)}`,a:num(c.cash),color:'--ink-2'}].filter(x=>x.a>0),
+    outs:[{k:'spent',label:'Spent so far',sub:`through ${day(c.end)}`,a:num(c.disbursements),color:'--s3'},{k:'cash',label:'Money left',sub:`in the bank on ${day(c.end)}`,a:num(c.cash),color:'--ink-2'}].filter(x=>x.a>0),
     debts:num(c.debts),
     side:[{k:'for',label:'Outside groups for them',a:num(o.for?.total),color:'--for-ink'},{k:'against',label:'Outside groups against them',a:num(o.against?.total),color:'--against-ink'}].filter(x=>x.a>0),
     sideStart:o.start||null,sideEnd:o.end||null,
@@ -80,6 +80,62 @@ export function moneyMap(s,{bundled=null,groups={},categories={},pacNames=[],pac
     bundled:Object.entries(bundled||{}).map(([k,v])=>({k,who:groups[k]||k,routed:num(v?.routed),n:num(v?.n),src:v?.src||null})).filter(x=>x.routed>0).sort((a,b)=>b.routed-a.routed),
   };
 }
+
+
+// The hover cards (Dec. 30, 2026): each circle on the map says what it is, why it matters and what it comes to for this
+// campaign, in the same card as the PAC and score cards. Drawn from the figures on the map, so they follow the time switch.
+// Returns the card as JSON for data-tip-card (public/charts.js fillTip).
+const pctOf=(a,b)=>b>0?a/b*100:0;
+const cardOf=(m,n)=>{
+  const R=m.receipts,sh=share(n.a,R),amt=short$(n.a);
+  const small=m.ins.find(x=>x.k==='small'),large=m.ins.find(x=>x.k==='large');
+  const T={
+    small:['Gifts from people whose total to the campaign is $200 or less. The FEC counts them but does not list who gave.',
+      'Money spread across a very large number of people. No one giver can be a big share of the campaign.',
+      `${amt} from people who each gave $200 or less in total means at least about ${(Math.floor(n.a/200/100)*100).toLocaleString('en-US')} people. It is ${sh} of the ${short$(R)} raised.`],
+    large:m.lumped?['All gifts from individuals. The FEC totals for this period do not split them by size, so small and larger gifts are shown together.',
+      'These donors can be looked up by name in the FEC records, but the split by gift size is not read yet.',
+      `${amt} from individuals is ${sh} of the ${short$(R)} raised.`]
+    :['People who gave $200 or more in total. The FEC lists each one\'s name, job and employer.',
+      'These donors can be looked up by name, so you can see who is behind the largest share of the campaign\'s money.',
+      `${amt} from named donors is ${sh} of everything raised${small?(n.a>small.a?`: more than the ${short$(small.a)} from small donors.`:`: less than the ${short$(small.a)} from small donors.`):'.'}`],
+    transfers:['Money passed to the campaign by fundraising committees it shares with other candidates or a party.',
+      'One check can be split among several candidates. The donors sit behind the committee\'s name, not this campaign\'s.',
+      `${amt} came this way, ${sh} of the total.`],
+    pac:['Checks from political action committees of any kind: company, union, cause, or a lawmaker\'s own leadership PAC.',
+      'A campaign that depends on PAC money may find it harder to vote against those PACs.',
+      pctOf(n.a,R)<10?`PACs gave ${amt}, a ${sh} slice. A campaign that is mostly PAC checks would show a far bigger circle here.`:`PACs gave ${amt}, ${sh} of everything raised.`],
+    own:['Gifts and loans from the candidate to their own campaign.',
+      'Shows how much the candidate put in themself. A loan can later be repaid out of donors\' money.',
+      pctOf(n.a,R)<5?`${amt}, ${sh} of the total. This campaign is not self-funded.`:`${amt}, ${sh} of the total.`],
+    party:['Money sent by the party\'s own committees (state, national, House or Senate).',
+      'Party support is one way a campaign gets help from the people who run the party.',`${amt}, ${sh} of the total.`],
+    other:['Everything the FEC counts that is not a donation: refunds, interest and similar.',
+      'This is not support from anyone, so it is kept apart from the groups above.',`${amt}, ${sh} of the total.`],
+    spent:['Everything the campaign has paid out: ads, staff, fundraising costs and transfers.',
+      'Shows how much of the money raised has already gone out. Campaigns pay for ads, staff and fundraising, so spending most of what they raise is common.',
+      `${amt} ${n.a>R?`is more than the ${short$(R)} raised in this period.`:`of the ${short$(R)} raised: about ${Math.round(pctOf(n.a,R))} cents of every dollar.`} Where it went (staff, ads, transfers) is not read yet, so only the total is shown.`],
+    cash:['What was left in the campaign\'s accounts on the last report date. The FEC calls this "cash on hand".',
+      'Shows what the campaign had in the bank on the report date, next to what it raised and spent.',
+      `${amt}, ${pctOf(n.a,R)<1?'under 1%':'about '+(Math.round(pctOf(n.a,R)*10)/10)+'%'} of the ${short$(R)} raised.`],
+    for:['Super PACs and other groups that spent on their own to help elect this person. The campaign does not get this money.',
+      'Shows who is spending to help them win. By law these groups may not coordinate with the campaign.',
+      `${amt} is about ${Math.round(pctOf(n.a,R))}% as much as the campaign raised itself (${short$(R)}).`],
+    against:['Super PACs and other groups that spent on their own to defeat this person. The campaign does not get this money.',
+      'Shows who is working against them, and how hard. Spending against a candidate says nothing about the candidate\'s conduct.',
+      `${amt} is about ${Math.round(pctOf(n.a,R))}% as much as the campaign raised itself (${short$(R)}).`],
+    campaign:[`The campaign committee's own totals from FEC records, ${day(m.start)} to ${day(m.end)}.`,
+      'It counts only money the campaign itself received and spent. Outside groups\' spending is shown below the line, because the campaign never touched it.',
+      `Raised ${short$(R)}${m.outs.map(o=>`, ${o.k==='spent'?'spent':'left'} ${short$(o.a)}`).join('')}. Lines and circles are drawn to scale against what was raised.`],
+  }[n.k];
+  if(!T)return '';
+  const sub=n.k==='campaign'?`raised ${short$(R)}${m.cmteId?` · FEC ${m.cmteId}`:''}`:n.k==='for'||n.k==='against'?`${amt}${m.sideStart?` · ${day(m.sideStart)} – ${day(m.sideEnd)}`:''}`:`${amt}${R&&n.a<R&&!['spent','cash'].includes(n.k)?` · ${sh}`:''}${n.sub?` · ${n.sub}`:''}`;
+  return esc(JSON.stringify({name:n.label,sub,rows:[['What it is',T[0]],['Why it matters',T[1]],['This campaign',T[2]]]}));
+};
+// Invisible boxes over each circle and its label, after everything else is drawn (so the picture's own parts stay as they
+// were for public/money-map-motion.js). Each carries the card for hover, keyboard focus and a tap.
+const hitBox=(m,n,x,y,w,h,W)=>{const x0=Math.max(0,x),x1=Math.min(W,x+w),c=cardOf(m,n);
+  return c?`<rect class="mm-hit" x="${Math.round(x0)}" y="${Math.round(y)}" width="${Math.round(x1-x0)}" height="${Math.round(h)}" fill="rgba(0,0,0,0)" data-tip="${esc(`${n.label}: ${short$(n.a)}`)}" data-tip-card="${c}"/>`:'';};
 
 // The diagram, as SVG: money in on the left, the campaign in the middle, money out on the right, and outside groups'
 // own spending below, dashed. Circle area and line width are to scale; amounts too small to see are drawn at the
@@ -144,6 +200,8 @@ export function mapSVGTall(m){
     head('OUTSIDE SPENDING');body.push(t(16,y+2,'not money the campaign received',T.sub));y+=16;column(side,false,true);
   }
   const H=Math.round(y+14);
+  const hz=n=>hitBox(m,n,n.cx-n.r-215,n.cy-Math.max(n.r,28),215+n.r*2,2*Math.max(n.r,28),W);
+  body.push('<g class="mm-hits">',...ins.map(hz),...outs.map(hz),...side.map(hz),`<rect class="mm-hit" x="${CX-CR}" y="${f(cy-CR)}" width="${2*CR}" height="${2*CR}" rx="${CR}" fill="rgba(0,0,0,0)" data-tip="${esc(m.cmte)}" data-tip-card="${cardOf(m,{k:'campaign',label:m.cmte,a:m.receipts})}"/>`,'</g>');
   return `<svg class="mm-tall" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(ariaOf(m))}">${body.join('')}</svg>`;
 }
 export function mapSVG(m){
@@ -189,6 +247,8 @@ export function mapSVG(m){
         `<circle cx="${f(n.cx)}" cy="${f(n.cy)}" r="${f(n.r)}" style="fill:none;stroke:var(${n.color});stroke-width:2;stroke-dasharray:5 4"/>`,
         t(lx,n.cy-6,n.label,T.label,anchor),t(lx,n.cy+13,short$(n.a),T.amount,anchor),m.sideStart?t(lx,n.cy+31,`${day(m.sideStart)} – ${day(m.sideEnd)}`,T.sub,anchor):'');});
   }
+  const hw=(n,left)=>hitBox(m,n,left?n.cx-n.r-215:n.cx-n.r,n.cy-Math.max(n.r,29),215+n.r*2,2*Math.max(n.r,29),W);
+  out.push('<g class="mm-hits">',...ins.map(n=>hw(n,true)),...outs.map(n=>hw(n,false)),...side.map((n,i)=>hw(n,i===0)),`<rect class="mm-hit" x="${CX-CR}" y="${f(cy-CR)}" width="${2*CR}" height="${2*CR}" rx="${CR}" fill="rgba(0,0,0,0)" data-tip="${esc(m.cmte)}" data-tip-card="${cardOf(m,{k:'campaign',label:m.cmte,a:m.receipts})}"/>`,'</g>');
   out.push('</svg>');
   return out.join('');
 }

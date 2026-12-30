@@ -24,7 +24,7 @@ export function leanBar(line){
 // Sets the pop-up text. A card text (public/orgs.js) is drawn as a card: name, kind, a party bar, then titled rows.
 // Anything else is plain text, with the name in bold when it has data-tip-name.
 // A card row's heading color key: the same heading has the same color on every card.
-export const TC_KEY={'What it measures':'m','What it means':'m','What it rates':'m','Why it matters':'w','Example':'e','Who':'who','Type':'type'};
+export const TC_KEY={'What it measures':'m','What it means':'m','What it rates':'m','What it is':'m','Why it matters':'w','This campaign':'e','Example':'e','Who':'who','Type':'type'};
 const keyRow=(row,k)=>{if(TC_KEY[k])row.dataset.k=TC_KEY[k];return row;};
 import {fillTipText,fillTipNamed} from './tip-text.js';
 export function fillTip(tip,el){
@@ -63,6 +63,13 @@ export function fillTip(tip,el){
   tip.classList.remove('tip-trade');
   const t=el.dataset.tip,n=el.dataset.tipName||(/^([^\n]+?):[ \t]*(?=\n\[)/.exec(el.dataset.tip)||[])[1],rest=n&&t.startsWith(n)?t.slice(n.length):null,body=rest??t;
   const isCard=rest!==null&&/\n• Who: /.test(body);
+  if(el.dataset.tipCard){
+    // A money map circle's card: bold title with its amount, then What it is, Why it matters and This campaign.
+    const d=JSON.parse(el.dataset.tipCard),mk=(tag,cls,x)=>{const e=document.createElement(tag);e.className=cls;e.textContent=x;return e;};
+    const head=mk('div','tc-hd',''),rows=mk('div','tc-rows','');head.append(mk('div','tc-nm',d.name),mk('div','tc-kind',d.sub));
+    for(const [k,v] of d.rows){const row=mk('div','tc-row','');row.append(mk('div','tc-k',k),mk('div','tc-v',v));keyRow(row,k);rows.append(row);}
+    tip.classList.add('tip-card');tip.replaceChildren(head,rows);return;
+  }
   if(el.dataset.tipFact!==undefined){
     // A plain definition (the profile's money boxes) in the same card: bold name, the note under it, then a labeled row.
     const mk=(tag,cls,x)=>{const e=document.createElement(tag);e.className=cls;e.textContent=x;return e;};
@@ -107,16 +114,22 @@ export function anchorTip(tip,el){
   const x=Math.max(8,Math.min(r.left+r.width/2-w/2,window.innerWidth-w-8)),above=cr.top-h-10;
   tip.style.left=x+'px';tip.style.top=(above>=8?above:Math.min(cr.bottom+10,window.innerHeight-h-8))+'px';
 }
+// A tall card (the money map's) must stay on the screen: it opens below the pointer, or above it when there is no room below.
+function placeCard(tip,x,y,above){
+  const h=tip.offsetHeight,room=window.innerHeight-8;
+  tip.style.left=Math.max(10,Math.min(x,window.innerWidth-tip.offsetWidth-10))+'px';
+  tip.style.top=(y+h>room?Math.max(8,Math.min(above-h-8,room-h)):y)+'px';
+}
 export function hoverTips(root){
   const tip=document.querySelector('#tip');if(!tip||!root)return;
   root.querySelectorAll('[data-tip]').forEach(el=>{
     if(el.closest('.pt'))return; // the Parties page draws its own hover card (parties.js); two would stack
     if(el.dataset.tipBound)return;el.dataset.tipBound='1';
     el.addEventListener('mouseenter',()=>{fillTip(tip,el);tip.classList.add('show');if(el.dataset.tipAnchor)anchorTip(tip,el);});
-    el.addEventListener('mousemove',e=>{if(el.dataset.tipAnchor){anchorTip(tip,el);return;}tip.style.left=Math.max(10,Math.min(e.clientX+12,window.innerWidth-370))+'px';tip.style.top=(e.clientY+14)+'px';});
+    el.addEventListener('mousemove',e=>{if(el.dataset.tipAnchor){anchorTip(tip,el);return;}if(el.dataset.tipCard){placeCard(tip,e.clientX+12,e.clientY+14,e.clientY);return;}tip.style.left=Math.max(10,Math.min(e.clientX+12,window.innerWidth-370))+'px';tip.style.top=(e.clientY+14)+'px';});
     el.addEventListener('mouseleave',()=>tip.classList.remove('show'));
     el.setAttribute('tabindex','0');el.setAttribute('aria-label',el.dataset.tip);
-    el.addEventListener('focus',()=>{const r=el.getBoundingClientRect();fillTip(tip,el);tip.style.left=Math.max(10,Math.min(r.left,window.innerWidth-370))+'px';tip.style.top=(r.bottom+6)+'px';tip.classList.add('show');if(el.dataset.tipAnchor)anchorTip(tip,el);});
+    el.addEventListener('focus',()=>{const r=el.getBoundingClientRect();fillTip(tip,el);tip.classList.add('show');if(el.dataset.tipCard){placeCard(tip,r.left,Math.max(8,r.bottom+6),r.top);return;}tip.style.left=Math.max(10,Math.min(r.left,window.innerWidth-370))+'px';tip.style.top=(r.bottom+6)+'px';tip.classList.add('show');if(el.dataset.tipAnchor)anchorTip(tip,el);});
     el.addEventListener('blur',()=>tip.classList.remove('show'));
   });
 }
