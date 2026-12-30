@@ -53,7 +53,7 @@ async function main(){
     const kinds=new Map(),cmteCand=new Map();
     for await(const l of lines(cm.file,'cm.txt')){const k=committeeKind(l);if(!k)continue;kinds.set(k[0],k[1]);names[k[0]]=k[2];kindOf[k[0]]=k[1];{const c=l.split('|');tuple[k[0]]=[c[1],c[9],c[8],c[12]];}if(k[3])cmteCand.set(k[0],k[3]);}
     for await(const l of lines(pas2.file,'itpas2.txt')){
-      const x=committeeCheck(l,cmteCand);if(!x)continue;const m=both.get(x.cand);if(!m)continue;
+      const x=committeeCheck(l,cmteCand,both);if(!x)continue;const m=both.get(x.cand);if(!m)continue;
       const kd=kinds.get(x.cmte);
       if(withCamp.has(m)&&kd&&!['party','joint'].includes(kd)&&!SITES.has(x.cmte)&&!/\bnominee\b/i.test(names[x.cmte]||'')){
         if(kd==='leadership'||kd==='candidate')((lead[m]??={})[cy]??=0,lead[m][cy]+=x.amount);else{const o=((all[m]??={})[cy]??={});o[x.cmte]=(o[x.cmte]||0)+x.amount;}}

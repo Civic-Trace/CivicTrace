@@ -1410,7 +1410,7 @@ function bindProfileActions(s,pane){
     // Their disclosures, as the top of the profile reads them (5 seconds at most; the card says when they couldn't be
     // read), for their net worth and stocks, and Big Money Independence's bonuses and pledges, each with why.
     const d=s.office?null:await Promise.race([window.RecordLive.disclosure(s.id,filesTradesIn(s)).catch(()=>null),new Promise(r=>setTimeout(()=>r(null),5000))]);
-    const u=s.office?unbought(s):unbought(s,{...unboughtInputs(s,d),sizes:d?.sizes||null,snapshot:d?.netWorth||null,trades:d?.trades||null});
+    const u=s.office?unbought(s):unboughtFor(s,unboughtInputs(s,d),d,'this');
     // The funding overview: where the money came from; and the eight trackers, last 5 years, from the career tracker file.
     const extras={spent:c?.disbursements,wealth:s.office?(w=>({items:[['Net worth',w.net],['Stocks held',w.stocks],['Stock trades',w.trades]].map(([label,b])=>({label,value:b.value,wait:!!b.wait,sub:b.value==="Can't tell"?'some debts have no top number':b.note||''}))}))(presidentWealth(s,window.EXEC_TRADES)):wealthCard(d?wealthOf(s,d):'offline'),
       funding:c?fundingParts({...c,indiv:c.indiv??c.individual},d?.sizes):null,
@@ -3032,7 +3032,8 @@ function fillProfileTiles(s){
   window.RecordLive.disclosure(s.id,filesTradesIn(s)).then(d=>{
     if(!location.hash.startsWith('#'+s.id))return;
     const u=document.querySelector(`[data-six-tile="unbought"][href="#${s.id}-unbought"]`);
-    if(u){const x=unbought(s,{...unboughtInputs(s,d),sizes:d?.sizes||null,snapshot:d?.netWorth||null,trades:d?.trades||null});if(!d)x.why='The update service is offline';fillSixTile(u,x);}
+    if(u){// the same call as the Big Money Independence tab's (joint fundraising credited back included), so the tile and the tab never differ
+    const x=unboughtFor(s,unboughtInputs(s,d),d,'this');if(!d)x.why='The update service is offline';fillSixTile(u,x);}
     const a=document.querySelector(`[data-six-tile="aboveboard"][href="#${s.id}-aboveboard"]`);
     if(a&&d)fillSixTile(a,aboveBoard(s,{trades:aboveBoardInputs(s,d),conflicts:SIX_CTX.conflicts,asOfYear:SCORER.asOfYear}));
   });

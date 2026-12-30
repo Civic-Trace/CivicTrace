@@ -87,13 +87,20 @@ export function committeeKind(line){
 // or null. Some givers leave the candidate ID blank and name only the campaign committee the check went to (Coinbase's
 // PAC's $2,500 to Husted for Senate, June 2026): with cmteCand (committee ID -> its candidate, from the cm file), that
 // committee's candidate is used.
-export function committeeCheck(line,cmteCand=null){
+//
+// known (optional): the candidate IDs the caller counts (a Map or Set of them). A giver sometimes files the check with a
+// candidate ID that isn't the member's: Warner's committee got $18,500 in 2025-26 coded to his 2008 presidential ID
+// (P80003023), and Ricketts's got $565,494 coded to IDs that appear in no candidate file. The check still went to the member's
+// own principal or authorized committee, so when the ID on the line isn't one the caller counts but the committee
+// it was paid to (OTHER_ID) is a counted candidate's own, the check counts for that candidate (Dec. 30, 2026 audit).
+export function committeeCheck(line,cmteCand=null,known=null){
   const c=String(line).split('|');
   if(c.length<22)return null;
   if(c[5]!=='24K'&&c[5]!=='24Z')return null;          // direct or in-kind contributions only, not outside spending
   if(c[19])return null;                               // memo line: detail of another entry, not new money
   const amount=Number(c[14]);if(!Number.isFinite(amount)||amount===0)return null;
-  const cand=/^[HSP]\d[A-Z0-9]+$/.test(c[16]||'')?c[16]:cmteCand?.get(c[15])||null;if(!cand)return null;
+  let cand=/^[HSP]\d[A-Z0-9]+$/.test(c[16]||'')?c[16]:cmteCand?.get(c[15])||null;if(!cand)return null;
+  if(known&&!known.has(cand)){const to=cmteCand?.get(c[15]);if(to&&known.has(to))cand=to;}
   return {cand,cmte:c[0],amount,date:c[13]};
 }
 // One itpas2.txt line -> {cand, cmte, amount, date} for an independent expenditure FOR a candidate (24E: ads, mail and the
@@ -453,7 +460,7 @@ export async function careerHistory({cycle,dir,refresh=false,byCand,through='',l
         continue;
       }
       {const cd=String(line).split('|')[16];if(both.has(cd))seen.add(cd);}
-      const x=committeeCheck(line,cmteCand),ie=x?null:independentSupport(line);const y=x||ie;if(!y||!both.has(y.cand))continue;
+      const x=committeeCheck(line,cmteCand,both),ie=x?null:independentSupport(line);const y=x||ie;if(!y||!both.has(y.cand))continue;
       if(!keysOf.has(y.cmte))keysOf.set(y.cmte,trackersOf(y.cmte,names.get(y.cmte),kinds.get(y.cmte)));
       // Corporate PACs' checks are a career total too (Dec. 16, 2026): the key 'corporate' beside any tracker keys.
       const corp=!!x&&kinds.get(y.cmte)==='corporate',keys=corp?[...keysOf.get(y.cmte),'corporate']:keysOf.get(y.cmte);if(!keys.length)continue;(x?checks:ies).push({...y,keys:x?keys:keys.filter(k=>k!=='corporate')});
@@ -526,7 +533,11 @@ async function main(argv){
   const members=membersByCandidate(read('senate.json'),read('house.json'),[...(elect.members||[]),...(research.cands||[])]);
   // Each member's other candidate IDs count this cycle too (a House member running for the Senate in 2026 files under a
   // new ID): byCand has them; the career totals use the same links.
-  const links=await linkedCandidates({cycle,dir,refresh,byCand:members}),byCand=links.both;
+  // (and the IDs congress-legislators lists for them, as the career totals do: Craig's Senate campaign is under S6MN00499, whose first
+  // name the candidate file spells Angie where her House ID says Angela, so the candidate files alone don't link them)
+  const links=await linkedCandidates({cycle,dir,refresh,byCand:members}),leg=await legislatorsFile(refresh),
+    sitting=[...(read('senate.json').senators||[]),...(read('house.json').members||[])],legIds=legislatorIds(sitting,leg),
+    byCand=careerIds(members,links.linked,legIds).both;
   if(Object.keys(links.linked).length)console.log(`Other candidate IDs linked for ${Object.keys(links.linked).length} members (a House member now in the Senate, or running for it).`);
   const cm=await download(`cm${yy}.zip`,cycle,dir,refresh),pas2=await download(`pas2${yy}.zip`,cycle,dir,refresh);
   const kinds=new Map(),names=new Map(),cmteCand=new Map();
@@ -534,7 +545,7 @@ async function main(argv){
   const conduits=conduitList(read('research.json').bundled);
   const checks=[],tracked=[],byKind=[],keysOf=new Map();let through='';const today=new Date().toISOString().slice(0,10);
   for await(const line of lines(pas2.file,'itpas2.txt')){
-    const x=committeeCheck(line,cmteCand);if(!x||!byCand.has(x.cand))continue;
+    const x=committeeCheck(line,cmteCand,byCand);if(!x||!byCand.has(x.cand))continue;
     if(!keysOf.has(x.cmte))keysOf.set(x.cmte,trackersOf(x.cmte,names.get(x.cmte),kinds.get(x.cmte)));
     const keys=keysOf.get(x.cmte),corp=kinds.get(x.cmte)==='corporate';byKind.push({cand:x.cand,kind:kinds.get(x.cmte)||'other',amount:x.amount});if(!corp&&!keys.length)continue;
     if(corp)checks.push(x);if(keys.length)tracked.push({...x,keys});
@@ -568,9 +579,8 @@ async function main(argv){
   routed=routedBy.aipac||{};const aipacIn=!!routedIn.aipac;
   if(process.env.FEC_API_KEY)console.log(`Forwarded gifts: ${readOk.size} of ${keys.length} groups read${Object.keys(kept).length?`, ${Object.keys(kept).length} kept from the last file`:''}; ${Object.keys(earmarks).length} members got some.`);
   // Career totals: every cycle since 1980, under every candidate ID each member has had.
-  const sitting=[...(read('senate.json').senators||[]),...(read('house.json').members||[])],leg=await legislatorsFile(refresh);
   let prevHistory=null;try{prevHistory=JSON.parse(fs.readFileSync(path.join(ROOT,'public','tracker-history.json'),'utf8'));}catch{}
-  const history=await careerHistory({cycle,dir,refresh,byCand:members,through,links,legIds:legislatorIds(sitting,leg),
+  const history=await careerHistory({cycle,dir,refresh,byCand:members,through,links,legIds,
     routedNow:aipacIn?routed:null,prev:prevHistory?.routed?prevHistory:null,prevDonors:prevHistory,apiKey:!!process.env.FEC_API_KEY});
   // This cycle's totals for each tracker, with the Pro-Israel Lobby's named donors' checks this cycle.
   const donorsNow={};for(const [id,cys] of Object.entries(history.donors?.aipac||{})){const v=Object.values(cys[cycle]||{}).reduce((s,x)=>s+(Number(x)||0),0);if(v)donorsNow[id]=Math.round(v*100)/100;}

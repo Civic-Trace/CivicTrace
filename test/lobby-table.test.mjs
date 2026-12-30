@@ -33,3 +33,9 @@ test('the mark is an X when any of the three rows shows money, a check only when
 test('the table on wide screens only; phones keep the rows',()=>{
   assert.match(css,/\.lkx-only \{ display: none; \}\n@media \(min-width: 901px\) \{\n  \.st2-main \.lkx-only \{ display: block; \}\n  \.st2-main \.lk-rows-only \{ display: none; \}/);
 });
+
+test('the Overview tile and the shared card score Big Money Independence the way its tab does (joint fundraising credited back), Dec. 30, 2026 audit',()=>{
+  assert.ok(app.includes("const x=unboughtFor(s,unboughtInputs(s,d),d,'this');if(!d)x.why='The update service is offline';fillSixTile(u,x);"));
+  assert.ok(app.includes("const u=s.office?unbought(s):unboughtFor(s,unboughtInputs(s,d),d,'this');"));
+  assert.ok(!app.includes("unbought(s,{...unboughtInputs(s,d),sizes:d?.sizes||null,snapshot:d?.netWorth||null,trades:d?.trades||null})"),'no surface scores it without the joint fundraising credit');
+});
