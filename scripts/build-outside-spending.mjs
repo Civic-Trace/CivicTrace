@@ -188,7 +188,16 @@ export function refreshOutside(research,bulk,{electRaces=[],types=new Map()}={})
   // spender, candidate, amount, date and purpose from another filing (a 24/48-hour notice listed again in a regular report).
   const nameKey=(cm,cand,amt)=>`${cm}|${cand}|${amt}`,have=new Set(),twin=new Set();
   for(const rows of Object.values(ie.rows))for(const r of rows){have.add(nameKey(ie.cm[r[1]][0],canon(r[2]),r[4]));twin.add(`${nameKey(ie.cm[r[1]][0],canon(r[2]),r[4])}|${r[0]}|${String(ie.purp[r[5]]).trim().toLowerCase()}`);}
-  stats.named={unseen:0,unseenAmount:0,added:0,addedAmount:0,repeat:0,repeatAmount:0,haveBeforeSept30:0,byCand:{}};
+  // The same spend filed twice (an original and an amendment of another report, a 24/48-hour notice and a regular report):
+  // same spender, candidate, stance, amount and the same day it was dated or spent, in a different filing. Weekly buys of one
+  // size are different days and stay.
+  const dayKeys=new Map(),keyOf=(cm,cand,so,amt,d)=>`${cm}|${canon(cand)}|${so}|${amt}|${d}`;
+  const addDay=(cm,cand,so,amt,d,file)=>{if(!d)return;const k=keyOf(cm,cand,so,amt,d),f=dayKeys.get(k)||dayKeys.set(k,new Set()).get(k);f.add(root(file));};
+  for(const rows of Object.values(ie.rows))for(const r of rows){const cm=ie.cm[r[1]][0];addDay(cm,r[2],r[3],r[4],r[0],r[6]);
+    const t=r[9]&&tx.get(txKey(cm,root,r[6],r[9]));if(t)addDay(cm,r[2],r[3],r[4],dmy(t.at(-1).exp_date),r[6]);}
+  const sameSpend=(b,row)=>[row[0],dmy(b.exp_date)].some(d=>{const f=dayKeys.get(keyOf(b.spe_id,b.cand_id,b.sup_opp,amountOf(b),d));return f&&[...f].some(x=>x!==root(b.file_num));});
+  const noteSpend=(b,row)=>{for(const d of [row[0],dmy(b.exp_date)])addDay(b.spe_id,b.cand_id,b.sup_opp,amountOf(b),d,b.file_num);};
+  stats.named={sameSpend:0,sameSpendAmount:0,unseen:0,unseenAmount:0,added:0,addedAmount:0,repeat:0,repeatAmount:0,haveBeforeSept30:0,byCand:{}};
   // Rows that carry their own candidate ID first, so a named row listing the same spend again is the one dropped.
   const isNamed=v=>v.at(-1).cand_by==='name';
   for(const [k,v] of [...tx].sort((a,b)=>isNamed(a[1])-isNamed(b[1]))){
@@ -196,19 +205,22 @@ export function refreshOutside(research,bulk,{electRaces=[],types=new Map()}={})
     const latest=v.at(-1),date=dateOf(latest),named=latest.cand_by==='name';
     // An older transaction dated after Sept. 30 whose spender, candidate and amount the research does not have anywhere is not a
     // re-listing: the research's own sources stopped at Sept. 30, so it is added like a named row (it was filed Oct. 3 to Dec. 3).
-    const unseen=!named&&date>COMPILED_END&&dmy(v[0].receipt_dat)<=snapFiled&&!have.has(nameKey(latest.spe_id,canon(latest.cand_id),amountOf(latest)));
+    const unseen=!named&&date>COMPILED_END&&dmy(v[0].receipt_dat)<=snapFiled;
     if(!named&&!unseen&&dmy(v[0].receipt_dat)<=snapFiled){stats.skippedOld++;continue;}
     if(!date)continue;
     if(date<SINCE){const p=stats.pre[latest.cand_id]||(stats.pre[latest.cand_id]={n:0,amount:0});p.n++;p.amount=c2(p.amount+amountOf(latest));continue;}
     if(named||unseen){
       const a=amountOf(latest),nk=nameKey(latest.spe_id,canon(latest.cand_id),a);
       if(date<=COMPILED_END&&have.has(nk)){stats.named.haveBeforeSept30++;continue;}
-      const row=rowOf(latest),tk=`${nk}|${row[0]}|${String(ie.purp[row[5]]).trim().toLowerCase()}`;
+      const row=rowOf(latest);
+      if(sameSpend(latest,row)){stats.named.sameSpend++;stats.named.sameSpendAmount=c2(stats.named.sameSpendAmount+a);continue;}
+      noteSpend(latest,row);
+      const tk=`${nk}|${row[0]}|${String(ie.purp[row[5]]).trim().toLowerCase()}`;
       if(twin.has(tk)){stats.named.repeat++;stats.named.repeatAmount=c2(stats.named.repeatAmount+a);continue;}
       twin.add(tk);have.add(nk);ie.rows[latest.race].push(row);stats.added++;stats.addedAmount=c2(stats.addedAmount+a);
       stats.named.added++;if(unseen){stats.named.unseen++;stats.named.unseenAmount=c2(stats.named.unseenAmount+a);}stats.named.addedAmount=c2(stats.named.addedAmount+a);const c=stats.named.byCand[canon(latest.cand_id)]||(stats.named.byCand[canon(latest.cand_id)]={n:0,amount:0});c.n++;c.amount=c2(c.amount+a);continue;}
     if(date<=COMPILED_END){stats.leftToResearch++;stats.leftAmount=c2(stats.leftAmount+amountOf(latest));continue;}
-    {const row=rowOf(latest),a=amountOf(latest);twin.add(`${nameKey(latest.spe_id,canon(latest.cand_id),a)}|${row[0]}|${String(ie.purp[row[5]]).trim().toLowerCase()}`);have.add(nameKey(latest.spe_id,canon(latest.cand_id),a));ie.rows[latest.race].push(row);stats.added++;stats.addedAmount=c2(stats.addedAmount+a);}
+    {const row=rowOf(latest),a=amountOf(latest);twin.add(`${nameKey(latest.spe_id,canon(latest.cand_id),a)}|${row[0]}|${String(ie.purp[row[5]]).trim().toLowerCase()}`);have.add(nameKey(latest.spe_id,canon(latest.cand_id),a));noteSpend(latest,row);ie.rows[latest.race].push(row);stats.added++;stats.addedAmount=c2(stats.addedAmount+a);}
   }
   // Possible repeats among the rows now: same spender, candidate, amount, date and purpose, another filing, another ID.
   for(const race of races){
@@ -279,7 +291,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   console.log(`  ${stats.added} transactions added ($${stats.addedAmount.toLocaleString('en-US')}); ${stats.repeats} possible repeats marked; ${stats.skippedOld} older transactions the research left out stay out`);
   console.log(`  ${stats.leftToResearch} filed late but dated by ${COMPILED_END} left to the research ($${stats.leftAmount.toLocaleString('en-US')}): usually re-listings of items it has`);
   console.log(`  ${blank.blank} general-election rows had no candidate ID: ${blank.matched} matched to one candidate by name and race, ${blank.ambiguous} fit more than one, ${blank.unmatched} fit none (left out)`);
-  const nm=stats.named;console.log(`  of those, ${nm.added} named-row transactions added ($${nm.addedAmount.toLocaleString('en-US')}); of them ${nm.unseen} had a candidate ID but were filed before the last run and are missing from the research ($${nm.unseenAmount.toLocaleString('en-US')}); ${nm.repeat} dropped as the same spend listed again by another filing ($${nm.repeatAmount.toLocaleString('en-US')}); ${nm.haveBeforeSept30} dated by Sept. 30 already in the research`);
+  const nm=stats.named;console.log(`  of those, ${nm.added} named-row transactions added ($${nm.addedAmount.toLocaleString('en-US')}); of them ${nm.unseen} had a candidate ID but were filed before the last run and are missing from the research ($${nm.unseenAmount.toLocaleString('en-US')}); ${nm.sameSpend} dropped as the same spender, candidate, amount and day in another filing ($${nm.sameSpendAmount.toLocaleString('en-US')}); ${nm.repeat} dropped as the same spend listed again by another filing ($${nm.repeatAmount.toLocaleString('en-US')}); ${nm.haveBeforeSept30} dated by Sept. 30 already in the research`);
   console.log(`  ${stats.summaries} summaries worked out again`);
   if(dry){console.log('Dry run: nothing written.');process.exit(0);}
   fs.writeFileSync(file,JSON.stringify(D,null,2)+'\n');

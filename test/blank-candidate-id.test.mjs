@@ -39,6 +39,24 @@ test('the same spend filed once with an ID and once without is counted once',()=
   const {rows}=fillBlankCandidates(raw);
   const {research:D,stats}=refreshOutside(research,rows,{});
   assert.equal(D.ie.rows['H-VA-02'].length,2);                         // the 5,000 once, the 7,000 once
-  assert.equal(stats.named.repeat,1);
+  assert.equal(stats.named.repeat+stats.named.sameSpend,1);
   assert.equal(D.ie.rows['H-VA-02'].reduce((t,r)=>t+r[4],0),12000);
+});
+
+const mk=(o)=>({spe_id:'C1',spe_nam:'SOME PAC',ele_type:'G',sup_opp:'O',can_office:'H',can_office_state:'VA',can_office_dis:'02',cand_id:'H6VA02198',cand_name:'LURIA, ELAINE',exp_amo:'5000',exp_date:'05-OCT-26',dissem_dt:'07-OCT-26',receipt_dat:'08-OCT-26',pur:'MAIL',prev_file_num:'',...o});
+const empty=()=>({ie:{cm:[],purp:[],cands:{},rows:{'H-VA-02':[]},raceTotal:{}},members:[],cands:[],races:[]});
+test('a transaction dated after Sept. 30 that the research lacks is added even if it was filed before the last run',()=>{
+  const research=empty();
+  research.ie.cm.push(['C9','Other',  'other',null,null,0]);research.ie.purp.push('MAIL');
+  research.ie.rows['H-VA-02'].push(['2026-12-20',0,'H6VA02198','O',100,0,'999','','2026-12-21','X1']);   // snapshot: filed Dec. 21
+  const {research:D}=refreshOutside(research,[mk({file_num:'1',tran_id:'A1',receipt_dat:'08-OCT-26'})],{});
+  assert.equal(D.ie.rows['H-VA-02'].length,2);
+});
+test('weekly buys of one size stay; the same spend filed again for the same day goes',()=>{
+  const bulk=[mk({file_num:'1',tran_id:'A1'}),mk({file_num:'2',tran_id:'A2',exp_date:'12-OCT-26',dissem_dt:'14-OCT-26',receipt_dat:'15-OCT-26'}),   // a week later: real
+    mk({file_num:'3',tran_id:'B1',cand_id:'',exp_date:'05-OCT-26',dissem_dt:'09-OCT-26',receipt_dat:'10-OCT-26'})]; // same spend, expenditure day 5 Oct, another filing, blank ID
+  const {rows}=fillBlankCandidates(bulk);
+  const {research:D,stats}=refreshOutside(empty(),rows,{});
+  assert.equal(D.ie.rows['H-VA-02'].length,2);
+  assert.equal(stats.named.sameSpend,1);
 });
