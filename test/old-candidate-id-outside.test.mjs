@@ -33,3 +33,15 @@ test('the rule finds a person\'s other ID by name and race, and leaves everyone 
   assert.deepEqual(twinIds(config.people.find(p=>p.id==='moore')),[]);
   const all=config.people.filter(p=>twinIds(p).length);assert.deepEqual(all.map(p=>p.id).sort(),['H8VA02111','luria'],'only the two entries of this one person');
 });
+
+import {candidateCanon,outSummary} from '../scripts/build-outside-spending.mjs';
+test('race lists: spending under the old ID joins the person\'s entry, not "others", and only for people with two IDs',()=>{
+  const canon=candidateCanon();
+  assert.equal(canon('H8VA02111'),'H6VA02198');assert.equal(canon('H6VA02198'),'H6VA02198');assert.equal(canon('H2VA02064'),'H2VA02064');
+  const kindOf=()=>'super_pac';
+  const rows=[['2026-10-01',0,canon('H8VA02111'),'S',100,0,'1','', '', 'a'],['2026-10-02',0,'H6VA02198','O',50,0,'2','','','b'],['2026-10-03',0,'H2VA02064','S',10,0,'3','','','c']];
+  const x=outSummary(rows,{me:'H6VA02198',rivals:['H2VA02064'],multi:false,start:'2026-01-01',end:'2026-12-31',kindOf});
+  assert.equal(x.others.length,0);assert.equal(x.parts.S.super_pac,100);assert.equal(x.parts.O.super_pac,50);
+  const raw=outSummary([['2026-10-01',0,'H8VA02111','S',100,0,'1','','','a']],{me:'H6VA02198',rivals:[],start:'2026-01-01',end:'2026-12-31',kindOf});
+  assert.equal(raw.others.length,1,'without the rule it was listed as another candidate');
+});
