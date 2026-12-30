@@ -54,8 +54,8 @@ export function geometry(S,st){
 export function bubbles(points,g){
   const spots=new Map();
   for(const p of points){const x=g.XS(p.money),y=g.Y(p.score),party=partyOf(p.party),k=`${Math.round(x/18)}|${Math.round(y/7)}|${party}`;
-    const o=spots.get(k)||{x:0,y:0,party,n:0,first:p};o.x+=x;o.y+=y;o.n++;spots.set(k,o);}
-  return [...spots.values()].map(o=>({x:o.x/o.n,y:o.y/o.n,party:o.party,n:o.n,first:o.first}));
+    const o=spots.get(k)||{x:0,y:0,party,n:0,first:p,list:[]};o.x+=x;o.y+=y;o.n++;o.list.push(p);spots.set(k,o);}
+  return [...spots.values()].map(o=>({x:o.x/o.n,y:o.y/o.n,party:o.party,n:o.n,first:o.first,list:o.list}));
 }
 // The chart. points: [{id,name,party,money,score}] (only members with both); me: {id,name,party,money,score,src} or null.
 let CLIPS=0;
@@ -77,7 +77,8 @@ export function chartSvg({S,st,points,me,yLabel,moneyLabel}){
   s+=`<text class="cmp-lab" x="${pad+W/2}" y="${B+(phone?46:32)}" text-anchor="middle">${esc(moneyLabel)} →</text><text class="cmp-lab" text-anchor="middle" transform="translate(${pad-28} ${pad+W/2}) rotate(-90)">${esc(yLabel)} →</text>`;
   const bub=bubbles(points,g);let dots='',counts='';
   for(const o of bub){const r=Math.min(28,4+Math.sqrt(o.n)*2.4);
-    dots+=`<circle class="cmp-b cmp-${o.party}" cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="${r.toFixed(1)}" fill-opacity="${o.n===1?.6:.3}"><title>${o.n===1?esc(o.first.name):o.n+' members'}</title></circle>`;
+    const who=o.list.slice().sort((a,b)=>b.money-a.money||a.name.localeCompare(b.name)).slice(0,8).map(p=>[p.id,p.name,p.money,p.score]);
+    dots+=`<circle class="cmp-b cmp-${o.party}" tabindex="0" data-n="${o.n}" data-who="${esc(JSON.stringify(who))}" cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="${r.toFixed(1)}" fill-opacity="${o.n===1?.6:.3}" aria-label="${o.n===1?esc(o.first.name):o.n+' members'}"/>`;
     if(o.n>=10)counts+=`<text class="cmp-count" x="${o.x.toFixed(1)}" y="${(o.y+4).toFixed(1)}" text-anchor="middle">${o.n}</text>`;}
   let you='';
   if(me){const mx=XS(me.money),my=Y(me.score),lx=Math.min(Math.max(mx,pad+70),R-70),ty=my<pad+80?my+36:my-26,pc=partyOf(me.party);
@@ -161,6 +162,17 @@ export function mountMoneyCharts(host,ctx){
     if(lb){s.lobby=lb.dataset.mcLobby;if(m==='group')s.group=DEFAULT_GROUP[s.lobby]&&ctx.groups.some(g=>g.key===DEFAULT_GROUP[s.lobby])?DEFAULT_GROUP[s.lobby]:s.group;paint(m);}
     else if(pb){s.period=pb.dataset.mcPeriod;paint(m);}});
   host.addEventListener('change',e=>{const sel=e.target.closest('[data-mc-group]');if(!sel)return;states.group.group=sel.value;paint('group');});
+  const tip=document.createElement('div');tip.className='mc-tip';tip.hidden=true;host.appendChild(tip);
+  const hide=()=>{tip.hidden=true;};
+  const show=c=>{let who;try{who=JSON.parse(c.dataset.who);}catch{return;}const n=+c.dataset.n,card=c.closest('[data-mc]'),st8=states[card.dataset.mc],mode=st8.mode;
+    const row=w=>`<div class="mc-tip-r"><b>${esc(w[1])}</b><span>${dollars(w[2])} · score ${w[3]}</span></div>`;
+    tip.innerHTML=`<div class="mc-tip-h">${n===1?'Click to open their profile':n+' members at about this spot'}</div>${who.map(row).join('')}${n>who.length?`<div class="mc-tip-m">and ${n-who.length} more</div>`:''}`;
+    tip.hidden=false;const hr=host.getBoundingClientRect(),cr=c.getBoundingClientRect(),tw=tip.offsetWidth;
+    let x=cr.left+cr.width/2-hr.left-tw/2;x=Math.max(0,Math.min(x,hr.width-tw));let y=cr.top-hr.top-tip.offsetHeight-8;if(y<0)y=cr.bottom-hr.top+8;
+    tip.style.left=x+'px';tip.style.top=y+'px';};
+  host.addEventListener('mouseover',e=>{const c=e.target.closest?.('.cmp-b');if(c&&host.contains(c))show(c);else hide();});
+  host.addEventListener('mouseleave',hide);host.addEventListener('focusin',e=>{const c=e.target.closest?.('.cmp-b');if(c)show(c);});host.addEventListener('focusout',hide);
+  host.addEventListener('click',e=>{const c=e.target.closest?.('.cmp-b');if(c&&c.dataset.n==='1'){try{location.hash=JSON.parse(c.dataset.who)[0][0];}catch{}}});
   let t=0;const redraw=()=>{clearTimeout(t);t=setTimeout(()=>{if(!host.isConnected){removeEventListener('resize',redraw);return;}for(const m of ['record','group']){const c=host.querySelector(`[data-mc="${m}"]`);if(c)drawCard(c,states[m],ctx);}},120);};
   host.addEventListener('toggle',e=>{const d=e.target.closest?.('[data-mc-about]'),c=d&&d.closest('[data-mc]');if(c)states[c.dataset.mc].about=d.open;},true);
   addEventListener('resize',redraw);

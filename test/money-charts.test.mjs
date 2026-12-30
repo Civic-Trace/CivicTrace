@@ -67,3 +67,11 @@ test('the group card labels a group with little spread and opens on a different 
   assert.equal(DEFAULT_GROUP.union,'iaff');assert.deepEqual(CHART_KEYS,['union','environment','aipac','crypto']);
   assert.match(cardHTML({mode:'record',lobby:'crypto',period:'five',group:'iaff'},ctxFor()),/Crypto money is PAC checks only/);
 });
+
+test('every dot carries the people in it so hovering can name them', async()=>{
+  const {bubbles,geometry}=await import('../public/money-charts.js');
+  const g=geometry(550,{m:100,max:1000});
+  const b=bubbles([{id:'a',name:'A',party:'D',money:50,score:90},{id:'b',name:'B',party:'D',money:50,score:90},{id:'c',name:'C',party:'R',money:900,score:5}],g);
+  assert.equal(b.reduce((n,o)=>n+o.list.length,0),3);
+  assert.deepEqual(b.find(o=>o.n===2).list.map(p=>p.id).sort(),['a','b']);
+});

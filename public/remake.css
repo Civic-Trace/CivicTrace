@@ -3192,3 +3192,13 @@ tr.lost-head td { padding-top: 14px; }
 .mc-card .qlab { font: 600 10.5px var(--font-body); fill: #d8dde6; } /* the quadrants stay dark in both themes (as on the Ideology compass), so their words stay light */
 .mc-card .cmp-lab { fill: var(--ink-2); }
 @media (max-width: 1100px) { .mc-row { grid-template-columns: minmax(0, 1fr); } .mc-card { margin-bottom: 16px; } }
+
+.mc-row { position: relative; }
+.mc-tip { position: absolute; z-index: 20; min-width: 190px; max-width: 280px; padding: 8px 10px; border-radius: 10px; background: #0d1117; border: 1px solid #3a4150; color: #e8ebf0; font-size: .78rem; pointer-events: none; box-shadow: 0 6px 20px rgba(0,0,0,.45); }
+.mc-tip[hidden] { display: none; }
+.mc-tip-h { color: #9aa3b2; font-size: .72rem; margin-bottom: 4px; }
+.mc-tip-r { display: flex; justify-content: space-between; gap: 12px; padding: 1px 0; }
+.mc-tip-r span { color: #b8c0cc; white-space: nowrap; }
+.mc-tip-m { color: #9aa3b2; margin-top: 3px; }
+.mc-card .cmp-b { cursor: pointer; }
+.mc-card .cmp-b:hover, .mc-card .cmp-b:focus { fill-opacity: .95; outline: none; stroke-width: 2; }
