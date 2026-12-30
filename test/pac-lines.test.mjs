@@ -12,7 +12,7 @@ const rec=(file,name,id,amt,extra={})=>({file_number:file,contributor_name:name,
 
 test('the profiles read: PAC money on file and saved lines under 80% of it; the cycles a period touches',()=>{
   assert.ok(thin(person()));
-  assert.ok(!thin({...person(),pac:{rows:[[0,90000,'lead',0]]}}));
+  assert.ok(!thin({...person(),pac:{rows:[[0,90000,'lead',0]]}}),'90% is left alone: the rest is mostly reports the FEC has not itemized yet');
   assert.ok(!thin({...person(),fecCmte:null}));
   assert.deepEqual(cyclesIn('2025-01-01','2026-10-14'),[2026]);assert.deepEqual(cyclesIn('2024-11-06','2026-10-14'),[2024,2026]);
 });

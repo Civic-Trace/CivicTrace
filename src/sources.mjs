@@ -252,7 +252,7 @@ export function summarizeTransactions(rows,kind,args,through) {
   }
   included.sort((a,b)=>b.date.localeCompare(a.date)||b.id.localeCompare(a.id));
   const total=sum(included,r=>r.amount),support=sum(included.filter(r=>r.direction==='S'),r=>r.amount),oppose=sum(included.filter(r=>r.direction==='O'),r=>r.amount);
-  return {kind,start,through,count:included.length,total,support,oppose,excluded:{duplicates,memo,outOfPeriod,otherElection,unknownDate},rows:included.slice(0,200),rowLimit:200,
+  return {kind,start,through,newest:included[0]?.date||null,count:included.length,total,support,oppose,excluded:{duplicates,memo,outOfPeriod,otherElection,unknownDate},rows:included.slice(0,200),rowLimit:200,
     source:`https://www.fec.gov/data/${kind==='pac'?'receipts':'independent-expenditures'}/?${kind==='pac'?'committee_id='+args.committee:'candidate_id='+args.candidate}&cycle=${args.cycle}`};
 }
 

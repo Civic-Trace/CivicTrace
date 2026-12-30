@@ -166,3 +166,19 @@ test('if the FEC answers none of the requests the run fails, and a real error (n
   await assert.rejects(updateMoney(research(),async()=>{throw timeout();}),/did not answer any/);
   await assert.rejects(updateMoney(research(),async()=>{throw Object.assign(new Error('bad key'),{statusCode:403});}),/bad key/);
 });
+
+test('an amended report with the same end date takes the FEC figures; an unchanged one stays SAME (Mendoza, Conley, Ossoff)',()=>{
+  const base={cmteId:'C00897090',start:'2025-01-01',end:'2026-11-23',missing:false,receipts:12049211.1,indiv:9869249.19,party:9464.72,pac:914899.13,transfers:1254747.76,candidate:0,loans:0};
+  const fec={coverage_start_date:'2025-01-01T00:00:00',coverage_end_date:'2026-11-23T00:00:00',receipts:12049264.37,individual_contributions:9858255.57,political_party_committee_contributions:9464.72,other_political_committee_contributions:1051046.57,transfers_from_other_authorized_committee:1129647.21,candidate_contribution:0,loans_made_by_candidate:0,disbursements:11974365.74,last_cash_on_hand_end_period:74898.63,last_debts_owed_by_committee:387879.77};
+  const m=campFromTotals(fec,base);assert.ok(m.amended&&!m.same);assert.equal(m.camp.pac,1051046.57);assert.equal(m.camp.end,'2026-11-23');
+  const cBase={...base,cmteId:'C00900431',receipts:12062498.6,indiv:10458194.32,pac:662312.7,transfers:0,party:0};
+  const c=campFromTotals({...fec,receipts:12062498.6,individual_contributions:10458194.32,political_party_committee_contributions:0,other_political_committee_contributions:815487.46,transfers_from_other_authorized_committee:0},cBase);
+  assert.equal(c.camp.pac,815487.46);
+  const same=campFromTotals(fec,m.camp);assert.ok(same.same,'figures already on file: nothing to do');
+  assert.ok(campFromTotals({...fec,receipts:100},base).problem,'receipts dropping is still checked');
+});
+test('a toss-up nominee with the same end date but new receipts is updated; the same figures stay',()=>{
+  const old={through:'2026-11-23',receipts:1000000,cash:5};
+  assert.ok(nomineeFromTotals({receipts:1200000,coverage_end_date:'2026-11-23',last_cash_on_hand_end_period:7},old).nominee);
+  assert.ok(nomineeFromTotals({receipts:1000000,coverage_end_date:'2026-11-23'},old).same);
+});
