@@ -230,6 +230,25 @@ export function normalizeCandidateCampaign(r,committee,candidate,cycle) {
     internalTransfers:{in:inn,out},totalsFrom:'candidate',candidateId:candidate,source:`https://www.fec.gov/data/candidate/${candidate}/?cycle=${cycle}`};
 }
 
+// Someone with two FEC candidate IDs for one race (Luria: H8VA02111 from 2020, H6VA02198 now): outside spending filed under
+// either is theirs. Two outside snapshots become one, each expenditure counted once (by FEC record, then by filer and
+// transaction number), with the totals worked out again from the rows (Dec. 30, 2026).
+export function mergeOutside(a,b) {
+  if(!a)return b;if(!b)return a;
+  const seen=new Set(),rows=[];let duplicates=0;
+  for(const r of [...(a.rows||[]),...(b.rows||[])]) {
+    const keys=[`id:${r.id}`,r.transaction?`t:${JSON.stringify([r.committee,r.transaction,r.date,r.amount,r.direction,r.election,r.memo,r.payee,r.name,r.purpose])}`:null].filter(Boolean);
+    if(keys.some(k=>seen.has(k))){duplicates++;continue;}
+    keys.forEach(k=>seen.add(k));rows.push(r);
+  }
+  rows.sort((x,y)=>String(y.date).localeCompare(String(x.date))||String(y.id).localeCompare(String(x.id)));
+  const total=sum(rows,r=>r.amount),support=sum(rows.filter(r=>r.direction==='S'),r=>r.amount),oppose=sum(rows.filter(r=>r.direction==='O'),r=>r.amount);
+  const ex={};for(const k of new Set([...Object.keys(a.excluded||{}),...Object.keys(b.excluded||{})]))ex[k]=(a.excluded?.[k]||0)+(b.excluded?.[k]||0);
+  ex.duplicates=(ex.duplicates||0)+duplicates;
+  return {...a,start:[a.start,b.start].filter(Boolean).sort()[0]||null,through:[a.through,b.through].filter(Boolean).sort().at(-1)||null,
+    count:rows.length,total,support,oppose,excluded:ex,rows:rows.slice(0,a.rowLimit||200),checkedAt:[a.checkedAt,b.checkedAt].filter(Boolean).sort().at(-1),mergedFrom:2};
+}
+
 export function normalizeTransaction(r,kind,args) {
   if(!r.sub_id)throw new SourceError('Transaction identifier missing');
   if(kind==='pac'&&r.committee_id!==args.committee)throw new SourceError('Wrong recipient committee in FEC response');

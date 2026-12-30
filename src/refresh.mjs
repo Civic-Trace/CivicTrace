@@ -1,6 +1,6 @@
 import config from '../data/config.json' with {type:'json'};
 import COMMITTEES from '../public/committees.json' with {type:'json'};
-import {fetchPage,summarize,SourceError,describeFailure,requestSource,missingKey,voteURL,HOSTS,DEFAULT_PER_RUN} from './sources.mjs';
+import {fetchPage,summarize,SourceError,describeFailure,requestSource,missingKey,voteURL,HOSTS,DEFAULT_PER_RUN,mergeOutside} from './sources.mjs';
 import {voteviewFiles,voteviewSenateVote,voteviewSenateIndex} from './voteview.mjs';
 import {FEEDS,FEED_KINDS,RETIRED_FEEDS,RESHAPED_FEEDS,FEEDS_VERSION,normalizeHouseApiVote,houseApiURL,history,SINCE} from './feeds.mjs';
 import {mergeTrades,mergeStateBills,mergeNews,committeeDiff,mergeHearings,mergeLegal,mergeStatements,donorOrgs} from './merge.mjs';
@@ -536,6 +536,12 @@ async function hearingPairs(db,meetings,transcripts){
   const uniq=l=>[...new Map(l.map(r=>[r.id,r])).values()];
   return {meeting:uniq([...meetings,...out.meeting]),hearing:uniq([...transcripts,...out.hearing])};
 }
+// Other config entries for the same person and race under a different FEC candidate ID (an old ID outside spending is still
+// filed under): their outside spending is the person's too. Automatic: same name and race, different candidate ID.
+export function twinIds(person,people=config.people) {
+  if(!person?.fecCand||!person.race)return [];
+  return people.filter(q=>q.id!==person.id&&q.name===person.name&&q.race===person.race&&q.fecCand&&q.fecCand!==person.fecCand).map(q=>q.id);
+}
 export async function getProfile(env,id) {
   const person=config.people.find(p=>p.id===id);if(!person)return null;
   const kinds=['vote',...GLOBAL_KINDS.filter(k=>!BY_PERSON.includes(k)&&!NOT_PROFILE.includes(k))];
@@ -551,6 +557,11 @@ export async function getProfile(env,id) {
       continue;
     }
     if(row.subject===id)sections[row.kind]={...data,checkedAt:row.updated_at};
+  }
+  for(const t of twinIds(person)){
+    const twin=await statement(env.DB,"SELECT s.payload,s.updated_at FROM snapshots s JOIN jobs j ON j.id=s.job_id WHERE j.id=?",`outside:${t}`).first();
+    if(twin&&sections.outside)sections.outside=mergeOutside(sections.outside,{...JSON.parse(twin.payload),checkedAt:twin.updated_at});
+    else if(twin&&!sections.outside)sections.outside={...JSON.parse(twin.payload),checkedAt:twin.updated_at};
   }
   for(const s of Object.values(sections))if(Array.isArray(s.rows)&&s.rows.every(r=>r&&r.date!==undefined))s.rows.sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
   const pairs=sections.meeting||sections.hearing?await hearingPairs(env.DB,sections.meeting?.rows||[],sections.hearing?.rows||[]):{meeting:[],hearing:[]};
