@@ -16,11 +16,15 @@ export const PERIODS=[['career','Career total'],['five','Last 5 years'],['cycle'
 export const PERIOD_PHRASE={career:'their career',five:'the last 5 years',cycle:'the 2026 midterm election'};
 // The four lobbies a chart can be drawn for today, in the card's order. rec: where its "backs its side" comes from.
 export const CHART_LOBBIES={
-  union:{name:'Pro-Union',icon:'👷',rec:{group:'aflcio'},y:'AFL-CIO rating, 2025',src:'AFL-CIO, 2025 (votes only)',top:'voted with the AFL-CIO'},
-  environment:{name:'Pro-Environment',icon:'🌳',rec:{group:'lcv'},y:'LCV rating, 2025',src:'League of Conservation Voters, 2025 (key votes)',top:'voted with the LCV'},
-  aipac:{name:'Pro-Israel',icon:'🇮🇱',rec:{own:'support-israel'},y:'Share of our points backing Israel',src:'Our own points, not a group rating: votes and bills on "Should the U.S. keep supporting Israel?" (needs at least 5 points)',top:"backed the lobby's side on our points"},
-  crypto:{name:'Crypto',icon:'🤑',rec:{group:'standwithcrypto'},y:'Stand With Crypto rating, 2026',src:'Stand With Crypto, 2026 (its own mix of votes and statements; method not published)',top:'rated highest by Stand With Crypto'}
+  union:{name:'Pro-Union',icon:'👷',rec:{avg:'union'},y:'Pro-Union Record',src:"The average of the AFL-CIO's and the CWA's own 2025 scores. The International Association of Fire Fighters is left out (about two-thirds of its bills are fire-service issues), and so are NEA and NFIB (NEA gives letter grades only; NFIB speaks for small business)",top:'a higher average of the AFL-CIO and CWA scores'},
+  environment:{name:'Pro-Environment',icon:'🌳',rec:{avg:'environment'},y:'Pro-Environment Record',src:'The average of the League of Conservation Voters (2025), Center Action Fund (119th Congress) and American Energy Alliance (2025-2026) scores. American Energy Alliance rates the other way, so its score is flipped (100 minus its score)',top:'a higher average of those scores'},
+  aipac:{name:'Pro-Israel',icon:'🇮🇱',rec:{own:'support-israel'},y:'Pro-Israel Record',src:'Our own points, not a group rating: votes and bills on "Should the U.S. keep supporting Israel?" (needs at least 5 points)',top:"backed the lobby's side on our points"},
+  crypto:{name:'Crypto',icon:'🤑',rec:{avg:'crypto'},y:'Crypto Record',src:"Stand With Crypto's 2026 score (its own mix of votes and statements; method not published). It is the only crypto group with a number for almost every member, so this is its score alone",top:'rated highest by Stand With Crypto'}
 };
+// The rating groups averaged into each lobby's Voting Record (flip: the group rates the other way, so its score is 100 minus itself).
+export const RECORD_GROUPS={union:[{g:'aflcio',n:'AFL-CIO'},{g:'cwa',n:'CWA'}],environment:[{g:'lcv',n:'LCV'},{g:'centeraction',n:'Center Action Fund'},{g:'aea',n:'American Energy Alliance',flip:true}],crypto:[{g:'standwithcrypto',n:'Stand With Crypto'}]};
+export function averageRecord(lobby,scoreOf){const parts=[];for(const d of RECORD_GROUPS[lobby]||[]){const v=scoreOf(d.g);if(v==null||!Number.isFinite(Number(v)))continue;const x=d.flip?100-Number(v):Number(v);parts.push({org:d.n,score:Math.round(x),flip:!!d.flip});}
+  return parts.length?{score:Math.round(parts.reduce((a,p)=>a+p.score,0)/parts.length),n:parts.length,parts}:null;}
 export const CHART_KEYS=Object.keys(CHART_LOBBIES);
 export const WAITING_LOBBIES=['Big Pharma','Insurers + PBMs','Big Oil','Big Tech + AI','Big Defense','Wall Street','Pro-Peace'];
 // The group card opens on a different group than the first card where a sensible one exists.
@@ -89,7 +93,7 @@ export function chartSvg({S,st,points,me,yLabel,moneyLabel}){
   s+=`<text class="cmp-lab" x="${pad+W/2}" y="${B+(phone?46:40)}" text-anchor="middle">${esc(moneyLabel)} →</text><text class="cmp-lab" text-anchor="middle" transform="translate(${pad-28} ${pad+Hh/2}) rotate(-90)">${esc(yLabel)} →</text>`;
   const bub=bubbles(points,g);let dots='',counts='';
   for(const o of bub){const r=Math.min(28,4+Math.sqrt(o.n)*2.4);
-    const who=o.list.slice().sort((a,b)=>b.money-a.money||String(a.name||'').localeCompare(String(b.name||''))).slice(0,8).map(p=>[p.id,p.name,p.money,p.score]);
+    const who=o.list.slice().sort((a,b)=>b.money-a.money||String(a.name||'').localeCompare(String(b.name||''))).slice(0,8).map(p=>[p.id,p.name,p.money,p.score,p.n||0]);
     dots+=`<circle class="cmp-b cmp-${o.party}" tabindex="0" data-n="${o.n}" data-who="${esc(JSON.stringify(who))}" cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="${r.toFixed(1)}" fill-opacity="${o.n===1?.6:.3}" aria-label="${o.n===1?esc(o.first.name):o.n+' members'}"/>`;
     if(o.n>=10)counts+=`<text class="cmp-count" x="${o.x.toFixed(1)}" y="${(o.y+4).toFixed(1)}" text-anchor="middle">${o.n}</text>`;}
   let you='';
@@ -114,7 +118,7 @@ export function pointsFor(st8,ctx){
   const key=st8.lobby,out=[];
   for(const m of ctx.members){const money=ctx.amount(key,st8.period,m.id);if(money==null)continue;
     const score=st8.mode==='record'?ctx.record(key,m.id)?.score:ctx.group(st8.group,m.id);if(score==null)continue;
-    out.push({id:m.id,name:m.name,party:m.party,money,score});}
+    out.push({id:m.id,name:m.name,party:m.party,money,score,n:st8.mode==='record'?ctx.record(key,m.id)?.n:null});}
   return out;
 }
 export function meOf(st8,ctx){
@@ -134,8 +138,9 @@ export function cardHTML(st8,ctx){
   const menu=mode==='group'?`<div class="mc-ctl"><label class="mc-lab" for="mc-g-${ctx.person.id}">Rating group</label><select class="mc-sel" id="mc-g-${ctx.person.id}" data-mc-group>${groupOptions(ctx.groups,st8.lobby,st8.group)}</select></div>`:'';
   const against=mode==='group'&&opposes(st8.lobby,st8.group),yLabel=mode==='record'?L.y:`${grp?grp.short:'Rating group'} score${against?' (high = against this lobby)':''}`;
   const moneyNum=me.money==null?'<span class="mc-n muted">not read yet</span>':`<span class="mc-n">${dollars(me.money)}</span>`;
-  const scoreNum=me.rec?.score==null?'':mode==='record'&&me.rec.points!=null?`${me.rec.score}% of ${me.rec.points} points`:`${me.rec.score} / 100`;
-  const nums=`<div class="mc-nums"><span>${L.name} money, ${PERIOD_PHRASE[st8.period]}<br>${moneyNum}</span>${scoreNum?`<span>${esc(yLabel)}<br><span class="mc-n">${scoreNum}</span></span>`:''}</div>`;
+  const how=r=>r&&r.n?`<br><span class="muted small">${r.n===1?'from 1 group':`average of ${r.n} groups`}: ${r.parts.map(p=>`${esc(p.org)} ${p.score}${p.flip?' (flipped)':''}`).join(', ')}</span>`:'';
+  const scoreNum=me.rec?.score==null?'':(mode==='record'&&me.rec.points!=null?`${me.rec.score}% of ${me.rec.points} points`:`${me.rec.score} / 100`);
+  const nums=`<div class="mc-nums"><span>${L.name} money, ${PERIOD_PHRASE[st8.period]}<br>${moneyNum}</span>${scoreNum?`<span>${esc(yLabel)}<br><span class="mc-n">${scoreNum}</span>${mode==='record'?how(me.rec):''}</span>`:''}</div>`;
   let wait='';
   if(me.money==null)wait=`<div class="mc-wait"><b>${L.name} money for ${PERIOD_PHRASE[st8.period]} isn't read yet</b>, so there is no dot for ${who}. It is not $0.</div>`;
   else if(me.rec?.score==null)wait=`<div class="mc-wait"><b>${mode==='record'?(me.rec&&me.rec.points!=null?`${me.rec.points} of ${MIN_OWN_POINTS} points needed`:`${who} has no ${esc(L.y)} on file`):`${esc(grp?grp.label:'This group')} has no score for ${who}`}</b>, so there is no dot for them. We don't guess.</div>`;
@@ -146,7 +151,7 @@ export function cardHTML(st8,ctx){
   let table='';
   if(mode==='record'){
     const rows=CHART_KEYS.map(k=>{const l=CHART_LOBBIES[k],mo=ctx.amount(k,st8.period,ctx.person.id),r=ctx.record(k,ctx.person.id);
-      const score=r?.score!=null?(r.points!=null?`${r.score}% of ${r.points} points`:`${r.score} / 100`):r&&r.points!=null?`<span class="muted">${r.points} of ${MIN_OWN_POINTS} points needed</span>`:'<span class="muted">no rating</span>';
+      const score=r?.score!=null?(r.points!=null?`${r.score}% of ${r.points} points`:`${r.score} / 100${r.n>1?` <span class="muted small">(average of ${r.n})</span>`:''}`):r&&r.points!=null?`<span class="muted">${r.points} of ${MIN_OWN_POINTS} points needed</span>`:'<span class="muted">no rating</span>';
       return `<tr><td>${l.icon}${SPACE}${l.name}<br><span class="muted small">${esc(l.src)}</span></td><td class="n">${mo==null?'<span class="muted">not read yet</span>':dollars(mo)}</td><td class="n">${score}</td></tr>`;}).join('');
     table=`<div class="mc-tw"><table class="mc-rows"><thead><tr><th scope="col">${who}'s lobbies</th><th scope="col" class="n">Gave them, ${PERIOD_PHRASE[st8.period]}</th><th scope="col" class="n">Backs its side</th></tr></thead><tbody>${rows}</tbody></table></div><p class="mc-small">Not enough data to place yet:</p><div class="mc-chips">${WAITING_LOBBIES.map(w=>`<span class="mc-chip">${w}</span>`).join('')}</div>`;
   }else{
@@ -179,7 +184,7 @@ export function mountMoneyCharts(host,ctx){
   const tip=document.createElement('div');tip.className='mc-tip';tip.hidden=true;host.appendChild(tip);
   let tipFor=null,touch=false,wasShown=false;const hide=()=>{tip.hidden=true;tipFor=null;};
   const show=c=>{let who;try{who=JSON.parse(c.dataset.who);}catch{return;}const n=+c.dataset.n,card=c.closest('[data-mc]'),st8=states[card.dataset.mc],mode=st8.mode;
-    const row=w=>`<div class="mc-tip-r"><b>${esc(w[1])}</b><span>${dollars(w[2])} · score ${w[3]}</span></div>`;
+    const row=w=>`<div class="mc-tip-r"><b>${esc(w[1])}</b><span>${dollars(w[2])} · score ${w[3]}${w[4]>1?` (avg of ${w[4]})`:''}</span></div>`;
     tip.innerHTML=`<div class="mc-tip-h">${n===1?(touch?'Tap again to open their profile':'Click to open their profile'):n+' members at about this spot'}</div>${who.map(row).join('')}${n>who.length?`<div class="mc-tip-m">and ${n-who.length} more</div>`:''}`;
     tip.hidden=false;tipFor=c;const hr=host.getBoundingClientRect(),cr=c.getBoundingClientRect(),tw=tip.offsetWidth;
     let x=cr.left+cr.width/2-hr.left-tw/2;x=Math.max(0,Math.min(x,hr.width-tw));let y=cr.top-hr.top-tip.offsetHeight-8;if(y<0)y=cr.bottom-hr.top+8;
