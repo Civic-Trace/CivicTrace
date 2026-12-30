@@ -131,3 +131,13 @@ test('mounting the card leaves no page-wide listener behind once its profile is 
     assert.equal(removed.filter(([t,f])=>t==='pointerdown'&&f===handler).length,1);
   }finally{delete globalThis.document;delete globalThis.addEventListener;delete globalThis.removeEventListener;}
 });
+
+test('when a group rates someone in two years the newer rating wins, however they are listed',async()=>{
+  const {ratingNewer}=await import('../public/money-charts.js');
+  assert.equal(ratingNewer({year:2024},{year:2025}),true);
+  assert.equal(ratingNewer({year:2025},{year:2024}),false);
+  assert.equal(ratingNewer({year:'118th Congress'},{year:'119th Congress'}),true);
+  assert.equal(ratingNewer({year:'119th Congress (2025-2026)'},{year:2025}),false);
+  assert.equal(ratingNewer({year:2025},{year:undefined}),false);
+  assert.equal(ratingNewer({year:undefined},{year:2023}),true);
+});

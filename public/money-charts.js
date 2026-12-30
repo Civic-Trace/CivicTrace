@@ -10,6 +10,10 @@
 // score, or whose money isn't read yet, gets no dot: unknown is never 0. Shown, not graded; nothing here feeds a score.
 
 export const MIN_OWN_POINTS=5;
+// When a group rates someone in two years, the newer one is used (a year may read "2025" or "119th Congress"; a rating with no
+// year never beats one with a year). Returns true when `b` should replace `a`.
+const yearNum=r=>{const t=String(r?.year??''),c=/(\d{2,3})(?:st|nd|rd|th) Congress/.exec(t),y=/\b(19|20)\d{2}\b/.exec(t);return c?1789+2*(Number(c[1])-1):y?Number(y[0]):-1;};
+export const ratingNewer=(a,b)=>yearNum(b)>yearNum(a);
 // Who took any, the median of them, and the most: values are one chamber's members' amounts (null or 0 are left out).
 export const positiveStats=values=>{const v=(values||[]).filter(x=>x>0).sort((a,b)=>a-b),n=v.length;return n?{m:n%2?v[(n-1)/2]:(v[n/2-1]+v[n/2])/2,max:v[n-1],n}:null;};
 
