@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## December 2026
 
+- **Dec. 30: 12 more of the president's orders coded.** A 25 percent duty on imported semiconductors counts for the tariffs question, and eleven orders touching no question are saved as none. <!-- not news -->
 - **Dec. 29: The weekly campaign-website retry now stops itself cleanly.** It was running into its 6-hour limit while the Wayback Machine was slow and showing as a failure; it now stops at 5 hours with everything it read saved, and carries on next week. <!-- not news -->
 - **Dec. 29: 15 more of the president's orders coded.** Three new tariff orders (metals, Iran-trade and Cuba-oil duties) count for the tariffs question, two orders ending or easing duties (India, beef) count against it, and ten orders touching no question are saved as none. <!-- not news -->
 - **Dec. 28: The president's campaign-money read can now pick up where it stopped.** It keeps each finished month of transfers and has 6 hours instead of 2, so a slow FEC no longer stops it from finishing. <!-- not news -->
