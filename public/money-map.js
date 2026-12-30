@@ -291,6 +291,16 @@ export function periodSwitch(s,opts,pc){
     :pc?`${day(pc.camp.start)} – ${day(pc.camp.end)} · ${period==='five'?'the 2022, 2024 and 2026 cycles':cyclesText(pc.camp.cycles||[])}, added up from the FEC's candidate totals.`:'';
   return `<div class="mm-ps"><div class="cg-seg td-seg pk-seg" role="group" aria-label="Time period for every card below">${KIND_PERIODS.map(([k,l])=>`<button type="button" data-mm-period="${k}" aria-pressed="${k===period}">${l}</button>`).join('')}</div>
     <p class="small muted">${note} Applies to every card below. The score above uses the Period menu at the top of the tab.</p></div>`;}
+// Basic profiles have no itemized PAC lines, but the FEC bulk files give each member's PAC checks by kind of PAC
+// (public/corporate-pacs.json "kinds": {kind: dollars}). Boxes for the kinds, without names. Leadership PACs, other
+// politicians' committees and party committees are left out, as in the box above. null when there is nothing to show.
+const BULK_KIND={corporate:['Corporate PACs','profit'],labor:['Labor unions','people'],trade:['Trade associations','other'],membership:['Membership groups','other'],
+  lobbyist:['Lobbyist PACs','other'],unconnected:['Nonconnected PACs','other'],cooperative:['Cooperatives','other'],joint:['Joint fundraising committees','other'],other:['Other committees','other']};
+export function bulkPacKinds(kinds){
+  const list=Object.entries(kinds||{}).filter(([k,a])=>BULK_KIND[k]&&Number(a)>0).map(([k,a])=>({k,label:BULK_KIND[k][0],align:BULK_KIND[k][1],a:Math.round(Number(a)*100)/100,n:null,pacs:[]}))
+    .sort((x,y)=>y.a-x.a||x.label.localeCompare(y.label));
+  return list.length?list:null;
+}
 export function pacKindsInner(m,s,opts={}){
   const period=opts.periods?(opts.period||'cycle'):'cycle',pm=period==='cycle'?m:periodKindsOf(m,s,opts,period);
   const sw=opts.periods&&!opts.sharedSwitch?`<div class="cg-seg td-seg pk-seg" role="group" aria-label="Time period">${KIND_PERIODS.map(([k,l])=>`<button type="button" data-pk-period="${k}" aria-pressed="${k===period}">${l}</button>`).join('')}</div>`:'';
@@ -301,6 +311,15 @@ export function pacKindsInner(m,s,opts={}){
   const pkKey=['people','profit','other'].map(a=>[a,pm.pacKinds.filter(x=>x.align===a).reduce((t,x)=>t+x.a,0)]).filter(([,v])=>v>0)
     .map(([a,v])=>`<span><i class="pk-sw ${a}"></i>${({people:'People-aligned',profit:'Profit-aligned',other:'Other'})[a]} ${short$(v)}</span>`).join('');
   const pkNote=period!=='cycle'?(pm.pacLead>0?`Left out: ${full$(pm.pacLead)} from leadership PACs and politicians' committees.`:''):`From the PAC lines in the campaign's reports for ${esc(pm.pacWindow||'the period on file')}: ${full$(pm.pacTotal)} read, of the ${short$(pkFed)} the FEC counts for the whole period.${pm.pacLead>0?` Left out: ${full$(pm.pacLead)} from leadership PACs and politicians' committees (the ones the research files there, and every committee the FEC lists as a leadership PAC or a candidate's campaign).`:''}`;
+  // A basic profile (no PAC lines saved): the kinds from the FEC bulk files, labeled as what the PACs reported.
+  const bulk=!pm.pacKinds.length&&pm.pacLead===0&&period==='cycle'&&!(s?.pac?.rows||[]).length?bulkPacKinds(opts.bulkKinds?.(s)):null;
+  if(bulk){
+    const tot=bulk.reduce((t,x)=>t+x.a,0),thru=opts.bulkThrough?`, through ${esc(day(opts.bulkThrough))}`:'';
+    return sw+`<p class="pk-excl">(Excluding Leadership PACs &amp; politician-affiliated committees: <b class="num">${full$(tot)}</b>)</p>
+    <div class="pk-tm" role="group" aria-label="PAC money by kind, without leadership PACs and politicians' committees">${bulk.map(pkTile).join('')}</div>
+    <ul class="pk-bulk-key small">${bulk.map(x=>`<li><span>${esc(x.label)}</span><span class="num">${full$(x.a)}</span></li>`).join('')}</ul>
+    <p class="small muted">Box size is the amount. What the PACs reported giving to this campaign${thru}, from the FEC's bulk files. The individual PACs aren't listed here yet, and this can differ from the campaign's own filed PAC total above.</p>`;
+  }
   const body=pm.pacKinds.length?`<p class="pk-excl">(Excluding Leadership PACs &amp; politician-affiliated committees: <b class="num">${full$(pkSum)}</b>)</p>
     <div class="pk-tm" role="group" aria-label="PAC money by kind, without leadership PACs and politicians' committees">${pm.pacKinds.map(pkTile).join('')}</div>
     <details class="pk-list"><summary><span><b class="pk-sum-label">${esc(pm.pacKinds[0].label)}</b> <span class="muted pk-sum-meta">· ${esc(pkMeta(pm.pacKinds[0]))}</span></span></summary><div class="pk-list-b">${pm.pacKinds.map(pkKind).join('')}</div></details>

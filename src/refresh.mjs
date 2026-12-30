@@ -27,8 +27,11 @@ const financeJobs=(p,committee,cycle)=>['campaign','pac'].map(kind=>({id:`${kind
 // A person's campaign totals and PAC money once their committee check has found the committee. Since Dec. 20, 2026 a
 // check already there moves to the committee and cycle found (a new cycle, or a new principal committee for it),
 // unless data/config.json names the committee (fecCmte).
-async function addFinance(db,p,committee,cycle) {
-  for(const j of financeJobs(p,committee,cycle)){
+export async function addFinance(db,p,committee,cycle) {
+  // Itemized gifts by the donor's state (Dec. 30, 2026): the feed plans this check only for people whose committee the config
+  // names (46 of them), so a person whose committee is found here (a basic profile) gets it now, with the committee found.
+  const extra=committee?[{id:`donor-states:${p.id}`,kind:'donor-states',subject:p.id,args:{committee,cycle,state:p.state||null}}]:[];
+  for(const j of [...financeJobs(p,committee,cycle),...(p.fecCmte?[]:extra)]){
     await addJob(db,j.id,j.kind,j.subject,j.args);
     if(p.fecCmte)continue;
     const had=await statement(db,'SELECT id,args,status,run_id,published_run FROM jobs WHERE id=?',j.id).first(),args=JSON.parse(had.args);
