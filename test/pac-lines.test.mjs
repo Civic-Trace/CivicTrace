@@ -125,3 +125,13 @@ test('the bulk files\' kinds are kept; a member they show nothing for gets the c
   const k=withCampaignPeriod({a:{corporate:5},b:{}},{members:{a:{kinds:{trade:9}},b:{kinds:{trade:9}},c:{kinds:{labor:2}},d:{kinds:{}}}});
   assert.deepEqual(k,{a:{corporate:5},b:{trade:9},c:{labor:2}});
 });
+
+// Since Dec. 30, 2026: the script itself, started as a process. Its import of scripts/build-corporate-pacs.mjs once looped back through
+// that file's own import of it, and Node exited "unsettled top-level await" before reading anyone, which no test of its functions caught.
+import {spawnSync} from 'node:child_process';
+test('npm run campaign:pacs starts: its imports load and it gets past them',()=>{
+  const r=spawnSync(process.execPath,['scripts/campaign-period-pacs.mjs','--check-import'],{encoding:'utf8',env:{...process.env,FEC_API_KEY:'dummy'},timeout:60000});
+  assert.equal(r.status,0,`${r.stdout}${r.stderr}`);assert.match(r.stdout,/ready/);
+  const imp=spawnSync(process.execPath,['-e',"import('./scripts/build-corporate-pacs.mjs').then(()=>console.log('ok'))"],{encoding:'utf8',timeout:60000});
+  assert.match(imp.stdout,/ok/,'the bulk build loads too');
+});

@@ -54,12 +54,7 @@ export async function campaignPeriod(committee,reports,read,kindOf,from){
   return {ok:true,committee,start:kept[0].start,end:kept.at(-1).end,subtotal:cents(kept.reduce((t,x)=>t+x.subtotal,0)),retrieved:cents(kept.reduce((t,x)=>t+x.retrieved,0)),
     nChecks:kept.reduce((t,x)=>t+x.n,0),reports:kept,kinds,switchedAfter:firstPac?{report:reportName(firstPac),start:day(firstPac.coverage_start_date)}:null};
 }
-// The kinds to add to corporate-pacs.json: only for a member the bulk files show nothing for.
-export function withCampaignPeriod(kinds,file){
-  const out={...kinds};
-  for(const [id,m] of Object.entries(file?.members||{})){if(!Object.values(out[id]||{}).some(a=>a>0)&&Object.keys(m.kinds||{}).length)out[id]=m.kinds;}
-  return out;
-}
+export {withCampaignPeriod} from './campaign-kinds.mjs';
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const env=process.env,sleep=ms=>new Promise(r=>setTimeout(r,ms));
@@ -70,6 +65,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   let prev={};try{prev=JSON.parse(fs.readFileSync(file,'utf8'));}catch{}
   // The committee master file (kind of each giver), from the FEC's bulk files, the same download scripts/build-corporate-pacs.mjs uses.
   const {download,lines,committeeKind}=await import('./build-corporate-pacs.mjs');
+  if(process.argv.includes('--check-import')){console.log('ready: the script and what it imports load');process.exit(0);}
   const dir=path.join(ROOT,'.local','fec-bulk');fs.mkdirSync(dir,{recursive:true});
   const cycle=2026,from=`${cycle-1}-01-01`,cm=await download('cm26.zip',cycle,dir,false);
   const kinds=new Map();for await(const l of lines(cm.file,'cm.txt')){const k=committeeKind(l);if(k)kinds.set(k[0],k[1]);}

@@ -65,7 +65,7 @@ import readline from 'node:readline';
 import {spawn} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {pacKind} from '../public/pac-types.js';
-import {withCampaignPeriod} from './campaign-period-pacs.mjs';
+import {withCampaignPeriod} from './campaign-kinds.mjs';
 import {writeSuperPacRaces} from './build-super-pac-races.mjs';
 import {writeMidtermTrackers,ELECTIONS} from './build-midterm-trackers.mjs';
 import {TRACKERS,TRACKER,isTrackerPac,isNamedDonor} from '../public/trackers.js';
