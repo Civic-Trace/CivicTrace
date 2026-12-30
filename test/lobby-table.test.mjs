@@ -39,3 +39,14 @@ test('the Overview tile and the shared card score Big Money Independence the way
   assert.ok(app.includes("const u=s.office?unbought(s):unboughtFor(s,unboughtInputs(s,d),d,'this');"));
   assert.ok(!app.includes("unbought(s,{...unboughtInputs(s,d),sizes:d?.sizes||null,snapshot:d?.netWorth||null,trades:d?.trades||null})"),'no surface scores it without the joint fundraising credit');
 });
+
+test('a home card shows the static Ethics Record only for someone with no trades to read, never the number that leaves their trades out', () => {
+  const app=read('../public/app.js'),fin=read('../src/finance.mjs');
+  // the cards payload says how many official trades they have in any year
+  assert.match(fin,/trades:\{rows,all:merged\.length/);
+  // the home card starts as "See profile" and only fills with the grade when that count is 0
+  assert.match(app,/only\?tile\('aboveboard',\{pct:null,why:'Their trades are read on their profile'\},'','See profile'\)/);
+  assert.match(app,/trades\?\.all===0\)fillSixTile\(e,sixOf\(s\)\.aboveboard\)/);
+  // the Rankings page waits for the disclosure snapshot instead of using the static number
+  assert.match(app,/function ethicsFor\(s,fin,d\)\{[\s\S]*?if\(!fin\)return \{\.\.\.sixOf\(s\)\.aboveboard,pct:null/);
+});

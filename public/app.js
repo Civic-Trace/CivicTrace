@@ -1416,7 +1416,7 @@ function bindProfileActions(s,pane){
       funding:c?fundingParts({...c,indiv:c.indiv??c.individual},d?.sizes):null,
       trackers:LOBBIES.map(t=>({key:t.key,name:t.name,card:TRACKER[t.key].card||null,...fiveYears(s,t)}))};
     const ix=sixOf(s).ideology,ideology={lean:ix.lean??null,label:ix.label||'',provisional:ix.lean==null?ix.provisional?.lean??null:null};
-    openScorecard({id:s.id,ideology,name:s.name,party:s.party,office:s.office?'President':CH[s.chamber].name,state:s.stateName||s.state||'United States',portrait:PORTRAITS[s.id]?.file?'/'+(PORTRAITS[s.id].hires||PORTRAITS[s.id].file):'',raised:c?.receipts,cash:c?.cash,...extras,period:c?.end?period(c.start,c.end):'No reviewed campaign period available',reviewedAt:s.basic?'Research not reviewed':DATA.asof,matchConfigured:true,grades:(()=>{const x=sixOf(s);return [{label:'Trustworthy',value:x.word.pct,detail:x.word.why||`${x.word.score.clear} counted checks`},{label:'Productivity',value:x.showsup.pct,detail:x.showsup.why||x.showsup.parts[0].note},{label:'Big Money Independence',value:Number.isFinite(u?.pct)?u.pct:null,detail:Number.isFinite(u?.pct)?'IntegrityIndex.us formula':'See the profile'},{label:'Ethics Record',value:x.aboveboard.pct,detail:x.aboveboard.why||''},{label:'Working Families First',value:x.peoplefirst.pct,detail:x.peoplefirst.why||`${x.peoplefirst.v?.n||0} scored actions`}];})()});
+    openScorecard({id:s.id,ideology,name:s.name,party:s.party,office:s.office?'President':CH[s.chamber].name,state:s.stateName||s.state||'United States',portrait:PORTRAITS[s.id]?.file?'/'+(PORTRAITS[s.id].hires||PORTRAITS[s.id].file):'',raised:c?.receipts,cash:c?.cash,...extras,period:c?.end?period(c.start,c.end):'No reviewed campaign period available',reviewedAt:s.basic?'Research not reviewed':DATA.asof,matchConfigured:true,grades:(()=>{const x=sixOf(s),ab=s.office||SCORER.reviewedTrades(s).covered?x.aboveboard:d?aboveBoard(s,{trades:aboveBoardInputs(s,d),conflicts:SIX_CTX.conflicts,asOfYear:SCORER.asOfYear}):{pct:null,why:'Their trade reports could not be read just now'};return [{label:'Trustworthy',value:x.word.pct,detail:x.word.why||`${x.word.score.clear} counted checks`},{label:'Productivity',value:x.showsup.pct,detail:x.showsup.why||x.showsup.parts[0].note},{label:'Big Money Independence',value:Number.isFinite(u?.pct)?u.pct:null,detail:Number.isFinite(u?.pct)?'IntegrityIndex.us formula':'See the profile'},{label:'Ethics Record',value:ab.pct,detail:ab.why||''},{label:'Working Families First',value:x.peoplefirst.pct,detail:x.peoplefirst.why||`${x.peoplefirst.v?.n||0} scored actions`}];})()});
   });
   pane.querySelectorAll('.profile-subnav [data-section]').forEach(b=>{
     if(!pane.querySelector('#'+b.dataset.section)){b.hidden=true;return;}
@@ -1439,6 +1439,15 @@ function rankDisclosure(s,fin){
   const {why,asOf,readable,readWhy,paperFiled}=tradeCoverage(job?.last_success?{more:!!d.tradesMore}:null,job,d.tradesUnread||[]);
   return {sizes:d.sizes||null,netWorth:d.netWorth||null,trades:{rows:(d.trades||[]).filter(t=>t.official),covered:!why,why,asOf,readable,readWhy,paperFiled}};
 }
+// The Ethics Record as the profile works it out: from the trades the official reports hold, unless the reviewed trades already
+// cover them. Without the disclosure snapshot (fin) the trade parts can't be read, so the grade isn't shown: the static
+// number leaves them out and reads as a clean record (Britt: A+ 100.0% there, C+ 78.8% once her trades are read).
+// d: rankDisclosure(s,fin), or null.
+function ethicsFor(s,fin,d){
+  if(s.office||SCORER.reviewedTrades(s).covered)return sixOf(s).aboveboard;
+  if(!fin)return {...sixOf(s).aboveboard,pct:null,letter:null,why:'Their trade reports haven\'t been read yet'};
+  return aboveBoard(s,{trades:aboveBoardInputs(s,d),conflicts:SIX_CTX.conflicts,asOfYear:SCORER.asOfYear});
+}
 // cards: the refresh's records for every profile (/api/cards), which hold a basic profile's campaign totals: Big Money
 // Independence needs the cycle's FEC report, so without them every basic profile read as having none (until Dec. 3,
 // 2026, the Rankings page graded 26 people while the home cards graded every member whose records were in).
@@ -1447,7 +1456,7 @@ function rankRows(fin,cards=null){
     const x=sixOf(s),d=fin?rankDisclosure(s,fin):null;
     const camp=s.basic&&!s.camp?.live?refreshedCamp(s,cards?.[s.id]?.campaign):null,p=camp?{...s,camp}:s;
     const u=fin||s.office?(s.office?unbought(s):unbought(p,{...unboughtInputs(p),sizes:d?.sizes||null,snapshot:d?.netWorth||null,trades:d?.trades||null})):null;
-    const ab=SCORER.reviewedTrades(s).covered||!fin?x.aboveboard:aboveBoard(s,{trades:aboveBoardInputs(s,d),conflicts:SIX_CTX.conflicts,asOfYear:SCORER.asOfYear});
+    const ab=ethicsFor(s,fin,d);
     const seat=rankSeat(s);
     return {id:s.id,name:s.name,party:s.party,state:s.state,chamber:seat==='S'||seat==='H'?seat:wonSeat(s)||s.chamber,cand:!!s.cand&&!seat&&!wonSeat(s),office:!!s.office,officeLabel:rankOffice(s),
       basis:{showsup:x.showsup.basis},
@@ -3035,7 +3044,7 @@ function fillProfileTiles(s){
     if(u){// the same call as the Big Money Independence tab's (joint fundraising credited back included), so the tile and the tab never differ
     const x=unboughtFor(s,unboughtInputs(s,d),d,'this');if(!d)x.why='The update service is offline';fillSixTile(u,x);}
     const a=document.querySelector(`[data-six-tile="aboveboard"][href="#${s.id}-aboveboard"]`);
-    if(a&&d)fillSixTile(a,aboveBoard(s,{trades:aboveBoardInputs(s,d),conflicts:SIX_CTX.conflicts,asOfYear:SCORER.asOfYear}));
+    if(a)fillSixTile(a,d?aboveBoard(s,{trades:aboveBoardInputs(s,d),conflicts:SIX_CTX.conflicts,asOfYear:SCORER.asOfYear}):SCORER.reviewedTrades(s).covered?sixOf(s).aboveboard:{pct:null,why:'The update service is offline'});
   });
 }
 // The score tiles on the Overview and on the cards: Ideology's lean, then the five grades.
@@ -3056,7 +3065,7 @@ function sixTiles(s,links,only){
   const w=x.word.score,u=x.showsup,pf=x.peoplefirst;
   const T={ideology:()=>ideo,word:()=>tile('word',x.word,`${w.clear} promise${w.clear===1?'':'s'} decided`),showsup:()=>tile('showsup',u,`${u.parts[0].note||''}${u.basis==='attendance'?' · attendance only':''}`),
     unbought:()=>s.office?tile('unbought',unbought(s),''):tile('unbought',{pct:null,why:'Reading their disclosure…'},'','Loading'),
-    aboveboard:()=>tile('aboveboard',x.aboveboard,''),peoplefirst:()=>tile('peoplefirst',pf,pf.v?.n?`${pf.v.nPeople} of ${pf.v.n} actions for working people`:'')};
+    aboveboard:()=>s.office||SCORER.reviewedTrades(s).covered?tile('aboveboard',x.aboveboard,''):(only?tile('aboveboard',{pct:null,why:'Their trades are read on their profile'},'','See profile'):tile('aboveboard',{pct:null,why:'Reading their trade reports…'},'','Loading')),peoplefirst:()=>tile('peoplefirst',pf,pf.v?.n?`${pf.v.nPeople} of ${pf.v.n} actions for working people`:'')};
   const keys=only||['ideology','word','showsup','unbought','aboveboard','peoplefirst'];
   return `<div class="hc-rc hc-six${only?' hc-three':''}">${keys.map(k=>T[k]()).join('\n    ')}</div>`;
 }
@@ -3102,9 +3111,11 @@ async function fillWealth(root=document){
     const s=byId[el.dataset.wealth]||BASIC[el.dataset.wealth];if(!s)continue;
     el.innerHTML=wealthTiles(s,all?(all[s.id]?.wealth||{}):null);
     const t=el.closest('article')?.querySelector('[data-six-tile="unbought"]');if(t)fillSixTile(t,cardUnbought(s,all?(all[s.id]||{}):null));
+    // Ethics Record: the static grade is the profile's only for someone with no trades to read (the card says how many they have)
+    const e=el.closest('article')?.querySelector('[data-six-tile="aboveboard"]');
+    if(e&&!s.office&&all?.[s.id]?.wealth?.bmi?.trades?.all===0)fillSixTile(e,sixOf(s).aboveboard);
   }
 }
-
 function renderProfile(s,requested='overview',focus){
   if(s.basic&&!s.hydrated){s.hydrated='reading';hydrateBasic(s).then(changed=>{s.hydrated=true;if(changed&&location.hash.startsWith('#'+s.id))route();}).catch(()=>{s.hydrated=true;});}
   const {primary,view}=profileLocation(requested),overview=view==='overview',scoreTab=!!SIX_BY[view];
