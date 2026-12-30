@@ -3161,7 +3161,7 @@ tr.lost-head td { padding-top: 14px; }
 
 /* One card at the bottom of the Overview: Lobby Money vs Voting Record, or vs Rating Groups, by the Score side switch (Dec. 30, 2026). */
 .mc-row { margin-top: 34px; }
-.mc-card { max-width: 760px; margin-inline: auto; width: 100%; }
+.mc-card { max-width: 1000px; margin-inline: auto; width: 100%; }
 .mc-side button { font-weight: 600; }
 .mc-top, .mc-bottom { min-width: 0; }
 .mc-card { border: 1px solid var(--line); border-radius: 14px; background: var(--surface, transparent); padding: 16px; min-width: 0; }
