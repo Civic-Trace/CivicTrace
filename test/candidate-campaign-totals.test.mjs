@@ -20,3 +20,19 @@ test('a response for another candidate or cycle is refused',()=>{
 test('one committee\'s totals are unchanged by this path',()=>{
   const y=normalizeCampaign({...r,committee_id:'C00720375'},'C00720375',2026);assert.equal(y.receipts,r.receipts);
 });
+
+import fs from 'node:fs/promises';
+import {openDatabase} from '../scripts/sqlite.mjs';
+import {addJob,ensureCandidateTotals,statement} from '../src/refresh.mjs';
+const migration=await fs.readFile(new URL('../migrations/0001_initial.sql',import.meta.url),'utf8');
+test('a campaign job made before the config said "candidate totals" is moved to them, and due again',async()=>{
+  const db=openDatabase(':memory:');db.exec(migration);
+  await addJob(db,'campaign:moore','campaign','moore',{committee:'C00720375',cycle:2026});
+  await statement(db,"UPDATE jobs SET status='ready',next_due=9999999999999 WHERE id='campaign:moore'").run();
+  await addJob(db,'campaign:other','campaign','other',{committee:'C00000001',cycle:2026});
+  await ensureCandidateTotals(db,[{id:'moore',fecCand:'S6AL00476',fecCmte:'C00720375',totalsFrom:'candidate'},{id:'other',fecCand:'H1',fecCmte:'C00000001'}]);
+  const m=await statement(db,"SELECT args,status,next_due FROM jobs WHERE id='campaign:moore'").first();
+  assert.deepEqual(JSON.parse(m.args),{committee:'C00720375',cycle:2026,totals:'candidate',candidate:'S6AL00476'});assert.equal(m.status,'pending');assert.equal(m.next_due,0);
+  assert.deepEqual(JSON.parse((await statement(db,"SELECT args FROM jobs WHERE id='campaign:other'").first()).args),{committee:'C00000001',cycle:2026},'others are left alone');
+  await ensureCandidateTotals(db,[{id:'moore',fecCand:'S6AL00476',fecCmte:'C00720375',totalsFrom:'candidate'}]);db.close();
+});
