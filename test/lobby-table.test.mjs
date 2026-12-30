@@ -13,17 +13,21 @@ test('in the main column, under the score over time; the bundled gifts stay besi
   assert.ok(app.includes('<header class="st2-ch"><span class="st2-ico" aria-hidden="true">⚑</span><div><h3>Tracking Lobby Money</h3>'),'a card header like the rest');
 });
 
-test('the table: a column for each lobby, three rows, notes under it',()=>{
-  assert.ok(app.includes('<tr><th scope="row">Gave the campaign</th>')&&app.includes('<tr><th scope="row">Super PACs spent</th>')&&app.includes('<tr><th scope="row">Career rank</th>'));
+test('the table: a column for each lobby, a row for each of the three periods, notes under it',()=>{
+  assert.ok(app.includes("const LK_PERIODS=[['career','Career total'],['five','Last 5 years'],['cycle','2026 Midterm election']];"));
+  assert.ok(app.includes('${LK_PERIODS.map(([p,l])=>`<tr><th scope="row">${l}</th>'));
+  assert.ok(app.includes('<tr><th scope="row">Career rank</th>')&&!app.includes('<th scope="row">Super PACs spent</th>'),'career rank stays; the super PAC row is gone');
   assert.ok(app.includes('<button type="button" class="lkx-h" data-tracker-open="${x.key}">'),'each lobby opens its tracker');
   assert.ok(app.includes('<ul class="lkx-notes small muted">'),'spending against an opponent and passed-on gifts as notes');
 });
 
-test('career rank: the rank, "None" (a real result), or "Not ranked yet" (not worked out)',()=>{
-  assert.ok(app.includes('#${c.rank}<small>of ${r.of}</small></a>'));
-  assert.ok(app.includes('✓ None</a>')&&app.includes('No checks or passed-on gifts from ${x.name} in any cycle since 1979'));
-  assert.ok(app.includes(">Not ranked yet</span>")&&app.includes("Career totals from ${x.name} aren't worked out yet"));
-  assert.ok(app.includes('<b>Not ranked yet</b>: that group\'s career totals aren\'t worked out yet.'),'explained in How to read this');
+test('a period that is not read says so; it is never $0',()=>{
+  assert.ok(app.includes("if(!careerDone(x.key))return null;const c=careerAmount(histOf(p),x.key,s.id);return c?c.total:null;"));
+  assert.ok(app.includes('aren\'t read yet`)}">not read yet</span>`;'));
+});
+
+test('the mark is an X when any of the three rows shows money, a check only when all are read and $0',()=>{
+  assert.ok(app.includes("return v.some(a=>a>0)||x.status==='took'?'took':v.every(a=>a===0)&&x.status==='none'?'none':'waiting';"));
 });
 
 test('the table on wide screens only; phones keep the rows',()=>{

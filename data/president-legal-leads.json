@@ -2,8 +2,26 @@
  "about": "Court dockets naming a president, from CourtListener, for review. Nothing here counts until a reviewer adds a case to the legal record (scripts/president-legal.mjs).",
  "people": {
   "trump": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "leads": [
+    {
+     "docket": "1:26-cv-00043",
+     "caseName": "Seoane v. Trump",
+     "court": "District Court, D. Guam",
+     "filed": "2026-12-29",
+     "nature": null,
+     "url": "https://www.courtlistener.com/docket/75584669/seoane-v-trump/",
+     "named": "other"
+    },
+    {
+     "docket": "4:26-cv-00831",
+     "caseName": "Moore v. Trump",
+     "court": "District Court, N.D. Oklahoma",
+     "filed": "2026-12-29",
+     "nature": null,
+     "url": "https://www.courtlistener.com/docket/75583049/moore-v-trump/",
+     "named": "other"
+    },
     {
      "docket": "4:26-cv-01552",
      "caseName": "CHAPARRO CABALLERO v. TRUMP",

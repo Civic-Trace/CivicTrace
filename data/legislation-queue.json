@@ -1,6 +1,6 @@
 {
  "note": "Bills that moved in Congress and aren't on the Legislation tab, and new roll calls on the ones that are, waiting for review (npm run bills:scan -- --list). Nothing here is on the site.",
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "items": [
   {
    "kind": "new",
@@ -910,78 +910,6 @@
   },
   {
    "kind": "new",
-   "id": "119-hr-9237",
-   "num": "H.R. 9237",
-   "congress": 119,
-   "title": "Major Richard Star Take Care of America’s Veterans Act",
-   "aka": [
-    "VITAL Act of 2026",
-    "Veterans Infrastructure and Transformation Act of 2026",
-    "Take Care of America's Veterans Act"
-   ],
-   "acronym": "MRSTCAVA",
-   "companions": [
-    "119-hr-3631",
-    "119-s-2988",
-    "119-s-4744"
-   ],
-   "substitute": [
-    {
-     "id": "119-samdt-7077",
-     "purpose": "In the nature of a substitute.",
-     "sponsor": "M000934",
-     "date": "2026-12-11"
-    }
-   ],
-   "status": "passed",
-   "steps": [
-    {
-     "date": "2026-12-11",
-     "ch": "S",
-     "what": "passed",
-     "roll": null,
-     "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote."
-    },
-    {
-     "date": "2026-12-16",
-     "ch": "H",
-     "what": "agreed",
-     "roll": 378,
-     "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 372 - 51 (Roll no. 378). (text: CR H7438-7490)"
-    }
-   ],
-   "last": {
-    "date": "2026-12-16",
-    "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 372 - 51 (Roll no. 378). (text: CR H7438-7490)"
-   },
-   "rolls": [
-    {
-     "ch": "H",
-     "roll": 378,
-     "date": "2026-12-17",
-     "session": 2,
-     "c": 119,
-     "what": null,
-     "url": "https://clerk.house.gov/Votes/2026378"
-    }
-   ],
-   "area": "Armed Forces and National Security",
-   "summary": "Major Richard Star Take Care of America's Veterans Act This bill addresses veterans’ benefits, health care, counseling, Department of Veterans Affairs (VA) personnel, VA infrastructure, and the Veterans Community Care Program (VCCP). The bill modifies compensation programs for veterans, including by (1) allowing concurrent receipt of disability compensation and military retired pay for certain retirees with a combat-related disability, (2) extending entitlement for various benefits and services to remarried surviving spouses, (3) increasing the rate of dependency and indemnity compensation, an …",
-   "sponsor": {
-    "id": "B001295",
-    "party": "R",
-    "state": "IL"
-   },
-   "links": {
-    "congress": "https://www.congress.gov/bill/119th-congress/house-bill/9237",
-    "actions": "https://www.congress.gov/bill/119th-congress/house-bill/9237/all-actions",
-    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9237.xml"
-   },
-   "found": "2026-12-17",
-   "n": 19
-  },
-  {
-   "kind": "new",
    "id": "119-hr-11115",
    "num": "H.R. 11115",
    "congress": 119,
@@ -1026,7 +954,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11115.xml"
    },
    "found": "2026-12-17",
-   "n": 20
+   "n": 19
   },
   {
    "kind": "new",
@@ -1074,7 +1002,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11158.xml"
    },
    "found": "2026-12-17",
-   "n": 21
+   "n": 20
   },
   {
    "kind": "new",
@@ -1152,7 +1080,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11244.xml"
    },
    "found": "2026-12-17",
-   "n": 22
+   "n": 21
   },
   {
    "kind": "new",
@@ -1200,7 +1128,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11346.xml"
    },
    "found": "2026-12-17",
-   "n": 23
+   "n": 22
   },
   {
    "kind": "new",
@@ -1260,7 +1188,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11373.xml"
    },
    "found": "2026-12-17",
-   "n": 24
+   "n": 23
   },
   {
    "kind": "new",
@@ -1307,7 +1235,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11424.xml"
    },
    "found": "2026-12-17",
-   "n": 25
+   "n": 24
   },
   {
    "kind": "new",
@@ -1354,7 +1282,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1696.xml"
    },
    "found": "2026-12-17",
-   "n": 26
+   "n": 25
   },
   {
    "kind": "new",
@@ -1410,7 +1338,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1697.xml"
    },
    "found": "2026-12-17",
-   "n": 27
+   "n": 26
   },
   {
    "kind": "new",
@@ -1458,7 +1386,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1704.xml"
    },
    "found": "2026-12-17",
-   "n": 28
+   "n": 27
   },
   {
    "kind": "new",
@@ -1514,7 +1442,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1353.xml"
    },
    "found": "2026-12-17",
-   "n": 29
+   "n": 28
   },
   {
    "kind": "new",
@@ -1621,7 +1549,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4668.xml"
    },
    "found": "2026-12-17",
-   "n": 30
+   "n": 29
   },
   {
    "kind": "new",
@@ -1677,7 +1605,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6019.xml"
    },
    "found": "2026-12-17",
-   "n": 31
+   "n": 30
   },
   {
    "kind": "new",
@@ -1736,7 +1664,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8730.xml"
    },
    "found": "2026-12-19",
-   "n": 32
+   "n": 31
   },
   {
    "kind": "new",
@@ -1796,7 +1724,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6504.xml"
    },
    "found": "2026-12-23",
-   "n": 33
+   "n": 32
   },
   {
    "kind": "new",
@@ -1850,7 +1778,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2440.xml"
    },
    "found": "2026-12-23",
-   "n": 34
+   "n": 33
   },
   {
    "kind": "new",
@@ -1890,7 +1818,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml"
    },
    "found": "2026-12-23",
-   "n": 35
+   "n": 34
   },
   {
    "kind": "new",
@@ -1946,7 +1874,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11235.xml"
    },
    "found": "2026-12-24",
-   "n": 36
+   "n": 35
   },
   {
    "kind": "new",
@@ -1994,7 +1922,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11236.xml"
    },
    "found": "2026-12-24",
-   "n": 37
+   "n": 36
   },
   {
    "kind": "new",
@@ -2042,7 +1970,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1689.xml"
    },
    "found": "2026-12-24",
-   "n": 38
+   "n": 37
   },
   {
    "kind": "new",
@@ -2081,7 +2009,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1690.xml"
    },
    "found": "2026-12-24",
-   "n": 39
+   "n": 38
   },
   {
    "kind": "new",
@@ -2139,7 +2067,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s675.xml"
    },
    "found": "2026-12-24",
-   "n": 40
+   "n": 39
   },
   {
    "kind": "new",
@@ -2194,7 +2122,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3897.xml"
    },
    "found": "2026-12-24",
-   "n": 41
+   "n": 40
   },
   {
    "kind": "new",
@@ -2242,7 +2170,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4395.xml"
    },
    "found": "2026-12-24",
-   "n": 42
+   "n": 41
   },
   {
    "kind": "new",
@@ -2285,7 +2213,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4784.xml"
    },
    "found": "2026-12-24",
-   "n": 43
+   "n": 42
   },
   {
    "kind": "new",
@@ -2324,7 +2252,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sconres/BILLSTATUS-119sconres40.xml"
    },
    "found": "2026-12-24",
-   "n": 44
+   "n": 43
   },
   {
    "kind": "new",
@@ -2363,7 +2291,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres221.xml"
    },
    "found": "2026-12-24",
-   "n": 45
+   "n": 44
   },
   {
    "kind": "update",
@@ -2387,7 +2315,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2913.xml"
    },
    "found": "2026-12-24",
-   "n": 46
+   "n": 45
   }
  ],
  "ruleOne": [],

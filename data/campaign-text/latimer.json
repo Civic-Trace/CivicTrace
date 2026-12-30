@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "latimer",
  "name": "George Latimer",
- "built": "2026-12-29",
+ "built": "2026-12-30",
  "sites": [
   "https://latimerforny.com/",
   "https://latimerforcongress.com/"
@@ -21,19 +21,17 @@
    "error": "web.archive.org returned HTTP 429",
    "pages": [],
    "posts": [],
-   "tries": 6
+   "tries": 7
   },
   {
    "year": 2024,
    "electionDay": "2024-11-05",
    "site": "https://latimerforcongress.com/",
    "saved": false,
+   "error": "web.archive.org returned HTTP 429",
    "pages": [],
-   "otherCopies": {
-    "302": 5,
-    "403": 2
-   },
-   "posts": []
+   "posts": [],
+   "tries": 1
   },
   {
    "year": 2026,
@@ -43,7 +41,7 @@
    "error": "web.archive.org returned HTTP 429",
    "pages": [],
    "posts": [],
-   "tries": 6
+   "tries": 7
   }
  ]
 }
