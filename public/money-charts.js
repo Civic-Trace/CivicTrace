@@ -94,7 +94,7 @@ export function chartSvg({S,st,points,me,yLabel,moneyLabel}){
   const bub=bubbles(points,g);let dots='',counts='';
   for(const o of bub){const r=Math.min(28,4+Math.sqrt(o.n)*2.4);
     const who=o.list.slice().sort((a,b)=>b.money-a.money||String(a.name||'').localeCompare(String(b.name||''))).slice(0,8).map(p=>[p.id,p.name,p.money,p.score,p.n||0]);
-    dots+=`<circle class="cmp-b cmp-${o.party}" tabindex="0" data-n="${o.n}" data-who="${esc(JSON.stringify(who))}" cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="${r.toFixed(1)}" fill-opacity="${o.n===1?.6:.3}" aria-label="${o.n===1?esc(o.first.name):o.n+' members'}"/>`;
+    dots+=`<circle class="cmp-b cmp-${o.party}" role="${o.n===1?'link':'img'}" tabindex="0" data-n="${o.n}" data-who="${esc(JSON.stringify(who))}" cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="${r.toFixed(1)}" fill-opacity="${o.n===1?.6:.3}" aria-label="${o.n===1?esc(o.first.name):o.n+' members'}"/>`;
     if(o.n>=10)counts+=`<text class="cmp-count" x="${o.x.toFixed(1)}" y="${(o.y+4).toFixed(1)}" text-anchor="middle">${o.n}</text>`;}
   let you='';
   if(me){const mx=XS(me.money),my=Y(me.score),lx=Math.min(Math.max(mx,pad+70),R-70),ty=my<pad+80?my+36:my-26,pc=partyOf(me.party);
@@ -191,6 +191,7 @@ export function mountMoneyCharts(host,ctx){
     tip.style.left=x+'px';tip.style.top=y+'px';};
   host.addEventListener('mouseover',e=>{if(touch)return;const c=e.target.closest?.('.cmp-b');if(c&&host.contains(c))show(c);else hide();});
   host.addEventListener('mouseleave',()=>{if(!touch)hide();});host.addEventListener('focusin',e=>{const c=e.target.closest?.('.cmp-b');if(c)show(c);});host.addEventListener('focusout',hide);
+  host.addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const c=e.target.closest?.('.cmp-b');if(c&&c.dataset.n==='1'){e.preventDefault();try{location.hash=JSON.parse(c.dataset.who)[0][0];}catch{}}});
   host.addEventListener('pointerdown',e=>{touch=e.pointerType==='touch'||e.pointerType==='pen';const c=e.target.closest?.('.cmp-b');wasShown=!!c&&c===tipFor;if(!c)hide();});
   host.addEventListener('click',e=>{const c=e.target.closest?.('.cmp-b');if(!c)return;if(touch&&!wasShown){show(c);return;}if(c.dataset.n==='1'){try{location.hash=JSON.parse(c.dataset.who)[0][0];}catch{}}});
   document.addEventListener('pointerdown',e=>{if(!tip.hidden&&!host.contains(e.target))hide();});

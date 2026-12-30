@@ -106,3 +106,12 @@ test('the Voting Record is the average of the lobby\'s own-side groups; a group 
   assert.ok(!RECORD_GROUPS.union.some(d=>['iaff','nfib','nea'].includes(d.g)));
   assert.deepEqual(RECORD_GROUPS.crypto.map(d=>d.g),['standwithcrypto']);
 });
+
+test('every focusable dot has a role, so its name is read out (a circle with only an aria-label is an accessibility error)',()=>{
+  const pts=[{id:'a',name:'Ann A',party:'D',money:1000,score:50},{id:'b',name:'Bo B',party:'R',money:50000,score:20},{id:'c',name:'Cy C',party:'R',money:50000,score:20}];
+  const svg=chartSvg({S:600,st:{m:20000,max:60000,n:3},points:pts,me:null,yLabel:'Score',moneyLabel:'Money'});
+  const dots=svg.match(/<circle class="cmp-b[^>]*>/g);
+  assert.equal(dots.length,2);
+  for(const d of dots)assert.match(d,/ role="(link|img)"/);
+  assert.match(dots.find(d=>/data-n="1"/.test(d)),/role="link"/);
+});
