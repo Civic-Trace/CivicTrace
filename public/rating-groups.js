@@ -8,22 +8,26 @@ export {RATING_STANCES};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const LEANS=[['liberal','Liberal'],['none','Nonpartisan'],['conservative','Conservative']];
 export const ISSUE_ORDER=['Overall','Taxes & spending','Labor','Guns','Abortion','Environment','Civil rights','Immigration','Seniors','Family & religion','Money in politics','Animal welfare','Crypto & tech','Israel, Palestine & Iran','Policing','Marijuana','Bipartisanship','Foreign policy'];
+// Groups in the Nonpartisan column with no stated reason for it (the others are set in scripts/build-group-lean.mjs RATING_SET
+// with why): the Council for Innovation Promotion has none, so its chip says "no side set" and it isn't counted as nonpartisan.
+export const NO_SIDE_SET=new Set(['c4ip']);
 const leanKey=l=>l==='liberal'||l==='conservative'?l:'none';
 const leanLabel=l=>({liberal:'Liberal',conservative:'Conservative',none:'Nonpartisan'}[leanKey(l)]);
 export function ratingGroupsModel(file){
   // A group that publishes no scores for members of Congress (no scorecard, or one for states only) isn't listed (since Dec. 19, 2026).
   const NO_SCORES=new Set(['none','states']);
   const groups=Object.entries(file?.groups||{}).filter(([,g])=>g.rated||!NO_SCORES.has(g.status)).map(([key,g])=>({key,org:g.org,issue:g.issue,lean:leanKey(g.lean),url:g.url||'',year:g.year??null,
-    read:!!g.rated,matched:g.matched||0,rated:g.rated||0,status:g.status||(g.rated?'read':'unread')}));
+    read:!!g.rated,noSide:NO_SIDE_SET.has(key),matched:g.matched||0,rated:g.rated||0,status:g.status||(g.rated?'read':'unread')}));
   const issues=[...ISSUE_ORDER.filter(i=>groups.some(g=>g.issue===i)),...[...new Set(groups.map(g=>g.issue))].filter(i=>!ISSUE_ORDER.includes(i)).sort()];
   const count=Object.fromEntries(LEANS.map(([k])=>[k,groups.filter(g=>g.lean===k).length]));
-  return {groups,issues,count,total:groups.length,read:groups.filter(g=>g.read).length,
+  const noSide=groups.filter(g=>g.noSide).length;
+  return {groups,issues,count,noSide,total:groups.length,read:groups.filter(g=>g.read).length,
     cell:(issue,lean)=>groups.filter(g=>g.issue===issue&&g.lean===lean).sort((a,b)=>b.read-a.read||b.matched-a.matched||a.org.localeCompare(b.org))};
 }
 // The group's name carries data-rating, so the same hover card as on the politician pages (public/orgs.js: its lean from where its money goes,
 // and who it is and what its scorecard rates) opens on it: app.js paintLean fills it in after the page is drawn.
 export const rgTabs=on=>`<nav class="rgt" aria-label="Rating Groups views">${[['rating-groups','lean','By lean'],['rating-groups-grades','grade','By grade']].map(([h,k,l])=>`<a href="#${h}"${k===on?' class="on" aria-current="page"':''}>${l}</a>`).join('')}</nav>`;
-const chip=g=>`<span class="rg-chip${g.read?'':' off'}"><i aria-hidden="true"></i><span data-rating="${esc(g.key)}">${esc(g.org)}</span> <em>${g.read?g.matched:'not read yet'}</em></span>`;
+const chip=g=>`<span class="rg-chip${g.read?'':' off'}"><i aria-hidden="true"></i><span data-rating="${esc(g.key)}">${esc(g.org)}</span>${g.noSide?' <small class="rg-nos">no side set</small>':''} <em>${g.read?g.matched:'not read yet'}</em></span>`;
 export function ratingGroupsHTML(file){
   const m=ratingGroupsModel(file);
   const rows=m.issues.map(i=>`<div class="rg-issue">${esc(i)}</div>`+LEANS.map(([k,w])=>{const l=m.cell(i,k);
@@ -32,7 +36,7 @@ export function ratingGroupsHTML(file){
     ${rgTabs('lean')}
     <p class="intro rg-note">The ${m.total} interest groups whose scorecards the site follows, by where they lean and what issue they rate. Shown beside the Ideology tab, never part of a grade. Ratings are read for ${m.read} of them so far.</p>
     <div class="rg-key"><span><i class="on"></i>Ratings read; the number is how many members we matched</span><span><i class="offk"></i>On the list, scorecard not read yet</span></div>
-    <div class="rg-grid"><div class="rg-hd"></div>${LEANS.map(([k,w])=>`<div class="rg-hd ${k}">${w} <small>${m.count[k]} group${m.count[k]===1?'':'s'}</small></div>`).join('')}${rows}</div>
+    <div class="rg-grid"><div class="rg-hd"></div>${LEANS.map(([k,w])=>`<div class="rg-hd ${k}">${w} <small>${m.count[k]-(k==='none'?m.noSide:0)} group${m.count[k]-(k==='none'?m.noSide:0)===1?'':'s'}</small></div>`).join('')}${rows}</div>
     <p class="small muted" style="margin-top:10px">Hover or tap a group's name for who it is, what it rates and where its money goes (the same card as on the politician pages). A group's lean is how it describes itself or is widely classed, not our judgment.</p></section>`;
 }
 export function renderRatingGroups(app,file){
