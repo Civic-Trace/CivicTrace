@@ -39,5 +39,5 @@ test('what moves in, and what stays out with why: unknown, not word for word, or
 test('the waiting batch went in automatically; npm run statements:accept',()=>{
   const b=JSON.parse(fs.readFileSync(new URL('../data/statement-batches/2026-11-25-record-all.json',import.meta.url),'utf8'));
   assert.match(b.status,/^accepted automatically 2026-11-28: 265 tags moved into data\/question-statements\.json$/);
-  assert.equal(JSON.parse(fs.readFileSync(new URL('../package.json',import.meta.url),'utf8')).scripts['statements:accept'],'node scripts/accept-statements.mjs');
+  assert.equal(JSON.parse(fs.readFileSync(new URL('../package.json',import.meta.url),'utf8')).scripts['statements:accept'],'node --import ./scripts/watch-typed-runs.mjs scripts/accept-statements.mjs');
 });

@@ -34,7 +34,7 @@ test('who is reported: unknown filers by name at any size, others from the floor
 test('it runs on its own monthly, is reported only, and counts nothing',()=>{
   const ap=fs.readFileSync(new URL('../scripts/autopilot.mjs',import.meta.url),'utf8'),pkg=JSON.parse(fs.readFileSync(new URL('../package.json',import.meta.url),'utf8'));
   assert.match(ap,/key:'superpac-gaps',when:'month'/);
-  assert.equal(pkg.scripts['superpacs:gaps'],'node scripts/superpac-gaps.mjs');
+  assert.equal(pkg.scripts['superpacs:gaps'],'node --import ./scripts/watch-typed-runs.mjs scripts/superpac-gaps.mjs');
   const src=fs.readFileSync(new URL('../scripts/superpac-gaps.mjs',import.meta.url),'utf8');
   assert.ok(!/superPacIds\.push|writeFileSync\([^)]*trackers\.js/.test(src),'it never edits a tracker\'s list');
 });
