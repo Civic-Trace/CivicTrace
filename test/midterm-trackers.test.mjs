@@ -199,7 +199,7 @@ test('where the cards show: the top of the Super PACs page, before the cycle\'s 
   assert.match(app,/'Super PACs it funds':'Its own super PACs'/);assert.match(app,/<h4>Super PACs it funded<\/h4>/);assert.match(app,/People who work for its companies gave/);
   assert.match(app,/<span class="mt-trend" style="--mt-trend:\$\{trendColor\(vs\.delta\)\}"/,'the arrow takes its color from the size of the change');
   assert.match(css,/\.mt-sec \{ --mt-won: #9085e9; --mt-lost: #c98500;/);
-  assert.equal(pkg.scripts['superpacs:midterms'],'node scripts/build-midterm-trackers.mjs');
+  assert.equal(pkg.scripts['superpacs:midterms'],'node --import ./scripts/watch-typed-runs.mjs scripts/build-midterm-trackers.mjs');
   assert.match(read('scripts/build-corporate-pacs.mjs'),/writeMidtermTrackers\(\{years:\[Number\(cycle\)\],dir,refresh\}\)/);
 });
 

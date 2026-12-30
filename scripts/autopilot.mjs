@@ -11,6 +11,8 @@
 //   needs   an environment variable (a key in .dev.vars) without which the job is skipped, not failed (since Dec. 10, 2026)
 //   wait    minutes to wait first when an FEC job ran just before it in the same run (the FEC's hourly allowance)
 //   hours   how long a step may run before it's stopped (it picks up where it left off next time)
+// Commands typed by hand are watched too (scripts/watch-typed-runs.mjs, loaded by each package.json script): a crash is written to the same
+// list, keyed "typed:<script>" with typed:true, and a clean run of that script takes it off.
 // A job whose script is already running (started by hand in another window) is left for the next day, never run twice.
 // What a job can't do on its own becomes a reminder: printed, kept in .local/reminders.json, and on a Mac shown as a
 // notification (at most once a day each): a job that failed twice in a row, a one-time setup it needs, and, unless
@@ -20,6 +22,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {execFile} from 'node:child_process';
 import {congressOn} from './build-across.mjs';
+import {scrub,errorLine} from './failure-log.mjs';
+export {scrub,errorLine};
 
 export const STATE='.local/autopilot.json',REMINDERS='.local/reminders.json',TIMES='.local/job-times.jsonl';
 // The jobs failing right now, with the end of each one's output (since Dec. 9, 2026): in data/ so AUTO_PUSH takes it to
@@ -254,20 +258,6 @@ export const dueJobs=(state,now=new Date())=>JOBS.filter(j=>isDue(j,state[j.key]
 const readJSON=(f,d)=>{try{return JSON.parse(fs.readFileSync(f,'utf8'));}catch{return d;}};
 const writeJSON=(f,v)=>{fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,JSON.stringify(v,null,1)+'\n');};
 const lastLine=s=>String(s||'').trim().split('\n').filter(Boolean).at(-1)||'';
-// Why a step failed: the error itself when it crashed ("TypeError: fetch failed"), not the lines Node prints after it
-// (its stack, the source line and the "Node.js v26.7.0" it ends with), with its cause when it has one (a network error's
-// "getaddrinfo ENOTFOUND www.fec.gov"); otherwise its last line that says something. Node also prints an error as
-// "[TypeError: fetch failed] {", "DOMException [TimeoutError]: …" or "UnhandledPromiseRejection: …", each followed by
-// its properties and a closing "}": a lone "}" was all a job's reminder showed until Dec. 9, 2026.
-const ERR=/^\[?((?:\w*(?:Error|Exception|Rejection))(?:\s\[\w+\])?: .+?)(?:\]\s*\{?)?$/;
-export function errorLine(s){
-  const lines=String(s||'').split('\n').map(l=>l.trimEnd()).filter(l=>l.trim());
-  const err=lines.map(l=>ERR.exec(l.trim())?.[1]).filter(Boolean).at(-1);
-  const cause=lines.map(l=>/^\s*\[?cause\]?: (?:\w*(?:Error|Exception)(?:\s\[\w+\])?: )?(.+?)[ {]*$/.exec(l)?.[1]).filter(Boolean).at(-1);
-  const why=/The promise rejected with the reason "(.*)"\.?\]?$/.exec(err||'');if(why)return `Unhandled rejection: ${why[1]}`;
-  if(err)return err.trim()+(cause&&!err.includes(cause)?` (${cause})`:'');
-  return (lines.filter(l=>!/^(Node\.js v\d|\s+at |\s*\^+\s*$|file:\/\/|node:internal\/)/.test(l)&&!/^\s*[{}\[\](),]+\s*$/.test(l)&&!/^\s+[\w$\[\]]+: /.test(l)).at(-1)||'').trim();
-}
 const took=ms=>{const m=Math.round(ms/60000);return m<60?`${m} min`:`${Math.floor(m/60)} h ${m%60} min`;};
 
 // A step, in its own process: node with the flags the scripts need, the environment npm start has (.dev.vars).
@@ -286,15 +276,6 @@ export function remind(root,key,text,{notify=process.platform==='darwin',now=new
   if(notify)execFile('osascript',['-e',`display notification ${JSON.stringify(text.slice(0,220))} with title "CivicTrace"`],()=>{});
   return true;
 }
-// Keys, tokens and passwords never leave the Mac: the values of .dev.vars' secrets, api_key=… in a link, a Bearer token
-// and a home folder's user name are hidden before a log goes into data/autopilot-failures.json.
-export function scrub(s,env=process.env){
-  let t=String(s||'');
-  for(const [k,v] of Object.entries(env))if(/KEY|TOKEN|SECRET|PASSWORD|PASS\b/i.test(k)&&v&&String(v).length>=6)t=t.split(String(v)).join('[hidden]');
-  return t.replace(/((?:api[_-]?key|apikey|token|key|access_token|secret)=)[^&\s"']+/gi,'$1[hidden]')
-    .replace(/(Bearer\s+)[\w.\-~+\/]+=*/gi,'$1[hidden]').replace(/(x-api-key["']?\s*[:=]\s*["']?)[^\s"',}]+/gi,'$1[hidden]')
-    .replace(/\/(Users|home)\/[^\/\s]+/g,'~');
-}
 // The last lines a failed step printed (its error output, then what it printed before), cut to what's useful.
 export function logTail(r,lines=40){
   const all=[...String(r?.out||'').split('\n'),...String(r?.err||'').split('\n')].map(l=>l.trimEnd()).filter(l=>l.trim());
@@ -304,6 +285,8 @@ export function logTail(r,lines=40){
 export function writeFailures(root,state,logs={},{now=new Date()}={}){
   const file=path.join(root,FAILURES),old=readJSON(file,{});
   const jobs={};
+  // Commands typed by hand that crashed (scripts/watch-typed-runs.mjs) are kept until a clean run of the same script clears them.
+  for(const [k,v] of Object.entries(old.jobs||{}))if(v?.typed)jobs[k]=v;
   for(const j of JOBS){const st=state[j.key];if(!st?.failures)continue;
     const prev=old.jobs?.[j.key]||{};
     jobs[j.key]={what:j.what,failures:st.failures,since:st.since||prev.since||st.failedAt,lastFailedAt:st.failedAt,error:scrub(st.error||''),
