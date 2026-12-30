@@ -186,3 +186,15 @@ test('a donation platform\'s PAC (Democracy Engine) never counts as a company\'s
   const r=pledgeCheck({pledgeFile:file},{id:'x'},{assessment:'consistent',said:said('2026-03-26'),pledge:{kind:'corporate-pac'}});
   assert.equal(r.outcome,'kept');assert.equal(r.after,0);
 });
+
+test('a corporate-PAC pledge made after the last FEC reports read waits; it is never "kept" by a file that cannot see it yet',()=>{
+  const file={through:'2026-09-30',people:[{id:'x',checks:[]}]};
+  const mk=d=>({assessment:'consistent',said:said(d),pledge:{kind:'corporate-pac'}});
+  const late=pledgeCheck({pledgeFile:file},{id:'x'},mk('2026-11-13'));
+  assert.equal(late.outcome,'waiting');assert.match(late.waitingWhy.join(' '),/after the last FEC reports read/);
+  // A pledge the file does cover, with nothing after it, is still kept.
+  assert.equal(pledgeCheck({pledgeFile:file},{id:'x'},mk('2026-03-26')).outcome,'kept');
+  // A check after the pledge still breaks it, however late the pledge.
+  const f2={through:'2026-09-30',people:[{id:'x',checks:[{pac:'ACME CORP PAC',cid:'C1',amount:500,date:'2026-08-20',refunded:false,tp:'Q',org:'C',conn:'ACME'}]}]};
+  assert.equal(pledgeCheck({pledgeFile:f2},{id:'x'},mk('2026-08-15')).outcome,'not-kept');
+});

@@ -314,11 +314,11 @@ export function pacKindsInner(m,s,opts={}){
   // A basic profile (no PAC lines saved): the kinds from the FEC bulk files, labeled as what the PACs reported.
   const bulk=!pm.pacKinds.length&&pm.pacLead===0&&period==='cycle'&&!(s?.pac?.rows||[]).length?bulkPacKinds(opts.bulkKinds?.(s)):null;
   if(bulk){
-    const tot=bulk.reduce((t,x)=>t+x.a,0),thru=opts.bulkThrough?`, through ${esc(day(opts.bulkThrough))}`:'';
+    const tot=bulk.reduce((t,x)=>t+x.a,0),thru=opts.bulkThrough?`, through ${esc(day(opts.bulkThrough))}`:'',from=opts.bulkFrom?.(s);
     return sw+`<p class="pk-excl">(Excluding Leadership PACs &amp; politician-affiliated committees: <b class="num">${full$(tot)}</b>)</p>
     <div class="pk-tm" role="group" aria-label="PAC money by kind, without leadership PACs and politicians' committees">${bulk.map(pkTile).join('')}</div>
     <ul class="pk-bulk-key small">${bulk.map(x=>`<li><span>${esc(x.label)}</span><span class="num">${full$(x.a)}</span></li>`).join('')}</ul>
-    <p class="small muted">Box size is the amount. What the PACs reported giving to this campaign${thru}, from the FEC's bulk files. The individual PACs aren't listed here yet, and this can differ from the campaign's own filed PAC total above.</p>`;
+    <p class="small muted">Box size is the amount. ${from?.start?`What the campaign's own filed reports show from ${esc(day(from.start))} to ${esc(day(from.end))}, before its committee became a PAC (the FEC's bulk files have nothing for it now).`:`What the PACs reported giving to this campaign${thru}, from the FEC's bulk files.`} The individual PACs aren't listed here yet, and this can differ from the campaign's own filed PAC total above.</p>`;
   }
   const body=pm.pacKinds.length?`<p class="pk-excl">(Excluding Leadership PACs &amp; politician-affiliated committees: <b class="num">${full$(pkSum)}</b>)</p>
     <div class="pk-tm" role="group" aria-label="PAC money by kind, without leadership PACs and politicians' committees">${pm.pacKinds.map(pkTile).join('')}</div>
