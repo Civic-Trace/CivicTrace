@@ -45,7 +45,7 @@ const last=name=>String(name||'').replace(/\b(Jr|Sr|III|II)\b\.?/g,'').trim().sp
 
 // One dot's place on the chart. v: dollars (0 sits in the strip on the left); st: the chamber's stats for this lobby and period.
 export function geometry(S,st){
-  const pad=38,W=S-pad-14,IN=24,zw=26,h=W/2,B=pad+W,R=pad+W,x0=pad+IN+zw+8,x1=pad+W-IN,zx=pad+12+zw/2;
+  const pad=38,W=S-pad-14,IN=21,zw=26,h=W/2,B=pad+W,R=pad+W,x0=pad+IN+zw+8,x1=pad+W-IN,zx=pad+12+zw/2;
   const xm=st?x0+Math.sqrt(st.m/st.max)*(x1-x0):pad+h;
   const XS=v=>v<=0?zx:!st?xm:x0+Math.sqrt(Math.min(1,v/st.max))*(x1-x0);
   const Y=r=>pad+IN+(100-r)/100*(W-2*IN);
@@ -65,17 +65,18 @@ export function chartSvg({S,st,points,me,yLabel,moneyLabel}){
   const g=geometry(S,st),{pad,W,h,B,R,x1,zx,xm,XS,Y}=g,wl=xm-pad,wr=R-xm,phone=S<480;
   let s=`<rect class="cmp-q cmp-qtl" x="${pad}" y="${pad}" width="${wl}" height="${h}"/><rect class="cmp-q cmp-qtr" x="${xm}" y="${pad}" width="${wr}" height="${h}"/><rect class="cmp-q cmp-qbl" x="${pad}" y="${pad+h}" width="${wl}" height="${h}"/><rect class="cmp-q cmp-qbr" x="${xm}" y="${pad+h}" width="${wr}" height="${h}"/><path class="cmp-axis" d="M${pad} ${pad+h}H${R}M${xm} ${pad}V${B}"/><rect class="cmp-frame" x="${pad}" y="${pad}" width="${W}" height="${W}"/><path d="M${pad+12+26+4} ${pad}V${B}" stroke="currentColor" stroke-opacity=".18" stroke-dasharray="2 3"/>`;
   const T=(x,y,t,a)=>`<text class="cmp-lab" style="font-weight:500;font-size:10.5px" x="${x}" y="${y}" text-anchor="${a}">${t}</text>`;
-  s+=T(zx,B+14,'$0','middle');
+  const T2=(x,y,n,w,a,bold)=>`<text class="cmp-lab" style="font-weight:${bold?700:500};font-size:10.5px" x="${x}" y="${y}" text-anchor="${a}">${n}<tspan x="${x}" dy="12" style="font-weight:500;font-size:9.5px">${w}</tspan></text>`;
+  s+=T(pad+13,B+11,'$0','middle');
   if(st){
     const used=[zx,xm];
     for(const v of [1000,5000,10000,25000,50000,100000,250000,500000,1000000,2000000]){if(v>=st.max*.8)continue;const x=XS(v);if(used.some(u=>Math.abs(u-x)<(phone?100:58))||x>x1-60)continue;used.push(x);
-      s+=`<path d="M${x} ${B}v4" stroke="currentColor" stroke-opacity=".4"/>`+T(x,B+14,v>=1e6?'$'+v/1e6+'M':'$'+v/1000+'K','middle');}
-    s+=`<text class="cmp-lab" style="font-weight:700;font-size:10.5px" x="${xm}" y="${B+14}" text-anchor="middle">${dollars(st.m)} (median)</text>`+T(x1+10,B+14,compact(st.max)+' (most)','end');
+      s+=`<path d="M${x} ${B}v4" stroke="currentColor" stroke-opacity=".4"/>`+T(x,B+11,v>=1e6?'$'+v/1e6+'M':'$'+v/1000+'K','middle');}
+    s+=T2(xm,B+11,dollars(st.m),'(median)','middle',true)+T2(x1+10,B+11,compact(st.max),'(most)','end');
   }
-  for(const v of [0,50,100])s+=T(pad-6,Y(v)+4,v,'end');
+  for(const v of [0,50,100])s+=T(pad-3,Y(v)+4,v,'end');
   if(!phone){const q=(x,y,t)=>`<text class="qlab" x="${x}" y="${y}" text-anchor="middle" opacity=".7">${t}</text>`,cl=pad+wl/2,cr=xm+wr/2;
     s+=(wl>130?q(cl,pad+h/2,'Less money · higher rating')+q(cl,pad+h*1.5,'Less money · lower rating'):'')+q(cr,pad+h/2,'More money · higher rating')+q(cr,pad+h*1.5,'More money · lower rating');}
-  s+=`<text class="cmp-lab" x="${pad+W/2}" y="${B+(phone?46:32)}" text-anchor="middle">${esc(moneyLabel)} →</text><text class="cmp-lab" text-anchor="middle" transform="translate(${pad-28} ${pad+W/2}) rotate(-90)">${esc(yLabel)} →</text>`;
+  s+=`<text class="cmp-lab" x="${pad+W/2}" y="${B+(phone?46:40)}" text-anchor="middle">${esc(moneyLabel)} →</text><text class="cmp-lab" text-anchor="middle" transform="translate(${pad-28} ${pad+W/2}) rotate(-90)">${esc(yLabel)} →</text>`;
   const bub=bubbles(points,g);let dots='',counts='';
   for(const o of bub){const r=Math.min(28,4+Math.sqrt(o.n)*2.4);
     const who=o.list.slice().sort((a,b)=>b.money-a.money||String(a.name||'').localeCompare(String(b.name||''))).slice(0,8).map(p=>[p.id,p.name,p.money,p.score]);
@@ -84,7 +85,7 @@ export function chartSvg({S,st,points,me,yLabel,moneyLabel}){
   let you='';
   if(me){const mx=XS(me.money),my=Y(me.score),lx=Math.min(Math.max(mx,pad+70),R-70),ty=my<pad+80?my+36:my-26,pc=partyOf(me.party);
     you=`<clipPath id="${cid}"><circle cx="${mx}" cy="${my}" r="17"/></clipPath><circle class="cmp-me-ring cmp-${pc}" cx="${mx}" cy="${my}" r="20"/>${me.src?`<image href="${esc(me.src)}" x="${mx-17}" y="${my-17}" width="34" height="34" preserveAspectRatio="xMidYMid slice" clip-path="url(#${cid})"/>`:`<text x="${mx}" y="${my+4}" text-anchor="middle" class="cmp-count">${esc((me.name||'?')[0])}</text>`}<text class="cmp-me-name" x="${lx}" y="${ty}" text-anchor="middle">${esc(last(me.name))} · ${dollars(me.money)}</text>`;}
-  const H=S+(phone?52:36);
+  const H=S+(phone?52:44);
   return `<svg class="cmp-svg" viewBox="0 0 ${S} ${H}" width="${S}" height="${H}" role="img" aria-label="Every member of the chamber: lobby money against a score">${s}${dots}${counts}${you}</svg>`;
 }
 
@@ -142,27 +143,28 @@ export function cardHTML(st8,ctx){
     table=`<div class="mc-tw"><table class="mc-rows"><thead><tr><th scope="col">${L.name} money, ${PERIOD_PHRASE[st8.period]}</th><th scope="col" class="n">Median (took any)</th><th scope="col" class="n">Most</th><th scope="col" class="n">Took any</th></tr></thead><tbody><tr><td>${ctx.chamber==='S'?'Senators':'House members'}</td><td class="n">${stt?dollars(stt.m):'—'}</td><td class="n">${stt?dollars(stt.max):'—'}</td><td class="n">${stt?`${stt.n} of ${ctx.members.length}`:'—'}</td></tr></tbody></table></div>`;
   }
   const foot=`<p class="mc-foot"><b>Sources:</b> ${mode==='record'?esc(L.src):esc(grp?grp.label:'')+", its own scorecard (any group can be picked, whether or not it matches this lobby)"}; money from FEC bulk files.${crypto} A member with no score, or whose money isn't read yet, has no dot (unknown, never 0). The dividing lines are the median of ${cw} who took any money from this lobby in that period, and 50 on the score.</p>`;
-  return `<div class="mc-card" data-mc="${mode}" data-person="${esc(ctx.person.id)}"><div class="mc-top">${head}${tabs}${periods}${menu}${nums}${wait}${note}</div><div class="mc-bottom"><div class="cmp-box mc-box"></div>${legend}${table}<div class="mc-caveat"><b>This chart does not show that money changed a vote.</b> Lobbies mostly give to people who already side with them.${mode==='record'?' For the union and environment ratings, nearly every Democrat scores high and nearly every Republican scores near 0, so the chart mostly shows party.':''}</div>${foot}</div></div>`;
+  return `<div class="mc-card" data-mc="${mode}" data-person="${esc(ctx.person.id)}"><div class="mc-top">${head}<div class="mc-ctl"><span class="mc-lab">Score side</span><span class="mc-seg mc-side" role="group" aria-label="Score side"><button type="button" data-mc-side="record" class="${mode==='record'?'on':''}" aria-pressed="${mode==='record'}">Voting Record</button><button type="button" data-mc-side="group" class="${mode==='group'?'on':''}" aria-pressed="${mode==='group'}">Rating Group</button></span></div>${tabs}${periods}${menu}${nums}${wait}${note}</div><div class="mc-bottom"><div class="cmp-box mc-box"></div>${legend}${table}<div class="mc-caveat"><b>This chart does not show that money changed a vote.</b> Lobbies mostly give to people who already side with them.${mode==='record'?' For the union and environment ratings, nearly every Democrat scores high and nearly every Republican scores near 0, so the chart mostly shows party.':''}</div>${foot}</div></div>`;
 }
 // Draw the chart into a card that is already on the page (it needs the box's width).
 export function drawCard(card,st8,ctx){
   const box=card.querySelector('.mc-box');if(!box||!ctx.chamber)return;
-  const S=Math.max(280,Math.min(box.clientWidth||600,600)),me=meOf(st8,ctx),grp=st8.mode==='group'?ctx.groups.find(g=>g.key===st8.group):null,L=CHART_LOBBIES[st8.lobby];
+  const S=Math.max(280,Math.min(box.clientWidth||600,680)),me=meOf(st8,ctx),grp=st8.mode==='group'?ctx.groups.find(g=>g.key===st8.group):null,L=CHART_LOBBIES[st8.lobby];
   const pts=pointsFor(st8,ctx).filter(p=>!(me.dot&&p.id===me.dot.id));
   box.innerHTML=chartSvg({S,st:ctx.stats(st8.lobby,st8.period),points:pts,me:me.dot,yLabel:st8.mode==='record'?L.y:`${grp?grp.short:'Rating group'} score${opposes(st8.lobby,st8.group)?(S<480?' (high = against)':' (high = against this lobby)'):''}`,moneyLabel:S<480?`${L.name} money vs. typical`:`${L.name} money to their campaigns`});
 }
 // The row of both cards. host: the empty section; it keeps each card's own choices and draws again when the window changes size.
 export function mountMoneyCharts(host,ctx){
-  const states={record:cardState('record'),group:cardState('group')};
-  for(const m of ['record','group']){states[m].mode=m;if(m==='group'&&ctx.groups.length&&!ctx.groups.some(g=>g.key===states[m].group))states[m].group=ctx.groups[0].key;}
-  const paint=m=>{const old=host.querySelector(`[data-mc="${m}"]`),tmp=document.createElement('div');tmp.innerHTML=cardHTML(states[m],ctx);const nu=tmp.firstElementChild;
-    if(old)old.replaceWith(nu);else host.appendChild(nu);drawCard(nu,states[m],ctx);};
-  host.innerHTML='';paint('record');paint('group');
-  host.addEventListener('click',e=>{const card=e.target.closest('[data-mc]');if(!card)return;const m=card.dataset.mc,s=states[m];
-    const lb=e.target.closest('[data-mc-lobby]'),pb=e.target.closest('[data-mc-period]');
-    if(lb){s.lobby=lb.dataset.mcLobby;if(m==='group')s.group=DEFAULT_GROUP[s.lobby]&&ctx.groups.some(g=>g.key===DEFAULT_GROUP[s.lobby])?DEFAULT_GROUP[s.lobby]:s.group;paint(m);}
-    else if(pb){s.period=pb.dataset.mcPeriod;paint(m);}});
-  host.addEventListener('change',e=>{const sel=e.target.closest('[data-mc-group]');if(!sel)return;states.group.group=sel.value;paint('group');});
+  const one=cardState('record');one.mode='record';if(ctx.groups.length&&!ctx.groups.some(g=>g.key===one.group))one.group=ctx.groups[0].key;
+  const states={record:one,group:one};
+  const useDefault=()=>{if(one.mode==='group'&&ctx.groups.some(g=>g.key===DEFAULT_GROUP[one.lobby]))one.group=DEFAULT_GROUP[one.lobby];};
+  const paint=()=>{const old=host.querySelector('[data-mc]'),tmp=document.createElement('div');tmp.innerHTML=cardHTML(one,ctx);const nu=tmp.firstElementChild;
+    if(old)old.replaceWith(nu);else host.prepend(nu);drawCard(nu,one,ctx);};
+  host.innerHTML='';paint();
+  host.addEventListener('click',e=>{const sb=e.target.closest('[data-mc-side]'),lb=e.target.closest('[data-mc-lobby]'),pb=e.target.closest('[data-mc-period]');
+    if(sb){one.mode=sb.dataset.mcSide;useDefault();paint();}
+    else if(lb){one.lobby=lb.dataset.mcLobby;useDefault();paint();}
+    else if(pb){one.period=pb.dataset.mcPeriod;paint();}});
+  host.addEventListener('change',e=>{const sel=e.target.closest('[data-mc-group]');if(!sel)return;one.group=sel.value;paint();});
   const tip=document.createElement('div');tip.className='mc-tip';tip.hidden=true;host.appendChild(tip);
   let tipFor=null,touch=false,wasShown=false;const hide=()=>{tip.hidden=true;tipFor=null;};
   const show=c=>{let who;try{who=JSON.parse(c.dataset.who);}catch{return;}const n=+c.dataset.n,card=c.closest('[data-mc]'),st8=states[card.dataset.mc],mode=st8.mode;
@@ -176,8 +178,8 @@ export function mountMoneyCharts(host,ctx){
   host.addEventListener('pointerdown',e=>{touch=e.pointerType==='touch'||e.pointerType==='pen';const c=e.target.closest?.('.cmp-b');wasShown=!!c&&c===tipFor;if(!c)hide();});
   host.addEventListener('click',e=>{const c=e.target.closest?.('.cmp-b');if(!c)return;if(touch&&!wasShown){show(c);return;}if(c.dataset.n==='1'){try{location.hash=JSON.parse(c.dataset.who)[0][0];}catch{}}});
   document.addEventListener('pointerdown',e=>{if(!tip.hidden&&!host.contains(e.target))hide();});
-  let t=0;const redraw=()=>{clearTimeout(t);t=setTimeout(()=>{if(!host.isConnected){removeEventListener('resize',redraw);return;}for(const m of ['record','group']){const c=host.querySelector(`[data-mc="${m}"]`);if(c)drawCard(c,states[m],ctx);}},120);};
-  host.addEventListener('toggle',e=>{const d=e.target.closest?.('[data-mc-about]'),c=d&&d.closest('[data-mc]');if(c)states[c.dataset.mc].about=d.open;},true);
+  let t=0;const redraw=()=>{clearTimeout(t);t=setTimeout(()=>{if(!host.isConnected){removeEventListener('resize',redraw);return;}const c=host.querySelector('[data-mc]');if(c)drawCard(c,one,ctx);},120);};
+  host.addEventListener('toggle',e=>{const d=e.target.closest?.('[data-mc-about]'),c=d&&d.closest('[data-mc]');if(c)one.about=d.open;},true);
   addEventListener('resize',redraw);
   return states;
 }
