@@ -1,8 +1,10 @@
 {
-  "about": "Sitting members whose campaign committee later became a PAC, so the FEC's candidate files show no campaign money for the cycle (found Dec. 30, 2026 from the FEC's committee history and filed reports; Zinke's committee filed campaign reports through year-end 2025, Julie Johnson's and Watson Coleman's through the second quarter of 2026). scripts/campaign-period-pacs.mjs reads each one's campaign-period PAC checks. Everton Blair Jr. (C00901157) is not listed: the FEC shows only a PAC for them, not confirmed as a former campaign committee.",
+  "about": "Sitting members whose campaign committee later became a PAC, so the FEC's candidate files show no campaign money for the cycle (found Dec. 30, 2026 from the FEC's committee history and filed reports; Zinke's committee filed campaign reports through year-end 2025, Julie Johnson's and Watson Coleman's through the second quarter of 2026). scripts/campaign-period-pacs.mjs reads each one's campaign-period PAC checks. Everton Blair Jr. (C00901157) is not listed: the FEC shows only a PAC for them, not confirmed as a former campaign committee. Tina Smith (C00663781) and Bernie Sanders (C00411330) still have campaign committees; they are listed because the FEC's bulk files net their PAC checks to less than zero (refunds), so their campaign reports' line 11C checks are read instead (added Dec. 30, 2026; not yet read when added).",
   "members": {
     "zinke": "C00778159",
     "jjohnson": "C00843003",
-    "watsoncoleman": "C00558437"
+    "watsoncoleman": "C00558437",
+    "smith": "C00663781",
+    "sanders": "C00411330"
   }
 }
