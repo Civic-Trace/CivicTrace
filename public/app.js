@@ -3963,7 +3963,7 @@ function ratingIndex(){
     const d=[],r=[];let n=0;for(const m of sitting)if(scores[m.id]!=null){n++;if(m.party==='D')d.push(scores[m.id]);else if(m.party==='R')r.push(scores[m.id]);}
     if(n<400)continue;
     const md=med(d),mr=med(r),flat=md!=null&&mr!=null&&Math.abs(md-mr)>=50&&near(d,md)>=.9&&near(r,mr)>=.9;
-    groups.push({key:k,short:meta[k].org,label:`${meta[k].org} (${meta[k].year?String(meta[k].year).replace(/^119th Congress.*$/,'119th Congress'):'year not recorded'})`,flat,dem:md==null?null:Math.round(md),rep:mr==null?null:Math.round(mr)});}
+    const gm=window.GROUP_RATINGS?.groups?.[k]||{};groups.push({key:k,issue:gm.issue||'Other',lean:gm.lean==='liberal'||gm.lean==='conservative'?gm.lean:'none',short:meta[k].org,label:`${meta[k].org} (${meta[k].year?String(meta[k].year).replace(/^119th Congress.*$/,'119th Congress'):'year not recorded'})`,flat,dem:md==null?null:Math.round(md),rep:mr==null?null:Math.round(mr)});}
   groups.sort((a,b)=>a.short.localeCompare(b.short));
   return RATING_INDEX={by,groups};
 }

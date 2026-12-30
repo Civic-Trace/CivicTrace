@@ -37,6 +37,14 @@ export const GROUP_NOTES={
   humane:"Humane World Action Fund's animal-welfare scorecard. Only a loose match for environment money."
 };
 
+import {ISSUE_ORDER} from './rating-groups.js';
+export const LOBBY_ISSUE={union:'Labor',environment:'Environment',aipac:'Israel, Palestine & Iran',crypto:'Crypto & tech'};
+const LEAN_WORD={liberal:'Liberal',conservative:'Conservative',none:'Nonpartisan'};
+// The rating group menu, in the Rating Groups page's issue rows (the current lobby's own issue first), each group tagged with its lean.
+export function groupOptions(groups,lobby,selected){
+  const first=LOBBY_ISSUE[lobby],issues=[...new Set(groups.map(g=>g.issue||'Other'))].sort((a,b)=>(a===first?-1:b===first?1:0)||((ISSUE_ORDER.indexOf(a)+1||99)-(ISSUE_ORDER.indexOf(b)+1||99)));
+  return issues.map(i=>`<optgroup label="${esc(i)}${i===first?' (this lobby)':''}">${groups.filter(g=>(g.issue||'Other')===i).map(g=>`<option value="${esc(g.key)}"${g.key===selected?' selected':''}>${esc(g.label)} · ${LEAN_WORD[g.lean]||LEAN_WORD.none}${g.flat?' (little spread)':''}</option>`).join('')}</optgroup>`).join('');
+}
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const compact=n=>n>=1e6?'$'+(Math.round(n/1e5)/10)+'M':n>=1e3?'$'+(Math.round(n/100)/10)+'K':'$'+Math.round(n);
 const dollars=n=>'$'+Math.round(n).toLocaleString('en-US');
@@ -121,7 +129,7 @@ export function cardHTML(st8,ctx){
   const tabs=`<div class="mc-tabs" role="group" aria-label="Lobby">${CHART_KEYS.map(k=>`<button type="button" class="mc-tab${k===st8.lobby?' on':''}" data-mc-lobby="${k}" aria-pressed="${k===st8.lobby}">${CHART_LOBBIES[k].icon}${SPACE}${CHART_LOBBIES[k].name}</button>`).join('')}</div>`;
   const periods=`<div class="mc-ctl"><span class="mc-lab">Money</span><span class="mc-seg" role="group" aria-label="Money period">${PERIODS.map(([k,l])=>`<button type="button" data-mc-period="${k}" class="${k===st8.period?'on':''}" aria-pressed="${k===st8.period}">${l}</button>`).join('')}</span></div>`;
   const grp=mode==='group'?ctx.groups.find(g=>g.key===st8.group):null;
-  const menu=mode==='group'?`<div class="mc-ctl"><label class="mc-lab" for="mc-g-${ctx.person.id}">Rating group</label><select class="mc-sel" id="mc-g-${ctx.person.id}" data-mc-group>${ctx.groups.map(g=>`<option value="${esc(g.key)}"${g.key===st8.group?' selected':''}>${esc(g.label)}${g.flat?' (little spread)':''}</option>`).join('')}</select></div>`:'';
+  const menu=mode==='group'?`<div class="mc-ctl"><label class="mc-lab" for="mc-g-${ctx.person.id}">Rating group</label><select class="mc-sel" id="mc-g-${ctx.person.id}" data-mc-group>${groupOptions(ctx.groups,st8.lobby,st8.group)}</select></div>`:'';
   const against=mode==='group'&&opposes(st8.lobby,st8.group),yLabel=mode==='record'?L.y:`${grp?grp.short:'Rating group'} score${against?' (high = against this lobby)':''}`;
   const moneyNum=me.money==null?'<span class="mc-n muted">not read yet</span>':`<span class="mc-n">${dollars(me.money)}</span>`;
   const scoreNum=me.rec?.score==null?'':mode==='record'&&me.rec.points!=null?`${me.rec.score}% of ${me.rec.points} points`:`${me.rec.score} / 100`;

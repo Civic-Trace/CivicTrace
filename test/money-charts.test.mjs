@@ -63,7 +63,7 @@ test('the Fire Fighters note says its score is mostly fire-service bills',()=>{
 });
 test('the group card labels a group with little spread and opens on a different group than the first card',()=>{
   const html=cardHTML({mode:'group',lobby:'union',period:'five',group:'lcv'},ctxFor());
-  assert.match(html,/LCV \(2025\) \(little spread\)/);assert.match(html,/nearly every Democrat scores about 97 and nearly every Republican about 1/);
+  assert.match(html,/LCV \(2025\)[^<]*\(little spread\)/);assert.match(html,/nearly every Democrat scores about 97 and nearly every Republican about 1/);
   assert.equal(DEFAULT_GROUP.union,'iaff');assert.deepEqual(CHART_KEYS,['union','environment','aipac','crypto']);
   assert.match(cardHTML({mode:'record',lobby:'crypto',period:'five',group:'iaff'},ctxFor()),/Crypto money is PAC checks only/);
 });
@@ -84,4 +84,13 @@ test('one card: a Score side switch, and the title follows the side', async()=>{
   for(const h of [rec,grp]){assert.match(h,/data-mc-side="record"/);assert.match(h,/data-mc-side="group"/);}
   assert.doesNotMatch(rec,/data-mc-group/);assert.match(grp,/data-mc-group/);
   assert.equal(cardTitle.record,'Lobby Money vs Voting Record');
+});
+
+test('the rating group menu is grouped by issue, the lobby\'s own issue first, each group tagged with its lean', async()=>{
+  const {groupOptions}=await import('../public/money-charts.js');
+  const groups=[{key:'a',label:'A (2025)',issue:'Environment',lean:'liberal'},{key:'b',label:'B (2025)',issue:'Labor',lean:'liberal',flat:true},{key:'c',label:'C (2025)',issue:'Labor',lean:'none'},{key:'d',label:'D',issue:'Crypto & tech',lean:'conservative'}];
+  const html=groupOptions(groups,'union','c');
+  assert.ok(html.indexOf('Labor (this lobby)')<html.indexOf('label="Environment"'));
+  assert.ok(html.indexOf('label="Environment"')<html.indexOf('label="Crypto &amp; tech"'));
+  assert.match(html,/value="c" selected>C \(2025\) · Nonpartisan/);assert.match(html,/B \(2025\) · Liberal \(little spread\)/);assert.match(html,/D · Conservative/);
 });
