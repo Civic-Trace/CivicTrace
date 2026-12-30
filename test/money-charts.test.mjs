@@ -50,6 +50,16 @@ test('someone who is not a sitting member gets an empty card, not a chart',()=>{
   assert.match(html,/isn't a sitting member/);assert.doesNotMatch(html,/mc-box/);
   assert.match(cardHTML({mode:'group',lobby:'union',period:'five',group:'iaff'},ctxFor({chamber:null,noChart:'No chart: delegates have no vote.'})),/delegates have no vote/);
 });
+test('a group whose high score points against the lobby says so on the card and the axis',()=>{
+  const ctx=ctxFor({groups:[{key:'niac',short:'NIAC Action',label:'NIAC Action (119th Congress)',flat:false}]});
+  const html=cardHTML({mode:'group',lobby:'aipac',period:'five',group:'niac'},ctx);
+  assert.match(html,/points AGAINST the Pro-Israel Lobby's usual side/);assert.match(html,/which points AGAINST this lobby/);
+  assert.match(html,/NIAC Action score \(high = against this lobby\)/);
+  assert.doesNotMatch(cardHTML({mode:'group',lobby:'union',period:'five',group:'niac'},ctx),/points AGAINST this lobby/);
+});
+test('the Fire Fighters note says its score is mostly fire-service bills',()=>{
+  assert.match(cardHTML({mode:'group',lobby:'union',period:'five',group:'iaff'},ctxFor()),/two-thirds of its bills are fire-service issues/);
+});
 test('the group card labels a group with little spread and opens on a different group than the first card',()=>{
   const html=cardHTML({mode:'group',lobby:'union',period:'five',group:'lcv'},ctxFor());
   assert.match(html,/LCV \(2025\) \(little spread\)/);assert.match(html,/nearly every Democrat scores about 97 and nearly every Republican about 1/);

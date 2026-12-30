@@ -3160,7 +3160,10 @@ tr.lost-head td { padding-top: 14px; }
 .lk-medkey b { font-family: var(--font-mono); }
 
 /* Lobby Money vs Voting Record / Lobby Money vs Rating Groups: two cards side by side at the bottom of the Overview (Dec. 30, 2026). */
-.mc-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 34px; align-items: start; }
+.mc-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto auto; column-gap: 16px; row-gap: 0; margin-top: 34px; align-items: start; }
+/* Side by side the two cards share their rows, so both charts start at the same height (the group card's menu and note make its top taller). */
+.mc-card { display: grid; grid-template-rows: subgrid; grid-row: span 2; row-gap: 0; align-content: start; }
+.mc-top, .mc-bottom { min-width: 0; }
 .mc-card { border: 1px solid var(--line); border-radius: 14px; background: var(--surface, transparent); padding: 16px; min-width: 0; }
 .mc-h h3 { margin: 0 0 4px; font-size: 1.15rem; } .mc-h p { margin: 0 0 8px; color: var(--muted); font-size: .84rem; }
 .mc-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
@@ -3178,11 +3181,11 @@ tr.lost-head td { padding-top: 14px; }
 .mc-empty { color: var(--muted); font-size: .88rem; margin: 10px 0 0; }
 .mc-small { font-size: .78rem; color: var(--muted); margin: 8px 0 2px; }
 .mc-tw { overflow-x: auto; } .mc-rows { width: 100%; border-collapse: collapse; font-size: .82rem; margin: 8px 0 4px; }
-.mc-rows th { text-align: left; color: var(--muted); font-size: .68rem; text-transform: uppercase; letter-spacing: .05em; padding: 5px 6px; border-bottom: 1px solid var(--line); }
+.mc-rows th { background: transparent; text-align: left; color: var(--muted); font-size: .68rem; text-transform: uppercase; letter-spacing: .05em; padding: 5px 6px; border-bottom: 1px solid var(--line); }
 .mc-rows td { padding: 6px; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; } .mc-rows .n { text-align: right; }
 .mc-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; } .mc-chip { border: 1px dashed var(--line-2); border-radius: 999px; padding: 3px 10px; font-size: .76rem; color: var(--muted); }
 .mc-caveat { border-left: 3px solid var(--line-2); padding: 2px 0 2px 12px; margin: 10px 0 0; font-size: .8rem; color: var(--ink-2); }
 .mc-foot { font-size: .74rem; color: var(--muted); line-height: 1.55; margin: 10px 0 0; } .mc-foot b { color: var(--ink-2); }
-.mc-card .qlab { font: 600 10.5px var(--font-body); fill: var(--ink-2); }
+.mc-card .qlab { font: 600 10.5px var(--font-body); fill: #d8dde6; } /* the quadrants stay dark in both themes (as on the Ideology compass), so their words stay light */
 .mc-card .cmp-lab { fill: var(--ink-2); }
-@media (max-width: 1100px) { .mc-row { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 1100px) { .mc-row { grid-template-columns: minmax(0, 1fr); } .mc-card { margin-bottom: 16px; } }

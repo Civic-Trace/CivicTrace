@@ -26,7 +26,12 @@ export const WAITING_LOBBIES=['Big Pharma','Insurers + PBMs','Big Oil','Big Tech
 // The group card opens on a different group than the first card where a sensible one exists.
 export const DEFAULT_GROUP={union:'iaff',environment:'centeraction',aipac:'niac',crypto:'standwithcrypto'};
 // What to know about a group before reading its chart (only where the group needs one).
+// A group whose high score points AGAINST a lobby's side (NIAC Action scores restraint on Iran and a few arms-to-Israel votes), so
+// the card says which way up points instead of leaving it to the reader.
+export const OPPOSES_LOBBY={aipac:['niac']};
+const opposes=(lobby,group)=>(OPPOSES_LOBBY[lobby]||[]).includes(group);
 export const GROUP_NOTES={
+  niac:"NIAC Action scores restraint on Iran (war powers resolutions, diplomacy) plus a few Israel arms votes: a HIGH score means they voted or cosponsored against war with Iran and for blocking weapons to Israel. It points AGAINST the Pro-Israel Lobby's usual side, so top is less aligned with this lobby. Its scorecard is mostly about Iran, not all of Israel policy.",
   iaff:"The firefighters' own scorecard, not a union-vs-business tally. About two-thirds of its bills are fire-service issues, and it may include bills that never had a vote; 33 of 47 Senate Republicans score 100.",
   standwithcrypto:"Stand With Crypto's own score (a mix of votes and statements; method not published).",
   humane:"Humane World Action Fund's animal-welfare scorecard. Only a loose match for environment money."
@@ -108,21 +113,21 @@ export function cardHTML(st8,ctx){
   const L=CHART_LOBBIES[st8.lobby],mode=st8.mode,who=esc(last(ctx.person.name)),cw=chamberWho(ctx.chamber);
   const who1=ctx.chamber==='S'?'senator':'House member',vs=mode==='record'?'how much they back its side':"any rating group's score";
   const head=`<header class="mc-h"><h3>${cardTitle[mode]}</h3><p>${ctx.chamber?`What each lobby gave ${who}'s campaigns, against ${vs}, next to every ${who1}.`:`What each lobby gave a member's campaigns, against ${vs}.`} Shown, not graded.</p></header>`;
-  if(!ctx.chamber)return `<div class="mc-card" data-mc="${mode}">${head}<p class="mc-empty">${esc(ctx.noChart||`No chart: ${last(ctx.person.name)} isn't a sitting member of the House or Senate yet, so there is no chamber to compare with.`)}</p></div>`;
+  if(!ctx.chamber)return `<div class="mc-card" data-mc="${mode}" data-person="${esc(ctx.person.id)}"><div class="mc-top">${head}</div><div class="mc-bottom"><p class="mc-empty">${esc(ctx.noChart||`No chart: ${last(ctx.person.name)} isn't a sitting member of the House or Senate yet, so there is no chamber to compare with.`)}</p></div></div>`;
   const stt=ctx.stats(st8.lobby,st8.period),me=meOf(st8,ctx),pts=pointsFor(st8,ctx);
   const tabs=`<div class="mc-tabs" role="group" aria-label="Lobby">${CHART_KEYS.map(k=>`<button type="button" class="mc-tab${k===st8.lobby?' on':''}" data-mc-lobby="${k}" aria-pressed="${k===st8.lobby}">${CHART_LOBBIES[k].icon}${SPACE}${CHART_LOBBIES[k].name}</button>`).join('')}</div>`;
   const periods=`<div class="mc-ctl"><span class="mc-lab">Money</span><span class="mc-seg" role="group" aria-label="Money period">${PERIODS.map(([k,l])=>`<button type="button" data-mc-period="${k}" class="${k===st8.period?'on':''}" aria-pressed="${k===st8.period}">${l}</button>`).join('')}</span></div>`;
   const grp=mode==='group'?ctx.groups.find(g=>g.key===st8.group):null;
   const menu=mode==='group'?`<div class="mc-ctl"><label class="mc-lab" for="mc-g-${ctx.person.id}">Rating group</label><select class="mc-sel" id="mc-g-${ctx.person.id}" data-mc-group>${ctx.groups.map(g=>`<option value="${esc(g.key)}"${g.key===st8.group?' selected':''}>${esc(g.label)}${g.flat?' (little spread)':''}</option>`).join('')}</select></div>`:'';
-  const yLabel=mode==='record'?L.y:`${grp?grp.short:'Rating group'} score`;
+  const against=mode==='group'&&opposes(st8.lobby,st8.group),yLabel=mode==='record'?L.y:`${grp?grp.short:'Rating group'} score${against?' (high = against this lobby)':''}`;
   const moneyNum=me.money==null?'<span class="mc-n muted">not read yet</span>':`<span class="mc-n">${dollars(me.money)}</span>`;
   const scoreNum=me.rec?.score==null?'':mode==='record'&&me.rec.points!=null?`${me.rec.score}% of ${me.rec.points} points`:`${me.rec.score} / 100`;
   const nums=`<div class="mc-nums"><span>${L.name} money, ${PERIOD_PHRASE[st8.period]}<br>${moneyNum}</span>${scoreNum?`<span>${esc(yLabel)}<br><span class="mc-n">${scoreNum}</span></span>`:''}</div>`;
   let wait='';
   if(me.money==null)wait=`<div class="mc-wait"><b>${L.name} money for ${PERIOD_PHRASE[st8.period]} isn't read yet</b>, so there is no dot for ${who}. It is not $0.</div>`;
   else if(me.rec?.score==null)wait=`<div class="mc-wait"><b>${mode==='record'?(me.rec&&me.rec.points!=null?`${me.rec.points} of ${MIN_OWN_POINTS} points needed`:`${who} has no ${esc(L.y)} on file`):`${esc(grp?grp.label:'This group')} has no score for ${who}`}</b>, so there is no dot for them. We don't guess.</div>`;
-  const legend=`<div class="cmp-legend"><span><i class="cmp-dot cmp-D"></i>Democrats</span><span><i class="cmp-dot cmp-R"></i>Republicans</span><span><i class="cmp-dot cmp-I"></i>Independents</span></div><p class="mc-small">Compared with ${pts.length} ${cw} that have both numbers${stt?`; ${pts.filter(p=>p.money>0).length} of them took any ${L.name} money in this period and the rest are at $0`:''}. Most = the most any ${ctx.chamber==='S'?'senator':'House member'} got. Bigger bubble = more people at that spot; numbers show 10 or more. Top = ${mode==='record'?L.top:`a higher score from ${esc(grp?grp.short:'the group')}`}.</p>`;
-  const note=mode==='group'?`<div class="mc-warn"><b>About this rating:</b> ${esc(GROUP_NOTES[st8.group]||(grp?.flat?`Little spread: nearly every Democrat scores about ${grp.dem} and nearly every Republican about ${grp.rep}, so the dots stack in two rows and the chart mostly shows party.`:`${grp?grp.label:'This group'}'s own scorecard.`))}</div>`:'';
+  const legend=`<div class="cmp-legend"><span><i class="cmp-dot cmp-D"></i>Democrats</span><span><i class="cmp-dot cmp-R"></i>Republicans</span><span><i class="cmp-dot cmp-I"></i>Independents</span></div><p class="mc-small">Compared with ${pts.length} ${cw} that have both numbers${stt?`; ${pts.filter(p=>p.money>0).length} of them took any ${L.name} money in this period and the rest are at $0`:''}. Most = the most any ${ctx.chamber==='S'?'senator':'House member'} got. Bigger bubble = more people at that spot; numbers show 10 or more. Top = ${mode==='record'?L.top:`a higher score from ${esc(grp?grp.short:'the group')}${against?', which points AGAINST this lobby':''}`}.</p>`;
+  const note=mode==='record'?`<div class="mc-warn"><b>About this score:</b> ${esc(L.src)}.${st8.lobby==='aipac'?' Votes, cosponsoring and sponsoring count; statements do not.':''}</div>`:mode==='group'?`<div class="mc-warn"><b>About this rating:</b> ${esc(GROUP_NOTES[st8.group]||(grp?.flat?`Little spread: nearly every Democrat scores about ${grp.dem} and nearly every Republican about ${grp.rep}, so the dots stack in two rows and the chart mostly shows party.`:`${grp?grp.label:'This group'}'s own scorecard.`))}</div>`:'';
   const crypto=st8.lobby==='crypto'?' Crypto money is PAC checks only; super PAC spending (Fairshake and others) is not money the campaign took, so it is not counted.':'';
   let table='';
   if(mode==='record'){
@@ -134,14 +139,14 @@ export function cardHTML(st8,ctx){
     table=`<div class="mc-tw"><table class="mc-rows"><thead><tr><th scope="col">${L.name} money, ${PERIOD_PHRASE[st8.period]}</th><th scope="col" class="n">Median (took any)</th><th scope="col" class="n">Most</th><th scope="col" class="n">Took any</th></tr></thead><tbody><tr><td>${ctx.chamber==='S'?'Senators':'House members'}</td><td class="n">${stt?dollars(stt.m):'—'}</td><td class="n">${stt?dollars(stt.max):'—'}</td><td class="n">${stt?`${stt.n} of ${ctx.members.length}`:'—'}</td></tr></tbody></table></div>`;
   }
   const foot=`<p class="mc-foot"><b>Sources:</b> ${mode==='record'?esc(L.src):esc(grp?grp.label:'')+", its own scorecard (any group can be picked, whether or not it matches this lobby)"}; money from FEC bulk files.${crypto} A member with no score, or whose money isn't read yet, has no dot (unknown, never 0). The dividing lines are the median of ${cw} who took any money from this lobby in that period, and 50 on the score.</p>`;
-  return `<div class="mc-card" data-mc="${mode}">${head}${tabs}${periods}${menu}${nums}${wait}${note}<div class="cmp-box mc-box"></div>${legend}${table}<div class="mc-caveat"><b>This chart does not show that money changed a vote.</b> Lobbies mostly give to people who already side with them.${mode==='record'?' For the union and environment ratings, nearly every Democrat scores high and nearly every Republican scores near 0, so the chart mostly shows party.':''}</div>${foot}</div>`;
+  return `<div class="mc-card" data-mc="${mode}" data-person="${esc(ctx.person.id)}"><div class="mc-top">${head}${tabs}${periods}${menu}${nums}${wait}${note}</div><div class="mc-bottom"><div class="cmp-box mc-box"></div>${legend}${table}<div class="mc-caveat"><b>This chart does not show that money changed a vote.</b> Lobbies mostly give to people who already side with them.${mode==='record'?' For the union and environment ratings, nearly every Democrat scores high and nearly every Republican scores near 0, so the chart mostly shows party.':''}</div>${foot}</div></div>`;
 }
 // Draw the chart into a card that is already on the page (it needs the box's width).
 export function drawCard(card,st8,ctx){
   const box=card.querySelector('.mc-box');if(!box||!ctx.chamber)return;
   const S=Math.max(280,Math.min(box.clientWidth||600,600)),me=meOf(st8,ctx),grp=st8.mode==='group'?ctx.groups.find(g=>g.key===st8.group):null,L=CHART_LOBBIES[st8.lobby];
   const pts=pointsFor(st8,ctx).filter(p=>!(me.dot&&p.id===me.dot.id));
-  box.innerHTML=chartSvg({S,st:ctx.stats(st8.lobby,st8.period),points:pts,me:me.dot,yLabel:st8.mode==='record'?L.y:`${grp?grp.short:'Rating group'} score`,moneyLabel:S<480?`${L.name} money vs. typical`:`${L.name} money to their campaigns`});
+  box.innerHTML=chartSvg({S,st:ctx.stats(st8.lobby,st8.period),points:pts,me:me.dot,yLabel:st8.mode==='record'?L.y:`${grp?grp.short:'Rating group'} score${opposes(st8.lobby,st8.group)?(S<480?' (high = against)':' (high = against this lobby)'):''}`,moneyLabel:S<480?`${L.name} money vs. typical`:`${L.name} money to their campaigns`});
 }
 // The row of both cards. host: the empty section; it keeps each card's own choices and draws again when the window changes size.
 export function mountMoneyCharts(host,ctx){
