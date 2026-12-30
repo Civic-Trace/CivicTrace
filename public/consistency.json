@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T12:36:17.022313+00:00",
+  "generated_at": "2026-12-30T14:48:24.412759+00:00",
   "methodology": {
     "version": "consistency-unweighted-v1",
     "rubric_version": "statement-action-v1",
@@ -20775,13 +20775,32 @@
                 "shared_keywords:aca,credits,tax"
               ],
               "review_reasons": [
-                "Awaiting classification"
+                "rate_limited"
               ],
+              "status": "error",
               "classification": null,
               "probabilities": null,
               "confidence": null,
               "review_status": "needs_review",
-              "status": "pending",
+              "error": "rate_limited",
+              "model": "gpt-6-luna",
+              "model_version": "gpt-6-luna",
+              "rubric_version": "statement-action-v1",
+              "probability_semantics": "uncalibrated_model_estimates",
+              "usage": {
+                "input_tokens": null,
+                "output_tokens": null,
+                "total_tokens": null,
+                "cost": null,
+                "currency": null
+              },
+              "metadata": {
+                "attempts": 3,
+                "retry_after_seconds": null
+              },
+              "aggregation_version": "consistency-unweighted-v1",
+              "input_fingerprint": "0847f75c5c1f56b3bb61e8c7cb7ef96aad2f539a660bc6db4876abc3ee84a608",
+              "classified_at": "2026-12-30T14:32:02.118833+00:00",
               "included_in_percentage": false
             },
             {
@@ -20844,13 +20863,32 @@
                 "shared_keywords:aca,credits,tax"
               ],
               "review_reasons": [
-                "Awaiting classification"
+                "rate_limited"
               ],
+              "status": "error",
               "classification": null,
               "probabilities": null,
               "confidence": null,
               "review_status": "needs_review",
-              "status": "pending",
+              "error": "rate_limited",
+              "model": "gpt-6-luna",
+              "model_version": "gpt-6-luna",
+              "rubric_version": "statement-action-v1",
+              "probability_semantics": "uncalibrated_model_estimates",
+              "usage": {
+                "input_tokens": null,
+                "output_tokens": null,
+                "total_tokens": null,
+                "cost": null,
+                "currency": null
+              },
+              "metadata": {
+                "attempts": 3,
+                "retry_after_seconds": null
+              },
+              "aggregation_version": "consistency-unweighted-v1",
+              "input_fingerprint": "2560be0f6c7a87f654bdba0697089d7da3bc9b6c87ea5a03fdbd77e7ccade15b",
+              "classified_at": "2026-12-30T14:35:33.334078+00:00",
               "included_in_percentage": false
             },
             {
@@ -20913,13 +20951,32 @@
                 "shared_keywords:government,high"
               ],
               "review_reasons": [
-                "Awaiting classification"
+                "rate_limited"
               ],
+              "status": "error",
               "classification": null,
               "probabilities": null,
               "confidence": null,
               "review_status": "needs_review",
-              "status": "pending",
+              "error": "rate_limited",
+              "model": "gpt-6-luna",
+              "model_version": "gpt-6-luna",
+              "rubric_version": "statement-action-v1",
+              "probability_semantics": "uncalibrated_model_estimates",
+              "usage": {
+                "input_tokens": null,
+                "output_tokens": null,
+                "total_tokens": null,
+                "cost": null,
+                "currency": null
+              },
+              "metadata": {
+                "attempts": 3,
+                "retry_after_seconds": null
+              },
+              "aggregation_version": "consistency-unweighted-v1",
+              "input_fingerprint": "7b662ecd5a24605127cb10ea5ae1f8f2c17ca3c807be08ee8ff61893d7f1010b",
+              "classified_at": "2026-12-30T14:35:37.264695+00:00",
               "included_in_percentage": false
             },
             {
@@ -20982,13 +21039,32 @@
                 "shared_keywords:federal,right"
               ],
               "review_reasons": [
-                "Awaiting classification"
+                "rate_limited"
               ],
+              "status": "error",
               "classification": null,
               "probabilities": null,
               "confidence": null,
               "review_status": "needs_review",
-              "status": "pending",
+              "error": "rate_limited",
+              "model": "gpt-6-luna",
+              "model_version": "gpt-6-luna",
+              "rubric_version": "statement-action-v1",
+              "probability_semantics": "uncalibrated_model_estimates",
+              "usage": {
+                "input_tokens": null,
+                "output_tokens": null,
+                "total_tokens": null,
+                "cost": null,
+                "currency": null
+              },
+              "metadata": {
+                "attempts": 3,
+                "retry_after_seconds": null
+              },
+              "aggregation_version": "consistency-unweighted-v1",
+              "input_fingerprint": "696c9cd9246452e53ae4b24d5edc0044a463d4fcbd13e7493fcab6e3701ab069",
+              "classified_at": "2026-12-30T14:35:41.353514+00:00",
               "included_in_percentage": false
             },
             {
@@ -21050,13 +21126,32 @@
                 "shared_keywords:federal,government"
               ],
               "review_reasons": [
-                "Awaiting classification"
+                "rate_limited"
               ],
+              "status": "error",
               "classification": null,
               "probabilities": null,
               "confidence": null,
               "review_status": "needs_review",
-              "status": "pending",
+              "error": "rate_limited",
+              "model": "gpt-6-luna",
+              "model_version": "gpt-6-luna",
+              "rubric_version": "statement-action-v1",
+              "probability_semantics": "uncalibrated_model_estimates",
+              "usage": {
+                "input_tokens": null,
+                "output_tokens": null,
+                "total_tokens": null,
+                "cost": null,
+                "currency": null
+              },
+              "metadata": {
+                "attempts": 3,
+                "retry_after_seconds": null
+              },
+              "aggregation_version": "consistency-unweighted-v1",
+              "input_fingerprint": "4e1aa50b7d0050243dbbbbc6211efa7602f45d34613bd0a227720ad60a9cefbe",
+              "classified_at": "2026-12-30T14:47:58.976061+00:00",
               "included_in_percentage": false
             },
             {
@@ -21122,13 +21217,32 @@
                 "shared_keywords:federal,government"
               ],
               "review_reasons": [
-                "Awaiting classification"
+                "rate_limited"
               ],
+              "status": "error",
               "classification": null,
               "probabilities": null,
               "confidence": null,
               "review_status": "needs_review",
-              "status": "pending",
+              "error": "rate_limited",
+              "model": "gpt-6-luna",
+              "model_version": "gpt-6-luna",
+              "rubric_version": "statement-action-v1",
+              "probability_semantics": "uncalibrated_model_estimates",
+              "usage": {
+                "input_tokens": null,
+                "output_tokens": null,
+                "total_tokens": null,
+                "cost": null,
+                "currency": null
+              },
+              "metadata": {
+                "attempts": 3,
+                "retry_after_seconds": null
+              },
+              "aggregation_version": "consistency-unweighted-v1",
+              "input_fingerprint": "14ea81f4f8645418a1db2e1b3313f28eaa6a4b578407fcce9619975635fc43f1",
+              "classified_at": "2026-12-30T14:48:03.044419+00:00",
               "included_in_percentage": false
             },
             {
@@ -21191,13 +21305,32 @@
                 "shared_keywords:make,more"
               ],
               "review_reasons": [
-                "Awaiting classification"
+                "rate_limited"
               ],
+              "status": "error",
               "classification": null,
               "probabilities": null,
               "confidence": null,
               "review_status": "needs_review",
-              "status": "pending",
+              "error": "rate_limited",
+              "model": "gpt-6-luna",
+              "model_version": "gpt-6-luna",
+              "rubric_version": "statement-action-v1",
+              "probability_semantics": "uncalibrated_model_estimates",
+              "usage": {
+                "input_tokens": null,
+                "output_tokens": null,
+                "total_tokens": null,
+                "cost": null,
+                "currency": null
+              },
+              "metadata": {
+                "attempts": 3,
+                "retry_after_seconds": null
+              },
+              "aggregation_version": "consistency-unweighted-v1",
+              "input_fingerprint": "9a523ca1713694ace19f0350c584a7e038c2ae8ee47d0a68ab06172692814615",
+              "classified_at": "2026-12-30T14:48:07.241979+00:00",
               "included_in_percentage": false
             },
             {
@@ -21368,13 +21501,32 @@
                 "shared_keywords:decade,mid,prohibit,redistricting"
               ],
               "review_reasons": [
-                "Awaiting classification"
+                "rate_limited"
               ],
+              "status": "error",
               "classification": null,
               "probabilities": null,
               "confidence": null,
               "review_status": "needs_review",
-              "status": "pending",
+              "error": "rate_limited",
+              "model": "gpt-6-luna",
+              "model_version": "gpt-6-luna",
+              "rubric_version": "statement-action-v1",
+              "probability_semantics": "uncalibrated_model_estimates",
+              "usage": {
+                "input_tokens": null,
+                "output_tokens": null,
+                "total_tokens": null,
+                "cost": null,
+                "currency": null
+              },
+              "metadata": {
+                "attempts": 3,
+                "retry_after_seconds": null
+              },
+              "aggregation_version": "consistency-unweighted-v1",
+              "input_fingerprint": "a9177754135a0e79965b68b163ca5cc6ea9c113de79da38b0d9d624ac25ee614",
+              "classified_at": "2026-12-30T14:48:11.353533+00:00",
               "included_in_percentage": false
             },
             {
@@ -21434,13 +21586,17 @@
               ],
               "review_reasons": [
                 "missing_substantive_description",
-                "Awaiting classification"
+                "Evidence needs review before classification"
               ],
               "classification": null,
               "probabilities": null,
               "confidence": null,
               "review_status": "needs_review",
-              "status": "pending",
+              "status": "blocked",
+              "rubric_version": "statement-action-v1",
+              "aggregation_version": "consistency-unweighted-v1",
+              "input_fingerprint": "336c513274b85d38a655e5d100f9426cf6693f41ee8bd7c31a8ab6af2f57f858",
+              "classified_at": "2026-12-30T14:48:11.451565+00:00",
               "included_in_percentage": false
             },
             {
@@ -21495,13 +21651,32 @@
                 "shared_keywords:prohibit,voters"
               ],
               "review_reasons": [
-                "Awaiting classification"
+                "rate_limited"
               ],
+              "status": "error",
               "classification": null,
               "probabilities": null,
               "confidence": null,
               "review_status": "needs_review",
-              "status": "pending",
+              "error": "rate_limited",
+              "model": "gpt-6-luna",
+              "model_version": "gpt-6-luna",
+              "rubric_version": "statement-action-v1",
+              "probability_semantics": "uncalibrated_model_estimates",
+              "usage": {
+                "input_tokens": null,
+                "output_tokens": null,
+                "total_tokens": null,
+                "cost": null,
+                "currency": null
+              },
+              "metadata": {
+                "attempts": 3,
+                "retry_after_seconds": null
+              },
+              "aggregation_version": "consistency-unweighted-v1",
+              "input_fingerprint": "6a5dae09f7f40cd70c9031bb1189ed3a5191e969bd798a85e7ea89c08f2e1c4e",
+              "classified_at": "2026-12-30T14:48:15.489555+00:00",
               "included_in_percentage": false
             }
           ],
@@ -21625,13 +21800,32 @@
                 "shared_keywords:enforcement,immigration"
               ],
               "review_reasons": [
-                "Awaiting classification"
+                "rate_limited"
               ],
+              "status": "error",
               "classification": null,
               "probabilities": null,
               "confidence": null,
               "review_status": "needs_review",
-              "status": "pending",
+              "error": "rate_limited",
+              "model": "gpt-6-luna",
+              "model_version": "gpt-6-luna",
+              "rubric_version": "statement-action-v1",
+              "probability_semantics": "uncalibrated_model_estimates",
+              "usage": {
+                "input_tokens": null,
+                "output_tokens": null,
+                "total_tokens": null,
+                "cost": null,
+                "currency": null
+              },
+              "metadata": {
+                "attempts": 3,
+                "retry_after_seconds": null
+              },
+              "aggregation_version": "consistency-unweighted-v1",
+              "input_fingerprint": "c730003ba0f8a279b6dd8c95c671ad6ea3f4c6087530b41b52b721cfadc3e0c6",
+              "classified_at": "2026-12-30T14:48:19.524914+00:00",
               "included_in_percentage": false
             },
             {
@@ -21693,13 +21887,17 @@
               ],
               "review_reasons": [
                 "missing_substantive_description",
-                "Awaiting classification"
+                "Evidence needs review before classification"
               ],
               "classification": null,
               "probabilities": null,
               "confidence": null,
               "review_status": "needs_review",
-              "status": "pending",
+              "status": "blocked",
+              "rubric_version": "statement-action-v1",
+              "aggregation_version": "consistency-unweighted-v1",
+              "input_fingerprint": "88b2d6687122d7125a9d33a28cde6a18e61b59539a63e81fb80e38f2f9b449f9",
+              "classified_at": "2026-12-30T14:48:19.619971+00:00",
               "included_in_percentage": false
             }
           ],
@@ -22406,13 +22604,17 @@
               ],
               "review_reasons": [
                 "unknown_date",
-                "Awaiting classification"
+                "Evidence needs review before classification"
               ],
               "classification": null,
               "probabilities": null,
               "confidence": null,
               "review_status": "needs_review",
-              "status": "pending",
+              "status": "blocked",
+              "rubric_version": "statement-action-v1",
+              "aggregation_version": "consistency-unweighted-v1",
+              "input_fingerprint": "4dbef6b7f7d5d4107d766f4d5a147c9c36654649ba391d06a423c90efbd09446",
+              "classified_at": "2026-12-30T14:48:19.678534+00:00",
               "included_in_percentage": false
             },
             {
@@ -22479,13 +22681,17 @@
               ],
               "review_reasons": [
                 "unknown_date",
-                "Awaiting classification"
+                "Evidence needs review before classification"
               ],
               "classification": null,
               "probabilities": null,
               "confidence": null,
               "review_status": "needs_review",
-              "status": "pending",
+              "status": "blocked",
+              "rubric_version": "statement-action-v1",
+              "aggregation_version": "consistency-unweighted-v1",
+              "input_fingerprint": "ff4e8e5244ca340ae658c722036584945b1c6efa5a00807547c2314309c81721",
+              "classified_at": "2026-12-30T14:48:19.736782+00:00",
               "included_in_percentage": false
             },
             {
@@ -22551,13 +22757,17 @@
               ],
               "review_reasons": [
                 "unknown_date",
-                "Awaiting classification"
+                "Evidence needs review before classification"
               ],
               "classification": null,
               "probabilities": null,
               "confidence": null,
               "review_status": "needs_review",
-              "status": "pending",
+              "status": "blocked",
+              "rubric_version": "statement-action-v1",
+              "aggregation_version": "consistency-unweighted-v1",
+              "input_fingerprint": "3f35d94842cbd0539e8e52d9a902b75caea945c8eb475f40f5746b52232d78b7",
+              "classified_at": "2026-12-30T14:48:19.794603+00:00",
               "included_in_percentage": false
             },
             {
@@ -22617,13 +22827,17 @@
               ],
               "review_reasons": [
                 "unknown_date",
-                "Awaiting classification"
+                "Evidence needs review before classification"
               ],
               "classification": null,
               "probabilities": null,
               "confidence": null,
               "review_status": "needs_review",
-              "status": "pending",
+              "status": "blocked",
+              "rubric_version": "statement-action-v1",
+              "aggregation_version": "consistency-unweighted-v1",
+              "input_fingerprint": "2c4e38215f41ce04516a8a7d1eb3372ae4cd9978fddeb6d4ceb400a4fa2076d8",
+              "classified_at": "2026-12-30T14:48:19.852270+00:00",
               "included_in_percentage": false
             },
             {
@@ -22689,13 +22903,17 @@
               ],
               "review_reasons": [
                 "unknown_date",
-                "Awaiting classification"
+                "Evidence needs review before classification"
               ],
               "classification": null,
               "probabilities": null,
               "confidence": null,
               "review_status": "needs_review",
-              "status": "pending",
+              "status": "blocked",
+              "rubric_version": "statement-action-v1",
+              "aggregation_version": "consistency-unweighted-v1",
+              "input_fingerprint": "e1fcc72bda6529bc689aaa8b20b615b2dd5b7da17616ea7bad4a71ccd01d1576",
+              "classified_at": "2026-12-30T14:48:19.909712+00:00",
               "included_in_percentage": false
             },
             {
@@ -22761,13 +22979,17 @@
               ],
               "review_reasons": [
                 "unknown_date",
-                "Awaiting classification"
+                "Evidence needs review before classification"
               ],
               "classification": null,
               "probabilities": null,
               "confidence": null,
               "review_status": "needs_review",
-              "status": "pending",
+              "status": "blocked",
+              "rubric_version": "statement-action-v1",
+              "aggregation_version": "consistency-unweighted-v1",
+              "input_fingerprint": "84f98525eef66050d9fcfa5b801264afbe28d6469964b6458a454e4c9098a7b0",
+              "classified_at": "2026-12-30T14:48:19.967694+00:00",
               "included_in_percentage": false
             }
           ],
@@ -22875,13 +23097,32 @@
                 "shared_keywords:coastal,drilling,florida,near,offshore,protection"
               ],
               "review_reasons": [
-                "Awaiting classification"
+                "rate_limited"
               ],
+              "status": "error",
               "classification": null,
               "probabilities": null,
               "confidence": null,
               "review_status": "needs_review",
-              "status": "pending",
+              "error": "rate_limited",
+              "model": "gpt-6-luna",
+              "model_version": "gpt-6-luna",
+              "rubric_version": "statement-action-v1",
+              "probability_semantics": "uncalibrated_model_estimates",
+              "usage": {
+                "input_tokens": null,
+                "output_tokens": null,
+                "total_tokens": null,
+                "cost": null,
+                "currency": null
+              },
+              "metadata": {
+                "attempts": 3,
+                "retry_after_seconds": null
+              },
+              "aggregation_version": "consistency-unweighted-v1",
+              "input_fingerprint": "e7b22419903086d6241afbb522c0cb3cb6ce65abb3a97ff7540c4ecdb5a2569b",
+              "classified_at": "2026-12-30T14:48:23.915827+00:00",
               "included_in_percentage": false
             },
             {
@@ -22941,13 +23182,17 @@
               ],
               "review_reasons": [
                 "missing_substantive_description",
-                "Awaiting classification"
+                "Evidence needs review before classification"
               ],
               "classification": null,
               "probabilities": null,
               "confidence": null,
               "review_status": "needs_review",
-              "status": "pending",
+              "status": "blocked",
+              "rubric_version": "statement-action-v1",
+              "aggregation_version": "consistency-unweighted-v1",
+              "input_fingerprint": "6b0c32ec99a9308617bd060e4a7785e163f62861e099f4fed2c6c66ee803059f",
+              "classified_at": "2026-12-30T14:48:24.010908+00:00",
               "included_in_percentage": false
             },
             {

@@ -64,7 +64,7 @@
         "report": "APR Q 2026",
         "start": "2026-01-01"
       },
-      "reportKey": "1927235,1927382,1927384,1938858,1964549,1977484,2054452"
+      "reportKey": "1927235,1927382,1927384,1938858,1964549,1977484,1985508,1999885,2008517,2013179,2032677,2037329,2054452"
     },
     "jjohnson": {
       "committee": "C00843003",
@@ -163,7 +163,7 @@
         "report": "OCT Q 2026",
         "start": "2026-07-01"
       },
-      "reportKey": "1887660,1903035,1920985,1942204,1948216,1966409,1974994,1997285,2027969,2058752"
+      "reportKey": "1887660,1903035,1920985,1942204,1948216,1966409,1974994,1997285,2027969,2039922,2058752"
     },
     "watsoncoleman": {
       "committee": "C00558437",
@@ -242,7 +242,182 @@
         "report": "OCT Q 2026",
         "start": "2026-07-01"
       },
-      "reportKey": "1887079,1901962,1920383,1939779,1961893,1992111,2024028,2055165"
+      "reportKey": "1887079,1901962,1920383,1939779,1961893,1992111,2024028,2036820,2055165"
+    },
+    "smith": {
+      "committee": "C00663781",
+      "start": "2025-01-01",
+      "end": "2026-09-30",
+      "subtotal": 23000,
+      "retrieved": 23000,
+      "nChecks": 5,
+      "reports": [
+        {
+          "report": "APR Q 2025",
+          "filing": "1913396",
+          "start": "2025-01-01",
+          "end": "2025-03-31",
+          "subtotal": 23000,
+          "retrieved": 23000,
+          "n": 5
+        },
+        {
+          "report": "JUL Q 2025",
+          "filing": "1913399",
+          "start": "2025-04-01",
+          "end": "2025-06-30",
+          "subtotal": 0,
+          "retrieved": 0,
+          "n": 0
+        },
+        {
+          "report": "OCT Q 2025",
+          "filing": "1920054",
+          "start": "2025-07-01",
+          "end": "2025-09-30",
+          "subtotal": 0,
+          "retrieved": 0,
+          "n": 0
+        },
+        {
+          "report": "YEAR-END 2025",
+          "filing": "1942837",
+          "start": "2025-10-01",
+          "end": "2025-12-31",
+          "subtotal": 0,
+          "retrieved": 0,
+          "n": 0
+        },
+        {
+          "report": "APR Q 2026",
+          "filing": "1964005",
+          "start": "2026-01-01",
+          "end": "2026-03-31",
+          "subtotal": 0,
+          "retrieved": 0,
+          "n": 0
+        },
+        {
+          "report": "JUL Q 2026",
+          "filing": "1993141",
+          "start": "2026-04-01",
+          "end": "2026-06-30",
+          "subtotal": 0,
+          "retrieved": 0,
+          "n": 0
+        },
+        {
+          "report": "OCT Q 2026",
+          "filing": "2024991",
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "subtotal": 0,
+          "retrieved": 0,
+          "n": 0
+        }
+      ],
+      "kinds": {
+        "leadership": 20000,
+        "membership": 3000
+      },
+      "switchedAfter": null,
+      "reportKey": "1913396,1913399,1920054,1942837,1964005,1993141,2024991"
+    },
+    "sanders": {
+      "committee": "C00411330",
+      "start": "2025-01-01",
+      "end": "2026-11-23",
+      "subtotal": 27,
+      "retrieved": 27,
+      "nChecks": 1,
+      "reports": [
+        {
+          "report": "APR Q 2025",
+          "filing": "1887707",
+          "start": "2025-01-01",
+          "end": "2025-03-31",
+          "subtotal": 27,
+          "retrieved": 27,
+          "n": 1
+        },
+        {
+          "report": "JUL Q 2025",
+          "filing": "1902303",
+          "start": "2025-04-01",
+          "end": "2025-06-30",
+          "subtotal": 0,
+          "retrieved": 0,
+          "n": 0
+        },
+        {
+          "report": "OCT Q 2025",
+          "filing": "1920706",
+          "start": "2025-07-01",
+          "end": "2025-09-30",
+          "subtotal": 0,
+          "retrieved": 0,
+          "n": 0
+        },
+        {
+          "report": "YEAR-END 2025",
+          "filing": "1941858",
+          "start": "2025-10-01",
+          "end": "2025-12-31",
+          "subtotal": 0,
+          "retrieved": 0,
+          "n": 0
+        },
+        {
+          "report": "APR Q 2026",
+          "filing": "1965001",
+          "start": "2026-01-01",
+          "end": "2026-03-31",
+          "subtotal": 0,
+          "retrieved": 0,
+          "n": 0
+        },
+        {
+          "report": "JUL Q 2026",
+          "filing": "2003883",
+          "start": "2026-04-01",
+          "end": "2026-06-30",
+          "subtotal": 0,
+          "retrieved": 0,
+          "n": 0
+        },
+        {
+          "report": "OCT Q 2026",
+          "filing": "2023789",
+          "start": "2026-07-01",
+          "end": "2026-09-30",
+          "subtotal": 0,
+          "retrieved": 0,
+          "n": 0
+        },
+        {
+          "report": "PRE-GENERAL 2026",
+          "filing": "2035783",
+          "start": "2026-10-01",
+          "end": "2026-10-14",
+          "subtotal": 0,
+          "retrieved": 0,
+          "n": 0
+        },
+        {
+          "report": "POST-GENERAL 2026",
+          "filing": "2052642",
+          "start": "2026-10-15",
+          "end": "2026-11-23",
+          "subtotal": 0,
+          "retrieved": 0,
+          "n": 0
+        }
+      ],
+      "kinds": {
+        "other": 27
+      },
+      "switchedAfter": null,
+      "reportKey": "1887707,1902303,1920706,1941858,1965001,2003883,2023789,2035783,2052642"
     }
   },
   "failed": {}
