@@ -156,6 +156,10 @@ export const JOBS=[
   // Since Dec. 16, 2026 (the owner's call): the hosted copy on Cloudflare is only as fresh as its last upload, so each day, after
   // the daily jobs above, the tests run, every /api answer is saved again and the site is uploaded (npm run deploy:saved). Needs
   // `npx wrangler login` done once on this computer. A failed test stops the upload, and the site keeps yesterday's copy.
+  // Daily (weekly Dec. 26, 2026; daily since Dec. 30, 2026, the owner's call): the PAC lines of every profile under the 80% bar, read from the FEC's processed
+  // reports (the FEC takes a few weeks to process a filing, so a profile can need several passes), then each group's PAC gifts rebuilt
+  // from them. A profile already at 80% is skipped, so a pass with nothing to read costs no calls. Needs FEC_API_KEY.
+  {key:'pac-lines',when:'day',needs:'FEC_API_KEY',what:'Big Money Independence: PAC lines for the profiles under 80% read, and the funders rebuilt',wait:60,hours:4,steps:[['scripts/fill-pac-lines.mjs'],['scripts/build-funders.mjs']]},
   {key:'deploy-saved',when:'day',what:'the hosted copy of the site on Cloudflare (tests, saved answers, upload)',hours:2,steps:[['scripts/deploy-saved.mjs']]},
   // Each PAC's FEC ID and type (shown only; since Dec. 10, 2026), an hour after another FEC job.
   {key:'pac-types',when:'month',what:'each PAC\'s FEC committee ID and type',wait:60,hours:2,steps:[['scripts/build-pac-types.mjs']]},
@@ -200,10 +204,6 @@ export const JOBS=[
   // name that points to a tracker or by size. Writes data/superpac-gaps.json for the owner to look at; nothing is counted from it.
   {key:'superpac-gaps',when:'month',what:'super PACs that are on no tracker\'s list (the gap check)',wait:30,hours:2,steps:[['scripts/superpac-gaps.mjs']]},
   {key:'labor-pacs',when:'year',what:'the union committees for Pro-Union',steps:[['scripts/build-labor-pacs.mjs']]},
-  // Weekly (since Dec. 26, 2026, the owner's call): the PAC lines of every profile under the 80% bar, read from the FEC's processed
-  // reports (the FEC takes a few weeks to process a filing, so a profile can need several passes), then each group's PAC gifts rebuilt
-  // from them. A profile already at 80% is skipped, so a pass with nothing to read costs no calls. Needs FEC_API_KEY.
-  {key:'pac-lines',when:'week',day:4,hour:7,needs:'FEC_API_KEY',what:'Big Money Independence: PAC lines for the profiles under 80% read, and the funders rebuilt',wait:60,hours:4,steps:[['scripts/fill-pac-lines.mjs'],['scripts/build-funders.mjs']]},
   {key:'campaign-sites',when:'election-december',day:1,what:'campaign websites from the Wayback Machine',hours:48,
     steps:now=>[['scripts/collect-campaign-text.mjs','--everyone','--from',String(now.getFullYear()-4),'--pages','8']]},
   // Weekly (since Dec. 22, 2026): campaign pages the Wayback Machine was too slow for (--finish: only campaigns with pages "not read" or
