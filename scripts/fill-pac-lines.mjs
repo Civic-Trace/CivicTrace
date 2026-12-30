@@ -49,7 +49,7 @@ export function sectorOf(name,committee,known){
 // coverage_start_date, coverage_end_date, other_political_committee_contributions_period, most_recent}]; records: its
 // Schedule A line 11C rows. data: research.json (pacNames, pacIds, pacCommittees are added to in place); committees: {id:
 // [name, type, designation, organization type]} for the PACs not on file yet. Returns {pac, added} (the PACs added).
-export function pacLines(person,reports,records,data,committees={}){
+export function pacLines(person,reports,records,data,committees={},raw=new Set()){
   const {start,end}=person.camp;
   const inPeriod=r=>day(r.coverage_end_date)>=start&&day(r.coverage_start_date)<=end;
   // Each report once (its latest version for the totals). A check belongs to its report by the version it was filed in,
@@ -88,7 +88,7 @@ export function pacLines(person,reports,records,data,committees={}){
   }
   rows.sort((a,b)=>a[3]-b[3]||b[1]-a[1]);
   const filings=reps.map((r,i)=>{const file=usedFile.get(keyOf(r))??r.file_number,got=rows.filter(x=>x[3]===i),retrieved=Math.round(got.reduce((t,x)=>t+x[1],0)*100)/100,subtotal=Math.round(Number(r.other_political_committee_contributions_period||0)*100)/100;
-    return {report:reportName(r),start:day(r.coverage_start_date),end:day(r.coverage_end_date),filing:String(file),subtotal,retrieved,n:got.length,over:retrieved>subtotal+1,url:`https://docquery.fec.gov/cgi-bin/forms/${person.fecCmte}/${file}/sa/11C`};});
+    return {report:reportName(r),start:day(r.coverage_start_date),end:day(r.coverage_end_date),filing:String(file),subtotal,retrieved,n:got.length,over:retrieved>subtotal+1,url:`https://docquery.fec.gov/cgi-bin/forms/${person.fecCmte}/${file}/sa/11C`,...(raw.has(String(file))?{raw:true}:{})};});
   const subtotal=Math.round(filings.reduce((t,f)=>t+f.subtotal,0)*100)/100,retrieved=Math.round(rows.reduce((t,x)=>t+x[1],0)*100)/100;
   const byCat=[...rows.reduce((m,x)=>m.set(x[2],(m.get(x[2])||0)+x[1]),new Map())].map(([k,v])=>[k,Math.round(v*100)/100]).sort((a,b)=>b[1]-a[1]);
   // A report with PAC money but no rows yet: the FEC hasn't processed it (it takes a few weeks after filing).
@@ -97,8 +97,43 @@ export function pacLines(person,reports,records,data,committees={}){
   const pac={window:filings.length?`${mon(filings[0].start)} – ${mon(filings.at(-1).end)}`:'',filings,rows,subtotal,retrieved,
     coverage:subtotal>0?Math.round(retrieved/subtotal*100):null,periodTotal:subtotal,byCat,nPacs:new Set(rows.map(x=>x[0])).size,
     gap:`Every report from ${mon(start)} to ${mon(end)}, from the FEC's processed PAC contributions (Schedule A, line 11C), read ${new Date().toISOString().slice(0,10)} (npm run pacs:lines).`
+      +(filings.some(f=>f.raw)?` Read from the filed report itself, not the FEC's processed list, because the FEC hadn't processed it: ${filings.filter(f=>f.raw).map(f=>`the ${f.report} report (${usd(f.retrieved)}, matching its ${usd(f.subtotal)} PAC total)`).join(', ')}.`:'')
       +(unprocessed.length?` Not processed by the FEC yet, so not itemized here: ${unprocessed.map(f=>`the ${f.report} report (${usd(f.subtotal)} from PACs)`).join(', ')}.`:'')};
   return {pac,added,unprocessed};
+}
+
+// A report the FEC hasn't processed yet (since Dec. 30, 2026): the FEC posts every filing as filed (docquery.fec.gov/dcdev/posted/
+// <filing>.fec) before its processed list has the checks. rawPacRecords turns that file's Schedule A line 11C rows (SA11C) into the
+// same records the processed list gives. Memo rows (a conduit's copy of an earmarked gift, marked X) are left out, as the processed
+// list does. Used only when the checks add up to the report's own PAC total to within $1 (rawReconciles): a file that doesn't
+// match, or whose rows don't look right, is not used and the report stays "waiting". Fields of format 8.x: 1 committee, 2 transaction
+// ID, 6 name, 19 date (YYYYMMDD), 20 amount, 25 the giver's committee ID, 42 memo code.
+export function rawPacRecords(text,report){
+  const out=[];
+  for(const line of String(text).split('\n')){
+    if(!line.startsWith('SA11C\x1c'))continue;
+    const f=line.replace(/\r$/,'').split('\x1c');
+    const date=f[19]||'',amount=f[20]||'',id=f[25]||'';
+    if(!/^\d{8}$/.test(date)||!/^-?\d+(\.\d+)?$/.test(amount)||(id&&!/^C\d{8}$/.test(id)))return null;   // not the layout this reads
+    out.push({file_number:report.file_number,report_type:report.report_type,report_year:report.report_year,line_number:'F3-11C',
+      contributor_id:id||null,contributor_name:f[6]||'',contribution_receipt_amount:Number(amount),
+      contribution_receipt_date:`${date.slice(0,4)}-${date.slice(4,6)}-${date.slice(6,8)}`,transaction_id:f[2]||null,memo_code:f[42]==='X'?'X':null,from_filed_report:true});
+  }
+  return out;
+}
+export const rawReconciles=(records,subtotal)=>!!records&&Math.abs(records.filter(r=>r.memo_code!=='X').reduce((t,r)=>t+r.contribution_receipt_amount,0)-subtotal)<1;
+// The unprocessed reports' checks, read from the filed reports: {records, files} (files: the filing numbers that matched and were used).
+export async function readFiledReports(unprocessed,reportOf,fetchText){
+  const records=[],files=new Set(),notes=[];
+  for(const f of unprocessed){
+    try{
+      const rep=reportOf(f.filing);if(!rep)continue;
+      const rows=rawPacRecords(await fetchText(`https://docquery.fec.gov/dcdev/posted/${f.filing}.fec`),rep);
+      if(rawReconciles(rows,f.subtotal)){records.push(...rows);files.add(String(f.filing));}
+      else notes.push(`the ${f.report} filed report didn't add up to its PAC total, so it isn't used`);
+    }catch(e){notes.push(`the ${f.report} filed report couldn't be read (${e.message})`);}
+  }
+  return {records,files,notes};
 }
 
 // A candidate's other authorized committees (since Dec. 26, 2026): the FEC's candidate totals, which the campaign money figures
@@ -157,7 +192,20 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
       const ids=[...new Set(reads.flatMap(r=>r.records).map(r=>r.contributor_id).filter(id=>/^C\d{8}$/.test(id||'')&&!(data.pacCommittees||{})[id]))];
       const committees=ids.length?await lookupCommittees(ids,get):{};
       const parts=[],addedAll=[],unprocessedAll=[];
-      for(const r of reads){const x=pacLines({...p,fecCmte:r.cmte},r.reports,r.records,data,committees);parts.push({pac:x.pac,cmte:r.cmte});addedAll.push(...x.added);unprocessedAll.push(...x.unprocessed);}
+      const fetchText=async u=>{for(let k=0;;k++){try{const res=await fetch(u);if(!res.ok)throw new Error(`HTTP ${res.status}`);return new TextDecoder('latin1').decode(await res.arrayBuffer());}catch(e){if(k>=2)throw e;await sleep(3000*(k+1));}}};
+      for(const r of reads){
+        let x=pacLines({...p,fecCmte:r.cmte},r.reports,r.records,data,committees);
+        // Reports the FEC hasn't processed: read the checks from the filed reports, when they add up to the report's PAC total.
+        if(x.unprocessed.length){
+          const byFile=new Map(r.reports.map(q=>[String(q.file_number),q]));
+          const {records,files,notes}=await readFiledReports(x.unprocessed,id=>byFile.get(String(id)),fetchText);
+          for(const n of notes)console.log(`  ${n}`);
+          if(records.length){
+            const need=[...new Set(records.map(q=>q.contributor_id).filter(id=>id&&!(data.pacCommittees||{})[id]&&!committees[id]))];
+            if(need.length)Object.assign(committees,await lookupCommittees(need,get));
+            const y=pacLines({...p,fecCmte:r.cmte},r.reports,[...r.records,...records],data,committees,files);x={pac:y.pac,added:[...x.added,...y.added],unprocessed:y.unprocessed};}
+        }
+        parts.push({pac:x.pac,cmte:r.cmte});addedAll.push(...x.added);unprocessedAll.push(...x.unprocessed);}
       const pac=mergePac(parts),added=addedAll,unprocessed=unprocessedAll;
       if(mains.length>1)console.log(`  also read ${mains.slice(1).join(', ')} (the candidate's other authorized committees)`);
       const before=pacRead(p),total=Number(p.camp.pac);
