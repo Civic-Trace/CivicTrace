@@ -137,6 +137,9 @@ function rollLine(b,v){
 }
 
 // --- The scan. bills: the index's records (current Congress, and the last one when the window crosses Jan. 3);
+// A signing from the Library of Congress's action list. Some signings are recorded as "Signed by President" before the Public Law
+// number is added (the step then has no number): that is "signed, number not recorded yet", never "Public Law undefined".
+export function lawOf(step){return step.law?{law:`Public Law ${step.law}`,date:step.date}:{lawPending:true,date:step.date};}
 // amendments: the index's amendment records; research: public/research.json. Returns {items, ruleOne, voiceOnly}.
 export function scanBills(bills,{from,to,research,amendments=[]}){
   const site=siteOf(research),byShort=new Map();
@@ -153,10 +156,10 @@ export function scanBills(bills,{from,to,research,amendments=[]}){
     if(onSite){
       // a bill the tab already has: new roll calls, and a law it doesn't show yet
       const fresh=rolls.filter(v=>!site.votes.has(voteKey({...v,c:v.c||b.c})));
-      const lawNew=lawStep&&((inWindow(lawStep.date,from,to)&&onSite.status!=='law')||(onSite.lawPending&&!onSite.law));
+      const lawNew=lawStep&&((inWindow(lawStep.date,from,to)&&onSite.status!=='law')||(onSite.lawPending&&!onSite.law&&lawStep.law));
       if(!fresh.length&&!lawNew)continue;
       items.push({kind:'update',id:b.id,site:onSite.id,num:billNum(b),title:onSite.title,
-        ...(lawNew?{law:`Public Law ${lawStep.law}`,date:lawStep.date}:{}),rolls:fresh.map(v=>rollLine(b,v)),
+        ...(lawNew?lawOf(lawStep):{}),rolls:fresh.map(v=>rollLine(b,v)),
         links:{congress:congressUrl(b)+'/all-actions',status:statusUrl(b)}});
       continue;
     }
@@ -174,7 +177,7 @@ export function scanBills(bills,{from,to,research,amendments=[]}){
       // the same name on another bill means its text moved here only when this bill was renamed; otherwise it's a companion
       ...(sameAs.length?(n.renamed?{sameAs}:{companions:sameAs}):{}),...(subs.length?{substitute:subs}:{}),...(maybe.length?{maybeOnSite:maybe}:{}),
       status:lawStep&&lawStep.date<=to?'law':(b.steps||[]).some(s=>s.date<=to&&(s.what==='passed'||s.what==='agreed'))?'passed':'voted',
-      ...(lawStep&&lawStep.date<=to?{law:`Public Law ${lawStep.law}`,date:lawStep.date}:{}),
+      ...(lawStep&&lawStep.date<=to?lawOf(lawStep):{}),
       steps:(b.steps||[]).filter(s=>s.date<=to),last:last?{date:last.date,text:last.text}:b.latest||null,
       rolls:rolls.map(v=>rollLine(b,v)),area:b.area||null,
       summary:b.summary?clipSummary(b.summary):null,
@@ -237,9 +240,10 @@ export function entryOf(it,extraAka=[]){
   const aka=[...new Set([...(it.aka||[]),...extraAka].map(x=>String(x).trim()).filter(Boolean))];
   const notes=[];
   if(it.renamed)notes.push(`It was introduced as the ${it.renamed.from}; its name changed to the ${it.renamed.to} when its text was replaced${it.sameAs?.length?` (it now carries the text of ${it.sameAs.map(x=>billNum({c:+x.split('-')[0],t:x.split('-')[1],n:+x.split('-')[2]})).join(', ')})`:''}.`);
+  if(it.status==='law'&&it.lawPending)notes.push(`Signed ${longDay(it.date)}. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it.`);
   notes.push('Its roll calls aren\'t on the key-vote list, so they don\'t count toward any score.');
   return Object.fromEntries(Object.entries({id:it.id,title:it.title,aka:aka.length?aka:undefined,
-    status:it.status==='law'?'law':'not',law:it.status==='law'?it.law:undefined,date:it.status==='law'?it.date:undefined,
+    status:it.status==='law'?'law':'not',law:it.status==='law'?it.law:undefined,lawPending:it.status==='law'&&it.lawPending?true:undefined,date:it.status==='law'?it.date:undefined,
     stage:it.status==='law'?undefined:stageOf(it),area:AREA[it.area]||undefined,
     statusSrc:{t:`Congress.gov: ${it.num} (${ordinal(it.congress)} Congress), all actions`,u:it.links.actions},
     summary:it.summary||undefined,summarySrc:it.summary?{t:`CRS summary of ${it.num} (${ordinal(it.congress)} Congress), GovInfo bill status`,u:it.links.status}:undefined,
@@ -254,6 +258,7 @@ export function applyApproved(items,research,{aka=[]}={}){
       r.billIndex.push(entryOf(it,aka));done.push(`${it.num} (${it.title}) added to the Legislation tab`);
     }else{
       const e=r.billIndex.find(x=>x.id===it.site);
+      if(e&&it.lawPending&&e.status!=='law'){Object.assign(e,{status:'law',lawPending:true,date:it.date});delete e.stage;e.note=`Signed ${longDay(it.date)}. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. ${e.note||''}`.trim();done.push(`${it.num}: now shows as signed, its Public Law number not recorded yet`);}
       if(e&&it.law&&(e.status!=='law'||!e.law)){Object.assign(e,{status:'law',law:it.law,date:it.date});delete e.stage;if(e.lawPending){delete e.lawPending;e.note=String(e.note||'').replace(/ Congress\.gov and GovInfo hadn't recorded[^.]*\.[^.]*\./,'');}done.push(`${it.num}: now shows as ${it.law}`);}
       if((it.rolls||[]).length)done.push(`${it.num}: roll call${it.rolls.length>1?'s':''} ${it.rolls.map(v=>`${CH[v.ch]} ${v.roll}`).join(', ')} noted (adding to the key-vote list is a separate step, since it changes scores)`);
     }
@@ -263,13 +268,13 @@ export function applyApproved(items,research,{aka=[]}={}){
 // Rule 3: applies every law in the queue to research.json by itself. A listed bill's new roll calls stay waiting.
 // Returns {research, queue, reviews, done: [lines]}.
 export function autoApplyLaws(queue,reviews,research,at){
-  const laws=(queue.items||[]).filter(x=>x.kind==='new'?x.status==='law':!!x.law);
+  const laws=(queue.items||[]).filter(x=>x.kind==='new'?x.status==='law':!!(x.law||x.lawPending));
   if(!laws.length)return {research,queue,reviews,done:[]};
   const applied=applyApproved(laws,research);
   const lawIds=new Set(laws.map(x=>x.id+'|'+x.kind));
   const left=(queue.items||[]).flatMap(x=>{
     if(!lawIds.has(x.id+'|'+x.kind))return [x];
-    if(x.kind==='update'&&(x.rolls||[]).length){const {law,date,...rest}=x;return [rest];}
+    if(x.kind==='update'&&(x.rolls||[]).length){const {law,lawPending,date,...rest}=x;return [rest];}
     return [];
   }).map((x,i)=>({...x,n:i+1}));
   return {research:applied.research,queue:{...queue,items:left},
