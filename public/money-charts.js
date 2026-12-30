@@ -94,7 +94,7 @@ export const cardTitle={record:'Lobby Money vs Voting Record',group:'Lobby Money
 const SPACE='\u00a0';
 function chamberWho(ch){return ch==='S'?'senators':'House members';}
 
-export function cardState(mode,ctx){return {mode,lobby:'union',period:'five',group:DEFAULT_GROUP.union};}
+export function cardState(mode,ctx){return {mode,lobby:'union',period:'five',group:DEFAULT_GROUP.union,about:false};}
 
 // The dots for one card: members of the chamber with both a score and a read amount.
 export function pointsFor(st8,ctx){
@@ -127,7 +127,8 @@ export function cardHTML(st8,ctx){
   if(me.money==null)wait=`<div class="mc-wait"><b>${L.name} money for ${PERIOD_PHRASE[st8.period]} isn't read yet</b>, so there is no dot for ${who}. It is not $0.</div>`;
   else if(me.rec?.score==null)wait=`<div class="mc-wait"><b>${mode==='record'?(me.rec&&me.rec.points!=null?`${me.rec.points} of ${MIN_OWN_POINTS} points needed`:`${who} has no ${esc(L.y)} on file`):`${esc(grp?grp.label:'This group')} has no score for ${who}`}</b>, so there is no dot for them. We don't guess.</div>`;
   const legend=`<div class="cmp-legend"><span><i class="cmp-dot cmp-D"></i>Democrats</span><span><i class="cmp-dot cmp-R"></i>Republicans</span><span><i class="cmp-dot cmp-I"></i>Independents</span></div><p class="mc-small">Compared with ${pts.length} ${cw} that have both numbers${stt?`; ${pts.filter(p=>p.money>0).length} of them took any ${L.name} money in this period and the rest are at $0`:''}. Most = the most any ${ctx.chamber==='S'?'senator':'House member'} got. Bigger bubble = more people at that spot; numbers show 10 or more. Top = ${mode==='record'?L.top:`a higher score from ${esc(grp?grp.short:'the group')}${against?', which points AGAINST this lobby':''}`}.</p>`;
-  const note=mode==='record'?`<div class="mc-warn"><b>About this score:</b> ${esc(L.src)}.${st8.lobby==='aipac'?' Votes, cosponsoring and sponsoring count; statements do not.':''}</div>`:mode==='group'?`<div class="mc-warn"><b>About this rating:</b> ${esc(GROUP_NOTES[st8.group]||(grp?.flat?`Little spread: nearly every Democrat scores about ${grp.dem} and nearly every Republican about ${grp.rep}, so the dots stack in two rows and the chart mostly shows party.`:`${grp?grp.label:'This group'}'s own scorecard.`))}</div>`:'';
+  const box=(label,body,hint)=>`<details class="mc-about" data-mc-about${st8.about?' open':''}><summary><b>${label}</b>${hint?` <span class="mc-hint">${esc(hint)}</span>`:''}</summary><p>${body}</p></details>`;
+  const note=mode==='record'?box('About this score',`${esc(L.src)}.${st8.lobby==='aipac'?' Votes, cosponsoring and sponsoring count; statements do not.':''}`):mode==='group'?box('About this rating',esc(GROUP_NOTES[st8.group]||(grp?.flat?`Little spread: nearly every Democrat scores about ${grp.dem} and nearly every Republican about ${grp.rep}, so the dots stack in two rows and the chart mostly shows party.`:`${grp?grp.label:'This group'}'s own scorecard.`)),against?'high score = against this lobby':grp?.flat?'little spread':''):'';
   const crypto=st8.lobby==='crypto'?' Crypto money is PAC checks only; super PAC spending (Fairshake and others) is not money the campaign took, so it is not counted.':'';
   let table='';
   if(mode==='record'){
@@ -161,6 +162,7 @@ export function mountMoneyCharts(host,ctx){
     else if(pb){s.period=pb.dataset.mcPeriod;paint(m);}});
   host.addEventListener('change',e=>{const sel=e.target.closest('[data-mc-group]');if(!sel)return;states.group.group=sel.value;paint('group');});
   let t=0;const redraw=()=>{clearTimeout(t);t=setTimeout(()=>{if(!host.isConnected){removeEventListener('resize',redraw);return;}for(const m of ['record','group']){const c=host.querySelector(`[data-mc="${m}"]`);if(c)drawCard(c,states[m],ctx);}},120);};
+  host.addEventListener('toggle',e=>{const d=e.target.closest?.('[data-mc-about]'),c=d&&d.closest('[data-mc]');if(c)states[c.dataset.mc].about=d.open;},true);
   addEventListener('resize',redraw);
   return states;
 }

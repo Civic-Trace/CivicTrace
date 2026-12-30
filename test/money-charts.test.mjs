@@ -53,7 +53,8 @@ test('someone who is not a sitting member gets an empty card, not a chart',()=>{
 test('a group whose high score points against the lobby says so on the card and the axis',()=>{
   const ctx=ctxFor({groups:[{key:'niac',short:'NIAC Action',label:'NIAC Action (119th Congress)',flat:false}]});
   const html=cardHTML({mode:'group',lobby:'aipac',period:'five',group:'niac'},ctx);
-  assert.match(html,/points AGAINST the Pro-Israel Lobby's usual side/);assert.match(html,/which points AGAINST this lobby/);
+  assert.match(html,/<details class="mc-about"/);assert.doesNotMatch(html,/<details class="mc-about"[^>]* open/);assert.match(html,/high score = against this lobby/);assert.match(html,/points AGAINST the Pro-Israel Lobby's usual side/);
+  assert.match(cardHTML({mode:'group',lobby:'aipac',period:'five',group:'niac',about:true},ctx),/<details class="mc-about" data-mc-about open>/);assert.match(html,/which points AGAINST this lobby/);
   assert.match(html,/NIAC Action score \(high = against this lobby\)/);
   assert.doesNotMatch(cardHTML({mode:'group',lobby:'union',period:'five',group:'niac'},ctx),/points AGAINST this lobby/);
 });
