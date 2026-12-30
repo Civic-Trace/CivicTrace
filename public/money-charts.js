@@ -1,8 +1,9 @@
-// Two cards at the bottom of every sitting member's Overview (Dec. 30, 2026, the owner's call):
+// One card at the bottom of every sitting member's Overview (Dec. 30, 2026, the owner's call), with a Score side switch between its two charts:
 //   Lobby Money vs Voting Record  one lobby at a time, everyone in the member's chamber as a dot: across, what that lobby gave
 //                                 their campaigns; up, how much they back its side (the lobby's own rating group, or for the
 //                                 Pro-Israel Lobby our own question points, at least 5 of them).
 //   Lobby Money vs Rating Groups  the same chart against any rating group that scores most of Congress.
+// (They were two cards until the switch replaced them; the code still keeps a state per side.)
 // The dividing line across is the median of the chamber's members who took any money from that lobby in that period (the same
 // median the Tracking Lobby Money card colors against); the right edge is the most any of them got. The dollar scale runs from
 // $0 to that top amount, stretched (square root) so small amounts spread out, so the squares are not equal. A member with no
@@ -168,7 +169,7 @@ export function drawCard(card,st8,ctx){
   const pts=pointsFor(st8,ctx).filter(p=>!(me.dot&&p.id===me.dot.id));
   box.innerHTML=chartSvg({S,st:ctx.stats(st8.lobby,st8.period),points:pts,me:me.dot,yLabel:st8.mode==='record'?L.y:`${grp?grp.short:'Rating group'} score${opposes(st8.lobby,st8.group)?(S<480?' (high = against)':' (high = against this lobby)'):''}`,moneyLabel:S<480?`${L.name} money vs. typical`:`${L.name} money to their campaigns`});
 }
-// The row of both cards. host: the empty section; it keeps each card's own choices and draws again when the window changes size.
+// The card. host: the empty section; it keeps each card's own choices and draws again when the window changes size.
 export function mountMoneyCharts(host,ctx){
   const one=cardState('record');one.mode='record';if(ctx.groups.length&&!ctx.groups.some(g=>g.key===one.group))one.group=ctx.groups[0].key;
   const states={record:one,group:one};
@@ -194,7 +195,9 @@ export function mountMoneyCharts(host,ctx){
   host.addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const c=e.target.closest?.('.cmp-b');if(c&&c.dataset.n==='1'){e.preventDefault();try{location.hash=JSON.parse(c.dataset.who)[0][0];}catch{}}});
   host.addEventListener('pointerdown',e=>{touch=e.pointerType==='touch'||e.pointerType==='pen';const c=e.target.closest?.('.cmp-b');wasShown=!!c&&c===tipFor;if(!c)hide();});
   host.addEventListener('click',e=>{const c=e.target.closest?.('.cmp-b');if(!c)return;if(touch&&!wasShown){show(c);return;}if(c.dataset.n==='1'){try{location.hash=JSON.parse(c.dataset.who)[0][0];}catch{}}});
-  document.addEventListener('pointerdown',e=>{if(!tip.hidden&&!host.contains(e.target))hide();});
+  // On the page itself, so it goes when the profile is left (the host is no longer in the page), or each visit would leave one behind.
+  const outside=e=>{if(!host.isConnected){document.removeEventListener('pointerdown',outside);return;}if(!tip.hidden&&!host.contains(e.target))hide();};
+  document.addEventListener('pointerdown',outside);
   let t=0;const redraw=()=>{clearTimeout(t);t=setTimeout(()=>{if(!host.isConnected){removeEventListener('resize',redraw);return;}const c=host.querySelector('[data-mc]');if(c)drawCard(c,one,ctx);},120);};
   host.addEventListener('toggle',e=>{const d=e.target.closest?.('[data-mc-about],[data-mc-tab]');if(!d)return;if(d.hasAttribute('data-mc-about'))one.about=d.open;else one.tab=d.open;},true);
   addEventListener('resize',redraw);

@@ -115,3 +115,19 @@ test('every focusable dot has a role, so its name is read out (a circle with onl
   for(const d of dots)assert.match(d,/ role="(link|img)"/);
   assert.match(dots.find(d=>/data-n="1"/.test(d)),/role="link"/);
 });
+
+test('mounting the card leaves no page-wide listener behind once its profile is left',async()=>{
+  const {mountMoneyCharts}=await import('../public/money-charts.js');
+  const added=[],removed=[];
+  const el=()=>({className:'',hidden:false,style:{},appendChild(){},set innerHTML(v){this.firstElementChild={querySelector:()=>null};},get innerHTML(){return '';}});
+  globalThis.document={createElement:el,addEventListener:(t,f)=>added.push([t,f]),removeEventListener:(t,f)=>removed.push([t,f])};
+  globalThis.addEventListener=()=>{};globalThis.removeEventListener=()=>{};
+  const host={isConnected:true,innerHTML:'',querySelector:()=>null,prepend(){},appendChild(){},addEventListener(){},contains:()=>false};
+  const ctx={person:{id:'x',name:'A B',party:'D'},chamber:'S',members:[],amount:()=>null,stats:()=>null,record:()=>null,group:()=>null,groups:[],portrait:()=>null};
+  try{
+    mountMoneyCharts(host,ctx);
+    const [, handler]=added.find(([t])=>t==='pointerdown');
+    host.isConnected=false;handler({target:{}});
+    assert.equal(removed.filter(([t,f])=>t==='pointerdown'&&f===handler).length,1);
+  }finally{delete globalThis.document;delete globalThis.addEventListener;delete globalThis.removeEventListener;}
+});
