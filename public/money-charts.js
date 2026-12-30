@@ -45,11 +45,11 @@ const last=name=>String(name||'').replace(/\b(Jr|Sr|III|II)\b\.?/g,'').trim().sp
 
 // One dot's place on the chart. v: dollars (0 sits in the strip on the left); st: the chamber's stats for this lobby and period.
 export function geometry(S,st){
-  const pad=38,W=S-pad-14,IN=21,zw=26,h=W/2,B=pad+W,R=pad+W,x0=pad+IN+zw+8,x1=pad+W-IN,zx=pad+12+zw/2;
-  const xm=st?x0+Math.sqrt(st.m/st.max)*(x1-x0):pad+h;
+  const pad=38,W=S-pad-14,Hh=Math.round(W*(S<480?.9:.5)),IN=21,zw=26,h=Hh/2,B=pad+Hh,R=pad+W,x0=pad+IN+zw+8,x1=pad+W-IN,zx=pad+12+zw/2;
+  const xm=st?x0+Math.sqrt(st.m/st.max)*(x1-x0):pad+W/2;
   const XS=v=>v<=0?zx:!st?xm:x0+Math.sqrt(Math.min(1,v/st.max))*(x1-x0);
-  const Y=r=>pad+IN+(100-r)/100*(W-2*IN);
-  return {pad,W,h,B,R,x0,x1,zx,xm,XS,Y};
+  const Y=r=>pad+IN+(100-r)/100*(Hh-2*IN);
+  return {pad,W,Hh,h,B,R,x0,x1,zx,xm,XS,Y};
 }
 // Everyone at about the same money and score, in the same party, becomes one bubble (the compass's way of keeping a pile readable).
 export function bubbles(points,g){
@@ -62,8 +62,8 @@ export function bubbles(points,g){
 let CLIPS=0;
 export function chartSvg({S,st,points,me,yLabel,moneyLabel}){
   const cid=`mc-clip-${++CLIPS}`;
-  const g=geometry(S,st),{pad,W,h,B,R,x1,zx,xm,XS,Y}=g,wl=xm-pad,wr=R-xm,phone=S<480;
-  let s=`<rect class="cmp-q cmp-qtl" x="${pad}" y="${pad}" width="${wl}" height="${h}"/><rect class="cmp-q cmp-qtr" x="${xm}" y="${pad}" width="${wr}" height="${h}"/><rect class="cmp-q cmp-qbl" x="${pad}" y="${pad+h}" width="${wl}" height="${h}"/><rect class="cmp-q cmp-qbr" x="${xm}" y="${pad+h}" width="${wr}" height="${h}"/><path class="cmp-axis" d="M${pad} ${pad+h}H${R}M${xm} ${pad}V${B}"/><rect class="cmp-frame" x="${pad}" y="${pad}" width="${W}" height="${W}"/><path d="M${pad+12+26+4} ${pad}V${B}" stroke="currentColor" stroke-opacity=".18" stroke-dasharray="2 3"/>`;
+  const g=geometry(S,st),{pad,W,Hh,h,B,R,x1,zx,xm,XS,Y}=g,wl=xm-pad,wr=R-xm,phone=S<480;
+  let s=`<rect class="cmp-q cmp-qtl" x="${pad}" y="${pad}" width="${wl}" height="${h}"/><rect class="cmp-q cmp-qtr" x="${xm}" y="${pad}" width="${wr}" height="${h}"/><rect class="cmp-q cmp-qbl" x="${pad}" y="${pad+h}" width="${wl}" height="${h}"/><rect class="cmp-q cmp-qbr" x="${xm}" y="${pad+h}" width="${wr}" height="${h}"/><path class="cmp-axis" d="M${pad} ${pad+h}H${R}M${xm} ${pad}V${B}"/><rect class="cmp-frame" x="${pad}" y="${pad}" width="${W}" height="${Hh}"/><path d="M${pad+12+26+4} ${pad}V${B}" stroke="currentColor" stroke-opacity=".18" stroke-dasharray="2 3"/>`;
   const T=(x,y,t,a)=>`<text class="cmp-lab" style="font-weight:500;font-size:10.5px" x="${x}" y="${y}" text-anchor="${a}">${t}</text>`;
   const T2=(x,y,n,w,a,bold)=>`<text class="cmp-lab" style="font-weight:${bold?700:500};font-size:10.5px" x="${x}" y="${y}" text-anchor="${a}">${n}<tspan x="${x}" dy="12" style="font-weight:500;font-size:9.5px">${w}</tspan></text>`;
   s+=T(pad+13,B+11,'$0','middle');
@@ -76,7 +76,7 @@ export function chartSvg({S,st,points,me,yLabel,moneyLabel}){
   for(const v of [0,50,100])s+=T(pad-3,Y(v)+4,v,'end');
   if(!phone){const q=(x,y,t)=>`<text class="qlab" x="${x}" y="${y}" text-anchor="middle" opacity=".7">${t}</text>`,cl=pad+wl/2,cr=xm+wr/2;
     s+=(wl>130?q(cl,pad+h/2,'Less money · higher rating')+q(cl,pad+h*1.5,'Less money · lower rating'):'')+q(cr,pad+h/2,'More money · higher rating')+q(cr,pad+h*1.5,'More money · lower rating');}
-  s+=`<text class="cmp-lab" x="${pad+W/2}" y="${B+(phone?46:40)}" text-anchor="middle">${esc(moneyLabel)} →</text><text class="cmp-lab" text-anchor="middle" transform="translate(${pad-28} ${pad+W/2}) rotate(-90)">${esc(yLabel)} →</text>`;
+  s+=`<text class="cmp-lab" x="${pad+W/2}" y="${B+(phone?46:40)}" text-anchor="middle">${esc(moneyLabel)} →</text><text class="cmp-lab" text-anchor="middle" transform="translate(${pad-28} ${pad+Hh/2}) rotate(-90)">${esc(yLabel)} →</text>`;
   const bub=bubbles(points,g);let dots='',counts='';
   for(const o of bub){const r=Math.min(28,4+Math.sqrt(o.n)*2.4);
     const who=o.list.slice().sort((a,b)=>b.money-a.money||String(a.name||'').localeCompare(String(b.name||''))).slice(0,8).map(p=>[p.id,p.name,p.money,p.score]);
@@ -85,7 +85,7 @@ export function chartSvg({S,st,points,me,yLabel,moneyLabel}){
   let you='';
   if(me){const mx=XS(me.money),my=Y(me.score),lx=Math.min(Math.max(mx,pad+70),R-70),ty=my<pad+80?my+36:my-26,pc=partyOf(me.party);
     you=`<clipPath id="${cid}"><circle cx="${mx}" cy="${my}" r="17"/></clipPath><circle class="cmp-me-ring cmp-${pc}" cx="${mx}" cy="${my}" r="20"/>${me.src?`<image href="${esc(me.src)}" x="${mx-17}" y="${my-17}" width="34" height="34" preserveAspectRatio="xMidYMid slice" clip-path="url(#${cid})"/>`:`<text x="${mx}" y="${my+4}" text-anchor="middle" class="cmp-count">${esc((me.name||'?')[0])}</text>`}<text class="cmp-me-name" x="${lx}" y="${ty}" text-anchor="middle">${esc(last(me.name))} · ${dollars(me.money)}</text>`;}
-  const H=S+(phone?52:44);
+  const H=B+(phone?66:58);
   return `<svg class="cmp-svg" viewBox="0 0 ${S} ${H}" width="${S}" height="${H}" role="img" aria-label="Every member of the chamber: lobby money against a score">${s}${dots}${counts}${you}</svg>`;
 }
 
@@ -97,7 +97,7 @@ export const cardTitle={record:'Lobby Money vs Voting Record',group:'Lobby Money
 const SPACE='\u00a0';
 function chamberWho(ch){return ch==='S'?'senators':'House members';}
 
-export function cardState(mode,ctx){return {mode,lobby:'union',period:'five',group:DEFAULT_GROUP.union,about:false};}
+export function cardState(mode,ctx){return {mode,lobby:'union',period:'five',group:DEFAULT_GROUP.union,about:false,tab:false};}
 
 // The dots for one card: members of the chamber with both a score and a read amount.
 export function pointsFor(st8,ctx){
@@ -142,13 +142,14 @@ export function cardHTML(st8,ctx){
   }else{
     table=`<div class="mc-tw"><table class="mc-rows"><thead><tr><th scope="col">${L.name} money, ${PERIOD_PHRASE[st8.period]}</th><th scope="col" class="n">Median (took any)</th><th scope="col" class="n">Most</th><th scope="col" class="n">Took any</th></tr></thead><tbody><tr><td>${ctx.chamber==='S'?'Senators':'House members'}</td><td class="n">${stt?dollars(stt.m):'—'}</td><td class="n">${stt?dollars(stt.max):'—'}</td><td class="n">${stt?`${stt.n} of ${ctx.members.length}`:'—'}</td></tr></tbody></table></div>`;
   }
+  table=`<details class="mc-about" data-mc-tab${st8.tab?' open':''}><summary><b>${mode==='record'?`${esc(who)}'s numbers for all four lobbies`:`${esc(L.name)} money across the whole chamber`}</b></summary>${table}</details>`;
   const foot=`<p class="mc-foot"><b>Sources:</b> ${mode==='record'?esc(L.src):esc(grp?grp.label:'')+", its own scorecard (any group can be picked, whether or not it matches this lobby)"}; money from FEC bulk files.${crypto} A member with no score, or whose money isn't read yet, has no dot (unknown, never 0). The dividing lines are the median of ${cw} who took any money from this lobby in that period, and 50 on the score.</p>`;
   return `<div class="mc-card" data-mc="${mode}" data-person="${esc(ctx.person.id)}"><div class="mc-top">${head}<div class="mc-ctl"><span class="mc-lab">Score side</span><span class="mc-seg mc-side" role="group" aria-label="Score side"><button type="button" data-mc-side="record" class="${mode==='record'?'on':''}" aria-pressed="${mode==='record'}">Voting Record</button><button type="button" data-mc-side="group" class="${mode==='group'?'on':''}" aria-pressed="${mode==='group'}">Rating Group</button></span></div>${tabs}${periods}${menu}${nums}${wait}${note}</div><div class="mc-bottom"><div class="cmp-box mc-box"></div>${legend}${table}<div class="mc-caveat"><b>This chart does not show that money changed a vote.</b> Lobbies mostly give to people who already side with them.${mode==='record'?' For the union and environment ratings, nearly every Democrat scores high and nearly every Republican scores near 0, so the chart mostly shows party.':''}</div>${foot}</div></div>`;
 }
 // Draw the chart into a card that is already on the page (it needs the box's width).
 export function drawCard(card,st8,ctx){
   const box=card.querySelector('.mc-box');if(!box||!ctx.chamber)return;
-  const S=Math.max(280,Math.min(box.clientWidth||600,680)),me=meOf(st8,ctx),grp=st8.mode==='group'?ctx.groups.find(g=>g.key===st8.group):null,L=CHART_LOBBIES[st8.lobby];
+  const S=Math.max(280,Math.min(box.clientWidth||600,960)),me=meOf(st8,ctx),grp=st8.mode==='group'?ctx.groups.find(g=>g.key===st8.group):null,L=CHART_LOBBIES[st8.lobby];
   const pts=pointsFor(st8,ctx).filter(p=>!(me.dot&&p.id===me.dot.id));
   box.innerHTML=chartSvg({S,st:ctx.stats(st8.lobby,st8.period),points:pts,me:me.dot,yLabel:st8.mode==='record'?L.y:`${grp?grp.short:'Rating group'} score${opposes(st8.lobby,st8.group)?(S<480?' (high = against)':' (high = against this lobby)'):''}`,moneyLabel:S<480?`${L.name} money vs. typical`:`${L.name} money to their campaigns`});
 }
@@ -179,7 +180,7 @@ export function mountMoneyCharts(host,ctx){
   host.addEventListener('click',e=>{const c=e.target.closest?.('.cmp-b');if(!c)return;if(touch&&!wasShown){show(c);return;}if(c.dataset.n==='1'){try{location.hash=JSON.parse(c.dataset.who)[0][0];}catch{}}});
   document.addEventListener('pointerdown',e=>{if(!tip.hidden&&!host.contains(e.target))hide();});
   let t=0;const redraw=()=>{clearTimeout(t);t=setTimeout(()=>{if(!host.isConnected){removeEventListener('resize',redraw);return;}const c=host.querySelector('[data-mc]');if(c)drawCard(c,one,ctx);},120);};
-  host.addEventListener('toggle',e=>{const d=e.target.closest?.('[data-mc-about]'),c=d&&d.closest('[data-mc]');if(c)one.about=d.open;},true);
+  host.addEventListener('toggle',e=>{const d=e.target.closest?.('[data-mc-about],[data-mc-tab]');if(!d)return;if(d.hasAttribute('data-mc-about'))one.about=d.open;else one.tab=d.open;},true);
   addEventListener('resize',redraw);
   return states;
 }
