@@ -16,10 +16,10 @@ export const PERIODS=[['career','Career total'],['five','Last 5 years'],['cycle'
 export const PERIOD_PHRASE={career:'their career',five:'the last 5 years',cycle:'the 2026 midterm election'};
 // The four lobbies a chart can be drawn for today, in the card's order. rec: where its "backs its side" comes from.
 export const CHART_LOBBIES={
-  union:{name:'Pro-Union',icon:'👷',rec:{group:'aflcio'},y:'AFL-CIO rating, 2025',src:'AFL-CIO, 2025 (votes only)',top:'voted with the AFL-CIO'},
-  environment:{name:'Pro-Environment',icon:'🌳',rec:{group:'lcv'},y:'LCV rating, 2025',src:'League of Conservation Voters, 2025 (key votes)',top:'voted with the LCV'},
-  aipac:{name:'Pro-Israel',icon:'🇮🇱',rec:{own:'support-israel'},y:'Share of our points backing Israel',src:'Our own points, not a group rating: votes and bills on "Should the U.S. keep supporting Israel?" (needs at least 5 points)',top:"backed the lobby's side on our points"},
-  crypto:{name:'Crypto',icon:'🤑',rec:{group:'standwithcrypto'},y:'Stand With Crypto rating, 2026',src:'Stand With Crypto, 2026 (its own mix of votes and statements; method not published)',top:'rated highest by Stand With Crypto'}
+  union:{name:'Pro-Union',icon:'👷',rec:{group:'aflcio'},y:'Pro-Union Record',src:'AFL-CIO, 2025 (votes only)',top:'voted with the AFL-CIO'},
+  environment:{name:'Pro-Environment',icon:'🌳',rec:{group:'lcv'},y:'Pro-Environment Record',src:'League of Conservation Voters, 2025 (key votes)',top:'voted with the LCV'},
+  aipac:{name:'Pro-Israel',icon:'🇮🇱',rec:{own:'support-israel'},y:'Pro-Israel Record',src:'Our own points, not a group rating: votes and bills on "Should the U.S. keep supporting Israel?" (needs at least 5 points)',top:"backed the lobby's side on our points"},
+  crypto:{name:'Crypto',icon:'🤑',rec:{group:'standwithcrypto'},y:'Crypto Record',src:'Stand With Crypto, 2026 (its own mix of votes and statements; method not published)',top:'rated highest by Stand With Crypto'}
 };
 export const CHART_KEYS=Object.keys(CHART_LOBBIES);
 export const WAITING_LOBBIES=['Big Pharma','Insurers + PBMs','Big Oil','Big Tech + AI','Big Defense','Wall Street','Pro-Peace'];
