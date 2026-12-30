@@ -35,6 +35,7 @@
     "disclosures:gaps": "node scripts/disclosure-gaps.mjs",
     "disclosures:scanned": "node scripts/scanned-disclosures.mjs",
     "bill-influence": "node scripts/bill-influence.mjs",
+    "bill-stands": "node scripts/bill-stands.mjs",
     "votes:party": "node scripts/build-vote-party.mjs",
     "attendance:build": "node scripts/build-attendance.mjs",
     "getitdone:build": "node --env-file-if-exists=.dev.vars scripts/build-get-it-done.mjs",

@@ -523,7 +523,35 @@
    "related": "https://247wallst.com/investing/2026/12/25/new-nancy-pelosi-a-congresswoman-just-disclosed-3013-stock-trades-at-once",
    "query": "Washington Sun Lucy McBath stock trades STOCK Act late disclosure",
    "status": "new"
+  },
+  {
+   "run": "2026-12-29-daily",
+   "found": "2026-12-30",
+   "url": "https://rollcall.com/2026/12/21/fec-has-a-quorum-again-after-senate-confirms-new-gop-members",
+   "title": "FEC has a quorum again after Senate confirms new GOP members",
+   "publisher": "Roll Call",
+   "author": "Daniela Altimari",
+   "published": "2026-12-21",
+   "source_type": "news",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "The Senate confirmed two Republican commissioners on Dec. 21 in a large package of nominees, which gives the FEC the quorum it lacked for more than 18 months. Two of six seats are still empty, so decisions need votes from both parties. The agency reported a backlog of 334 enforcement cases.",
+   "people": [],
+   "topics": [
+    "fec"
+   ],
+   "scores": [
+    "ethics",
+    "bmi"
+   ],
+   "touches": [],
+   "significance": "medium",
+   "rationale": "FEC enforcement outcomes feed the legal part of Ethics Record, so cases that sat unresolved can now close.",
+   "action": "After the FEC's first votes, re-run legal:check and read any newly closed cases by their recorded outcome; until then an open case stays an unresolved allegation, not a clean record.",
+   "related": "https://venable.com/insights/publications/2026/12/fec-poised-to-resume-campaign-finance-enforcement",
+   "query": "FEC quorum commissioners enforcement December 2026",
+   "status": "new"
   }
  ],
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }
