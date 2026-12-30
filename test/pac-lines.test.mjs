@@ -10,10 +10,9 @@ const rep=(type,start,end,file,amt)=>({report_type:type,report_year:Number(end.s
 const reports=[rep('Q1','2026-01-01','2026-03-31',101,20000),rep('Q1','2026-01-01','2026-03-31',100,20000),rep('Q3','2026-07-01','2026-09-30',300,30000),rep('12G','2026-10-01','2026-10-14',400,50000),rep('Q4','2024-10-01','2024-12-31',50,999)];
 const rec=(file,name,id,amt,extra={})=>({file_number:file,contributor_name:name,contributor_id:id,contribution_receipt_amount:amt,transaction_id:`${file}-${name}-${amt}`,...extra});
 
-test('the profiles read: PAC money on file and saved lines under 95% of it; the cycles a period touches',()=>{
+test('the profiles read: PAC money on file and saved lines under 80% of it; the cycles a period touches',()=>{
   assert.ok(thin(person()));
-  assert.ok(thin({...person(),pac:{rows:[[0,90000,'lead',0]]}}),'90% is still topped up');
-  assert.ok(!thin({...person(),pac:{rows:[[0,96000,'lead',0]]}}));
+  assert.ok(!thin({...person(),pac:{rows:[[0,90000,'lead',0]]}}),'90% is left alone: the rest is mostly reports the FEC has not itemized yet');
   assert.ok(!thin({...person(),fecCmte:null}));
   assert.deepEqual(cyclesIn('2025-01-01','2026-10-14'),[2026]);assert.deepEqual(cyclesIn('2024-11-06','2026-10-14'),[2024,2026]);
 });

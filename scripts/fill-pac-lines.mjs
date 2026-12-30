@@ -32,9 +32,7 @@ const people=data=>[...(data.members||[]),...(data.cands||[]),...(data.featured|
 const mon=d=>new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US',{month:'short',year:'numeric',timeZone:'UTC'});
 export const pacRead=p=>(p.pac?.rows||[]).reduce((t,r)=>t+(r[1]>0?r[1]:0),0);
 // The profiles to read: a campaign committee, PAC money on file, and saved lines under the coverage bar.
-// The top-up reads anyone under 95% (not just under the 80% the score needs), so members at 80–95% get filled too.
-export const TOP_UP=0.95;
-export const thin=p=>!!p.fecCmte&&Number(p.camp?.pac)>0&&!!p.camp?.start&&pacRead(p)<TOP_UP*Number(p.camp.pac);
+export const thin=p=>!!p.fecCmte&&Number(p.camp?.pac)>0&&!!p.camp?.start&&pacRead(p)<UNBOUGHT.pacCoverage*Number(p.camp.pac);
 // The election cycles a period touches (an odd year belongs to the cycle ending the next year).
 export const cyclesIn=(start,end)=>{const out=new Set();for(let y=Number(start.slice(0,4));y<=Number(end.slice(0,4));y++)out.add(y%2?y+1:y);return [...out];};
 
