@@ -38,6 +38,7 @@ export const GROUP_NOTES={
 };
 
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const compact=n=>n>=1e6?'$'+(Math.round(n/1e5)/10)+'M':n>=1e3?'$'+(Math.round(n/100)/10)+'K':'$'+Math.round(n);
 const dollars=n=>'$'+Math.round(n).toLocaleString('en-US');
 const partyOf=p=>p==='D'||p==='R'?p:'I';
 const last=name=>String(name||'').replace(/\b(Jr|Sr|III|II)\b\.?/g,'').trim().split(/\s+/).pop();
@@ -69,7 +70,7 @@ export function chartSvg({S,st,points,me,yLabel,moneyLabel}){
     const used=[zx,xm];
     for(const v of [1000,5000,10000,25000,50000,100000,250000,500000,1000000,2000000]){if(v>=st.max*.8)continue;const x=XS(v);if(used.some(u=>Math.abs(u-x)<(phone?100:58))||x>x1-60)continue;used.push(x);
       s+=`<path d="M${x} ${B}v4" stroke="currentColor" stroke-opacity=".4"/>`+T(x,B+14,v>=1e6?'$'+v/1e6+'M':'$'+v/1000+'K','middle');}
-    s+=`<text class="cmp-lab" style="font-weight:700;font-size:10.5px" x="${xm}" y="${B+14}" text-anchor="middle">${dollars(st.m)} (median)</text>`+T(x1+10,B+(phone?27:14),dollars(st.max)+' (most)','end');
+    s+=`<text class="cmp-lab" style="font-weight:700;font-size:10.5px" x="${xm}" y="${B+14}" text-anchor="middle">${dollars(st.m)} (median)</text>`+T(x1+10,B+14,compact(st.max)+' (most)','end');
   }
   for(const v of [0,50,100])s+=T(pad-6,Y(v)+4,v,'end');
   if(!phone){const q=(x,y,t)=>`<text class="qlab" x="${x}" y="${y}" text-anchor="middle" opacity=".7">${t}</text>`,cl=pad+wl/2,cr=xm+wr/2;
@@ -77,7 +78,7 @@ export function chartSvg({S,st,points,me,yLabel,moneyLabel}){
   s+=`<text class="cmp-lab" x="${pad+W/2}" y="${B+(phone?46:32)}" text-anchor="middle">${esc(moneyLabel)} →</text><text class="cmp-lab" text-anchor="middle" transform="translate(${pad-28} ${pad+W/2}) rotate(-90)">${esc(yLabel)} →</text>`;
   const bub=bubbles(points,g);let dots='',counts='';
   for(const o of bub){const r=Math.min(28,4+Math.sqrt(o.n)*2.4);
-    const who=o.list.slice().sort((a,b)=>b.money-a.money||a.name.localeCompare(b.name)).slice(0,8).map(p=>[p.id,p.name,p.money,p.score]);
+    const who=o.list.slice().sort((a,b)=>b.money-a.money||String(a.name||'').localeCompare(String(b.name||''))).slice(0,8).map(p=>[p.id,p.name,p.money,p.score]);
     dots+=`<circle class="cmp-b cmp-${o.party}" tabindex="0" data-n="${o.n}" data-who="${esc(JSON.stringify(who))}" cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="${r.toFixed(1)}" fill-opacity="${o.n===1?.6:.3}" aria-label="${o.n===1?esc(o.first.name):o.n+' members'}"/>`;
     if(o.n>=10)counts+=`<text class="cmp-count" x="${o.x.toFixed(1)}" y="${(o.y+4).toFixed(1)}" text-anchor="middle">${o.n}</text>`;}
   let you='';

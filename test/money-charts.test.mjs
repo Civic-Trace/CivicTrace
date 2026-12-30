@@ -29,7 +29,7 @@ test('bubbles: people at about the same money and score in one party merge, part
   const b=bubbles(pts,g);
   assert.equal(b.length,3);assert.deepEqual(b.map(x=>x.n).sort((x,y)=>y-x),[12,1,1]);
   const svg=chartSvg({S:600,st:{m:61000,max:570500,n:94},points:pts,me:null,yLabel:'Score',moneyLabel:'Money'});
-  assert.match(svg,/\$61,000 \(median\)/);assert.match(svg,/\$570,500 \(most\)/);assert.match(svg,/>12<\/text>/);
+  assert.match(svg,/\$61,000 \(median\)/);assert.match(svg,/\$570\.5K \(most\)/);assert.match(svg,/>12<\/text>/);
 });
 const ctxFor=(over={})=>({person:{id:'me',name:'Pat Jones',party:'D'},chamber:'S',members:[{id:'me',name:'Pat Jones',party:'D'},{id:'a',name:'A',party:'R'},{id:'b',name:'B',party:'D'}],groups:[{key:'iaff',short:'IAFF',label:'IAFF (119th Congress)',flat:false},{key:'lcv',short:'LCV',label:'LCV (2025)',flat:true,dem:97,rep:1}],
   amount:(k,p,id)=>({me:5000,a:0,b:null})[id]??null,stats:()=>({m:5000,max:9000,n:2}),record:(k,id)=>({me:{score:90},a:{score:10},b:{score:80}})[id]||null,group:(g,id)=>({me:70,a:20})[id]??null,portrait:()=>null,...over});
