@@ -15,6 +15,7 @@
 // Run by npm run corporate:pacs, or on its own:
 //   npm run superpacs:races               downloads the file into .local/fec-bulk/ (again when over a week old)
 //   npm run superpacs:races -- --refresh  downloads it again now
+import {fillBlankCandidates} from './ie-candidates.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import readline from 'node:readline';
@@ -70,7 +71,8 @@ export async function readIeRecords(file){
 }
 // The file's records (objects by header) -> the races file's contents.
 export function superPacRaces(records,{cycle=2026}={}){
-  const all=latestVersions(records).map(r=>({spe:r.spe_id,speName:r.spe_nam,cand:r.cand_id,name:r.cand_name,seat:seatOf(r.can_office,r.can_office_state,r.can_office_dis),
+  // Rows with a blank candidate ID are matched by name, office and district when exactly one candidate fits (ie-candidates.mjs).
+  const all=latestVersions(fillBlankCandidates(records).rows).map(r=>({spe:r.spe_id,speName:r.spe_nam,cand:r.cand_id,name:r.cand_name,seat:seatOf(r.can_office,r.can_office_state,r.can_office_dis),
     party:partyOf(r.cand_pty_aff),so:r.sup_opp==='O'?'O':'S',ele:String(r.ele_type||'').toUpperCase()[0]||'',amount:Number(r.exp_amo)||0,date:isoDate(r.exp_date)||isoDate(r.dissem_dt)})).filter(x=>x.cand&&x.seat&&x.ele);
   const spenders={},seats=new Set(),sums=new Map();let through='';
   for(const x of all){
