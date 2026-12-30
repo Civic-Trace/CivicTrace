@@ -2,7 +2,7 @@
 // processed PAC contributions (Schedule A, line 11C).
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {pacLines,thin,cyclesIn,sectorOf,otherAuthorized,mergePac} from '../scripts/fill-pac-lines.mjs';
+import {pacLines,thin,cyclesIn,sectorOf,otherAuthorized,mergePac,rawPacRecords,rawReconciles,readFiledReports} from '../scripts/fill-pac-lines.mjs';
 
 const person=()=>({id:'x',fecCmte:'C00000001',camp:{start:'2025-01-01',end:'2026-10-14',pac:100000},pac:{rows:[[0,5000,'lead',0]]}});
 const data=()=>({pacNames:['Blue Hen Federal PAC','ACME CORP PAC'],pacIds:[null,'C00000099'],pacCommittees:{C00000099:['ACME CORP PAC','Q','B','C']},members:[person()]});
@@ -65,4 +65,34 @@ test('a candidate\'s other authorized committees are read too (Moore: C00954974 
   assert.deepEqual(m.byCat,[['other',40000]].map(([k,v])=>[m.byCat[0][0],v]));
   assert.match(m.gap,/2 authorized committees: C00000001, C00000002/);
   assert.equal(mergePac([{pac:a.pac,cmte:'C00000001'}]),a.pac,'one committee: unchanged');
+});
+
+// Since Dec. 30, 2026: a report the FEC hasn't processed is read from the filed report itself, when its checks add up to the report's PAC total.
+const sa=(id,name,date,amt,cid,memo='')=>{const f=Array(45).fill('');f[0]='SA11C';f[1]='C00000001';f[2]=id;f[6]=name;f[19]=date;f[20]=amt;f[25]=cid;f[42]=memo;return f.join('\x1c');};
+const filed=['HDR\x1cFEC\x1c8.5','F3A\x1cC00000001',sa('T1','ACME CORP PAC','20260901','3500.00','C00000099'),sa('T2','ActBlue','20260901','3500.00','C00401224','X'),
+  sa('T3','Lapeer County Democratic Party','20260909','-400.00',''),sa('T4','NEW UNION PAC','20260905','500.00','C00000077'),'SA11AI\x1cC00000001\x1cI1\x1c\x1c\x1c\x1c\x1c\x1c\x1c\x1c\x1c\x1c\x1c\x1c\x1c\x1c\x1c\x1c\x1c\x1c\x1c20260901\x1c99999.00'].join('\r\n');
+test('the checks in a filed report: line 11C rows only, memo rows marked, dates and amounts read',()=>{
+  const rows=rawPacRecords(filed,{file_number:300,report_type:'Q3',report_year:2026});
+  assert.equal(rows.length,4);assert.equal(rows[0].contribution_receipt_date,'2026-09-01');assert.equal(rows[0].contributor_id,'C00000099');
+  assert.equal(rows[1].memo_code,'X');assert.equal(rows[2].contribution_receipt_amount,-400);assert.equal(rows[2].contributor_id,null);
+  assert.equal(rawPacRecords(sa('T','X','not a date','1','C00000001'),{}),null,'a layout it does not know is not read');
+});
+test('a filed report is used only when its checks add up to its PAC total (memo rows left out)',async()=>{
+  const rows=rawPacRecords(filed,{file_number:300,report_type:'Q3',report_year:2026});
+  assert.ok(rawReconciles(rows,3600));assert.ok(!rawReconciles(rows,7100),'counting the memo row would not match');assert.ok(!rawReconciles(null,0));
+  const rep={file_number:300,report_type:'Q3',report_year:2026};
+  const good=await readFiledReports([{filing:'300',report:'OCT Q 2026',subtotal:3600}],()=>rep,async()=>filed);
+  assert.equal(good.records.length,4);assert.deepEqual([...good.files],['300']);
+  const bad=await readFiledReports([{filing:'300',report:'OCT Q 2026',subtotal:9999}],()=>rep,async()=>filed);
+  assert.equal(bad.records.length,0);assert.match(bad.notes[0],/didn't add up/);
+  const down=await readFiledReports([{filing:'300',report:'OCT Q 2026',subtotal:3600}],()=>rep,async()=>{throw new Error('HTTP 503');});
+  assert.equal(down.records.length,0);assert.match(down.notes[0],/couldn't be read/);
+});
+test('a report read from the filed copy is itemized, flagged, and no longer waiting',()=>{
+  const d=data(),p=d.members[0],rep=rep_=>rep_;
+  const rs=[{report_type:'Q3',report_year:2026,coverage_start_date:'2026-07-01',coverage_end_date:'2026-09-30',file_number:300,other_political_committee_contributions_period:3600}];
+  const first=pacLines(p,rs,[],d);assert.equal(first.unprocessed.length,1);
+  const rows=rawPacRecords(filed,rs[0]);
+  const {pac,unprocessed}=pacLines(p,rs,rows,d,{},new Set(['300']));
+  assert.equal(unprocessed.length,0);assert.equal(pac.retrieved,3600);assert.equal(pac.filings[0].raw,true);assert.match(pac.gap,/filed report itself/);
 });
