@@ -23,7 +23,7 @@ test('the table: a column for each lobby, a row for each of the three periods, n
 
 test('a period that is not read says so; it is never $0',()=>{
   assert.ok(app.includes("if(!careerDone(x.key))return null;const c=careerAmount(histOf(p),x.key,s.id);return c?c.total:null;"));
-  assert.ok(app.includes('>not read yet</span>`:`<b class="num">${fmtFull(v)}</b>`'));
+  assert.ok(app.includes('aren\'t read yet`)}">not read yet</span>`;'));
 });
 
 test('the mark is an X when any of the three rows shows money, a check only when all are read and $0',()=>{
