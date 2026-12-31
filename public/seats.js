@@ -1,6 +1,6 @@
 // The House and the Senate as seating charts on the home page: Democrats on the left, Republicans on the right,
 // independents between them, each seat a dot colored by whether the member's campaign took corporate PAC money this
-// cycle (public/corporate-pacs.json, from scripts/build-corporate-pacs.mjs): rose took some, blank (an empty ring) took none, gray not
+// cycle (public/corporate-pacs.json, from scripts/build-corporate-pacs.mjs): gold took some, blank (an empty ring) took none, gray not
 // read yet; a vacant seat is a hollow ring. A seat whose member lost in 2026 and was taken off the site (they serve until
 // Jan. 3, 2027) is a small gray dot in their party's place, without a name or a link. A seat whose 2026 race isn't
 // called yet (pending) is a dashed ring between the parties. Within each party the dots are
@@ -9,7 +9,7 @@
 
 // A drawn seat is this share of the room it has, so the dots have gaps and the divider shows (Dec. 31, 2026); the click area stays full size.
 export const SEAT_SIZE=0.8;
-export const SEAT_COLORS={took:'#B94B70',none:'transparent',waiting:'#3b4452',lost:'#8b95a5'};
+export const SEAT_COLORS={took:'#E0A93B',none:'transparent',waiting:'#3b4452',lost:'#8b95a5'};
 // The House's delegates and resident commissioner (no floor vote), left off its 435 seats.
 export const TERRITORIES=new Set(['DC','PR','GU','VI','AS','MP']);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
