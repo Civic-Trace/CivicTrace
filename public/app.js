@@ -3141,7 +3141,7 @@ function sixTiles(s,links,only){
   const w=x.word.score,u=x.showsup,pf=x.peoplefirst;
   const T={ideology:()=>ideo,word:()=>tile('word',x.word,`${w.clear} promise${w.clear===1?'':'s'} decided`),showsup:()=>tile('showsup',u,`${u.parts[0].note||''}${u.basis==='attendance'?' · attendance only':''}`),
     unbought:()=>s.office?tile('unbought',unbought(s),''):tile('unbought',{pct:null,why:'Reading their disclosure…'},'','Loading'),
-    aboveboard:()=>s.office||SCORER.reviewedTrades(s).covered?tile('aboveboard',x.aboveboard,''):(only?tile('aboveboard',{pct:null,why:'Their trades are read on their profile'},'','See profile'):tile('aboveboard',{pct:null,why:'Reading their trade reports…'},'','Loading')),peoplefirst:()=>tile('peoplefirst',pf,pf.v?.n?`${pf.v.nPeople} of ${pf.v.n} actions for working people`:'')};
+    aboveboard:()=>s.office||SCORER.reviewedTrades(s).covered?tile('aboveboard',x.aboveboard,''):tile('aboveboard',{pct:null,why:'Reading their trade reports…'},'','Loading'),peoplefirst:()=>tile('peoplefirst',pf,pf.v?.n?`${pf.v.nPeople} of ${pf.v.n} actions for working people`:'')};
   const keys=only||['ideology','word','showsup','unbought','aboveboard','peoplefirst'];
   return `<div class="hc-rc hc-six${only?' hc-three':''}">${keys.map(k=>T[k]()).join('\n    ')}</div>`;
 }
@@ -3180,6 +3180,15 @@ function cardUnbought(s,c){
   const trades=b?{...b.trades,rows:b.trades.rows.map(([traded,low,high,amount])=>({traded,low,high,amount}))}:null;
   return unbought(p,{...unboughtInputs(p),sizes:b?.sizes||null,snapshot:b?.snapshot||null,trades});
 }
+// Ethics Record on a home card: the profile's own calculation (aboveBoard, with the same trade inputs and donors), run on the
+// official trades /api/cards sends (src/finance.mjs cardBmi). Nothing read yet shows as not graded, never as a clean record.
+function cardEthics(s,b){
+  if(SCORER.reviewedTrades(s).covered)return sixOf(s).aboveboard;
+  if(!b?.trades)return {...sixOf(s).aboveboard,pct:null,letter:null,why:'Their trade reports haven\'t been read yet'};
+  const rows=(b.ethics||[]).map(([traded,filed,asset,assetType,amount,sector,inTrust,missing])=>({official:true,traded,filed,asset,assetType,amount,sector,...(inTrust?{inTrust:true}:{}),...(missing?{missing:true}:{})}));
+  const d={trades:{rows,covered:b.trades.covered,why:b.trades.why}};
+  return aboveBoard(s,{trades:aboveBoardInputs(s,d),conflicts:SIX_CTX.conflicts,asOfYear:SCORER.asOfYear});
+}
 async function fillWealth(root=document){
   const els=[...root.querySelectorAll('.hc-live[data-wealth]')];if(!els.length)return;
   const all=await loadCards();
@@ -3189,7 +3198,7 @@ async function fillWealth(root=document){
     const t=el.closest('article')?.querySelector('[data-six-tile="unbought"]');if(t)fillSixTile(t,cardUnbought(s,all?(all[s.id]||{}):null));
     // Ethics Record: the static grade is the profile's only for someone with no trades to read (the card says how many they have)
     const e=el.closest('article')?.querySelector('[data-six-tile="aboveboard"]');
-    if(e&&!s.office&&all?.[s.id]?.wealth?.bmi?.trades?.all===0)fillSixTile(e,sixOf(s).aboveboard);
+    if(e&&!s.office)fillSixTile(e,cardEthics(s,all?.[s.id]?.wealth?.bmi));
   }
 }
 function renderProfile(s,requested='overview',focus){
