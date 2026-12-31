@@ -390,8 +390,9 @@
  },
  "gaines": {
   "file": "data/portraits/gaines.jpg",
-  "credit": "Photo: Georgia House of Representatives, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Official_headshot_of_Houston_Gaines.jpg"
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
  },
  "clarkga": {
   "file": "data/portraits/clarkga.jpg",
@@ -2557,6 +2558,42 @@
  },
  "calvert": {
   "file": "data/portraits/calvert.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "carbajal": {
+  "file": "data/portraits/carbajal.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "davidson": {
+  "file": "data/portraits/davidson.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "fischer": {
+  "file": "data/portraits/fischer.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "fong": {
+  "file": "data/portraits/fong.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "frost": {
+  "file": "data/portraits/frost.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "goodlander": {
+  "file": "data/portraits/goodlander.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
   "despeckle": true
