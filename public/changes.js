@@ -18,7 +18,7 @@ export const FIGURES={
   across:{tab:'showsup',label:'Working Across the Aisle',pane:'Working Across the Aisle',pages:[],what:'Working Across the Aisle scores'},
   peoplefirst:{tab:'peoplefirst',label:'Working Families First',card:'Working Families First',pages:['rankings'],what:'Working Families First grades'},
   raised:{tab:'overview',label:'Raised',fact:'Raised',pages:[],what:'campaign totals raised'},
-  cash:{tab:'overview',label:'Cash on hand',fact:'Cash on hand',pages:[],what:'campaign cash on hand'},
+  cash:{tab:'overview',label:'Campaign Money Left',fact:'Campaign Money Left',pages:[],what:'campaign cash on hand'},
   spent:{tab:'overview',label:'Spent',fact:'Spent',pages:[],what:'campaign totals spent'},
   ratings:{tab:'ideology',label:'Group ratings',pages:['ratinggroups'],what:'interest-group ratings'},
   newtrades:{tab:'unbought',label:'Newly reported trades',pages:['stocks'],what:'newly reported stock trades'},
@@ -38,7 +38,7 @@ export function scoreFigures(x){
   for(const p of x?.showsup?.parts||[])if(p.value!=null&&FIGURES[p.key])put(p.key,p.key==='attendance'?String(p.note).replace(/ votes missed/,''):pct1(p.value));
   return out;
 }
-// The campaign boxes (Raised, Cash on hand, Spent) as the profile shows them.
+// The campaign boxes (Raised, Campaign Money Left, Spent) as the profile shows them.
 export function moneyFigures(camp){
   const out={};if(!camp||camp.missing)return out;
   for(const [k,v] of [['raised',camp.receipts],['cash',camp.cash],['spent',camp.disbursements]]){const t=profileAmount(v);if(t)out[k]={key:t,text:t};}

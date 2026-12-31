@@ -131,7 +131,7 @@ export function renderScorecardSvg(model,portraitDataUrl=''){
     if(s.includes('–')){const [a,b]=s.split('–');return {ls:[a+'–',b],size:Math.min(30,Math.floor(w/(Math.max(a.length+1,b.length)*.6)))};}
     return {ls:[s],size:Math.max(17,Math.floor(w/(s.length*.6)))};};
   const short=t=>String(t||'').replace(/([A-Z][a-z]{2}) \d{1,2}, (\d{4})/g,'$1 $2'),end=String(model.period||'').split(/\s*–\s*/)[1]||'';
-  const camp=[['Raised',model.raised,short(model.period)],['Cash on hand',model.cash,end?`as of ${end}`:''],['Spent',model.spent,short(model.period)]].map(([label,v,sub])=>{const a=amount(v);return {label,value:a,wait:a==='Not available',sub:a==='Not available'?'':sub};});
+  const camp=[['Raised',model.raised,short(model.period)],['Campaign Money Left',model.cash,end?`as of ${end}`:''],['Spent',model.spent,short(model.period)]].map(([label,v,sub])=>{const a=amount(v);return {label,value:a,wait:a==='Not available',sub:a==='Not available'?'':sub};});
   const wealth=model.wealth&&Array.isArray(model.wealth.items)?model.wealth.items.slice(0,3):[];
   const cells=[...camp,...wealth],area=TKc?R:{x:L.x,w:W-56},cw=(area.w-24)/3,ch=TKc?(cells.length>3?190:300):155,dy=(ch-155)/2;
   const statsH=Math.ceil(cells.length/3)*(ch+16)-16;
@@ -178,7 +178,7 @@ export function renderScorecardSvg(model,portraitDataUrl=''){
   const bottom=`<rect x="0" y="${by}" width="${W}" height="54" fill="${PAPER}"/><path d="M0 ${by}H${W}" stroke="${INK}" stroke-width="3"/>
     ${F?`${text(`CIVICTRACE · ${!model.reviewedAt?'':/not reviewed/i.test(model.reviewedAt)?'RESEARCH NOT REVIEWED YET':'RESEARCH REVIEWED: '+String(model.reviewedAt).toUpperCase()}`,28,by+32,{size:12,color:INK,weight:700,width:70,family:MONO})}${text('A GRADE IS NOT A CLEARANCE. MISSING DATA IS NOT ZERO.',972,by+32,{size:12,color:SUB,width:70,family:MONO,anchor:'end'})}`
       :`${text('CIVICTRACE',28,by+32,{size:13,color:INK,weight:700,width:30,family:MONO})}${text('FOLLOW THE EVIDENCE',972,by+32,{size:13,color:SUB,width:30,family:MONO,anchor:'end'})}`}`;
-  const desc=[`Raised ${amount(model.raised)}, cash on hand ${amount(model.cash)}, spent ${amount(model.spent)}`,...(wealth.length?[wealth.map(x=>`${x.label} ${x.value||'Not read yet'}`).join(', ')]:[]),
+  const desc=[`Raised ${amount(model.raised)}, campaign money left ${amount(model.cash)}, spent ${amount(model.spent)}`,...(wealth.length?[wealth.map(x=>`${x.label} ${x.value||'Not read yet'}`).join(', ')]:[]),
     ...(TKc?[`Tracking Lobby Money, last 5 years: ${TKc.map(x=>`${x.name} ${x.status==='waiting'?'not read yet':x.status==='took'?money(x.total):'none'}`).join(', ')}`]:[]),
     ...(model.ideology?[`Ideology: ${pos===null?'not placed yet':`${sg(pos)}${lean===null?' (provisional)':' '+(I.label||'')}, a position on the scale, not a grade`}`]:[]),...grades.map(g=>`${g.label}: ${g.value===null?'Not graded yet':gradeMark(g.value)+' '+pct1(g.value)}`)].join('. ');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="title desc">
