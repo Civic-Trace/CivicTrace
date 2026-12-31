@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {buildRoster,loadRoster} from '../scripts/roster.mjs';
+import {buildRoster,loadRoster,seatCheck,seatWinners} from '../scripts/roster.mjs';
 import {check,FILES,RULES} from '../scripts/roster-check.mjs';
 import {JOBS} from '../scripts/autopilot.mjs';
 
@@ -57,4 +57,24 @@ test('a file that collapses fails as a whole even when each gap has a reason; an
 test('"profiled-elect" expects full profiles and members-elect, not basic sitting members',()=>{
   const r=check({roster,files:{'f.json':{people:{}}},entries:ent({covers:'profiled-elect'}),today});
   assert.deepEqual(r.unexplained.map(u=>u.id),['d']);  // c (a full profile) took office 29 days ago: explained by the new-member rule; a and b are basic sitting members
+});
+
+test('a seat winner with only a candidate profile joins the list once, as a member-elect; one already listed is not doubled',()=>{
+  const r=buildRoster({senators:[{id:'s1',state:'AK'}],members:[{id:'h1',state:'WY'}],winners:[{id:'w1',seat:'S-AK',state:'AK'},{id:'h1',seat:'S-WY',state:'WY'},{id:'w1',seat:'S-AK'}]});
+  assert.deepEqual(r.problems,[]);
+  assert.deepEqual(r.people.map(p=>[p.id,p.chamber]),[['s1','S'],['h1','H'],['w1','E']]);
+  assert.equal(r.people.find(p=>p.id==='w1').profiled,true);
+  assert.deepEqual(r.people.find(p=>p.id==='h1').winsSeat,['S-WY']);
+});
+test('the real list holds a person for every one of the 541 seats, and the seat check fails when one is missing',()=>{
+  const real=loadRoster();
+  assert.deepEqual(seatCheck(real),[]);
+  assert.equal(real.people.length,541);
+  const noWinner=buildRoster({senators:real.people.filter(p=>p.chamber==='S').map(p=>({id:p.id,state:p.state})),members:real.people.filter(p=>p.chamber==='H').map(p=>({id:p.id,state:p.state})),elect:[]});
+  const problems=seatCheck(noWinner);
+  assert.ok(problems.some(x=>/^Senate [A-Z]{2}: 1 people for 2 seats/.test(x)));
+  assert.ok(problems.some(x=>/^House [A-Z]{2}-\d+: .* is not on the site's list/.test(x)));
+});
+test('every Senate and House winner the site records resolves to a candidate profile or a listed person',()=>{
+  assert.deepEqual(seatWinners().filter(w=>w.noProfile&&!loadRoster().people.some(p=>p.id===w.id)).map(w=>w.seat),[]);
 });
