@@ -309,7 +309,7 @@ def cutout(m, segmenter, opts):
         zone[:, :int(xs_[0] - 1.25 * m['gap'])] = 0
         zone[:, int(xs_[1] + 1.25 * m['gap']):] = 0
         alpha = np.maximum(alpha_new, np.minimum(alpha, 1) * zone * (alpha > 0.5))
-        if opts.get('clear') == 'red':
+        if False and opts.get('clear') == 'red':  # off with the new cut: sunlit ears look flag red and were being eaten
             r_, g_, b_ = (rgb[..., i].astype(np.float32) for i in range(3))
             edge_ = cv2.distanceTransform((alpha > 0.5).astype(np.uint8), cv2.DIST_L2, 5) < 0.4 * m['gap']
             alpha[(r_ > 110) & (r_ > 2 * g_) & (r_ > 1.6 * b_) & edge_] = 0
@@ -380,6 +380,16 @@ def cutout(m, segmenter, opts):
         ok = ring & (den > 0.02)
         out[..., :3][ok] = np.clip(fill[ok], 0, 255).astype(np.uint8)
     # The hand boxes below were drawn for the older cut; on the new cut they would bite real hair and clothes.
+    if opts.get('keeppoly'):
+        # Put the photo's own pixels back inside hand-traced polygons (an ear the cut dropped).
+        full = rgba.copy()
+        full[..., 3] = 255
+        out2 = cv2.warpAffine(full, t, (W, H), flags=cv2.INTER_AREA if s < 1 else cv2.INTER_CUBIC,
+                              borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
+        msk = np.zeros((H, W), np.uint8)
+        for poly in opts['keeppoly']:
+            cv2.fillPoly(msk, [np.array(poly, np.int32)], 1)
+        out[msk > 0] = out2[msk > 0]
     for x0, y0, x1, y1 in ([] if matted else opts.get('erase', [])):
         out[y0:y1, x0:x1] = 0  # clear a stray mark: box in the finished 264 x 312 picture
     for poly in ([] if matted else opts.get('clearpoly', [])):
@@ -388,6 +398,13 @@ def cutout(m, segmenter, opts):
         cv2.fillPoly(out, [np.array(poly, np.int32)], (0, 0, 0, 0))  # hand-traced cut that always applies
     for x0, y0, x1, y1, r, g, b in ([] if matted else opts.get('paint', [])):
         out[y0:y1, x0:x1] = (r, g, b, 255)  # fill a gap (missing hair, say) with a solid colour in the finished picture
+    if opts.get('redring'):
+        # Flag-red leftovers hugging the outline (strictly saturated red within a few pixels of the edge): clear them.
+        al_ = out[..., 3] > 40
+        d_ = cv2.distanceTransform(al_.astype(np.uint8), cv2.DIST_L2, 3)
+        r_, g_, b_ = (out[..., i].astype(np.float32) for i in range(3))
+        hit = al_ & (d_ < 7) & (r_ > 110) & (r_ > 3.0 * g_) & (r_ > 2.2 * b_) & (g_ < 55)
+        out[hit] = 0
     if opts.get('despeckle'):
         # Drop small stray bits (a bystander's hair at the edge, say) that are not joined to the person.
         n, lab, st, _ = cv2.connectedComponentsWithStats((out[..., 3] > 20).astype(np.uint8), connectivity=8)
