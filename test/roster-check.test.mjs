@@ -7,7 +7,7 @@ import {check,FILES,RULES} from '../scripts/roster-check.mjs';
 import {JOBS} from '../scripts/autopilot.mjs';
 
 const roster=buildRoster({senators:[{id:'a',name:'A',since:'2001-01-03'}],members:[{id:'b',name:'B',since:'2020-01-03'},{id:'c',name:'C',since:'2026-12-01',profiled:true}],elect:[{id:'d',name:'D',takesOffice:'2027-01-03'}]});
-const ent=(o={})=>[{file:'f.json',pick:d=>d.people,covers:'sitting',job:'x',...o}];
+const ent=(o={})=>[{file:'f.json',pick:d=>d.people,covers:'sitting',job:'x',minShare:0,...o}];
 const today=Date.parse('2026-12-31');
 
 test('the roster has every chamber, marks who sits and keeps a person on one list only',()=>{
@@ -45,3 +45,11 @@ test('every file the check reads exists, and the daily job is on autopilot',()=>
   assert.ok(JOBS.some(j=>j.key==='roster-check'&&j.when==='day'));
 });
 test('the real roster has no person on two lists',()=>{assert.deepEqual(loadRoster().problems,[]);});
+
+test('a file that collapses fails as a whole even when each gap has a reason; an open file does not',()=>{
+  const reasons={'f.json':{a:'x',b:'x',c:'x'}};
+  const r=check({roster,files:{'f.json':{people:{}}},entries:ent({minShare:0.9}),reasons,today});
+  assert.equal(r.unexplained.length,1);assert.equal(r.unexplained[0].id,'*');assert.match(r.unexplained[0].why,/only 0 of the 3/);
+  assert.equal(check({roster,files:{'f.json':{people:{}}},entries:ent({minShare:0.9,open:'being rebuilt'}),reasons,today}).unexplained.length,0);
+  assert.equal(check({roster,files:{'f.json':{people:{a:1,b:1}}},entries:ent({minShare:0.5}),reasons,today}).unexplained.length,0);
+});
