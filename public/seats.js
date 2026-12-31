@@ -277,13 +277,12 @@ export function amountSteps(values){
   return {edges:AMOUNT_EDGES,min:Math.min(...v),max:Math.max(...v),count:AMOUNT_STEPS};
 }
 export const stepOf=(amount,steps)=>steps.edges.filter(e=>amount>=e).length;
-// Corporate PACs' own How much scale (Dec. 31, 2026, the owner's call): pale gold for the least to deep bronze for the most, to go with the gold "took" dots. The lobbies keep pink to red.
+// The How much scale on every home page tracker, corporate PACs and the lobbies alike (Dec. 31, 2026, the owner's call): pale gold for the least to deep bronze for the most, to go with the gold "took" dots. 
 export const GOLD_SCALE={low:'#f6dfa0',high:'#6b3f08',from:'pale gold',to:'deep bronze'};
-export const PINK_SCALE={low:SEAT_LOW,high:SEAT_HIGH,from:'pink',to:'red'};
 export const stepColor=(i,count,high=SEAT_HIGH,low=SEAT_LOW)=>count<2?high:`color-mix(in oklab, ${low} ${Math.round(100-100*i/(count-1))}%, ${high})`;
 // Under $10K the legend keeps one decimal ($6.6K, $2.5K), since the steps there are only a few thousand dollars wide.
 const stepMoney=n=>n>=1e3&&n<1e4?`$${(n/1e3).toFixed(1).replace(/\.0$/,'')}K`:money(n);
-export function amountStepsBar(steps,sc=PINK_SCALE){
+export function amountStepsBar(steps,sc=GOLD_SCALE){
   if(!steps)return '';
   const E=[0,...steps.edges],n=steps.count;
   const rows=Array.from({length:n},(_,i)=>{const lo=E[i],hi=E[i+1];
