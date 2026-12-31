@@ -332,8 +332,9 @@
  },
  "pan": {
   "file": "data/portraits/pan.jpg",
-  "credit": "Photo: Dr. Richard Pan from Sacramento, CA, USA, CC BY-SA 2.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Richard_Pan_2010.jpg"
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
  },
  "wiener": {
   "file": "data/portraits/wiener.jpg",
@@ -1222,7 +1223,9 @@
  },
  "neal": {
   "file": "data/portraits/neal.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
  },
  "haridopolos": {
   "file": "data/portraits/haridopolos.jpg",
@@ -1420,9 +1423,9 @@
  },
  "omar": {
   "file": "data/portraits/omar.jpg",
-  "credit": "Photo supplied by the site's editor for use on this site",
-  "zoom": 0.78,
-  "nudge": -8
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
  },
  "H0WI03175": {
   "file": "data/portraits/H0WI03175.jpg",
@@ -2806,6 +2809,104 @@
  },
  "mcguire": {
   "file": "data/portraits/mcguire.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "meng": {
+  "file": "data/portraits/meng.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "min": {
+  "file": "data/portraits/min.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "moreno": {
+  "file": "data/portraits/moreno.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "morrison": {
+  "file": "data/portraits/morrison.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true,
+  "clearpoly": [
+   [
+    [
+     20,
+     130
+    ],
+    [
+     44,
+     135
+    ],
+    [
+     46,
+     160
+    ],
+    [
+     45,
+     185
+    ],
+    [
+     47,
+     205
+    ],
+    [
+     43,
+     232
+    ],
+    [
+     20,
+     232
+    ]
+   ]
+  ]
+ },
+ "nmoran": {
+  "file": "data/portraits/nmoran.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "norton": {
+  "file": "data/portraits/norton.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "peltola": {
+  "file": "data/portraits/peltola.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "pingree": {
+  "file": "data/portraits/pingree.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "plaskett": {
+  "file": "data/portraits/plaskett.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "pou": {
+  "file": "data/portraits/pou.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "quigley": {
+  "file": "data/portraits/quigley.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
   "despeckle": true
