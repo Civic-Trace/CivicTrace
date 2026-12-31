@@ -3,7 +3,7 @@
 import {withRemovedHouse,withRemovedSenate} from './fixtures/with-removed.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {seatLayout,seatOrder,seatChart,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS} from '../public/seats.js';
+import {seatLayout,seatOrder,seatChart,dividerPath,partyLine,partyLineSaid,SEATS_2024,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS} from '../public/seats.js';
 import {committeeKind,corporateCheck,membersByCandidate,corporateTotals,trackersOf,trackerTotals,kindTotals,conduitList,earmarkTotals,paymentTotals,keptEarmarks,conduitPayments,slimPayment,candidateRow,pastCandidates} from '../scripts/build-corporate-pacs.mjs';
 import {removedList} from '../scripts/remove-people.mjs';
 import fs from 'node:fs';
@@ -34,14 +34,14 @@ test('the order: Democrats from the left (none, took, not read), independents, v
 test('a chamber\'s chart: a dot for each seat, linked to the profile, colored by status, the counts, a dashed line between the parties',()=>{
   const sen=senate.senators,st=x=>x.id==='collins'?'took':x.id==='booker'?'none':'waiting';
   const c=seatChart(sen,{total:100,rows:5,r0:44,r1:100,dot:5.6,label:'Senate',statusOf:st});
-  assert.equal((c.svg.match(/<circle/g)||[]).length,100);assert.equal((c.svg.match(/<a href="#/g)||[]).length,100);
+  assert.equal((c.svg.match(/<circle(?! class="seat-hit")/g)||[]).length,100);assert.equal((c.svg.match(/<a href="#/g)||[]).length,100);
   assert.deepEqual(c.counts,{took:1,none:1,waiting:98,vacant:0});
   assert.deepEqual(c.parties,[['D',46],['I',2],['R',52]],'Sherrod Brown (D) holds the seat Jon Husted (R) held, since Dec. 15');
-  assert.match(c.svg,new RegExp(`<a href="#collins" tabindex="-1"[^>]*><circle[^>]*fill="${SEAT_COLORS.took}"><title>Susan M\\. Collins \\(R-ME\\): took corporate PAC money this cycle</title>`));
+  assert.match(c.svg,new RegExp(`<a href="#collins" tabindex="-1"[^>]*><circle class="seat-hit"[^>]*/><circle[^>]*fill="${SEAT_COLORS.took}"><title>Susan M\\. Collins \\(R-ME\\): took corporate PAC money this cycle</title>`));
   assert.match(c.svg,/stroke-dasharray="3 3"/);assert.match(c.svg,/>100<\/text>/);
   // The House: 435 seats for the voting members (delegates left off), the rest hollow.
   const voting=house.members.filter(x=>!TERRITORIES.has(x.state)),h=seatChart(voting,{total:435,rows:12,r0:66,r1:168,dot:4.3,label:'House',statusOf:()=>'waiting'});
-  assert.equal((h.svg.match(/<circle/g)||[]).length,435);assert.equal(h.counts.vacant,435-voting.length);
+  assert.equal((h.svg.match(/<circle(?! class="seat-hit")/g)||[]).length,435);assert.equal(h.counts.vacant,435-voting.length);
   assert.equal((h.svg.match(/<title>Vacant seat<\/title>/g)||[]).length,435-voting.length);
   assert.ok(!voting.some(x=>['DC','PR','GU','VI','AS','MP'].includes(x.state)));
   const evil=seatChart([{id:'x"><script>',name:'<b>',party:'D',state:'ZZ'}],{total:3,rows:1,r0:20,r1:40,dot:4,label:'T',statusOf:()=>'none'});
@@ -282,4 +282,21 @@ test('the named donors\' checks by cycle: read and saved, kept from the last fil
   assert.equal(donorAmounts({...h,donorKeys:['madelson']},TR.aipac,'curtis',[2024]),null,'a donor not read: unknown');
   assert.deepEqual(donorAmounts(h,TR.oil,'curtis'),{},'a tracker without named donors');
   assert.deepEqual(await namedDonors({cycles:[2024],byCand,apiKey:false,dir,log:()=>{}}),{donors:{},donorKeys:[]},'no key and no last file: none read');
+});
+
+test('the divider follows the real edge between the parties, row by row, and never runs through a dot',()=>{
+  const m=(id,party)=>({id,name:id,party,state:'ZZ'}),list=[...Array.from({length:30},(_,i)=>m('d'+i,'D')),...Array.from({length:20},(_,i)=>m('r'+i,'R'))];
+  const c=seatChart(list,{total:50,rows:3,r0:30,r1:60,dot:4,label:'T',statusOf:()=>'none'});
+  const d=/class="seats-divider" d="M([^"]+)"/.exec(c.svg);assert.ok(d,'a divider path');
+  assert.equal(d[1].split('L').length,3+2,'one point per row, plus one past each end');
+  assert.equal(dividerPath(seatOrder([m('d','D')],3,()=>'none'),[{r:1,a:1},{r:1,a:.5},{r:1,a:0}],0,0,4),'','no Republicans: no divider');
+});
+test('the party line shows each party\'s change since the 2024 election, and the two mirror each other',()=>{
+  assert.deepEqual(SEATS_2024,{House:{D:215,R:220},Senate:{D:45,I:2,R:53}});
+  const h=partyLine([['D',260],['R',175]],SEATS_2024.House);
+  assert.match(h,/Democrats 260 <span class="seat-up"[^>]*>\(\+45\)<\/span> · Republicans 175 <span class="seat-down"[^>]*>\(\u221245\)<\/span>/);
+  const s=partyLine([['D',54],['I',2],['R',44]],SEATS_2024.Senate);
+  assert.match(s,/Democrats 54 .*\(\+9\).* · Independents 2 <span class="seat-same">\(0\)<\/span> · Republicans 44 .*\(\u22129\)/);
+  assert.equal(partyLine([['D',260],['R',175]]),'Democrats 260 · Republicans 175','without a base, the counts alone');
+  assert.equal(partyLineSaid([['D',54],['I',2],['R',44]],SEATS_2024.Senate),'Democrats 54, 9 more; Independents 2, no change; Republicans 44, 9 fewer');
 });

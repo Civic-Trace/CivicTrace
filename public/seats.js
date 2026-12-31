@@ -7,6 +7,8 @@
 // grouped by color, so each side's share shows as wedges. Each dot links to the member's profile, with their name and
 // status on hover.
 
+// A drawn seat is this share of the room it has, so the dots have gaps and the divider shows (Dec. 31, 2026); the click area stays full size.
+export const SEAT_SIZE=0.8;
 export const SEAT_COLORS={took:'#B94B70',none:'transparent',waiting:'#3b4452',lost:'#8b95a5'};
 // The House's delegates and resident commissioner (no floor vote), left off its 435 seats.
 export const TERRITORIES=new Set(['DC','PR','GU','VI','AS','MP']);
@@ -53,6 +55,34 @@ const day=d=>{const [y,m,dd]=String(d).split('-').map(Number);return `${MONTHS[m
 // election's winner is sworn in).
 const serves=s=>s.until?`serves until ${day(s.until)}`:'serves until the winner takes office';
 
+
+// The divider: in each row, the angle midway between the last seat before the Republicans and the first Republican; the
+// path runs through those cuts from the innermost row to the outermost, a little past both ends. Empty when no row has both sides.
+export function dividerPath(order,pos,cx,cy,dot){
+  const rows=new Map();pos.forEach((p,i)=>{if(!rows.has(p.r))rows.set(p.r,[]);rows.get(p.r).push({a:p.a,m:order[i]});});
+  const radii=[...rows.keys()].sort((a,b)=>a-b),step=radii.length>1?radii[1]-radii[0]:dot*2.5;
+  const cuts=[];
+  for(const r of radii){const row=rows.get(r).sort((a,b)=>b.a-a.a),k=row.findIndex(x=>x.m&&x.m.party==='R');
+    if(k>0)cuts.push([r,(row[k-1].a+row[k].a)/2]);}
+  if(!cuts.length)return '';
+  const P=(r,a)=>`${(cx+r*Math.cos(a)).toFixed(1)} ${(cy-r*Math.sin(a)).toFixed(1)}`;
+  const pts=[P(cuts[0][0]-step*1.6,cuts[0][1]),...cuts.map(c=>P(c[0],c[1])),P(cuts.at(-1)[0]+step*1.6,cuts.at(-1)[1])];
+  return `<path class="seats-divider" d="M${pts.join('L')}" fill="none" stroke="#c9d1dc" stroke-width="2.2" stroke-dasharray="3 3" stroke-linejoin="round"/>`;
+}
+
+// The seats each party held after the 2024 election (Ballotpedia, https://ballotpedia.org/United_States_Congress_elections,_2024):
+// the House 220 Republicans and 215 Democrats; the Senate 53 Republicans, 45 Democrats and 2 independents who caucus with them.
+export const SEATS_2024={House:{D:215,R:220},Senate:{D:45,I:2,R:53}};
+const PARTY_PLURAL={D:'Democrats',I:'Independents',R:'Republicans'};
+const signed=d=>d>0?`<span class="seat-up" title="Seats gained">(+${d})</span>`:d<0?`<span class="seat-down" title="Seats lost">(\u2212${-d})</span>`:'<span class="seat-same">(0)</span>';
+// "Democrats 260 (+45) · Republicans 175 (−45)": each party's seats and how many more or fewer than after the 2024 election.
+// base: that election's seats ({D,I,R}); without it, the counts alone.
+export function partyLine(parties,base=null){
+  const now=Object.fromEntries(parties),ps=['D','I','R'].filter(p=>now[p]||base?.[p]);
+  return ps.map(p=>`${PARTY_PLURAL[p]} ${now[p]||0}${base?` ${signed((now[p]||0)-(base[p]||0))}`:''}`).join(' · ');
+}
+export const partyLineSaid=(parties,base)=>{const now=Object.fromEntries(parties);return ['D','I','R'].filter(p=>now[p]||base?.[p]).map(p=>{const d=(now[p]||0)-(base[p]||0);return `${PARTY_PLURAL[p]} ${now[p]||0}, ${d>0?`${d} more`:d<0?`${-d} fewer`:'no change'}`;}).join('; ');};
+
 // One chamber's chart: the SVG, the counts by status (and vacant seats), and the counts by party. says: what each
 // status means on hover.
 const SAYS={took:'took corporate PAC money this cycle',none:'took no corporate PAC money this cycle',waiting:'not read yet'};
@@ -60,14 +90,14 @@ export function seatChart(list,{total,rows,r0,r1,dot,label,statusOf,says=SAYS,lo
   const status=statusIn(statusOf),order=seatOrder(list,total,statusOf,lost,pending,amountOf),pos=seatLayout(total,rows,r0,r1),W=Math.ceil(r1*2+dot*2+4),H=Math.ceil(r1+dot+4),cx=W/2,cy=r1+dot+2;
   const say={...SAYS,...says};
   const dots=pos.map((p,i)=>{const m=order[i],x=(cx+p.x).toFixed(1),y=(cy+p.y).toFixed(1);
-    if(!m)return `<circle cx="${x}" cy="${y}" r="${(dot-0.8).toFixed(1)}" fill="none" stroke="#8b95a5" stroke-width="1.2"><title>Vacant seat</title></circle>`;
-    if(m.pending)return `<circle cx="${x}" cy="${y}" r="${(dot-0.8).toFixed(1)}" fill="none" stroke="#c9d1dc" stroke-width="1.2" stroke-dasharray="2 1.6"><title>${esc(m.seat)}: not called yet (${esc(m.why)})</title></circle>`;
+    if(!m)return `<circle cx="${x}" cy="${y}" r="${(dot*SEAT_SIZE).toFixed(1)}" fill="none" stroke="#8b95a5" stroke-width="1.2"><title>Vacant seat</title></circle>`;
+    if(m.pending)return `<circle cx="${x}" cy="${y}" r="${(dot*SEAT_SIZE).toFixed(1)}" fill="none" stroke="#c9d1dc" stroke-width="1.2" stroke-dasharray="2 1.6"><title>${esc(m.seat)}: not called yet (${esc(m.why)})</title></circle>`;
     if(m.lost)return `<circle cx="${x}" cy="${y}" r="${(dot*0.55).toFixed(1)}" fill="${SEAT_COLORS.lost}"><title>${esc(PARTY_NAME[m.party]||'A')} seat (${esc(placeOf(m))}): its member isn't returning in 2027 and ${serves(m)}</title></circle>`;
     const st=statusOf(m);
-    return `<a href="#${esc(m.id)}" tabindex="-1"${tipAttrs(m,st,amountFor,tipOpts)}><circle cx="${x}" cy="${y}" r="${dot}" fill="${fillOf?.(m,st)||SEAT_COLORS[st]}"><title>${esc(m.name)} (${esc(m.party)}-${esc(m.state)})${m.newly?', newly elected':''}: ${say[st]}${dollars(amountOf,m,st)}</title></circle></a>`;}).join('');
-  // A dashed line where the Democrats' side ends and the Republicans' begins.
-  const k=order.findIndex(m=>m&&m.party==='R'),mid=k>0?(pos[k-1].a+pos[k].a)/2:null;
-  const split=mid==null?'':`<path d="M${(cx+(r0-10)*Math.cos(mid)).toFixed(1)} ${(cy-(r0-10)*Math.sin(mid)).toFixed(1)}L${(cx+(r1+dot+1)*Math.cos(mid)).toFixed(1)} ${(cy-(r1+dot+1)*Math.sin(mid)).toFixed(1)}" stroke="#c9d1dc" stroke-width="1.4" stroke-dasharray="3 3"/>`;
+    return `<a href="#${esc(m.id)}" tabindex="-1"${tipAttrs(m,st,amountFor,tipOpts)}><circle class="seat-hit" cx="${x}" cy="${y}" r="${dot}" fill="#000" fill-opacity="0"/><circle cx="${x}" cy="${y}" r="${(dot*SEAT_SIZE).toFixed(2)}" fill="${fillOf?.(m,st)||SEAT_COLORS[st]}"><title>${esc(m.name)} (${esc(m.party)}-${esc(m.state)})${m.newly?', newly elected':''}: ${say[st]}${dollars(amountOf,m,st)}</title></circle></a>`;}).join('');
+  // A dashed line along the real edge between the Democrats' seats and the Republicans', row by row, so it never runs
+  // through a dot and each side's seats are counted exactly (Dec. 31, 2026).
+  const split=dividerPath(order,pos,cx,cy,dot);
   const seated=order.filter(Boolean),n=st=>seated.filter(m=>status(m)===st).length;
   const counts={took:n('took'),none:n('none'),waiting:n('waiting'),vacant:order.length-seated.length,...(lost.length?{lost:n('lost')}:{}),...(pending.length?{pending:n('pending')}:{})};
   const parties=['D','I','R'].map(p=>[p,seated.filter(m=>m.party===p).length]).filter(x=>x[1]);
