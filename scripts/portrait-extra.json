@@ -1936,7 +1936,31 @@
     252
    ]
   ],
-  "despeckle": true
+  "despeckle": true,
+  "clearpoly": [
+   [
+    [
+     40,
+     250
+    ],
+    [
+     64,
+     250
+    ],
+    [
+     64,
+     268
+    ],
+    [
+     50,
+     268
+    ],
+    [
+     44,
+     266
+    ]
+   ]
+  ]
  },
  "mcgovern": {
   "file": "data/portraits/mcgovern.jpg",
