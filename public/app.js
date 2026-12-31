@@ -1115,7 +1115,7 @@ function renderHome(){
   <section class="hero ledger-hero${FEATURED.length?' hero-feat':''}">
     <div class="hero-text">
     <div class="page-eyebrow">PUBLIC RECORDS. PERSONAL PERSPECTIVE.</div>
-    <h1>Follow the money.<br><span>Check the record.</span></h1>
+    <h1>Follow the money.<br><span>Follow the record.</span></h1>
     <p class="lede">Find your alignment. Explore the people, promises and public records of the members of Congress and the newly elected.</p>
     <div class="hero-stats"><a href="#senate"><b>${SENATE.length}</b><span>Sitting senators</span></a><a href="#house"><b>${HOUSE.length}</b><span>House members</span></a><a href="#align"><b>${ISS.length}</b><span>Issues to explore</span></a></div>
     <div class="row hero-actions"><a class="cta" href="#align">Set my priorities <span aria-hidden="true">→</span></a><a class="hero-secondary" href="#method">How the grades work ↗</a></div>
