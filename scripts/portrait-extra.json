@@ -752,63 +752,9 @@
  },
  "trump": {
   "file": "data/portraits/trump.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
-  "erase": [
-   [
-    246,
-    180,
-    248,
-    202
-   ],
-   [
-    248,
-    180,
-    250,
-    203
-   ],
-   [
-    250,
-    180,
-    252,
-    205
-   ],
-   [
-    252,
-    180,
-    254,
-    206
-   ],
-   [
-    254,
-    180,
-    256,
-    207
-   ],
-   [
-    256,
-    180,
-    258,
-    208
-   ],
-   [
-    258,
-    180,
-    260,
-    210
-   ],
-   [
-    260,
-    180,
-    262,
-    211
-   ],
-   [
-    262,
-    180,
-    264,
-    212
-   ]
-  ]
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
  },
  "talarico": {
   "file": "data/portraits/talarico.jpg",
@@ -1391,7 +1337,55 @@
  },
  "thune": {
   "file": "data/portraits/thune.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true,
+  "clearpoly": [
+   [
+    [
+     192,
+     80
+    ],
+    [
+     264,
+     80
+    ],
+    [
+     264,
+     250
+    ],
+    [
+     196,
+     250
+    ]
+   ],
+   [
+    [
+     196,
+     250
+    ],
+    [
+     264,
+     250
+    ],
+    [
+     264,
+     312
+    ],
+    [
+     218,
+     312
+    ],
+    [
+     205,
+     285
+    ],
+    [
+     196,
+     262
+    ]
+   ]
+  ]
  },
  "randall": {
   "file": "data/portraits/randall.jpg",
@@ -2963,6 +2957,42 @@
  },
  "takano": {
   "file": "data/portraits/takano.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "tokuda": {
+  "file": "data/portraits/tokuda.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "warren": {
+  "file": "data/portraits/warren.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "wassermanschultz": {
+  "file": "data/portraits/wassermanschultz.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "waters": {
+  "file": "data/portraits/waters.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "westerman": {
+  "file": "data/portraits/westerman.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "whitesides": {
+  "file": "data/portraits/whitesides.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
   "despeckle": true
