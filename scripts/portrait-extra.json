@@ -1941,5 +1941,66 @@
   "file": "data/portraits/ricketts.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red"
+ },
+ "rmccormick": {
+  "file": "data/portraits/rmccormick.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
+ },
+ "rosen": {
+  "file": "data/portraits/rosen.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
+ },
+ "rouzer": {
+  "file": "data/portraits/rouzer.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "erase": [
+   [
+    96,
+    32,
+    112,
+    46
+   ],
+   [
+    203,
+    90,
+    216,
+    106
+   ],
+   [
+    244,
+    220,
+    264,
+    236
+   ],
+   [
+    26,
+    262,
+    42,
+    278
+   ]
+  ]
+ },
+ "ruiz": {
+  "file": "data/portraits/ruiz.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
+ },
+ "ryan": {
+  "file": "data/portraits/ryan.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
+ },
+ "sbrown": {
+  "file": "data/portraits/sbrown.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
+ },
+ "schmidt": {
+  "file": "data/portraits/schmidt.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
  }
 }
