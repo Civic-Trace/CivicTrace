@@ -1254,19 +1254,22 @@ function renderHome(){
 // tiles are filled as it's added. A new search, sort or filter starts the list over.
 const HOME_FIRST=24,HOME_BATCH=48;let homeObserver=null;
 // Party sections (Dec. 31, 2026): Democrats, Republicans, Independents, each with its seat totals and its own lazy grids.
+// An independent sits in the section of the party they caucus with (Sanders and King, with the Democrats); their own card still says Independent.
+const CAUCUS_WITH={sanders:'D',king:'D'};
+const caucusOf=s=>s.party==='I'?(CAUCUS_WITH[s.id]||'I'):s.party;
 const PARTY_SECTIONS=[['D','Democrats','var(--dem)'],['R','Republicans','var(--rep)'],['I','Independents','#c9a7ff']];
 function partySeatTotals(){
   const every=ALL.concat(BASIC_LIST),seats=houseSeats(),out={};
   for(const [k] of PARTY_SECTIONS){
-    const sen=every.filter(s=>!s.office&&s.party===k&&inChamber(s,'S')).length;
-    const hou=seats?Object.values(seats).filter(x=>x.party===k).length:every.filter(s=>!s.office&&s.party===k&&inChamber(s,'H')).length;
+    const sen=every.filter(s=>!s.office&&caucusOf(s)===k&&inChamber(s,'S')).length;
+    const hou=seats?Object.values(seats).filter(x=>(x.party==='I'?(CAUCUS_WITH[x.id]||'I'):x.party)===k).length:every.filter(s=>!s.office&&caucusOf(s)===k&&inChamber(s,'H')).length;
     out[k]={sen,hou};
   }
   return out;
 }
 const homeGroups=list=>{
   const by={};for(const [k] of PARTY_SECTIONS)by[k]=[];
-  for(const s of list)(by[s.party]||by.I).push(s);
+  for(const s of list)(by[caucusOf(s)]||by.I).push(s);
   return by;
 };
 function homeJump(list){
