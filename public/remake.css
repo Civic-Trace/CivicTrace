@@ -3215,3 +3215,16 @@ tr.lost-head td { padding-top: 14px; }
 
 /* A rating group in the Nonpartisan column with no stated reason: "no side set", in the same muted gray as "not read yet" (Dec. 30, 2026) */
 .rg-chip .rg-nos { color: var(--muted); font-weight: 400; font-size: .85em; }
+
+/* Explore profiles by party (Dec. 31, 2026) */
+.directory-heading h2 .dir-sub { font-size: .5em; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+#hjump { margin: 4px 0 14px; }
+.party-sec { margin: 0 0 34px; scroll-margin-top: 90px; }
+.party-h { display: flex; align-items: baseline; flex-wrap: wrap; gap: 10px; margin: 0 0 14px; padding-bottom: 8px; border-bottom: 2px solid var(--pc); font-size: 1.6rem; line-height: 1.2; }
+.party-name { color: var(--pc); font-weight: 800; }
+.party-seats { font-size: .5em; font-weight: 500; color: var(--ink-2); }
+.party-seats b { font-weight: 800; color: var(--ink); }
+.party-n { margin-left: auto; font-size: .5em; font-weight: 500; color: var(--muted); }
+.party-sub { margin: 18px 0 10px; font: 700 .8rem/1 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
+.party-sub span { color: var(--muted); font-weight: 600; margin-left: 4px; }
+.st2-jump b { font-weight: 800; margin-left: 2px; }
