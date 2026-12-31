@@ -1717,5 +1717,74 @@
   "file": "data/portraits/keating.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red"
+ },
+ "king": {
+  "file": "data/portraits/king.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
+ },
+ "lahood": {
+  "file": "data/portraits/lahood.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
+ },
+ "landsman": {
+  "file": "data/portraits/landsman.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
+ },
+ "langworthy": {
+  "file": "data/portraits/langworthy.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
+ },
+ "lankford": {
+  "file": "data/portraits/lankford.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
+ },
+ "latimer": {
+  "file": "data/portraits/latimer.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
+ },
+ "latta": {
+  "file": "data/portraits/latta.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
+ },
+ "lee": {
+  "file": "data/portraits/lee.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
+ },
+ "leepa": {
+  "file": "data/portraits/leepa.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "erase": [
+   [
+    72,
+    122,
+    86,
+    148
+   ],
+   [
+    78,
+    205,
+    92,
+    218
+   ],
+   [
+    0,
+    290,
+    10,
+    312
+   ]
+  ]
+ },
+ "letlow": {
+  "file": "data/portraits/letlow.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
  }
 }
