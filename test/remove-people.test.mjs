@@ -68,7 +68,8 @@ test('the home filters: the Senate and the House as they sit from Jan. 3, 2027, 
   assert.match(app,/if\(c==='C'\)return nextOf\(s\)===null;/,'Not called yet: a race still counting, in a recount or a runoff');
   assert.match(app,/if\(st==='current'\|\|st==='leaving'\)return sitsNow\(s,c\);/,'Current and Leaving: the chamber they sit in now');
   assert.match(app,/return nextOf\(s\)===c;/,'All: the chamber from Jan. 3');
-  assert.match(app,/\['leaving','Leaving Jan\. 3','In office now, not in the next Congress'\]/);
+  assert.doesNotMatch(app,/STATUS_CHOICES/,'no Status menu since Dec. 31, 2026');
+  assert.doesNotMatch(app,/\['s','Status'/);
   assert.match(app,/if\(sen\)next=Number\(sen\.nextElection\)>2026\|\|\(o==='won'&&race\.chamber==='S'\)\?'S':o==='pending'\?null:false;/,'a senator not up in 2026, or re-elected');
   assert.match(app,/next=wonHouseSeat\(s\.id\)\?'H':seats\[seatKey\(rep\.state,rep\.district\)\]\?\.pending\?null:false;/,'a House member who won a seat, wherever it is');
   assert.match(app,/const electLabel=c=>c==='S'\?'Senator-elect':'House member-elect';/);

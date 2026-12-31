@@ -770,7 +770,12 @@
    "race": null,
    "inOffice": true,
    "why": "holds no seat in the 120th (another member holds theirs, or they were not on the ballot)",
-   "removedOn": "2026-12-31"
+   "removedOn": "2026-12-31",
+   "checked": {
+    "result": "Lost to Ken Calvert in the Nov. 3 CA-40 incumbent-vs-incumbent race",
+    "source": "https://news.ballotpedia.org/2026/11/11/ken-calvert-defeats-young-kim-in-incumbent-v-incumbent-matchup-in-californias-40th-congressional-district/",
+    "on": "2026-12-31"
+   }
   },
   {
    "id": "issa",
@@ -1082,7 +1087,12 @@
    "race": null,
    "inOffice": true,
    "why": "holds no seat in the 120th (another member holds theirs, or they were not on the ballot)",
-   "removedOn": "2026-12-31"
+   "removedOn": "2026-12-31",
+   "checked": {
+    "result": "Left the House seat open to run for governor of Michigan (the seat is won by someone else)",
+    "source": "data/research.json race H-MI-10",
+    "on": "2026-12-31"
+   }
   },
   {
    "id": "stevens",
@@ -1186,7 +1196,12 @@
    "race": null,
    "inOffice": true,
    "why": "holds no seat in the 120th (another member holds theirs, or they were not on the ballot)",
-   "removedOn": "2026-12-31"
+   "removedOn": "2026-12-31",
+   "checked": {
+    "result": "Ended their reelection bid Aug. 4, 2026 after an ethics report",
+    "source": "https://www.wbtv.com/2026/08/05/rep-chuck-edwards-ends-reelection-bid-after-ethics-report/",
+    "on": "2026-12-31"
+   }
   },
   {
    "id": "bacon",
@@ -1420,7 +1435,12 @@
    "race": null,
    "inOffice": true,
    "why": "open seat (redistricted)",
-   "removedOn": "2026-12-31"
+   "removedOn": "2026-12-31",
+   "checked": {
+    "result": "Lost the May 26 Democratic runoff for TX-18 to Christian Menefee",
+    "source": "https://news.ballotpedia.org/2026/05/27/incumbent-christian-menefee-d-defeated-incumbent-al-green-d-in-the-democratic-primary-runoff-for-texas-18th-congressional-district-on-may-26-2026/",
+    "on": "2026-12-31"
+   }
   },
   {
    "id": "mccaul",
@@ -1485,7 +1505,12 @@
    "race": null,
    "inOffice": true,
    "why": "open seat (redistricted)",
-   "removedOn": "2026-12-31"
+   "removedOn": "2026-12-31",
+   "checked": {
+    "result": "Ran for Senate and lost the March 3 Democratic primary to James Talarico",
+    "source": "https://abc7.com/post/james-talarico-will-win-texas-senate-democratic-nomination-jasmine-crockett/18674770/",
+    "on": "2026-12-31"
+   }
   },
   {
    "id": "jjohnson",
@@ -1498,7 +1523,12 @@
    "race": null,
    "inOffice": true,
    "why": "open seat (redistricted)",
-   "removedOn": "2026-12-31"
+   "removedOn": "2026-12-31",
+   "checked": {
+    "result": "Lost the May 26 Democratic runoff for TX-33 to Colin Allred",
+    "source": "https://news.ballotpedia.org/2026/05/27/colin-allred-d-defeated-incumbent-julie-johnson-d-in-the-democratic-primary-runoff-for-texas-33rd-congressional-district-on-may-26-2026/",
+    "on": "2026-12-31"
+   }
   },
   {
    "id": "veasey",
@@ -1524,7 +1554,12 @@
    "race": null,
    "inOffice": true,
    "why": "holds no seat in the 120th (another member holds theirs, or they were not on the ballot)",
-   "removedOn": "2026-12-31"
+   "removedOn": "2026-12-31",
+   "checked": {
+    "result": "Stepped aside after redistricting; Greg Casar holds TX-37",
+    "source": "https://api.texastribune.org/series/texas-2026-election-voting/?page=2",
+    "on": "2026-12-31"
+   }
   },
   {
    "id": "hunt",
@@ -1550,7 +1585,12 @@
    "race": null,
    "inOffice": true,
    "why": "holds no seat in the 120th (another member holds theirs, or they were not on the ballot)",
-   "removedOn": "2026-12-31"
+   "removedOn": "2026-12-31",
+   "checked": {
+    "result": "Announced in March 2026 they would not seek reelection",
+    "source": "https://www.ksl.com/article/51457313/utah-rep-burgess-owens-to-retire-from-congress",
+    "on": "2026-12-31"
+   }
   },
   {
    "id": "newhouse",
