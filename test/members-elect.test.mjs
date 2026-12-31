@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import {districtOf,newMembers,electionBox,districtSection,nameFits,outOf,campOf,keepUnlisted,keepUnread,wiki} from '../scripts/build-members-elect.mjs';
+import {fecTables,districtOf,newMembers,electionBox,districtSection,nameFits,outOf,campOf,keepUnlisted,keepUnread,wiki} from '../scripts/build-members-elect.mjs';
 const read=f=>JSON.parse(fs.readFileSync(new URL(`../${f}`,import.meta.url),'utf8'));
 const E=read('public/members-elect.json'),D=read('public/research.json'),house=read('public/house.json').members,senate=read('public/senate.json').senators;
 const app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
@@ -101,4 +101,12 @@ test('Wikipedia: a dropped connection or a busy server is read again; a page sti
     const redirect=async u=>ok(/Old_name/.test(u)?'#REDIRECT [[New name]]':'moved here');
     assert.equal(await wiki('Old_name',false,opts(redirect)),'moved here','a redirect is followed');
   }finally{fs.rmSync(dir,{recursive:true,force:true});}
+});
+
+test('a candidate whose only committee is listed as authorized (A) still gets campaign totals, the one with the most receipts',()=>{
+  const summary='Link_Image,CMTE_ID,CMTE_NM,TTL_RECEIPTS,CVG_END_DT\nx,C1,VICTORIA4TENNESSEE,128639.56,11/23/2026\nx,C2,SMALL JFC,50,11/23/2026';
+  const ccl=['H1|2026|2026|C1|H|A|1','H1|2026|2026|C2|H|A|2','H2|2026|2026|C9|H|P|3','H2|2026|2026|C1|H|A|4'].join('\n');
+  const T=fecTables({weball:'',ccl,cm:'C1|A|||||||||||||\nC2|B|||||||||||||',summary,ie:'file_num\n'});
+  assert.equal(T.principal.get('H1'),'C1');
+  assert.equal(T.principal.get('H2'),'C9');  // a principal committee still wins over an authorized one
 });

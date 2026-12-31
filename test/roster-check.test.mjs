@@ -53,3 +53,8 @@ test('a file that collapses fails as a whole even when each gap has a reason; an
   assert.equal(check({roster,files:{'f.json':{people:{}}},entries:ent({minShare:0.9,open:'being rebuilt'}),reasons,today}).unexplained.length,0);
   assert.equal(check({roster,files:{'f.json':{people:{a:1,b:1}}},entries:ent({minShare:0.5}),reasons,today}).unexplained.length,0);
 });
+
+test('"profiled-elect" expects full profiles and members-elect, not basic sitting members',()=>{
+  const r=check({roster,files:{'f.json':{people:{}}},entries:ent({covers:'profiled-elect'}),today});
+  assert.deepEqual(r.unexplained.map(u=>u.id),['d']);  // c (a full profile) took office 29 days ago: explained by the new-member rule; a and b are basic sitting members
+});

@@ -5,7 +5,7 @@
 // omits someone can't tell "read, nothing found" from "never read", so the reason has to say which.
 //   minShare: the smallest share of the people it covers that must be in the file (default 0.9), so a file that collapses fails even if every gap has a reason.
 //   open: the people (or a whole file) known to be missing whose cause isn't found or fixed yet: listed every run but not failing. Say why in data/coverage-reasons.json "open".
-//   covers: 'all' everyone · 'sitting' senators and House members · 'unprofiled' people without a full profile · 'sitting-unprofiled'
+//   covers: 'all' everyone · 'sitting' senators and House members · 'unprofiled' people without a full profile · 'sitting-unprofiled' · 'profiled-elect' full profiles and members-elect
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
@@ -29,8 +29,8 @@ export const FILES=[
   {file:'public/legal-checks.json',pick:d=>d.people,covers:'unprofiled',job:'legal'},
   {file:'data/disclosure-items.json',pick:d=>d.people,covers:'sitting',job:'senate-reports'},
   {file:'public/donor-periods.json',pick:d=>d.people,covers:'all',job:'donor-periods'},
-  // Only 34 of 590 until the money map includes the members-elect and everyone else with a campaign (in progress on its own branch): reported as open, not failing, until that merges.
-  {file:'public/money-periods.json',pick:d=>d.people,covers:'all',job:'money-periods',open:'the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress'},
+  // The money map is for full profiles and members-elect (basic profiles get their money from the live refresh); each one left out says why in the file's own "why".
+  {file:'public/money-periods.json',pick:d=>d.people,covers:'profiled-elect',job:'money-periods'},
   {file:'public/top-issues.json',pick:d=>d.people,covers:'all',job:'top-issues'},
   {file:'public/tracker-history.json',pick:d=>d.people,covers:'all',job:'corporate-pacs'},
   {file:'public/corporate-pacs.json',pick:d=>d.people,covers:'all',job:'corporate-pacs'},
@@ -38,7 +38,7 @@ export const FILES=[
   {file:'data/changes-snapshot.json',pick:d=>d.people,covers:'all',job:'changes'},
 ];
 
-const covered=(p,c)=>c==='all'||(c==='sitting'&&p.sitting)||(c==='unprofiled'&&!p.profiled)||(c==='sitting-unprofiled'&&p.sitting&&!p.profiled);
+const covered=(p,c)=>c==='all'||(c==='sitting'&&p.sitting)||(c==='unprofiled'&&!p.profiled)||(c==='sitting-unprofiled'&&p.sitting&&!p.profiled)||(c==='profiled-elect'&&(p.profiled||p.chamber==='E'));
 
 // Rules that decide a reason by themselves. Each gets (person, ctx, entry) and gives a sentence, or null when it doesn't apply.
 export const RULES=[
