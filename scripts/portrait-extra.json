@@ -130,7 +130,8 @@
  },
  "H6AZ06099": {
   "file": "data/portraits/H6AZ06099.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "keepholes": true
  },
  "H6CA22190": {
   "file": "data/portraits/H6CA22190.jpg",
@@ -152,7 +153,8 @@
  "H6NC11321": {
   "file": "data/portraits/H6NC11321.jpg",
   "credit": "Photo: NC House, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Rep._Jennifer_Balkcom.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Rep._Jennifer_Balkcom.jpg",
+  "keepholes": true
  },
  "H6PA08293": {
   "file": "data/portraits/H6PA08293.jpg",
@@ -169,12 +171,14 @@
  "ar-shoffner": {
   "file": "data/portraits/ar-shoffner.jpg",
   "credit": "Photo: Hallie Shoffner, CC0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Hallie_Shoffner_headshot_003.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Hallie_Shoffner_headshot_003.jpg",
+  "keepholes": true
  },
  "fl-nixon": {
   "file": "data/portraits/fl-nixon.jpg",
   "credit": "Photo: Florida House of Representatives, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Angie_Nixon_official_portrait.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Angie_Nixon_official_portrait.jpg",
+  "keepholes": true
  },
  "id-achilles": {
   "file": "data/portraits/id-achilles.jpg",
@@ -205,7 +209,8 @@
  "grijalva": {
   "file": "data/portraits/grijalva.jpg",
   "credit": "Photo: Damien Salas, Office of the Clerk U.S.House of Representatives, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Congresswoman_Adelita_Grijalva_Official_Portrait.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Congresswoman_Adelita_Grijalva_Official_Portrait.jpg",
+  "keepholes": true
  },
  "gallagher": {
   "file": "data/portraits/gallagher.jpg",
@@ -259,7 +264,8 @@
  },
  "mendoza": {
   "file": "data/portraits/mendoza.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "keepholes": true
  },
  "villegas": {
   "file": "data/portraits/villegas.jpg",
@@ -347,7 +353,8 @@
  },
  "gonzalestorres": {
   "file": "data/portraits/gonzalestorres.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "keepholes": true
  },
  "solis": {
   "file": "data/portraits/solis.jpg",
@@ -387,7 +394,8 @@
   "credit": "Photo: DeveryR7, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
   "url": "https://commons.wikimedia.org/wiki/File:OG3_High_Res_headshot.jpg",
   "article": "Oliver Gilbert",
-  "state": "Florida"
+  "state": "Florida",
+  "nomatte": true
  },
  "gaines": {
   "file": "data/portraits/gaines.jpg",
@@ -398,7 +406,8 @@
  "clarkga": {
   "file": "data/portraits/clarkga.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
-  "despeckle": true
+  "despeckle": true,
+  "keepholes": true
  },
  "miller": {
   "file": "data/portraits/miller.jpg",
@@ -410,7 +419,8 @@
  },
  "ford": {
   "file": "data/portraits/ford.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "nomatte": true
  },
  "beanil": {
   "file": "data/portraits/beanil.jpg",
@@ -461,7 +471,8 @@
  "mckinney": {
   "file": "data/portraits/mckinney.jpg",
   "credit": "Photo: City of Detroit, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:State_Rep_Donavan_McKinney_Swearing_In_12.12.22_(52565631658)_(cropped).jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:State_Rep_Donavan_McKinney_Swearing_In_12.12.22_(52565631658)_(cropped).jpg",
+  "nomatte": true
  },
  "little": {
   "file": "data/portraits/little.jpg",
@@ -476,7 +487,8 @@
  },
  "stigall": {
   "file": "data/portraits/stigall.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "nomatte": true
  },
  "forstag": {
   "file": "data/portraits/forstag.jpg",
@@ -492,22 +504,26 @@
  },
  "shaheennh": {
   "file": "data/portraits/shaheennh.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "keepholes": true
  },
  "mullock": {
   "file": "data/portraits/mullock.jpg",
   "credit": "Photo: Office of Congresswoman Nellie Pou, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:New_Jersey_House_Democrats_Nov_2026_(Mullock-cropped).jpeg"
+  "url": "https://commons.wikimedia.org/wiki/File:New_Jersey_House_Democrats_Nov_2026_(Mullock-cropped).jpeg",
+  "nomatte": true
  },
  "bennett": {
   "file": "data/portraits/bennett.jpg",
   "credit": "Photo: Office of Senator Andy Kim, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Rebecca_Bennett_and_Andy_Kim_Nov_2026_(cropped1).jpeg"
+  "url": "https://commons.wikimedia.org/wiki/File:Rebecca_Bennett_and_Andy_Kim_Nov_2026_(cropped1).jpeg",
+  "keepholes": true
  },
  "hamawy": {
   "file": "data/portraits/hamawy.jpg",
   "credit": "Photo: Office of Congresswoman Nellie Pou, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:New_Jersey_House_Democrats_Nov_2026_(Hamawy-cropped).jpeg"
+  "url": "https://commons.wikimedia.org/wiki/File:New_Jersey_House_Democrats_Nov_2026_(Hamawy-cropped).jpeg",
+  "nomatte": true
  },
  "valdez": {
   "file": "data/portraits/valdez.jpg",
@@ -523,7 +539,8 @@
  },
  "avilachevalier": {
   "file": "data/portraits/avilachevalier.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "keepholes": true
  },
  "constantino": {
   "file": "data/portraits/constantino.jpg",
@@ -541,7 +558,8 @@
  "womacknc": {
   "file": "data/portraits/womacknc.jpg",
   "credit": "Photo: Office of Rep. Deborah Ross (D-NC), public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:NC_Democratic_House_Delegation_Nov_2026_(Womack-cropped).jpeg"
+  "url": "https://commons.wikimedia.org/wiki/File:NC_Democratic_House_Delegation_Nov_2026_(Womack-cropped).jpeg",
+  "nomatte": true
  },
  "tedford": {
   "file": "data/portraits/tedford.jpg",
@@ -582,7 +600,8 @@
   "credit": "Photo: Mecpapctb, CC0, via Wikimedia Commons; background removed for this site",
   "url": "https://commons.wikimedia.org/wiki/File:Leticia_Gutierrez_(cropped2).jpg",
   "article": "Leticia Gutierrez",
-  "state": "Texas"
+  "state": "Texas",
+  "keepholes": true
  },
  "teixeira": {
   "file": "data/portraits/teixeira.jpg",
@@ -619,7 +638,8 @@
  },
  "mckinneywa": {
   "file": "data/portraits/mckinneywa.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "keepholes": true
  },
  "alfonso": {
   "file": "data/portraits/alfonso.jpg",
@@ -707,11 +727,13 @@
  "smithjr": {
   "file": "data/portraits/smithjr.jpg",
   "credit": "Photo: NC General Assembly, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Rep._Raymond_E._Smith_Jr.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Rep._Raymond_E._Smith_Jr.jpg",
+  "nomatte": true
  },
  "knickerbocker": {
   "file": "data/portraits/knickerbocker.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "keepholes": true
  },
  "leonard": {
   "file": "data/portraits/leonard.jpg",
@@ -731,7 +753,8 @@
  },
  "steinmann": {
   "file": "data/portraits/steinmann.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "nomatte": true
  },
  "gober": {
   "file": "data/portraits/gober.jpg",
@@ -754,7 +777,8 @@
   "file": "data/portraits/trump.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
-  "despeckle": true
+  "despeckle": true,
+  "nomatte": true
  },
  "talarico": {
   "file": "data/portraits/talarico.jpg",
@@ -763,7 +787,8 @@
  },
  "elsayed": {
   "file": "data/portraits/elsayed.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "nomatte": true
  },
  "cooper": {
   "file": "data/portraits/cooper.jpg",
@@ -778,7 +803,8 @@
   "credit": "Photo: University of Chicago Institute of Politics, CC BY 4.0, via Wikimedia Commons; background removed for this site",
   "url": "https://commons.wikimedia.org/wiki/File:Juliana_Stratton_2026.jpg",
   "article": "Juliana Stratton",
-  "state": "Illinois"
+  "state": "Illinois",
+  "nomatte": true
  },
  "alme": {
   "file": "data/portraits/alme.jpg",
@@ -798,7 +824,8 @@
  "stelson": {
   "file": "data/portraits/stelson.jpg",
   "credit": "Photo: House Creative Services, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Rep._Janelle_Stelson,_120th_Congress_portrait.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Rep._Janelle_Stelson,_120th_Congress_portrait.jpg",
+  "keepholes": true
  },
  "conley": {
   "file": "data/portraits/conley.jpg",
@@ -879,7 +906,8 @@
  },
  "H6MI10359": {
   "file": "data/portraits/H6MI10359.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "nomatte": true
  },
  "de-katz": {
   "file": "data/portraits/de-katz.jpg",
@@ -933,7 +961,8 @@
  },
  "mrogers": {
   "file": "data/portraits/mrogers.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "keepholes": true
  },
  "sanders": {
   "file": "data/portraits/sanders-cutout.webp",
@@ -1045,7 +1074,8 @@
  },
  "clarke": {
   "file": "data/portraits/clarke.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "keepholes": true
  },
  "salinas": {
   "file": "data/portraits/salinas.jpg",
@@ -1137,7 +1167,8 @@
  },
  "llee": {
   "file": "data/portraits/llee.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "nomatte": true
  },
  "hunt": {
   "file": "data/portraits/hunt.jpg",
@@ -1161,7 +1192,8 @@
  },
  "delbene": {
   "file": "data/portraits/delbene.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "keepholes": true
  },
  "sherman": {
   "file": "data/portraits/sherman.jpg",
@@ -1207,7 +1239,8 @@
  },
  "foushee": {
   "file": "data/portraits/foushee.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "keepholes": true
  },
  "scholten": {
   "file": "data/portraits/scholten.jpg",
@@ -1469,7 +1502,8 @@
   "file": "data/portraits/balint.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
-  "despeckle": true
+  "despeckle": true,
+  "keepholes": true
  },
  "barrasso": {
   "file": "data/portraits/barrasso.jpg",
@@ -1527,7 +1561,8 @@
  "boyle": {
   "file": "data/portraits/boyle.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
-  "despeckle": true
+  "despeckle": true,
+  "keepholes": true
  },
  "brecheen": {
   "file": "data/portraits/brecheen.jpg",
@@ -1558,7 +1593,8 @@
  "cgoldman": {
   "file": "data/portraits/cgoldman.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
-  "despeckle": true
+  "despeckle": true,
+  "keepholes": true
  },
  "cole": {
   "file": "data/portraits/cole.jpg",
@@ -1605,7 +1641,8 @@
  "dexter": {
   "file": "data/portraits/dexter.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
-  "despeckle": true
+  "despeckle": true,
+  "keepholes": true
  },
  "downing": {
   "file": "data/portraits/downing.jpg",
@@ -1859,7 +1896,8 @@
     312
    ]
   ],
-  "despeckle": true
+  "despeckle": true,
+  "keepholes": true
  },
  "letlow": {
   "file": "data/portraits/letlow.jpg",
@@ -2060,7 +2098,8 @@
   "file": "data/portraits/radewagen.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
-  "despeckle": true
+  "despeckle": true,
+  "nomatte": true
  },
  "ramirez": {
   "file": "data/portraits/ramirez.jpg",
@@ -2134,7 +2173,8 @@
   "file": "data/portraits/sbrown.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
-  "despeckle": true
+  "despeckle": true,
+  "keepholes": true
  },
  "schmidt": {
   "file": "data/portraits/schmidt.jpg",
@@ -2316,7 +2356,8 @@
   "file": "data/portraits/sykes.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
-  "despeckle": true
+  "despeckle": true,
+  "keepholes": true
  },
  "taylor": {
   "file": "data/portraits/taylor.jpg",
@@ -2364,7 +2405,8 @@
   "file": "data/portraits/warner.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
-  "despeckle": true
+  "despeckle": true,
+  "keepholes": true
  },
  "weber": {
   "file": "data/portraits/weber.jpg",
@@ -2382,7 +2424,15 @@
   "file": "data/portraits/wied.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
-  "despeckle": true
+  "despeckle": true,
+  "erase": [
+   [
+    73,
+    157,
+    81,
+    166
+   ]
+  ]
  },
  "underwood": {
   "file": "data/portraits/underwood.jpg",
@@ -2477,7 +2527,8 @@
     ]
    ]
   ],
-  "choke": 1
+  "choke": 1,
+  "keepholes": true
  },
  "womack": {
   "file": "data/portraits/womack.jpg",
@@ -2531,7 +2582,8 @@
   "file": "data/portraits/H2VA02064.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
-  "despeckle": true
+  "despeckle": true,
+  "keepholes": true
  },
  "aderholt": {
   "file": "data/portraits/aderholt.jpg",
@@ -2543,7 +2595,8 @@
   "file": "data/portraits/alsobrooks.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
-  "despeckle": true
+  "despeckle": true,
+  "keepholes": true
  },
  "ascott": {
   "file": "data/portraits/ascott.jpg",
@@ -2819,7 +2872,8 @@
   "file": "data/portraits/maloy.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
-  "despeckle": true
+  "despeckle": true,
+  "keepholes": true
  },
  "mccollum": {
   "file": "data/portraits/mccollum.jpg",
@@ -2905,7 +2959,8 @@
   "file": "data/portraits/peltola.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
-  "despeckle": true
+  "despeckle": true,
+  "keepholes": true
  },
  "pingree": {
   "file": "data/portraits/pingree.jpg",
@@ -3007,7 +3062,8 @@
   "file": "data/portraits/waters.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
-  "despeckle": true
+  "despeckle": true,
+  "keepholes": true
  },
  "westerman": {
   "file": "data/portraits/westerman.jpg",
@@ -3025,5 +3081,32 @@
   "file": "data/portraits/pallone.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "despeckle": true
+ },
+ "barragan": {
+  "keepholes": true
+ },
+ "kamlagerdove": {
+  "keepholes": true
+ },
+ "bice": {
+  "keepholes": true
+ },
+ "mcbath": {
+  "keepholes": true
+ },
+ "clark": {
+  "keepholes": true
+ },
+ "frankel": {
+  "keepholes": true
+ },
+ "legerfernandez": {
+  "keepholes": true
+ },
+ "hayes": {
+  "keepholes": true
+ },
+ "cmiller": {
+  "keepholes": true
  }
 }

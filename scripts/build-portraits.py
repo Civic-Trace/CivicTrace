@@ -289,6 +289,20 @@ def cutout(m, segmenter, opts):
                 hit[int(min(m['eyes'][0][1], m['eyes'][1][1])):] = False
                 hit = cv2.dilate(hit.astype(np.uint8), np.ones((3, 3), np.uint8), iterations=2)
                 rgb = cv2.inpaint(np.ascontiguousarray(rgb), hit, 3, cv2.INPAINT_TELEA)
+    if os.environ.get('NOMATTE') is None and 'file' in opts and not opts.get('nomatte'):
+        # A stronger background cut (rembg's IS-Net): removes background only, never redraws the person.
+        from rembg import remove, new_session
+        global _MATTE
+        try:
+            _MATTE
+        except NameError:
+            _MATTE = new_session('isnet-general-use')
+        mt = np.array(remove(Image.fromarray(np.ascontiguousarray(rgb)), session=_MATTE, only_mask=True)).astype(np.float32) / 255.0
+        alpha = np.clip((mt - 0.3) / 0.4, 0, 1).astype(np.float32)
+        if opts.get('clear') == 'red':
+            r_, g_, b_ = (rgb[..., i].astype(np.float32) for i in range(3))
+            edge_ = cv2.distanceTransform((alpha > 0.5).astype(np.uint8), cv2.DIST_L2, 5) < 0.4 * m['gap']
+            alpha[(r_ > 110) & (r_ > 2 * g_) & (r_ > 1.6 * b_) & edge_] = 0
     # Keep only the person: drop loose specks of background the segmentation picked up.
     r = max(2, int(m['gap'] / 20))
     disk = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1))
@@ -302,6 +316,16 @@ def cutout(m, segmenter, opts):
         chin = int((m['eyes'][0][1] + m['eyes'][1][1]) / 2 + 1.3 * m['gap'])
         near[chin:] = cv2.dilate(body, np.ones((3, 3), np.uint8), iterations=2)[chin:]
         alpha *= near
+    # Small see-through holes beside the ears and jaw are the cut-out wrongly dropping real skin: put the photo's own pixels back.
+    if not opts.get('keepholes'):
+        hole = (alpha < 0.5).astype(np.uint8)
+        hn, hl, hs, hc = cv2.connectedComponentsWithStats(hole, connectivity=4)
+        ey = (m['eyes'][0][1] + m['eyes'][1][1]) / 2
+        for i in range(1, hn):
+            x, y, w, h, a = hs[i]
+            if x > 0 and y > 0 and x + w < hole.shape[1] and y + h < hole.shape[0] and a < 0.12 * m['gap'] ** 2 \
+                    and ey - 0.5 * m['gap'] < hc[i][1] < ey + 1.6 * m['gap']:
+                alpha[hl == i] = 1.0
     s = EYE_GAP / max(1.0, m['gap']) * opts.get('zoom', 1)
     if 'zoom' not in opts:
         # A tight crop leaves part of the frame's bottom as painted-on clothing. Enlarge up to AUTOZOOM_CAP so more of
@@ -402,7 +426,7 @@ def main():
             continue
         if extra.get(s['id'], {}).get('skip'):
             continue  # its photo doesn't make a usable cut-out (the reason is in portrait-extra.json): initials until one is supplied
-        if s['id'] in extra:
+        if 'file' in extra.get(s['id'], {}):
             x = extra[s['id']]
             options, credit = [(os.path.join(ROOT, x['file']), x.get('url'))], x['credit']
         elif s.get('bioguide'):
