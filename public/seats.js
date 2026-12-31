@@ -277,16 +277,19 @@ export function amountSteps(values){
   return {edges:AMOUNT_EDGES,min:Math.min(...v),max:Math.max(...v),count:AMOUNT_STEPS};
 }
 export const stepOf=(amount,steps)=>steps.edges.filter(e=>amount>=e).length;
-export const stepColor=(i,count,high=SEAT_HIGH)=>count<2?high:`color-mix(in oklab, ${SEAT_LOW} ${Math.round(100-100*i/(count-1))}%, ${high})`;
+// Corporate PACs' own How much scale (Dec. 31, 2026, the owner's call): pale gold for the least to deep bronze for the most, to go with the gold "took" dots. The lobbies keep pink to red.
+export const GOLD_SCALE={low:'#f6dfa0',high:'#6b3f08',from:'pale gold',to:'deep bronze'};
+export const PINK_SCALE={low:SEAT_LOW,high:SEAT_HIGH,from:'pink',to:'red'};
+export const stepColor=(i,count,high=SEAT_HIGH,low=SEAT_LOW)=>count<2?high:`color-mix(in oklab, ${low} ${Math.round(100-100*i/(count-1))}%, ${high})`;
 // Under $10K the legend keeps one decimal ($6.6K, $2.5K), since the steps there are only a few thousand dollars wide.
 const stepMoney=n=>n>=1e3&&n<1e4?`$${(n/1e3).toFixed(1).replace(/\.0$/,'')}K`:money(n);
-export function amountStepsBar(steps){
+export function amountStepsBar(steps,sc=PINK_SCALE){
   if(!steps)return '';
   const E=[0,...steps.edges],n=steps.count;
   const rows=Array.from({length:n},(_,i)=>{const lo=E[i],hi=E[i+1];
     const long=i===0?`Under ${stepMoney(hi)}`:i===n-1?`${stepMoney(lo)} and up`:`${stepMoney(lo)} – ${stepMoney(hi)}`,short=i===0?`&lt;${stepMoney(hi)}`:`${stepMoney(lo)}+`;
-    return `<li><i style="background:${stepColor(i,n)}"></i><span class="long">${long}</span><span class="short">${short}</span></li>`;}).reverse().join('');
-  return `<div class="seats-scale" role="img" aria-label="Amount scale in ${n} steps, from ${stepMoney(steps.min)} in pink to ${stepMoney(steps.max)} in red"><div class="seats-scale-h">Most · ${stepMoney(steps.max)}</div><ol>${rows}</ol><div class="seats-scale-h">Least · ${stepMoney(steps.min)}</div></div>`;
+    return `<li><i style="background:${stepColor(i,n,sc.high,sc.low)}"></i><span class="long">${long}</span><span class="short">${short}</span></li>`;}).reverse().join('');
+  return `<div class="seats-scale" role="img" aria-label="Amount scale in ${n} steps, from ${stepMoney(steps.min)} in ${sc.from} to ${stepMoney(steps.max)} in ${sc.to}"><div class="seats-scale-h">Most · ${stepMoney(steps.max)}</div><ol>${rows}</ol><div class="seats-scale-h">Least · ${stepMoney(steps.min)}</div></div>`;
 }
 export function amountGradientBar(range){
   if(!range)return '';
