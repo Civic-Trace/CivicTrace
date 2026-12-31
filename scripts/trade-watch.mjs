@@ -38,7 +38,7 @@ export function whoIs(politician,people=config.people,filing=null){
   const last=words.at(-1),first=words.slice(0,-1).join(' '),chamber=CHAMBER[chamberOfFiling(filing)||fold(politician.chamber)];
   let hits;
   if(chamber){
-    hits=people.filter(p=>p.chamber===chamber&&(!politician.state||!p.state||p.state===politician.state)&&sameName(first,last,p));
+    hits=people.filter(p=>(p.chamber===chamber||p.formerChamber===chamber)&&(!politician.state||!p.state||p.state===politician.state)&&sameName(first,last,p));
   }else{
     const f=fold(words[0]);
     hits=people.filter(p=>{const w=p.name.replace(SUFFIX,'').trim().split(/\s+/);return fold(w.at(-1))===fold(last)&&fold(w[0])===f;});
