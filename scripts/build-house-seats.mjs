@@ -14,6 +14,7 @@
 //   npm run house:seats -- --cached   use the pages saved last time (.local/wiki)
 // The six delegates are elected on pages of their own and aren't read here; the page keeps a delegate unless a
 // member-elect takes their seat.
+import {applyVacant} from './seat-changes.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
@@ -103,6 +104,7 @@ async function main(){
   }
   const kept=keepUnfound(seats,last);
   if(kept.length)console.log(`Kept from the last build, not found on the pages this time: ${kept.join(', ')}`);
+  applyVacant(seats);
   const out={about:'Who won each House seat on Nov. 3, 2026, matched to the site\'s people (id; via: member, elect or profile), for the home page\'s count of the House from Jan. 3, 2027. unconfirmed: a member counted as returning because their state\'s page had no result yet and no new member is listed for the seat. pending: a seat without a winner yet, and why. From scripts/build-house-seats.mjs (npm run house:seats), reading Wikipedia\'s 2026 House election pages and its list of new members.',
     built:new Date().toISOString().slice(0,10),source:{pages:'https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections',list:`https://en.wikipedia.org/wiki/${LIST}`},
     seats:Object.fromEntries(Object.entries(seats).sort(([a],[b])=>a.localeCompare(b,'en',{numeric:true})))};

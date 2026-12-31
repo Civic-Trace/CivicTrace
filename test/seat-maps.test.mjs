@@ -33,8 +33,8 @@ test('seat maps: Senate, each state split into its two seats, Democrats on the l
 test('seat maps: House, every district once, with its member, the not-called ones striped',()=>{
   const seats=houseSeats.seats,list=Object.entries(seats).filter(([,x])=>x.id).map(([k,x])=>({id:x.id,name:x.name,party:x.party,state:k.split('-')[0]}));
   const svg=houseMap(dist,geo,list,seats,{statusOf:m=>m.party==='D'?'took':'none'});
-  const f=fills(svg),pend=Object.values(seats).filter(x=>x.pending).length;
-  assert.equal(f.length+pend,435);
+  const f=fills(svg),pend=Object.values(seats).filter(x=>x.pending).length,vac=Object.values(seats).filter(x=>x.vacant).length;
+  assert.equal(f.length+pend+vac,435);
   assert.equal((svg.match(/url\(#seat-pend\)"/g)||[]).length,pend);
   assert.ok(f.every(([id,c])=>c===(list.find(m=>m.id===id).party==='D'?SEAT_COLORS.took:SEAT_COLORS.none)));
   assert.match(svg,/viewBox="0 0 975 610"/);

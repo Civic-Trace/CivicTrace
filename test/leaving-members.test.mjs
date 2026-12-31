@@ -32,7 +32,7 @@ test('on the real data: everyone listed is off the site, nobody who sits in the 
   const R=removedList(),seats=Object.values(read('public/house-seats.json').seats).map(x=>x.id).filter(Boolean);
   for(const id of seats)assert.ok(!R.ids.has(id),`${id} holds a House seat in the 120th`);
   const left=R.people.filter(p=>p.removedOn==='2026-12-31');
-  assert.equal(left.filter(p=>p.chamber==='S').length,12);assert.equal(left.filter(p=>p.chamber==='H').length,67);
+  assert.equal(left.filter(p=>p.chamber==='S').length,13);assert.equal(left.filter(p=>p.chamber==='H').length,67);
   const again=leavers({house:read('public/house.json'),senate:read('public/senate.json'),research:read('public/research.json'),elect:read('public/members-elect.json'),seats:read('public/house-seats.json'),removed:read('data/removed.json')});
   assert.deepEqual(again.out,[],'run again, nobody else leaves');
 });

@@ -11,8 +11,8 @@ const read=f=>JSON.parse(fs.readFileSync(new URL(`../${f}`,import.meta.url),'utf
 const R=removedList();
 
 test('the list: everyone the site marked Lost on Nov. 19, 2026, each with what identifies them',()=>{
-  assert.equal(R.people.length,143,'64 who lost on Nov. 3 (59; Sen. Dan Sullivan once Alaska was called; four House members called after Nov. 12), and the 79 added Dec. 31 who are not in the 120th');
-  assert.equal(R.people.filter(p=>p.removedOn==='2026-12-31').length,79);
+  assert.equal(R.people.length,144,'64 who lost on Nov. 3 (59; Sen. Dan Sullivan once Alaska was called; four House members called after Nov. 12), and the 80 added Dec. 31 who are not in the 120th (79, plus Amy Klobuchar, elected Minnesota governor)');
+  assert.equal(R.people.filter(p=>p.removedOn==='2026-12-31').length,80);
   for(const id of ['pelosi','durbin','mcconnell','hoyer','nadler','massie','doggett','tuberville'])assert.ok(R.ids.has(id),id);
   for(const id of ['moore','barr','letlow','pappas','hageman','casar','frankel'])assert.ok(!R.ids.has(id),`${id} sits in the 120th`);
   for(const p of R.people)assert.ok(p.id&&p.name&&['S','H'].includes(p.chamber),p.id);
@@ -85,6 +85,6 @@ test('the home filters: the Senate and the House as they sit from Jan. 3, 2027, 
   // The House: every seat's winner is someone on the site, once, or the seat waits.
   const seats=read('public/house-seats.json').seats,ids=Object.values(seats).map(x=>x.id).filter(Boolean);
   assert.equal(Object.keys(seats).length,435);assert.equal(new Set(ids).size,ids.length,'nobody holds two seats');
-  assert.ok(Object.values(seats).every(x=>x.id||x.pending),'a winner without a profile here would leave a seat out');
+  assert.ok(Object.values(seats).every(x=>x.id||x.pending||x.vacant),'a winner without a profile here would leave a seat out');
   assert.deepEqual([seats['CA-3'].id,seats['FL-20'].id,seats['TX-22'].id],['bera','wassermanschultz','nehlstx'],'members who moved districts, and Troy Nehls\'s seat to his brother');
 });

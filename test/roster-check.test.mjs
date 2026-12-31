@@ -66,10 +66,10 @@ test('a seat winner with only a candidate profile joins the list once, as a memb
   assert.equal(r.people.find(p=>p.id==='w1').profiled,true);
   assert.deepEqual(r.people.find(p=>p.id==='h1').winsSeat,['S-WY']);
 });
-test('the real list holds a person for every one of the 541 seats, and the seat check fails when one is missing',()=>{
+test('the real list holds a person for every one of the 540 seats (541 less one: Morrison takes Klobuchar seat), and the seat check fails when one is missing',()=>{
   const real=loadRoster();
   assert.deepEqual(seatCheck(real),[]);
-  assert.equal(real.people.length,541);
+  assert.equal(real.people.length,540);
   const noWinner=buildRoster({senators:real.people.filter(p=>p.chamber==='S').map(p=>({id:p.id,state:p.state})),members:real.people.filter(p=>p.chamber==='H').map(p=>({id:p.id,state:p.state})),elect:[]});
   const problems=seatCheck(noWinner);
   assert.ok(problems.some(x=>/^Senate [A-Z]{2}: 1 people for 2 seats/.test(x)));

@@ -47,6 +47,7 @@ export function seatWinners(){
     if(cands[id])out.push({...cands[id],seat:x.id});else out.push({id,seat:x.id,noProfile:true});
   }
   for(const s of houseSeats()){
+    if(s.vacant)continue;
     if(cands[s.id])out.push({...cands[s.id],seat:'H-'+s.seat});
     else out.push({id:s.id,seat:'H-'+s.seat,noProfile:true});
   }
@@ -68,6 +69,7 @@ export function seatCheck(roster=loadRoster(),{senators=readFile('public/senate.
   if(seats.length!==435)problems.push(`House: ${seats.length} seats in public/house-seats.json, not 435`);
   const held=new Map();
   for(const s of seats){
+    if(s.vacant)continue;
     if(!s.id||!byId.has(s.id)){problems.push(`House ${s.seat}: ${s.name||'no winner'} is not on the site's list of people`);continue;}
     if(held.has(s.id))problems.push(`House ${s.seat}: ${s.id} also holds ${held.get(s.id)}`);held.set(s.id,s.seat);
   }

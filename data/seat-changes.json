@@ -1,0 +1,6 @@
+{
+ "about": "Members already named to take another member's seat (not yet seated), so the site shows the seat as it will sit: the new senator on the Senate list, the House seat they leave vacant. Applied by scripts/seat-changes.mjs. Delete an entry to undo it, then rebuild the directories.",
+ "moves": [
+  {"id": "morrison", "fromSeat": "MN-3", "toSenate": "MN", "replaces": "klobuchar", "how": "Named to Amy Klobuchar's Senate seat", "startsText": "takes the seat in January 2027", "vacantWhy": "Kelly Morrison leaves it for the Senate; a special election follows", "asOf": "2026-12-31", "source": "https://www.mprnews.org/story/2026/12/17/govelect-amy-klobuchar-identifies-kelly-morrison-as-her-us-senate-successor"}
+ ]
+}
