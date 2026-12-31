@@ -70,3 +70,28 @@ test('kinds read from a campaign\'s own filed reports are labeled that way, not 
   const html=pacKindsInner(m,{id:'z'},{bulkKinds:()=>kinds.z,bulkThrough:'2026-11-19',bulkFrom:()=>({start:'2025-01-01',end:'2025-12-31'})});
   assert.match(html,/own filed reports show from Jan 1, 2025 to Dec 31, 2025/);assert.doesNotMatch(html,/from the FEC's bulk files/);assert.doesNotMatch(html,/through Nov 19/);
 });
+
+import {sectorLines} from '../scripts/build-corporate-pacs.mjs';
+test('named PAC lines by sector for a basic profile: netted, leadership and party apart, namesakes by committee ID, 25 largest',()=>{
+  const names=new Map([['C1','HUMANA INC. POLITICAL ACTION COMMITTEE'],['C2','IBEW COPE'],['C3','FRIENDS OF X LEADERSHIP PAC'],['C4','DEMOCRATIC SENATORIAL CAMPAIGN COMMITTEE'],['C5','IBEW COPE'],['C6','X NOMINEE FUND']]);
+  const tuples=new Map([['C1',['HUMANA INC. POLITICAL ACTION COMMITTEE','Q','U','C']],['C2',['IBEW COPE','Q','U','L']],['C5',['IBEW COPE','Q','U','L']]]);
+  const by=new Map([['S1','slotkin']]);
+  const ch=[{cand:'S1',cmte:'C1',amount:5000,kind:'corporate'},{cand:'S1',cmte:'C1',amount:-1000,kind:'corporate'},{cand:'S1',cmte:'C2',amount:2500,kind:'labor'},{cand:'S1',cmte:'C5',amount:1000,kind:'labor'},
+    {cand:'S1',cmte:'C3',amount:8300,kind:'leadership'},{cand:'S1',cmte:'C4',amount:5000,kind:'party'},{cand:'S1',cmte:'C6',amount:900,kind:'unconnected'},{cand:'S9',cmte:'C1',amount:1,kind:'corporate'}];
+  const out=sectorLines(ch,names,tuples,by);
+  assert.deepEqual(Object.keys(out),['slotkin']);assert.equal(out.slotkin.lead,8300);
+  const all=Object.values(out.slotkin.cats).flatMap(c=>c[2]);
+  assert.deepEqual(all.map(x=>x[0]).sort(),['C1','C2','C5']); // two committees with one name stay two lines; party, nominee fund left out
+  assert.equal(all.find(x=>x[0]==='C1')[2],4000);
+  assert.equal(Object.values(out.slotkin.cats).reduce((t,c)=>t+c[0],0),7500);
+});
+test('PACs by kind for a basic profile with named lines: boxes, the named list and a dated note; leadership-only says so; lines never used with reviewed rows',()=>{
+  const lines={lead:0,net:6000,cats:{labor:[2500,1,[['C2','IBEW COPE',2500]]],finance:[4000,1,[['C1','GOLDMAN SACHS PAC',4000]]]}};
+  const html=pacKindsInner(m,{id:'slotkin',pac:{basic:true,rows:[]}},{basicLines:()=>lines,basicThrough:'2026-11-19',bulkKinds:()=>({corporate:4000}),categories:{labor:'Labor unions',finance:'Banking & finance'}});
+  assert.match(html,/IBEW COPE/);assert.match(html,/Goldman Sachs PAC/);assert.match(html,/Every PAC check/);assert.doesNotMatch(html,/aren't listed here yet/);assert.match(html,/after refunds/);
+  assert.equal((html.match(/class="pk-tile /g)||[]).length,2);
+  const lead=pacKindsInner(m,{id:'mcconnell',pac:{basic:true,rows:[]}},{basicLines:()=>({lead:15000,cats:{}}),bulkKinds:()=>({leadership:15000})});
+  assert.match(lead,/came from leadership PACs/);assert.doesNotMatch(lead,/No PAC lines read/);
+  assert.doesNotMatch(pacKindsInner(m,{id:'q',pac:{rows:[[0,100,'tech']]}},{basicLines:()=>lines}),/IBEW/);
+  assert.match(pacKindsInner(m,{id:'z',pac:{basic:true,rows:[]}},{basicLines:()=>lines,bulkFrom:()=>({start:'2025-01-01',end:'2025-12-31'}),bulkKinds:()=>({corporate:5})}),/before its committee became a PAC/);
+});

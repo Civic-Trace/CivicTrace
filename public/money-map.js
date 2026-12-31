@@ -302,7 +302,11 @@ export function bulkPacKinds(kinds){
   return list.length?list:null;
 }
 export function pacKindsInner(m,s,opts={}){
-  const period=opts.periods?(opts.period||'cycle'):'cycle',pm=period==='cycle'?m:periodKindsOf(m,s,opts,period);
+  const period=opts.periods?(opts.period||'cycle'):'cycle';
+  // A basic profile with this cycle's PACs named (public/basic-pac-lines.json): the same boxes and named lists as a reviewed profile. Not for a
+  // campaign whose boxes come from its filed reports before its committee became a PAC (opts.bulkFrom), which have no names.
+  const named=period==='cycle'&&!(s?.pac?.rows||[]).length&&!opts.bulkFrom?.(s)?opts.basicLines?.(s):null;
+  const pm=named?kindsFromEntry(m,named,opts):period==='cycle'?m:periodKindsOf(m,s,opts,period);
   const sw=opts.periods&&!opts.sharedSwitch?`<div class="cg-seg td-seg pk-seg" role="group" aria-label="Time period">${KIND_PERIODS.map(([k,l])=>`<button type="button" data-pk-period="${k}" aria-pressed="${k===period}">${l}</button>`).join('')}</div>`:'';
   const pkSum=pm.pacKinds.reduce((t,x)=>t+x.a,0),pkFed=m.ins.find(n=>n.k==='pac')?.a||0;
   const pkTile=x=>`<button type="button" class="pk-tile ${esc(x.align)}" data-k="${esc(x.k)}" data-a="${x.a}" title="${esc(`${x.label}: ${full$(x.a)}`)}" aria-label="${esc(`${x.label}: ${full$(x.a)}`)}"><span>${esc(SHORT_KIND[x.k]||x.label)}</span><b>${short$(x.a)}</b></button>`;
@@ -310,7 +314,8 @@ export function pacKindsInner(m,s,opts={}){
   const pkKind=(x,i)=>`<div class="pk-kind" data-k="${esc(x.k)}" data-label="${esc(x.label)}" data-meta="${esc(pkMeta(x))}"${i?' hidden':''}>${x.pacs.length?showFirst(x.pacs.map(p=>`<li><span>${tipSpan(opts.about,p.name,'pac')}</span><span class="num">${full$(p.a)}${p.n>1?` <span class="muted">· ${p.n} gifts</span>`:''}</span></li>`),h=>`<ul class="mm-pacs">${h}</ul>`,'PACs')+(x.moreA>0?`<p class="small muted">and ${x.more.toLocaleString('en-US')} smaller PAC${x.more===1?'':'s'}, ${full$(x.moreA)} together</p>`:''):'<p class="small muted">The PACs aren\'t listed for this kind.</p>'}</div>`;
   const pkKey=['people','profit','other'].map(a=>[a,pm.pacKinds.filter(x=>x.align===a).reduce((t,x)=>t+x.a,0)]).filter(([,v])=>v>0)
     .map(([a,v])=>`<span><i class="pk-sw ${a}"></i>${({people:'People-aligned',profit:'Profit-aligned',other:'Other'})[a]} ${short$(v)}</span>`).join('');
-  const pkNote=period!=='cycle'?(pm.pacLead>0?`Left out: ${full$(pm.pacLead)} from leadership PACs and politicians' committees.`:''):`From the PAC lines in the campaign's reports for ${esc(pm.pacWindow||'the period on file')}: ${full$(pm.pacTotal)} read, of the ${short$(pkFed)} the FEC counts for the whole period.${pm.pacLead>0?` Left out: ${full$(pm.pacLead)} from leadership PACs and politicians' committees (the ones the research files there, and every committee the FEC lists as a leadership PAC or a candidate's campaign).`:''}`;
+  const pkNote=named?`Every PAC check to the campaign this cycle in the FEC's bulk files${opts.basicThrough?`, through ${esc(day(opts.basicThrough))}`:''}: ${full$(pm.pacTotal)}, which can differ from the campaign's own filed PAC total above. A PAC is placed in the kind it has on the reviewed profiles, else by its FEC type and name; each kind lists its 25 largest PACs.${named.net>0&&pm.pacTotal-named.net>=1?` Gifts the campaign later gave back are netted in the FEC's files, so the same checks come to ${full$(named.net)} after refunds; a PAC whose gifts were all returned isn't listed.`:''}${pm.pacLead>0?` Left out: ${full$(pm.pacLead)} from leadership PACs and politicians' committees.`:''}`
+    :period!=='cycle'?(pm.pacLead>0?`Left out: ${full$(pm.pacLead)} from leadership PACs and politicians' committees.`:''):`From the PAC lines in the campaign's reports for ${esc(pm.pacWindow||'the period on file')}: ${full$(pm.pacTotal)} read, of the ${short$(pkFed)} the FEC counts for the whole period.${pm.pacLead>0?` Left out: ${full$(pm.pacLead)} from leadership PACs and politicians' committees (the ones the research files there, and every committee the FEC lists as a leadership PAC or a candidate's campaign).`:''}`;
   // A basic profile (no PAC lines saved): the kinds from the FEC bulk files, labeled as what the PACs reported.
   const bulk=!pm.pacKinds.length&&pm.pacLead===0&&period==='cycle'&&!(s?.pac?.rows||[]).length?bulkPacKinds(opts.bulkKinds?.(s)):null;
   if(bulk){
@@ -334,6 +339,11 @@ export function pacKindsInner(m,s,opts={}){
 function periodKindsOf(m,s,opts,period){
   const e=opts.periods?.kinds?.[s.id]?.[period];
   if(!e)return {...m,pacKinds:[],pacLead:0,pacTotal:0,pacWindow:'',unread:true};
+  return kindsFromEntry(m,e,opts);
+}
+// One member's {lead, cats: {sector: [dollars, PACs, [[committee id, name, dollars], ...largest]]}} as the card's kinds (the time switch's
+// periods, and since Dec. 31, 2026 this cycle's named PACs for a basic profile: public/basic-pac-lines.json).
+function kindsFromEntry(m,e,opts){
   const cats=opts.categories||{};
   const list=Object.entries(e.cats).map(([k,[a,n,pacs]])=>{const shown=pacs.reduce((t,x)=>t+x[2],0);
     return {k,label:cats[k]||k,align:categoryAlign(k),a,n,more:Math.max(0,n-pacs.length),moreA:Math.max(0,Math.round((a-shown)*100)/100),

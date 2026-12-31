@@ -71,6 +71,8 @@ import {writeMidtermTrackers,ELECTIONS} from './build-midterm-trackers.mjs';
 import {TRACKERS,TRACKER,isTrackerPac,isNamedDonor} from '../public/trackers.js';
 import {requestSource,fecNext} from '../src/sources.mjs';
 import {conduitTotals} from './build-bundled.mjs';
+import {sectorOf} from './fill-pac-lines.mjs';
+import {normName} from './build-funders.mjs';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const readJson=f=>{try{return JSON.parse(fs.readFileSync(path.join(ROOT,f),'utf8'));}catch{return null;}};
@@ -214,6 +216,43 @@ export function corporateLines(checks,names,byCand){
     if(l.length)out[id]=l;
   }
   return out;
+}
+// Each member's PAC checks this cycle named, by sector, for the "PACs by kind" card of a basic profile (no reviewed PAC lines), so it lists
+// the PACs with their tooltips like a full profile's (since Dec. 31, 2026). checks: {cand, cmte, amount, kind} (kind: the committee's FEC
+// kind, committeeKind); names: committee id -> name; tuples: committee id -> [name, committee type, designation, organization type]
+// (public/pac-types.js's input); known: normalized PAC name -> sector it has on the reviewed profiles (sectorOf). Left out, as in the full
+// profiles' card: party and joint fundraising committees, ActBlue and WinRed, a candidate's own "nominee" fund. Leadership PACs and
+// politicians' committees are only added up (lead). Returns {member id: {lead, cats: {sector: [dollars, PACs, [[committee id, name,
+// dollars], ...25 largest]], net: all the checks netted with refunds, even those of a PAC whose net is at or under $0}}}, the shape of public/donor-periods.json "kinds"; refunds net against the gifts, a PAC at or under $0 is dropped.
+export const LINE_SITES=new Set(['C00401224','C00694323']);
+export function sectorLines(checks,names,tuples,byCand,known=new Map(),top=25){
+  const by={};
+  for(const x of checks){
+    const id=byCand.get(x.cand);if(!id||!x.kind||['party','joint'].includes(x.kind)||LINE_SITES.has(x.cmte)||/\bnominee\b/i.test(names.get(x.cmte)||''))continue;
+    const o=by[id]||(by[id]={lead:0,net:0,pacs:new Map()});
+    if(x.kind==='leadership'||x.kind==='candidate')o.lead+=x.amount;else{o.net+=x.amount;o.pacs.set(x.cmte,(o.pacs.get(x.cmte)||0)+x.amount);}
+  }
+  const out={};
+  for(const [id,o] of Object.entries(by)){
+    const cats={};
+    for(const [c,a] of o.pacs){
+      if(!(a>0))continue;const sec=sectorOf(names.get(c),tuples.get(c),known);if(sec==='lead'){o.lead+=a;continue;}
+      const e=cats[sec]||(cats[sec]=[0,0,[]]);e[0]+=a;e[1]++;e[2].push([c,names.get(c)||c,Math.round(a*100)/100]);
+    }
+    for(const e of Object.values(cats)){e[0]=Math.round(e[0]*100)/100;e[2]=e[2].sort((a,b)=>b[2]-a[2]||a[1].localeCompare(b[1])).slice(0,top);}
+    const lead=Math.max(0,Math.round(o.lead*100)/100); // (refunds can net a leadership PAC's total below zero)
+    if(Object.keys(cats).length||lead>0)out[id]={lead,net:Math.max(0,Math.round(o.net*100)/100),cats};
+  }
+  return out;
+}
+// public/basic-pac-lines.json: the named PACs by sector for the members without reviewed PAC lines (a full profile's lines come from its own research).
+export function writeBasicPacLines({lineChecks,names,tuples,byCand,cycle,through}){
+  const research=readJson('public/research.json'),all=[...(research.members||[]),...(research.cands||[]),...(research.featured||[])],
+    fullIds=new Set(all.filter(p=>(p.pac?.rows||[]).length).map(p=>p.id)),known=new Map();
+  for(const p of all)for(const r of p.pac?.rows||[])if(r[2])known.set(normName(research.pacNames[r[0]]),r[2]);
+  const people=Object.fromEntries(Object.entries(sectorLines(lineChecks,names,tuples,byCand,known)).filter(([id])=>!fullIds.has(id)));
+  fs.writeFileSync(path.join(ROOT,'public','basic-pac-lines.json'),JSON.stringify({about:"Each member's PAC checks this cycle, named, by sector, for the profiles without reviewed PAC lines, from the FEC's bulk files. See scripts/build-corporate-pacs.mjs sectorLines. A member not listed hasn't been read.",built:new Date().toISOString().slice(0,10),cycle,through:through||null,people}));
+  console.log(`Wrote public/basic-pac-lines.json: named PACs for ${Object.keys(people).length} members.`);
 }
 // The members, by candidate ID: every senator and every House member with one.
 // elect: the newly elected ({id, fecCand}: public/members-elect.json, and the candidates with full profiles who won), so
@@ -550,14 +589,14 @@ async function main(argv){
     byCand=careerIds(members,links.linked,legIds).both;
   if(Object.keys(links.linked).length)console.log(`Other candidate IDs linked for ${Object.keys(links.linked).length} members (a House member now in the Senate, or running for it).`);
   const cm=await download(`cm${yy}.zip`,cycle,dir,refresh),pas2=await download(`pas2${yy}.zip`,cycle,dir,refresh);
-  const kinds=new Map(),names=new Map(),cmteCand=new Map();
-  for await(const line of lines(cm.file,'cm.txt')){const k=committeeKind(line);if(!k)continue;kinds.set(k[0],k[1]);names.set(k[0],k[2]);if(k[3])cmteCand.set(k[0],k[3]);}
+  const kinds=new Map(),names=new Map(),cmteCand=new Map(),tuples=new Map(),lineChecks=[];
+  for await(const line of lines(cm.file,'cm.txt')){const k=committeeKind(line);if(!k)continue;kinds.set(k[0],k[1]);names.set(k[0],k[2]);{const c=line.split('|');tuples.set(k[0],[c[1],c[9],c[8],c[12]]);}if(k[3])cmteCand.set(k[0],k[3]);}
   const conduits=conduitList(read('research.json').bundled);
   const checks=[],tracked=[],byKind=[],keysOf=new Map();let through='';const today=new Date().toISOString().slice(0,10);
   for await(const line of lines(pas2.file,'itpas2.txt')){
     const x=committeeCheck(line,cmteCand,byCand);if(!x||!byCand.has(x.cand))continue;
     if(!keysOf.has(x.cmte))keysOf.set(x.cmte,trackersOf(x.cmte,names.get(x.cmte),kinds.get(x.cmte)));
-    const keys=keysOf.get(x.cmte),corp=kinds.get(x.cmte)==='corporate';byKind.push({cand:x.cand,kind:kinds.get(x.cmte)||'other',amount:x.amount});if(!corp&&!keys.length)continue;
+    const keys=keysOf.get(x.cmte),corp=kinds.get(x.cmte)==='corporate';byKind.push({cand:x.cand,kind:kinds.get(x.cmte)||'other',amount:x.amount});lineChecks.push({cand:x.cand,cmte:x.cmte,amount:x.amount,kind:kinds.get(x.cmte)});if(!corp&&!keys.length)continue;
     if(corp)checks.push(x);if(keys.length)tracked.push({...x,keys,earmark:isEarmark(line)});
     const d=iso(x.date);if(d>through&&d<=today)through=d;
   }
@@ -617,6 +656,7 @@ async function main(argv){
     sources:[{file:path.basename(cm.file),downloaded:cm.downloaded,url:`${BASE}/${cycle}/cm${yy}.zip`},{file:path.basename(pas2.file),downloaded:pas2.downloaded,url:`${BASE}/${cycle}/pas2${yy}.zip`}],
     people,pacs:corporateLines(checks,names,byCand),trackers,routed:{method:'payments',...routedIn,aipac:aipacIn,groups:[...readOk],kept:Object.keys(kept),failed:[...failed].filter(k=>!(k in kept))},kinds:allKinds,kindsFrom:campaignPeriodSources(allKinds,campaignFile),earmarks};
   fs.writeFileSync(path.join(ROOT,'public','corporate-pacs.json'),JSON.stringify(out));
+  writeBasicPacLines({lineChecks,names,tuples,byCand,cycle,through});
   console.log(`Wrote public/corporate-pacs.json: ${vals.length} members read, ${vals.filter(v=>v[0]>0).length} took corporate PAC money, ${vals.filter(v=>!v[0]).length} took none (${checks.length} checks, through ${through||'?'}).`);
   for(const t of TRACKERS)console.log(`  ${t.name}: ${Object.keys(trackers[t.key]).length} took some`);
   // The ticker's news from the same files: the trackers' newest PAC checks and super PAC filings, and grade changes.
