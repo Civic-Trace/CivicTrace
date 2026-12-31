@@ -2213,7 +2213,51 @@
   "file": "data/portraits/gosar.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "despeckle": true,
-  "redring": true
+  "redring": true,
+  "cutpoly": [
+   [
+    [
+     78,
+     166
+    ],
+    [
+     86,
+     166
+    ],
+    [
+     89,
+     170
+    ],
+    [
+     95,
+     180
+    ],
+    [
+     103,
+     190
+    ],
+    [
+     104,
+     196
+    ],
+    [
+     98,
+     196
+    ],
+    [
+     91,
+     187
+    ],
+    [
+     85,
+     177
+    ],
+    [
+     80,
+     170
+    ]
+   ]
+  ]
  },
  "gray": {
   "file": "data/portraits/gray.jpg",
