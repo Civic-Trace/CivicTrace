@@ -1,0 +1,25 @@
+{
+  "about": "Why a job's output leaves someone out, one line each (scripts/roster-check.mjs). files: left out on purpose, with the reason. open: left out, cause not found yet; listed on every check, not failing, and moved to files (or fixed) once known.",
+  "files": {
+    "public/committees.json": {
+      "pelosi": "congress-legislators' committee membership file lists no committee for them (checked Dec. 31, 2026)",
+      "scalise": "congress-legislators' committee membership file lists no committee for them (checked Dec. 31, 2026)",
+      "mjohnson": "congress-legislators' committee membership file lists no committee for them (checked Dec. 31, 2026)",
+      "clark": "congress-legislators' committee membership file lists no committee for them (checked Dec. 31, 2026)",
+      "jeffries": "congress-legislators' committee membership file lists no committee for them (checked Dec. 31, 2026)",
+      "wahab": "congress-legislators' committee membership file lists no committee for them (checked Dec. 31, 2026)",
+      "brown": "congress-legislators' committee membership file lists no committee for them (checked Dec. 31, 2026)"
+    }
+  },
+  "open": {
+    "public/employer-donors.json": {
+      "ecarter": "no itemized gifts found for their campaign committees in the FEC file; may have run under a new candidate ID. Not checked yet.",
+      "moulton": "same as ecarter",
+      "morrison": "same as ecarter",
+      "hunt": "same as ecarter"
+    },
+    "public/donor-periods.json": {
+      "blair": "took office Sept. 1, 2026; their PAC history is not built yet. Cause not checked."
+    }
+  }
+}

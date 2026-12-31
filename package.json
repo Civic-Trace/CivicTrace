@@ -116,6 +116,7 @@
     "epstein:count": "node --import ./scripts/watch-typed-runs.mjs scripts/epstein-count.mjs",
     "cel:import": ".local/cel/venv/bin/python scripts/import-cel.py",
     "cel:effect": "node --import ./scripts/watch-typed-runs.mjs scripts/cel-effect.mjs",
+    "roster:check": "node --import ./scripts/watch-typed-runs.mjs scripts/roster-check.mjs",
     "legal:check": "node --import ./scripts/watch-typed-runs.mjs --env-file-if-exists=.dev.vars scripts/legal-check.mjs",
     "pulse:congress": "node --import ./scripts/watch-typed-runs.mjs --env-file-if-exists=.dev.vars scripts/pulse-congress.mjs",
     "promises:ai": "node --import ./scripts/watch-typed-runs.mjs --env-file-if-exists=.dev.vars --no-warnings=ExperimentalWarning scripts/find-promises-ai.mjs",
