@@ -5,6 +5,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 ## December 2026
 - **Dec. 31: The weekly campaign-website catch-up no longer overruns its time limit.** Its waits for a slow Wayback Machine now stop short of the 5-hour cap instead of running past the 6-hour kill. <!-- not news -->
 
+- **Dec. 31: 8 more of the president's orders coded.** Three orders that narrow or lower duties (China fentanyl duty, Brazil and farm-goods exemptions) count for the tariffs question, and five orders touching no question are saved as none. <!-- not news -->
 - **Dec. 30: 12 more of the president's orders coded.** A 25 percent duty on imported semiconductors counts for the tariffs question, and eleven orders touching no question are saved as none. <!-- not news -->
 - **Dec. 30: Two just-signed laws no longer show "Public Law undefined".** A law signed before Congress.gov records its number now shows as signed with the number pending (H.R. 9237 and H.R. 8481). <!-- not news -->
 - **Dec. 29: The weekly campaign-website retry now stops itself cleanly.** It was running into its 6-hour limit while the Wayback Machine was slow and showing as a failure; it now stops at 5 hours with everything it read saved, and carries on next week. <!-- not news -->

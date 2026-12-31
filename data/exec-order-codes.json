@@ -5983,6 +5983,72 @@
    "wff": null,
    "none": "Directs review of defense contractor buy-backs and dividends and contract terms (Sec. 3-4); no alignment question covers it",
    "coded": "2026-12-30"
+  },
+  "eo-14363": {
+   "questions": [],
+   "wff": null,
+   "none": "Creates a Department of Energy AI science platform; no listed question is acted on directly (Sec. 2-4)",
+   "coded": "2026-12-31"
+  },
+  "memo-2025-23568": {
+   "questions": [],
+   "wff": null,
+   "none": "Delegates to the Secretary of State the duty to send Congress a report under the Compact of Free Association Amendments Act (Memorandum text)",
+   "coded": "2026-12-31"
+  },
+  "proc-10989": {
+   "questions": [],
+   "wff": null,
+   "none": "Pardons conduct tied to 2020 elector slates; no listed question is about pardons (Procl. operative text)",
+   "coded": "2026-12-31"
+  },
+  "eo-14356": {
+   "questions": [],
+   "wff": null,
+   "none": "Hiring freeze and staffing plans for vacant federal jobs; does not change firing or protections (Sec. 2, 3)",
+   "coded": "2026-12-31"
+  },
+  "eo-14355": {
+   "questions": [],
+   "wff": null,
+   "none": "Directs AI use and investment planning for pediatric cancer research from existing funds; studies and plans only (Sec. 2-4)",
+   "coded": "2026-12-31"
+  },
+  "eo-14357": {
+   "questions": [
+    {
+     "question": "tariffs",
+     "side": 1,
+     "why": "Lowers the additional duty on Chinese goods from 20 percent to 10 percent (Sec. 2(a))"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-31"
+  },
+  "eo-14361": {
+   "questions": [
+    {
+     "question": "tariffs",
+     "side": 1,
+     "why": "Certain agricultural products 'shall not be subject to the additional ad valorem rate of duty' on Brazil, with refunds (Sec. 1, 2)"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-31"
+  },
+  "eo-14360": {
+   "questions": [
+    {
+     "question": "tariffs",
+     "side": 1,
+     "why": "Certain agricultural products 'shall not be subject to the reciprocal tariff' (preamble; Sec. 2, refunds)"
+    }
+   ],
+   "wff": null,
+   "none": null,
+   "coded": "2026-12-31"
   }
  }
 }
