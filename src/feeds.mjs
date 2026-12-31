@@ -712,7 +712,8 @@ export const FEEDS={
       if(!c){
         const index=await snapshotsOf(env,'house-fd');need(index.length,'Waiting for the House disclosure index');
         const filings=index.flatMap(x=>x.byPerson?.[job.subject]||[]).filter(f=>f.ptr&&f.url&&f.filed);
-        const {rows,done}=await carried(env,job.id);
+        // Unreadable reports from an older reader version are read again; the ones this reader already gave up on aren't.
+        const {rows,done}=await carried(env,job.id,r=>!r.unread||r.unread.v===PTR_READER||String(r.unread.filed||'')<PTR_RETRY_FROM);
         const left=filings.filter(f=>!done.has(f.id)).sort((x,y)=>y.filed.localeCompare(x.filed));
         const todo=left.slice(0,80).map(f=>({doc:f.id,filed:f.filed,url:f.url}));
         // More than 80 reports to read (the years back to historyFrom, the first time): the rest follow in the next runs.
@@ -1360,6 +1361,8 @@ const HOUSE_OWNER={SP:'spouse',JT:'joint',DC:'child'};
 const PTR_LABEL=/^(F\s*S|S\s*O|D|L|C|Filing\s*Status|Subholding\s*Of|Description|Location|Comments?)\s*:/i;
 const PTR_HEADER=/\b(Notification|Cap\.?\s*Gains|Transaction\s+Type|Owner\s+Asset|Periodic\s+Transaction|Filing\s+ID|Clerk of the House|Digitally Signed|I CERTIFY|Initial Public Offerings)\b/i;
 const ASSET_TAG=/\[([A-Z]{2})\]/;
+// The table's column heads as the PDF reader spaces them out ("I D O w n e r", "D at e", "G ai n s >", "$ 2 0 0 ?").
+const PTR_JUNK=/^(I\s*D\s+O\s*w|T\s*y\s*p\s*e$|D\s*at\s*e\b|N\s*o\s*t\s*i\s*fi|A\s*mo\s*u\s*n\s*t|G\s*ai\s*n\s*s|\$\s*2\s*0\s*0|P\s*T\s*R$)/;
 // One row of an electronically filed House trade report: the type, the two dates and the amount anchor it, and the
 // asset (with its ticker and [ST]-style code) is the text just before it, or wraps onto the next line.
 const PTR_ROW=/(?:^|[ \t\n])(P|S\s*\(partial\)|S|E)[ \t]+(\d{1,2}\/\d{1,2}\/\d{4})\s+(\d{1,2}\/\d{1,2}\/\d{4})\s+((?:Spouse\/DC\s+)?Over\s+\$[\d,]+|\$[\d,]+\s*-\s*\$[\d,]+|\$[\d,]+\s*-(?!\s*\$)|\$[\d,]+)/g;
@@ -1371,14 +1374,21 @@ export function housePtrTrades(text){
     // Before: the rest of the row's own line, and earlier lines back to the previous row's details, its asset code,
     // or a line starting with an owner code (which starts this row).
     const before=t.slice(prevEnd,start).split('\n'),mine=[before.pop()];
-    for(const line of before.reverse()){const l=line.trim();if(!l)continue;if(PTR_LABEL.test(l)||PTR_HEADER.test(l)||ASSET_TAG.test(l))break;mine.unshift(l);if(/^(SP|JT|DC)\s/.test(l))break;}
+    // Some reports (the 2026 ones from many offices) print the asset, with its [ST]-style code, on the lines ABOVE the
+    // row's type and dates: when nothing precedes the type on its own line and the line above ends with a code, that
+    // code closes this row's asset, not the previous row's (found Dec. 31, 2026: Sessions, Hern, DelBene, Foxx).
+    let above=!mine[0].trim();
+    for(const line of before.reverse()){const l=line.trim();if(!l)continue;
+      if(PTR_LABEL.test(l)||PTR_HEADER.test(l)||PTR_JUNK.test(l))break;
+      if(ASSET_TAG.test(l)){if(!(above&&/\[[A-Z]{2}\]\s*$/.test(l)))break;}
+      above=false;mine.unshift(l);if(/^(SP|JT|DC)\s/.test(l))break;}
     let asset=mine.join(' '),amount=m[4].replace(/\s+/g,' ').trim();
     // After: a range that wraps ("$1,001 -" then "$15,000") ends on the next line, and an asset that wraps past the
     // dates continues there too, up to its [ST]-style code.
     const rest=t.slice(end,nextStart).split('\n').slice(1,4).map(l=>l.trim()).filter(Boolean);
     if(/-$/.test(amount)){const top=rest.slice(0,2).join(' ').match(/\$[\d,]+/);amount=top?`${amount} ${top[0]}`:amount.replace(/\s*-$/,'');}
     if(!ASSET_TAG.test(asset))
-      for(const l of rest){if(PTR_LABEL.test(l)||PTR_HEADER.test(l)||/^(SP|JT|DC)\s/.test(l))break;asset+=' '+l.replace(/\$[\d,]+/g,'');if(ASSET_TAG.test(l))break;}
+      for(const l of rest){if(PTR_LABEL.test(l)||PTR_HEADER.test(l)||PTR_JUNK.test(l)||/^(SP|JT|DC)\s/.test(l))break;asset+=' '+l.replace(/\$[\d,]+/g,'');if(ASSET_TAG.test(l))break;}
     asset=asset.replace(/\s+/g,' ').trim();
     const owner=asset.match(/^(SP|JT|DC)\s+/),code=asset.match(ASSET_TAG)?.[1]||null;
     const ticker=[...asset.matchAll(/\(([A-Z][A-Z0-9.\-]{0,9})\)/g)].map(x=>x[1]).filter(x=>x!=='partial').pop()||null;
@@ -1550,7 +1560,14 @@ async function efdGet(env,jar,url,expect=/Transaction|transactions/i){
   return html===null||!expect.test(html)?null:html;
 }
 // The rows one official report gives: its trades, numbered and tagged with the report, or one "not read" row.
-const unreadRow=(f,why)=>({id:`unread:${f.doc}`,doc:f.doc,unread:{doc:f.doc,filed:f.filed,url:f.url,why}});
+// The House trade-report reader's version. A report it couldn't read is tried again when this number goes up (it was
+// never fetched again before Dec. 31, 2026, so reports read by an older, weaker reader stayed "unread" for good): bump it
+// whenever housePtrTrades learns a new layout.
+export const PTR_READER=2;
+// Only reports filed since the current Congress began are tried again: the reader gets the 2025 and 2026 layouts right, but
+// older ones (2016 to 2021, small-caps headings) come out with page headings in the asset names, so they stay unread.
+export const PTR_RETRY_FROM='2025-01-01';
+const unreadRow=(f,why)=>({id:`unread:${f.doc}`,doc:f.doc,unread:{doc:f.doc,filed:f.filed,url:f.url,why,v:PTR_READER}});
 export function officialRows(source,f,found,why){
   const official={doc:f.doc,filed:f.filed,url:f.url};
   const rows=found.filter(t=>t.traded).map(t=>({...trade(source,{...t,disclosed:f.filed,link:f.url}),assetType:t.assetType||null,doc:f.doc,official}));
@@ -1575,12 +1592,13 @@ async function snapshotsOf(env,kind){return (await env.DB.prepare('SELECT s.payl
 // What the last run already read: its trades and unreadable reports carry over, and those reports aren't fetched again.
 // They come from the run's records (all of them, past the snapshot's 2,000-row limit), or from the snapshot when the
 // records aren't there (a database started from a seed).
-async function carried(env,jobId){
+async function carried(env,jobId,keep=()=>true){
   let rows=(await publishedRecords(env,jobId)).filter(r=>r.id!=='scan:more');
   if(!rows.length){
     const r=await env.DB.prepare('SELECT payload FROM snapshots WHERE job_id=?').bind(jobId).first(),last=r?JSON.parse(r.payload):null;
     rows=[...(last?.rows||[]),...(last?.unread||[]).map(u=>({id:`unread:${u.doc}`,doc:u.doc,unread:u}))];
   }
+  rows=rows.filter(keep);
   return {rows,done:new Set(rows.map(x=>x.doc).filter(Boolean))};
 }
 

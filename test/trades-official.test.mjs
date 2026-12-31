@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import zlib from 'node:zlib';
 import configFile from '../data/config.json' with {type:'json'};
 const config=withRemovedConfig(configFile);
-import {FEEDS,housePtrTrades,efdTrades} from '../src/feeds.mjs';
+import {FEEDS,housePtrTrades,efdTrades,officialRows,PTR_READER} from '../src/feeds.mjs';
 import {requestSource,hostRule,addCookies,cookieHeader} from '../src/sources.mjs';
 import {mergeTrades} from '../src/merge.mjs';
 import {pdfText} from '../src/pdf.mjs';
@@ -184,4 +184,52 @@ test('through the real refresh: the House reader publishes, the profile merges i
   const after=JSON.parse((await statement(db,"SELECT payload FROM snapshots WHERE job_id='trades-house:perry'").first()).payload);
   assert.equal(after.reports,3);assert.equal(after.unread.length,1);
   db.close();
+});
+
+test('a House trade report that prints the asset above the type line is read with its asset (Dec. 31, 2026: Sessions, DelBene, Hern)',()=>{
+  // The report text as the PDF reader gives it: the asset and its [ST] or [GS] code come BEFORE the line with the type, the
+  // dates and the amount, and spaced-out column heads repeat at each page break.
+  const text=`P T R
+Name: Hon. Pete Sessions
+I D O w n e r A sse t T ran sac t i o n
+T y p e
+D at e N o t i fi c at i o n
+D at e
+A mo u n t Cap .
+G ai n s >
+$ 2 0 0 ?
+SP Abbott Laboratories Common Stock
+(ABT) [ST]
+S 10/02/2026 10/05/2026 $50,001 -
+$100,000
+F S : N ew
+S O : T r u st O ne
+Amazon.com, Inc. - Common Stock
+(AMZN) [ST]
+S 10/27/2026 10/27/2026 $15,001 -
+$50,000
+F S : N ew
+JT Black Belt Energy Gas Dist Ala Gas
+05.00% 10/01/2032 Proj Rev BDS
+Ser. 2026 M-1 [GS]
+P 10/28/2026 10/28/2026 $1,001 - $15,000
+F S : N ew
+Home Depot, Inc. (HD) [ST] S 10/22/2026 10/22/2026 $1,001 - $15,000
+F S : N ew
+JT Virtus Artificial Intelligence &
+Technology Opportunities Fund
+S 09/23/2026 10/02/2026 $15,001 -
+$50,000
+I D O w n e r A sse t T ran sac t i o n
+T y p e`;
+  const r=housePtrTrades(text);
+  assert.deepEqual(r.map(x=>[x.type,x.traded,x.ticker,x.assetType,x.owner]),[['S','2026-10-02','ABT','stock','spouse'],['S','2026-10-27','AMZN','stock','self'],['P','2026-10-28',null,'bond','joint'],['S','2026-10-22','HD','stock','self'],['S','2026-09-23',null,null,'joint']]);
+  assert.equal(r[0].asset,'Abbott Laboratories Common Stock');
+  assert.equal(r[2].asset,'Black Belt Energy Gas Dist Ala Gas 05.00% 10/01/2032 Proj Rev BDS Ser. 2026 M-1');
+  assert.equal(r[4].asset,'Virtus Artificial Intelligence & Technology Opportunities Fund','a page-break heading is not part of the asset');
+});
+
+test('a report the reader could not read is marked with the reader\'s version, so a better reader tries it again',()=>{
+  const rows=officialRows('House Clerk',{doc:'9116437',filed:'2026-12-10',url:'u'},[],'Filed on paper');
+  assert.equal(rows[0].unread.v,PTR_READER);
 });
