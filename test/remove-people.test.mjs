@@ -11,7 +11,10 @@ const read=f=>JSON.parse(fs.readFileSync(new URL(`../${f}`,import.meta.url),'utf
 const R=removedList();
 
 test('the list: everyone the site marked Lost on Nov. 19, 2026, each with what identifies them',()=>{
-  assert.equal(R.people.length,64,'59; Sen. Dan Sullivan once Alaska was called (Nov. 17); and four House members whose races were called after Nov. 12');
+  assert.equal(R.people.length,143,'64 who lost on Nov. 3 (59; Sen. Dan Sullivan once Alaska was called; four House members called after Nov. 12), and the 79 added Dec. 31 who are not in the 120th');
+  assert.equal(R.people.filter(p=>p.removedOn==='2026-12-31').length,79);
+  for(const id of ['pelosi','durbin','mcconnell','hoyer','nadler','massie','doggett','tuberville'])assert.ok(R.ids.has(id),id);
+  for(const id of ['moore','barr','letlow','pappas','hageman','casar','frankel'])assert.ok(!R.ids.has(id),`${id} sits in the 120th`);
   for(const p of R.people)assert.ok(p.id&&p.name&&['S','H'].includes(p.chamber),p.id);
   for(const id of ['collins','marshall','husted','hydesmith','perry','lawler','paxton','fitzpatrick','sullivan','boebert','mthompson','gmurphy','desjarlais'])assert.ok(R.ids.has(id),id);
   for(const id of ['ossoff','peltola','booker'])assert.ok(!R.ids.has(id),`${id} stays (won)`);

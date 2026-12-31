@@ -73,9 +73,16 @@ export const FILES=[
   // Also each tracker's routed gifts by cycle, its named donors' gifts and the linked campaigns (all by person id).
   ['public/tracker-history.json',(d,R)=>drop(d.people,R.ids)+Object.values(d.trackers||{}).reduce((t,x)=>t+drop(x,R.ids)+drop(x?.people,R.ids),0)
     +Object.values(d.routed||{}).reduce((t,by)=>t+Object.values(by||{}).reduce((u,c)=>u+drop(c,R.ids),0),0)+Object.values(d.donors||{}).reduce((t,x)=>t+drop(x,R.ids),0)+drop(d.linked,R.ids)],
+  // Added Dec. 31, 2026: the files the refresh builds from the people it tracks, so a removed person doesn't linger until the next rebuild.
+  ...['public/across.json','public/basic-pac-lines.json','public/business-donors.json','public/conflicts.json','public/donor-periods.json','public/employer-donors.json',
+    'public/first-graded.json','public/legal-checks.json','public/new-trades.json','public/question-state.json','public/state-service.json','public/top-issues.json',
+    'public/truth.json','data/changes-snapshot.json','data/coverage.json','data/disclosure-items.json','data/record-claims.json','data/promise-finder-state.json']
+    .map(f=>[f,(d,R)=>drop(d.people,R.ids)]),
+  ...['data/disclosure-gaps.json','data/pulse-federal-check.json','data/score-coverage.json']
+    .map(f=>[f,(d,R)=>{const n=d.people.length;d.people=d.people.filter(p=>!R.ids.has(p.id));return n-d.people.length;}]),
 ];
 // Files kept one a person: their record evidence (by Bioguide ID) and their campaign site text.
-const perPersonFiles=R=>[...[...R.bioguides].map(b=>`public/question-evidence/${b}.json`),...[...R.ids].map(id=>`data/campaign-text/${id}.json`)];
+const perPersonFiles=R=>[...[...R.bioguides].map(b=>`public/question-evidence/${b}.json`),...[...R.ids].flatMap(id=>[`data/campaign-text/${id}.json`,`public/promises/${id}.json`,`public/state-records/${id}.json`,`data/state-records/${id}.json`,`data/fact-checks/${id}.json`,`data/pulse-statements/${id}.json`,`data/record-statements/${id}.json`])];
 
 async function main(){
   const dry=process.argv.includes('--dry-run'),R=removedList();

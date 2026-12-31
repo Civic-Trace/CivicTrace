@@ -26,7 +26,7 @@ test('api export: saves each answer as a file, lists what was missing, never wri
 
 test('api export: asks for every person on the site, once',async()=>{
   const ids=await peopleIds(async f=>JSON.parse(await fs.readFile(new URL('../'+f,import.meta.url),'utf8')));
-  assert.ok(ids.length>=600&&new Set(ids).size===ids.length,`${ids.length} people`);
+  assert.ok(ids.length>=500&&new Set(ids).size===ids.length,`${ids.length} people`);
   assert.ok(ids.includes('ossoff')&&ids.includes('murkowski'));
 });
 

@@ -55,17 +55,17 @@ test('a seat held until Jan. 3 by a member who lost in 2026: in their party\'s p
   assert.deepEqual(o.map(x=>x?(x.lost?`lost-${x.party}`:x.id):null),['d1','lost-D',null,'lost-R','r1'],'next to their party\'s members not read yet');
   const c=seatChart([m('d1','D','took'),m('r1','R','none')],{total:5,rows:1,r0:20,r1:40,dot:4,label:'T',statusOf,lost});
   assert.deepEqual(c.counts,{took:1,none:1,waiting:0,vacant:1,lost:2});assert.deepEqual(c.parties,[['D',2],['R',2]],'the seat counts for its party');
-  assert.match(c.svg,/<circle[^>]*r="2\.2" fill="#8b95a5"><title>Republican seat \(PA-10\): its member lost in 2026 and serves until Jan\. 3, 2027<\/title><\/circle>/);
+  assert.match(c.svg,/<circle[^>]*r="2\.2" fill="#8b95a5"><title>Republican seat \(PA-10\): its member isn't returning in 2027 and serves until Jan\. 3, 2027<\/title><\/circle>/);
   assert.equal((c.svg.match(/<a href=/g)||[]).length,2,'only the members on the site are linked');
-  assert.match(seatChart([],{total:1,rows:1,r0:20,r1:40,dot:4,label:'T',statusOf,lost:[{state:'OH',party:'R',until:null}]}).svg,/Republican seat \(OH\): its member lost in 2026 and serves until the winner takes office/);
+  assert.match(seatChart([],{total:1,rows:1,r0:20,r1:40,dot:4,label:'T',statusOf,lost:[{state:'OH',party:'R',until:null}]}).svg,/Republican seat \(OH\): its member isn't returning in 2027 and serves until the winner takes office/);
   assert.equal(tookShare(c.counts),'50%','a lost seat isn\'t read, and doesn\'t count toward the share');
   // The files on hand: the House and the Senate are full again, but for the House's real vacancies.
   // (this file's other tests put the removed members back into the directories: they're left out here)
   const gone=removedList().bioguides,voting=houseFile.members.filter(x=>!TERRITORIES.has(x.state)&&!gone.has(x.bioguide)),hl=houseFile.lostSeats.filter(s=>!TERRITORIES.has(s.state));
   const h=seatChart(voting,{total:435,rows:12,r0:66,r1:168,dot:4.3,label:'House',statusOf:()=>'waiting',lost:hl});
-  assert.equal(h.counts.lost,36,'34, and four whose races were called after Nov. 12, less Jimmy Gomez (left Dec. 3) and Lauren Boebert (left Dec. 21), whose seats are vacant now');assert.equal(h.counts.vacant,435-voting.length-36);assert.ok(h.counts.vacant<=4,`${h.counts.vacant} vacant`);
+  assert.equal(h.counts.lost,103,'36 who lost on Nov. 3 and still hold a seat (34, and four called after Nov. 12, less Jimmy Gomez, who left Dec. 3, and Lauren Boebert, Dec. 21), and 67 added Dec. 31 who are not in the 120th');assert.equal(h.counts.vacant,435-voting.length-103);assert.ok(h.counts.vacant<=4,`${h.counts.vacant} vacant`);
   const s=seatChart(senateFile.senators.filter(x=>!gone.has(x.bioguide)),{total:100,rows:5,r0:44,r1:100,dot:5.6,label:'Senate',statusOf:()=>'waiting',lost:senateFile.lostSeats});
-  assert.deepEqual([s.counts.lost,s.counts.vacant],[5,0],'Alaska\'s too, since Nov. 19; not Ohio\'s, now Sherrod Brown\'s (Dec. 15)');
+  assert.deepEqual([s.counts.lost,s.counts.vacant],[17,0],'5 who lost (Alaska\'s too, since Nov. 19; not Ohio\'s, now Sherrod Brown\'s, Dec. 15) and 12 added Dec. 31 who are not in the 120th');
   for(const x of [...houseFile.lostSeats,...senateFile.lostSeats])assert.deepEqual(Object.keys(x).filter(k=>!['state','district','party','until','name','bioguide'].includes(k)),[],'a lost seat keeps its name and Bioguide ID only: no profile ID');
 });
 

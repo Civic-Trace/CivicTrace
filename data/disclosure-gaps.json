@@ -34,14 +34,6 @@
    "note": "Senate eFD is read in batches of 30 pages a day; this is the backlog"
   },
   {
-   "id": "durbin",
-   "name": "Richard J. Durbin",
-   "chamber": "S",
-   "state": "IL",
-   "why": "senate",
-   "note": "Senate eFD is read in batches of 30 pages a day; this is the backlog"
-  },
-  {
    "id": "vanhollen",
    "name": "Chris Van Hollen",
    "chamber": "S",
@@ -214,17 +206,6 @@
    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116155.pdf"
   },
   {
-   "id": "craig",
-   "name": "Angie Craig",
-   "chamber": "H",
-   "state": "MN",
-   "why": "scanned",
-   "note": "Filed as a scanned image with no text; it has to be read from the page images",
-   "doc": "9116157",
-   "year": 2025,
-   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116157.pdf"
-  },
-  {
    "id": "emmer",
    "name": "Tom Emmer",
    "chamber": "H",
@@ -258,28 +239,6 @@
    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116309.pdf"
   },
   {
-   "id": "nadler",
-   "name": "Jerrold Nadler",
-   "chamber": "H",
-   "state": "NY",
-   "why": "scanned",
-   "note": "Filed as a scanned image with no text; it has to be read from the page images",
-   "doc": "9116165",
-   "year": 2025,
-   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116165.pdf"
-  },
-  {
-   "id": "stefanik",
-   "name": "Elise M. Stefanik",
-   "chamber": "H",
-   "state": "NY",
-   "why": "scanned",
-   "note": "Filed as a scanned image with no text; it has to be read from the page images",
-   "doc": "9116231",
-   "year": 2025,
-   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116231.pdf"
-  },
-  {
    "id": "harshbarger",
    "name": "Diana Harshbarger",
    "chamber": "H",
@@ -311,17 +270,6 @@
    "doc": "9116196",
    "year": 2025,
    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116196.pdf"
-  },
-  {
-   "id": "mccaul",
-   "name": "Michael T. McCaul",
-   "chamber": "H",
-   "state": "TX",
-   "why": "scanned",
-   "note": "Filed as a scanned image with no text; it has to be read from the page images",
-   "doc": "9116377",
-   "year": 2025,
-   "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116377.pdf"
   },
   {
    "id": "castro",

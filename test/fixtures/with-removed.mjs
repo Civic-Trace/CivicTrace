@@ -3,7 +3,15 @@
 // above all); the site itself no longer has them.
 import fs from 'node:fs';
 
-const F=JSON.parse(fs.readFileSync(new URL('./removed-2026.json',import.meta.url),'utf8'));
+const A=JSON.parse(fs.readFileSync(new URL('./removed-2026.json',import.meta.url),'utf8'));
+// The 79 members taken off on Dec. 31, 2026 (not returning in the 120th Congress), as the data was the day before.
+const B=JSON.parse(fs.readFileSync(new URL('./removed-2026-12-31.json',import.meta.url),'utf8'));
+const mergePos=(a,b)=>{const o={...a};for(const [k,v] of Object.entries(b))o[k]={...(o[k]||{}),...v};return o;};
+const F={about:A.about,
+  research:{members:[...A.research.members,...B.research.members],cands:[...A.research.cands,...B.research.cands],votes:mergePos(A.research.votes,B.research.votes),hvotes:mergePos(A.research.hvotes,B.research.hvotes),
+    bundled:{people:{...A.research.bundled.people,...B.research.bundled.people},listed:{...A.research.bundled.listed,...B.research.bundled.listed}}},
+  config:{people:[...A.config.people,...B.config.people]},house:{members:[...A.house.members,...B.house.members]},senate:{senators:[...A.senate.senators,...B.senate.senators]},
+  committees:{people:{...A.committees.people,...B.committees.people}}};
 const read=f=>JSON.parse(fs.readFileSync(new URL(`../../${f}`,import.meta.url),'utf8'));
 export const REMOVED=F;
 export function withRemovedResearch(D=read('public/research.json')){

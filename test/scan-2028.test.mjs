@@ -5,10 +5,11 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import * as S from '../scripts/scan-2028.mjs';
 import {JOBS} from '../scripts/autopilot.mjs';
+import {withRemovedHouse,withRemovedSenate} from './fixtures/with-removed.mjs';
 
 const read=f=>JSON.parse(fs.readFileSync(new URL(`../${f}`,import.meta.url),'utf8'));
 const people=read('data/race-2028.json');
-const roster=S.rosterFrom({senate:read('public/senate.json'),house:read('public/house.json'),elect:read('public/members-elect.json')});
+const roster=S.rosterFrom({senate:withRemovedSenate(read('public/senate.json')),house:withRemovedHouse(read('public/house.json')),elect:read('public/members-elect.json')});
 const win={from:'2026-12-01',to:'2026-12-09'};
 // A fake web: each URL gives a status and a page.
 const web=pages=>async url=>{const p=pages[url]||{status:404,body:''};return {ok:p.status<300,status:p.status,text:async()=>p.body};};

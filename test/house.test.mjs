@@ -80,7 +80,7 @@ test('house: every House ID a member has in their state is kept, so the FEC file
   assert.equal(membersByCandidate({senators:[]},{members:[e]}).get('H6FL11126'),'castor','her checks under either ID are hers');
   assert.equal(memberEntry(leg('N000005','Lee','OH',4),'lee',false).fecCandPast,undefined,'one ID, nothing added');
   // In the file: the six whose checks went to the other ID (checked against the FEC's 2026 bulk files, Dec. 10, 2026).
-  const house=JSON.parse(await fs.readFile(new URL('../public/house.json',import.meta.url),'utf8')).members;
+  const house=withRemovedHouse(JSON.parse(await fs.readFile(new URL('../public/house.json',import.meta.url),'utf8'))).members;
   for(const [id,cand] of [['castor','H6FL11126'],['mcclintock','H8CA04152'],['schweikert','H4AZ06045'],['amodei','H2NV02395'],['foster','H8IL14067'],['frankel','H2FL14053']])
     assert.ok(house.find(m=>m.id===id).fecCandPast.includes(cand),id);
 });

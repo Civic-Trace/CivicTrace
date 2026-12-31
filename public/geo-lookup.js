@@ -65,7 +65,7 @@ function build({title,seats,multi,what,st,ctx,after}){
     if(after){const x=ctx.seats?.[key];who=x?.id?{id:x.id,name:x.name,party:x.party}:null;
       if(!who){people.push({role:'House',name:x?.pending?'Seat not called yet':'New member not on the site yet',sub:`House · ${place}${how?` · ${how}`:''}`});continue;}}
     else{who=ctx.house(p.st,p.d);
-      if(!who){const l=ctx.lost(p.st,p.d);if(l){people.push({role:'House',name:l.name,party:l.party,sub:`House · ${place} · serves until Jan. 3, 2027 (lost in 2026, no profile)${how?` · ${how}`:''}`});continue;}
+      if(!who){const l=ctx.lost(p.st,p.d);if(l){people.push({role:'House',name:l.name,party:l.party,sub:`House · ${place} · serves until Jan. 3, 2027 (not returning, no profile)${how?` · ${how}`:''}`});continue;}
         people.push({role:'House',name:'Seat not on the site',sub:`House · ${place}`});continue;}}
     people.push({role:'House',id:who.id,name:who.name,party:who.party,sub:`House · ${place}${how?` · ${how}`:''}`});
   }

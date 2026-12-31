@@ -1409,44 +1409,6 @@
       "stateLegYears": null
     },
     {
-      "id": "tuberville",
-      "name": "Tommy Tuberville",
-      "short": "Tuberville",
-      "bioguide": "T000278",
-      "lis": "S412",
-      "fecCand": "S0AL00230",
-      "fecCmte": null,
-      "chamber": "S",
-      "state": "AL",
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 456796,
-        "opensecrets": "N00044434",
-        "votesmart": 188306,
-        "wikidata": "Q7819948",
-        "ballotpedia": "Tommy Tuberville",
-        "wikipedia": "Tommy Tuberville"
-      },
-      "social": {
-        "twitter": "SenTuberville",
-        "facebook": "SenatorTuberville",
-        "instagram": "sentuberville",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://www.tuberville.senate.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegYears": null
-    },
-    {
       "id": "boozman",
       "name": "John Boozman",
       "short": "Boozman",
@@ -2134,52 +2096,6 @@
       "stateLegFrom": "state-service"
     },
     {
-      "id": "ernst",
-      "name": "Joni Ernst",
-      "short": "Ernst",
-      "bioguide": "E000295",
-      "lis": "S376",
-      "fecCand": "S4IA00129",
-      "fecCmte": null,
-      "chamber": "S",
-      "state": "IA",
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412667,
-        "opensecrets": "N00035483",
-        "votesmart": 128583,
-        "wikidata": "Q13475242",
-        "ballotpedia": "Joni Ernst",
-        "wikipedia": "Joni Ernst",
-        "icpsr": 41502,
-        "cspan": 75342,
-        "thomas": "02283"
-      },
-      "social": {
-        "twitter": "SenJoniErnst",
-        "facebook": "senjoniernst",
-        "youtube_id": "UCLwrmtF_84FIcK3TyMs4MIw",
-        "instagram": "senjoniernst",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://www.ernst.senate.gov",
-        "feed": null
-      },
-      "stateLeg": "IA",
-      "campaignSite": "https://joniernst.com/",
-      "openstates": null,
-      "legiscan": null,
-      "stateLegYears": [
-        2011,
-        2014
-      ],
-      "stateLegFrom": "state-service"
-    },
-    {
       "id": "grassley",
       "name": "Chuck Grassley",
       "short": "Grassley",
@@ -2363,48 +2279,6 @@
       "stateLegYears": null
     },
     {
-      "id": "durbin",
-      "name": "Richard J. Durbin",
-      "short": "Durbin",
-      "bioguide": "D000563",
-      "lis": "S253",
-      "fecCand": "S6IL00151",
-      "fecCmte": null,
-      "chamber": "S",
-      "state": "IL",
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 300038,
-        "opensecrets": "N00004981",
-        "votesmart": 26847,
-        "wikidata": "Q434804",
-        "ballotpedia": "Dick Durbin",
-        "wikipedia": "Dick Durbin",
-        "icpsr": 15021,
-        "cspan": 6741,
-        "thomas": "00326"
-      },
-      "social": {
-        "twitter": "SenatorDurbin",
-        "facebook": "SenatorDurbin",
-        "youtube": "SenatorDurbin",
-        "youtube_id": "UCkbixlNCxcKAffEhe3X5-lw",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://www.durbin.senate.gov",
-        "feed": "https://durbin.senate.gov/public/index.cfm/rss/feed"
-      },
-      "stateLeg": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegYears": null
-    },
-    {
       "id": "banks",
       "name": "Jim Banks",
       "short": "Banks",
@@ -2540,47 +2414,6 @@
       "stateLegFrom": "state-service"
     },
     {
-      "id": "mcconnell",
-      "name": "Mitch McConnell",
-      "short": "McConnell",
-      "bioguide": "M000355",
-      "lis": "S174",
-      "fecCand": "S2KY00012",
-      "fecCmte": null,
-      "chamber": "S",
-      "state": "KY",
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 300072,
-        "opensecrets": "N00003389",
-        "votesmart": 53298,
-        "wikidata": "Q355522",
-        "ballotpedia": "Mitch McConnell",
-        "wikipedia": "Mitch McConnell",
-        "icpsr": 14921,
-        "cspan": 2351,
-        "thomas": "01395"
-      },
-      "social": {
-        "twitter": "McConnellPress",
-        "facebook": "mitchmcconnell",
-        "instagram": "mcconnellpress",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://www.mcconnell.senate.gov",
-        "feed": "https://www.mcconnell.senate.gov/public/?a=rss.feed"
-      },
-      "stateLeg": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegYears": null
-    },
-    {
       "id": "paul",
       "name": "Rand Paul",
       "short": "Paul",
@@ -2624,53 +2457,6 @@
       "openstates": null,
       "legiscan": null,
       "stateLegYears": null
-    },
-    {
-      "id": "cassidy",
-      "name": "Bill Cassidy",
-      "short": "Cassidy",
-      "bioguide": "C001075",
-      "lis": "S373",
-      "fecCand": "S4LA00107",
-      "fecCmte": null,
-      "chamber": "S",
-      "state": "LA",
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412269,
-        "opensecrets": "N00030245",
-        "votesmart": 69494,
-        "wikidata": "Q861999",
-        "ballotpedia": "Bill Cassidy",
-        "wikipedia": "Bill Cassidy",
-        "icpsr": 20919,
-        "cspan": 1030546,
-        "thomas": "01925"
-      },
-      "social": {
-        "twitter": "SenBillCassidy",
-        "facebook": "SenBillCassidy",
-        "youtube": "SenatorBillCassidy",
-        "youtube_id": "UCCEyGhUzxgkxFzWCY-rxz8g",
-        "instagram": "senbillcassidy",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://www.cassidy.senate.gov",
-        "feed": null
-      },
-      "stateLeg": "LA",
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegYears": [
-        2006,
-        2008
-      ],
-      "stateLegFrom": "state-service"
     },
     {
       "id": "kennedy",
@@ -2932,53 +2718,6 @@
       "stateLegYears": null
     },
     {
-      "id": "peters",
-      "name": "Gary C. Peters",
-      "short": "Peters",
-      "bioguide": "P000595",
-      "lis": "S380",
-      "fecCand": "S4MI00355",
-      "fecCmte": null,
-      "chamber": "S",
-      "state": "MI",
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412305,
-        "opensecrets": "N00029277",
-        "votesmart": 8749,
-        "wikidata": "Q1494930",
-        "ballotpedia": "Gary Peters",
-        "wikipedia": "Gary Peters",
-        "icpsr": 20923,
-        "cspan": 50199,
-        "thomas": "01929"
-      },
-      "social": {
-        "twitter": "SenGaryPeters",
-        "facebook": "SenGaryPeters",
-        "youtube": "RepGaryPeters",
-        "youtube_id": "UC7LYNbnKSK2VZqQ98YROWHQ",
-        "instagram": "sengarypeters",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://www.peters.senate.gov",
-        "feed": null
-      },
-      "stateLeg": "MI",
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegYears": [
-        1995,
-        2002
-      ],
-      "stateLegFrom": "state-service"
-    },
-    {
       "id": "slotkin",
       "name": "Elissa Slotkin",
       "short": "Slotkin",
@@ -3052,46 +2791,6 @@
       "inOffice": true,
       "official": {
         "site": "https://www.klobuchar.senate.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegYears": null
-    },
-    {
-      "id": "smith",
-      "name": "Tina Smith",
-      "short": "Smith",
-      "bioguide": "S001203",
-      "lis": "S394",
-      "fecCand": "S8MN00578",
-      "fecCmte": null,
-      "chamber": "S",
-      "state": "MN",
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412742,
-        "opensecrets": "N00042353",
-        "votesmart": 152968,
-        "wikidata": "Q18631509",
-        "ballotpedia": "Tina Smith",
-        "wikipedia": "Tina Smith",
-        "icpsr": 41706,
-        "cspan": 111313
-      },
-      "social": {
-        "twitter": "SenTinaSmith",
-        "facebook": "USSenTinaSmith",
-        "instagram": "senatortinasmith",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://www.smith.senate.gov",
         "feed": null
       },
       "stateLeg": null,
@@ -3231,49 +2930,6 @@
       "stateLegFrom": "state-service"
     },
     {
-      "id": "daines",
-      "name": "Steve Daines",
-      "short": "Daines",
-      "bioguide": "D000618",
-      "lis": "S375",
-      "fecCand": "S2MT00096",
-      "fecCmte": null,
-      "chamber": "S",
-      "state": "MT",
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412549,
-        "opensecrets": "N00033054",
-        "votesmart": 135720,
-        "wikidata": "Q3200900",
-        "ballotpedia": "Steve Daines",
-        "wikipedia": "Steve Daines",
-        "icpsr": 21338,
-        "cspan": 1034037,
-        "thomas": "02138"
-      },
-      "social": {
-        "twitter": "SteveDaines",
-        "facebook": "SteveDainesMT",
-        "youtube": "SteveDainesMT",
-        "youtube_id": "UC-ny-W5mEUGytiyMdXbQ20Q",
-        "instagram": "stevedaines",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://www.daines.senate.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegYears": null
-    },
-    {
       "id": "sheehy",
       "name": "Tim Sheehy",
       "short": "Sheehy",
@@ -3348,52 +3004,6 @@
       "openstates": null,
       "legiscan": null,
       "stateLegYears": null
-    },
-    {
-      "id": "tillis",
-      "name": "Thom Tillis",
-      "short": "Tillis",
-      "bioguide": "T000476",
-      "lis": "S384",
-      "fecCand": "S4NC00162",
-      "fecCmte": null,
-      "chamber": "S",
-      "state": "NC",
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412668,
-        "opensecrets": "N00035492",
-        "votesmart": 57717,
-        "wikidata": "Q7786750",
-        "ballotpedia": "Thom Tillis (North Carolina)",
-        "wikipedia": "Thom Tillis",
-        "icpsr": 41504,
-        "cspan": 77055,
-        "thomas": "02291"
-      },
-      "social": {
-        "twitter": "SenThomTillis",
-        "facebook": "SenatorThomTillis",
-        "youtube_id": "UCUD9VGV4SSGWjGdbn37Ea2w",
-        "instagram": "senthomtillis",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://www.tillis.senate.gov",
-        "feed": null
-      },
-      "stateLeg": "NC",
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegYears": [
-        2007,
-        2015
-      ],
-      "stateLegFrom": "state-service"
     },
     {
       "id": "cramer",
@@ -3569,53 +3179,6 @@
       "stateLegYears": [
         2004,
         2010
-      ],
-      "stateLegFrom": "state-service"
-    },
-    {
-      "id": "shaheen",
-      "name": "Jeanne Shaheen",
-      "short": "Shaheen",
-      "bioguide": "S001181",
-      "lis": "S324",
-      "fecCand": "S0NH00219",
-      "fecCmte": null,
-      "chamber": "S",
-      "state": "NH",
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412323,
-        "opensecrets": "N00024790",
-        "votesmart": 1663,
-        "wikidata": "Q270316",
-        "ballotpedia": "Jeanne Shaheen",
-        "wikipedia": "Jeanne Shaheen",
-        "icpsr": 40906,
-        "cspan": 22850,
-        "thomas": "01901"
-      },
-      "social": {
-        "twitter": "SenatorShaheen",
-        "facebook": "SenatorShaheen",
-        "youtube": "senatorshaheen",
-        "youtube_id": "UCjLZAZMbDrybHyttdEC9LFA",
-        "instagram": "senatorshaheen",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://www.shaheen.senate.gov",
-        "feed": "https://www.shaheen.senate.gov/rss"
-      },
-      "stateLeg": "NH",
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegYears": [
-        1992,
-        1996
       ],
       "stateLegFrom": "state-service"
     },
@@ -4503,48 +4066,6 @@
       "stateLegYears": null
     },
     {
-      "id": "cornyn",
-      "name": "John Cornyn",
-      "short": "Cornyn",
-      "bioguide": "C001056",
-      "lis": "S287",
-      "fecCand": "S2TX00106",
-      "fecCmte": null,
-      "chamber": "S",
-      "state": "TX",
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 300027,
-        "opensecrets": "N00024852",
-        "votesmart": 15375,
-        "wikidata": "Q719568",
-        "ballotpedia": "John Cornyn",
-        "wikipedia": "John Cornyn",
-        "icpsr": 40305,
-        "cspan": 93131,
-        "thomas": "01692"
-      },
-      "social": {
-        "twitter": "JohnCornyn",
-        "facebook": "sen.johncornyn",
-        "youtube": "senjohncornyn",
-        "youtube_id": "UCyQwLQavlOaJ64YuY_VMtiQ",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://www.cornyn.senate.gov",
-        "feed": "https://www.cornyn.senate.gov/public/?a=rss.feed"
-      },
-      "stateLeg": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegYears": null
-    },
-    {
       "id": "cruz",
       "name": "Ted Cruz",
       "short": "Cruz",
@@ -5164,51 +4685,6 @@
       "stateLegFrom": "state-service"
     },
     {
-      "id": "lummis",
-      "name": "Cynthia M. Lummis",
-      "short": "Lummis",
-      "bioguide": "L000571",
-      "lis": "S410",
-      "fecCand": "S0WY00137",
-      "fecCmte": null,
-      "chamber": "S",
-      "state": "WY",
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412294,
-        "opensecrets": "N00029788",
-        "votesmart": 15546,
-        "wikidata": "Q456064",
-        "ballotpedia": "Cynthia Lummis",
-        "wikipedia": "Cynthia Lummis",
-        "icpsr": 20953,
-        "cspan": 1031365,
-        "thomas": "01960"
-      },
-      "social": {
-        "twitter": "SenLummis",
-        "facebook": "sencynthialummis",
-        "instagram": "sencynthialummis",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://www.lummis.senate.gov",
-        "feed": null
-      },
-      "stateLeg": "WY",
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegYears": [
-        1979,
-        1995
-      ],
-      "stateLegFrom": "state-service"
-    },
-    {
       "id": "begich",
       "name": "Nicholas J. Begich III",
       "short": "Begich",
@@ -5731,53 +5207,6 @@
       ]
     },
     {
-      "id": "schweikert",
-      "name": "David Schweikert",
-      "short": "Schweikert",
-      "bioguide": "S001183",
-      "lis": null,
-      "fecCand": "H8AZ05097",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "AZ",
-      "district": 1,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412399,
-        "opensecrets": "N00006460",
-        "votesmart": 106387,
-        "wikidata": "Q1176561",
-        "ballotpedia": "David Schweikert",
-        "wikipedia": "David Schweikert",
-        "icpsr": 21105,
-        "cspan": 5205,
-        "thomas": "01994"
-      },
-      "social": {
-        "twitter": "RepDavid",
-        "facebook": "repdavidschweikert",
-        "youtube_id": "UCVvuNVzkOUp7p_Pzkc6Zuvw",
-        "instagram": "repdavid",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://schweikert.house.gov",
-        "feed": "https://schweikert.house.gov/rss/press-releases.xml"
-      },
-      "stateLeg": "AZ",
-      "stateLegYears": [
-        1989,
-        1994
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
       "id": "crane",
       "name": "Elijah Crane",
       "short": "Crane",
@@ -5901,52 +5330,6 @@
       "campaignSite": null,
       "openstates": null,
       "legiscan": null
-    },
-    {
-      "id": "abiggs",
-      "name": "Andy Biggs",
-      "short": "Biggs",
-      "bioguide": "B001302",
-      "lis": null,
-      "fecCand": "H6AZ05083",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "AZ",
-      "district": 5,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412683,
-        "opensecrets": "N00039293",
-        "votesmart": 28088,
-        "wikidata": "Q16199304",
-        "ballotpedia": "Andy Biggs",
-        "wikipedia": "Andy Biggs",
-        "icpsr": 21705,
-        "cspan": 105145
-      },
-      "social": {
-        "twitter": "RepAndyBiggsAZ",
-        "facebook": "RepAndyBiggs",
-        "youtube_id": "UCqSq9kWOxk9yNTeILBCVC1w",
-        "instagram": "repandybiggs",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://biggs.house.gov",
-        "feed": null
-      },
-      "stateLeg": "AZ",
-      "stateLegYears": [
-        2003,
-        2016
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
     },
     {
       "id": "grijalva",
@@ -6394,49 +5777,6 @@
       "openstates": null,
       "legiscan": null,
       "stateLegFrom": "state-service"
-    },
-    {
-      "id": "pelosi",
-      "name": "Nancy Pelosi",
-      "short": "Pelosi",
-      "bioguide": "P000197",
-      "lis": null,
-      "fecCand": "H8CA05035",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "CA",
-      "district": 11,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 400314,
-        "opensecrets": "N00007360",
-        "votesmart": 26732,
-        "wikidata": "Q170581",
-        "ballotpedia": "Nancy Pelosi",
-        "wikipedia": "Nancy Pelosi",
-        "icpsr": 15448,
-        "cspan": 6153,
-        "thomas": "00905"
-      },
-      "social": {
-        "twitter": "SpeakerPelosi",
-        "facebook": "NancyPelosi",
-        "youtube": "nancypelosi",
-        "youtube_id": "UCxPeEcH0xaCK9nBK98EFhDg",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://pelosi.house.gov",
-        "feed": "https://pelosi.house.gov/atom.xml"
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
     },
     {
       "id": "simon",
@@ -7000,54 +6340,6 @@
       "legiscan": null
     },
     {
-      "id": "brownley",
-      "name": "Julia Brownley",
-      "short": "Brownley",
-      "bioguide": "B001285",
-      "lis": null,
-      "fecCand": "H2CA00120",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "CA",
-      "district": 26,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412516,
-        "opensecrets": "N00034254",
-        "votesmart": 59904,
-        "wikidata": "Q3577073",
-        "ballotpedia": "Julia Brownley",
-        "wikipedia": "Julia Brownley",
-        "icpsr": 21308,
-        "cspan": 67561,
-        "thomas": "02106"
-      },
-      "social": {
-        "twitter": "RepBrownley",
-        "facebook": "repbrownley",
-        "youtube": "RepBrownley",
-        "youtube_id": "UCFrC4Ouk5R6xQztS9PZin_A",
-        "instagram": "RepBrownley",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://juliabrownley.house.gov",
-        "feed": "https://juliabrownley.house.gov/rss.xml"
-      },
-      "stateLeg": "CA",
-      "stateLegYears": [
-        2006,
-        2012
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
       "id": "whitesides",
       "name": "George Whitesides",
       "short": "Whitesides",
@@ -7579,50 +6871,6 @@
       "legiscan": null
     },
     {
-      "id": "ykim",
-      "name": "Young Kim",
-      "short": "Kim",
-      "bioguide": "K000397",
-      "lis": null,
-      "fecCand": "H8CA39240",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "CA",
-      "district": 40,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 456802,
-        "opensecrets": "N00042386",
-        "votesmart": 151787,
-        "wikidata": "Q19662859",
-        "ballotpedia": "Young Kim (California)",
-        "wikipedia": "Young Kim"
-      },
-      "social": {
-        "twitter": "RepYoungKim",
-        "facebook": "RepYoungKim",
-        "youtube": "RepYoungKim",
-        "instagram": "repyoungkim",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://youngkim.house.gov",
-        "feed": null
-      },
-      "stateLeg": "CA",
-      "stateLegYears": [
-        2014,
-        2016
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
       "id": "calvert",
       "name": "Ken Calvert",
       "short": "Calvert",
@@ -7931,47 +7179,6 @@
       "stateLegFrom": "state-service"
     },
     {
-      "id": "issa",
-      "name": "Darrell Issa",
-      "short": "Issa",
-      "bioguide": "I000056",
-      "lis": null,
-      "fecCand": "H0CA48024",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "CA",
-      "district": 48,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 400196,
-        "opensecrets": "N00007017",
-        "votesmart": 16553,
-        "wikidata": "Q1166592",
-        "ballotpedia": "Darrell Issa",
-        "wikipedia": "Darrell Issa",
-        "icpsr": 20107,
-        "cspan": 90066,
-        "thomas": "01640"
-      },
-      "social": {
-        "twitter": "repdarrellissa",
-        "facebook": "congressmandarrellissa",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://issa.house.gov",
-        "feed": "https://issa.house.gov/feed"
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
-    },
-    {
       "id": "levin",
       "name": "Mike Levin",
       "short": "Levin",
@@ -8150,53 +7357,6 @@
       "stateLegFrom": "state-service"
     },
     {
-      "id": "degette",
-      "name": "Diana DeGette",
-      "short": "DeGette",
-      "bioguide": "D000197",
-      "lis": null,
-      "fecCand": "H6CO01141",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "CO",
-      "district": 1,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 400101,
-        "opensecrets": "N00006134",
-        "votesmart": 561,
-        "wikidata": "Q437159",
-        "ballotpedia": "Diana DeGette",
-        "wikipedia": "Diana DeGette",
-        "icpsr": 29710,
-        "cspan": 90293,
-        "thomas": "01479"
-      },
-      "social": {
-        "twitter": "RepDianaDeGette",
-        "facebook": "repdianadegette",
-        "youtube": "RepDianaDeGette",
-        "youtube_id": "UCWFQCRTHwsHg9P1Hf-EQtew",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://degette.house.gov",
-        "feed": "https://degette.house.gov/index.php?option=com_ninjarsssyndicator&feed_id=1&format=raw"
-      },
-      "stateLeg": "CO",
-      "stateLegYears": [
-        1992,
-        1996
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
       "id": "neguse",
       "name": "Joe Neguse",
       "short": "Neguse",
@@ -8352,54 +7512,6 @@
       "stateLegYears": [
         2013,
         2023
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
-      "id": "larson",
-      "name": "John B. Larson",
-      "short": "Larson",
-      "bioguide": "L000557",
-      "lis": null,
-      "fecCand": "H8CT01046",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "CT",
-      "district": 1,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 400233,
-        "opensecrets": "N00000575",
-        "votesmart": 17188,
-        "wikidata": "Q357832",
-        "ballotpedia": "John B. Larson",
-        "wikipedia": "John B. Larson",
-        "icpsr": 29908,
-        "cspan": 36596,
-        "thomas": "01583"
-      },
-      "social": {
-        "twitter": "RepJohnLarson",
-        "facebook": "RepJohnLarson",
-        "youtube": "RepJohnLarson",
-        "youtube_id": "UCGPsvFF-9WfpdRSCcCrPLiQ",
-        "instagram": "RepJohnBLarson",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://larson.house.gov",
-        "feed": "https://www.larson.house.gov/index.php?format=feed&type=rss"
-      },
-      "stateLeg": "CT",
-      "stateLegYears": [
-        1983,
-        1995
       ],
       "campaignSite": null,
       "openstates": null,
@@ -8717,47 +7829,6 @@
       "stateLegFrom": "state-service"
     },
     {
-      "id": "dunn",
-      "name": "Neal P. Dunn",
-      "short": "Dunn",
-      "bioguide": "D000628",
-      "lis": null,
-      "fecCand": "H6FL02208",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "FL",
-      "district": 2,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412691,
-        "opensecrets": "N00037442",
-        "votesmart": 166297,
-        "wikidata": "Q27733851",
-        "ballotpedia": "Neal Dunn",
-        "wikipedia": "Neal Dunn",
-        "icpsr": 21714,
-        "cspan": 104529
-      },
-      "social": {
-        "twitter": "DrNealDunnFL2",
-        "facebook": "drnealdunnfl2",
-        "youtube_id": "UCRTGfrYP-RuDzJ2KGok7TRA",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://dunn.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
-    },
-    {
       "id": "cammack",
       "name": "Kat Cammack",
       "short": "Cammack",
@@ -8926,45 +7997,6 @@
       "stateLegFrom": "state-service"
     },
     {
-      "id": "mills",
-      "name": "Cory Mills",
-      "short": "Mills",
-      "bioguide": "M001216",
-      "lis": null,
-      "fecCand": "H2FL07156",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "FL",
-      "district": 7,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 456889,
-        "opensecrets": "N00048179",
-        "votesmart": 209085,
-        "wikidata": "Q115137377",
-        "ballotpedia": "Cory Mills",
-        "wikipedia": "Cory Mills"
-      },
-      "social": {
-        "twitter": "RepMillsPress",
-        "facebook": "100089218152197",
-        "instagram": "repcorymills",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://mills.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
-    },
-    {
       "id": "haridopolos",
       "name": "Mike Haridopolos",
       "short": "Haridopolos",
@@ -9089,53 +8121,6 @@
       "campaignSite": null,
       "openstates": null,
       "legiscan": null
-    },
-    {
-      "id": "webster",
-      "name": "Daniel Webster",
-      "short": "Webster",
-      "bioguide": "W000806",
-      "lis": null,
-      "fecCand": "H0FL08208",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "FL",
-      "district": 11,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412410,
-        "opensecrets": "N00026335",
-        "votesmart": 24302,
-        "wikidata": "Q1163099",
-        "ballotpedia": "Daniel Webster",
-        "wikipedia": "Daniel Webster (Florida politician)",
-        "icpsr": 21116,
-        "cspan": 30504,
-        "thomas": "02002"
-      },
-      "social": {
-        "twitter": "RepWebster",
-        "facebook": "RepWebster",
-        "youtube": "repdanwebster",
-        "youtube_id": "UCCoX4VdU7U11eGEA0lbRtLw",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://webster.house.gov",
-        "feed": "https://webster.house.gov/news/rss.aspx"
-      },
-      "stateLeg": "FL",
-      "stateLegYears": [
-        1980,
-        2008
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
     },
     {
       "id": "bilirakis",
@@ -9264,50 +8249,6 @@
       "legiscan": null
     },
     {
-      "id": "buchanan",
-      "name": "Vern Buchanan",
-      "short": "Buchanan",
-      "bioguide": "B001260",
-      "lis": null,
-      "fecCand": "H6FL13148",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "FL",
-      "district": 16,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412196,
-        "opensecrets": "N00027626",
-        "votesmart": 66247,
-        "wikidata": "Q2517229",
-        "ballotpedia": "Vern Buchanan",
-        "wikipedia": "Vern Buchanan",
-        "icpsr": 20709,
-        "cspan": 1021626,
-        "thomas": "01840"
-      },
-      "social": {
-        "twitter": "VernBuchanan",
-        "facebook": "CongressmanBuchanan",
-        "youtube": "vernbuchanan",
-        "youtube_id": "UCY4DEy41NxOTdcF8_XAVZvw",
-        "instagram": "repvern",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://buchanan.house.gov",
-        "feed": "https://buchanan.house.gov/index.php?option=com_bca-rss-syndicator&feed_id=2"
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
-    },
-    {
       "id": "steube",
       "name": "W. Gregory Steube",
       "short": "Steube",
@@ -9395,49 +8336,6 @@
       "campaignSite": null,
       "openstates": null,
       "legiscan": null
-    },
-    {
-      "id": "donalds",
-      "name": "Byron Donalds",
-      "short": "Donalds",
-      "bioguide": "D000032",
-      "lis": null,
-      "fecCand": "H2FL14186",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "FL",
-      "district": 19,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 456808,
-        "opensecrets": "N00034016",
-        "votesmart": 137655,
-        "wikidata": "Q59726216",
-        "ballotpedia": "Byron Donalds",
-        "wikipedia": "Byron Donalds"
-      },
-      "social": {
-        "twitter": "RepDonaldsPress",
-        "youtube_id": "UCjy0W7sksMz37IYY27tAZNQ",
-        "instagram": "repdonaldspress",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://donalds.house.gov",
-        "feed": null
-      },
-      "stateLeg": "FL",
-      "stateLegYears": [
-        2016,
-        2020
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
     },
     {
       "id": "mast",
@@ -9567,56 +8465,6 @@
       "stateLegYears": [
         2012,
         2019
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
-      "id": "fwilson",
-      "name": "Frederica S. Wilson",
-      "short": "Wilson",
-      "bioguide": "W000808",
-      "lis": null,
-      "fecCand": "H0FL17068",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "FL",
-      "district": 24,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412412,
-        "opensecrets": "N00030650",
-        "votesmart": 17319,
-        "wikidata": "Q461504",
-        "ballotpedia": "Frederica Wilson",
-        "wikipedia": "Frederica Wilson",
-        "icpsr": 21118,
-        "cspan": 87016,
-        "thomas": "02004"
-      },
-      "social": {
-        "twitter": "RepWilson",
-        "facebook": "RepWilson",
-        "youtube": "repfredericawilson",
-        "youtube_id": "UCP5QBhng_lHv-vJgE_h7lpA",
-        "instagram": "repwilson",
-        "bluesky": [
-          "repwilson.bsky.social"
-        ],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://wilson.house.gov",
-        "feed": "https://wilson.house.gov/common/rss//index.cfm?rss=49"
-      },
-      "stateLeg": "FL",
-      "stateLegYears": [
-        1998,
-        2010
       ],
       "campaignSite": null,
       "openstates": null,
@@ -9796,53 +8644,6 @@
       "campaignSite": null,
       "openstates": null,
       "legiscan": null
-    },
-    {
-      "id": "ecarter",
-      "name": "Earl L. \"Buddy\" Carter",
-      "short": "Carter",
-      "bioguide": "C001103",
-      "lis": null,
-      "fecCand": "H4GA01039",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "GA",
-      "district": 1,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412622,
-        "opensecrets": "N00035346",
-        "votesmart": 32085,
-        "wikidata": "Q16240994",
-        "ballotpedia": "Earl \"Buddy\" Carter",
-        "wikipedia": "Buddy Carter",
-        "icpsr": 21513,
-        "cspan": 76158,
-        "thomas": "02236"
-      },
-      "social": {
-        "twitter": "RepBuddyCarter",
-        "facebook": "congressmanbuddycarter",
-        "youtube_id": "UCHQm49T6ikD_ioMAt50AwKQ",
-        "instagram": "repbuddycarter",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://buddycarter.house.gov",
-        "feed": null
-      },
-      "stateLeg": "GA",
-      "stateLegYears": [
-        2005,
-        2014
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
     },
     {
       "id": "bishop",
@@ -10189,54 +8990,6 @@
       "legiscan": null
     },
     {
-      "id": "loudermilk",
-      "name": "Barry Loudermilk",
-      "short": "Loudermilk",
-      "bioguide": "L000583",
-      "lis": null,
-      "fecCand": "H4GA11061",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "GA",
-      "district": 11,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412624,
-        "opensecrets": "N00035347",
-        "votesmart": 31618,
-        "wikidata": "Q16731643",
-        "ballotpedia": "Barry Loudermilk",
-        "wikipedia": "Barry Loudermilk",
-        "icpsr": 21515,
-        "cspan": 76165,
-        "thomas": "02238"
-      },
-      "social": {
-        "twitter": "RepLoudermilk",
-        "facebook": "reploudermilk",
-        "youtube": "rep.barryloudermilk2718",
-        "youtube_id": "UC2Kfw8fjca8k3w3KpzL5tNg",
-        "instagram": "RepLoudermilk",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://loudermilk.house.gov",
-        "feed": null
-      },
-      "stateLeg": "GA",
-      "stateLegYears": [
-        2005,
-        2013
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
       "id": "allen",
       "name": "Rick W. Allen",
       "short": "Allen",
@@ -10281,45 +9034,6 @@
       "notCampaignSites": [
         "https://rickallenforcongress.com/"
       ]
-    },
-    {
-      "id": "blair",
-      "name": "Everton Blair Jr.",
-      "short": "Blair",
-      "bioguide": "B001328",
-      "lis": null,
-      "fecCand": "H6GA13062",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "GA",
-      "district": 13,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 457045,
-        "wikidata": "Q141178872",
-        "ballotpedia": "Everton Blair Jr.",
-        "wikipedia": "Everton Blair"
-      },
-      "social": {
-        "twitter": "repevertonblair",
-        "instagram": "congressmanblair",
-        "bluesky": [
-          "congressmanblair.bsky.social",
-          "evertonblair.bsky.social"
-        ],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://blair.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": "https://evertonblair.com/",
-      "openstates": null,
-      "legiscan": null
     },
     {
       "id": "fuller",
@@ -10492,48 +9206,6 @@
       "stateLegFrom": "state-service"
     },
     {
-      "id": "feenstra",
-      "name": "Randy Feenstra",
-      "short": "Feenstra",
-      "bioguide": "F000446",
-      "lis": null,
-      "fecCand": "H0IA04145",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "IA",
-      "district": 4,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 456818,
-        "opensecrets": "N00044011",
-        "votesmart": 103301,
-        "wikidata": "Q7292187",
-        "ballotpedia": "Randy Feenstra",
-        "wikipedia": "Randy Feenstra"
-      },
-      "social": {
-        "twitter": "RepFeenstra",
-        "facebook": "repfeenstra",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://feenstra.house.gov",
-        "feed": null
-      },
-      "stateLeg": "IA",
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service",
-      "nicknames": [
-        "Randall"
-      ]
-    },
-    {
       "id": "fulcher",
       "name": "Russ Fulcher",
       "short": "Fulcher",
@@ -10666,53 +9338,6 @@
       "legiscan": null
     },
     {
-      "id": "rkelly",
-      "name": "Robin L. Kelly",
-      "short": "Kelly",
-      "bioguide": "K000385",
-      "lis": null,
-      "fecCand": "H2IL02172",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "IL",
-      "district": 2,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412595,
-        "opensecrets": "N00035215",
-        "votesmart": 33384,
-        "wikidata": "Q3437091",
-        "ballotpedia": "Robin Kelly",
-        "wikipedia": "Robin Kelly",
-        "icpsr": 21371,
-        "cspan": 70399,
-        "thomas": "02190"
-      },
-      "social": {
-        "twitter": "RepRobinKelly",
-        "facebook": "reprobinkelly",
-        "youtube_id": "UCLhcNPX2nNQLNzwKW0nEykg",
-        "instagram": "reprobinkelly",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://robinkelly.house.gov",
-        "feed": "https://robinkelly.house.gov/rss.xml"
-      },
-      "stateLeg": "IL",
-      "stateLegYears": [
-        2003,
-        2007
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
       "id": "ramirez",
       "name": "Delia C. Ramirez",
       "short": "Ramirez",
@@ -10749,49 +9374,6 @@
       "stateLegYears": [
         2018,
         2022
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
-      "id": "jgarcia",
-      "name": "Jesús G. \"Chuy\" García",
-      "short": "García",
-      "bioguide": "G000586",
-      "lis": null,
-      "fecCand": "H8IL04134",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "IL",
-      "district": 4,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412774,
-        "opensecrets": "N00042114",
-        "votesmart": 6261,
-        "wikidata": "Q18631698",
-        "ballotpedia": "Jesus Garcia",
-        "wikipedia": "Chuy García",
-        "icpsr": 21921
-      },
-      "social": {
-        "twitter": "RepChuyGarcia",
-        "facebook": "RepChuyGarcia",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://chuygarcia.house.gov",
-        "feed": null
-      },
-      "stateLeg": "IL",
-      "stateLegYears": [
-        1993,
-        1999
       ],
       "campaignSite": null,
       "openstates": null,
@@ -10882,137 +9464,6 @@
       "campaignSite": null,
       "openstates": null,
       "legiscan": null
-    },
-    {
-      "id": "ddavis",
-      "name": "Danny K. Davis",
-      "short": "Davis",
-      "bioguide": "D000096",
-      "lis": null,
-      "fecCand": "H4IL07037",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "IL",
-      "district": 7,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 400093,
-        "opensecrets": "N00004884",
-        "votesmart": 233,
-        "wikidata": "Q1164657",
-        "ballotpedia": "Danny K. Davis",
-        "wikipedia": "Danny Davis (Illinois politician)",
-        "icpsr": 29717,
-        "cspan": 44325,
-        "thomas": "01477"
-      },
-      "social": {
-        "twitter": "RepDannyDavis",
-        "facebook": "officialrepdannydavis",
-        "youtube_id": "UCj7w8NnoxbCuB1VYKjjod_g",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://davis.house.gov",
-        "feed": "https://davis.house.gov/index.php?format=feed&type=rss"
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": "https://dannydavis.com/",
-      "openstates": null,
-      "legiscan": null
-    },
-    {
-      "id": "krishnamoorthi",
-      "name": "Raja Krishnamoorthi",
-      "short": "Krishnamoorthi",
-      "bioguide": "K000391",
-      "lis": null,
-      "fecCand": "H6IL08147",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "IL",
-      "district": 8,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412701,
-        "opensecrets": "N00033240",
-        "votesmart": 117519,
-        "wikidata": "Q7285471",
-        "ballotpedia": "Raja Krishnamoorthi",
-        "wikipedia": "Raja Krishnamoorthi",
-        "icpsr": 21730,
-        "cspan": 103408
-      },
-      "social": {
-        "twitter": "CongressmanRaja",
-        "facebook": "congressmanraja",
-        "instagram": "congressmanraja",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://krishnamoorthi.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
-    },
-    {
-      "id": "schakowsky",
-      "name": "Janice D. Schakowsky",
-      "short": "Schakowsky",
-      "bioguide": "S001145",
-      "lis": null,
-      "fecCand": "H8IL09067",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "IL",
-      "district": 9,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 400360,
-        "opensecrets": "N00004724",
-        "votesmart": 6387,
-        "wikidata": "Q440885",
-        "ballotpedia": "Jan Schakowsky",
-        "wikipedia": "Jan Schakowsky",
-        "icpsr": 29911,
-        "cspan": 57874,
-        "thomas": "01588"
-      },
-      "social": {
-        "twitter": "JanSchakowsky",
-        "facebook": "janschakowsky",
-        "youtube": "repschakowsky",
-        "youtube_id": "UCuCHHPSENUEaaeH8n_CYDXQ",
-        "instagram": "JanSchakowsky",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://schakowsky.house.gov",
-        "feed": "https://schakowsky.house.gov/index.php?format=feed&type=rss"
-      },
-      "stateLeg": "IL",
-      "stateLegYears": [
-        1990,
-        1998
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
     },
     {
       "id": "schneider",
@@ -11983,50 +10434,6 @@
       "stateLegFrom": "state-service"
     },
     {
-      "id": "massie",
-      "name": "Thomas Massie",
-      "short": "Massie",
-      "bioguide": "M001184",
-      "lis": null,
-      "fecCand": "H2KY04121",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "KY",
-      "district": 4,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412503,
-        "opensecrets": "N00034041",
-        "votesmart": 132068,
-        "wikidata": "Q2426031",
-        "ballotpedia": "Thomas Massie",
-        "wikipedia": "Thomas Massie",
-        "icpsr": 31102,
-        "cspan": 79951,
-        "thomas": "02094"
-      },
-      "social": {
-        "twitter": "RepThomasMassie",
-        "facebook": "RepThomasMassie",
-        "youtube": "repthomasmassie",
-        "youtube_id": "UCpmXOtvvXC3GE8o9VxYNK7g",
-        "instagram": "repthomasmassie",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://massie.house.gov",
-        "feed": "https://massie.house.gov/rss.xml"
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
-    },
-    {
       "id": "hrogers",
       "name": "Harold Rogers",
       "short": "Rogers",
@@ -12241,53 +10648,6 @@
       "stateLegYears": [
         2015,
         2017
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
-      "id": "fields",
-      "name": "Cleo Fields",
-      "short": "Fields",
-      "bioguide": "F000110",
-      "lis": null,
-      "fecCand": "H4LA06211",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "LA",
-      "district": 6,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 404067,
-        "opensecrets": "N00005398",
-        "votesmart": 26878,
-        "wikidata": "Q1100451",
-        "ballotpedia": "Cleo Fields",
-        "wikipedia": "Cleo Fields",
-        "icpsr": 29354,
-        "thomas": "00379"
-      },
-      "social": {
-        "twitter": "repfields",
-        "facebook": "61569937980769",
-        "instagram": "repcleofields_",
-        "bluesky": [
-          "repfields.bsky.social"
-        ],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://fields.house.gov",
-        "feed": null
-      },
-      "stateLeg": "LA",
-      "stateLegYears": [
-        1988,
-        2020
       ],
       "campaignSite": null,
       "openstates": null,
@@ -12514,49 +10874,6 @@
       "openstates": null,
       "legiscan": null,
       "stateLegFrom": "state-service"
-    },
-    {
-      "id": "moulton",
-      "name": "Seth Moulton",
-      "short": "Moulton",
-      "bioguide": "M001196",
-      "lis": null,
-      "fecCand": "H4MA06090",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "MA",
-      "district": 6,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412632,
-        "opensecrets": "N00035431",
-        "votesmart": 146299,
-        "wikidata": "Q18045052",
-        "ballotpedia": "Seth Moulton",
-        "wikipedia": "Seth Moulton",
-        "icpsr": 21525,
-        "cspan": 78453,
-        "thomas": "02246"
-      },
-      "social": {
-        "twitter": "RepMoulton",
-        "facebook": "repmoulton",
-        "youtube_id": "UC5w5qn7nj5Ljy69LTV7a_fQ",
-        "instagram": "repmoulton",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://moulton.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
     },
     {
       "id": "pressley",
@@ -12868,54 +11185,6 @@
       "legiscan": null
     },
     {
-      "id": "hoyer",
-      "name": "Steny H. Hoyer",
-      "short": "Hoyer",
-      "bioguide": "H000874",
-      "lis": null,
-      "fecCand": "H2MD05155",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "MD",
-      "district": 5,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 400189,
-        "opensecrets": "N00001821",
-        "votesmart": 26890,
-        "wikidata": "Q516515",
-        "ballotpedia": "Steny Hoyer",
-        "wikipedia": "Steny Hoyer",
-        "icpsr": 14873,
-        "cspan": 1919,
-        "thomas": "00566"
-      },
-      "social": {
-        "twitter": "RepStenyHoyer",
-        "facebook": "WhipHoyer",
-        "youtube": "LeaderHoyer",
-        "youtube_id": "UCvxgqX65cdhHNjJn64cgY9g",
-        "instagram": "repstenyhoyer",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://hoyer.house.gov",
-        "feed": "https://hoyer.house.gov/index.php?format=feed&type=rss"
-      },
-      "stateLeg": "MD",
-      "stateLegYears": [
-        1967,
-        1978
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
       "id": "mcclaindelaney",
       "name": "April McClain Delaney",
       "short": "McClain Delaney",
@@ -13093,48 +11362,6 @@
       "stateLegYears": [
         1992,
         2000
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
-      "id": "golden",
-      "name": "Jared F. Golden",
-      "short": "Golden",
-      "bioguide": "G000592",
-      "lis": null,
-      "fecCand": "H8ME02185",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "ME",
-      "district": 2,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412842,
-        "opensecrets": "N00041668",
-        "votesmart": 151420,
-        "wikidata": "Q41694157",
-        "ballotpedia": "Jared Golden",
-        "wikipedia": "Jared Golden",
-        "icpsr": 21923
-      },
-      "social": {
-        "twitter": "RepGolden",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://golden.house.gov",
-        "feed": null
-      },
-      "stateLeg": "ME",
-      "stateLegYears": [
-        2014,
-        2018
       ],
       "campaignSite": null,
       "openstates": null,
@@ -13447,85 +11674,6 @@
       "legiscan": null
     },
     {
-      "id": "james",
-      "name": "John James",
-      "short": "James",
-      "bioguide": "J000307",
-      "lis": null,
-      "fecCand": "H2MI10150",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "MI",
-      "district": 10,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 456907,
-        "opensecrets": "N00041550",
-        "votesmart": 181062,
-        "wikidata": "Q56027187",
-        "ballotpedia": "John James (Michigan)",
-        "wikipedia": "John James (Michigan politician)"
-      },
-      "social": {
-        "twitter": "RepJames",
-        "facebook": "RepJohnJames",
-        "youtube": "RepJohnJames",
-        "instagram": "RepJohnJames",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://james.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
-    },
-    {
-      "id": "stevens",
-      "name": "Haley M. Stevens",
-      "short": "Stevens",
-      "bioguide": "S001215",
-      "lis": null,
-      "fecCand": "H8MI11254",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "MI",
-      "district": 11,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412786,
-        "opensecrets": "N00040915",
-        "votesmart": 181092,
-        "wikidata": "Q58322563",
-        "ballotpedia": "Haley Stevens",
-        "wikipedia": "Haley Stevens",
-        "icpsr": 21972
-      },
-      "social": {
-        "twitter": "RepHaleyStevens",
-        "facebook": "RepHaleyStevens",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://stevens.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
-    },
-    {
       "id": "tlaib",
       "name": "Rashida Tlaib",
       "short": "Tlaib",
@@ -13570,135 +11718,6 @@
       "openstates": null,
       "legiscan": null,
       "stateLegFrom": "state-service"
-    },
-    {
-      "id": "thanedar",
-      "name": "Shri Thanedar",
-      "short": "Thanedar",
-      "bioguide": "T000488",
-      "lis": null,
-      "fecCand": "H2MI13204",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "MI",
-      "district": 13,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 456908,
-        "opensecrets": "N00049602",
-        "votesmart": 182346,
-        "wikidata": "Q7503912",
-        "ballotpedia": "Shri Thanedar",
-        "wikipedia": "Shri Thanedar"
-      },
-      "social": {
-        "twitter": "RepShriThanedar",
-        "facebook": "CongressmanShriThanedar",
-        "instagram": "RepShriThanedar",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://thanedar.house.gov",
-        "feed": null
-      },
-      "stateLeg": "MI",
-      "stateLegYears": [
-        2021,
-        2023
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
-      "id": "finstad",
-      "name": "Brad Finstad",
-      "short": "Finstad",
-      "bioguide": "F000475",
-      "lis": null,
-      "fecCand": "H2MN01223",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "MN",
-      "district": 1,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 456869,
-        "opensecrets": "N00050649",
-        "votesmart": 38612,
-        "wikidata": "Q111159803",
-        "ballotpedia": "Brad Finstad",
-        "wikipedia": "Brad Finstad"
-      },
-      "social": {
-        "twitter": "RepFinstad",
-        "facebook": "RepFinstad",
-        "youtube": "repfinstad",
-        "instagram": "repfinstad",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://finstad.house.gov",
-        "feed": null
-      },
-      "stateLeg": "MN",
-      "stateLegYears": [
-        2003,
-        2009
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
-      "id": "craig",
-      "name": "Angie Craig",
-      "short": "Craig",
-      "bioguide": "C001119",
-      "lis": null,
-      "fecCand": "H6MN02131",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "MN",
-      "district": 2,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412789,
-        "opensecrets": "N00037039",
-        "votesmart": 166261,
-        "wikidata": "Q58324174",
-        "ballotpedia": "Angie Craig",
-        "wikipedia": "Angie Craig",
-        "icpsr": 21910
-      },
-      "social": {
-        "twitter": "RepAngieCraig",
-        "facebook": "RepAngieCraig",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://craig.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "nicknames": [
-        "Angela"
-      ]
     },
     {
       "id": "morrison",
@@ -14137,53 +12156,6 @@
       "legiscan": null
     },
     {
-      "id": "graves",
-      "name": "Sam Graves",
-      "short": "Graves",
-      "bioguide": "G000546",
-      "lis": null,
-      "fecCand": "H0MO06073",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "MO",
-      "district": 6,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 400158,
-        "opensecrets": "N00013323",
-        "votesmart": 9425,
-        "wikidata": "Q465638",
-        "ballotpedia": "Sam Graves",
-        "wikipedia": "Sam Graves",
-        "icpsr": 20124,
-        "cspan": 89873,
-        "thomas": "01656"
-      },
-      "social": {
-        "twitter": "RepSamGraves",
-        "facebook": "repsamgraves",
-        "youtube_id": "UCdg2ybvoHsSW6t7iJnKHlNg",
-        "instagram": "repsamgraves",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://graves.house.gov",
-        "feed": "https://graves.house.gov/common/rss/index.cfm?rss=25"
-      },
-      "stateLeg": "MO",
-      "stateLegYears": [
-        1992,
-        2000
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
       "id": "burlison",
       "name": "Eric Burlison",
       "short": "Burlison",
@@ -14480,50 +12452,6 @@
       "legiscan": null
     },
     {
-      "id": "zinke",
-      "name": "Ryan K. Zinke",
-      "short": "Zinke",
-      "bioguide": "Z000018",
-      "lis": null,
-      "fecCand": "H4MT01041",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "MT",
-      "district": 1,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412640,
-        "opensecrets": "N00035616",
-        "votesmart": 104073,
-        "wikidata": "Q7384672",
-        "ballotpedia": "Ryan Zinke",
-        "wikipedia": "Ryan Zinke",
-        "thomas": "02254"
-      },
-      "social": {
-        "twitter": "RepRyanZinke",
-        "facebook": "RepRyanZinke",
-        "instagram": "RepRyanZinke",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://zinke.house.gov",
-        "feed": null
-      },
-      "stateLeg": "MT",
-      "stateLegYears": [
-        2009,
-        2011
-      ],
-      "campaignSite": "https://ryanzinke.com/",
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
       "id": "downing",
       "name": "Troy Downing",
       "short": "Downing",
@@ -14693,54 +12621,6 @@
       "stateLegFrom": "state-service"
     },
     {
-      "id": "foxx",
-      "name": "Virginia Foxx",
-      "short": "Foxx",
-      "bioguide": "F000450",
-      "lis": null,
-      "fecCand": "H4NC05146",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "NC",
-      "district": 5,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 400643,
-        "opensecrets": "N00026166",
-        "votesmart": 6051,
-        "wikidata": "Q458453",
-        "ballotpedia": "Virginia Foxx",
-        "wikipedia": "Virginia Foxx",
-        "icpsr": 20521,
-        "cspan": 1013052,
-        "thomas": "01791"
-      },
-      "social": {
-        "twitter": "VirginiaFoxx",
-        "facebook": "RepVirginiaFoxx",
-        "youtube": "repvirginiafoxx",
-        "youtube_id": "UCggineJcxJn80TRXxdQbx6w",
-        "instagram": "repvirginiafoxx",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://foxx.house.gov",
-        "feed": "https://foxx.house.gov/common/rss/?rss=55"
-      },
-      "stateLeg": "NC",
-      "stateLegYears": [
-        1994,
-        2004
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
       "id": "rouzer",
       "name": "David Rouzer",
       "short": "Rouzer",
@@ -14864,49 +12744,6 @@
       "campaignSite": null,
       "openstates": null,
       "legiscan": null
-    },
-    {
-      "id": "edwards",
-      "name": "Chuck Edwards",
-      "short": "Edwards",
-      "bioguide": "E000246",
-      "lis": null,
-      "fecCand": "H2NC14050",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "NC",
-      "district": 11,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 456914,
-        "opensecrets": "N00049670",
-        "votesmart": 166600,
-        "wikidata": "Q55065043",
-        "ballotpedia": "Chuck Edwards",
-        "wikipedia": "Chuck Edwards"
-      },
-      "social": {
-        "twitter": "RepChuckEdwards",
-        "facebook": "RepChuckEdwards",
-        "instagram": "repchuckedwards",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://edwards.house.gov",
-        "feed": null
-      },
-      "stateLeg": "NC",
-      "stateLegYears": [
-        2016,
-        2023
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
     },
     {
       "id": "adams",
@@ -15037,48 +12874,6 @@
         "https://mikefloodforcongress.com/"
       ],
       "stateLegFrom": "state-service"
-    },
-    {
-      "id": "bacon",
-      "name": "Don Bacon",
-      "short": "Bacon",
-      "bioguide": "B001298",
-      "lis": null,
-      "fecCand": "H6NE02125",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "NE",
-      "district": 2,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412713,
-        "opensecrets": "N00037049",
-        "votesmart": 166299,
-        "wikidata": "Q19757583",
-        "ballotpedia": "Don Bacon",
-        "wikipedia": "Don Bacon",
-        "icpsr": 21701,
-        "cspan": 103442
-      },
-      "social": {
-        "twitter": "RepDonBacon",
-        "facebook": "RepDonBacon",
-        "youtube_id": "UCR9abI1lZzAZ6HwQXc-dLFQ",
-        "instagram": "RepDonBacon",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://bacon.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
     },
     {
       "id": "asmith",
@@ -15550,57 +13345,6 @@
       "legiscan": null
     },
     {
-      "id": "watsoncoleman",
-      "name": "Bonnie Watson Coleman",
-      "short": "Watson Coleman",
-      "bioguide": "W000822",
-      "lis": null,
-      "fecCand": "H4NJ12149",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "NJ",
-      "district": 12,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412644,
-        "opensecrets": "N00036158",
-        "votesmart": 24799,
-        "wikidata": "Q4942457",
-        "ballotpedia": "Bonnie Watson Coleman",
-        "wikipedia": "Bonnie Watson Coleman",
-        "icpsr": 21538,
-        "cspan": 79091,
-        "thomas": "02259"
-      },
-      "social": {
-        "twitter": "RepBonnie",
-        "facebook": "RepBonnie",
-        "youtube_id": "UCrxEaX0VKZKwg3930du2D5A",
-        "instagram": "repbonnie",
-        "mastodon": "@RepBonnie@mastodon.social",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://watsoncoleman.house.gov",
-        "feed": null
-      },
-      "stateLeg": "NJ",
-      "stateLegYears": [
-        1998,
-        2014
-      ],
-      "campaignSite": "https://bonniewatsoncoleman.com/",
-      "campaignSites": [
-        "https://bonniewatsoncoleman.org/"
-      ],
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
       "id": "stansbury",
       "name": "Melanie A. Stansbury",
       "short": "Stansbury",
@@ -15764,54 +13508,6 @@
       "stateLegYears": [
         1989,
         2008
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
-      "id": "amodei",
-      "name": "Mark E. Amodei",
-      "short": "Amodei",
-      "bioguide": "A000369",
-      "lis": null,
-      "fecCand": "H1NV02017",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "NV",
-      "district": 2,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412500,
-        "opensecrets": "N00031177",
-        "votesmart": 12537,
-        "wikidata": "Q23944",
-        "ballotpedia": "Mark Amodei",
-        "wikipedia": "Mark Amodei",
-        "icpsr": 21196,
-        "cspan": 62817,
-        "thomas": "02090"
-      },
-      "social": {
-        "twitter": "MarkAmodeiNV2",
-        "facebook": "MarkAmodeiNV2",
-        "youtube": "markamodeinv2",
-        "youtube_id": "UCjOGx2iqSn1r3BQxaVgYhYw",
-        "instagram": "MarkAmodeiNV2",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://amodei.house.gov",
-        "feed": "https://amodei.house.gov/common/rss//?rss=49"
-      },
-      "stateLeg": "NV",
-      "stateLegYears": [
-        1997,
-        2011
       ],
       "campaignSite": null,
       "openstates": null,
@@ -16159,49 +13855,6 @@
       "stateLegFrom": "state-service"
     },
     {
-      "id": "velazquez",
-      "name": "Nydia M. Velázquez",
-      "short": "Velázquez",
-      "bioguide": "V000081",
-      "lis": null,
-      "fecCand": "H2NY00010",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "NY",
-      "district": 7,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 400416,
-        "opensecrets": "N00001102",
-        "votesmart": 26975,
-        "wikidata": "Q434890",
-        "ballotpedia": "Nydia Velazquez",
-        "wikipedia": "Nydia Velázquez",
-        "icpsr": 29378,
-        "cspan": 26160,
-        "thomas": "01184"
-      },
-      "social": {
-        "twitter": "NydiaVelazquez",
-        "facebook": "repnydiavelazquez",
-        "youtube": "nydiavelazquez",
-        "youtube_id": "UCqMKPkKeeHFOOiZ9vxhXGVg",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://velazquez.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
-    },
-    {
       "id": "jeffries",
       "name": "Hakeem S. Jeffries",
       "short": "Jeffries",
@@ -16293,45 +13946,6 @@
       "legiscan": null
     },
     {
-      "id": "dgoldman",
-      "name": "Daniel S. Goldman",
-      "short": "Goldman",
-      "bioguide": "G000599",
-      "lis": null,
-      "fecCand": "H2NY10308",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "NY",
-      "district": 10,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 456923,
-        "opensecrets": "N00051424",
-        "votesmart": 208627,
-        "wikidata": "Q74849175",
-        "ballotpedia": "Daniel Goldman",
-        "wikipedia": "Dan Goldman"
-      },
-      "social": {
-        "twitter": "RepDanGoldman",
-        "facebook": "RepDanGoldman",
-        "instagram": "repdangoldman",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://goldman.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
-    },
-    {
       "id": "malliotakis",
       "name": "Nicole Malliotakis",
       "short": "Malliotakis",
@@ -16367,99 +13981,6 @@
       "stateLegYears": [
         2011,
         2021
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
-      "id": "nadler",
-      "name": "Jerrold Nadler",
-      "short": "Nadler",
-      "bioguide": "N000002",
-      "lis": null,
-      "fecCand": "H2NY17071",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "NY",
-      "district": 12,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 400289,
-        "opensecrets": "N00000939",
-        "votesmart": 26980,
-        "wikidata": "Q505598",
-        "ballotpedia": "Jerrold Nadler",
-        "wikipedia": "Jerry Nadler",
-        "icpsr": 29377,
-        "cspan": 26159,
-        "thomas": "00850"
-      },
-      "social": {
-        "twitter": "RepJerryNadler",
-        "facebook": "CongressmanNadler",
-        "youtube": "congressmannadler",
-        "youtube_id": "UCQKj0qU1e7o2f5ftSh-c9aQ",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://nadler.house.gov",
-        "feed": "https://nadler.house.gov/rss.xml"
-      },
-      "stateLeg": "NY",
-      "stateLegYears": [
-        1977,
-        1992
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
-      "id": "espaillat",
-      "name": "Adriano Espaillat",
-      "short": "Espaillat",
-      "bioguide": "E000297",
-      "lis": null,
-      "fecCand": "H2NY13096",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "NY",
-      "district": 13,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412718,
-        "opensecrets": "N00034549",
-        "votesmart": 14379,
-        "wikidata": "Q4685569",
-        "ballotpedia": "Adriano Espaillat",
-        "wikipedia": "Adriano Espaillat",
-        "icpsr": 21715,
-        "cspan": 68413
-      },
-      "social": {
-        "twitter": "RepEspaillat",
-        "facebook": "RepEspaillat",
-        "youtube_id": "UCi0niBYFhEY70Dz8InbX5OQ",
-        "instagram": "repespaillat",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://espaillat.house.gov",
-        "feed": null
-      },
-      "stateLeg": "NY",
-      "stateLegYears": [
-        1996,
-        2016
       ],
       "campaignSite": null,
       "openstates": null,
@@ -16714,50 +14235,6 @@
       "openstates": null,
       "legiscan": null,
       "stateLegFrom": "state-service"
-    },
-    {
-      "id": "stefanik",
-      "name": "Elise M. Stefanik",
-      "short": "Stefanik",
-      "bioguide": "S001196",
-      "lis": null,
-      "fecCand": "H4NY21079",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "NY",
-      "district": 21,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412648,
-        "opensecrets": "N00035523",
-        "votesmart": 152539,
-        "wikidata": "Q18211057",
-        "ballotpedia": "Elise Stefanik",
-        "wikipedia": "Elise Stefanik",
-        "icpsr": 21541,
-        "cspan": 76364,
-        "thomas": "02263"
-      },
-      "social": {
-        "twitter": "RepStefanik",
-        "facebook": "RepEliseStefanik",
-        "youtube": "repelisestefanik",
-        "youtube_id": "UCHvf42C8Vw6QnjwO2L2ukKA",
-        "instagram": "repstefanik",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://stefanik.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
     },
     {
       "id": "mannion",
@@ -17945,52 +15422,6 @@
       "stateLegFrom": "state-service"
     },
     {
-      "id": "devans",
-      "name": "Dwight Evans",
-      "short": "Evans",
-      "bioguide": "E000296",
-      "lis": null,
-      "fecCand": "H6PA02171",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "PA",
-      "district": 3,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412677,
-        "opensecrets": "N00038450",
-        "votesmart": 9128,
-        "wikidata": "Q5318148",
-        "ballotpedia": "Dwight Evans",
-        "wikipedia": "Dwight Evans (politician)",
-        "icpsr": 21566,
-        "cspan": 56729
-      },
-      "social": {
-        "twitter": "RepDwightEvans",
-        "facebook": "RepDwightEvans",
-        "instagram": "repdwightevans",
-        "mastodon": "@repdwightevans@mastodon.world",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://evans.house.gov",
-        "feed": "https://evans.house.gov/rss.xml"
-      },
-      "stateLeg": "PA",
-      "stateLegYears": [
-        1981,
-        2016
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
       "id": "dean",
       "name": "Madeleine Dean",
       "short": "Dean",
@@ -18572,49 +16003,6 @@
       "legiscan": null
     },
     {
-      "id": "mace",
-      "name": "Nancy Mace",
-      "short": "Mace",
-      "bioguide": "M000194",
-      "lis": null,
-      "fecCand": "H0SC01394",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "SC",
-      "district": 1,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 456843,
-        "opensecrets": "N00035670",
-        "votesmart": 146076,
-        "wikidata": "Q6962831",
-        "ballotpedia": "Nancy Mace",
-        "wikipedia": "Nancy Mace"
-      },
-      "social": {
-        "twitter": "RepNancyMace",
-        "facebook": "RepNancyMace",
-        "instagram": "repnancymace",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://mace.house.gov",
-        "feed": null
-      },
-      "stateLeg": "SC",
-      "stateLegYears": [
-        2018,
-        2020
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
       "id": "jwilson",
       "name": "Joe Wilson",
       "short": "Wilson",
@@ -18749,52 +16137,6 @@
       "stateLegFrom": "state-service"
     },
     {
-      "id": "norman",
-      "name": "Ralph Norman",
-      "short": "Norman",
-      "bioguide": "N000190",
-      "lis": null,
-      "fecCand": "H8SC05158",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "SC",
-      "district": 5,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412738,
-        "opensecrets": "N00027783",
-        "votesmart": 47930,
-        "wikidata": "Q7287914",
-        "ballotpedia": "Ralph Norman",
-        "wikipedia": "Ralph Norman",
-        "icpsr": 21753,
-        "cspan": 61996
-      },
-      "social": {
-        "twitter": "RepRalphNorman",
-        "facebook": "RepRalphNorman",
-        "youtube_id": "UCVVIZjUpGRB1pgQGDBVBU8Q",
-        "instagram": "repralphnorman",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://norman.house.gov",
-        "feed": null
-      },
-      "stateLeg": "SC",
-      "stateLegYears": [
-        2005,
-        2017
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
       "id": "clyburn",
       "name": "James E. Clyburn",
       "short": "Clyburn",
@@ -18880,44 +16222,6 @@
       "openstates": null,
       "legiscan": null,
       "stateLegFrom": "state-service"
-    },
-    {
-      "id": "djohnson",
-      "name": "Dusty Johnson",
-      "short": "Johnson",
-      "bioguide": "J000301",
-      "lis": null,
-      "fecCand": "H8SD01055",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "SD",
-      "district": 0,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412816,
-        "opensecrets": "N00040559",
-        "votesmart": 48307,
-        "wikidata": "Q30015838",
-        "ballotpedia": "Dusty Johnson",
-        "wikipedia": "Dusty Johnson",
-        "icpsr": 21935
-      },
-      "social": {
-        "twitter": "RepDustyJohnson",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://dustyjohnson.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
     },
     {
       "id": "harshbarger",
@@ -19043,84 +16347,6 @@
       "legiscan": null
     },
     {
-      "id": "ogles",
-      "name": "Andrew Ogles",
-      "short": "Ogles",
-      "bioguide": "O000175",
-      "lis": null,
-      "fecCand": "H2TN05446",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "TN",
-      "district": 5,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 456939,
-        "opensecrets": "N00050943",
-        "votesmart": 48673,
-        "wikidata": "Q111623114",
-        "ballotpedia": "Andy Ogles",
-        "wikipedia": "Andy Ogles"
-      },
-      "social": {
-        "twitter": "repogles",
-        "facebook": "RepAndyOgles",
-        "instagram": "repandyogles",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://ogles.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
-    },
-    {
-      "id": "rose",
-      "name": "John W. Rose",
-      "short": "Rose",
-      "bioguide": "R000612",
-      "lis": null,
-      "fecCand": "H8TN06094",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "TN",
-      "district": 6,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412818,
-        "opensecrets": "N00041599",
-        "votesmart": 180452,
-        "wikidata": "Q33044040",
-        "ballotpedia": "John Rose (Tennessee)",
-        "wikipedia": "John Rose (Tennessee politician)",
-        "icpsr": 21959
-      },
-      "social": {
-        "twitter": "RepJohnRose",
-        "facebook": "repjohnrose",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://johnrose.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
-    },
-    {
       "id": "vanepps",
       "name": "Matt Van Epps",
       "short": "Van Epps",
@@ -19204,54 +16430,6 @@
       ]
     },
     {
-      "id": "cohen",
-      "name": "Steve Cohen",
-      "short": "Cohen",
-      "bioguide": "C001068",
-      "lis": null,
-      "fecCand": "H6TN09068",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "TN",
-      "district": 9,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412236,
-        "opensecrets": "N00003225",
-        "votesmart": 24340,
-        "wikidata": "Q512330",
-        "ballotpedia": "Steve Cohen",
-        "wikipedia": "Steve Cohen (politician)",
-        "icpsr": 20748,
-        "cspan": 1022876,
-        "thomas": "01878"
-      },
-      "social": {
-        "twitter": "RepCohen",
-        "facebook": "CongressmanSteveCohen",
-        "youtube": "repcohen",
-        "youtube_id": "UC_NJlnsOBjOameUwZk0rvsA",
-        "instagram": "repcohen",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://cohen.house.gov",
-        "feed": "https://cohen.house.gov/rss.xml"
-      },
-      "stateLeg": "TN",
-      "stateLegYears": [
-        1982,
-        2006
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
       "id": "nmoran",
       "name": "Nathaniel Moran",
       "short": "Moran",
@@ -19283,47 +16461,6 @@
       "inOffice": true,
       "official": {
         "site": "https://moran.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
-    },
-    {
-      "id": "crenshaw",
-      "name": "Dan Crenshaw",
-      "short": "Crenshaw",
-      "bioguide": "C001120",
-      "lis": null,
-      "fecCand": "H8TX02166",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "TX",
-      "district": 2,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412820,
-        "opensecrets": "N00042224",
-        "votesmart": 177270,
-        "wikidata": "Q58301995",
-        "ballotpedia": "Daniel Crenshaw",
-        "wikipedia": "Dan Crenshaw",
-        "icpsr": 21911
-      },
-      "social": {
-        "twitter": "RepDanCrenshaw",
-        "facebook": "RepDanCrenshaw",
-        "youtube_id": "UC2XDiCjAHtJqnSEzrHAY5IQ",
-        "instagram": "dancrenshawtx",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://crenshaw.house.gov",
         "feed": null
       },
       "stateLeg": null,
@@ -19545,132 +16682,6 @@
       "nicknames": [
         "Elizabeth"
       ]
-    },
-    {
-      "id": "luttrell",
-      "name": "Morgan Luttrell",
-      "short": "Luttrell",
-      "bioguide": "L000603",
-      "lis": null,
-      "fecCand": "H2TX08182",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "TX",
-      "district": 8,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 456942,
-        "opensecrets": "N00048776",
-        "votesmart": 200930,
-        "wikidata": "Q115137460",
-        "wikipedia": "Morgan Luttrell"
-      },
-      "social": {
-        "twitter": "RepLuttrell",
-        "facebook": "100089328790942",
-        "instagram": "repluttrelltx",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://luttrell.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
-    },
-    {
-      "id": "green",
-      "name": "Al Green",
-      "short": "Green",
-      "bioguide": "G000553",
-      "lis": null,
-      "fecCand": "H4TX09095",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "TX",
-      "district": 9,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 400653,
-        "opensecrets": "N00026686",
-        "votesmart": 49680,
-        "wikidata": "Q749039",
-        "ballotpedia": "Al Green",
-        "wikipedia": "Al Green (politician)",
-        "icpsr": 20529,
-        "cspan": 1012969,
-        "thomas": "01803"
-      },
-      "social": {
-        "twitter": "RepAlGreen",
-        "facebook": "repalgreen",
-        "youtube": "RepAlGreen",
-        "youtube_id": "UCFtgMZm1YUXaZ8OtOj-GDjA",
-        "instagram": "repalgreen",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://algreen.house.gov",
-        "feed": "https://algreen.house.gov/rss.xml"
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
-    },
-    {
-      "id": "mccaul",
-      "name": "Michael T. McCaul",
-      "short": "McCaul",
-      "bioguide": "M001157",
-      "lis": null,
-      "fecCand": "H4TX10093",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "TX",
-      "district": 10,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 400654,
-        "opensecrets": "N00026460",
-        "votesmart": 49210,
-        "wikidata": "Q539509",
-        "ballotpedia": "Michael McCaul",
-        "wikipedia": "Michael McCaul",
-        "icpsr": 20530,
-        "cspan": 1013056,
-        "thomas": "01804"
-      },
-      "social": {
-        "twitter": "RepMcCaul",
-        "facebook": "michaeltmccaul",
-        "youtube": "MichaelTMcCaul",
-        "youtube_id": "UCRw6sGE0PH7_FCeTT3PQRaA",
-        "instagram": "congressman_mccaul",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://mccaul.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": "https://www.mccaulforcongress.com/",
-      "openstates": null,
-      "legiscan": null
     },
     {
       "id": "pfluger",
@@ -19962,48 +16973,6 @@
       "legiscan": null
     },
     {
-      "id": "arrington",
-      "name": "Jodey C. Arrington",
-      "short": "Arrington",
-      "bioguide": "A000375",
-      "lis": null,
-      "fecCand": "H6TX19099",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "TX",
-      "district": 19,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412726,
-        "opensecrets": "N00038285",
-        "votesmart": 155685,
-        "wikidata": "Q6207815",
-        "ballotpedia": "Jodey Arrington",
-        "wikipedia": "Jodey Arrington",
-        "icpsr": 21700,
-        "cspan": 1016482
-      },
-      "social": {
-        "twitter": "RepArrington",
-        "facebook": "repjodeyarrington",
-        "youtube_id": "UC3lif8TFPOe-tJ2-pE4Rp7Q",
-        "instagram": "repjodeyarrington",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://arrington.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
-    },
-    {
       "id": "castro",
       "name": "Joaquin Castro",
       "short": "Castro",
@@ -20051,83 +17020,6 @@
       "openstates": null,
       "legiscan": null,
       "stateLegFrom": "state-service"
-    },
-    {
-      "id": "roy",
-      "name": "Chip Roy",
-      "short": "Roy",
-      "bioguide": "R000614",
-      "lis": null,
-      "fecCand": "H8TX21307",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "TX",
-      "district": 21,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412826,
-        "opensecrets": "N00042268",
-        "votesmart": 177319,
-        "wikidata": "Q58333615",
-        "ballotpedia": "Chip Roy",
-        "wikipedia": "Chip Roy",
-        "icpsr": 21961
-      },
-      "social": {
-        "twitter": "RepChipRoy",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://roy.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
-    },
-    {
-      "id": "nehls",
-      "name": "Troy E. Nehls",
-      "short": "Nehls",
-      "bioguide": "N000026",
-      "lis": null,
-      "fecCand": "H0TX22302",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "TX",
-      "district": 22,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 456848,
-        "opensecrets": "N00046067",
-        "votesmart": 188334,
-        "wikidata": "Q96741441",
-        "ballotpedia": "Troy Nehls",
-        "wikipedia": "Troy Nehls"
-      },
-      "social": {
-        "twitter": "RepTroyNehls",
-        "facebook": "RepTroyNehls",
-        "instagram": "reptroynehls",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://nehls.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
     },
     {
       "id": "vanduyne",
@@ -20385,49 +17277,6 @@
       "stateLegFrom": "state-service"
     },
     {
-      "id": "crockett",
-      "name": "Jasmine Crockett",
-      "short": "Crockett",
-      "bioguide": "C001130",
-      "lis": null,
-      "fecCand": "H2TX30178",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "TX",
-      "district": 30,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 456944,
-        "opensecrets": "N00049840",
-        "votesmart": 188486,
-        "wikidata": "Q101428652",
-        "ballotpedia": "Jasmine Crockett",
-        "wikipedia": "Jasmine Crockett"
-      },
-      "social": {
-        "twitter": "RepJasmine",
-        "facebook": "RepJasmine",
-        "instagram": "RepJasmine",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://crockett.house.gov",
-        "feed": null
-      },
-      "stateLeg": "TX",
-      "stateLegYears": [
-        2021,
-        2023
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
       "id": "jcarter",
       "name": "John R. Carter",
       "short": "Carter",
@@ -20470,99 +17319,6 @@
       "campaignSite": null,
       "openstates": null,
       "legiscan": null
-    },
-    {
-      "id": "jjohnson",
-      "name": "Julie Johnson",
-      "short": "Johnson",
-      "bioguide": "J000310",
-      "lis": null,
-      "fecCand": "H4TX32089",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "TX",
-      "district": 32,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 457024,
-        "opensecrets": "N00052806",
-        "votesmart": 177532,
-        "wikidata": "Q64753063",
-        "ballotpedia": "Julie Johnson",
-        "wikipedia": "Julie Johnson (politician)"
-      },
-      "social": {
-        "twitter": "RepJulieJohnson",
-        "facebook": "61569064997067",
-        "instagram": "repjuliejohnson",
-        "bluesky": [
-          "repjuliejohnson.bsky.social"
-        ],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://juliejohnson.house.gov",
-        "feed": null
-      },
-      "stateLeg": "TX",
-      "stateLegYears": [
-        2019,
-        2025
-      ],
-      "campaignSite": "https://juliejohnsonforcongress.com/",
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
-      "id": "veasey",
-      "name": "Marc A. Veasey",
-      "short": "Veasey",
-      "bioguide": "V000131",
-      "lis": null,
-      "fecCand": "H2TX33073",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "TX",
-      "district": 33,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412579,
-        "opensecrets": "N00033839",
-        "votesmart": 49671,
-        "wikidata": "Q4068811",
-        "ballotpedia": "Marc Veasey",
-        "wikipedia": "Marc Veasey",
-        "icpsr": 21365,
-        "cspan": 79466,
-        "thomas": "02166"
-      },
-      "social": {
-        "twitter": "RepVeasey",
-        "facebook": "CongressmanMarcVeasey",
-        "youtube": "marcveasey",
-        "youtube_id": "UC2CRp1KF5uljZyhDRPR-72Q",
-        "instagram": "repveasey",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://veasey.house.gov",
-        "feed": "https://veasey.house.gov/rss.xml"
-      },
-      "stateLeg": "TX",
-      "stateLegYears": [
-        2004,
-        2012
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
     },
     {
       "id": "casar",
@@ -20638,93 +17394,6 @@
       "inOffice": true,
       "official": {
         "site": "https://babin.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
-    },
-    {
-      "id": "doggett",
-      "name": "Lloyd Doggett",
-      "short": "Doggett",
-      "bioguide": "D000399",
-      "lis": null,
-      "fecCand": "H4TX10028",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "TX",
-      "district": 37,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 400111,
-        "opensecrets": "N00006023",
-        "votesmart": 21689,
-        "wikidata": "Q363817",
-        "ballotpedia": "Lloyd Doggett",
-        "wikipedia": "Lloyd Doggett",
-        "icpsr": 29571,
-        "cspan": 36810,
-        "thomas": "00303"
-      },
-      "social": {
-        "twitter": "RepLloydDoggett",
-        "facebook": "replloyddoggett",
-        "youtube": "doggett",
-        "youtube_id": "UCN-kiLKyHPcfRVZ28sAHS_g",
-        "instagram": "replloyddoggett",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://doggett.house.gov",
-        "feed": "https://doggett.house.gov/index.php/component/ninjarsssyndicator/?feed_id=1&format=raw"
-      },
-      "stateLeg": "TX",
-      "stateLegYears": [
-        1973,
-        1985
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
-      "id": "hunt",
-      "name": "Wesley Hunt",
-      "short": "Hunt",
-      "bioguide": "H001095",
-      "lis": null,
-      "fecCand": "H0TX07170",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "TX",
-      "district": 38,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 456946,
-        "opensecrets": "N00044362",
-        "votesmart": 188147,
-        "wikidata": "Q110434665",
-        "ballotpedia": "Wesley Hunt (Texas Congress)",
-        "wikipedia": "Wesley Hunt"
-      },
-      "social": {
-        "twitter": "RepWPH",
-        "facebook": "RepWesleyHunt",
-        "instagram": "repwph",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://hunt.house.gov",
         "feed": null
       },
       "stateLeg": null,
@@ -20852,46 +17521,6 @@
       "openstates": null,
       "legiscan": null,
       "stateLegFrom": "state-service"
-    },
-    {
-      "id": "owens",
-      "name": "Burgess Owens",
-      "short": "Owens",
-      "bioguide": "O000086",
-      "lis": null,
-      "fecCand": "H0UT04076",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "UT",
-      "district": 4,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 456852,
-        "opensecrets": "N00045812",
-        "votesmart": 191166,
-        "wikidata": "Q4998602",
-        "ballotpedia": "Burgess Owens",
-        "wikipedia": "Burgess Owens"
-      },
-      "social": {
-        "twitter": "RepBurgessOwens",
-        "facebook": "CongressmanBurgessOwens",
-        "youtube_id": "UCxeB7xjbLDJM9Yw6brXsX6Q",
-        "instagram": "repburgessowens",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://owens.house.gov",
-        "feed": null
-      },
-      "stateLeg": null,
-      "stateLegYears": null,
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null
     },
     {
       "id": "scottva",
@@ -21478,53 +18107,6 @@
       "legiscan": null
     },
     {
-      "id": "newhouse",
-      "name": "Dan Newhouse",
-      "short": "Newhouse",
-      "bioguide": "N000189",
-      "lis": null,
-      "fecCand": "H4WA04104",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "WA",
-      "district": 4,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 412660,
-        "opensecrets": "N00036403",
-        "votesmart": 51522,
-        "wikidata": "Q16733285",
-        "ballotpedia": "Dan Newhouse",
-        "wikipedia": "Dan Newhouse",
-        "icpsr": 21556,
-        "cspan": 78315,
-        "thomas": "02275"
-      },
-      "social": {
-        "twitter": "RepNewhouse",
-        "facebook": "RepNewhouse",
-        "youtube_id": "UCllbsv_aoIaPS6W3aSonZlw",
-        "instagram": "repnewhouse",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://newhouse.house.gov",
-        "feed": null
-      },
-      "stateLeg": "WA",
-      "stateLegYears": [
-        2003,
-        2009
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
       "id": "baumgartner",
       "name": "Michael Baumgartner",
       "short": "Baumgartner",
@@ -21969,47 +18551,6 @@
       "stateLegYears": [
         1993,
         2015
-      ],
-      "campaignSite": null,
-      "openstates": null,
-      "legiscan": null,
-      "stateLegFrom": "state-service"
-    },
-    {
-      "id": "tiffany",
-      "name": "Thomas P. Tiffany",
-      "short": "Tiffany",
-      "bioguide": "T000165",
-      "lis": null,
-      "fecCand": "H0WI07101",
-      "fecCmte": null,
-      "chamber": "H",
-      "state": "WI",
-      "district": 7,
-      "race": null,
-      "basic": true,
-      "ids": {
-        "govtrack": 456791,
-        "opensecrets": "N00045307",
-        "wikidata": "Q7817838",
-        "ballotpedia": "Tom Tiffany",
-        "wikipedia": "Tom Tiffany"
-      },
-      "social": {
-        "twitter": "RepTiffany",
-        "facebook": "RepTiffany",
-        "bluesky": [],
-        "threads": []
-      },
-      "inOffice": true,
-      "official": {
-        "site": "https://tiffany.house.gov",
-        "feed": null
-      },
-      "stateLeg": "WI",
-      "stateLegYears": [
-        2011,
-        2020
       ],
       "campaignSite": null,
       "openstates": null,
