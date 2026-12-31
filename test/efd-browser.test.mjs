@@ -91,3 +91,24 @@ test('a batch counts every page asked of eFD, and its first page always goes',()
   b.reset();b.spend(8);assert.equal(b.asked,8,'a batch\'s first step goes even when bigger');
   const all=pageBudget(Infinity);for(let i=0;i<1000;i++)all.spend();assert.equal(all.asked,1000);
 });
+
+test('senators eFD files under a whole surname or a suffix are found: Van Hollen, Blunt Rochester, Cortez Masto, King Jr., Hagerty IV, Justice II',()=>{
+  const A=id=>`<a href="/search/view/annual/${id}/">Annual Report for CY 2024</a>`;
+  const people=[
+    {id:'vanhollen',name:'Chris Van Hollen',lasts:['Van Hollen','Hollen']},
+    {id:'bluntrochester',name:'Lisa Blunt Rochester',lasts:['Blunt Rochester','Rochester']},
+    {id:'cortezmasto',name:'Catherine Cortez Masto',lasts:['Cortez Masto','Masto']},
+    {id:'king',name:'Angus S. King, Jr.',lasts:['King, Jr.','King']},
+    {id:'hagerty',name:'Bill Hagerty',lasts:['Hagerty, IV','Hagerty']},
+    {id:'justice',name:'James C. Justice',lasts:['Justice, II','Justice']}].map(p=>({...p,state:'XX',chamber:'S',inOffice:true}));
+  for(const p of people){
+    const s=searchesFor(p,2020)[0];
+    for(const last of p.lasts){
+      const doc='aaaaaaaa-1111-2222-3333-44444444444'+people.indexOf(p);
+      assert.equal(reportsIn([[p.name.split(' ')[0],last,'Senator',A(doc),'05/15/2025']],s).length,1,`${p.id} listed as "${last}"`);
+    }
+  }
+  const vh=searchesFor(people[0],2020)[0];
+  assert.equal(vh.lastFull,'Van Hollen');
+  assert.equal(reportsIn([['Chris','Hollenbeck','Senator',A(PTR),'05/15/2025'],['Chris','Van Horn','Senator',A(PTR),'05/15/2025']],vh).length,0,'a different last name is still left out');
+});

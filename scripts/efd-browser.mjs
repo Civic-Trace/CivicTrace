@@ -30,6 +30,7 @@ import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import config from '../data/config.json' with {type:'json'};
 import {SENATORS,surname,importEfd} from './import-efd.mjs';
+import {fullSurname,efdLastMatches} from '../src/feeds.mjs';
 import {openDatabase} from './sqlite.mjs';
 import {playwrightReady} from './playwright-check.mjs';
 
@@ -44,7 +45,7 @@ const fold=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase(
 // any type (their Candidate Report is listed as an annual one). Filer type 1 is a senator, 4 a candidate. annual: a
 // senator's annual reports only.
 export function searchesFor(p,since,{annual=false}={}){
-  const base={last:surname(p),first:[p.name.split(/\s+/)[0],...(p.nicknames||[])],since};
+  const base={last:surname(p),lastFull:fullSurname(p),first:[p.name.split(/\s+/)[0],...(p.nicknames||[])],since};
   return p.inOffice?[{...base,label:'annual',types:'[7]',filer:'[1]'},...(annual?[]:[{...base,label:'trade',types:'[11]',filer:'[1]'}])]
     :[{...base,label:'candidate',types:'[]',filer:'[4]'}];
 }
@@ -60,7 +61,7 @@ export function searchForm(s,start,csrf){
 // first name. rows: the search's data ([first, last, filer, link, filed]). Paper reports are scanned images: a trade
 // report on paper is kept (the import lists it to check by hand); any other paper report is only counted.
 export function reportsIn(rows,s,base=EFD){
-  const mine=(rows||[]).filter(r=>Array.isArray(r)&&fold(r[1])===fold(s.last));
+  const mine=(rows||[]).filter(r=>Array.isArray(r)&&efdLastMatches(r[1],s));
   const firsts=new Set(mine.map(r=>fold(String(r[0]).split(/\s+/)[0])));
   const kept=firsts.size>1?mine.filter(r=>s.first.some(f=>fold(r[0]).startsWith(fold(f).slice(0,3)))):mine;
   const out=[];

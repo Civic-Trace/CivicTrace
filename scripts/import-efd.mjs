@@ -15,7 +15,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import config from '../data/config.json' with {type:'json'};
-import {FEEDS,efdSavedReport,officialRows,officialSummary,holdingsSnapshot,annualSummary,annualRows} from '../src/feeds.mjs';
+import {FEEDS,fullSurname,efdLastMatches,efdSavedReport,officialRows,officialSummary,holdingsSnapshot,annualSummary,annualRows} from '../src/feeds.mjs';
 import {scheduleCounts} from '../src/schedules.mjs';
 import {addJob,statement} from '../src/refresh.mjs';
 import {openDatabase} from './sqlite.mjs';
@@ -29,7 +29,7 @@ export const surname=p=>p.name.replace(/,?\s+(Jr\.?|Sr\.?|II|III|IV)$/i,'').trim
 // Whose report a saved page is: the folder it's in when that's a senator's id, otherwise the name on the page.
 export function senatorFor(file,report,people=SENATORS()){
   const folder=path.basename(path.dirname(file)).toLowerCase(),byFolder=people.find(p=>p.id===folder);
-  const byName=report.name?people.filter(p=>fold(surname(p))===fold(report.name.last)&&[p.name.split(/\s+/)[0],...(p.nicknames||[])].some(f=>fold(report.name.first).startsWith(fold(f).slice(0,3))||fold(f).startsWith(fold(report.name.first).slice(0,3)))):[];
+  const byName=report.name?people.filter(p=>efdLastMatches(report.name.last,{last:surname(p),lastFull:fullSurname(p)})&&[p.name.split(/\s+/)[0],...(p.nicknames||[])].some(f=>fold(report.name.first).startsWith(fold(f).slice(0,3))||fold(f).startsWith(fold(report.name.first).slice(0,3)))):[];
   if(byFolder){
     const clash=report.name&&byName.length&&!byName.includes(byFolder);
     return {person:byFolder,warn:clash?`the page names ${report.name.full}, not ${byFolder.name}; filed under the folder's senator`:null};
