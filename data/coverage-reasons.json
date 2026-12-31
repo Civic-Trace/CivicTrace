@@ -13,13 +13,13 @@
   },
   "open": {
     "public/employer-donors.json": {
-      "ecarter": "no itemized gifts found for their campaign committees in the FEC file; may have run under a new candidate ID. Not checked yet.",
-      "moulton": "same as ecarter",
-      "morrison": "same as ecarter",
-      "hunt": "same as ecarter"
+      "ecarter": "ran for the Senate in 2026: this cycle's campaign committee is under their Senate candidate ID (S6GA00374), which build-employers did not read. Fixed in scripts/build-employers.mjs (Dec. 31, 2026); fills in on the next run of npm run employers:build",
+      "moulton": "ran for the Senate in 2026 under S6MA00296; fixed in build-employers, fills in on its next run",
+      "morrison": "their 2026 committee is under Senate candidate ID S8MN00776; fixed in build-employers, fills in on its next run",
+      "hunt": "ran for the Senate in 2026 under S6TX00511; fixed in build-employers, fills in on its next run"
     },
     "public/donor-periods.json": {
-      "blair": "took office Sept. 1, 2026; their PAC history is not built yet. Cause not checked."
+      "blair": "the FEC links only a PAC (C00901157, type N) to their candidate ID in the 2026 files, no campaign committee, so there are no campaign gifts or PAC history to read (cm26/ccl26, checked Dec. 31, 2026)"
     }
   }
 }

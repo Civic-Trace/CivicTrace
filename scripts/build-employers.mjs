@@ -20,7 +20,7 @@ import {spawn} from 'node:child_process';
 import {Readable} from 'node:stream';
 import {pipeline} from 'node:stream/promises';
 import {fileURLToPath} from 'node:url';
-import {committeeKind,membersByCandidate,lines} from './build-corporate-pacs.mjs';
+import {committeeKind,membersByCandidate,careerIds,lines} from './build-corporate-pacs.mjs';
 import {employerOf,TOP,identifiesDonor} from './employers.mjs';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -79,7 +79,9 @@ async function main(args){
   const dir=path.join(ROOT,'.local','fec-bulk');fs.mkdirSync(dir,{recursive:true});
   const read=f=>JSON.parse(fs.readFileSync(path.join(ROOT,'public',f),'utf8'));
   const research=read('research.json'),elect=read('members-elect.json');
-  const byCand=membersByCandidate(read('senate.json'),read('house.json'),[...(elect.members||[]),...(research.cands||[])]);
+  // Their other candidate IDs too (tracker-history's linked): a House member running for the Senate raises this cycle's money under a new
+  // Senate ID (Carter, Moulton and Hunt in 2026), and a House ID alone found none of it, so they were left out of this file.
+  const byCand=careerIds(membersByCandidate(read('senate.json'),read('house.json'),[...(elect.members||[]),...(research.cands||[])]),read('tracker-history.json').linked).both;
   const cm=await download(`cm${yy}.zip`,cycle,dir),ind=await download(`indiv${yy}.zip`,cycle,dir);
   // The committees that are a member's own campaign (principal or authorized).
   const cmteMember=new Map();

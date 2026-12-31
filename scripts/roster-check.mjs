@@ -3,6 +3,7 @@
 // the rules below (decided by themselves, "Rule 1") or from data/coverage-reasons.json (written by hand, one line each). A person
 // left out with no reason is a failure: the job's list is wrong, or the person needs a rule. Unknown is not none: a file that simply
 // omits someone can't tell "read, nothing found" from "never read", so the reason has to say which.
+//   minShare: the smallest share of the people it covers that must be in the file (default 0.9), so a file that collapses fails even if every gap has a reason.
 //   open: the people (or a whole file) known to be missing whose cause isn't found or fixed yet: listed every run but not failing. Say why in data/coverage-reasons.json "open".
 //   covers: 'all' everyone · 'sitting' senators and House members · 'unprofiled' people without a full profile · 'sitting-unprofiled'
 import fs from 'node:fs';
@@ -74,6 +75,10 @@ export function check({roster,files,reasons={},open={},ctx={},today=Date.now(),e
       if(!why&&!note)unexplained.push({file:e.file,job:e.job,id:p.id,name:p.name,chamber:p.chamber});
     }
     counts[e.file]={covers:e.covers,expected:want.length,held:want.length-missing.length,explained:missing.filter(m=>m.why).length,open:missing.filter(m=>!m.why&&m.open).length,unexplained:missing.filter(m=>!m.why&&!m.open).length};
+    // A file far smaller than the people it should hold fails as a whole (the money map held 6 of 590), even when each missing person has a reason,
+    // unless the file is marked open. minShare: the share of those expected that must be in the file (default 0.9).
+    const share=e.minShare??0.9,inFile=want.length-missing.length;
+    if(!e.open&&want.length&&inFile<Math.floor(want.length*share)){unexplained.push({file:e.file,job:e.job,id:'*',name:'the whole file',chamber:'-',why:`only ${inFile} of the ${want.length} people it should hold (under ${Math.round(share*100)}%)`});counts[e.file].tooSmall=true;}
     if(missing.length)gaps[e.file]=missing;
   }
   return {gaps,unexplained,counts};
@@ -93,7 +98,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const today=new Date().toISOString().slice(0,10);
   if(roster.problems.length)console.log('Roster problems:\n  '+roster.problems.join('\n  '));
   console.log(`${roster.people.length} people on the site (${roster.people.filter(p=>p.chamber==='H').length} House, ${roster.people.filter(p=>p.chamber==='S').length} Senate, ${roster.people.filter(p=>p.chamber==='E').length} members-elect).`);
-  for(const [f,c] of Object.entries(counts))console.log(`  ${f}: ${c.held} of ${c.expected} (${c.covers})${c.explained?`, ${c.explained} left out with a reason`:''}${c.open?`, ${c.open} OPEN (not explained yet, not failing)`:''}${c.unexplained?`, ${c.unexplained} LEFT OUT WITH NO REASON`:''}`);
+  for(const [f,c] of Object.entries(counts))console.log(`  ${f}: ${c.held} of ${c.expected} (${c.covers})${c.explained?`, ${c.explained} left out with a reason`:''}${c.open?`, ${c.open} OPEN (not explained yet, not failing)`:''}${c.unexplained?`, ${c.unexplained} LEFT OUT WITH NO REASON`:''}${c.tooSmall?', TOO SMALL':''}`);
   fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify({about:'Who each job\'s output leaves out, and why (scripts/roster-check.mjs). A person with no reason is a gap to fix; anyone listed with a reason is left out on purpose.',built:today,counts,unexplained,gaps},null,1)+'\n');
   if(unexplained.length||roster.problems.length){
     console.log(`\n${unexplained.length} left out with no reason:`);
