@@ -70,7 +70,8 @@ test('on the data on file, the basic profiles get Corporation Compromised, and a
   assert.equal(sc.six(cotton,none).peoplefirst.blended,false,'and the grade is Legislative Action alone');
   // A sitting member with no PAC check under any candidate ID on file isn't listed, so they wait too.
   // (Lois Frankel was the example until Dec. 10, 2026, when every FEC ID a member has was read.)
-  const zinke=people.find(p=>p.id==='zinke');
+  // (Ryan Zinke was the example until Dec. 31, 2026, when he left the site; now a copy of Cotton's profile under an ID no file lists.)
+  const zinke={...cotton,id:'no-checks-on-file'};
   assert.ok(zinke.basic);
   assert.equal(files.businessDonors.people.zinke,undefined);assert.match(cci(zinke,ctx).why,/aren't in the FEC files read yet/);
   assert.ok(files.businessDonors.people.frankel,'Frankel is read under her second FEC ID');

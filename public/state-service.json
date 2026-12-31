@@ -2,20 +2,6 @@
  "about": "State or territorial legislature service of the members in office, from Wikidata's \"position held\" matched by Bioguide ID (scripts/state-service.mjs). A member not listed is not known to have served, not known not to have.",
  "read": "2026-12-28",
  "people": {
-  "abiggs": {
-   "bioguide": "B001302",
-   "state": "AZ",
-   "chambers": [
-    "Arizona House of Representatives",
-    "Arizona Senate"
-   ],
-   "from": 2003,
-   "to": 2016,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DB001302"
-   }
-  },
   "adams": {
    "bioguide": "A000370",
    "state": "NC",
@@ -40,20 +26,6 @@
    "src": {
     "t": "Wikidata (position held)",
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DH001052"
-   }
-  },
-  "amodei": {
-   "bioguide": "A000369",
-   "state": "NV",
-   "chambers": [
-    "Nevada Assembly",
-    "Nevada Senate"
-   ],
-   "from": 1997,
-   "to": 2011,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DA000369"
    }
   },
   "ascott": {
@@ -348,19 +320,6 @@
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DB000944"
    }
   },
-  "brownley": {
-   "bioguide": "B001285",
-   "state": "CA",
-   "chambers": [
-    "California State Assembly"
-   ],
-   "from": 2006,
-   "to": 2012,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DB001285"
-   }
-  },
   "burchett": {
    "bioguide": "B001309",
    "state": "TN",
@@ -439,19 +398,6 @@
    "src": {
     "t": "Wikidata (position held)",
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DC001055"
-   }
-  },
-  "cassidy": {
-   "bioguide": "C001075",
-   "state": "LA",
-   "chambers": [
-    "Louisiana Senate"
-   ],
-   "from": 2006,
-   "to": 2008,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DC001075"
    }
   },
   "castro": {
@@ -547,19 +493,6 @@
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DM001169"
    }
   },
-  "cohen": {
-   "bioguide": "C001068",
-   "state": "TN",
-   "chambers": [
-    "Tennessee Senate"
-   ],
-   "from": 1982,
-   "to": 2006,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DC001068"
-   }
-  },
   "cole": {
    "bioguide": "C001053",
    "state": "OK",
@@ -653,19 +586,6 @@
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DC000880"
    }
   },
-  "crockett": {
-   "bioguide": "C001130",
-   "state": "TX",
-   "chambers": [
-    "Texas House of Representatives"
-   ],
-   "from": 2021,
-   "to": 2023,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DC001130"
-   }
-  },
   "cuellar": {
    "bioguide": "C001063",
    "state": "TX",
@@ -705,19 +625,6 @@
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DD000631"
    }
   },
-  "degette": {
-   "bioguide": "D000197",
-   "state": "CO",
-   "chambers": [
-    "Colorado House of Representatives"
-   ],
-   "from": 1992,
-   "to": 1996,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DD000197"
-   }
-  },
   "desaulnier": {
    "bioguide": "D000623",
    "state": "CA",
@@ -730,19 +637,6 @@
    "src": {
     "t": "Wikidata (position held)",
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DD000623"
-   }
-  },
-  "devans": {
-   "bioguide": "E000296",
-   "state": "PA",
-   "chambers": [
-    "Pennsylvania House of Representatives"
-   ],
-   "from": 1981,
-   "to": 2016,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DE000296"
    }
   },
   "dexter": {
@@ -770,59 +664,6 @@
    "src": {
     "t": "Wikidata (position held)",
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DD000600"
-   }
-  },
-  "doggett": {
-   "bioguide": "D000399",
-   "state": "TX",
-   "chambers": [
-    "Texas Senate"
-   ],
-   "from": 1973,
-   "to": 1985,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DD000399"
-   }
-  },
-  "donalds": {
-   "bioguide": "D000032",
-   "state": "FL",
-   "chambers": [
-    "Florida House of Representatives"
-   ],
-   "from": 2016,
-   "to": 2020,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DD000032"
-   }
-  },
-  "ecarter": {
-   "bioguide": "C001103",
-   "state": "GA",
-   "chambers": [
-    "Georgia House of Representatives",
-    "Georgia Senate"
-   ],
-   "from": 2005,
-   "to": 2014,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DC001103"
-   }
-  },
-  "edwards": {
-   "bioguide": "E000246",
-   "state": "NC",
-   "chambers": [
-    "North Carolina Senate"
-   ],
-   "from": 2016,
-   "to": 2023,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DE000246"
    }
   },
   "elfreth": {
@@ -864,33 +705,6 @@
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DE000294"
    }
   },
-  "ernst": {
-   "bioguide": "E000295",
-   "state": "IA",
-   "chambers": [
-    "Iowa Senate"
-   ],
-   "from": 2011,
-   "to": 2014,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DE000295"
-   }
-  },
-  "espaillat": {
-   "bioguide": "E000297",
-   "state": "NY",
-   "chambers": [
-    "New York State Assembly",
-    "New York Senate"
-   ],
-   "from": 1996,
-   "to": 2016,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DE000297"
-   }
-  },
   "fallon": {
    "bioguide": "F000246",
    "state": "TX",
@@ -905,32 +719,6 @@
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DF000246"
    }
   },
-  "feenstra": {
-   "bioguide": "F000446",
-   "state": "IA",
-   "chambers": [
-    "Iowa Senate"
-   ],
-   "from": null,
-   "to": null,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DF000446"
-   }
-  },
-  "fields": {
-   "bioguide": "F000110",
-   "state": "LA",
-   "chambers": [
-    "Louisiana Senate"
-   ],
-   "from": 1988,
-   "to": 2020,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DF000110"
-   }
-  },
   "fine": {
    "bioguide": "F000484",
    "state": "FL",
@@ -943,19 +731,6 @@
    "src": {
     "t": "Wikidata (position held)",
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DF000484"
-   }
-  },
-  "finstad": {
-   "bioguide": "F000475",
-   "state": "MN",
-   "chambers": [
-    "Minnesota House of Representatives"
-   ],
-   "from": 2003,
-   "to": 2009,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DF000475"
    }
   },
   "fischbach": {
@@ -1036,19 +811,6 @@
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DF000477"
    }
   },
-  "foxx": {
-   "bioguide": "F000450",
-   "state": "NC",
-   "chambers": [
-    "North Carolina Senate"
-   ],
-   "from": 1994,
-   "to": 2004,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DF000450"
-   }
-  },
   "frankel": {
    "bioguide": "F000462",
    "state": "FL",
@@ -1099,20 +861,6 @@
    "src": {
     "t": "Wikidata (position held)",
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DF000469"
-   }
-  },
-  "fwilson": {
-   "bioguide": "W000808",
-   "state": "FL",
-   "chambers": [
-    "Florida House of Representatives",
-    "Florida Senate"
-   ],
-   "from": 1998,
-   "to": 2010,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DW000808"
    }
   },
   "gallego": {
@@ -1169,19 +917,6 @@
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DM001160"
    }
   },
-  "golden": {
-   "bioguide": "G000592",
-   "state": "ME",
-   "chambers": [
-    "Maine House of Representatives"
-   ],
-   "from": 2014,
-   "to": 2018,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DG000592"
-   }
-  },
   "gooden": {
    "bioguide": "G000589",
    "state": "TX",
@@ -1206,20 +941,6 @@
    "src": {
     "t": "Wikidata (position held)",
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DG000386"
-   }
-  },
-  "graves": {
-   "bioguide": "G000546",
-   "state": "MO",
-   "chambers": [
-    "Missouri House of Representatives",
-    "Missouri Senate"
-   ],
-   "from": 1992,
-   "to": 2000,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DG000546"
    }
   },
   "gray": {
@@ -1341,19 +1062,6 @@
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DH001093"
    }
   },
-  "hoyer": {
-   "bioguide": "H000874",
-   "state": "MD",
-   "chambers": [
-    "Maryland Senate"
-   ],
-   "from": 1967,
-   "to": 1978,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DH000874"
-   }
-  },
   "hoyle": {
    "bioguide": "H001094",
    "state": "OR",
@@ -1404,32 +1112,6 @@
    "src": {
     "t": "Wikidata (position held)",
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DJ000294"
-   }
-  },
-  "jgarcia": {
-   "bioguide": "G000586",
-   "state": "IL",
-   "chambers": [
-    "Illinois Senate"
-   ],
-   "from": 1993,
-   "to": 1999,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DG000586"
-   }
-  },
-  "jjohnson": {
-   "bioguide": "J000310",
-   "state": "TX",
-   "chambers": [
-    "Texas House of Representatives"
-   ],
-   "from": 2019,
-   "to": 2025,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DJ000310"
    }
   },
   "jordan": {
@@ -1513,19 +1195,6 @@
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DL000585"
    }
   },
-  "larson": {
-   "bioguide": "L000557",
-   "state": "CT",
-   "chambers": [
-    "Connecticut Senate"
-   ],
-   "from": 1983,
-   "to": 1995,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DL000557"
-   }
-  },
   "latimer": {
    "bioguide": "L000606",
    "state": "NY",
@@ -1581,20 +1250,6 @@
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DL000582"
    }
   },
-  "loudermilk": {
-   "bioguide": "L000583",
-   "state": "GA",
-   "chambers": [
-    "Georgia House of Representatives",
-    "Georgia Senate"
-   ],
-   "from": 2005,
-   "to": 2013,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DL000583"
-   }
-  },
   "lucas": {
    "bioguide": "L000491",
    "state": "OK",
@@ -1606,20 +1261,6 @@
    "src": {
     "t": "Wikidata (position held)",
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DL000491"
-   }
-  },
-  "lummis": {
-   "bioguide": "L000571",
-   "state": "WY",
-   "chambers": [
-    "Wyoming House of Representatives",
-    "Wyoming Senate"
-   ],
-   "from": 1979,
-   "to": 1995,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DL000571"
    }
   },
   "lynch": {
@@ -1634,19 +1275,6 @@
    "src": {
     "t": "Wikidata (position held)",
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DL000562"
-   }
-  },
-  "mace": {
-   "bioguide": "M000194",
-   "state": "SC",
-   "chambers": [
-    "South Carolina House of Representatives"
-   ],
-   "from": 2018,
-   "to": 2020,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DM000194"
    }
   },
   "malliotakis": {
@@ -2020,32 +1648,6 @@
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DM001111"
    }
   },
-  "nadler": {
-   "bioguide": "N000002",
-   "state": "NY",
-   "chambers": [
-    "New York State Assembly"
-   ],
-   "from": 1977,
-   "to": 1992,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DN000002"
-   }
-  },
-  "newhouse": {
-   "bioguide": "N000189",
-   "state": "WA",
-   "chambers": [
-    "Washington House of Representatives"
-   ],
-   "from": 2003,
-   "to": 2009,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DN000189"
-   }
-  },
   "norcross": {
    "bioguide": "N000188",
    "state": "NJ",
@@ -2058,19 +1660,6 @@
    "src": {
     "t": "Wikidata (position held)",
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DN000188"
-   }
-  },
-  "norman": {
-   "bioguide": "N000190",
-   "state": "SC",
-   "chambers": [
-    "South Carolina House of Representatives"
-   ],
-   "from": 2005,
-   "to": 2017,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DN000190"
    }
   },
   "ntorres": {
@@ -2203,19 +1792,6 @@
    "src": {
     "t": "Wikidata (position held)",
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DP000622"
-   }
-  },
-  "peters": {
-   "bioguide": "P000595",
-   "state": "MI",
-   "chambers": [
-    "Michigan Senate"
-   ],
-   "from": 1995,
-   "to": 2002,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DP000595"
    }
   },
   "pettersen": {
@@ -2363,19 +1939,6 @@
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DR000620"
    }
   },
-  "rkelly": {
-   "bioguide": "K000385",
-   "state": "IL",
-   "chambers": [
-    "Illinois House of Representatives"
-   ],
-   "from": 2003,
-   "to": 2007,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DK000385"
-   }
-  },
   "rmoore": {
    "bioguide": "M001235",
    "state": "WV",
@@ -2468,19 +2031,6 @@
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DS001176"
    }
   },
-  "schakowsky": {
-   "bioguide": "S001145",
-   "state": "IL",
-   "chambers": [
-    "Illinois House of Representatives"
-   ],
-   "from": 1990,
-   "to": 1998,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DS001145"
-   }
-  },
   "schatz": {
    "bioguide": "S001194",
    "state": "HI",
@@ -2546,19 +2096,6 @@
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DS000148"
    }
   },
-  "schweikert": {
-   "bioguide": "S001183",
-   "state": "AZ",
-   "chambers": [
-    "Arizona House of Representatives"
-   ],
-   "from": 1989,
-   "to": 1994,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DS001183"
-   }
-  },
   "scottva": {
    "bioguide": "S000185",
    "state": "VA",
@@ -2584,19 +2121,6 @@
    "src": {
     "t": "Wikidata (position held)",
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DG000587"
-   }
-  },
-  "shaheen": {
-   "bioguide": "S001181",
-   "state": "NH",
-   "chambers": [
-    "New Hampshire Senate"
-   ],
-   "from": 1992,
-   "to": 1996,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DS001181"
    }
   },
   "simpson": {
@@ -2747,46 +2271,6 @@
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DT000478"
    }
   },
-  "thanedar": {
-   "bioguide": "T000488",
-   "state": "MI",
-   "chambers": [
-    "Michigan House of Representatives"
-   ],
-   "from": 2021,
-   "to": 2023,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DT000488"
-   }
-  },
-  "tiffany": {
-   "bioguide": "T000165",
-   "state": "WI",
-   "chambers": [
-    "Wisconsin State Assembly",
-    "Wisconsin Senate"
-   ],
-   "from": 2011,
-   "to": 2020,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DT000165"
-   }
-  },
-  "tillis": {
-   "bioguide": "T000476",
-   "state": "NC",
-   "chambers": [
-    "North Carolina House of Representatives"
-   ],
-   "from": 2007,
-   "to": 2015,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DT000476"
-   }
-  },
   "timmons": {
    "bioguide": "T000480",
    "state": "SC",
@@ -2906,19 +2390,6 @@
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DV000130"
    }
   },
-  "veasey": {
-   "bioguide": "V000131",
-   "state": "TX",
-   "chambers": [
-    "Texas House of Representatives"
-   ],
-   "from": 2004,
-   "to": 2012,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DV000131"
-   }
-  },
   "wahab": {
    "bioguide": "W000832",
    "state": "CA",
@@ -2972,19 +2443,6 @@
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DW000187"
    }
   },
-  "watsoncoleman": {
-   "bioguide": "W000822",
-   "state": "NJ",
-   "chambers": [
-    "New Jersey General Assembly"
-   ],
-   "from": 1998,
-   "to": 2014,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DW000822"
-   }
-  },
   "weber": {
    "bioguide": "W000814",
    "state": "TX",
@@ -2996,20 +2454,6 @@
    "src": {
     "t": "Wikidata (position held)",
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DW000814"
-   }
-  },
-  "webster": {
-   "bioguide": "W000806",
-   "state": "FL",
-   "chambers": [
-    "Florida House of Representatives",
-    "Florida Senate"
-   ],
-   "from": 1980,
-   "to": 2008,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DW000806"
    }
   },
   "welch": {
@@ -3049,32 +2493,6 @@
    "src": {
     "t": "Wikidata (position held)",
     "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DW000437"
-   }
-  },
-  "ykim": {
-   "bioguide": "K000397",
-   "state": "CA",
-   "chambers": [
-    "California State Assembly"
-   ],
-   "from": 2014,
-   "to": 2016,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DK000397"
-   }
-  },
-  "zinke": {
-   "bioguide": "Z000018",
-   "state": "MT",
-   "chambers": [
-    "Montana Senate"
-   ],
-   "from": 2009,
-   "to": 2011,
-   "src": {
-    "t": "Wikidata (position held)",
-    "u": "https://www.wikidata.org/w/index.php?search=haswbstatement%3AP1157%3DZ000018"
    }
   }
  }

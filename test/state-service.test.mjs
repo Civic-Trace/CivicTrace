@@ -79,10 +79,10 @@ test('no bills read is "Waiting", never a clean record',()=>{
   for(const w of [waitingNote('A',[2003,2007]),waitingNote('A',null),waitingNote('A',[2020,2024],{read:true})])assert.match(w.body,/not a clean record/);
 });
 
-test('on real data: 232 members in office, every one in the config, and Moore\'s record picks what the hand review couldn\'t find',()=>{
+test('on real data: 188 members in office, every one in the config, and Moore\'s record picks what the hand review couldn\'t find',()=>{
   const svc=read('../public/state-service.json'),config=read('../data/config.json'),by=Object.fromEntries(config.people.map(p=>[p.id,p]));
   const P=Object.entries(svc.people);
-  assert.equal(P.length,232);
+  assert.equal(P.length,188,'232 until Dec. 31, 2026, when 44 who are not in the 120th came off the site');
   for(const [id,s] of P){const p=by[id];assert.ok(p?.inOffice,`${id} is in office`);assert.equal(p.bioguide,s.bioguide,`${id}: same Bioguide ID`);
     assert.equal(p.state,s.state,`${id} served in the state they represent (a member who didn't would need a look)`);
     assert.ok(p.stateLeg===s.state,`${id}: the config's legislature agrees`);}
@@ -110,7 +110,7 @@ test('a sitting member\'s pre-Congress state record counts in Ideology (approved
   assert.ok(!acts.includes('shownOnly'),'Ideology tags them');
   assert.ok(pvp.includes("for(const r of recs){if(shownOnly.has(r.person))continue;"),'no Working Families First actions');
   const sp=read('../public/state-pvp.json'),only=profileOnly(read('../data/config.json'));
-  assert.ok(only.size>=200);
+  assert.ok(only.size>=150,`${only.size} (200 or more before Dec. 31, 2026)`);
   for(const id of only){assert.ok(!(id in sp.people),`${id} not in Working Families First's`);}
 });
 

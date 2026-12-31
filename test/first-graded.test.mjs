@@ -60,12 +60,12 @@ test('Who\'s graded tags the new people, counts them on the tile and filters to 
   assert.match(freshNote(rows,{...fresh,seen:null}),/New in the last 14 days:/);
 });
 
-test('the saved history: no first Ethics Record grades (the 410 were the script grading people the page doesn\'t), Everton Blair Jr. on Productivity, no Trustworthy regrades', ()=>{
+test('the saved history: no first Ethics Record grades (the 410 were the script grading people the page doesn\'t), the one Dec. 10 Productivity grade (Everton Blair Jr., since off the site), no Trustworthy regrades', ()=>{
   const f=JSON.parse(fs.readFileSync(new URL('../public/first-graded.json',import.meta.url)));
   assert.equal(f.since,'2026-12-03');
   const {byKey}=newlyGraded(f,'2026-12-10');
   assert.equal(byKey.aboveboard.size,0,'the script can\'t see disclosures, so it dated 410 people graded that the page does not grade');
-  assert.equal(byKey.showsup.get('blair'),'2026-12-10');
+  assert.equal(byKey.showsup.size,0,'Everton Blair Jr. was the only Productivity grade dated Dec. 10; he left the site Dec. 31 (lost his primary)');
   assert.equal(byKey.word.size,0);
   assert.equal(f.people.kaine.word,'2026-12-03','Tim Kaine had Trustworthy on Dec. 3, lost it Dec. 4 and got it back Dec. 6');
   assert.ok(f.people.murkowski.ideology<='2026-12-03','she already had Ideology');

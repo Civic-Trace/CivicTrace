@@ -797,7 +797,6 @@ function homeCard(s){
     ${sixTiles(s,true,OTHER_SCORES)}
     ${hcHead('◆','wl','Wealth','What their own disclosures show they own and trade')}
     <div class="hc-live" data-wealth="${s.id}">${wealthTiles(s,undefined)}</div>
-    <div class="hc-ft"><span>${race?esc(race.label):''}</span><span class="hc-vs">${riv.length?'vs. '+esc(riv.map(x=>x.short).join(', ')):'No profiled opponent'}</span></div>
     ${stateFlag(s)}
   </article>`;
 }
@@ -1020,7 +1019,7 @@ const lostRows=(info,{party='',q='',cols,seatOf=s=>s.state})=>{
     .sort((a,b)=>a.state.localeCompare(b.state)||(a.district||0)-(b.district||0));
   if(!L.length)return '';
   const until=s=>s.until?`Serving until ${['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'][+s.until.slice(5,7)-1]} ${+s.until.slice(8)}, ${s.until.slice(0,4)}`:'Serving until the winner takes office';
-  return `<tr class="lost-head"><td colspan="${cols}" class="small muted"><b>Lost on Nov. 3, 2026 (${L.length})</b> · still in office, with no profile on the site</td></tr>`+
+  return `<tr class="lost-head"><td colspan="${cols}" class="small muted"><b>Not returning in the 120th Congress (${L.length})</b> · still in office until their terms end, with no profile on the site</td></tr>`+
     L.map(s=>`<tr class="lost-row"><td>${esc(s.name)}</td><td>${esc(seatOf(s))}<div class="small muted">${esc(stateNameOf(s.state))}</div></td><td><span class="chip ${esc(s.party)}">${partyName(s.party)}</span></td>${'<td></td>'.repeat(cols-4)}<td><span class="chip ghost">${until(s)}</span></td></tr>`).join('');
 };
 const stateNameOf=c=>STATE_NAMES[c]||c;
@@ -1054,7 +1053,7 @@ function seatCharts(by){
     senate.length&&seatChart(senate,{total:100,rows:5,r0:44,r1:100,dot:5.6,label:'Senate',statusOf,says,lost:senateLost,...shadeOpts})].filter(Boolean);
   const dot=k=>`<i class="seats-dot" style="background:${SEAT_COLORS[k]}"></i>`,party={D:'Democrats',I:'Independents',R:'Republicans'};
   const tookDot=amountOf?`<i class="seats-dot" style="background:linear-gradient(90deg in oklab,${SEAT_LOW},${SEAT_HIGH})"></i>`:dot('took');
-  const legend=c=>[c.took&&`<span>${tookDot}${c.took} took</span>`,c.none&&`<span>${dot('none')}${c.none} none</span>`,c.waiting&&`<span>${dot('waiting')}${c.waiting} not read yet</span>`,c.pending&&`<span><i class="seats-dot seats-pending"></i>${c.pending} not called yet</span>`,c.lost&&`<span><i class="seats-dot seats-lost"></i>${c.lost} lost in 2026</span>`,c.vacant&&`<span><i class="seats-dot seats-vacant"></i>${c.vacant} vacant</span>`].filter(Boolean).join('');
+  const legend=c=>[c.took&&`<span>${tookDot}${c.took} took</span>`,c.none&&`<span>${dot('none')}${c.none} none</span>`,c.waiting&&`<span>${dot('waiting')}${c.waiting} not read yet</span>`,c.pending&&`<span><i class="seats-dot seats-pending"></i>${c.pending} not called yet</span>`,c.lost&&`<span><i class="seats-dot seats-lost"></i>${c.lost} not returning</span>`,c.vacant&&`<span><i class="seats-dot seats-vacant"></i>${c.vacant} vacant</span>`].filter(Boolean).join('');
   const any=charts.some(x=>x.counts.waiting),anyLost=charts.some(x=>x.counts.lost),anyPending=charts.some(x=>x.counts.pending),anyVacant=charts.some(x=>x.counts.vacant),cyc=cp?`${cp.cycle-1}–${cp.cycle}`:'this cycle',thru=cp?.through?` (through ${fmtDate(cp.through)})`:'';
   const counted=!t?'PAC checks from groups a corporation sponsors'
     :t.routed.length?`Checks from ${pacsOf(t)}${cp&&!(routedFromPayments(cp)&&cp.routed?.[by])?'':`, the gifts ${routedBy(t)} collected from donors and passed on to the campaign`}${t.donors?.length?`, and the ${t.donors.length} named donors' own checks`:''}`
@@ -1078,8 +1077,8 @@ function seatCharts(by){
     <p class="seats-note">${tookDot}Took ${esc(what)}${amountOf?' (redder means more, in six dollar steps; striped: took some, amount not on file yet)':''} · ${dot('none')}None${any?` · ${dot('waiting')}Not read yet`:''}${anyPending?` · <i class="seats-dot seats-hatch"></i>Not called yet (a recount, a runoff or a count still going)`:''}. ${esc(said)}. Senate: each state is split down its middle into its two seats, the Democrat or independent on the left as in the seating chart; the small Northeastern states are repeated as boxes on the right. House: every district as drawn for the 2026 elections; pick a state to zoom in on small districts. Each seat opens its member's profile. Map: US Census Bureau boundaries.</p>`;
   }
   return `<div class="seats-row"><div class="seats-charts">${charts.map(x=>`<figure><figcaption>${x.label}${tookShare(x.counts)?` <span class="seats-share" title="Of the members read, the share who ${esc(says.took)}">(${tookShare(x.counts)})</span>`:''}</figcaption>${x.svg}<div class="seats-party">${x.parties.map(([p,n])=>`${party[p]} ${n}`).join(' · ')}</div><div class="seats-legend">${legend(x.counts)}</div>
-      <p class="sr-only">${x.label}: ${tookShare(x.counts)?`${tookShare(x.counts)} took ${what}; `:''}${x.counts.took} took ${what}, ${x.counts.none} took none, ${x.counts.waiting} not read yet, ${x.counts.pending?`${x.counts.pending} seats not called yet, `:''}${x.counts.lost?`${x.counts.lost} still held by members who lost in 2026, `:''}${x.counts.vacant} vacant seats.</p></figure>`).join('')}</div>${scale}</div>
-    <p class="seats-note">${tookDot}Took ${esc(what)}${amountOf?' (redder means more; striped: took some, amount not on file yet)':''} · ${dot('none')}None${any?` · ${dot('waiting')}Not read yet`:''}${anyVacant?` · <i class="seats-dot seats-vacant"></i>Vacant seat`:''}${anyPending?` · <i class="seats-dot seats-pending"></i>Not called yet (a recount, a runoff or a count still going)`:''}${anyLost?` · <i class="seats-dot seats-lost"></i>Still held by a member who lost in 2026, until they leave office (taken off this site, so not read)`:''}. ${esc(said)}.${next?' Each chamber as it sits from Jan. 3, 2027: the newly elected in their seats, the members leaving then left out.':''} Democrats on the left, Republicans on the right; each dot opens their profile.</p>`;
+      <p class="sr-only">${x.label}: ${tookShare(x.counts)?`${tookShare(x.counts)} took ${what}; `:''}${x.counts.took} took ${what}, ${x.counts.none} took none, ${x.counts.waiting} not read yet, ${x.counts.pending?`${x.counts.pending} seats not called yet, `:''}${x.counts.lost?`${x.counts.lost} still held by members who aren't returning, `:''}${x.counts.vacant} vacant seats.</p></figure>`).join('')}</div>${scale}</div>
+    <p class="seats-note">${tookDot}Took ${esc(what)}${amountOf?' (redder means more; striped: took some, amount not on file yet)':''} · ${dot('none')}None${any?` · ${dot('waiting')}Not read yet`:''}${anyVacant?` · <i class="seats-dot seats-vacant"></i>Vacant seat`:''}${anyPending?` · <i class="seats-dot seats-pending"></i>Not called yet (a recount, a runoff or a count still going)`:''}${anyLost?` · <i class="seats-dot seats-lost"></i>Still held by a member who isn't returning in 2027, until they leave office (taken off this site, so not read)`:''}. ${esc(said)}.${next?' Each chamber as it sits from Jan. 3, 2027: the newly elected in their seats, the members leaving then left out.':''} Democrats on the left, Republicans on the right; each dot opens their profile.</p>`;
 }
 function seatsBlock(){
   if(!SENATE.length&&!HOUSE.length)return '';
@@ -1136,7 +1135,7 @@ function renderHome(){
     </div>
   </section>
   <section class="upd" id="home-updates" aria-label="Latest updates" hidden></section>
-  <div class="directory-heading"><div><div class="page-eyebrow">THE PEOPLE BEHIND THE RECORD</div><h2>Explore profiles</h2></div><span id="profile-count" class="small muted" role="status"></span></div>
+  <div class="directory-heading"><div><div class="page-eyebrow">THE PEOPLE BEHIND THE RECORD</div><h2>Explore profiles (120th Congress)</h2></div><span id="profile-count" class="small muted" role="status"></span></div>
   <div class="directory-filters" id="hfilters">${homeDropdowns()}</div>
   <div class="grid hc-grid" id="cards"></div>
   <div class="hc-more" id="cards-more" hidden><button type="button" class="hero-secondary"></button></div>
@@ -3203,7 +3202,7 @@ function renderSenate(){
   const years=[...new Set(SENATE.map(x=>x.nextElection))].sort();
   app.innerHTML=`<section class="section">
     <div class="kicker">${info.congress?info.congress+'th Congress':'U.S. Senate'}</div><h1>The Senate</h1>
-    <p class="intro">The ${SENATE.length} sitting senators who didn't lose in 2026. Those who lost the Nov. 3 general election have no profile on the site; they're listed at the bottom as serving until their terms end, and the winners' profiles show each result.</p>
+    <p class="intro">The ${SENATE.length} senators who will serve in the 120th Congress. Senators who retired, ran for another office or lost in 2026 have no profile on the site; they're listed at the bottom as serving until their terms end, and the winners' profiles show each result.</p>
     ${points([['Full profiles',`${full} senators on the 2026 ballot in the races this site covers: grades, campaign money, outside spending and statement checks.`],
       ['Basic profiles',`The other ${SENATE.length-full}: their place in the Senate, their committees, and the records the daily refresh collects (votes, bills, statements, stock trades and campaign money). Their scores are worked out by rules from official records, not reviewed by a person: each profile says "Graded from records" when at least 3 of the 5 file-counted scores have a full grade, else "Limited grades so far".`],
       ['Ideology','Voteview DW-NOMINATE, from every roll call they have cast, the same as on the full profiles.'],
@@ -3225,7 +3224,7 @@ function renderSenate(){
       lib:(a,b)=>(score(a)??9)-(score(b)??9),con:(a,b)=>(score(b)??-9)-(score(a)??-9)}[senSort];
     L.sort(by);
     const lostHtml=lostRows(info,{party:senParty,q:senQ,cols:6,seatOf:x=>x.state});
-    $('#sen-n').innerHTML=`<b class="num">${L.length}</b> of ${SENATE.length} senators`+(!senYear&&lostHtml?` · plus ${lostSeats(info).filter(x=>x.name).length} who lost in 2026 and serve until Jan. 3`:'');
+    $('#sen-n').innerHTML=`<b class="num">${L.length}</b> of ${SENATE.length} senators`+(!senYear&&lostHtml?` · plus ${lostSeats(info).filter(x=>x.name).length} who aren't returning and serve until Jan. 3`:'');
     $('#sen-rows').innerHTML=L.map(x=>`<tr><td><a href="#${esc(x.id)}">${esc(x.name)}</a></td><td>${esc(x.stateName)}</td><td><span class="chip ${esc(x.party)}">${partyName(x.party)}</span></td>
       <td>${x.nextElection}${(o=>o?' '+resultChip(o):x.nextElection===2026?' <span class="chip ghost">Not running</span>':'')(senatorOutcome(x))}</td>
       <td>${x.ideo?`<span class="mono">${x.ideo.dim1>0?'+':''}${x.ideo.dim1.toFixed(2)}</span><div class="small muted">${esc(ideoText(x).short)}</div>`:'<span class="small muted">No score yet</span>'}</td>
@@ -3586,7 +3585,7 @@ function renderHouse(){
   const full=HOUSE.filter(x=>byId[x.id]).length,info=window.HOUSE_INFO||{},dels=HOUSE.filter(x=>x.delegate).length;
   app.innerHTML=`<section class="section">
     <div class="kicker">${info.congress?info.congress+'th Congress':'U.S. House'}</div><h1>The House</h1>
-    <p class="intro">The ${HOUSE.length-dels} members of the House who didn't lose in 2026${dels?`, and its ${dels} non-voting delegates`:''}. Those who lost the Nov. 3 general election have no profile on the site; they're listed at the bottom as serving until Jan. 3, 2027, their races show the result, and the winners are here as members-elect.</p>
+    <p class="intro">The ${HOUSE.length-dels} members of the House who will serve in the 120th Congress${dels?`, and its ${dels} non-voting delegates`:''}. Members who retired, ran for another office or lost in 2026 have no profile on the site; they're listed at the bottom as serving until Jan. 3, 2027, and the winners are here as members-elect.</p>
     ${points([['Full profiles',`${full} members in the races this site covers: every score, campaign money, outside spending and statement checks.`],
       ['Basic profiles',`The other ${HOUSE.length-full}: their seat, their committees, and the records the refresh collects for them (their bills, their stock trades and annual disclosures, and their campaign money). Their scores are worked out by rules from official records, not reviewed by a person: each profile says "Graded from records" when at least 3 of the 5 file-counted scores have a full grade, else "Limited grades so far".`],
       ['Ideology','Voteview DW-NOMINATE, from every roll call they have cast, the same as on the full profiles.'],
@@ -3610,7 +3609,7 @@ function renderHouse(){
       lib:(a,b)=>(score(a)??9)-(score(b)??9),con:(a,b)=>(score(b)??-9)-(score(a)??-9)}[houseSort];
     L.sort(by);
     const lostHtml=lostRows(info,{party:houseParty,q:houseQ,cols:5,seatOf:x=>`${x.state}-${x.district||'AL'}`});
-    $('#house-n').innerHTML=`<b class="num">${L.length}</b> of ${HOUSE.length} members`+(lostHtml?` · plus ${lostSeats(info).filter(x=>x.name).length} who lost in 2026 and serve until Jan. 3`:'');
+    $('#house-n').innerHTML=`<b class="num">${L.length}</b> of ${HOUSE.length} members`+(lostHtml?` · plus ${lostSeats(info).filter(x=>x.name).length} who aren't returning and serve until Jan. 3`:'');
     $('#house-rows').innerHTML=L.map(x=>`<tr><td><a href="#${esc(x.id)}">${esc(x.name)}</a></td><td>${esc(x.seat)}${x.delegate?' <span class="chip ghost">Delegate</span>':''}<div class="small muted">${esc(x.stateName)}</div></td><td><span class="chip ${esc(x.party)}">${partyName(x.party)}</span></td>
       <td>${x.ideo?`<span class="mono">${x.ideo.dim1>0?'+':''}${x.ideo.dim1.toFixed(2)}</span><div class="small muted">${esc(ideoText(x).short)}</div>`:'<span class="small muted">No score yet</span>'}</td>
       <td>${byId[x.id]?'<span class="chip good">Full</span>':'<span class="chip ghost">Basic</span>'}</td></tr>`).join('')+lostHtml||'<tr><td colspan="5">No members match.</td></tr>';

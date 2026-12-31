@@ -62,7 +62,7 @@ export function seatChart(list,{total,rows,r0,r1,dot,label,statusOf,says=SAYS,lo
   const dots=pos.map((p,i)=>{const m=order[i],x=(cx+p.x).toFixed(1),y=(cy+p.y).toFixed(1);
     if(!m)return `<circle cx="${x}" cy="${y}" r="${(dot-0.8).toFixed(1)}" fill="none" stroke="#8b95a5" stroke-width="1.2"><title>Vacant seat</title></circle>`;
     if(m.pending)return `<circle cx="${x}" cy="${y}" r="${(dot-0.8).toFixed(1)}" fill="none" stroke="#c9d1dc" stroke-width="1.2" stroke-dasharray="2 1.6"><title>${esc(m.seat)}: not called yet (${esc(m.why)})</title></circle>`;
-    if(m.lost)return `<circle cx="${x}" cy="${y}" r="${(dot*0.55).toFixed(1)}" fill="${SEAT_COLORS.lost}"><title>${esc(PARTY_NAME[m.party]||'A')} seat (${esc(placeOf(m))}): its member lost in 2026 and ${serves(m)}</title></circle>`;
+    if(m.lost)return `<circle cx="${x}" cy="${y}" r="${(dot*0.55).toFixed(1)}" fill="${SEAT_COLORS.lost}"><title>${esc(PARTY_NAME[m.party]||'A')} seat (${esc(placeOf(m))}): its member isn't returning in 2027 and ${serves(m)}</title></circle>`;
     const st=statusOf(m);
     return `<a href="#${esc(m.id)}" tabindex="-1"${tipAttrs(m,st,amountFor,tipOpts)}><circle cx="${x}" cy="${y}" r="${dot}" fill="${fillOf?.(m,st)||SEAT_COLORS[st]}"><title>${esc(m.name)} (${esc(m.party)}-${esc(m.state)})${m.newly?', newly elected':''}: ${say[st]}${dollars(amountOf,m,st)}</title></circle></a>`;}).join('');
   // A dashed line where the Democrats' side ends and the Republicans' begins.

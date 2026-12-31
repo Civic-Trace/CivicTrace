@@ -227,26 +227,6 @@
    "fecCand": "H4AS00036"
   },
   {
-   "id": "schweikert",
-   "profiled": false,
-   "name": "David Schweikert",
-   "short": "Schweikert",
-   "party": "R",
-   "state": "AZ",
-   "stateName": "Arizona",
-   "district": 1,
-   "seat": "AZ-1",
-   "bioguide": "S001183",
-   "since": "2011-01-05",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://schweikert.house.gov",
-   "fecCand": "H8AZ05097",
-   "fecCandPast": [
-    "H4AZ06045"
-   ]
-  },
-  {
    "id": "crane",
    "profiled": false,
    "name": "Elijah Crane",
@@ -296,23 +276,6 @@
    "nextElection": 2026,
    "site": "https://stanton.house.gov",
    "fecCand": "H8AZ09040"
-  },
-  {
-   "id": "abiggs",
-   "profiled": false,
-   "name": "Andy Biggs",
-   "short": "Biggs",
-   "party": "R",
-   "state": "AZ",
-   "stateName": "Arizona",
-   "district": 5,
-   "seat": "AZ-5",
-   "bioguide": "B001302",
-   "since": "2017-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://biggs.house.gov",
-   "fecCand": "H6AZ05083"
   },
   {
    "id": "grijalva",
@@ -486,23 +449,6 @@
    "nextElection": 2026,
    "site": "https://desaulnier.house.gov",
    "fecCand": "H0CA10073"
-  },
-  {
-   "id": "pelosi",
-   "profiled": false,
-   "name": "Nancy Pelosi",
-   "short": "Pelosi",
-   "party": "D",
-   "state": "CA",
-   "stateName": "California",
-   "district": 11,
-   "seat": "CA-11",
-   "bioguide": "P000197",
-   "since": "1987-01-06",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://pelosi.house.gov",
-   "fecCand": "H8CA05035"
   },
   {
    "id": "simon",
@@ -726,23 +672,6 @@
    "fecCand": "H2CA36439"
   },
   {
-   "id": "brownley",
-   "profiled": false,
-   "name": "Julia Brownley",
-   "short": "Brownley",
-   "party": "D",
-   "state": "CA",
-   "stateName": "California",
-   "district": 26,
-   "seat": "CA-26",
-   "bioguide": "B001285",
-   "since": "2013-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://juliabrownley.house.gov",
-   "fecCand": "H2CA00120"
-  },
-  {
    "id": "whitesides",
    "profiled": false,
    "name": "George Whitesides",
@@ -950,23 +879,6 @@
    "fecCand": "H2CA43245"
   },
   {
-   "id": "ykim",
-   "profiled": false,
-   "name": "Young Kim",
-   "short": "Kim",
-   "party": "R",
-   "state": "CA",
-   "stateName": "California",
-   "district": 40,
-   "seat": "CA-40",
-   "bioguide": "K000397",
-   "since": "2021-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://youngkim.house.gov",
-   "fecCand": "H8CA39240"
-  },
-  {
    "id": "calvert",
    "profiled": false,
    "name": "Ken Calvert",
@@ -1086,23 +998,6 @@
    "fecCand": "H4CA47085"
   },
   {
-   "id": "issa",
-   "profiled": false,
-   "name": "Darrell Issa",
-   "short": "Issa",
-   "party": "R",
-   "state": "CA",
-   "stateName": "California",
-   "district": 48,
-   "seat": "CA-48",
-   "bioguide": "I000056",
-   "since": "2001-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://issa.house.gov",
-   "fecCand": "H0CA48024"
-  },
-  {
    "id": "levin",
    "profiled": false,
    "name": "Mike Levin",
@@ -1171,23 +1066,6 @@
    "fecCand": "H2CA50026"
   },
   {
-   "id": "degette",
-   "profiled": false,
-   "name": "Diana DeGette",
-   "short": "DeGette",
-   "party": "D",
-   "state": "CO",
-   "stateName": "Colorado",
-   "district": 1,
-   "seat": "CO-1",
-   "bioguide": "D000197",
-   "since": "1997-01-07",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://degette.house.gov",
-   "fecCand": "H6CO01141"
-  },
-  {
    "id": "neguse",
    "profiled": false,
    "name": "Joe Neguse",
@@ -1254,23 +1132,6 @@
    "nextElection": 2026,
    "site": "https://pettersen.house.gov",
    "fecCand": "H8CO07045"
-  },
-  {
-   "id": "larson",
-   "profiled": false,
-   "name": "John B. Larson",
-   "short": "Larson",
-   "party": "D",
-   "state": "CT",
-   "stateName": "Connecticut",
-   "district": 1,
-   "seat": "CT-1",
-   "bioguide": "L000557",
-   "since": "1999-01-06",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://larson.house.gov",
-   "fecCand": "H8CT01046"
   },
   {
    "id": "courtney",
@@ -1393,23 +1254,6 @@
    "fecCand": "H6FL01390"
   },
   {
-   "id": "dunn",
-   "profiled": false,
-   "name": "Neal P. Dunn",
-   "short": "Dunn",
-   "party": "R",
-   "state": "FL",
-   "stateName": "Florida",
-   "district": 2,
-   "seat": "FL-2",
-   "bioguide": "D000628",
-   "since": "2017-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://dunn.house.gov",
-   "fecCand": "H6FL02208"
-  },
-  {
    "id": "cammack",
    "profiled": false,
    "name": "Kat Cammack",
@@ -1478,23 +1322,6 @@
    "fecCand": "H6FL06258"
   },
   {
-   "id": "mills",
-   "profiled": false,
-   "name": "Cory Mills",
-   "short": "Mills",
-   "party": "R",
-   "state": "FL",
-   "stateName": "Florida",
-   "district": 7,
-   "seat": "FL-7",
-   "bioguide": "M001216",
-   "since": "2023-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://mills.house.gov",
-   "fecCand": "H2FL07156"
-  },
-  {
    "id": "haridopolos",
    "profiled": false,
    "name": "Mike Haridopolos",
@@ -1544,23 +1371,6 @@
    "nextElection": 2026,
    "site": "https://frost.house.gov",
    "fecCand": "H2FL10259"
-  },
-  {
-   "id": "webster",
-   "profiled": false,
-   "name": "Daniel Webster",
-   "short": "Webster",
-   "party": "R",
-   "state": "FL",
-   "stateName": "Florida",
-   "district": 11,
-   "seat": "FL-11",
-   "bioguide": "W000806",
-   "since": "2011-01-05",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://webster.house.gov",
-   "fecCand": "H0FL08208"
   },
   {
    "id": "bilirakis",
@@ -1634,23 +1444,6 @@
    "fecCand": "H2FL15241"
   },
   {
-   "id": "buchanan",
-   "profiled": false,
-   "name": "Vern Buchanan",
-   "short": "Buchanan",
-   "party": "R",
-   "state": "FL",
-   "stateName": "Florida",
-   "district": 16,
-   "seat": "FL-16",
-   "bioguide": "B001260",
-   "since": "2007-01-04",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://buchanan.house.gov",
-   "fecCand": "H6FL13148"
-  },
-  {
    "id": "steube",
    "profiled": false,
    "name": "W. Gregory Steube",
@@ -1683,23 +1476,6 @@
    "nextElection": 2026,
    "site": "https://franklin.house.gov",
    "fecCand": "H0FL15104"
-  },
-  {
-   "id": "donalds",
-   "profiled": false,
-   "name": "Byron Donalds",
-   "short": "Donalds",
-   "party": "R",
-   "state": "FL",
-   "stateName": "Florida",
-   "district": 19,
-   "seat": "FL-19",
-   "bioguide": "D000032",
-   "since": "2021-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://donalds.house.gov",
-   "fecCand": "H2FL14186"
   },
   {
    "id": "mast",
@@ -1754,23 +1530,6 @@
    "nextElection": 2026,
    "site": "https://moskowitz.house.gov",
    "fecCand": "H2FL22171"
-  },
-  {
-   "id": "fwilson",
-   "profiled": false,
-   "name": "Frederica S. Wilson",
-   "short": "Wilson",
-   "party": "D",
-   "state": "FL",
-   "stateName": "Florida",
-   "district": 24,
-   "seat": "FL-24",
-   "bioguide": "W000808",
-   "since": "2011-01-05",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://wilson.house.gov",
-   "fecCand": "H0FL17068"
   },
   {
    "id": "wassermanschultz",
@@ -1839,23 +1598,6 @@
    "nextElection": 2026,
    "site": "https://gimenez.house.gov",
    "fecCand": "H0FL26036"
-  },
-  {
-   "id": "ecarter",
-   "profiled": false,
-   "name": "Earl L. \"Buddy\" Carter",
-   "short": "Carter",
-   "party": "R",
-   "state": "GA",
-   "stateName": "Georgia",
-   "district": 1,
-   "seat": "GA-1",
-   "bioguide": "C001103",
-   "since": "2015-01-06",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://buddycarter.house.gov",
-   "fecCand": "H4GA01039"
   },
   {
    "id": "bishop",
@@ -1994,23 +1736,6 @@
    "fecCand": "H0GA09246"
   },
   {
-   "id": "loudermilk",
-   "profiled": false,
-   "name": "Barry Loudermilk",
-   "short": "Loudermilk",
-   "party": "R",
-   "state": "GA",
-   "stateName": "Georgia",
-   "district": 11,
-   "seat": "GA-11",
-   "bioguide": "L000583",
-   "since": "2015-01-06",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://loudermilk.house.gov",
-   "fecCand": "H4GA11061"
-  },
-  {
    "id": "allen",
    "profiled": false,
    "name": "Rick W. Allen",
@@ -2026,23 +1751,6 @@
    "nextElection": 2026,
    "site": "https://allen.house.gov",
    "fecCand": "H2GA12121"
-  },
-  {
-   "id": "blair",
-   "profiled": false,
-   "name": "Everton Blair Jr.",
-   "short": "Blair",
-   "party": "D",
-   "state": "GA",
-   "stateName": "Georgia",
-   "district": 13,
-   "seat": "GA-13",
-   "bioguide": "B001328",
-   "since": "2026-09-01",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://blair.house.gov/",
-   "fecCand": "H6GA13062"
   },
   {
    "id": "fuller",
@@ -2114,23 +1822,6 @@
    "fecCand": "H2HI02581"
   },
   {
-   "id": "feenstra",
-   "profiled": false,
-   "name": "Randy Feenstra",
-   "short": "Feenstra",
-   "party": "R",
-   "state": "IA",
-   "stateName": "Iowa",
-   "district": 4,
-   "seat": "IA-4",
-   "bioguide": "F000446",
-   "since": "2021-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://feenstra.house.gov",
-   "fecCand": "H0IA04145"
-  },
-  {
    "id": "fulcher",
    "profiled": false,
    "name": "Russ Fulcher",
@@ -2182,23 +1873,6 @@
    "fecCand": "H2IL01349"
   },
   {
-   "id": "rkelly",
-   "profiled": false,
-   "name": "Robin L. Kelly",
-   "short": "Kelly",
-   "party": "D",
-   "state": "IL",
-   "stateName": "Illinois",
-   "district": 2,
-   "seat": "IL-2",
-   "bioguide": "K000385",
-   "since": "2013-04-09",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://robinkelly.house.gov",
-   "fecCand": "H2IL02172"
-  },
-  {
    "id": "ramirez",
    "profiled": false,
    "name": "Delia C. Ramirez",
@@ -2214,23 +1888,6 @@
    "nextElection": 2026,
    "site": "https://ramirez.house.gov",
    "fecCand": "H2IL03162"
-  },
-  {
-   "id": "jgarcia",
-   "profiled": false,
-   "name": "Jesús G. \"Chuy\" García",
-   "short": "García",
-   "party": "D",
-   "state": "IL",
-   "stateName": "Illinois",
-   "district": 4,
-   "seat": "IL-4",
-   "bioguide": "G000586",
-   "since": "2019-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://chuygarcia.house.gov",
-   "fecCand": "H8IL04134"
   },
   {
    "id": "quigley",
@@ -2265,57 +1922,6 @@
    "nextElection": 2026,
    "site": "https://casten.house.gov",
    "fecCand": "H8IL06139"
-  },
-  {
-   "id": "ddavis",
-   "profiled": false,
-   "name": "Danny K. Davis",
-   "short": "Davis",
-   "party": "D",
-   "state": "IL",
-   "stateName": "Illinois",
-   "district": 7,
-   "seat": "IL-7",
-   "bioguide": "D000096",
-   "since": "1997-01-07",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://davis.house.gov",
-   "fecCand": "H4IL07037"
-  },
-  {
-   "id": "krishnamoorthi",
-   "profiled": false,
-   "name": "Raja Krishnamoorthi",
-   "short": "Krishnamoorthi",
-   "party": "D",
-   "state": "IL",
-   "stateName": "Illinois",
-   "district": 8,
-   "seat": "IL-8",
-   "bioguide": "K000391",
-   "since": "2017-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://krishnamoorthi.house.gov",
-   "fecCand": "H6IL08147"
-  },
-  {
-   "id": "schakowsky",
-   "profiled": false,
-   "name": "Janice D. Schakowsky",
-   "short": "Schakowsky",
-   "party": "D",
-   "state": "IL",
-   "stateName": "Illinois",
-   "district": 9,
-   "seat": "IL-9",
-   "bioguide": "S001145",
-   "since": "1999-01-06",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://schakowsky.house.gov",
-   "fecCand": "H8IL09067"
   },
   {
    "id": "schneider",
@@ -2712,23 +2318,6 @@
    "fecCand": "H2KY03206"
   },
   {
-   "id": "massie",
-   "profiled": false,
-   "name": "Thomas Massie",
-   "short": "Massie",
-   "party": "R",
-   "state": "KY",
-   "stateName": "Kentucky",
-   "district": 4,
-   "seat": "KY-4",
-   "bioguide": "M001184",
-   "since": "2012-11-13",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://massie.house.gov",
-   "fecCand": "H2KY04121"
-  },
-  {
    "id": "hrogers",
    "profiled": false,
    "name": "Harold Rogers",
@@ -2848,23 +2437,6 @@
    "fecCand": "H2LA05126"
   },
   {
-   "id": "fields",
-   "profiled": false,
-   "name": "Cleo Fields",
-   "short": "Fields",
-   "party": "D",
-   "state": "LA",
-   "stateName": "Louisiana",
-   "district": 6,
-   "seat": "LA-6",
-   "bioguide": "F000110",
-   "since": "1993-01-05",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://fields.house.gov",
-   "fecCand": "H4LA06211"
-  },
-  {
    "id": "neal",
    "profiled": false,
    "name": "Richard E. Neal",
@@ -2948,23 +2520,6 @@
    "nextElection": 2026,
    "site": "https://katherineclark.house.gov",
    "fecCand": "H4MA05084"
-  },
-  {
-   "id": "moulton",
-   "profiled": false,
-   "name": "Seth Moulton",
-   "short": "Moulton",
-   "party": "D",
-   "state": "MA",
-   "stateName": "Massachusetts",
-   "district": 6,
-   "seat": "MA-6",
-   "bioguide": "M001196",
-   "since": "2015-01-06",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://moulton.house.gov",
-   "fecCand": "H4MA06090"
   },
   {
    "id": "pressley",
@@ -3089,23 +2644,6 @@
    ]
   },
   {
-   "id": "hoyer",
-   "profiled": false,
-   "name": "Steny H. Hoyer",
-   "short": "Hoyer",
-   "party": "D",
-   "state": "MD",
-   "stateName": "Maryland",
-   "district": 5,
-   "seat": "MD-5",
-   "bioguide": "H000874",
-   "since": "1981-01-05",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://hoyer.house.gov",
-   "fecCand": "H2MD05155"
-  },
-  {
    "id": "mcclaindelaney",
    "profiled": false,
    "name": "April McClain Delaney",
@@ -3175,23 +2713,6 @@
    "nextElection": 2026,
    "site": "https://pingree.house.gov",
    "fecCand": "H8ME01120"
-  },
-  {
-   "id": "golden",
-   "profiled": false,
-   "name": "Jared F. Golden",
-   "short": "Golden",
-   "party": "D",
-   "state": "ME",
-   "stateName": "Maine",
-   "district": 2,
-   "seat": "ME-2",
-   "bioguide": "G000592",
-   "since": "2019-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://golden.house.gov",
-   "fecCand": "H8ME02185"
   },
   {
    "id": "bergman",
@@ -3313,40 +2834,6 @@
    "fecCand": "H0MI10287"
   },
   {
-   "id": "james",
-   "profiled": false,
-   "name": "John James",
-   "short": "James",
-   "party": "R",
-   "state": "MI",
-   "stateName": "Michigan",
-   "district": 10,
-   "seat": "MI-10",
-   "bioguide": "J000307",
-   "since": "2023-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://james.house.gov",
-   "fecCand": "H2MI10150"
-  },
-  {
-   "id": "stevens",
-   "profiled": false,
-   "name": "Haley M. Stevens",
-   "short": "Stevens",
-   "party": "D",
-   "state": "MI",
-   "stateName": "Michigan",
-   "district": 11,
-   "seat": "MI-11",
-   "bioguide": "S001215",
-   "since": "2019-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://stevens.house.gov",
-   "fecCand": "H8MI11254"
-  },
-  {
    "id": "tlaib",
    "profiled": false,
    "name": "Rashida Tlaib",
@@ -3362,57 +2849,6 @@
    "nextElection": 2026,
    "site": "https://tlaib.house.gov",
    "fecCand": "H8MI13250"
-  },
-  {
-   "id": "thanedar",
-   "profiled": false,
-   "name": "Shri Thanedar",
-   "short": "Thanedar",
-   "party": "D",
-   "state": "MI",
-   "stateName": "Michigan",
-   "district": 13,
-   "seat": "MI-13",
-   "bioguide": "T000488",
-   "since": "2023-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://thanedar.house.gov",
-   "fecCand": "H2MI13204"
-  },
-  {
-   "id": "finstad",
-   "profiled": false,
-   "name": "Brad Finstad",
-   "short": "Finstad",
-   "party": "R",
-   "state": "MN",
-   "stateName": "Minnesota",
-   "district": 1,
-   "seat": "MN-1",
-   "bioguide": "F000475",
-   "since": "2022-08-12",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://finstad.house.gov",
-   "fecCand": "H2MN01223"
-  },
-  {
-   "id": "craig",
-   "profiled": false,
-   "name": "Angie Craig",
-   "short": "Craig",
-   "party": "D",
-   "state": "MN",
-   "stateName": "Minnesota",
-   "district": 2,
-   "seat": "MN-2",
-   "bioguide": "C001119",
-   "since": "2019-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://craig.house.gov",
-   "fecCand": "H6MN02131"
   },
   {
    "id": "morrison",
@@ -3588,23 +3024,6 @@
    "fecCand": "H4MO05234"
   },
   {
-   "id": "graves",
-   "profiled": false,
-   "name": "Sam Graves",
-   "short": "Graves",
-   "party": "R",
-   "state": "MO",
-   "stateName": "Missouri",
-   "district": 6,
-   "seat": "MO-6",
-   "bioguide": "G000546",
-   "since": "2001-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://graves.house.gov",
-   "fecCand": "H0MO06073"
-  },
-  {
    "id": "burlison",
    "profiled": false,
    "name": "Eric Burlison",
@@ -3725,23 +3144,6 @@
    "fecCand": "H2MS04258"
   },
   {
-   "id": "zinke",
-   "profiled": false,
-   "name": "Ryan K. Zinke",
-   "short": "Zinke",
-   "party": "R",
-   "state": "MT",
-   "stateName": "Montana",
-   "district": 1,
-   "seat": "MT-1",
-   "bioguide": "Z000018",
-   "since": "2015-01-06",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://zinke.house.gov",
-   "fecCand": "H4MT01041"
-  },
-  {
    "id": "downing",
    "profiled": false,
    "name": "Troy Downing",
@@ -3810,23 +3212,6 @@
    "fecCand": "H2NC06114"
   },
   {
-   "id": "foxx",
-   "profiled": false,
-   "name": "Virginia Foxx",
-   "short": "Foxx",
-   "party": "R",
-   "state": "NC",
-   "stateName": "North Carolina",
-   "district": 5,
-   "seat": "NC-5",
-   "bioguide": "F000450",
-   "since": "2005-01-04",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://foxx.house.gov",
-   "fecCand": "H4NC05146"
-  },
-  {
    "id": "rouzer",
    "profiled": false,
    "name": "David Rouzer",
@@ -3881,23 +3266,6 @@
    "fecCand": "H2NC13243"
   },
   {
-   "id": "edwards",
-   "profiled": false,
-   "name": "Chuck Edwards",
-   "short": "Edwards",
-   "party": "R",
-   "state": "NC",
-   "stateName": "North Carolina",
-   "district": 11,
-   "seat": "NC-11",
-   "bioguide": "E000246",
-   "since": "2023-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://edwards.house.gov",
-   "fecCand": "H2NC14050"
-  },
-  {
    "id": "adams",
    "profiled": false,
    "name": "Alma S. Adams",
@@ -3947,23 +3315,6 @@
    "nextElection": 2026,
    "site": "https://flood.house.gov",
    "fecCand": "H2NE01118"
-  },
-  {
-   "id": "bacon",
-   "profiled": false,
-   "name": "Don Bacon",
-   "short": "Bacon",
-   "party": "R",
-   "state": "NE",
-   "stateName": "Nebraska",
-   "district": 2,
-   "seat": "NE-2",
-   "bioguide": "B001298",
-   "since": "2017-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://bacon.house.gov",
-   "fecCand": "H6NE02125"
   },
   {
    "id": "asmith",
@@ -4170,23 +3521,6 @@
    "fecCand": "H6NJ11286"
   },
   {
-   "id": "watsoncoleman",
-   "profiled": false,
-   "name": "Bonnie Watson Coleman",
-   "short": "Watson Coleman",
-   "party": "D",
-   "state": "NJ",
-   "stateName": "New Jersey",
-   "district": 12,
-   "seat": "NJ-12",
-   "bioguide": "W000822",
-   "since": "2015-01-06",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://watsoncoleman.house.gov",
-   "fecCand": "H4NJ12149"
-  },
-  {
    "id": "stansbury",
    "profiled": false,
    "name": "Melanie A. Stansbury",
@@ -4253,26 +3587,6 @@
    "nextElection": 2026,
    "site": "https://titus.house.gov",
    "fecCand": "H8NV03036"
-  },
-  {
-   "id": "amodei",
-   "profiled": false,
-   "name": "Mark E. Amodei",
-   "short": "Amodei",
-   "party": "R",
-   "state": "NV",
-   "stateName": "Nevada",
-   "district": 2,
-   "seat": "NV-2",
-   "bioguide": "A000369",
-   "since": "2011-09-13",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://amodei.house.gov",
-   "fecCand": "H1NV02017",
-   "fecCandPast": [
-    "H2NV02395"
-   ]
   },
   {
    "id": "slee",
@@ -4414,23 +3728,6 @@
    "fecCand": "H2NY06116"
   },
   {
-   "id": "velazquez",
-   "profiled": false,
-   "name": "Nydia M. Velázquez",
-   "short": "Velázquez",
-   "party": "D",
-   "state": "NY",
-   "stateName": "New York",
-   "district": 7,
-   "seat": "NY-7",
-   "bioguide": "V000081",
-   "since": "1993-01-05",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://velazquez.house.gov",
-   "fecCand": "H2NY00010"
-  },
-  {
    "id": "jeffries",
    "profiled": false,
    "name": "Hakeem S. Jeffries",
@@ -4465,23 +3762,6 @@
    "fecCand": "H4NY11138"
   },
   {
-   "id": "dgoldman",
-   "profiled": false,
-   "name": "Daniel S. Goldman",
-   "short": "Goldman",
-   "party": "D",
-   "state": "NY",
-   "stateName": "New York",
-   "district": 10,
-   "seat": "NY-10",
-   "bioguide": "G000599",
-   "since": "2023-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://goldman.house.gov",
-   "fecCand": "H2NY10308"
-  },
-  {
    "id": "malliotakis",
    "profiled": false,
    "name": "Nicole Malliotakis",
@@ -4497,40 +3777,6 @@
    "nextElection": 2026,
    "site": "https://malliotakis.house.gov",
    "fecCand": "H0NY11078"
-  },
-  {
-   "id": "nadler",
-   "profiled": false,
-   "name": "Jerrold Nadler",
-   "short": "Nadler",
-   "party": "D",
-   "state": "NY",
-   "stateName": "New York",
-   "district": 12,
-   "seat": "NY-12",
-   "bioguide": "N000002",
-   "since": "1992-11-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://nadler.house.gov",
-   "fecCand": "H2NY17071"
-  },
-  {
-   "id": "espaillat",
-   "profiled": false,
-   "name": "Adriano Espaillat",
-   "short": "Espaillat",
-   "party": "D",
-   "state": "NY",
-   "stateName": "New York",
-   "district": 13,
-   "seat": "NY-13",
-   "bioguide": "E000297",
-   "since": "2017-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://espaillat.house.gov",
-   "fecCand": "H2NY13096"
   },
   {
    "id": "ocasiocortez",
@@ -4633,23 +3879,6 @@
    "nextElection": 2026,
    "site": "https://tonko.house.gov",
    "fecCand": "H8NY21203"
-  },
-  {
-   "id": "stefanik",
-   "profiled": false,
-   "name": "Elise M. Stefanik",
-   "short": "Stefanik",
-   "party": "R",
-   "state": "NY",
-   "stateName": "New York",
-   "district": 21,
-   "seat": "NY-21",
-   "bioguide": "S001196",
-   "since": "2015-01-06",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://stefanik.house.gov",
-   "fecCand": "H4NY21079"
   },
   {
    "id": "mannion",
@@ -5145,23 +4374,6 @@
    "fecCand": "H4PA13199"
   },
   {
-   "id": "devans",
-   "profiled": false,
-   "name": "Dwight Evans",
-   "short": "Evans",
-   "party": "D",
-   "state": "PA",
-   "stateName": "Pennsylvania",
-   "district": 3,
-   "seat": "PA-3",
-   "bioguide": "E000296",
-   "since": "2016-11-14",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://evans.house.gov",
-   "fecCand": "H6PA02171"
-  },
-  {
    "id": "dean",
    "profiled": false,
    "name": "Madeleine Dean",
@@ -5401,23 +4613,6 @@
    "fecCand": "H2RI02184"
   },
   {
-   "id": "mace",
-   "profiled": false,
-   "name": "Nancy Mace",
-   "short": "Mace",
-   "party": "R",
-   "state": "SC",
-   "stateName": "South Carolina",
-   "district": 1,
-   "seat": "SC-1",
-   "bioguide": "M000194",
-   "since": "2021-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://mace.house.gov",
-   "fecCand": "H0SC01394"
-  },
-  {
    "id": "jwilson",
    "profiled": false,
    "name": "Joe Wilson",
@@ -5469,23 +4664,6 @@
    "fecCand": "H8SC04250"
   },
   {
-   "id": "norman",
-   "profiled": false,
-   "name": "Ralph Norman",
-   "short": "Norman",
-   "party": "R",
-   "state": "SC",
-   "stateName": "South Carolina",
-   "district": 5,
-   "seat": "SC-5",
-   "bioguide": "N000190",
-   "since": "2017-06-26",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://norman.house.gov",
-   "fecCand": "H8SC05158"
-  },
-  {
    "id": "clyburn",
    "profiled": false,
    "name": "James E. Clyburn",
@@ -5518,23 +4696,6 @@
    "nextElection": 2026,
    "site": "https://fry.house.gov",
    "fecCand": "H2SC07280"
-  },
-  {
-   "id": "djohnson",
-   "profiled": false,
-   "name": "Dusty Johnson",
-   "short": "Johnson",
-   "party": "R",
-   "state": "SD",
-   "stateName": "South Dakota",
-   "district": 0,
-   "seat": "SD at large",
-   "bioguide": "J000301",
-   "since": "2019-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://dustyjohnson.house.gov",
-   "fecCand": "H8SD01055"
   },
   {
    "id": "harshbarger",
@@ -5588,40 +4749,6 @@
    "fecCand": "H0TN03254"
   },
   {
-   "id": "ogles",
-   "profiled": false,
-   "name": "Andrew Ogles",
-   "short": "Ogles",
-   "party": "R",
-   "state": "TN",
-   "stateName": "Tennessee",
-   "district": 5,
-   "seat": "TN-5",
-   "bioguide": "O000175",
-   "since": "2023-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://ogles.house.gov",
-   "fecCand": "H2TN05446"
-  },
-  {
-   "id": "rose",
-   "profiled": false,
-   "name": "John W. Rose",
-   "short": "Rose",
-   "party": "R",
-   "state": "TN",
-   "stateName": "Tennessee",
-   "district": 6,
-   "seat": "TN-6",
-   "bioguide": "R000612",
-   "since": "2019-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://johnrose.house.gov",
-   "fecCand": "H8TN06094"
-  },
-  {
    "id": "vanepps",
    "profiled": false,
    "name": "Matt Van Epps",
@@ -5656,23 +4783,6 @@
    "fecCand": "H2TN07103"
   },
   {
-   "id": "cohen",
-   "profiled": false,
-   "name": "Steve Cohen",
-   "short": "Cohen",
-   "party": "D",
-   "state": "TN",
-   "stateName": "Tennessee",
-   "district": 9,
-   "seat": "TN-9",
-   "bioguide": "C001068",
-   "since": "2007-01-04",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://cohen.house.gov",
-   "fecCand": "H6TN09068"
-  },
-  {
    "id": "nmoran",
    "profiled": false,
    "name": "Nathaniel Moran",
@@ -5688,23 +4798,6 @@
    "nextElection": 2026,
    "site": "https://moran.house.gov",
    "fecCand": "H2TX01112"
-  },
-  {
-   "id": "crenshaw",
-   "profiled": false,
-   "name": "Dan Crenshaw",
-   "short": "Crenshaw",
-   "party": "R",
-   "state": "TX",
-   "stateName": "Texas",
-   "district": 2,
-   "seat": "TX-2",
-   "bioguide": "C001120",
-   "since": "2019-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://crenshaw.house.gov",
-   "fecCand": "H8TX02166"
   },
   {
    "id": "self",
@@ -5793,57 +4886,6 @@
    "nextElection": 2026,
    "site": "https://fletcher.house.gov",
    "fecCand": "H8TX07140"
-  },
-  {
-   "id": "luttrell",
-   "profiled": false,
-   "name": "Morgan Luttrell",
-   "short": "Luttrell",
-   "party": "R",
-   "state": "TX",
-   "stateName": "Texas",
-   "district": 8,
-   "seat": "TX-8",
-   "bioguide": "L000603",
-   "since": "2023-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://luttrell.house.gov",
-   "fecCand": "H2TX08182"
-  },
-  {
-   "id": "green",
-   "profiled": false,
-   "name": "Al Green",
-   "short": "Green",
-   "party": "D",
-   "state": "TX",
-   "stateName": "Texas",
-   "district": 9,
-   "seat": "TX-9",
-   "bioguide": "G000553",
-   "since": "2005-01-04",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://algreen.house.gov",
-   "fecCand": "H4TX09095"
-  },
-  {
-   "id": "mccaul",
-   "profiled": false,
-   "name": "Michael T. McCaul",
-   "short": "McCaul",
-   "party": "R",
-   "state": "TX",
-   "stateName": "Texas",
-   "district": 10,
-   "seat": "TX-10",
-   "bioguide": "M001157",
-   "since": "2005-01-04",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://mccaul.house.gov",
-   "fecCand": "H4TX10093"
   },
   {
    "id": "pfluger",
@@ -5965,23 +5007,6 @@
    "fecCand": "H6TX18232"
   },
   {
-   "id": "arrington",
-   "profiled": false,
-   "name": "Jodey C. Arrington",
-   "short": "Arrington",
-   "party": "R",
-   "state": "TX",
-   "stateName": "Texas",
-   "district": 19,
-   "seat": "TX-19",
-   "bioguide": "A000375",
-   "since": "2017-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://arrington.house.gov",
-   "fecCand": "H6TX19099"
-  },
-  {
    "id": "castro",
    "profiled": false,
    "name": "Joaquin Castro",
@@ -5997,40 +5022,6 @@
    "nextElection": 2026,
    "site": "https://castro.house.gov",
    "fecCand": "H2TX35011"
-  },
-  {
-   "id": "roy",
-   "profiled": false,
-   "name": "Chip Roy",
-   "short": "Roy",
-   "party": "R",
-   "state": "TX",
-   "stateName": "Texas",
-   "district": 21,
-   "seat": "TX-21",
-   "bioguide": "R000614",
-   "since": "2019-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://roy.house.gov",
-   "fecCand": "H8TX21307"
-  },
-  {
-   "id": "nehls",
-   "profiled": false,
-   "name": "Troy E. Nehls",
-   "short": "Nehls",
-   "party": "R",
-   "state": "TX",
-   "stateName": "Texas",
-   "district": 22,
-   "seat": "TX-22",
-   "bioguide": "N000026",
-   "since": "2021-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://nehls.house.gov",
-   "fecCand": "H0TX22302"
   },
   {
    "id": "vanduyne",
@@ -6135,23 +5126,6 @@
    "fecCand": "H8TX29052"
   },
   {
-   "id": "crockett",
-   "profiled": false,
-   "name": "Jasmine Crockett",
-   "short": "Crockett",
-   "party": "D",
-   "state": "TX",
-   "stateName": "Texas",
-   "district": 30,
-   "seat": "TX-30",
-   "bioguide": "C001130",
-   "since": "2023-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://crockett.house.gov",
-   "fecCand": "H2TX30178"
-  },
-  {
    "id": "jcarter",
    "profiled": false,
    "name": "John R. Carter",
@@ -6167,40 +5141,6 @@
    "nextElection": 2026,
    "site": "https://carter.house.gov",
    "fecCand": "H2TX31044"
-  },
-  {
-   "id": "jjohnson",
-   "profiled": false,
-   "name": "Julie Johnson",
-   "short": "Johnson",
-   "party": "D",
-   "state": "TX",
-   "stateName": "Texas",
-   "district": 32,
-   "seat": "TX-32",
-   "bioguide": "J000310",
-   "since": "2025-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://juliejohnson.house.gov",
-   "fecCand": "H4TX32089"
-  },
-  {
-   "id": "veasey",
-   "profiled": false,
-   "name": "Marc A. Veasey",
-   "short": "Veasey",
-   "party": "D",
-   "state": "TX",
-   "stateName": "Texas",
-   "district": 33,
-   "seat": "TX-33",
-   "bioguide": "V000131",
-   "since": "2013-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://veasey.house.gov",
-   "fecCand": "H2TX33073"
   },
   {
    "id": "gonzalez",
@@ -6254,40 +5194,6 @@
    "fecCand": "H6TX02079"
   },
   {
-   "id": "doggett",
-   "profiled": false,
-   "name": "Lloyd Doggett",
-   "short": "Doggett",
-   "party": "D",
-   "state": "TX",
-   "stateName": "Texas",
-   "district": 37,
-   "seat": "TX-37",
-   "bioguide": "D000399",
-   "since": "1995-01-04",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://doggett.house.gov",
-   "fecCand": "H4TX10028"
-  },
-  {
-   "id": "hunt",
-   "profiled": false,
-   "name": "Wesley Hunt",
-   "short": "Hunt",
-   "party": "R",
-   "state": "TX",
-   "stateName": "Texas",
-   "district": 38,
-   "seat": "TX-38",
-   "bioguide": "H001095",
-   "since": "2023-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://hunt.house.gov",
-   "fecCand": "H0TX07170"
-  },
-  {
    "id": "bmoore",
    "profiled": false,
    "name": "Blake D. Moore",
@@ -6337,23 +5243,6 @@
    "nextElection": 2026,
    "site": "https://mikekennedy.house.gov",
    "fecCand": "H4UT03260"
-  },
-  {
-   "id": "owens",
-   "profiled": false,
-   "name": "Burgess Owens",
-   "short": "Owens",
-   "party": "R",
-   "state": "UT",
-   "stateName": "Utah",
-   "district": 4,
-   "seat": "UT-4",
-   "bioguide": "O000086",
-   "since": "2021-01-03",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://owens.house.gov",
-   "fecCand": "H0UT04076"
   },
   {
    "id": "scottva",
@@ -6598,23 +5487,6 @@
    "fecCand": "H2WA03217"
   },
   {
-   "id": "newhouse",
-   "profiled": false,
-   "name": "Dan Newhouse",
-   "short": "Newhouse",
-   "party": "R",
-   "state": "WA",
-   "stateName": "Washington",
-   "district": 4,
-   "seat": "WA-4",
-   "bioguide": "N000189",
-   "since": "2015-01-06",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://newhouse.house.gov",
-   "fecCand": "H4WA04104"
-  },
-  {
    "id": "baumgartner",
    "profiled": false,
    "name": "Michael Baumgartner",
@@ -6785,23 +5657,6 @@
    "fecCand": "H4WI06048"
   },
   {
-   "id": "tiffany",
-   "profiled": false,
-   "name": "Thomas P. Tiffany",
-   "short": "Tiffany",
-   "party": "R",
-   "state": "WI",
-   "stateName": "Wisconsin",
-   "district": 7,
-   "seat": "WI-7",
-   "bioguide": "T000165",
-   "since": "2020-05-19",
-   "termEnd": "2027-01-03",
-   "nextElection": 2026,
-   "site": "https://tiffany.house.gov",
-   "fecCand": "H0WI07101"
-  },
-  {
    "id": "wied",
    "profiled": false,
    "name": "Tony Wied",
@@ -6873,6 +5728,22 @@
  "lostSeats": [
   {
    "state": "AZ",
+   "district": 1,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "David Schweikert",
+   "bioguide": "S001183"
+  },
+  {
+   "state": "AZ",
+   "district": 5,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Andy Biggs",
+   "bioguide": "B001302"
+  },
+  {
+   "state": "AZ",
    "district": 6,
    "party": "R",
    "until": "2027-01-03",
@@ -6905,11 +5776,51 @@
   },
   {
    "state": "CA",
+   "district": 11,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Nancy Pelosi",
+   "bioguide": "P000197"
+  },
+  {
+   "state": "CA",
    "district": 22,
    "party": "R",
    "until": "2027-01-03",
    "name": "David G. Valadao",
    "bioguide": "V000129"
+  },
+  {
+   "state": "CA",
+   "district": 26,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Julia Brownley",
+   "bioguide": "B001285"
+  },
+  {
+   "state": "CA",
+   "district": 40,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Young Kim",
+   "bioguide": "K000397"
+  },
+  {
+   "state": "CA",
+   "district": 48,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Darrell Issa",
+   "bioguide": "I000056"
+  },
+  {
+   "state": "CO",
+   "district": 1,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Diana DeGette",
+   "bioguide": "D000197"
   },
   {
    "state": "CO",
@@ -6928,12 +5839,92 @@
    "bioguide": "E000300"
   },
   {
+   "state": "CT",
+   "district": 1,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "John B. Larson",
+   "bioguide": "L000557"
+  },
+  {
+   "state": "FL",
+   "district": 2,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Neal P. Dunn",
+   "bioguide": "D000628"
+  },
+  {
+   "state": "FL",
+   "district": 7,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Cory Mills",
+   "bioguide": "M001216"
+  },
+  {
+   "state": "FL",
+   "district": 11,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Daniel Webster",
+   "bioguide": "W000806"
+  },
+  {
+   "state": "FL",
+   "district": 16,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Vern Buchanan",
+   "bioguide": "B001260"
+  },
+  {
+   "state": "FL",
+   "district": 19,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Byron Donalds",
+   "bioguide": "D000032"
+  },
+  {
+   "state": "FL",
+   "district": 24,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Frederica S. Wilson",
+   "bioguide": "W000808"
+  },
+  {
+   "state": "GA",
+   "district": 1,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Earl L. \"Buddy\" Carter",
+   "bioguide": "C001103"
+  },
+  {
    "state": "GA",
    "district": 10,
    "party": "R",
    "until": "2027-01-03",
    "name": "Mike Collins",
    "bioguide": "C001129"
+  },
+  {
+   "state": "GA",
+   "district": 11,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Barry Loudermilk",
+   "bioguide": "L000583"
+  },
+  {
+   "state": "GA",
+   "district": 13,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Everton Blair Jr.",
+   "bioguide": "B001328"
   },
   {
    "state": "IA",
@@ -6960,12 +5951,100 @@
    "bioguide": "N000193"
   },
   {
+   "state": "IA",
+   "district": 4,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Randy Feenstra",
+   "bioguide": "F000446"
+  },
+  {
+   "state": "IL",
+   "district": 2,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Robin L. Kelly",
+   "bioguide": "K000385"
+  },
+  {
+   "state": "IL",
+   "district": 4,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Jesús G. \"Chuy\" García",
+   "bioguide": "G000586"
+  },
+  {
+   "state": "IL",
+   "district": 7,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Danny K. Davis",
+   "bioguide": "D000096"
+  },
+  {
+   "state": "IL",
+   "district": 8,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Raja Krishnamoorthi",
+   "bioguide": "K000391"
+  },
+  {
+   "state": "IL",
+   "district": 9,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Janice D. Schakowsky",
+   "bioguide": "S001145"
+  },
+  {
    "state": "IN",
    "district": 5,
    "party": "R",
    "until": "2027-01-03",
    "name": "Victoria Spartz",
    "bioguide": "S000929"
+  },
+  {
+   "state": "KY",
+   "district": 4,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Thomas Massie",
+   "bioguide": "M001184"
+  },
+  {
+   "state": "LA",
+   "district": 6,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Cleo Fields",
+   "bioguide": "F000110"
+  },
+  {
+   "state": "MA",
+   "district": 6,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Seth Moulton",
+   "bioguide": "M001196"
+  },
+  {
+   "state": "MD",
+   "district": 5,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Steny H. Hoyer",
+   "bioguide": "H000874"
+  },
+  {
+   "state": "ME",
+   "district": 2,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Jared F. Golden",
+   "bioguide": "G000592"
   },
   {
    "state": "MI",
@@ -6984,6 +6063,46 @@
    "bioguide": "B001321"
   },
   {
+   "state": "MI",
+   "district": 10,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "John James",
+   "bioguide": "J000307"
+  },
+  {
+   "state": "MI",
+   "district": 11,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Haley M. Stevens",
+   "bioguide": "S001215"
+  },
+  {
+   "state": "MI",
+   "district": 13,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Shri Thanedar",
+   "bioguide": "T000488"
+  },
+  {
+   "state": "MN",
+   "district": 1,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Brad Finstad",
+   "bioguide": "F000475"
+  },
+  {
+   "state": "MN",
+   "district": 2,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Angie Craig",
+   "bioguide": "C001119"
+  },
+  {
    "state": "MO",
    "district": 2,
    "party": "R",
@@ -6992,12 +6111,36 @@
    "bioguide": "W000812"
   },
   {
+   "state": "MO",
+   "district": 6,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Sam Graves",
+   "bioguide": "G000546"
+  },
+  {
+   "state": "MT",
+   "district": 1,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Ryan K. Zinke",
+   "bioguide": "Z000018"
+  },
+  {
    "state": "NC",
    "district": 3,
    "party": "R",
    "until": "2027-01-03",
    "name": "Gregory F. Murphy",
    "bioguide": "M001210"
+  },
+  {
+   "state": "NC",
+   "district": 5,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Virginia Foxx",
+   "bioguide": "F000450"
   },
   {
    "state": "NC",
@@ -7017,6 +6160,14 @@
   },
   {
    "state": "NC",
+   "district": 11,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Chuck Edwards",
+   "bioguide": "E000246"
+  },
+  {
+   "state": "NC",
    "district": 13,
    "party": "R",
    "until": "2027-01-03",
@@ -7030,6 +6181,14 @@
    "until": "2027-01-03",
    "name": "Tim Moore",
    "bioguide": "M001236"
+  },
+  {
+   "state": "NE",
+   "district": 2,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Don Bacon",
+   "bioguide": "B001298"
   },
   {
    "state": "NJ",
@@ -7048,12 +6207,68 @@
    "bioguide": "K000398"
   },
   {
+   "state": "NJ",
+   "district": 12,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Bonnie Watson Coleman",
+   "bioguide": "W000822"
+  },
+  {
+   "state": "NV",
+   "district": 2,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Mark E. Amodei",
+   "bioguide": "A000369"
+  },
+  {
+   "state": "NY",
+   "district": 7,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Nydia M. Velázquez",
+   "bioguide": "V000081"
+  },
+  {
+   "state": "NY",
+   "district": 10,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Daniel S. Goldman",
+   "bioguide": "G000599"
+  },
+  {
+   "state": "NY",
+   "district": 12,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Jerrold Nadler",
+   "bioguide": "N000002"
+  },
+  {
+   "state": "NY",
+   "district": 13,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Adriano Espaillat",
+   "bioguide": "E000297"
+  },
+  {
    "state": "NY",
    "district": 17,
    "party": "R",
    "until": "2027-01-03",
    "name": "Michael Lawler",
    "bioguide": "L000599"
+  },
+  {
+   "state": "NY",
+   "district": 21,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Elise M. Stefanik",
+   "bioguide": "S001196"
   },
   {
    "state": "OH",
@@ -7089,6 +6304,14 @@
   },
   {
    "state": "PA",
+   "district": 3,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Dwight Evans",
+   "bioguide": "E000296"
+  },
+  {
+   "state": "PA",
    "district": 7,
    "party": "R",
    "until": "2027-01-03",
@@ -7112,6 +6335,30 @@
    "bioguide": "P000605"
   },
   {
+   "state": "SC",
+   "district": 1,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Nancy Mace",
+   "bioguide": "M000194"
+  },
+  {
+   "state": "SC",
+   "district": 5,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Ralph Norman",
+   "bioguide": "N000190"
+  },
+  {
+   "state": "SD",
+   "district": 0,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Dusty Johnson",
+   "bioguide": "J000301"
+  },
+  {
    "state": "TN",
    "district": 4,
    "party": "R",
@@ -7120,12 +6367,140 @@
    "bioguide": "D000616"
   },
   {
+   "state": "TN",
+   "district": 5,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Andrew Ogles",
+   "bioguide": "O000175"
+  },
+  {
+   "state": "TN",
+   "district": 6,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "John W. Rose",
+   "bioguide": "R000612"
+  },
+  {
+   "state": "TN",
+   "district": 9,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Steve Cohen",
+   "bioguide": "C001068"
+  },
+  {
+   "state": "TX",
+   "district": 2,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Dan Crenshaw",
+   "bioguide": "C001120"
+  },
+  {
+   "state": "TX",
+   "district": 8,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Morgan Luttrell",
+   "bioguide": "L000603"
+  },
+  {
+   "state": "TX",
+   "district": 9,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Al Green",
+   "bioguide": "G000553"
+  },
+  {
+   "state": "TX",
+   "district": 10,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Michael T. McCaul",
+   "bioguide": "M001157"
+  },
+  {
    "state": "TX",
    "district": 15,
    "party": "R",
    "until": "2027-01-03",
    "name": "Monica De La Cruz",
    "bioguide": "D000594"
+  },
+  {
+   "state": "TX",
+   "district": 19,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Jodey C. Arrington",
+   "bioguide": "A000375"
+  },
+  {
+   "state": "TX",
+   "district": 21,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Chip Roy",
+   "bioguide": "R000614"
+  },
+  {
+   "state": "TX",
+   "district": 22,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Troy E. Nehls",
+   "bioguide": "N000026"
+  },
+  {
+   "state": "TX",
+   "district": 30,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Jasmine Crockett",
+   "bioguide": "C001130"
+  },
+  {
+   "state": "TX",
+   "district": 32,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Julie Johnson",
+   "bioguide": "J000310"
+  },
+  {
+   "state": "TX",
+   "district": 33,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Marc A. Veasey",
+   "bioguide": "V000131"
+  },
+  {
+   "state": "TX",
+   "district": 37,
+   "party": "D",
+   "until": "2027-01-03",
+   "name": "Lloyd Doggett",
+   "bioguide": "D000399"
+  },
+  {
+   "state": "TX",
+   "district": 38,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Wesley Hunt",
+   "bioguide": "H001095"
+  },
+  {
+   "state": "UT",
+   "district": 4,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Burgess Owens",
+   "bioguide": "O000086"
   },
   {
    "state": "VA",
@@ -7144,6 +6519,14 @@
    "bioguide": "K000399"
   },
   {
+   "state": "WA",
+   "district": 4,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Dan Newhouse",
+   "bioguide": "N000189"
+  },
+  {
    "state": "WI",
    "district": 1,
    "party": "R",
@@ -7158,6 +6541,14 @@
    "until": "2027-01-03",
    "name": "Derrick Van Orden",
    "bioguide": "V000135"
+  },
+  {
+   "state": "WI",
+   "district": 7,
+   "party": "R",
+   "until": "2027-01-03",
+   "name": "Thomas P. Tiffany",
+   "bioguide": "T000165"
   }
  ]
 }

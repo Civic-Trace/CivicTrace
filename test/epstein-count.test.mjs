@@ -4,10 +4,14 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import {matcher,roster,count,hasText,COMMON} from '../scripts/epstein-count.mjs';
+import {REMOVED} from './fixtures/with-removed.mjs';
 import {epsteinState,epsteinCardHTML,EPSTEIN_NOTE} from '../public/epstein-mentions.js';
 
 // Every text below is from a real document in the Justice Department's Epstein Library (as copied in a public text mirror).
-const people=roster(),named=matcher(people);
+// Members taken off the site (Nov. 19 and Dec. 31, 2026) are still worked examples here: put them back for the test.
+const base=roster(),have=new Set(base.map(p=>p.id));
+const people=[...base,...REMOVED.house.members.map(x=>({...x,chamber:'H'})),...REMOVED.senate.senators.map(x=>({...x,chamber:'S'}))].filter(p=>p.id&&p.name&&(have.has(p.id)?base.includes(p):have.add(p.id)));
+const named=matcher(people);
 const ids=(t,sure=true)=>[...named(t)].filter(([,v])=>v.sure===sure).map(([k])=>k).sort();
 
 test('a title in front counts, with or without a first name', () => {
