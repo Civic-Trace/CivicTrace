@@ -3,7 +3,7 @@
 import {withRemovedHouse,withRemovedSenate} from './fixtures/with-removed.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {seatLayout,seatOrder,seatChart,dividerPath,partyLine,partyLineSaid,baseSaid,SEATS_2024,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS} from '../public/seats.js';
+import {seatLayout,seatOrder,seatChart,dividerPath,arrangeSeats,DIVIDER_STEPS,SEAT_SIZE,partyLine,partyLineSaid,baseSaid,SEATS_2024,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS} from '../public/seats.js';
 import {committeeKind,corporateCheck,membersByCandidate,corporateTotals,trackersOf,trackerTotals,kindTotals,conduitList,earmarkTotals,paymentTotals,keptEarmarks,conduitPayments,slimPayment,candidateRow,pastCandidates} from '../scripts/build-corporate-pacs.mjs';
 import {removedList} from '../scripts/remove-people.mjs';
 import fs from 'node:fs';
@@ -284,12 +284,28 @@ test('the named donors\' checks by cycle: read and saved, kept from the last fil
   assert.deepEqual(await namedDonors({cycles:[2024],byCand,apiKey:false,dir,log:()=>{}}),{donors:{},donorKeys:[]},'no key and no last file: none read');
 });
 
-test('the divider is one straight line between the parties, drawn under the dots',()=>{
-  const m=(id,party)=>({id,name:id,party,state:'ZZ'}),list=[...Array.from({length:30},(_,i)=>m('d'+i,'D')),...Array.from({length:20},(_,i)=>m('r'+i,'R'))];
-  const c=seatChart(list,{total:50,rows:3,r0:30,r1:60,dot:4,label:'T',statusOf:()=>'none'});
-  const d=/class="seats-divider" d="M([^"]+)"/.exec(c.svg);assert.ok(d,'a divider path');
-  assert.equal(d[1].split('L').length,2,'one straight line');assert.ok(c.svg.indexOf('seats-divider')<c.svg.indexOf('<circle'),'drawn under the dots');
-  assert.equal(dividerPath(seatOrder([m('d','D')],3,()=>'none'),[{r:1,a:1},{r:1,a:.5},{r:1,a:0}],0,0,4),'','no Republicans: no divider');
+test('the divider runs through a gutter in every row: each side counted exactly, no dot touched, a few clean turns',()=>{
+  for(const [D,R,total,rows,r0,r1,dot,label] of [[260,175,435,12,66,168,4.3,'House'],[56,44,100,5,44,100,5.6,'Senate']]){
+    const m=(id,party)=>({id,name:id,party,state:'ZZ'}),list=[...Array.from({length:D},(_,x)=>m('d'+x,'D')),...Array.from({length:R},(_,x)=>m('r'+x,'R'))];
+    for(const steps of [[0],DIVIDER_STEPS]){
+      const order=seatOrder(list,total,()=>'none'),a=arrangeSeats(order,seatLayout(total,rows,r0,r1),{dot,steps});
+      assert.equal(a.order.filter(x=>x?.party==='D').length,D);assert.equal(a.order.filter(x=>x?.party==='R').length,R);
+      assert.equal(a.cuts.length,rows,'every row has the divider');
+      const dr=dot*SEAT_SIZE;
+      a.pos.forEach((p,i)=>{const mm=a.order[i],c=a.cuts.find(x=>x.r===p.r);
+        // The side a seat is on: its party's.
+        assert.equal(p.a>c.a,mm.party==='D',`${label} ${mm.id} is on its party's side`);
+        // Its distance across the row to the radial line, and along the row's edges to the arcs between rows.
+        assert.ok(p.r*Math.sin(Math.abs(p.a-c.a))>dr+0.8,`${label} ${mm.id} clears the divider`);
+        assert.ok(a.step/2-dr>0.8,'and the arcs between rows');
+      });
+      assert.ok(a.pos.every(p=>p.a>=-1e-9&&p.a<=Math.PI+1e-9));
+      const path=dividerPath(a.cuts,a.step,0,0);assert.ok(path.startsWith('<path class="seats-divider" d="M'));
+      assert.equal((path.match(/A/g)||[]).length,steps.length>1?3:0,'a corner pair for each move of the divider; none for a straight one');
+    }
+  }
+  assert.equal(dividerPath([],5,0,0),'');
+  const none=seatOrder([{id:'d',name:'d',party:'D',state:'Z'}],3,()=>'none');assert.deepEqual(arrangeSeats(none,seatLayout(3,1,20,20),{dot:4}).cuts,[],'no Republicans: no divider');
 });
 test('the party line shows each party\'s change since the 2024 election, and the two mirror each other',()=>{
   assert.deepEqual(SEATS_2024,{House:{D:215,R:220},Senate:{D:45,I:2,R:53}});
