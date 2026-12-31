@@ -289,6 +289,20 @@ def cutout(m, segmenter, opts):
                 hit[int(min(m['eyes'][0][1], m['eyes'][1][1])):] = False
                 hit = cv2.dilate(hit.astype(np.uint8), np.ones((3, 3), np.uint8), iterations=2)
                 rgb = cv2.inpaint(np.ascontiguousarray(rgb), hit, 3, cv2.INPAINT_TELEA)
+    if os.environ.get('NOMATTE') is None and 'file' in opts and not opts.get('nomatte'):
+        # A stronger background cut (rembg's IS-Net): removes background only, never redraws the person.
+        from rembg import remove, new_session
+        global _MATTE
+        try:
+            _MATTE
+        except NameError:
+            _MATTE = new_session('isnet-general-use')
+        mt = np.array(remove(Image.fromarray(np.ascontiguousarray(rgb)), session=_MATTE, only_mask=True)).astype(np.float32) / 255.0
+        alpha = np.clip((mt - 0.3) / 0.4, 0, 1).astype(np.float32)
+        if opts.get('clear') == 'red':
+            r_, g_, b_ = (rgb[..., i].astype(np.float32) for i in range(3))
+            edge_ = cv2.distanceTransform((alpha > 0.5).astype(np.uint8), cv2.DIST_L2, 5) < 0.4 * m['gap']
+            alpha[(r_ > 110) & (r_ > 2 * g_) & (r_ > 1.6 * b_) & edge_] = 0
     # Keep only the person: drop loose specks of background the segmentation picked up.
     r = max(2, int(m['gap'] / 20))
     disk = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1))
