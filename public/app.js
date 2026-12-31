@@ -20,7 +20,7 @@ import {makeScorer,voteBill,markBasic,sixContext} from './scoring.js';
 import {applyLegalCheck} from './legal-checks.js';
 import {epsteinCardHTML} from './epstein-mentions.js';
 import {newTradesHTML,bindNewTrades,loadNewTrades} from './new-trades.js';
-import {money,hoverTips,anchorTip,fillTip,tableView,legend,rankBars,stackRows,divergingRows,leanRows,categoryBars,drawScatter,drawDelay,drawTradeTimeline,drawCaseTimeline,drawTreemap,sectorSpendBars,drawNetWorthYears,drawStocksTrades,drawTradeStrip,drawScoreCycles,pieSVG,squarify} from './charts.js';
+import {money,hoverTips,tipStop,anchorTip,fillTip,tableView,legend,rankBars,stackRows,divergingRows,leanRows,categoryBars,drawScatter,drawDelay,drawTradeTimeline,drawCaseTimeline,drawTreemap,sectorSpendBars,drawNetWorthYears,drawStocksTrades,drawTradeStrip,drawScoreCycles,pieSVG,squarify} from './charts.js';
 import {makeOrgs,whoOf,tipSpan,SMALL_DOLLAR_ABOUT} from './orgs.js';
 import {billFamilies,groupInfo,issueEvidence} from './bills.js';
 import {npOf,npLine,npDetails,npChip} from './nonprofits.js';
@@ -6138,7 +6138,7 @@ function bindTips(root){
     el.addEventListener('mouseenter',()=>{fillTip(tip,el);tip.classList.add('show');if(el.dataset.tipAnchor)anchorTip(tip,el);});
     el.addEventListener('mousemove',e=>{if(el.dataset.tipAnchor){anchorTip(tip,el);return;}const x=Math.max(10,Math.min(e.clientX+12,window.innerWidth-370));tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px';});
     el.addEventListener('mouseleave',()=>tip.classList.remove('show'));
-    el.setAttribute('tabindex','0');el.setAttribute('aria-label',el.dataset.tip);
+    tipStop(el);
     el.addEventListener('focus',()=>{const r=el.getBoundingClientRect();fillTip(tip,el);tip.style.left=Math.max(10,Math.min(r.left,window.innerWidth-370))+'px';tip.style.top=(r.bottom+6)+'px';tip.classList.add('show');if(el.dataset.tipAnchor)anchorTip(tip,el)});
     el.addEventListener('blur',()=>tip.classList.remove('show'));
   });

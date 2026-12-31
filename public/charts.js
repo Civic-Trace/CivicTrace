@@ -120,6 +120,13 @@ function placeCard(tip,x,y,above){
   tip.style.left=Math.max(10,Math.min(x,window.innerWidth-tip.offsetWidth-10))+'px';
   tip.style.top=(y+h>room?Math.max(8,Math.min(above-h-8,room-h)):y)+'px';
 }
+// A hover-card stop: reachable by keyboard and named by its text. An SVG shape or plain element has no role of its own, and
+// aria-label on one with no role is not allowed (axe "aria-prohibited-attr", 196 shapes on 12 profile pages: the money map's
+// hit areas, the Ethics Record's dots), so it gets role "group" (img would hide anything inside it from a screen reader); a link or button keeps its own.
+export function tipStop(el){
+  el.setAttribute('tabindex','0');el.setAttribute('aria-label',el.dataset.tip);
+  if(!el.getAttribute('role')&&!/^(A|BUTTON|INPUT|SELECT|SUMMARY|TEXTAREA)$/i.test(el.tagName))el.setAttribute('role','group');
+}
 export function hoverTips(root){
   const tip=document.querySelector('#tip');if(!tip||!root)return;
   root.querySelectorAll('[data-tip]').forEach(el=>{
@@ -128,7 +135,7 @@ export function hoverTips(root){
     el.addEventListener('mouseenter',()=>{fillTip(tip,el);tip.classList.add('show');if(el.dataset.tipAnchor)anchorTip(tip,el);});
     el.addEventListener('mousemove',e=>{if(el.dataset.tipAnchor){anchorTip(tip,el);return;}if(el.dataset.tipCard){placeCard(tip,e.clientX+12,e.clientY+14,e.clientY);return;}tip.style.left=Math.max(10,Math.min(e.clientX+12,window.innerWidth-370))+'px';tip.style.top=(e.clientY+14)+'px';});
     el.addEventListener('mouseleave',()=>tip.classList.remove('show'));
-    el.setAttribute('tabindex','0');el.setAttribute('aria-label',el.dataset.tip);
+    tipStop(el);
     el.addEventListener('focus',()=>{const r=el.getBoundingClientRect();fillTip(tip,el);tip.classList.add('show');if(el.dataset.tipCard){placeCard(tip,r.left,Math.max(8,r.bottom+6),r.top);return;}tip.style.left=Math.max(10,Math.min(r.left,window.innerWidth-370))+'px';tip.style.top=(r.bottom+6)+'px';tip.classList.add('show');if(el.dataset.tipAnchor)anchorTip(tip,el);});
     el.addEventListener('blur',()=>tip.classList.remove('show'));
   });
@@ -173,7 +180,8 @@ export function categoryBars(rows,{highlightLabel,otherLabel}){
 }
 
 // ---------- plotted charts (draw at the element's width) ----------
-const svgOpen=(W,H,label)=>`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(label)}">`;
+// role: "img" for a drawing; "group" when the drawing holds stops you can tab to (an img hides what is inside it from a screen reader).
+const svgOpen=(W,H,label,role='img')=>`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="${role}" aria-label="${esc(label)}">`;
 const niceMax=v=>{if(v<=0)return 1;const p=10**Math.floor(Math.log10(v)),n=v/p;return (n<=1?1:n<=2?2:n<=5?5:10)*p;};
 const t=d=>Date.parse(d+(d.length===7?'-15':''));
 
@@ -454,6 +462,6 @@ export function drawScoreCycles(el,pts,{selected=[],name='Score'}={}){
   pts.forEach((p,i)=>{const tip=p.pct==null?`${p.cycle-1}–${p.cycle}: not graded yet${p.why?` (${p.why})`:''}`:`${p.cycle-1}–${p.cycle}: ${name} ${p.pct.toFixed(1)}%${p.provisional?', provisional, no grade':` · Grade ${p.grade}`}`;
     g+=`<rect class="cx-hit sc-hit" x="${(cx(i)-band/2).toFixed(1)}" y="${top-8}" width="${band.toFixed(1)}" height="${bot-top+8}" data-tip="${esc(tip+' · Show this cycle')}" data-cycle="${p.cycle}" role="button" tabindex="0" aria-label="${esc(tip)}. Show this cycle"></rect>`;
     g+=`<text class="cx-tick" x="${cx(i).toFixed(1)}" y="${H-6}" text-anchor="middle">${short(p.cycle)}</text>`;});
-  el.innerHTML=svgOpen(W,H,`${name} by two-year cycle, ${pts[0].cycle-1} to ${pts.at(-1).cycle}`)+g+'</svg>';
+  el.innerHTML=svgOpen(W,H,`${name} by two-year cycle, ${pts[0].cycle-1} to ${pts.at(-1).cycle}`,'group')+g+'</svg>';
   hoverTips(el);
 }

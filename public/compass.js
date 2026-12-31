@@ -75,7 +75,7 @@ export function compassSvg({me,place,list,size,portrait}){
     <circle class="cmp-me-ring cmp-${party}" cx="${mx.toFixed(1)}" cy="${my.toFixed(1)}" r="20"/>${portrait?`<image href="${esc(portrait)}" x="${(mx-17).toFixed(1)}" y="${(my-17).toFixed(1)}" width="34" height="34" preserveAspectRatio="xMidYMid slice" clip-path="url(#cmp-me-clip)"/>`:''}
     <text class="cmp-me-name" x="${mx.toFixed(1)}" y="${(my+34).toFixed(1)}" text-anchor="middle">${esc(me.short||me.name)}</text>${here?`<text class="cmp-me-here" x="${mx.toFixed(1)}" y="${(my+48).toFixed(1)}" text-anchor="middle">and ${here} other${here===1?'':'s'}</text>`:''}
     <title>${esc(me.name)}: economic ${signedLean(place.x)}, ${UP} ${signedLean(place.y)}</title></g>`;
-  return `<svg class="cmp-svg" viewBox="0 0 ${S} ${S}" width="${S}" height="${S}" role="img" aria-label="Political compass: ${esc(me.name)} at economic ${signedLean(place?.x)}, ${UP} ${signedLean(place?.y)}${list?.length?`, with ${spots.reduce((t,s)=>t+s.people.length,0)} others`:''}">
+  return `<svg class="cmp-svg" viewBox="0 0 ${S} ${S}" width="${S}" height="${S}" role="group" aria-label="Political compass: ${esc(me.name)} at economic ${signedLean(place?.x)}, ${UP} ${signedLean(place?.y)}${list?.length?`, with ${spots.reduce((t,s)=>t+s.people.length,0)} others`:''}">
     ${q(pad,pad,'tl')}${q(pad+W/2,pad,'tr')}${q(pad,pad+W/2,'bl')}${q(pad+W/2,pad+W/2,'br')}<g class="cmp-grid">${grid}</g>
     <path class="cmp-axis" d="M${pad+W/2} ${pad}V${pad+W}M${pad} ${pad+W/2}H${pad+W}"/><rect class="cmp-frame" x="${pad}" y="${pad}" width="${W}" height="${W}"/>
     <text class="cmp-lab" x="${pad+W/2}" y="${pad-10}" text-anchor="middle">Authoritarian</text>
