@@ -118,8 +118,12 @@ const titleCase=s=>String(s||'').toLowerCase().replace(/\b([a-z])/g,c=>c.toUpper
 export function fecTables({weball,ccl,cm,summary,ie}){
   const cands=weball.split('\n').filter(Boolean).map(l=>l.split('|')).filter(v=>v[0].startsWith('H')).map(v=>({id:v[0],name:v[1],party:v[4],receipts:Number(v[5])||0,st:v[18],dist:v[19],end:mdy(v[27])}));
   const principal=new Map();for(const v of ccl.split('\n').filter(Boolean).map(l=>l.split('|')))if(v[5]==='P'&&(!principal.has(v[0])||v[1]==='2026'))principal.set(v[0],v[3]);
+  // A candidate whose only committee the FEC lists as authorized ("A", not principal "P") still has a campaign: the one with the most receipts
+  // stands in (Broderick, TN-4: C00876433 is "A" and was skipped, so the page showed no campaign money for a candidate who raised $128,640).
+  const authorized=new Map();for(const v of ccl.split('\n').filter(Boolean).map(l=>l.split('|')))if(v[5]==='A'&&v[1]==='2026')(authorized.get(v[0])||authorized.set(v[0],[]).get(v[0])).push(v[3]);
   const committees=new Map(cm.split('\n').filter(Boolean).map(l=>{const v=l.split('|');return [v[0],{name:v[1],type:v[9]}];}));
   const sl=summary.split(/\r?\n/).filter(Boolean),sh=parseCSV(sl[0]);const totals=new Map(sl.slice(1).map(l=>{const v=parseCSV(l);return [v[1],Object.fromEntries(sh.map((h,i)=>[h,v[i]]))];}));
+  for(const [cand,ids] of authorized)if(!principal.has(cand)){const best=ids.filter(id=>totals.has(id)).sort((a,b)=>(Number(totals.get(b).TTL_RECEIPTS)||0)-(Number(totals.get(a).TTL_RECEIPTS)||0))[0];if(best)principal.set(cand,best);}
   const il=ie.split(/\r?\n/).filter(Boolean),ih=parseCSV(il[0]);const byCand=new Map();
   const prev=new Map();let through='';
   for(const l of il.slice(1)){const v=parseCSV(l),r=Object.fromEntries(ih.map((h,i)=>[h,v[i]]));if(r.prev_file_num)prev.set(String(r.file_num),String(r.prev_file_num));{const d=dmy(r.receipt_dat);if(d>through)through=d;}if(r.ele_type!=='G'||!r.cand_id?.startsWith('H'))continue;(byCand.get(r.cand_id)||byCand.set(r.cand_id,[]).get(r.cand_id)).push(r);}

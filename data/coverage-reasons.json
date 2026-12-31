@@ -12,6 +12,9 @@
     }
   },
   "open": {
+    "public/money-periods.json": {
+      "broderick": "member-elect; the FEC lists their campaign committee C00876433 as authorized (A), not principal (P), so build-members-elect skipped it and showed no campaign money for $128,640 raised. Fixed in scripts/build-members-elect.mjs (Dec. 31, 2026); fills in after npm run house:elect and the next money-periods run."
+    },
     "public/employer-donors.json": {
       "ecarter": "ran for the Senate in 2026: this cycle's campaign committee is under their Senate candidate ID (S6GA00374), which build-employers did not read. Fixed in scripts/build-employers.mjs (Dec. 31, 2026); fills in on the next run of npm run employers:build",
       "moulton": "ran for the Senate in 2026 under S6MA00296; fixed in build-employers, fills in on its next run",
