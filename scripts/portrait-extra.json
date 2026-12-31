@@ -1834,5 +1834,67 @@
   "file": "data/portraits/mcdonaldrivet.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red"
+ },
+ "mcgarvey": {
+  "file": "data/portraits/mcgarvey.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "erase": [
+   [
+    40,
+    185,
+    90,
+    252
+   ]
+  ]
+ },
+ "mcgovern": {
+  "file": "data/portraits/mcgovern.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
+ },
+ "mciver": {
+  "file": "data/portraits/mciver.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
+ },
+ "menendez": {
+  "file": "data/portraits/menendez.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission"
+ },
+ "merkley": {
+  "file": "data/portraits/merkley.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission"
+ },
+ "messmer": {
+  "file": "data/portraits/messmer.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission"
+ },
+ "mharris": {
+  "file": "data/portraits/mharris.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "erase": [
+   [
+    58,
+    155,
+    74,
+    190
+   ]
+  ]
+ },
+ "mkennedy": {
+  "file": "data/portraits/mkennedy.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
+ },
+ "moylan": {
+  "file": "data/portraits/moylan.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
+ },
+ "murray": {
+  "file": "data/portraits/murray.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission"
  }
 }
