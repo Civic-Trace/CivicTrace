@@ -85,10 +85,10 @@ test('a new trade is accepted on its own: it never waits in the review desk, and
   assert.equal(shown.length,1);assert.equal(shown[0].checked,false);
 });
 
-test('a House Clerk filing decides the chamber when Disclosed mislabels it (Hern is a House member)',()=>{
+test('a House Clerk filing decides the chamber when Disclosed mislabels it (Hern sat in the House until the Senate seated him on Nov. 30, 2026)',()=>{
   const HC='https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf',SE='https://efdsearch.senate.gov/search/view/ptr/x/';
   assert.equal(chamberOfFiling(HC),'house');assert.equal(chamberOfFiling(SE),'senate');assert.equal(chamberOfFiling('https://oge.gov/x'),null);
-  assert.equal(whoIs({name:'Kevin Hern',state:'OK',chamber:'Senate'}).person,undefined);
+  assert.equal(whoIs({name:'Kevin Hern',state:'OK',chamber:'Senate'}).person?.id,'hern','a Senate-labelled filing is his now');
   assert.equal(whoIs({name:'Kevin Hern',state:'OK',chamber:'Senate'},undefined,HC).person?.id,'hern');
   // the state and name checks still apply: a namesake in another state, or a different first name, never matches
   assert.equal(whoIs({name:'Kevin Hern',state:'TX',chamber:'Senate'},undefined,HC).person,undefined);
