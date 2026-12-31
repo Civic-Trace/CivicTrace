@@ -62,12 +62,16 @@ export function dividerPath(order,pos,cx,cy,dot){
   const rows=new Map();pos.forEach((p,i)=>{if(!rows.has(p.r))rows.set(p.r,[]);rows.get(p.r).push({a:p.a,m:order[i]});});
   const radii=[...rows.keys()].sort((a,b)=>a-b),step=radii.length>1?radii[1]-radii[0]:dot*2.5;
   const cuts=[];
-  for(const r of radii){const row=rows.get(r).sort((a,b)=>b.a-a.a),k=row.findIndex(x=>x.m&&x.m.party==='R');
-    if(k>0)cuts.push([r,(row[k-1].a+row[k].a)/2]);}
+  for(const r of radii){const row=rows.get(r).sort((x,y)=>y.a-x.a),k=row.findIndex(x=>x.m&&x.m.party==='R');
+    // The room in this row between its last seat before the Republicans and its first Republican, less a seat's own width.
+    if(k>0){const pad=Math.min(dot*SEAT_SIZE*1.15/r,(row[k-1].a-row[k].a)/2);cuts.push({r,lo:row[k].a+pad,hi:row[k-1].a-pad});}}
   if(!cuts.length)return '';
+  // One straight line at the angle that fits all the rows best, drawn under the dots. The seats are placed in order of
+  // their angle, so every Democratic seat is on one side of it and every Republican seat on the other.
+  const mid=cuts.map(c=>(c.lo+c.hi)/2),theta=mid.reduce((x,y)=>x+y,0)/mid.length;
   const P=(r,a)=>`${(cx+r*Math.cos(a)).toFixed(1)} ${(cy-r*Math.sin(a)).toFixed(1)}`;
-  const pts=[P(cuts[0][0]-step*1.6,cuts[0][1]),...cuts.map(c=>P(c[0],c[1])),P(cuts.at(-1)[0]+step*1.6,cuts.at(-1)[1])];
-  return `<path class="seats-divider" d="M${pts.join('L')}" fill="none" stroke="#c9d1dc" stroke-width="2.2" stroke-dasharray="3 3" stroke-linejoin="round"/>`;
+  const d=`M${P(cuts[0].r-step*1.6,theta)}L${P(cuts.at(-1).r+step*1.6,theta)}`;
+  return `<path class="seats-divider" d="${d}" fill="none" stroke="#e6ebf2" stroke-width="1.8" stroke-linejoin="round"/>`;
 }
 
 // The seats each party held after the 2024 election (Ballotpedia, https://ballotpedia.org/United_States_Congress_elections,_2024):
@@ -78,10 +82,14 @@ const signed=d=>d>0?`<span class="seat-up" title="Seats gained">(+${d})</span>`:
 // "Democrats 260 (+45) · Republicans 175 (−45)": each party's seats and how many more or fewer than after the 2024 election.
 // base: that election's seats ({D,I,R}); without it, the counts alone.
 export function partyLine(parties,base=null){
-  const now=Object.fromEntries(parties),ps=['D','I','R'].filter(p=>now[p]||base?.[p]);
-  return ps.map(p=>`${PARTY_PLURAL[p]} ${now[p]||0}${base?` ${signed((now[p]||0)-(base[p]||0))}`:''}`).join(' · ');
+  const now=foldI(Object.fromEntries(parties)),was=base&&foldI(base),ps=['D','R'].filter(p=>now[p]||was?.[p]);
+  return ps.map(p=>`${PARTY_PLURAL[p]} ${now[p]||0}${was?` ${signed((now[p]||0)-(was[p]||0))}`:''}`).join(' · ');
 }
-export const partyLineSaid=(parties,base)=>{const now=Object.fromEntries(parties);return ['D','I','R'].filter(p=>now[p]||base?.[p]).map(p=>{const d=(now[p]||0)-(base[p]||0);return `${PARTY_PLURAL[p]} ${now[p]||0}, ${d>0?`${d} more`:d<0?`${-d} fewer`:'no change'}`;}).join('; ');};
+export const partyLineSaid=(parties,base)=>{const now=foldI(Object.fromEntries(parties)),was=foldI(base);return ['D','R'].filter(p=>now[p]||was[p]).map(p=>{const d=(now[p]||0)-(was[p]||0);return `${PARTY_PLURAL[p]} ${now[p]||0}, ${d>0?`${d} more`:d<0?`${-d} fewer`:'no change'}`;}).join('; ');};
+// Independents count with the party they caucus with (Sanders and King, with the Democrats), as on the Parties page.
+const foldI=o=>({...o,D:(o.D||0)+(o.I||0),I:0});
+// The line under a chamber's counts saying what the changes are measured from.
+export const baseSaid=l=>{const b=foldI(SEATS_2024[l]),i=SEATS_2024[l].I;return `Change since the 2024 election (${b.R} Republicans, ${b.D} Democrats${i?`, counting ${i} independents who caucus with them`:''}).`;};
 
 // One chamber's chart: the SVG, the counts by status (and vacant seats), and the counts by party. says: what each
 // status means on hover.
@@ -101,7 +109,7 @@ export function seatChart(list,{total,rows,r0,r1,dot,label,statusOf,says=SAYS,lo
   const seated=order.filter(Boolean),n=st=>seated.filter(m=>status(m)===st).length;
   const counts={took:n('took'),none:n('none'),waiting:n('waiting'),vacant:order.length-seated.length,...(lost.length?{lost:n('lost')}:{}),...(pending.length?{pending:n('pending')}:{})};
   const parties=['D','I','R'].map(p=>[p,seated.filter(m=>m.party===p).length]).filter(x=>x[1]);
-  const svg=`<svg class="seats-svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" aria-hidden="true" focusable="false">${fillOf?HATCH_DEF:''}${dots}${split}
+  const svg=`<svg class="seats-svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" aria-hidden="true" focusable="false">${fillOf?HATCH_DEF:''}${split}${dots}
     <text x="${cx}" y="${(cy-6).toFixed(1)}" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-weight="700" font-size="${Math.round(r0*0.62)}" fill="#eef2f7">${total}</text></svg>`;
   return {svg,counts,parties,label};
 }
