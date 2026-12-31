@@ -1,0 +1,4828 @@
+{
+ "about": "Who each job's output leaves out, and why (scripts/roster-check.mjs). A person with no reason is a gap to fix; anyone listed with a reason is left out on purpose.",
+ "built": "2026-12-31",
+ "counts": {
+  "public/attendance.json": {
+   "covers": "sitting",
+   "expected": 496,
+   "held": 496,
+   "explained": 0,
+   "open": 0,
+   "unexplained": 0
+  },
+  "public/get-it-done.json": {
+   "covers": "sitting",
+   "expected": 496,
+   "held": 496,
+   "explained": 0,
+   "open": 0,
+   "unexplained": 0
+  },
+  "public/across.json": {
+   "covers": "sitting",
+   "expected": 496,
+   "held": 495,
+   "explained": 1,
+   "open": 0,
+   "unexplained": 0
+  },
+  "public/group-ratings.json": {
+   "covers": "sitting",
+   "expected": 496,
+   "held": 495,
+   "explained": 1,
+   "open": 0,
+   "unexplained": 0
+  },
+  "public/committees.json": {
+   "covers": "sitting",
+   "expected": 496,
+   "held": 488,
+   "explained": 8,
+   "open": 0,
+   "unexplained": 0
+  },
+  "data/bmi-scores.json": {
+   "covers": "sitting",
+   "expected": 496,
+   "held": 496,
+   "explained": 0,
+   "open": 0,
+   "unexplained": 0
+  },
+  "public/business-donors.json": {
+   "covers": "sitting",
+   "expected": 496,
+   "held": 492,
+   "explained": 4,
+   "open": 0,
+   "unexplained": 0
+  },
+  "public/basic-pac-lines.json": {
+   "covers": "sitting-unprofiled",
+   "expected": 481,
+   "held": 476,
+   "explained": 5,
+   "open": 0,
+   "unexplained": 0
+  },
+  "public/employer-donors.json": {
+   "covers": "sitting",
+   "expected": 496,
+   "held": 487,
+   "explained": 5,
+   "open": 4,
+   "unexplained": 0
+  },
+  "public/legal-checks.json": {
+   "covers": "unprofiled",
+   "expected": 575,
+   "held": 573,
+   "explained": 2,
+   "open": 0,
+   "unexplained": 0
+  },
+  "data/disclosure-items.json": {
+   "covers": "sitting",
+   "expected": 496,
+   "held": 463,
+   "explained": 33,
+   "open": 0,
+   "unexplained": 0
+  },
+  "public/donor-periods.json": {
+   "covers": "all",
+   "expected": 590,
+   "held": 586,
+   "explained": 3,
+   "open": 1,
+   "unexplained": 0
+  },
+  "public/money-periods.json": {
+   "covers": "all",
+   "expected": 590,
+   "held": 6,
+   "explained": 10,
+   "open": 574,
+   "unexplained": 0
+  },
+  "public/top-issues.json": {
+   "covers": "all",
+   "expected": 590,
+   "held": 562,
+   "explained": 28,
+   "open": 0,
+   "unexplained": 0
+  },
+  "public/tracker-history.json": {
+   "covers": "all",
+   "expected": 590,
+   "held": 590,
+   "explained": 0,
+   "open": 0,
+   "unexplained": 0
+  },
+  "public/corporate-pacs.json": {
+   "covers": "all",
+   "expected": 590,
+   "held": 590,
+   "explained": 0,
+   "open": 0,
+   "unexplained": 0
+  },
+  "data/score-coverage.json": {
+   "covers": "all",
+   "expected": 590,
+   "held": 590,
+   "explained": 0,
+   "open": 0,
+   "unexplained": 0
+  },
+  "data/changes-snapshot.json": {
+   "covers": "all",
+   "expected": 590,
+   "held": 590,
+   "explained": 0,
+   "open": 0,
+   "unexplained": 0
+  }
+ },
+ "unexplained": [],
+ "gaps": {
+  "public/across.json": [
+   {
+    "id": "tedford",
+    "name": "Mark Tedford",
+    "chamber": "H",
+    "why": "took office 2026-11-30, under 90 days ago: records not built yet"
+   }
+  ],
+  "public/group-ratings.json": [
+   {
+    "id": "tedford",
+    "name": "Mark Tedford",
+    "chamber": "H",
+    "why": "took office 2026-11-30, under 90 days ago: records not built yet"
+   }
+  ],
+  "public/committees.json": [
+   {
+    "id": "brown",
+    "name": "Sherrod Brown",
+    "chamber": "S",
+    "why": "congress-legislators' committee membership file lists no committee for them (checked Dec. 31, 2026)"
+   },
+   {
+    "id": "pelosi",
+    "name": "Nancy Pelosi",
+    "chamber": "H",
+    "why": "congress-legislators' committee membership file lists no committee for them (checked Dec. 31, 2026)"
+   },
+   {
+    "id": "wahab",
+    "name": "Aisha Wahab",
+    "chamber": "H",
+    "why": "congress-legislators' committee membership file lists no committee for them (checked Dec. 31, 2026)"
+   },
+   {
+    "id": "scalise",
+    "name": "Steve Scalise",
+    "chamber": "H",
+    "why": "congress-legislators' committee membership file lists no committee for them (checked Dec. 31, 2026)"
+   },
+   {
+    "id": "mjohnson",
+    "name": "Mike Johnson",
+    "chamber": "H",
+    "why": "congress-legislators' committee membership file lists no committee for them (checked Dec. 31, 2026)"
+   },
+   {
+    "id": "clark",
+    "name": "Katherine M. Clark",
+    "chamber": "H",
+    "why": "congress-legislators' committee membership file lists no committee for them (checked Dec. 31, 2026)"
+   },
+   {
+    "id": "jeffries",
+    "name": "Hakeem S. Jeffries",
+    "chamber": "H",
+    "why": "congress-legislators' committee membership file lists no committee for them (checked Dec. 31, 2026)"
+   },
+   {
+    "id": "tedford",
+    "name": "Mark Tedford",
+    "chamber": "H",
+    "why": "took office 2026-11-30, under 90 days ago: records not built yet"
+   }
+  ],
+  "public/business-donors.json": [
+   {
+    "id": "blair",
+    "name": "Everton Blair Jr.",
+    "chamber": "H",
+    "why": "read, no PAC checks from companies this cycle (public/corporate-pacs.json: $0, 0 checks)"
+   },
+   {
+    "id": "zinke",
+    "name": "Ryan K. Zinke",
+    "chamber": "H",
+    "why": "read, no PAC checks from companies this cycle (public/corporate-pacs.json: $0, 0 checks)"
+   },
+   {
+    "id": "watsoncoleman",
+    "name": "Bonnie Watson Coleman",
+    "chamber": "H",
+    "why": "read, no PAC checks from companies this cycle (public/corporate-pacs.json: $0, 0 checks)"
+   },
+   {
+    "id": "jjohnson",
+    "name": "Julie Johnson",
+    "chamber": "H",
+    "why": "read, no PAC checks from companies this cycle (public/corporate-pacs.json: $0, 0 checks)"
+   }
+  ],
+  "public/basic-pac-lines.json": [
+   {
+    "id": "sanders",
+    "name": "Bernard Sanders",
+    "chamber": "S",
+    "why": "read, no PAC checks from companies this cycle (public/corporate-pacs.json: $0, 0 checks)"
+   },
+   {
+    "id": "blair",
+    "name": "Everton Blair Jr.",
+    "chamber": "H",
+    "why": "read, no PAC checks from companies this cycle (public/corporate-pacs.json: $0, 0 checks)"
+   },
+   {
+    "id": "zinke",
+    "name": "Ryan K. Zinke",
+    "chamber": "H",
+    "why": "read, no PAC checks from companies this cycle (public/corporate-pacs.json: $0, 0 checks)"
+   },
+   {
+    "id": "watsoncoleman",
+    "name": "Bonnie Watson Coleman",
+    "chamber": "H",
+    "why": "read, no PAC checks from companies this cycle (public/corporate-pacs.json: $0, 0 checks)"
+   },
+   {
+    "id": "jjohnson",
+    "name": "Julie Johnson",
+    "chamber": "H",
+    "why": "read, no PAC checks from companies this cycle (public/corporate-pacs.json: $0, 0 checks)"
+   }
+  ],
+  "public/employer-donors.json": [
+   {
+    "id": "ecarter",
+    "name": "Earl L. \"Buddy\" Carter",
+    "chamber": "H",
+    "why": null,
+    "open": "no itemized gifts found for their campaign committees in the FEC file; may have run under a new candidate ID. Not checked yet."
+   },
+   {
+    "id": "blair",
+    "name": "Everton Blair Jr.",
+    "chamber": "H",
+    "why": "read, no PAC checks from companies this cycle (public/corporate-pacs.json: $0, 0 checks)"
+   },
+   {
+    "id": "moulton",
+    "name": "Seth Moulton",
+    "chamber": "H",
+    "why": null,
+    "open": "same as ecarter"
+   },
+   {
+    "id": "morrison",
+    "name": "Kelly Morrison",
+    "chamber": "H",
+    "why": null,
+    "open": "same as ecarter"
+   },
+   {
+    "id": "zinke",
+    "name": "Ryan K. Zinke",
+    "chamber": "H",
+    "why": "read, no PAC checks from companies this cycle (public/corporate-pacs.json: $0, 0 checks)"
+   },
+   {
+    "id": "watsoncoleman",
+    "name": "Bonnie Watson Coleman",
+    "chamber": "H",
+    "why": "read, no PAC checks from companies this cycle (public/corporate-pacs.json: $0, 0 checks)"
+   },
+   {
+    "id": "ocasiocortez",
+    "name": "Alexandria Ocasio-Cortez",
+    "chamber": "H",
+    "why": "read, no PAC checks from companies this cycle (public/corporate-pacs.json: $0, 0 checks)"
+   },
+   {
+    "id": "jjohnson",
+    "name": "Julie Johnson",
+    "chamber": "H",
+    "why": "read, no PAC checks from companies this cycle (public/corporate-pacs.json: $0, 0 checks)"
+   },
+   {
+    "id": "hunt",
+    "name": "Wesley Hunt",
+    "chamber": "H",
+    "why": null,
+    "open": "same as ecarter"
+   }
+  ],
+  "public/legal-checks.json": [
+   {
+    "id": "mills",
+    "name": "Cory Mills",
+    "chamber": "H",
+    "why": "legal: 1 record naming them waits to be read (data/legal-review-queue.json)"
+   },
+   {
+    "id": "omar",
+    "name": "Ilhan Omar",
+    "chamber": "H",
+    "why": "legal: 1 record naming them waits to be read (data/legal-review-queue.json)"
+   }
+  ],
+  "data/disclosure-items.json": [
+   {
+    "id": "blumenthal",
+    "name": "Richard Blumenthal",
+    "chamber": "S",
+    "why": "disclosure not read: senate"
+   },
+   {
+    "id": "bluntrochester",
+    "name": "Lisa Blunt Rochester",
+    "chamber": "S",
+    "why": "disclosure not read: senate"
+   },
+   {
+    "id": "durbin",
+    "name": "Richard J. Durbin",
+    "chamber": "S",
+    "why": "disclosure not read: senate"
+   },
+   {
+    "id": "vanhollen",
+    "name": "Chris Van Hollen",
+    "chamber": "S",
+    "why": "disclosure not read: senate"
+   },
+   {
+    "id": "king",
+    "name": "Angus S. King, Jr.",
+    "chamber": "S",
+    "why": "disclosure not read: senate"
+   },
+   {
+    "id": "cortezmasto",
+    "name": "Catherine Cortez Masto",
+    "chamber": "S",
+    "why": "disclosure not read: senate"
+   },
+   {
+    "id": "hagerty",
+    "name": "Bill Hagerty",
+    "chamber": "S",
+    "why": "disclosure not read: senate"
+   },
+   {
+    "id": "justice",
+    "name": "James C. Justice",
+    "chamber": "S",
+    "why": "disclosure not read: senate"
+   },
+   {
+    "id": "mrogers",
+    "name": "Mike Rogers",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "gosar",
+    "name": "Paul A. Gosar",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "matsui",
+    "name": "Doris O. Matsui",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "wahab",
+    "name": "Aisha Wahab",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "khanna",
+    "name": "Ro Khanna",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "whitesides",
+    "name": "George Whitesides",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "sherman",
+    "name": "Brad Sherman",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "bilirakis",
+    "name": "Gus M. Bilirakis",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "quigley",
+    "name": "Mike Quigley",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "guthrie",
+    "name": "Brett Guthrie",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "hrogers",
+    "name": "Harold Rogers",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "tcarter",
+    "name": "Troy A. Carter",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "craig",
+    "name": "Angie Craig",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "emmer",
+    "name": "Tom Emmer",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "guest",
+    "name": "Michael Guest",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "titus",
+    "name": "Dina Titus",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "nadler",
+    "name": "Jerrold Nadler",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "stefanik",
+    "name": "Elise M. Stefanik",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "harshbarger",
+    "name": "Diana Harshbarger",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "fleischmann",
+    "name": "Charles J. \"Chuck\" Fleischmann",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "self",
+    "name": "Keith Self",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "mccaul",
+    "name": "Michael T. McCaul",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "castro",
+    "name": "Joaquin Castro",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "gonzalez",
+    "name": "Vicente Gonzalez",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   },
+   {
+    "id": "gmoore",
+    "name": "Gwen Moore",
+    "chamber": "H",
+    "why": "disclosure not read: scanned"
+   }
+  ],
+  "public/donor-periods.json": [
+   {
+    "id": "blair",
+    "name": "Everton Blair Jr.",
+    "chamber": "H",
+    "why": null,
+    "open": "seated Sept. 1, 2026 (special election); his PAC history isn't built. Not checked yet."
+   },
+   {
+    "id": "jones",
+    "name": "Eric Jones",
+    "chamber": "E",
+    "why": "member-elect: no PAC checks on file yet"
+   },
+   {
+    "id": "barringer",
+    "name": "Paul Barringer",
+    "chamber": "E",
+    "why": "member-elect: no PAC checks on file yet"
+   },
+   {
+    "id": "womacknc",
+    "name": "LaKesha Womack",
+    "chamber": "E",
+    "why": "member-elect: no PAC checks on file yet"
+   }
+  ],
+  "public/money-periods.json": [
+   {
+    "id": "murkowski",
+    "name": "Lisa Murkowski",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "britt",
+    "name": "Katie Boyd Britt",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "tuberville",
+    "name": "Tommy Tuberville",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "boozman",
+    "name": "John Boozman",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "cotton",
+    "name": "Tom Cotton",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "gallego",
+    "name": "Ruben Gallego",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "kelly",
+    "name": "Mark Kelly",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "padilla",
+    "name": "Alex Padilla",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "schiff",
+    "name": "Adam B. Schiff",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "bennet",
+    "name": "Michael F. Bennet",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "hickenlooper",
+    "name": "John W. Hickenlooper",
+    "chamber": "S",
+    "why": "money-periods: the FEC's candidate summaries have no row for 2021–2022, 2023–2024 (not a candidate then), so their committee totals for those cycles aren't read yet"
+   },
+   {
+    "id": "blumenthal",
+    "name": "Richard Blumenthal",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "cmurphy",
+    "name": "Christopher Murphy",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "bluntrochester",
+    "name": "Lisa Blunt Rochester",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "coons",
+    "name": "Christopher A. Coons",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "moody",
+    "name": "Ashley Moody",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "rscott",
+    "name": "Rick Scott",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "ossoff",
+    "name": "Jon Ossoff",
+    "chamber": "S",
+    "why": "money-periods: the FEC's candidate summaries have no row for 2021–2022, 2023–2024 (not a candidate then), so their committee totals for those cycles aren't read yet"
+   },
+   {
+    "id": "warnock",
+    "name": "Raphael G. Warnock",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "hirono",
+    "name": "Mazie K. Hirono",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "schatz",
+    "name": "Brian Schatz",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "ernst",
+    "name": "Joni Ernst",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "grassley",
+    "name": "Chuck Grassley",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "crapo",
+    "name": "Mike Crapo",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "risch",
+    "name": "James E. Risch",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "duckworth",
+    "name": "Tammy Duckworth",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "durbin",
+    "name": "Richard J. Durbin",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "banks",
+    "name": "Jim Banks",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "young",
+    "name": "Todd Young",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "moran",
+    "name": "Jerry Moran",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mcconnell",
+    "name": "Mitch McConnell",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "paul",
+    "name": "Rand Paul",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "cassidy",
+    "name": "Bill Cassidy",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "kennedy",
+    "name": "John Kennedy",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "markey",
+    "name": "Edward J. Markey",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "warren",
+    "name": "Elizabeth Warren",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "alsobrooks",
+    "name": "Angela D. Alsobrooks",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "vanhollen",
+    "name": "Chris Van Hollen",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "king",
+    "name": "Angus S. King, Jr.",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "peters",
+    "name": "Gary C. Peters",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "slotkin",
+    "name": "Elissa Slotkin",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "klobuchar",
+    "name": "Amy Klobuchar",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "smith",
+    "name": "Tina Smith",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "hawley",
+    "name": "Josh Hawley",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "schmitt",
+    "name": "Eric Schmitt",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "wicker",
+    "name": "Roger F. Wicker",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "daines",
+    "name": "Steve Daines",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "sheehy",
+    "name": "Tim Sheehy",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "budd",
+    "name": "Ted Budd",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "tillis",
+    "name": "Thom Tillis",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "cramer",
+    "name": "Kevin Cramer",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "hoeven",
+    "name": "John Hoeven",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "fischer",
+    "name": "Deb Fischer",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "ricketts",
+    "name": "Pete Ricketts",
+    "chamber": "S",
+    "why": "money-periods: the FEC's candidate summaries have no row for 2009–2010, 2011–2012, 2013–2014, 2015–2016, 2017–2018, 2019–2020, 2021–2022 (not a candidate then), so their committee totals for those cycles aren't read yet"
+   },
+   {
+    "id": "hassan",
+    "name": "Margaret Wood Hassan",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "shaheen",
+    "name": "Jeanne Shaheen",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "booker",
+    "name": "Cory A. Booker",
+    "chamber": "S",
+    "why": "money-periods: the FEC's candidate summaries have no row for 2015–2016, 2017–2018, 2021–2022, 2023–2024 (not a candidate then), so their committee totals for those cycles aren't read yet"
+   },
+   {
+    "id": "kim",
+    "name": "Andy Kim",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "heinrich",
+    "name": "Martin Heinrich",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "lujan",
+    "name": "Ben Ray Luján",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "cortezmasto",
+    "name": "Catherine Cortez Masto",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "rosen",
+    "name": "Jacky Rosen",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "gillibrand",
+    "name": "Kirsten E. Gillibrand",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "schumer",
+    "name": "Charles E. Schumer",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "brown",
+    "name": "Sherrod Brown",
+    "chamber": "S",
+    "why": "money-periods: the FEC's candidate summaries have no row for 2007–2008, 2009–2010, 2013–2014, 2015–2016, 2019–2020, 2021–2022 (not a candidate then), so their committee totals for those cycles aren't read yet"
+   },
+   {
+    "id": "moreno",
+    "name": "Bernie Moreno",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "hern",
+    "name": "Kevin Hern",
+    "chamber": "S",
+    "why": "took office 2026-11-30, under 90 days ago: records not built yet"
+   },
+   {
+    "id": "lankford",
+    "name": "James Lankford",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "merkley",
+    "name": "Jeff Merkley",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "wyden",
+    "name": "Ron Wyden",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "fetterman",
+    "name": "John Fetterman",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mccormick",
+    "name": "David McCormick",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "reed",
+    "name": "Jack Reed",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "whitehouse",
+    "name": "Sheldon Whitehouse",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "tscott",
+    "name": "Tim Scott",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "rounds",
+    "name": "Mike Rounds",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "thune",
+    "name": "John Thune",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "blackburn",
+    "name": "Marsha Blackburn",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "hagerty",
+    "name": "Bill Hagerty",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "cornyn",
+    "name": "John Cornyn",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "cruz",
+    "name": "Ted Cruz",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "curtis",
+    "name": "John R. Curtis",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "lee",
+    "name": "Mike Lee",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "kaine",
+    "name": "Tim Kaine",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "warner",
+    "name": "Mark R. Warner",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "sanders",
+    "name": "Bernard Sanders",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "welch",
+    "name": "Peter Welch",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "cantwell",
+    "name": "Maria Cantwell",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "murray",
+    "name": "Patty Murray",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "baldwin",
+    "name": "Tammy Baldwin",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "johnson",
+    "name": "Ron Johnson",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "capito",
+    "name": "Shelley Moore Capito",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "justice",
+    "name": "James C. Justice",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "barrasso",
+    "name": "John Barrasso",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "lummis",
+    "name": "Cynthia M. Lummis",
+    "chamber": "S",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "begich",
+    "name": "Nicholas J. Begich III",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "moore",
+    "name": "Barry Moore",
+    "chamber": "H",
+    "why": "money-periods: the FEC's candidate total for 2025–2026 ($8,905,715) differs from the committee's on the profile ($4,271,569)"
+   },
+   {
+    "id": "figures",
+    "name": "Shomari Figures",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mrogers",
+    "name": "Mike Rogers",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "aderholt",
+    "name": "Robert B. Aderholt",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "strong",
+    "name": "Dale W. Strong",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "palmer",
+    "name": "Gary J. Palmer",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "sewell",
+    "name": "Terri A. Sewell",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "crawford",
+    "name": "Eric A. \"Rick\" Crawford",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "hill",
+    "name": "J. French Hill",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "womack",
+    "name": "Steve Womack",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "westerman",
+    "name": "Bruce Westerman",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "radewagen",
+    "name": "Aumua Amata Coleman Radewagen",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "schweikert",
+    "name": "David Schweikert",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "crane",
+    "name": "Elijah Crane",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "ansari",
+    "name": "Yassamin Ansari",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "stanton",
+    "name": "Greg Stanton",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "abiggs",
+    "name": "Andy Biggs",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "grijalva",
+    "name": "Adelita S. Grijalva",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "hamadeh",
+    "name": "Abraham J. Hamadeh",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "gosar",
+    "name": "Paul A. Gosar",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "huffman",
+    "name": "Jared Huffman",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mcclintock",
+    "name": "Tom McClintock",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "bera",
+    "name": "Ami Bera",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "matsui",
+    "name": "Doris O. Matsui",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "garamendi",
+    "name": "John Garamendi",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "harder",
+    "name": "Josh Harder",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "desaulnier",
+    "name": "Mark DeSaulnier",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "pelosi",
+    "name": "Nancy Pelosi",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "simon",
+    "name": "Lateefah Simon",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "gray",
+    "name": "Adam Gray",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "wahab",
+    "name": "Aisha Wahab",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mullin",
+    "name": "Kevin Mullin",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "liccardo",
+    "name": "Sam T. Liccardo",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "khanna",
+    "name": "Ro Khanna",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "lofgren",
+    "name": "Zoe Lofgren",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "panetta",
+    "name": "Jimmy Panetta",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "fong",
+    "name": "Vince Fong",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "costa",
+    "name": "Jim Costa",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "obernolte",
+    "name": "Jay Obernolte",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "carbajal",
+    "name": "Salud O. Carbajal",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "ruiz",
+    "name": "Raul Ruiz",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "brownley",
+    "name": "Julia Brownley",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "whitesides",
+    "name": "George Whitesides",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "chu",
+    "name": "Judy Chu",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "rivas",
+    "name": "Luz M. Rivas",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "friedman",
+    "name": "Laura Friedman",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "cisneros",
+    "name": "Gilbert Ray Cisneros, Jr.",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "sherman",
+    "name": "Brad Sherman",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "aguilar",
+    "name": "Pete Aguilar",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "ntorres",
+    "name": "Norma J. Torres",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "lieu",
+    "name": "Ted Lieu",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "kamlagerdove",
+    "name": "Sydney Kamlager-Dove",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "sanchez",
+    "name": "Linda T. Sánchez",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "takano",
+    "name": "Mark Takano",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "ykim",
+    "name": "Young Kim",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "calvert",
+    "name": "Ken Calvert",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "rgarcia",
+    "name": "Robert Garcia",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "waters",
+    "name": "Maxine Waters",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "barragan",
+    "name": "Nanette Diaz Barragán",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "tran",
+    "name": "Derek Tran",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "correa",
+    "name": "J. Luis Correa",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "min",
+    "name": "Dave Min",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "issa",
+    "name": "Darrell Issa",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "levin",
+    "name": "Mike Levin",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "speters",
+    "name": "Scott H. Peters",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "jacobs",
+    "name": "Sara Jacobs",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "vargas",
+    "name": "Juan Vargas",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "degette",
+    "name": "Diana DeGette",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "neguse",
+    "name": "Joe Neguse",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "hurd",
+    "name": "Jeff Hurd",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "crow",
+    "name": "Jason Crow",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "pettersen",
+    "name": "Brittany Pettersen",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "larson",
+    "name": "John B. Larson",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "courtney",
+    "name": "Joe Courtney",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "delauro",
+    "name": "Rosa L. DeLauro",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "himes",
+    "name": "James A. Himes",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "hayes",
+    "name": "Jahana Hayes",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "norton",
+    "name": "Eleanor Holmes Norton",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mcbride",
+    "name": "Sarah McBride",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "patronis",
+    "name": "Jimmy Patronis",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "dunn",
+    "name": "Neal P. Dunn",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "cammack",
+    "name": "Kat Cammack",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "bean",
+    "name": "Aaron Bean",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "rutherford",
+    "name": "John H. Rutherford",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "fine",
+    "name": "Randy Fine",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mills",
+    "name": "Cory Mills",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "haridopolos",
+    "name": "Mike Haridopolos",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "soto",
+    "name": "Darren Soto",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "frost",
+    "name": "Maxwell Frost",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "webster",
+    "name": "Daniel Webster",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "bilirakis",
+    "name": "Gus M. Bilirakis",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "luna",
+    "name": "Anna Paulina Luna",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "llee",
+    "name": "Laurel M. Lee",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "buchanan",
+    "name": "Vern Buchanan",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "steube",
+    "name": "W. Gregory Steube",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "franklin",
+    "name": "Scott Franklin",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "donalds",
+    "name": "Byron Donalds",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mast",
+    "name": "Brian J. Mast",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "frankel",
+    "name": "Lois Frankel",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "moskowitz",
+    "name": "Jared Moskowitz",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "fwilson",
+    "name": "Frederica S. Wilson",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "wassermanschultz",
+    "name": "Debbie Wasserman Schultz",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "diazbalart",
+    "name": "Mario Diaz-Balart",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "salazar",
+    "name": "Maria Elvira Salazar",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "gimenez",
+    "name": "Carlos A. Gimenez",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "ecarter",
+    "name": "Earl L. \"Buddy\" Carter",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "bishop",
+    "name": "Sanford D. Bishop, Jr.",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "jack",
+    "name": "Brian Jack",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "hjohnson",
+    "name": "Henry C. \"Hank\" Johnson, Jr.",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "nwilliams",
+    "name": "Nikema Williams",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mcbath",
+    "name": "Lucy McBath",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "rmccormick",
+    "name": "Richard McCormick",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "ascott",
+    "name": "Austin Scott",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "clyde",
+    "name": "Andrew S. Clyde",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "loudermilk",
+    "name": "Barry Loudermilk",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "allen",
+    "name": "Rick W. Allen",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "blair",
+    "name": "Everton Blair Jr.",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "fuller",
+    "name": "Clay Fuller",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "moylan",
+    "name": "James C. Moylan",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "case",
+    "name": "Ed Case",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "tokuda",
+    "name": "Jill N. Tokuda",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "feenstra",
+    "name": "Randy Feenstra",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "fulcher",
+    "name": "Russ Fulcher",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "simpson",
+    "name": "Michael K. Simpson",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "jjackson",
+    "name": "Jonathan L. Jackson",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "rkelly",
+    "name": "Robin L. Kelly",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "ramirez",
+    "name": "Delia C. Ramirez",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "jgarcia",
+    "name": "Jesús G. \"Chuy\" García",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "quigley",
+    "name": "Mike Quigley",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "casten",
+    "name": "Sean Casten",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "ddavis",
+    "name": "Danny K. Davis",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "krishnamoorthi",
+    "name": "Raja Krishnamoorthi",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "schakowsky",
+    "name": "Janice D. Schakowsky",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "schneider",
+    "name": "Bradley Scott Schneider",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "foster",
+    "name": "Bill Foster",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "bost",
+    "name": "Mike Bost",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "budzinski",
+    "name": "Nikki Budzinski",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "underwood",
+    "name": "Lauren Underwood",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mmiller",
+    "name": "Mary E. Miller",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "lahood",
+    "name": "Darin LaHood",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "sorensen",
+    "name": "Eric Sorensen",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mrvan",
+    "name": "Frank J. Mrvan",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "yakym",
+    "name": "Rudy Yakym III",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "stutzman",
+    "name": "Marlin A. Stutzman",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "baird",
+    "name": "James R. Baird",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "shreve",
+    "name": "Jefferson Shreve",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "carson",
+    "name": "André Carson",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "messmer",
+    "name": "Mark B. Messmer",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "houchin",
+    "name": "Erin Houchin",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mann",
+    "name": "Tracey Mann",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "schmidt",
+    "name": "Derek Schmidt",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "davids",
+    "name": "Sharice Davids",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "estes",
+    "name": "Ron Estes",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "comer",
+    "name": "James Comer",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "guthrie",
+    "name": "Brett Guthrie",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mcgarvey",
+    "name": "Morgan McGarvey",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "massie",
+    "name": "Thomas Massie",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "hrogers",
+    "name": "Harold Rogers",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "barr",
+    "name": "Andy Barr",
+    "chamber": "H",
+    "why": "money-periods: the FEC's candidate total for 2025–2026 ($26,374,140) differs from the committee's on the profile ($13,154,769)"
+   },
+   {
+    "id": "scalise",
+    "name": "Steve Scalise",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "tcarter",
+    "name": "Troy A. Carter",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "higgins",
+    "name": "Clay Higgins",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mjohnson",
+    "name": "Mike Johnson",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "letlow",
+    "name": "Julia Letlow",
+    "chamber": "H",
+    "why": "money-periods: the FEC's candidate total for 2025–2026 ($9,641,361) differs from the committee's on the profile ($7,562,520)"
+   },
+   {
+    "id": "fields",
+    "name": "Cleo Fields",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "neal",
+    "name": "Richard E. Neal",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mcgovern",
+    "name": "James P. McGovern",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "trahan",
+    "name": "Lori Trahan",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "auchincloss",
+    "name": "Jake Auchincloss",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "clark",
+    "name": "Katherine M. Clark",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "moulton",
+    "name": "Seth Moulton",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "pressley",
+    "name": "Ayanna Pressley",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "lynch",
+    "name": "Stephen F. Lynch",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "keating",
+    "name": "William R. Keating",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "aharris",
+    "name": "Andy Harris",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "olszewski",
+    "name": "Johnny Olszewski, Jr.",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "elfreth",
+    "name": "Sarah Elfreth",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "ivey",
+    "name": "Glenn Ivey",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "hoyer",
+    "name": "Steny H. Hoyer",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mcclaindelaney",
+    "name": "April McClain Delaney",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mfume",
+    "name": "Kweisi Mfume",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "raskin",
+    "name": "Jamie Raskin",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "pingree",
+    "name": "Chellie Pingree",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "golden",
+    "name": "Jared F. Golden",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "bergman",
+    "name": "Jack Bergman",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "moolenaar",
+    "name": "John R. Moolenaar",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "scholten",
+    "name": "Hillary J. Scholten",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "walberg",
+    "name": "Tim Walberg",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "dingell",
+    "name": "Debbie Dingell",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mcdonaldrivet",
+    "name": "Kristen McDonald Rivet",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mcclain",
+    "name": "Lisa C. McClain",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "james",
+    "name": "John James",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "stevens",
+    "name": "Haley M. Stevens",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "tlaib",
+    "name": "Rashida Tlaib",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "thanedar",
+    "name": "Shri Thanedar",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "finstad",
+    "name": "Brad Finstad",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "craig",
+    "name": "Angie Craig",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "morrison",
+    "name": "Kelly Morrison",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mccollum",
+    "name": "Betty McCollum",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "omar",
+    "name": "Ilhan Omar",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "emmer",
+    "name": "Tom Emmer",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "fischbach",
+    "name": "Michelle Fischbach",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "stauber",
+    "name": "Pete Stauber",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "bell",
+    "name": "Wesley Bell",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "onder",
+    "name": "Robert F. Onder, Jr.",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "alford",
+    "name": "Mark Alford",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "cleaver",
+    "name": "Emanuel Cleaver",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "graves",
+    "name": "Sam Graves",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "burlison",
+    "name": "Eric Burlison",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "jsmith",
+    "name": "Jason Smith",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "kinghinds",
+    "name": "Kimberlyn King-Hinds",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "tkelly",
+    "name": "Trent Kelly",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "bthompson",
+    "name": "Bennie G. Thompson",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "guest",
+    "name": "Michael Guest",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "ezell",
+    "name": "Mike Ezell",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "zinke",
+    "name": "Ryan K. Zinke",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "downing",
+    "name": "Troy Downing",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "davisnc",
+    "name": "Donald G. Davis",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "ross",
+    "name": "Deborah K. Ross",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "foushee",
+    "name": "Valerie P. Foushee",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "foxx",
+    "name": "Virginia Foxx",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "rouzer",
+    "name": "David Rouzer",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mharris",
+    "name": "Mark Harris",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "harrigan",
+    "name": "Pat Harrigan",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "edwards",
+    "name": "Chuck Edwards",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "adams",
+    "name": "Alma S. Adams",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "fedorchak",
+    "name": "Julie Fedorchak",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "flood",
+    "name": "Mike Flood",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "bacon",
+    "name": "Don Bacon",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "asmith",
+    "name": "Adrian Smith",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "goodlander",
+    "name": "Maggie Goodlander",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "norcross",
+    "name": "Donald Norcross",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "conaway",
+    "name": "Herbert C. Conaway, Jr.",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "csmith",
+    "name": "Christopher H. Smith",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "gottheimer",
+    "name": "Josh Gottheimer",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "pallone",
+    "name": "Frank Pallone, Jr.",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "menendez",
+    "name": "Robert Menendez",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "pou",
+    "name": "Nellie Pou",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mciver",
+    "name": "LaMonica McIver",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mejia",
+    "name": "Analilia Mejia",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "watsoncoleman",
+    "name": "Bonnie Watson Coleman",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "stansbury",
+    "name": "Melanie A. Stansbury",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "vasquez",
+    "name": "Gabe Vasquez",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "legerfernandez",
+    "name": "Teresa Leger Fernandez",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "titus",
+    "name": "Dina Titus",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "amodei",
+    "name": "Mark E. Amodei",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "slee",
+    "name": "Susie Lee",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "horsford",
+    "name": "Steven Horsford",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "lalota",
+    "name": "Nick LaLota",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "garbarino",
+    "name": "Andrew R. Garbarino",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "suozzi",
+    "name": "Thomas R. Suozzi",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "gillen",
+    "name": "Laura Gillen",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "meeks",
+    "name": "Gregory W. Meeks",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "meng",
+    "name": "Grace Meng",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "velazquez",
+    "name": "Nydia M. Velázquez",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "jeffries",
+    "name": "Hakeem S. Jeffries",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "clarke",
+    "name": "Yvette D. Clarke",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "dgoldman",
+    "name": "Daniel S. Goldman",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "malliotakis",
+    "name": "Nicole Malliotakis",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "nadler",
+    "name": "Jerrold Nadler",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "espaillat",
+    "name": "Adriano Espaillat",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "ocasiocortez",
+    "name": "Alexandria Ocasio-Cortez",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "rtorres",
+    "name": "Ritchie Torres",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "latimer",
+    "name": "George Latimer",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "ryan",
+    "name": "Patrick Ryan",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "riley",
+    "name": "Josh Riley",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "tonko",
+    "name": "Paul Tonko",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "stefanik",
+    "name": "Elise M. Stefanik",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mannion",
+    "name": "John W. Mannion",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "langworthy",
+    "name": "Nicholas A. Langworthy",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "tenney",
+    "name": "Claudia Tenney",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "morelle",
+    "name": "Joseph D. Morelle",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "tkennedy",
+    "name": "Timothy M. Kennedy",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "landsman",
+    "name": "Greg Landsman",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "taylor",
+    "name": "David J. Taylor",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "beatty",
+    "name": "Joyce Beatty",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "jordan",
+    "name": "Jim Jordan",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "latta",
+    "name": "Robert E. Latta",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "rulli",
+    "name": "Michael A. Rulli",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "davidson",
+    "name": "Warren Davidson",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "sbrown",
+    "name": "Shontel M. Brown",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "balderson",
+    "name": "Troy Balderson",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "sykes",
+    "name": "Emilia Strong Sykes",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "djoyce",
+    "name": "David P. Joyce",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "tedford",
+    "name": "Mark Tedford",
+    "chamber": "H",
+    "why": "took office 2026-11-30, under 90 days ago: records not built yet"
+   },
+   {
+    "id": "brecheen",
+    "name": "Josh Brecheen",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "lucas",
+    "name": "Frank D. Lucas",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "cole",
+    "name": "Tom Cole",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "bice",
+    "name": "Stephanie I. Bice",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "bonamici",
+    "name": "Suzanne Bonamici",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "bentz",
+    "name": "Cliff Bentz",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "dexter",
+    "name": "Maxine Dexter",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "hoyle",
+    "name": "Val T. Hoyle",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "bynum",
+    "name": "Janelle S. Bynum",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "salinas",
+    "name": "Andrea Salinas",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "boyle",
+    "name": "Brendan F. Boyle",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "devans",
+    "name": "Dwight Evans",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "dean",
+    "name": "Madeleine Dean",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "scanlon",
+    "name": "Mary Gay Scanlon",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "houlahan",
+    "name": "Chrissy Houlahan",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "meuser",
+    "name": "Daniel Meuser",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "smucker",
+    "name": "Lloyd Smucker",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "leepa",
+    "name": "Summer L. Lee",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "jjoyce",
+    "name": "John Joyce",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "reschenthaler",
+    "name": "Guy Reschenthaler",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "gthompson",
+    "name": "Glenn Thompson",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mkelly",
+    "name": "Mike Kelly",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "deluzio",
+    "name": "Christopher R. Deluzio",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "hernandezrivera",
+    "name": "Pablo José Hernández",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "amo",
+    "name": "Gabe Amo",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "magaziner",
+    "name": "Seth Magaziner",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mace",
+    "name": "Nancy Mace",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "jwilson",
+    "name": "Joe Wilson",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "sbiggs",
+    "name": "Sheri Biggs",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "timmons",
+    "name": "William R. Timmons IV",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "norman",
+    "name": "Ralph Norman",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "clyburn",
+    "name": "James E. Clyburn",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "fry",
+    "name": "Russell Fry",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "djohnson",
+    "name": "Dusty Johnson",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "harshbarger",
+    "name": "Diana Harshbarger",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "burchett",
+    "name": "Tim Burchett",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "fleischmann",
+    "name": "Charles J. \"Chuck\" Fleischmann",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "ogles",
+    "name": "Andrew Ogles",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "rose",
+    "name": "John W. Rose",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "vanepps",
+    "name": "Matt Van Epps",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "kustoff",
+    "name": "David Kustoff",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "cohen",
+    "name": "Steve Cohen",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "nmoran",
+    "name": "Nathaniel Moran",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "crenshaw",
+    "name": "Dan Crenshaw",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "self",
+    "name": "Keith Self",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "fallon",
+    "name": "Pat Fallon",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "gooden",
+    "name": "Lance Gooden",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "ellzey",
+    "name": "Jake Ellzey",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "fletcher",
+    "name": "Lizzie Fletcher",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "luttrell",
+    "name": "Morgan Luttrell",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "green",
+    "name": "Al Green",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mccaul",
+    "name": "Michael T. McCaul",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "pfluger",
+    "name": "August Pfluger",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "cgoldman",
+    "name": "Craig A. Goldman",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "rjackson",
+    "name": "Ronny Jackson",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "weber",
+    "name": "Randy K. Weber, Sr.",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "escobar",
+    "name": "Veronica Escobar",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "sessions",
+    "name": "Pete Sessions",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "menefee",
+    "name": "Christian D. Menefee",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "arrington",
+    "name": "Jodey C. Arrington",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "castro",
+    "name": "Joaquin Castro",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "roy",
+    "name": "Chip Roy",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "nehls",
+    "name": "Troy E. Nehls",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "vanduyne",
+    "name": "Beth Van Duyne",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "rwilliams",
+    "name": "Roger Williams",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "gill",
+    "name": "Brandon Gill",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "cloud",
+    "name": "Michael Cloud",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "cuellar",
+    "name": "Henry Cuellar",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "sgarcia",
+    "name": "Sylvia R. Garcia",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "crockett",
+    "name": "Jasmine Crockett",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "jcarter",
+    "name": "John R. Carter",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "jjohnson",
+    "name": "Julie Johnson",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "veasey",
+    "name": "Marc A. Veasey",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "casar",
+    "name": "Greg Casar",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "babin",
+    "name": "Brian Babin",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "doggett",
+    "name": "Lloyd Doggett",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "hunt",
+    "name": "Wesley Hunt",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "bmoore",
+    "name": "Blake D. Moore",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "maloy",
+    "name": "Celeste Maloy",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mkennedy",
+    "name": "Mike Kennedy",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "owens",
+    "name": "Burgess Owens",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "scottva",
+    "name": "Robert C. \"Bobby\" Scott",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mcclellan",
+    "name": "Jennifer L. McClellan",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mcguire",
+    "name": "John J. McGuire III",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "cline",
+    "name": "Ben Cline",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "vindman",
+    "name": "Eugene Simon Vindman",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "beyer",
+    "name": "Donald S. Beyer, Jr.",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "griffith",
+    "name": "H. Morgan Griffith",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "subramanyam",
+    "name": "Suhas Subramanyam",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "walkinshaw",
+    "name": "James R. Walkinshaw",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "plaskett",
+    "name": "Stacey E. Plaskett",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "balint",
+    "name": "Becca Balint",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "delbene",
+    "name": "Suzan K. DelBene",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "larsen",
+    "name": "Rick Larsen",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "newhouse",
+    "name": "Dan Newhouse",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "baumgartner",
+    "name": "Michael Baumgartner",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "randall",
+    "name": "Emily Randall",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "jayapal",
+    "name": "Pramila Jayapal",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "schrier",
+    "name": "Kim Schrier",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "smithwa",
+    "name": "Adam Smith",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "strickland",
+    "name": "Marilyn Strickland",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "pocan",
+    "name": "Mark Pocan",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "gmoore",
+    "name": "Gwen Moore",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "fitzgerald",
+    "name": "Scott Fitzgerald",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "grothman",
+    "name": "Glenn Grothman",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "tiffany",
+    "name": "Thomas P. Tiffany",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "wied",
+    "name": "Tony Wied",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "cmiller",
+    "name": "Carol D. Miller",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "rmoore",
+    "name": "Riley M. Moore",
+    "chamber": "H",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "carl",
+    "name": "Jerry Carl",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "shah",
+    "name": "Amish Shah",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "lamb",
+    "name": "Mark Lamb",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mcguireca",
+    "name": "Mike McGuire",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "jones",
+    "name": "Eric Jones",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "pan",
+    "name": "Richard Pan",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "wiener",
+    "name": "Scott Wiener",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "irwin",
+    "name": "Jacqui Irwin",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "gonzalestorres",
+    "name": "Angela Gonzales-Torres",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "solis",
+    "name": "Hilda Solis",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "vonwilpert",
+    "name": "Marni von Wilpert",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "kiros",
+    "name": "Melat Kiros",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "laubacher",
+    "name": "Eileen Laubacher",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "killin",
+    "name": "Jessica Killin",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "bronin",
+    "name": "Luke Bronin",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "rogersfl",
+    "name": "Austin Rogers",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "elijah",
+    "name": "Ryan Elijah",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "strada",
+    "name": "Joe Strada",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "gruters",
+    "name": "Sydney Gruters",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "schwartzel",
+    "name": "Jim Schwartzel",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "gilbert",
+    "name": "Oliver Gilbert",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "kingston",
+    "name": "Jim Kingston",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "gaines",
+    "name": "Houston Gaines",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "cowan",
+    "name": "John Cowan",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "clarkga",
+    "name": "Jasmine Clark",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "miller",
+    "name": "Donna Miller",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "garcia",
+    "name": "Patty García",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "ford",
+    "name": "La Shawn Ford",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "beanil",
+    "name": "Melissa Bean",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "biss",
+    "name": "Daniel Biss",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "fordin",
+    "name": "J. D. Ford",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "jamesia",
+    "name": "Lindsay James",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mcgowan",
+    "name": "Chris McGowan",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "gallrein",
+    "name": "Ed Gallrein",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "dembo",
+    "name": "Zach Dembo",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "firment",
+    "name": "Gabe Firment",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "miguez",
+    "name": "Blake Miguez",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "lepage",
+    "name": "Paul LePage",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "boafo",
+    "name": "Adrian Boafo",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "koh",
+    "name": "Dan Koh",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mccann",
+    "name": "Sean McCann",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "moss",
+    "name": "Jeremy Moss",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mckinney",
+    "name": "Donavan McKinney",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "johnsonmn",
+    "name": "Jake Johnson",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "little",
+    "name": "Matt Little",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "wellman",
+    "name": "Fred Wellman",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "stigall",
+    "name": "Chris Stigall",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "forstag",
+    "name": "Sam Forstag",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "powell",
+    "name": "Denise Powell",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "benitezthompson",
+    "name": "Teresa Benitez-Thompson",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "shaheennh",
+    "name": "Stefany Shaheen",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mullock",
+    "name": "Zack Mullock",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "bennett",
+    "name": "Rebecca Bennett",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "hamawy",
+    "name": "Adam Hamawy",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "valdez",
+    "name": "Claire Valdez",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "lander",
+    "name": "Brad Lander",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "lasher",
+    "name": "Micah Lasher",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "avilachevalier",
+    "name": "Darializa Avila Chevalier",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "constantino",
+    "name": "Anthony Constantino",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "smithjr",
+    "name": "Raymond Smith Jr.",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "hubbard",
+    "name": "Chuck Hubbard",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "jefferson",
+    "name": "Cyril Jefferson",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "barringer",
+    "name": "Paul Barringer",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "womacknc",
+    "name": "LaKesha Womack",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "knickerbocker",
+    "name": "Kristina Knickerbocker",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "leonard",
+    "name": "Don Leonard",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "harvie",
+    "name": "Bob Harvie",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "rabb",
+    "name": "Chris Rabb",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "lacore",
+    "name": "Nancy Lacore",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "climer",
+    "name": "Wes Climer",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "jackley",
+    "name": "Marty Jackley",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "broderick",
+    "name": "Victoria Broderick",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "hatcher",
+    "name": "Charlie Hatcher",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "garrett",
+    "name": "Johnny Garrett",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "taylortn",
+    "name": "Brent Taylor",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "toth",
+    "name": "Steve Toth",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "steinmann",
+    "name": "Jessica Steinmann",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "gutierrez",
+    "name": "Leticia Gutierrez",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "gober",
+    "name": "Chris Gober",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "sell",
+    "name": "Tom Sell",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "teixeira",
+    "name": "Mark Teixeira",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "nehlstx",
+    "name": "Trever Nehls",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "padillastout",
+    "name": "Katy Padilla Stout",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "haynesiii",
+    "name": "Frederick Haynes III",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "yarbrough",
+    "name": "Jace Yarbrough",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "allred",
+    "name": "Colin Allred",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "garciatx",
+    "name": "Johnny Garcia",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "bonck",
+    "name": "Jon Bonck",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mcadams",
+    "name": "Ben McAdams",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "taylorva",
+    "name": "Shannon Taylor",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "mckinneywa",
+    "name": "Amanda McKinney",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "berman",
+    "name": "Mitchell Berman",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "alfonso",
+    "name": "Michael Alfonso",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   },
+   {
+    "id": "graywy",
+    "name": "Chuck Gray",
+    "chamber": "E",
+    "why": null,
+    "open": "the money map reads only the 45 full profiles with a campaign; rebuilding it for everyone is in progress"
+   }
+  ],
+  "public/top-issues.json": [
+   {
+    "id": "vanepps",
+    "name": "Matt Van Epps",
+    "chamber": "H",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "jones",
+    "name": "Eric Jones",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "wiener",
+    "name": "Scott Wiener",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "solis",
+    "name": "Hilda Solis",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "strada",
+    "name": "Joe Strada",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "schwartzel",
+    "name": "Jim Schwartzel",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "kingston",
+    "name": "Jim Kingston",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "clarkga",
+    "name": "Jasmine Clark",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "ford",
+    "name": "La Shawn Ford",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "beanil",
+    "name": "Melissa Bean",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "fordin",
+    "name": "J. D. Ford",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "mcgowan",
+    "name": "Chris McGowan",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "firment",
+    "name": "Gabe Firment",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "miguez",
+    "name": "Blake Miguez",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "johnsonmn",
+    "name": "Jake Johnson",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "little",
+    "name": "Matt Little",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "stigall",
+    "name": "Chris Stigall",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "mullock",
+    "name": "Zack Mullock",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "hamawy",
+    "name": "Adam Hamawy",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "valdez",
+    "name": "Claire Valdez",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "lasher",
+    "name": "Micah Lasher",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "hubbard",
+    "name": "Chuck Hubbard",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "broderick",
+    "name": "Victoria Broderick",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "steinmann",
+    "name": "Jessica Steinmann",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "sell",
+    "name": "Tom Sell",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "haynesiii",
+    "name": "Frederick Haynes III",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "yarbrough",
+    "name": "Jace Yarbrough",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   },
+   {
+    "id": "bonck",
+    "name": "Jon Bonck",
+    "chamber": "E",
+    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
+   }
+  ]
+ }
+}

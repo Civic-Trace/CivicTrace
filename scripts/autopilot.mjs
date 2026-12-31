@@ -157,6 +157,9 @@ export const JOBS=[
   {key:'seed',when:'day',what:'the bundled snapshot new copies of the site open with (data/seed/)',steps:[['scripts/export-seed.mjs','--publishing']]},
   // Since Dec. 23, 2026: which numbers pages show changed with the day's new records, for the red dots (public/changes.js). After the seed job, which saves the campaign totals it reads.
   {key:'changes',when:'day',hours:1,what:'red dots: which shown numbers changed (scores, campaign totals, ratings, trades, trackers)',steps:[['scripts/build-changes.mjs']]},
+  // Since Dec. 31, 2026: who each job's output leaves out, and why (npm run roster:check). Fails when someone is left out with no reason, so the
+  // gap shows as a reminder and in data/autopilot-failures.json instead of going unseen. After the daily jobs it reads, before the upload.
+  {key:'roster-check',when:'day',what:'every per-person file against the one list of everyone: who is left out, and why',steps:[['scripts/roster-check.mjs']]},
   // Since Dec. 16, 2026 (the owner's call): the hosted copy on Cloudflare is only as fresh as its last upload, so each day, after
   // the daily jobs above, the tests run, every /api answer is saved again and the site is uploaded (npm run deploy:saved). Needs
   // `npx wrangler login` done once on this computer. A failed test stops the upload, and the site keeps yesterday's copy.
