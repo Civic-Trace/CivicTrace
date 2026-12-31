@@ -142,7 +142,11 @@ async function hydrateBasic(s){
   const n=v=>Number(v)||0;let changed=false;
   const camp=refreshedCamp(s,k);
   if(camp){s.camp=camp;s.cycleLabel=`${fmtDate(k.start)} – ${fmtDate(k.end)}`;changed=true;}
-  if(o&&Number.isFinite(Number(o.total))){
+  // When the race data already holds this person's outside spending through a date at least as late as the live record's, the
+  // profile shows that same set (the race page's), not the live record's own count: the live record is keyed by candidate ID and
+  // misses spending the FEC filed under a name only, so the two would disagree for the same race (Luria: $7.27M and $10.07M).
+  const sameSet=s.out&&!s.out.unread&&s.out.n>0&&s.out.end&&o?.through&&s.out.end>=o.through;
+  if(o&&Number.isFinite(Number(o.total))&&!sameSet){
     const side=v=>({super_pac:0,other:n(v),party:0,total:n(v)});
     // (the refresh doesn't tell super PACs from other spenders, so it's all under "other")
     s.out={...s.out,start:o.start,end:o.through,for:side(o.support),against:side(o.oppose),parts:{...s.out.parts,S:{super_pac:0,other:n(o.support),party:0},O:{super_pac:0,other:n(o.oppose),party:0}},n:n(o.count),unread:false,live:true};changed=true;

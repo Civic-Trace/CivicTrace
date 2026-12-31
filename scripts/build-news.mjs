@@ -27,6 +27,7 @@
 //   npm run news:build    (also run at the end of npm run corporate:pacs and npm run promises:build)
 //   node scripts/build-news.mjs --local   writes .local/news.json instead: npm start runs it once a day by itself
 //                                         (scripts/news-file.mjs)
+import {fillBlankCandidates} from './ie-candidates.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -143,7 +144,7 @@ export function lobbyNews(checks,{limit=NEWS_LIMIT.lobby}={}){
 // carries that super PAC's total for or against the candidate this cycle through it, and before it (total, was).
 export function superPacNews(records,{limit=NEWS_LIMIT.superpac,min=SUPER_PAC_MIN}={}){
   const by=new Map();
-  for(const r of latestVersions(records||[])){
+  for(const r of latestVersions(fillBlankCandidates(records||[]).rows)){
     const tracker=trackerOfSpender(r.spe_id,r.spe_nam),date=isoDate(r.exp_date)||isoDate(r.dissem_dt),seat=seatOf(r.can_office,r.can_office_state,r.can_office_dis);
     if(!lobbyKey(tracker)||!date||!r.cand_id||!seat)continue;
     const so=r.sup_opp==='O'?'O':'S',k=`sp:${r.spe_id}:${r.cand_id}:${so}:${date}`;
