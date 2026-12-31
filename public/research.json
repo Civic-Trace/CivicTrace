@@ -450317,6 +450317,30 @@
             "u": "https://www.lcv.org/roll-call-vote/anti-environmental-tax-bill-that-opens-drilling-in-the-arctic-refuge/"
           },
           "date": "2017-12-20"
+        },
+        {
+          "group": "heritage",
+          "pos": "support",
+          "why": "Heritage Action says it backs the 2017 tax bill and will score the Senate vote.",
+          "quote": "Heritage Action supports the Tax Cuts and Jobs Act and will include it as a key vote on our legislative scorecard.",
+          "kind": "key-vote-alert",
+          "src": {
+            "t": "KEY VOTE: “YES” on the Tax Cuts and Jobs Act (H.R. 1)",
+            "u": "https://heritageaction.com/key-vote/yes-on-the-tax-cuts-and-jobs-act-h-r-1"
+          },
+          "date": "2017-12-01"
+        },
+        {
+          "group": "aflcio",
+          "pos": "oppose",
+          "why": "The AFL-CIO urged House members to vote against the final tax bill.",
+          "quote": "I urge you to oppose the conference report for the Tax Cuts and Jobs Act (H.R. 1), which is scheduled for a vote this week.",
+          "kind": "letter",
+          "src": {
+            "t": "AFL-CIO letter opposing the conference report for the Tax Cuts and Jobs Act (H.R. 1)",
+            "u": "https://aflcio.org/sites/default/files/2017-12/AFL-CIO%27s%20letter%20opposing%20the%20conference%20report%20for%20the%20Tax%20Cuts%20and%20Jobs%20Act%20%28H.R.%201%29_House.pdf"
+          },
+          "date": "2017-12-19"
         }
       ]
     },
@@ -450372,6 +450396,18 @@
             "u": "https://www.nraila.org/articles/20220621/nra-announces-opposition-to-senate-gun-control-legislation"
           },
           "date": "2022-06-21"
+        },
+        {
+          "group": "heritage",
+          "pos": "oppose",
+          "why": "Heritage Action opposes the gun-safety and school-safety package and will score the vote.",
+          "quote": "Heritage Action opposes the Bipartisan Safer Communities Act (S. 2938) and will include it as a key vote on our legislative scorecard.",
+          "kind": "key-vote-alert",
+          "src": {
+            "t": "KEY VOTE: “NO” ON THE BIPARTISAN SAFER COMMUNITIES ACT",
+            "u": "https://heritageaction.com/key-vote/key-vote-no-on-the-bipartisan-safer-communities-act-2"
+          },
+          "date": "2022-06-23"
         }
       ]
     },
@@ -450482,7 +450518,33 @@
       "title": "Full-Year Continuing Appropriations and Extensions Act, 2025",
       "status": "law",
       "law": "Public Law 119-4",
-      "date": "2025-03-15"
+      "date": "2025-03-15",
+      "groups": [
+        {
+          "group": "aflcio",
+          "pos": "oppose",
+          "why": "The AFL-CIO told senators it opposes the full-year spending bill because it flat-funds and cuts programs.",
+          "quote": "On behalf of the AFL-CIO, I am writing to express our opposition to the Full-Year Continuing Appropriations and Extensions Act, 2025 (H.R. 1968) scheduled for Senate floor consideration this week.",
+          "kind": "letter",
+          "src": {
+            "t": "Letter Opposing Legislation That Will Cut Critical Funding",
+            "u": "https://aflcio.org/about/advocacy/legislative-alerts/letter-opposing-legislation-will-cut-critical-funding"
+          },
+          "date": "2025-03-13"
+        },
+        {
+          "group": "cfg",
+          "pos": "support",
+          "why": "The Club for Growth backs the clean continuing resolution and will score the vote.",
+          "quote": "The Club for Growth urges all Representatives and Senators to vote YES on H.R. 1968 – Full-Year Continuing Appropriations and Extensions Act, 2025.",
+          "kind": "key-vote-alert",
+          "src": {
+            "t": "Key Vote Alert – House & Senate – “YES\" on H.R. 1968 – Full-Year Continuing Appropriations and Extensions Act, 2025",
+            "u": "https://clubforgrowth.org/key-vote-alert-house-and-senate-yes-on-h-r-1968-full-year-continuing-appropriations-and-extensions-act-2025"
+          },
+          "date": "2025-03-10"
+        }
+      ]
     },
     {
       "id": "119-hr-1",
@@ -451570,7 +451632,45 @@
       "summarySrc": {
         "t": "CRS summary of H.Con.Res. 14 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hconres/BILLSTATUS-119hconres14.xml"
-      }
+      },
+      "groups": [
+        {
+          "group": "aflcio",
+          "pos": "oppose",
+          "why": "The AFL-CIO urged senators to vote against the FY2025 budget resolution.",
+          "quote": "On behalf of the AFL-CIO, I am writing to express our strong opposition to the Senate FY 2025 Budget Resolution (H. Con. Res. 14) scheduled for floor consideration this week.",
+          "kind": "letter",
+          "src": {
+            "t": "Letter Opposing Fiscally Reckless Budget Resolution",
+            "u": "https://aflcio.org/about/advocacy/legislative-alerts/letter-opposing-fiscally-reckless-budget-resolution"
+          },
+          "date": "2025-04-04"
+        },
+        {
+          "group": "cfg",
+          "pos": "support",
+          "why": "The Club for Growth backs the House budget resolution and will score the vote.",
+          "quote": "The Club for Growth urges all Representatives to vote YES on H. Con Res 14",
+          "kind": "key-vote-alert",
+          "src": {
+            "t": "Key Vote Alert – House – “YES\" on H. Con Res 14",
+            "u": "https://clubforgrowth.org/key-vote-alert-house-yes-on-h-con-res-14-establishing-the-congressional-budget-for-the-united-states-government-for-fiscal-year-2025-and-setting-forth-the-appropriate-budgetary-level"
+          },
+          "date": "2025-02-24"
+        },
+        {
+          "group": "chamber",
+          "pos": "support",
+          "why": "The U.S. Chamber told the House it backs the budget resolution as the path to extending the 2017 tax law.",
+          "quote": "The U.S. Chamber of Commerce strongly supports H. Con. Res. 14, which would provide the clearest path for permanent extension of the pro-growth provisions in the 2017 Tax Cuts and Jobs Act (TCJA).",
+          "kind": "letter",
+          "src": {
+            "t": "Key Vote! Letter to the House on H.Con.Res.14, the Budget Resolution",
+            "u": "https://www.uschamber.com/taxes/key-vote-letter-to-the-house-on-h-con-res-14-the-budget-resolution"
+          },
+          "date": "2025-04-09"
+        }
+      ]
     },
     {
       "id": "119-sjres-18",
