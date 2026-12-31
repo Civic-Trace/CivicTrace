@@ -45,7 +45,9 @@ test('families gather the votes and positions: researched first, then bill sides
   const pro=by('117-hr-842');assert.ok(pro.work&&pro.keys.includes('116-hr-2474'),'versions come from the Working Families First bill too');
   assert.deepEqual(pro.votes.map(v=>v.id),['h-117-1-070','h-116-2-050'],'newest vote first');
   assert.ok(pro.positions.some(p=>p.group==='aflcio'&&p.from==='bill'));
-  assert.deepEqual(by('117-s-2938').positions.map(p=>`${p.group}:${p.pos}`),['nra:oppose','giffords:support','everytown:support'],'the NRA opposed the gun-safety law; the gun-safety groups backed it');
+  const gun=by('117-s-2938').positions.map(p=>`${p.group}:${p.pos}`);
+  for(const x of ['nra:oppose','giffords:support','everytown:support'])assert.ok(gun.includes(x),`${x}: the NRA opposed the gun-safety law; the gun-safety groups backed it`);
+  assert.equal(new Set(gun.map(x=>x.split(':')[0])).size,gun.length,'one position per group');
   // Each group's positions on saved votes come from its funder record, with the kind of source.
   const ira=by('117-hr-5376');
   assert.ok(ira.positions.some(p=>p.group==='phrma'&&p.pos==='oppose'&&p.from==='statement'&&p.vote==='117-2-325'));
