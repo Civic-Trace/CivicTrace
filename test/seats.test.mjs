@@ -3,7 +3,7 @@
 import {withRemovedHouse,withRemovedSenate} from './fixtures/with-removed.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {seatLayout,seatOrder,seatChart,dividerPath,partyLine,partyLineSaid,SEATS_2024,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS} from '../public/seats.js';
+import {seatLayout,seatOrder,seatChart,dividerPath,arrangeSeats,DIVIDER_STEPS,SEAT_SIZE,partyLine,partyLineSaid,baseSaid,SEATS_2024,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS} from '../public/seats.js';
 import {committeeKind,corporateCheck,membersByCandidate,corporateTotals,trackersOf,trackerTotals,kindTotals,conduitList,earmarkTotals,paymentTotals,keptEarmarks,conduitPayments,slimPayment,candidateRow,pastCandidates} from '../scripts/build-corporate-pacs.mjs';
 import {removedList} from '../scripts/remove-people.mjs';
 import fs from 'node:fs';
@@ -38,7 +38,7 @@ test('a chamber\'s chart: a dot for each seat, linked to the profile, colored by
   assert.deepEqual(c.counts,{took:1,none:1,waiting:98,vacant:0});
   assert.deepEqual(c.parties,[['D',46],['I',2],['R',52]],'Sherrod Brown (D) holds the seat Jon Husted (R) held, since Dec. 15');
   assert.match(c.svg,new RegExp(`<a href="#collins" tabindex="-1"[^>]*><circle class="seat-hit"[^>]*/><circle[^>]*fill="${SEAT_COLORS.took}"><title>Susan M\\. Collins \\(R-ME\\): took corporate PAC money this cycle</title>`));
-  assert.match(c.svg,/stroke-dasharray="3 3"/);assert.match(c.svg,/>100<\/text>/);
+  assert.match(c.svg,/class="seats-divider"/);assert.match(c.svg,/>100<\/text>/);
   // The House: 435 seats for the voting members (delegates left off), the rest hollow.
   const voting=house.members.filter(x=>!TERRITORIES.has(x.state)),h=seatChart(voting,{total:435,rows:12,r0:66,r1:168,dot:4.3,label:'House',statusOf:()=>'waiting'});
   assert.equal((h.svg.match(/<circle(?! class="seat-hit")/g)||[]).length,435);assert.equal(h.counts.vacant,435-voting.length);
@@ -284,19 +284,40 @@ test('the named donors\' checks by cycle: read and saved, kept from the last fil
   assert.deepEqual(await namedDonors({cycles:[2024],byCand,apiKey:false,dir,log:()=>{}}),{donors:{},donorKeys:[]},'no key and no last file: none read');
 });
 
-test('the divider follows the real edge between the parties, row by row, and never runs through a dot',()=>{
-  const m=(id,party)=>({id,name:id,party,state:'ZZ'}),list=[...Array.from({length:30},(_,i)=>m('d'+i,'D')),...Array.from({length:20},(_,i)=>m('r'+i,'R'))];
-  const c=seatChart(list,{total:50,rows:3,r0:30,r1:60,dot:4,label:'T',statusOf:()=>'none'});
-  const d=/class="seats-divider" d="M([^"]+)"/.exec(c.svg);assert.ok(d,'a divider path');
-  assert.equal(d[1].split('L').length,3+2,'one point per row, plus one past each end');
-  assert.equal(dividerPath(seatOrder([m('d','D')],3,()=>'none'),[{r:1,a:1},{r:1,a:.5},{r:1,a:0}],0,0,4),'','no Republicans: no divider');
+test('the divider runs through a gutter in every row: each side counted exactly, no dot touched, a few clean turns',()=>{
+  for(const [D,R,total,rows,r0,r1,dot,label] of [[260,175,435,12,66,168,4.3,'House'],[56,44,100,5,44,100,5.6,'Senate']]){
+    const m=(id,party)=>({id,name:id,party,state:'ZZ'}),list=[...Array.from({length:D},(_,x)=>m('d'+x,'D')),...Array.from({length:R},(_,x)=>m('r'+x,'R'))];
+    for(const steps of [[0],DIVIDER_STEPS]){
+      const order=seatOrder(list,total,()=>'none'),a=arrangeSeats(order,seatLayout(total,rows,r0,r1),{dot,steps});
+      assert.equal(a.order.filter(x=>x?.party==='D').length,D);assert.equal(a.order.filter(x=>x?.party==='R').length,R);
+      assert.equal(a.cuts.length,rows,'every row has the divider');
+      const dr=dot*SEAT_SIZE;
+      a.pos.forEach((p,i)=>{const mm=a.order[i],c=a.cuts.find(x=>x.r===p.r);
+        // The side a seat is on: its party's.
+        assert.equal(p.a>c.a,mm.party==='D',`${label} ${mm.id} is on its party's side`);
+        // Its distance across the row to the radial line, and along the row's edges to the arcs between rows.
+        assert.ok(p.r*Math.sin(Math.abs(p.a-c.a))>dr+0.8,`${label} ${mm.id} clears the divider`);
+        assert.ok(a.step/2-dr>0.8,'and the arcs between rows');
+      });
+      assert.ok(a.pos.every(p=>p.a>=-1e-9&&p.a<=Math.PI+1e-9));
+      const path=dividerPath(a.cuts,a.step,0,0);assert.ok(path.startsWith('<path class="seats-divider" d="M'));
+      assert.equal((path.match(/A/g)||[]).length,steps.length>1?3:0,'a corner pair for each move of the divider; none for a straight one');
+    }
+  }
+  assert.equal(dividerPath([],5,0,0),'');
+  const none=seatOrder([{id:'d',name:'d',party:'D',state:'Z'}],3,()=>'none');assert.deepEqual(arrangeSeats(none,seatLayout(3,1,20,20),{dot:4}).cuts,[],'no Republicans: no divider');
 });
 test('the party line shows each party\'s change since the 2024 election, and the two mirror each other',()=>{
   assert.deepEqual(SEATS_2024,{House:{D:215,R:220},Senate:{D:45,I:2,R:53}});
   const h=partyLine([['D',260],['R',175]],SEATS_2024.House);
   assert.match(h,/Democrats 260 <span class="seat-up"[^>]*>\(\+45\)<\/span> · Republicans 175 <span class="seat-down"[^>]*>\(\u221245\)<\/span>/);
   const s=partyLine([['D',54],['I',2],['R',44]],SEATS_2024.Senate);
-  assert.match(s,/Democrats 54 .*\(\+9\).* · Independents 2 <span class="seat-same">\(0\)<\/span> · Republicans 44 .*\(\u22129\)/);
+  assert.match(s,/^Democrats 56 .*\(\+9\).* · Republicans 44 .*\(\u22129\)/,'the independents count with the Democrats they caucus with');assert.ok(!/Independents/.test(s));
   assert.equal(partyLine([['D',260],['R',175]]),'Democrats 260 · Republicans 175','without a base, the counts alone');
-  assert.equal(partyLineSaid([['D',54],['I',2],['R',44]],SEATS_2024.Senate),'Democrats 54, 9 more; Independents 2, no change; Republicans 44, 9 fewer');
+  assert.equal(partyLineSaid([['D',54],['I',2],['R',44]],SEATS_2024.Senate),'Democrats 56, 9 more; Republicans 44, 9 fewer');
+});
+
+test('the note under each chamber says what the changes are measured from',()=>{
+  assert.equal(baseSaid('House'),'Change since the 2024 election (220 Republicans, 215 Democrats).');
+  assert.equal(baseSaid('Senate'),'Change since the 2024 election (53 Republicans, 47 Democrats, counting 2 independents who caucus with them).');
 });

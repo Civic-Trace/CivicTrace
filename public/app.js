@@ -12,7 +12,7 @@ import {mountLegislation} from './legislation.js';
 import {floorBills,keyVotes,recordCounts,billForItem,waitingNote} from './state-record.js';
 import {openScorecard,fundingParts} from './scorecard.js';
 import {topIssuesCard} from './top-issues.js';
-import {seatChart,partyLine,SEATS_2024,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS,senateMap,houseMap,METROS,STATE_NAMES,amountRange,amountColor,amountInk,amountGradientBar,amountSteps,stepOf,stepColor,amountStepsBar,AMOUNT_LOW,SEAT_LOW,SEAT_HIGH} from './seats.js';
+import {seatChart,partyLine,baseSaid,SEATS_2024,corporateStatus,tookShare,TERRITORIES,SEAT_COLORS,senateMap,houseMap,METROS,STATE_NAMES,amountRange,amountColor,amountInk,amountGradientBar,amountSteps,stepOf,stepColor,amountStepsBar,AMOUNT_LOW,SEAT_LOW,SEAT_HIGH} from './seats.js';
 import {compassOf,compassSvg,compassWord,signedLean} from './compass.js';
 import {KV_MIN,leanOfVote,whyNotMarked,sideTaken,keyVoteRows,keyVoteScore,positionByCategory,poolIdeo} from './lean.js';
 import {MIN_CHECKS,MIN_PVP_ACTIONS,ETHICS_COST,CASE_KIND,CASE_AGE,INDEX_COST,LATE_DAYS,WEIGHT,ACTION_TYPES,letter,gradeMark,gradeKey,markKey,GRADE_COLOR,GRADE_SCALE,pct1,ix1,num1,billKey,matchScore,promiseScore,promiseStatus,PROMISE_WEIGHT,moneyRatio,GAINS_STEPS,ACCESS_STEPS,BILL_GROUPS,BILL_STATUS,HOLDINGS,CORP_COMPROMISED,INSIDER,DODGER} from './grades.js';
@@ -1031,7 +1031,7 @@ function nextChambers(){
   return {S:of('S'),H:of('H'),pending:Object.entries(seats).filter(([,x])=>x.pending).map(([seat,x])=>({seat,state:seat.split('-')[0],why:x.pending}))};
 }
 // Under each chamber's party counts: what the (+N) and (−N) are measured from.
-const baseNote=l=>{const b=SEATS_2024[l];return `<div class="seats-base">Change since the 2024 election (${[['R','Republicans'],['D','Democrats'],['I','independents']].filter(([k])=>b[k]).map(([k,n])=>`${b[k]} ${n}`).join(', ')}).</div>`;};
+const baseNote=l=>`<div class="seats-base">${baseSaid(l)}</div>`;
 function seatCharts(by){
   const next=nextChambers(),t=TRACKER[by],cp=window.CORP_PACS;
   const house=next?next.H:HOUSE.filter(m=>!TERRITORIES.has(m.state)),senate=next?next.S:SENATE;
