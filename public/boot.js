@@ -49,6 +49,8 @@ try {
   // Every company PAC check since each corporate-PAC pledge, from the FEC bulk files (scripts/pledge-corporate-checks.mjs).
   const pledgeFile=fetch('/pledge-corporate-checks.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   const corporatePacs=fetch('/corporate-pacs.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  // Named PACs by sector for the profiles without reviewed PAC lines (scripts/build-corporate-pacs.mjs sectorLines).
+  const basicPacLines=fetch('/basic-pac-lines.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // Each member's tracker money over the last three cycles, for the Tiers page's "Last 6 years" (scripts/build-corporate-pacs.mjs).
   const trackerHistory=fetch('/tracker-history.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   // The trackers' super PACs in this cycle's races, primaries and generals (scripts/build-super-pac-races.mjs).
@@ -97,6 +99,7 @@ try {
   window.TRUTH=(await truth)||{people:{}};
   window.GROUP_RATINGS=await groupRatings;
   window.CORP_PACS=await corporatePacs;
+  window.BASIC_PAC_LINES=await basicPacLines;
   window.PLEDGE_FILE=await pledgeFile;
   window.TRACKER_HISTORY=await trackerHistory;
   window.SUPER_PAC_RACES=await superPacRaces;
