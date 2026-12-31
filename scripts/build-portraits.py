@@ -365,6 +365,20 @@ def cutout(m, segmenter, opts):
     t = np.float32([[s, 0, W / 2 + opts.get('nudge', 0) - (cx + pad) * s], [0, s, EYE_Y - cy * s]])
     out = cv2.warpAffine(rgba, t, (W, H), flags=cv2.INTER_AREA if s < 1 else cv2.INTER_CUBIC,
                          borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
+    # Edge pixels still carry the old backdrop's colour (a pale fringe on a dark card): repaint the outermost ring of
+    # the person with the colour of the solid pixels just inside it. Only colours change, never the shape.
+    a_ = out[..., 3]
+    solid = (a_ >= 250).astype(np.uint8)
+    rk = int(opts.get('ring', 5))
+    inner = cv2.erode(solid, np.ones((rk, rk), np.uint8))
+    ring = (a_ > 0) & (inner == 0)
+    if inner.any() and ring.any():
+        w_ = inner.astype(np.float32)
+        num = cv2.GaussianBlur(out[..., :3].astype(np.float32) * w_[..., None], (0, 0), 3)
+        den = cv2.GaussianBlur(w_, (0, 0), 3)
+        fill = num / np.maximum(den, 1e-3)[..., None]
+        ok = ring & (den > 0.02)
+        out[..., :3][ok] = np.clip(fill[ok], 0, 255).astype(np.uint8)
     # The hand boxes below were drawn for the older cut; on the new cut they would bite real hair and clothes.
     for x0, y0, x1, y1 in ([] if matted else opts.get('erase', [])):
         out[y0:y1, x0:x1] = 0  # clear a stray mark: box in the finished 264 x 312 picture

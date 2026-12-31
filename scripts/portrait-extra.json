@@ -702,7 +702,9 @@
  "avilachevalier": {
   "file": "data/portraits/avilachevalier.jpg",
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
-  "keepholes": true
+  "keepholes": true,
+  "ring": 11,
+  "choke": 4
  },
  "constantino": {
   "file": "data/portraits/constantino.jpg",
@@ -1402,22 +1404,26 @@
    [
     [
      40,
-     105
+     98
     ],
     [
-     63,
-     105
+     70,
+     98
+    ],
+    [
+     70,
+     118
     ],
     [
      66,
-     124
-    ],
-    [
-     60,
-     148
+     128
     ],
     [
      62,
+     148
+    ],
+    [
+     60,
      176
     ],
     [
@@ -2643,7 +2649,9 @@
   "file": "data/portraits/rosen.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
-  "despeckle": true
+  "despeckle": true,
+  "ring": 7,
+  "choke": 1
  },
  "rouzer": {
   "file": "data/portraits/rouzer.jpg",
@@ -3411,7 +3419,27 @@
   "file": "data/portraits/meng.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
-  "despeckle": true
+  "despeckle": true,
+  "cutpoly": [
+   [
+    [
+     14,
+     168
+    ],
+    [
+     32,
+     168
+    ],
+    [
+     32,
+     180
+    ],
+    [
+     14,
+     180
+    ]
+   ]
+  ]
  },
  "min": {
   "file": "data/portraits/min.jpg",
