@@ -248,7 +248,7 @@ input, select { font-family: inherit; }
 .hc-gl { font-size: .62rem; letter-spacing: .05em; color: var(--ink-2); }
 .hc-gv { gap: 5px; margin-block: 7px 4px; flex-wrap: wrap; }
 .hc-gv b { font-size: 2rem; }
-.hc-gv span { font-family: var(--font-mono); font-size: .75rem; }
+.hc-gv span { font-family: var(--font-mono); font-size: .68rem; }
 .hc-gd { font-size: .67rem; line-height: 1.45; color: var(--muted); }
 /* A provisional score (People First under its evidence minimum): a small label, not a letter grade. */
 .hc-gv b.hc-prov, .profile-report .hc-gv b.hc-prov, .ov-grades .hc-gv b.hc-prov { font-size: .7rem !important; line-height: 1.3 !important; font-family: var(--font-body); font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding: 3px 8px; border-radius: 999px; color: var(--warn); background: color-mix(in srgb, var(--warn) 16%, transparent); align-self: center; }

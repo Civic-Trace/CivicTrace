@@ -103,7 +103,7 @@ export function cardWealth(own,{cycle=config.cycle,officialFrom=null}={}){
 // when there is one, as the profile reads it), and the official trades since the cycle began, with whether their trade
 // reports are read completely. A trade is [traded, low, high, amount]. job: their chamber's trade-report job with its
 // status (getStatus).
-export function cardBmi(own,{chamber,job=null,cycle=config.cycle,officialFrom=null}={}){
+export function cardBmi(own,{chamber,job=null,cycle=config.cycle,officialFrom=null,sectors={}}={}){
   const sz=own['donor-sizes'],sizes=sz?(({cycles,...rest})=>rest)(sz):null;
   const snap=own['net-worth-house']||own['net-worth-senate']||null;
   const snapshot=snap?{year:snap.year??null,url:snap.url||null,unreadable:!!snap.unreadable,assets:Array.isArray(snap.assets)?snap.assets.filter(a=>assetKind(a)==='stock').map(a=>({name:a.name,type:a.type,value:a.value})):null}:null;
@@ -111,25 +111,30 @@ export function cardBmi(own,{chamber,job=null,cycle=config.cycle,officialFrom=nu
   const official=['trades-house','trades-senate'].filter(k=>own[k]),unread=official.flatMap(k=>own[k].unread||[]);
   const {why,asOf,readable,readWhy,paperFiled}=tradeCoverage(sec,job,unread);
   const lists=TRADE_KINDS.map(k=>own[k]?.rows).filter(Boolean),since=`${Number(cycle)-1}-01-01`;
-  const merged=lists.length?mergeTrades(lists,[],{},{officialFrom}).filter(t=>t.official):[];
+  const merged=lists.length?mergeTrades(lists,[],sectors,{officialFrom}).filter(t=>t.official):[];
   const rows=merged.slice(0,1500).filter(t=>String(t.traded||'')>=since).map(t=>[t.traded,t.low??null,t.high??null,t.amount??null]);
   // all: how many official trades they have in any year. The home card's Ethics Record is only the profile's grade when it is
   // 0 (its trade parts have nothing to read); with any trade the grade needs the trades' companies and filing dates.
-  return {sizes,snapshot,trades:{rows,all:merged.length,covered:!why,why,...(asOf?{asOf}:{}),...(why&&readable?{readable,paperFiled}:{}),...(why&&!readable&&readWhy!==why?{readWhy}:{})}};
+  // ethics: the official trades in the shape the Ethics Record reads (the profile's own rows, slimmed to what it uses), so a home
+  // card grades them as the profile does: [traded, filed, company, kind, amount, sector, inTrust, missing].
+  const ethics=merged.slice(0,1500).map(t=>[t.traded??null,t.filed??null,t.asset??null,t.assetType??null,t.amount??null,t.sector??null,t.inTrust?1:0,t.missing?1:0]);
+  return {sizes,snapshot,ethics,trades:{rows,all:merged.length,covered:!why,why,...(asOf?{asOf}:{}),...(why&&readable?{readable,paperFiled}:{}),...(why&&!readable&&readWhy!==why?{readWhy}:{})}};
 }
 export async function getCardWealth(env){
-  const kinds=[...ANNUAL_KINDS,...TRADE_KINDS,'donor-sizes'];
+  const kinds=[...ANNUAL_KINDS,...TRADE_KINDS,'donor-sizes','sec-sic'];
   const rows=(await statement(env.DB,`SELECT j.subject,j.kind,s.payload FROM snapshots s JOIN jobs j ON j.id=s.job_id WHERE j.kind IN (${kinds.map(()=>'?').join(',')})`,...kinds).all()).results;
   const jobs=new Map((await getStatus(env)).jobs.filter(j=>j.kind==='trades-house'||j.kind==='trades-senate').map(j=>[`${j.kind}:${j.subject}`,j]));
   const chamberOf=new Map(config.people.map(p=>[p.id,p.chamber]));
   const known=new Set(config.people.map(p=>p.id)),by=new Map();
+  let sectors={};
   for(const r of rows){const d=JSON.parse(r.payload);
+    if(r.kind==='sec-sic'){sectors={...sectors,...d.byTicker};continue;}
     if(r.kind==='trades-eulerpool'){for(const [id,list] of Object.entries(d.byPerson||{}))if(known.has(id)&&Array.isArray(list)){const o=by.get(id)||{};o[r.kind]={rows:list};by.set(id,o);}continue;}
     if(!known.has(r.subject))continue;const o=by.get(r.subject)||{};o[r.kind]=d;by.set(r.subject,o);}
   const people={};
   for(const [id,own] of by){
     const official=['trades-house','trades-senate'].some(k=>own[k]),officialFrom=official?`${SINCE(config)}-01-01`:null,chamber=chamberOf.get(id);
-    people[id]={...cardWealth(own,{officialFrom}),bmi:cardBmi(own,{chamber,job:jobs.get(`${chamber==='S'?'trades-senate':'trades-house'}:${id}`)||null,officialFrom})};
+    people[id]={...cardWealth(own,{officialFrom}),bmi:cardBmi(own,{sectors,chamber,job:jobs.get(`${chamber==='S'?'trades-senate':'trades-house'}:${id}`)||null,officialFrom})};
   }
   return {people};
 }
