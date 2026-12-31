@@ -1270,7 +1270,9 @@
  },
  "matsui": {
   "file": "data/portraits/matsui.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
  },
  "graves": {
   "file": "data/portraits/graves.jpg",
@@ -2762,6 +2764,48 @@
  },
  "jwilson": {
   "file": "data/portraits/jwilson.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "khanna": {
+  "file": "data/portraits/khanna.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "kinghinds": {
+  "file": "data/portraits/kinghinds.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "larsen": {
+  "file": "data/portraits/larsen.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "liccardo": {
+  "file": "data/portraits/liccardo.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "maloy": {
+  "file": "data/portraits/maloy.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "mccollum": {
+  "file": "data/portraits/mccollum.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "mcguire": {
+  "file": "data/portraits/mcguire.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
   "despeckle": true
