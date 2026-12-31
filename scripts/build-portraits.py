@@ -412,7 +412,7 @@ def main():
             continue
         if extra.get(s['id'], {}).get('skip'):
             continue  # its photo doesn't make a usable cut-out (the reason is in portrait-extra.json): initials until one is supplied
-        if s['id'] in extra:
+        if 'file' in extra.get(s['id'], {}):
             x = extra[s['id']]
             options, credit = [(os.path.join(ROOT, x['file']), x.get('url'))], x['credit']
         elif s.get('bioguide'):
