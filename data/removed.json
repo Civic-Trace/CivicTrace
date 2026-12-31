@@ -961,7 +961,7 @@
   },
   {
    "id": "jgarcia",
-   "name": "Jesús G. \"Chuy\" García",
+   "name": "Jes\u00fas G. \"Chuy\" Garc\u00eda",
    "party": "D",
    "chamber": "H",
    "bioguide": "G000586",
@@ -1244,7 +1244,7 @@
   },
   {
    "id": "velazquez",
-   "name": "Nydia M. Velázquez",
+   "name": "Nydia M. Vel\u00e1zquez",
    "party": "D",
    "chamber": "H",
    "bioguide": "V000081",
@@ -1773,6 +1773,24 @@
    "inOffice": true,
    "why": "not on the ballot (retiring or ran for another office)",
    "removedOn": "2026-12-31"
+  },
+  {
+   "id": "klobuchar",
+   "name": "Amy Klobuchar",
+   "party": "D",
+   "chamber": "S",
+   "bioguide": "K000367",
+   "fecCand": "S6MN00267",
+   "profile": "basic",
+   "race": null,
+   "inOffice": true,
+   "why": "elected Minnesota governor (takes office Jan. 4, 2027); named Rep. Kelly Morrison to her Senate seat",
+   "removedOn": "2026-12-31",
+   "checked": {
+    "result": "Klobuchar was elected governor and named Morrison to the seat",
+    "source": "https://www.mprnews.org/story/2026/12/17/govelect-amy-klobuchar-identifies-kelly-morrison-as-her-us-senate-successor",
+    "on": "2026-12-31"
+   }
   }
  ]
 }
