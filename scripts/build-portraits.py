@@ -46,7 +46,7 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, '.local', 'portraits')
-OUT = os.path.join(ROOT, 'public', 'portraits')
+OUT = os.environ.get('PORTRAIT_OUT') or os.path.join(ROOT, 'public', 'portraits')  # PORTRAIT_OUT: build somewhere else, to try a change
 MASKS = os.path.join(ROOT, 'data', 'portraits', 'masks')
 BASE = 'https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress'
 SIZES = ('450x550', 'original')  # the full-size original often shows more of the head and shoulders
@@ -54,7 +54,7 @@ OFFICIAL = 'Official congressional portrait (public domain), via the unitedstate
 
 # Output canvas: 3x the card's 88 x 104 px portrait box. Eyes are centered at EYE_Y, EYE_GAP px apart.
 W, H, EYE_Y, EYE_GAP = 264, 312, 124, 50
-AUTOZOOM_CAP = 1.25
+AUTOZOOM_CAP = float(os.environ.get('AUTOZOOM_CAP') or 1.25)  # 1 = every head the same size, whatever the crop
 
 
 def fetch(bioguide, size):
@@ -333,6 +333,8 @@ def cutout(m, segmenter, opts):
                          borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
     for x0, y0, x1, y1 in opts.get('erase', []):
         out[y0:y1, x0:x1] = 0  # clear a stray mark: box in the finished 264 x 312 picture
+    for poly in opts.get('clearpoly', []):
+        cv2.fillPoly(out, [np.array(poly, np.int32)], (0, 0, 0, 0))  # clear everything inside a hand-traced polygon (finished 264 x 312 picture)
     for x0, y0, x1, y1, r, g, b in opts.get('paint', []):
         out[y0:y1, x0:x1] = (r, g, b, 255)  # fill a gap (missing hair, say) with a solid colour in the finished picture
     if opts.get('despeckle'):

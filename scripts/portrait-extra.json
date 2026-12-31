@@ -332,8 +332,9 @@
  },
  "pan": {
   "file": "data/portraits/pan.jpg",
-  "credit": "Photo: Dr. Richard Pan from Sacramento, CA, USA, CC BY-SA 2.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Richard_Pan_2010.jpg"
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
  },
  "wiener": {
   "file": "data/portraits/wiener.jpg",
@@ -390,13 +391,14 @@
  },
  "gaines": {
   "file": "data/portraits/gaines.jpg",
-  "credit": "Photo: Georgia House of Representatives, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Official_headshot_of_Houston_Gaines.jpg"
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
  },
  "clarkga": {
   "file": "data/portraits/clarkga.jpg",
-  "credit": "Photo: Georgia House of Representatives, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Member_of_the_Georgia_House_of_Representatives_Jasmine_Michelle_Clark.jpg"
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
  },
  "miller": {
   "file": "data/portraits/miller.jpg",
@@ -750,63 +752,9 @@
  },
  "trump": {
   "file": "data/portraits/trump.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
-  "erase": [
-   [
-    246,
-    180,
-    248,
-    202
-   ],
-   [
-    248,
-    180,
-    250,
-    203
-   ],
-   [
-    250,
-    180,
-    252,
-    205
-   ],
-   [
-    252,
-    180,
-    254,
-    206
-   ],
-   [
-    254,
-    180,
-    256,
-    207
-   ],
-   [
-    256,
-    180,
-    258,
-    208
-   ],
-   [
-    258,
-    180,
-    260,
-    210
-   ],
-   [
-    260,
-    180,
-    262,
-    211
-   ],
-   [
-    262,
-    180,
-    264,
-    212
-   ]
-  ]
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
  },
  "talarico": {
   "file": "data/portraits/talarico.jpg",
@@ -943,7 +891,9 @@
  },
  "wv-anderson": {
   "file": "data/portraits/wv-anderson.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
  },
  "ri-mckay": {
   "file": "data/portraits/ri-mckay.jpg",
@@ -1219,7 +1169,9 @@
  },
  "neal": {
   "file": "data/portraits/neal.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
  },
  "haridopolos": {
   "file": "data/portraits/haridopolos.jpg",
@@ -1267,7 +1219,9 @@
  },
  "matsui": {
   "file": "data/portraits/matsui.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
  },
  "graves": {
   "file": "data/portraits/graves.jpg",
@@ -1383,7 +1337,55 @@
  },
  "thune": {
   "file": "data/portraits/thune.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true,
+  "clearpoly": [
+   [
+    [
+     192,
+     80
+    ],
+    [
+     264,
+     80
+    ],
+    [
+     264,
+     250
+    ],
+    [
+     196,
+     250
+    ]
+   ],
+   [
+    [
+     196,
+     250
+    ],
+    [
+     264,
+     250
+    ],
+    [
+     264,
+     312
+    ],
+    [
+     218,
+     312
+    ],
+    [
+     205,
+     285
+    ],
+    [
+     196,
+     262
+    ]
+   ]
+  ]
  },
  "randall": {
   "file": "data/portraits/randall.jpg",
@@ -1411,12 +1413,1588 @@
  },
  "rulli": {
   "file": "data/portraits/rulli.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
  },
  "omar": {
   "file": "data/portraits/omar.jpg",
-  "credit": "Photo supplied by the site's editor for use on this site",
-  "zoom": 0.78,
-  "nudge": -8
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "H0WI03175": {
+  "file": "data/portraits/H0WI03175.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "H2AZ02360": {
+  "file": "data/portraits/H2AZ02360.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "H2OH16051": {
+  "file": "data/portraits/H2OH16051.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "H4PA08124": {
+  "file": "data/portraits/H4PA08124.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "H8PA15195": {
+  "file": "data/portraits/H8PA15195.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "allen": {
+  "file": "data/portraits/allen.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "amo": {
+  "file": "data/portraits/amo.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "babin": {
+  "file": "data/portraits/babin.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "balint": {
+  "file": "data/portraits/balint.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "barrasso": {
+  "file": "data/portraits/barrasso.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "baumgartner": {
+  "file": "data/portraits/baumgartner.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "bean": {
+  "file": "data/portraits/bean.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "bennet": {
+  "file": "data/portraits/bennet.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "erase": [
+   [
+    136,
+    26,
+    166,
+    38
+   ]
+  ],
+  "despeckle": true
+ },
+ "bishop": {
+  "file": "data/portraits/bishop.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "blumenthal": {
+  "file": "data/portraits/blumenthal.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "bonamici": {
+  "file": "data/portraits/bonamici.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "boozman": {
+  "file": "data/portraits/boozman.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "bost": {
+  "file": "data/portraits/bost.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "boyle": {
+  "file": "data/portraits/boyle.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "brecheen": {
+  "file": "data/portraits/brecheen.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "bthompson": {
+  "file": "data/portraits/bthompson.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "budzinski": {
+  "file": "data/portraits/budzinski.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "casar": {
+  "file": "data/portraits/casar.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "castro": {
+  "file": "data/portraits/castro.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "cgoldman": {
+  "file": "data/portraits/cgoldman.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "cole": {
+  "file": "data/portraits/cole.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "coons": {
+  "file": "data/portraits/coons.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "courtney": {
+  "file": "data/portraits/courtney.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "cramer": {
+  "file": "data/portraits/cramer.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "crane": {
+  "file": "data/portraits/crane.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "crawford": {
+  "file": "data/portraits/crawford.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "cuellar": {
+  "file": "data/portraits/cuellar.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "desaulnier": {
+  "file": "data/portraits/desaulnier.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "dexter": {
+  "file": "data/portraits/dexter.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "downing": {
+  "file": "data/portraits/downing.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "duckworth": {
+  "file": "data/portraits/duckworth.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "emmer": {
+  "file": "data/portraits/emmer.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "ezell": {
+  "file": "data/portraits/ezell.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "fedorchak": {
+  "file": "data/portraits/fedorchak.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "fetterman": {
+  "file": "data/portraits/fetterman.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "figures": {
+  "file": "data/portraits/figures.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "fine": {
+  "file": "data/portraits/fine.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "flood": {
+  "file": "data/portraits/flood.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "friedman": {
+  "file": "data/portraits/friedman.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "garamendi": {
+  "file": "data/portraits/garamendi.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "gill": {
+  "file": "data/portraits/gill.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "gmoore": {
+  "file": "data/portraits/gmoore.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "gosar": {
+  "file": "data/portraits/gosar.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "gray": {
+  "file": "data/portraits/gray.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "harrigan": {
+  "file": "data/portraits/harrigan.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "heinrich": {
+  "file": "data/portraits/heinrich.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "hernandezrivera": {
+  "file": "data/portraits/hernandezrivera.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "hill": {
+  "file": "data/portraits/hill.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "himes": {
+  "file": "data/portraits/himes.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "hjohnson": {
+  "file": "data/portraits/hjohnson.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "hoeven": {
+  "file": "data/portraits/hoeven.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "horsford": {
+  "file": "data/portraits/horsford.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "houchin": {
+  "file": "data/portraits/houchin.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "hurd": {
+  "file": "data/portraits/hurd.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "jack": {
+  "file": "data/portraits/jack.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "jordan": {
+  "file": "data/portraits/jordan.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "jsmith": {
+  "file": "data/portraits/jsmith.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "justice": {
+  "file": "data/portraits/justice.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "kaine": {
+  "file": "data/portraits/kaine.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "keating": {
+  "file": "data/portraits/keating.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "king": {
+  "file": "data/portraits/king.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "lahood": {
+  "file": "data/portraits/lahood.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "landsman": {
+  "file": "data/portraits/landsman.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "langworthy": {
+  "file": "data/portraits/langworthy.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "lankford": {
+  "file": "data/portraits/lankford.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "latimer": {
+  "file": "data/portraits/latimer.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "latta": {
+  "file": "data/portraits/latta.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "lee": {
+  "file": "data/portraits/lee.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "leepa": {
+  "file": "data/portraits/leepa.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "erase": [
+   [
+    72,
+    122,
+    86,
+    148
+   ],
+   [
+    78,
+    205,
+    92,
+    218
+   ],
+   [
+    0,
+    290,
+    10,
+    312
+   ]
+  ],
+  "despeckle": true
+ },
+ "letlow": {
+  "file": "data/portraits/letlow.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "lieu": {
+  "file": "data/portraits/lieu.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "lujan": {
+  "file": "data/portraits/lujan.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "lynch": {
+  "file": "data/portraits/lynch.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "magaziner": {
+  "file": "data/portraits/magaziner.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "erase": [
+   [
+    66,
+    212,
+    88,
+    240
+   ]
+  ],
+  "despeckle": true
+ },
+ "mcbride": {
+  "file": "data/portraits/mcbride.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "mcclaindelaney": {
+  "file": "data/portraits/mcclaindelaney.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "mcclellan": {
+  "file": "data/portraits/mcclellan.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "mcclintock": {
+  "file": "data/portraits/mcclintock.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "mcdonaldrivet": {
+  "file": "data/portraits/mcdonaldrivet.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "mcgarvey": {
+  "file": "data/portraits/mcgarvey.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "erase": [
+   [
+    40,
+    185,
+    90,
+    252
+   ]
+  ],
+  "despeckle": true
+ },
+ "mcgovern": {
+  "file": "data/portraits/mcgovern.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "mciver": {
+  "file": "data/portraits/mciver.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "menendez": {
+  "file": "data/portraits/menendez.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "merkley": {
+  "file": "data/portraits/merkley.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "messmer": {
+  "file": "data/portraits/messmer.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "mharris": {
+  "file": "data/portraits/mharris.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "erase": [
+   [
+    58,
+    155,
+    74,
+    190
+   ]
+  ],
+  "despeckle": true
+ },
+ "mkennedy": {
+  "file": "data/portraits/mkennedy.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "moylan": {
+  "file": "data/portraits/moylan.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "murray": {
+  "file": "data/portraits/murray.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "despeckle": true
+ },
+ "ntorres": {
+  "file": "data/portraits/ntorres.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "olszewski": {
+  "file": "data/portraits/olszewski.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "onder": {
+  "file": "data/portraits/onder.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "palmer": {
+  "file": "data/portraits/palmer.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "patronis": {
+  "file": "data/portraits/patronis.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "pocan": {
+  "file": "data/portraits/pocan.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "radewagen": {
+  "file": "data/portraits/radewagen.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "ramirez": {
+  "file": "data/portraits/ramirez.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "ricketts": {
+  "file": "data/portraits/ricketts.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "rmccormick": {
+  "file": "data/portraits/rmccormick.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "rosen": {
+  "file": "data/portraits/rosen.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "rouzer": {
+  "file": "data/portraits/rouzer.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "erase": [
+   [
+    96,
+    32,
+    112,
+    46
+   ],
+   [
+    203,
+    90,
+    216,
+    106
+   ],
+   [
+    244,
+    220,
+    264,
+    236
+   ],
+   [
+    26,
+    262,
+    42,
+    278
+   ]
+  ],
+  "despeckle": true
+ },
+ "ruiz": {
+  "file": "data/portraits/ruiz.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "ryan": {
+  "file": "data/portraits/ryan.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "sbrown": {
+  "file": "data/portraits/sbrown.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "schmidt": {
+  "file": "data/portraits/schmidt.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "schmitt": {
+  "file": "data/portraits/schmitt.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "schneider": {
+  "file": "data/portraits/schneider.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "scottva": {
+  "file": "data/portraits/scottva.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "self": {
+  "file": "data/portraits/self.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "sewell": {
+  "file": "data/portraits/sewell.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true,
+  "erase": [
+   [
+    132,
+    32,
+    146,
+    44
+   ],
+   [
+    190,
+    74,
+    202,
+    86
+   ]
+  ]
+ },
+ "shreve": {
+  "file": "data/portraits/shreve.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "simon": {
+  "file": "data/portraits/simon.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "erase": [],
+  "despeckle": true,
+  "clearpoly": [
+   [
+    [
+     60,
+     121
+    ],
+    [
+     74,
+     121
+    ],
+    [
+     84,
+     127
+    ],
+    [
+     92,
+     128
+    ],
+    [
+     91,
+     140
+    ],
+    [
+     94,
+     150
+    ],
+    [
+     96,
+     160
+    ],
+    [
+     98,
+     172
+    ],
+    [
+     99,
+     182
+    ],
+    [
+     105,
+     195
+    ],
+    [
+     112,
+     205
+    ],
+    [
+     117,
+     212
+    ],
+    [
+     121,
+     219
+    ],
+    [
+     123,
+     224
+    ],
+    [
+     60,
+     224
+    ]
+   ]
+  ]
+ },
+ "smithwa": {
+  "file": "data/portraits/smithwa.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "erase": [
+   [
+    84,
+    182,
+    92,
+    204
+   ],
+   [
+    14,
+    236,
+    30,
+    246
+   ]
+  ],
+  "despeckle": true
+ },
+ "sorensen": {
+  "file": "data/portraits/sorensen.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "speters": {
+  "file": "data/portraits/speters.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "strong": {
+  "file": "data/portraits/strong.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "stutzman": {
+  "file": "data/portraits/stutzman.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "subramanyam": {
+  "file": "data/portraits/subramanyam.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "sykes": {
+  "file": "data/portraits/sykes.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "taylor": {
+  "file": "data/portraits/taylor.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "tkelly": {
+  "file": "data/portraits/tkelly.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "tkennedy": {
+  "file": "data/portraits/tkennedy.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "tonko": {
+  "file": "data/portraits/tonko.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "tran": {
+  "file": "data/portraits/tran.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "tscott": {
+  "file": "data/portraits/tscott.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "vindman": {
+  "file": "data/portraits/vindman.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "warner": {
+  "file": "data/portraits/warner.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "weber": {
+  "file": "data/portraits/weber.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "wicker": {
+  "file": "data/portraits/wicker.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "wied": {
+  "file": "data/portraits/wied.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "underwood": {
+  "file": "data/portraits/underwood.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true,
+  "clearpoly": [
+   [
+    [
+     174,
+     198
+    ],
+    [
+     196,
+     198
+    ],
+    [
+     196,
+     236
+    ],
+    [
+     191,
+     236
+    ],
+    [
+     190,
+     226
+    ],
+    [
+     188,
+     222
+    ],
+    [
+     180,
+     216
+    ],
+    [
+     173,
+     208
+    ]
+   ],
+   [
+    [
+     162,
+     188
+    ],
+    [
+     176,
+     186
+    ],
+    [
+     177,
+     200
+    ],
+    [
+     172,
+     208
+    ],
+    [
+     165,
+     217
+    ],
+    [
+     160,
+     217
+    ],
+    [
+     160,
+     200
+    ]
+   ],
+   [
+    [
+     170,
+     208
+    ],
+    [
+     185,
+     209
+    ],
+    [
+     186,
+     222
+    ],
+    [
+     177,
+     222
+    ],
+    [
+     170,
+     217
+    ]
+   ]
+  ],
+  "choke": 1
+ },
+ "womack": {
+  "file": "data/portraits/womack.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "wyden": {
+  "file": "data/portraits/wyden.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "yakym": {
+  "file": "data/portraits/yakym.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "H0TX15124": {
+  "file": "data/portraits/H0TX15124.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "H2CA20094": {
+  "file": "data/portraits/H2CA20094.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "moskowitz": {
+  "file": "data/portraits/moskowitz.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "H2FL22171": {
+  "file": "data/portraits/H2FL22171.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "H2IA03119": {
+  "file": "data/portraits/H2IA03119.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "H2VA02064": {
+  "file": "data/portraits/H2VA02064.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "aderholt": {
+  "file": "data/portraits/aderholt.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "alsobrooks": {
+  "file": "data/portraits/alsobrooks.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "ascott": {
+  "file": "data/portraits/ascott.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "beatty": {
+  "file": "data/portraits/beatty.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "bilirakis": {
+  "file": "data/portraits/bilirakis.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "blackburn": {
+  "file": "data/portraits/blackburn.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "britt": {
+  "file": "data/portraits/britt.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "burlison": {
+  "file": "data/portraits/burlison.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "calvert": {
+  "file": "data/portraits/calvert.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "carbajal": {
+  "file": "data/portraits/carbajal.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "davidson": {
+  "file": "data/portraits/davidson.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "fischer": {
+  "file": "data/portraits/fischer.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "fong": {
+  "file": "data/portraits/fong.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "frost": {
+  "file": "data/portraits/frost.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "goodlander": {
+  "file": "data/portraits/goodlander.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "guthrie": {
+  "file": "data/portraits/guthrie.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "hamadeh": {
+  "file": "data/portraits/hamadeh.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "hirono": {
+  "file": "data/portraits/hirono.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "hoyle": {
+  "file": "data/portraits/hoyle.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true,
+  "clearpoly": [
+   [
+    [
+     28,
+     138
+    ],
+    [
+     45,
+     141
+    ],
+    [
+     47,
+     160
+    ],
+    [
+     45,
+     180
+    ],
+    [
+     40,
+     200
+    ],
+    [
+     20,
+     200
+    ],
+    [
+     20,
+     138
+    ]
+   ],
+   [
+    [
+     207,
+     78
+    ],
+    [
+     219,
+     100
+    ],
+    [
+     224,
+     120
+    ],
+    [
+     227,
+     140
+    ],
+    [
+     231,
+     160
+    ],
+    [
+     231,
+     190
+    ],
+    [
+     250,
+     190
+    ],
+    [
+     250,
+     78
+    ]
+   ],
+   [
+    [
+     38,
+     176
+    ],
+    [
+     46,
+     178
+    ],
+    [
+     56,
+     196
+    ],
+    [
+     68,
+     206
+    ],
+    [
+     78,
+     210
+    ],
+    [
+     36,
+     210
+    ]
+   ],
+   [
+    [
+     228,
+     182
+    ],
+    [
+     240,
+     182
+    ],
+    [
+     240,
+     212
+    ],
+    [
+     222,
+     212
+    ],
+    [
+     226,
+     196
+    ]
+   ]
+  ]
+ },
+ "huffman": {
+  "file": "data/portraits/huffman.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "ivey": {
+  "file": "data/portraits/ivey.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "jjackson": {
+  "file": "data/portraits/jjackson.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "johnson": {
+  "file": "data/portraits/johnson.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "jwilson": {
+  "file": "data/portraits/jwilson.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "khanna": {
+  "file": "data/portraits/khanna.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "kinghinds": {
+  "file": "data/portraits/kinghinds.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "larsen": {
+  "file": "data/portraits/larsen.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "liccardo": {
+  "file": "data/portraits/liccardo.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "maloy": {
+  "file": "data/portraits/maloy.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "mccollum": {
+  "file": "data/portraits/mccollum.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "mcguire": {
+  "file": "data/portraits/mcguire.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "meng": {
+  "file": "data/portraits/meng.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "min": {
+  "file": "data/portraits/min.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "moreno": {
+  "file": "data/portraits/moreno.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "morrison": {
+  "file": "data/portraits/morrison.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true,
+  "clearpoly": [
+   [
+    [
+     20,
+     130
+    ],
+    [
+     44,
+     135
+    ],
+    [
+     46,
+     160
+    ],
+    [
+     45,
+     185
+    ],
+    [
+     47,
+     205
+    ],
+    [
+     43,
+     232
+    ],
+    [
+     20,
+     232
+    ]
+   ]
+  ]
+ },
+ "nmoran": {
+  "file": "data/portraits/nmoran.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "norton": {
+  "file": "data/portraits/norton.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "peltola": {
+  "file": "data/portraits/peltola.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "pingree": {
+  "file": "data/portraits/pingree.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "plaskett": {
+  "file": "data/portraits/plaskett.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "pou": {
+  "file": "data/portraits/pou.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "quigley": {
+  "file": "data/portraits/quigley.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "raskin": {
+  "file": "data/portraits/raskin.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "rgarcia": {
+  "file": "data/portraits/rgarcia.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "rmoore": {
+  "file": "data/portraits/rmoore.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "sanchez": {
+  "file": "data/portraits/sanchez.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "sbiggs": {
+  "file": "data/portraits/sbiggs.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "schatz": {
+  "file": "data/portraits/schatz.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "sheehy": {
+  "file": "data/portraits/sheehy.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "suozzi": {
+  "file": "data/portraits/suozzi.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "takano": {
+  "file": "data/portraits/takano.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "tokuda": {
+  "file": "data/portraits/tokuda.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "warren": {
+  "file": "data/portraits/warren.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "wassermanschultz": {
+  "file": "data/portraits/wassermanschultz.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "waters": {
+  "file": "data/portraits/waters.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "westerman": {
+  "file": "data/portraits/westerman.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
+ },
+ "whitesides": {
+  "file": "data/portraits/whitesides.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "despeckle": true
  }
 }
