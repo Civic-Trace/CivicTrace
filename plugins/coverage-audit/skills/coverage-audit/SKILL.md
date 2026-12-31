@@ -21,6 +21,10 @@ description: Check which senators, House members and members-elect the CivicTrac
    - **Cause not found**: put it under `open` with what you tried. Never write a guessed reason.
 3. A file that omits someone can't tell "read, nothing found" from "never read". Say which, and say plainly when you can't tell.
 
+## What merges by itself
+
+A pushed `claude/*` branch that changes ONLY `data/coverage-reasons.json` and `data/coverage-gaps.json` is merged automatically by `.github/workflows/auto-merge-trades.yml` once `npm test` passes (the owner's call, Dec. 31, 2026). Any change to code, tests or other data waits for the owner: give the compare link. Keep a reasons-only fix on its own branch, separate from code changes, so it isn't held back.
+
 ## Rules
 
 - Unknown is not none: a person who was not read shows as unknown or waiting, never as a clean record.

@@ -3,6 +3,8 @@ name: Auto-merge queue files
 # The daily trade-watch run pushes a claude/* branch. If that branch changes ONLY the two trade-watch queue files and
 # npm test passes, this opens a pull request and squash-merges it. Any other changed file, or a red test, stops it
 # (the branch stays for a person to review). Owner's decision, Dec. 23, 2026: queue trades are accepted automatically.
+# Since Dec. 31, 2026 (the owner's call): a daily coverage audit that changes ONLY the coverage reasons file and its report
+# (a reason line with its evidence, or the report) merges the same way. Any code change still waits for a person.
 on:
   push:
     branches: ['claude/**']
@@ -20,6 +22,8 @@ env:
     data/trade-watch-queue.json
     public/new-trades.json
     data/interview-queue.json
+    data/coverage-reasons.json
+    data/coverage-gaps.json
 
 jobs:
   merge:
