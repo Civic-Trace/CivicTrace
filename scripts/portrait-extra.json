@@ -2409,7 +2409,15 @@
   "file": "data/portraits/wied.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
-  "despeckle": true
+  "despeckle": true,
+  "erase": [
+   [
+    73,
+    157,
+    81,
+    166
+   ]
+  ]
  },
  "underwood": {
   "file": "data/portraits/underwood.jpg",
