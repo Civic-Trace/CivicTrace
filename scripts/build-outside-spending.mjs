@@ -28,6 +28,7 @@ import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import {spawnSync} from 'node:child_process';
 import {outOf} from './build-members-elect.mjs';
+import config from '../data/config.json' with {type:'json'};
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 export const BULK_FILE='https://www.fec.gov/files/bulk-downloads/2026/independent_expenditure_2026.csv';
@@ -69,6 +70,16 @@ export function rootFiles(bulk){
   const prev=new Map();for(const b of bulk)if(b.prev_file_num&&b.file_num)prev.set(String(b.file_num),String(b.prev_file_num));
   const memo=new Map(),root=f=>{f=String(f);if(memo.has(f))return memo.get(f);let x=f;for(let i=0;i<20&&prev.has(x);i++)x=prev.get(x);memo.set(f,x);return x;};
   return root;
+}
+// A person with two FEC candidate IDs for one race (Luria: H8VA02111 and H6VA02198): spending filed under either is theirs. Config
+// entries with the same name and race but a different candidate ID are one person; the ID of the entry with a campaign committee
+// (else the first) is the one used (Dec. 30, 2026).
+export function candidateCanon(people=config.people){
+  const map=new Map(),groups=new Map();
+  for(const p of people)if(p.fecCand&&p.race){const k=`${p.name}|${p.race}`;(groups.get(k)||groups.set(k,[]).get(k)).push(p);}
+  for(const g of groups.values()){const ids=[...new Set(g.map(p=>p.fecCand))];if(ids.length<2)continue;
+    const keep=(g.find(p=>p.fecCmte)||g[0]).fecCand;for(const id of ids)if(id!==keep)map.set(id,keep);}
+  return id=>map.get(id)||id;
 }
 export const txKey=(spe,root,file,tran)=>`${spe}|${root(file)}|${tran}`;
 // Each transaction of the tracked races: every version, oldest filing first.
@@ -148,8 +159,8 @@ export function refreshOutside(research,bulk,{electRaces=[],types=new Map()}={})
   const purpOf=b=>{const p=String(b.pur||'').trim()||'Not stated';if(!purpIdx.has(p)){purpIdx.set(p,ie.purp.length);ie.purp.push(p);}return purpIdx.get(p);};
   const rowOf=(b,flags='')=>[dateOf(b),cmOf(b),b.cand_id,b.sup_opp,amountOf(b),purpOf(b),String(b.file_num),flags,dmy(b.receipt_dat),b.tran_id];
   // Version lookup: spender|candidate|amount|filing -> transactions with a version like it.
-  const byVersion=new Map();
-  for(const [k,v] of tx)for(const b of v){const key=`${b.spe_id}|${b.cand_id}|${amountOf(b)}|${b.file_num}`;(byVersion.get(key)||byVersion.set(key,[]).get(key)).push(k);}
+  const canon=candidateCanon(),byVersion=new Map();
+  for(const [k,v] of tx)for(const b of v){const key=`${b.spe_id}|${canon(b.cand_id)}|${amountOf(b)}|${b.file_num}`;(byVersion.get(key)||byVersion.set(key,[]).get(key)).push(k);}
   const used=new Set(),dropped={};stats.dropped=0;stats.droppedAmount=0;
   const take=(rows,i,k)=>{
     used.add(k);stats.matched++;
@@ -164,7 +175,7 @@ export function refreshOutside(research,bulk,{electRaces=[],types=new Map()}={})
     for(let i=0;i<rows.length;i++){const r=rows[i],k=r[9]?txKey(ie.cm[r[1]][0],root,r[6],r[9]):null;if(k&&tx.has(k)&&!used.has(k))take(rows,i,k);else if(r.length<10)r[9]='';}}
   for(const race of races){const rows=ie.rows[race],drop=new Set();
     for(let i=0;i<rows.length;i++){const r=rows[i];if(r[9]&&used.has(txKey(ie.cm[r[1]][0],root,r[6],r[9])))continue;
-      const list=byVersion.get(`${ie.cm[r[1]][0]}|${r[2]}|${c2(r[4])}|${r[6]}`)||[],k=list.find(t=>!used.has(t));
+      const list=byVersion.get(`${ie.cm[r[1]][0]}|${canon(r[2])}|${c2(r[4])}|${r[6]}`)||[],k=list.find(t=>!used.has(t));
       if(k){take(rows,i,k);continue;}
       if(list.length){drop.add(i);stats.dropped++;stats.droppedAmount=c2(stats.droppedAmount+r[4]);(dropped[race]||=[]).push(r);}
       r[9]='';}
@@ -186,6 +197,8 @@ export function refreshOutside(research,bulk,{electRaces=[],types=new Map()}={})
       if(!first){seen.set(k,r);continue;}
       if(first[6]!==r[6]&&first[9]!==r[9]&&!r[7].includes('d')){if(!first[7].includes('D')&&!first[7].includes('d'))first[7]+='D';r[7]+='d';stats.repeats++;}}
   }
+  // Spending under a person's other candidate ID is theirs: the row names the ID used for them.
+  for(const rows of Object.values(ie.rows))for(const r of rows)r[2]=canon(r[2]);
   // Each spender's number of races; race totals; candidate names.
   const raceCount=new Map();for(const rows of Object.values(ie.rows))for(const ci of new Set(rows.map(r=>r[1])))raceCount.set(ci,(raceCount.get(ci)||0)+1);
   ie.cm.forEach((c,i)=>{c[5]=raceCount.get(i)||0;if(!['super_pac','party','other'].includes(c[2]))c[2]='other';});
