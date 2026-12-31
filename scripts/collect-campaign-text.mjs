@@ -331,6 +331,10 @@ export function keepRead(prev,next){
 // LONG_PAUSE times as long, and after the last person it goes back to everyone skipped (waiting between rounds), until all are
 // read or CAMPAIGN_MAX_HOURS (10) have passed. Whatever is read is saved as it goes.
 export const PAUSES_PER_CAMPAIGN=2,STOP_AFTER=3,LONG_PAUSE=3;
+// A wait only happens when it ends before the run's own time limit (CAMPAIGN_MAX_HOURS). Since Dec. 31, 2026: the limit was only
+// checked between people, so a person whose campaigns all hit a down Wayback Machine (2 x 20 minutes each, plus a 60-minute wait
+// after 3 skipped in a row) ran past autopilot's 6-hour kill and counted as a failure.
+export const waitFits=(ms,deadline,now=Date.now())=>now+ms<=deadline;
 // With --finish, the people whose campaigns have been tried before and failed go after the ones nobody has tried, so a
 // stubborn site doesn't hold up the rest. Stable otherwise. triesOf(person): the most tries among their unfinished campaigns.
 export const triedLast=(people,triesOf)=>people.map((p,i)=>({p,i,t:triesOf(p)||0})).sort((a,b)=>a.t-b.t||a.i-b.i).map(x=>x.p);
@@ -458,8 +462,8 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
       try{const r=await readCampaign(wb,site,year,{pages:max});skippedInARow=0;return r;}
       catch(e){
         if(e.name!=='WaybackDown')throw e;
-        if(paused>=PAUSES_PER_CAMPAIGN){
-          if(++skippedInARow>=STOP_AFTER){console.log(`    ${skippedInARow} campaigns in a row skipped: waiting ${Math.round(pauseMs*LONG_PAUSE/60000)} minutes, then going on…`);await sleep(pauseMs*LONG_PAUSE);wb.reset();skippedInARow=0;}
+        if(paused>=PAUSES_PER_CAMPAIGN||!waitFits(pauseMs,deadline)){
+          if(++skippedInARow>=STOP_AFTER&&waitFits(pauseMs*LONG_PAUSE,deadline)){console.log(`    ${skippedInARow} campaigns in a row skipped: waiting ${Math.round(pauseMs*LONG_PAUSE/60000)} minutes, then going on…`);await sleep(pauseMs*LONG_PAUSE);wb.reset();skippedInARow=0;}
           throw e;}
         console.log(`    The Wayback Machine isn't answering; waiting ${Math.round(pauseMs/60000)} minutes, then trying ${site.host} ${year} again (${paused+1} of ${PAUSES_PER_CAMPAIGN})…`);
         await sleep(pauseMs);wb.reset();
@@ -528,6 +532,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   }
   if(timeUp||!again.size)break;
   console.log(`\nRound ${sweep} done; ${again.size} ${again.size===1?'person has':'people have'} campaigns the Wayback Machine was too slow for. Waiting ${Math.round(pauseMs/60000)} minutes, then trying those again…`);
+  if(!waitFits(pauseMs,deadline)){timeUp=true;break;}
   await sleep(pauseMs);wb.reset();skippedInARow=0;queue=queue.filter(p=>again.has(p.id));
   }
   const files=fs.readdirSync(OUT).filter(f=>f.endsWith('.json')).length;

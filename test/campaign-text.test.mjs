@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import {electionDay,campaignSite,campaignYears,pageText,dropRepeated,issueLinks,indexPath,wayback,readCampaign,fecFacts,scriptText,savedIssuePages,retryable,WaybackDown,campaignPeople} from '../scripts/collect-campaign-text.mjs';
+import {electionDay,campaignSite,campaignYears,pageText,dropRepeated,issueLinks,indexPath,wayback,readCampaign,fecFacts,scriptText,savedIssuePages,retryable,WaybackDown,campaignPeople,waitFits} from '../scripts/collect-campaign-text.mjs';
 
 test('election days and the years someone was on the ballot',()=>{
   assert.deepEqual([2016,2018,2020,2022,2024,2026].map(electionDay),['2016-11-08','2018-11-06','2020-11-03','2022-11-08','2024-11-05','2026-11-03']);
@@ -327,4 +327,12 @@ test('a page that makes the text patterns run for ages is given up on, and the n
   assert.ok(Date.now()-t0<5000,'quickly');
   const ok=await guarded('pageText',['<html><title>T</title><body><h2>Jobs</h2><p>I will fight for good jobs in every county of this state.</p></body></html>'],15000);
   assert.equal(ok.title,'T');assert.match(ok.text,/good jobs/);
+});
+
+test('a wait only happens when it ends before the run\'s time limit (the weekly retry was killed at 6 hours)',()=>{
+  const H=3600e3,now=Date.parse('2026-12-27T08:00:00Z'),deadline=now+5*H;
+  assert.equal(waitFits(20*60e3,deadline,now),true);
+  assert.equal(waitFits(20*60e3,deadline,now+4.9*H),false,'20 minutes past 4h54m would end after the 5-hour limit');
+  assert.equal(waitFits(60*60e3,deadline,now+4*H+1),false,'the 60-minute long wait at 4h in does not fit');
+  assert.equal(waitFits(60*60e3,deadline,now+4*H),true);
 });
