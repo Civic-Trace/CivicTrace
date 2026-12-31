@@ -685,7 +685,8 @@
   "file": "data/portraits/hamawy.jpg",
   "credit": "Photo: Office of Congresswoman Nellie Pou, public domain, via Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:New_Jersey_House_Democrats_Nov_2026_(Hamawy-cropped).jpeg",
-  "nomatte": true
+  "nomatte": true,
+  "redring": true
  },
  "valdez": {
   "file": "data/portraits/valdez.jpg",
@@ -1431,7 +1432,8 @@
      176
     ]
    ]
-  ]
+  ],
+  "redring": true
  },
  "gonzalez": {
   "file": "data/portraits/gonzalez.jpg",
@@ -2210,8 +2212,8 @@
  "gosar": {
   "file": "data/portraits/gosar.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
-  "clear": "red",
-  "despeckle": true
+  "despeckle": true,
+  "redring": true
  },
  "gray": {
   "file": "data/portraits/gray.jpg",
@@ -2828,7 +2830,8 @@
      224
     ]
    ]
-  ]
+  ],
+  "redring": true
  },
  "smithwa": {
   "file": "data/portraits/smithwa.jpg",
@@ -3439,13 +3442,15 @@
      180
     ]
    ]
-  ]
+  ],
+  "redring": true
  },
  "min": {
   "file": "data/portraits/min.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
-  "despeckle": true
+  "despeckle": true,
+  "redring": true
  },
  "moreno": {
   "file": "data/portraits/moreno.jpg",
