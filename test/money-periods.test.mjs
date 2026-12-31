@@ -42,3 +42,30 @@ test('a member the file couldn’t add up says Not read yet, not $0',()=>{
 test('without the shared switch (the Finance tab) the card keeps its own switch and the cycle figures',()=>{
   const old=moneyMapBlock(s,{v2:true,moneyPeriods:mp,period:'five'});assert.doesNotMatch(old,/data-mm-period/);assert.match(old,/Small donors/);
 });
+
+// Cory Booker (senate, 2013–): candidate rows only for 2014 and 2020, but his committee filed every cycle.
+import {committeeRow,csvLine,sinceFirst,fillFromCommittees} from '../scripts/build-money-periods.mjs';
+test('committeeRow reads a committee summary line like a candidate row (Booker 2022: $6,715,393 raised, $2,182,500 transferred in)',()=>{
+  const head='CMTE_ID,CMTE_NM,TTL_RECEIPTS,TRANF_FROM_OTHER_AUTH_CMTE,TTL_DISB,COH_COP,CAND_CNTB,CAND_LOAN,INDV_CONTB,OTH_CMTE_CONTB,PTY_CMTE_CONTB,CVG_END_DT'.split(',');
+  const f=csvLine('"C00540500","CORY BOOKER FOR SENATE, INC","6715393.45","2182500","4691894.15","7910605.59","0","0","4343200.79","40250","0","20221231"'),o={};head.forEach((k,i)=>o[k]=f[i]);
+  assert.equal(f[1],'CORY BOOKER FOR SENATE, INC');
+  const r=committeeRow(o);assert.equal(r.receipts,6715393.45);assert.equal(r.transfers,2182500);assert.equal(r.indiv,4343200.79);assert.equal(r.end,'2022-12-31');
+});
+test('cycles with no candidate row are filled from the committee, and a cycle with no committee row stays unread',()=>{
+  const have={2014:[row()],2020:[row()],2026:[row()]},cmte=cy=>({2016:[row({receipts:2315708.84})],2018:[row({receipts:6012679.26})],2022:[row()],2024:[row()]})[cy]||null;
+  const filled=fillFromCommittees(have,[2014,2016,2018,2020,2022,2024,2026],cmte);
+  const x=addUp(filled,[2014,2016,2018,2020,2022,2024,2026]);assert.ok(x.camp);assert.equal(x.camp.receipts,100*5+2315708.84+6012679.26);
+  const y=addUp(fillFromCommittees(have,[2014,2016,2026],()=>null),[2014,2016,2026]);assert.ok(y.why.includes('2015–2016'));assert.equal(y.camp,undefined);
+});
+test('a first-time candidate’s last 5 years start when they first filed, not a gap',()=>{
+  assert.deepEqual(sinceFirst([2022,2024,2026],2026),[2026]);
+  assert.deepEqual(sinceFirst([2022,2024,2026],2018),[2022,2024,2026]);
+  assert.deepEqual(sinceFirst([2022,2024,2026],undefined),[2022,2024,2026]);
+});
+test('the real file: Booker’s last 5 years and career are read, and Booker’s presidential run is not in them',()=>{
+  const d=JSON.parse(fs.readFileSync(new URL('../public/money-periods.json',import.meta.url),'utf8'));
+  assert.deepEqual(d.people.booker.career.cycles,[2014,2016,2018,2020,2022,2024,2026]);assert.deepEqual(d.people.booker.five.cycles,[2022,2024,2026]);
+  assert.ok(d.people.booker.career.receipts<80e6&&d.people.booker.career.receipts>60e6);
+  assert.equal(d.why.booker,undefined);
+  assert.deepEqual(d.people.talarico.five.cycles,[2026]);
+});

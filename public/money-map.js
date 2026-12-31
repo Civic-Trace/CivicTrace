@@ -288,7 +288,7 @@ export function periodSwitch(s,opts,pc){
   const period=opts.period||'cycle';
   const note=period==='cycle'?`${day(s.camp?.start)} – ${day(s.camp?.end)} · the campaign's own FEC reports.`
     :pc?.unread?'Not read yet for this period.'
-    :pc?`${day(pc.camp.start)} – ${day(pc.camp.end)} · ${period==='five'?'the 2022, 2024 and 2026 cycles':cyclesText(pc.camp.cycles||[])}, added up from the FEC's candidate totals.`:'';
+    :pc?`${day(pc.camp.start)} – ${day(pc.camp.end)} · ${period==='five'&&(pc.camp.cycles||[]).join()==='2022,2024,2026'?'the 2022, 2024 and 2026 cycles':period==='five'&&pc.camp.cycles?.length===1?`${pc.camp.cycles[0]-1}–${String(pc.camp.cycles[0]).slice(2)} only: their first campaign, so there are no earlier cycles`:cyclesText(pc.camp.cycles||[])}, added up from the FEC's candidate totals and, for a cycle they weren't on the ballot, their campaign committee's own totals.`:'';
   return `<div class="mm-ps"><div class="cg-seg td-seg pk-seg" role="group" aria-label="Time period for every card below">${KIND_PERIODS.map(([k,l])=>`<button type="button" data-mm-period="${k}" aria-pressed="${k===period}">${l}</button>`).join('')}</div>
     <p class="small muted">${note} Applies to every card below. The score above uses the Period menu at the top of the tab.</p></div>`;}
 // Basic profiles have no itemized PAC lines, but the FEC bulk files give each member's PAC checks by kind of PAC
@@ -390,7 +390,7 @@ export function moneyMapBlock(s,opts={}){
       ${m.side.length?`<div class="mm2-bar-h"><b>Outside groups' own spending</b><span class="muted small">not money the campaign received</span></div><div class="mm2-bar">${m.side.map(n=>seg({...n,color:n.k==='against'?'--against-ink':'--for-ink'})).join('')}</div>${legend(m.side.map(n=>({...n,color:n.k==='against'?'--against-ink':'--for-ink'})))}`:''}`;
     const card=(ico,title,sub,body,extra='',cls='')=>`<div class="st2-card ${cls}"><header class="st2-ch"><span class="st2-ico" aria-hidden="true">${ico}</span><div><h3>${title}</h3>${sub?`<p>${sub}</p>`:''}</div>${extra}</header>${body}</div>`;
     const toggle=(a,b)=>`<div class="mm2-toggle" role="group" aria-label="Show as"><button type="button" data-mm2="${a.toLowerCase()}" aria-pressed="true">${a}</button><button type="button" data-mm2="${b.toLowerCase()}" aria-pressed="false">${b}</button></div>`;
-    const src=pc?.unread?'':usable?`${esc(m.cmte)}${m.cmteId?` (${esc(m.cmteId)})`:''} · FEC candidate totals added up, ${day(m.start)} – ${day(m.end)}. Outside groups' spending is shown for this cycle only.`:`${esc(m.cmte)}${m.cmteId?` (${esc(m.cmteId)})`:''} · FEC committee totals, ${day(m.start)} – ${day(m.end)}${m.src?` · <a href="${esc(m.src)}" target="_blank" rel="noopener">source ↗</a>`:''}`;
+    const src=pc?.unread?'':usable?`${esc(m.cmte)}${m.cmteId?` (${esc(m.cmteId)})`:''} · FEC totals added up, ${day(m.start)} – ${day(m.end)}. Outside groups' spending is shown for this cycle only.`:`${esc(m.cmte)}${m.cmteId?` (${esc(m.cmteId)})`:''} · FEC committee totals, ${day(m.start)} – ${day(m.end)}${m.src?` · <a href="${esc(m.src)}" target="_blank" rel="noopener">source ↗</a>`:''}`;
     const sw=opts.sharedSwitch?periodSwitch(s,opts,pc):'';
     return `<div class="mm-block" id="mm-block" data-mm-id="${esc(s.id)}">${sw}<section class="mm mm2" id="f-map">
       ${card('⇶','Money map',`From reported sources to the campaign and its spending. ${src}`,
