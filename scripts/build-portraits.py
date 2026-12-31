@@ -289,7 +289,8 @@ def cutout(m, segmenter, opts):
                 hit[int(min(m['eyes'][0][1], m['eyes'][1][1])):] = False
                 hit = cv2.dilate(hit.astype(np.uint8), np.ones((3, 3), np.uint8), iterations=2)
                 rgb = cv2.inpaint(np.ascontiguousarray(rgb), hit, 3, cv2.INPAINT_TELEA)
-    if os.environ.get('NOMATTE') is None and 'file' in opts and not opts.get('nomatte'):
+    matted = os.environ.get('NOMATTE') is None and 'file' in opts and not opts.get('nomatte')
+    if matted:
         # A stronger background cut (rembg's IS-Net): removes background only, never redraws the person.
         from rembg import remove, new_session
         global _MATTE
@@ -298,7 +299,16 @@ def cutout(m, segmenter, opts):
         except NameError:
             _MATTE = new_session('isnet-general-use')
         mt = np.array(remove(Image.fromarray(np.ascontiguousarray(rgb)), session=_MATTE, only_mask=True)).astype(np.float32) / 255.0
-        alpha = np.clip((mt - 0.3) / 0.4, 0, 1).astype(np.float32)
+        alpha_new = np.clip((mt - 0.3) / 0.4, 0, 1).astype(np.float32)
+        # The stronger cut sometimes shaves an ear: beside the head (eye level to a bit below the mouth), also keep what the
+        # first cut kept, as long as it is part of the person's skin/hair side (within 0.9 gaps of the outer eye).
+        ey_ = (m['eyes'][0][1] + m['eyes'][1][1]) / 2
+        zone = np.zeros(alpha.shape, np.float32)
+        zone[int(ey_ - 0.7 * m['gap']):int(ey_ + 1.3 * m['gap'])] = 1
+        xs_ = sorted((m['eyes'][0][0], m['eyes'][1][0]))
+        zone[:, :int(xs_[0] - 1.25 * m['gap'])] = 0
+        zone[:, int(xs_[1] + 1.25 * m['gap']):] = 0
+        alpha = np.maximum(alpha_new, np.minimum(alpha, 1) * zone * (alpha > 0.5))
         if opts.get('clear') == 'red':
             r_, g_, b_ = (rgb[..., i].astype(np.float32) for i in range(3))
             edge_ = cv2.distanceTransform((alpha > 0.5).astype(np.uint8), cv2.DIST_L2, 5) < 0.4 * m['gap']
@@ -355,11 +365,28 @@ def cutout(m, segmenter, opts):
     t = np.float32([[s, 0, W / 2 + opts.get('nudge', 0) - (cx + pad) * s], [0, s, EYE_Y - cy * s]])
     out = cv2.warpAffine(rgba, t, (W, H), flags=cv2.INTER_AREA if s < 1 else cv2.INTER_CUBIC,
                          borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
-    for x0, y0, x1, y1 in opts.get('erase', []):
+    # Edge pixels still carry the old backdrop's colour (a pale fringe on a dark card): repaint the outermost ring of
+    # the person with the colour of the solid pixels just inside it. Only colours change, never the shape.
+    a_ = out[..., 3]
+    solid = (a_ >= 250).astype(np.uint8)
+    rk = int(opts.get('ring', 5))
+    inner = cv2.erode(solid, np.ones((rk, rk), np.uint8))
+    ring = (a_ > 0) & (inner == 0)
+    if inner.any() and ring.any():
+        w_ = inner.astype(np.float32)
+        num = cv2.GaussianBlur(out[..., :3].astype(np.float32) * w_[..., None], (0, 0), 3)
+        den = cv2.GaussianBlur(w_, (0, 0), 3)
+        fill = num / np.maximum(den, 1e-3)[..., None]
+        ok = ring & (den > 0.02)
+        out[..., :3][ok] = np.clip(fill[ok], 0, 255).astype(np.uint8)
+    # The hand boxes below were drawn for the older cut; on the new cut they would bite real hair and clothes.
+    for x0, y0, x1, y1 in ([] if matted else opts.get('erase', [])):
         out[y0:y1, x0:x1] = 0  # clear a stray mark: box in the finished 264 x 312 picture
-    for poly in opts.get('clearpoly', []):
+    for poly in ([] if matted else opts.get('clearpoly', [])):
         cv2.fillPoly(out, [np.array(poly, np.int32)], (0, 0, 0, 0))  # clear everything inside a hand-traced polygon (finished 264 x 312 picture)
-    for x0, y0, x1, y1, r, g, b in opts.get('paint', []):
+    for poly in opts.get('cutpoly', []):
+        cv2.fillPoly(out, [np.array(poly, np.int32)], (0, 0, 0, 0))  # hand-traced cut that always applies
+    for x0, y0, x1, y1, r, g, b in ([] if matted else opts.get('paint', [])):
         out[y0:y1, x0:x1] = (r, g, b, 255)  # fill a gap (missing hair, say) with a solid colour in the finished picture
     if opts.get('despeckle'):
         # Drop small stray bits (a bystander's hair at the edge, say) that are not joined to the person.

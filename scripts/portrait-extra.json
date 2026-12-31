@@ -154,7 +154,39 @@
   "file": "data/portraits/H6NC11321.jpg",
   "credit": "Photo: NC House, public domain, via Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Rep._Jennifer_Balkcom.jpg",
-  "keepholes": true
+  "keepholes": true,
+  "cutpoly": [
+   [
+    [
+     228,
+     100
+    ],
+    [
+     264,
+     100
+    ],
+    [
+     264,
+     265
+    ],
+    [
+     236,
+     262
+    ],
+    [
+     228,
+     230
+    ],
+    [
+     226,
+     180
+    ],
+    [
+     224,
+     135
+    ]
+   ]
+  ]
  },
  "H6PA08293": {
   "file": "data/portraits/H6PA08293.jpg",
@@ -172,7 +204,43 @@
   "file": "data/portraits/ar-shoffner.jpg",
   "credit": "Photo: Hallie Shoffner, CC0, via Wikimedia Commons; background removed for this site",
   "url": "https://commons.wikimedia.org/wiki/File:Hallie_Shoffner_headshot_003.jpg",
-  "keepholes": true
+  "keepholes": true,
+  "cutpoly": [
+   [
+    [
+     222,
+     105
+    ],
+    [
+     264,
+     105
+    ],
+    [
+     264,
+     312
+    ],
+    [
+     229,
+     312
+    ],
+    [
+     228,
+     260
+    ],
+    [
+     227,
+     200
+    ],
+    [
+     224,
+     175
+    ],
+    [
+     217,
+     140
+    ]
+   ]
+  ]
  },
  "fl-nixon": {
   "file": "data/portraits/fl-nixon.jpg",
@@ -220,7 +288,35 @@
  "wahab": {
   "file": "data/portraits/wahab.jpg",
   "credit": "Photo: U.S. House of Representatives, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Aisha_Wahab,_official_portrait_-_2026.jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Aisha_Wahab,_official_portrait_-_2026.jpg",
+  "cutpoly": [
+   [
+    [
+     66,
+     106
+    ],
+    [
+     84,
+     108
+    ],
+    [
+     80,
+     120
+    ],
+    [
+     84,
+     134
+    ],
+    [
+     84,
+     146
+    ],
+    [
+     66,
+     146
+    ]
+   ]
+  ]
  },
  "fuller": {
   "file": "data/portraits/fuller.jpg",
@@ -461,7 +557,35 @@
  },
  "mccann": {
   "file": "data/portraits/mccann.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "cutpoly": [
+   [
+    [
+     60,
+     120
+    ],
+    [
+     78,
+     120
+    ],
+    [
+     80,
+     135
+    ],
+    [
+     82,
+     150
+    ],
+    [
+     84,
+     166
+    ],
+    [
+     60,
+     166
+    ]
+   ]
+  ]
  },
  "moss": {
   "file": "data/portraits/moss.jpg",
@@ -472,7 +596,45 @@
   "file": "data/portraits/mckinney.jpg",
   "credit": "Photo: City of Detroit, public domain, via Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:State_Rep_Donavan_McKinney_Swearing_In_12.12.22_(52565631658)_(cropped).jpg",
-  "nomatte": true
+  "nomatte": true,
+  "cutpoly": [
+   [
+    [
+     0,
+     215
+    ],
+    [
+     30,
+     215
+    ],
+    [
+     30,
+     227
+    ],
+    [
+     0,
+     236
+    ]
+   ],
+   [
+    [
+     246,
+     205
+    ],
+    [
+     264,
+     205
+    ],
+    [
+     264,
+     223
+    ],
+    [
+     246,
+     219
+    ]
+   ]
+  ]
  },
  "little": {
   "file": "data/portraits/little.jpg",
@@ -540,7 +702,9 @@
  "avilachevalier": {
   "file": "data/portraits/avilachevalier.jpg",
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
-  "keepholes": true
+  "keepholes": true,
+  "ring": 11,
+  "choke": 4
  },
  "constantino": {
   "file": "data/portraits/constantino.jpg",
@@ -584,7 +748,27 @@
  "jackley": {
   "file": "data/portraits/jackley.png",
   "credit": "Photo: US District of South Dakota, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:US_District_Attorney_Marty_Jackley.png"
+  "url": "https://commons.wikimedia.org/wiki/File:US_District_Attorney_Marty_Jackley.png",
+  "cutpoly": [
+   [
+    [
+     0,
+     250
+    ],
+    [
+     31,
+     250
+    ],
+    [
+     31,
+     271
+    ],
+    [
+     0,
+     271
+    ]
+   ]
+  ]
  },
  "taylortn": {
   "file": "data/portraits/taylortn.jpg",
@@ -601,7 +785,49 @@
   "url": "https://commons.wikimedia.org/wiki/File:Leticia_Gutierrez_(cropped2).jpg",
   "article": "Leticia Gutierrez",
   "state": "Texas",
-  "keepholes": true
+  "keepholes": true,
+  "cutpoly": [
+   [
+    [
+     134,
+     8
+    ],
+    [
+     170,
+     8
+    ],
+    [
+     170,
+     30
+    ],
+    [
+     152,
+     30
+    ],
+    [
+     140,
+     26
+    ]
+   ],
+   [
+    [
+     0,
+     236
+    ],
+    [
+     10,
+     236
+    ],
+    [
+     10,
+     246
+    ],
+    [
+     0,
+     246
+    ]
+   ]
+  ]
  },
  "teixeira": {
   "file": "data/portraits/teixeira.jpg",
@@ -662,23 +888,21 @@
   "zoom": 0.88
  },
  "H6MI10276": {
-  "file": "data/portraits/H6MI10276.jpg",
-  "credit": "Photo: House Creative Services, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Christina_Hines.jpg"
+  "file": "data/portraits/hines.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "H6NC11248": {
   "file": "data/portraits/H6NC11248.jpg",
   "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "H6OH07168": {
-  "file": "data/portraits/H6OH07168.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
-  "model": 1
+  "file": "data/portraits/poindexter.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "H6PA07188": {
-  "file": "data/portraits/H6PA07188.jpg",
-  "credit": "Photo: United States House of Representatives, public domain, via Wikimedia Commons",
-  "url": "https://commons.wikimedia.org/wiki/File:Bob_Brooks_Portrait.jpg"
+  "file": "data/portraits/brooks.jpg",
+  "credit": "Photo: Office of Congressman Brendan Boyle, public domain, via Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Pennsylvania_new_Democrat_house_members_2026_(Brooks-cropped).jpeg"
  },
  "jones": {
   "file": "data/portraits/jones.jpg",
@@ -718,7 +942,27 @@
  },
  "mcgowan": {
   "file": "data/portraits/mcgowan.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "cutpoly": [
+   [
+    [
+     0,
+     278
+    ],
+    [
+     16,
+     278
+    ],
+    [
+     16,
+     312
+    ],
+    [
+     0,
+     312
+    ]
+   ]
+  ]
  },
  "lepage": {
   "file": "data/portraits/lepage.jpg",
@@ -804,7 +1048,45 @@
   "url": "https://commons.wikimedia.org/wiki/File:Juliana_Stratton_2026.jpg",
   "article": "Juliana Stratton",
   "state": "Illinois",
-  "nomatte": true
+  "nomatte": true,
+  "cutpoly": [
+   [
+    [
+     0,
+     230
+    ],
+    [
+     22,
+     230
+    ],
+    [
+     22,
+     247
+    ],
+    [
+     0,
+     256
+    ]
+   ],
+   [
+    [
+     245,
+     205
+    ],
+    [
+     264,
+     205
+    ],
+    [
+     264,
+     226
+    ],
+    [
+     245,
+     220
+    ]
+   ]
+  ]
  },
  "alme": {
   "file": "data/portraits/alme.jpg",
@@ -849,6 +1131,82 @@
     264,
     265
    ]
+  ],
+  "cutpoly": [
+   [
+    [
+     186,
+     67
+    ],
+    [
+     204,
+     67
+    ],
+    [
+     204,
+     92
+    ],
+    [
+     198,
+     92
+    ],
+    [
+     192,
+     84
+    ]
+   ],
+   [
+    [
+     217,
+     158
+    ],
+    [
+     258,
+     158
+    ],
+    [
+     258,
+     226
+    ],
+    [
+     222,
+     226
+    ],
+    [
+     217,
+     215
+    ]
+   ],
+   [
+    [
+     218,
+     225
+    ],
+    [
+     258,
+     225
+    ],
+    [
+     258,
+     258
+    ],
+    [
+     250,
+     258
+    ],
+    [
+     240,
+     246
+    ],
+    [
+     228,
+     238
+    ],
+    [
+     218,
+     233
+    ]
+   ]
   ]
  },
  "grahamnordone": {
@@ -866,6 +1224,82 @@
     264,
     265
    ]
+  ],
+  "cutpoly": [
+   [
+    [
+     186,
+     67
+    ],
+    [
+     204,
+     67
+    ],
+    [
+     204,
+     92
+    ],
+    [
+     198,
+     92
+    ],
+    [
+     192,
+     84
+    ]
+   ],
+   [
+    [
+     217,
+     158
+    ],
+    [
+     258,
+     158
+    ],
+    [
+     258,
+     226
+    ],
+    [
+     222,
+     226
+    ],
+    [
+     217,
+     215
+    ]
+   ],
+   [
+    [
+     218,
+     225
+    ],
+    [
+     258,
+     225
+    ],
+    [
+     258,
+     258
+    ],
+    [
+     250,
+     258
+    ],
+    [
+     240,
+     246
+    ],
+    [
+     228,
+     238
+    ],
+    [
+     218,
+     233
+    ]
+   ]
   ]
  },
  "hatcher": {
@@ -882,7 +1316,31 @@
  },
  "jamesia": {
   "file": "data/portraits/jamesia.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "cutpoly": [
+   [
+    [
+     0,
+     236
+    ],
+    [
+     36,
+     236
+    ],
+    [
+     36,
+     290
+    ],
+    [
+     22,
+     312
+    ],
+    [
+     0,
+     312
+    ]
+   ]
+  ]
  },
  "nehlstx": {
   "file": "data/portraits/nehlstx.jpg",
@@ -941,7 +1399,39 @@
  },
  "mgp": {
   "file": "data/portraits/mgp.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "cutpoly": [
+   [
+    [
+     40,
+     98
+    ],
+    [
+     70,
+     98
+    ],
+    [
+     70,
+     118
+    ],
+    [
+     66,
+     128
+    ],
+    [
+     62,
+     148
+    ],
+    [
+     60,
+     176
+    ],
+    [
+     40,
+     176
+    ]
+   ]
+  ]
  },
  "gonzalez": {
   "file": "data/portraits/gonzalez.jpg",
@@ -1998,6 +2488,42 @@
      266
     ]
    ]
+  ],
+  "cutpoly": [
+   [
+    [
+     40,
+     215
+    ],
+    [
+     78,
+     215
+    ],
+    [
+     92,
+     236
+    ],
+    [
+     92,
+     251
+    ],
+    [
+     75,
+     252
+    ],
+    [
+     52,
+     262
+    ],
+    [
+     44,
+     272
+    ],
+    [
+     40,
+     272
+    ]
+   ]
   ]
  },
  "mcgovern": {
@@ -2123,7 +2649,9 @@
   "file": "data/portraits/rosen.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
-  "despeckle": true
+  "despeckle": true,
+  "ring": 7,
+  "choke": 1
  },
  "rouzer": {
   "file": "data/portraits/rouzer.jpg",
@@ -2891,7 +3419,27 @@
   "file": "data/portraits/meng.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
-  "despeckle": true
+  "despeckle": true,
+  "cutpoly": [
+   [
+    [
+     14,
+     168
+    ],
+    [
+     32,
+     168
+    ],
+    [
+     32,
+     180
+    ],
+    [
+     14,
+     180
+    ]
+   ]
+  ]
  },
  "min": {
   "file": "data/portraits/min.jpg",
