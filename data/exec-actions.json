@@ -1,6 +1,6 @@
 {
  "about": "Every law signed, bill vetoed and order issued in each president's terms (scripts/exec-actions.mjs). \"coded\" lists the signed or vetoed bills coded to an Ideology question (they count, public/exec-actions.json \"ideology\").",
- "built": "2026-12-30",
+ "built": "2026-12-31",
  "people": {
   "trump": {
    "name": "Donald J. Trump",
@@ -16,12 +16,89 @@
    ],
    "unreadCongresses": [],
    "counts": {
-    "signed": 954,
+    "signed": 965,
     "vetoed": 13,
     "unsigned": 0,
     "orders": 1461
    },
    "laws": [
+    {
+     "bill": "119-hjres-210",
+     "kind": "signed",
+     "date": "2026-12-30",
+     "law": null,
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\"."
+    },
+    {
+     "bill": "119-hr-1681",
+     "kind": "signed",
+     "date": "2026-12-30",
+     "law": null,
+     "title": "Expediting Federal Broadband Deployment Reviews Act"
+    },
+    {
+     "bill": "119-hr-2493",
+     "kind": "signed",
+     "date": "2026-12-30",
+     "law": null,
+     "title": "Improving Care in Rural America Reauthorization Act of 2025"
+    },
+    {
+     "bill": "119-hr-4284",
+     "kind": "signed",
+     "date": "2026-12-30",
+     "law": null,
+     "title": "Small Cemetery Conveyance Act"
+    },
+    {
+     "bill": "119-hr-4463",
+     "kind": "signed",
+     "date": "2026-12-30",
+     "law": null,
+     "title": "To amend the Catawba Indian Tribe of South Carolina Land Claims Settlement Act of 1993."
+    },
+    {
+     "bill": "119-hr-6392",
+     "kind": "signed",
+     "date": "2026-12-30",
+     "law": null,
+     "title": "Home School Graduation Recognition Act"
+    },
+    {
+     "bill": "119-hr-7618",
+     "kind": "signed",
+     "date": "2026-12-30",
+     "law": null,
+     "title": "American Battlefield Protection Program Amendments Act of 2026"
+    },
+    {
+     "bill": "119-s-1744",
+     "kind": "signed",
+     "date": "2026-12-30",
+     "law": null,
+     "title": "PORCUPINE Act"
+    },
+    {
+     "bill": "119-s-2437",
+     "kind": "signed",
+     "date": "2026-12-30",
+     "law": null,
+     "title": "Snow Water Supply Forecasting Program Reauthorization Act of 2026"
+    },
+    {
+     "bill": "119-s-3798",
+     "kind": "signed",
+     "date": "2026-12-30",
+     "law": null,
+     "title": "Safe Access to Cash Act of 2026"
+    },
+    {
+     "bill": "119-s-4009",
+     "kind": "signed",
+     "date": "2026-12-30",
+     "law": null,
+     "title": "Falun Gong and Victims of Forced Organ Harvesting Protection Act"
+    },
     {
      "bill": "119-hr-8481",
      "kind": "signed",

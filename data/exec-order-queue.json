@@ -1,6 +1,6 @@
 {
  "about": "Executive orders, proclamations and memoranda not coded yet, oldest first, for the executive-order coding skill. A code is saved in data/exec-order-codes.json only after a reviewer approves it.",
- "built": "2026-12-30",
+ "built": "2026-12-31",
  "people": {
   "trump": [
    {
@@ -3987,13 +3987,6 @@
     "url": "https://www.federalregister.gov/documents/2025/11/26/2025-21418/regulatory-relief-for-certain-stationary-sources-to-promote-american-coke-oven-processing-security"
    },
    {
-    "id": "eo-14362",
-    "type": "executive_order",
-    "title": "Designation of Certain Muslim Brotherhood Chapters as Foreign Terrorist Organizations and Specially Designated Global Terrorists",
-    "signed": "2025-11-24",
-    "url": "https://www.federalregister.gov/documents/2025/11/28/2025-21664/designation-of-certain-muslim-brotherhood-chapters-as-foreign-terrorist-organizations-and-specially"
-   },
-   {
     "id": "eo-14363",
     "type": "executive_order",
     "title": "Launching the Genesis Mission",
@@ -4001,60 +3994,11 @@
     "url": "https://www.federalregister.gov/documents/2025/11/28/2025-21665/launching-the-genesis-mission"
    },
    {
-    "id": "proc-10995",
-    "type": "proclamation",
-    "title": "Honoring the Memory of Specialist Sarah Beckstrom, West Virginia Army National Guard",
-    "signed": "2025-12-04",
-    "url": "https://www.federalregister.gov/documents/2025/12/09/2025-22423/honoring-the-memory-of-specialist-sarah-beckstrom-west-virginia-army-national-guard"
-   },
-   {
-    "id": "eo-14364",
-    "type": "executive_order",
-    "title": "Addressing Security Risks From Price Fixing and Anti-Competitive Behavior in the Food Supply Chain",
-    "signed": "2025-12-06",
-    "url": "https://www.federalregister.gov/documents/2025/12/10/2025-22537/addressing-security-risks-from-price-fixing-and-anti-competitive-behavior-in-the-food-supply-chain"
-   },
-   {
-    "id": "eo-14366",
-    "type": "executive_order",
-    "title": "Protecting American Investors From Foreign-Owned and Politically-Motivated Proxy Advisors",
-    "signed": "2025-12-11",
-    "url": "https://www.federalregister.gov/documents/2025/12/16/2025-23093/protecting-american-investors-from-foreign-owned-and-politically-motivated-proxy-advisors"
-   },
-   {
-    "id": "memo-2026-00697",
-    "type": "memorandum",
-    "title": "Denial of Presidential Permit for the Kickapoo Traditional Tribe of Texas",
-    "signed": "2025-12-16",
-    "url": "https://www.federalregister.gov/documents/2026/01/14/2026-00697/denial-of-presidential-permit-for-the-kickapoo-traditional-tribe-of-texas"
-   },
-   {
-    "id": "eo-14368",
-    "type": "executive_order",
-    "title": "Adjustments of Certain Rates of Pay",
-    "signed": "2025-12-18",
-    "url": "https://www.federalregister.gov/documents/2025/12/23/2025-23844/adjustments-of-certain-rates-of-pay"
-   },
-   {
     "id": "eo-14369",
     "type": "executive_order",
     "title": "Ensuring American Space Superiority",
     "signed": "2025-12-18",
     "url": "https://www.federalregister.gov/documents/2025/12/23/2025-23845/ensuring-american-space-superiority"
-   },
-   {
-    "id": "eo-14371",
-    "type": "executive_order",
-    "title": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2025, and December 26, 2025",
-    "signed": "2025-12-18",
-    "url": "https://www.federalregister.gov/documents/2025/12/23/2025-23847/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on"
-   },
-   {
-    "id": "memo-2026-00698",
-    "type": "memorandum",
-    "title": "Delegation of Authority Under Section 614(a)(2) of the Foreign Assistance Act of 1961",
-    "signed": "2025-12-26",
-    "url": "https://www.federalregister.gov/documents/2026/01/14/2026-00698/delegation-of-authority-under-section-614a2-of-the-foreign-assistance-act-of-1961"
    },
    {
     "id": "proc-10999",
@@ -4069,34 +4013,6 @@
     "title": "Amendments to Adjusting Imports of Timber, Lumber, and Their Derivative Products Into the United States",
     "signed": "2025-12-31",
     "url": "https://www.federalregister.gov/documents/2026/01/09/2026-00327/amendments-to-adjusting-imports-of-timber-lumber-and-their-derivative-products-into-the-united"
-   },
-   {
-    "id": "eo-14372",
-    "type": "executive_order",
-    "title": "Prioritizing the Warfighter in Defense Contracting",
-    "signed": "2026-01-07",
-    "url": "https://www.federalregister.gov/documents/2026/01/13/2026-00554/prioritizing-the-warfighter-in-defense-contracting"
-   },
-   {
-    "id": "eo-14373",
-    "type": "executive_order",
-    "title": "Safeguarding Venezuelan Oil Revenue for the Good of the American and Venezuelan People",
-    "signed": "2026-01-09",
-    "url": "https://www.federalregister.gov/documents/2026/01/15/2026-00831/safeguarding-venezuelan-oil-revenue-for-the-good-of-the-american-and-venezuelan-people"
-   },
-   {
-    "id": "proc-11002",
-    "type": "proclamation",
-    "title": "Adjusting Imports of Semiconductors, Semiconductor Manufacturing Equipment, and Their Derivative Products Into the United States",
-    "signed": "2026-01-14",
-    "url": "https://www.federalregister.gov/documents/2026/01/20/2026-01052/adjusting-imports-of-semiconductors-semiconductor-manufacturing-equipment-and-their-derivative"
-   },
-   {
-    "id": "eo-14374",
-    "type": "executive_order",
-    "title": "Establishing a Second Emergency Board To Investigate Disputes Between the Long Island Rail Road Company and Certain of Its Employees Represented by Certain Labor Organizations",
-    "signed": "2026-01-14",
-    "url": "https://www.federalregister.gov/documents/2026/01/20/2026-01061/establishing-a-second-emergency-board-to-investigate-disputes-between-the-long-island-rail-road"
    }
   ]
  }

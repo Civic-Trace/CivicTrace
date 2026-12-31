@@ -1,6 +1,6 @@
 {
- "about": "Every push on Congress behind a president's Productivity (pushStats in scripts/exec-actions.mjs): the bills, the dated White House letters (urls), weight and outcome. Built 2026-12-30.",
- "built": "2026-12-30",
+ "about": "Every push on Congress behind a president's Productivity (pushStats in scripts/exec-actions.mjs): the bills, the dated White House letters (urls), weight and outcome. Built 2026-12-31.",
+ "built": "2026-12-31",
  "terms": [
   {
    "id": "obama2",
@@ -4540,7 +4540,7 @@
    "id": "trump2",
    "label": "Trump 2025–",
    "rate": 1,
-   "rateIfPendingFailed": 0.26779609511509533,
+   "rateIfPendingFailed": 0.275393147458786,
    "list": [
     {
      "id": "119-s-5",
@@ -6461,8 +6461,8 @@
      "last": "2026-09-15",
      "calls": 1,
      "weight": 1,
-     "credit": null,
-     "why": "Pending: its Congress is still sitting",
+     "credit": 1,
+     "why": "Became law 2026-12-30",
      "urls": [
       "https://www.presidency.ucsb.edu/documents/statement-administration-policy-hj-res-210-providing-for-congressional-disapproval-the"
      ]
