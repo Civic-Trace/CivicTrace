@@ -3202,6 +3202,8 @@ tr.lost-head td { padding-top: 14px; }
 .mc-tip-m { color: #9aa3b2; margin-top: 3px; }
 .mc-card .cmp-b { cursor: pointer; }
 .mc-card .cmp-b:hover, .mc-card .cmp-b:focus { fill-opacity: .95; outline: none; stroke-width: 2; }
+/* Keyboard focus needs more than a 1px thicker edge (found Dec. 31, 2026: 39 dots on a House member's Overview had no visible focus). */
+.mc-card .cmp-b:focus-visible, .cx-hit:focus-visible, .cx-slice:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 
 /* The issue headings in the rating group menu: bold, black, all caps, on a light band so they read on a dark or light menu. */
 .mc-sel optgroup { font-weight: 800; color: #000; background: #d9dde3; text-transform: uppercase; font-style: normal; }

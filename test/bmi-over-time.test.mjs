@@ -21,7 +21,7 @@ test('a bar a graded cycle in its grade\'s color, a dashed stub for one not grad
   assert.match(h,/aria-label="2023–2024: Big Money Independence 83\.6% · Grade B\. Show this cycle"/);
   assert.equal(count(h,/data-cycle="\d{4}"/g),6,'every cycle can be picked');
   assert.equal(count(h,/class="cx-sel"/g),1,'the period picked');
-  assert.match(h,/role="img" aria-label="Big Money Independence by two-year cycle, 2015 to 2026"/);
+  assert.match(h,/role="group" aria-label="Big Money Independence by two-year cycle, 2015 to 2026"/);
 });
 
 test('a period over several cycles shades each; a lone cycle picked is labeled',()=>{

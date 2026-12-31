@@ -105,7 +105,7 @@ export function chartSvg({S,st,points,me,yLabel,moneyLabel}){
   if(me){const mx=XS(me.money),my=Y(me.score),lx=Math.min(Math.max(mx,pad+70),R-70),ty=my<pad+80?my+36:my-26,pc=partyOf(me.party);
     you=`<clipPath id="${cid}"><circle cx="${mx}" cy="${my}" r="17"/></clipPath><circle class="cmp-me-ring cmp-${pc}" cx="${mx}" cy="${my}" r="20"/>${me.src?`<image href="${esc(me.src)}" x="${mx-17}" y="${my-17}" width="34" height="34" preserveAspectRatio="xMidYMid slice" clip-path="url(#${cid})"/>`:`<text x="${mx}" y="${my+4}" text-anchor="middle" class="cmp-count">${esc((me.name||'?')[0])}</text>`}<text class="cmp-me-name" x="${lx}" y="${ty}" text-anchor="middle">${esc(last(me.name))} · ${dollars(me.money)}</text>`;}
   const H=B+(phone?66:58);
-  return `<svg class="cmp-svg" viewBox="0 0 ${S} ${H}" width="${S}" height="${H}" role="img" aria-label="Every member of the chamber: lobby money against a score">${s}${dots}${counts}${you}</svg>`;
+  return `<svg class="cmp-svg" viewBox="0 0 ${S} ${H}" width="${S}" height="${H}" role="group" aria-label="Every member of the chamber: lobby money against a score">${s}${dots}${counts}${you}</svg>`;
 }
 
 // ---- the cards ----
