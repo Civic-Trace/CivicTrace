@@ -774,7 +774,45 @@
  "taylortn": {
   "file": "data/portraits/taylortn.jpg",
   "credit": "Photo: GatewayPolitics, CC BY-SA 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Brent_Taylor_(Tennessee_politician).jpg"
+  "url": "https://commons.wikimedia.org/wiki/File:Brent_Taylor_(Tennessee_politician).jpg",
+  "cutpoly": [
+   [
+    [
+     0,
+     222
+    ],
+    [
+     13,
+     222
+    ],
+    [
+     13,
+     312
+    ],
+    [
+     0,
+     312
+    ]
+   ],
+   [
+    [
+     243,
+     258
+    ],
+    [
+     264,
+     258
+    ],
+    [
+     264,
+     312
+    ],
+    [
+     243,
+     312
+    ]
+   ]
+  ]
  },
  "toth": {
   "file": "data/portraits/toth.jpg",
@@ -1715,7 +1753,27 @@
  },
  "young": {
   "file": "data/portraits/young.jpg",
-  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved",
+  "cutpoly": [
+   [
+    [
+     67,
+     145
+    ],
+    [
+     82,
+     145
+    ],
+    [
+     82,
+     163
+    ],
+    [
+     67,
+     163
+    ]
+   ]
+  ]
  },
  "scalise": {
   "file": "data/portraits/scalise.jpg",
