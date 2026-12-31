@@ -929,7 +929,6 @@ const inPosition=(s,c,st)=>{
 };
 const inChamber=(s,c)=>inPosition(s,c,'');
 // No "Lost" choice since Nov. 19, 2026: everyone who lost was taken off the site (data/removed.json).
-const STATUS_CHOICES=[['','All','Everyone on the site'],['current','Current','In office now'],['new','Newly elected','Won in 2026, not sworn in yet'],['leaving','Leaving Jan. 3','In office now, not in the next Congress']];
 const inStatus=(s,k)=>!k||(k==='leaving'?statusOf(s).has('current')&&nextOf(s)===false:statusOf(s).has(k));
 // Each Political Position's note, with the Status picked.
 const POS_NOTES={'':{'':'Everyone on the site',S:'Senators from Jan. 3, 2027',H:'House members from Jan. 3, 2027',C:'Races still counting, in a recount or a runoff'},
@@ -1279,8 +1278,8 @@ function homeDropdowns(){
   const n=(c,p,st)=>every.filter(s=>inPosition(s,c,st)&&(!p||s.party===p)&&inStatus(s,st)).length;
   const menus=[
     ['c','Political Position',homeCh,pos.map(([k,l])=>[k,l,POS_NOTES[homeStatus]?.[k]||POS_NOTES[''][k],n(k,homeParty,homeStatus)])],
-    ['p','Party',homeParty,parties.map(([k,l])=>[k,l,'',n(homeCh,k,homeStatus)])],
-    ['s','Status',homeStatus,STATUS_CHOICES.map(([k,l,d])=>[k,l,d,n(homeCh,homeParty,k)])]];
+    ['p','Party',homeParty,parties.map(([k,l])=>[k,l,'',n(homeCh,k,homeStatus)])]];
+  // No Status menu since Dec. 31, 2026: everyone left on the site is in the 120th Congress or a candidate (homeStatus stays '').
   return ddMenus(menus);
 }
 // Dropdowns: [[key, label, current value, [[value, label, note, count]]]], one menu each (bindDropdowns opens them).

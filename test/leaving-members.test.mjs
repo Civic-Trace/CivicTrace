@@ -36,3 +36,12 @@ test('on the real data: everyone listed is off the site, nobody who sits in the 
   const again=leavers({house:read('public/house.json'),senate:read('public/senate.json'),research:read('public/research.json'),elect:read('public/members-elect.json'),seats:read('public/house-seats.json'),removed:read('data/removed.json')});
   assert.deepEqual(again.out,[],'run again, nobody else leaves');
 });
+
+test('their saved records are kept in archive/, which nothing reads, so they can come back',()=>{
+  const R=removedList(),dir=new URL('../archive/not-returning-2026-12-31/',import.meta.url);
+  for(const p of R.people.filter(p=>p.removedOn==='2026-12-31')){
+    const f=new URL(`${p.id}.json`,dir);assert.ok(fs.existsSync(f),`${p.id} is archived`);
+    const a=JSON.parse(fs.readFileSync(f,'utf8'));assert.equal(a.removed.id,p.id);assert.ok(Object.keys(a.files).length>=5,`${p.id}: their entries in the data files were saved`);
+  }
+  assert.ok(fs.existsSync(new URL('README.md',dir)));
+});
