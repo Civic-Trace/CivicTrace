@@ -1786,5 +1786,53 @@
   "file": "data/portraits/letlow.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red"
+ },
+ "lieu": {
+  "file": "data/portraits/lieu.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission"
+ },
+ "lujan": {
+  "file": "data/portraits/lujan.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission"
+ },
+ "lynch": {
+  "file": "data/portraits/lynch.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
+ },
+ "magaziner": {
+  "file": "data/portraits/magaziner.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red",
+  "erase": [
+   [
+    66,
+    212,
+    88,
+    240
+   ]
+  ]
+ },
+ "mcbride": {
+  "file": "data/portraits/mcbride.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
+ },
+ "mcclaindelaney": {
+  "file": "data/portraits/mcclaindelaney.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission"
+ },
+ "mcclellan": {
+  "file": "data/portraits/mcclellan.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission"
+ },
+ "mcclintock": {
+  "file": "data/portraits/mcclintock.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission"
+ },
+ "mcdonaldrivet": {
+  "file": "data/portraits/mcdonaldrivet.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "clear": "red"
  }
 }
