@@ -51,7 +51,11 @@ export const RATING_STANCES={
   // aft: aft.org/about. giffords: giffords.org. everytown: everytown.org/about. aclu: aclu.org/our-work. defenders: defenders.org/about.
   // climatehawks: climatehawksvote.com. teamsters: teamster.org/about. apwu: apwu.org/about-apwu. naacp: naacp.org/about.
   // commoncause: commoncause.org/about-us. napo: napo.org. norml: norml.org/about.
-  // Not yet written, because their sites refuse automated reads: chamber, seiu, afscme, aauw.
+  // chamber, seiu, afscme: their sites refuse automated reads, so these come from the issues each lists in its federal lobbying
+  // filings (lda.gov, via govrelations.ai), Q3 2026. aauw: no filings found and its site refuses automated reads, so none yet.
+  chamber:['Trade','Manufacturing','Budget and Appropriations'],
+  seiu:['Health Care','Medicare and Medicaid','Immigration'],
+  afscme:['Budget and Appropriations','Education','Health Care'],
   scf:['Limited Government','Strong National Defense','Traditional Family Values'],
   nra:['Protecting Second Amendment Rights','Supporting Gun Owners','Opposing Gun Restrictions'],
   edf:['Climate Solutions','Cutting Methane Pollution','Clean Air'],
