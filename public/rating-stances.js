@@ -45,5 +45,27 @@ export const RATING_STANCES={
   monroesociety:['Securing the Border','Avoiding Entangling Wars','Protecting American Industry'],
   afa:['Christian Nationalism','Restricting Immigration','Opposing Zionism'],
   fp4a:['Strengthening U.S. Diplomacy','Supporting Global Partnerships','Defending Human Rights'],
-  iaff:['Firefighter Safety','Protecting Firefighter Jobs','Funding Emergency Services']
+  iaff:['Firefighter Safety','Protecting Firefighter Jobs','Funding Emergency Services'],
+  // Added Dec. 31, 2026 for groups whose scorecard isn't read yet. Each is taken from the group's own site, not from memory:
+  // scf: senateconservatives.com (Our Mission). nra: nrapvf.org (grading policy). edf: edf.org/about. nrdc: nrdc.org/about.
+  // aft: aft.org/about. giffords: giffords.org. everytown: everytown.org/about. aclu: aclu.org/our-work. defenders: defenders.org/about.
+  // climatehawks: climatehawksvote.com. teamsters: teamster.org/about. apwu: apwu.org/about-apwu. naacp: naacp.org/about.
+  // commoncause: commoncause.org/about-us. napo: napo.org. norml: norml.org/about.
+  // Not yet written, because their sites refuse automated reads: chamber, seiu, afscme, aauw.
+  scf:['Limited Government','Strong National Defense','Traditional Family Values'],
+  nra:['Protecting Second Amendment Rights','Supporting Gun Owners','Opposing Gun Restrictions'],
+  edf:['Climate Solutions','Cutting Methane Pollution','Clean Air'],
+  nrdc:['Confronting Climate Change','Protecting Public Health','Defending Nature'],
+  aft:['Supporting Teachers and School Staff','Funding Public Education','Protecting Public Workers'],
+  giffords:['Preventing Gun Violence','Electing Gun Safety Leaders','Strengthening Gun Laws'],
+  everytown:['Ending Gun Violence','Electing Gun Safety Candidates','Supporting Survivors'],
+  aclu:['Defending Civil Liberties','Protecting Voting Rights','Protecting Privacy'],
+  defenders:['Protecting Endangered Species','Conserving Wildlife Habitat','Science-Based Conservation'],
+  climatehawks:['Electing Climate Leaders','Climate Action','Ending Fossil Fuel Money'],
+  teamsters:['Organizing Workers','Strengthening Union Rights','Fair Pay and Benefits'],
+  apwu:['Protecting Postal Jobs','Decent Pay and Benefits','Safe Working Conditions'],
+  naacp:['Protecting Civil Rights','Ending Racial Discrimination','Social Justice'],
+  commoncause:['Protecting Voting Rights','Limiting Big Money in Elections','Government Accountability'],
+  napo:['Protecting Law Enforcement Officers','Funding Public Safety','Police Mental Health and Reform'],
+  norml:['Legalizing Marijuana','Ending Marijuana Arrests','Safe Access for Adults']
 };
