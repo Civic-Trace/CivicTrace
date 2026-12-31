@@ -52,10 +52,11 @@ export const RATING_STANCES={
   // climatehawks: climatehawksvote.com. teamsters: teamster.org/about. apwu: apwu.org/about-apwu. naacp: naacp.org/about.
   // commoncause: commoncause.org/about-us. napo: napo.org. norml: norml.org/about.
   // chamber, seiu, afscme: their sites refuse automated reads, so these come from the issues each lists in its federal lobbying
-  // filings (lda.gov, via govrelations.ai), Q3 2026. aauw: no filings found and its site refuses automated reads, so none yet.
+  // filings (lda.gov, via govrelations.ai), Q3 2026. aauw: AAUW Action Fund's 118th Congress Congressional Voting Record (aauwaction.org), which scores votes on the Equal Pay Act, Title IX, student debt and voting rights.
   chamber:['Trade','Manufacturing','Budget and Appropriations'],
   seiu:['Health Care','Medicare and Medicaid','Immigration'],
   afscme:['Budget and Appropriations','Education','Health Care'],
+  aauw:['Equal Pay','Education and Student Debt Relief','Protecting Voting Rights'],
   scf:['Limited Government','Strong National Defense','Traditional Family Values'],
   nra:['Protecting Second Amendment Rights','Supporting Gun Owners','Opposing Gun Restrictions'],
   edf:['Climate Solutions','Cutting Methane Pollution','Clean Air'],
