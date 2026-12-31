@@ -788,7 +788,7 @@ function homeCard(s){
   const sub=s.cand?[s.openSeat?'Open seat':termNow(s),s.since].filter(Boolean).join(' · '):`In the ${CH[s.chamber].name} since ${String(s.since).split(' (')[0]} · ${termNow(s)}`;
   return `<article class="card sen-card hc" tabindex="0" data-id="${s.id}" data-party="${esc(s.party)}" role="link" aria-label="Open profile of ${esc(s.name)}">
     <div class="hc-top">${portrait(s)}<div class="hc-who">
-      <div class="row" style="gap:5px"><span class="chip ${s.party}">${s.party} · ${esc(seatLabel(s))}</span><span class="${chipCls(s)}">${chipCh(s)}</span>${res?`<span title="${esc(res.text)}">${resultChip(res.o)}</span>`:''}</div>
+      <div class="row" style="gap:5px"><span class="chip ${s.party}">${s.party} · ${esc(seatLabel(s))}</span><span class="chip ch">${electOf(s)?CH[electOf(s)].name:chipCh(s)}</span></div>
       <div class="name">${esc(s.name)}</div><div class="hc-sub">${esc(sub)}</div></div></div>
     <div class="hc-ideo">${esc(ideo)}</div>
     ${hcHead('$','mi','Special Interest Affiliated','Three A–F grades on money and influence')}
@@ -806,7 +806,7 @@ function homeCard(s){
 function featuredCard(s){
   return `<article class="card sen-card hc hc-feat" tabindex="0" data-id="${s.id}" data-party="${esc(s.party)}" role="link" aria-label="Open profile of ${esc(s.name)}">
     <div class="hc-top">${portrait(s)}<div class="hc-who">
-      <div class="row" style="gap:5px"><span class="chip ${s.party}">${s.party} · ${esc(seatLabel(s))}</span><span class="${chipCls(s)}">${chipCh(s)}</span></div>
+      <div class="row" style="gap:5px"><span class="chip ${s.party}">${s.party} · ${esc(seatLabel(s))}</span><span class="chip ch">${electOf(s)?CH[electOf(s)].name:chipCh(s)}</span></div>
       <div class="name">${esc(s.name)}</div><div class="hc-sub">${esc(s.term)}</div></div></div>
     <div class="hc-ideo">${esc(REC_SHORT[s.recordType]||'')} · ${esc(s.seat)}</div>
     ${hcHead('$','mi','Special Interest Affiliated','Three A–F grades on money and influence')}
@@ -1136,10 +1136,10 @@ function renderHome(){
     </div>
   </section>
   <section class="upd" id="home-updates" aria-label="Latest updates" hidden></section>
-  <div class="directory-heading"><div><div class="page-eyebrow">THE PEOPLE BEHIND THE RECORD</div><h2>Explore profiles (120th Congress)</h2></div><span id="profile-count" class="small muted" role="status"></span></div>
+  <div class="directory-heading"><div><div class="page-eyebrow">THE PEOPLE BEHIND THE RECORD</div><h2>Explore profiles <small class="dir-sub">(120th Congress)</small></h2></div><span id="profile-count" class="small muted" role="status"></span></div>
   <div class="directory-filters" id="hfilters">${homeDropdowns()}</div>
-  <div class="grid hc-grid" id="cards"></div>
-  <div class="hc-more" id="cards-more" hidden><button type="button" class="hero-secondary"></button></div>
+  <nav class="st2-jump" id="hjump" aria-label="Jump to a party" data-sig="party"></nav>
+  <div id="cards"></div>
   <details class="directory-method"><summary>How the six scores work</summary>${gradeHow()}</details>
   <section class="section">
     <div class="cols">
@@ -1228,6 +1228,7 @@ function renderHome(){
     const list=geo&&geoIds?eligible().filter(s=>geoIds.has(s.id)):eligible().filter(s=>!q||searchText(s).includes(q)||matchesSearch(s,q));
     $('#profile-count').textContent=`${list.length} profiles · reviewed and basic coverage labeled`;
     homeCards(cards,list);
+    homeJump(list);
     if(!geo)updateSuggestions(q);
   };
   draw('');
@@ -1237,7 +1238,7 @@ function renderHome(){
     clearTimeout(searchRenderTimer);
     searchRenderTimer=setTimeout(()=>draw(value),140);
   });
-  bindDropdowns($('#hfilters'),(k,v)=>{if(k==='c')homeCh=v;else if(k==='p')homeParty=v;else homeStatus=v;$('#hfilters').innerHTML=homeDropdowns();draw($('#q').value);});
+  bindDropdowns($('#hfilters'),(k,v)=>{if(k==='c')homeCh=v;else homeStatus=v;$('#hfilters').innerHTML=homeDropdowns();draw($('#q').value);});
   fillFeatured();const side=$('.hero-side');if(side)fillWealth(side);
   // The Latest updates cards (public/ticker.js): races, grades, super PACs, promises, legal cases, PAC checks, FEC reports and net worth.
   import('./ticker.js').then(t=>t.mountCards($('#home-updates'),{research:window.DATA,log:window.SCOREMIGRATIONS,ratings:window.GROUP_RATINGS,news:window.NEWS,people:t.pagePeople(window),portraits:window.PORTRAITS})).catch(()=>{});
@@ -1252,35 +1253,76 @@ function renderHome(){
 // elements, each card working out its six scores) took about 10 seconds on a phone. Each batch's money and disclosure
 // tiles are filled as it's added. A new search, sort or filter starts the list over.
 const HOME_FIRST=24,HOME_BATCH=48;let homeObserver=null;
+// Party sections (Dec. 31, 2026): Democrats, Republicans, Independents, each with its seat totals and its own lazy grids.
+const PARTY_SECTIONS=[['D','Democrats','var(--dem)'],['R','Republicans','var(--rep)'],['I','Independents','#c9a7ff']];
+function partySeatTotals(){
+  const every=ALL.concat(BASIC_LIST),seats=houseSeats(),out={};
+  for(const [k] of PARTY_SECTIONS){
+    const sen=every.filter(s=>!s.office&&s.party===k&&inChamber(s,'S')).length;
+    const hou=seats?Object.values(seats).filter(x=>x.party===k).length:every.filter(s=>!s.office&&s.party===k&&inChamber(s,'H')).length;
+    out[k]={sen,hou};
+  }
+  return out;
+}
+const homeGroups=list=>{
+  const by={};for(const [k] of PARTY_SECTIONS)by[k]=[];
+  for(const s of list)(by[s.party]||by.I).push(s);
+  return by;
+};
+function homeJump(list){
+  const nav=$('#hjump');if(!nav)return;const by=homeGroups(list);
+  const shown=PARTY_SECTIONS.filter(([k])=>by[k].length);
+  nav.innerHTML=shown.length?`<span class="st2-jump-l">Jump to</span><div class="st2-jump-row">${shown.map(([k,l],i)=>`<button type="button" data-jump="${i}">${l} <b>${by[k].length}</b></button>`).join('')}</div>`:'';
+  nav._targets=shown.map(([k])=>document.getElementById(`party-${k}`));nav._lit=undefined;
+  if(!nav._bound){nav._bound=true;
+    // The sections above fill in as the page scrolls past them, which moves the target; so jump at once and settle again as they do.
+    nav.addEventListener('click',e=>{const b=e.target.closest('[data-jump]');if(!b)return;e.stopPropagation();
+      const go=()=>{const el=nav._targets?.[Number(b.dataset.jump)];if(!el?.isConnected)return;scrollTo({top:Math.round(el.getBoundingClientRect().top+scrollY-nav.offsetHeight-14-topbarBottom(scrollY)),behavior:'auto'});};
+      go();[150,500,1100].forEach(t=>setTimeout(go,t));
+      nav._pick=Number(b.dataset.jump);nav._pickY=null;});}
+}
 function homeCards(cards,list){
   homeObserver?.disconnect();homeObserver=null;
-  const more=$('#cards-more'),btn=more?.querySelector('button');let i=0;
+  const obs=[];homeObserver={disconnect(){obs.forEach(o=>o.disconnect());obs.length=0;}};
+  const by=homeGroups(list),tot=partySeatTotals();
   cards.innerHTML=list.length?'':'<p class="muted">No one matches that search.</p>';
+  for(const [k,label,color] of PARTY_SECTIONS){
+    const people=by[k];if(!people.length)continue;
+    const sec=document.createElement('section');sec.className='party-sec';sec.id=`party-${k}`;sec.style.setProperty('--pc',color);
+    sec.innerHTML=`<h3 class="party-h"><span class="party-name">${label}</span> <span class="party-seats">(Senate: <b>${tot[k].sen}</b>, House: <b>${tot[k].hou}</b>)</span><span class="party-n">${people.length} profile${people.length===1?'':'s'}</span></h3>`;
+    cards.appendChild(sec);
+    const groups=[['President',x=>x.office],['Senate',x=>!x.office&&inChamber(x,'S')],['House',x=>!x.office&&inChamber(x,'H')],['Candidates and races not called yet',x=>!x.office&&!inChamber(x,'S')&&!inChamber(x,'H')]];
+    for(const [gl,test] of groups){
+      const part=people.filter(test);if(!part.length)continue;
+      const box=document.createElement('div');
+      box.innerHTML=`<h4 class="party-sub">${gl} <span>${part.length}</span></h4><div class="grid hc-grid"></div><div class="hc-more" hidden><button type="button" class="hero-secondary"></button></div>`;
+      sec.appendChild(box);lazyGrid(box.querySelector('.hc-grid'),box.querySelector('.hc-more'),part,obs);
+    }
+  }
+}
+function lazyGrid(grid,more,list,obs){
+  const btn=more.querySelector('button');let i=0,ob=null;
   const next=()=>{
     const part=list.slice(i,i+(i?HOME_BATCH:HOME_FIRST));if(!part.length)return;i+=part.length;
     // display: contents, so the batch's cards sit in the grid like the others
     const wrap=document.createElement('div');wrap.className='hc-batch';wrap.innerHTML=part.map(s=>s.basic?basicCard(s):homeCard(s)).join('');
-    cards.appendChild(wrap);fillBasic(wrap);fillWealth(wrap);
+    grid.appendChild(wrap);fillBasic(wrap);fillWealth(wrap);
     const left=list.length-i;
-    if(more){more.hidden=!left;if(btn)btn.textContent=`Show ${Math.min(left,HOME_BATCH)} more (${left} left)`;}
-    if(!left){homeObserver?.disconnect();homeObserver=null;}
+    more.hidden=!left;btn.textContent=`Show ${Math.min(left,HOME_BATCH)} more (${left} left)`;
+    if(!left&&ob){ob.disconnect();}
   };
-  if(btn)btn.onclick=next;
-  next();
-  if(more&&i<list.length&&'IntersectionObserver' in window){
-    // After each batch the marker is observed afresh, so it's checked again even if it never left the margin.
-    homeObserver=new IntersectionObserver((es,ob)=>{if(!es.some(e=>e.isIntersecting))return;next();if(ob===homeObserver&&i<list.length){ob.unobserve(more);ob.observe(more);}},{rootMargin:'1200px 0px'});homeObserver.observe(more);
+  btn.onclick=next;next();
+  if(i<list.length&&'IntersectionObserver' in window){
+    ob=new IntersectionObserver((es,o)=>{if(!es.some(e=>e.isIntersecting))return;next();if(i<list.length){o.unobserve(more);o.observe(more);}},{rootMargin:'1200px 0px'});ob.observe(more);obs.push(ob);
   }
 }
 // The home page's three filters, each a dropdown: Political Position, Party and Status, with each choice's count.
 function homeDropdowns(){
   const every=ALL.concat(BASIC_LIST),pos=chamberChoices();
-  const parties=[['','All parties'],['D','Democrats'],['R','Republicans'],['I','Independents']];
-  // Each choice's count, with the other two filters as they are.
+    // Each choice's count, with the other two filters as they are.
   const n=(c,p,st)=>every.filter(s=>inPosition(s,c,st)&&(!p||s.party===p)&&inStatus(s,st)).length;
   const menus=[
-    ['c','Political Position',homeCh,pos.map(([k,l])=>[k,l,POS_NOTES[homeStatus]?.[k]||POS_NOTES[''][k],n(k,homeParty,homeStatus)])],
-    ['p','Party',homeParty,parties.map(([k,l])=>[k,l,'',n(homeCh,k,homeStatus)])]];
+    ['c','Political Position',homeCh,pos.map(([k,l])=>[k,l,POS_NOTES[homeStatus]?.[k]||POS_NOTES[''][k],n(k,homeParty,homeStatus)])]];
   // No Status menu since Dec. 31, 2026: everyone left on the site is in the 120th Congress or a candidate (homeStatus stays '').
   return ddMenus(menus);
 }

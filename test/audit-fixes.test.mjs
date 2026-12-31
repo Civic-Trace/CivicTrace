@@ -91,10 +91,10 @@ test('the home page draws its cards a batch at a time, and the page stays put as
   const css=read('public/remake.css');
   assert.match(app,/const HOME_FIRST=24,HOME_BATCH=48;/);
   assert.match(app,/function homeCards\(cards,list\)\{/);
-  assert.match(app,/\$\('#profile-count'\)\.textContent=`\$\{list\.length\} profiles · reviewed and basic coverage labeled`;\n    homeCards\(cards,list\);/,'the count is the whole list, not the cards drawn so far');
-  assert.match(app,/<div class="hc-more" id="cards-more" hidden><button type="button"/,'a button when scrolling doesn\'t load them');
-  assert.match(app,/cards\.appendChild\(wrap\);fillBasic\(wrap\);fillWealth\(wrap\);/,'each batch\'s tiles are filled');
-  assert.match(app,/ob\.unobserve\(more\);ob\.observe\(more\);/,'checked again after each batch');
+  assert.match(app,/\$\('#profile-count'\)\.textContent=`\$\{list\.length\} profiles · reviewed and basic coverage labeled`;\n    homeCards\(cards,list\);\n    homeJump\(list\);/,'the count is the whole list, not the cards drawn so far');
+  assert.match(app,/<div class="hc-more" hidden><button type="button"/,'a button when scrolling doesn\'t load them');
+  assert.match(app,/grid\.appendChild\(wrap\);fillBasic\(wrap\);fillWealth\(wrap\);/,'each batch\'s tiles are filled');
+  assert.match(app,/o\.unobserve\(more\);o\.observe\(more\);/,'checked again after each batch');
   assert.match(css,/\.hc-batch \{ display: contents; \}/);
   assert.match(css,/\.hc-more, \.hc-more ~ \*, body > footer \{ overflow-anchor: none; \}/);
   assert.ok(!app.includes('Three primary grades: Your Match, Integrity, and Working Families First'));
