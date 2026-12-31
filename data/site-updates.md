@@ -3,6 +3,7 @@
 Each dated line below becomes a "Site update" card on the home page and the Latest updates page, its bold title as the headline (`scripts/build-news.mjs`, through `public/news.json`, rebuilt daily while `npm start` runs). Write the title as a headline. A maintenance-only line ends with `<!-- not news -->` and is left out. Newest first, under a heading for its month (`## November 2026`).
 
 ## December 2026
+- **Dec. 31: The weekly campaign-website catch-up no longer overruns its time limit.** Its waits for a slow Wayback Machine now stop short of the 5-hour cap instead of running past the 6-hour kill. <!-- not news -->
 
 - **Dec. 30: 12 more of the president's orders coded.** A 25 percent duty on imported semiconductors counts for the tariffs question, and eleven orders touching no question are saved as none. <!-- not news -->
 - **Dec. 30: Two just-signed laws no longer show "Public Law undefined".** A law signed before Congress.gov records its number now shows as signed with the number pending (H.R. 9237 and H.R. 8481). <!-- not news -->
