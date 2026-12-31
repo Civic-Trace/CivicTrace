@@ -1457,5 +1457,45 @@
   "file": "data/portraits/balint.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red"
+ },
+ "barrasso": {
+  "file": "data/portraits/barrasso.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission"
+ },
+ "baumgartner": {
+  "file": "data/portraits/baumgartner.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission"
+ },
+ "bean": {
+  "file": "data/portraits/bean.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission"
+ },
+ "bennet": {
+  "file": "data/portraits/bennet.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission",
+  "erase": [
+   [
+    136,
+    26,
+    166,
+    38
+   ]
+  ]
+ },
+ "bishop": {
+  "file": "data/portraits/bishop.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission"
+ },
+ "blumenthal": {
+  "file": "data/portraits/blumenthal.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission"
+ },
+ "bonamici": {
+  "file": "data/portraits/bonamici.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission"
+ },
+ "boozman": {
+  "file": "data/portraits/boozman.jpg",
+  "credit": "Photo: supplied by the site's editor, used with permission"
  }
 }
