@@ -9,7 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
-import {loadRoster} from './roster.mjs';
+import {loadRoster,seatCheck} from './roster.mjs';
 
 const ROOT=fileURLToPath(new URL('../',import.meta.url));
 export const OUT='data/coverage-gaps.json',REASONS='data/coverage-reasons.json';
@@ -90,16 +90,19 @@ export function run(){
   const corpPeople=files['public/corporate-pacs.json']?.people||{};
   const ctx={legalQueue:read('data/legal-review-queue.json')?.people||{},gaps:Object.fromEntries(Object.values(read('data/disclosure-gaps.json')?.people||{}).map(p=>[p.id,p])),corp:corpPeople,moneyWhy:files['public/money-periods.json']?.why||{}};
   const r=check({roster,files,reasons:read(REASONS)?.files||{},open:read(REASONS)?.open||{},ctx});
-  return {roster,...r};
+  // every one of the 541 seats (435 House, 6 delegates, 100 Senate) has exactly one person on the list
+  return {roster,seatProblems:seatCheck(roster),...r};
 }
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
-  const {roster,gaps,unexplained,counts}=run();
+  const {roster,gaps,unexplained,counts,seatProblems}=run();
   const today=new Date().toISOString().slice(0,10);
   if(roster.problems.length)console.log('Roster problems:\n  '+roster.problems.join('\n  '));
   console.log(`${roster.people.length} people on the site (${roster.people.filter(p=>p.chamber==='H').length} House, ${roster.people.filter(p=>p.chamber==='S').length} Senate, ${roster.people.filter(p=>p.chamber==='E').length} members-elect).`);
   for(const [f,c] of Object.entries(counts))console.log(`  ${f}: ${c.held} of ${c.expected} (${c.covers})${c.explained?`, ${c.explained} left out with a reason`:''}${c.open?`, ${c.open} OPEN (not explained yet, not failing)`:''}${c.unexplained?`, ${c.unexplained} LEFT OUT WITH NO REASON`:''}${c.tooSmall?', TOO SMALL':''}`);
   fs.writeFileSync(path.join(ROOT,OUT),JSON.stringify({about:'Who each job\'s output leaves out, and why (scripts/roster-check.mjs). A person with no reason is a gap to fix; anyone listed with a reason is left out on purpose.',built:today,counts,unexplained,gaps},null,1)+'\n');
+  if(seatProblems.length){console.log(`\nSeats with no one, or the wrong number of people (${seatProblems.length}):\n  `+seatProblems.join('\n  '));process.exitCode=1;}
+  else console.log('\nAll 541 seats have a person on the list (435 House, 6 delegates, 100 Senate).');
   if(unexplained.length||roster.problems.length){
     console.log(`\n${unexplained.length} left out with no reason:`);
     for(const u of unexplained.slice(0,60))console.log(`  ${u.file}: ${u.id} (${u.name}, ${u.chamber})`);
