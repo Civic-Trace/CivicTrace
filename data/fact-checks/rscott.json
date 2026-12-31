@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "rscott",
  "name": "Rick Scott",
- "built": "2026-12-30",
+ "built": "2026-12-31",
  "claims": [
   {
    "claim": "“Well, first off, Donald Trump walked in with a crappy economy. The number of full-time jobs has been dropping almost the entire Biden administration.\"",
@@ -29,14 +29,6 @@
    "url": "https://politifact.com/factchecks/2024/aug/29/rick-scott/sen-rick-scott-said-3-states-removed-thousands-of/"
   },
   {
-   "claim": "Vice President Kamala Harris “supports Hamas.\"",
-   "claimant": "Rick Scott",
-   "date": "2024-07-25",
-   "publisher": "FactCheck.org",
-   "rating": "False",
-   "url": "https://www.factcheck.org/2024/07/republican-rhetoric-on-harris-position-on-israel-goes-too-far/"
-  },
-  {
    "claim": "Under Donald Trump, we weren’t at war",
    "claimant": "Rick Scott",
    "date": "2024-07-16",
@@ -59,14 +51,6 @@
    "publisher": "PolitiFact",
    "rating": "False",
    "url": "https://politifact.com/factchecks/2023/oct/31/rick-scott/rick-scott-warns-about-fentanyl-in-halloween-candy/"
-  },
-  {
-   "claim": "President Joe Biden “cheated on his taxes and got away with it.”",
-   "claimant": "Rick Scott",
-   "date": "2023-02-07",
-   "publisher": "PolitiFact",
-   "rating": "False",
-   "url": "https://politifact.com/factchecks/2023/feb/10/rick-scott/is-joe-biden-a-tax-cheat-as-rick-scott-says-thats/"
   },
   {
    "claim": "Same-day voter registration \"does not allow election officials to verify the validity and accuracy of voter information.\"",
@@ -229,6 +213,14 @@
    "url": "https://politifact.com/article/2019/mar/29/are-new-yorkers-really-fleeing-florida-over-taxes/"
   },
   {
+   "claim": "\"Every Floridian should be concerned there may be rampant fraud happening in Palm Beach and Broward Counties.\"",
+   "claimant": "Rick Scott",
+   "date": "2018-11-13",
+   "publisher": "PolitiFact",
+   "rating": "No proof of fraud",
+   "url": "https://politifact.com/article/2018/nov/13/trump-rick-scott-allege-fraud-broward-no-evidence/"
+  },
+  {
    "claim": "“Sen. Nelson’s lawyer said that a noncitizen should have the right to vote.”",
    "claimant": "Rick Scott",
    "date": "2018-11-13",
@@ -259,14 +251,6 @@
    "publisher": "PolitiFact",
    "rating": "Mostly False",
    "url": "https://politifact.com/factchecks/2018/sep/26/rick-scott/florida-aren-first-facts-about-rick-scotts-educati/"
-  },
-  {
-   "claim": "Says Sen. Bill Nelson \"voted for higher taxes\" 349 times.",
-   "claimant": "Rick Scott",
-   "date": "2018-07-05",
-   "publisher": "PolitiFact",
-   "rating": "False",
-   "url": "https://politifact.com/factchecks/2018/jul/05/rick-scott/did-sen-bill-nelson-vote-higher-taxes-349-no/"
   },
   {
    "claim": "Says Bill Nelson \"voted against requiring Iran to recognize Israel and release American hostages.\"",

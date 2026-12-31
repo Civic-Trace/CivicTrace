@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "tillis",
  "name": "Thom Tillis",
- "built": "2026-12-30",
+ "built": "2026-12-31",
  "claims": [
   {
    "claim": "On supporting marriage rights for same-sex couples.",
@@ -19,6 +19,14 @@
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2020/sep/28/thom-tillis/what-tillis-leaves-out-about-cunninghams-butlers-p/"
+  },
+  {
+   "claim": "“Cal Cunningham has been silent on this on defunding the police; I assume his silence is consent.”",
+   "claimant": "Thom Tillis",
+   "date": "2020-07-30",
+   "publisher": "PolitiFact",
+   "rating": "False",
+   "url": "https://politifact.com/factchecks/2020/aug/19/thom-tillis/no-cunningham-has-not-been-silent-defunding-police/"
   },
   {
    "claim": "Position on Trump’s national emergency declaration for border wall funding",

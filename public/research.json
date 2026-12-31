@@ -136012,11 +136012,11 @@
       "camp": {
         "receipts": 12062498.6,
         "indiv": 10458194.32,
-        "itemized": 8013790.26,
-        "unitemized": 2444404.06,
+        "itemized": 8014808.64,
+        "unitemized": 2443385.68,
         "party": 23700,
-        "pac": 662312.7,
-        "transfers": 889750.98,
+        "pac": 815487.46,
+        "transfers": 736576.22,
         "candidate": 7000,
         "loans": 0,
         "disbursements": 11921772.92,
@@ -148409,17 +148409,17 @@
       },
       "stateLeg": [],
       "camp": {
-        "receipts": 12049211.1,
-        "indiv": 9869249.19,
-        "itemized": 5725300.87,
-        "unitemized": 4143948.32,
+        "receipts": 12049264.37,
+        "indiv": 9858255.57,
+        "itemized": 5716496.2,
+        "unitemized": 4141759.37,
         "party": 9464.72,
-        "pac": 914899.13,
-        "transfers": 1254747.76,
+        "pac": 1051046.57,
+        "transfers": 1129647.21,
         "candidate": 0,
         "loans": 0,
-        "disbursements": 11973062.47,
-        "cash": 76148.63,
+        "disbursements": 11974365.74,
+        "cash": 74898.63,
         "debts": 387879.77,
         "cmte": "Mendoza For Congress",
         "cmteId": "C00897090",
@@ -148438,7 +148438,7 @@
         }
       },
       "pac": {
-        "window": "Jan 2025 – Oct 2026",
+        "window": "Jan 2025 – Nov 2026",
         "filings": [
           {
             "report": "APR Q 2025",
@@ -148511,7 +148511,7 @@
             "start": "2026-07-02",
             "end": "2026-09-30",
             "filing": "2027798",
-            "subtotal": 248027.44,
+            "subtotal": 384174.88,
             "retrieved": 248027.44,
             "n": 124,
             "over": false,
@@ -148521,12 +148521,25 @@
             "report": "PRE-GENERAL 2026",
             "start": "2026-10-01",
             "end": "2026-10-14",
-            "filing": "2039792",
+            "filing": "2058781",
             "subtotal": 33000,
-            "retrieved": 0,
-            "n": 0,
+            "retrieved": 33000,
+            "n": 16,
             "over": false,
-            "url": "https://docquery.fec.gov/cgi-bin/forms/C00897090/2039792/sa/11C"
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00897090/2058781/sa/11C",
+            "raw": true
+          },
+          {
+            "report": "POST-GENERAL 2026",
+            "start": "2026-10-15",
+            "end": "2026-11-23",
+            "filing": "2060728",
+            "subtotal": 117290.28,
+            "retrieved": 117290.28,
+            "n": 63,
+            "over": false,
+            "url": "https://docquery.fec.gov/cgi-bin/forms/C00897090/2060728/sa/11C",
+            "raw": true
           }
         ],
         "rows": [
@@ -150497,40 +150510,514 @@
             -21500,
             "lead",
             6
+          ],
+          [
+            1,
+            5000,
+            "other",
+            7
+          ],
+          [
+            3954,
+            5000,
+            "ideo",
+            7
+          ],
+          [
+            1018,
+            5000,
+            "lead",
+            7
+          ],
+          [
+            2071,
+            3000,
+            "lead",
+            7
+          ],
+          [
+            990,
+            3000,
+            "ideo",
+            7
+          ],
+          [
+            2029,
+            2000,
+            "lead",
+            7
+          ],
+          [
+            3001,
+            1500,
+            "other",
+            7
+          ],
+          [
+            2166,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            3001,
+            1000,
+            "other",
+            7
+          ],
+          [
+            3690,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            1017,
+            1000,
+            "ideo",
+            7
+          ],
+          [
+            2047,
+            1000,
+            "other",
+            7
+          ],
+          [
+            3194,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            3677,
+            1000,
+            "lead",
+            7
+          ],
+          [
+            2985,
+            1000,
+            "other",
+            7
+          ],
+          [
+            921,
+            500,
+            "lead",
+            7
+          ],
+          [
+            934,
+            5000,
+            "health",
+            8
+          ],
+          [
+            3522,
+            5000,
+            "ideo",
+            8
+          ],
+          [
+            1120,
+            5000,
+            "ideo",
+            8
+          ],
+          [
+            543,
+            5000,
+            "labor",
+            8
+          ],
+          [
+            898,
+            5000,
+            "lead",
+            8
+          ],
+          [
+            1799,
+            5000,
+            "ideo",
+            8
+          ],
+          [
+            2123,
+            5000,
+            "labor",
+            8
+          ],
+          [
+            942,
+            5000,
+            "labor",
+            8
+          ],
+          [
+            963,
+            3500,
+            "ideo",
+            8
+          ],
+          [
+            2025,
+            3490.28,
+            "ideo",
+            8
+          ],
+          [
+            1008,
+            2500,
+            "labor",
+            8
+          ],
+          [
+            1028,
+            2500,
+            "labor",
+            8
+          ],
+          [
+            4008,
+            2500,
+            "ideo",
+            8
+          ],
+          [
+            4056,
+            2500,
+            "ideo",
+            8
+          ],
+          [
+            3165,
+            2000,
+            "labor",
+            8
+          ],
+          [
+            1704,
+            2000,
+            "lead",
+            8
+          ],
+          [
+            1831,
+            2000,
+            "other",
+            8
+          ],
+          [
+            2071,
+            2000,
+            "lead",
+            8
+          ],
+          [
+            3011,
+            2000,
+            "other",
+            8
+          ],
+          [
+            3913,
+            2000,
+            "lead",
+            8
+          ],
+          [
+            2022,
+            2000,
+            "lead",
+            8
+          ],
+          [
+            1864,
+            2000,
+            "lead",
+            8
+          ],
+          [
+            1786,
+            2000,
+            "lead",
+            8
+          ],
+          [
+            1790,
+            2000,
+            "lead",
+            8
+          ],
+          [
+            3574,
+            2000,
+            "ideo",
+            8
+          ],
+          [
+            3608,
+            2000,
+            "lead",
+            8
+          ],
+          [
+            1746,
+            1500,
+            "other",
+            8
+          ],
+          [
+            3339,
+            1500,
+            "other",
+            8
+          ],
+          [
+            1963,
+            1500,
+            "other",
+            8
+          ],
+          [
+            3674,
+            1400,
+            "ideo",
+            8
+          ],
+          [
+            1762,
+            1000,
+            "other",
+            8
+          ],
+          [
+            1762,
+            1000,
+            "other",
+            8
+          ],
+          [
+            2998,
+            1000,
+            "other",
+            8
+          ],
+          [
+            3719,
+            1000,
+            "lead",
+            8
+          ],
+          [
+            1143,
+            1000,
+            "lead",
+            8
+          ],
+          [
+            3151,
+            1000,
+            "lead",
+            8
+          ],
+          [
+            3151,
+            1000,
+            "lead",
+            8
+          ],
+          [
+            1063,
+            1000,
+            "ideo",
+            8
+          ],
+          [
+            4000,
+            1000,
+            "ideo",
+            8
+          ],
+          [
+            3613,
+            1000,
+            "lead",
+            8
+          ],
+          [
+            3975,
+            1000,
+            "lead",
+            8
+          ],
+          [
+            903,
+            1000,
+            "ideo",
+            8
+          ],
+          [
+            3349,
+            1000,
+            "ideo",
+            8
+          ],
+          [
+            3097,
+            1000,
+            "lead",
+            8
+          ],
+          [
+            1017,
+            1000,
+            "ideo",
+            8
+          ],
+          [
+            1017,
+            1000,
+            "ideo",
+            8
+          ],
+          [
+            1017,
+            1000,
+            "ideo",
+            8
+          ],
+          [
+            4054,
+            1000,
+            "lead",
+            8
+          ],
+          [
+            1873,
+            1000,
+            "other",
+            8
+          ],
+          [
+            3338,
+            1000,
+            "ideo",
+            8
+          ],
+          [
+            3090,
+            1000,
+            "lead",
+            8
+          ],
+          [
+            1741,
+            1000,
+            "other",
+            8
+          ],
+          [
+            3586,
+            1000,
+            "lead",
+            8
+          ],
+          [
+            1810,
+            1000,
+            "lead",
+            8
+          ],
+          [
+            1854,
+            1000,
+            "other",
+            8
+          ],
+          [
+            3122,
+            1000,
+            "lead",
+            8
+          ],
+          [
+            2054,
+            1000,
+            "other",
+            8
+          ],
+          [
+            3677,
+            1000,
+            "lead",
+            8
+          ],
+          [
+            3969,
+            500,
+            "lead",
+            8
+          ],
+          [
+            3337,
+            500,
+            "ideo",
+            8
+          ],
+          [
+            900,
+            500,
+            "lead",
+            8
+          ],
+          [
+            4055,
+            500,
+            "ideo",
+            8
+          ],
+          [
+            4053,
+            400,
+            "other",
+            8
           ]
         ],
-        "subtotal": 797608.85,
-        "retrieved": 764608.85,
-        "coverage": 96,
-        "periodTotal": 797608.85,
+        "subtotal": 1051046.57,
+        "retrieved": 914899.13,
+        "coverage": 87,
+        "periodTotal": 1051046.57,
         "byCat": [
           [
             "other",
-            302532.61
+            327932.61
           ],
           [
             "ideo",
-            181576.24
+            229966.52
           ],
           [
             "lead",
-            164500
+            214000
           ],
           [
             "labor",
-            88500
+            110500
           ],
           [
             "health",
-            17500
+            22500
           ],
           [
             "law",
             10000
           ]
         ],
-        "nPacs": 203,
-        "gap": "Every report from Jan 2025 to Oct 2026, from the FEC's processed PAC contributions (Schedule A, line 11C), read 2026-11-24 (npm run pacs:lines). Not processed by the FEC yet, so not itemized here: the PRE-GENERAL 2026 report ($33,000 from PACs)."
+        "nPacs": 247,
+        "gap": "Every report from Jan 2025 to Nov 2026, from the FEC's processed PAC contributions (Schedule A, line 11C), read 2026-12-31 (npm run pacs:lines). Read from the filed report itself, not the FEC's processed list, because the FEC hadn't processed it: the PRE-GENERAL 2026 report ($33,000, matching its $33,000 PAC total), the POST-GENERAL 2026 report ($117,290, matching its $117,290 PAC total)."
       },
       "out": {
         "start": "2025-01-01",
@@ -151230,8 +151717,8 @@
           "key": "lcv",
           "org": "League of Conservation Voters",
           "status": "done",
-          "pac": 5900,
-          "pacN": 6,
+          "pac": 6900,
+          "pacN": 7,
           "for": 525109.51,
           "against": 0,
           "spenders": [
@@ -151260,8 +151747,8 @@
           "key": "ppaf",
           "org": "Planned Parenthood Action Fund",
           "status": "done",
-          "pac": 2500,
-          "pacN": 1,
+          "pac": 7500,
+          "pacN": 2,
           "for": 416349.66,
           "against": 0,
           "spenders": [
@@ -151290,8 +151777,8 @@
           "key": "cffe",
           "org": "Campaign for a Family Friendly Economy",
           "status": "done",
-          "pac": 0,
-          "pacN": 0,
+          "pac": 5000,
+          "pacN": 1,
           "for": 195757.79,
           "against": 0,
           "spenders": [
@@ -151408,8 +151895,8 @@
           "key": "hrc",
           "org": "Human Rights Campaign",
           "status": "done",
-          "pac": 3152.66,
-          "pacN": 3,
+          "pac": 6642.94,
+          "pacN": 4,
           "for": 0,
           "against": 0,
           "spenders": [],
@@ -166238,18 +166725,18 @@
       },
       "stateLeg": [],
       "camp": {
-        "receipts": 4312089.78,
+        "receipts": 4310089.78,
         "indiv": 3325192.87,
         "itemized": 2272136.15,
         "unitemized": 1053056.72,
         "party": 322.02,
-        "pac": 534823.09,
+        "pac": 532823.09,
         "transfers": 441756.11,
         "candidate": 1420.6,
         "loans": 0,
-        "disbursements": 4252309.19,
-        "cash": 59780.59,
-        "debts": 0,
+        "disbursements": 4248809.19,
+        "cash": 61280.59,
+        "debts": 18900,
         "cmte": "Poindexter For Congress",
         "cmteId": "C00933366",
         "start": "2025-11-17",
@@ -442055,7 +442542,11 @@
     "Jeff PAC",
     "Moore County Democratic Party",
     "OC Jobs and Education PAC",
-    "Sr. Democrats Club of Cumberland County"
+    "Sr. Democrats Club of Cumberland County",
+    "DEMOCRATIC LEGISLATIVE DISTRICT 19 COMMITTEE",
+    "QUINCE PAC",
+    "SOMETHING BETTER BEGINNING",
+    "THE VOICES OF THE AMERICAN FEDERATION OF GOVERNMENT EMPLOYEES"
   ],
   "pacOrient": {
     "8": "Electoral reform (cross-partisan)",
@@ -442471,8 +442962,8 @@
             "t": "KJZZ - Juan Ciscomani to face JoAnna Mendoza in Arizona CD6 race (July 21, 2026)",
             "u": "https://www.kjzz.org/elections/2026-07-21/juan-ciscomani-to-face-joanna-mendoza-in-arizona-cd6-race"
           },
-          "receipts": 12049211.1,
-          "cash": 76148.63,
+          "receipts": 12049264.37,
+          "cash": 74898.63,
           "through": "2026-11-23",
           "campNote": "",
           "out": {
@@ -443612,8 +444103,8 @@
             "t": "Cleveland 19 / AP - Deadline passes for Rep. Max Miller to be replaced on Ohio ballot as he faces domestic abuse claims (Aug 11, 2026)",
             "u": "https://www.cleveland19.com/2026/08/11/deadline-passes-rep-max-miller-be-replaced-ohio-ballot-he-faces-domestic-abuse-claims/"
           },
-          "receipts": 4312089.78,
-          "cash": 59780.59,
+          "receipts": 4310089.78,
+          "cash": 61280.59,
           "through": "2026-11-23",
           "campNote": "",
           "out": {
@@ -454014,6 +454505,206 @@
       },
       "note": "Signed Dec. 28, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
       "lawPending": true
+    },
+    {
+      "id": "119-hjres-210",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.J.Res. 210 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210/all-actions"
+      },
+      "summary": "This joint resolution revokes the authorization granted to the California Air Resources Board (CARB) to amend its Ocean-Going Vessels At-Berth Regulation. Among other elements, the amendment proposed by CARB and authorized by the Environmental Protection Agency (EPA) expanded auxiliary engine emissions reductions requirements to include additional categories of ocean-going vessels.",
+      "summarySrc": {
+        "t": "CRS summary of H.J.Res. 210 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres210.xml"
+      },
+      "note": "Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-1681",
+      "title": "Expediting Federal Broadband Deployment Reviews Act",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Technology & industrial policy",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 1681 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/1681/all-actions"
+      },
+      "summary": "Expediting Federal Broadband Deployment Reviews Act This bill establishes an interagency strike force to support federal land management agencies' review of requests for communications use authorizations.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 1681 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1681.xml"
+      },
+      "note": "Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-2493",
+      "title": "Improving Care in Rural America Reauthorization Act of 2025",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Health care",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 2493 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/2493/all-actions"
+      },
+      "summary": "Improving Care in Rural America Reauthorization Act of 2025 This bill reauthorizes through FY2030 grant programs administered by the Health Resources and Services Administration (HRSA) that provide funding to health care service providers and related entities in rural areas.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 2493 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2493.xml"
+      },
+      "note": "Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-4284",
+      "title": "Small Cemetery Conveyance Act",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 4284 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/4284/all-actions"
+      },
+      "summary": "Small Cemetery Conveyance Act This bill authorizes the Forest Service to convey, without a payment or exchange in land, a cemetery to a state government, local government, Indian tribe, or certain community land grant that has a bona fide interest or historic claim to the cemetery. This authorization applies to up to 40 acres of land that was used, or previously used, as a cemetery, including up to 1 acre adjacent to the land used as a cemetery. The conveyed land must continue to be used as a cemetery.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 4284 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4284.xml"
+      },
+      "note": "Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-4463",
+      "title": "To amend the Catawba Indian Tribe of South Carolina Land Claims Settlement Act of 1993.",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Native American affairs",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 4463 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/4463/all-actions"
+      },
+      "summary": "This bill revises tribal membership requirements for the Catawba Indian Nation (a tribe in South Carolina). The Catawba Indian Tribe of South Carolina Land Claims Settlement Act of 1993 explicitly restricted the tribe’s future membership to lineal descendants of people on the final base membership roll who maintained continuous political relations with the tribe. This bill removes these membership criteria and allows the tribe to determine its membership.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 4463 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4463.xml"
+      },
+      "note": "Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-6392",
+      "title": "Home School Graduation Recognition Act",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 6392 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/6392/all-actions"
+      },
+      "summary": "Home School Graduation Recognition Act This bill clarifies that students who complete their secondary education in a home school setting recognized under state law are high school graduates for purposes of eligibility for federal student aid.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 6392 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6392.xml"
+      },
+      "note": "Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-7618",
+      "title": "American Battlefield Protection Program Amendments Act of 2026",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 7618 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/7618/all-actions"
+      },
+      "summary": "American Battlefield Protection Program Amendments Act of 2026 This bill extends through FY2036 three National Park Service (NPS) grant programs that preserve U.S. battlefields and requires the NPS to study additional sites for potential preservation. Specifically, the bill extends through FY2036 grant programs for the acquisition, interpretation modernization, and restoration of certain U.S. battlefields.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 7618 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7618.xml"
+      },
+      "note": "Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-1744",
+      "title": "PORCUPINE Act",
+      "aka": [
+        "Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act"
+      ],
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: S. 1744 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/1744/all-actions"
+      },
+      "summary": "Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act or PORCUPINE Act This bill modifies certification and reporting requirements under the Arms Export Control Act to include Taiwan among the countries with shorter certification and reporting periods related to the transfer or purchase of certain defense products. The bill also authorizes the reduction of charges for the nonrecurring costs of major defense equipment that would significantly advance U.S. interests in standardization with the armed forces of Taiwan.",
+      "summarySrc": {
+        "t": "CRS summary of S. 1744 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1744.xml"
+      },
+      "note": "Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-2437",
+      "title": "Snow Water Supply Forecasting Program Reauthorization Act of 2026",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Infrastructure & transportation",
+      "statusSrc": {
+        "t": "Congress.gov: S. 2437 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/2437/all-actions"
+      },
+      "summary": "Snow Water Supply Forecasting Reauthorization Act of 2026 This bill reauthorizes through FY2031 and modifies the Snow Water Supply Forecasting Program of the Bureau of Reclamation. Under the existing program, Reclamation implements activities to improve snowpack measurements used for water supply forecasts in certain western states.",
+      "summarySrc": {
+        "t": "CRS summary of S. 2437 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2437.xml"
+      },
+      "note": "Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-3798",
+      "title": "Safe Access to Cash Act of 2026",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Criminal justice & policing",
+      "statusSrc": {
+        "t": "Congress.gov: S. 3798 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/3798/all-actions"
+      },
+      "summary": "Safe Access to Cash Act of 2026 This bill establishes new federal criminal offenses for robberies involving automated teller machines (ATMs), including stand-alone ATMs. Specifically, the bill prohibits the robbery or attempted robbery of a person who is using or servicing an ATM. A violation is punishable by a fine, a prison term of up to 20 years, or both.",
+      "summarySrc": {
+        "t": "CRS summary of S. 3798 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3798.xml"
+      },
+      "note": "Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-s-4009",
+      "title": "Falun Gong and Victims of Forced Organ Harvesting Protection Act",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: S. 4009 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/senate-bill/4009/all-actions"
+      },
+      "summary": "Falun Gong and Victims of Forced Organ Harvesting Protection Act This bill requires the President to impose visa- and property-blocking sanctions on foreign persons who knowingly and directly engage in or facilitate forced organ harvesting in China. Forced organ harvesting includes removal of one or more organs from an individual by means of coercion, abduction, deception, fraud, or abuse of power or a position of vulnerability. The bill provides for exceptions to the sanctions under specific circumstances related to national security or the provision of humanitarian assistance.",
+      "summarySrc": {
+        "t": "CRS summary of S. 4009 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4009.xml"
+      },
+      "note": "Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score."
     }
   ],
   "bundled": {
@@ -461013,7 +461704,11 @@
     null,
     null,
     null,
-    null
+    null,
+    null,
+    "C00962902",
+    "C00890947",
+    "C00512293"
   ],
   "pacCommittees": {
     "C00003806": [
@@ -476841,6 +477536,24 @@
     "C00764274": [
       "SECURE PROGRESS",
       "W",
+      "U",
+      null
+    ],
+    "C00962902": [
+      "QUINCE PAC",
+      "N",
+      "D",
+      null
+    ],
+    "C00890947": [
+      "SOMETHING BETTER BEGINNING",
+      "N",
+      "U",
+      null
+    ],
+    "C00512293": [
+      "THE VOICES OF THE AMERICAN FEDERATION OF GOVERNMENT EMPLOYEES",
+      "O",
       "U",
       null
     ]

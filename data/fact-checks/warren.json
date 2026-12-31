@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "warren",
  "name": "Elizabeth Warren",
- "built": "2026-12-30",
+ "built": "2026-12-31",
  "claims": [
   {
    "claim": "“If every one of the 340 million people in America paid a new $35 copay to visit the doctor, that still wouldn’t be enough to cover how much Meta would get from just one tax break in Donald Trump's ‘Big Beautiful Bill.’\"",
@@ -11,6 +11,14 @@
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2025/jun/27/elizabeth-warren/elizabeth-warren-one-big-beautiful-bill-meta-taxes/"
+  },
+  {
+   "claim": "A Democratic plan for “canceling student loan debt would help close the Black-white wealth gap by 28 points for African Americans and by a similar number for Latinos.”",
+   "claimant": "Elizabeth Warren",
+   "date": "2021-02-09",
+   "publisher": "FactCheck.org",
+   "rating": "Among Loan Holders Only",
+   "url": "https://www.factcheck.org/2021/02/schumer-warren-misstate-student-loan-debt-disparity/"
   },
   {
    "claim": "Mike Bloomberg in 2016 \"dumped $12 million in the Pennsylvania Senate race to help re-elect an anti-choice right-wing Republican senator.\"",
@@ -29,11 +37,11 @@
    "url": "https://politifact.com/factchecks/2020/feb/21/elizabeth-warren/elizabeth-warren-wrong-say-amy-klobuchars-health-p/"
   },
   {
-   "claim": "\"Amy, I looked online at your (health care) plan. It’s two paragraphs.\" — Sen. Elizabeth Warren, D-Mass.",
+   "claim": "\"A billionaire who calls women ‘fat broads’ and ‘horse-faced lesbians’ — and no, I’m not talking about Donald Trump. I’m talking about Mayor Bloomberg.\"",
    "claimant": "Elizabeth Warren",
    "date": "2020-02-20",
    "publisher": "PolitiFact",
-   "rating": "Lots more than that",
+   "rating": "Words are in booklet",
    "url": "https://politifact.com/article/2020/feb/20/fact-checking-las-vegas-democratic-debate-bloomber/"
   },
   {
@@ -69,11 +77,11 @@
    "url": "https://politifact.com/factchecks/2020/jan/29/elizabeth-warren/warren-right-presidents-have-power-address-drug-pr/"
   },
   {
-   "claim": "Child care and pre-K work is done largely by women, and \"largely black and brown women.\"",
+   "claim": "The Warren wealth tax would fall on \"the top 1/10 of 1%.\"",
    "claimant": "Elizabeth Warren",
    "date": "2020-01-23",
    "publisher": "PolitiFact",
-   "rating": "Close to accurate",
+   "rating": "Largely correct",
    "url": "https://politifact.com/article/2020/jan/23/stump-speech-analyzer-elizabeth-warren/"
   },
   {
@@ -197,11 +205,11 @@
    "url": "https://www.factcheck.org/2019/08/harris-warren-wrong-about-brown-shooting/"
   },
   {
-   "claim": "Says her wealth tax will provide “universal child care,” “universal pre-K,” “raise the wages of every child care worker and preschool teacher in the country,” “universal tuition free college,” support historically black colleges and universities, and “cancel student loan debt for 95% of the people who have it.”",
+   "claim": "“So, the problem is that right now the criminalization statute is what gives Donald Trump the ability to take children away from their parents.\"",
    "claimant": "Elizabeth Warren",
    "date": "2019-07-31",
    "publisher": "PolitiFact",
-   "rating": "Wealth taxes are tricky",
+   "rating": "Can have that outcome",
    "url": "https://politifact.com/article/2019/jul/31/fact-checking-night-one-2020-democratic-debates-de/"
   },
   {
@@ -235,14 +243,6 @@
    "publisher": "PolitiFact",
    "rating": "Not everyone is gaining",
    "url": "https://politifact.com/article/2019/jul/02/is-economy-working-everyone-what-data-shows/"
-  },
-  {
-   "claim": "\"The insurance companies last year alone sucked $23 billion in profits out of the health care system. $23 billion. And that doesn't count the money that was paid to executives, the money that was spent lobbying Washington.\"",
-   "claimant": "Elizabeth Warren",
-   "date": "2019-06-26",
-   "publisher": "PolitiFact",
-   "rating": "Accurate",
-   "url": "https://politifact.com/article/2019/jun/27/medicare-all-emerges-early-dividing-first-democrat/"
   },
   {
    "claim": "Sen. Elizabeth Warren's Ultra Millionaire Tax \"will bring in $2.75 trillion in revenue over a ten-year period.\"",

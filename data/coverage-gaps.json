@@ -69,9 +69,9 @@
   "public/employer-donors.json": {
    "covers": "sitting",
    "expected": 496,
-   "held": 487,
-   "explained": 5,
-   "open": 4,
+   "held": 492,
+   "explained": 4,
+   "open": 0,
    "unexplained": 0
   },
   "public/legal-checks.json": {
@@ -101,9 +101,9 @@
   "public/money-periods.json": {
    "covers": "profiled-elect",
    "expected": 109,
-   "held": 100,
+   "held": 101,
    "explained": 8,
-   "open": 1,
+   "open": 0,
    "unexplained": 0
   },
   "public/top-issues.json": {
@@ -275,31 +275,10 @@
   ],
   "public/employer-donors.json": [
    {
-    "id": "ecarter",
-    "name": "Earl L. \"Buddy\" Carter",
-    "chamber": "H",
-    "why": null,
-    "open": "ran for the Senate in 2026: this cycle's campaign committee is under their Senate candidate ID (S6GA00374), which build-employers did not read. Fixed in scripts/build-employers.mjs (Dec. 31, 2026); fills in on the next run of npm run employers:build"
-   },
-   {
     "id": "blair",
     "name": "Everton Blair Jr.",
     "chamber": "H",
     "why": "read, no PAC checks from companies this cycle (public/corporate-pacs.json: $0, 0 checks)"
-   },
-   {
-    "id": "moulton",
-    "name": "Seth Moulton",
-    "chamber": "H",
-    "why": null,
-    "open": "ran for the Senate in 2026 under S6MA00296; fixed in build-employers, fills in on its next run"
-   },
-   {
-    "id": "morrison",
-    "name": "Kelly Morrison",
-    "chamber": "H",
-    "why": null,
-    "open": "their 2026 committee is under Senate candidate ID S8MN00776; fixed in build-employers, fills in on its next run"
    },
    {
     "id": "zinke",
@@ -314,23 +293,10 @@
     "why": "read, no PAC checks from companies this cycle (public/corporate-pacs.json: $0, 0 checks)"
    },
    {
-    "id": "ocasiocortez",
-    "name": "Alexandria Ocasio-Cortez",
-    "chamber": "H",
-    "why": "read, no PAC checks from companies this cycle (public/corporate-pacs.json: $0, 0 checks)"
-   },
-   {
     "id": "jjohnson",
     "name": "Julie Johnson",
     "chamber": "H",
     "why": "read, no PAC checks from companies this cycle (public/corporate-pacs.json: $0, 0 checks)"
-   },
-   {
-    "id": "hunt",
-    "name": "Wesley Hunt",
-    "chamber": "H",
-    "why": null,
-    "open": "ran for the Senate in 2026 under S6TX00511; fixed in build-employers, fills in on its next run"
    }
   ],
   "public/legal-checks.json": [
@@ -610,13 +576,6 @@
     "name": "John Cowan",
     "chamber": "E",
     "why": "money-periods: the FEC's candidate summaries list only the cycles a person was on the ballot, and none is on file for 2023–2024, so their campaign committee's totals for that cycle weren't read"
-   },
-   {
-    "id": "broderick",
-    "name": "Victoria Broderick",
-    "chamber": "E",
-    "why": null,
-    "open": "member-elect; the FEC lists their campaign committee C00876433 as authorized (A), not principal (P), so build-members-elect skipped it and showed no campaign money for $128,640 raised. Fixed in scripts/build-members-elect.mjs (Dec. 31, 2026); fills in after npm run house:elect and the next money-periods run."
    },
    {
     "id": "toth",

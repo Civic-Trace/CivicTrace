@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "klobuchar",
  "name": "Amy Klobuchar",
- "built": "2026-12-30",
+ "built": "2026-12-31",
  "claims": [
   {
    "claim": "People with insurance through the Affordable Care Act will see a “75% increase in premiums starting Nov. 1” if enhanced subsidies are not extended, including “twice as much in the rural areas.”",
@@ -77,11 +77,11 @@
    "url": "https://politifact.com/factchecks/2020/feb/20/amy-klobuchar/amy-klobuchar-says-majority-trump-voters-hunters-w/"
   },
   {
-   "claim": "\"The Affordable Care Act is now 10 points more popular than the president of the United States.\"",
+   "claim": "A biodiesel plant in Crawfordsville, Iowa, closed, \"partly due to the trade war but mostly due to the waivers that Trump secretly gave to the oil companies.\"",
    "claimant": "Amy Klobuchar",
    "date": "2020-01-23",
    "publisher": "PolitiFact",
-   "rating": "Roughly right",
+   "rating": "Largely correct",
    "url": "https://politifact.com/article/2020/jan/23/stump-speech-analyzer-amy-klobuchar/"
   },
   {
@@ -125,11 +125,11 @@
    "url": "https://www.factcheck.org/2019/07/factchecking-the-second-democratic-debate-2/"
   },
   {
-   "claim": "\"2,500 drug prices have gone up in double digits since Trump took office.\"",
+   "claim": "\"My proposal is to look at that 2013 bill that passed the Senate with Republican support, to upgrade that bill to make it as good as possible and get it done. It brings the debt down by $158 billion.\"",
    "claimant": "Amy Klobuchar",
    "date": "2019-06-27",
    "publisher": "PolitiFact",
-   "rating": "Accurate",
+   "rating": "Wrong wording",
    "url": "https://politifact.com/article/2019/jun/27/fact-checking-democratic-debate-miami-night-1/"
   },
   {
