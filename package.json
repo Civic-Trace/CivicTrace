@@ -31,6 +31,7 @@
     "exec:positions": "node --import ./scripts/watch-typed-runs.mjs scripts/exec-order-positions.mjs",
     "trackers:refresh": "node --import ./scripts/watch-typed-runs.mjs scripts/refresh-trackers.mjs",
     "legal:president": "node --import ./scripts/watch-typed-runs.mjs --env-file-if-exists=.dev.vars scripts/president-legal.mjs",
+    "house:reread": "node --import ./scripts/watch-typed-runs.mjs scripts/reread-progress.mjs",
     "trades:watch": "node --import ./scripts/watch-typed-runs.mjs scripts/trade-watch.mjs",
     "disclosures:gaps": "node --import ./scripts/watch-typed-runs.mjs scripts/disclosure-gaps.mjs",
     "disclosures:scanned": "node --import ./scripts/watch-typed-runs.mjs scripts/scanned-disclosures.mjs",
