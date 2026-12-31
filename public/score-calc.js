@@ -140,4 +140,15 @@ function families({pres,mine}){
 }
 
 const BUILD={pushes,ideology,word:trustworthy,showsup:effectiveness,aboveboard:ethics,peoplefirst:families};
-export const scoreCalc=(key,opts={})=>BUILD[key]?.(opts)||'';
+// One plain sentence per score, shown between "The formula" title and the equation box (Big Money Independence's is used by unboughtCalc in app.js).
+export const FORMULA_SUMMARY={
+  unbought:'Everyone starts at 75%, gains points for small-donor support, turning down corporate PAC and lobby money, owning no individual stocks, and backing reform, and loses points for PAC money, bundled donations, and owning or trading stocks.',
+  ideology:'The lean is the average of their leans on each issue category, where each question\'s lean comes from which side their votes, bills, official acts, group ratings and statements take, from −100 (liberal) to +100 (conservative).',
+  word:'Trustworthy blends how many of their campaign promises they kept (their votes and bills after the promise decide it) with how truthful their checked statements are, and a part without enough evidence drops out.',
+  showsup:'Productivity blends how many votes they show up for, how far their bills get compared with a typical member of their party and chamber, and how often they work with the other party.',
+  pushes:'A president\'s Productivity is how often the bills the White House formally pushed Congress for became law, with longer pushes counting more, compared with the median of the three completed terms.',
+  aboveboard:'Everyone starts at 100% and loses points for outside income and conflicts, gifts and trips, stock trades that overlap their committees or donors, and late or missing stock reports, plus points off for confirmed or open ethics and legal cases.',
+  peoplefirst:'Working Families First is the share of their scored votes and bills that sided with workers over corporate profit, combined with how closely they vote with their business funders and on bills those funders lobbied for.'
+};
+const withSummary=(key,opts,html)=>html&&FORMULA_SUMMARY[key]?html.replace('<h4>The formula</h4>',`<h4>The formula</h4><p class="lead st-calc-sum">${FORMULA_SUMMARY[key]}</p>`):html;
+export const scoreCalc=(key,opts={})=>withSummary(key,opts,BUILD[key]?.(opts)||'');

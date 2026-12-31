@@ -45,7 +45,7 @@ import {wealthTimeline,headerWealth} from './wealth-timeline.js';
 import {pledgeCheck,moneyBroken,refundedPacMoney,normPacName} from './pledges.js';
 import {holdingsLead,reviewedHoldingsSummary,assetKind} from './holdings.js';
 import {splitFlap} from './split-flap.js';
-import {scoreCalc} from './score-calc.js';
+import {scoreCalc,FORMULA_SUMMARY} from './score-calc.js';
 import {presidentWealth} from './president-wealth.js';
 import {SIX,UNBOUGHT,UNBOUGHT_MEANING,PART_MEANING,TRUSTWORTHY,TRUTH_RULE,TRUTH_POINTS,TRUTH_LABEL,UNBOUGHT_PAC_LABEL,unbought,unboughtPledges,lobbySummary,bonusBadges,aboveBoard,leanLabel,PEOPLE_FIRST,tradeCoverage,PROMISE_RULE,provisionalDetail,provisionalExplain,provisionalPartExplain,provisionalCard} from './six-scores.js';
 import {METHOD_TREE,BUILT_SECTIONS,topicOf,blurbOf} from './method-tree.js';
@@ -2343,7 +2343,7 @@ function unboughtCalc(s,x){
     <div class="eq">75.0% ${x.parts.map(sign).join(' ')}${x.pct!=null?` = ${x.raw<0?`${num1(x.raw)}, shown as `:''}<b>${pct1(x.pct)}</b>`:''}</div>
     ${x.pct==null&&x.why?`<div class="key">Waiting on: ${esc(x.why.replace(/^Not graded yet:\s*/,'').replace(/^./,c=>c.toLowerCase()).replace(/\.$/,''))}.</div>`:''}</div>`:'';
   return `<div class="st-calc">
-  <h4>The formula</h4>
+  <h4>The formula</h4><p class="lead st-calc-sum">${FORMULA_SUMMARY.unbought}</p>
   <div class="st-calc-f">${f('Big Money Independence','75% + components, never below 0% or above 100%')}${f('components','Small-Donor Support − PAC Money by Type − Share from PACs − Bundled Donations − Stocks Owned − Stock Trading + Independence Bonuses + Reform Pledges')}<hr>
     ${f('Small-Donor Support','Σ (share of receipts × size weight)',`up to ${H.donorCap} (House), ${S.donorCap} (Senate)`)}${f('PAC Money by Type','Σ (PAC $ × type rate)',`at most ${UNBOUGHT.pacFloor}`)}
     ${f('Share from PACs',`${R.max} × Hill(PAC share of receipts, ${R.midpoint*100}%)`)}${f('Bundled Donations',`bundled $ × ${rateText(UNBOUGHT.earmark)}`,'[not ActBlue or WinRed; IntegrityIndex.us calls it the Earmark Penalty]')}
