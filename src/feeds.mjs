@@ -24,6 +24,17 @@ const fold=v=>String(v||'').normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase
 const SAM_FRESH=30*DAY,samKey=org=>fold(org).replace(/[^a-z0-9]/g,'');
 export const surname=p=>p.name.replace(/,?\s+(Jr\.?|Sr\.?|III|II|IV)$/i,'').split(/\s+/).at(-1);
 export const firstName=p=>p.name.split(/\s+/)[0];
+// Senate eFD files people under their whole last name and often a generational suffix: "Van Hollen", "Blunt Rochester",
+// "Cortez Masto", "King, Jr.", "Hagerty, IV", "Justice, II". surname() is only the last word ("Hollen"), which is what
+// we search for; fullSurname() is everything after the first name and any middle initials, without the suffix, which is
+// what the filing is listed under. A row is theirs when its last name, without a suffix, is either one.
+const SUFFIX=/(jr|sr|ii|iii|iv)$/;
+export const fullSurname=p=>p.name.replace(/,?\s+(Jr\.?|Sr\.?|III|II|IV)$/i,'').trim().split(/\s+/).slice(1).filter(w=>!/^[A-Z]\.?$/.test(w)).join(' ');
+export const efdLastMatches=(rowLast,a)=>{
+  const letters=v=>fold(v).replace(/[^a-z]/g,'');
+  const raw=letters(rowLast),bare=raw.replace(SUFFIX,'');
+  return [a.last,a.lastFull].filter(Boolean).map(letters).some(x=>raw===x||bare===x);
+};
 // A Bargo trade is the member's when it names their last name and the start of their first name, in their state.
 export const bargoKeeps=(t,a)=>fold(t.member).includes(fold(a.last))&&fold(t.member).includes(fold(a.first).slice(0,3))&&String(t.state||'').toUpperCase().startsWith(a.state);
 // The person's full name appears in the text (first name or a listed nickname, and surname).
@@ -716,7 +727,7 @@ export const FEEDS={
   // site's terms, as a visitor does, searches the senator's trade reports since January of historyFrom, and reads each
   // electronic report's table. A report filed on paper is a scanned image, so it is listed for review.
   'trades-senate':{host:'efdsearch.senate.gov',label:'Stock trades (Senate eFD reports)',tab:'ethics',
-    jobs:c=>profiled(c).filter(p=>p.inOffice&&p.chamber==='S').map(p=>({id:`trades-senate:${p.id}`,subject:p.id,args:{last:surname(p),first:[firstName(p),...(p.nicknames||[])],from:c.year-1}})),
+    jobs:c=>profiled(c).filter(p=>p.inOffice&&p.chamber==='S').map(p=>({id:`trades-senate:${p.id}`,subject:p.id,args:{last:surname(p),lastFull:fullSurname(p),first:[firstName(p),...(p.nicknames||[])],from:c.year-1}})),
     async page(job,a,env,config){
       const c=state(job.cursor);
       if(!c){
@@ -772,7 +783,7 @@ export const FEEDS={
     },
     summarize:annualSummary},
   'net-worth-senate':{host:'efdsearch.senate.gov',label:'Net worth (Senate annual disclosures)',tab:'ethics',every:DAY,rereadOnUpgrade:true,
-    jobs:c=>profiled(c).filter(p=>p.inOffice&&p.chamber==='S').map(p=>({id:`net-worth-senate:${p.id}`,subject:p.id,args:{last:surname(p),first:[firstName(p),...(p.nicknames||[])]}})),
+    jobs:c=>profiled(c).filter(p=>p.inOffice&&p.chamber==='S').map(p=>({id:`net-worth-senate:${p.id}`,subject:p.id,args:{last:surname(p),lastFull:fullSurname(p),first:[firstName(p),...(p.nicknames||[])]}})),
     async page(job,a,env,config){
       const session=await efdSession(env),reports=await efdReports(env,session,{...a,from:new Date().getUTCFullYear()-2,reportTypes:'[7]'});
       const f=reports[0];need(f,'No annual report on Senate eFD in the last two years');
@@ -1512,12 +1523,16 @@ async function efdSession(env){
 // candidate's check (made when their report is imported) asks for filer type 4, a candidate, as eFD's search form lists them.
 async function efdReports(env,{jar},a){
   const found=[];
+  // Searched by the last word of the name; if eFD lists them under the whole surname and that finds nothing, by that too.
+  for(const term of [...new Set([a.last,a.lastFull].filter(Boolean))]){
   for(let start=0;start<1000;start+=100){
-    const d=await requestSource(`${EFD}/search/report/data/`,env,{form:{start:String(start),length:'100',report_types:a.reportTypes||'[11]',filer_types:a.candidate?'[4]':'[1]',submitted_start_date:`01/01/${a.from} 00:00:00`,submitted_end_date:'',candidate_state:'',senator_state:'',office_id:'',first_name:'',last_name:a.last,csrfmiddlewaretoken:jar.csrftoken},
+    const d=await requestSource(`${EFD}/search/report/data/`,env,{form:{start:String(start),length:'100',report_types:a.reportTypes||'[11]',filer_types:a.candidate?'[4]':'[1]',submitted_start_date:`01/01/${a.from} 00:00:00`,submitted_end_date:'',candidate_state:'',senator_state:'',office_id:'',first_name:'',last_name:term,csrfmiddlewaretoken:jar.csrftoken},
       headers:{Cookie:cookieHeader(jar),Referer:`${EFD}/search/`,'X-CSRFToken':jar.csrftoken,'X-Requested-With':'XMLHttpRequest'}});
     need(Array.isArray(d?.data),'Senate eFD search response missing');
-    found.push(...d.data.filter(r=>Array.isArray(r)&&fold(r[1])===fold(a.last)));
+    found.push(...d.data.filter(r=>Array.isArray(r)&&efdLastMatches(r[1],a)));
     if(start+100>=Number(d.recordsFiltered??d.recordsTotal??0))break;
+  }
+  if(found.length)break;
   }
   // Another senator with the same last name: keep the rows whose first name matches. Candidates come from every state,
   // so for them the first name always has to match.
