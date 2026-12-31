@@ -302,6 +302,16 @@ def cutout(m, segmenter, opts):
         chin = int((m['eyes'][0][1] + m['eyes'][1][1]) / 2 + 1.3 * m['gap'])
         near[chin:] = cv2.dilate(body, np.ones((3, 3), np.uint8), iterations=2)[chin:]
         alpha *= near
+    # Small see-through holes beside the ears and jaw are the cut-out wrongly dropping real skin: put the photo's own pixels back.
+    if not opts.get('keepholes'):
+        hole = (alpha < 0.5).astype(np.uint8)
+        hn, hl, hs, hc = cv2.connectedComponentsWithStats(hole, connectivity=4)
+        ey = (m['eyes'][0][1] + m['eyes'][1][1]) / 2
+        for i in range(1, hn):
+            x, y, w, h, a = hs[i]
+            if x > 0 and y > 0 and x + w < hole.shape[1] and y + h < hole.shape[0] and a < 0.12 * m['gap'] ** 2 \
+                    and ey - 0.5 * m['gap'] < hc[i][1] < ey + 1.6 * m['gap']:
+                alpha[hl == i] = 1.0
     s = EYE_GAP / max(1.0, m['gap']) * opts.get('zoom', 1)
     if 'zoom' not in opts:
         # A tight crop leaves part of the frame's bottom as painted-on clothing. Enlarge up to AUTOZOOM_CAP so more of
