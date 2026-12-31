@@ -1,7 +1,52 @@
 {
  "about": "Numbers pages show that changed in the last 14 days because new outside data came in, for the red dots (public/changes.js). Written by scripts/build-changes.mjs.",
- "built": "2026-12-30T06:19:10.752Z",
+ "built": "2026-12-31T07:12:35.810Z",
  "entries": [
+  {
+   "id": "*",
+   "key": "trackers",
+   "tab": null,
+   "from": "tracker numbers changed",
+   "to": "tracker numbers changed",
+   "at": "2026-12-31T07:12:35.810Z",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "mendoza",
+   "key": "cash",
+   "tab": "overview",
+   "from": "$76,149",
+   "to": "$74,899",
+   "at": "2026-12-31T07:12:35.810Z",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "moolenaar",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "11.6% of bills advanced",
+   "to": "70.9%",
+   "at": "2026-12-31T07:12:35.810Z",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "moolenaar",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "78.3%",
+   "to": "84.6%",
+   "at": "2026-12-31T07:12:35.810Z",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "poindexter",
+   "key": "cash",
+   "tab": "overview",
+   "from": "$59,781",
+   "to": "$61,281",
+   "at": "2026-12-31T07:12:35.810Z",
+   "date": "2026-12-31"
+  },
   {
    "id": "delbene",
    "key": "newtrades",
@@ -3896,15 +3941,6 @@
    "tab": "showsup",
    "from": "114 of 3,120 (3.7%)",
    "to": "117 of 3,123 (3.7%)",
-   "at": "2026-12-23T07:22:04.206Z",
-   "date": "2026-12-23"
-  },
-  {
-   "id": "moolenaar",
-   "key": "lawmaking",
-   "tab": "showsup",
-   "from": "11.6% of bills advanced",
-   "to": "8.9% of bills advanced",
    "at": "2026-12-23T07:22:04.206Z",
    "date": "2026-12-23"
   },

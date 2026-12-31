@@ -2,15 +2,42 @@
  "about": "What this person said that the local refresh collected (floor speeches in their own words, press releases, Bluesky and Threads posts), keeping only the sentences that name an alignment question's search phrases, for tagging to the questions (data/question-statements.json). From scripts/export-statements.mjs.",
  "person": "hickenlooper",
  "name": "John W. Hickenlooper",
- "built": "2026-12-30",
+ "built": "2026-12-31",
  "since": 2016,
  "counts": {
   "floor": 3,
   "press": 0,
-  "bluesky": 22,
+  "bluesky": 23,
   "threads": 0
  },
  "statements": [
+  {
+   "date": "2026-12-30",
+   "source": "bluesky",
+   "where": "Bluesky post",
+   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3n5tydek6d22q",
+   "sentences": [
+    "It’s cruel and shouldn’t be happening in the wealthiest country in the history of the world."
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "source": "bluesky",
+   "where": "Bluesky post",
+   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3n5tioznf6s2o",
+   "sentences": [
+    "We need to make sure AI serves the American people, not the billionaires making it."
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "source": "bluesky",
+   "where": "Bluesky post",
+   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3n5qmji7qgk2s",
+   "sentences": [
+    "While families struggle to afford gas, groceries, and health care, the president has launched yet another illegal and unwise military operation without congressional approval – this time in America’s backyard."
+   ]
+  },
   {
    "date": "2026-12-23",
    "source": "bluesky",
@@ -193,24 +220,6 @@
    "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3n23jkahpys2h",
    "sentences": [
     "We owe all of our veterans an enormous debt of gratitude."
-   ]
-  },
-  {
-   "date": "2026-11-09",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3mzw43ccjuk26",
-   "sentences": [
-    "Democrats across the country ran on lowering costs, holding Big Tech accountable, and stopping the Trump administration’s attacks on clean energy."
-   ]
-  },
-  {
-   "date": "2026-11-04",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/hickenlooper.senate.gov/post/3mzjbfyodi22z",
-   "sentences": [
-    "→ Make Big Tech foot the bill for data centers"
    ]
   },
   {

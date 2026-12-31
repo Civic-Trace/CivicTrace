@@ -2,12 +2,12 @@
  "about": "What this person said that the local refresh collected (floor speeches in their own words, press releases, Bluesky and Threads posts), keeping only the sentences that name an alignment question's search phrases, for tagging to the questions (data/question-statements.json). From scripts/export-statements.mjs.",
  "person": "booker",
  "name": "Cory A. Booker",
- "built": "2026-12-30",
+ "built": "2026-12-31",
  "since": 2016,
  "counts": {
   "floor": 47,
   "press": 0,
-  "bluesky": 20,
+  "bluesky": 19,
   "threads": 0
  },
  "statements": [
@@ -194,15 +194,6 @@
    "url": "https://bsky.app/profile/booker.senate.gov/post/3mk6qy7dffk27",
    "sentences": [
     "This merger is far from a done deal—federal and international regulators still need to sign off, state attorneys general have to review, and those of us in the Senate who want to protect Americans from the crush of corporate consolidation will continue to press for answers."
-   ]
-  },
-  {
-   "date": "2026-04-21",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/booker.senate.gov/post/3mjzpcz4b322p",
-   "sentences": [
-    "The Trump administration's tariffs on imported produce are driving up prices for everyday staples like fresh tomatoes."
    ]
   },
   {

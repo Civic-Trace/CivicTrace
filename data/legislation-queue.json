@@ -1,6 +1,6 @@
 {
  "note": "Bills that moved in Congress and aren't on the Legislation tab, and new roll calls on the ones that are, waiting for review (npm run bills:scan -- --list). Nothing here is on the site.",
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "items": [
   {
    "kind": "new",
@@ -271,53 +271,6 @@
   },
   {
    "kind": "new",
-   "id": "119-hjres-210",
-   "num": "H.J.Res. 210",
-   "congress": 119,
-   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
-   "aka": [],
-   "status": "passed",
-   "steps": [
-    {
-     "date": "2026-12-03",
-     "ch": "S",
-     "what": "passed",
-     "roll": 288,
-     "text": "Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote. 51 - 46. Record Vote Number: 288."
-    }
-   ],
-   "last": {
-    "date": "2026-12-03",
-    "text": "Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote. 51 - 46. Record Vote Number: 288."
-   },
-   "rolls": [
-    {
-     "ch": "S",
-     "roll": 288,
-     "date": "2026-12-03",
-     "session": 2,
-     "c": 119,
-     "what": "Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote. 51 - 46. Record Vote Number: 288.",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00288.htm"
-    }
-   ],
-   "area": "Environmental Protection",
-   "summary": "This joint resolution revokes the authorization granted to the California Air Resources Board (CARB) to amend its Ocean-Going Vessels At-Berth Regulation. Among other elements, the amendment proposed by CARB and authorized by the Environmental Protection Agency (EPA) expanded auxiliary engine emissions reductions requirements to include additional categories of ocean-going vessels. (Under the Clean Air Act, the EPA may authorize California to adopt and enforce standards relating to the control of emissions from nonroad vehicles or engines if those standards meet certain requirements.) Specific …",
-   "sponsor": {
-    "id": "F000480",
-    "party": "R",
-    "state": "CA"
-   },
-   "links": {
-    "congress": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
-    "actions": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210/all-actions",
-    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres210.xml"
-   },
-   "found": "2026-12-09",
-   "n": 6
-  },
-  {
-   "kind": "new",
    "id": "119-hjres-213",
    "num": "H.J.Res. 213",
    "congress": 119,
@@ -361,7 +314,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres213.xml"
    },
    "found": "2026-12-09",
-   "n": 7
+   "n": 6
   },
   {
    "kind": "new",
@@ -400,7 +353,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres204.xml"
    },
    "found": "2026-12-09",
-   "n": 8
+   "n": 7
   },
   {
    "kind": "new",
@@ -448,7 +401,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres209.xml"
    },
    "found": "2026-12-09",
-   "n": 9
+   "n": 8
   },
   {
    "kind": "new",
@@ -496,7 +449,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres210.xml"
    },
    "found": "2026-12-09",
-   "n": 10
+   "n": 9
   },
   {
    "kind": "new",
@@ -535,7 +488,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres213.xml"
    },
    "found": "2026-12-09",
-   "n": 11
+   "n": 10
   },
   {
    "kind": "new",
@@ -582,7 +535,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hconres/BILLSTATUS-119hconres126.xml"
    },
    "found": "2026-12-12",
-   "n": 12
+   "n": 11
   },
   {
    "kind": "new",
@@ -621,7 +574,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sres/BILLSTATUS-119sres932.xml"
    },
    "found": "2026-12-12",
-   "n": 13
+   "n": 12
   },
   {
    "kind": "new",
@@ -668,7 +621,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres152.xml"
    },
    "found": "2026-12-17",
-   "n": 14
+   "n": 13
   },
   {
    "kind": "new",
@@ -721,7 +674,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1144.xml"
    },
    "found": "2026-12-17",
-   "n": 15
+   "n": 14
   },
   {
    "kind": "new",
@@ -787,7 +740,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4931.xml"
    },
    "found": "2026-12-17",
-   "n": 16
+   "n": 15
   },
   {
    "kind": "new",
@@ -832,7 +785,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7273.xml"
    },
    "found": "2026-12-17",
-   "n": 17
+   "n": 16
   },
   {
    "kind": "new",
@@ -906,7 +859,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7613.xml"
    },
    "found": "2026-12-17",
-   "n": 18
+   "n": 17
   },
   {
    "kind": "new",
@@ -954,7 +907,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11115.xml"
    },
    "found": "2026-12-17",
-   "n": 19
+   "n": 18
   },
   {
    "kind": "new",
@@ -1002,7 +955,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11158.xml"
    },
    "found": "2026-12-17",
-   "n": 20
+   "n": 19
   },
   {
    "kind": "new",
@@ -1080,7 +1033,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11244.xml"
    },
    "found": "2026-12-17",
-   "n": 21
+   "n": 20
   },
   {
    "kind": "new",
@@ -1128,7 +1081,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11346.xml"
    },
    "found": "2026-12-17",
-   "n": 22
+   "n": 21
   },
   {
    "kind": "new",
@@ -1188,7 +1141,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11373.xml"
    },
    "found": "2026-12-17",
-   "n": 23
+   "n": 22
   },
   {
    "kind": "new",
@@ -1235,7 +1188,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11424.xml"
    },
    "found": "2026-12-17",
-   "n": 24
+   "n": 23
   },
   {
    "kind": "new",
@@ -1282,7 +1235,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1696.xml"
    },
    "found": "2026-12-17",
-   "n": 25
+   "n": 24
   },
   {
    "kind": "new",
@@ -1338,7 +1291,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1697.xml"
    },
    "found": "2026-12-17",
-   "n": 26
+   "n": 25
   },
   {
    "kind": "new",
@@ -1386,7 +1339,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1704.xml"
    },
    "found": "2026-12-17",
-   "n": 27
+   "n": 26
   },
   {
    "kind": "new",
@@ -1442,7 +1395,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1353.xml"
    },
    "found": "2026-12-17",
-   "n": 28
+   "n": 27
   },
   {
    "kind": "new",
@@ -1549,7 +1502,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4668.xml"
    },
    "found": "2026-12-17",
-   "n": 29
+   "n": 28
   },
   {
    "kind": "new",
@@ -1605,7 +1558,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6019.xml"
    },
    "found": "2026-12-17",
-   "n": 30
+   "n": 29
   },
   {
    "kind": "new",
@@ -1664,7 +1617,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8730.xml"
    },
    "found": "2026-12-19",
-   "n": 31
+   "n": 30
   },
   {
    "kind": "new",
@@ -1724,7 +1677,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6504.xml"
    },
    "found": "2026-12-23",
-   "n": 32
+   "n": 31
   },
   {
    "kind": "new",
@@ -1778,7 +1731,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2440.xml"
    },
    "found": "2026-12-23",
-   "n": 33
+   "n": 32
   },
   {
    "kind": "new",
@@ -1818,7 +1771,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml"
    },
    "found": "2026-12-23",
-   "n": 34
+   "n": 33
   },
   {
    "kind": "new",
@@ -1874,7 +1827,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11235.xml"
    },
    "found": "2026-12-24",
-   "n": 35
+   "n": 34
   },
   {
    "kind": "new",
@@ -1922,7 +1875,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11236.xml"
    },
    "found": "2026-12-24",
-   "n": 36
+   "n": 35
   },
   {
    "kind": "new",
@@ -1970,7 +1923,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1689.xml"
    },
    "found": "2026-12-24",
-   "n": 37
+   "n": 36
   },
   {
    "kind": "new",
@@ -2009,7 +1962,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1690.xml"
    },
    "found": "2026-12-24",
-   "n": 38
+   "n": 37
   },
   {
    "kind": "new",
@@ -2067,7 +2020,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s675.xml"
    },
    "found": "2026-12-24",
-   "n": 39
+   "n": 38
   },
   {
    "kind": "new",
@@ -2122,7 +2075,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3897.xml"
    },
    "found": "2026-12-24",
-   "n": 40
+   "n": 39
   },
   {
    "kind": "new",
@@ -2170,7 +2123,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4395.xml"
    },
    "found": "2026-12-24",
-   "n": 41
+   "n": 40
   },
   {
    "kind": "new",
@@ -2213,7 +2166,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4784.xml"
    },
    "found": "2026-12-24",
-   "n": 42
+   "n": 41
   },
   {
    "kind": "new",
@@ -2252,7 +2205,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sconres/BILLSTATUS-119sconres40.xml"
    },
    "found": "2026-12-24",
-   "n": 43
+   "n": 42
   },
   {
    "kind": "new",
@@ -2291,7 +2244,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres221.xml"
    },
    "found": "2026-12-24",
-   "n": 44
+   "n": 43
   },
   {
    "kind": "update",
@@ -2315,7 +2268,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2913.xml"
    },
    "found": "2026-12-24",
-   "n": 45
+   "n": 44
   }
  ],
  "ruleOne": [],
