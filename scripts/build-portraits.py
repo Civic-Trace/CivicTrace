@@ -46,7 +46,7 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, '.local', 'portraits')
-OUT = os.path.join(ROOT, 'public', 'portraits')
+OUT = os.environ.get('PORTRAIT_OUT') or os.path.join(ROOT, 'public', 'portraits')  # PORTRAIT_OUT: build somewhere else, to try a change
 MASKS = os.path.join(ROOT, 'data', 'portraits', 'masks')
 BASE = 'https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress'
 SIZES = ('450x550', 'original')  # the full-size original often shows more of the head and shoulders
@@ -54,7 +54,7 @@ OFFICIAL = 'Official congressional portrait (public domain), via the unitedstate
 
 # Output canvas: 3x the card's 88 x 104 px portrait box. Eyes are centered at EYE_Y, EYE_GAP px apart.
 W, H, EYE_Y, EYE_GAP = 264, 312, 124, 50
-AUTOZOOM_CAP = 1.25
+AUTOZOOM_CAP = float(os.environ.get('AUTOZOOM_CAP') or 1.25)  # 1 = every head the same size, whatever the crop
 
 
 def fetch(bioguide, size):
