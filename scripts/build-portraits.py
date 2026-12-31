@@ -333,6 +333,8 @@ def cutout(m, segmenter, opts):
                          borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
     for x0, y0, x1, y1 in opts.get('erase', []):
         out[y0:y1, x0:x1] = 0  # clear a stray mark: box in the finished 264 x 312 picture
+    for poly in opts.get('clearpoly', []):
+        cv2.fillPoly(out, [np.array(poly, np.int32)], (0, 0, 0, 0))  # clear everything inside a hand-traced polygon (finished 264 x 312 picture)
     for x0, y0, x1, y1, r, g, b in opts.get('paint', []):
         out[y0:y1, x0:x1] = (r, g, b, 255)  # fill a gap (missing hair, say) with a solid colour in the finished picture
     if opts.get('despeckle'):

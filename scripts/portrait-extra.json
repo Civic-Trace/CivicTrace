@@ -2170,7 +2170,71 @@
   "file": "data/portraits/simon.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "erase": [],
-  "despeckle": true
+  "despeckle": true,
+  "clearpoly": [
+   [
+    [
+     60,
+     121
+    ],
+    [
+     74,
+     121
+    ],
+    [
+     84,
+     127
+    ],
+    [
+     92,
+     128
+    ],
+    [
+     91,
+     140
+    ],
+    [
+     94,
+     150
+    ],
+    [
+     96,
+     160
+    ],
+    [
+     98,
+     172
+    ],
+    [
+     99,
+     182
+    ],
+    [
+     105,
+     195
+    ],
+    [
+     112,
+     205
+    ],
+    [
+     117,
+     212
+    ],
+    [
+     121,
+     219
+    ],
+    [
+     123,
+     224
+    ],
+    [
+     60,
+     224
+    ]
+   ]
+  ]
  },
  "smithwa": {
   "file": "data/portraits/smithwa.jpg",
@@ -2298,7 +2362,43 @@
   "file": "data/portraits/underwood.jpg",
   "credit": "Photo: supplied by the site's editor, used with permission",
   "clear": "red",
-  "despeckle": true
+  "despeckle": true,
+  "clearpoly": [
+   [
+    [
+     174,
+     198
+    ],
+    [
+     196,
+     198
+    ],
+    [
+     196,
+     236
+    ],
+    [
+     191,
+     236
+    ],
+    [
+     190,
+     226
+    ],
+    [
+     188,
+     222
+    ],
+    [
+     180,
+     216
+    ],
+    [
+     173,
+     208
+    ]
+   ]
+  ]
  },
  "womack": {
   "file": "data/portraits/womack.jpg",
