@@ -30,7 +30,7 @@ import {topRatedCard} from './top-rated.js';
 import {careerBoxPlotHTML} from './career-boxplot.js';
 import {mountMoneyCharts,positiveStats,MIN_OWN_POINTS,averageRecord,ratingNewer} from './money-charts.js';
 import {billInfluenceHTML} from './bill-influence.js';
-import {voiceLines,unreadLines,legislationModel,gridHTML,cardHTML as lgCardHTML,issueChips,filterBills,helpedVoted,pfText,money as lgMoney,ordinal,normVote,leanTag as groupLeanTag,leanLegendHTML} from './legislation-page.js';
+import {voiceLines,unreadLines,legislationModel,gridHTML,cardHTML as lgCardHTML,issueChips,filterBills,helpedVoted,pfText,money as lgMoney,moneyOr,ordinal,normVote,leanTag as groupLeanTag,leanLegendHTML} from './legislation-page.js';
 import {sizeParts,sizeShare} from './donor-sizes.js';
 import {pacTypeOf,pacKindTotals,pacKind} from './pac-types.js';
 import {periodCycles,periodLabel,periodOptions,combinePeriod,statePie} from './fec-money.js';
@@ -5327,7 +5327,7 @@ function renderBill(id){
     const parts=m?[m.for&&`<span class="lg-for">${lgMoney(m.for)} to help</span>`,m.against&&`<span class="lg-against">${lgMoney(m.against)} against</span>`,m.routed&&`${lgMoney(m.routed)} in members' gifts it forwarded`,m.pac&&`${lgMoney(m.pac)} from its PACs`].filter(Boolean):[];
     return `<li><div class="lg-gh"><b data-group="${esc(g.group)}"${info.about?` class="org" data-tip="${esc(`${info.org}: ${info.about}`)}"`:''}>${esc(info.org)}</b>${g.src?.u?` <a class="lg-src" href="${esc(g.src.u)}" target="_blank" rel="noopener" title="${esc(g.src.t||'Source')}">record ↗</a>`:''}${m?.fewDonors?' <span class="lg-flag lg-dark">◐ lists few donors</span>':''}</div>
       ${g.why?`<div class="lg-m">${esc(g.why)}</div>`:''}
-      <div class="lg-m">${parts.length?`${parts.join(' · ')} in the races tracked here`:'No money in the races tracked here'}</div>
+      <div class="lg-m">${parts.length?`${parts.join(' · ')} in the races tracked here`:(info.pacs?'No money in the races tracked here':'No PAC on file, so its money was not checked')}</div>
       ${hv.n?`<div class="lg-m">Lawmakers it helped who voted on this: <b class="lg-ink">${hv.ok} of ${hv.n}</b> voted its way</div>`:''}${npOf(window.NONPROFITS,{group:g.group})?`<div class="lg-m">${npLine(npOf(window.NONPROFITS,{group:g.group}))}</div>`:''}</li>`;};
   const statusSrc=b.statusSrc?.u?` <a href="${esc(b.statusSrc.u)}" target="_blank" rel="noopener" title="${esc(b.statusSrc.t||'')}">Source ↗</a>`:'';
   const where=b.status==='law'?`<b>Became law</b>: ${esc(b.law||'Public Law number not yet recorded by Congress.gov (the daily check adds it)')}, signed ${fmtDate(b.date)}.${statusSrc}`:`<b>${b.reintroduced?'Not passed; reintroduced':'Not passed'}</b>: ${esc(b.stage||'')}${statusSrc}`;
@@ -5345,8 +5345,8 @@ function renderBill(id){
     <nav class="lg-tabs" aria-label="On this page">${jump.map(([k,l],n)=>`<button type="button" data-jump="${k}"${n===0?' class="active"':''}>${esc(l)}</button>`).join('')}</nav>
     <div class="lg-stats"><div class="lg-stat"><span>Roll calls</span><b>${b.votes.length}</b><small>${esc(b.votes.length?[...new Set(b.votes.map(v=>v.chamber))].join(' and '):'none on record')}</small></div>
       <div class="lg-stat"><span>Groups on record</span><b>${F.length} for · ${A.length} against</b><small>with their records linked</small></div>
-      <div class="lg-stat"><span>Its backers' money</span><b class="lg-for">${lgMoney(b.moneyFor)}</b><small>in the races tracked here</small></div>
-      <div class="lg-stat"><span>Its opponents' money</span><b class="lg-against">${lgMoney(b.moneyAgainst)}</b><small>in the races tracked here</small></div></div>
+      <div class="lg-stat"><span>Its backers' money</span><b class="lg-for">${moneyOr(b.moneyFor,b.moneyForKnown)}</b><small>${b.moneyFor>0||b.moneyForKnown!==false?'in the races tracked here':'no PAC on file to check'}</small></div>
+      <div class="lg-stat"><span>Its opponents' money</span><b class="lg-against">${moneyOr(b.moneyAgainst,b.moneyAgainstKnown)}</b><small>${b.moneyAgainst>0||b.moneyAgainstKnown!==false?'in the races tracked here':'no PAC on file to check'}</small></div></div>
     <div class="chart lg-sec" id="lg-where"><h3>Where it stands</h3><p class="small" style="margin:6px 0 0">${where}</p>${(b.steps||[]).length?`<ul class="list small">${b.steps.map(x=>`<li>${esc(x.text)}${x.src?.u?` <a href="${esc(x.src.u)}" target="_blank" rel="noopener" title="${esc(x.src.t||'')}">Source ↗</a>`:''}</li>`).join('')}</ul>`:''}</div>
     <div class="chart lg-sec" id="lg-votes"><h3>The votes</h3><div class="sub">Each roll call, how each party split, and the lawmakers on each side: names are profiles on this site.</div>${b.votes.length?b.votes.map(voteBlock).join(''):'<p class="muted small">No roll call on this bill is on file.</p>'}${[...voiceLines(b.voice),...unreadLines(b.unread)].map(l=>`<p class="muted small">${esc(l)}</p>`).join('')}</div>
     <div class="chart lg-sec" id="lg-sides"><h3>Who wanted what, and their money</h3><div class="sub">Groups with a documented side (their statements, key-vote letters and scorecards, linked), the money each put into the races tracked here, and how the lawmakers it helped voted on this bill. Money in a race isn't proof it changed a vote. Each name's color is the party its money mostly helps (<a href="#method-lean">how</a>).</div>${leanLegendHTML()}

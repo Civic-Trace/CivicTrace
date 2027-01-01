@@ -62,7 +62,7 @@ export function applySigned(signed,research,indexBills,reviews,at){
       if(e.status==='law'&&(e.law||e.lawPending))continue;
       const b=by.get(s.id),num=(b?.steps||[]).find(x=>x.what==='law')?.law;
       Object.assign(e,{status:'law',date:s.date,signedSrc:src});delete e.stage;delete e.presented;
-      if(num){e.law=`Public Law ${num}`;delete e.lawPending;}else{e.lawPending=true;e.note=`${noteOf(longDay(s.date),s.url,s)} ${e.note||''}`.trim();}
+      if(num){e.law=`Public Law ${num}`;delete e.lawPending;}else{e.lawPending=true;if(s.approx)e.signedApprox=true;e.note=`${noteOf(longDay(s.date),s.url,s)} ${e.note||''}`.trim();}
       done.push(`${s.num}: now shows as signed ${longDay(s.date)}`);decisions.push({key:`${s.id}|signed`,decision:'auto',rule:'Rule 3: signed, per the White House list',at,id:s.id,title:e.title,rolls:[]});
       continue;
     }
@@ -74,7 +74,7 @@ export function applySigned(signed,research,indexBills,reviews,at){
     if(!item){skipped.push(`${s.num} (${s.name}): couldn't be read from the bill index`);continue;}
     const ap=applyApproved([item],r);r.billIndex=ap.research.billIndex;
     const added=r.billIndex.find(x=>x.id===s.id);
-    if(added){added.signedSrc=src;if(added.lawPending&&!/White House|Senate Commerce|Reported signed/.test(String(added.note||'')))added.note=`${noteOf(longDay(s.date),s.url,s)} ${added.note||''}`.trim();}
+    if(added){added.signedSrc=src;if(s.approx)added.signedApprox=true;if(added.lawPending&&!/White House|Senate Commerce|Reported signed/.test(String(added.note||'')))added.note=`${noteOf(longDay(s.date),s.url,s)} ${added.note||''}`.trim();}
     done.push(`${s.num} (${item.title}) added to the Legislation tab as signed ${longDay(s.date)}`);
     decisions.push({key:`${s.id}|signed`,decision:'auto',rule:'Rule 3: signed, per the White House list',at,id:s.id,title:item.title,rolls:[]});
   }
