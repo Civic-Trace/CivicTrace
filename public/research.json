@@ -453279,8 +453279,7 @@
         "ALERT Act",
         "Airspace Location and Enhanced Risk Transparency Act of 2026"
       ],
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 10, 2026 by voice vote or unanimous consent; the House agreed to the final version on Dec. 16, 2026 (roll call 367).",
+      "status": "law",
       "area": "Infrastructure & transportation",
       "statusSrc": {
         "t": "Congress.gov: H.R. 7613 (119th Congress), all actions",
@@ -453291,8 +453290,13 @@
         "t": "CRS summary of H.R. 7613 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7613.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Reported signed in the Senate Commerce Committee's release \"President Trump Signs ROTOR Act into Law\" of Dec. 31, 2026 (https://www.commerce.senate.gov/press/rep/release/president-trump-signs-rotor-act-into-law-enacting-critical-aviation-safety-reform/); the exact signing date isn't confirmed. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-31",
+      "signedSrc": {
+        "t": "the Senate Commerce Committee's release \"President Trump Signs ROTOR Act into Law\", Dec. 31, 2026",
+        "u": "https://www.commerce.senate.gov/press/rep/release/president-trump-signs-rotor-act-into-law-enacting-critical-aviation-safety-reform/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-11373",
@@ -453302,8 +453306,7 @@
         "TAS Act",
         "Taxpayer Assistance and Service Act"
       ],
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 16, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Budget & fiscal policy",
       "statusSrc": {
         "t": "Congress.gov: H.R. 11373 (119th Congress), all actions",
@@ -453314,8 +453317,13 @@
         "t": "CRS summary of H.R. 11373 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11373.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hres-1704",
@@ -453368,8 +453376,7 @@
     {
       "id": "119-hr-8730",
       "title": "Connected Vehicle Security Act of 2026",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 16, 2026 by voice vote or unanimous consent; the House agreed to the final version on Dec. 17, 2026 (roll call 380).",
+      "status": "law",
       "area": "Trade & tariffs",
       "statusSrc": {
         "t": "Congress.gov: H.R. 8730 (119th Congress), all actions",
@@ -453380,8 +453387,13 @@
         "t": "CRS summary of H.R. 8730 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8730.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-6504",
@@ -453486,8 +453498,7 @@
     {
       "id": "119-hr-197",
       "title": "Lake Winnibigoshish Land Exchange Act of 2025",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 17, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Energy & environment",
       "statusSrc": {
         "t": "Congress.gov: H.R. 197 (119th Congress), all actions",
@@ -453498,14 +453509,18 @@
         "t": "CRS summary of H.R. 197 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr197.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-331",
       "title": "To amend the Aquifer Recharge Flexibility Act to clarify a provision relating to conveyances for aquifer recharge purposes.",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 16, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Infrastructure & transportation",
       "statusSrc": {
         "t": "Congress.gov: H.R. 331 (119th Congress), all actions",
@@ -453516,14 +453531,18 @@
         "t": "CRS summary of H.R. 331 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr331.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-831",
       "title": "Lower Colorado River Multi-Species Conservation Program Amendment Act of 2025",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 16, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Energy & environment",
       "statusSrc": {
         "t": "Congress.gov: H.R. 831 (119th Congress), all actions",
@@ -453534,14 +453553,18 @@
         "t": "CRS summary of H.R. 831 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr831.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-900",
       "title": "Sinkhole Mapping Act of 2025",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 16, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Infrastructure & transportation",
       "statusSrc": {
         "t": "Congress.gov: H.R. 900 (119th Congress), all actions",
@@ -453552,14 +453575,18 @@
         "t": "CRS summary of H.R. 900 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr900.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-1045",
       "title": "Utah Wildfire Research Institute Act of 2025",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 16, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Energy & environment",
       "statusSrc": {
         "t": "Congress.gov: H.R. 1045 (119th Congress), all actions",
@@ -453570,14 +453597,18 @@
         "t": "CRS summary of H.R. 1045 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1045.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-1729",
       "title": "Bolts Ditch Act",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 16, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Energy & environment",
       "statusSrc": {
         "t": "Congress.gov: H.R. 1729 (119th Congress), all actions",
@@ -453588,8 +453619,13 @@
         "t": "CRS summary of H.R. 1729 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1729.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-1829",
@@ -453642,8 +453678,7 @@
     {
       "id": "119-hr-2001",
       "title": "Action for Dental Health Act",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 3, 2026 by voice vote or unanimous consent; the House agreed to the final version on Dec. 9, 2026.",
+      "status": "law",
       "area": "Health care",
       "statusSrc": {
         "t": "Congress.gov: H.R. 2001 (119th Congress), all actions",
@@ -453654,8 +453689,13 @@
         "t": "CRS summary of H.R. 2001 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2001.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-23"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-2252",
@@ -453702,8 +453742,7 @@
       "aka": [
         "The Adams Memorial-Great American Heroes Act"
       ],
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 10, 2026 by voice vote or unanimous consent; the House agreed to the final version on Dec. 16, 2026.",
+      "status": "law",
       "area": "Government oversight & accountability",
       "statusSrc": {
         "t": "Congress.gov: H.R. 2306 (119th Congress), all actions",
@@ -453714,8 +453753,13 @@
         "t": "CRS summary of H.R. 2306 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2306.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-2317",
@@ -453725,8 +453769,7 @@
         "Fernley Economic Development Act",
         "Elko Economic Development Act"
       ],
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 3, 2026 by voice vote or unanimous consent; the House agreed to the final version on Dec. 16, 2026; the Senate agreed to the final version on Dec. 18, 2026.",
+      "status": "law",
       "area": "Energy & environment",
       "statusSrc": {
         "t": "Congress.gov: H.R. 2317 (119th Congress), all actions",
@@ -453737,8 +453780,13 @@
         "t": "CRS summary of H.R. 2317 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2317.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-2332",
@@ -453746,8 +453794,7 @@
       "aka": [
         "States Handling Access to Reciprocity for Employment Act of 2026"
       ],
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 17, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Government oversight & accountability",
       "statusSrc": {
         "t": "Congress.gov: H.R. 2332 (119th Congress), all actions",
@@ -453758,8 +453805,13 @@
         "t": "CRS summary of H.R. 2332 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2332.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-2385",
@@ -453787,8 +453839,7 @@
       "aka": [
         "Veterans Employment Readiness Yield Act of 2025"
       ],
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 17, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Foreign policy & defense",
       "statusSrc": {
         "t": "Congress.gov: H.R. 2625 (119th Congress), all actions",
@@ -453799,14 +453850,18 @@
         "t": "CRS summary of H.R. 2625 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2625.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-2709",
       "title": "Save Our Sequoias Act",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 16, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Energy & environment",
       "statusSrc": {
         "t": "Congress.gov: H.R. 2709 (119th Congress), all actions",
@@ -453817,14 +453872,18 @@
         "t": "CRS summary of H.R. 2709 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2709.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-2768",
       "title": "Benton MacKaye National Scenic Trail Feasibility Study Act of 2026",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 17, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Energy & environment",
       "statusSrc": {
         "t": "Congress.gov: H.R. 2768 (119th Congress), all actions",
@@ -453835,8 +453894,13 @@
         "t": "CRS summary of H.R. 2768 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2768.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-2805",
@@ -453844,8 +453908,7 @@
       "aka": [
         "Proper Leadership to Align Networks for Broadband Act"
       ],
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 16, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Technology & industrial policy",
       "statusSrc": {
         "t": "Congress.gov: H.R. 2805 (119th Congress), all actions",
@@ -453856,8 +453919,13 @@
         "t": "CRS summary of H.R. 2805 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2805.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-2846",
@@ -453880,8 +453948,7 @@
     {
       "id": "119-hr-3187",
       "title": "To require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 17, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Energy & environment",
       "statusSrc": {
         "t": "Congress.gov: H.R. 3187 (119th Congress), all actions",
@@ -453892,14 +453959,18 @@
         "t": "CRS summary of H.R. 3187 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3187.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-3286",
       "title": "Mammoth Cave National Park Boundary Adjustment Act of 2026",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 16, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Energy & environment",
       "statusSrc": {
         "t": "Congress.gov: H.R. 3286 (119th Congress), all actions",
@@ -453910,8 +453981,13 @@
         "t": "CRS summary of H.R. 3286 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3286.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-3334",
@@ -453933,8 +454009,7 @@
     {
       "id": "119-hr-3922",
       "title": "Cross-Boundary Wildfire Solutions Act",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 16, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Energy & environment",
       "statusSrc": {
         "t": "Congress.gov: H.R. 3922 (119th Congress), all actions",
@@ -453945,8 +454020,13 @@
         "t": "CRS summary of H.R. 3922 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3922.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-3937",
@@ -453971,8 +454051,7 @@
       "aka": [
         "Providing Appropriate Recognition and Treatment Needed to Enhance Relations Act"
       ],
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 17, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Foreign policy & defense",
       "statusSrc": {
         "t": "Congress.gov: H.R. 4490 (119th Congress), all actions",
@@ -453983,14 +454062,18 @@
         "t": "CRS summary of H.R. 4490 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4490.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-4684",
       "title": "Star-Spangled Summit Act of 2026",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 16, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Energy & environment",
       "statusSrc": {
         "t": "Congress.gov: H.R. 4684 (119th Congress), all actions",
@@ -454001,8 +454084,13 @@
         "t": "CRS summary of H.R. 4684 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4684.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-5584",
@@ -454045,8 +454133,7 @@
     {
       "id": "119-hr-5729",
       "title": "North Rim Restoration Act",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 16, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Energy & environment",
       "statusSrc": {
         "t": "Congress.gov: H.R. 5729 (119th Congress), all actions",
@@ -454057,8 +454144,13 @@
         "t": "CRS summary of H.R. 5729 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5729.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-6207",
@@ -454084,8 +454176,7 @@
     {
       "id": "119-hr-6365",
       "title": "Wintergreen Emergency Egress Act",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 16, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Energy & environment",
       "statusSrc": {
         "t": "Congress.gov: H.R. 6365 (119th Congress), all actions",
@@ -454096,14 +454187,18 @@
         "t": "CRS summary of H.R. 6365 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6365.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-7031",
       "title": "Making National Parks Safer Act",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 16, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Energy & environment",
       "statusSrc": {
         "t": "Congress.gov: H.R. 7031 (119th Congress), all actions",
@@ -454114,14 +454209,18 @@
         "t": "CRS summary of H.R. 7031 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7031.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-7254",
       "title": "To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes.",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 16, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Energy & environment",
       "statusSrc": {
         "t": "Congress.gov: H.R. 7254 (119th Congress), all actions",
@@ -454132,8 +454231,13 @@
         "t": "CRS summary of H.R. 7254 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7254.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-7495",
@@ -454172,8 +454276,7 @@
     {
       "id": "119-hr-8195",
       "title": "Responsible Cormorant Management and Control Act of 2026",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 16, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Energy & environment",
       "statusSrc": {
         "t": "Congress.gov: H.R. 8195 (119th Congress), all actions",
@@ -454184,8 +454287,13 @@
         "t": "CRS summary of H.R. 8195 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8195.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-8276",
@@ -454207,8 +454315,7 @@
     {
       "id": "119-hr-8409",
       "title": "Post-Disaster Protection Act",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 17, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Infrastructure & transportation",
       "statusSrc": {
         "t": "Congress.gov: H.R. 8409 (119th Congress), all actions",
@@ -454219,8 +454326,13 @@
         "t": "CRS summary of H.R. 8409 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8409.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-8546",
@@ -454296,8 +454408,7 @@
       "aka": [
         "Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act of 2026"
       ],
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 16, 2026 by voice vote or unanimous consent; the House agreed to the final version on Dec. 21, 2026.",
+      "status": "law",
       "area": "Infrastructure & transportation",
       "statusSrc": {
         "t": "Congress.gov: H.R. 8770 (119th Congress), all actions",
@@ -454308,8 +454419,13 @@
         "t": "CRS summary of H.R. 8770 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8770.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-9148",
@@ -454331,8 +454447,7 @@
     {
       "id": "119-hr-9342",
       "title": "GPO Modernization Act of 2026",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 17, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Government oversight & accountability",
       "statusSrc": {
         "t": "Congress.gov: H.R. 9342 (119th Congress), all actions",
@@ -454343,8 +454458,13 @@
         "t": "CRS summary of H.R. 9342 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9342.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-9600",
@@ -454372,8 +454492,7 @@
         "Dakota Mainstem Water Supply Project Feasibility Study Act",
         "Lewis and Clark Regional Water System Expansion Feasibility Study Act"
       ],
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 16, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Infrastructure & transportation",
       "statusSrc": {
         "t": "Congress.gov: H.R. 9785 (119th Congress), all actions",
@@ -454384,14 +454503,18 @@
         "t": "CRS summary of H.R. 9785 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9785.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-10136",
       "title": "Crossett Experimental Forest Act of 2026",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 17, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Energy & environment",
       "statusSrc": {
         "t": "Congress.gov: H.R. 10136 (119th Congress), all actions",
@@ -454402,8 +454525,13 @@
         "t": "CRS summary of H.R. 10136 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10136.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-hr-11333",
@@ -454425,8 +454553,7 @@
     {
       "id": "119-s-71",
       "title": "Baby Changing on Board Act",
-      "status": "not",
-      "stage": "Passed the Senate on May 11, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Infrastructure & transportation",
       "statusSrc": {
         "t": "Congress.gov: S. 71 (119th Congress), all actions",
@@ -454437,14 +454564,18 @@
         "t": "CRS summary of S. 71 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s71.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-s-257",
       "title": "Promoting Resilient Supply Chains Act of 2025",
-      "status": "not",
-      "stage": "Passed the Senate on June 26, 2025 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Consumer protection & commerce",
       "statusSrc": {
         "t": "Congress.gov: S. 257 (119th Congress), all actions",
@@ -454455,14 +454586,18 @@
         "t": "CRS summary of S. 257 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s257.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-s-277",
       "title": "A bill to release a Federal reversionary interest and convey mineral interests in Chester County, Tennessee, and for other purposes.",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 15, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Energy & environment",
       "statusSrc": {
         "t": "Congress.gov: S. 277 (119th Congress), all actions",
@@ -454473,14 +454608,18 @@
         "t": "CRS summary of S. 277 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s277.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-s-282",
       "title": "Katahdin Woods and Waters National Monument Access Act",
-      "status": "not",
-      "stage": "Passed the Senate on June 18, 2025 by voice vote or unanimous consent; the Senate agreed to the final version on Dec. 22, 2026.",
+      "status": "law",
       "area": "Energy & environment",
       "statusSrc": {
         "t": "Congress.gov: S. 282 (119th Congress), all actions",
@@ -454491,8 +454630,13 @@
         "t": "CRS summary of S. 282 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s282.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-s-296",
@@ -454549,8 +454693,7 @@
     {
       "id": "119-s-620",
       "title": "Veterinary Services to Improve Public Health in Rural Communities Act",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 11, 2025 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Native American affairs",
       "statusSrc": {
         "t": "Congress.gov: S. 620 (119th Congress), all actions",
@@ -454561,8 +454704,13 @@
         "t": "CRS summary of S. 620 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s620.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-s-638",
@@ -454608,8 +454756,7 @@
     {
       "id": "119-s-1262",
       "title": "A bill to require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes.",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 11, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Energy & environment",
       "statusSrc": {
         "t": "Congress.gov: S. 1262 (119th Congress), all actions",
@@ -454620,8 +454767,13 @@
         "t": "CRS summary of S. 1262 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1262.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-s-1350",
@@ -454834,8 +454986,7 @@
     {
       "id": "119-s-3467",
       "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 11, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Consumer protection & commerce",
       "statusSrc": {
         "t": "Congress.gov: S. 3467 (119th Congress), all actions",
@@ -454846,8 +454997,13 @@
         "t": "CRS summary of S. 3467 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3467.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-s-3618",
@@ -454919,8 +455075,7 @@
       "aka": [
         "Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act"
       ],
-      "status": "not",
-      "stage": "Passed the Senate on Nov. 19, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Banking & finance",
       "statusSrc": {
         "t": "Congress.gov: S. 4035 (119th Congress), all actions",
@@ -454931,8 +455086,13 @@
         "t": "CRS summary of S. 4035 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4035.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-s-4109",
@@ -455075,8 +455235,7 @@
     {
       "id": "119-s-5691",
       "title": "Memorializing Peace Corps Service Act",
-      "status": "not",
-      "stage": "Passed the Senate on Dec. 8, 2026 by voice vote or unanimous consent.",
+      "status": "law",
       "area": "Foreign policy & defense",
       "statusSrc": {
         "t": "Congress.gov: S. 5691 (119th Congress), all actions",
@@ -455087,8 +455246,13 @@
         "t": "CRS summary of S. 5691 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5691.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
-      "presented": "2026-12-22"
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "date": "2026-12-30",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
+      "lawPending": true
     },
     {
       "id": "119-s-5848",
@@ -455167,6 +455331,389 @@
         "u": "https://www.congress.gov/bill/119th-congress/senate-resolution/1000/all-actions"
       },
       "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+    },
+    {
+      "id": "119-hr-5182",
+      "title": "To make improvements in the enactment of title 54, United States Code, into a positive law title and to correct related technical errors.",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 5182 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/5182/all-actions"
+      },
+      "summary": "This bill makes technical corrections and other modifications to Title 54 of the U.S. Code and related laws. (Title 54 addresses the National Park Service .)",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 5182 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5182.xml"
+      },
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
+      }
+    },
+    {
+      "id": "119-hr-7273",
+      "title": "NASA Authorization Act",
+      "aka": [
+        "NASA Reauthorization Act of 2026"
+      ],
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Technology & industrial policy",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 7273 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/7273/all-actions"
+      },
+      "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced. NASA Authorization Act of 2026 This bill reauthorizes through FY2027 the programs and activities of the National Aeronautics and Space Administration (NASA). The bill also directs NASA to continue planning for the eventual deorbit of the International Space Station (ISS) and to continue lunar and Mars exploration missions. For example, the bill explicitly requires NASA to maintain the capability for a continuous U.S.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 7273 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7273.xml"
+      },
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
+      }
+    },
+    {
+      "id": "119-hr-11424",
+      "title": "Sam Graves Water Resources Development Act of 2026",
+      "aka": [
+        "Water Resources Development Act of 2026"
+      ],
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Infrastructure & transportation",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 11424 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/11424/all-actions"
+      },
+      "summary": "Sam Graves Water Resources Development Act of 2026 This bill authorizes or modifies certain water resource infrastructure projects and programs of the U.S. Army Corps of Engineers and a variety of programs of the Environmental Protection Agency (EPA). It also addresses oversight of public buildings.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 11424 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11424.xml"
+      },
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
+      }
+    },
+    {
+      "id": "119-hr-375",
+      "title": "Continued Rapid Ohia Death Response Act of 2025",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Energy & environment",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 375 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/375/all-actions"
+      },
+      "summary": "Continued Rapid Ohia Death Response Act of 2025 This bill establishes requirements to research and control Rapid Ohia Death, which is the disease caused by the fungal pathogen known as Ceratocystis fimbriata that affects the tree of the species Metrosideros polymorpha . Specifically, the Department of the Interior must partner with the Department of Agriculture (USDA) and Hawaii to control and address Rapid Ohia Death. In addition, the U.S. Geological Survey and the Forest Service Institute of Pacific Islands Forestry must continue to research Rapid Ohia Death vectors and transmission.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 375 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr375.xml"
+      },
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      }
+    },
+    {
+      "id": "119-hr-1964",
+      "title": "Las Cruces Bataan Memorial Clinic Act",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 1964 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/1964/all-actions"
+      },
+      "summary": "Las Cruces Bataan Memorial Clinic Act This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Las Cruces, New Mexico, as the Las Cruces Bataan Memorial Clinic.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 1964 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1964.xml"
+      },
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      }
+    },
+    {
+      "id": "119-hr-2071",
+      "title": "Save Our Shrimpers Act",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Trade & tariffs",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 2071 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/2071/all-actions"
+      },
+      "summary": "Save Our Shrimpers Act This bill prohibits federal funds from being made available to international financial institutions (e.g., the International Monetary Fund) for financing activities related to foreign shrimp farms. The bill also requires an annual report on compliance by U.S. leadership of international financial institutions with policies to oppose financing for certain commodities or minerals.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 2071 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2071.xml"
+      },
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      }
+    },
+    {
+      "id": "119-hr-2159",
+      "title": "Count the Crimes to Cut Act",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Criminal justice & policing",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 2159 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/2159/all-actions"
+      },
+      "summary": "Count the Crimes to Cut Act of 2025 This bill establishes public databases of federal criminal offenses. Specifically, the bill requires the Department of Justice to report on and create a public database of all criminal statutory offenses. Additionally, the bill requires federal agencies to report on and create public databases of criminal regulatory offenses that they enforce.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 2159 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2159.xml"
+      },
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      }
+    },
+    {
+      "id": "119-hr-3100",
+      "title": "Comprehensive Health and Integrity in Licensing and Documentation Act of 2026",
+      "aka": [
+        "CHILD Act of 2026"
+      ],
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Criminal justice & policing",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 3100 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/3100/all-actions"
+      },
+      "summary": "Comprehensive Health and Integrity in Licensing and Documentation Act of 2026 or the CHILD Act of 2026 This bill restores the authority for businesses and organizations that provide care or care placement services for children, the elderly, or individuals with disabilities (care-providing businesses and organizations) to request national criminal history background checks for contractors and for individuals they certify or license. Federal law authorizes care-providing businesses and organizations to request national criminal history background checks for certain covered individuals .",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 3100 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3100.xml"
+      },
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      }
+    },
+    {
+      "id": "119-hr-3307",
+      "title": "Eastern Mediterranean Gateway Act",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Foreign policy & defense",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 3307 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/3307/all-actions"
+      },
+      "summary": "Eastern Mediterranean Gateway Act This bill requires the Department of State to prioritize the Eastern Mediterranean region in foreign policy, with a focus on energy security and defense cooperation with countries in that region.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 3307 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3307.xml"
+      },
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      }
+    },
+    {
+      "id": "119-hr-4465",
+      "title": "To amend chapters 4, 10, and 131 of title 5, United States Code, as necessary to keep those chapters current and to correct related technical errors.",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Government oversight & accountability",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 4465 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/4465/all-actions"
+      },
+      "summary": "This bill amends Chapter 4 (Inspectors General), Chapter 10 (Federal Advisory Committees), and Chapter 131 (Ethics in Government) of Title 5 of the U.S. Code . The amendments (1) incorporate laws enacted after October 19, 2021, that amend or repeal provisions of those chapters, and (2) make related technical corrections.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 4465 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4465.xml"
+      },
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      }
+    },
+    {
+      "id": "119-hr-4499",
+      "title": "To make technical amendments to update statutory references to provisions reclassified to title 34, United States Code, and to correct related technical errors.",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Criminal justice & policing",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 4499 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/4499/all-actions"
+      },
+      "summary": "This bill makes technical amendments to the U.S. Code to revise references to statutory provisions reclassified to Title 34 (Crime Control and Law Enforcement).",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 4499 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4499.xml"
+      },
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      }
+    },
+    {
+      "id": "119-hr-4523",
+      "title": "To make technical amendments to title 49, United States Code, as necessary to improve the Code.",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Infrastructure & transportation",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 4523 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/4523/all-actions"
+      },
+      "summary": "This bill makes technical amendments to Title 49 (Transportation) of the U.S. Code , including amendments related to the Railroad Rehabilitation and Improvement Financing program.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 4523 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4523.xml"
+      },
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      }
+    },
+    {
+      "id": "119-hr-4584",
+      "title": "To make technical amendments to update statutory references to certain provisions which were formerly classified to chapters 14 and 19 of title 25, United States Code, and to correct related technical errors.",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Native American affairs",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 4584 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/4584/all-actions"
+      },
+      "summary": "This bill updates references in the U.S. Code to certain provisions in Title 25 (Indians). In 2016, Congress transferred certain provisions in Chapter 14 (Miscellaneous) and Chapter 19 (Indian Land Claims Settlements) of Title 25 to new chapters at the end of the title as part of an effort to reclassify the code. To reflect the reclassification of the code, this bill updates references to Title 25.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 4584 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4584.xml"
+      },
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      }
+    },
+    {
+      "id": "119-hr-5174",
+      "title": "To make revisions in title 51, United States Code, as necessary to keep the title current, and to make technical amendments to improve the United States Code.",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Technology & industrial policy",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 5174 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/5174/all-actions"
+      },
+      "summary": "This bill restates current law concerning specified U.S. space programs and related activities. Those provisions are consolidated into title 51 of the United States Code (National and Commercial Space Programs).",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 5174 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5174.xml"
+      },
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      }
+    },
+    {
+      "id": "119-hr-5210",
+      "title": "To make technical amendments to update statutory references to certain provisions classified to title 2, United States Code, title 50, United States Code, and title 52, United States Code, and to correct related technical errors.",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Government oversight & accountability",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 5210 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/5210/all-actions"
+      },
+      "summary": "This bill makes technical amendments to various titles of the U.S. Code to reflect reclassification of provisions of Title 2 (The Congress), Title 50 (War And National Defense), and Title 52 (Voting And Elections). (Reclassification is the transfer of provisions from one place in the code to another.)",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 5210 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5210.xml"
+      },
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      }
+    },
+    {
+      "id": "119-hr-5645",
+      "title": "Pray Safe Act of 2025",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Infrastructure & transportation",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 5645 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/5645/all-actions"
+      },
+      "summary": "Pray Safe Act of 2025 This bill temporarily establishes within the Department of Homeland Security (DHS) a centralized federal clearinghouse to provide information and resources (e.g., best practices and grant information) on safety and security for nonprofit organizations, including faith-based organizations, and houses of worship regarding natural or manmade disasters, terrorist attacks, and other threats or incidents. DHS must annually update the clearinghouse and periodically report these updates to Congress.",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 5645 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5645.xml"
+      },
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      }
+    },
+    {
+      "id": "119-hr-6685",
+      "title": "To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment.",
+      "status": "law",
+      "lawPending": true,
+      "date": "2026-12-30",
+      "area": "Budget & fiscal policy",
+      "statusSrc": {
+        "t": "Congress.gov: H.R. 6685 (119th Congress), all actions",
+        "u": "https://www.congress.gov/bill/119th-congress/house-bill/6685/all-actions"
+      },
+      "summary": "This bill exempts certain multiemployer retirement plans that are sponsored by more than one employer and maintained as part of a collective bargaining agreement from the automatic enrollment requirements. Under current law, certain retirement plans, such as 401(k) and 403(b) plans (types of defined contribution retirement plans) are required to allow employers to automatically enroll employees and contribute a portion of employees’ wages to such plans (unless the employee makes an election not to contribute or to contribute a different amount to the plan).",
+      "summarySrc": {
+        "t": "CRS summary of H.R. 6685 (119th Congress), GovInfo bill status",
+        "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6685.xml"
+      },
+      "note": "Signed Dec. 30, 2026, according to the White House's own list (https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/). Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "signedSrc": {
+        "t": "The White House: bills signed into law on Dec. 30, 2026",
+        "u": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      }
     }
   ],
   "bundled": {

@@ -78,12 +78,14 @@ export const JOBS=[
   {key:'cosponsors',when:'week',day:1,hour:7,what:'Working Families First: sponsors and cosponsors of the bills on file',steps:[['scripts/fill-bill-cosponsors.mjs']]},
   // New 2028 launches, exploratory committees, retirements and challengers (since Dec. 9, 2026): Claude searches the news
   // (needs ANTHROPIC_API_KEY in .dev.vars) and each item, with its dated link, waits in data/race-2028-queue.json for review.
+  // Since Jan. 1, 2027 the same job also reads the White House's "signed into law" lists (scripts/white-house-signed.mjs), which come days
+  // before GovInfo, so a signed law is on the tab the day it is signed.
   // New legislation (since Dec. 9, 2026; daily since Dec. 10): this Congress's bills read again, then the bills that
   // became law or had a roll call since the last scan and aren't on the Legislation tab, including ones renamed when their text was
   // replaced (like BAAJA). Since Dec. 24, 2026 (Rule 3) a law goes on the tab by itself; bills still moving and new roll calls wait in
   // data/legislation-queue.json for review (npm run bills:scan -- --list). No key needed.
   {key:'new-legislation',when:'day',what:'Legislation: new laws added to the Legislation tab; moving bills and roll calls queued for review',hours:2,
-    steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/scan-legislation.mjs']];}},
+    steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/scan-legislation.mjs'],['scripts/white-house-signed.mjs']];}},
   // Roll calls on the bills the Legislation tab lists (since Dec. 24, 2026): who voted Yea or Nay, from the House Clerk and Voteview (no key),
   // and which bills passed by voice vote. Shown on the tab only (public/law-votes.json); never counted toward a score.
   {key:'law-votes',when:'day',what:'Legislation: roll calls and voice votes on the listed bills',hours:2,steps:[['scripts/build-law-votes.mjs']]},

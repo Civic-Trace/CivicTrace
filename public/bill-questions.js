@@ -136,6 +136,9 @@ export default {
  "119-hr-7008": [
   "congress-stock-trading"
  ],
+ "119-hr-7273": [
+  "space-funding"
+ ],
  "119-hres-657": [
   "retirement-age"
  ],
