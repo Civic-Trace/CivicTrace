@@ -122,7 +122,7 @@ export const moneyTotal=m=>m?m.for+m.against+m.routed+m.pac:0;
 
 // Every bill with what its card and page show. data: research.json; scored: the Working Families First bills with their scores
 // (app.js PVP_BILLS); voteParty: public/vote-party.json "votes"; orgOf(key): a group's name.
-export function legislationModel(data,{scored=data?.bills||[],voteParty=null,voice=null,unread=null,orgOf=k=>k,billQuestions={},questions=[],categories=[]}={}){
+export function legislationModel(data,{scored=data?.bills||[],voteParty=null,voice=null,unread=null,orgOf=k=>k,billQuestions={},questions=[],categories=[],points=null}={}){
   const gm=groupMoney(data||{});
   return billFamilies(data||{},scored).map(e=>{
     const n=billNumber(e.id),st=billStatus(e),said=voice?.[e.id]||[],cantRead=(unread||[]).filter(u=>u.bill===e.id);
@@ -132,7 +132,7 @@ export function legislationModel(data,{scored=data?.bills||[],voteParty=null,voi
     const byMoney=(a,b)=>moneyTotal(b.money)-moneyTotal(a.money)||String(a.org).localeCompare(String(b.org));
     sides.for.sort(byMoney);sides.against.sort(byMoney);
     const pf=e.work&&(e.work.status==='scored'||e.work.status==='even')?e.work.score:null;
-    return {...e,num:n.num,congress:n.congress,st,votes,voice:said,unread:cantRead,sides,pf,issues:billIssues(e,{billQuestions,questions,categories}),
+    return {...e,num:n.num,congress:n.congress,st,votes,voice:said,unread:cantRead,sides,pf,points:points?.[e.id]?.p||null,issues:billIssues(e,{billQuestions,questions,categories}),
       moneyFor:sides.for.reduce((t,g)=>t+moneyTotal(g.money),0),moneyAgainst:sides.against.reduce((t,g)=>t+moneyTotal(g.money),0),
       fewDonors:[...sides.for,...sides.against].filter(g=>g.money?.fewDonors).length};
   });
@@ -161,6 +161,8 @@ export function filterBills(bills,{q='',area='',issue='',status='',sort='newest'
 export const pfText=pf=>pf==null?null:pf>0?`+${pf} for working people`:pf<0?`${pf} for the wealthy`:'Even';
 
 const head=(icon,title,sub)=>`<div class="hc-sh"><h4><i class="rc" aria-hidden="true">${icon}</i>${title}</h4><p>${sub}</p></div>`;
+// The three key points (public/bill-points.json, scripts/bill-points.mjs), or nothing when the bill has none.
+export const pointsHTML=b=>b.points?.length?`<ul class="lg-pts" aria-label="Key points">${b.points.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
 // A bill's card on the Legislation tab.
 export function cardHTML(b){
   const last=b.votes.slice(0,2),f=b.sides.for.length,a=b.sides.against.length;
@@ -168,7 +170,7 @@ export function cardHTML(b){
   return `<article class="card sen-card hc lg-card" tabindex="0" role="link" data-bill="${esc(b.id)}" aria-label="Open ${esc(b.title)}">
     <div class="lg-top"><div class="row" style="gap:5px"><span class="chip">${esc(b.num)}${b.congress?` · ${ordinal(b.congress)} Congress`:''}</span><span class="chip lg-st lg-${b.st.key}">${esc(b.st.label)}</span></div>
       <a class="name lg-name" href="#legislation-${esc(b.id)}">${esc(b.title)}</a><div class="hc-sub">${esc([b.area,signed].filter(Boolean).join(' · '))}</div>${issueChips(b)}</div>
-    ${b.summary?`<p class="lg-sum">${esc(b.summary)}</p>`:''}
+    ${b.summary?`<p class="lg-sum">${esc(b.summary)}</p>`:''}${pointsHTML(b)}
     ${head('🗳','Votes','The roll calls on record, and how each party voted')}
     <div class="lg-votes">${last.length?last.map(v=>`<div class="lg-v"><b>${esc(v.chamber)} · ${esc(v.result||'')}</b><span>${esc([day(v.date),partySplit(v.party)].filter(Boolean).join(' · '))}</span></div>`).join(''):(b.unread?.length&&!last.length?`<div class="lg-v"><span>${esc(unreadLines(b.unread)[0])}</span></div>`:b.voice?.length?`<div class="lg-v"><span>${esc(voiceLines(b.voice)[0])}</span></div>`:'<div class="lg-v"><span>No roll call on record</span></div>')}</div>
     ${head('$','Money &amp; Influence','Groups that took a side, and the money they put into the races tracked here')}

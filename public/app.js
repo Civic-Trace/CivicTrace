@@ -30,7 +30,7 @@ import {topRatedCard} from './top-rated.js';
 import {careerBoxPlotHTML} from './career-boxplot.js';
 import {mountMoneyCharts,positiveStats,MIN_OWN_POINTS,averageRecord,ratingNewer} from './money-charts.js';
 import {billInfluenceHTML} from './bill-influence.js';
-import {voiceLines,unreadLines,legislationModel,gridHTML,cardHTML as lgCardHTML,issueChips,filterBills,helpedVoted,pfText,money as lgMoney,ordinal,normVote,leanTag as groupLeanTag,leanLegendHTML} from './legislation-page.js';
+import {voiceLines,unreadLines,pointsHTML,legislationModel,gridHTML,cardHTML as lgCardHTML,issueChips,filterBills,helpedVoted,pfText,money as lgMoney,ordinal,normVote,leanTag as groupLeanTag,leanLegendHTML} from './legislation-page.js';
 import {sizeParts,sizeShare} from './donor-sizes.js';
 import {pacTypeOf,pacKindTotals,pacKind} from './pac-types.js';
 import {periodCycles,periodLabel,periodOptions,combinePeriod,statePie} from './fec-money.js';
@@ -5260,7 +5260,7 @@ function resultsLine(){
 // lobbying on it. It replaces the Bills page (#bills links open it).
 let lgState={q:'',issue:'',status:'',sort:'newest'},LG_BILLS=null;
 const lgBills=()=>LG_BILLS||(LG_BILLS=legislationModel({...DATA,lawVotes:window.LAW_VOTES},{scored:PVP_BILLS,voteParty:window.VOTE_PARTY,voice:window.LAW_VOTES?.voice,unread:window.LAW_VOTES?.unread,orgOf:k=>groupInfo(DATA,k).org,
-  billQuestions:BILL_QUESTIONS,questions:QUESTIONS.questions,categories:QUESTIONS.categories}));
+  billQuestions:BILL_QUESTIONS,questions:QUESTIONS.questions,categories:QUESTIONS.categories,points:window.BILL_POINTS?.points}));
 const LG_DIR=new Map([...SENATE,...HOUSE].map(x=>[x.id,x]));
 const lgName=id=>byId[id]?.name||BASIC[id]?.name||LG_DIR.get(id)?.name||id;
 function renderLegislation(init){
@@ -5340,7 +5340,7 @@ function renderBill(id){
       <h1 class="lg-h1">${esc(b.title)}</h1>
       <div class="row lg-chips"><span class="chip lg-st lg-${b.st.key}">${esc(b.st.label)}${b.status==='law'&&b.date?` · ${fmtDate(b.date)}`:''}</span>${b.area?`<span class="chip">${esc(b.area)}</span>`:''}${pfText(b.pf)?`<span class="chip">Working Families First: ${esc(pfText(b.pf))}</span>`:''}${u?`<a class="chip" href="${u}" target="_blank" rel="noopener">Congress.gov ↗</a>`:''}</div>
       ${issueChips(b)}
-      ${b.summary?`<p class="lg-lede">${esc(b.summary)}${b.summarySrc?.u?` <a class="lg-src" href="${esc(b.summarySrc.u)}" target="_blank" rel="noopener" title="${esc(b.summarySrc.t||'')}">Summary source ↗</a>`:''}</p>`:''}
+      ${b.summary?`<p class="lg-lede">${esc(b.summary)}${b.summarySrc?.u?` <a class="lg-src" href="${esc(b.summarySrc.u)}" target="_blank" rel="noopener" title="${esc(b.summarySrc.t||'')}">Summary source ↗</a>`:''}</p>`:''}${pointsHTML(b)}
       ${b.note?`<p class="small muted">${esc(b.note)}</p>`:''}</header>
     <nav class="lg-tabs" aria-label="On this page">${jump.map(([k,l],n)=>`<button type="button" data-jump="${k}"${n===0?' class="active"':''}>${esc(l)}</button>`).join('')}</nav>
     <div class="lg-stats"><div class="lg-stat"><span>Roll calls</span><b>${b.votes.length}</b><small>${esc(b.votes.length?[...new Set(b.votes.map(v=>v.chamber))].join(' and '):'none on record')}</small></div>
