@@ -123,6 +123,9 @@ export default {
  "119-hr-5408": [
   "union-rights"
  ],
+ "119-hr-5517": [
+  "border-security"
+ ],
  "119-hr-6644": [
   "affordable-housing"
  ],
@@ -140,6 +143,9 @@ export default {
  ],
  "119-s-2": [
   "border-security"
+ ],
+ "119-s-4631": [
+  "whistleblowers"
  ],
  "119-s-5": [
   "local-police-ice",

@@ -1,6 +1,6 @@
 {
  "note": "Bills that moved in Congress and aren't on the Legislation tab, and new roll calls on the ones that are, waiting for review (npm run bills:scan -- --list). Nothing here is on the site.",
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "items": [
   {
    "kind": "new",
@@ -220,104 +220,6 @@
   },
   {
    "kind": "new",
-   "id": "119-s-4394",
-   "num": "S. 4394",
-   "congress": 119,
-   "title": "Promoting Police Leadership Act",
-   "aka": [],
-   "acronym": "PPLA",
-   "companions": [
-    "119-hr-8849"
-   ],
-   "status": "passed",
-   "steps": [
-    {
-     "date": "2026-06-10",
-     "ch": "S",
-     "what": "passed",
-     "roll": null,
-     "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote."
-    }
-   ],
-   "last": {
-    "date": "2026-06-10",
-    "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote."
-   },
-   "rolls": [
-    {
-     "ch": "H",
-     "roll": 328,
-     "date": "2026-12-01",
-     "session": 2,
-     "c": 119,
-     "what": null,
-     "url": "https://clerk.house.gov/Votes/2026328"
-    }
-   ],
-   "area": "Crime and Law Enforcement",
-   "summary": "Promoting Police Leadership Act This bill directs the Department of Justice (DOJ) to develop training curricula or identify existing training curricula for command-level personnel related to leadership and strategic thinking, critical incident response and management, risk management, officer wellness, data analysis and data-driven policing tactics, evidence-based decision-making, and building community trust. The term command-level personnel means state, local, or tribal law enforcement officers whose responsibilities include managing, directing, or overseeing law enforcement operations in a  …",
-   "sponsor": {
-    "id": "C001056",
-    "party": "R",
-    "state": "TX"
-   },
-   "links": {
-    "congress": "https://www.congress.gov/bill/119th-congress/senate-bill/4394",
-    "actions": "https://www.congress.gov/bill/119th-congress/senate-bill/4394/all-actions",
-    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4394.xml"
-   },
-   "found": "2026-12-09",
-   "n": 5
-  },
-  {
-   "kind": "new",
-   "id": "119-hjres-213",
-   "num": "H.J.Res. 213",
-   "congress": 119,
-   "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\".",
-   "aka": [],
-   "status": "passed",
-   "steps": [
-    {
-     "date": "2026-12-03",
-     "ch": "S",
-     "what": "passed",
-     "roll": 291,
-     "text": "Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote. 50 - 39. Record Vote Number: 291."
-    }
-   ],
-   "last": {
-    "date": "2026-12-03",
-    "text": "Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote. 50 - 39. Record Vote Number: 291."
-   },
-   "rolls": [
-    {
-     "ch": "S",
-     "roll": 291,
-     "date": "2026-12-03",
-     "session": 2,
-     "c": 119,
-     "what": "Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote. 50 - 39. Record Vote Number: 291.",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00291.htm"
-    }
-   ],
-   "area": "Environmental Protection",
-   "summary": "This joint resolution revokes the partial authorization granted to the California Air Resources Board (CARB) to amend its Commercial Harbor Craft regulation. Among other elements, the amendments proposed by CARB and partially authorized by the Environmental Protection Agency (EPA) create new emission standards and compliance dates depending on vessel category and engine model year and expand the types of vessels covered by the regulation (e.g. commercial fishing boats). (Under the Clean Air Act, the EPA may authorize California to adopt and enforce standards relating to the control of emission …",
-   "sponsor": {
-    "id": "G000607",
-    "party": "R",
-    "state": "CA"
-   },
-   "links": {
-    "congress": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
-    "actions": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213/all-actions",
-    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres213.xml"
-   },
-   "found": "2026-12-09",
-   "n": 6
-  },
-  {
-   "kind": "new",
    "id": "119-sjres-204",
    "num": "S.J.Res. 204",
    "congress": 119,
@@ -353,7 +255,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres204.xml"
    },
    "found": "2026-12-09",
-   "n": 7
+   "n": 5
   },
   {
    "kind": "new",
@@ -401,7 +303,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres209.xml"
    },
    "found": "2026-12-09",
-   "n": 8
+   "n": 6
   },
   {
    "kind": "new",
@@ -449,7 +351,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres210.xml"
    },
    "found": "2026-12-09",
-   "n": 9
+   "n": 7
   },
   {
    "kind": "new",
@@ -488,7 +390,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres213.xml"
    },
    "found": "2026-12-09",
-   "n": 10
+   "n": 8
   },
   {
    "kind": "new",
@@ -523,7 +425,7 @@
     }
    ],
    "area": "International Affairs",
-   "summary": "This concurrent resolution directs the President to remove U.S. Armed Forces from hostilities against Iran unless explicitly authorized by a declaration of war or a congressional authorization for use of military force against Iran. Elements of the U.S. Armed Forces needed to defend the United States, an ally, or a partner from imminent attack are not covered by this requirement provided the President complies with a specified provision of the War Powers Resolution. (The provision generally requires the President to remove U.S. Armed Forces from hostilities no more than 60 days after the Presi …",
+   "summary": "This concurrent resolution directs the President to remove U.S. Armed Forces from hostilities against Iran unless explicitly authorized by a declaration of war or a congressional authorization for use of military force against Iran. Elements of the U.S. Armed Forces needed to defend the United States, an ally, or a partner from imminent attack are not covered by this requirement provided the President complies with a specified provision of the War Powers Resolution. (The provision generally requires the President to remove U.S.",
    "sponsor": {
     "id": "M001184",
     "party": "R",
@@ -535,7 +437,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hconres/BILLSTATUS-119hconres126.xml"
    },
    "found": "2026-12-12",
-   "n": 11
+   "n": 9
   },
   {
    "kind": "new",
@@ -574,7 +476,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sres/BILLSTATUS-119sres932.xml"
    },
    "found": "2026-12-12",
-   "n": 12
+   "n": 10
   },
   {
    "kind": "new",
@@ -621,7 +523,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres152.xml"
    },
    "found": "2026-12-17",
-   "n": 13
+   "n": 11
   },
   {
    "kind": "new",
@@ -662,7 +564,7 @@
     }
    ],
    "area": "Crime and Law Enforcement",
-   "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced. Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025 This bill reauthorizes international antitrafficking programs and activities through FY2030 and establishes a new program to help victims of trafficking. It also allows certain humanitarian organizations to continue to receive U.S. assistance in countries for which assistance is otherwise restricted because of a failure to meet minimum standards for …",
+   "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced. Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025 This bill reauthorizes international antitrafficking programs and activities through FY2030 and establishes a new program to help victims of trafficking. It also allows certain humanitarian organizations to continue to receive U.S.",
    "sponsor": {
     "id": "S000522",
     "party": "R",
@@ -674,7 +576,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1144.xml"
    },
    "found": "2026-12-17",
-   "n": 14
+   "n": 12
   },
   {
    "kind": "new",
@@ -728,7 +630,7 @@
     }
    ],
    "area": "Public Lands and Natural Resources",
-   "summary": "National Park System Long-Term Lease Investment Act This bill allows the National Park Service (NPS) to extend long-term leases of federal property within the national parks without complying with competitive bidding requirements if certain criteria are met. Specifically, the NPS may extend such leases if (1) the lessee has held the lease for at least five years, is in compliance with the terms and conditions of the lease, and has provided the NPS certain information about the extension; and (2) the NPS determines that extending the lease is in the best interests of the administration of the a …",
+   "summary": "National Park System Long-Term Lease Investment Act This bill allows the National Park Service (NPS) to extend long-term leases of federal property within the national parks without complying with competitive bidding requirements if certain criteria are met.",
    "sponsor": {
     "id": "M001210",
     "party": "R",
@@ -740,7 +642,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4931.xml"
    },
    "found": "2026-12-17",
-   "n": 15
+   "n": 13
   },
   {
    "kind": "new",
@@ -773,7 +675,7 @@
     }
    ],
    "area": "Science, Technology, Communications",
-   "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced. NASA Authorization Act of 2026 This bill reauthorizes through FY2027 the programs and activities of the National Aeronautics and Space Administration (NASA). The bill also directs NASA to continue planning for the eventual deorbit of the International Space Station (ISS) and to continue lunar and Mars exploration missions. For example, the bill explicitly requires NASA to maintain the capability for a continuous U.S. human presence in low-E …",
+   "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced. NASA Authorization Act of 2026 This bill reauthorizes through FY2027 the programs and activities of the National Aeronautics and Space Administration (NASA). The bill also directs NASA to continue planning for the eventual deorbit of the International Space Station (ISS) and to continue lunar and Mars exploration missions. For example, the bill explicitly requires NASA to maintain the capability for a continuous U.S.",
    "sponsor": {
     "id": "B001291",
     "party": "R",
@@ -785,7 +687,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7273.xml"
    },
    "found": "2026-12-17",
-   "n": 16
+   "n": 14
   },
   {
    "kind": "new",
@@ -847,7 +749,7 @@
     }
    ],
    "area": "Transportation and Public Works",
-   "summary": "Rotorcraft Operations Transparency and Oversight Reform Act or the ROTOR Act This bill strengthens aviation safety requirements for aircraft tracking and communication using Automatic Dependent Surveillance-Broadcast (ADS-B) technology and expands federal oversight. As background, ADS-B Out broadcasts aircraft information, such as location, while ADS-B In receives information, such as traffic and weather data, among aircraft and air traffic control (ATC). The bill requires the Department of Defense (DOD) and the Department of Transportation (DOT) to enter into an agreement to require the use o …",
+   "summary": "Rotorcraft Operations Transparency and Oversight Reform Act or the ROTOR Act This bill strengthens aviation safety requirements for aircraft tracking and communication using Automatic Dependent Surveillance-Broadcast (ADS-B) technology and expands federal oversight. As background, ADS-B Out broadcasts aircraft information, such as location, while ADS-B In receives information, such as traffic and weather data, among aircraft and air traffic control (ATC).",
    "sponsor": {
     "id": "G000546",
     "party": "R",
@@ -859,7 +761,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7613.xml"
    },
    "found": "2026-12-17",
-   "n": 17
+   "n": 15
   },
   {
    "kind": "new",
@@ -895,7 +797,7 @@
     }
    ],
    "area": "Energy",
-   "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives. Corn Ethanol Mandate Elimination Act of 2026 The bill eliminates the requirement under the Renewable Fuel Standard (RFS) program for transportation fuel sold or introduced into commerce in the United States to contain minimum volumes of total renewable fuel (e.g., corn ethanol). Under the RFS program, the Environmental Protection Agency sets standards each year for total renewable fuel, total advanced biofuel, cellulosic biofuel, and biomass-based diesel. The bill only applies to the sta …",
+   "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives. Corn Ethanol Mandate Elimination Act of 2026 The bill eliminates the requirement under the Renewable Fuel Standard (RFS) program for transportation fuel sold or introduced into commerce in the United States to contain minimum volumes of total renewable fuel (e.g., corn ethanol). Under the RFS program, the Environmental Protection Agency sets standards each year for total renewable fuel, total advanced biofuel, cellulosic biofuel, and biomass-based diesel.",
    "sponsor": {
     "id": "R000614",
     "party": "R",
@@ -907,7 +809,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11115.xml"
    },
    "found": "2026-12-17",
-   "n": 18
+   "n": 16
   },
   {
    "kind": "new",
@@ -943,7 +845,7 @@
     }
    ],
    "area": "Immigration",
-   "summary": "Unaccompanied Children Protection and Accountability Act This bill generally addresses the detention, removal, and other rights of children who are non-U.S. nationals ( aliens under federal law), including by revising detention restrictions and expanding expedited repatriation. First, the bill addresses the detention of accompanied children by providing that there is no presumption against detaining such a child; requiring detention to be governed by specified sections of the Immigration and Nationality Act, notwithstanding other laws, rulings, and settlements such as the 1997 Flores agreement …",
+   "summary": "Unaccompanied Children Protection and Accountability Act This bill generally addresses the detention, removal, and other rights of children who are non-U.S. nationals ( aliens under federal law), including by revising detention restrictions and expanding expedited repatriation.",
    "sponsor": {
     "id": "H001077",
     "party": "R",
@@ -955,7 +857,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11158.xml"
    },
    "found": "2026-12-17",
-   "n": 19
+   "n": 17
   },
   {
    "kind": "new",
@@ -995,6 +897,9 @@
     "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027"
    ],
    "acronym": "SCA",
+   "maybeOnSite": [
+    "119-s-1071"
+   ],
    "status": "voted",
    "steps": [
     {
@@ -1021,7 +926,7 @@
     }
    ],
    "area": "Armed Forces and National Security",
-   "summary": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027 This bill sets forth policies and authorities for FY2027 covering Department of Defense (DOD) programs and activities, military construction, the national security programs of the Department of Energy (DOE), the intelligence and intelligence-related activities of the federal government, the Department of State, and several other federal agencies. Among other provisions, the bill authorizes the procurement of aircraft, ships, and armored vehicles; sets active duty and reserve component personnel strength levels; sets poli …",
+   "summary": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027 This bill sets forth policies and authorities for FY2027 covering Department of Defense (DOD) programs and activities, military construction, the national security programs of the Department of Energy (DOE), the intelligence and intelligence-related activities of the federal government, the Department of State, and several other federal agencies.",
    "sponsor": {
     "id": "R000575",
     "party": "R",
@@ -1033,7 +938,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11244.xml"
    },
    "found": "2026-12-17",
-   "n": 20
+   "n": 18
   },
   {
    "kind": "new",
@@ -1081,7 +986,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11346.xml"
    },
    "found": "2026-12-17",
-   "n": 21
+   "n": 19
   },
   {
    "kind": "new",
@@ -1129,7 +1034,7 @@
     }
    ],
    "area": "Taxation",
-   "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives. This bill makes various changes to federal tax administration, services, and dispute resolution; extends the statute of limitations applicable to fraud claims involving certain unemployment insurance programs established during the COVID-19 pandemic; and makes technical corrections and other changes to various retirement plan provisions enacted in the SECURE 2.0 Act of 2022 (Division T of the Consolidated Appropriations Act, 2023). Specifically, the bill expands electronic federal tax re …",
+   "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives. This bill makes various changes to federal tax administration, services, and dispute resolution; extends the statute of limitations applicable to fraud claims involving certain unemployment insurance programs established during the COVID-19 pandemic; and makes technical corrections and other changes to various retirement plan provisions enacted in the SECURE 2.0 Act of 2022 (Division T of the Consolidated Appropriations Act, 2023).",
    "sponsor": {
     "id": "S001195",
     "party": "R",
@@ -1141,7 +1046,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11373.xml"
    },
    "found": "2026-12-17",
-   "n": 22
+   "n": 20
   },
   {
    "kind": "new",
@@ -1176,7 +1081,7 @@
     }
    ],
    "area": "Water Resources Development",
-   "summary": "Sam Graves Water Resources Development Act of 2026 This bill authorizes or modifies certain water resource infrastructure projects and programs of the U.S. Army Corps of Engineers and a variety of programs of the Environmental Protection Agency (EPA). It also addresses oversight of public buildings. The bill authorizes or modifies various water resources feasibility studies and projects of the Corps of Engineers, such as studies or projects to maintain harbors, make certain waterways more navigable, reduce flood and storm damage, support water supply and storage projects, support dam safety, r …",
+   "summary": "Sam Graves Water Resources Development Act of 2026 This bill authorizes or modifies certain water resource infrastructure projects and programs of the U.S. Army Corps of Engineers and a variety of programs of the Environmental Protection Agency (EPA). It also addresses oversight of public buildings.",
    "sponsor": {
     "id": "G000546",
     "party": "R",
@@ -1188,7 +1093,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11424.xml"
    },
    "found": "2026-12-17",
-   "n": 23
+   "n": 21
   },
   {
    "kind": "new",
@@ -1223,7 +1128,7 @@
     }
    ],
    "area": "Congress",
-   "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives. This resolution requires House of Representatives employees to undergo criminal background checks and disclose foreign ties. This requirement takes effect January 1, 2028. First, the bill requires employing offices to pay the Capitol Police to conduct a criminal background check of each covered employee within 90 days after the employee commences employment. (Covered employees are those employed within a Member’s office or the office of a standing or select committee.) Covered employees  …",
+   "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives. This resolution requires House of Representatives employees to undergo criminal background checks and disclose foreign ties. This requirement takes effect January 1, 2028. First, the bill requires employing offices to pay the Capitol Police to conduct a criminal background check of each covered employee within 90 days after the employee commences employment.",
    "sponsor": {
     "id": "C001039",
     "party": "R",
@@ -1235,7 +1140,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1696.xml"
    },
    "found": "2026-12-17",
-   "n": 24
+   "n": 22
   },
   {
    "kind": "new",
@@ -1251,7 +1156,8 @@
     "119-hr-2290",
     "119-hr-11321",
     "119-s-12",
-    "119-s-891"
+    "119-s-891",
+    "119-s-5911"
    ],
    "status": "passed",
    "steps": [
@@ -1291,7 +1197,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1697.xml"
    },
    "found": "2026-12-17",
-   "n": 25
+   "n": 23
   },
   {
    "kind": "new",
@@ -1339,63 +1245,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1704.xml"
    },
    "found": "2026-12-17",
-   "n": 26
-  },
-  {
-   "kind": "new",
-   "id": "119-s-1353",
-   "num": "S. 1353",
-   "congress": 119,
-   "title": "A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.",
-   "aka": [],
-   "status": "passed",
-   "steps": [
-    {
-     "date": "2026-11-12",
-     "ch": "S",
-     "what": "passed",
-     "roll": null,
-     "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent."
-    }
-   ],
-   "last": {
-    "date": "2026-11-12",
-    "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent."
-   },
-   "rolls": [
-    {
-     "ch": "H",
-     "roll": 365,
-     "date": "2026-12-17",
-     "session": 2,
-     "c": 119,
-     "what": null,
-     "url": "https://clerk.house.gov/Votes/2026365"
-    },
-    {
-     "ch": "S",
-     "roll": 339,
-     "date": "2026-12-20",
-     "session": 2,
-     "c": 119,
-     "what": null,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00339.htm"
-    }
-   ],
-   "area": "Armed Forces and National Security",
-   "summary": "This bill extends through September 30, 2032, the authority to modify the Second Division Memorial located in President’s Park in the District of Columbia. Specifically, it extends the authority of the Second Indianhead Division Association, Inc., Scholarship and Memorials Foundation to place additional commemorative elements or engravings on the raised platform or stone work to honor the members of the Second Infantry Division who have given their lives in service to the United States.",
-   "sponsor": {
-    "id": "M001153",
-    "party": "R",
-    "state": "AK"
-   },
-   "links": {
-    "congress": "https://www.congress.gov/bill/119th-congress/senate-bill/1353",
-    "actions": "https://www.congress.gov/bill/119th-congress/senate-bill/1353/all-actions",
-    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1353.xml"
-   },
-   "found": "2026-12-17",
-   "n": 27
+   "n": 24
   },
   {
    "kind": "new",
@@ -1490,7 +1340,7 @@
     }
    ],
    "area": "Sports and Recreation",
-   "summary": "Protect College Sports Act of 2026 This bill establishes requirements for name, image, or likeness (NIL) agreements for college student athletes and provides a limited antitrust exemption for schools and conferences to pool and sell certain college sports media rights. The requirements address elements of the court-approved agreement to settle In re College Athlete NIL Litigation (i.e., House settlement ). The bill also provides competitive grants to eligible Historically Black Colleges and Universities for improvements to broadband, information technology, and media infrastructure. First, the …",
+   "summary": "Protect College Sports Act of 2026 This bill establishes requirements for name, image, or likeness (NIL) agreements for college student athletes and provides a limited antitrust exemption for schools and conferences to pool and sell certain college sports media rights. The requirements address elements of the court-approved agreement to settle In re College Athlete NIL Litigation (i.e., House settlement ). The bill also provides competitive grants to eligible Historically Black Colleges and Universities for improvements to broadband, information technology, and media infrastructure.",
    "sponsor": {
     "id": "C001098",
     "party": "R",
@@ -1502,63 +1352,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4668.xml"
    },
    "found": "2026-12-17",
-   "n": 28
-  },
-  {
-   "kind": "new",
-   "id": "119-s-6019",
-   "num": "S. 6019",
-   "congress": 119,
-   "title": "James T. Woods Act",
-   "aka": [
-    "Stop Sextortion Act"
-   ],
-   "acronym": "JTWA",
-   "companions": [
-    "119-hr-6719",
-    "119-s-5823",
-    "119-hr-11244",
-    "119-s-3398"
-   ],
-   "status": "passed",
-   "steps": [
-    {
-     "date": "2026-12-16",
-     "ch": "S",
-     "what": "passed",
-     "roll": null,
-     "text": "Passed/agreed to in Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent."
-    }
-   ],
-   "last": {
-    "date": "2026-12-16",
-    "text": "Passed/agreed to in Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent."
-   },
-   "rolls": [
-    {
-     "ch": "H",
-     "roll": 375,
-     "date": "2026-12-17",
-     "session": 2,
-     "c": 119,
-     "what": null,
-     "url": "https://clerk.house.gov/Votes/2026375"
-    }
-   ],
-   "area": "Crime and Law Enforcement",
-   "summary": "James T. Woods Act This bill expands the federal framework for combating the online exploitation of children. Among its provisions, the bill establishes new criminal offenses, expands reporting requirements, and facilitates the prosecution and sentencing of offenders. TITLE I—SAFE ACT Sentencing Accountability For Exploitation Act or the SAFE Act This title directs the U.S. Sentencing Commission to review and amend its guidelines and policy statements applicable to federal criminal offenses involving the production, receipt, transport, shipment, or distribution of child sexual abuse material t …",
-   "sponsor": {
-    "id": "G000386",
-    "party": "R",
-    "state": "IA"
-   },
-   "links": {
-    "congress": "https://www.congress.gov/bill/119th-congress/senate-bill/6019",
-    "actions": "https://www.congress.gov/bill/119th-congress/senate-bill/6019/all-actions",
-    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6019.xml"
-   },
-   "found": "2026-12-17",
-   "n": 29
+   "n": 25
   },
   {
    "kind": "new",
@@ -1605,7 +1399,7 @@
     }
    ],
    "area": "Foreign Trade and International Finance",
-   "summary": "Connected Vehicle Security Act of 2026 This bill prohibits the importation, manufacture, sale, resale, or introduction into U.S. interstate commerce of motor vehicles and related software and vehicle connectivity system hardware components associated with China, Russia, Iran, or North Korea. Current regulations administered by the Department of Commerce's Bureau of Industry and Security (BIS) prohibit transactions involving vehicle connectivity system hardware and covered software designed, developed, manufactured, or supplied by persons owned by, controlled by, or subject to the jurisdiction  …",
+   "summary": "Connected Vehicle Security Act of 2026 This bill prohibits the importation, manufacture, sale, resale, or introduction into U.S. interstate commerce of motor vehicles and related software and vehicle connectivity system hardware components associated with China, Russia, Iran, or North Korea.",
    "sponsor": {
     "id": "M001194",
     "party": "R",
@@ -1617,7 +1411,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8730.xml"
    },
    "found": "2026-12-19",
-   "n": 30
+   "n": 26
   },
   {
    "kind": "new",
@@ -1665,7 +1459,7 @@
     }
    ],
    "area": "Foreign Trade and International Finance",
-   "summary": "Haiti Economic Lift Program Extension Act This bill extends through December 31, 2028, the special duty-free rules for various apparel products imported from Haiti, including the duty-free treatment provided for a limited amount (referred to as tariff preference levels) of certain apparel products assembled in and imported from Haiti. The bill directs the President to proclaim such modifications to the Harmonized Tariff Schedule of the United States (HTS) that may be necessary to restore preferential treatment to articles that became ineligible for such treatment due to prior revisions to the  …",
+   "summary": "Haiti Economic Lift Program Extension Act This bill extends through December 31, 2028, the special duty-free rules for various apparel products imported from Haiti, including the duty-free treatment provided for a limited amount (referred to as tariff preference levels) of certain apparel products assembled in and imported from Haiti.",
    "sponsor": {
     "id": "M001210",
     "party": "R",
@@ -1677,7 +1471,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6504.xml"
    },
    "found": "2026-12-23",
-   "n": 31
+   "n": 27
   },
   {
    "kind": "new",
@@ -1719,7 +1513,7 @@
     }
    ],
    "area": "Public Lands and Natural Resources",
-   "summary": "This bill directs the Forest Service to convey approximately 310.7 acres of land within the Homochitto National Forest in Franklin County, Mississippi, to the Scenic Rivers Development Alliance, an instrumentality of the State of Mississippi. The alliance must use the land for public recreation and fish and wildlife habitat. The alliance must pay for the land in cash in an amount equal to the fair market value of the land. The alliance must also pay at closing any reasonable appraisal, survey, and closing costs. The alliance may not subsequently convey the land to a nonpublic entity, nor subdi …",
+   "summary": "This bill directs the Forest Service to convey approximately 310.7 acres of land within the Homochitto National Forest in Franklin County, Mississippi, to the Scenic Rivers Development Alliance, an instrumentality of the State of Mississippi. The alliance must use the land for public recreation and fish and wildlife habitat. The alliance must pay for the land in cash in an amount equal to the fair market value of the land. The alliance must also pay at closing any reasonable appraisal, survey, and closing costs.",
    "sponsor": {
     "id": "H001079",
     "party": "R",
@@ -1731,7 +1525,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2440.xml"
    },
    "found": "2026-12-23",
-   "n": 32
+   "n": 28
   },
   {
    "kind": "new",
@@ -1771,7 +1565,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml"
    },
    "found": "2026-12-23",
-   "n": 33
+   "n": 29
   },
   {
    "kind": "new",
@@ -1827,7 +1621,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11235.xml"
    },
    "found": "2026-12-24",
-   "n": 34
+   "n": 30
   },
   {
    "kind": "new",
@@ -1875,7 +1669,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11236.xml"
    },
    "found": "2026-12-24",
-   "n": 35
+   "n": 31
   },
   {
    "kind": "new",
@@ -1923,7 +1717,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1689.xml"
    },
    "found": "2026-12-24",
-   "n": 36
+   "n": 32
   },
   {
    "kind": "new",
@@ -1962,168 +1756,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1690.xml"
    },
    "found": "2026-12-24",
-   "n": 37
-  },
-  {
-   "kind": "new",
-   "id": "119-s-675",
-   "num": "S. 675",
-   "congress": 119,
-   "title": "Theodore Roosevelt Presidential Library Act",
-   "aka": [
-    "Theodore Roosevelt Presidential Library Museum Artifacts Act"
-   ],
-   "acronym": "TRPLA",
-   "substitute": [
-    {
-     "id": "119-samdt-5897",
-     "purpose": "In the nature of a substitute.",
-     "sponsor": "H001061",
-     "date": "2026-06-22"
-    }
-   ],
-   "status": "passed",
-   "steps": [
-    {
-     "date": "2026-06-22",
-     "ch": "S",
-     "what": "passed",
-     "roll": null,
-     "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent."
-    }
-   ],
-   "last": {
-    "date": "2026-06-22",
-    "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent."
-   },
-   "rolls": [
-    {
-     "ch": "H",
-     "roll": 342,
-     "date": "2026-12-09",
-     "session": 2,
-     "c": 119,
-     "what": null,
-     "url": "https://clerk.house.gov/Votes/2026342"
-    }
-   ],
-   "area": "Arts, Culture, Religion",
-   "summary": "Theodore Roosevelt Presidential Library Act This bill authorizes the Department of the Interior to provide grants and loan objects to the Theodore Roosevelt Presidential Library Foundation to establish a presidential library. Specifically, Interior may provide grants to the foundation for establishing the Theodore Roosevelt Presidential Library in Medora, North Dakota, to provide materials and educational services to the public regarding the life of Theodore Roosevelt. The foundation must receive certain matching funds from North Dakota or other nonfederal sources before Interior may provide t …",
-   "sponsor": {
-    "id": "H001061",
-    "party": "R",
-    "state": "ND"
-   },
-   "links": {
-    "congress": "https://www.congress.gov/bill/119th-congress/senate-bill/675",
-    "actions": "https://www.congress.gov/bill/119th-congress/senate-bill/675/all-actions",
-    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s675.xml"
-   },
-   "found": "2026-12-24",
-   "n": 38
-  },
-  {
-   "kind": "new",
-   "id": "119-s-3897",
-   "num": "S. 3897",
-   "congress": 119,
-   "title": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026",
-   "aka": [],
-   "substitute": [
-    {
-     "id": "119-samdt-6764",
-     "purpose": "In the nature of a substitute.",
-     "sponsor": "G000555",
-     "date": "2026-08-07"
-    }
-   ],
-   "status": "passed",
-   "steps": [
-    {
-     "date": "2026-08-07",
-     "ch": "S",
-     "what": "passed",
-     "roll": null,
-     "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent."
-    }
-   ],
-   "last": {
-    "date": "2026-08-07",
-    "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent."
-   },
-   "rolls": [
-    {
-     "ch": "H",
-     "roll": 340,
-     "date": "2026-12-08",
-     "session": 2,
-     "c": 119,
-     "what": null,
-     "url": "https://clerk.house.gov/Votes/2026340"
-    }
-   ],
-   "area": "Crime and Law Enforcement",
-   "summary": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026 This bill establishes processing timelines and expands claims assistance, outreach, and reporting requirements pertaining to claims for benefits under the Public Safety Officers' Benefits (PSOB) program. The PSOB program provides death, disability, and education benefits to public safety officers who are killed or injured in the line of duty and their survivors. This bill requires the Department of Justice's Bureau of Justice Assistance (BJA) to notify a claimant of any missing informatio …",
-   "sponsor": {
-    "id": "G000555",
-    "party": "D",
-    "state": "NY"
-   },
-   "links": {
-    "congress": "https://www.congress.gov/bill/119th-congress/senate-bill/3897",
-    "actions": "https://www.congress.gov/bill/119th-congress/senate-bill/3897/all-actions",
-    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3897.xml"
-   },
-   "found": "2026-12-24",
-   "n": 39
-  },
-  {
-   "kind": "new",
-   "id": "119-s-4395",
-   "num": "S. 4395",
-   "congress": 119,
-   "title": "Terrorism Risk Insurance Program Reauthorization Act of 2026",
-   "aka": [],
-   "acronym": "TRIPRA",
-   "status": "passed",
-   "steps": [
-    {
-     "date": "2026-09-28",
-     "ch": "S",
-     "what": "passed",
-     "roll": null,
-     "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent. (consideration: CR S5122-5123; text: CR S5123)"
-    }
-   ],
-   "last": {
-    "date": "2026-09-28",
-    "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent. (consideration: CR S5122-5123; text: CR S5123)"
-   },
-   "rolls": [
-    {
-     "ch": "H",
-     "roll": 341,
-     "date": "2026-12-09",
-     "session": 2,
-     "c": 119,
-     "what": null,
-     "url": "https://clerk.house.gov/Votes/2026341"
-    }
-   ],
-   "area": "Finance and Financial Sector",
-   "summary": "Terrorism Risk Insurance Program Reauthorization Act of 2026 This bill reauthorizes the Terrorism Risk Insurance Program through 2034. The program covers a portion of the losses incurred by private insurers for property and casualty insurance coverage for terrorism risk.",
-   "sponsor": {
-    "id": "M001243",
-    "party": "R",
-    "state": "PA"
-   },
-   "links": {
-    "congress": "https://www.congress.gov/bill/119th-congress/senate-bill/4395",
-    "actions": "https://www.congress.gov/bill/119th-congress/senate-bill/4395/all-actions",
-    "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4395.xml"
-   },
-   "found": "2026-12-24",
-   "n": 40
+   "n": 33
   },
   {
    "kind": "new",
@@ -2136,6 +1769,9 @@
     "Military Construction Authorization Act for Fiscal Year 2027"
    ],
    "acronym": "NDAAFY",
+   "maybeOnSite": [
+    "119-s-1071"
+   ],
    "status": "voted",
    "steps": [],
    "last": {
@@ -2154,7 +1790,7 @@
     }
    ],
    "area": "Armed Forces and National Security",
-   "summary": "National Defense Authorization Act for Fiscal Year 2027 This bill sets forth policies and authorities for FY2027 for Department of Defense (DOD) programs, activities, and military construction as well as the national security programs of the Department of Energy (DOE). Among other elements, the bill authorizes the procurement of various items, including aircraft and ships; sets active duty and reserve component personnel strength levels; sets policy regarding various aspects of military health care and military compensation; sets policy regarding DOD acquisitions and acquisition management, in …",
+   "summary": "National Defense Authorization Act for Fiscal Year 2027 This bill sets forth policies and authorities for FY2027 for Department of Defense (DOD) programs, activities, and military construction as well as the national security programs of the Department of Energy (DOE).",
    "sponsor": {
     "id": "W000437",
     "party": "R",
@@ -2166,7 +1802,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4784.xml"
    },
    "found": "2026-12-24",
-   "n": 41
+   "n": 34
   },
   {
    "kind": "new",
@@ -2205,7 +1841,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sconres/BILLSTATUS-119sconres40.xml"
    },
    "found": "2026-12-24",
-   "n": 42
+   "n": 35
   },
   {
    "kind": "new",
@@ -2244,7 +1880,7 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres221.xml"
    },
    "found": "2026-12-24",
-   "n": 43
+   "n": 36
   },
   {
    "kind": "update",
@@ -2268,9 +1904,606 @@
     "status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2913.xml"
    },
    "found": "2026-12-24",
-   "n": 44
+   "n": 37
   }
  ],
- "ruleOne": [],
- "voiceOnly": []
+ "ruleOne": [
+  {
+   "id": "119-hr-323",
+   "num": "H.R. 323",
+   "title": "To designate the facility of the United States Postal Service located at 80 Prospect Street in Avon, New York, as the \"Officer Anthony Mazurkiewicz Memorial Post Office Building\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-1008",
+   "num": "H.R. 1008",
+   "title": "To designate the facility of the United States Postal Service located at 298 Route 292 in Holmes, New York, as the \"Sheriff Adrian 'Butch' Anderson Post Office Building\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-1009",
+   "num": "H.R. 1009",
+   "title": "To designate the facility of the United States Postal Service located at 86 Main Street in Haverstraw, New York, as the \"Paul Piperato Post Office Building\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-1372",
+   "num": "H.R. 1372",
+   "title": "To designate the facility of the United States Postal Service located at 300 Macedonia Lane in Knoxville, Tennessee, as the \"Reverend Harold Middlebrook Post Office Building\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-1431",
+   "num": "H.R. 1431",
+   "title": "To designate the facility of the United States Postal Service located at 2407 State Route 71, Suite 1, in Spring Lake, New Jersey, as the \"James J. Howard Post Office\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-1706",
+   "num": "H.R. 1706",
+   "title": "To designate the facility of the United States Postal Service located at 1200 William Street, Room 200, in Buffalo, New York, as the \"William J. Donovan Post Office Building\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-1830",
+   "num": "H.R. 1830",
+   "title": "To designate the facility of the United States Postal Service located at 840 Front Street in Casselton, North Dakota, as the \"Commander Delbert Austin Olson Post Office\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-1993",
+   "num": "H.R. 1993",
+   "title": "25th Anniversary of 9/11 Commemorative Coin Act",
+   "why": "commemorative coins"
+  },
+  {
+   "id": "119-hr-2175",
+   "num": "H.R. 2175",
+   "title": "To designate the facility of the United States Postal Service located at 130 South Patterson Avenue in Santa Barbara, California, as the \"Brigadier General Frederick R. Lopez Post Office Building\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-2466",
+   "num": "H.R. 2466",
+   "title": "To designate the facility of the United States Postal Service located at 5225 Harrison Avenue in Rockford, Illinois, as the \"Jay P. Larson Post Office Building\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-3350",
+   "num": "H.R. 3350",
+   "title": "To designate the facility of the United States Postal Service located at 340 East 1st Street in Tustin, California, as the \"Ursula Ellen Kennedy Post Office Building\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-3393",
+   "num": "H.R. 3393",
+   "title": "To designate the facility of the United States Postal Service located at 12208 North 19th Avenue in Phoenix, Arizona, as the \"Officer Zane T. Coolidge Post Office\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-4382",
+   "num": "H.R. 4382",
+   "title": "America’s Olympic and Paralympic Games Commemorative Coins Act",
+   "why": "commemorative coins"
+  },
+  {
+   "id": "119-hr-4635",
+   "num": "H.R. 4635",
+   "title": "To designate the facility of the United States Postal Service located at 890 East 152nd Street in Cleveland, Ohio, as the \"Technical Sergeant Alma Gladys Minter Post Office Building\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-4662",
+   "num": "H.R. 4662",
+   "title": "To designate the facility of the United States Postal Service located at 6444 San Fernando Road in Glendale, California, as the \"Paul Ignatius Post Office\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-4707",
+   "num": "H.R. 4707",
+   "title": "To designate the facility of the United States Postal Service located at 1019 Avenue H in Fort Madison, Iowa, as the \"Martin L. Graber Post Office\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-5058",
+   "num": "H.R. 5058",
+   "title": "To designate the facility of the United States Postal Service located at 46164 Westlake Drive in Sterling, Virginia, as the \"Firefighter Trevor Brown Post Office Building\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-5362",
+   "num": "H.R. 5362",
+   "title": "To name the Department of Veterans Affairs multispecialty clinic in Marietta, Georgia, as the \"Colonel Michael H. Boyce Department of Veterans Affairs Multispecialty Clinic\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-5773",
+   "num": "H.R. 5773",
+   "title": "To designate the facility of the United States Postal Service at 1300 East Northwest Highway in Palatine, Illinois, as the \"Bernie Bluestein Post Office Building\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-5831",
+   "num": "H.R. 5831",
+   "title": "To designate the facility of the United States Postal Service located at 306 South Main Street in Waupaca, Wisconsin, as the \"Master Sergeant Melvin O. Handrich Post Office Building\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-6007",
+   "num": "H.R. 6007",
+   "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Newton, New Jersey, as the \"Anthony 'Tony' J. Gallopo VA Clinic\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-6020",
+   "num": "H.R. 6020",
+   "title": "To designate the facility of the United States Postal Service located at 14855 South Van Dyke Road in Plainfield, Illinois, as the \"Staff Sergeant Jose Dueñez Jr. Post Office Building\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-6247",
+   "num": "H.R. 6247",
+   "title": "To designate the facility of the United States Postal Service located at 13355 North Lon Adams Road in Marana, Arizona, as the \"Mayor Ed Honea Memorial Post Office\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-6310",
+   "num": "H.R. 6310",
+   "title": "To designate the facility of the United States Postal Service located at 3570 Olney Laytonsville Road in Olney, Maryland, as the \"Edward L. Ramsey Olney Post Office Building\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-6317",
+   "num": "H.R. 6317",
+   "title": "To designate the facility of the United States Postal Service located at 12109 New Kent Highway in New Kent, Virginia, as the \"Patricia Paige Post Office\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-6808",
+   "num": "H.R. 6808",
+   "title": "To designate the facility of the United States Postal Service located at 417 West 7th Street in Columbia, Tennessee, as the \"Pharmacist’s Mate First Class John Harlan Willis Post Office Building\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-6995",
+   "num": "H.R. 6995",
+   "title": "To designate the facility of the United States Postal Service located at 825 Highway 198 in Beaumont, Mississippi, as the \"Jeremy Malone Post Office\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hr-7809",
+   "num": "H.R. 7809",
+   "title": "To designate the facility of the United States Postal Service located at 201 East Grant Avenue in Georgetown, Ohio, as the \"Ulysses S. Grant Post Office Building\".",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-s-645",
+   "num": "S. 645",
+   "title": "North Platte Canteen Congressional Gold Medal Act",
+   "why": "a gold medal"
+  },
+  {
+   "id": "119-s-2682",
+   "num": "S. 2682",
+   "title": "Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025",
+   "why": "naming a post office or building"
+  },
+  {
+   "id": "119-hres-1691",
+   "num": "H.Res. 1691",
+   "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+   "why": "a rule for debate"
+  },
+  {
+   "id": "119-hres-1692",
+   "num": "H.Res. 1692",
+   "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+   "why": "a rule for debate"
+  },
+  {
+   "id": "119-hres-1693",
+   "num": "H.Res. 1693",
+   "title": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+   "why": "a rule for debate"
+  },
+  {
+   "id": "119-hres-1698",
+   "num": "H.Res. 1698",
+   "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+   "why": "a rule for debate"
+  },
+  {
+   "id": "119-hres-1699",
+   "num": "H.Res. 1699",
+   "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
+   "why": "a rule for debate"
+  }
+ ],
+ "voiceOnly": [
+  {
+   "id": "119-hr-197",
+   "num": "H.R. 197",
+   "title": "Lake Winnibigoshish Land Exchange Act of 2025"
+  },
+  {
+   "id": "119-hr-331",
+   "num": "H.R. 331",
+   "title": "To amend the Aquifer Recharge Flexibility Act to clarify a provision relating to conveyances for aquifer recharge purposes."
+  },
+  {
+   "id": "119-hr-831",
+   "num": "H.R. 831",
+   "title": "Lower Colorado River Multi-Species Conservation Program Amendment Act of 2025"
+  },
+  {
+   "id": "119-hr-900",
+   "num": "H.R. 900",
+   "title": "Sinkhole Mapping Act of 2025"
+  },
+  {
+   "id": "119-hr-1045",
+   "num": "H.R. 1045",
+   "title": "Utah Wildfire Research Institute Act of 2025"
+  },
+  {
+   "id": "119-hr-1729",
+   "num": "H.R. 1729",
+   "title": "Bolts Ditch Act"
+  },
+  {
+   "id": "119-hr-2290",
+   "num": "H.R. 2290",
+   "title": "World War II Women's Memorial Location Act"
+  },
+  {
+   "id": "119-hr-2306",
+   "num": "H.R. 2306",
+   "title": "Adams Memorial-Great American Heroes Act"
+  },
+  {
+   "id": "119-hr-2317",
+   "num": "H.R. 2317",
+   "title": "Northern Nevada Economic Development and Conservation Act of 2026"
+  },
+  {
+   "id": "119-hr-2332",
+   "num": "H.R. 2332",
+   "title": "SHARE Act of 2026"
+  },
+  {
+   "id": "119-hr-2385",
+   "num": "H.R. 2385",
+   "title": "CREATE AI Act of 2026"
+  },
+  {
+   "id": "119-hr-2625",
+   "num": "H.R. 2625",
+   "title": "VERY Act of 2025"
+  },
+  {
+   "id": "119-hr-2709",
+   "num": "H.R. 2709",
+   "title": "Save Our Sequoias Act"
+  },
+  {
+   "id": "119-hr-2768",
+   "num": "H.R. 2768",
+   "title": "Benton MacKaye National Scenic Trail Feasibility Study Act of 2026"
+  },
+  {
+   "id": "119-hr-2805",
+   "num": "H.R. 2805",
+   "title": "PLAN for Broadband Act"
+  },
+  {
+   "id": "119-hr-3187",
+   "num": "H.R. 3187",
+   "title": "To require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes."
+  },
+  {
+   "id": "119-hr-3286",
+   "num": "H.R. 3286",
+   "title": "Mammoth Cave National Park Boundary Adjustment Act of 2026"
+  },
+  {
+   "id": "119-hr-3334",
+   "num": "H.R. 3334",
+   "title": "USCP Empowerment Act of 2026"
+  },
+  {
+   "id": "119-hr-3922",
+   "num": "H.R. 3922",
+   "title": "Cross-Boundary Wildfire Solutions Act"
+  },
+  {
+   "id": "119-hr-4490",
+   "num": "H.R. 4490",
+   "title": "PARTNER Act"
+  },
+  {
+   "id": "119-hr-4684",
+   "num": "H.R. 4684",
+   "title": "Star-Spangled Summit Act of 2026"
+  },
+  {
+   "id": "119-hr-5584",
+   "num": "H.R. 5584",
+   "title": "LIFT AI Act"
+  },
+  {
+   "id": "119-hr-5682",
+   "num": "H.R. 5682",
+   "title": "To take certain land in the State of California into trust for the benefit of the Pechanga Band of Indians, and for other purposes."
+  },
+  {
+   "id": "119-hr-5729",
+   "num": "H.R. 5729",
+   "title": "North Rim Restoration Act"
+  },
+  {
+   "id": "119-hr-6207",
+   "num": "H.R. 6207",
+   "title": "Chip EQUIP Act"
+  },
+  {
+   "id": "119-hr-6365",
+   "num": "H.R. 6365",
+   "title": "Wintergreen Emergency Egress Act"
+  },
+  {
+   "id": "119-hr-7031",
+   "num": "H.R. 7031",
+   "title": "Making National Parks Safer Act"
+  },
+  {
+   "id": "119-hr-7254",
+   "num": "H.R. 7254",
+   "title": "To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes."
+  },
+  {
+   "id": "119-hr-7432",
+   "num": "H.R. 7432",
+   "title": "Fostering the Future Act"
+  },
+  {
+   "id": "119-hr-8195",
+   "num": "H.R. 8195",
+   "title": "Responsible Cormorant Management and Control Act of 2026"
+  },
+  {
+   "id": "119-hr-8409",
+   "num": "H.R. 8409",
+   "title": "Post-Disaster Protection Act"
+  },
+  {
+   "id": "119-hr-8770",
+   "num": "H.R. 8770",
+   "title": "SAFEGUARDS Act of 2026"
+  },
+  {
+   "id": "119-hr-9342",
+   "num": "H.R. 9342",
+   "title": "GPO Modernization Act of 2026"
+  },
+  {
+   "id": "119-hr-9785",
+   "num": "H.R. 9785",
+   "title": "South Dakota Water Feasibility Studies Act"
+  },
+  {
+   "id": "119-hr-10136",
+   "num": "H.R. 10136",
+   "title": "Crossett Experimental Forest Act of 2026"
+  },
+  {
+   "id": "119-hr-11333",
+   "num": "H.R. 11333",
+   "title": "Registration Review of Glyphosate Act of 2026"
+  },
+  {
+   "id": "119-s-277",
+   "num": "S. 277",
+   "title": "A bill to release a Federal reversionary interest and convey mineral interests in Chester County, Tennessee, and for other purposes."
+  },
+  {
+   "id": "119-s-282",
+   "num": "S. 282",
+   "title": "Katahdin Woods and Waters National Monument Access Act"
+  },
+  {
+   "id": "119-s-296",
+   "num": "S. 296",
+   "title": "Finish the Arkansas Valley Conduit Act"
+  },
+  {
+   "id": "119-s-443",
+   "num": "S. 443",
+   "title": "Fire Management Assistance Grants for Tribal Governments Act"
+  },
+  {
+   "id": "119-s-444",
+   "num": "S. 444",
+   "title": "Federal Emergency Mobilization Accountability (FEMA) Workforce Planning Act"
+  },
+  {
+   "id": "119-s-638",
+   "num": "S. 638",
+   "title": "A bill to amend the Act of June 22, 1948."
+  },
+  {
+   "id": "119-s-855",
+   "num": "S. 855",
+   "title": "Royalty Transparency Act"
+  },
+  {
+   "id": "119-s-1262",
+   "num": "S. 1262",
+   "title": "A bill to require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes."
+  },
+  {
+   "id": "119-s-1350",
+   "num": "S. 1350",
+   "title": "A bill to modify the boundaries of the Talladega National Forest, and for other purposes."
+  },
+  {
+   "id": "119-s-1680",
+   "num": "S. 1680",
+   "title": "Virginia Wilderness Additions Act of 2025"
+  },
+  {
+   "id": "119-s-1681",
+   "num": "S. 1681",
+   "title": "Shenandoah Mountain Act"
+  },
+  {
+   "id": "119-s-1876",
+   "num": "S. 1876",
+   "title": "Stratton Ridge Air Force Memorial Act"
+  },
+  {
+   "id": "119-s-1954",
+   "num": "S. 1954",
+   "title": "Biosimilar Red Tape Elimination Act"
+  },
+  {
+   "id": "119-s-2184",
+   "num": "S. 2184",
+   "title": "Srebrenica Genocide Remembrance Act of 2025"
+  },
+  {
+   "id": "119-s-2378",
+   "num": "S. 2378",
+   "title": "SAFEGUARDS Act of 2026"
+  },
+  {
+   "id": "119-s-2511",
+   "num": "S. 2511",
+   "title": "College Transparency Act"
+  },
+  {
+   "id": "119-s-2548",
+   "num": "S. 2548",
+   "title": "Shawnee National Forest Conservation Act of 2025"
+  },
+  {
+   "id": "119-s-2644",
+   "num": "S. 2644",
+   "title": "Camden National Battlefield Park Study Act"
+  },
+  {
+   "id": "119-s-2765",
+   "num": "S. 2765",
+   "title": "Advisory Committee on the Records of Congress Sunset Act"
+  },
+  {
+   "id": "119-s-2807",
+   "num": "S. 2807",
+   "title": "Restoring the Sanctity of Public Entombments, Cemeteries, and Tributes Act of 2026"
+  },
+  {
+   "id": "119-s-3467",
+   "num": "S. 3467",
+   "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act"
+  },
+  {
+   "id": "119-s-3618",
+   "num": "S. 3618",
+   "title": "No Fentanyl on Social Media Act of 2026"
+  },
+  {
+   "id": "119-s-3791",
+   "num": "S. 3791",
+   "title": "Regional Ocean Partnerships Reauthorization Act"
+  },
+  {
+   "id": "119-s-4109",
+   "num": "S. 4109",
+   "title": "Stem Cell Therapeutic and Research Reauthorization Act of 2025"
+  },
+  {
+   "id": "119-s-4167",
+   "num": "S. 4167",
+   "title": "HBCU Research Capacity Act"
+  },
+  {
+   "id": "119-s-4573",
+   "num": "S. 4573",
+   "title": "Regional Great Lakes Partnership Act of 2026"
+  },
+  {
+   "id": "119-s-4689",
+   "num": "S. 4689",
+   "title": "READ Act"
+  },
+  {
+   "id": "119-s-4691",
+   "num": "S. 4691",
+   "title": "Disaster Communications Coordination and Preparedness Act"
+  },
+  {
+   "id": "119-s-4802",
+   "num": "S. 4802",
+   "title": "Hurricane Hunter Aircraft Recapitalization Act"
+  },
+  {
+   "id": "119-s-5171",
+   "num": "S. 5171",
+   "title": "Children's Artificial Intelligence Toy Safety Act of 2026"
+  },
+  {
+   "id": "119-s-5224",
+   "num": "S. 5224",
+   "title": "Runway SAFE-T Act"
+  },
+  {
+   "id": "119-s-5239",
+   "num": "S. 5239",
+   "title": "American Glove Act of 2026"
+  },
+  {
+   "id": "119-s-5354",
+   "num": "S. 5354",
+   "title": "Native American Housing Assistance and Self-Determination Modernization Act of 2026"
+  },
+  {
+   "id": "119-sjres-222",
+   "num": "S.J.Res. 222",
+   "title": "A joint resolution providing for the appointment of Rachel Brand, James F. Dicke II, Hope Eccles, and Christine Udvar-Hazy, and the reappointment of Denise O'Leary and Franklin D. Raines, as citizen regents of the Board of Regents of the Smithsonian Institution."
+  },
+  {
+   "id": "119-hres-1703",
+   "num": "H.Res. 1703",
+   "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 2317, with an amendment."
+  },
+  {
+   "id": "119-sres-954",
+   "num": "S.Res. 954",
+   "title": "A resolution recognizing the service and sacrifice of women veterans."
+  },
+  {
+   "id": "119-sres-998",
+   "num": "S.Res. 998",
+   "title": "A resolution commending the Natchitoches Christmas Festival on the occasion of its 100th festival and recognizing a century of holiday tradition, community service, and cultural heritage in the State of Louisiana."
+  },
+  {
+   "id": "119-sres-999",
+   "num": "S.Res. 999",
+   "title": "A resolution designating the week of October 18 through 24, 2026, as \"National Chemistry Week\"."
+  },
+  {
+   "id": "119-sres-1000",
+   "num": "S.Res. 1000",
+   "title": "A resolution designating November 17, 2026, as \"National Jackie the Bald Eagle Day\"."
+  },
+  {
+   "id": "119-sres-1001",
+   "num": "S.Res. 1001",
+   "title": "A resolution to authorize the production of records by the Secretary of the Senate."
+  },
+  {
+   "id": "119-hconres-128",
+   "num": "H.Con.Res. 128",
+   "title": "Providing for corrections in the enrollment of H.R. 1520."
+  }
+ ]
 }
