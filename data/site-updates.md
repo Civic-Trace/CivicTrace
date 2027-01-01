@@ -4,6 +4,7 @@ Each dated line below becomes a "Site update" card on the home page and the Late
 
 ## January 2027
 - **Jan. 1: The weekly donor-employers download now carries on after a dropped connection.** The FEC's 2.7 GB gifts file used to fail with "terminated" if the connection dropped once; it now resumes from what it already saved. <!-- not news -->
+- **Jan. 1: 10 more of the president's orders coded.** Two orders that lower or suspend tariffs count for the tariffs question, the $100,000 H-1B entry restriction counts for the skilled-worker visas question, and seven orders touching no question are saved as none. <!-- not news -->
 
 ## December 2026
 - **Dec. 31: The weekly campaign-website catch-up no longer overruns its time limit.** Its waits for a slow Wayback Machine now stop short of the 5-hour cap instead of running past the 6-hour kill. <!-- not news -->

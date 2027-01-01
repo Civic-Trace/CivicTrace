@@ -448209,7 +448209,21 @@
       "title": "Fiscal Responsibility Act of 2023",
       "status": "law",
       "law": "Public Law 118-5",
-      "date": "2023-06-03"
+      "date": "2023-06-03",
+      "groups": [
+        {
+          "group": "heritage",
+          "pos": "oppose",
+          "why": "Heritage Action said the deal cuts too little spending for the debt it allows and made it a scorecard key vote.",
+          "quote": "Heritage Action opposes the Fiscal Responsibility Act (H.R. 3746) and will include it as a key vote on our legislative scorecard.",
+          "kind": "key-vote-alert",
+          "src": {
+            "t": "KEY VOTE: “NO” on the debt ceiling suspension agreement (H.R. 3746, the Fiscal Responsibility Act)",
+            "u": "https://heritageaction.com/key-vote/key-vote-no-on-the-debt-ceiling-suspension-agreement-h-r-3746-the-fiscal-responsibility-act"
+          },
+          "date": "2023-05-30"
+        }
+      ]
     },
     {
       "id": "118-hr-815",
@@ -448432,7 +448446,21 @@
       "statusSrc": {
         "t": "White House: Congressional Bill H.R. 7148 Signed into Law (Feb. 2026)",
         "u": "https://www.whitehouse.gov/briefings-statements/2026/02/congressional-bill-h-r-7148-signed-into-law"
-      }
+      },
+      "groups": [
+        {
+          "group": "mba",
+          "pos": "support",
+          "why": "The Mortgage Bankers Association wrote House leaders backing the package because of its housing and HUD funding levels.",
+          "quote": "our association and its members support H.R. 7148 and urge Members to cast an “AYE” vote on the bill during its full House consideration later today.",
+          "kind": "letter",
+          "src": {
+            "t": "MBA Support for H.R. 7148",
+            "u": "https://www.mba.org/docs/default-source/advertising/h-r-7148mbathudsupportletter1-22-26.pdf?sfvrsn=f0ea75bd_1"
+          },
+          "date": "2026-01-22"
+        }
+      ]
     },
     {
       "id": "117-hr-842",
@@ -449476,7 +449504,45 @@
       "summarySrc": {
         "t": "CRS summary of H.R. 5408 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5408.xml"
-      }
+      },
+      "groups": [
+        {
+          "group": "chamber",
+          "pos": "oppose",
+          "why": "The Chamber sent House members a key-vote letter urging a no vote, arguing arbitrators would impose contracts.",
+          "quote": "The U.S. Chamber of Commerce strongly opposes the Faster Labor Contracts Act (H.R. 5408), a proposal that could take away workers’ right to vote on the terms and conditions of their own employment by replacing negotiation with forced, government-written contracts.",
+          "kind": "key-vote-alert",
+          "src": {
+            "t": "Key Vote Letter Opposing H.R. 5408, the Faster Labor Contracts Act",
+            "u": "https://www.uschamber.com/employment-law/key-vote-letter-opposing-h-r-5408-the-faster-labor-contracts-act"
+          },
+          "date": "2026-06-09"
+        },
+        {
+          "group": "aflcio",
+          "pos": "support",
+          "why": "The AFL-CIO wrote House members asking for a yes vote, saying the bill would end delays in first contracts.",
+          "quote": "On behalf of the 15 million workers and 65 affiliate unions of the AFL-CIO, we urge you to vote YES to pass the Faster Labor Contracts Act (H.R. 5408), the bipartisan legislation led by Representatives Donald Norcross and Pete Stauber.",
+          "kind": "letter",
+          "src": {
+            "t": "Letter Supporting Legislation That Would Be An Important First Step Toward the Broader and Needed Labor Law Reforms Contained In the Full PRO Act",
+            "u": "https://aflcio.org/about/advocacy/legislative-alerts/letter-supporting-legislation-would-be-important-first-step"
+          },
+          "date": "2026-06-05"
+        },
+        {
+          "group": "nfib",
+          "pos": "oppose",
+          "why": "NFIB's own weekly report says it told the House it will score opposition to this bill as a key vote; its press release page was blocked to automated reads.",
+          "quote": "NFIB sent a letter to the U.S. House of Representatives announcing that opposition to H.R. 5408, the Faster Labor Contracts Act would be considered an NFIB Key Vote for the 119th Congress.",
+          "kind": "statement",
+          "src": {
+            "t": "NFIB California Main Street Minute, June 22-26",
+            "u": "https://nfib.com/news/news/nfib-california-main-street-minute-june-22-26"
+          },
+          "date": "2026-06-22"
+        }
+      ]
     },
     {
       "id": "119-sjres-28",
@@ -454100,6 +454166,18 @@
             "u": "https://aflcio.org/press/releases/afl-cio-and-its-sports-council-oppose-protect-college-sports-act-s-4668"
           },
           "date": "2026-08-05"
+        },
+        {
+          "group": "nba",
+          "pos": "support",
+          "why": "The NBA calls the Protect College Sports Act a positive step in its own statement.",
+          "quote": "The Protect College Sports Act is a positive step",
+          "kind": "statement",
+          "src": {
+            "t": "NBA statement on the Protect College Sports Act of 2026",
+            "u": "https://pr.nba.com/nba-statement-protect-college-sports-act-of-2026/"
+          },
+          "date": "2026-06-17"
         }
       ]
     },
@@ -454160,6 +454238,18 @@
             "u": "https://www.nada.org/nada/press-releases/nada-statement-senate-commerce-committee-advancing-connected-vehicle-security"
           },
           "date": "2026-07-22"
+        },
+        {
+          "group": "aam",
+          "pos": "support",
+          "why": "The manufacturing alliance applauds the senators for advancing the Connected Vehicle Security Act in its own press release.",
+          "quote": "advancing the Connected Vehicle Security Act on Wednesday",
+          "kind": "statement",
+          "src": {
+            "t": "AAM applauds Senate Commerce Committee's Chinese connected vehicle crackdown",
+            "u": "https://www.americanmanufacturing.org/press-release/aam-applauds-senate-commerce-committees-chinese-connected-vehicle-crackdown/"
+          },
+          "date": "2026-07-23"
         }
       ]
     },

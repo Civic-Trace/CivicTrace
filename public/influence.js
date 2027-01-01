@@ -104,7 +104,7 @@ export function donorLoyalty(funders,party,tallies){
 // The business funders for the Corporation Compromised Index 🏢 (public/grades.js): business lobbies, industries' trade
 // associations, and the free-market groups the index's design names (Americans for Prosperity, Club for Growth). Keys of
 // research.json groupPos.
-export const BUSINESS_FUNDERS=['chamber','nfib','afp','cfg','aba','mba','icba','nar','phrma','aha','acu','fairshake'];
+export const BUSINESS_FUNDERS=['chamber','nfib','afp','cfg','aba','mba','icba','nar','phrma','aha','acu','fairshake','ifa','nada'];
 // Donor Loyalty for the business funders only, weighted by the money they gave or bundled to the campaign (not by what they
 // spent on their own, which the candidate can't control).
 export function businessLoyalty(funders,party,tallies){
