@@ -444987,6 +444987,26 @@
           }
         }
       ]
+    },
+    {
+      "key": "alpa",
+      "org": "Air Line Pilots Association",
+      "committees": [],
+      "scorecards": [],
+      "status": "done",
+      "notFound": "Only its statement on the ROTOR Act (H.R. 7613) was collected, from its own press release; no saved roll call was checked. The FEC lists one PAC for it, the Air Line Pilots Association PAC.",
+      "dropped": [],
+      "nPositions": 0,
+      "fecIds": [
+        {
+          "id": "C00035451",
+          "name": "Air Line Pilots Association PAC"
+        }
+      ],
+      "pacMatch": [
+        "^Air Line Pilots Association"
+      ],
+      "positions": []
     }
   ],
   "bills": [

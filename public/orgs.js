@@ -45,6 +45,7 @@ export const GROUP_ABOUT={
   nar:'Trade association of real-estate agents and brokers, one of the largest PAC givers in politics.',
   aft:'Labor union of teachers, school staff, college faculty and health-care and public workers.',
   nea:'The largest U.S. labor union, of public-school teachers and education workers.',
+  alpa:'Labor union of about 80,000 airline pilots. It lobbies Congress on aviation safety and pilot rules.',
   phrma:'Trade association of brand-name drug companies.',
   sba:'National anti-abortion group (formerly the Susan B. Anthony List) that backs anti-abortion candidates.',
   everytown:'Gun-safety advocacy group, the umbrella for Moms Demand Action and Students Demand Action.',
