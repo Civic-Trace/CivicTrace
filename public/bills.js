@@ -11,6 +11,7 @@ export const EXTRA_GROUPS={
   alpa:{org:'Air Line Pilots Association',about:'Union of about 80,000 airline pilots. It lobbies Congress on aviation safety and pilot rules.'},
   safe:{org:'Securing America\'s Future Energy (SAFE)',about:'Nonpartisan group that works on energy and national security, including the security of connected vehicles.'},
   naco:{org:'National Association of Counties',about:'Membership group for county governments. It lobbies Congress on farm, transportation, health and other programs counties run.'},
+  aapc:{org:'American Automotive Policy Council',about:'Trade group for Ford, General Motors and Stellantis. It lobbies Congress on trade, vehicle technology and auto rules.'},
   thorn:{org:'Thorn',about:'Nonprofit that builds technology against child sexual abuse and backs child-safety laws.'}};
 
 // A group's name, whether it has PACs on file, and what those PACs and its outside spending put into the campaigns on
