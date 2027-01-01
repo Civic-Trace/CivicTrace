@@ -47,3 +47,10 @@ test('every saved point set, including those read from bill text, has three vali
   for(const [id,e] of Object.entries(doc.points))assert.equal(problem(e.p),null,id);
   assert.ok(Object.values(doc.points).some(e=>e.src==='text'));
 });
+test('bill text is reduced to its body and an outline of its section headings',async()=>{
+  const {textParts}=await import('../scripts/bill-points.mjs');
+  const t=textParts('[S. 1 IS] AN ACT To fix X. Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, SECTION 1. SHORT TITLE. This Act may be cited as the ``Fix Act\'\'. SEC. 2. FIRST THING. The Secretary shall act. SEC. 3. SECOND THING. Not later than 1 year.');
+  assert.ok(t.body.startsWith('SECTION 1.'));assert.ok(!t.body.includes('Be it enacted'));
+  assert.match(t.digest,/^SECTIONS: FIRST THING; SECOND THING/);
+  assert.match(textParts('RESOLUTION Whereas a. Resolved, That the Senate honors b.').digest,/^Whereas|Resolved/);
+});

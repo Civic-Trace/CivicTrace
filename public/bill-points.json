@@ -1,5 +1,5 @@
 {
- "about": "Three key points for each bill on the Legislation tab, up to 10 words each, drawn only from the bill's official summary (the Congressional Research Service's). Display only; never counted toward a score. Bills with no official summary on file have none. Written by scripts/bill-points.mjs.",
+ "about": "Three key points for each bill on the Legislation tab, up to 10 words each, drawn only from the bill's official summary (the Congressional Research Service's), or, where no summary is on file, from the official bill text on GovInfo. Display only; never counted toward a score. A bill with neither has none. Written by scripts/bill-points.mjs.",
  "asof": "2027-01-01",
  "count": 1701,
  "points": {
@@ -239,8 +239,8 @@
   "119-hconres-66": {
    "p": [
     "Directs Secretary of the Senate to correct an enrollment",
-    "Correction applies to the bill S. 1071",
-    "Titled a concurrent resolution"
+    "Correction applies to the enrollment of bill S. 1071",
+    "Concurrent resolution directing the correction"
    ],
    "h": "054d1c9dd7",
    "src": "text"
@@ -249,7 +249,7 @@
    "p": [
     "Provides for a joint session of Congress",
     "Session receives a message from the President",
-    "Titled a concurrent resolution"
+    "Concurrent resolution providing for the session"
    ],
    "h": "4cec2cc083",
    "src": "text"
@@ -6532,9 +6532,9 @@
   },
   "119-hr-965": {
    "p": [
-    "Excludes certain disability benefits",
-    "Treats certain disability benefits specially",
-    "Titled Housing Unhoused Disabled Veterans Act"
+    "Excludes veterans' disability benefits from income in supported housing",
+    "Covers benefits under chapters 11 and 15 of title 38",
+    "Amends the United States Housing Act of 1937"
    ],
    "h": "4277bdf414",
    "src": "text"
@@ -6769,8 +6769,8 @@
   },
   "119-hres-1206": {
    "p": [
-    "Expresses the House's profound sorrow over a death",
-    "House adjourns today in respect",
+    "Expresses House's profound sorrow on death of David Scott",
+    "House adjourns today as a mark of respect",
     "Honors the memory of the deceased"
    ],
    "h": "c1e0dae413",
@@ -6835,8 +6835,8 @@
   },
   "119-hres-1424": {
    "p": [
-    "Expresses the House's profound sorrow over a death",
-    "House adjourns today in respect",
+    "Expresses House's profound sorrow on death of Lindsey Graham",
+    "House adjourns today as a mark of respect",
     "Honors the memory of the deceased"
    ],
    "h": "c1e0dae413",
@@ -6931,8 +6931,8 @@
   },
   "119-hres-191": {
    "p": [
-    "Expresses the House's profound sorrow over a death",
-    "House adjourns today in respect",
+    "Expresses House's profound sorrow on death of Sylvester Turner",
+    "House adjourns today as a mark of respect",
     "Honors the memory of the deceased"
    ],
    "h": "c1e0dae413",
@@ -6966,8 +6966,8 @@
   },
   "119-hres-240": {
    "p": [
-    "Expresses the House's profound sorrow over a death",
-    "House adjourns today in respect",
+    "Expresses House's profound sorrow on death of Raúl M. Grijalva",
+    "House adjourns today as a mark of respect",
     "Honors the memory of the deceased"
    ],
    "h": "c1e0dae413",
@@ -7081,8 +7081,8 @@
   },
   "119-hres-435": {
    "p": [
-    "Expresses the House's profound sorrow over a death",
-    "House adjourns today in respect",
+    "Expresses House's profound sorrow on death of Gerald E. Connolly",
+    "House adjourns today as a mark of respect",
     "Honors the memory of the deceased"
    ],
    "h": "c1e0dae413",
@@ -7191,8 +7191,8 @@
   },
   "119-hres-874": {
    "p": [
-    "Expresses the House's profound sorrow over a death",
-    "House adjourns today in respect",
+    "Expresses House's profound sorrow on death of Richard B. Cheney",
+    "House adjourns today as a mark of respect",
     "Honors the memory of the deceased"
    ],
    "h": "c1e0dae413",
@@ -7261,8 +7261,8 @@
   },
   "119-hres-978": {
    "p": [
-    "Expresses the House's profound sorrow over a death",
-    "House adjourns today in respect",
+    "Expresses House's profound sorrow on death of Doug LaMalfa",
+    "House adjourns today as a mark of respect",
     "Honors the memory of the deceased"
    ],
    "h": "c1e0dae413",
@@ -7613,9 +7613,9 @@
   },
   "119-s-1528": {
    "p": [
-    "Defines covered individual for National Child Protection Act background checks",
-    "Amends section 5(9)(B) of the 1993 act",
-    "Titled CHILD Act of 2025"
+    "Adds contracted workers to covered individuals for child background checks",
+    "Amends National Child Protection Act of 1993",
+    "Titled Comprehensive Health and Integrity in Licensing and Documentation Act"
    ],
    "h": "c83119e84e",
    "src": "text"
@@ -7760,18 +7760,18 @@
   },
   "119-s-1838": {
    "p": [
-    "Creates DeOndra Dixon INCLUDE Project",
-    "Supports Down Syndrome research",
-    "Titled DeOndra Dixon INCLUDE Project Act of 2026"
+    "Creates the INCLUDE Project for Down syndrome research",
+    "Director of NIH runs research, training, and investigation",
+    "Studies co-occurring conditions across the lifespan"
    ],
    "h": "bfc0cd6f2d",
    "src": "text"
   },
   "119-s-1872": {
    "p": [
-    "Requires study of critical infrastructure manufacturing in the United States",
-    "Covers 16 designated critical infrastructure sectors",
-    "Titled Critical Infrastructure Manufacturing Feasibility Act"
+    "Requires Commerce Secretary study of critical infrastructure manufacturing",
+    "Study due within 1 year of enactment",
+    "Covers 16 designated critical infrastructure sectors"
    ],
    "h": "44c2baccf3",
    "src": "text"
@@ -7933,9 +7933,9 @@
   },
   "119-s-2232": {
    "p": [
-    "Expands the Surety Bond Program",
-    "Requires a report",
-    "Titled Expanding the Surety Bond Program Act of 2025"
+    "Raises a Surety Bond Program limit from $6,500,000 to $18,000,000",
+    "Amends the Small Business Investment Act of 1958",
+    "Requires a report"
    ],
    "h": "091772f505",
    "src": "text"
@@ -8170,9 +8170,9 @@
   },
   "119-s-2584": {
    "p": [
-    "Adds special assessments under title 18, section 3014",
-    "Supports victims of trafficking",
-    "Titled Enduring Justice for Victims of Trafficking Act"
+    "Adds $5,000 assessment on non-indigent persons convicted of trafficking offenses",
+    "Amends section 3014(a) of title 18",
+    "Passed the Senate December 10, 2025"
    ],
    "h": "f11ad8b94a",
    "src": "text"
@@ -8246,7 +8246,7 @@
    "p": [
     "Creates Office of Mountains, Deserts, and Plains",
     "Administrator of the Environmental Protection Agency oversees it",
-    "Titled Legacy Mine Cleanup Act of 2025"
+    "Addresses legacy mine cleanup"
    ],
    "h": "51a1da865e",
    "src": "text"
@@ -8386,8 +8386,8 @@
   "119-s-3022": {
    "p": [
     "Reauthorizes EPA programs to combat plastic waste",
-    "Amends section 302(g) of Save Our Seas 2.0 Act",
-    "Titled Marine Debris Infrastructure Programs Reauthorization Act"
+    "Extends Save Our Seas 2.0 authority from 2025 to 2030",
+    "Passed the Senate November 19, 2025"
    ],
    "h": "ee76e235e8",
    "src": "text"
@@ -8450,9 +8450,9 @@
   },
   "119-s-3199": {
    "p": [
-    "Requires a notice of inquiry",
-    "Requires a GAO report",
-    "Titled 988 Lifeline Location Improvement Act of 2026"
+    "Requires a notice of inquiry on 988 Lifeline location",
+    "Involves 911 system service providers",
+    "Requires a GAO report to congressional committees"
    ],
    "h": "2cd1a1ce10",
    "src": "text"
@@ -8499,9 +8499,9 @@
   },
   "119-s-3266": {
    "p": [
-    "Supports athletic programs of United States Merchant Marine Academy",
-    "Amends chapter 513 of title 46",
-    "Titled USMMA Athletics Act of 2026"
+    "Lets Transportation Secretary establish corporation supporting Merchant Marine Academy athletics",
+    "Adds section 51329 to chapter 513 of title 46",
+    "Corporation organized under New York law"
    ],
    "h": "d740eba6fe",
    "src": "text"
@@ -8871,8 +8871,8 @@
   "119-s-433": {
    "p": [
     "Establishes National Manufacturing Advisory Council",
-    "Defines the council and appropriate committees of Congress",
-    "Titled National Manufacturing Advisory Council Act"
+    "Reports to Commerce, Science, and Transportation and other committees",
+    "Defines the council and appropriate committees"
    ],
    "h": "a71d66f321",
    "src": "text"
@@ -9027,9 +9027,9 @@
   },
   "119-s-4802": {
    "p": [
-    "Requires acquiring aircraft for weather reconnaissance and research missions",
-    "Amends Don Young Coast Guard Authorization Act of 2022",
-    "Titled Hurricane Hunter Aircraft Recapitalization Act"
+    "Amends Hurricane Hunter Mission section of Coast Guard authorization",
+    "Requires acquiring aircraft for weather reconnaissance and research",
+    "Amends section 11708 of the Don Young Act"
    ],
    "h": "6c632e8848",
    "src": "text"
@@ -9092,17 +9092,17 @@
   },
   "119-s-5045": {
    "p": [
-    "Addresses air quality monitoring data influenced by exceptional events",
-    "Creates Smoke Ready Communities Program",
-    "Titled Wildfire Emissions Prevention Act of 2026"
+    "Amends Clean Air Act section 319(b) on exceptional events",
+    "Addresses air quality monitoring data influenced by wildfires",
+    "Creates Smoke Ready Communities Program"
    ],
    "h": "fb9c5175e2",
    "src": "text"
   },
   "119-s-5123": {
    "p": [
-    "Designates Lunar Landing Day",
-    "Amends chapter 1 of title 36",
+    "Designates Lunar Landing Day in title 36",
+    "Renumbers sections of chapter 1 of title 36",
     "Titled Lunar Landing Day Act"
    ],
    "h": "80960d276c",
@@ -9119,9 +9119,9 @@
   },
   "119-s-5224": {
    "p": [
-    "Creates task force on airport driver training",
-    "Funds vehicle movement area training and technology",
-    "Titled Runway SAFE-T Act"
+    "Requires Administrator to convene airport driver training task force",
+    "Task force convenes within 6 months of enactment",
+    "Includes airport sponsor and executive organizations"
    ],
    "h": "83cb7132d0",
    "src": "text"
@@ -9222,9 +9222,9 @@
   },
   "119-s-580": {
    "p": [
-    "Requires Commerce Department employee training on human rights abuses",
-    "Provides guidance for U.S. businesses on human rights abuses",
-    "Titled Combating CCP Labor Abuses Act of 2026"
+    "Requires Commerce Secretary to train employees on human rights abuses",
+    "Applies to staff counseling businesses on commercial transactions",
+    "Defines human rights as internationally recognized human rights"
    ],
    "h": "ac48174977",
    "src": "text"
@@ -10164,7 +10164,7 @@
    "p": [
     "Supports April 21 through 25, 2025 as Home Visiting Week",
     "Supports goals and ideals of the week",
-    "Senate resolution"
+    "Senate resolution supporting home visiting"
    ],
    "h": "82177ed0be",
    "src": "text"
@@ -12438,7 +12438,7 @@
    "p": [
     "Supports April 20 through 24, 2026 as Home Visiting Week",
     "Supports goals and ideals of the week",
-    "Senate resolution"
+    "Senate resolution supporting home visiting"
    ],
    "h": "1413b182c0",
    "src": "text"
@@ -13274,8 +13274,8 @@
   "119-sres-849": {
    "p": [
     "Supports September 11 through 17, 2026 as Patriot Week",
-    "Stresses understanding history and first principles",
-    "Senate recognition"
+    "Recognizes understanding history and first principles",
+    "Senate recognition of Patriot Week"
    ],
    "h": "6add1fdd1b",
    "src": "text"
