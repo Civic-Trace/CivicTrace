@@ -1131,8 +1131,9 @@ function renderHome(){
     ${seatsBlock()}
     </div>
     ${FEATURED.length?`<aside class="hero-side" aria-label="Featured profile"><h2 class="sr-only">Featured profile</h2>${FEATURED.map(featuredCard).join('')}</aside>`:''}
+    <h2 class="search-title" id="search-title">Find your politician</h2>
     <div class="toolbar">
-      <div class="search home-search"><input id="q" type="search" placeholder="Search by name, state, district, ZIP or county" aria-label="Search members" autocomplete="off" role="combobox" aria-autocomplete="list" aria-haspopup="listbox" aria-expanded="false" aria-controls="home-search-options"><div class="hdd-menu home-search-options" id="home-search-options" role="listbox" aria-label="Available politicians" hidden></div></div>
+      <div class="search home-search"><input id="q" type="search" placeholder="Search by name, state, district, ZIP or county" aria-labelledby="search-title" autocomplete="off" role="combobox" aria-autocomplete="list" aria-haspopup="listbox" aria-expanded="false" aria-controls="home-search-options"><div class="hdd-menu home-search-options" id="home-search-options" role="listbox" aria-label="Available politicians" hidden></div></div>
     </div>
   </section>
   <section class="upd" id="home-updates" aria-label="Latest updates" hidden></section>
