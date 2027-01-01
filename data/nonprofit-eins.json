@@ -36,7 +36,8 @@
     "naco": {"ein": "530190321", "name": "National Association of Counties"},
     "aapc": {"ein": "271157879", "name": "American Automotive Policy Council Inc"},
     "ifa": {"ein": "366108621", "name": "International Franchise Association Inc"},
-    "nada": {"ein": "530114725", "name": "National Automobile Dealers Association"}
+    "nada": {"ein": "530114725", "name": "National Automobile Dealers Association"},
+    "aam": {"ein": "205734264", "name": "Public Policy Fund Inc (the Alliance for American Manufacturing's filer)"}
   },
   "notFound": {
     "afscme": "The national union's own 990 filer isn't confirmed: several AFSCME councils share the name.",
@@ -47,8 +48,5 @@
     "safe": "Securing America's Future Energy: its nonprofit arms are charities (501(c)(3)) or an Alliance (501(c)(4)) not confirmed as the one that does its politics.",
     "thorn": "Thorn is a charity (501(c)(3)) with no political arm.",
     "nba": "National Basketball Association: a league, not an advocacy group; its nonprofit arm, if any, is not confirmed."
-  },
-  "pending": {
-    "aam": {"ein": "205734264", "name": "Public Policy Fund Inc (the Alliance for American Manufacturing's filer, 711 D Street NW)"}
   }
 }
