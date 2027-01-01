@@ -551,7 +551,70 @@
    "related": "https://venable.com/insights/publications/2026/12/fec-poised-to-resume-campaign-finance-enforcement",
    "query": "FEC quorum commissioners enforcement December 2026",
    "status": "new"
+  },
+  {
+   "run": "2026-12-31-daily",
+   "found": "2027-01-01",
+   "url": "https://newrepublic.com/post/219485/nancy-mace-stole-thousands-congress-house-ethics",
+   "primary_url": "https://ethics.house.gov/wp-content/uploads/2026/12/Staff-Report-Rep.-Mace-12.31.26.pdf",
+   "title": "Nancy Mace Ordered to Pay Back Thousands She Stole From Congress",
+   "publisher": "The New Republic",
+   "author": "Edith Olmsted",
+   "published": "2026-12-31",
+   "source_type": "news",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "A House Ethics Committee staff report says Rep. Nancy Mace likely broke House rules by claiming lodging reimbursements for a Washington townhome that were more than her actual costs in several months of 2023 and 2024, about $11,000 over. The report recommends she repay the Treasury and does not recommend a criminal referral. The headline says she was ordered to pay, but the report's wording is a recommendation, and she disputes it.",
+   "people": [],
+   "unmatched": [
+    "Rep. Nancy Mace (R-S.C.)"
+   ],
+   "topics": [
+    "ethics"
+   ],
+   "scores": [
+    "ethics"
+   ],
+   "touches": [],
+   "significance": "medium",
+   "rationale": "A staff finding of likely rule violations by a sitting member bears directly on the Ethics Record legal part.",
+   "action": "Read the staff report PDF on ethics.house.gov. Note it is a staff report with a repayment recommendation, not a committee vote, and check whether the full committee adopted it before treating it as a finding.",
+   "legal_source": "house-ethics",
+   "query": "congressman ethics investigation news December 31",
+   "status": "new"
+  },
+  {
+   "run": "2026-12-31-daily",
+   "found": "2027-01-01",
+   "url": "https://yahoo.com/news/politics/articles/house-ethics-staff-says-sc-185902215.html",
+   "primary_url": "https://ethics.house.gov/wp-content/uploads/2026/12/Staff-Report-Rep.-Mace-12.31.26.pdf",
+   "title": "House Ethics staff says SC's Nancy Mace should repay $11K in housing expenses",
+   "publisher": "The State (via Yahoo News)",
+   "author": "Javon L. Harris",
+   "published": "2026-12-31",
+   "source_type": "news",
+   "access": "open",
+   "license": "all rights reserved",
+   "summary": "Coverage of the same staff report gives the figures: $11,029.68 in excess out of $44,945 in lodging reimbursements, for January 2023 through February 2024. Staff found no excess once she was renting, and said the evidence did not show the claims were knowing and intentional. They suggest sharing the findings with the Committee on House Administration about requiring receipts.",
+   "people": [],
+   "unmatched": [
+    "Rep. Nancy Mace (R-S.C.)"
+   ],
+   "topics": [
+    "ethics"
+   ],
+   "scores": [
+    "ethics"
+   ],
+   "touches": [],
+   "significance": "low",
+   "rationale": "Second report of the same record, useful for the figures.",
+   "action": "None beyond the primary report.",
+   "legal_source": "house-ethics",
+   "related": "https://newrepublic.com/post/219485/nancy-mace-stole-thousands-congress-house-ethics",
+   "query": "congressman ethics investigation news December 31",
+   "status": "new"
   }
  ],
- "updated": "2026-12-30"
+ "updated": "2027-01-01"
 }
