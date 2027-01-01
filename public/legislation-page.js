@@ -42,11 +42,13 @@ export function issueChoices(bills){
 const issueTip=i=>i.questions.length?`Coded to the question${i.questions.length===1?'':'s'}: ${i.questions.join(' · ')}`:`From the bill's subject`;
 // A bill's issue chips; clicking one shows the bills under that issue (app.js).
 export const issueChips=b=>(b.issues||[]).length?`<div class="lg-issues">${b.issues.map(i=>`<button type="button" class="lg-issue" data-issue="${esc(i.id)}" title="${esc(issueTip(i))}" aria-label="${esc(`Show ${i.name} bills. ${issueTip(i)}`)}"><span aria-hidden="true">${i.icon}</span> ${esc(i.name)}</button>`).join('')}</div>`:'';
-export const STATUS=[['','Any status'],['law','Became law'],['passed','Passed one chamber'],['not','Didn\'t pass']];
+export const STATUS=[['','Any status'],['law','Became law'],['president','Sent to the President'],['passed','Passed one chamber'],['not','Didn\'t pass']];
 export const SORTS=[['newest','Newest to oldest'],['money','Most money behind it'],['pf','Working Families First score']];
 const TYPE={hr:'H.R.',s:'S.',hjres:'H.J.Res.',sjres:'S.J.Res.',hres:'H.Res.',sres:'S.Res.',hconres:'H.Con.Res.',sconres:'S.Con.Res.',samdt:'S.Amdt.',hamdt:'H.Amdt.'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 export const money=n=>!n?'$0':n>=1e6?`$${(n/1e6).toFixed(1)}M`:n>=1e4?`$${Math.round(n/1e3)}K`:`$${Math.round(n).toLocaleString('en-US')}`;
+const MON=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'];
+const shortDay=d=>/^\d{4}-\d{2}-\d{2}$/.test(d||'')?`${MON[Number(d.slice(5,7))-1]} ${Number(d.slice(8,10))}`:(d||'');
 const day=d=>d&&/^\d{4}-\d{2}-\d{2}$/.test(d)?new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}):(d||'');
 export const ordinal=n=>`${n}${n%100>=11&&n%100<=13?'th':['th','st','nd','rd'][n%10]||'th'}`;
 
@@ -63,19 +65,29 @@ export function voiceLines(voice){
 }
 // Roll calls that exist but whose member-by-member votes couldn't be read yet (unknown, not none).
 export const unreadLines=list=>(list||[]).map(u=>`${u.ch==='H'?'House':'Senate'} roll call ${u.roll} (${day(u.date)}) happened, but its member votes couldn't be read yet: the source's totals don't match its own count. See the official roll call.`);
-// Where it stands: became law, passed one chamber, or didn't pass (with the stage's own words for which).
-export function billStatus(e){
+// Where it stands: became law, sent to the President, passed one chamber, or didn't pass (with the stage's own words for which).
+// now: a time in ms, for the end of the Congress (Jan. 3, 2027 at noon): a 119th-Congress bill that passed only one chamber and wasn't
+// sent to the President is over by then, so it reads "died" and not "passed" (since Jan. 1, 2027, the owner's call).
+// st.line is the card's one-line version of the same.
+export const END_119=Date.UTC(2027,0,3,17,0,0);
+const chambersOf=s=>{const set=new Set();for(const c of String(s||'').split(/;\s|\.\s(?=[A-Z])/)){
+  const m=/^(?:Passed the (House|Senate)|The (House|Senate) (?:passed|agreed))/i.exec(c.trim());if(m)set.add((m[1]||m[2]).toLowerCase());}return set;};
+export function billStatus(e,now=Date.now()){
   if(e?.status==='law')return {key:'law',label:'Became law'};
   const s=String(e?.stage||''),first=s.split(/;\s|\.\s(?=[A-Z])/)[0];
-  if(/^(Passed the House|The House passed)/i.test(first))return {key:'passed',label:'Passed the House'};
-  if(/^(Passed the Senate|The Senate passed)/i.test(first))return {key:'passed',label:'Passed the Senate'};
+  if(e?.presented)return {key:'president',label:'Sent to the President',line:`Sent to the President ${shortDay(e.presented)}, not signed yet`};
+  if(chambersOf(s).size===2)return {key:'president',label:'Passed both chambers',line:'Passed both chambers, awaiting the President\'s signature'};
+  const congress=Number(/^(\d+)-/.exec(e?.id||'')?.[1])||0,over=congress===119&&now>=END_119;
+  const one=(label)=>over?{key:'not',label:'Died at the end of Congress',line:`${label}, died when the 119th Congress ended`}:{key:'passed',label};
+  if(/^(Passed the House|The House passed)/i.test(first))return one('Passed the House');
+  if(/^(Passed the Senate|The Senate passed)/i.test(first))return one('Passed the Senate');
   if(/fell short|rejected|failed/i.test(first))return {key:'not',label:/House/.test(first)&&!/Senate/.test(first)?'Failed in the House':'Failed in the Senate'};
   if(/committee/i.test(first)&&/approved/i.test(first))return {key:'not',label:'Through committee'};
   if(/^Introduced/i.test(first))return {key:'not',label:'Introduced'};
   return {key:'not',label:'Didn\'t pass'};
 }
-// The first clause of the stage, for a card's footer.
-export const stageLine=e=>{const s=String(e?.stage||'').split(/;\s|\.\s(?=[A-Z])/)[0].trim();return s.length>90?s.slice(0,89).replace(/\s+\S*$/,'')+'…':s;};
+// The first clause of the stage, for a card's footer (or the status's own line when it has one).
+export const stageLine=e=>{if(e?.st?.line)return e.st.line;const s=String(e?.stage||'').split(/;\s|\.\s(?=[A-Z])/)[0].trim();return s.length>90?s.slice(0,89).replace(/\s+\S*$/,'')+'…':s;};
 // "R 50–3 · D 0–45 · I 0–2" from a roll call's party tally ({R: {Yea, Nay, …}, …}).
 export function partySplit(t){
   if(!t)return '';return ['R','D','I'].filter(p=>t[p]&&((t[p].Yea||0)+(t[p].Nay||0))).map(p=>`${p} ${t[p].Yea||0}–${t[p].Nay||0}`).join(' · ');

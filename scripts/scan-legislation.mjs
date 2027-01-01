@@ -193,7 +193,7 @@ export function scanBills(bills,{from,to,research,amendments=[]}){
       status:lawStep&&lawStep.date<=to?'law':(b.steps||[]).some(s=>s.date<=to&&(s.what==='passed'||s.what==='agreed'))?'passed':'voted',
       ...(lawStep&&lawStep.date<=to?lawOf(lawStep):{}),
       steps:(b.steps||[]).filter(s=>s.date<=to),last:last?{date:last.date,text:last.text}:b.latest||null,
-      rolls:rolls.map(v=>rollLine(b,v)),area:b.area||null,
+      ...(b.presented?{presented:b.presented}:{}),rolls:rolls.map(v=>rollLine(b,v)),area:b.area||null,
       summary:b.summary?clipSummary(b.summary):null,
       sponsor:b.sponsor||null,links:{congress:congressUrl(b),actions:congressUrl(b)+'/all-actions',status:statusUrl(b)}});
   }
@@ -259,10 +259,21 @@ export function entryOf(it,extraAka=[]){
   notes.push('Its roll calls aren\'t on the key-vote list, so they don\'t count toward any score.');
   return Object.fromEntries(Object.entries({id:it.id,title:it.title,aka:aka.length?aka:undefined,
     status:it.status==='law'?'law':'not',law:it.status==='law'?it.law:undefined,lawPending:it.status==='law'&&it.lawPending?true:undefined,date:it.status==='law'?it.date:undefined,
-    stage:it.status==='law'?undefined:stageOf(it),area:AREA[it.area]||undefined,
+    stage:it.status==='law'?undefined:stageOf(it),presented:it.status==='law'?undefined:it.presented,area:AREA[it.area]||undefined,
     statusSrc:{t:`Congress.gov: ${it.num} (${ordinal(it.congress)} Congress), all actions`,u:it.links.actions},
     summary:it.summary||undefined,summarySrc:it.summary?{t:`CRS summary of ${it.num} (${ordinal(it.congress)} Congress), GovInfo bill status`,u:it.links.status}:undefined,
     note:notes.join(' ')}).filter(([,v])=>v!==undefined));
+}
+// Sets "presented" (the date a bill was sent to the President) on the listed bills that aren't law yet, from the bill index, and
+// clears it once they are. Returns the bill ids it changed.
+export function refreshPresented(research,bills){
+  const by=new Map(bills.map(b=>[b.id,b])),changed=[];
+  for(const e of research.billIndex||[]){
+    const b=by.get(e.id);if(!b)continue;
+    const want=e.status==='law'?undefined:(b.presented||undefined);
+    if(e.presented!==want){if(want)e.presented=want;else delete e.presented;changed.push(e.id);}
+  }
+  return changed;
 }
 // Applies approved items to research.json. Returns {research, done: [lines]}.
 export function applyApproved(items,research,{aka=[]}={}){
@@ -358,6 +369,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   if(r.ruleOne.length)console.log(`\nLeft out by Rule 1:\n${r.ruleOne.map(x=>`  ${x.num} ${x.title}: ${x.why}`).join('\n')}`);
   if(dry){console.log('\n(--dry: nothing saved)');process.exit(0);}
   const {today:_,...saved}=q.queue;
+  {const rs=read(RESEARCH),ch=refreshPresented(rs,idx.bills);if(ch.length){write(RESEARCH,rs,2);console.log(`Sent to the President: ${ch.length} listed bill${ch.length>1?'s':''} updated.`);}}
   write(QUEUE,{...saved,checked:until,ruleOne:r.ruleOne,voiceOnly:r.voiceOnly});
   const auto=autoApplyLaws(q.queue,reviews,read(RESEARCH),today);
   if(auto.done.length){write(RESEARCH,auto.research,2);write(QUEUE,{...saved,items:auto.queue.items,checked:until,ruleOne:r.ruleOne,voiceOnly:r.voiceOnly});write(REVIEWS,auto.reviews);

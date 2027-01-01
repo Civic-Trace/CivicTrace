@@ -6,7 +6,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {billRecord,floorSteps} from '../scripts/build-bill-index.mjs';
-import {lawOf,clipSummary,autoApplyLaws,scanBills,namesOf,acronym,ruleOne,addToQueue,decide,applyApproved,entryOf,itemKey,rollUrl,stageOf,describe} from '../scripts/scan-legislation.mjs';
+import {refreshPresented,lawOf,clipSummary,autoApplyLaws,scanBills,namesOf,acronym,ruleOne,addToQueue,decide,applyApproved,entryOf,itemKey,rollUrl,stageOf,describe} from '../scripts/scan-legislation.mjs';
 import {billFamilies} from '../public/bills.js';
 import {filterBills,legislationModel} from '../public/legislation-page.js';
 
@@ -215,4 +215,12 @@ test('a law GovInfo records late is still caught: signed Dec. 30, first seen by 
   const onTab={billIndex:[{id:'119-s-1744',title:'PORCUPINE Act',status:'not'}],votes:[],hvotes:[]};
   assert.equal(scanBills([late],{from:'2026-12-31',to:'2027-01-01',research:onTab}).items[0].kind,'update','a listed bill not yet shown as law is updated');
   assert.equal(scanBills([late],{from:'2026-12-31',to:'2027-01-01',research:{billIndex:[{id:'119-s-1744',title:'PORCUPINE Act',status:'law',law:'Public Law 119-1'}],votes:[],hvotes:[]}}).items.length,0,'already law on the tab: nothing');
+});
+
+test('refreshPresented: the date a listed bill was sent to the President is kept on it, and dropped once it is law',()=>{
+  const research={billIndex:[{id:'119-s-4035',status:'not'},{id:'119-s-1',status:'law',presented:'2026-12-01'},{id:'119-s-2',status:'not'}]};
+  const changed=refreshPresented(research,[{id:'119-s-4035',presented:'2026-12-22'},{id:'119-s-1',presented:'2026-12-01'},{id:'119-s-2'}]);
+  assert.deepEqual(changed,['119-s-4035','119-s-1']);
+  assert.equal(research.billIndex[0].presented,'2026-12-22');assert.equal('presented' in research.billIndex[1],false);assert.equal('presented' in research.billIndex[2],false);
+  assert.deepEqual(refreshPresented(research,[{id:'119-s-4035',presented:'2026-12-22'}]),[],'nothing to change the second time');
 });

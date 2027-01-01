@@ -1,7 +1,7 @@
 // The bill index's reader (scripts/build-bill-index.mjs): one GovInfo BILLSTATUS file into the index's record.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {billRecord,plainText,congressOf,SUMMARY_MAX} from '../scripts/build-bill-index.mjs';
+import {billRecord,plainText,congressOf,SUMMARY_MAX,presented} from '../scripts/build-bill-index.mjs';
 
 const xml=({summaries='',cosponsors='',laws=''}={})=>`<?xml version="1.0" encoding="utf-8"?>
 <billStatus><version>3.0.0</version><bill>
@@ -114,4 +114,9 @@ test('download: a 404 is "no file", and an HTTP error is not retried', async()=>
   let calls=0;
   await assert.rejects(download('https://x/y.zip',file,{refresh:true,fetchImpl:async()=>{calls++;return {status:403,ok:false};},wait:async()=>{}}),/HTTP 403/);
   assert.equal(calls,1);
+});
+
+test('presented: the date a bill was sent to the President, or nothing',()=>{
+  assert.equal(presented([{actionDate:'2026-12-22',text:'Presented to President.'},{actionDate:'2026-12-21',text:'Cleared for White House.'}]),'2026-12-22');
+  assert.equal(presented([{actionDate:'2026-12-21',text:'Cleared for White House.'}]),null);
 });
