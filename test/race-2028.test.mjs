@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {pickFiled,buildRace,displayName,partyOf,MIN_RAISED,readFec} from '../scripts/build-race-2028.mjs';
+import {pickFiled,buildRace,displayName,partyOf,MIN_RAISED,readFec,usableFecRead} from '../scripts/build-race-2028.mjs';
 import {raceHTML,fmtDate,isOld} from '../public/race-2028.js';
 
 const read=f=>JSON.parse(fs.readFileSync(new URL('../'+f,import.meta.url),'utf8'));
@@ -107,4 +107,12 @@ test('the FEC read takes every page and stops on an error', async ()=>{
 test('the monthly job runs it', async ()=>{
   const {JOBS}=await import('../scripts/autopilot.mjs');
   assert.deepEqual(JOBS.find(j=>j.key==='race-2028').steps,[['scripts/build-race-2028.mjs']]);
+});
+
+test('a read with no filers is a failed read: the saved list is kept (it was overwritten with an empty one on Jan. 1, 2027)',()=>{
+  assert.equal(usableFecRead({filedTotal:0,candidates:[]}),false);
+  assert.equal(usableFecRead({filedTotal:580,candidates:[]}),false);
+  assert.equal(usableFecRead({filedTotal:580,candidates:[{id:'P1',name:'A',raised:5}]}),true);
+  assert.equal(usableFecRead(null),false);
+  assert.ok(fec.candidates.length>0&&fec.filedTotal>0,'the saved copy itself is not empty');
 });

@@ -72,6 +72,9 @@ export function buildRace(people,fec,{min=MIN_RAISED}={}){
     counts:{filed:count('filed'),considering:count('considering'),media:count('media')},parties:byParty};
 }
 
+// A read that came back with no filers at all is a failed read, not news: 580 filers don't become 0 overnight. Jan. 1, 2027 one did, and the
+// saved list of 249 people who reported money was overwritten with an empty one. Unknown is not none: keep the saved copy.
+export const usableFecRead=got=>Array.isArray(got?.candidates)&&got.candidates.length>0&&Number(got.filedTotal)>0;
 // Every page of the FEC's totals; a page that fails stops the run, so a half list is never saved.
 export async function readFec(key,{fetchImpl=fetch,sleep=ms=>new Promise(z=>setTimeout(z,ms))}={}){
   const out=[];let pages=1,total=null;
@@ -97,6 +100,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     if(!key){console.log('The FEC read needs FEC_API_KEY (in .dev.vars, as for the other FEC jobs). Built from the saved copy instead.');}
     else{
       try{const got=await readFec(key);
+        if(!usableFecRead(got))throw new Error(`it listed ${got?.filedTotal??0} filers, which can't be right`);
         fec={note:fec.note,read:new Date().toISOString().slice(0,10),filedTotal:got.filedTotal,candidates:got.candidates.filter(c=>c.raised>0)};
         write(FEC_FILE,fec);console.log(`FEC: ${got.filedTotal} Form 2 filers for President, 2028; ${fec.candidates.length} reported money.`);}
       catch(e){console.log(`The FEC couldn't be read (${e.message}). Built from the saved copy of ${fec.read}; nothing in it changed.`);}
