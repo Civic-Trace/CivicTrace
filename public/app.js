@@ -5320,7 +5320,7 @@ function renderBill(id){
       return (known.map(pid=>`<a class="lg-pc lg-p${esc(byId[pid].party)}" href="#${esc(pid)}">${esc(byId[pid].name)}</a>`).join('')||(rest.length?'':'<span class="muted small">None</span>'))
         +(rest.length?`<details class="lg-rest"><summary>${known.length?'+ ':''}${rest.length} other member${rest.length===1?'':'s'}</summary><p>${rest.map(pid=>BASIC[pid]?`<a href="#${esc(pid)}">${esc(lgName(pid))}</a>`:esc(lgName(pid))).join(', ')}</p></details>`:'');};
     const yea=side('Yea'),nay=side('Nay'),tot=w=>['R','D','I'].reduce((t,p)=>t+(v.party?.[p]?.[w]||0),0),of=(list,w)=>tot(w)>list.length?` of ${tot(w)}`:'';
-    return `<div class="lg-vote"><div class="lg-vh"><b>${esc(v.chamber)}: ${esc(v.short||v.question||'Roll call')}</b><span>${fmtDate(v.date)} · ${esc(v.result||'')} · <a href="${esc(voteUrl(v))}" target="_blank" rel="noopener">Roll call ↗</a></span></div>
+    return `<div class="lg-vote"><div class="lg-vh"><b>${esc(v.chamber)}</b><span>${fmtDate(v.date)} · ${esc(v.result||'')} · <a href="${esc(voteUrl(v))}" target="_blank" rel="noopener">Roll call ↗</a></span></div>
       ${v.question?`<div class="small muted">${esc(v.question)}</div>`:''}${bars}
       ${yea.length||nay.length?`<div class="lg-who"><div><span class="lg-k">Yea (${yea.length}${of(yea,'Yea')})</span>${chips(yea)}</div><div><span class="lg-k">Nay (${nay.length}${of(nay,'Nay')})</span>${chips(nay)}</div></div>`:''}</div>`;};
   const groupLine=g=>{const info=groupInfo(DATA,g.group),m=g.money,hv=helpedVoted(b,g);
