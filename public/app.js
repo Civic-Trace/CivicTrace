@@ -5268,8 +5268,17 @@ function renderLegislation(init){
   const bills=lgBills();
   app.innerHTML=gridHTML(bills,lgState);
   const page=app.querySelector('.lg-page');
-  const redraw=()=>{const list=filterBills(bills,lgState);$('#lg-cards').innerHTML=list.length?list.map(lgCardHTML).join(''):'<p class="muted">No bill matches.</p>';
+  // Cards a batch at a time (Jan. 1, 2027): 1,700 bills drawn at once made a page 390,000 pixels tall on a desktop. The first 24, then 48
+  // more each time the end comes near or "Show more" is pressed; a new search, sort or filter starts over.
+  let shown=24,list=[];const more=document.createElement('div');more.className='lg-more';more.style.cssText='text-align:center;margin:18px 0';
+  more.innerHTML='<button type="button" class="btn">Show more</button>';
+  const drawCards=()=>{$('#lg-cards').innerHTML=list.length?list.slice(0,shown).map(lgCardHTML).join(''):'<p class="muted">No bill matches.</p>';
+    if(list.length>shown){$('#lg-cards').after(more);more.hidden=false;}else more.hidden=true;};
+  more.querySelector('button').addEventListener('click',()=>{shown+=48;drawCards();});
+  if(typeof IntersectionObserver!=='undefined'){new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)&&!more.hidden){shown+=48;drawCards();}},{rootMargin:'600px'}).observe(more);}
+  const redraw=()=>{list=filterBills(bills,lgState);shown=24;drawCards();
     $('#lg-count').textContent=list.length===bills.length?`${bills.length} bills · ${bills.filter(b=>b.st.key==='law').length} became law`:`${list.length} of ${bills.length} bills`;};
+  redraw();
   $('#lg-q').addEventListener('input',e=>{lgState.q=e.target.value;redraw();});
   page.addEventListener('change',e=>{const k=e.target.dataset.lg;if(k){lgState[k]=e.target.value;redraw();}});
   const open=c=>{location.hash=`#legislation-${c.dataset.bill}`;};

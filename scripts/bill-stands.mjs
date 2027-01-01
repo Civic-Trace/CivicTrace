@@ -21,6 +21,7 @@ import {voteBill} from '../public/scoring.js';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 const P=f=>f.startsWith('/')?f:root+f;
+import {EXTRA_GROUPS} from '../public/bills.js';
 export const RESEARCH='public/research.json',LOG='data/bill-stands-log.json',QUEUE='data/bill-stands-queue.json',INPUT='.local/bill-stands.json',
   REPORT='.local/bill-stands-report.md',TARGETS='.local/bill-stands-targets.md';
 export const DIRECT=['letter','key-vote-alert','press-release','testimony','statement','scorecard'];
@@ -156,7 +157,7 @@ function main(){
   }
   const file=a.find(x=>!x.startsWith('--'))||INPUT,input=readJSON(file,null);
   if(!input){console.log(`No file at ${file}: nothing checked.`);process.exitCode=1;return;}
-  const r=run(input,readJSON(RESEARCH),today(),readJSON('public/group-ratings.json',{}).groups||{}),text=report(r,input);console.log(text);
+  const r=run(input,readJSON(RESEARCH),today(),{...(readJSON('public/group-ratings.json',{}).groups||{}),...EXTRA_GROUPS}),text=report(r,input);console.log(text);
   if(flag('--dry-run'))return;
   fs.mkdirSync(P('.local'),{recursive:true});fs.writeFileSync(P(REPORT),text);
   const fresh=readJSON(RESEARCH),fe=new Map(fresh.billIndex.map(b=>[b.id,b]));

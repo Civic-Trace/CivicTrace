@@ -1,0 +1,6 @@
+{
+ "note": "Signings reported by an official source other than a White House briefing (a committee's or agency's own release), until GovInfo records them. scripts/white-house-signed.mjs reads this with the White House lists. Each: {id, num, name, date, url, srcName, approx: true when the release doesn't give the signing date}.",
+ "items": [
+  {"id":"119-hr-7613","num":"H.R. 7613","name":"ROTOR Act","date":"2026-12-31","url":"https://www.commerce.senate.gov/press/rep/release/president-trump-signs-rotor-act-into-law-enacting-critical-aviation-safety-reform/","srcName":"the Senate Commerce Committee's release \"President Trump Signs ROTOR Act into Law\"","approx":true}
+ ]
+}

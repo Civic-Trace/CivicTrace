@@ -35,7 +35,7 @@ test('commitments: promises, stances and refusals, not reports or opinions',()=>
 test('bills: numbers and names, without the made-up ones',()=>{
   assert.deepEqual(F.billNumbers("From CPR News's 2026 Senate voter guide",'2026-08-01'),[]);
   assert.deepEqual(F.billNumbers('I will vote against H.R. 3746.','2023-05-30'),['118-hr-3746']);
-  assert.deepEqual(F.namedBills('We passed the Laken Riley Act.','2025-01-08',names),['119-s-5']);
+  assert.deepEqual(F.namedBills('We passed the Laken Riley Act.','2025-01-08',names),['119-s-5','119-hr-29']);
   assert.deepEqual(F.namedBills('I will not vote for the GENIUS Act as written.','2025-07-10',names),['119-s-1582']);
   assert.deepEqual(F.namedBills('We need fiscal responsibility in Washington.','2023-05-01',names),[]);
   assert.deepEqual(F.namedBills('The One Big Beautiful Bill is a disaster.','2025-06-01',names),['119-hr-1']);

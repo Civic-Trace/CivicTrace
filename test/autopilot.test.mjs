@@ -48,7 +48,7 @@ test('a weekly job runs from its weekday and hour; the new-legislation scan is d
   const j=job('new-legislation');
   assert.equal(j.when,'day');
   const steps=j.steps(at('2026-12-14T07:05:00'));
-  assert.deepEqual(steps.map(s=>s[0]),['scripts/build-bill-index.mjs','scripts/scan-legislation.mjs'],'the bills are read again first');
+  assert.deepEqual(steps.map(s=>s[0]),['scripts/build-bill-index.mjs','scripts/scan-legislation.mjs','scripts/white-house-signed.mjs'],'the bills are read again first, then the White House signing lists');
   assert.deepEqual(steps[0].slice(1),['--from','119','--to','119']);
 });
 
