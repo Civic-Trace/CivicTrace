@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {employerOf} from '../scripts/employers.mjs';
-import {giftLine,addGift,newTally,summarize} from '../scripts/build-employers.mjs';
+import {giftLine,addGift,newTally,summarize,fetchToFile} from '../scripts/build-employers.mjs';
 
 test('the same company written several ways counts once; a non-answer is never an employer',()=>{
   for(const s of ['GOOGLE','Google LLC','GOOGLE INC.','Alphabet Inc'])assert.equal(employerOf(s).label,'Google',s);
@@ -52,4 +52,37 @@ test('an employer that is a street address behind one or two gifts is not ranked
   assert.equal(identifiesDonor('Zelda Q Pemberton',1),false,'a name not on the list is shown');
   assert.ok(JSON.parse((await import('node:fs')).readFileSync(new URL('../data/employer-withheld.json',import.meta.url),'utf8')).hashes.every(x=>/^[0-9a-f]{64}$/.test(x)),'only hashes in the data file');
   for(const n of ['Google','Quinn Emanuel','Y Combinator','3M','Route 66 Diner','Hess Corp'])assert.equal(identifiesDonor(n,1),false,n);
+});
+
+// The FEC's 2.7 GB gifts file: a connection that drops partway ("terminated") carries on from the saved bytes instead of failing.
+import fs from 'node:fs';import os from 'node:os';import path from 'node:path';
+const DATA=Buffer.from('0123456789'.repeat(100));
+function fakeServer({dropAt=[],honorRange=true}={}){
+  const calls=[];const drops=[...dropAt];
+  const fetchFn=async(url,opt={})=>{
+    const m=/bytes=(\d+)-/.exec(opt.headers?.Range||'');const start=m&&honorRange?Number(m[1]):0;calls.push(m?Number(m[1]):0);
+    if(start>=DATA.length)return {ok:false,status:416,body:null};
+    const drop=drops.length?drops.shift():null;
+    const chunk=DATA.subarray(start,drop==null?DATA.length:drop);
+    let sent=false;const body=new ReadableStream({pull(c){if(!sent){sent=true;c.enqueue(new Uint8Array(chunk));return;}return new Promise(r=>setTimeout(()=>{if(drop!=null)c.error(new TypeError('terminated'));else c.close();r();},20));}});
+    return {ok:true,status:m&&honorRange?206:200,body};
+  };
+  return {fetchFn,calls};
+}
+const tmp=()=>path.join(fs.mkdtempSync(path.join(os.tmpdir(),'emp-')),'indiv26.zip');
+const quiet={log(){},wait:async()=>{}};
+
+test('a download that drops twice resumes from the bytes saved and ends with the whole file',async()=>{
+  const {fetchFn,calls}=fakeServer({dropAt:[300,700]});const f=tmp();
+  await fetchToFile('http://x/indiv26.zip',f,{fetchFn,...quiet});
+  assert.deepEqual(fs.readFileSync(f),DATA);assert.deepEqual(calls,[0,300,700]);assert.equal(fs.existsSync(f+'.part'),false);
+});
+test('a server that ignores Range starts the file again rather than gluing two copies together',async()=>{
+  const {fetchFn}=fakeServer({dropAt:[300],honorRange:false});const f=tmp();
+  await fetchToFile('http://x/a',f,{fetchFn,...quiet});assert.deepEqual(fs.readFileSync(f),DATA);
+});
+test('a connection that keeps dropping without any progress still fails (no endless loop), and an HTTP 404 fails at once',async()=>{
+  const dead=async()=>{throw new TypeError('terminated');};let n=0;
+  await assert.rejects(fetchToFile('http://x/a',tmp(),{fetchFn:async()=>{n++;return dead();},retries:3,...quiet}),/terminated/);assert.equal(n,4);
+  let m=0;await assert.rejects(fetchToFile('http://x/a',tmp(),{fetchFn:async()=>{m++;return {ok:false,status:404,body:null};},...quiet}),/HTTP 404/);assert.equal(m,1);
 });
