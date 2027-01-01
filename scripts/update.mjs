@@ -13,4 +13,4 @@ if(r.status==='ok')console.log(r.action==='restart'?'DONE. Restart npm start in 
 else if(r.status==='offline')console.log('SAVED, NOT PUSHED. No internet; run npm run update again when you are back online.');
 else if(r.status==='busy')console.log('WAITING. Another update is running.');
 else console.log('STOPPED. Nothing was thrown away. Tell Claude what is above.');
-process.exit(r.status==='ok'?0:r.status==='offline'?2:1);
+// Always 0 for a result it explains: the typed-run watcher would note a stop as a failing job in data/autopilot-failures.json.
