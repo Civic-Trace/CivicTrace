@@ -5,6 +5,9 @@
   "year": 2026,
   "historyFrom": 2016,
   "reviewedAt": "November 19, 2026",
+  "campaignSitesById": {
+    "beanil": "https://www.melissabeanforcongress.com/"
+  },
   "people": [
     {
       "id": "ossoff",
@@ -3706,7 +3709,7 @@
         "feed": null
       },
       "stateLeg": null,
-      "campaignSite": null,
+      "campaignSite": "https://www.davemccormickpa.com/",
       "openstates": null,
       "legiscan": null,
       "stateLegYears": null
@@ -16337,7 +16340,7 @@
       },
       "stateLeg": null,
       "stateLegYears": null,
-      "campaignSite": null,
+      "campaignSite": "https://mattfortn.com/",
       "openstates": null,
       "legiscan": null
     },
@@ -19173,6 +19176,7 @@
         2000
       ],
       "openstates": null,
+      "campaignSite": "https://www.hildasolis.com/",
       "legiscan": null
     },
     {
