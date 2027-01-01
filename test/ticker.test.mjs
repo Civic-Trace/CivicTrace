@@ -16,7 +16,7 @@ import senateFile from '../public/senate.json' with {type:'json'};
 const senate=withRemovedSenate(senateFile);
 import {TICKER,raceItems,siteItems,ratingItems,liveItems,newsItems,fecItems,legalItems,allItems,stripData,stripHTML,cardItems,cardHTML,cardsHTML,amountShort,assetShort,pacShort,latestHTML,shortDate,mountTicker,mountCards,isFresh,seatLabel,pagePeople} from '../public/ticker.js';
 import {tickerRecent,tickerMerge,tickerList,getTicker,feedSignature,statement,TICKER_KINDS,TICKER_DAYS,TICKER_VERSION} from '../src/refresh.mjs';
-import {promiseTopic,conflictWhy} from '../public/ticker.js';
+import {promiseTopic} from '../public/ticker.js';
 import {openDatabase} from '../scripts/sqlite.mjs';
 
 const people=new Map();for(const p of [...house.members,...senate.senators,...research.cands,...research.members])people.set(p.id,p);
@@ -267,22 +267,15 @@ test('Eulerpool\'s daily list adds the trades it matched to members; one their o
   assert.deepEqual(merged.map(x=>[x.subject,x.ticker,x.src||'own']),[['begich','AAPL','eulerpool'],['begich','NVDA','own'],['ossoff','NVDA','eulerpool']],'the copy of their own report\'s trade is dropped');
 });
 
-test('Conflicts of Interest scores and README site updates from news.json become cards',()=>{
-  const now=Date.parse('2026-11-25T18:00:00Z'),people=new Map([['hickenlooper',{id:'hickenlooper',name:'John W. Hickenlooper',short:'Hickenlooper',party:'D',state:'CO',chamber:'S'}],['barr',{id:'barr',name:'Andy Barr',party:'R',state:'KY'}]]);
-  const news={items:[{key:'conflict:hickenlooper:76',kind:'conflict',id:'hickenlooper',from:null,to:76,why:'2 interested organizations: Liberty Media, Chipotle Mexican Grill',date:'2026-11-25',seen:'2026-11-25T12:00:00Z'},
-    {key:'conflict:barr:100',kind:'conflict',id:'barr',from:null,to:100,why:'nothing on their report',date:'2026-11-25',seen:'2026-11-25T12:00:00Z'},
+test('site updates from news.json become cards, and a Conflicts of Interest item (a part of the Ethics Record, not a score) gets none',()=>{
+  const now=Date.parse('2026-11-25T18:00:00Z'),people=new Map([['hickenlooper',{id:'hickenlooper',name:'John W. Hickenlooper',short:'Hickenlooper',party:'D',state:'CO',chamber:'S'}]]);
+  const news={items:[{key:'conflict:hickenlooper:76',kind:'conflict',id:'hickenlooper',from:null,to:76,why:'Ties to 2 groups with business before their committees: Liberty Media, Chipotle Mexican Grill',date:'2026-11-25',seen:'2026-11-25T12:00:00Z'},
     {key:'site:2026-11-19:x',kind:'site',date:'2026-11-19',headline:'Alaska is called',seen:'2026-11-25T12:00:00Z'}]};
   const items=newsItems(news,{now,people});
-  const c=items.find(x=>x.kind==='conflict'&&x.id==='hickenlooper');
-  assert.equal(c.href,'#hickenlooper-aboveboard');assert.equal(c.order,1,'a score with interested organizations before a clean 100');
-  assert.match(cardHTML(c,{people}),/Ethics Record · Nov 25.*<div>Conflicts of Interest<\/div>.*Newly scored.*76 <small>of 100<\/small>.*Ties to 2 groups with business before their committees: Liberty Media, Chipotle Mexican Grill/s,'labeled with the score it\'s part of (Dec. 2, 2026); older wording rewritten');
-  assert.match(cardHTML(items.find(x=>x.id==='barr'),{people}),/No ties to groups with business before their committees/);
-  assert.match(c.parts[1],/^ Ethics Record: Conflicts of Interest 76 of 100 — Ties to 2 groups/);
-  assert.equal(conflictWhy('1 interested organization: Acme'),'Ties to 1 group with business before their committees: Acme');
-  assert.equal(conflictWhy('Ties to 3 groups with business before their committees: A, B, C'),'Ties to 3 groups with business before their committees: A, B, C','new wording kept');
+  assert.ok(!items.some(x=>x.kind==='conflict'),'no card for a part of a score (since Jan. 1, 2027)');
   const s=items.find(x=>x.kind==='site');assert.equal(s.at,null,'a site update goes by its own date');
   assert.match(cardHTML(s,{people}),/Site update · Nov 19.*Alaska is called/s);
-  assert.ok(cardItems(items).some(x=>x.kind==='site')&&cardItems(items).some(x=>x.kind==='conflict'));
+  assert.ok(cardItems(items).some(x=>x.kind==='site'));
 });
 
 test('the Latest updates cards\' arrows: up or down from the last result, green or red by what\'s better, neutral for money',async()=>{
