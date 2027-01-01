@@ -113,3 +113,22 @@ test('a pension paid out by a bank or insurer is the plan\'s paying agent, set a
   assert.equal(itemSkip(inc('Northern Trust Company Wilmington, DE','Salary'),P),null,'pay for work is not a pension');
   assert.equal(itemSkip({kind:'agreements',year:2025,x:{terms:'The Anschutz Corporation Denver, CO · Continuing participation in an employee benefit plan'}},P),null);
 });
+
+test('a half whose every item is set aside has no number, even when the other half was looked up (Jan. 1, 2027)',async()=>{
+  const {conflictsComponent}=await import('../public/integrity.js');
+  const m={id:'x',name:'Pat Doe',report:{year:2025,url:'https://example.gov/r'},committees:['SSBK'],items:[
+    {kind:'agreements',year:2025,x:{terms:'Kentucky Employees Retirement System · State pension'}},
+    {kind:'travel',year:2025,x:{source:'Aspen Institute',from:'2025-01-01',to:'2025-01-03',value:500}}]};
+  const decisions={'Aspen Institute':{interested:false,why:'No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025',auto:true}};
+  const rec=buildRecord(m,decisions,'2027-01-01',m,{});
+  assert.ok(!rec.nothingChecked,'the travel was looked up, so the report as a whole was checked');
+  assert.equal(rec.outsideNothingChecked,true);assert.ok(!rec.giftsNothingChecked);
+  const c=conflictsComponent({id:'x'},{people:{x:rec}});
+  assert.equal(c.complete,true);assert.equal(c.outside,null,'no Outside Income & Conflicts number');assert.match(c.outsideWhy,/nothing was checked/);
+  assert.equal(c.gifts,0);assert.equal(c.value,100,'the gifts half alone still scores');
+  const both=buildRecord({...m,items:[m.items[0]]},{},'2027-01-01',m,{});
+  assert.equal(both.nothingChecked,true);
+  const none=conflictsComponent({id:'x'},{people:{x:{...rec,giftsNothingChecked:true}}});
+  assert.equal(none.complete,false);assert.match(none.why,/nothing was checked/);
+  const empty=buildRecord({...m,items:[]},{},'2027-01-01',m,{});assert.ok(!empty.outsideNothingChecked&&!empty.giftsNothingChecked,'an empty half read in full is not "nothing checked"');
+});
