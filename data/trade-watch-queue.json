@@ -11040,7 +11040,27 @@
    "amount": "$1K–$15K",
    "filing": "https://efdsearch.senate.gov/search/view/ptr/3018731b-fdd3-4f8a-9646-62d4a653b979/",
    "foundBy": "Disclosed"
+  },
+  {
+   "id": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038123.pdf|2026-12-15|promissorynote|exchange|$500K–$1M|member#1",
+   "status": "accepted",
+   "found": "2027-01-01",
+   "person": "messmer",
+   "name": "Mark B. Messmer",
+   "chamber": "H",
+   "owner": "member",
+   "ownerAsFiled": "self",
+   "asset": "2026 Promissory Note",
+   "ticker": null,
+   "kind": "bond",
+   "side": "exchange",
+   "traded": "2026-12-15",
+   "disclosed": "2026-12-30",
+   "daysToDisclose": 15,
+   "amount": "$500K–$1M",
+   "filing": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038123.pdf",
+   "foundBy": "Disclosed"
   }
  ],
- "built": "2026-12-31"
+ "built": "2027-01-01"
 }
