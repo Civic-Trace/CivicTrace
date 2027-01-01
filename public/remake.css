@@ -181,6 +181,17 @@ input, select { font-family: inherit; }
 .ta-kind { display: grid; gap: 6px; align-content: start; padding: 16px 18px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); }
 .ta-kind p { margin: 0; font-size: .9rem; color: var(--ink-2); }
 .ta-kind .ta-src { font-size: .8rem; color: var(--muted); }
+.wc-list { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); overflow: hidden; }
+.wc-row { display: grid; grid-template-columns: 150px minmax(0, 1.1fr) minmax(0, 1fr); gap: 4px 20px; align-items: start; padding: 8px 16px; border-top: 1px solid var(--line); }
+.wc-row:first-child { border-top: 0; }
+.wc-row .ta-pill { font-size: .64rem; padding: 2px 7px; margin-top: 2px; justify-self: start; white-space: nowrap; }
+.wc-main { display: grid; gap: 1px; }
+.wc-main b { font-size: .95rem; }
+.wc-what { font-size: .86rem; color: var(--ink-2); }
+.wc-who { display: grid; gap: 1px; font-size: .86rem; }
+.wc-who strong { font-weight: 600; color: var(--ink); }
+.wc-who .ta-src { font-size: .78rem; color: var(--muted); }
+@media (max-width: 720px) { .wc-row { grid-template-columns: 1fr; gap: 3px; padding: 10px 14px; } }
 .ta-pill { width: max-content; font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; padding: 3px 8px; border-radius: 999px; border: 1px solid currentColor; }
 .ta-pill.yes, .ta-mk.yes { color: var(--good); }
 .ta-pill.yes { background: var(--good-soft); }
