@@ -24,6 +24,7 @@
 // Nothing else goes on the site by itself. Anything else (a bill still moving, a new roll call) goes on the site only when approved. Items wait in data/legislation-queue.json; every decision is kept in
 // data/legislation-reviews.json, so a decided item never comes back (a rejected bill comes back once, if it becomes law).
 //   npm run bills:scan                                  scan since the last scan (10 days the first time, at most 21)
+//   (a signing counts as new for 14 days before the window starts, since GovInfo can record it days late)
 //   npm run bills:scan -- --since 2026-11-16 --until 2026-12-06 --dry   any window, printed and not saved
 //   npm run bills:scan -- --list                        what's waiting
 //   npm run bills:scan -- --approve 1,3                 a new bill onto the Legislation tab (public/research.json billIndex)
@@ -129,6 +130,12 @@ export function siteOf(research){
 }
 const voteKey=v=>`${v.ch}-${v.c}-${v.session||(Number(String(v.date).slice(0,4))%2===0?2:1)}-${v.roll}`;
 const inWindow=(d,from,to)=>d&&d>=from&&d<=to;
+// GovInfo can record a signing days after it happened (73 laws signed Dec. 30, 2026 weren't in its files when the next scans ran,
+// and a scan only looks back one day), so a signing counts as new for 14 days before the window starts. A bill already on the
+// tab as law, or already decided, doesn't come back.
+export const LAW_BACK=14;
+const backFrom=from=>new Date(Date.parse(from)-LAW_BACK*864e5).toISOString().slice(0,10);
+const lawInWindow=(d,from,to)=>inWindow(d,backFrom(from),to);
 
 // One roll call as the queue shows it: the step's text when the step names it, else the chamber and number.
 function rollLine(b,v){
@@ -150,13 +157,13 @@ export function scanBills(bills,{from,to,research,amendments=[]}){
   const items=[],skipped=[],voiceOnly=[];
   for(const b of bills){
     const steps=(b.steps||[]).filter(s=>inWindow(s.date,from,to)),rolls=(b.votes||[]).filter(v=>inWindow(v.date,from,to));
-    if(!steps.length&&!rolls.length)continue;
     const lawStep=(b.steps||[]).find(s=>s.what==='law');
+    if(!steps.length&&!rolls.length&&!(lawStep&&lawInWindow(lawStep.date,from,to)))continue;
     const onSite=site.keys.get(b.id);
     if(onSite){
       // a bill the tab already has: new roll calls, and a law it doesn't show yet
       const fresh=rolls.filter(v=>!site.votes.has(voteKey({...v,c:v.c||b.c})));
-      const lawNew=lawStep&&((inWindow(lawStep.date,from,to)&&onSite.status!=='law')||(onSite.lawPending&&!onSite.law&&lawStep.law));
+      const lawNew=lawStep&&((lawInWindow(lawStep.date,from,to)&&onSite.status!=='law')||(onSite.lawPending&&!onSite.law&&lawStep.law));
       if(!fresh.length&&!lawNew)continue;
       items.push({kind:'update',id:b.id,site:onSite.id,num:billNum(b),title:onSite.title,
         ...(lawNew?lawOf(lawStep):{}),rolls:fresh.map(v=>rollLine(b,v)),
@@ -165,7 +172,7 @@ export function scanBills(bills,{from,to,research,amendments=[]}){
     }
     const why=ruleOne(b);
     if(why){if(rolls.length||lawStep)skipped.push({id:b.id,num:billNum(b),title:shortNames(b)[0]?.title||b.title,why});continue;}
-    const law=lawStep&&inWindow(lawStep.date,from,to);
+    const law=lawStep&&lawInWindow(lawStep.date,from,to);
     if(!law&&!rolls.length){if(steps.some(s=>s.what==='passed'||s.what==='agreed'))voiceOnly.push({id:b.id,num:billNum(b),title:shortNames(b)[0]?.title||b.title});continue;}
     const n=namesOf(b);
     const sameAs=[...new Set(shortNames(b).filter(x=>x.rank>=3).flatMap(x=>byShort.get(normTitle(x.title))||[]))].filter(id=>id!==b.id);

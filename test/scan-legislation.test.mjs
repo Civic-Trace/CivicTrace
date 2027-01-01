@@ -202,3 +202,15 @@ test('a signing recorded as "Signed by President" before its Public Law number i
   const o2=autoApplyLaws({items:[{...up,n:1}]},{decisions:[]},{billIndex:[{id:'119-hr-1',title:'T',status:'not',stage:'Passed the House'}]},'2026-12-30');
   assert.deepEqual([o2.research.billIndex[0].status,o2.research.billIndex[0].lawPending,o2.research.billIndex[0].law],['law',true,undefined]);
 });
+
+test('a law GovInfo records late is still caught: signed Dec. 30, first seen by a scan whose window starts Dec. 31',()=>{
+  const late={id:'119-s-1744',c:119,t:'s',n:1744,title:'PORCUPINE Act',short:['PORCUPINE Act'],names:[{type:'Short Title(s) as Enacted',title:'PORCUPINE Act'}],
+    steps:[{date:'2025-12-11',ch:'S',what:'passed',roll:null,text:'Passed Senate by Unanimous Consent.'},{date:'2026-12-30',ch:null,what:'law',roll:null,text:'Signed by President.'}],votes:[]};
+  const scan=(from,to)=>scanBills([late],{from,to,research:{billIndex:[],votes:[],hvotes:[]}}).items.find(x=>x.id==='119-s-1744');
+  const it=scan('2026-12-31','2027-01-01');
+  assert.ok(it,'found although the signing is a day before the window');assert.equal(it.status,'law');assert.equal(it.date,'2026-12-30');
+  assert.equal(scan('2027-02-01','2027-02-02'),undefined,'a signing from weeks ago is not pulled back in');
+  const onTab={billIndex:[{id:'119-s-1744',title:'PORCUPINE Act',status:'not'}],votes:[],hvotes:[]};
+  assert.equal(scanBills([late],{from:'2026-12-31',to:'2027-01-01',research:onTab}).items[0].kind,'update','a listed bill not yet shown as law is updated');
+  assert.equal(scanBills([late],{from:'2026-12-31',to:'2027-01-01',research:{billIndex:[{id:'119-s-1744',title:'PORCUPINE Act',status:'law',law:'Public Law 119-1'}],votes:[],hvotes:[]}}).items.length,0,'already law on the tab: nothing');
+});
