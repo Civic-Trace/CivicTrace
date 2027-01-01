@@ -3240,3 +3240,6 @@ tr.lost-head td { padding-top: 14px; }
 .party-sub { margin: 18px 0 10px; font: 700 .8rem/1 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
 .party-sub span { color: var(--muted); font-weight: 600; margin-left: 4px; }
 .st2-jump b { font-weight: 800; margin-left: 2px; }
+
+/* Trackers About: let the intro run the full content width so it reads in two lines. */
+#trackers-about > .intro { max-width: none; }
