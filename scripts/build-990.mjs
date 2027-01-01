@@ -108,7 +108,8 @@ async function main(){
   const now=Date.now(),year=new Date(now).getUTCFullYear(),years=[year-2,year-1,year];
   fs.mkdirSync(DIR,{recursive:true});
   const hand=readJSON(path.join(ROOT,'data','nonprofit-eins.json'),{groups:{}}),why=new Map(),add=(ein,w)=>(why.get(ein)||why.set(ein,new Set()).get(ein)).add(w);
-  const groups=Object.fromEntries(Object.entries(hand.groups).map(([k,g])=>[k,normEIN(g.ein)]));
+  // "pending": a group's nonprofit arm added since the last run here (Jan. 1, 2027); this run reads it, then it moves up to "groups".
+  const groups=Object.fromEntries(Object.entries({...hand.groups,...(hand.pending||{})}).map(([k,g])=>[k,normEIN(g.ein)]));
   for(const [k,e] of Object.entries(groups))add(e,'A tracked group\'s nonprofit arm');
   const ref=await fromRefresh();for(const [e,x] of ref.eins)add(e,x.why);
   const files=[];for(const y of years){const f=await indexFile(y,now);if(f)files.push(f);}

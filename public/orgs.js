@@ -10,6 +10,8 @@ import {RATING_STANCES} from './rating-stances.js';
 
 // The groups whose scorecards and key-vote letters are collected (research.json groupPos), by key.
 export const GROUP_ABOUT={
+  nada:'Trade association of about 16,000 new-car and truck dealers. It lobbies Congress on auto sales, fuel and vehicle rules.',
+  ifa:'Trade association of franchise companies and their franchisees. It lobbies Congress on franchise and small-business rules.',
   aflcio:'Federation of U.S. labor unions; its political program backs candidates it sees as pro-worker.',
   afp:'Conservative, libertarian-leaning advocacy network founded with support from Charles and David Koch; backs lower taxes and less regulation.',
   afscme:'Labor union of state, county and city government workers and health-care workers.',

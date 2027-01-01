@@ -91,5 +91,7 @@ test('the site\'s file: tracked groups, names, and grants between the nonprofits
 test('public/nonprofits.json: every tracked group with a nonprofit arm on file has its return',()=>{
   const hand=JSON.parse(fs.readFileSync('data/nonprofit-eins.json','utf8')),d=JSON.parse(fs.readFileSync('public/nonprofits.json','utf8'));
   for(const [k,g] of Object.entries(hand.groups)){assert.equal(d.groups[k],normEIN(g.ein),k);assert.ok(d.orgs[normEIN(g.ein)],`${k}'s return was read`);}
+  // Pending: added, not read yet (npm run nonprofits:990 on the Mac reads it, then it moves up to "groups"). Once read it must be complete.
+  for(const [k,g] of Object.entries(hand.pending||{})){assert.ok(!(k in hand.groups),`${k} is both pending and listed`);if(d.orgs[normEIN(g.ein)])assert.equal(d.groups[k],normEIN(g.ein),k);}
   for(const o of Object.values(d.orgs))assert.ok(o.taxYear>=2022&&o.form&&o.political&&o.grants,o.ein);
 });
