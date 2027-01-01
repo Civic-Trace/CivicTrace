@@ -2,6 +2,9 @@
 
 Each dated line below becomes a "Site update" card on the home page and the Latest updates page, its bold title as the headline (`scripts/build-news.mjs`, through `public/news.json`, rebuilt daily while `npm start` runs). Write the title as a headline. A maintenance-only line ends with `<!-- not news -->` and is left out. Newest first, under a heading for its month (`## November 2026`).
 
+## January 2027
+- **Jan. 1: The weekly donor-employers download now carries on after a dropped connection.** The FEC's 2.7 GB gifts file used to fail with "terminated" if the connection dropped once; it now resumes from what it already saved. <!-- not news -->
+
 ## December 2026
 - **Dec. 31: The weekly campaign-website catch-up no longer overruns its time limit.** Its waits for a slow Wayback Machine now stop short of the 5-hour cap instead of running past the 6-hour kill. <!-- not news -->
 
