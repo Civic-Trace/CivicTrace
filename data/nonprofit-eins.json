@@ -32,7 +32,11 @@
     "phrma": {"ein": "530241211", "name": "Pharmaceutical Research and Manufacturers of America"},
     "sba": {"ein": "541850126", "name": "Susan B Anthony List Inc (SBA Pro-Life America)"},
     "everytown": {"ein": "208802884", "name": "Everytown for Gun Safety Action Fund Inc"},
-    "jstreet": {"ein": "261507828", "name": "J Street"}
+    "jstreet": {"ein": "261507828", "name": "J Street"},
+    "naco": {"ein": "530190321", "name": "National Association of Counties"},
+    "aapc": {"ein": "271157879", "name": "American Automotive Policy Council Inc"},
+    "ifa": {"ein": "366108621", "name": "International Franchise Association Inc"},
+    "nada": {"ein": "530114725", "name": "National Automobile Dealers Association"}
   },
   "notFound": {
     "afscme": "The national union's own 990 filer isn't confirmed: several AFSCME councils share the name.",
@@ -42,11 +46,5 @@
     "alpa": "Air Line Pilots Association: the international union files under the same name as dozens of local councils, so no single EIN was confirmed; a person picks the right one.",
     "safe": "Securing America's Future Energy: its nonprofit arms are charities (501(c)(3)) or an Alliance (501(c)(4)) not confirmed as the one that does its politics.",
     "thorn": "Thorn is a charity (501(c)(3)) with no political arm."
-  },
-  "pending": {
-    "naco": {"ein": "530190321", "name": "National Association of Counties"},
-    "aapc": {"ein": "271157879", "name": "American Automotive Policy Council Inc"},
-    "ifa": {"ein": "366108621", "name": "International Franchise Association Inc"},
-    "nada": {"ein": "530114725", "name": "National Automobile Dealers Association"}
   }
 }
