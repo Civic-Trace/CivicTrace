@@ -358,7 +358,10 @@ export function campaignPosts(db,person,year){
 // yet (has(id) false) goes first. config: data/config.json's people, for their campaign sites.
 export function campaignPeople({research,senate,house,elect,config,former=new Set()},{everyone=false,only=null,has=()=>false}={}){
   const cfg=new Map((config?.people||[]).map(p=>[p.id,p])),seen=new Set(),out=[];
-  const add=p=>{if(!p?.id||seen.has(p.id))return;seen.add(p.id);out.push({...p,...(cfg.get(p.id)||{}),seat:p.seat,since:p.since});};
+  // A person with no entry in config.people (a member-elect read only for the campaign text) gets their campaign website
+  // from config.campaignSitesById: {"beanil": "https://…"} (since Jan. 1, 2027).
+  const byId=config?.campaignSitesById||{};
+  const add=p=>{if(!p?.id||seen.has(p.id))return;seen.add(p.id);const o={...p,...(cfg.get(p.id)||{}),seat:p.seat,since:p.since};if(!o.campaignSite&&byId[p.id])o.campaignSite=byId[p.id];out.push(o);};
   for(const p of [...(research?.members||[]),...(research?.cands||[])])add(p);
   if(everyone){
     for(const p of senate?.senators||[])add({...p,chamber:'S',seat:p.class?`Class ${p.class}`:p.seat,inOffice:true});
