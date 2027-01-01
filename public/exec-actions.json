@@ -1,6 +1,6 @@
 {
  "about": "What a president's signatures, vetoes and the White House's formal positions add to the scores (approved rules, Dec. 15, 2026): \"scored\" the signed or vetoed bills Working Families First scores, \"statements\" the White House's positions on those bills, \"ideology\" the items on the bills coded to alignment questions. From the bill index (GovInfo) and scripts/exec-statements.mjs. Written by scripts/exec-actions.mjs every day.",
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "people": {
   "trump": {
    "scored": [
@@ -1054,6 +1054,16 @@
      "url": "https://www.presidency.ucsb.edu/documents/statement-administration-policy-sj-res-98-joint-resolution-direct-the-removal-united"
     },
     {
+     "question": "tariffs",
+     "bill": "proc-10999",
+     "kind": "signed",
+     "date": "2025-12-29",
+     "side": 1,
+     "title": "To Implement the United States-Israel Agreement on Trade in Agricultural Products and for Other Purposes",
+     "law": null,
+     "url": "https://www.federalregister.gov/documents/2026/01/08/2026-00245/to-implement-the-united-states-israel-agreement-on-trade-in-agricultural-products-and-for-other"
+    },
+    {
      "question": "minors-transition-care",
      "bill": "119-hr-498",
      "kind": "wh",
@@ -1195,6 +1205,16 @@
     },
     {
      "question": "tariffs",
+     "bill": "eo-14358",
+     "kind": "signed",
+     "date": "2025-11-04",
+     "side": 1,
+     "title": "Modifying Reciprocal Tariff Rates Consistent With the Economic and Trade Arrangement Between the United States and the People's Republic of China",
+     "law": null,
+     "url": "https://www.federalregister.gov/documents/2025/11/07/2025-19826/modifying-reciprocal-tariff-rates-consistent-with-the-economic-and-trade-arrangement-between-the"
+    },
+    {
+     "question": "tariffs",
      "bill": "119-sjres-88",
      "kind": "wh",
      "date": "2025-10-28",
@@ -1262,6 +1282,16 @@
      "title": "Adjusting Imports of Timber, Lumber, and Their Derivative Products Into the United States",
      "law": null,
      "url": "https://www.federalregister.gov/documents/2025/10/06/2025-19482/adjusting-imports-of-timber-lumber-and-their-derivative-products-into-the-united-states"
+    },
+    {
+     "question": "skilled-visas",
+     "bill": "proc-10973",
+     "kind": "signed",
+     "date": "2025-09-19",
+     "side": 1,
+     "title": "Restriction on Entry of Certain Nonimmigrant Workers",
+     "law": null,
+     "url": "https://www.federalregister.gov/documents/2025/09/24/2025-18601/restriction-on-entry-of-certain-nonimmigrant-workers"
     },
     {
      "question": "union-rights",
