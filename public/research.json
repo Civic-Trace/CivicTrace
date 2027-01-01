@@ -448048,7 +448048,33 @@
       "reform": [
         "stock-trading"
       ],
-      "area": "Government oversight & accountability"
+      "area": "Government oversight & accountability",
+      "groups": [
+        {
+          "group": "lcv",
+          "pos": "oppose",
+          "why": "LCV urged a no vote on the Stop Insider Trading Act, objecting to its voting-rights provisions.",
+          "quote": "We urge you to vote NO on H.R. 7008, the so-called Stop Insider Trading Act, which includes extreme attacks on voting rights.",
+          "kind": "letter",
+          "src": {
+            "t": "LETTER: Oppose the Anti-Voter, So-Called \"Stop Insider Trading Act\"",
+            "u": "https://www.lcv.org/media-center/letter-oppose-the-anti-voter-so-called-stop-insider-trading-act/"
+          },
+          "date": "2026-09-29"
+        },
+        {
+          "group": "heritage",
+          "pos": "support",
+          "why": "Heritage Action issued a key vote supporting the bill to restrict stock trading by members of Congress.",
+          "quote": "Heritage Action supports H.R. 7008, the Stop Insider Trading Act, as passed by the House and the bill’s Senate companion (S. 4134) sponsored by Senator Pete Ricketts",
+          "kind": "key-vote-alert",
+          "src": {
+            "t": "KEY VOTE: \"YES\" on the Stop Insider Trading Act (H.R. 7008)",
+            "u": "https://heritageaction.com/key-vote/key-vote-yes-on-the-stop-insider-trading-act-h-r-7008-2"
+          },
+          "date": "2026-09-30"
+        }
+      ]
     },
     {
       "id": "119-hr-2550",
@@ -448857,7 +448883,21 @@
       "summarySrc": {
         "t": "CRS summary of H.R. 3633 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3633.xml"
-      }
+      },
+      "groups": [
+        {
+          "group": "cfg",
+          "pos": "support",
+          "why": "The Club for Growth issued a key vote alert for the crypto market structure bill and said it would count in its scorecard.",
+          "quote": "The Club for Growth urges all Representatives to vote YES on the H.R.3633 – the Digital Asset Market Clarity Act of 2025",
+          "kind": "key-vote-alert",
+          "src": {
+            "t": "Key Vote Alert – House – YES – HR.3633, CLARITY Act",
+            "u": "https://www.clubforgrowth.org/key-vote-alert-house-yes-hr-3633-clarity-act/"
+          },
+          "date": "2025-07-15"
+        }
+      ]
     },
     {
       "id": "119-hr-5408",
@@ -449187,7 +449227,33 @@
       },
       "note": "Signed Dec. 23, 2026 (the White House fact sheet is the source). Congress.gov and GovInfo hadn't recorded the signing yet, so its Public Law number isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
       "lawPending": true,
-      "area": "Agriculture & food"
+      "area": "Agriculture & food",
+      "groups": [
+        {
+          "group": "heritage",
+          "pos": "oppose",
+          "why": "Heritage Action issued a key vote against the farm bill, citing its SNAP provisions.",
+          "quote": "Heritage Action opposes H.R. 11270, the Farm, Food, and National Security Act of 2026, and will include final passage as a Key Vote on our Legislative Scorecard.",
+          "kind": "key-vote-alert",
+          "src": {
+            "t": "KEY VOTE: \"NO\" on the Farm Bill (H.R. 11270)",
+            "u": "https://heritageaction.com/key-vote/key-vote-no-on-the-farm-bill-h-r-11270"
+          },
+          "date": "2026-12-16"
+        },
+        {
+          "group": "nea",
+          "pos": "support",
+          "why": "The National Education Association wrote the House urging a yes vote on the farm bill, pointing to its protection of SNAP for working families and students.",
+          "quote": "we urge you to vote YES on the rule and standalone bill, H.R. 11270, the bipartisan Farm, Food, and National Security Act of 2026.",
+          "kind": "letter",
+          "src": {
+            "t": "NEA Urges House to Vote YES on Bipartisan Farm Bill",
+            "u": "https://www.nea.org/advocating-for-change/action-center/letters-testimony/nea-urges-house-vote-yes-bipartisan-farm-bill"
+          },
+          "date": "2026-12-10"
+        }
+      ]
     },
     {
       "id": "119-hjres-20",
@@ -451198,7 +451264,21 @@
         "t": "CRS summary of S. 331 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s331.xml"
       },
-      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score."
+      "note": "Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "groups": [
+        {
+          "group": "aclu",
+          "pos": "oppose",
+          "why": "The ACLU urged both chambers to oppose the HALT Fentanyl Act; the letter's text was not read, only its title.",
+          "quote": "ACLU Urges House, Senate to Oppose H.R. 27/S. 331, the HALT Fentanyl Act",
+          "kind": "letter",
+          "src": {
+            "t": "ACLU Urges House, Senate to Oppose H.R. 27/S. 331, the HALT Fentanyl Act",
+            "u": "https://www.aclu.org/documents/aclu-urges-house-senate-to-oppose-h-r-27-s-331-the-halt-fentanyl-act"
+          },
+          "date": "2025-02-03"
+        }
+      ]
     },
     {
       "id": "119-s-356",
@@ -451798,7 +451878,21 @@
         "t": "CRS summary of H.J.Res. 210 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres210.xml"
       },
-      "note": "Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score."
+      "note": "Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "groups": [
+        {
+          "group": "lcv",
+          "pos": "oppose",
+          "why": "The League of Conservation Voters urged Congress to reject this Congressional Review Act resolution.",
+          "quote": "LCV urges you to REJECT the illegitimate Congressional Review Act resolutions H.J.Res. 210 and 213 this week",
+          "kind": "letter",
+          "src": {
+            "t": "[LETTER] Oppose H. J. Res. 210 and 213",
+            "u": "https://www.lcv.org/media-center/letter-oppose-h-j-res-210-and-213/"
+          },
+          "date": "2026-09-16"
+        }
+      ]
     },
     {
       "id": "119-hr-1681",
@@ -453105,7 +453199,21 @@
         "t": "CRS summary of S. 4460 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4460.xml"
       },
-      "note": "Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score."
+      "note": "Signed Dec. 30, 2026. Congress.gov and GovInfo hadn't recorded its Public Law number yet, so it isn't shown; the daily scan will add it. Its roll calls aren't on the key-vote list, so they don't count toward any score.",
+      "groups": [
+        {
+          "group": "aha",
+          "pos": "support",
+          "why": "The American Hospital Association's own news item calls the bill AHA-supported.",
+          "quote": "The House Dec. 8 passed the Rural Community Hospital Demonstration Program Reauthorization (S. 4460), an AHA-supported, bipartisan bill that would grant a five-year extension for a Medicare payment model for rural hospitals.",
+          "kind": "statement",
+          "src": {
+            "t": "House passes AHA-supported bill extending Rural Community Hospital Demonstration program",
+            "u": "https://www.aha.org/news/headline/2026-12-09-house-passes-aha-supported-bill-extending-rural-community-hospital-demonstration-program"
+          },
+          "date": "2026-12-09"
+        }
+      ]
     },
     {
       "id": "119-s-4631",
