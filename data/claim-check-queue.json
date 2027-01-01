@@ -1,6 +1,6 @@
 {
  "about": "Vote claims Claude linked to one federal bill and the record decided (scripts/claim-check.mjs), waiting for a person to approve them in the review desk (npm run review:desk); \"read\" lists the sentences already read, so none is read twice. Nothing here counts on the site until it is approved into data/record-claims.json.",
- "built": "2026-12-27",
+ "built": "2027-01-01",
  "items": [
   {
    "person": "adams",
@@ -770,6 +770,144 @@
    "why": "Their final votes match what they said.",
    "linkedBy": "claude",
    "found": "2026-12-27"
+  },
+  {
+   "person": "fleischmann",
+   "claim": "I have never wavered in my strong support of protecting our 2nd Amendment rights, and I voted for the National Right to Carry Reciprocity Act of 2011.",
+   "date": "2018-10-24",
+   "url": "https://web.archive.org/web/20181024031951/https://www.chuckforcongress.com/issues",
+   "where": "Campaign website, 2018: Issues - Chuck Fleischmann for Congress",
+   "bill": "112-hr-822",
+   "named": "the National Right to Carry Reciprocity Act of 2011",
+   "titles": [
+    "National Right-to-Carry Reciprocity Act of 2011",
+    "National Right-to-Carry Reciprocity Act of 2011"
+   ],
+   "said": "Yea",
+   "record": {
+    "text": "Voted yes on passage of H.R. 822 (112th Congress; House, November 16, 2011).",
+    "url": "https://voteview.com/rollcall/RH1120848",
+    "votes": [
+     {
+      "bill": "112-hr-822",
+      "chamber": "H",
+      "roll": 848,
+      "date": "2011-11-16",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1120848"
+     }
+    ]
+   },
+   "matches": true,
+   "why": "Their final votes match what they said.",
+   "linkedBy": "claude",
+   "found": "2027-01-01"
+  },
+  {
+   "person": "fletcher",
+   "claim": "And I voted for the Climate Action Now Act , recommitting the United States to the Paris Agreement and ensuring that we are leading the efforts on climate and leading in energy production and technology, while introducing an amendment that our plan to do so remains technology-neutral.",
+   "date": "2020-09-24",
+   "url": "https://web.archive.org/web/20200924201647/http://lizziefletcher.com/issues/energy-environment",
+   "where": "Campaign website, 2020: Energy & Environment | Issues | Lizzie Pannill Fletcher | U.S. Congress | Texas 7th Congressional District",
+   "bill": "116-hr-9",
+   "named": "the Climate Action Now Act",
+   "titles": [
+    "Climate Action Now Act",
+    "Climate Action Now Act"
+   ],
+   "said": "Yea",
+   "record": {
+    "text": "Voted yes on passage of H.R. 9 (116th Congress; House, May 2, 2019).",
+    "url": "https://voteview.com/rollcall/RH1160183",
+    "votes": [
+     {
+      "bill": "116-hr-9",
+      "chamber": "H",
+      "roll": 183,
+      "date": "2019-05-02",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1160183"
+     }
+    ]
+   },
+   "matches": true,
+   "why": "Their final votes match what they said.",
+   "linkedBy": "claude",
+   "found": "2027-01-01"
+  },
+  {
+   "person": "foster",
+   "claim": "Bill proudly voted to pass HR 1, the For the People Act , which would:",
+   "date": "2022-10-07",
+   "url": "https://web.archive.org/web/20221007131939/https://www.billfoster.com/issue/election-security-and-ethics-reform/",
+   "where": "Campaign website, 2022: Election Security & Ethics Reform - Bill Foster for Congress",
+   "bill": "117-hr-1",
+   "named": "HR 1, the For the People Act",
+   "titles": [
+    "For the People Act of 2021",
+    "Voter Registration Modernization Act of 2021",
+    "Deceptive Practices and Voter Intimidation Prevention Act of 2021"
+   ],
+   "said": "Yea",
+   "record": {
+    "text": "Voted yes on passage of H.R. 1 (117th Congress; House, March 3, 2021).",
+    "url": "https://voteview.com/rollcall/RH1170061",
+    "votes": [
+     {
+      "bill": "117-hr-1",
+      "chamber": "H",
+      "roll": 61,
+      "date": "2021-03-03",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RH1170061"
+     }
+    ]
+   },
+   "matches": true,
+   "why": "Their final votes match what they said.",
+   "linkedBy": "claude",
+   "found": "2027-01-01"
+  },
+  {
+   "person": "hoeven",
+   "claim": "I voted for the Every Student Succeeds Act, which replaces No Child Left Behind and greatly rolls back federal mandates in thousands of public schools.",
+   "date": "2016-10-19",
+   "url": "https://web.archive.org/web/20161019173310/http://www.hoevenforsenate.com/issues/",
+   "where": "Campaign website, 2016: The Issues",
+   "bill": "114-s-1177",
+   "named": "the Every Student Succeeds Act",
+   "titles": [
+    "Every Student Succeeds Act",
+    "Accelerated Learning Act of 2015",
+    "Jacob K. Javits Gifted and Talented Students Education Act of 2015"
+   ],
+   "said": "Yea",
+   "record": {
+    "text": "Voted yes on passage of the bill of S. 1177 (114th Congress; Senate, July 16, 2015), and 1 more final vote on it the same way.",
+    "url": "https://voteview.com/rollcall/RS1140249",
+    "votes": [
+     {
+      "bill": "114-s-1177",
+      "chamber": "S",
+      "roll": 249,
+      "date": "2015-07-16",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RS1140249"
+     },
+     {
+      "bill": "114-s-1177",
+      "chamber": "S",
+      "roll": 334,
+      "date": "2015-12-09",
+      "cast": "Yea",
+      "url": "https://voteview.com/rollcall/RS1140334"
+     }
+    ]
+   },
+   "matches": true,
+   "why": "Their final votes match what they said.",
+   "linkedBy": "claude",
+   "found": "2027-01-01"
   }
  ],
  "read": {
@@ -1300,6 +1438,246 @@
   "dunn|https://web.archive.org/web/20241105164350/https://www.nealdunn.com/issues|Rep. Dunn has voted consistently to defend the lives of the unborn and infants.": {
    "at": "2026-12-27",
    "why": "not a claim about their own vote on one bill in Congress: not one federal bill named, a pattern of votes, state/board vote, or cannot tell which bill"
+  },
+  "bergman|https://web.archive.org/web/20181023213350/https://bergmanforcongress.com/issues/|That is why I have voted for pro- growth tax reform, cut over 8 Billion dollars in government regulations, and fought to bring our good-paying jobs back to the shores of the United States.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: pro-growth tax reform: not clearly one bill"
+  },
+  "beyer|https://web.archive.org/web/20201031152638/https://friendsofdonbeyer.com/issues/|I also voted for legislation to close the Charleston loophole, which allowed prohibited persons to acquire firearms if their background check is not completed within three days, and the Violence Against Women Reauthorization Act, which closed the \"boyfriend loophole\" on gun sales to abusive partners or stalkers.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: several bills in one sentence"
+  },
+  "bmoore|https://web.archive.org/web/20221104215834/https://electmoore.com/setting-the-record-straight|The bipartisan commission I voted for was never enacted.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell which bill"
+  },
+  "cgoldman|https://web.archive.org/web/20241105052223/https://www.craiggoldman.org/issues/|In the last year alone, I voted for over $6 billion to upgrade border security.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: several votes, not one bill"
+  },
+  "cole|https://web.archive.org/web/20161028235543/http://www.tomcoleforcongress.com/on_the_issues|Tom has voted 68 times to repeal Obamacare.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: pattern of votes"
+  },
+  "collins|https://www.govinfo.gov/app/details/CREC-2018-10-05/CREC-2018-10-05-pt1-PgS6564|As a result, I voted in favor of Justices Roberts and Alito, who were nominated by President Bush; Justices Sotomayor and Kagan, who were nominated by President Obama; and Justice Gorsuch, who was nominated by President Trump.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: nominations"
+  },
+  "crapo|https://web.archive.org/web/20161029000741/http://crapoforsenate.com/the-issues/|I voted in favor of the Defense of Marriage Act (DOMA) when it passed with strong bi-partisan support and was signed into law by President Clinton in 1996.": {
+   "at": "2027-01-01",
+   "why": "no titles on file for 104-hr-3396 (GovInfo has bills from 2003 on), so the link can't be checked"
+  },
+  "curtis|https://web.archive.org/web/20181017152335/https://johncurtis.org/issues/government-spending/|I also voted NO on a $1.3T, 2200-page omnibus spending bill that Congress had only a few hours to review, laid out no plan to pay for an increase in federal spending and that risked undermining the tax reforms we just passed.": {
+   "at": "2027-01-01",
+   "why": "\"omnibus spending bill\" doesn't share a word with 115-hr-1625's titles (Consolidated Appropriations Act, 2018; Fix NICS Act of 2018): the link may be wrong"
+  },
+  "delauro|https://web.archive.org/web/20151110203233/http://www.rosadelauro.com/delauro-blumenthal-issue-call-to-protect-sound|However, I voted against the bill.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell which bill"
+  },
+  "delbene|https://web.archive.org/web/20261103111312/https://delbeneforcongress.com/issues/economicsecurity/|I have voted in favor of multiple War Powers Resolutions directing the removal of the U.S. Armed forces from hostilities within or against Venezuela and from hostilities with Iran.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: several resolutions, pattern"
+  },
+  "elfreth|https://web.archive.org/web/20261103032128/https://elfrethformaryland.com/issues/|In the Maryland Senate, Sarah proudly voted to expand access to reproductive healthcare and co-sponsored a constitutional amendment to enshrine reproductive freedom as a fundamental right in Maryland’s Constitution.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: state legislature vote"
+  },
+  "emmer|https://web.archive.org/web/20261103194634/https://emmerforcongress.com/principles-key-issues/|Whether here in the United States or our service members abroad, Tom has consistently voted to restore our military strength and give our troops the resources they need to protect our country at home and abroad.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: pattern of votes"
+  },
+  "fleischmann|https://web.archive.org/web/20181024031951/https://www.chuckforcongress.com/issues|I have never wavered in my strong support of protecting our 2nd Amendment rights, and I voted for the National Right to Carry Reciprocity Act of 2011.": {
+   "at": "2027-01-01",
+   "why": "queued for review"
+  },
+  "fletcher|https://web.archive.org/web/20241105160238/https://www.lizziefletcher.com/national-security-foreign-policy/|In working to defend democracy, I voted for the Funding for the People Act and the Additional Ukraine Supplemental Appropriations Act to provide critical military aid and humanitarian assistance to defend against President Putin’s war on Ukraine.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: two bills in one sentence"
+  },
+  "foster|https://web.archive.org/web/20221007131939/https://www.billfoster.com/issue/election-security-and-ethics-reform/|Bill proudly voted for the John Lewis Voting Rights Act and the Voting Rights Advancement Act of 2019 – and Bill will continue supporting legislation that makes it easier for Americans to vote.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: two bills in one sentence"
+  },
+  "franklin|https://web.archive.org/web/20261103193143/https://www.votescottfranklin.com/services|Scott has voted to protect Americans from federal overreach that would restrict lawful gun ownership, and he is committed to ensuring that any policies related to firearms respect constitutional protections and due process.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell which bill"
+  },
+  "fulcher|https://web.archive.org/web/20201030043408/https://russfulcher.com/issues/|While the Democrats tried to kill these affordable options, I voted to keep them for Idahoans on the Education & Labor Committee and on the House floor.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: committee vote, can't tell which bill"
+  },
+  "gaines|https://web.archive.org/web/20261103050338/https://houstongaines.com/issues/|Houston voted to stop it in Georgia – just as he voted to stop taxpayer funds from paying for sex change surgeries.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: state legislature vote"
+  },
+  "garamendi|https://bsky.app/profile/repgaramendi.bsky.social/post/3mrbgpenakc2h|I voted NO on the NDAA, the annual defense spending budget.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell which year's defense bill"
+  },
+  "garbarino|https://web.archive.org/web/20201030004043/https://garbarinoforny.com/issues/|As a member of the New York State Assembly, Andrew voted against the dangerous bail reform bill that released criminals out onto our streets.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: state assembly vote"
+  },
+  "bmoore|https://web.archive.org/web/20221104215834/https://electmoore.com/setting-the-record-straight|I have never hesitated to share with constituents why I voted for the bipartisan commission, and I still firmly believe that commission would have been a much more productive use of our time and resources.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell which bill"
+  },
+  "cgoldman|https://web.archive.org/web/20241105052223/https://www.craiggoldman.org/issues/|For example, I voted to make Constitutional Carry the law in Texas, ensuring that you have the right to ensure your personal safety without government interference.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: state legislature vote"
+  },
+  "cole|https://web.archive.org/web/20161028235543/http://www.tomcoleforcongress.com/on_the_issues|Tom has voted every year for the lowest proposed budget, and has worked hard to develop a balanced budget.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: pattern of votes"
+  },
+  "collins|https://www.govinfo.gov/app/details/CREC-2017-03-28/CREC-2017-03-28-pt1-PgS2019-5|Since coming to the Senate, I have voted to confirm four Justices to the Supreme Court.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: nominations"
+  },
+  "delbene|https://web.archive.org/web/20261103111313/https://delbeneforcongress.com/issues/housing-and-homelessness/|I voted in favor of the Housing for the 21st Century Act, a comprehensive, bipartisan housing package that will boost affordable housing supply, modernize outdated federal programs, and cut unnecessary regulatory barriers so communities can build more homes.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: can't confirm the bill number"
+  },
+  "elfreth|https://web.archive.org/web/20241105163939/https://elfrethformaryland.com/issues/|In the Maryland Senate, Sarah proudly voted to expand access to reproductive healthcare and co-sponsored a constitutional amendment to enshrine reproductive freedom as a fundamental right in Maryland’s State Constitution.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: state legislature vote"
+  },
+  "emmer|https://web.archive.org/web/20181023214202/https://emmerforcongress.com/key-issues/|As a strong supporter of our military, Tom has also consistently voted to give our troops the resources they need to protect our country at home and abroad.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: pattern of votes"
+  },
+  "fleischmann|https://web.archive.org/web/20161030082824/http://www.chuckforcongress.com/|Since being elected, Congressman Fleischmann has voted to cut $1.6 trillion from the federal budget, repeal ObamaCare, defund Planned Parenthood, rein in the EPA, and has a 100% pro-life and 2nd Amendment voting record.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: several bills in one sentence"
+  },
+  "fletcher|https://web.archive.org/web/20200924201647/http://lizziefletcher.com/issues/energy-environment|And I voted for the Climate Action Now Act , recommitting the United States to the Paris Agreement and ensuring that we are leading the efforts on climate and leading in energy production and technology, while introducing an amendment that our plan to do so remains technology-neutral.": {
+   "at": "2027-01-01",
+   "why": "queued for review"
+  },
+  "foster|https://web.archive.org/web/20221007131939/https://www.billfoster.com/issue/election-security-and-ethics-reform/|Bill proudly voted to pass HR 1, the For the People Act , which would:": {
+   "at": "2027-01-01",
+   "why": "queued for review"
+  },
+  "franklin|https://web.archive.org/web/20261103193143/https://www.votescottfranklin.com/services|In Congress, Scott has voted to uphold the Hyde Amendment to ensure taxpayer dollars are not used to fund abortions.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: amendment/pattern, can't tell which vote"
+  },
+  "fulcher|https://web.archive.org/web/20201030043408/https://russfulcher.com/issues/|Additionally, I voted against legislation that could among other things, prevent the transfer of firearms between family members and friends if there was any value in the “transaction” or likely deny law-abiding citizens from obtaining a firearm legally through obstacles in the NICS background check process.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell which bill"
+  },
+  "garamendi|https://web.archive.org/web/20161108181106/http://www.garamendi.org/issues/education|While serving as a UC Regent and CSU Trustee as California’s Lieutenant Governor, Garamendi voted against every tuition increase.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: not a federal vote"
+  },
+  "garbarino|https://web.archive.org/web/20201030004043/https://garbarinoforny.com/issues/|During his time as an assemblyman, Andrew voted to:": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: state assembly vote"
+  },
+  "gillibrand|https://web.archive.org/web/20240811181012/https://kirstengillibrand.com/issues/economy/|- Kirsten voted against the 2008 bank bailout twice because she didn’t think American taxpayers should hold the bag for Wall Street risk.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: 2008 bailout votes, not in this member's federal record / can't tell which bill"
+  },
+  "gonzalez|https://web.archive.org/web/20261029072752/https://vicentegonzalez.com/accomplishments/|Vicente voted to extend the child tax credit, deliver funding to lower energy and utility costs, reduce prescription drug prices and make it illegal for insurers to charge older people more.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: several bills in one sentence"
+  },
+  "gosar|https://web.archive.org/web/20201102023617/https://drpaulgosar.com/issues|Obamacare is one of the most costly pieces of big government legislation ever rammed through the Congress and I have voted repeatedly for repeal.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: pattern of votes"
+  },
+  "gottheimer|https://web.archive.org/web/20241105142729/https://www.josh4jersey.com/gottheimer-focuses-on-jersey-values-in-first-campaign-tv-ad/|Gottheimer voted against a proposed federal law that would allow people with concealed-carry permits in their home states to transport their guns into New Jersey and other states.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell which bill"
+  },
+  "gray|https://web.archive.org/web/20261103075556/https://www.adamgrayforcongress.com/issues|Adam voted in March to stop forever wars and halt the war in Iran, supporting a War Powers Resolution – this bill would have directed the President to end recent military activity in Iran unless war has been declared, military force has been authorized, or an action is taken in self-defense.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: war powers resolution, can't confirm which one"
+  },
+  "guthrie|https://web.archive.org/web/20161019165302/http://www.brettguthrie.com/issues/|In fact, Brett voted to cut $95 billion in federal spending one year.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell which bill"
+  },
+  "cgoldman|https://web.archive.org/web/20241105052223/https://www.craiggoldman.org/issues/|As State Representative, I voted to defund abortion providers and instead fund alternatives to abortion in order to support those mothers who choose life.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: state legislature vote"
+  },
+  "collins|https://www.govinfo.gov/app/details/CREC-2017-02-15/CREC-2017-02-15-pt1-PgS1216-3|These are among the reasons why I have voted to uphold the EPA rule governing mercury and air toxics standards from coal-fired power plants and the cross-State air pollution rule, as well as the Clean Power Plan to limit carbon pollution from existing and new fossil fuel-fired power plants.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: several rules/pattern"
+  },
+  "delbene|https://web.archive.org/web/20220811183724/https://delbeneforcongress.com/issues/health-care/|That’s why I voted to allow Medicare to negotiate prescription drug prices to bring down the costs for seniors and fought to pass commonsense reforms to make it easier to get care, improve access to providers and new medical technology, and improve the quality of care for seniors.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell which bill"
+  },
+  "fleischmann|https://web.archive.org/web/20161029000429/http://www.chuckforcongress.com/values|I voted in favor of House Amendment 95, which prohibits the use of federal funds for Planned Parenthood.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: amendment"
+  },
+  "fletcher|https://web.archive.org/web/20200924205828/http://lizziefletcher.com/issues/gun-violence-prevention|I voted to pass the Enhanced Background Checks Act , which would close the Charleston Loophole.": {
+   "at": "2027-01-01",
+   "why": "\"the Enhanced Background Checks Act\" doesn't share a word with 116-hr-1446's titles (Multinational Species Conservation Funds Semipostal Stamp Reauthorization Act of 2019; Multinational Species Conservation Funds Semipostal Stamp Reauthorization Act of 2019): the link may be wrong"
+  },
+  "foster|https://web.archive.org/web/20201021211147/https://billfoster.com/issue/healthcare/|The next steps forward in our healthcare system must be to promote universal access to coverage by allowing Americans to buy into a public option, and to further expand eligibility and coverage for Medicaid – two policies that Bill has voted for repeatedly and are supported by the overwhelming majority of Americans.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: pattern of votes"
+  },
+  "franklin|https://web.archive.org/web/20221108205852/https://www.votescottfranklin.com/services|As a commissioner for the City of Lakeland, Scott has never voted for a tax increase and has fought to cut wasteful government spending.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: city commission vote"
+  },
+  "garamendi|https://web.archive.org/web/20161108181055/http://www.garamendi.org/issues/foreign-affairs|Garamendi has consistently voted to improve pay and benefits for servicemembers, and he’s working with the Pentagon and private sector to remove duplicitous certifications that are a waste of time and money for highly skilled and well-trained servicemembers transitioning to civilian life.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: pattern of votes"
+  },
+  "garbarino|https://web.archive.org/web/20201030004043/https://garbarinoforny.com/issues/|Additionally, Andrew has voted to:": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: not a claim about one vote"
+  },
+  "gillibrand|https://web.archive.org/web/20170907155340/http://www.kirstengillibrand.com/issues/gun-violence|On May 12, Gillibrand voted against an amendment that would prevent the Department of Interior and National Park Service from enforcing national park firearm rules in favor of local gun laws, some of which are quite relaxed.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: amendment"
+  },
+  "gonzalez|https://web.archive.org/web/20261029072752/https://vicentegonzalez.com/accomplishments/|In 2021, Vicente voted for": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: truncated sentence, no bill"
+  },
+  "guthrie|https://web.archive.org/web/20161019165302/http://www.brettguthrie.com/issues/|Brett voted to address excessive regulations at Pres.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell which bill"
+  },
+  "hayes|https://web.archive.org/web/20221105123517/https://jahanahayes.com/issues/health-care/|Most recently, I voted to lower health insurance premiums under the Affordable Care Act.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell which bill"
+  },
+  "heinrich|https://bsky.app/profile/heinrich.senate.gov/post/3mvlquklrnu2a|Today I voted against the CLARITY Act because it undermines Tribal sovereignty and threatens the revenues Indian Country depends on.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: can't confirm the bill"
+  },
+  "hill|https://web.archive.org/web/20221107230650/https://www.electfrench.com/issues/|This is why I voted to “repeal and replace” the ACA in the spring of 2017.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell which bill by name"
+  },
+  "himes|https://web.archive.org/web/20200920040443/https://www.himesforcongress.com/priorities/environment/|Most recently, I voted to fully fund the Land and Water Conservation Act in July 2020.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell which bill"
+  },
+  "hjohnson|https://web.archive.org/web/20161019170605/http://www.hankforcongress.com/issues/seniors-and-social-security|I voted for health care reform which gives Medicare new authority to root out waste, fraud, and abuse.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: can't tell which bill"
+  },
+  "hoeven|https://web.archive.org/web/20161019173310/http://www.hoevenforsenate.com/issues/|I voted for the Every Student Succeeds Act, which replaces No Child Left Behind and greatly rolls back federal mandates in thousands of public schools.": {
+   "at": "2027-01-01",
+   "why": "queued for review"
+  },
+  "horsford|https://web.archive.org/web/20221104220138/https://www.stevenhorsford.com/copy-of-about2|Steven voted on the Inflation Reduction Act.": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: direction not stated"
+  },
+  "huffman|https://bsky.app/profile/rephuffman.bsky.social/post/3mqpmmvzxxc2w|Click below to read my statement on how I voted on Rep. Massie's amendment today:": {
+   "at": "2027-01-01",
+   "why": "not a claim about their own vote on one bill in Congress: amendment"
   }
  }
 }
