@@ -1,0 +1,91 @@
+name: Auto-merge data results
+
+# Merges a daily or weekly job's branch into main by itself, but only when EVERY changed file is on the list in
+# scripts/auto-merge-guard.mjs (queues, logs and findings that no score reads; research.json only for new group stands on bills)
+# and npm test passes on the merged result. Anything else (code, a rule, a score input) stays on its branch for a person.
+#
+# Why it is built this way:
+# - It runs after the "Tests" workflow (workflow_run), so GitHub always uses THIS file and the guard script from main. A branch
+#   cannot edit either one to widen its own list.
+# - Only pushes by the owner's account to claude/** branches of this repository qualify (the scheduled jobs push as that account).
+# - It merges straight into main (no pull request), because the repository setting "Allow GitHub Actions to create and approve
+#   pull requests" is off, which is why the older version failed with "GitHub Actions is not permitted to create or approve
+#   pull requests" (claude/project-thread-8kr6jo, Jan. 1, 2027). The tests run on the merged result before anything is pushed.
+# - If the files qualify but the merge clashes or the tests fail, it opens (or updates) an issue named "Automatic merge stopped:
+#   <branch>" so GitHub notifies the owner. A branch that simply doesn't qualify waits quietly; that is the design.
+on:
+  workflow_run:
+    workflows: [Tests]
+    types: [completed]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: auto-merge-data
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    if: >-
+      github.event.workflow_run.event == 'push' &&
+      github.event.workflow_run.conclusion != 'cancelled' &&
+      startsWith(github.event.workflow_run.head_branch, 'claude/') &&
+      github.event.workflow_run.actor.login == 'Makster04' &&
+      github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      BRANCH: ${{ github.event.workflow_run.head_branch }}
+      HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Does every changed file qualify?
+        id: scope
+        run: |
+          git fetch origin "$BRANCH"
+          if ! git cat-file -e "$HEAD_SHA^{commit}"; then echo "ok=false" >> "$GITHUB_OUTPUT"; echo "Commit $HEAD_SHA is gone; a newer push will run again."; exit 0; fi
+          if git merge-base --is-ancestor "$HEAD_SHA" origin/main; then echo "ok=false" >> "$GITHUB_OUTPUT"; echo "Already on main."; exit 0; fi
+          if out=$(node scripts/auto-merge-guard.mjs origin/main "$HEAD_SHA"); then
+            echo "ok=true" >> "$GITHUB_OUTPUT"; echo "All changed files qualify."
+          else
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+            { echo "### Not merged automatically (waits for a person)"; echo "$out"; } | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/setup-node@v4
+        if: steps.scope.outputs.ok == 'true'
+        with:
+          node-version: 22
+          cache: npm
+      - name: Merge into main, run the tests on the result, push
+        id: merge
+        if: steps.scope.outputs.ok == 'true'
+        run: |
+          set -u
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          npm ci
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git checkout -q -B merge-work origin/main
+            if ! git merge --no-ff -m "Automatic merge of $BRANCH (data files only; tests passed)" "$HEAD_SHA" > /tmp/merge.log 2>&1; then
+              { echo "The branch clashes with main:"; grep -E "CONFLICT|Automatic merge failed" /tmp/merge.log; } > /tmp/reason.txt; exit 1
+            fi
+            if ! npm test > /tmp/test.log 2>&1; then
+              { echo "npm test failed on the merged result:"; grep -E "^not ok|^# (pass|fail)" /tmp/test.log | head -20; } > /tmp/reason.txt; exit 1
+            fi
+            if git push origin HEAD:main; then echo "Merged $BRANCH into main."; exit 0; fi
+            echo "main moved while the tests ran; trying again ($attempt of 3)."
+          done
+          echo "main kept moving; gave up after 3 tries." > /tmp/reason.txt; exit 1
+      - name: Tell the owner when a qualifying branch could not merge
+        if: failure() && steps.scope.outputs.ok == 'true'
+        run: |
+          title="Automatic merge stopped: $BRANCH"
+          body=$(printf 'The files on `%s` are all on the automatic list, but it was not merged.\n\n%s\n\nRun: %s/%s/actions/runs/%s\n\nTo merge it yourself: https://github.com/%s/compare/main...%s?expand=1 then "Create pull request → Merge pull request → Confirm merge".\n' "$BRANCH" "$(cat /tmp/reason.txt 2>/dev/null || echo 'See the run log.')" "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID" "$GITHUB_REPOSITORY" "$BRANCH")
+          n=$(gh issue list --state open --search "\"$title\" in:title" --json number,title --jq "[.[]|select(.title==\"$title\")][0].number // empty")
+          if [ -n "$n" ]; then gh issue comment "$n" --body "$body"; else gh issue create --title "$title" --body "$body"; fi
