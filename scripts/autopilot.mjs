@@ -18,6 +18,7 @@
 // notification (at most once a day each): a job that failed twice in a row, a one-time setup it needs, and, unless
 // AUTO_PUSH=true, data changed here that isn't on the live site yet. With AUTO_PUSH=true (in .dev.vars) it commits the
 // changed data and public files every 4 hours (and right after a job runs), pulls, and pushes them itself.
+import {syncWithGitHub} from './git-sync.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {execFile} from 'node:child_process';
@@ -377,17 +378,16 @@ export async function liveSite(root,{auto=process.env.AUTO_PUSH==='true',notify,
   // Commits made here that never went up (an earlier try couldn't reach GitHub): pushed now too, even with nothing new.
   const ahead=auto?Number((await git(root,['rev-list','--count','@{u}..HEAD'])).out)||0:0;
   if(!files.length&&!ahead){clearReminder(root,'live-site');return 0;}
-  if(!auto){remind(root,'live-site',`${files.length} data file${files.length===1?'':'s'} changed here aren't on the live site yet. In Terminal: git add data public && git commit -m "Data update" && git pull --no-rebase --no-edit --autostash && git push (or set AUTO_PUSH=true in .dev.vars to do this daily)`,{notify});return files.length;}
+  if(!auto){remind(root,'live-site',`${files.length} data file${files.length===1?'':'s'} changed here aren't on the live site yet. In Terminal: npm run update (or set AUTO_PUSH=true in .dev.vars to do this daily)`,{notify});return files.length;}
   const br=await git(root,['rev-parse','--abbrev-ref','HEAD']);
   if(br.out!=='main'){remind(root,'live-site',`Automatic pushes only happen on the main branch; this copy is on ${br.out}.`,{notify});return files.length;}
   const n=files.length||ahead,waiting=`Automatic push waiting: GitHub couldn't be reached`;
-  if(files.length){await git(root,['add','--','data','public']);
-    const c=await git(root,['commit','-m',`Automatic data update ${today}`]);if(c.error&&!/nothing to commit/.test(c.out+c.err)){remind(root,'live-site',`Automatic commit failed: ${gitWhy(c)}`,{notify});return n;}}
-  const p=await git(root,['pull','--no-rebase','--no-edit','--autostash']);
-  if(p.error&&offline(p.err||p.out)){remind(root,'live-site',`${waiting} (${gitWhy(p)}). The data is committed here and goes up on the next try; nothing to do.`,{notify});return n;}
-  if(p.error){await git(root,['merge','--abort']);remind(root,'live-site',`Automatic push stopped: pulling GitHub's changes conflicted (${gitWhy(p)}). Resolve it by hand, or ask Claude.`,{notify});return n;}
-  const u=await git(root,['push']);
-  if(u.error&&offline(u.err||u.out)){remind(root,'live-site',`${waiting} (${gitWhy(u)}). The data is committed here and goes up on the next try; nothing to do.`,{notify});return n;}
-  if(u.error){remind(root,'live-site',`Automatic push failed: ${gitWhy(u)}`,{notify});return n;}
+  // Commit, merge GitHub's changes and push by the same rules as `npm run update` (scripts/git-sync.mjs). It no longer runs
+  // `git pull --autostash` and `git add` on whatever is there: a pull that left conflicted files behind without an error would have
+  // had its conflict markers committed (Jan. 1, 2027).
+  const s=await syncWithGitHub(root,{message:`Automatic data update ${today}`});
+  if(s.status==='busy')return n;
+  if(s.status==='offline'){remind(root,'live-site',`${waiting}. The data is committed here and goes up on the next try; nothing to do.`,{notify});return n;}
+  if(s.status!=='ok'){remind(root,'live-site',`Automatic push stopped: ${s.say.at(-1)} Run npm run update, or ask Claude.`,{notify});return n;}
   clearReminder(root,'live-site');console.log(files.length?`Live site: pushed ${files.length} changed data file${files.length===1?'':'s'}.`:`Live site: pushed the data committed here earlier.`);return 0;
 }

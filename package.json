@@ -9,6 +9,7 @@
   "scripts": {
     "donors:periods": "node --import ./scripts/watch-typed-runs.mjs scripts/build-donor-periods.mjs",
     "money:periods": "node --import ./scripts/watch-typed-runs.mjs scripts/build-money-periods.mjs",
+    "update": "node --import ./scripts/watch-typed-runs.mjs scripts/update.mjs",
     "start": "node --import ./scripts/watch-typed-runs.mjs --env-file-if-exists=.dev.vars scripts/local.mjs",
     "test": "node --test test/*.test.mjs",
     "check": "node --import ./scripts/watch-typed-runs.mjs scripts/check.mjs",
