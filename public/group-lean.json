@@ -1,6 +1,6 @@
 {
  "about": "Each group's lean, from which party its PAC gifts and campaign spending helped (FEC bulk files). See scripts/build-group-lean.mjs.",
- "built": "2026-12-24",
+ "built": "2027-01-01",
  "cycles": [
   "2022",
   "2024",
@@ -16,8 +16,8 @@
   },
   "afp": {
    "lean": "republican",
-   "rShare": 99.4,
-   "R": 234978100,
+   "rShare": 99.5,
+   "R": 260074495,
    "D": 1367104
   },
   "afscme": {
@@ -40,9 +40,9 @@
   },
   "chamber": {
    "lean": "republican",
-   "rShare": 81.6,
-   "R": 1027250,
-   "D": 231500
+   "rShare": 81.5,
+   "R": 1071750,
+   "D": 242500
   },
   "giffords": {
    "lean": "democrat",
@@ -54,7 +54,7 @@
    "lean": "democrat",
    "rShare": 0,
    "R": 0,
-   "D": 1202085
+   "D": 1383569
   },
   "lcv": {
    "lean": "democrat",
@@ -64,8 +64,8 @@
   },
   "nfib": {
    "lean": "republican",
-   "rShare": 99.3,
-   "R": 1912477,
+   "rShare": 99.4,
+   "R": 2044977,
    "D": 13000
   },
   "nra": {
@@ -145,13 +145,13 @@
    "lean": "bipartisan",
    "rShare": 53.2,
    "R": 8544801,
-   "D": 7522376
+   "D": 7517376
   },
   "aipac": {
    "lean": "bipartisan",
    "rShare": 65.7,
    "R": 4982532,
-   "D": 2606023
+   "D": 2606029
   },
   "aha": {
    "lean": "bipartisan",
@@ -167,9 +167,9 @@
   },
   "aba": {
    "lean": "bipartisan",
-   "rShare": 65.1,
+   "rShare": 65.2,
    "R": 4601499,
-   "D": 2462000
+   "D": 2452000
   },
   "mba": {
    "lean": "bipartisan",
@@ -179,27 +179,27 @@
   },
   "icba": {
    "lean": "bipartisan",
-   "rShare": 59.3,
+   "rShare": 59.4,
    "R": 1339000,
-   "D": 918500
+   "D": 915000
   },
   "nar": {
    "lean": "bipartisan",
    "rShare": 55.7,
    "R": 11928790,
-   "D": 9502732
+   "D": 9497732
   },
   "aft": {
    "lean": "democrat",
    "rShare": 0,
    "R": 0,
-   "D": 5664625
+   "D": 5662125
   },
   "nea": {
    "lean": "democrat",
-   "rShare": 1.1,
-   "R": 52000,
-   "D": 4673442
+   "rShare": 1.2,
+   "R": 57000,
+   "D": 4776942
   },
   "phrma": {
    "lean": "bipartisan",
@@ -209,8 +209,8 @@
   },
   "sba": {
    "lean": "republican",
-   "rShare": 98.6,
-   "R": 715390,
+   "rShare": 98.7,
+   "R": 748890,
    "D": 10000
   },
   "everytown": {
@@ -243,8 +243,8 @@
   },
   "afp": {
    "lean": "republican",
-   "rShare": 99.4,
-   "R": 234978100,
+   "rShare": 99.5,
+   "R": 260074495,
    "D": 1367104,
    "same": "afp"
   },
@@ -271,15 +271,15 @@
   },
   "chamber": {
    "lean": "republican",
-   "rShare": 81.6,
-   "R": 1027250,
-   "D": 231500,
+   "rShare": 81.5,
+   "R": 1071750,
+   "D": 242500,
    "same": "chamber"
   },
   "nfib": {
    "lean": "republican",
-   "rShare": 99.3,
-   "R": 1912477,
+   "rShare": 99.4,
+   "R": 2044977,
    "D": 13000,
    "same": "nfib"
   },
@@ -320,16 +320,16 @@
   },
   "nea": {
    "lean": "democrat",
-   "rShare": 1.1,
-   "R": 52000,
-   "D": 4673442,
+   "rShare": 1.2,
+   "R": 57000,
+   "D": 4776942,
    "same": "nea"
   },
   "aft": {
    "lean": "democrat",
    "rShare": 0,
    "R": 0,
-   "D": 5664625,
+   "D": 5662125,
    "same": "aft"
   },
   "giffords": {
@@ -357,7 +357,7 @@
    "lean": "democrat",
    "rShare": 0,
    "R": 0,
-   "D": 1202085,
+   "D": 1383569,
    "same": "hrc"
   },
   "aclu": {
@@ -367,8 +367,8 @@
   },
   "sba": {
    "lean": "republican",
-   "rShare": 98.6,
-   "R": 715390,
+   "rShare": 98.7,
+   "R": 748890,
    "D": 10000,
    "same": "sba"
   },
