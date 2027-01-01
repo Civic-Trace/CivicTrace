@@ -73,7 +73,7 @@ test('the site\'s own research: every bill has a number and status, and its roll
   const research=JSON.parse(fs.readFileSync(new URL('../public/research.json',import.meta.url),'utf8'));
   const bills=legislationModel(research,{scored:[],orgOf:k=>k});
   assert.equal(bills.length,(research.billIndex||[]).length);
-  for(const b of bills){assert.ok(b.num&&b.congress,`${b.id} has a number`);assert.ok(['law','passed','not'].includes(b.st.key));}
+  for(const b of bills){assert.ok(b.num&&b.congress,`${b.id} has a number`);assert.ok(['law','president','passed','not'].includes(b.st.key));}
   const ob=bills.find(b=>b.id==='119-hr-1');assert.ok(ob.votes.length>=3,'the One Big Beautiful Bill Act\'s House and Senate roll calls');
   assert.ok(ob.sides.for.length&&ob.sides.against.length);
 });
@@ -127,4 +127,19 @@ test('a signed law with no Public Law number yet says it is waiting on Congress.
   const b={id:'119-hr-11270',title:'Farm bill',num:'H.R. 11270',st:{key:'law',label:'Became law'},status:'law',date:'2026-12-23',votes:[],sides:{for:[],against:[]},moneyFor:0,moneyAgainst:0,issues:[],keys:[]};
   assert.match(cardHTML(b),/Public Law number not yet on Congress\.gov/);
   assert.match(cardHTML({...b,law:'Public Law 119-170'}),/Public Law 119-170/);
+});
+
+test('status: sent to the President, passed both chambers, and what a one-chamber bill reads once the 119th Congress has ended (Jan. 3, 2027)',()=>{
+  const before=Date.UTC(2027,0,2),after=Date.UTC(2027,0,3,17,0,1);
+  const sent=billStatus({id:'119-s-4035',status:'not',stage:'Passed the Senate on Nov. 19, 2026 by voice vote or unanimous consent.',presented:'2026-12-22'},after);
+  assert.deepEqual([sent.key,sent.label,sent.line],['president','Sent to the President','Sent to the President Dec. 22, not signed yet'],'sent to the President stays live after Jan. 3');
+  const both=billStatus({id:'119-hr-7613',status:'not',stage:'Passed the Senate on Dec. 10, 2026 by voice vote or unanimous consent; the House agreed to the final version on Dec. 16, 2026 (roll call 367).'},after);
+  assert.deepEqual([both.key,both.label,both.line],['president','Passed both chambers','Passed both chambers, awaiting the President\'s signature']);
+  const one={id:'119-hr-5267',status:'not',stage:'Passed the House on Dec. 2, 2026 (roll call 337).'};
+  assert.deepEqual(billStatus(one,before),{key:'passed',label:'Passed the House'},'still moving until the Congress ends');
+  const dead=billStatus(one,after);
+  assert.deepEqual([dead.key,dead.label,dead.line],['not','Died at the end of Congress','Passed the House, died when the 119th Congress ended']);
+  assert.equal(billStatus({...one,id:'120-hr-1'},after).key,'passed','only the 119th Congress ends on Jan. 3, 2027');
+  assert.equal(stageLine({st:dead,stage:one.stage}),'Passed the House, died when the 119th Congress ended');
+  assert.equal(billStatus({id:'119-hr-1',status:'law'},after).key,'law');
 });

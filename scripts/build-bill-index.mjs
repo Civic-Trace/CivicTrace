@@ -12,7 +12,7 @@
 //    subjects: [...], summary: plain text (at most SUMMARY_MAX characters), sponsor: {id: bioguide, party, state},
 //    cosponsors: [{id, date, orig: true when an original cosponsor, out: withdrawal date}], votes: [{ch: "H"|"S",
 //    roll, date, session}], law: true when enacted, latest: {date, text}, names: [{type, title}] every title with its
-//    kind, steps: [{date, ch, what, roll, law, text}] passing, failing, agreeing, vetoed, became law (floorSteps)}
+//    kind, presented: the date it was sent to the President (if it was), steps: [{date, ch, what, roll, law, text}] passing, failing, agreeing, vetoed, became law (floorSteps)}
 // and .local/amendments/<congress>-<type>.jsonl, the amendments to those bills, one a line:
 //   {id: "113-hamdt-748", c, t: "hamdt"|"samdt", n, bill: the bill it amends, of: the amendment it amends (if any),
 //    purpose, sponsor: {id, party, state}, cosponsors, intro: the date it was submitted, votes: [{ch, roll, date,
@@ -76,7 +76,7 @@ function billFromParsed(b){
     subjects:items(b.subjects?.legislativeSubjects).map(x=>String(x.name||'').trim()).filter(Boolean),
     summary:summary&&summary.length>SUMMARY_MAX?summary.slice(0,SUMMARY_MAX).replace(/\s+\S*$/,'')+' …':summary,
     sponsor:sp?.bioguideId?{id:String(sp.bioguideId),party:sp.party||null,state:sp.state||null}:null,
-    cosponsors,votes,...(items(b.laws).length?{law:true}:{}),latest};
+    cosponsors,votes,...(items(b.laws).length?{law:true}:{}),...(presented(items(b.actions))?{presented:presented(items(b.actions))}:{}),latest};
 }
 
 // The steps that move a bill (since Dec. 9, 2026): passing or failing in a chamber, the House or Senate agreeing to the
@@ -84,6 +84,10 @@ function billFromParsed(b){
 // roll: the roll call number, or null for a voice vote or unanimous consent, law: "119-155" on a law, text}. Read from the
 // Library of Congress's own action lines ("Passed/agreed to in House: …", "Resolving differences -- House actions: …",
 // "Became Public Law No: …"), once each.
+// The date a bill was sent to the President ("Presented to President."), the first such action; null if it wasn't. (since Jan. 1, 2027)
+export function presented(actions){
+  return actions.map(a=>({text:String(a.text||'').trim(),date:day(a.actionDate)})).filter(a=>a.date&&/^Presented to President/i.test(a.text)).map(a=>a.date).sort()[0]||null;
+}
 export function floorSteps(actions){
   const out=[],seen=new Set();
   for(const a of actions){

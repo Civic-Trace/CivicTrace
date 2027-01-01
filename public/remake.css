@@ -1818,7 +1818,7 @@ input, select { accent-color: var(--accent); }
 .lg-in,.lg-sel{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:8px 12px;font:inherit;font-size:.86rem}
 .lg-card{display:flex;flex-direction:column;cursor:pointer}.lg-top{padding:2px 0 4px}
 .lg-name{display:block;font-size:1.15rem;line-height:1.25;margin-top:6px;color:var(--ink);text-decoration:none}.lg-name:hover{text-decoration:underline}
-.lg-st.lg-law{border-color:#3e8f6b;color:#7fd6ad}.lg-st.lg-passed{color:var(--ink-2)}.lg-st.lg-not{color:var(--muted)}
+.lg-st.lg-law{border-color:#3e8f6b;color:#7fd6ad}.lg-st.lg-passed{color:var(--ink-2)}.lg-st.lg-not{color:var(--muted)}.lg-st.lg-president{border-color:#c9a23f;color:#e6c875}
 .lg-sum{margin:6px 0 8px;color:var(--ink-2);font-size:.84rem;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .lg-votes{display:grid;gap:6px;margin:4px 0 10px}.lg-v{border:1px solid var(--line);border-radius:10px;padding:7px 10px;background:var(--surface-2)}
 .lg-v b{display:block;font-size:.84rem;color:var(--ink)}.lg-v span{font-size:.76rem;color:var(--muted)}
