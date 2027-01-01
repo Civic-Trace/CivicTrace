@@ -3241,5 +3241,5 @@ tr.lost-head td { padding-top: 14px; }
 .party-sub span { color: var(--muted); font-weight: 600; margin-left: 4px; }
 .st2-jump b { font-weight: 800; margin-left: 2px; }
 
-/* Trackers About: let the intro run the full content width so it reads in two lines. */
-#trackers-about > .intro { max-width: none; }
+/* Every page's intro paragraph runs the full content width (the page wrapper already caps it). */
+.section .intro, #race-2028 .r28-intro, .rg-note, .hero > .lede, .lg-lede { max-width: none; }
