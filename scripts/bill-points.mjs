@@ -60,7 +60,7 @@ export const load=()=>fs.existsSync(root+OUT)?read(OUT):{about:'',points:{}};
 export const waiting=(bills,doc)=>bills.filter(b=>doc.points[b.id]?.h!==hashOf(b.summary));
 export function save(doc,total){
   const ids=Object.keys(doc.points).sort();
-  const out={about:'Three key points for each bill on the Legislation tab, up to 10 words each, drawn only from the bill\'s official summary (the Congressional Research Service\'s). Display only; never counted toward a score. Bills with no official summary on file have none. Written by scripts/bill-points.mjs.',
+  const out={about:'Three key points for each bill on the Legislation tab, up to 10 words each, drawn only from the bill\'s official summary (the Congressional Research Service\'s), or, where no summary is on file, from the official bill text on GovInfo. Display only; never counted toward a score. A bill with neither has none. Written by scripts/bill-points.mjs.',
     asof:new Date().toISOString().slice(0,10),count:ids.length,points:Object.fromEntries(ids.map(k=>[k,doc.points[k]]))};
   fs.writeFileSync(root+OUT,JSON.stringify(out,null,1)+'\n');
 }

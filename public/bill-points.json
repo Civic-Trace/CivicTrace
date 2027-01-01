@@ -1,7 +1,7 @@
 {
  "about": "Three key points for each bill on the Legislation tab, up to 10 words each, drawn only from the bill's official summary (the Congressional Research Service's). Display only; never counted toward a score. Bills with no official summary on file have none. Written by scripts/bill-points.mjs.",
  "asof": "2027-01-01",
- "count": 1284,
+ "count": 1701,
  "points": {
   "114-hr-6489": {
    "p": [
@@ -171,6 +171,15 @@
    ],
    "h": "f4eae8fea0"
   },
+  "119-hconres-109": {
+   "p": [
+    "Allows Emancipation Hall use for a dedication ceremony",
+    "Dedicates the Semiquincentennial Congressional Time Capsule",
+    "Ceremony set for Wednesday, June 24, 2026"
+   ],
+   "h": "3d03c8dd0b",
+   "src": "text"
+  },
   "119-hconres-11": {
    "p": [
     "Schedules a joint session of Congress",
@@ -226,6 +235,24 @@
     "Non-binding concurrent resolution"
    ],
    "h": "d8c00295a5"
+  },
+  "119-hconres-66": {
+   "p": [
+    "Directs Secretary of the Senate to correct an enrollment",
+    "Correction applies to the bill S. 1071",
+    "Titled a concurrent resolution"
+   ],
+   "h": "054d1c9dd7",
+   "src": "text"
+  },
+  "119-hconres-74": {
+   "p": [
+    "Provides for a joint session of Congress",
+    "Session receives a message from the President",
+    "Titled a concurrent resolution"
+   ],
+   "h": "4cec2cc083",
+   "src": "text"
   },
   "119-hconres-86": {
    "p": [
@@ -818,6 +845,15 @@
     "Titled Prioritizing Veterans' Survivors Act"
    ],
    "h": "7b4092ad97"
+  },
+  "119-hr-1232": {
+   "p": [
+    "Amends the National Labor Relations Act",
+    "Amends the Railway Labor Act",
+    "Protects employees' free choice to join or refrain from unions"
+   ],
+   "h": "692d21b3e4",
+   "src": "text"
   },
   "119-hr-1234": {
    "p": [
@@ -2219,6 +2255,15 @@
    ],
    "h": "470e1fc065"
   },
+  "119-hr-2416": {
+   "p": [
+    "Clarifies United Nations General Assembly Resolution 2758",
+    "Advocates resisting China's distortion of the One China position",
+    "Requires report on China's efforts against Taiwan"
+   ],
+   "h": "d417999c48",
+   "src": "text"
+  },
   "119-hr-2444": {
    "p": [
     "Directs Commerce to monitor supply chain disruptions",
@@ -2834,6 +2879,15 @@
     "Expands the Kentucky park's boundary"
    ],
    "h": "ac47fd7423"
+  },
+  "119-hr-33": {
+   "p": [
+    "Sets special tax rules for certain residents of Taiwan",
+    "Authorizes negotiating an agreement with Taiwan",
+    "Requires consultations with Congress and approval legislation"
+   ],
+   "h": "582aeeb164",
+   "src": "text"
   },
   "119-hr-3301": {
    "p": [
@@ -3610,6 +3664,15 @@
     "Currently reports are required only during disaster periods"
    ],
    "h": "aa86bfe4bb"
+  },
+  "119-hr-4275": {
+   "p": [
+    "Authorizes Coast Guard appropriations and military strength levels",
+    "Adds acquisition reporting and oversight requirements",
+    "Requires analysis of alternatives for aircraft"
+   ],
+   "h": "408d600d21",
+   "src": "text"
   },
   "119-hr-428": {
    "p": [
@@ -6467,6 +6530,15 @@
    ],
    "h": "2c5d4c0b60"
   },
+  "119-hr-965": {
+   "p": [
+    "Excludes certain disability benefits",
+    "Treats certain disability benefits specially",
+    "Titled Housing Unhoused Disabled Veterans Act"
+   ],
+   "h": "4277bdf414",
+   "src": "text"
+  },
   "119-hr-970": {
    "p": [
     "Requires VA review of military life insurance coverage limits",
@@ -6603,6 +6675,24 @@
    ],
    "h": "7f41e1aeda"
   },
+  "119-hres-1016": {
+   "p": [
+    "Corrects engrossment of H.R. 7147",
+    "Changes wording in section 230(b)",
+    "Correction also applies to H.R. 7148"
+   ],
+   "h": "5150221618",
+   "src": "text"
+  },
+  "119-hres-1048": {
+   "p": [
+    "Elects Mr. Menefee to Science, Space, and Technology Committee",
+    "Ranks him immediately after Mr. Riley of New York",
+    "Elects a Member to a standing committee"
+   ],
+   "h": "9f6c2f47a7",
+   "src": "text"
+  },
   "119-hres-107": {
    "p": [
     "Elects Delegate James Moylan to Education and Workforce",
@@ -6635,6 +6725,15 @@
    ],
    "h": "6da3119b59"
   },
+  "119-hres-1142": {
+   "p": [
+    "Concurs in Senate amendment to H.R. 7147 with an amendment",
+    "Bill makes further consolidated appropriations for fiscal year 2026",
+    "House takes the bill from the Speaker's table"
+   ],
+   "h": "7b462b0ed0",
+   "src": "text"
+  },
   "119-hres-1156": {
    "p": [
     "Supports tax policies that help working families",
@@ -6658,6 +6757,24 @@
     "Also cites broadband connectivity"
    ],
    "h": "0fd208b26e"
+  },
+  "119-hres-1202": {
+   "p": [
+    "Elects Ms. Mejia to Committee on Homeland Security",
+    "Ranks her immediately after Mr. Walkinshaw",
+    "Elects a Member to a standing committee"
+   ],
+   "h": "b83eb83dc7",
+   "src": "text"
+  },
+  "119-hres-1206": {
+   "p": [
+    "Expresses the House's profound sorrow over a death",
+    "House adjourns today in respect",
+    "Honors the memory of the deceased"
+   ],
+   "h": "c1e0dae413",
+   "src": "text"
   },
   "119-hres-1251": {
    "p": [
@@ -6707,6 +6824,24 @@
    ],
    "h": "37c55438fa"
   },
+  "119-hres-1399": {
+   "p": [
+    "Directs Ethics Committee to preserve and release records",
+    "Covers matters reviewed with Office of Congressional Workplace Rights",
+    "Releases records within 60 days of adoption"
+   ],
+   "h": "21a315e65c",
+   "src": "text"
+  },
+  "119-hres-1424": {
+   "p": [
+    "Expresses the House's profound sorrow over a death",
+    "House adjourns today in respect",
+    "Honors the memory of the deceased"
+   ],
+   "h": "c1e0dae413",
+   "src": "text"
+  },
   "119-hres-1490": {
    "p": [
     "Condemns socialism in all its forms",
@@ -6723,6 +6858,69 @@
    ],
    "h": "04fb1d1c5a"
   },
+  "119-hres-1504": {
+   "p": [
+    "Recommends House find Michael Joseph in contempt of Congress",
+    "Speaker takes action to enforce the subpoenas",
+    "Concerns subpoenas he did not comply with"
+   ],
+   "h": "131f62eb6f",
+   "src": "text"
+  },
+  "119-hres-1505": {
+   "p": [
+    "Recommends House find Hector Roos in contempt of Congress",
+    "Speaker takes action to enforce the subpoenas",
+    "Concerns subpoenas he did not comply with"
+   ],
+   "h": "131f62eb6f",
+   "src": "text"
+  },
+  "119-hres-1520": {
+   "p": [
+    "Recognizes September 11 as a day of solemn commemoration",
+    "Extends sympathies to victims of the September 11, 2001 attacks",
+    "Honors heroism and sacrifices of military and civilian personnel"
+   ],
+   "h": "0a0c06084d",
+   "src": "text"
+  },
+  "119-hres-1543": {
+   "p": [
+    "Recommends House find Leon D. Black in contempt of Congress",
+    "Speaker takes action to enforce the subpoenas",
+    "Concerns subpoenas he did not comply with"
+   ],
+   "h": "fde76f85c7",
+   "src": "text"
+  },
+  "119-hres-1544": {
+   "p": [
+    "Elects Mr. Blair to Committee on Financial Services",
+    "Elects a Member to a standing committee",
+    "Applies to the House of Representatives"
+   ],
+   "h": "1f45e1ddee",
+   "src": "text"
+  },
+  "119-hres-1689": {
+   "p": [
+    "Concurs in Senate amendment to H.R. 1520",
+    "Extends community health centers and National Health Service Corps",
+    "Extends Special Diabetes Programs and family health information centers"
+   ],
+   "h": "bcd01a0fd5",
+   "src": "text"
+  },
+  "119-hres-1704": {
+   "p": [
+    "Concurs in Senate amendment to H.R. 6703 with House amendments",
+    "House takes the bill from the Speaker's table",
+    "Amends a section of title 54, United States Code"
+   ],
+   "h": "2a8c04cf81",
+   "src": "text"
+  },
   "119-hres-189": {
    "p": [
     "Censures Representative Al Green",
@@ -6731,6 +6929,24 @@
    ],
    "h": "9512d19a53"
   },
+  "119-hres-191": {
+   "p": [
+    "Expresses the House's profound sorrow over a death",
+    "House adjourns today in respect",
+    "Honors the memory of the deceased"
+   ],
+   "h": "c1e0dae413",
+   "src": "text"
+  },
+  "119-hres-198": {
+   "p": [
+    "Provides committee expenses for the One Hundred Nineteenth Congress",
+    "Sets first and second session limitations",
+    "Creates reserve fund for unanticipated expenses"
+   ],
+   "h": "1883c563a7",
+   "src": "text"
+  },
   "119-hres-2": {
    "p": [
     "Informs Senate the House has a quorum",
@@ -6738,6 +6954,42 @@
     "Kevin McCumber elected Clerk"
    ],
    "h": "6f6bd74e93"
+  },
+  "119-hres-212": {
+   "p": [
+    "Returns Senate Joint Resolution 3 to the Senate",
+    "House says it contravenes the Constitution",
+    "Resolution concerned an IRS digital asset broker rule"
+   ],
+   "h": "e9a0af952a",
+   "src": "text"
+  },
+  "119-hres-240": {
+   "p": [
+    "Expresses the House's profound sorrow over a death",
+    "House adjourns today in respect",
+    "Honors the memory of the deceased"
+   ],
+   "h": "c1e0dae413",
+   "src": "text"
+  },
+  "119-hres-283": {
+   "p": [
+    "Elects Mr. McCormick to Committee on Foreign Affairs",
+    "Ranks immediately after Mr. Self",
+    "Elects a Member to a standing committee"
+   ],
+   "h": "526ad6415c",
+   "src": "text"
+  },
+  "119-hres-293": {
+   "p": [
+    "Provides for announcing pairs from a written list",
+    "Pairs announced by the Clerk before the result",
+    "List signed by the Member making the statement"
+   ],
+   "h": "bc9b276d67",
+   "src": "text"
   },
   "119-hres-3": {
    "p": [
@@ -6827,6 +7079,33 @@
    ],
    "h": "75cbbcbffc"
   },
+  "119-hres-435": {
+   "p": [
+    "Expresses the House's profound sorrow over a death",
+    "House adjourns today in respect",
+    "Honors the memory of the deceased"
+   ],
+   "h": "c1e0dae413",
+   "src": "text"
+  },
+  "119-hres-469": {
+   "p": [
+    "Permits official photographs while the House is in session",
+    "Speaker designates the date",
+    "Costs may be paid from House accounts"
+   ],
+   "h": "0b9f617c7c",
+   "src": "text"
+  },
+  "119-hres-480": {
+   "p": [
+    "Requires workplace rights training for House Members and employees",
+    "Committee on House Administration issues regulations within 30 days",
+    "Covers officers and employees of the House"
+   ],
+   "h": "2461f49003",
+   "src": "text"
+  },
   "119-hres-481": {
    "p": [
     "Condemns June 1, 2025 terror attack in Boulder",
@@ -6834,6 +7113,15 @@
     "Reaffirms right to assemble and practice faith"
    ],
    "h": "2bb86e1d27"
+  },
+  "119-hres-488": {
+   "p": [
+    "Condemns Mohammed Sabry Soliman's antisemitic attack in Boulder, Colorado",
+    "Attack targeted demonstrators supporting release of Hamas hostages",
+    "Affirms law enforcement communication is bedrock of public safety"
+   ],
+   "h": "34f18dff22",
+   "src": "text"
   },
   "119-hres-5": {
    "p": [
@@ -6859,6 +7147,15 @@
    ],
    "h": "5a96a97df7"
   },
+  "119-hres-538": {
+   "p": [
+    "Ranks Mr. Garcia of California on Oversight Committee",
+    "Ranks him before Ms. Norton",
+    "Applies to the Committee on Oversight and Government Reform"
+   ],
+   "h": "9162c20a1b",
+   "src": "text"
+  },
   "119-hres-590": {
    "p": [
     "Adopts H.R. 4 as amended by the Senate",
@@ -6883,6 +7180,24 @@
    ],
    "h": "f2ae56b8a5"
   },
+  "119-hres-747": {
+   "p": [
+    "Requests Senate return H.R. 3426 to the House",
+    "Bill would limit construction of new courthouses",
+    "Directs the Clerk of the House"
+   ],
+   "h": "a7a2fae31d",
+   "src": "text"
+  },
+  "119-hres-874": {
+   "p": [
+    "Expresses the House's profound sorrow over a death",
+    "House adjourns today in respect",
+    "Honors the memory of the deceased"
+   ],
+   "h": "c1e0dae413",
+   "src": "text"
+  },
   "119-hres-878": {
    "p": [
     "Disapproves of Representative Jesús \"Chuy\" García's behavior",
@@ -6891,6 +7206,15 @@
    ],
    "h": "dea2256d60"
   },
+  "119-hres-886": {
+   "p": [
+    "Elects Mr. Fong to Committee on Homeland Security",
+    "Elects a Member to a standing committee",
+    "Applies to the House of Representatives"
+   ],
+   "h": "df1d7a6687",
+   "src": "text"
+  },
   "119-hres-923": {
    "p": [
     "Honors two West Virginia National Guard members",
@@ -6898,6 +7222,69 @@
     "Extends sympathy to their families after the attack"
    ],
    "h": "4c5957d2e1"
+  },
+  "119-hres-954": {
+   "p": [
+    "Elects Mr. Beyer to Science, Space, and Technology Committee",
+    "Elects a Member to a standing committee",
+    "Applies to the House of Representatives"
+   ],
+   "h": "adf69b5811",
+   "src": "text"
+  },
+  "119-hres-974": {
+   "p": [
+    "Appoints two Members to notify the President of a quorum",
+    "Speaker appoints the committee",
+    "House is ready to receive communications"
+   ],
+   "h": "05386353ed",
+   "src": "text"
+  },
+  "119-hres-975": {
+   "p": [
+    "Informs the Senate that a House quorum has assembled",
+    "Clerk of the House delivers the notice",
+    "House is ready to proceed with business"
+   ],
+   "h": "d46c64d2d3",
+   "src": "text"
+  },
+  "119-hres-976": {
+   "p": [
+    "Sets daily House meeting hours",
+    "Meets 2 p.m. Mondays and noon Tuesdays",
+    "Meets noon Wednesdays and Thursdays, 9 a.m. other days"
+   ],
+   "h": "a278ec457c",
+   "src": "text"
+  },
+  "119-hres-978": {
+   "p": [
+    "Expresses the House's profound sorrow over a death",
+    "House adjourns today in respect",
+    "Honors the memory of the deceased"
+   ],
+   "h": "c1e0dae413",
+   "src": "text"
+  },
+  "119-hres-979": {
+   "p": [
+    "Elects Mr. Knott to Committee on Ethics",
+    "Elects a Member to a standing committee",
+    "Applies to the House of Representatives"
+   ],
+   "h": "676b848bef",
+   "src": "text"
+  },
+  "119-hres-991": {
+   "p": [
+    "Requests Senate return H.R. 1834 to the House",
+    "Clerk of the House makes the request",
+    "Bill aims to break the gridlock"
+   ],
+   "h": "c420db8ea7",
+   "src": "text"
   },
   "119-s-1003": {
    "p": [
@@ -7011,6 +7398,24 @@
    ],
    "h": "95f914a629"
   },
+  "119-s-1142": {
+   "p": [
+    "Adjusts Golden Gate National Recreation Area boundary",
+    "Adds Scarper Ridge land depicted as Proposed Boundary Addition",
+    "Amends Public Law 92-589"
+   ],
+   "h": "0a0b56f81f",
+   "src": "text"
+  },
+  "119-s-1155": {
+   "p": [
+    "Makes technical corrections to Trafficking Victims Protection Act of 2000",
+    "Amends section 103 of the act",
+    "Fixes cross-references to paragraphs 11 and 12"
+   ],
+   "h": "edf70198a0",
+   "src": "text"
+  },
   "119-s-1157": {
    "p": [
     "Requires review of federal lung cancer activities for women",
@@ -7018,6 +7423,24 @@
     "Includes smokers aged 50-80"
    ],
    "h": "491e770ab1"
+  },
+  "119-s-1175": {
+   "p": [
+    "Adjusts payments for low-population local governments",
+    "Lowers population thresholds from 4,999 to 999",
+    "Lowers second threshold from 5,000 to 1,000"
+   ],
+   "h": "cfed47878e",
+   "src": "text"
+  },
+  "119-s-1199": {
+   "p": [
+    "Extends statute of limitations for certain SBA programs",
+    "Covers Shuttered Venue Operators grants",
+    "Amends the Consolidated Appropriations Act, 2021"
+   ],
+   "h": "90821c97c1",
+   "src": "text"
   },
   "119-s-1204": {
    "p": [
@@ -7123,6 +7546,15 @@
    ],
    "h": "2419bb6f9e"
   },
+  "119-s-1440": {
+   "p": [
+    "Applies military leave provisions to Public Health Service members",
+    "Amends section 221(a) of Public Health Service Act",
+    "Adds Chapter 40, Leave"
+   ],
+   "h": "15558c6d4f",
+   "src": "text"
+  },
   "119-s-146": {
    "p": [
     "Bans nonconsensual online publication of intimate images",
@@ -7179,6 +7611,15 @@
    ],
    "h": "67055a00f3"
   },
+  "119-s-1528": {
+   "p": [
+    "Defines covered individual for National Child Protection Act background checks",
+    "Amends section 5(9)(B) of the 1993 act",
+    "Titled CHILD Act of 2025"
+   ],
+   "h": "c83119e84e",
+   "src": "text"
+  },
   "119-s-154": {
    "p": [
     "Extends Colorado River pilot projects through FY2026",
@@ -7219,6 +7660,15 @@
    ],
    "h": "151f3fecf6"
   },
+  "119-s-1591": {
+   "p": [
+    "Reorganizes Department of Veterans Affairs acquisition organization",
+    "Defines major acquisition program and program managers",
+    "Requires independent verification and validation of major programs"
+   ],
+   "h": "ddd2964f49",
+   "src": "text"
+  },
   "119-s-1595": {
    "p": [
     "Requires BJA to set trauma kit performance standards",
@@ -7242,6 +7692,15 @@
     "Increases kinship placements"
    ],
    "h": "e4487255be"
+  },
+  "119-s-1626": {
+   "p": [
+    "Reauthorizes National Landslide Preparedness Act",
+    "Creates Next Generation Water Observing System",
+    "Enhances water data and groundwater monitoring"
+   ],
+   "h": "a08f582af0",
+   "src": "text"
   },
   "119-s-1659": {
    "p": [
@@ -7298,6 +7757,24 @@
     "Intimate digital forgeries include deepfakes"
    ],
    "h": "93898c50c6"
+  },
+  "119-s-1838": {
+   "p": [
+    "Creates DeOndra Dixon INCLUDE Project",
+    "Supports Down Syndrome research",
+    "Titled DeOndra Dixon INCLUDE Project Act of 2026"
+   ],
+   "h": "bfc0cd6f2d",
+   "src": "text"
+  },
+  "119-s-1872": {
+   "p": [
+    "Requires study of critical infrastructure manufacturing in the United States",
+    "Covers 16 designated critical infrastructure sectors",
+    "Titled Critical Infrastructure Manufacturing Feasibility Act"
+   ],
+   "h": "44c2baccf3",
+   "src": "text"
   },
   "119-s-1876": {
    "p": [
@@ -7395,6 +7872,15 @@
    ],
    "h": "04d33e027f"
   },
+  "119-s-2110": {
+   "p": [
+    "Requires EPA report on reuse and refill systems",
+    "Administrator of the Environmental Protection Agency oversees it",
+    "Titled Research for Environmental Uses and Sustainable Economies Act"
+   ],
+   "h": "eebd04dc28",
+   "src": "text"
+  },
   "119-s-2120": {
    "p": [
     "Reauthorizes Older Americans Act programs through FY2030",
@@ -7411,6 +7897,15 @@
    ],
    "h": "cca981cb42"
   },
+  "119-s-2144": {
+   "p": [
+    "Protects covered information in public records",
+    "Aims to improve safety and security of Members of Congress",
+    "Involves Sergeant at Arms and Secretary of the Senate"
+   ],
+   "h": "2bfa1c6869",
+   "src": "text"
+  },
   "119-s-216": {
    "p": [
     "Reauthorizes Marine Debris Program and Marine Debris Foundation",
@@ -7419,6 +7914,15 @@
    ],
    "h": "ac136e8a4c"
   },
+  "119-s-2184": {
+   "p": [
+    "Establishes Srebrenica Genocide Remembrance Act of 2025",
+    "Includes congressional findings on Bosnia and Herzegovina",
+    "Bosnia and Herzegovina became independent April 7, 1992"
+   ],
+   "h": "13f1455969",
+   "src": "text"
+  },
   "119-s-222": {
    "p": [
     "Lets schools offer whole and reduced-fat milk",
@@ -7426,6 +7930,15 @@
     "Requires food service personnel receive related training"
    ],
    "h": "c9f9922a5d"
+  },
+  "119-s-2232": {
+   "p": [
+    "Expands the Surety Bond Program",
+    "Requires a report",
+    "Titled Expanding the Surety Bond Program Act of 2025"
+   ],
+   "h": "091772f505",
+   "src": "text"
   },
   "119-s-2245": {
    "p": [
@@ -7442,6 +7955,15 @@
     "Fund supports public schools"
    ],
    "h": "6b9dd431ca"
+  },
+  "119-s-2280": {
+   "p": [
+    "Transfers administrative jurisdiction over federal land in Harpers Ferry",
+    "Land is in West Virginia",
+    "Includes approximately 25 acres for Customs and Border Protection"
+   ],
+   "h": "8de8e07691",
+   "src": "text"
   },
   "119-s-2296": {
    "p": [
@@ -7555,6 +8077,15 @@
    ],
    "h": "450952a6b7"
   },
+  "119-s-2479": {
+   "p": [
+    "Amends charter of Reserve Organization of the United States",
+    "Rewrites chapter 1901 of title 36",
+    "Titled Reserve Organization of America Charter Amendments Act of 2026"
+   ],
+   "h": "0909cb78bd",
+   "src": "text"
+  },
   "119-s-2480": {
    "p": [
     "Requires DHS to release a complete unclassified report",
@@ -7562,6 +8093,15 @@
     "Outlines threats to U.S. telecommunications networks"
    ],
    "h": "4803d4d85e"
+  },
+  "119-s-2498": {
+   "p": [
+    "Authorizes extending certain National Park System leases",
+    "Authorizes long-term leases",
+    "Includes conforming regulations"
+   ],
+   "h": "103f01537b",
+   "src": "text"
   },
   "119-s-2503": {
    "p": [
@@ -7595,6 +8135,15 @@
    ],
    "h": "4981fcf74f"
   },
+  "119-s-2542": {
+   "p": [
+    "Requires guidance for federal buildings on law enforcement-related threats",
+    "Guidance due within 1 year of enactment",
+    "Law enforcement-related means requiring a law enforcement response"
+   ],
+   "h": "6813a843f5",
+   "src": "text"
+  },
   "119-s-2548": {
    "p": [
     "Creates Camp Hutchins Wilderness in Shawnee National Forest",
@@ -7619,6 +8168,15 @@
    ],
    "h": "9af3b2ddc1"
   },
+  "119-s-2584": {
+   "p": [
+    "Adds special assessments under title 18, section 3014",
+    "Supports victims of trafficking",
+    "Titled Enduring Justice for Victims of Trafficking Act"
+   ],
+   "h": "f11ad8b94a",
+   "src": "text"
+  },
   "119-s-2585": {
    "p": [
     "Requires FCC to collect Broadband Funding Map data",
@@ -7642,6 +8200,15 @@
     "TSA must issue or update guidance"
    ],
    "h": "c156c8270b"
+  },
+  "119-s-2644": {
+   "p": [
+    "Authorizes Camden battlefield area study",
+    "Secretary of the Interior conducts the study",
+    "Area includes the Battle of Camden site"
+   ],
+   "h": "74fe592ccc",
+   "src": "text"
   },
   "119-s-2666": {
    "p": [
@@ -7675,6 +8242,15 @@
    ],
    "h": "0b1dcd6795"
   },
+  "119-s-2741": {
+   "p": [
+    "Creates Office of Mountains, Deserts, and Plains",
+    "Administrator of the Environmental Protection Agency oversees it",
+    "Titled Legacy Mine Cleanup Act of 2025"
+   ],
+   "h": "51a1da865e",
+   "src": "text"
+  },
   "119-s-2754": {
    "p": [
     "Conveys Crystal Reservoir property to the City of Ouray",
@@ -7683,6 +8259,15 @@
    ],
    "h": "ba7ecfada1"
   },
+  "119-s-2765": {
+   "p": [
+    "Ends the Advisory Committee on the Records of Congress",
+    "Takes effect 60 days after enactment",
+    "Amends title 44 by striking chapter 27"
+   ],
+   "h": "9287d6a0ca",
+   "src": "text"
+  },
   "119-s-277": {
    "p": [
     "Transfers Forest Service interest in 0.62-acre Tennessee parcel",
@@ -7690,6 +8275,15 @@
     "Located in Chickasaw State Forest, Chester County"
    ],
    "h": "2dd8c84683"
+  },
+  "119-s-2807": {
+   "p": [
+    "Restores authority to reconsider national cemetery burial decisions",
+    "Amends section 2411 of title 38",
+    "Also called the RESPECT Act of 2026"
+   ],
+   "h": "4bfc3157ef",
+   "src": "text"
   },
   "119-s-282": {
    "p": [
@@ -7755,6 +8349,15 @@
    ],
    "h": "9837fb4347"
   },
+  "119-s-2950": {
+   "p": [
+    "Requires strategy to counter scam compounds",
+    "Establishes a task force to implement the strategy",
+    "Provides redress to victims of scam compounds"
+   ],
+   "h": "8ed63259ed",
+   "src": "text"
+  },
   "119-s-296": {
    "p": [
     "Reduces Arkansas Valley Conduit payments by communities",
@@ -7763,6 +8366,15 @@
    ],
    "h": "175feff560"
   },
+  "119-s-2975": {
+   "p": [
+    "Reauthorizes gas and hazardous liquid pipeline safety programs",
+    "Covers Pipeline and Hazardous Materials Safety Administration operational expenses",
+    "Requires inspecting breakout tanks and updating pipeline mapping"
+   ],
+   "h": "7e3ae870e1",
+   "src": "text"
+  },
   "119-s-3021": {
    "p": [
     "Broadens prohibited conduct on child pornography offenses",
@@ -7770,6 +8382,15 @@
     "Expands federal enforcement of related criminal offenses"
    ],
    "h": "cf0a3294ed"
+  },
+  "119-s-3022": {
+   "p": [
+    "Reauthorizes EPA programs to combat plastic waste",
+    "Amends section 302(g) of Save Our Seas 2.0 Act",
+    "Titled Marine Debris Infrastructure Programs Reauthorization Act"
+   ],
+   "h": "ee76e235e8",
+   "src": "text"
   },
   "119-s-3023": {
    "p": [
@@ -7827,6 +8448,15 @@
    ],
    "h": "99096f08ae"
   },
+  "119-s-3199": {
+   "p": [
+    "Requires a notice of inquiry",
+    "Requires a GAO report",
+    "Titled 988 Lifeline Location Improvement Act of 2026"
+   ],
+   "h": "2cd1a1ce10",
+   "src": "text"
+  },
   "119-s-32": {
    "p": [
     "Adds College Station as a Galveston Division court location",
@@ -7866,6 +8496,15 @@
     "List must be public and updated annually"
    ],
    "h": "afb14156ec"
+  },
+  "119-s-3266": {
+   "p": [
+    "Supports athletic programs of United States Merchant Marine Academy",
+    "Amends chapter 513 of title 46",
+    "Titled USMMA Athletics Act of 2026"
+   ],
+   "h": "d740eba6fe",
+   "src": "text"
   },
   "119-s-327": {
    "p": [
@@ -7907,6 +8546,24 @@
    ],
    "h": "feb2f7333d"
   },
+  "119-s-3383": {
+   "p": [
+    "Modifies tribal leases and rights-of-way across Indian land",
+    "Covers leases of trust or restricted lands",
+    "Covers tribal grants of rights-of-way"
+   ],
+   "h": "2e2e92de25",
+   "src": "text"
+  },
+  "119-s-3404": {
+   "p": [
+    "Requires report on commercial satellite cybersecurity",
+    "Sets responsibilities for the Department of Commerce",
+    "Requires a strategy"
+   ],
+   "h": "255fa04406",
+   "src": "text"
+  },
   "119-s-3424": {
    "p": [
     "Raises amounts received by certain bankruptcy trustees",
@@ -7915,6 +8572,15 @@
    ],
    "h": "8699561abf"
   },
+  "119-s-3436": {
+   "p": [
+    "Requires services to veterans in the Freely Associated States",
+    "Extends certain limits on pension payments",
+    "Titled Caring for Veterans and Strengthening National Security Act"
+   ],
+   "h": "164fbb58d0",
+   "src": "text"
+  },
   "119-s-3467": {
    "p": [
     "Reauthorizes Pool Safely Grant Program through FY2030",
@@ -7922,6 +8588,24 @@
     "Expands education and awareness activities"
    ],
    "h": "89be5cc29c"
+  },
+  "119-s-3490": {
+   "p": [
+    "Establishes Fort Ontario Holocaust Refugee Shelter National Historical Park",
+    "Designates America's National Churchill Museum National Historic Landmark",
+    "Adjusts boundaries"
+   ],
+   "h": "7172e2df2f",
+   "src": "text"
+  },
+  "119-s-3493": {
+   "p": [
+    "Conveys land to Carson City, Nevada",
+    "Covers street connector conveyance and federal land disposal",
+    "Amends the Omnibus Public Land Management Act of 2009"
+   ],
+   "h": "beb42547ae",
+   "src": "text"
   },
   "119-s-351": {
    "p": [
@@ -7954,6 +8638,15 @@
     "Allows existing documentation for disability accommodations"
    ],
    "h": "7f2047773a"
+  },
+  "119-s-3618": {
+   "p": [
+    "Requires report on minors accessing fentanyl through social media",
+    "Report due within 1 year of enactment",
+    "Commission coordinates with Health and Human Services"
+   ],
+   "h": "696f266212",
+   "src": "text"
   },
   "119-s-3705": {
    "p": [
@@ -8018,6 +8711,15 @@
     "Current law requires latest published code editions"
    ],
    "h": "06212237cf"
+  },
+  "119-s-3885": {
+   "p": [
+    "Increases transparency of the FAA type certification process",
+    "Sets criteria for FAA issue papers",
+    "Improves FAA delegation guidance and AAM certification workforce"
+   ],
+   "h": "80148cabe9",
+   "src": "text"
   },
   "119-s-3897": {
    "p": [
@@ -8107,6 +8809,15 @@
    ],
    "h": "7d81c24a62"
   },
+  "119-s-414": {
+   "p": [
+    "Requires digital advertising platforms to report public service advertising",
+    "Reports due within 1 year, then annually",
+    "Focuses on mental health services"
+   ],
+   "h": "98e613a95a",
+   "src": "text"
+  },
   "119-s-4161": {
    "p": [
     "Authorizes Navy to transfer three surplus F-14D Tomcat aircraft",
@@ -8114,6 +8825,24 @@
     "Located in Huntsville, Alabama"
    ],
    "h": "09a70e3238"
+  },
+  "119-s-4164": {
+   "p": [
+    "Makes technical corrections to the National Defense Authorization Act",
+    "Corrects judge advocate qualifications",
+    "Amends section 806 of title 10"
+   ],
+   "h": "4b5349db71",
+   "src": "text"
+  },
+  "119-s-4167": {
+   "p": [
+    "Creates federal clearinghouse on Historically Black Colleges and Universities grants",
+    "Requires notification of the clearinghouse",
+    "Requires review of grant programs"
+   ],
+   "h": "3bab073910",
+   "src": "text"
   },
   "119-s-423": {
    "p": [
@@ -8138,6 +8867,15 @@
     "Contingent on Interior acquiring enough land"
    ],
    "h": "c9cb1dcf8b"
+  },
+  "119-s-433": {
+   "p": [
+    "Establishes National Manufacturing Advisory Council",
+    "Defines the council and appropriate committees of Congress",
+    "Titled National Manufacturing Advisory Council Act"
+   ],
+   "h": "a71d66f321",
+   "src": "text"
   },
   "119-s-434": {
    "p": [
@@ -8187,6 +8925,15 @@
    ],
    "h": "307da6a5b5"
   },
+  "119-s-4448": {
+   "p": [
+    "Tracks BEAD progress and permits",
+    "Tracks and improves processing times for communications use applications",
+    "Sets minimum broadband project cost"
+   ],
+   "h": "4df3002a2f",
+   "src": "text"
+  },
   "119-s-4460": {
    "p": [
     "Extends Rural Community Hospital Demonstration Program five more years",
@@ -8227,6 +8974,24 @@
    ],
    "h": "91387fd94c"
   },
+  "119-s-4573": {
+   "p": [
+    "Designates Great Lakes Commission as Regional Great Lakes Partnership",
+    "Amends section 10202(b) of the 2023 defense authorization",
+    "Adds the commission to the list of partnerships"
+   ],
+   "h": "5901385ae9",
+   "src": "text"
+  },
+  "119-s-4600": {
+   "p": [
+    "States United States policy on the South China Sea",
+    "Requires a South China Sea diplomatic engagement strategy",
+    "Requires strategy execution"
+   ],
+   "h": "312787b000",
+   "src": "text"
+  },
   "119-s-4631": {
    "p": [
     "Expands whistleblower protections for federal contractor employees",
@@ -8243,6 +9008,15 @@
    ],
    "h": "df3b5aaf6e"
   },
+  "119-s-4689": {
+   "p": [
+    "Reauthorizes Comprehensive Literacy State Development Grants program",
+    "Covers research, NAEP reporting, and specific learning disabilities",
+    "Supports students with disabilities in college"
+   ],
+   "h": "33e4eb06d7",
+   "src": "text"
+  },
   "119-s-4691": {
    "p": [
     "Directs FCC to assess disaster communications procedures",
@@ -8250,6 +9024,15 @@
     "Covers disasters affecting communications service"
    ],
    "h": "6325ef7c43"
+  },
+  "119-s-4802": {
+   "p": [
+    "Requires acquiring aircraft for weather reconnaissance and research missions",
+    "Amends Don Young Coast Guard Authorization Act of 2022",
+    "Titled Hurricane Hunter Aircraft Recapitalization Act"
+   ],
+   "h": "6c632e8848",
+   "src": "text"
   },
   "119-s-4822": {
    "p": [
@@ -8307,6 +9090,69 @@
    ],
    "h": "31e4f76cd1"
   },
+  "119-s-5045": {
+   "p": [
+    "Addresses air quality monitoring data influenced by exceptional events",
+    "Creates Smoke Ready Communities Program",
+    "Titled Wildfire Emissions Prevention Act of 2026"
+   ],
+   "h": "fb9c5175e2",
+   "src": "text"
+  },
+  "119-s-5123": {
+   "p": [
+    "Designates Lunar Landing Day",
+    "Amends chapter 1 of title 36",
+    "Titled Lunar Landing Day Act"
+   ],
+   "h": "80960d276c",
+   "src": "text"
+  },
+  "119-s-5171": {
+   "p": [
+    "Creates Children's Artificial Intelligence Toy Safety Act of 2026",
+    "Defines AI-enabled toy as toy with an artificial intelligence chatbot",
+    "Covers toy safety"
+   ],
+   "h": "fdabb0f3c1",
+   "src": "text"
+  },
+  "119-s-5224": {
+   "p": [
+    "Creates task force on airport driver training",
+    "Funds vehicle movement area training and technology",
+    "Titled Runway SAFE-T Act"
+   ],
+   "h": "83cb7132d0",
+   "src": "text"
+  },
+  "119-s-5239": {
+   "p": [
+    "Applies Make PPE in America Act to AbilityOne nitrile gloves",
+    "Adds ownership and control requirements",
+    "Adds certification, enforcement, and reporting requirements"
+   ],
+   "h": "84b9afd992",
+   "src": "text"
+  },
+  "119-s-524": {
+   "p": [
+    "Authorizes Coast Guard appropriations and military strength levels",
+    "Covers service life extension programs and acquisition cost estimates",
+    "Addresses Great Lakes icebreaking and Polar Security Cutter updates"
+   ],
+   "h": "eaeee33982",
+   "src": "text"
+  },
+  "119-s-5249": {
+   "p": [
+    "Amends licensing of uranium enrichment facilities",
+    "Amends section 193 of Atomic Energy Act of 1954",
+    "Titled MORE American Fuel Act of 2026"
+   ],
+   "h": "363766e764",
+   "src": "text"
+  },
   "119-s-528": {
    "p": [
     "Reauthorizes Great Lakes Restoration Initiative through FY2031",
@@ -8314,6 +9160,15 @@
     "Carries out programs and projects"
    ],
    "h": "de2fc2a232"
+  },
+  "119-s-5354": {
+   "p": [
+    "Modernizes Native American Housing Assistance and Self-Determination programs",
+    "Consolidates environmental review requirements",
+    "Covers eligible families and student housing assistance"
+   ],
+   "h": "05b06f5d66",
+   "src": "text"
   },
   "119-s-546": {
    "p": [
@@ -8323,6 +9178,15 @@
    ],
    "h": "ae7f4bc72c"
   },
+  "119-s-5463": {
+   "p": [
+    "Establishes National American History and Founders Month",
+    "Findings cite 250th anniversary of Declaration of Independence",
+    "Titled National American History and Founders Month Act"
+   ],
+   "h": "a724b7bf26",
+   "src": "text"
+  },
   "119-s-550": {
    "p": [
     "Lets Miami Tribe of Oklahoma sue over Treaty of Grouseland",
@@ -8330,6 +9194,15 @@
     "Claim must be filed within one year"
    ],
    "h": "ab13e79ad5"
+  },
+  "119-s-5600": {
+   "p": [
+    "Reauthorizes Dennis John Benigno Traumatic Brain Injury Program",
+    "Covers state grant programs",
+    "Orders study on long-term symptoms and conditions"
+   ],
+   "h": "bd3703e73d",
+   "src": "text"
   },
   "119-s-5691": {
    "p": [
@@ -8347,6 +9220,15 @@
    ],
    "h": "bac5745b40"
   },
+  "119-s-580": {
+   "p": [
+    "Requires Commerce Department employee training on human rights abuses",
+    "Provides guidance for U.S. businesses on human rights abuses",
+    "Titled Combating CCP Labor Abuses Act of 2026"
+   ],
+   "h": "ac48174977",
+   "src": "text"
+  },
   "119-s-5848": {
    "p": [
     "Makes technical changes to 2026 permitting law",
@@ -8362,6 +9244,24 @@
     "Repeals limitation so standard procurement rules apply"
    ],
    "h": "d47bbffd6c"
+  },
+  "119-s-5948": {
+   "p": [
+    "Extends Toxic Substances Control Act fee authority",
+    "Fee authority now ends December 31, 2028",
+    "Congress may reauthorize or modify it before then"
+   ],
+   "h": "80e0ee417a",
+   "src": "text"
+  },
+  "119-s-5985": {
+   "p": [
+    "Extends authority of the Export-Import Bank of the United States",
+    "Creates program on China and Transformational Exports",
+    "Adds risk-sharing, due diligence, and maritime vessel strategy provisions"
+   ],
+   "h": "1457f3cb29",
+   "src": "text"
   },
   "119-s-6019": {
    "p": [
@@ -8475,6 +9375,15 @@
    ],
    "h": "e3eb99779e"
   },
+  "119-s-688": {
+   "p": [
+    "Establishes a list of IUU fishing vessels",
+    "Imposes visa sanctions on foreign persons",
+    "Improves management at regional fisheries organizations"
+   ],
+   "h": "490a8eebb3",
+   "src": "text"
+  },
   "119-s-71": {
    "p": [
     "Requires baby changing tables on Amtrak trains",
@@ -8571,6 +9480,15 @@
    ],
    "h": "5d70e4ce13"
   },
+  "119-s-836": {
+   "p": [
+    "Sets rules on collecting children's and teens' personal information online",
+    "Covers use, disclosure, and deletion of personal information",
+    "Orders GAO study and mobile application oversight reports"
+   ],
+   "h": "20ea9c8cf0",
+   "src": "text"
+  },
   "119-s-843": {
    "p": [
     "Reauthorizes marine mammal rescue grant program through FY2030",
@@ -8586,6 +9504,15 @@
     "Includes terroristic and criminal threats"
    ],
    "h": "1d61790296"
+  },
+  "119-s-855": {
+   "p": [
+    "Requires financial disclosure of royalties by executive branch employees",
+    "Orders GAO review of NIH peer review conflict compliance",
+    "Prevents organizational conflicts of interest in federal acquisition"
+   ],
+   "h": "04ed4ba6fd",
+   "src": "text"
   },
   "119-s-856": {
    "p": [
@@ -8634,6 +9561,15 @@
     "Extends protections to intelligence community members"
    ],
    "h": "a899d16392"
+  },
+  "119-s-900": {
+   "p": [
+    "Requires certain U.S. flags be made in the United States",
+    "Covers display on federal property and agency procurement",
+    "Orders study on flag country-of-origin labeling"
+   ],
+   "h": "fcd3d02ac2",
+   "src": "text"
   },
   "119-s-911": {
    "p": [
@@ -8699,6 +9635,15 @@
    ],
    "h": "cee41d86f4"
   },
+  "119-sconres-15": {
+   "p": [
+    "Expresses support for America's law enforcement professionals",
+    "Honors officers and families who suffered a death",
+    "Appreciates all that officers do"
+   ],
+   "h": "4ef70c0166",
+   "src": "text"
+  },
   "119-sconres-2": {
    "p": [
     "Sets counting of electoral votes for January 6, 2025",
@@ -8706,6 +9651,15 @@
     "Covers President and Vice President votes"
    ],
    "h": "243fda01b6"
+  },
+  "119-sconres-25": {
+   "p": [
+    "Recognizes 15th anniversary of the January 8, 2011 tragedy",
+    "Honors the memory of the 6 lives lost",
+    "Recognizes courage of former Congresswoman Gabby Giffords"
+   ],
+   "h": "a52e66272d",
+   "src": "text"
   },
   "119-sconres-33": {
    "p": [
@@ -8746,6 +9700,15 @@
     "Signed May 9, 2025"
    ],
    "h": "b538f49b74"
+  },
+  "119-sjres-222": {
+   "p": [
+    "Appoints four citizen regents of the Smithsonian Institution",
+    "Names Rachel Brand and Christine Udvar-Hazy",
+    "Reappoints Denise O'Leary and Franklin D. Raines"
+   ],
+   "h": "ca989a632b",
+   "src": "text"
   },
   "119-sjres-28": {
    "p": [
@@ -8843,6 +9806,33 @@
    ],
    "h": "f17bde14b9"
   },
+  "119-sres-1": {
+   "p": [
+    "Appoints two Senators to inform the President of a quorum",
+    "Joins a committee appointed by the House",
+    "Congress is ready to receive communications"
+   ],
+   "h": "e86b97b44a",
+   "src": "text"
+  },
+  "119-sres-10": {
+   "p": [
+    "Notifies the House of Jackie Barber's election",
+    "Barber is Secretary of the Senate",
+    "Notification by the Senate"
+   ],
+   "h": "8ac93f7194",
+   "src": "text"
+  },
+  "119-sres-1000": {
+   "p": [
+    "Recognizes the life and memory of Jackie the bald eagle",
+    "Recognizes importance of conserving the natural world",
+    "Declares November 17, 2026 National Jackie the Bald Eagle Day"
+   ],
+   "h": "8195296017",
+   "src": "text"
+  },
   "119-sres-104": {
    "p": [
     "Designates February 27, 2025 as Rare Disease Day",
@@ -8851,6 +9841,33 @@
    ],
    "h": "c48947f5a4"
   },
+  "119-sres-11": {
+   "p": [
+    "Elects Jennifer A. Hemingway of Georgia Sergeant at Arms",
+    "Also Doorkeeper of the Senate",
+    "Elects a Senate officer"
+   ],
+   "h": "d096e93e46",
+   "src": "text"
+  },
+  "119-sres-115": {
+   "p": [
+    "Announces the death of former Senator David Lyle Boren",
+    "Boren represented Oklahoma",
+    "Requests the Secretary communicate the resolution to the House"
+   ],
+   "h": "88469da05c",
+   "src": "text"
+  },
+  "119-sres-117": {
+   "p": [
+    "Elects Senate members to joint committees of Congress",
+    "Joint Committee on Printing includes Mr. McConnell and Mr. Hagerty",
+    "Joint Committee of Congress on the Library also elected"
+   ],
+   "h": "0d7f510e03",
+   "src": "text"
+  },
   "119-sres-118": {
    "p": [
     "Designates March 6, 2025 National Slam the Scam Day",
@@ -8858,6 +9875,60 @@
     "Encourages policies and programs to prevent scams"
    ],
    "h": "91886ae6ac"
+  },
+  "119-sres-12": {
+   "p": [
+    "Notifies the President of Jennifer A. Hemingway's election",
+    "Hemingway is Sergeant at Arms and Doorkeeper",
+    "Notification by the Senate"
+   ],
+   "h": "d24160a8b7",
+   "src": "text"
+  },
+  "119-sres-120": {
+   "p": [
+    "Recognizes Girl Scouts of the United States of America",
+    "Congratulates Girl Scouts who earned the Gold Award in 2024",
+    "Recognizes building girls of courage, confidence, and character"
+   ],
+   "h": "8c08883e72",
+   "src": "text"
+  },
+  "119-sres-124": {
+   "p": [
+    "Recognizes 250th anniversary of the United States Marine Corps",
+    "Remembers Marines and Navy corpsmen who gave their lives",
+    "Affirms the motto Semper Fidelis"
+   ],
+   "h": "ddd0a62438",
+   "src": "text"
+  },
+  "119-sres-129": {
+   "p": [
+    "Honors teachers with National Board Certification",
+    "Certification earned or maintained as of March 2025",
+    "Recognizes their contributions to student learning"
+   ],
+   "h": "bd9f701c8c",
+   "src": "text"
+  },
+  "119-sres-13": {
+   "p": [
+    "Notifies the House of Jennifer A. Hemingway's election",
+    "Hemingway is Sergeant at Arms and Doorkeeper",
+    "Notification by the Senate"
+   ],
+   "h": "ff230c78d8",
+   "src": "text"
+  },
+  "119-sres-130": {
+   "p": [
+    "Honors the life and legacy of Dr. Mary Edwards Walker",
+    "Calls her a trailblazer in medicine and women's rights",
+    "Commits to ensuring her story is told"
+   ],
+   "h": "1e16ebb425",
+   "src": "text"
   },
   "119-sres-131": {
    "p": [
@@ -8883,6 +9954,15 @@
    ],
    "h": "7b00da1ac8"
   },
+  "119-sres-14": {
+   "p": [
+    "Elects Robert M. Duncan Secretary for the Majority",
+    "Duncan is of the District of Columbia",
+    "Elects a Senate officer"
+   ],
+   "h": "db0ae034db",
+   "src": "text"
+  },
   "119-sres-140": {
    "p": [
     "Designates first week of April 2025 Asbestos Awareness Week",
@@ -8890,6 +9970,15 @@
     "Applies to one week in April 2025"
    ],
    "h": "16a6be9aab"
+  },
+  "119-sres-141": {
+   "p": [
+    "Congratulates Greece on 204th anniversary of independence",
+    "Supports the principles of democratic governance",
+    "Extends best wishes to the people of Greece"
+   ],
+   "h": "bf6e69280f",
+   "src": "text"
   },
   "119-sres-142": {
    "p": [
@@ -8907,6 +9996,15 @@
    ],
    "h": "63c0ede75b"
   },
+  "119-sres-148": {
+   "p": [
+    "Announces the death of former Senator Alan K. Simpson",
+    "Simpson represented Wyoming",
+    "Requests the Secretary communicate the resolution to the House"
+   ],
+   "h": "12109e8821",
+   "src": "text"
+  },
   "119-sres-149": {
    "p": [
     "Designates April 2025 as Second Chance Month",
@@ -8914,6 +10012,42 @@
     "Targets barriers for individuals with criminal records"
    ],
    "h": "e9fd29157e"
+  },
+  "119-sres-15": {
+   "p": [
+    "Elects Gary B. Myrick Secretary for the Minority",
+    "Myrick is of Virginia",
+    "Elects a Senate officer"
+   ],
+   "h": "5cbb294dba",
+   "src": "text"
+  },
+  "119-sres-153": {
+   "p": [
+    "Designates March 27, 2025 as National Women in Agriculture Day",
+    "Recognizes women as producers, educators, leaders, and mentors",
+    "Encourages all citizens to recognize women in agriculture"
+   ],
+   "h": "78c55f24da",
+   "src": "text"
+  },
+  "119-sres-155": {
+   "p": [
+    "Announces the death of former Representative Mia Bourdeau Love",
+    "Love represented Utah",
+    "Requests the Secretary communicate the resolution to the House"
+   ],
+   "h": "99e0736959",
+   "src": "text"
+  },
+  "119-sres-156": {
+   "p": [
+    "Recognizes 50th anniversary of Indian Self-Determination Act",
+    "Marks January 4, 2025",
+    "Commemorates achievements made by Indian Tribes"
+   ],
+   "h": "91772ff6a1",
+   "src": "text"
   },
   "119-sres-157": {
    "p": [
@@ -8923,6 +10057,24 @@
    ],
    "h": "d8c9abb866"
   },
+  "119-sres-159": {
+   "p": [
+    "Announces the death of former Senator John Bennett Johnston, Jr.",
+    "Johnston represented Louisiana",
+    "Requests the Secretary communicate the resolution to the House"
+   ],
+   "h": "cfefad34c7",
+   "src": "text"
+  },
+  "119-sres-16": {
+   "p": [
+    "Sets majority party committee membership for this Congress",
+    "Lists members of the Committee on Agriculture, Nutrition, and Forestry",
+    "Lasts until successors are chosen"
+   ],
+   "h": "e91ab9f20c",
+   "src": "text"
+  },
   "119-sres-160": {
    "p": [
     "Supports National Safe Digging Month",
@@ -8930,6 +10082,24 @@
     "Call finds underground utility lines before digging"
    ],
    "h": "83d34c65cb"
+  },
+  "119-sres-17": {
+   "p": [
+    "Sets minority party committee membership for this Congress",
+    "Lists Ms. Klobuchar as Ranking on Agriculture",
+    "Lasts until successors are chosen"
+   ],
+   "h": "186388ca14",
+   "src": "text"
+  },
+  "119-sres-174": {
+   "p": [
+    "Commemorates 30th anniversary of the Oklahoma City bombing",
+    "Sends condolences for the 168 people killed",
+    "Remembers the Alfred P. Murrah Federal Building"
+   ],
+   "h": "fa48b0f2fe",
+   "src": "text"
   },
   "119-sres-175": {
    "p": [
@@ -8947,6 +10117,24 @@
    ],
    "h": "a3db4f8f27"
   },
+  "119-sres-177": {
+   "p": [
+    "Designates 2025 as the Vicksburg Bicentennial",
+    "Honors Vicksburg's contributions to Mississippi and the United States",
+    "Marks the bicentennial of the city's incorporation"
+   ],
+   "h": "9b6cf705e8",
+   "src": "text"
+  },
+  "119-sres-178": {
+   "p": [
+    "Honors the life and legacy of George Foreman",
+    "Praises his accomplishments as a boxing legend",
+    "Notes his dedication to Houston and vulnerable youth"
+   ],
+   "h": "2faa2cf57b",
+   "src": "text"
+  },
   "119-sres-179": {
    "p": [
     "Supports National Sexual Assault Awareness and Prevention Month",
@@ -8955,6 +10143,15 @@
    ],
    "h": "0ab8919169"
   },
+  "119-sres-180": {
+   "p": [
+    "Designates April 19 through 27, 2025 as National Park Week",
+    "Encourages responsibly visiting national parks",
+    "Encourages supporting the treasured national parks"
+   ],
+   "h": "3e7b8ebaa5",
+   "src": "text"
+  },
   "119-sres-184": {
    "p": [
     "Supports designating April 2025 as National Child Abuse Prevention Month",
@@ -8962,6 +10159,15 @@
     "Focuses on child abuse prevention"
    ],
    "h": "ba2c03ec75"
+  },
+  "119-sres-185": {
+   "p": [
+    "Supports April 21 through 25, 2025 as Home Visiting Week",
+    "Supports goals and ideals of the week",
+    "Senate resolution"
+   ],
+   "h": "82177ed0be",
+   "src": "text"
   },
   "119-sres-186": {
    "p": [
@@ -8979,6 +10185,15 @@
    ],
    "h": "2e1eb241f6"
   },
+  "119-sres-19": {
+   "p": [
+    "Honors the life and legacy of President Jimmy Carter",
+    "Mourns the longest living President in history",
+    "Extends sympathies to his family"
+   ],
+   "h": "8c979bb3ae",
+   "src": "text"
+  },
   "119-sres-191": {
    "p": [
     "Supports April 2025 as Month of the Military Child",
@@ -8987,6 +10202,15 @@
    ],
    "h": "c4667c9dc1"
   },
+  "119-sres-192": {
+   "p": [
+    "Designates April 30, 2025 as National Assistive Technology Awareness Day",
+    "Commends assistive technology specialists and program coordinators",
+    "Serves individuals with disabilities"
+   ],
+   "h": "77fcb01152",
+   "src": "text"
+  },
   "119-sres-193": {
    "p": [
     "Designates April 2025 as Financial Literacy Month",
@@ -8994,6 +10218,33 @@
     "Titled Financial Literacy Month"
    ],
    "h": "f54feab9b7"
+  },
+  "119-sres-196": {
+   "p": [
+    "Congratulates the 2025 University of Oklahoma women's gymnastics team",
+    "Recognizes their hard work and dedication",
+    "Cites excitement for Oklahoma and Sooners everywhere"
+   ],
+   "h": "18d6490b9b",
+   "src": "text"
+  },
+  "119-sres-197": {
+   "p": [
+    "Congratulates University of Connecticut women's basketball team",
+    "Won the 2025 NCAA Division I national championship",
+    "Congratulates fans, students, and faculty"
+   ],
+   "h": "0230a02cbd",
+   "src": "text"
+  },
+  "119-sres-2": {
+   "p": [
+    "Informs the House a quorum of the Senate is assembled",
+    "Secretary delivers the notice",
+    "Senate is ready to proceed to business"
+   ],
+   "h": "3733142514",
+   "src": "text"
   },
   "119-sres-200": {
    "p": [
@@ -9019,6 +10270,15 @@
    ],
    "h": "97c1a944df"
   },
+  "119-sres-207": {
+   "p": [
+    "Celebrates the 100th anniversary of the Grand Ole Opry",
+    "Commemorates its contributions to country music",
+    "Congratulates the artists and members"
+   ],
+   "h": "8f6b44e9cc",
+   "src": "text"
+  },
   "119-sres-209": {
    "p": [
     "Commends Southeastern Louisiana University for 100 years of service",
@@ -9026,6 +10286,15 @@
     "Recognizes dedication to higher education, research, and community service"
    ],
    "h": "1412a43bda"
+  },
+  "119-sres-210": {
+   "p": [
+    "Honors the Blinded Veterans Association's 80th anniversary",
+    "Cites 80 years of service, advocacy, and support",
+    "Supports blind and low-vision veterans"
+   ],
+   "h": "73734f6ce8",
+   "src": "text"
   },
   "119-sres-211": {
    "p": [
@@ -9043,6 +10312,24 @@
    ],
    "h": "706e73894c"
   },
+  "119-sres-220": {
+   "p": [
+    "Designates May 11 through 17, 2025 as National Police Week",
+    "Expresses support for law enforcement officers",
+    "Supports preserving safe and secure communities"
+   ],
+   "h": "502f6ddfac",
+   "src": "text"
+  },
+  "119-sres-221": {
+   "p": [
+    "Congratulates the College of Idaho Yotes",
+    "Won the 2025 NAIA Men's Basketball National Championship",
+    "Recognizes players, coaches, staff, faculty, and fans"
+   ],
+   "h": "c1a365c71c",
+   "src": "text"
+  },
   "119-sres-222": {
    "p": [
     "Supports May 2025 as Motorcycle Safety Awareness Month",
@@ -9050,6 +10337,15 @@
     "Promotes motorcycle safety awareness"
    ],
    "h": "80d42a5b52"
+  },
+  "119-sres-223": {
+   "p": [
+    "Congratulates Trinity College men's basketball team",
+    "Won the 2025 NCAA Division III championship",
+    "Congratulates fans, students, and faculty"
+   ],
+   "h": "9b4ec758cb",
+   "src": "text"
   },
   "119-sres-225": {
    "p": [
@@ -9091,6 +10387,15 @@
    ],
    "h": "0dc67fc220"
   },
+  "119-sres-233": {
+   "p": [
+    "Congratulates University of Florida men's basketball team",
+    "Won the 2025 NCAA Men's Basketball Championship",
+    "Congratulates fans, students, and faculty"
+   ],
+   "h": "99613214cb",
+   "src": "text"
+  },
   "119-sres-234": {
    "p": [
     "Designates May 2, 2025 as United States Foreign Service Day",
@@ -9107,6 +10412,15 @@
    ],
    "h": "58ef67b5d3"
   },
+  "119-sres-237": {
+   "p": [
+    "Honors four Army soldiers by name",
+    "Includes Staff Sgt. Jose Duenez Jr. and Pfc. Taitano",
+    "Honors service to the United States and NATO allies"
+   ],
+   "h": "a3dc082e19",
+   "src": "text"
+  },
   "119-sres-238": {
    "p": [
     "Congratulates public charter school students, families, teachers, and staff",
@@ -9114,6 +10428,24 @@
     "Notes strides in closing the academic achievement gap"
    ],
    "h": "e8cee12193"
+  },
+  "119-sres-246": {
+   "p": [
+    "Recognizes Jewish American Heritage Month",
+    "Celebrates contributions of Jewish Americans",
+    "Calls on leaders to condemn and counter antisemitism"
+   ],
+   "h": "70ac4405e1",
+   "src": "text"
+  },
+  "119-sres-247": {
+   "p": [
+    "Designates May 2025 as National Wildfire Preparedness Month",
+    "Encourages awareness and preparedness for wildfire threats",
+    "Covers Federal, State, local, and Tribal governments"
+   ],
+   "h": "5a6c30ef7e",
+   "src": "text"
   },
   "119-sres-250": {
    "p": [
@@ -9123,6 +10455,51 @@
    ],
    "h": "0ce95b6d67"
   },
+  "119-sres-251": {
+   "p": [
+    "Supports May 4 through 10, 2025 Children's Mental Health Week",
+    "Raises awareness of children's mental health conditions",
+    "Stresses early detection, treatment, and prevention"
+   ],
+   "h": "bda1c7b434",
+   "src": "text"
+  },
+  "119-sres-252": {
+   "p": [
+    "Designates May 2025 as Older Americans Month",
+    "Encourages opportunities for older individuals to flourish",
+    "Emphasizes their importance and leadership"
+   ],
+   "h": "1f67addff4",
+   "src": "text"
+  },
+  "119-sres-253": {
+   "p": [
+    "Congratulates Pope Leo XIV on his election",
+    "Acknowledges his commitment to human dignity and the poor",
+    "Cites interfaith dialogue, reconciliation, and peace"
+   ],
+   "h": "a5de6f8b06",
+   "src": "text"
+  },
+  "119-sres-254": {
+   "p": [
+    "Designates June 12, 2025 as National Seersucker Day",
+    "Designates Thursdays through August 2025 as Seersucker Thursday",
+    "Designates June 2025 as Seersucker Appreciation Month"
+   ],
+   "h": "b6b0f5ce56",
+   "src": "text"
+  },
+  "119-sres-255": {
+   "p": [
+    "Announces the death of former Senator Christopher Kit Bond",
+    "Directs the Secretary to communicate with the House",
+    "Honors his life, achievements, and legacy"
+   ],
+   "h": "ae578e6e7d",
+   "src": "text"
+  },
   "119-sres-259": {
    "p": [
     "Recognizes 39th anniversary of C-SPAN Senate coverage",
@@ -9130,6 +10507,51 @@
     "Stresses continuous, accessible Senate coverage"
    ],
    "h": "5e01088b6e"
+  },
+  "119-sres-26": {
+   "p": [
+    "Sets majority party committee membership for this Congress",
+    "Lists Mr. Boozman as Chair of Agriculture",
+    "Lasts until successors are chosen"
+   ],
+   "h": "76281f3711",
+   "src": "text"
+  },
+  "119-sres-266": {
+   "p": [
+    "Designates May 2025 as ALS Awareness Month",
+    "Affirms Senate dedication to effective ALS treatments",
+    "ALS is amyotrophic lateral sclerosis"
+   ],
+   "h": "ad9f42e27f",
+   "src": "text"
+  },
+  "119-sres-267": {
+   "p": [
+    "Honors friendship between Denmark and the United States",
+    "Acknowledges Danish Constitution Day",
+    "Recognizes cooperation between Denmark and the United States"
+   ],
+   "h": "c166c96326",
+   "src": "text"
+  },
+  "119-sres-269": {
+   "p": [
+    "Recognizes the 250th birthday of the United States Army",
+    "Thanks soldiers who served for 250 years",
+    "Expresses appreciation of the people of the United States"
+   ],
+   "h": "1bff05913d",
+   "src": "text"
+  },
+  "119-sres-27": {
+   "p": [
+    "Congratulates the North Dakota State University Bison football team",
+    "Won the 2024 NCAA Division I FCS title",
+    "Commends players, coaches, and staff"
+   ],
+   "h": "b60941ccc3",
+   "src": "text"
   },
   "119-sres-270": {
    "p": [
@@ -9147,6 +10569,15 @@
    ],
    "h": "54df2e610a"
   },
+  "119-sres-275": {
+   "p": [
+    "Commemorates 49 victims of the Pulse nightclub attack",
+    "Attack occurred in Orlando, Florida, on June 12, 2016",
+    "Honors survivors and offers condolences"
+   ],
+   "h": "86b5d7bf04",
+   "src": "text"
+  },
   "119-sres-276": {
    "p": [
     "Designates June 12, 2025 as Women Veterans Appreciation Day",
@@ -9155,6 +10586,51 @@
    ],
    "h": "533045a349"
   },
+  "119-sres-278": {
+   "p": [
+    "Condemns the June 1, 2025 antisemitic attack in Boulder, Colorado",
+    "Expresses solidarity with survivors and their families",
+    "Recognizes the resilience of the Boulder community"
+   ],
+   "h": "fadd7c7e4e",
+   "src": "text"
+  },
+  "119-sres-279": {
+   "p": [
+    "Designates June 2025 as Great Outdoors Month",
+    "Encourages responsible outdoor recreation",
+    "Applies during June 2025 and year-round"
+   ],
+   "h": "8759af64ed",
+   "src": "text"
+  },
+  "119-sres-282": {
+   "p": [
+    "Commemorates tenth anniversary of the Mother Emanuel AME Church shooting",
+    "Anniversary date is June 17, 2025",
+    "Remembers the church's faith amid pain"
+   ],
+   "h": "64a29663a1",
+   "src": "text"
+  },
+  "119-sres-283": {
+   "p": [
+    "Recognizes July 6, 2025 as a Day of Compassion",
+    "Congratulates the 14th Dalai Lama on his 90th birthday",
+    "Praises his contributions to peace and human rights"
+   ],
+   "h": "189b1f517f",
+   "src": "text"
+  },
+  "119-sres-284": {
+   "p": [
+    "Designates June 10, 2025 as DACOR Bacon House Bicentennial Day",
+    "Recognizes the house's importance to American diplomacy",
+    "Applauds the DACOR Bacon House Foundation"
+   ],
+   "h": "72a025e2f5",
+   "src": "text"
+  },
   "119-sres-285": {
    "p": [
     "Designates July 16, 2025 as Glioblastoma Awareness Day",
@@ -9162,6 +10638,24 @@
     "Observed on July 16, 2025"
    ],
    "h": "18f71ee1c2"
+  },
+  "119-sres-286": {
+   "p": [
+    "Honors the life of former First Lady Barbara Pierce Bush",
+    "Recognizes her 100th birthday",
+    "Expresses thanks and commendations"
+   ],
+   "h": "e1ff2bee9a",
+   "src": "text"
+  },
+  "119-sres-288": {
+   "p": [
+    "Condemns the June 1, 2025 terror attack in Boulder, Colorado",
+    "Calls it ideologically motivated violence",
+    "Notes a pattern of attacks on Jewish people"
+   ],
+   "h": "0b784759e3",
+   "src": "text"
   },
   "119-sres-290": {
    "p": [
@@ -9187,6 +10681,15 @@
    ],
    "h": "9588e7bcc6"
   },
+  "119-sres-298": {
+   "p": [
+    "Congratulates Oklahoma State University men's golf team",
+    "Won the 2025 NCAA Division I Men's Golf National Championship",
+    "Refers to the team as the Cowboys"
+   ],
+   "h": "086de85131",
+   "src": "text"
+  },
   "119-sres-299": {
    "p": [
     "Supports July 2025 as National Sarcoma Awareness Month",
@@ -9194,6 +10697,15 @@
     "Tissues include nerves, muscles, joints, fat, bones, vessels"
    ],
    "h": "30f5c7cb24"
+  },
+  "119-sres-3": {
+   "p": [
+    "Elects Charles E. Grassley President of the Senate pro tempore",
+    "Grassley is a Senator from Iowa",
+    "Election takes effect upon adoption"
+   ],
+   "h": "e1208cc739",
+   "src": "text"
   },
   "119-sres-300": {
    "p": [
@@ -9219,6 +10731,33 @@
    ],
    "h": "be0353336e"
   },
+  "119-sres-304": {
+   "p": [
+    "Commemorates 75th anniversary of the outbreak of the Korean War",
+    "Honors United States Armed Forces and allies",
+    "Honors defense of the Republic of Korea"
+   ],
+   "h": "2ce7547000",
+   "src": "text"
+  },
+  "119-sres-308": {
+   "p": [
+    "Honors the life and legacy of Frederick W. Smith",
+    "Calls him a pioneer of the express delivery industry",
+    "Cites inspiration to community leaders and innovators"
+   ],
+   "h": "68ac5ed807",
+   "src": "text"
+  },
+  "119-sres-309": {
+   "p": [
+    "Commemorates 65th anniversary of Marshall Space Flight Center",
+    "Recognizes its historical legacy and contributions",
+    "Cites United States space leadership"
+   ],
+   "h": "5a8f25bd19",
+   "src": "text"
+  },
   "119-sres-314": {
    "p": [
     "Designates July 2025 as anti-counterfeiting awareness month",
@@ -9226,6 +10765,33 @@
     "Recognizes importance of trademarks"
    ],
    "h": "dc6b7d9b85"
+  },
+  "119-sres-315": {
+   "p": [
+    "Supports July 10, 2025 as Journeyman Lineworkers Recognition Day",
+    "Honors contributions and sacrifices of journeyman lineworkers",
+    "Notes they place themselves in harm's way"
+   ],
+   "h": "19faaacc07",
+   "src": "text"
+  },
+  "119-sres-319": {
+   "p": [
+    "Recognizes 100th anniversary of quantum mechanics",
+    "Celebrates scientists, engineers, and innovators in the United States",
+    "Cites its impact on science and technology"
+   ],
+   "h": "971d989d92",
+   "src": "text"
+  },
+  "119-sres-321": {
+   "p": [
+    "Commemorates 30th anniversary of normalized relations with Vietnam",
+    "Recognizes the strong, enduring bilateral relationship",
+    "Cites mutual respect"
+   ],
+   "h": "e6b4578751",
+   "src": "text"
   },
   "119-sres-322": {
    "p": [
@@ -9235,6 +10801,24 @@
    ],
    "h": "1bd0d58113"
   },
+  "119-sres-328": {
+   "p": [
+    "Congratulates Louisiana State University Shreveport Pilots baseball team",
+    "Completed an undefeated 59-0 season",
+    "Won the 2025 NAIA World Series"
+   ],
+   "h": "c5e34fb799",
+   "src": "text"
+  },
+  "119-sres-329": {
+   "p": [
+    "Congratulates Louisiana State University Fighting Tigers",
+    "Won the 2025 NCAA Division I College World Series",
+    "Recognizes coaches, players, and staff"
+   ],
+   "h": "69409d1446",
+   "src": "text"
+  },
   "119-sres-330": {
    "p": [
     "Designates June 23, 2025 as Social Media Harms Remembrance Day",
@@ -9242,6 +10826,15 @@
     "Goal is preventing social media-related harm"
    ],
    "h": "492cec6ad7"
+  },
+  "119-sres-332": {
+   "p": [
+    "Designates July 26, 2025 as Day of the American Cowboy",
+    "Encourages observing the day with ceremonies and activities",
+    "Applies to people of the United States"
+   ],
+   "h": "69259ddcc2",
+   "src": "text"
   },
   "119-sres-333": {
    "p": [
@@ -9251,6 +10844,60 @@
    ],
    "h": "d3b9a6dceb"
   },
+  "119-sres-337": {
+   "p": [
+    "Recognizes 250th anniversary of the postal service",
+    "Honors current and former postal service employees",
+    "Celebrates 250 years of service"
+   ],
+   "h": "53f4239d0d",
+   "src": "text"
+  },
+  "119-sres-34": {
+   "p": [
+    "Commends Washington University in St. Louis Bears women's soccer",
+    "Won the 2024 Division III Women's Soccer Championship",
+    "Recognizes players, coaches, management, and staff"
+   ],
+   "h": "4818af4e3d",
+   "src": "text"
+  },
+  "119-sres-340": {
+   "p": [
+    "Designates July 30, 2025 as National Whistleblower Appreciation Day",
+    "Cites duty to report misconduct, frauds, or misdemeanors",
+    "Quotes the duty to inform Congress"
+   ],
+   "h": "37547334c4",
+   "src": "text"
+  },
+  "119-sres-344": {
+   "p": [
+    "Observes the anniversary of Hurricane Katrina",
+    "Expresses support for the victims",
+    "Commends those who assisted in recovery"
+   ],
+   "h": "152d5919c2",
+   "src": "text"
+  },
+  "119-sres-345": {
+   "p": [
+    "Congratulates the Oklahoma City Thunder",
+    "Won the 2025 National Basketball Association Finals",
+    "Recognizes its hard work and dedication to basketball"
+   ],
+   "h": "8a07531da1",
+   "src": "text"
+  },
+  "119-sres-349": {
+   "p": [
+    "Designates August 3 through 9, 2025 National Farmers Market Week",
+    "Recognizes farmers markets bringing communities together",
+    "Recognizes support for livelihoods"
+   ],
+   "h": "fb5f8df290",
+   "src": "text"
+  },
   "119-sres-361": {
    "p": [
     "Designates August 16, 2025 as National Airborne Day",
@@ -9258,6 +10905,24 @@
     "Titled National Airborne Day"
    ],
    "h": "bb3675d5e3"
+  },
+  "119-sres-362": {
+   "p": [
+    "Prints a revised Senate Manual",
+    "Committee on Rules and Administration prepares it",
+    "Prints 1,200 additional copies"
+   ],
+   "h": "029aec50db",
+   "src": "text"
+  },
+  "119-sres-363": {
+   "p": [
+    "Condemns assassination attempts against President Donald J. Trump",
+    "Attempts occurred July 13, 2024 and September 15, 2024",
+    "Honors Corey D. Comperatore"
+   ],
+   "h": "b5d12fea52",
+   "src": "text"
   },
   "119-sres-367": {
    "p": [
@@ -9275,6 +10940,60 @@
    ],
    "h": "b1bfc95870"
   },
+  "119-sres-370": {
+   "p": [
+    "Commends the Superdome on its 50th anniversary",
+    "Superdome is now Caesars Superdome",
+    "Recognizes its service to Louisiana and the United States"
+   ],
+   "h": "375ed7d88e",
+   "src": "text"
+  },
+  "119-sres-371": {
+   "p": [
+    "Honors victims and survivors of the Annunciation mass shooting",
+    "Condemns the act of violence",
+    "Offers condolences and stands in solidarity with the Catholic community"
+   ],
+   "h": "5c08b8a227",
+   "src": "text"
+  },
+  "119-sres-372": {
+   "p": [
+    "Honors Kansas City, Kansas police officer Hunter Simoncic",
+    "Offers condolences to his family",
+    "Pays tribute to his sacrifice in the line of duty"
+   ],
+   "h": "63d3c6dd11",
+   "src": "text"
+  },
+  "119-sres-38": {
+   "p": [
+    "Sets majority party committee membership for this Congress",
+    "Lists Mrs. Capito as Chair of Environment and Public Works",
+    "Lasts until successors are chosen"
+   ],
+   "h": "3c0afa5e52",
+   "src": "text"
+  },
+  "119-sres-383": {
+   "p": [
+    "Commemorates 80th anniversary of the conclusion of World War II",
+    "Honors veterans of Pacific and European theaters",
+    "Expresses appreciation for their valor"
+   ],
+   "h": "c156bfaedc",
+   "src": "text"
+  },
+  "119-sres-387": {
+   "p": [
+    "Supports September 11 through 17, 2025 as Patriot Week",
+    "Stresses understanding history and first principles",
+    "Calls them indispensable to survival"
+   ],
+   "h": "1e5ab25dc3",
+   "src": "text"
+  },
   "119-sres-388": {
    "p": [
     "Recognizes September 16, 2025 as National Voter Registration Day",
@@ -9291,6 +11010,15 @@
    ],
    "h": "a871a2fe16"
   },
+  "119-sres-391": {
+   "p": [
+    "Condemns the assassination of Charlie Kirk",
+    "Extends condolences to his wife, Erika, and their children",
+    "Honors his commitment"
+   ],
+   "h": "e6cb07ab75",
+   "src": "text"
+  },
   "119-sres-392": {
    "p": [
     "Supports November 16, 2025 as National Warrior Call Day",
@@ -9298,6 +11026,15 @@
     "Aims to connect and provide support"
    ],
    "h": "4feb431c18"
+  },
+  "119-sres-393": {
+   "p": [
+    "Designates September 25, 2025 as National Lobster Day",
+    "Encourages observing the day with ceremonies and activities",
+    "Applies to people of the United States"
+   ],
+   "h": "9722db9fc9",
+   "src": "text"
   },
   "119-sres-394": {
    "p": [
@@ -9315,6 +11052,24 @@
    ],
    "h": "09b1cd20e8"
   },
+  "119-sres-396": {
+   "p": [
+    "Condemns September 10, 2025 violence at Evergreen High School",
+    "Occurred in Evergreen, Colorado",
+    "Honors victims and survivors"
+   ],
+   "h": "e1ac92e9e2",
+   "src": "text"
+  },
+  "119-sres-399": {
+   "p": [
+    "Congratulates North Macedonia on the 34th anniversary of independence",
+    "Honors friendship between the United States and North Macedonia",
+    "Cites shared values of freedom"
+   ],
+   "h": "14f7c8d58d",
+   "src": "text"
+  },
   "119-sres-4": {
    "p": [
     "Notifies President of election of Charles E. Grassley",
@@ -9323,6 +11078,15 @@
    ],
    "h": "4b979b06f1"
   },
+  "119-sres-40": {
+   "p": [
+    "Commemorates 80th anniversary of Auschwitz liberation by Allied Forces",
+    "Marks January 27, 2025 as International Holocaust Remembrance Day",
+    "Calls on people to remember the 1,100,000 victims"
+   ],
+   "h": "999bf83312",
+   "src": "text"
+  },
   "119-sres-400": {
    "p": [
     "Supports National Adult Education and Family Literacy Week",
@@ -9330,6 +11094,42 @@
     "Titled National Adult Education and Family Literacy Week"
    ],
    "h": "fd0ac7964b"
+  },
+  "119-sres-403": {
+   "p": [
+    "Supports October 14, 2025 as Remembrance Day for Charlie Kirk",
+    "Recognizes his contributions to civic education and public service",
+    "Encourages educational institutions and civic organizations to observe it"
+   ],
+   "h": "a0b391fdd3",
+   "src": "text"
+  },
+  "119-sres-406": {
+   "p": [
+    "Designates September 30, 2025 as Impact Aid Recognition Day",
+    "Recognizes 75th anniversary of the Impact Aid program",
+    "Cites title VII of the Elementary and Secondary Education Act"
+   ],
+   "h": "70c1750707",
+   "src": "text"
+  },
+  "119-sres-41": {
+   "p": [
+    "Authorizes Senate blood donation drives once every quarter",
+    "Sergeant at Arms and Doorkeeper conducts the drives",
+    "Applies during the Congress"
+   ],
+   "h": "0160c22a76",
+   "src": "text"
+  },
+  "119-sres-414": {
+   "p": [
+    "Designates September 2025 as National Child Awareness Month",
+    "Promotes awareness of charities that benefit children",
+    "Promotes awareness of youth-serving organizations"
+   ],
+   "h": "f48f6ce7ab",
+   "src": "text"
   },
   "119-sres-415": {
    "p": [
@@ -9379,6 +11179,15 @@
    ],
    "h": "a0a6e0ba1c"
   },
+  "119-sres-425": {
+   "p": [
+    "Honors Hays, Kansas police sergeant Scott Heimann",
+    "Offers condolences to his family",
+    "Pays tribute to his sacrifice in the line of duty"
+   ],
+   "h": "9f7f15929c",
+   "src": "text"
+  },
   "119-sres-427": {
    "p": [
     "Designates October 8, 2025 as National Hydrogen Day",
@@ -9386,6 +11195,42 @@
     "Observed on October 8, 2025"
    ],
    "h": "c35cb1f6c6"
+  },
+  "119-sres-428": {
+   "p": [
+    "Recognizes Hispanic Heritage Month",
+    "Runs September 15, 2025 through October 15, 2025",
+    "Esteems the role of Latinos in the economy and culture"
+   ],
+   "h": "2329c8e77d",
+   "src": "text"
+  },
+  "119-sres-429": {
+   "p": [
+    "Designates September 2025 as National Infant Mortality Awareness Month",
+    "Supports educating people about infant mortality",
+    "Supports efforts to reduce infant deaths"
+   ],
+   "h": "1e13dc0472",
+   "src": "text"
+  },
+  "119-sres-431": {
+   "p": [
+    "Supports goals and objectives of Choose Respect Day",
+    "Encourages citizens, organizations, and governments to recognize the day",
+    "Recognition through proclamations and activities"
+   ],
+   "h": "906a2c37da",
+   "src": "text"
+  },
+  "119-sres-432": {
+   "p": [
+    "Designates September 9, 2025 as Italian Campaign Remembrance Day",
+    "Honors American and Allied forces who liberated Italy",
+    "Recognizes importance of preserving history"
+   ],
+   "h": "540580e519",
+   "src": "text"
   },
   "119-sres-433": {
    "p": [
@@ -9402,6 +11247,33 @@
     "Tied to Cooperative Extension System and Department of Agriculture"
    ],
    "h": "02ec394c8b"
+  },
+  "119-sres-435": {
+   "p": [
+    "Honors the life of Brian Douglas Wilson",
+    "Calls him a rock-n-roll and pop icon",
+    "Calls him a musical genius and great composer"
+   ],
+   "h": "787975d245",
+   "src": "text"
+  },
+  "119-sres-436": {
+   "p": [
+    "Supports September 2025 as National Prostate Cancer Awareness Month",
+    "Calls for raising awareness of screening methods and treatment",
+    "Calls for steps to encourage prostate cancer screening"
+   ],
+   "h": "086adf18d0",
+   "src": "text"
+  },
+  "119-sres-437": {
+   "p": [
+    "Commends those involved in Operation Midnight Hammer",
+    "Honors pilots, maintainers, analysts, sailors, and support aircrews",
+    "Recognizes the operation's strategic significance"
+   ],
+   "h": "b46cea10ca",
+   "src": "text"
   },
   "119-sres-440": {
    "p": [
@@ -9426,6 +11298,15 @@
     "Accuses Xi of orchestrating crimes against humanity"
    ],
    "h": "d8fb9c66c6"
+  },
+  "119-sres-446": {
+   "p": [
+    "Recognizes the 250th birthday of the United States Navy",
+    "Thanks Navy men and women, past and present",
+    "Cites 250 years of dedicated service"
+   ],
+   "h": "a51871c032",
+   "src": "text"
   },
   "119-sres-447": {
    "p": [
@@ -9491,6 +11372,24 @@
    ],
    "h": "ae6e6ca1fc"
   },
+  "119-sres-456": {
+   "p": [
+    "Commemorates 40th anniversary of Space Shuttle Atlantis's inaugural flight",
+    "Recognizes Kennedy Space Center's contributions",
+    "Cites economic, educational, and cultural contributions"
+   ],
+   "h": "9a5fe4981f",
+   "src": "text"
+  },
+  "119-sres-459": {
+   "p": [
+    "Affirms strategic importance of the C5+1 diplomatic platform",
+    "Promotes regional sovereignty, stability, and shared security",
+    "Appreciates expanded cooperation on energy and critical minerals"
+   ],
+   "h": "af8eb2e627",
+   "src": "text"
+  },
   "119-sres-46": {
    "p": [
     "Designates January 2025 as National Stalking Awareness Month",
@@ -9498,6 +11397,15 @@
     "Title says raising awareness and encouraging prevention"
    ],
    "h": "833b162d38"
+  },
+  "119-sres-463": {
+   "p": [
+    "Condemns Chinese Communist Party persecution of religious minorities",
+    "Names Pastor Ezra Jin Mingri and Zion Church",
+    "Covers other faith communities"
+   ],
+   "h": "53ca3afb65",
+   "src": "text"
   },
   "119-sres-464": {
    "p": [
@@ -9531,6 +11439,15 @@
    ],
    "h": "81f5ca339f"
   },
+  "119-sres-469": {
+   "p": [
+    "Designates October 19, 2025 week National Chemistry Week",
+    "Supports goals of the 36th annual National Chemistry Week",
+    "Promotes science fields including chemistry"
+   ],
+   "h": "5a2c633b02",
+   "src": "text"
+  },
   "119-sres-471": {
    "p": [
     "Designates October 2025 as National Dyslexia Awareness Month",
@@ -9538,6 +11455,24 @@
     "Says dyslexia has significant educational implications"
    ],
    "h": "b357631d2b"
+  },
+  "119-sres-472": {
+   "p": [
+    "Supports October 30 as an international day",
+    "Deplores political repression and imprisonment",
+    "Expresses solidarity with those imprisoned for peaceful beliefs"
+   ],
+   "h": "059b248e09",
+   "src": "text"
+  },
+  "119-sres-474": {
+   "p": [
+    "Designates October 2025 as National Country Music Month",
+    "Honors country music's contributions to United States history",
+    "Encourages the American people to observe the month"
+   ],
+   "h": "f9efce7da8",
+   "src": "text"
   },
   "119-sres-475": {
    "p": [
@@ -9547,6 +11482,24 @@
    ],
    "h": "00b7e85dfb"
   },
+  "119-sres-479": {
+   "p": [
+    "Supports Red Ribbon Week, October 23 through 31, 2025",
+    "Encourages wearing and displaying red ribbons",
+    "Ribbons symbolize commitment"
+   ],
+   "h": "c4acad8a53",
+   "src": "text"
+  },
+  "119-sres-48": {
+   "p": [
+    "Congratulates Ohio State University Buckeyes football team",
+    "Won the 2025 College Football Playoff National Championship",
+    "Recognizes players, coaches, staff, and fans"
+   ],
+   "h": "1c6bebfb29",
+   "src": "text"
+  },
   "119-sres-482": {
    "p": [
     "Recognizes National Veterans Small Business Week",
@@ -9554,6 +11507,15 @@
     "Titled National Veterans Small Business Week"
    ],
    "h": "eab4c889af"
+  },
+  "119-sres-483": {
+   "p": [
+    "Honors the life and legacy of Dr. Jane Goodall",
+    "Pays tribute to her work for chimpanzees and conservation",
+    "Commends her efforts to educate"
+   ],
+   "h": "18cb8ca141",
+   "src": "text"
   },
   "119-sres-484": {
    "p": [
@@ -9579,6 +11541,15 @@
    ],
    "h": "09c2429130"
   },
+  "119-sres-49": {
+   "p": [
+    "Designates week of February 3, 2025 Tribal Colleges Week",
+    "Calls on people to observe the week",
+    "Encourages appropriate activities and programs"
+   ],
+   "h": "2e71d61306",
+   "src": "text"
+  },
   "119-sres-492": {
    "p": [
     "Recognizes necessity of community care for veterans",
@@ -9586,6 +11557,15 @@
     "Urges VA to implement VA Mission Act of 2018"
    ],
    "h": "ef50acda9f"
+  },
+  "119-sres-494": {
+   "p": [
+    "Observes 50th anniversary of the SS Edmund Fitzgerald wreck",
+    "Supports families of those who lost their lives",
+    "Commends rescue crews and the Coast Guard"
+   ],
+   "h": "cb45a3f13a",
+   "src": "text"
   },
   "119-sres-495": {
    "p": [
@@ -9603,6 +11583,15 @@
    ],
    "h": "9cce1fcbc9"
   },
+  "119-sres-497": {
+   "p": [
+    "Permits holiday collection of clothing, toys, food, and housewares",
+    "Collection is for charitable purposes",
+    "Allowed in Senate buildings"
+   ],
+   "h": "4fe3fd71aa",
+   "src": "text"
+  },
   "119-sres-498": {
    "p": [
     "Proclaims April 3, 2025 as Jane Goodall Day",
@@ -9619,6 +11608,15 @@
    ],
    "h": "dda7925939"
   },
+  "119-sres-50": {
+   "p": [
+    "Designates February 3 through 7, 2025 National School Counseling Week",
+    "Encourages people to observe with ceremonies and activities",
+    "Promotes awareness of school counselors' role"
+   ],
+   "h": "1cb362fdcf",
+   "src": "text"
+  },
   "119-sres-501": {
    "p": [
     "Recognizes November 2025 as National Native American Heritage Month",
@@ -9634,6 +11632,24 @@
     "Titled National Family Caregivers Month"
    ],
    "h": "864d3e6df8"
+  },
+  "119-sres-503": {
+   "p": [
+    "Recognizes 3 year remembrance of the Club Q attack",
+    "Attack occurred November 19-20, 2022 in Colorado Springs",
+    "Expresses solidarity with survivors"
+   ],
+   "h": "1785da06c7",
+   "src": "text"
+  },
+  "119-sres-507": {
+   "p": [
+    "Designates November 20, 2025 as National Rural Health Day",
+    "Supports goals and ideals of the day",
+    "Celebrates rural health care providers"
+   ],
+   "h": "99fa957df2",
+   "src": "text"
   },
   "119-sres-508": {
    "p": [
@@ -9659,6 +11675,15 @@
    ],
    "h": "7b19ef8f05"
   },
+  "119-sres-513": {
+   "p": [
+    "Designates November 22, 2025 as National Adoption Day",
+    "Designates November 2025 as National Adoption Month",
+    "Says every child should have a permanent, loving family"
+   ],
+   "h": "cb6740550d",
+   "src": "text"
+  },
   "119-sres-514": {
    "p": [
     "Designates November 2025 as American Diabetes Month",
@@ -9666,6 +11691,24 @@
     "Titled American Diabetes Month"
    ],
    "h": "77539608ad"
+  },
+  "119-sres-515": {
+   "p": [
+    "Congratulates the Los Angeles Dodgers",
+    "Won the 2025 Major League Baseball World Series",
+    "Celebrates dedication and teamwork of players and staff"
+   ],
+   "h": "3f4910d7a6",
+   "src": "text"
+  },
+  "119-sres-516": {
+   "p": [
+    "Affirms adoption and foster care must follow compassion and accountability",
+    "Emphasizes transparency and ethics",
+    "Stresses safety and well-being of children"
+   ],
+   "h": "23c4c88acc",
+   "src": "text"
   },
   "119-sres-518": {
    "p": [
@@ -9707,6 +11750,15 @@
    ],
    "h": "7f75a29915"
   },
+  "119-sres-53": {
+   "p": [
+    "Recognizes 80th anniversary of the Iwo Jima landing",
+    "Battle began February 19, 1945 and ended March 26, 1945",
+    "Commemorates flag raisings on Mount Suribachi"
+   ],
+   "h": "656a808d52",
+   "src": "text"
+  },
   "119-sres-531": {
    "p": [
     "Celebrates 50th anniversary of Individuals with Disabilities Education Act",
@@ -9714,6 +11766,15 @@
     "Titled celebrating the anniversary"
    ],
    "h": "8aaa419678"
+  },
+  "119-sres-535": {
+   "p": [
+    "Congratulates the Las Vegas Aces",
+    "Won the 2025 WNBA championship",
+    "Recognizes the team's perseverance"
+   ],
+   "h": "656dae90b0",
+   "src": "text"
   },
   "119-sres-536": {
    "p": [
@@ -9730,6 +11791,15 @@
     "Extends sympathy, gratitude, and support to their families"
    ],
    "h": "f23d21c4f2"
+  },
+  "119-sres-538": {
+   "p": [
+    "Supports efforts to meet needs of homeless children and youth",
+    "Applauds initiatives by businesses, governments, educators, and volunteers",
+    "Designates November 2025 as awareness month"
+   ],
+   "h": "6b35f61331",
+   "src": "text"
   },
   "119-sres-539": {
    "p": [
@@ -9755,6 +11825,15 @@
    ],
    "h": "8f1904ddc0"
   },
+  "119-sres-545": {
+   "p": [
+    "Designates December 6, 2025 as National Miners Day",
+    "Honors accomplishments and sacrifices of United States miners",
+    "Encourages people to participate"
+   ],
+   "h": "424c1bb7d7",
+   "src": "text"
+  },
   "119-sres-546": {
    "p": [
     "Designates November 2025 as National Hospice and Palliative Care Month",
@@ -9762,6 +11841,24 @@
     "Observed during November 2025"
    ],
    "h": "bf46b64c22"
+  },
+  "119-sres-55": {
+   "p": [
+    "Recognizes January 2025 as National Mentoring Month",
+    "Recognizes caring adults at quality mentoring programs",
+    "Helps young people reach their full potential"
+   ],
+   "h": "dc7b8f20be",
+   "src": "text"
+  },
+  "119-sres-56": {
+   "p": [
+    "Congratulates University of Vermont men's soccer team",
+    "Won the 2024 NCAA Division I national championship",
+    "Requests enrolled copy transmitted by the Secretary"
+   ],
+   "h": "15c4160858",
+   "src": "text"
   },
   "119-sres-566": {
    "p": [
@@ -9787,6 +11884,87 @@
    ],
    "h": "c5b658c678"
   },
+  "119-sres-572": {
+   "p": [
+    "Honors Army Sergeant William Nathaniel Howard",
+    "Served in the Iowa Army National Guard",
+    "Honors his service and sacrifice"
+   ],
+   "h": "54befc9a97",
+   "src": "text"
+  },
+  "119-sres-575": {
+   "p": [
+    "Congratulates Oklahoma State University men's cross country team",
+    "Celebrates the 2025 championship season",
+    "Recognizes their hard work and dedication"
+   ],
+   "h": "50894ccc0b",
+   "src": "text"
+  },
+  "119-sres-577": {
+   "p": [
+    "Observes 1-year anniversary of the 2025 Southern California wildfires",
+    "Honors those who lost their lives",
+    "Commends first responders' bravery and selflessness"
+   ],
+   "h": "79b7710222",
+   "src": "text"
+  },
+  "119-sres-578": {
+   "p": [
+    "Congratulates University of Washington men's soccer team",
+    "Won the NCAA Division 1 National Championship",
+    "Recognizes their achievements"
+   ],
+   "h": "74cc846c5d",
+   "src": "text"
+  },
+  "119-sres-579": {
+   "p": [
+    "Reaffirms commitment to preserving and protecting Social Security",
+    "Says an across-the-board benefit cut would disrupt retirement security",
+    "Supports current and future generations"
+   ],
+   "h": "500be1f32f",
+   "src": "text"
+  },
+  "119-sres-580": {
+   "p": [
+    "Directs Architect of the Capitol to display a plaque",
+    "Plaque made under Consolidated Appropriations Act, 2022",
+    "Display in a publicly accessible Senate location"
+   ],
+   "h": "90b46b7a22",
+   "src": "text"
+  },
+  "119-sres-581": {
+   "p": [
+    "Honors Delaware State Police Corporal Matthew T. Snook",
+    "Expresses condolences to his family",
+    "Names wife Lauren Snook and his daughter"
+   ],
+   "h": "1853b71d57",
+   "src": "text"
+  },
+  "119-sres-584": {
+   "p": [
+    "Honors the life of Reverend Richard Smallwood",
+    "Mourns the passing of the gospel legend",
+    "Honors his contributions to the United States"
+   ],
+   "h": "4e6c199e25",
+   "src": "text"
+  },
+  "119-sres-585": {
+   "p": [
+    "Announces the death of former Senator Ben Nighthorse Campbell",
+    "Campbell represented Colorado",
+    "Honors his life, achievements, and legacy"
+   ],
+   "h": "d5e50cb13e",
+   "src": "text"
+  },
   "119-sres-586": {
    "p": [
     "Designates January 2026 as National Stalking Awareness Month",
@@ -9794,6 +11972,24 @@
     "Observed during January 2026"
    ],
    "h": "4991f17a63"
+  },
+  "119-sres-589": {
+   "p": [
+    "Congratulates Montana State University Bobcats football team",
+    "Won the 2025 FCS Championship",
+    "Recognizes players, coaches, staff, and fans"
+   ],
+   "h": "1911c17ae0",
+   "src": "text"
+  },
+  "119-sres-591": {
+   "p": [
+    "Recognizes the anniversary of first F/A-18E/F Super Hornet flight",
+    "Recognizes its contributions to national security",
+    "Honors Navy pilots and weapons system officers"
+   ],
+   "h": "3556503bb0",
+   "src": "text"
   },
   "119-sres-592": {
    "p": [
@@ -9819,6 +12015,15 @@
    ],
    "h": "f16ec21646"
   },
+  "119-sres-595": {
+   "p": [
+    "Congratulates Indiana University Hoosiers football team",
+    "Won the 2026 College Football Playoff National Championship",
+    "Recognizes players, coaches, and staff"
+   ],
+   "h": "5a71d1f7bb",
+   "src": "text"
+  },
   "119-sres-596": {
    "p": [
     "Designates February 2-February 6, 2026 as School Counseling Week",
@@ -9826,6 +12031,15 @@
     "Observed in February 2026"
    ],
    "h": "2af5bd2e59"
+  },
+  "119-sres-6": {
+   "p": [
+    "Thanks Senator Patty Murray for service as President Pro Tempore",
+    "Expresses gratitude for her dedication and commitment",
+    "Designates her President Pro Tempore emerita"
+   ],
+   "h": "0aa36668a7",
+   "src": "text"
   },
   "119-sres-600": {
    "p": [
@@ -9843,6 +12057,15 @@
    ],
    "h": "000954edfe"
   },
+  "119-sres-602": {
+   "p": [
+    "Supports United States Olympic and Paralympic Teams",
+    "Applauds athletes, coaches, and supporting families",
+    "Commends the Government of Italy"
+   ],
+   "h": "2b280ce830",
+   "src": "text"
+  },
   "119-sres-603": {
    "p": [
     "Supports National Trafficking and Modern Slavery Prevention Month",
@@ -9851,6 +12074,42 @@
    ],
    "h": "4df976264b"
   },
+  "119-sres-608": {
+   "p": [
+    "Says Ghislaine Maxwell should not be pardoned",
+    "Cites her conviction for sexual exploitation and trafficking of minors",
+    "Opposes a pardon or commutation"
+   ],
+   "h": "a75baf2691",
+   "src": "text"
+  },
+  "119-sres-610": {
+   "p": [
+    "Congratulates the Seattle Seahawks",
+    "Won Super Bowl LX",
+    "Congratulates staff and 12s everywhere"
+   ],
+   "h": "42033d6898",
+   "src": "text"
+  },
+  "119-sres-613": {
+   "p": [
+    "Recognizes the Army-Navy football game as America's Game",
+    "Game is between the Military Academy and Naval Academy",
+    "Calls it a cornerstone of collegiate sport"
+   ],
+   "h": "1358128fb7",
+   "src": "text"
+  },
+  "119-sres-614": {
+   "p": [
+    "Designates February 2026 as American Heart Month",
+    "Supports goals and ideals of the month",
+    "Reaffirms commitment to fighting cardiovascular disease"
+   ],
+   "h": "430f5ea517",
+   "src": "text"
+  },
   "119-sres-615": {
    "p": [
     "Celebrates Black History Month",
@@ -9858,6 +12117,24 @@
     "Calls on the United States to honor pioneers"
    ],
    "h": "88955d8de6"
+  },
+  "119-sres-617": {
+   "p": [
+    "Supports February 2026 as Career and Technical Education Month",
+    "Celebrates career and technical education across the United States",
+    "Supports goals and ideals of the month"
+   ],
+   "h": "d819a7c848",
+   "src": "text"
+  },
+  "119-sres-618": {
+   "p": [
+    "Recognizes importance of career and technical education educators",
+    "Honors work-based learning coordinators",
+    "Cites preparing students for workplace and life"
+   ],
+   "h": "a8b8f3af12",
+   "src": "text"
   },
   "119-sres-619": {
    "p": [
@@ -9899,6 +12176,51 @@
    ],
    "h": "fd0fc7a1cf"
   },
+  "119-sres-627": {
+   "p": [
+    "Designates March 5, 2026 as National Slam the Scam Day",
+    "Raises awareness of scams impersonating government employees",
+    "Amplifies messaging to prevent scams"
+   ],
+   "h": "7f9cca16ac",
+   "src": "text"
+  },
+  "119-sres-629": {
+   "p": [
+    "Honors Reverend Jesse Louis Jackson, Sr.",
+    "Calls him a pivotal civil rights leader",
+    "Honors his life and legacy"
+   ],
+   "h": "73f9e39a8f",
+   "src": "text"
+  },
+  "119-sres-64": {
+   "p": [
+    "Commemorates 67 lives lost in the January 29, 2025 collision",
+    "Involved American Airlines Flight 5342 and an Army helicopter",
+    "Offers condolences to families, loved ones, and friends"
+   ],
+   "h": "20bfc619d7",
+   "src": "text"
+  },
+  "119-sres-642": {
+   "p": [
+    "Celebrates 175th anniversary of the YMCA",
+    "Congratulates the YMCA for 175 years of service",
+    "Recognizes its role in responding to community needs"
+   ],
+   "h": "9a085d54a2",
+   "src": "text"
+  },
+  "119-sres-644": {
+   "p": [
+    "Honors the life and legacy of Coach Lou Holtz",
+    "Cites dedication to college football",
+    "Promotes excellence, character, and teamwork in student-athletes"
+   ],
+   "h": "69ff6ec011",
+   "src": "text"
+  },
   "119-sres-647": {
    "p": [
     "Designates March 21, 2026 as National Osceola Turkey Day",
@@ -9915,6 +12237,15 @@
    ],
    "h": "2c6d1264b0"
   },
+  "119-sres-649": {
+   "p": [
+    "Commemorates 250th anniversary of the March 16, 1776 resolution",
+    "Resolution declared May 17 a day of fasting",
+    "Day also marked humiliation and prayer"
+   ],
+   "h": "7da5ce0bc5",
+   "src": "text"
+  },
   "119-sres-650": {
    "p": [
     "Celebrates American Indian, Alaska Native, and Native Hawaiian women",
@@ -9923,6 +12254,15 @@
    ],
    "h": "485baeb8e7"
   },
+  "119-sres-652": {
+   "p": [
+    "Welcomes Prime Minister Takaichi Sanae to the United States",
+    "Reaffirms the United States-Japan alliance",
+    "Alliance rooted in commitment to peace and security"
+   ],
+   "h": "fbd4e1b861",
+   "src": "text"
+  },
   "119-sres-653": {
    "p": [
     "Designates March 21, 2026 as National Women in Agriculture Day",
@@ -9930,6 +12270,15 @@
     "Observed on March 21, 2026"
    ],
    "h": "a11c99e8e5"
+  },
+  "119-sres-655": {
+   "p": [
+    "Designates March 21, 2026 as National Day of Play",
+    "Supports annual designation after the Spring Equinox",
+    "Recognizes importance of social connection"
+   ],
+   "h": "c7565dbc29",
+   "src": "text"
   },
   "119-sres-656": {
    "p": [
@@ -9955,6 +12304,33 @@
    ],
    "h": "72e82d902b"
   },
+  "119-sres-661": {
+   "p": [
+    "Congratulates Greece on 205th anniversary of independence",
+    "Supports principles of democratic governance",
+    "Extends best wishes to the people of Greece"
+   ],
+   "h": "80f46fc952",
+   "src": "text"
+  },
+  "119-sres-662": {
+   "p": [
+    "Honors Marine Corps veteran Nicholas Douglas Quets",
+    "Expresses condolences to his family, friends, and loved ones",
+    "Condemns the violent actions"
+   ],
+   "h": "c52103d3c9",
+   "src": "text"
+  },
+  "119-sres-664": {
+   "p": [
+    "Sets majority party committee membership for this Congress",
+    "Lists Ms. Collins as Chair of Appropriations",
+    "Lasts until successors are chosen"
+   ],
+   "h": "e67bfc8f52",
+   "src": "text"
+  },
   "119-sres-665": {
    "p": [
     "Designates April 2026 as National Native Plant Month",
@@ -9970,6 +12346,24 @@
     "Asbestos exposure may be hazardous to health"
    ],
    "h": "789ddc85a0"
+  },
+  "119-sres-668": {
+   "p": [
+    "Designates April 2026 as Second Chance Month",
+    "Honors work to remove legal and societal barriers",
+    "Credits communities, employers, and nonprofit organizations"
+   ],
+   "h": "98bd43d098",
+   "src": "text"
+  },
+  "119-sres-669": {
+   "p": [
+    "Supports Deep Vein Thrombosis and Pulmonary Embolism Awareness Month",
+    "Supports its goals and ideals",
+    "Recognizes importance of raising awareness"
+   ],
+   "h": "d7404e03ba",
+   "src": "text"
   },
   "119-sres-673": {
    "p": [
@@ -9987,6 +12381,42 @@
    ],
    "h": "0eec51d343"
   },
+  "119-sres-679": {
+   "p": [
+    "Recognizes April 14, 2026 as World Quantum Day",
+    "Celebrates quantum physics in daily life",
+    "Encourages schools and educators to observe the day"
+   ],
+   "h": "a550311eee",
+   "src": "text"
+  },
+  "119-sres-680": {
+   "p": [
+    "Commemorates 10th anniversary of Columbine Day of Service",
+    "Honors victims and survivors of the Columbine High School shooting",
+    "Expresses condolences to those affected"
+   ],
+   "h": "775b4aa94e",
+   "src": "text"
+  },
+  "119-sres-681": {
+   "p": [
+    "Announces the death of Chuck Norris",
+    "Expresses profound sorrow and deep regret",
+    "Requests communication to the House of Representatives"
+   ],
+   "h": "b467de3b53",
+   "src": "text"
+  },
+  "119-sres-685": {
+   "p": [
+    "Designates April 22, 2026 as National Assistive Technology Awareness Day",
+    "Commends assistive technology specialists and program coordinators",
+    "Serves individuals with disabilities"
+   ],
+   "h": "86672db53b",
+   "src": "text"
+  },
   "119-sres-686": {
    "p": [
     "Recognizes significance of Community College Month in April",
@@ -9994,6 +12424,33 @@
     "Colleges serve local needs and strengthen the U.S. economy"
    ],
    "h": "5d0d51db0b"
+  },
+  "119-sres-689": {
+   "p": [
+    "Congratulates University of South Carolina Aiken women's polo team",
+    "Won the national intercollegiate championship",
+    "Celebrates an incredible season"
+   ],
+   "h": "248fa6b232",
+   "src": "text"
+  },
+  "119-sres-692": {
+   "p": [
+    "Supports April 20 through 24, 2026 as Home Visiting Week",
+    "Supports goals and ideals of the week",
+    "Senate resolution"
+   ],
+   "h": "1413b182c0",
+   "src": "text"
+  },
+  "119-sres-693": {
+   "p": [
+    "Supports Sexual Assault Awareness and Prevention Month",
+    "Month educates people about sexual violence",
+    "Encourages prevention"
+   ],
+   "h": "cf8ef08be5",
+   "src": "text"
   },
   "119-sres-694": {
    "p": [
@@ -10003,6 +12460,33 @@
    ],
    "h": "c7ca70a52a"
   },
+  "119-sres-695": {
+   "p": [
+    "Commemorates April 6, 2026 Artemis II record",
+    "Crew surpassed Apollo 13's record distance into deep space",
+    "Celebrates the successful completion of the mission"
+   ],
+   "h": "1fe505e936",
+   "src": "text"
+  },
+  "119-sres-696": {
+   "p": [
+    "Supports April 2026 as Parkinson's Awareness Month",
+    "Supports goals and ideals of the month",
+    "Continues support for research"
+   ],
+   "h": "ca279ed337",
+   "src": "text"
+  },
+  "119-sres-697": {
+   "p": [
+    "Welcomes King Charles III and Queen Camilla",
+    "Marks their first official state visit to the United States",
+    "Precedes His Majesty's address before a joint meeting of Congress"
+   ],
+   "h": "9e50db1b7f",
+   "src": "text"
+  },
   "119-sres-7": {
    "p": [
     "Fixes hour of daily Senate meetings",
@@ -10010,6 +12494,24 @@
     "Resolution concerns Senate meeting schedule"
    ],
    "h": "d467bab97d"
+  },
+  "119-sres-701": {
+   "p": [
+    "Designates April 20-26, 2026 as National Dark Sky Week",
+    "Encourages Federal agencies to coordinate",
+    "Expands safe and informative dark skies opportunities"
+   ],
+   "h": "476a5314fa",
+   "src": "text"
+  },
+  "119-sres-702": {
+   "p": [
+    "Commends the American Chemical Society on its 150th anniversary",
+    "Recognizes its enduring contributions",
+    "Cites scientific, educational, and economic contributions"
+   ],
+   "h": "d5e8293a59",
+   "src": "text"
   },
   "119-sres-703": {
    "p": [
@@ -10019,6 +12521,42 @@
    ],
    "h": "10594d43a2"
   },
+  "119-sres-704": {
+   "p": [
+    "Supports National Fentanyl Awareness Day",
+    "Aims to raise awareness of fake or counterfeit fentanyl pills",
+    "Cites impact on families and young people"
+   ],
+   "h": "c104a12946",
+   "src": "text"
+  },
+  "119-sres-705": {
+   "p": [
+    "Commends the Donut Dollies for patriotic service",
+    "Cites dedication to servicemembers' morale and welfare in combat",
+    "Recognizes the service of the Salvation Army"
+   ],
+   "h": "7e4821c2a8",
+   "src": "text"
+  },
+  "119-sres-706": {
+   "p": [
+    "Supports April 2026 as National Child Abuse Prevention Month",
+    "Supports goals and ideals of the month",
+    "Recognizes child abuse as a serious problem"
+   ],
+   "h": "fe923b8c58",
+   "src": "text"
+  },
+  "119-sres-708": {
+   "p": [
+    "Amends Senate rule XXXVII",
+    "Prohibits Senators from prediction market trading",
+    "Includes a sense of the Senate"
+   ],
+   "h": "8d72280b27",
+   "src": "text"
+  },
   "119-sres-711": {
    "p": [
     "Supports May 2026 as National Beef Month",
@@ -10027,6 +12565,15 @@
    ],
    "h": "8e46de2729"
   },
+  "119-sres-718": {
+   "p": [
+    "Congratulates UCLA Bruins women's basketball team",
+    "Won the 2026 NCAA Division I national championship",
+    "Congratulates players, coaches, and staff"
+   ],
+   "h": "f1607381f5",
+   "src": "text"
+  },
   "119-sres-719": {
    "p": [
     "Recognizes April 24, 2026 as Arbor Day",
@@ -10034,6 +12581,15 @@
     "Observed on April 24, 2026"
    ],
    "h": "3fdae3a412"
+  },
+  "119-sres-72": {
+   "p": [
+    "Affirms Hamas cannot keep control in the Gaza Strip",
+    "Calls on the President to halt Hamas funding",
+    "Targets funding from Iran and other sources"
+   ],
+   "h": "e8ffa1ef53",
+   "src": "text"
   },
   "119-sres-720": {
    "p": [
@@ -10051,6 +12607,24 @@
    ],
    "h": "f9a0358c5f"
   },
+  "119-sres-724": {
+   "p": [
+    "Thanks the teachers of the United States",
+    "Promotes the teaching profession",
+    "Encourages recognition by students, parents, administrators, and officials"
+   ],
+   "h": "4b0351d438",
+   "src": "text"
+  },
+  "119-sres-725": {
+   "p": [
+    "Recognizes 2026 University of Oklahoma women's gymnastics team",
+    "Cites hard work and dedication to the sport",
+    "Cites excitement for Oklahoma"
+   ],
+   "h": "3b9852f3ec",
+   "src": "text"
+  },
   "119-sres-726": {
    "p": [
     "Supports May 5, 2026 as awareness day",
@@ -10067,6 +12641,42 @@
    ],
    "h": "7dc75e2630"
   },
+  "119-sres-728": {
+   "p": [
+    "Urges President to prioritize humanitarian release of detained individuals",
+    "Names Pastor Jin Mingri, Pastor Gao Quanfu, and Jimmy Lai",
+    "Names Dr. Gulshan Abbas and Ekpar Asat"
+   ],
+   "h": "bc53efaf49",
+   "src": "text"
+  },
+  "119-sres-729": {
+   "p": [
+    "Honors Meriwether Lewis, William Clark, and their expedition",
+    "Recognizes its importance to United States history and identity",
+    "Honors extraordinary courage and endurance"
+   ],
+   "h": "f95b84125c",
+   "src": "text"
+  },
+  "119-sres-730": {
+   "p": [
+    "Recognizes 2026 University of Hawaii men's volleyball team",
+    "Cites hard work and dedication to the sport",
+    "Cites excitement for the State of Hawaii"
+   ],
+   "h": "a25afc085e",
+   "src": "text"
+  },
+  "119-sres-733": {
+   "p": [
+    "Commends public servants of the United States",
+    "Cites dedication, professionalism, and patriotism",
+    "Praises delivering essential services to the people"
+   ],
+   "h": "1489004907",
+   "src": "text"
+  },
   "119-sres-734": {
    "p": [
     "Designates May 16, 2026 as Kids to Parks Day",
@@ -10074,6 +12684,24 @@
     "Promotes health and education of young people"
    ],
    "h": "87a23a3324"
+  },
+  "119-sres-735": {
+   "p": [
+    "Designates May 10 through 16, 2026 as National Police Week",
+    "Expresses support for law enforcement officers",
+    "Supports preserving safe and secure communities"
+   ],
+   "h": "2d87abca78",
+   "src": "text"
+  },
+  "119-sres-736": {
+   "p": [
+    "Supports National Hospital Week, May 10 through 16, 2026",
+    "Recognizes hospitals' role in delivering healthcare",
+    "Supports goals and ideals of the week"
+   ],
+   "h": "d9961ad312",
+   "src": "text"
   },
   "119-sres-737": {
    "p": [
@@ -10083,6 +12711,24 @@
    ],
    "h": "2a0bf7ccd7"
   },
+  "119-sres-738": {
+   "p": [
+    "Recognizes Jewish American Heritage Month",
+    "Celebrates contributions of Jewish Americans",
+    "Calls on leaders to condemn antisemitism"
+   ],
+   "h": "b1443d0850",
+   "src": "text"
+  },
+  "119-sres-739": {
+   "p": [
+    "Announces the death of former Senator John Seymour",
+    "Seymour represented California",
+    "Requests communication to the House of Representatives"
+   ],
+   "h": "c7a727d026",
+   "src": "text"
+  },
   "119-sres-740": {
    "p": [
     "Supports May 2026 as Motorcycle Safety Awareness Month",
@@ -10091,6 +12737,69 @@
    ],
    "h": "5f1f81877a"
   },
+  "119-sres-741": {
+   "p": [
+    "Designates May 2026 as National Wildfire Preparedness Month",
+    "Encourages awareness and preparedness for wildfire threats",
+    "Covers Federal, State, local, and Tribal levels"
+   ],
+   "h": "9885c20f64",
+   "src": "text"
+  },
+  "119-sres-742": {
+   "p": [
+    "Commemorates 70th anniversary of the Institute of Pacific Islands Forestry",
+    "Institute belongs to the United States Forest Service",
+    "Recognizes vital contributions of its research"
+   ],
+   "h": "9f32f1b524",
+   "src": "text"
+  },
+  "119-sres-746": {
+   "p": [
+    "Designates May 2026 as National Brain Tumor Awareness Month",
+    "Encourages public awareness of brain tumors",
+    "Honors those who lost their lives or live with them"
+   ],
+   "h": "5674bc9a28",
+   "src": "text"
+  },
+  "119-sres-747": {
+   "p": [
+    "Supports May 2026 as Renewable Fuels Month",
+    "Recognizes renewable fuels' role in reducing carbon impact",
+    "Supports the United States"
+   ],
+   "h": "5803d02e21",
+   "src": "text"
+  },
+  "119-sres-749": {
+   "p": [
+    "Designates May 2026 as Older Americans Month",
+    "Encourages opportunities for older individuals to flourish",
+    "Emphasizes their importance and leadership"
+   ],
+   "h": "d4755db02a",
+   "src": "text"
+  },
+  "119-sres-750": {
+   "p": [
+    "Recognizes National Public Works Week",
+    "Commends public works professionals for service to communities",
+    "Recognizes their contributions"
+   ],
+   "h": "10086c2f33",
+   "src": "text"
+  },
+  "119-sres-751": {
+   "p": [
+    "Designates May 2026 as ALS Awareness Month",
+    "Affirms Senate dedication to effective ALS treatments",
+    "ALS is amyotrophic lateral sclerosis"
+   ],
+   "h": "2a4f108b95",
+   "src": "text"
+  },
   "119-sres-755": {
    "p": [
     "Honors the life of Donald W. Riegle, Jr.",
@@ -10098,6 +12807,15 @@
     "Expresses condolences to his family and loved ones"
    ],
    "h": "d6493819cb"
+  },
+  "119-sres-757": {
+   "p": [
+    "Designates June 11, 2026 as National Seersucker Day",
+    "Designates Thursdays through August 2026 as Seersucker Thursday",
+    "Designates June 2026 as Seersucker Appreciation Month"
+   ],
+   "h": "238d3debf2",
+   "src": "text"
   },
   "119-sres-758": {
    "p": [
@@ -10115,6 +12833,78 @@
    ],
    "h": "28003cfe4c"
   },
+  "119-sres-764": {
+   "p": [
+    "Congratulates public charter school students, families, teachers, and staff",
+    "Recognizes ongoing contributions to public education",
+    "Notes impressive strides"
+   ],
+   "h": "2bf7cfd489",
+   "src": "text"
+  },
+  "119-sres-765": {
+   "p": [
+    "Supports July 2026 as National Sarcoma Awareness Month",
+    "Senate resolution",
+    "Observed during July 2026"
+   ],
+   "h": "b6bdd7528b",
+   "src": "text"
+  },
+  "119-sres-768": {
+   "p": [
+    "Honors Karen Diamond, who died June 25, 2025",
+    "Attack hit participants in the Run for Their Lives walk",
+    "Attack occurred in Boulder, Colorado on June 1, 2025"
+   ],
+   "h": "82df3e4923",
+   "src": "text"
+  },
+  "119-sres-770": {
+   "p": [
+    "Designates June 6, 2026 as National Naloxone Awareness Day",
+    "Recognizes naloxone's life-saving benefits",
+    "Naloxone reverses opioid overdoses and prevents deaths"
+   ],
+   "h": "9561d84912",
+   "src": "text"
+  },
+  "119-sres-771": {
+   "p": [
+    "Congratulates the New York Knicks",
+    "Won the 2026 NBA Finals",
+    "Recognizes their ability to unite New York"
+   ],
+   "h": "308b0696e2",
+   "src": "text"
+  },
+  "119-sres-772": {
+   "p": [
+    "Says Samuel Bankman-Fried should receive no presidential clemency",
+    "Rules out pardon and commutation",
+    "Expresses the unambiguous sense of the Senate"
+   ],
+   "h": "01e26d0cc4",
+   "src": "text"
+  },
+  "119-sres-776": {
+   "p": [
+    "Announces the death of Kyle Thomas Busch",
+    "Expresses profound sorrow and deep regret",
+    "Requests communication to the House of Representatives"
+   ],
+   "h": "dc99568ed8",
+   "src": "text"
+  },
+  "119-sres-777": {
+   "p": [
+    "Designates May 1, 2026 as United States Foreign Service Day",
+    "Honors current and former Foreign Service members",
+    "Calls on people to observe the day"
+   ],
+   "h": "ebbc318550",
+   "src": "text"
+  },
   "119-sres-781": {
    "p": [
     "Commemorates June 19, 2026 as Juneteenth National Independence Day",
@@ -10131,6 +12921,267 @@
    ],
    "h": "ae83ac6212"
   },
+  "119-sres-786": {
+   "p": [
+    "Designates July 15, 2026 as Glioblastoma Awareness Day",
+    "Encourages public awareness of glioblastoma",
+    "Honors those who died from the disease"
+   ],
+   "h": "201e995d3d",
+   "src": "text"
+  },
+  "119-sres-79": {
+   "p": [
+    "Honors victims of the Marjory Stoneman Douglas High School attack",
+    "Attack occurred February 14, 2018",
+    "Honors the survivors and offers condolences"
+   ],
+   "h": "dbeb0476d7",
+   "src": "text"
+  },
+  "119-sres-792": {
+   "p": [
+    "Designates June 30, 2026 as Asteroid Day",
+    "Encourages awareness of risks from near-Earth objects",
+    "Stresses asteroid research, detection, and tracking"
+   ],
+   "h": "15f3f6aeb4",
+   "src": "text"
+  },
+  "119-sres-793": {
+   "p": [
+    "Congratulates Johnson County Community College Cavaliers baseball team",
+    "Won the 2026 NJCAA Division I national championship",
+    "Commends the student-athletes"
+   ],
+   "h": "ffdf8eb698",
+   "src": "text"
+  },
+  "119-sres-794": {
+   "p": [
+    "Supports July 10, 2026 as Journeyman Lineworkers Recognition Day",
+    "Honors contributions and sacrifices of journeyman lineworkers",
+    "Notes they place themselves in harm's way"
+   ],
+   "h": "ba079ccbcf",
+   "src": "text"
+  },
+  "119-sres-795": {
+   "p": [
+    "Commemorates 150th anniversary of the Battle of the Little Bighorn",
+    "Recognizes its historical significance",
+    "Honors soldiers, scouts, civilians, and warriors"
+   ],
+   "h": "c1d097b295",
+   "src": "text"
+  },
+  "119-sres-798": {
+   "p": [
+    "Designates June 2026 as Great Outdoors Month",
+    "Encourages responsible outdoor recreation",
+    "Applies during June 2026 and year round"
+   ],
+   "h": "a2222f39f5",
+   "src": "text"
+  },
+  "119-sres-799": {
+   "p": [
+    "Expresses condolences for seven named victims",
+    "Names Katherine Goldstein, Irina McCarthy, and Kevin McCarthy",
+    "Honors their memory"
+   ],
+   "h": "b31408aa3c",
+   "src": "text"
+  },
+  "119-sres-8": {
+   "p": [
+    "Elects Jackie Barber of South Dakota Secretary of the Senate",
+    "Effective January 3rd, 2025",
+    "Elects the Senate's Secretary"
+   ],
+   "h": "b504f25460",
+   "src": "text"
+  },
+  "119-sres-80": {
+   "p": [
+    "Thanks Joint Congressional Committee on Inaugural Ceremonies",
+    "Thanks the Architect of the Capitol and Sergeant at Arms",
+    "Thanks law enforcement, emergency personnel, and volunteers"
+   ],
+   "h": "69f142f1e7",
+   "src": "text"
+  },
+  "119-sres-801": {
+   "p": [
+    "Announces the death of Senator Lindsey Olin Graham",
+    "Graham represented South Carolina",
+    "Requests communication to the House of Representatives"
+   ],
+   "h": "b045d5cc66",
+   "src": "text"
+  },
+  "119-sres-803": {
+   "p": [
+    "Congratulates the Carolina Hurricanes",
+    "Won the 2026 Stanley Cup",
+    "Calls them the Stanley Cup champions"
+   ],
+   "h": "96c5435150",
+   "src": "text"
+  },
+  "119-sres-804": {
+   "p": [
+    "Commemorates tenth anniversary of the West Virginia floods",
+    "Floods occurred on June 23, 2016",
+    "Honors West Virginians who lost their lives"
+   ],
+   "h": "d6680cae68",
+   "src": "text"
+  },
+  "119-sres-805": {
+   "p": [
+    "Welcomes fans and players to the 2026 FIFA World Cup",
+    "Celebrates its historic significance",
+    "Thanks neighbors hosting alongside the United States"
+   ],
+   "h": "1e1ae380f3",
+   "src": "text"
+  },
+  "119-sres-809": {
+   "p": [
+    "Designates June 15, 2026 as World Elder Abuse Awareness Day",
+    "Designates June 2026 as Elder Abuse Awareness Month",
+    "Recognizes judges, lawyers, and adult protective services professionals"
+   ],
+   "h": "9c9208f4d2",
+   "src": "text"
+  },
+  "119-sres-810": {
+   "p": [
+    "Sets majority party committee membership for this Congress",
+    "Lists Ms. Collins as Chair of Appropriations",
+    "Lasts until successors are chosen"
+   ],
+   "h": "a88bb54f96",
+   "src": "text"
+  },
+  "119-sres-813": {
+   "p": [
+    "Designates July 25, 2026 as Day of the American Cowboy",
+    "Encourages observing the day with ceremonies and activities",
+    "Applies to people of the United States"
+   ],
+   "h": "489e096933",
+   "src": "text"
+  },
+  "119-sres-815": {
+   "p": [
+    "Commends the Chicago Cubs on their 150th anniversary",
+    "Anniversary is August 29, 2026",
+    "Cites successes and contributions to the sport"
+   ],
+   "h": "75bd6c627b",
+   "src": "text"
+  },
+  "119-sres-816": {
+   "p": [
+    "Honors 35 years of independence for Central Asian countries",
+    "Affirms importance of relationship with Kazakhstan and Uzbekistan",
+    "Also names Kyrgyzstan, Tajikistan, and Turkmenistan"
+   ],
+   "h": "3fdbdc0215",
+   "src": "text"
+  },
+  "119-sres-818": {
+   "p": [
+    "Designates July 2026 as Anti-Counterfeiting and Consumer Education Month",
+    "Supports goals and ideals of the month",
+    "Recognizes importance of trademarks in the economy"
+   ],
+   "h": "b4c9a0c3a3",
+   "src": "text"
+  },
+  "119-sres-820": {
+   "p": [
+    "Designates August 7, 2026 as National Lighthouse Day",
+    "Encourages opening lighthouse grounds to the public",
+    "Calls on people to observe the day"
+   ],
+   "h": "072a4b0991",
+   "src": "text"
+  },
+  "119-sres-821": {
+   "p": [
+    "Designates July 30, 2026 as Whistleblower Appreciation Day",
+    "Cites duty to report misconduct, frauds, or misdemeanors",
+    "Quotes the duty to inform Congress"
+   ],
+   "h": "497bb8b604",
+   "src": "text"
+  },
+  "119-sres-822": {
+   "p": [
+    "Designates July 2026 as American Grown Flower and Foliage Month",
+    "Says buying U.S.-grown flowers supports farmers and small businesses",
+    "Supports jobs and the economy"
+   ],
+   "h": "6f21e14f66",
+   "src": "text"
+  },
+  "119-sres-823": {
+   "p": [
+    "Designates August 2 through 8, 2026 National Farmers Market Week",
+    "Recognizes farmers markets bringing communities together",
+    "Recognizes support for livelihoods"
+   ],
+   "h": "c8c25318e9",
+   "src": "text"
+  },
+  "119-sres-824": {
+   "p": [
+    "Designates August 1, 2026 as Gold Star Children's Day",
+    "Honors sacrifices of children of fallen Armed Forces members",
+    "Encourages people to observe the day"
+   ],
+   "h": "648674e3cd",
+   "src": "text"
+  },
+  "119-sres-825": {
+   "p": [
+    "Commends Mississippi Christian University on its bicentennial",
+    "Cites 200 years of distinguished service",
+    "Service to Mississippi and the United States"
+   ],
+   "h": "0d5b5ef616",
+   "src": "text"
+  },
+  "119-sres-830": {
+   "p": [
+    "Recognizes 80th anniversary of the Fulbright Program",
+    "Supports educational and cultural affairs programs",
+    "Advances foreign policy and national security"
+   ],
+   "h": "117cf009f1",
+   "src": "text"
+  },
+  "119-sres-831": {
+   "p": [
+    "Congratulates Northwest Mississippi Community College on its 100th anniversary",
+    "Commends 100 years of educational excellence",
+    "Senate recognition"
+   ],
+   "h": "e7a24204f0",
+   "src": "text"
+  },
+  "119-sres-833": {
+   "p": [
+    "Recognizes the 1960 University of Missouri Tigers Football Team",
+    "Cites its historic undefeated season",
+    "Honors players, coaches, staff, students, and supporters"
+   ],
+   "h": "528704af5e",
+   "src": "text"
+  },
   "119-sres-834": {
    "p": [
     "Recognizes 100th anniversary of Golf Course Superintendents Association of America",
@@ -10139,6 +13190,150 @@
    ],
    "h": "3cf882ca36"
   },
+  "119-sres-836": {
+   "p": [
+    "Designates August 16, 2026 as National Airborne Day",
+    "Calls on people to observe the day",
+    "Encourages appropriate programs, ceremonies, and activities"
+   ],
+   "h": "9db8022fc4",
+   "src": "text"
+  },
+  "119-sres-837": {
+   "p": [
+    "Designates August 22 through 30, 2026 as National Park Week",
+    "Encourages responsibly visiting national parks",
+    "Applies to people of the United States"
+   ],
+   "h": "9845c73d4f",
+   "src": "text"
+  },
+  "119-sres-838": {
+   "p": [
+    "Commemorates first anniversary of the Fort Stewart mass shooting",
+    "Honors the victims",
+    "Commends soldiers and first responders who responded"
+   ],
+   "h": "2f95cc8287",
+   "src": "text"
+  },
+  "119-sres-84": {
+   "p": [
+    "Congratulates the Philadelphia Eagles on their Super Bowl LIX victory",
+    "Congratulates staff and fans",
+    "Directs transmittal of an enrolled copy"
+   ],
+   "h": "d4a693b4f3",
+   "src": "text"
+  },
+  "119-sres-843": {
+   "p": [
+    "Honors community health center staff, board members, and patients",
+    "Recognizes success since the first centers opened",
+    "Supports a week in August"
+   ],
+   "h": "fa699d4cae",
+   "src": "text"
+  },
+  "119-sres-844": {
+   "p": [
+    "Honors five named service members",
+    "Names Emily Barker, Nicholas Hutcherson, and Sydney Watson",
+    "Expresses sympathies to their families and friends"
+   ],
+   "h": "2e7bee228f",
+   "src": "text"
+  },
+  "119-sres-845": {
+   "p": [
+    "Designates September 2026 as National Child Awareness Month",
+    "Promotes awareness of charities that benefit children",
+    "Promotes awareness of youth-serving organizations"
+   ],
+   "h": "663dc12936",
+   "src": "text"
+  },
+  "119-sres-846": {
+   "p": [
+    "Designates August 21, 2026 as Fentanyl Prevention and Awareness Day",
+    "Encourages preventing illicit fentanyl use",
+    "Encourages educating young people"
+   ],
+   "h": "d4737d2d44",
+   "src": "text"
+  },
+  "119-sres-847": {
+   "p": [
+    "Congratulates Penn State Nittany Lions men's wrestling team",
+    "Won the 2026 NCAA Division I national championship",
+    "Senate recognition"
+   ],
+   "h": "fa6d7fa37d",
+   "src": "text"
+  },
+  "119-sres-849": {
+   "p": [
+    "Supports September 11 through 17, 2026 as Patriot Week",
+    "Stresses understanding history and first principles",
+    "Senate recognition"
+   ],
+   "h": "6add1fdd1b",
+   "src": "text"
+  },
+  "119-sres-85": {
+   "p": [
+    "Congratulates Jackson State University Tigers on the 2024 Celebration Bowl",
+    "Recognizes athletes, coaches, faculty, students, and alumni",
+    "Recognizes its excellence in higher education"
+   ],
+   "h": "10b1c5a673",
+   "src": "text"
+  },
+  "119-sres-858": {
+   "p": [
+    "Announces the death of Constance Benjamin Clery",
+    "Honors her life and legacy",
+    "Expresses deep condolences"
+   ],
+   "h": "31604272a1",
+   "src": "text"
+  },
+  "119-sres-859": {
+   "p": [
+    "Recognizes 25th anniversary of September 11, 2001 attacks",
+    "Honors the 2,977 victims who lost their lives",
+    "Names New York, the Pentagon, and Shanksville"
+   ],
+   "h": "649d5250dc",
+   "src": "text"
+  },
+  "119-sres-860": {
+   "p": [
+    "Recognizes September 15, 2026 as National Voter Registration Day",
+    "Encourages eligible citizens to register to vote",
+    "Encourages verifying registration information"
+   ],
+   "h": "b9c4d6dffe",
+   "src": "text"
+  },
+  "119-sres-861": {
+   "p": [
+    "Congratulates University of Oklahoma baseball team",
+    "Thanks head coach Skip Johnson and the 2026 team",
+    "Cites excitement and pride for Oklahoma"
+   ],
+   "h": "4e9aa17406",
+   "src": "text"
+  },
+  "119-sres-862": {
+   "p": [
+    "Honors the life and legacy of Dolly Parton",
+    "Mourns her passing",
+    "Extends condolences to family, friends, and Tennessee"
+   ],
+   "h": "326098cb6f",
+   "src": "text"
+  },
   "119-sres-863": {
    "p": [
     "Supports National Adult Education and Family Literacy Week",
@@ -10146,6 +13341,42 @@
     "Titled National Adult Education and Family Literacy Week"
    ],
    "h": "fd0ac7964b"
+  },
+  "119-sres-866": {
+   "p": [
+    "Supports October 2026 substance use and misuse prevention month",
+    "Supports effective programs to prevent substance use",
+    "Supports programs to stem the overdose epidemic"
+   ],
+   "h": "d17975a038",
+   "src": "text"
+  },
+  "119-sres-87": {
+   "p": [
+    "Designates February 2025 as American Heart Month",
+    "Supports goals and ideals of American Heart Month",
+    "Reaffirms commitment to fighting cardiovascular disease"
+   ],
+   "h": "42bbff27ef",
+   "src": "text"
+  },
+  "119-sres-870": {
+   "p": [
+    "Recognizes Hispanic Heritage Month",
+    "Runs September 15 through October 15, 2026",
+    "Esteems the role of Latinos in the economy"
+   ],
+   "h": "47112ea861",
+   "src": "text"
+  },
+  "119-sres-871": {
+   "p": [
+    "Supports National Purple Heart Recognition Day",
+    "Encourages learning the history of the Purple Heart Medal",
+    "Encourages honoring recipients"
+   ],
+   "h": "11e7de63b7",
+   "src": "text"
   },
   "119-sres-88": {
    "p": [
@@ -10163,6 +13394,51 @@
    ],
    "h": "49dd977b2c"
   },
+  "119-sres-89": {
+   "p": [
+    "Supports February 15 through 22, 2025 as National FFA Week",
+    "Recognizes the National FFA Organization's leadership development",
+    "Celebrates the 90th anniversary"
+   ],
+   "h": "013ebd262e",
+   "src": "text"
+  },
+  "119-sres-892": {
+   "p": [
+    "Supports September 18, 2026 as National Concussion Awareness Day",
+    "Concussion is mild traumatic brain injury",
+    "Recognizes it as an important health concern"
+   ],
+   "h": "e6935deb7a",
+   "src": "text"
+  },
+  "119-sres-893": {
+   "p": [
+    "Designates October 2026 as National Country Music Month",
+    "Honors country music's contributions to United States history",
+    "Encourages the American people to observe the month"
+   ],
+   "h": "a88dc9200d",
+   "src": "text"
+  },
+  "119-sres-894": {
+   "p": [
+    "Designates September 25, 2026 as National Ataxia Awareness Day",
+    "Recognizes need for greater public awareness of ataxia",
+    "Supports the goals of the day"
+   ],
+   "h": "300b3cd620",
+   "src": "text"
+  },
+  "119-sres-895": {
+   "p": [
+    "Designates October 4-10, 2026 as Community Policing Week",
+    "Supports community policing",
+    "Encourages people and law enforcement to observe it"
+   ],
+   "h": "56dbd00203",
+   "src": "text"
+  },
   "119-sres-896": {
    "p": [
     "Recognizes religious freedom as a bedrock constitutional liberty",
@@ -10170,6 +13446,114 @@
     "Expresses the sense of the Senate"
    ],
    "h": "f09c01ea9e"
+  },
+  "119-sres-897": {
+   "p": [
+    "Announces the death of former Senator Jon Llewellyn Kyl",
+    "Expresses profound sorrow and deep regret",
+    "Requests communication to the House of Representatives"
+   ],
+   "h": "cc035d3e7c",
+   "src": "text"
+  },
+  "119-sres-9": {
+   "p": [
+    "Notifies the President of Jackie Barber's election",
+    "Barber is Secretary of the Senate",
+    "Notification by the Senate"
+   ],
+   "h": "af5d11dfa4",
+   "src": "text"
+  },
+  "119-sres-902": {
+   "p": [
+    "Designates September 20 through 26, 2026 as Telehealth Awareness Week",
+    "Recognizes telehealth's impact on healthcare delivery",
+    "Covers patients across the United States"
+   ],
+   "h": "965aa8f95f",
+   "src": "text"
+  },
+  "119-sres-903": {
+   "p": [
+    "Designates October 30, 2026 as national day of remembrance",
+    "Honors nuclear weapons program workers",
+    "Includes uranium miners, millers, and haulers"
+   ],
+   "h": "cd057598c0",
+   "src": "text"
+  },
+  "119-sres-904": {
+   "p": [
+    "Designates September 20-27, 2026 as Gold Star Families Week",
+    "Honors sacrifices of Armed Forces families",
+    "Recognizes families of fallen members"
+   ],
+   "h": "89351bbb7d",
+   "src": "text"
+  },
+  "119-sres-905": {
+   "p": [
+    "Designates September 25, 2026 as National Lobster Day",
+    "Encourages observing the day with ceremonies and activities",
+    "Applies to people of the United States"
+   ],
+   "h": "ef720cef0f",
+   "src": "text"
+  },
+  "119-sres-908": {
+   "p": [
+    "Supports National Hazing Awareness Week",
+    "Says hazing prevention is an ongoing commitment",
+    "Encourages people to take part"
+   ],
+   "h": "47aed1a2d1",
+   "src": "text"
+  },
+  "119-sres-913": {
+   "p": [
+    "Announces the death of former Senator Nancy Kassebaum",
+    "Kassebaum represented Kansas",
+    "Expresses profound sorrow and deep regret"
+   ],
+   "h": "ab94dea4d6",
+   "src": "text"
+  },
+  "119-sres-914": {
+   "p": [
+    "Designates September 2026 as National Cholesterol Education Month",
+    "Encourages people to know their LDL-C number",
+    "LDL-C is low density lipoprotein cholesterol"
+   ],
+   "h": "525c1167f1",
+   "src": "text"
+  },
+  "119-sres-915": {
+   "p": [
+    "Honors Prison Fellowship on its 50th anniversary",
+    "Founded by Charles Colson",
+    "Cites a vision of redemption, justice, and hope"
+   ],
+   "h": "bc63e495dd",
+   "src": "text"
+  },
+  "119-sres-916": {
+   "p": [
+    "Designates September 21, 2026 week Farm Safety Week",
+    "Recognizes the life, leadership, and legacy of Ray Gaesser",
+    "Recognizes sacrifices farming families make"
+   ],
+   "h": "ef4ab6052d",
+   "src": "text"
+  },
+  "119-sres-917": {
+   "p": [
+    "Supports September as Dystonia Awareness Month",
+    "Recognizes need for research on treatments and a cure",
+    "Commends related efforts"
+   ],
+   "h": "23c7eeb5c5",
+   "src": "text"
   },
   "119-sres-92": {
    "p": [
@@ -10187,6 +13571,15 @@
    ],
    "h": "cac52aeb6f"
   },
+  "119-sres-923": {
+   "p": [
+    "Supports October 4 through 10, 2026 as National 4-H Week",
+    "Recognizes 4-H as a youth development program",
+    "Tied to the Cooperative Extension System"
+   ],
+   "h": "322bb33110",
+   "src": "text"
+  },
   "119-sres-924": {
    "p": [
     "Designates October 7, 2026 as Energy Efficiency Day",
@@ -10194,6 +13587,33 @@
     "Titled Energy Efficiency Day"
    ],
    "h": "071e3970a8"
+  },
+  "119-sres-925": {
+   "p": [
+    "Designates September 2026 as National Spinal Cord Injury Awareness Month",
+    "Supports goals and ideals of the month",
+    "Continues support for research"
+   ],
+   "h": "1a56a05dad",
+   "src": "text"
+  },
+  "119-sres-926": {
+   "p": [
+    "Designates September 2026 as National Literacy Month",
+    "Calls on government, schools, libraries, and businesses to act",
+    "Also calls on nonprofit organizations"
+   ],
+   "h": "0dcf081319",
+   "src": "text"
+  },
+  "119-sres-927": {
+   "p": [
+    "Designates week beginning October 18, 2026 National Character Counts Week",
+    "Calls on people to embrace elements of character",
+    "Applies to interested groups"
+   ],
+   "h": "a93eb80af3",
+   "src": "text"
   },
   "119-sres-936": {
    "p": [
@@ -10203,6 +13623,51 @@
    ],
    "h": "f9078eb3d5"
   },
+  "119-sres-937": {
+   "p": [
+    "Recognizes polycystic ovary syndrome as a serious disorder",
+    "Affects cardiometabolic, reproductive, and mental health",
+    "Uses the PCOS abbreviation"
+   ],
+   "h": "f1919452d0",
+   "src": "text"
+  },
+  "119-sres-938": {
+   "p": [
+    "Honors Americans killed by Hamas terrorists",
+    "Covers killings on and after October 7, 2023",
+    "Expresses condolences to hostages and families"
+   ],
+   "h": "87a14d8db7",
+   "src": "text"
+  },
+  "119-sres-939": {
+   "p": [
+    "Recognizes cooperation between Iowa and the Republic of Kosovo",
+    "Cites Iowa National Guard partnership with Kosovo Security Force",
+    "Partnership lasted 15 years"
+   ],
+   "h": "af6de29825",
+   "src": "text"
+  },
+  "119-sres-94": {
+   "p": [
+    "Authorizes Senate committee expenditures",
+    "Sets aggregate authorization",
+    "Lists amounts for each committee in turn"
+   ],
+   "h": "87e0a4e07b",
+   "src": "text"
+  },
+  "119-sres-940": {
+   "p": [
+    "Supports September 2026 as Sickle Cell Disease Awareness Month",
+    "Supports its goals and ideals",
+    "Encourages programs, events, and activities"
+   ],
+   "h": "aface95ea9",
+   "src": "text"
+  },
   "119-sres-941": {
    "p": [
     "Supports October 24-October 31, 2026 as Bat Week",
@@ -10211,6 +13676,42 @@
    ],
    "h": "2444ecc907"
   },
+  "119-sres-942": {
+   "p": [
+    "Supports National Forensic Science Week",
+    "Supports its goals and ideals",
+    "Calls the week a special opportunity"
+   ],
+   "h": "04cdef5d6a",
+   "src": "text"
+  },
+  "119-sres-943": {
+   "p": [
+    "Supports National Move Over Law Day",
+    "Urges incident management organizations to spread awareness",
+    "Promotes existence of move over laws"
+   ],
+   "h": "a52adcceb0",
+   "src": "text"
+  },
+  "119-sres-944": {
+   "p": [
+    "Designates September 2026 as School Bus Safety Month",
+    "Senate resolution",
+    "Observed during September 2026"
+   ],
+   "h": "445dfa3188",
+   "src": "text"
+  },
+  "119-sres-945": {
+   "p": [
+    "Designates November 7, 2026 as National Bison Day",
+    "Date is the first Saturday of November",
+    "Encourages ceremonies and activities"
+   ],
+   "h": "330bfa120c",
+   "src": "text"
+  },
   "119-sres-946": {
    "p": [
     "Supports September 30, 2026 as National Veterans Suicide Prevention Day",
@@ -10218,6 +13719,24 @@
     "Titled National Veterans Suicide Prevention Day"
    ],
    "h": "9cc1b42dc2"
+  },
+  "119-sres-947": {
+   "p": [
+    "Designates September 2026 as National Childhood Cancer Awareness Month",
+    "Requests Federal Government, States, and nonprofits observe it",
+    "Observe with appropriate activities"
+   ],
+   "h": "5fd46b3952",
+   "src": "text"
+  },
+  "119-sres-948": {
+   "p": [
+    "Congratulates Texas A&M University on 150 years of service",
+    "Service to the State of Texas and the United States",
+    "Recognizes its impact"
+   ],
+   "h": "a4575f4b5e",
+   "src": "text"
   },
   "119-sres-949": {
    "p": [
@@ -10235,6 +13754,33 @@
    ],
    "h": "c565189e0c"
   },
+  "119-sres-951": {
+   "p": [
+    "Designates September 2026 as National Infant Mortality Awareness Month",
+    "Supports educating people about infant mortality",
+    "Supports efforts to reduce infant deaths"
+   ],
+   "h": "efd3a3b3e7",
+   "src": "text"
+  },
+  "119-sres-954": {
+   "p": [
+    "Recognizes service and sacrifice of women veterans",
+    "Says the Senate recognizes their sacrifices",
+    "Praises valiant service for the United States"
+   ],
+   "h": "97d6ead1d4",
+   "src": "text"
+  },
+  "119-sres-955": {
+   "p": [
+    "Permits holiday collection of clothing, toys, food, and housewares",
+    "Collection is for charitable purposes",
+    "Allowed in Senate buildings"
+   ],
+   "h": "c244a986bb",
+   "src": "text"
+  },
   "119-sres-956": {
    "p": [
     "Honors service and sacrifice of U.S. veterans",
@@ -10242,6 +13788,15 @@
     "Titled honoring the service of veterans"
    ],
    "h": "b5fc6dad5e"
+  },
+  "119-sres-957": {
+   "p": [
+    "Supports November 15, 2026 as National Warrior Call Day",
+    "Encourages individuals to connect with Armed Forces members",
+    "Also encourages connecting with veterans"
+   ],
+   "h": "93c46a88f0",
+   "src": "text"
   },
   "119-sres-958": {
    "p": [
@@ -10251,6 +13806,51 @@
    ],
    "h": "eab4c889af"
   },
+  "119-sres-959": {
+   "p": [
+    "Announces the death of former Senator Jay Rockefeller IV",
+    "Expresses profound sorrow and deep regret",
+    "Requests communication to the House"
+   ],
+   "h": "78b7e7592d",
+   "src": "text"
+  },
+  "119-sres-96": {
+   "p": [
+    "Designates February 24-28, 2025 as Public Schools Week",
+    "Senate resolution",
+    "Observed during one week"
+   ],
+   "h": "4cf67a6c99",
+   "src": "text"
+  },
+  "119-sres-964": {
+   "p": [
+    "Designates November 21, 2026 as National Adoption Day",
+    "Designates November 2026 as National Adoption Month",
+    "Says every child should have a permanent, loving family"
+   ],
+   "h": "acb75c8bf2",
+   "src": "text"
+  },
+  "119-sres-965": {
+   "p": [
+    "Congratulates the Milwaukee Brewers",
+    "Won the 2026 Major League Baseball World Series",
+    "Recognizes their historic achievements"
+   ],
+   "h": "51fbfde656",
+   "src": "text"
+  },
+  "119-sres-966": {
+   "p": [
+    "Designates November 19, 2026 as National Rural Health Day",
+    "Supports goals and ideals of the day",
+    "Celebrates rural health care providers"
+   ],
+   "h": "1b3b985751",
+   "src": "text"
+  },
   "119-sres-967": {
    "p": [
     "Honors Fiona, the hippopotamus of Cincinnati Zoo",
@@ -10258,6 +13858,114 @@
     "Thanks the zoo's staff for their care"
    ],
    "h": "8834215481"
+  },
+  "119-sres-969": {
+   "p": [
+    "Recognizes November 2026 as National Native American Heritage Month",
+    "Recognizes Friday after Thanksgiving as Native American Heritage Day",
+    "Cites section 2(10) of an act"
+   ],
+   "h": "be9e2da5b1",
+   "src": "text"
+  },
+  "119-sres-97": {
+   "p": [
+    "Honors the life of Nebraska leader Howard L. Hawks",
+    "Notes his dedication as a civic leader and philanthropist",
+    "Expresses profound sorrow at his death"
+   ],
+   "h": "b446f8edd0",
+   "src": "text"
+  },
+  "119-sres-970": {
+   "p": [
+    "Congratulates Texas Southmost College on 100 years of service",
+    "Service to the State of Texas and the United States",
+    "Recognizes its impact"
+   ],
+   "h": "09a02000c0",
+   "src": "text"
+  },
+  "119-sres-971": {
+   "p": [
+    "Supports November 8, 2026 as First-Generation College Celebration Day",
+    "Urges people of the United States to celebrate",
+    "Senate recognition"
+   ],
+   "h": "1cc9cbc7df",
+   "src": "text"
+  },
+  "119-sres-972": {
+   "p": [
+    "Designates November 2026 as American Diabetes Month",
+    "Supports goals and ideals of the month",
+    "Encourages people to fight diabetes"
+   ],
+   "h": "dfb6bec9fc",
+   "src": "text"
+  },
+  "119-sres-973": {
+   "p": [
+    "Designates November 2026 as National Hospice and Palliative Care Month",
+    "Encourages understanding and awareness of hospice care",
+    "Applies to the people of the United States"
+   ],
+   "h": "f3ad0743b9",
+   "src": "text"
+  },
+  "119-sres-974": {
+   "p": [
+    "Designates November 29, 2026 as Drive Safer Sunday",
+    "Encourages campus-wide educational campaigns",
+    "Urges students and faculty to drive safely"
+   ],
+   "h": "7a9eb3ad80",
+   "src": "text"
+  },
+  "119-sres-980": {
+   "p": [
+    "Recognizes 60th anniversary of University of Missouri Research Reactor",
+    "Known as MURR",
+    "Commends the University of Missouri"
+   ],
+   "h": "30db94ddba",
+   "src": "text"
+  },
+  "119-sres-981": {
+   "p": [
+    "Supports National Prostate Cancer Awareness Month",
+    "Calls for raising awareness of screening methods",
+    "Calls for steps to encourage prostate cancer screening"
+   ],
+   "h": "a3c4cac302",
+   "src": "text"
+  },
+  "119-sres-982": {
+   "p": [
+    "Sets majority party committee membership for this Congress",
+    "Starts with Committee on Health, Education, Labor, and Pensions",
+    "Lasts until successors are chosen"
+   ],
+   "h": "ef98a7bae7",
+   "src": "text"
+  },
+  "119-sres-984": {
+   "p": [
+    "Commemorates 1 year since violence at Evergreen High School",
+    "Occurred in Evergreen, Colorado on September 10, 2025",
+    "Honors victims and survivors"
+   ],
+   "h": "e1ac92e9e2",
+   "src": "text"
+  },
+  "119-sres-986": {
+   "p": [
+    "Designates December 2026 as Homeless Children and Youth Awareness Month",
+    "Supports efforts to meet needs of homeless children",
+    "Applauds initiatives by businesses, governments, and educators"
+   ],
+   "h": "7c3ae727a9",
+   "src": "text"
   },
   "119-sres-987": {
    "p": [
@@ -10267,6 +13975,15 @@
    ],
    "h": "088a5ee2cd"
   },
+  "119-sres-988": {
+   "p": [
+    "Celebrates 200th anniversary of Jefferson Barracks in Missouri",
+    "Located in St. Louis County",
+    "Commends thousands who served, trained, and worked there"
+   ],
+   "h": "6b006ea2f7",
+   "src": "text"
+  },
   "119-sres-99": {
    "p": [
     "Celebrates Black History Month",
@@ -10274,6 +13991,42 @@
     "Calls on the United States to honor pioneers"
    ],
    "h": "88955d8de6"
+  },
+  "119-sres-990": {
+   "p": [
+    "Designates December 6, 2026 as National Miners Day",
+    "Honors accomplishments and sacrifices of United States miners",
+    "Encourages people to participate"
+   ],
+   "h": "607785cd08",
+   "src": "text"
+  },
+  "119-sres-991": {
+   "p": [
+    "Recognizes 30 years of partnership between Iowa and Cherkasy",
+    "Partnership is with the Region of Cherkasy",
+    "Expresses appreciation for Iowa's support"
+   ],
+   "h": "5d4cb482ec",
+   "src": "text"
+  },
+  "119-sres-998": {
+   "p": [
+    "Commends the Natchitoches Christmas Festival on its 100th festival",
+    "Recognizes a century of cultural and tourism contributions",
+    "Honors city employees, community leaders, and volunteers"
+   ],
+   "h": "e9ab7d3604",
+   "src": "text"
+  },
+  "119-sres-999": {
+   "p": [
+    "Designates week beginning October 18, 2026 as National Chemistry Week",
+    "Supports goals of the 37th annual National Chemistry Week",
+    "Encourages youth to pursue science careers"
+   ],
+   "h": "5066d1d3a1",
+   "src": "text"
   }
  }
 }

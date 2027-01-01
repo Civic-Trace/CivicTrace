@@ -42,3 +42,8 @@ test('every saved point set that matches its bill\'s current summary is valid an
   for(const b of bills){const e=doc.points[b.id];if(e&&e.h===hashOf(b.summary)){assert.equal(problem(e.p),null,b.id);assert.equal(unsupportedNumber(e.p,b.summary),null,b.id);assert.equal(unsupportedName(e.p,b.summary,b.title),null,b.id);}}
   assert.ok(Object.keys(doc.points).length>1000);
 });
+test('every saved point set, including those read from bill text, has three valid points',()=>{
+  const doc=load();
+  for(const [id,e] of Object.entries(doc.points))assert.equal(problem(e.p),null,id);
+  assert.ok(Object.values(doc.points).some(e=>e.src==='text'));
+});
