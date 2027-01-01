@@ -309,6 +309,7 @@ export const BILL_GROUPS={
   nabtu:{org:"North America's Building Trades Unions",side:'worker',construction:true},abc:{org:'Associated Builders and Contractors',side:'business',construction:true},
   // Added Nov. 21, 2026: two more unions, a free-market group that scores key votes, and a consumer group that counts on
   // consumer-finance measures only (bills marked "consumer").
+  alpa:{org:'Air Line Pilots Association',side:'worker'},
   teamsters:{org:'Teamsters',side:'worker'},cwa:{org:'Communications Workers of America (CWA)',side:'worker'},
   cfg:{org:'Club for Growth',side:'business'},cfa:{org:'Consumer Federation of America',side:'worker',consumer:true}};
 export const GAINS_STEPS={
