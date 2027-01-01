@@ -7,6 +7,8 @@ import {GROUP_ABOUT} from './orgs.js';
 
 // Groups that took sides on bills but have no funder record here (research.json groupPos).
 export const EXTRA_GROUPS={
+  nba:{org:'National Basketball Association',about:'Men\'s professional basketball league. It lobbies Congress on sports, media and league business rules. The FEC list shows no PAC for it.'},
+  aam:{org:'Alliance for American Manufacturing',about:'Partnership of manufacturers and the United Steelworkers that lobbies for U.S. manufacturing jobs and trade rules. The FEC list shows no PAC for it.'},
   aclu:{org:'ACLU',about:'Civil-liberties advocacy group. It scores members of Congress on the votes it lobbies on.'},
   safe:{org:'Securing America\'s Future Energy (SAFE)',about:'Nonpartisan group that works on energy and national security, including the security of connected vehicles. The FEC list shows no PAC for it.'},
   naco:{org:'National Association of Counties',about:'Membership group for county governments. It lobbies Congress on farm, transportation, health and other programs counties run. The FEC list shows no PAC for it.'},
