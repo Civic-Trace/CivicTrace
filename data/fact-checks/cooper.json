@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "cooper",
  "name": "Roy Cooper",
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "claims": [
   {
    "claim": "Georgia has “almost 100,000 more (COVID-19) cases, almost twice as many deaths and almost 600 more nursing home deaths than North Carolina.”",
@@ -53,14 +53,6 @@
    "url": "https://politifact.com/factchecks/2017/dec/05/roy-cooper/nc-governor-cherry-picks-stats-showing-tax-breaks/"
   },
   {
-   "claim": "“Last year, Democrats won nearly 50% of the vote, yet they hold only 38% of the seats in the State House and 30% of the seats in the State Senate”",
-   "claimant": "Roy Cooper",
-   "date": "2017-08-09",
-   "publisher": "PolitiFact",
-   "rating": "Mostly True",
-   "url": "https://politifact.com/factchecks/2017/aug/09/roy-cooper/cooper-says-dems-won-nearly-half-2016-vote-hold-on/"
-  },
-  {
    "claim": "Says North Carolina gives taxpayer dollars to private schools, but \"we really don’t know what these schools are doing or how they are performing.\"",
    "claimant": "Roy Cooper",
    "date": "2017-02-02",
@@ -91,14 +83,6 @@
    "publisher": "PolitiFact",
    "rating": "Half True",
    "url": "https://politifact.com/factchecks/2016/sep/01/roy-cooper/roy-cooper-ad-attacking-pat-mccrory-education-leav/"
-  },
-  {
-   "claim": "\"Under Pat McCrory, (North Carolina) has fallen to 41st in teacher pay.\"",
-   "claimant": "Roy Cooper",
-   "date": "2016-10-12",
-   "publisher": "PolitiFact",
-   "rating": "Mostly False",
-   "url": "https://politifact.com/factchecks/2016/sep/02/roy-cooper/roy-cooper-falsely-says-north-carolina-teacher-pay/"
   }
  ]
 }

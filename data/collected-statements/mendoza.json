@@ -2,7 +2,7 @@
  "about": "What this person said that the local refresh collected (floor speeches in their own words, press releases, Bluesky and Threads posts), keeping only the sentences that name an alignment question's search phrases, for tagging to the questions (data/question-statements.json). From scripts/export-statements.mjs.",
  "person": "mendoza",
  "name": "JoAnna Mendoza",
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "since": 2016,
  "counts": {
   "floor": 0,
@@ -11,6 +11,15 @@
   "threads": 0
  },
  "statements": [
+  {
+   "date": "2026-12-29",
+   "source": "bluesky",
+   "where": "Bluesky post",
+   "url": "https://bsky.app/profile/joannamendoza.com/post/3n5szsjr5dj2y",
+   "sentences": [
+    "That means reversing cuts to SNAP and Medicaid, and restoring the ACA subsidies."
+   ]
+  },
   {
    "date": "2026-12-17",
    "source": "bluesky",
@@ -130,15 +139,6 @@
    "url": "https://bsky.app/profile/joannamendoza.com/post/3myso53xwf225",
    "sentences": [
     "Let’s talk about his billionaire backer instead: Elon Musk has spent over $500,000 trying to take me down."
-   ]
-  },
-  {
-   "date": "2026-10-23",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/joannamendoza.com/post/3myknt3onlx2m",
-   "sentences": [
-    "Southern Arizonan families are out $775 in fuel costs per household because of the Iran war, and Juan Ciscomani has rubber-stamped it every step of the way."
    ]
   },
   {

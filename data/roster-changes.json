@@ -1,5 +1,28 @@
 {
  "about": "What the House and Senate lists need to match the official roster (scripts/roster-changes.mjs, daily). Empty once npm run house:build and npm run senate:build have been run.",
- "checked": "2026-12-22",
- "changes": []
+ "checked": "2027-01-01",
+ "changes": [
+  {
+   "kind": "moved-out",
+   "chamber": "Senate",
+   "id": "morrison",
+   "name": "Kelly Morrison",
+   "bioguide": "M001234",
+   "party": "D",
+   "seat": "MN",
+   "to": "House",
+   "source": "House term from 2025-01-03 to 2027-01-03 (https://github.com/unitedstates/congress-legislators)"
+  },
+  {
+   "kind": "moved",
+   "chamber": "House",
+   "id": "morrison",
+   "name": "Kelly Morrison",
+   "bioguide": "M001234",
+   "party": "D",
+   "seat": "MN-3",
+   "from": "Kelly Morrison's Senate seat MN",
+   "source": "House term from 2025-01-03 to 2027-01-03 (https://github.com/unitedstates/congress-legislators)"
+  }
+ ]
 }

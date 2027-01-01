@@ -1,6 +1,6 @@
 {
  "about": "Executive orders, proclamations and memoranda not coded yet, oldest first, for the executive-order coding skill. A code is saved in data/exec-order-codes.json only after a reviewer approves it.",
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "people": {
   "trump": [
    {
@@ -3910,32 +3910,11 @@
     "url": "https://www.federalregister.gov/documents/2025/10/06/2025-19485/continuance-of-certain-federal-advisory-committees"
    },
    {
-    "id": "eo-14355",
-    "type": "executive_order",
-    "title": "Unlocking Cures for Pediatric Cancer With Artificial Intelligence",
-    "signed": "2025-09-30",
-    "url": "https://www.federalregister.gov/documents/2025/10/07/2025-19495/unlocking-cures-for-pediatric-cancer-with-artificial-intelligence"
-   },
-   {
-    "id": "eo-14356",
-    "type": "executive_order",
-    "title": "Ensuring Continued Accountability in Federal Hiring",
-    "signed": "2025-10-15",
-    "url": "https://www.federalregister.gov/documents/2025/10/20/2025-19614/ensuring-continued-accountability-in-federal-hiring"
-   },
-   {
     "id": "proc-10987",
     "type": "proclamation",
     "title": "Regulatory Relief for Certain Stationary Sources To Promote American Mineral Security",
     "signed": "2025-10-24",
     "url": "https://www.federalregister.gov/documents/2025/11/03/2025-19775/regulatory-relief-for-certain-stationary-sources-to-promote-american-mineral-security"
-   },
-   {
-    "id": "eo-14357",
-    "type": "executive_order",
-    "title": "Modifying Duties Addressing the Synthetic Opioid Supply Chain in the People's Republic of China",
-    "signed": "2025-11-04",
-    "url": "https://www.federalregister.gov/documents/2025/11/07/2025-19825/modifying-duties-addressing-the-synthetic-opioid-supply-chain-in-the-peoples-republic-of-china"
    },
    {
     "id": "eo-14358",
@@ -3945,13 +3924,6 @@
     "url": "https://www.federalregister.gov/documents/2025/11/07/2025-19826/modifying-reciprocal-tariff-rates-consistent-with-the-economic-and-trade-arrangement-between-the"
    },
    {
-    "id": "proc-10989",
-    "type": "proclamation",
-    "title": "Granting Pardons for Certain Offenses Related to the 2020 Presidential Election",
-    "signed": "2025-11-07",
-    "url": "https://www.federalregister.gov/documents/2025/11/14/2025-19928/granting-pardons-for-certain-offenses-related-to-the-2020-presidential-election"
-   },
-   {
     "id": "eo-14359",
     "type": "executive_order",
     "title": "Fostering the Future for American Children and Families",
@@ -3959,39 +3931,11 @@
     "url": "https://www.federalregister.gov/documents/2025/11/19/2025-20406/fostering-the-future-for-american-children-and-families"
    },
    {
-    "id": "eo-14360",
-    "type": "executive_order",
-    "title": "Modifying the Scope of the Reciprocal Tariffs With Respect to Certain Agricultural Products",
-    "signed": "2025-11-14",
-    "url": "https://www.federalregister.gov/documents/2025/11/25/2025-21203/modifying-the-scope-of-the-reciprocal-tariffs-with-respect-to-certain-agricultural-products"
-   },
-   {
-    "id": "eo-14361",
-    "type": "executive_order",
-    "title": "Modifying the Scope of Tariffs on the Government of Brazil",
-    "signed": "2025-11-20",
-    "url": "https://www.federalregister.gov/documents/2025/11/26/2025-21417/modifying-the-scope-of-tariffs-on-the-government-of-brazil"
-   },
-   {
-    "id": "memo-2025-23568",
-    "type": "memorandum",
-    "title": "Delegation of Authority Under Section 208(d)(6) of the Compact of Free Association Amendments Act of 2024",
-    "signed": "2025-11-20",
-    "url": "https://www.federalregister.gov/documents/2025/12/19/2025-23568/delegation-of-authority-under-section-208d6-of-the-compact-of-free-association-amendments-act-of"
-   },
-   {
     "id": "proc-10993",
     "type": "proclamation",
     "title": "Regulatory Relief for Certain Stationary Sources To Promote American Coke Oven Processing Security",
     "signed": "2025-11-21",
     "url": "https://www.federalregister.gov/documents/2025/11/26/2025-21418/regulatory-relief-for-certain-stationary-sources-to-promote-american-coke-oven-processing-security"
-   },
-   {
-    "id": "eo-14363",
-    "type": "executive_order",
-    "title": "Launching the Genesis Mission",
-    "signed": "2025-11-24",
-    "url": "https://www.federalregister.gov/documents/2025/11/28/2025-21665/launching-the-genesis-mission"
    },
    {
     "id": "eo-14369",

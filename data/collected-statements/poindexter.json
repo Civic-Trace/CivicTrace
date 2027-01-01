@@ -2,12 +2,12 @@
  "about": "What this person said that the local refresh collected (floor speeches in their own words, press releases, Bluesky and Threads posts), keeping only the sentences that name an alignment question's search phrases, for tagging to the questions (data/question-statements.json). From scripts/export-statements.mjs.",
  "person": "poindexter",
  "name": "Brian Poindexter",
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "since": 2016,
  "counts": {
   "floor": 0,
   "press": 0,
-  "bluesky": 40,
+  "bluesky": 39,
   "threads": 0
  },
  "statements": [
@@ -372,15 +372,6 @@
    "url": "https://bsky.app/profile/poindexterforcongress.com/post/3munf3w33tk2i",
    "sentences": [
     "I don't take corporate PAC money, and I don't have $1 million."
-   ]
-  },
-  {
-   "date": "2026-09-02",
-   "source": "bluesky",
-   "where": "Bluesky post",
-   "url": "https://bsky.app/profile/poindexterforcongress.com/post/3mukwpbgyq327",
-   "sentences": [
-    "Step one: ban members of Congress from trading stocks."
    ]
   }
  ]

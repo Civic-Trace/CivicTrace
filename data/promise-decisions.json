@@ -8004,6 +8004,41 @@
    }
   }
  },
+ "cotton|115-s-722|support": {
+  "decision": "consistent",
+  "at": "2027-01-01",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "cotton",
+  "statement": {
+   "topic": "Countering Iran's Destabilizing Activities Act of 2017 (S. 722)",
+   "said": {
+    "text": "\"I am an original cosponsor of the bill, so it should come as no surprise that I support it.\"",
+    "date": "2017-06-13",
+    "src": {
+     "t": "Congressional Record, June 13, 2017: Countering Iran'S Destabilizing Activities Act of 2017",
+     "u": "https://www.govinfo.gov/app/details/CREC-2017-06-13/CREC-2017-06-13-pt1-PgS3440"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on passage of the bill of S. 722, Countering Iran's Destabilizing Activities Act of 2017 (Jun 15, 2017). Also voted Yea on amendment (Jun 14, 2017); voted Yea on amendment (Jun 15, 2017); voted Yea on amendment (Jun 15, 2017).",
+    "date": "2017-06-15",
+    "src": {
+     "t": "Senate roll call 115-1-147",
+     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00147.htm"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (passage of the bill, Jun 15, 2017), as the statement said they would.",
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "named",
+    "reviewed": "2027-01-01",
+    "auto": true
+   }
+  }
+ },
  "cotton|116-s-311|unclear": {
   "decision": "unclear",
   "at": "2026-12-20",
@@ -35456,6 +35491,42 @@
     "source": "floor",
     "link": "subject",
     "reviewed": "2026-12-20",
+    "auto": true
+   }
+  }
+ },
+ "wyden|115-s-722|support": {
+  "decision": "consistent",
+  "at": "2027-01-01",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "wyden",
+  "statement": {
+   "topic": "Countering Iran's Destabilizing Activities Act of 2017 (S. 722)",
+   "said": {
+    "text": "\"We will be introducing this commonsense legislation very shortly.\"",
+    "date": "2017-06-07",
+    "src": {
+     "t": "Congressional Record, June 7, 2017: Countering Iran'S Destabilizing Activities Act of 2017--Motion to Proceed",
+     "u": "https://www.govinfo.gov/app/details/CREC-2017-06-07/CREC-2017-06-07-pt1-PgS3303-4"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on passage of the bill of S. 722, Countering Iran's Destabilizing Activities Act of 2017 (Jun 15, 2017). Also voted Yea on amendment (Jun 14, 2017); voted Yea on amendment (Jun 15, 2017); voted Yea on amendment (Jun 15, 2017).",
+    "date": "2017-06-15",
+    "src": {
+     "t": "Senate roll call 115-1-147",
+     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00147.htm"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (passage of the bill, Jun 15, 2017), as the statement said they would.",
+   "promise": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "named",
+    "reviewed": "2027-01-01",
     "auto": true
    }
   }
