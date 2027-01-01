@@ -49,7 +49,8 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const houseAll=config.people.filter(p=>p.chamber==='H'&&(p.inOffice||p.ids));
   const year=new Date().getUTCFullYear();let reports=[],clerkChecked=true;
   try{for(const y of [year,year-1,year-2]){
-    const zip=Buffer.from(await (await get(`${BASE}/${y}FD.zip`)).arrayBuffer()),tmp=fs.mkdtempSync('/tmp/fd-'),zf=path.join(tmp,'z.zip');fs.writeFileSync(zf,zip);
+    let res;try{res=await get(`${BASE}/${y}FD.zip`);}catch(e){if(y===year&&/^404 /.test(e.message))continue;throw e;}// a new year's index isn't published until its first filings
+    const zip=Buffer.from(await res.arrayBuffer()),tmp=fs.mkdtempSync('/tmp/fd-'),zf=path.join(tmp,'z.zip');fs.writeFileSync(zf,zip);
     const {execFileSync}=await import('node:child_process');
     reports.push(...clerkReports(execFileSync('unzip',['-p',zf,`${y}FD.xml`],{maxBuffer:1<<28}).toString('utf8'),y));
   }}catch(e){clerkChecked=false;console.error(`House Clerk index not read: ${e.message}`);}
