@@ -27,17 +27,42 @@ const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const BASE=process.env.FEC_BULK_BASE||'https://www.fec.gov/files/bulk-downloads';
 const WEEK=7*86400000;
 
-// Download to a file, streamed (the gifts file is over 2 GB). Kept for a week.
+// Fetch a url into a file, streamed (the gifts file is over 2 GB). A connection that drops partway ("terminated", reset,
+// timeout) is not the end: the bytes already saved are kept in name.part and the download asks the server to carry on from there
+// (a Range request), up to RETRIES times in a row without progress. A server that ignores Range starts the file again.
+// Since Jan. 1, 2027: the whole 2.7 GB was thrown away and the job failed with "terminated" when the connection dropped once.
+export const RETRIES=5;
+export async function fetchToFile(url,file,{fetchFn=fetch,retries=RETRIES,wait=ms=>new Promise(r=>setTimeout(r,ms)),log=console.log}={}){
+  const part=file+'.part';let fails=0;
+  for(;;){
+    const have=fs.existsSync(part)?fs.statSync(part).size:0;
+    try{
+      const r=await fetchFn(url,have?{headers:{Range:`bytes=${have}-`}}:{});
+      if(r.status===416){fs.renameSync(part,file);return file;}
+      if(!r.ok||!r.body)throw new Error(`Download failed (HTTP ${r.status}) for ${url}`);
+      const resumed=have>0&&r.status===206;
+      await pipeline(Readable.fromWeb(r.body),fs.createWriteStream(part,{flags:resumed?'a':'w'}));
+      fs.renameSync(part,file);return file;
+    }catch(e){
+      if(/HTTP 4\d\d/.test(e.message))throw e;
+      const now=fs.existsSync(part)?fs.statSync(part).size:0;
+      fails=now>have?1:fails+1;
+      if(fails>retries)throw e;
+      log(`  download interrupted (${e.cause?.code||e.message}) at ${(now/1e6).toFixed(0)} MB; carrying on from there (try ${fails} of ${retries})…`);
+      await wait(Math.min(30000,2000*fails));
+    }
+  }
+}
 async function download(name,cycle,dir,refresh=false){
   const file=path.join(dir,name);
   if(fs.existsSync(file)&&(refresh||Date.now()-fs.statSync(file).mtimeMs>WEEK))fs.rmSync(file);
   if(!fs.existsSync(file)){
-    console.log(`Downloading ${BASE}/${cycle}/${name}…`);
-    const r=await fetch(`${BASE}/${cycle}/${name}`);
-    if(!r.ok||!r.body)throw new Error(`Download failed (HTTP ${r.status}) for ${name}`);
+    const url=`${BASE}/${cycle}/${name}`;
+    console.log(`Downloading ${url}…`);
+    // A leftover .part from a run that was killed is from an older file if it's over a week old: start again.
     const part=file+'.part';
-    await pipeline(Readable.fromWeb(r.body),fs.createWriteStream(part));
-    fs.renameSync(part,file);
+    if(fs.existsSync(part)&&Date.now()-fs.statSync(part).mtimeMs>86400000)fs.rmSync(part);
+    await fetchToFile(url,file);
   }
   return file;
 }
