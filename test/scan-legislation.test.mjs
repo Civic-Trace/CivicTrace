@@ -94,7 +94,7 @@ test('a second bill renamed the same way (H.R. 185, now the Epstein Files Transp
   assert.match(stageOf(it),/^Passed the House on Dec\. 1, 2026 \(roll call 333\); passed the Senate on Dec\. 2, 2026 by voice vote or unanimous consent\.$/);
 });
 
-test('Rule 1 leaves out rules for debate and namings; Rule 2 waits on a voice vote; the site\'s own bills get only what\'s new',()=>{
+test('Rule 1 leaves out rules for debate and namings; Rule 4 lists a bill that passed by voice vote; the site\'s own bills get only what\'s new',()=>{
   assert.equal(ruleOne(office),'naming a post office or building');assert.equal(ruleOne(rule),'a rule for debate');
   assert.equal(ruleOne(hr5267),null);assert.equal(ruleOne(hjres210),null,'a disapproval resolution is a real vote');
   assert.equal(ruleOne({t:'hr',title:'To designate Mexican drug cartels as foreign terrorist organizations.'}),null,'designating isn\'t naming a building');
@@ -102,7 +102,9 @@ test('Rule 1 leaves out rules for debate and namings; Rule 2 waits on a voice vo
   const r=scanBills([...ALL,voiceOnly],{...WEEK,research:{billIndex:[]}});
   assert.deepEqual(r.ruleOne.map(x=>[x.id,x.why]),[['119-hr-9001','naming a post office or building'],['119-hres-9002','a rule for debate']]);
   assert.deepEqual(r.voiceOnly.map(x=>x.id),['119-hr-9003']);
-  assert.deepEqual(r.items.map(x=>x.id),['119-hr-2347','119-hr-185','119-hjres-210','119-hr-5267'],'the law, then the renamed bill, then the rest');
+  assert.deepEqual(r.items.map(x=>x.id).slice(0,2),['119-hr-2347','119-hr-185'],'the law, then the renamed bill, then the rest');
+  assert.equal(r.items.find(x=>x.id==='119-hr-9003').status,'passed','a voice-vote bill is an item now (Rule 4)');
+  assert.deepEqual(r.items.map(x=>x.id).sort(),['119-hr-185','119-hr-2347','119-hr-5267','119-hr-9003','119-hjres-210'].sort());
   // once H.R. 2347 is on the tab with both votes on the key-vote list, nothing about it is queued; a vote not on the list is
   const research={billIndex:[{id:'119-hr-2347',title:'BAAJA',status:'law'}],votes:[{id:'119-2-270'}],hvotes:[{id:'h-119-2-332'}]};
   assert.equal(scanBills(ALL,{...WEEK,research}).items.some(x=>x.id==='119-hr-2347'),false);
@@ -165,13 +167,13 @@ test('the queue files start out valid and empty',()=>{
     const d=JSON.parse(fs.readFileSync(new URL('../'+f,import.meta.url),'utf8'));assert.ok(typeof d.note==='string',f);}
 });
 
-test('Rule 3: a law goes on the tab by itself, a bill still moving waits, and the enrolled name wins when a bill\'s text was replaced',()=>{
+test('Rules 3 and 4: a law or a bill that passed a chamber goes on the tab by itself, a bill that only failed a vote waits, and the enrolled name wins when a bill\'s text was replaced',()=>{
   const law={kind:'new',id:'119-hr-1520',num:'H.R. 1520',congress:119,title:'Spending law',status:'law',law:'Public Law 119-163',date:'2026-12-12',links:{actions:'https://x.gov/a',status:'https://x.gov/s'},rolls:[]};
-  const moving={kind:'new',id:'119-hr-5',num:'H.R. 5',congress:119,title:'Still moving',status:'passed',steps:[],links:{actions:'https://x.gov/a',status:'https://x.gov/s'},rolls:[]};
+  const moving={kind:'new',id:'119-hr-5',num:'H.R. 5',congress:119,title:'Failed a vote',status:'voted',steps:[],links:{actions:'https://x.gov/a',status:'https://x.gov/s'},rolls:[]};
   const listed={kind:'update',id:'119-hr-9',site:'119-hr-9',num:'H.R. 9',title:'Listed',law:'Public Law 119-170',date:'2026-12-20',rolls:[{ch:'H',roll:7,date:'2026-12-01'}],links:{}};
   const out=autoApplyLaws({items:[law,moving,listed].map((x,i)=>({...x,n:i+1}))},{decisions:[]},{billIndex:[{id:'119-hr-9',title:'Listed',status:'not',stage:'Passed the House'}]},'2026-12-24');
   assert.deepEqual(out.research.billIndex.map(b=>[b.id,b.status]),[['119-hr-9','law'],['119-hr-1520','law']]);
-  assert.deepEqual(out.queue.items.map(x=>x.id),['119-hr-5','119-hr-9'],'the moving bill and the listed bill\'s new roll call still wait');
+  assert.deepEqual(out.queue.items.map(x=>x.id),['119-hr-5','119-hr-9'],'the failed bill and the listed bill\'s new roll call still wait');
   assert.equal(out.queue.items[1].law,undefined);
   assert.deepEqual(out.reviews.decisions.map(d=>d.decision),['auto','auto']);
   const names=namesOf({title:'To prohibit discrimination in organ transplants.',t:'hr',names:[{type:'Short Title(s) as Introduced',title:'Charlotte Woodward Act'},{type:'Short Titles from ENR (Enrolled) bill text',title:'Further Continuing Appropriations Act, 2027'},{type:'Short Titles for portions of this bill from ENR (Enrolled) bill text',title:'Legislative Branch Appropriations Act, 2027'}]});
@@ -201,4 +203,16 @@ test('a signing recorded as "Signed by President" before its Public Law number i
   const up={kind:'update',id:'119-hr-1',site:'119-hr-1',num:'H.R. 1',title:'T',lawPending:true,date:'2026-12-28',rolls:[],links:{}};
   const o2=autoApplyLaws({items:[{...up,n:1}]},{decisions:[]},{billIndex:[{id:'119-hr-1',title:'T',status:'not',stage:'Passed the House'}]},'2026-12-30');
   assert.deepEqual([o2.research.billIndex[0].status,o2.research.billIndex[0].lawPending,o2.research.billIndex[0].law],['law',true,undefined]);
+});
+
+test('a law GovInfo records late is still caught: signed Dec. 30, first seen by a scan whose window starts Dec. 31',()=>{
+  const late={id:'119-s-1744',c:119,t:'s',n:1744,title:'PORCUPINE Act',short:['PORCUPINE Act'],names:[{type:'Short Title(s) as Enacted',title:'PORCUPINE Act'}],
+    steps:[{date:'2025-12-11',ch:'S',what:'passed',roll:null,text:'Passed Senate by Unanimous Consent.'},{date:'2026-12-30',ch:null,what:'law',roll:null,text:'Signed by President.'}],votes:[]};
+  const scan=(from,to)=>scanBills([late],{from,to,research:{billIndex:[],votes:[],hvotes:[]}}).items.find(x=>x.id==='119-s-1744');
+  const it=scan('2026-12-31','2027-01-01');
+  assert.ok(it,'found although the signing is a day before the window');assert.equal(it.status,'law');assert.equal(it.date,'2026-12-30');
+  assert.equal(scan('2027-02-01','2027-02-02'),undefined,'a signing from weeks ago is not pulled back in');
+  const onTab={billIndex:[{id:'119-s-1744',title:'PORCUPINE Act',status:'not'}],votes:[],hvotes:[]};
+  assert.equal(scanBills([late],{from:'2026-12-31',to:'2027-01-01',research:onTab}).items[0].kind,'update','a listed bill not yet shown as law is updated');
+  assert.equal(scanBills([late],{from:'2026-12-31',to:'2027-01-01',research:{billIndex:[{id:'119-s-1744',title:'PORCUPINE Act',status:'law',law:'Public Law 119-1'}],votes:[],hvotes:[]}}).items.length,0,'already law on the tab: nothing');
 });

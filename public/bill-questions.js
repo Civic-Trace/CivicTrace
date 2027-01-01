@@ -45,6 +45,10 @@ export default {
  "118-s-4381": [
   "contraception"
  ],
+ "119-hconres-126": [
+  "war-powers",
+  "war-with-iran"
+ ],
  "119-hjres-101": [
   "flag-burning"
  ],
@@ -123,6 +127,9 @@ export default {
  "119-hr-5408": [
   "union-rights"
  ],
+ "119-hr-5517": [
+  "border-security"
+ ],
  "119-hr-6644": [
   "affordable-housing"
  ],
@@ -141,9 +148,15 @@ export default {
  "119-s-2": [
   "border-security"
  ],
+ "119-s-4631": [
+  "whistleblowers"
+ ],
  "119-s-5": [
   "local-police-ice",
   "deport-serious-crime"
+ ],
+ "119-s-5171": [
+  "ai-regulation"
  ],
  "119-sjres-43": [
   "group-donations",
