@@ -37,3 +37,6 @@ The bill pages list "Who took a side": groups that supported or opposed a bill, 
 - A stand is association with a bill, not a cause of any vote. Never say a donation or lobbying produced a position.
 - Matching names is the trap: same-named groups and state affiliates (a state chamber of commerce is not the U.S. Chamber), a group's PAC versus the group itself, and old and new bills with the same number. Use only the national group's own page.
 - Never change a score, a formula or a minimum. Promoting a stand to a roll-call position (research.json groupPos) is the owner's call; do not do it from here.
+
+## A group that isn't on file (since Jan. 1, 2027)
+When a group's own statement is clear but the group isn't on the site, don't drop it: list it (group, bill, link, what was read) for the owner, and once the owner says to add it, run `node scripts/add-group.mjs` (its header says how) before filing the stand. It finds the PAC, stops on PAC names it would miss, writes the record, description, lean and money history, and prints what still needs a person. Note sites that refused an automated read in the report so the next run doesn't retry them; never work around a block.

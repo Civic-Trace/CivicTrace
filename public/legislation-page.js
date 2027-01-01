@@ -118,12 +118,16 @@ export function groupMoney(data){
   }
   return out;
 }
+// $0 only when the groups' money was checked; otherwise "Not on file" (unknown is not none).
+export const moneyOr=(n,known)=>n>0||known!==false?money(n):'Not on file';
 export const moneyTotal=m=>m?m.for+m.against+m.routed+m.pac:0;
 
 // Every bill with what its card and page show. data: research.json; scored: the Working Families First bills with their scores
 // (app.js PVP_BILLS); voteParty: public/vote-party.json "votes"; orgOf(key): a group's name.
+// A group's money is "measured" once it has PACs or committees on file to check against the races; without them, $0 would read as none when it is unknown.
+const measuredGroups=data=>new Set((data?.groupPos||[]).filter(g=>(g.fecIds||[]).length||(g.committees||[]).length).map(g=>g.key));
 export function legislationModel(data,{scored=data?.bills||[],voteParty=null,voice=null,unread=null,orgOf=k=>k,billQuestions={},questions=[],categories=[],points=null}={}){
-  const gm=groupMoney(data||{});
+  const gm=groupMoney(data||{}),measured=measuredGroups(data);
   return billFamilies(data||{},scored).map(e=>{
     const n=billNumber(e.id),st=billStatus(e),said=voice?.[e.id]||[],cantRead=(unread||[]).filter(u=>u.bill===e.id);
     const votes=[...e.votes].map(v=>({...v,party:voteParty?.[v.id]||v.party||null}));
@@ -134,6 +138,7 @@ export function legislationModel(data,{scored=data?.bills||[],voteParty=null,voi
     const pf=e.work&&(e.work.status==='scored'||e.work.status==='even')?e.work.score:null;
     return {...e,num:n.num,congress:n.congress,st,votes,voice:said,unread:cantRead,sides,pf,points:points?.[e.id]?.p||null,issues:billIssues(e,{billQuestions,questions,categories}),
       moneyFor:sides.for.reduce((t,g)=>t+moneyTotal(g.money),0),moneyAgainst:sides.against.reduce((t,g)=>t+moneyTotal(g.money),0),
+      moneyForKnown:!sides.for.length||sides.for.some(g=>measured.has(g.group)),moneyAgainstKnown:!sides.against.length||sides.against.some(g=>measured.has(g.group)),
       fewDonors:[...sides.for,...sides.against].filter(g=>g.money?.fewDonors).length};
   });
 }
@@ -166,7 +171,7 @@ export const pointsHTML=b=>b.points?.length?`<ul class="lg-pts" aria-label="Key 
 // A bill's card on the Legislation tab.
 export function cardHTML(b){
   const last=b.votes.slice(0,2),f=b.sides.for.length,a=b.sides.against.length;
-  const signed=b.status==='law'&&b.date?`Signed ${day(b.date)}`:null;
+  const signed=b.status==='law'&&b.date?`${b.signedApprox?'Reported signed':'Signed'} ${day(b.date)}`:null;
   return `<article class="card sen-card hc lg-card" tabindex="0" role="link" data-bill="${esc(b.id)}" aria-label="Open ${esc(b.title)}">
     <div class="lg-top"><div class="row" style="gap:5px"><span class="chip">${esc(b.num)}${b.congress?` · ${ordinal(b.congress)} Congress`:''}</span><span class="chip lg-st lg-${b.st.key}">${esc(b.st.label)}</span></div>
       <a class="name lg-name" href="#legislation-${esc(b.id)}">${esc(b.title)}</a><div class="hc-sub">${esc([b.area,signed].filter(Boolean).join(' · '))}</div>${issueChips(b)}</div>
@@ -176,7 +181,7 @@ export function cardHTML(b){
     ${head('$','Money &amp; Influence','Groups that took a side, and the money they put into the races tracked here')}
     <div class="hc-money">
       <div class="hc-mt"><b>${f} for · ${a} against</b><span>Groups on record</span><small>${f+a?'statements, key-vote letters, scorecards':'none found yet'}</small></div>
-      <div class="hc-mt"><b class="hc-two"><i class="sw lg-sw-for"></i>${money(b.moneyFor)} <em>its backers</em><br><i class="sw lg-sw-against"></i>${money(b.moneyAgainst)} <em>its opponents</em></b><span>Their money in these races</span></div>
+      <div class="hc-mt"><b class="hc-two"><i class="sw lg-sw-for"></i>${moneyOr(b.moneyFor,b.moneyForKnown)} <em>its backers</em><br><i class="sw lg-sw-against"></i>${moneyOr(b.moneyAgainst,b.moneyAgainstKnown)} <em>its opponents</em></b><span>Their money in these races</span></div>
     </div>
     <div class="lg-flags">${pfText(b.pf)?`<span class="lg-flag">Working Families First: ${esc(pfText(b.pf))}</span>`:''}${b.fewDonors?`<span class="lg-flag lg-dark">◐ ${b.fewDonors} group${b.fewDonors===1?'':'s'} on a side list${b.fewDonors===1?'s':''} few donors</span>`:''}</div>
     <div class="hc-ft"><span>${esc(b.status==='law'?(b.law||'Signed · Public Law number not yet on Congress.gov'):stageLine(b))}</span><span>Open →</span></div>
