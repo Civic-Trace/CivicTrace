@@ -95,6 +95,16 @@ export function notAnInterest(name,person){
   if(/\b(church|methodist|christian|lumen christi|ministr)/i.test(name))return 'a house of worship or religious ministry';
   return null;
 }
+// A pension or retirement payment whose payer is a bank, trust company or insurer is that plan's paying agent, not an employer or a client
+// (Jan. 1, 2027, approved by Mak): set aside like a member's own IRA. A former employer paying directly (Pitney Bowes) still counts.
+const PAYING_AGENT=/\b(bank|trust|insurance|life|assurance|annuity|financial|securities|mutual|fidelity|vanguard|tiaa|empower|schwab|prudential|john hancock|northwestern|metlife|principal)\b/i;
+const PENSION_ITEM=/\b(pension|retirement|annuity|employee benefit plan)\b/i;
+export function itemSkip(it,person){
+  const org=orgOf(it.x),s=notAnInterest(org,person);if(s)return s;
+  const kind=it.kind==='income'?String(it.x?.type||''):it.kind==='agreements'?String(it.x?.terms||''):'';
+  if(PENSION_ITEM.test(kind)&&PAYING_AGENT.test(org))return 'a bank or insurer paying out their pension (the plan\'s paying agent)';
+  return null;
+}
 const norm=s=>String(s||'').toLowerCase().replace(/&/g,' and ').replace(/\b(inc|llc|llp|lp|corp|corporation|co|company|ltd|the|of|group|holdings?)\b/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
 
 // Each request gets REQUEST_MS to answer (since Nov. 28, 2026: one that never answered held a whole day's run); a slow,
@@ -198,7 +208,7 @@ export function buildRecord(m,decisions,reviewedAt,person,lookups={}){
   const rec={report:m.report,reviewed:{at:reviewedAt,src:{t:auto?'Matched automatically against lda.gov lobbying filings and USAspending.gov contracts':'Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts',u:'https://lda.gov/'}},income:[],positions:[],agreements:[],gifts:[],travel:[]};
   const missing=[];
   for(const it of m.items){
-    const org=orgOf(it.x),skip=notAnInterest(org,person||m),d=decisions?.[org];
+    const org=orgOf(it.x),skip=itemSkip(it,person||m),d=decisions?.[org];
     if(!skip&&!d)missing.push(org);
     const interested=!skip&&d?.interested===true,why=skip||d?.why||null;
     const src={t:`${it.year} report`,u:m.report.url},base={year:it.year,interested,why,src,...(!skip&&d?.auto?{auto:true}:{}),...(interested?{name:shortName(org,lookups[org])}:{})};
@@ -209,7 +219,7 @@ export function buildRecord(m,decisions,reviewedAt,person,lookups={}){
     else rec.travel.push({sponsor:org,dates:[it.x.from,it.x.to].filter(Boolean).join(' – ')||null,value:itemAmount('travel',it.x),...base});
   }
   // Every item set aside by a rule (and none decided by hand): nothing was checked, so no score (Jan. 1, 2027).
-  if(m.items.length&&m.items.every(it=>notAnInterest(orgOf(it.x),person||m)&&!decisions?.[orgOf(it.x)]))rec.nothingChecked=true;
+  if(m.items.length&&m.items.every(it=>itemSkip(it,person||m)&&!decisions?.[orgOf(it.x)]))rec.nothingChecked=true;
   return missing.length?{missing:[...new Set(missing)]}:rec;
 }
 
@@ -264,7 +274,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     const cache=fs.existsSync(path.join(root,LOOKUPS))?read(LOOKUPS):{about:'',orgs:{}};
     cache.about='What lda.gov (lobbying filings, 2024–2025) and USAspending.gov (federal contracts, fiscal 2024–2025) show for each organization on sitting members\' disclosures. Written by npm run conflicts:lookup; read when the matches are reviewed (data/conflict-reviews.json).';
     const onlyArg=process.argv.indexOf('--only'),only=onlyArg>0?new Set(String(process.argv[onlyArg+1]||'').split(',').filter(Boolean)):null;
-    const todo=[...new Set(members.filter(m=>!only||only.has(m.id)).flatMap(m=>m.items.map(it=>orgOf(it.x)).filter(org=>org&&(!cache.orgs[org]||(!cache.orgs[org].lobbying?.v&&!cache.orgs[org].lobbying?.match))&&!notAnInterest(org,nameOf[m.id]||m))))];
+    const todo=[...new Set(members.filter(m=>!only||only.has(m.id)).flatMap(m=>m.items.filter(it=>!itemSkip(it,nameOf[m.id]||m)).map(it=>orgOf(it.x)).filter(org=>org&&(!cache.orgs[org]||(!cache.orgs[org].lobbying?.v&&!cache.orgs[org].lobbying?.match))&&!notAnInterest(org,nameOf[m.id]||m))))];
     const save=()=>fs.writeFileSync(path.join(root,LOOKUPS),JSON.stringify(cache,null,1)+'\n');
     // Saved as it goes: Ctrl+C keeps what's looked up, and the next run goes on from there.
     const stop=code=>()=>{save();fs.writeSync(1,`\nStopped: saved ${Object.keys(cache.orgs).length} organizations looked up. Run it again to go on.\n`);process.exit(code);};

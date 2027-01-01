@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {clientMatch,ldaLookup,autoDecision,orgOf,nameCandidates,notAnInterest,itemAmount,buildRecord,fullCommittee} from '../scripts/match-conflicts.mjs';
+import {itemSkip,clientMatch,ldaLookup,autoDecision,orgOf,nameCandidates,notAnInterest,itemAmount,buildRecord,fullCommittee} from '../scripts/match-conflicts.mjs';
 import {conflictsComponent} from '../public/integrity.js';
 
 test('organization names keep every word; lookups try the name without the city', ()=>{
@@ -102,4 +102,14 @@ test('a report where every item is set aside has nothing checked, and no Conflic
   const c=conflictsComponent({id:'x'},{people:{x:rec}});assert.equal(c.complete,false);assert.match(c.why,/nothing was checked/);
   const empty=buildRecord({...m,items:[]},{},'2027-01-01',m,{});assert.ok(!empty.nothingChecked,'an empty report read in full is not "nothing checked"');
   assert.equal(conflictsComponent({id:'x'},{people:{x:empty}}).value,100);
+});
+
+test('a pension paid out by a bank or insurer is the plan\'s paying agent, set aside; a former employer paying directly still counts (Jan. 1, 2027)',()=>{
+  const inc=(org,type)=>({kind:'income',year:2025,x:{source:org,type,amounts:[2112],text:''}});
+  const P={name:'Pat Doe'};
+  assert.match(itemSkip(inc('Northern Trust Company Wilmington, DE','Pension'),P),/paying agent/);
+  assert.match(itemSkip(inc('John Hancock Life Insurance Co. Boston, MA','Pension'),P),/paying agent/);
+  assert.equal(itemSkip(inc('Pitney Bowes Inc.','Retirement'),P),null);
+  assert.equal(itemSkip(inc('Northern Trust Company Wilmington, DE','Salary'),P),null,'pay for work is not a pension');
+  assert.equal(itemSkip({kind:'agreements',year:2025,x:{terms:'The Anschutz Corporation Denver, CO · Continuing participation in an employee benefit plan'}},P),null);
 });

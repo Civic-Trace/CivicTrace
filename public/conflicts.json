@@ -1813,12 +1813,11 @@
      "paidTo": "Self",
      "year": 2025,
      "interested": false,
-     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "why": "a bank or insurer paying out their pension (the plan's paying agent)",
      "src": {
       "t": "2025 report",
       "u": "https://efdsearch.senate.gov/search/view/annual/0ced71f1-1a11-48aa-87da-f6ed733836b8/"
-     },
-     "auto": true
+     }
     }
    ],
    "positions": [],
@@ -1998,6 +1997,65 @@
    ],
    "gifts": [],
    "travel": []
+  },
+  "bluntrochester": {
+   "report": {
+    "year": 2025,
+    "url": "https://efdsearch.senate.gov/search/view/annual/a1efffdb-c810-48e4-ac20-08c77313fc71/"
+   },
+   "reviewed": {
+    "at": "2027-01-01",
+    "src": {
+     "t": "Matches reviewed against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "Northern Trust Company Wilmington, DE",
+     "type": "Pension",
+     "amount": 2112,
+     "paidTo": "Self",
+     "year": 2025,
+     "interested": false,
+     "why": "a bank or insurer paying out their pension (the plan's paying agent)",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/a1efffdb-c810-48e4-ac20-08c77313fc71/"
+     }
+    },
+    {
+     "source": "State of Delaware Office of Pensions Wilmington, DE",
+     "type": "Pension",
+     "amount": 24151,
+     "paidTo": "Self",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/a1efffdb-c810-48e4-ac20-08c77313fc71/"
+     }
+    }
+   ],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "Continuing participation in an employee benefit plan",
+     "org": "State of Delaware Office of Pensions Wilmington, DE",
+     "date": "Mar 2024",
+     "year": 2025,
+     "interested": false,
+     "why": "a public employer or its pension plan",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/a1efffdb-c810-48e4-ac20-08c77313fc71/"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": [],
+   "nothingChecked": true
   },
   "coons": {
    "report": {
@@ -3050,12 +3108,11 @@
      "paidTo": "Self",
      "year": 2025,
      "interested": false,
-     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "why": "a bank or insurer paying out their pension (the plan's paying agent)",
      "src": {
       "t": "2025 report",
       "u": "https://efdsearch.senate.gov/search/view/annual/8f5e80ee-e796-4a25-9bf4-b6ed4917c220/"
-     },
-     "auto": true
+     }
     }
    ],
    "positions": [
@@ -3877,12 +3934,11 @@
      "paidTo": "Spouse",
      "year": 2025,
      "interested": false,
-     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "why": "a bank or insurer paying out their pension (the plan's paying agent)",
      "src": {
       "t": "2025 report",
       "u": "https://efdsearch.senate.gov/search/view/annual/e4bf8423-71f8-48cc-bbad-8c7e84038cf1/"
-     },
-     "auto": true
+     }
     },
     {
      "source": "U.S. Public Health Service (U.S. Coast Guard) Topeka, Kansas",
@@ -3915,6 +3971,213 @@
    ],
    "positions": [],
    "agreements": [],
+   "gifts": [],
+   "travel": []
+  },
+  "warren": {
+   "report": {
+    "year": 2025,
+    "url": "https://efdsearch.senate.gov/search/view/annual/5ba78cce-ea42-4909-93e4-d6c2585ffb26/"
+   },
+   "reviewed": {
+    "at": "2027-01-01",
+    "src": {
+     "t": "Matched automatically against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [
+    {
+     "source": "Aspen Publishing Burlington, MA",
+     "type": "Royalties",
+     "amount": 23178.33,
+     "paidTo": "Self",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/5ba78cce-ea42-4909-93e4-d6c2585ffb26/"
+     },
+     "auto": true
+    },
+    {
+     "source": "TIAA Administration Services LLC New York, NY",
+     "type": "Retirement",
+     "amount": 92032.1,
+     "paidTo": "Self",
+     "year": 2025,
+     "interested": false,
+     "why": "a bank or insurer paying out their pension (the plan's paying agent)",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/5ba78cce-ea42-4909-93e4-d6c2585ffb26/"
+     }
+    },
+    {
+     "source": "Harvard University Cambridge, MA",
+     "type": "Salary",
+     "amount": null,
+     "paidTo": "Spouse",
+     "year": 2025,
+     "interested": true,
+     "why": "Lobbied in 2024–2025 (8 filings) on health, Medicare and Medicaid and taxes, which Finance handles",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/5ba78cce-ea42-4909-93e4-d6c2585ffb26/"
+     },
+     "auto": true,
+     "name": "Harvard University"
+    },
+    {
+     "source": "TIAA Administration Services LLC Charlotte, NC",
+     "type": "Retirement",
+     "amount": null,
+     "paidTo": "Spouse",
+     "year": 2025,
+     "interested": false,
+     "why": "a bank or insurer paying out their pension (the plan's paying agent)",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/5ba78cce-ea42-4909-93e4-d6c2585ffb26/"
+     }
+    }
+   ],
+   "positions": [],
+   "agreements": [
+    {
+     "kind": "Other (Agreement with Harvard Law School to hold honorary title of Emeritus Professor.)",
+     "org": "Harvard University Cambridge, MA",
+     "date": "Jan 2013",
+     "year": 2025,
+     "interested": true,
+     "why": "Lobbied in 2024–2025 (8 filings) on health, Medicare and Medicaid and taxes, which Finance handles",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/5ba78cce-ea42-4909-93e4-d6c2585ffb26/"
+     },
+     "auto": true,
+     "name": "Harvard University"
+    },
+    {
+     "kind": "Royalty Agreement",
+     "org": "Aspen Publishers (now Aspen Publishing) New York, NY",
+     "date": "Dec 1985",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/5ba78cce-ea42-4909-93e4-d6c2585ffb26/"
+     },
+     "auto": true
+    },
+    {
+     "kind": "Royalty Agreement",
+     "org": "Yale University Press New Haven, CT",
+     "date": "Mar 2000",
+     "year": 2025,
+     "interested": true,
+     "why": "Lobbied in 2024–2025 (21 filings) on health and taxes, which Finance handles",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/5ba78cce-ea42-4909-93e4-d6c2585ffb26/"
+     },
+     "auto": true,
+     "name": "Yale University"
+    },
+    {
+     "kind": "Royalty Agreement",
+     "org": "Henry Holt and Company (division of Macmillan Publishing Group LLC) New York, NY",
+     "date": "Dec 2013",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/5ba78cce-ea42-4909-93e4-d6c2585ffb26/"
+     },
+     "auto": true
+    },
+    {
+     "kind": "Royalty Agreement",
+     "org": "Perseus Books Group New York, NY",
+     "date": "Apr 2002",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/5ba78cce-ea42-4909-93e4-d6c2585ffb26/"
+     },
+     "auto": true
+    },
+    {
+     "kind": "Royalty Agreement",
+     "org": "Beard Books Washington, DC",
+     "date": "May 1999",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/5ba78cce-ea42-4909-93e4-d6c2585ffb26/"
+     },
+     "auto": true
+    },
+    {
+     "kind": "Royalty Agreement",
+     "org": "Free Press (now Simon & Schuster) New York, NY",
+     "date": "Apr 2004",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/5ba78cce-ea42-4909-93e4-d6c2585ffb26/"
+     },
+     "auto": true
+    },
+    {
+     "kind": "Royalty Agreement",
+     "org": "Henry Holt and Company (division of Macmillan Publishing Group LLC) New York, NY",
+     "date": "Nov 2016",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/5ba78cce-ea42-4909-93e4-d6c2585ffb26/"
+     },
+     "auto": true
+    },
+    {
+     "kind": "Royalty Agreement",
+     "org": "Henry Holt and Company (division of Macmillan Publishing Group LLC) New York, NY",
+     "date": "Nov 2020",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/5ba78cce-ea42-4909-93e4-d6c2585ffb26/"
+     },
+     "auto": true
+    },
+    {
+     "kind": "Royalty Agreement",
+     "org": "Macmillan Publishing Group, LLC (d/b/a Henry Holt and Company) New York, NY",
+     "date": "Mar 2021",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/5ba78cce-ea42-4909-93e4-d6c2585ffb26/"
+     },
+     "auto": true
+    }
+   ],
    "gifts": [],
    "travel": []
   },
@@ -6959,6 +7222,95 @@
    "gifts": [],
    "travel": []
   },
+  "hagerty": {
+   "report": {
+    "year": 2025,
+    "url": "https://efdsearch.senate.gov/search/view/annual/4563d3b7-75ca-437a-addc-9b057a83129e/"
+   },
+   "reviewed": {
+    "at": "2027-01-01",
+    "src": {
+     "t": "Matched automatically against lda.gov lobbying filings and USAspending.gov contracts",
+     "u": "https://lda.gov/"
+    }
+   },
+   "income": [],
+   "positions": [
+    {
+     "position": "Other (Member)",
+     "org": "Roundstone Ventures, LLC Nashville, TN",
+     "year": 2025,
+     "interested": false,
+     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/4563d3b7-75ca-437a-addc-9b057a83129e/"
+     },
+     "auto": true
+    },
+    {
+     "position": "Other (Member)",
+     "org": "Main Street Management Nashville, TN",
+     "year": 2025,
+     "interested": false,
+     "why": "Hagerty's own management company for his holding company; the lobbying client \"Main Street America\" (IL) is an unrelated non-profit for small-town economic development (checked Jan. 1, 2027)",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/4563d3b7-75ca-437a-addc-9b057a83129e/"
+     }
+    },
+    {
+     "position": "Trustee",
+     "org": "William F. Hagerty, IV Living Trust Nashville, TN",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/4563d3b7-75ca-437a-addc-9b057a83129e/"
+     }
+    },
+    {
+     "position": "Proprietor",
+     "org": "Hagerty Consulting Nashville, TN",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/4563d3b7-75ca-437a-addc-9b057a83129e/"
+     }
+    }
+   ],
+   "agreements": [
+    {
+     "kind": "Other (Sole Proprietorship, now inactive)",
+     "org": "Hagerty Consulting Nashville, TN",
+     "date": "Jan 2002",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/4563d3b7-75ca-437a-addc-9b057a83129e/"
+     }
+    },
+    {
+     "kind": "Leave of absence",
+     "org": "Hagerty Peterson Barrington, IL",
+     "date": "Jan 2010",
+     "year": 2025,
+     "interested": false,
+     "why": "the member's own trust, account, holding or family foundation",
+     "src": {
+      "t": "2025 report",
+      "u": "https://efdsearch.senate.gov/search/view/annual/4563d3b7-75ca-437a-addc-9b057a83129e/"
+     }
+    }
+   ],
+   "gifts": [],
+   "travel": []
+  },
   "cruz": {
    "report": {
     "year": 2025,
@@ -7542,12 +7894,11 @@
      "paidTo": "Spouse",
      "year": 2025,
      "interested": false,
-     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "why": "a bank or insurer paying out their pension (the plan's paying agent)",
      "src": {
       "t": "2025 report",
       "u": "https://efdsearch.senate.gov/search/view/annual/81060eb2-fc35-4a8c-857d-3220cf411b9b/"
-     },
-     "auto": true
+     }
     },
     {
      "source": "VALIC Houston, TX",
@@ -7762,12 +8113,11 @@
      "paidTo": "Self",
      "year": 2025,
      "interested": false,
-     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "why": "a bank or insurer paying out their pension (the plan's paying agent)",
      "src": {
       "t": "2025 report",
       "u": "https://efdsearch.senate.gov/search/view/annual/2971d9fe-9308-4c7a-96c5-80d55606ad69/"
-     },
-     "auto": true
+     }
     },
     {
      "source": "State of Vermont, Public Utility Commission Montpelier, VT",
@@ -7788,14 +8138,12 @@
      "amount": null,
      "paidTo": "Spouse",
      "year": 2025,
-     "interested": true,
-     "why": "Lobbied in 2024–2025 (16 filings) on agriculture, which Agriculture, Nutrition, and Forestry handles; and health, retirement, taxes and trade, which Finance handles; and immigration, which Judiciary handles",
+     "interested": false,
+     "why": "a bank or insurer paying out their pension (the plan's paying agent)",
      "src": {
       "t": "2025 report",
       "u": "https://efdsearch.senate.gov/search/view/annual/2971d9fe-9308-4c7a-96c5-80d55606ad69/"
-     },
-     "auto": true,
-     "name": "John Hancock Life Insurance"
+     }
     },
     {
      "source": "Fidelity Investements Albuquerque, NM",
@@ -7869,12 +8217,11 @@
      "paidTo": "Spouse",
      "year": 2025,
      "interested": false,
-     "why": "Lobbies only on financial institutions and securities, which their committees don’t handle; no federal contracts in fiscal 2024–2025",
+     "why": "a bank or insurer paying out their pension (the plan's paying agent)",
      "src": {
       "t": "2025 report",
       "u": "https://efdsearch.senate.gov/search/view/annual/419e904f-1f31-4f8d-9b66-a05a769bb523/"
-     },
-     "auto": true
+     }
     },
     {
      "source": "J P Morgan Chase New York City, NY",
@@ -12936,12 +13283,11 @@
      "paidTo": null,
      "year": 2025,
      "interested": false,
-     "why": "Lobbies only on financial institutions and securities, health, insurance, RES, retirement and taxes, which their committees don’t handle; no federal contracts in fiscal 2024–2025",
+     "why": "a bank or insurer paying out their pension (the plan's paying agent)",
      "src": {
       "t": "2025 report",
       "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076125.pdf"
-     },
-     "auto": true
+     }
     },
     {
      "source": "Merrill Lynch IRA Required Minimum Distribution",
@@ -13751,12 +14097,11 @@
      "paidTo": null,
      "year": 2025,
      "interested": false,
-     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "why": "a bank or insurer paying out their pension (the plan's paying agent)",
      "src": {
       "t": "2025 report",
       "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075817.pdf"
-     },
-     "auto": true
+     }
     },
     {
      "source": "Morgan Stanley IRA Distribution",
@@ -19083,12 +19428,11 @@
      "paidTo": null,
      "year": 2025,
      "interested": false,
-     "why": "Lobbies only on banking, retirement and taxes, which their committees don’t handle; no federal contracts in fiscal 2024–2025",
+     "why": "a bank or insurer paying out their pension (the plan's paying agent)",
      "src": {
       "t": "2025 report",
       "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075123.pdf"
-     },
-     "auto": true
+     }
     }
    ],
    "positions": [
@@ -20563,12 +20907,11 @@
      "paidTo": null,
      "year": 2025,
      "interested": false,
-     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "why": "a bank or insurer paying out their pension (the plan's paying agent)",
      "src": {
       "t": "2025 report",
       "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075892.pdf"
-     },
-     "auto": true
+     }
     },
     {
      "source": "AXA Equitable Annuity Spouse Anuity Plan",
@@ -25228,12 +25571,11 @@
      "paidTo": null,
      "year": 2025,
      "interested": false,
-     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "why": "a bank or insurer paying out their pension (the plan's paying agent)",
      "src": {
       "t": "2025 report",
       "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075087.pdf"
-     },
-     "auto": true
+     }
     }
    ],
    "positions": [],
@@ -28813,12 +29155,11 @@
      "paidTo": null,
      "year": 2025,
      "interested": false,
-     "why": "No lobbying filings in 2024–2025; no federal contracts in fiscal 2024–2025",
+     "why": "a bank or insurer paying out their pension (the plan's paying agent)",
      "src": {
       "t": "2025 report",
       "u": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075867.pdf"
-     },
-     "auto": true
+     }
     },
     {
      "source": "IRA Distribution IRA Distribution",
