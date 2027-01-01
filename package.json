@@ -136,6 +136,7 @@
     "record:collect": "node --import ./scripts/watch-typed-runs.mjs --no-warnings=ExperimentalWarning scripts/collect-record.mjs",
     "coverage": "node --import ./scripts/watch-typed-runs.mjs scripts/coverage.mjs",
     "coverage:scores": "node --import ./scripts/watch-typed-runs.mjs scripts/score-coverage.mjs",
+    "scores:perfect": "node --import ./scripts/watch-typed-runs.mjs scripts/too-perfect.mjs",
     "state:export": "node --import ./scripts/watch-typed-runs.mjs --env-file-if-exists=.dev.vars --no-warnings=ExperimentalWarning scripts/export-state-records.mjs",
     "state:acts": "node --import ./scripts/watch-typed-runs.mjs scripts/state-acts.mjs",
     "state:openstates": "node --import ./scripts/watch-typed-runs.mjs --env-file-if-exists=.dev.vars --no-warnings=ExperimentalWarning scripts/openstates-records.mjs",
