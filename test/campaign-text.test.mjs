@@ -336,3 +336,12 @@ test('a wait only happens when it ends before the run\'s time limit (the weekly 
   assert.equal(waitFits(60*60e3,deadline,now+4*H+1),false,'the 60-minute long wait at 4h in does not fit');
   assert.equal(waitFits(60*60e3,deadline,now+4*H),true);
 });
+
+test('a member-elect with no config entry gets their campaign site from campaignSitesById, and a config entry still wins', async()=>{
+  const {campaignPeople}=await import('../scripts/collect-campaign-text.mjs');
+  const files={elect:{members:[{id:'beanil',name:'Melissa Bean',seat:'IL-8',district:8,elect:true},{id:'solis',name:'Hilda Solis',seat:'CA-38',district:38,elect:true}]},
+    config:{campaignSitesById:{beanil:'https://bean.example/',solis:'https://other.example/'},people:[{id:'solis',campaignSite:'https://solis.example/'}]},former:new Set(['beanil','solis'])};
+  const by=Object.fromEntries(campaignPeople(files,{everyone:true}).map(p=>[p.id,p]));
+  assert.equal(by.beanil.campaignSite,'https://bean.example/');
+  assert.equal(by.solis.campaignSite,'https://solis.example/');
+});
