@@ -267,6 +267,7 @@ export function conflictsComponent(person,data){
   const none=why=>({complete:false,value:null,why,outside:null,gifts:null,parts:{},sources:[]});
   if(!rec)return none('No reviewed annual or candidate report on file for Conflicts of Interest yet');
   if(!rec.report?.year||!rec.reviewed?.at)return none('The latest report and its organization matches have not been reviewed yet');
+  if(rec.nothingChecked)return none('Every item on their report is one a rule sets aside (a pension, a public employer, their own account or trust), so nothing was checked for Conflicts of Interest');
   const inc=rec.income||rec.positions||rec.agreements?incomeConflicts(rec):null;
   const parts={income:inc?.value??null,lobbyistOverlap:lobbyistOverlap(rec.lobbyistOverlap?.sharePct),contractsForDonors:contractsForDonors(rec.contractsForDonors?.companies),foreignAgent:foreignAgentFlag(rec.foreignAgent?.filings)};
   const outside=weightedOver(parts,CONFLICT_WEIGHTS,'income');

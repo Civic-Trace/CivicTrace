@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {orgOf,nameCandidates,notAnInterest,itemAmount,buildRecord,fullCommittee} from '../scripts/match-conflicts.mjs';
+import {clientMatch,ldaLookup,autoDecision,orgOf,nameCandidates,notAnInterest,itemAmount,buildRecord,fullCommittee} from '../scripts/match-conflicts.mjs';
 import {conflictsComponent} from '../public/integrity.js';
 
 test('organization names keep every word; lookups try the name without the city', ()=>{
@@ -51,4 +51,55 @@ test('an interested income source with no amount counts 20, like a board seat', 
   assert.equal(x.income.unstated,2);
   assert.equal(x.outside,40);
   assert.equal(x.value,76);
+});
+
+test('banks, trust companies and publishers are looked up, not set aside as "own trust" (Jan. 1, 2027)',()=>{
+  for(const n of ['Northern Trust Company Wilmington, DE','State Street Bank & Trust','Raymond James Trust Company of New Hampshire St. Petersburg, FL','Jim Jordan and Post Hill Press, LLC Royalty agreement'])
+    assert.equal(notAnInterest(n,{name:n.includes('Jordan')?'Jim Jordan':'Pat Doe'}),null,n);
+  assert.ok(notAnInterest('CHAS SCHWAB & CO IRA ROLLOVER #1 SAN FRANCISCO, CA',{name:'Angus King'}));
+  assert.ok(notAnInterest('TRUST UNDER CLAUSE SEVENTH OF WILL OF ROGER C KLINE NEW YORK, NY',{name:'Angus King'}));
+  assert.ok(notAnInterest('Hagerty Consulting Nashville, TN',{name:'Bill Hagerty'}),'the member\'s own business');
+  assert.equal(notAnInterest('BRP Group Rollover Equity granted as part of an asset purchase',{name:'Scott Franklin'}),null,'"Rollover Equity" is not an IRA');
+});
+
+test('public employers: counties, school districts, state teachers and state universities (not foundations, not private universities)',()=>{
+  for(const n of ['DeKalb County, GA','California State Teachers','University of Missouri Columbia, MO','University of Maryland College Park, MD','Springfield School District'])assert.ok(notAnInterest(n,{name:'A B'}),n);
+  for(const n of ['Fort Hays State University Foundation Hays, KS','Catholic University Washington, DC','University of Pennsylvania'])assert.equal(notAnInterest(n,{name:'A B'}),null,n);
+});
+
+const filing=(name,state,codes,y=2025)=>({client:{name,state},filing_year:y,lobbying_activities:codes.map(c=>({general_issue_code:c}))});
+const fake=table=>async(name,y)=>(table[name.replace(/,?\s+(Inc|LLC|LLP|Corp|Corporation|Co|Ltd)\.?$/i,'')]||[]).map(f=>({...f,filing_year:y}));
+test('name matching: a company-style suffix may differ, a city-cut piece of another name may not',async()=>{
+  assert.equal(clientMatch('John Hancock Life Insurance Co.','JOHN HANCOCK LIFE INSURANCE COMPANY (U.S.A.)'),'loose');
+  assert.equal(clientMatch('University of Missouri','THE UNIVERSITY OF MISSOURI SYSTEM'),'loose');
+  assert.equal(clientMatch('New York','NEW YORK UNIVERSITY (NYU)'),null);
+  assert.equal(clientMatch('Broad Street LLC','BROAD STREET MINISTRY'),null);
+  assert.equal(clientMatch('Financial Services','FINANCIAL SERVICES FORUM'),null);
+  assert.equal(clientMatch('Theodore Roosevelt Association','THEODORE ROOSEVELT CONSERVATION PARTNERSHIP'),null);
+  const L=await ldaLookup('Catholic University Washington, DC',[2025],fake({'Catholic University':[filing('THE CATHOLIC UNIVERSITY OF AMERICA','DC',['EDU'])]}));
+  assert.deepEqual(L.match,['THE CATHOLIC UNIVERSITY OF AMERICA']);assert.deepEqual(L.issues,['EDU']);
+  const nyt=await ldaLookup('New York Times New York, NY',[2025],fake({'New York':[filing('NEW YORK UNIVERSITY (NYU)','NY',['EDU'])],'New York Times':[]}));
+  assert.equal(nyt.match,null,'New York Times is not New York University');
+});
+
+test('same name, different state: held for a person, never "no ties"',async()=>{
+  const L=await ldaLookup('Main Street Management Nashville, TN',[2025],fake({'Main Street':[filing('MAIN STREET AMERICA','IL',['BAN'])]}));
+  assert.equal(L.match,null);assert.deepEqual(L.review,['MAIN STREET AMERICA (IL)']);
+  assert.equal(autoDecision({lobbying:L,contracts:null},['SSBK']),null,'no decision: the member waits');
+  const J=await ldaLookup('Johnson County Prosecutors Office Franklin, Indiana',[2025],fake({'Johnson County':[filing('JOHNSON COUNTY, KS','KS',['BUD'])]}));
+  assert.equal(J.match,null);
+  const nt=await ldaLookup('Northern Trust Company Wilmington, DE',[2025],fake({'Northern Trust Company':[filing('NORTHERN TRUST CORPORATION','IL',['BAN'])]}));
+  assert.ok(nt.review,'a two-word name in another state is held');
+  const big=await ldaLookup('Chipotle Mexican Grill, Inc. Newport Beach, CA',[2025],fake({'Chipotle Mexican Grill':[filing('CHIPOTLE MEXICAN GRILL, INC.','CO',['FOO'])]}));
+  assert.ok(big.match,'a three-word name matches across states');
+});
+
+test('a report where every item is set aside has nothing checked, and no Conflicts of Interest number',async()=>{
+  const {conflictsComponent}=await import('../public/integrity.js');
+  const m={id:'x',name:'Pat Doe',report:{year:2025,url:'https://example.gov/r'},committees:['SSBK'],items:[{kind:'income',year:2025,x:{source:'State of Delaware Office of Pensions Wilmington, DE',amounts:[100],paidTo:'Self',text:''}}]};
+  const rec=buildRecord(m,{},'2027-01-01',m,{});
+  assert.equal(rec.nothingChecked,true);
+  const c=conflictsComponent({id:'x'},{people:{x:rec}});assert.equal(c.complete,false);assert.match(c.why,/nothing was checked/);
+  const empty=buildRecord({...m,items:[]},{},'2027-01-01',m,{});assert.ok(!empty.nothingChecked,'an empty report read in full is not "nothing checked"');
+  assert.equal(conflictsComponent({id:'x'},{people:{x:empty}}).value,100);
 });

@@ -80,10 +80,18 @@ export function nameCandidates(org){
 }
 // Organizations that can't be an interested party: public employers and their pension plans, the member's own trusts,
 // holding companies and family foundations, accounts, and houses of worship. They're not looked up.
+// (Jan. 1, 2027) The "trust" rule no longer catches banks and trust companies (Northern Trust, State Street Bank & Trust), or
+// a publisher that shares a member's surname ("Jim Jordan and Post Hill Press"); public employers now also cover counties,
+// school districts, state teachers' funds and state universities.
+const PUBLIC_STATES='Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|West Virginia|Wisconsin|Wyoming';
+const PUBLIC_EMPLOYER=new RegExp(`\\b(state of|county of|city of|town of|retirement|pension|PERA|public employees?|annuity|457|house of representatives|senate|legislature|general assembly|school district|public schools|state teachers|community college|state university|board of education|university of (?:${PUBLIC_STATES}))\\b|\\bcounty(?:,|\\s+(?:government|board|public|schools?|sheriff|prosecutors?|commissioners))|\\bdepartment of\\b`,'i');
+const PERSONAL_TRUST=/\b(IRA|IRA rollover|living trust|revocable|irrevocable|skipping trust|trust (u\/w|under|fbo|for)|will of|u\/w\/o)\b/i;
+const INSTITUTION=/\b(company|bank|& trust|and trust|trust co|financial|services|fund|corp|corporation|n\.a\.|advisors|securities)\b/i;
+const THIRD_PARTY=/\b(press|publish\w*|books|norton|university|college|bank|trust company|hospital|school)\b/i;
 export function notAnInterest(name,person){
   const surname=String(person?.name||'').trim().split(/\s+/).pop();
-  if(/\b(state of|county of|city of|retirement|pension|PERA|public employees?|annuity|457|house of representatives|senate|legislature|general assembly)\b/i.test(name))return 'a public employer or its pension plan';
-  if(/\b(trust|IRA)\b/i.test(name)||(surname&&surname.length>2&&new RegExp(`\\b${surname}\\b`,'i').test(name)))return 'the member\'s own trust, account, holding or family foundation';
+  if(PUBLIC_EMPLOYER.test(name)&&!/\bfoundation\b/i.test(name))return 'a public employer or its pension plan';
+  if(PERSONAL_TRUST.test(name)||(/\btrust\b/i.test(name)&&!INSTITUTION.test(name))||(surname&&surname.length>2&&new RegExp(`\\b${surname}\\b`,'i').test(name)&&!THIRD_PARTY.test(name)&&!INSTITUTION.test(name)))return 'the member\'s own trust, account, holding or family foundation';
   if(/\b(church|methodist|christian|lumen christi|ministr)/i.test(name))return 'a house of worship or religious ministry';
   return null;
 }
@@ -105,21 +113,45 @@ export async function getJSON(url,{timeoutMs=REQUEST_MS,waitMs=5000,...opts}={})
   }
   throw new Error(`${last||'no answer'} after 4 tries: ${url}`);
 }
-// Lobbying: the LDA filings in the years asked whose client name matches the whole name: issue codes and spending.
-export async function ldaLookup(org,years){
-  for(const name of nameCandidates(org)){
-    const core=norm(name);if(!core)continue;
-    const q=encodeURIComponent(name.replace(/,?\s+(Inc|LLC|LLP|Corp|Corporation|Co|Ltd)\.?$/i,''));
-    const issues=new Set(),filings=[],names=new Set();let spent=0,description=null;
+// Lobbying: the LDA filings in the years asked whose client name matches the organization: issue codes and spending.
+// (Jan. 1, 2027) A name matches when it is the same once "Inc.", "The" and the like are dropped, or when the lobbying client's name only
+// adds a company-style word ("System", "America", "U.S.A."). Never a one-word name cut out of a longer one, and when both name a
+// state and the states differ, a name of one or two words isn't counted: it's held for a person ({review}), not called "no ties".
+// "Johnson County Prosecutors Office, Indiana" is not Johnson County, Kansas; "Main Street Management, TN" is not Main Street America, IL.
+const STATE_AT_END=/,\s*([A-Z]{2})\s*$/;
+const tokens=s=>norm(s).split(' ').filter(Boolean);
+const SUFFIX_OK=new Set(['system','systems','usa','u','s','a','america','international','worldwide']);
+export function clientMatch(candidate,client){
+  const a=tokens(candidate),b=tokens(client);if(!a.length||!b.length)return null;
+  if(a.join(' ')===b.join(' '))return 'exact';
+  if(a.length>=2&&a.length<b.length&&a.every((w,i)=>w===b[i])&&b.slice(a.length).every(w=>SUFFIX_OK.has(w)))return 'loose';
+  return null;
+}
+export const cleanOrg=n=>String(n).replace(/\([^)]*\)/g,' ').replace(/\s+-\s+.*$/,'').replace(/\s+/g,' ').trim();
+export const lobbyCandidates=org=>[...new Set([...nameCandidates(org),...nameCandidates(cleanOrg(org))])].slice(0,5);
+const stripSuffix=name=>name.replace(/,?\s+(Inc|LLC|LLP|Corp|Corporation|Co|Ltd)\.?$/i,'');
+const fetchFilings=async(name,y)=>(await getJSON(`https://lda.gov/api/v1/filings/?client_name=${encodeURIComponent(stripSuffix(name))}&filing_year=${y}&page_size=100`)).results||[];
+// fetch(name, year) -> the filings (tests and replays pass their own).
+export async function ldaLookup(org,years,fetch=fetchFilings){
+  const orgState=STATE_AT_END.exec(org)?.[1]||null,fulls=new Set([nameCandidates(org)[0],nameCandidates(cleanOrg(org))[0]]);
+  for(const name of lobbyCandidates(org)){
+    if(!norm(name))continue;
+    const issues=new Set(),filings=[],names=new Set(),review=new Set();let spent=0,description=null;
+    const words=tokens(name).length,full=fulls.has(name);
     for(const y of years){
-      const f=(await getJSON(`https://lda.gov/api/v1/filings/?client_name=${q}&filing_year=${y}&page_size=100`)).results||[];
-      for(const x of f){if(norm(x.client?.name)!==core)continue;names.add(x.client.name);description??=x.client.general_description||null;
+      for(const x of await fetch(name,y)){
+        const kind=clientMatch(name,x.client?.name);if(!kind)continue;
+        if(words<2&&!full)continue;                                   // a one-word piece of a longer name
+        const cs=x.client?.state;
+        if(orgState&&cs&&orgState!==cs&&(kind==='loose'||!full||words<2)&&words<=2){review.add(`${x.client.name} (${cs})`);continue;}
+        names.add(x.client.name);description??=x.client.general_description||null;
         for(const a of x.lobbying_activities||[])if(a.general_issue_code)issues.add(a.general_issue_code);spent+=Number(x.income||x.expenses||0);
         filings.push({year:x.filing_year,period:x.filing_period,registrant:x.registrant?.name,url:x.filing_document_url});}
     }
-    if(filings.length)return {match:[...names],as:name,description,issues:[...issues].sort(),filings:filings.length,spent:Math.round(spent),sample:filings.slice(0,3)};
+    if(filings.length)return {match:[...names],as:name,description,issues:[...issues].sort(),filings:filings.length,spent:Math.round(spent),sample:filings.slice(0,3),v:2};
+    if(review.size)return {match:null,review:[...review].slice(0,5),v:2};
   }
-  return {match:null};
+  return {match:null,v:2};
 }
 // Federal contracts: the recipient whose name matches, then its contract awards in the fiscal years asked, by agency.
 export async function contractsLookup(org,from,to){
@@ -176,6 +208,8 @@ export function buildRecord(m,decisions,reviewedAt,person,lookups={}){
     else if(it.kind==='gifts')rec.gifts.push({source:org,value:itemAmount('gifts',it.x),...base});
     else rec.travel.push({sponsor:org,dates:[it.x.from,it.x.to].filter(Boolean).join(' – ')||null,value:itemAmount('travel',it.x),...base});
   }
+  // Every item set aside by a rule (and none decided by hand): nothing was checked, so no score (Jan. 1, 2027).
+  if(m.items.length&&m.items.every(it=>notAnInterest(orgOf(it.x),person||m)&&!decisions?.[orgOf(it.x)]))rec.nothingChecked=true;
   return missing.length?{missing:[...new Set(missing)]}:rec;
 }
 
@@ -199,6 +233,7 @@ export const committeeLabel=(id,names={})=>String(names[id]?.name||id).replace(/
 // up: nothing is decided without the records.
 export function autoDecision(lookup,committees,names={}){
   if(!lookup||(!lookup.lobbying&&lookup.contracts===undefined))return null;
+  if(lookup.lobbying?.review)return null;   // a name match with a different state: held for a person, not decided (Jan. 1, 2027)
   const L=lookup.lobbying||{},C=lookup.contracts||null;
   const handled=new Map();for(const c of committees)for(const code of COMMITTEE_ISSUES[c]||[])if(!handled.has(code))handled.set(code,c);
   const hit=(L.issues||[]).filter(code=>handled.has(code));
@@ -229,7 +264,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     const cache=fs.existsSync(path.join(root,LOOKUPS))?read(LOOKUPS):{about:'',orgs:{}};
     cache.about='What lda.gov (lobbying filings, 2024–2025) and USAspending.gov (federal contracts, fiscal 2024–2025) show for each organization on sitting members\' disclosures. Written by npm run conflicts:lookup; read when the matches are reviewed (data/conflict-reviews.json).';
     const onlyArg=process.argv.indexOf('--only'),only=onlyArg>0?new Set(String(process.argv[onlyArg+1]||'').split(',').filter(Boolean)):null;
-    const todo=[...new Set(members.filter(m=>!only||only.has(m.id)).flatMap(m=>m.items.map(it=>orgOf(it.x)).filter(org=>org&&!cache.orgs[org]&&!notAnInterest(org,nameOf[m.id]||m))))];
+    const todo=[...new Set(members.filter(m=>!only||only.has(m.id)).flatMap(m=>m.items.map(it=>orgOf(it.x)).filter(org=>org&&(!cache.orgs[org]||(!cache.orgs[org].lobbying?.v&&!cache.orgs[org].lobbying?.match))&&!notAnInterest(org,nameOf[m.id]||m))))];
     const save=()=>fs.writeFileSync(path.join(root,LOOKUPS),JSON.stringify(cache,null,1)+'\n');
     // Saved as it goes: Ctrl+C keeps what's looked up, and the next run goes on from there.
     const stop=code=>()=>{save();fs.writeSync(1,`\nStopped: saved ${Object.keys(cache.orgs).length} organizations looked up. Run it again to go on.\n`);process.exit(code);};
@@ -240,7 +275,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
     let n=0,failed=0;
     for(const org of todo){if(Date.now()>until){n--;break;}n++;
       process.stdout.write(`  [${n}/${todo.length}] ${org.slice(0,70)} … `);
-      try{cache.orgs[org]={lobbying:await ldaLookup(org,[2024,2025]),contracts:await contractsLookup(org,'2023-10-01','2025-09-30'),checked:new Date().toISOString().slice(0,10)};console.log('ok');}
+      try{const was=cache.orgs[org];cache.orgs[org]={lobbying:await ldaLookup(org,[2024,2025]),contracts:was?was.contracts:await contractsLookup(org,'2023-10-01','2025-09-30'),checked:new Date().toISOString().slice(0,10)};console.log('ok');}
       catch(e){failed++;console.log(e.message);}
       if(n%10===0)save();
     }
