@@ -229,7 +229,7 @@ const AREA={'Environmental Protection':'Energy & environment','Energy':'Energy &
   'Finance and Financial Sector':'Banking & finance','Crime and Law Enforcement':'Criminal justice & policing','Housing and Community Development':'Housing',
   'Economics and Public Finance':'Budget & fiscal policy','Taxation':'Budget & fiscal policy','Immigration':'Immigration & border',
   'International Affairs':'Foreign policy & defense','Armed Forces and National Security':'Foreign policy & defense','Health':'Health care',
-  'Civil Rights and Liberties, Minority Issues':'Civil liberties','Foreign Trade and International Finance':'Trade & tariffs',
+  'Civil Rights and Liberties, Minority Issues':'Civil rights','Foreign Trade and International Finance':'Trade & tariffs',
   'Transportation and Public Works':'Infrastructure & transportation',
   'Public Lands and Natural Resources':'Energy & environment','Native Americans':'Native American affairs','Sports and Recreation':'Sports & recreation',
   'Commerce':'Consumer protection & commerce','Government Operations and Politics':'Government oversight & accountability','Law':'Government oversight & accountability',
