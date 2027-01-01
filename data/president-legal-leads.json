@@ -2,8 +2,17 @@
  "about": "Court dockets naming a president, from CourtListener, for review. Nothing here counts until a reviewer adds a case to the legal record (scripts/president-legal.mjs).",
  "people": {
   "trump": {
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "leads": [
+    {
+     "docket": "1:26-cv-02869",
+     "caseName": "SEOANE F/K/A DANNY LONG v. TRUMP",
+     "court": "District Court, S.D. Indiana",
+     "filed": "2026-12-30",
+     "nature": null,
+     "url": "https://www.courtlistener.com/docket/75588799/seoane-fka-danny-long-v-trump/",
+     "named": "other"
+    },
     {
      "docket": "1:26-cv-00043",
      "caseName": "Seoane v. Trump",

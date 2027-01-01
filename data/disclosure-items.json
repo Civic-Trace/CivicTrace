@@ -1,6 +1,6 @@
 {
  "about": "Every sitting member's (and each full profile's) latest annual financial disclosures as the refresh read them (src/schedules.mjs): earned income, positions held outside government, agreements, gifts and paid travel, from the newest two reports read. Written by npm run disclosures:export; matched by scripts/match-conflicts.mjs.",
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "people": {
   "ossoff": {
    "name": "Jon Ossoff",
@@ -6248,6 +6248,84 @@
     }
    ]
   },
+  "bluntrochester": {
+   "name": "Lisa Blunt Rochester",
+   "chamber": "S",
+   "reports": [
+    {
+     "year": 2025,
+     "filed": "2026-05-15",
+     "type": "annual",
+     "url": "https://efdsearch.senate.gov/search/view/annual/a1efffdb-c810-48e4-ac20-08c77313fc71/",
+     "income": [
+      {
+       "source": "Northern Trust Company Wilmington, DE",
+       "type": "Pension",
+       "amounts": [
+        2112
+       ],
+       "paidTo": "Self",
+       "text": "Self · Pension · Northern Trust Company Wilmington, DE · $2,112.00 · n/a"
+      },
+      {
+       "source": "State of Delaware Office of Pensions Wilmington, DE",
+       "type": "Pension",
+       "amounts": [
+        24151
+       ],
+       "paidTo": "Self",
+       "text": "Self · Pension · State of Delaware Office of Pensions Wilmington, DE · $24,151.00 · n/a"
+      }
+     ],
+     "positions": [],
+     "agreements": [
+      {
+       "date": "Mar 2024",
+       "terms": "State of Delaware Office of Pensions Wilmington, DE · Continuing participation in an employee benefit plan · Pension from prior tenure with the State of Delaware.",
+       "text": "Mar 2024 · State of Delaware Office of Pensions Wilmington, DE · Continuing participation in an employee benefit plan · Pension from prior tenure with the State of Delaware. · n/a"
+      }
+     ],
+     "gifts": [],
+     "travel": []
+    },
+    {
+     "year": 2024,
+     "filed": "2025-05-15",
+     "type": "annual",
+     "url": "https://efdsearch.senate.gov/search/view/annual/8b27a178-5d21-4754-9f85-ff6471d75dea/",
+     "income": [
+      {
+       "source": "Northern Trust Company Wilmington, DE",
+       "type": "Pension",
+       "amounts": [
+        2112
+       ],
+       "paidTo": "Self",
+       "text": "Self · Pension · Northern Trust Company Wilmington, DE · $2,112.00 · n/a"
+      },
+      {
+       "source": "State of Delaware Office of Pensions Wilmington, DE",
+       "type": "Pension",
+       "amounts": [
+        20126
+       ],
+       "paidTo": "Self",
+       "text": "Self · Pension · State of Delaware Office of Pensions Wilmington, DE · $20,126.00 · n/a"
+      }
+     ],
+     "positions": [],
+     "agreements": [
+      {
+       "date": "Mar 2024",
+       "terms": "State of Delaware Office of Pensions Wilmington, DE · Continuing participation in an employee benefit plan · Pension from prior tenure with the State of Delaware.",
+       "text": "Mar 2024 · State of Delaware Office of Pensions Wilmington, DE · Continuing participation in an employee benefit plan · Pension from prior tenure with the State of Delaware. · n/a"
+      }
+     ],
+     "gifts": [],
+     "travel": []
+    }
+   ]
+  },
   "coons": {
    "name": "Christopher A. Coons",
    "chamber": "S",
@@ -8716,6 +8794,300 @@
     }
    ]
   },
+  "vanhollen": {
+   "name": "Chris Van Hollen",
+   "chamber": "S",
+   "reports": [
+    {
+     "year": 2025,
+     "filed": "2026-05-15",
+     "type": "annual",
+     "url": "https://efdsearch.senate.gov/search/view/annual/6ed20a5a-0c96-427f-a6cc-a91fae626c30/",
+     "income": [
+      {
+       "source": "State of Maryland Annpolis, MD",
+       "type": "Pension",
+       "amounts": [
+        19989
+       ],
+       "paidTo": "Self",
+       "text": "Self · Pension · State of Maryland Annpolis, MD · $19,989.00 · n/a"
+      },
+      {
+       "source": "Carnegie Endowment for International Peace Washington, DC",
+       "type": "Other (stipend)",
+       "amounts": [
+        1000
+       ],
+       "paidTo": "Spouse",
+       "text": "Spouse · Other (stipend) · Carnegie Endowment for International Peace Washington, DC · &gt; $1,000 · over $1,000"
+      }
+     ],
+     "positions": [],
+     "agreements": [],
+     "gifts": [],
+     "travel": []
+    }
+   ]
+  },
+  "king": {
+   "name": "Angus S. King, Jr.",
+   "chamber": "S",
+   "reports": [
+    {
+     "year": 2025,
+     "filed": "2026-05-13",
+     "type": "annual",
+     "url": "https://efdsearch.senate.gov/search/view/annual/a077d6df-36f1-4ebf-b7b1-b5568c88a4ec/",
+     "income": [
+      {
+       "source": "MAINE PUBLIC EMPLOYEES RETIREMENT SYSTEM AUGUSTA, ME",
+       "type": "Pension",
+       "amounts": [
+        36233
+       ],
+       "paidTo": "Self",
+       "text": "Self · Pension · MAINE PUBLIC EMPLOYEES RETIREMENT SYSTEM AUGUSTA, ME · $36,233.00 · n/a"
+      },
+      {
+       "source": "TRUST U/W/O ROGER C KLINE GENERATION SKIPPING TRUST NEW YORK, NY",
+       "type": "Commissions",
+       "amounts": [
+        24024
+       ],
+       "paidTo": "Self",
+       "text": "Self · Commissions · TRUST U/W/O ROGER C KLINE GENERATION SKIPPING TRUST NEW YORK, NY · $24,024.00 · n/a"
+      },
+      {
+       "source": "TRUST U/W/O ROGER C KLINE FBO MATTHEW KLINE NEW YORK, NY",
+       "type": "Commissions",
+       "amounts": [
+        9261
+       ],
+       "paidTo": "Self",
+       "text": "Self · Commissions · TRUST U/W/O ROGER C KLINE FBO MATTHEW KLINE NEW YORK, NY · $9,261.00 · n/a"
+      },
+      {
+       "source": "CHAS SCHWAB & CO IRA ROLLOVER #1 SAN FRANCISCO, CA",
+       "type": "Retirement",
+       "amounts": [
+        14701
+       ],
+       "paidTo": "Self",
+       "text": "Self · Retirement · CHAS SCHWAB & CO IRA ROLLOVER #1 SAN FRANCISCO, CA · $14,701.00 · n/a"
+      },
+      {
+       "source": "CHAS SCHWAB & CO IRA ROLLOVER #2 SAN FRANCISCO, CA",
+       "type": "Retirement",
+       "amounts": [
+        25882
+       ],
+       "paidTo": "Self",
+       "text": "Self · Retirement · CHAS SCHWAB & CO IRA ROLLOVER #2 SAN FRANCISCO, CA · $25,882.00 · n/a"
+      },
+      {
+       "source": "MAINE PUBLIC EMPLOYEES RETIREMENT SYSTEM AUGUSTA, ME",
+       "type": "Pension",
+       "amounts": [
+        1000
+       ],
+       "paidTo": "Spouse",
+       "text": "Spouse · Pension · MAINE PUBLIC EMPLOYEES RETIREMENT SYSTEM AUGUSTA, ME · &gt; $1,000 · n/a"
+      },
+      {
+       "source": "CHAS SCHWAB & CO IRA ROLLOVER SAN FRANCISCO, CA",
+       "type": "Retirement",
+       "amounts": [
+        1000
+       ],
+       "paidTo": "Spouse",
+       "text": "Spouse · Retirement · CHAS SCHWAB & CO IRA ROLLOVER SAN FRANCISCO, CA · &gt; $1,000 · n/a"
+      },
+      {
+       "source": "LINCOLN PRESIDENTIAL FOUNDATION SPRINGFIELD, IL",
+       "type": "Privately-Sponsored",
+       "amounts": [
+        0
+       ],
+       "text": "04/21/2025 to 04/22/2025 · Self · Privately-Sponsored · LODGING ONE NIGHT IN CHICAGO, IL TO ATTEND AND PRESENT AWARD TO RECIPIENT AT AWARDS CEREMONY. · LODGING ONE NIGHT AT FOUR SEASONS HOTEL, CHICAGO, IL. · LINCOLN PRESIDENTIAL FOUNDATION SPRINGFIELD, IL · SENATE ETHICS GUIDANCE AND APPROVAL LETTER RECEIVED 4/18/25 PRIOR TO EVENT"
+      }
+     ],
+     "positions": [
+      {
+       "position": "Trustee",
+       "org": "TRUST U/W/O ROGER KLINE FBO MATTHEW KLINE NEW YORK, NY",
+       "text": "Mar 2009 to present · Trustee · TRUST U/W/O ROGER KLINE FBO MATTHEW KLINE NEW YORK, NY · Other (TESTAMENTARY TRUST) · APPOINTMENT AS TRUSTEE UNDER THE LAST WILL & TESTAMENT OF ROGER C KLINE FOR THE BENEFIT OF MATTHEW KLINE IN SURROGATE'S COURT, NEW YORK COUNTY."
+      },
+      {
+       "position": "Trustee",
+       "org": "TRUST UNDER CLAUSE SEVENTH OF WILL OF ROGER C KLINE FOR DARTMOUTH COLLEGE NEW YORK, NY",
+       "text": "Nov 2012 to present · Trustee · TRUST UNDER CLAUSE SEVENTH OF WILL OF ROGER C KLINE FOR DARTMOUTH COLLEGE NEW YORK, NY · Other (TESTAMENTARY TRUST) · APPOINTMENT AS TRUSTEE UNDER THE LAST WILL AND TESTAMENT OF ROGER C KLINE FOR THE BENEFIT OF DARTMOUTH COLLEGE IN SURROGATE'S COURT, NEW YORK COUNTY"
+      },
+      {
+       "position": "Trustee",
+       "org": "TRUST UNDER CLAUSE NINTH OF WILL OF ROGER C KLINE - GENERATION SKIPPING TRUST NEW YORK, NY",
+       "text": "Nov 2012 to present · Trustee · TRUST UNDER CLAUSE NINTH OF WILL OF ROGER C KLINE - GENERATION SKIPPING TRUST NEW YORK, NY · Other (TESTAMENTARY TRUST) · APPOINTMENT AS TRUSTEE UNDER THE LAST WILL AND TESTAMENT OF ROGER C KLINE - GENERATION SKIPPING TRUST IN SURROGATE'S COURT, NEW YORK COUNTY."
+      },
+      {
+       "position": "Other (MEMBER)",
+       "org": "LOOP ROAD LLC GEORGETOWN, MAINE",
+       "text": "Jan 2021 to present · Other (MEMBER) · LOOP ROAD LLC GEORGETOWN, MAINE · Company · n/a"
+      }
+     ],
+     "agreements": [
+      {
+       "date": "Mar 2009",
+       "terms": "TRUST UNDER THE WILL OF ROGER C KLINE FOR BENEFIT OF MATTHEW KLINE NEW YORK, NY · Compensation Agreement · APPOINTMENT AS TRUSTEE U/W/O ROGER C KLINE FBO MATTHEW KLINE IN SURROGATE'S COURT, NEW YORK COUNTY. ENTITLED TO TRUSTEE COMMISSIONS FOR SERVICES RENDERED DURING 2025 PURSUANT TO NEW YORK STATUTE. AMOUNT OF $24,124 REMAINS UNPAID AS OF DECEMBER 31, 2025.",
+       "text": "Mar 2009 · TRUST UNDER THE WILL OF ROGER C KLINE FOR BENEFIT OF MATTHEW KLINE NEW YORK, NY · Compensation Agreement · APPOINTMENT AS TRUSTEE U/W/O ROGER C KLINE FBO MATTHEW KLINE IN SURROGATE'S COURT, NEW YORK COUNTY. ENTITLED TO TRUSTEE COMMISSIONS FOR SERVICES RENDERED DURING 2025 PURSUANT TO NEW YORK STATUTE. AMOUNT OF $24,124 REMAINS UNPAID AS OF DECEMBER 31, 2025. · n/a"
+      },
+      {
+       "date": "Nov 2012",
+       "terms": "TRUST UNDER CLAUSE NINTH OF WILL OF ROGER C KLINE-GENERATION SKIPPING TRUST NEW YORK, NY · Compensation Agreement · APPOINTMENT AS TRUSTEE U/W/O ROGER C KLINE - GENERATION SKIPPING TRUST IN SURROGATE'S COURT, NEW YORK COUNTY. ENTITLED TO TRUSTEE COMMISSIONS FOR SERVICES RENDERED DURING 2025 PURSUANT TO NEW YORK STATUTE. AMOUNT OF $9,731 REMAINS UNPAID AS OF DECEMBER 31, 2025. BALANCE OF COMMISSIONS WAIVED IN THE AMOUNT OF $16,217.",
+       "text": "Nov 2012 · TRUST UNDER CLAUSE NINTH OF WILL OF ROGER C KLINE-GENERATION SKIPPING TRUST NEW YORK, NY · Compensation Agreement · APPOINTMENT AS TRUSTEE U/W/O ROGER C KLINE - GENERATION SKIPPING TRUST IN SURROGATE'S COURT, NEW YORK COUNTY. ENTITLED TO TRUSTEE COMMISSIONS FOR SERVICES RENDERED DURING 2025 PURSUANT TO NEW YORK STATUTE. AMOUNT OF $9,731 REMAINS UNPAID AS OF DECEMBER 31, 2025. BALANCE OF COMMISSIONS WAIVED IN THE AMOUNT OF $16,217. · n/a"
+      },
+      {
+       "date": "Nov 2012",
+       "terms": "TRUST UNDER CLAUSE SEVENTH OF WILL OF ROGER C KLINE FOR DARTMOUTH COLLEGE NEW YORK, NY · Compensation Agreement · APPOINTMENT AS TRUSTEE U/W/O ROGER C KLINE FBO DARTMOUTH COLLEGE IN SURROGATE'S COURT, NEW YORK COUNTY. ENTITLED TO TRUSTEE COMMISSIONS FOR SERVICES RENDERED DURING 2025 PURSUANT TO NEW YORK STATUTE. COMMISSIONS WERE WAIVED IN THE AMOUNT OF $19,221.",
+       "text": "Nov 2012 · TRUST UNDER CLAUSE SEVENTH OF WILL OF ROGER C KLINE FOR DARTMOUTH COLLEGE NEW YORK, NY · Compensation Agreement · APPOINTMENT AS TRUSTEE U/W/O ROGER C KLINE FBO DARTMOUTH COLLEGE IN SURROGATE'S COURT, NEW YORK COUNTY. ENTITLED TO TRUSTEE COMMISSIONS FOR SERVICES RENDERED DURING 2025 PURSUANT TO NEW YORK STATUTE. COMMISSIONS WERE WAIVED IN THE AMOUNT OF $19,221. · n/a"
+      },
+      {
+       "date": "Jan 1995",
+       "terms": "MAINE STATE RETIREMENT SYSTEM AUGUSTA, ME · Continuing participation in an employee benefit plan · CONTINUING MONTHLY PENSION BENEFITS AS A RESULT OF STATE GOVERNMENT SERVICE AS ELECTED GOVERNOR FROM 1995-2003.",
+       "text": "Jan 1995 · MAINE STATE RETIREMENT SYSTEM AUGUSTA, ME · Continuing participation in an employee benefit plan · CONTINUING MONTHLY PENSION BENEFITS AS A RESULT OF STATE GOVERNMENT SERVICE AS ELECTED GOVERNOR FROM 1995-2003. · n/a"
+      },
+      {
+       "date": "Jan 2018",
+       "terms": "ISLANDPORT PRESS INC YARMOUTH, ME · Royalty Agreement · PUBLISHING AGREEMENT TO WRITE A BOOK FEATURING IMAGES AND EXTENDED CAPTIONS RELATED TO PERSONAL LIFE AND WORK AS A US SENATOR WITH INTENT TO PUBLISH AND DISTRIBUTE FOR PUBLIC RESALE. ALL CONTRACT ROYALTIES ARE ASSIGNED TO THE STATEWIDE PUBLIC CHARITY: GOOD SHEPHERD FOOD BANK OF AUBURN MAINE. PUBLISHING AGREEMENT PREVIOUSLY INCLUDED WITH 2018 CALENDAR YEAR REPORT.",
+       "text": "Jan 2018 · ISLANDPORT PRESS INC YARMOUTH, ME · Royalty Agreement · PUBLISHING AGREEMENT TO WRITE A BOOK FEATURING IMAGES AND EXTENDED CAPTIONS RELATED TO PERSONAL LIFE AND WORK AS A US SENATOR WITH INTENT TO PUBLISH AND DISTRIBUTE FOR PUBLIC RESALE. ALL CONTRACT ROYALTIES ARE ASSIGNED TO THE STATEWIDE PUBLIC CHARITY: GOOD SHEPHERD FOOD BANK OF AUBURN MAINE. PUBLISHING AGREEMENT PREVIOUSLY INCLUDED WITH 2018 CALENDAR YEAR REPORT. · n/a"
+      }
+     ],
+     "gifts": [],
+     "travel": []
+    },
+    {
+     "year": 2024,
+     "filed": "2025-05-12",
+     "type": "annual",
+     "url": "https://efdsearch.senate.gov/search/view/annual/31f21bd8-5300-441c-b6e5-a2fe0661cc57/",
+     "income": [
+      {
+       "source": "MAINE PUBLIC EMPLOYEES RETIREMENT SYSTEM AUGUSTA, ME",
+       "type": "Pension",
+       "amounts": [
+        35482
+       ],
+       "paidTo": "Self",
+       "text": "Self · Pension · MAINE PUBLIC EMPLOYEES RETIREMENT SYSTEM AUGUSTA, ME · $35,482.00 · n/a"
+      },
+      {
+       "source": "TRUST U/W/O ROGER C KLINE GENERATION SKIPPING TRUST NEW YORK, NY",
+       "type": "Commissions",
+       "amounts": [
+        20776
+       ],
+       "paidTo": "Self",
+       "text": "Self · Commissions · TRUST U/W/O ROGER C KLINE GENERATION SKIPPING TRUST NEW YORK, NY · $20,776.00 · n/a"
+      },
+      {
+       "source": "TRUST U/W/O ROGER C KLINE FBO MATTHEW KLINE NEW YORK, NY",
+       "type": "Commissions",
+       "amounts": [
+        11039
+       ],
+       "paidTo": "Self",
+       "text": "Self · Commissions · TRUST U/W/O ROGER C KLINE FBO MATTHEW KLINE NEW YORK, NY · $11,039.00 · n/a"
+      },
+      {
+       "source": "CHAS SCHWAB & CO IRA ROLLOVER #1 SAN FRANCISCO, CA",
+       "type": "Retirement",
+       "amounts": [
+        13500
+       ],
+       "paidTo": "Self",
+       "text": "Self · Retirement · CHAS SCHWAB & CO IRA ROLLOVER #1 SAN FRANCISCO, CA · $13,500.00 · n/a"
+      },
+      {
+       "source": "CHAS SCHWAB & CO IRA ROLLOVER #2 SAN FRANCISCO, CA",
+       "type": "Retirement",
+       "amounts": [
+        19525
+       ],
+       "paidTo": "Self",
+       "text": "Self · Retirement · CHAS SCHWAB & CO IRA ROLLOVER #2 SAN FRANCISCO, CA · $19,525.00 · n/a"
+      },
+      {
+       "source": "MAINE PUBLIC EMPLOYEES RETIREMENT SYSTEM AUGUSTA, ME",
+       "type": "Pension",
+       "amounts": [
+        1000
+       ],
+       "paidTo": "Spouse",
+       "text": "Spouse · Pension · MAINE PUBLIC EMPLOYEES RETIREMENT SYSTEM AUGUSTA, ME · &gt; $1,000 · n/a"
+      },
+      {
+       "source": "CHAS SCHWAB & CO IRA ROLLOVER SAN FRANCISCO, CA",
+       "type": "Retirement",
+       "amounts": [
+        1000
+       ],
+       "paidTo": "Spouse",
+       "text": "Spouse · Retirement · CHAS SCHWAB & CO IRA ROLLOVER SAN FRANCISCO, CA · &gt; $1,000 · n/a"
+      }
+     ],
+     "positions": [
+      {
+       "position": "Trustee",
+       "org": "TRUST U/W/O ROGER KLINE FBO MATTHEW KLINE NEW YORK, NY",
+       "text": "Mar 2009 to present · Trustee · TRUST U/W/O ROGER KLINE FBO MATTHEW KLINE NEW YORK, NY · Other (TESTAMENTARY TRUST) · APPOINTMENT AS TRUSTEE UNDER THE LAST WILL & TESTAMENT OF ROGER C KLINE FOR THE BENEFIT OF MATTHEW KLINE IN SURROGATE'S COURT, NEW YORK COUNTY."
+      },
+      {
+       "position": "Trustee",
+       "org": "TRUST UNDER CLAUSE SEVENTH OF WILL OF ROGER C KLINE FOR DARTMOUTH COLLEGE NEW YORK, NY",
+       "text": "Nov 2012 to present · Trustee · TRUST UNDER CLAUSE SEVENTH OF WILL OF ROGER C KLINE FOR DARTMOUTH COLLEGE NEW YORK, NY · Other (TESTAMENTARY TRUST) · APPOINTMENT AS TRUSTEE UNDER THE LAST WILL AND TESTAMENT OF ROGER C KLINE FOR THE BENEFIT OF DARTMOUTH COLLEGE IN SURROGATE'S COURT, NEW YORK COUNTY"
+      },
+      {
+       "position": "Trustee",
+       "org": "TRUST UNDER CLAUSE NINTH OF WILL OF ROGER C KLINE - GENERATION SKIPPING TRUST NEW YORK, NY",
+       "text": "Nov 2012 to present · Trustee · TRUST UNDER CLAUSE NINTH OF WILL OF ROGER C KLINE - GENERATION SKIPPING TRUST NEW YORK, NY · Other (TESTAMENTARY TRUST) · APPOINTMENT AS TRUSTEE UNDER THE LAST WILL AND TESTAMENT OF ROGER C KLINE - GENERATION SKIPPING TRUST IN SURROGATE'S COURT, NEW YORK COUNTY."
+      },
+      {
+       "position": "Other (MEMBER)",
+       "org": "LOOP ROAD LLC GEORGETOWN, MAINE",
+       "text": "Jan 2021 to present · Other (MEMBER) · LOOP ROAD LLC GEORGETOWN, MAINE · Company · n/a"
+      }
+     ],
+     "agreements": [
+      {
+       "date": "Mar 2009",
+       "terms": "TRUST UNDER THE WILL OF ROGER C KLINE FOR BENEFIT OF MATTHEW KLINE NEW YORK, NY · Compensation Agreement · APPOINTMENT AS TRUSTEE U/W/O ROGER C KLINE FBO MATTHEW KLINE IN SURROGATE'S COURT, NEW YORK COUNTY. ENTITLED TO TRUSTEE COMMISSIONS FOR SERVICES RENDERED DURING 2024 PURSUANT TO NEW YORK STATUTE. AMOUNT OF $9261 REMAINS UNPAID AS OF DECEMBER 31, 2024. BALANCE OF COMMISSIONS WAIVED IN THE AMOUNT OF $13,826.",
+       "text": "Mar 2009 · TRUST UNDER THE WILL OF ROGER C KLINE FOR BENEFIT OF MATTHEW KLINE NEW YORK, NY · Compensation Agreement · APPOINTMENT AS TRUSTEE U/W/O ROGER C KLINE FBO MATTHEW KLINE IN SURROGATE'S COURT, NEW YORK COUNTY. ENTITLED TO TRUSTEE COMMISSIONS FOR SERVICES RENDERED DURING 2024 PURSUANT TO NEW YORK STATUTE. AMOUNT OF $9261 REMAINS UNPAID AS OF DECEMBER 31, 2024. BALANCE OF COMMISSIONS WAIVED IN THE AMOUNT OF $13,826. · n/a"
+      },
+      {
+       "date": "Nov 2012",
+       "terms": "TRUST UNDER CLAUSE NINTH OF WILL OF ROGER C KLINE-GENERATION SKIPPING TRUST NEW YORK, NY · Compensation Agreement · APPOINTMENT AS TRUSTEE U/W/O ROGER C KLINE - GENERATION SKIPPING TRUST IN SURROGATE'S COURT, NEW YORK COUNTY. ENTITLED TO TRUSTEE COMMISSIONS FOR SERVICES RENDERED DURING 2024 PURSUANT TO NEW YORK STATUTE. AMOUNT OF $24,024 REMAINS UNPAID AS OF DECEMBER 31, 2024.",
+       "text": "Nov 2012 · TRUST UNDER CLAUSE NINTH OF WILL OF ROGER C KLINE-GENERATION SKIPPING TRUST NEW YORK, NY · Compensation Agreement · APPOINTMENT AS TRUSTEE U/W/O ROGER C KLINE - GENERATION SKIPPING TRUST IN SURROGATE'S COURT, NEW YORK COUNTY. ENTITLED TO TRUSTEE COMMISSIONS FOR SERVICES RENDERED DURING 2024 PURSUANT TO NEW YORK STATUTE. AMOUNT OF $24,024 REMAINS UNPAID AS OF DECEMBER 31, 2024. · n/a"
+      },
+      {
+       "date": "Nov 2012",
+       "terms": "TRUST UNDER CLAUSE SEVENTH OF WILL OF ROGER C KLINE FOR DARTMOUTH COLLEGE NEW YORK, NY · Compensation Agreement · APPOINTMENT AS TRUSTEE U/W/O ROGER C KLINE FBO DARTMOUTH COLLEGE IN SURROGATE'S COURT, NEW YORK COUNTY. ENTITLED TO TRUSTEE COMMISSIONS FOR SERVICES RENDERED DURING 2024 PURSUANT TO NEW YORK STATUTE. COMMISSIONS WERE WAIVED IN THE AMOUNT OF $18,404.",
+       "text": "Nov 2012 · TRUST UNDER CLAUSE SEVENTH OF WILL OF ROGER C KLINE FOR DARTMOUTH COLLEGE NEW YORK, NY · Compensation Agreement · APPOINTMENT AS TRUSTEE U/W/O ROGER C KLINE FBO DARTMOUTH COLLEGE IN SURROGATE'S COURT, NEW YORK COUNTY. ENTITLED TO TRUSTEE COMMISSIONS FOR SERVICES RENDERED DURING 2024 PURSUANT TO NEW YORK STATUTE. COMMISSIONS WERE WAIVED IN THE AMOUNT OF $18,404. · n/a"
+      },
+      {
+       "date": "Jan 1995",
+       "terms": "MAINE STATE RETIREMENT SYSTEM AUGUSTA, ME · Continuing participation in an employee benefit plan · CONTINUING MONTHLY PENSION BENEFITS AS A RESULT OF STATE GOVERNMENT SERVICE AS ELECTED GOVERNOR FROM 1995-2003.",
+       "text": "Jan 1995 · MAINE STATE RETIREMENT SYSTEM AUGUSTA, ME · Continuing participation in an employee benefit plan · CONTINUING MONTHLY PENSION BENEFITS AS A RESULT OF STATE GOVERNMENT SERVICE AS ELECTED GOVERNOR FROM 1995-2003. · n/a"
+      },
+      {
+       "date": "Jan 2018",
+       "terms": "ISLANDPORT PRESS INC YARMOUTH, ME · Royalty Agreement · PUBLISHING AGREEMENT TO WRITE A BOOK FEATURING IMAGES AND EXTENDED CAPTIONS RELATED TO PERSONAL LIFE AND WORK AS A US SENATOR WITH INTENT TO PUBLISH AND DISTRIBUTE FOR PUBLIC RESALE. ALL CONTRACT ROYALTIES ARE ASSIGNED TO THE STATEWIDE PUBLIC CHARITY: GOOD SHEPHERD FOOD BANK OF AUBURN MAINE. PUBLISHING AGREEMENT PREVIOUSLY INCLUDED WITH 2018 CALENDAR YEAR REPORT.",
+       "text": "Jan 2018 · ISLANDPORT PRESS INC YARMOUTH, ME · Royalty Agreement · PUBLISHING AGREEMENT TO WRITE A BOOK FEATURING IMAGES AND EXTENDED CAPTIONS RELATED TO PERSONAL LIFE AND WORK AS A US SENATOR WITH INTENT TO PUBLISH AND DISTRIBUTE FOR PUBLIC RESALE. ALL CONTRACT ROYALTIES ARE ASSIGNED TO THE STATEWIDE PUBLIC CHARITY: GOOD SHEPHERD FOOD BANK OF AUBURN MAINE. PUBLISHING AGREEMENT PREVIOUSLY INCLUDED WITH 2018 CALENDAR YEAR REPORT. · n/a"
+      }
+     ],
+     "gifts": [],
+     "travel": []
+    }
+   ]
+  },
   "slotkin": {
    "name": "Elissa Slotkin",
    "chamber": "S",
@@ -8751,157 +9123,6 @@
       }
      ],
      "agreements": [],
-     "gifts": [],
-     "travel": []
-    }
-   ]
-  },
-  "klobuchar": {
-   "name": "Amy Klobuchar",
-   "chamber": "S",
-   "reports": [
-    {
-     "year": 2025,
-     "filed": "2026-05-15",
-     "type": "annual",
-     "url": "https://efdsearch.senate.gov/search/view/annual/7a00461b-7b24-40b3-88da-3c15b9a40835/",
-     "income": [
-      {
-       "source": "University of Pennsylvania Philadelphia, PA",
-       "amounts": [
-        500
-       ],
-       "text": "05/27/2025 · Appearance · $500.00 · University of Pennsylvania Philadelphia, PA · Spouse · Participation in online program/webinar at the Annenberg Public Policy Center at the University of Pennsylvania on April 17, 2025."
-      },
-      {
-       "source": "State of Maryland (University of Baltimore) Annapolis, MD",
-       "type": "Salary",
-       "amounts": [
-        1000
-       ],
-       "paidTo": "Spouse",
-       "text": "Spouse · Salary · State of Maryland (University of Baltimore) Annapolis, MD · &gt; $1,000 · n/a"
-      },
-      {
-       "source": "Georgetown University Washington, DC",
-       "type": "Salary",
-       "amounts": [
-        1000
-       ],
-       "paidTo": "Spouse",
-       "text": "Spouse · Salary · Georgetown University Washington, DC · &gt; $1,000 · n/a"
-      },
-      {
-       "source": "Penguin Random House, LLC (c/o Bertelsmann Global Business Services) Westminster, MD",
-       "type": "Royalties",
-       "amounts": [
-        771.63
-       ],
-       "paidTo": "Self",
-       "text": "Self · Royalties · Penguin Random House, LLC (c/o Bertelsmann Global Business Services) Westminster, MD · $771.63 · n/a"
-      },
-      {
-       "source": "Stinson LLP Minneapolis, MN",
-       "type": "Salary",
-       "amounts": [
-        1000
-       ],
-       "paidTo": "Spouse",
-       "text": "Spouse · Salary · Stinson LLP Minneapolis, MN · &gt; $1,000 · n/a"
-      }
-     ],
-     "positions": [],
-     "agreements": [
-      {
-       "date": "Apr 1986",
-       "terms": "Waveland Press, Inc. Long Grove, IL · Royalty Agreement · Publishing agreement with Waveland Press, Inc. to receive book royalties consistent with usual and customary publishing terms. Waveland Press, Inc. periodically distributes royalties for the book \"Uncovering the Dome,\" written by Amy Klobuchar. The royalty rate is 15% per copy for college and Amazon sales.",
-       "text": "Apr 1986 · Waveland Press, Inc. Long Grove, IL · Royalty Agreement · Publishing agreement with Waveland Press, Inc. to receive book royalties consistent with usual and customary publishing terms. Waveland Press, Inc. periodically distributes royalties for the book \"Uncovering the Dome,\" written by Amy Klobuchar. The royalty rate is 15% per copy for college and Amazon sales. · n/a"
-      },
-      {
-       "date": "Feb 2015",
-       "terms": "Henry Holt and Company, LLC (Publisher) and N. S. Bienstock, Inc. (Author's Agent) New York, NY · Royalty Agreement · Publishing agreement with Henry Holt and Company, LLC (Henry Holt) to receive book royalties consistent with usual and customary publishing terms. In August 2015 Henry Holt published “The Senator Next Door: A Memoir from the Heartland” by Amy Klobuchar. The payment/book royalties were reported in the 2015 annual report. The University of Minnesota Press has acquired certain paperback rights to this book. The University of Minnesota Press issued a new edition of \"The Senator Next Door\" in 2019.",
-       "text": "Feb 2015 · Henry Holt and Company, LLC (Publisher) and N. S. Bienstock, Inc. (Author's Agent) New York, NY · Royalty Agreement · Publishing agreement with Henry Holt and Company, LLC (Henry Holt) to receive book royalties consistent with usual and customary publishing terms. In August 2015 Henry Holt published “The Senator Next Door: A Memoir from the Heartland” by Amy Klobuchar. The payment/book royalties were reported in the 2015 annual report. The University of Minnesota Press has acquired certain paperback rights to this book. The University of Minnesota Press issued a new edition of \"The Senator Next Door\" in 2019. · n/a"
-      },
-      {
-       "date": "Feb 2018",
-       "terms": "The Knopf Doubleday Publishing Group (Publisher) (Author's Agent: United Talent Agency LLC/Paul Fedorko) New York, NY · Royalty Agreement · Publishing agreement with The Knopf Doubleday Publishing Group (Publisher), a division of Penguin Random House, LLC, to receive book royalties consistent with usual and customary publishing terms. Author's agent: United Talent Agency LLC, 888 Seventh Avenue, 7th Floor, New York, NY 10106/Paul Fedorko (The Paul Fedorko Agency, 85 East End Avenue, New York, NY 10028). The contract pertains to \"Antitrust: Taking on Monopoly Power from the Gilded Age to the Digital Age.\"",
-       "text": "Feb 2018 · The Knopf Doubleday Publishing Group (Publisher) (Author's Agent: United Talent Agency LLC/Paul Fedorko) New York, NY · Royalty Agreement · Publishing agreement with The Knopf Doubleday Publishing Group (Publisher), a division of Penguin Random House, LLC, to receive book royalties consistent with usual and customary publishing terms. Author's agent: United Talent Agency LLC, 888 Seventh Avenue, 7th Floor, New York, NY 10106/Paul Fedorko (The Paul Fedorko Agency, 85 East End Avenue, New York, NY 10028). The contract pertains to \"Antitrust: Taking on Monopoly Power from the Gilded Age to the Digital Age.\" · A paperback of the \"Antitrust\" was published in 2022 by Vintage Books, an imprint of The Knopf Doubleday Publishing Group."
-      },
-      {
-       "date": "Feb 2022",
-       "terms": "St. Martin's Publishing Group New York, NY · Royalty Agreement · Publishing agreement with St. Martin's Publishing Group to receive book royalties consistent with usual and customary publishing terms. Author's agent: Robert Barnett, Williams & Connolly LLP, 725 12th Street NW, Washington, DC 20005. The contract pertains to \"The Joy of Politics: Surviving Cancer, a Campaign, a Pandemic, an Insurrection, and Life's Other Unexpected Curveballs.\"",
-       "text": "Feb 2022 · St. Martin's Publishing Group New York, NY · Royalty Agreement · Publishing agreement with St. Martin's Publishing Group to receive book royalties consistent with usual and customary publishing terms. Author's agent: Robert Barnett, Williams & Connolly LLP, 725 12th Street NW, Washington, DC 20005. The contract pertains to \"The Joy of Politics: Surviving Cancer, a Campaign, a Pandemic, an Insurrection, and Life's Other Unexpected Curveballs.\" · The University of Minnesota Press acquired the rights to publish a paperback version of \"The Joy of Politics\" and that paperback has been published."
-      }
-     ],
-     "gifts": [],
-     "travel": []
-    },
-    {
-     "year": 2024,
-     "filed": "2025-05-15",
-     "type": "annual",
-     "url": "https://efdsearch.senate.gov/search/view/annual/e6e8b03d-3357-4864-ad96-1b321114cb9c/",
-     "income": [
-      {
-       "source": "State of Maryland (University of Baltimore) Annapolis, MD",
-       "type": "Salary",
-       "amounts": [
-        1000
-       ],
-       "paidTo": "Spouse",
-       "text": "Spouse · Salary · State of Maryland (University of Baltimore) Annapolis, MD · &gt; $1,000 · n/a"
-      },
-      {
-       "source": "Georgetown University Washington, DC",
-       "type": "Salary",
-       "amounts": [
-        1000
-       ],
-       "paidTo": "Spouse",
-       "text": "Spouse · Salary · Georgetown University Washington, DC · &gt; $1,000 · n/a"
-      },
-      {
-       "source": "Penguin Random House, LLC (c/o Bertelsmann Global Business Services) Westminster, MD",
-       "type": "Royalties",
-       "amounts": [
-        982.69
-       ],
-       "paidTo": "Self",
-       "text": "Self · Royalties · Penguin Random House, LLC (c/o Bertelsmann Global Business Services) Westminster, MD · $982.69 · n/a"
-      },
-      {
-       "source": "University of Trento Trento, Italy",
-       "type": "Salary",
-       "amounts": [
-        1000
-       ],
-       "paidTo": "Spouse",
-       "text": "Spouse · Salary · University of Trento Trento, Italy · &gt; $1,000 · n/a"
-      }
-     ],
-     "positions": [],
-     "agreements": [
-      {
-       "date": "Apr 1986",
-       "terms": "Waveland Press, Inc. Long Grove, IL · Royalty Agreement · Publishing agreement with Waveland Press, Inc. to receive book royalties consistent with usual and customary publishing terms. Waveland Press, Inc. periodically distributes royalties for the book \"Uncovering the Dome,\" written by Amy Klobuchar. The royalty rate is 15% per copy for college and Amazon sales.",
-       "text": "Apr 1986 · Waveland Press, Inc. Long Grove, IL · Royalty Agreement · Publishing agreement with Waveland Press, Inc. to receive book royalties consistent with usual and customary publishing terms. Waveland Press, Inc. periodically distributes royalties for the book \"Uncovering the Dome,\" written by Amy Klobuchar. The royalty rate is 15% per copy for college and Amazon sales. · n/a"
-      },
-      {
-       "date": "Feb 2015",
-       "terms": "Henry Holt and Company, LLC (Publisher) and N. S. Bienstock, Inc. (Author's Agent) New York, NY · Royalty Agreement · Publishing agreement with Henry Holt and Company, LLC (Henry Holt) to receive book royalties consistent with usual and customary publishing terms. In August 2015 Henry Holt published “The Senator Next Door: A Memoir from the Heartland” by Amy Klobuchar. The payment/book royalties were reported in the 2015 annual report. The University of Minnesota Press has acquired certain paperback rights to this book. The University of Minnesota Press issued a new edition of \"The Senator Next Door\" in 2019.",
-       "text": "Feb 2015 · Henry Holt and Company, LLC (Publisher) and N. S. Bienstock, Inc. (Author's Agent) New York, NY · Royalty Agreement · Publishing agreement with Henry Holt and Company, LLC (Henry Holt) to receive book royalties consistent with usual and customary publishing terms. In August 2015 Henry Holt published “The Senator Next Door: A Memoir from the Heartland” by Amy Klobuchar. The payment/book royalties were reported in the 2015 annual report. The University of Minnesota Press has acquired certain paperback rights to this book. The University of Minnesota Press issued a new edition of \"The Senator Next Door\" in 2019. · n/a"
-      },
-      {
-       "date": "Feb 2018",
-       "terms": "The Knopf Doubleday Publishing Group (Publisher) (Author's Agent: United Talent Agency LLC/Paul Fedorko) New York, NY · Royalty Agreement · Publishing agreement with The Knopf Doubleday Publishing Group (Publisher), a division of Penguin Random House, LLC, to receive book royalties consistent with usual and customary publishing terms. Author's agent: United Talent Agency LLC, 888 Seventh Avenue, 7th Floor, New York, NY 10106/Paul Fedorko (The Paul Fedorko Agency, 85 East End Avenue, New York, NY 10028). The contract pertains to \"Antitrust: Taking on Monopoly Power from the Gilded Age to the Digital Age.\"",
-       "text": "Feb 2018 · The Knopf Doubleday Publishing Group (Publisher) (Author's Agent: United Talent Agency LLC/Paul Fedorko) New York, NY · Royalty Agreement · Publishing agreement with The Knopf Doubleday Publishing Group (Publisher), a division of Penguin Random House, LLC, to receive book royalties consistent with usual and customary publishing terms. Author's agent: United Talent Agency LLC, 888 Seventh Avenue, 7th Floor, New York, NY 10106/Paul Fedorko (The Paul Fedorko Agency, 85 East End Avenue, New York, NY 10028). The contract pertains to \"Antitrust: Taking on Monopoly Power from the Gilded Age to the Digital Age.\" · A paperback of the \"Antitrust\" was published in 2022 by Vintage Books, an imprint of The Knopf Doubleday Publishing Group."
-      },
-      {
-       "date": "Feb 2022",
-       "terms": "St. Martin's Publishing Group New York, NY · Royalty Agreement · Publishing agreement with St. Martin's Publishing Group to receive book royalties consistent with usual and customary publishing terms. Author's agent: Robert Barnett, Williams & Connolly LLP, 725 12th Street NW, Washington, DC 20005. The contract pertains to \"The Joy of Politics: Surviving Cancer, a Campaign, a Pandemic, an Insurrection, and Life's Other Unexpected Curveballs.\"",
-       "text": "Feb 2022 · St. Martin's Publishing Group New York, NY · Royalty Agreement · Publishing agreement with St. Martin's Publishing Group to receive book royalties consistent with usual and customary publishing terms. Author's agent: Robert Barnett, Williams & Connolly LLP, 725 12th Street NW, Washington, DC 20005. The contract pertains to \"The Joy of Politics: Surviving Cancer, a Campaign, a Pandemic, an Insurrection, and Life's Other Unexpected Curveballs.\" · The University of Minnesota Press has acquired the rights to publish a paperback version of \"The Joy of Politics\"."
-      }
-     ],
      "gifts": [],
      "travel": []
     }
@@ -10166,6 +10387,66 @@
        "date": "Dec 2008",
        "terms": "NM Public Employees Pension Plan & self Santa Fe, NM · Other (Pension Plan) · State Public Employee Pension Plan",
        "text": "Dec 2008 · NM Public Employees Pension Plan & self Santa Fe, NM · Other (Pension Plan) · State Public Employee Pension Plan · n/a"
+      }
+     ],
+     "gifts": [],
+     "travel": []
+    }
+   ]
+  },
+  "cortezmasto": {
+   "name": "Catherine Cortez Masto",
+   "chamber": "S",
+   "reports": [
+    {
+     "year": 2025,
+     "filed": "2026-08-12",
+     "type": "annual",
+     "url": "https://efdsearch.senate.gov/search/view/annual/aa714890-8d13-43b1-b78a-ce17103a8e4d/",
+     "income": [],
+     "positions": [],
+     "agreements": [
+      {
+       "date": "Jan 2015",
+       "terms": "Nevada Public Employees' Retirement System of Nevada Las Vegas, Nevada · Continuing participation in an employee benefit plan · Nevada PERS is a defined benefit pension eligible to retire at age 60.",
+       "text": "Jan 2015 · Nevada Public Employees' Retirement System of Nevada Las Vegas, Nevada · Continuing participation in an employee benefit plan · Nevada PERS is a defined benefit pension eligible to retire at age 60. · n/a"
+      },
+      {
+       "date": "Jan 2015",
+       "terms": "Nevada Public Employees’ Deferred Compensation Program Carson City, Nevada · Continuing participation in an employee benefit plan · Nevada Public Employees’ Deferred Compensation Program is a deferred compensation plan for retirement savings under IRS code section 457(b)",
+       "text": "Jan 2015 · Nevada Public Employees’ Deferred Compensation Program Carson City, Nevada · Continuing participation in an employee benefit plan · Nevada Public Employees’ Deferred Compensation Program is a deferred compensation plan for retirement savings under IRS code section 457(b) · n/a"
+      }
+     ],
+     "gifts": [],
+     "travel": []
+    },
+    {
+     "year": 2024,
+     "filed": "2025-08-12",
+     "type": "annual",
+     "url": "https://efdsearch.senate.gov/search/view/annual/ecd06831-656a-4e2e-b673-380541d173c0/",
+     "income": [
+      {
+       "source": "First Tactical LLC Modesto, California",
+       "type": "Commissions",
+       "amounts": [
+        1000
+       ],
+       "paidTo": "Spouse",
+       "text": "Spouse · Commissions · First Tactical LLC Modesto, California · &gt; $1,000 · n/a"
+      }
+     ],
+     "positions": [],
+     "agreements": [
+      {
+       "date": "Jan 2015",
+       "terms": "Nevada Public Employees' Retirement System of Nevada Las Vegas, Nevada · Continuing participation in an employee benefit plan · Nevada PERS is a defined benefit pension eligible to retire at age 60.",
+       "text": "Jan 2015 · Nevada Public Employees' Retirement System of Nevada Las Vegas, Nevada · Continuing participation in an employee benefit plan · Nevada PERS is a defined benefit pension eligible to retire at age 60. · n/a"
+      },
+      {
+       "date": "Jan 2015",
+       "terms": "Nevada Public Employees’ Deferred Compensation Program Carson City, Nevada · Continuing participation in an employee benefit plan · Nevada Public Employees’ Deferred Compensation Program is a deferred compensation plan for retirement savings under IRS code section 457(b)",
+       "text": "Jan 2015 · Nevada Public Employees’ Deferred Compensation Program Carson City, Nevada · Continuing participation in an employee benefit plan · Nevada Public Employees’ Deferred Compensation Program is a deferred compensation plan for retirement savings under IRS code section 457(b) · n/a"
       }
      ],
      "gifts": [],
@@ -12002,6 +12283,98 @@
     }
    ]
   },
+  "hagerty": {
+   "name": "Bill Hagerty",
+   "chamber": "S",
+   "reports": [
+    {
+     "year": 2025,
+     "filed": "2026-08-12",
+     "type": "annual",
+     "url": "https://efdsearch.senate.gov/search/view/annual/4563d3b7-75ca-437a-addc-9b057a83129e/",
+     "income": [],
+     "positions": [
+      {
+       "position": "Other (Member)",
+       "org": "Roundstone Ventures, LLC Nashville, TN",
+       "text": "Jan 2001 to present · Other (Member) · Roundstone Ventures, LLC Nashville, TN · Other (Holding company for passive investments) · n/a"
+      },
+      {
+       "position": "Other (Member)",
+       "org": "Main Street Management Nashville, TN",
+       "text": "Jan 2001 to present · Other (Member) · Main Street Management Nashville, TN · Other (Management company for Roundstone Ventures, LLC) · n/a"
+      },
+      {
+       "position": "Trustee",
+       "org": "William F. Hagerty, IV Living Trust Nashville, TN",
+       "text": "Aug 2003 to present · Trustee · William F. Hagerty, IV Living Trust Nashville, TN · Trust · n/a"
+      },
+      {
+       "position": "Proprietor",
+       "org": "Hagerty Consulting Nashville, TN",
+       "text": "Jan 2002 to Dec 2020 · Proprietor · Hagerty Consulting Nashville, TN · Other (Sole Proprietorship) · This is a dormant entity."
+      }
+     ],
+     "agreements": [
+      {
+       "date": "Jan 2002",
+       "terms": "Hagerty Consulting Nashville, TN · Other (Sole Proprietorship, now inactive) · Sole Proprietorship, now inactive",
+       "text": "Jan 2002 · Hagerty Consulting Nashville, TN · Other (Sole Proprietorship, now inactive) · Sole Proprietorship, now inactive · n/a"
+      },
+      {
+       "date": "Jan 2010",
+       "terms": "Hagerty Peterson Barrington, IL · Leave of absence · Hagerty Peterson is a limited liability company that, in the past, has made and held equity investments. It has been inactive since 2010.",
+       "text": "Jan 2010 · Hagerty Peterson Barrington, IL · Leave of absence · Hagerty Peterson is a limited liability company that, in the past, has made and held equity investments. It has been inactive since 2010. · n/a"
+      }
+     ],
+     "gifts": [],
+     "travel": []
+    },
+    {
+     "year": 2024,
+     "filed": "2025-08-11",
+     "type": "annual",
+     "url": "https://efdsearch.senate.gov/search/view/annual/36009def-6b4a-4333-a164-75c3b2302752/",
+     "income": [],
+     "positions": [
+      {
+       "position": "Other (Member)",
+       "org": "Roundstone Ventures, LLC Nashville, TN",
+       "text": "Jan 2001 to present · Other (Member) · Roundstone Ventures, LLC Nashville, TN · Other (Holding company for passive investments) · n/a"
+      },
+      {
+       "position": "Other (Member)",
+       "org": "Main Street Management Nashville, TN",
+       "text": "Jan 2001 to present · Other (Member) · Main Street Management Nashville, TN · Other (Management company for Roundstone Ventures, LLC) · n/a"
+      },
+      {
+       "position": "Trustee",
+       "org": "William F. Hagerty, IV Living Trust Nashville, TN",
+       "text": "Aug 2003 to present · Trustee · William F. Hagerty, IV Living Trust Nashville, TN · Trust · n/a"
+      },
+      {
+       "position": "Proprietor",
+       "org": "Hagerty Consulting Nashville, TN",
+       "text": "Jan 2002 to Dec 2020 · Proprietor · Hagerty Consulting Nashville, TN · Other (Sole Proprietorship) · This is a dormant entity."
+      }
+     ],
+     "agreements": [
+      {
+       "date": "Jan 2002",
+       "terms": "Hagerty Consulting Nashville, TN · Other (Sole Proprietorship, now inactive) · Sole Proprietorship, now inactive",
+       "text": "Jan 2002 · Hagerty Consulting Nashville, TN · Other (Sole Proprietorship, now inactive) · Sole Proprietorship, now inactive · n/a"
+      },
+      {
+       "date": "Jan 2010",
+       "terms": "Hagerty Peterson Barrington, IL · Leave of absence · Hagerty Peterson is a limited liability company that, in the past, has made and held equity investments. It has been inactive since 2010.",
+       "text": "Jan 2010 · Hagerty Peterson Barrington, IL · Leave of absence · Hagerty Peterson is a limited liability company that, in the past, has made and held equity investments. It has been inactive since 2010. · n/a"
+      }
+     ],
+     "gifts": [],
+     "travel": []
+    }
+   ]
+  },
   "cruz": {
    "name": "Ted Cruz",
    "chamber": "S",
@@ -13239,6 +13612,134 @@
      ],
      "positions": [],
      "agreements": [],
+     "gifts": [],
+     "travel": []
+    }
+   ]
+  },
+  "justice": {
+   "name": "James C. Justice",
+   "chamber": "S",
+   "reports": [
+    {
+     "year": 2025,
+     "filed": "2026-09-08",
+     "type": "annual",
+     "url": "https://efdsearch.senate.gov/search/view/annual/5a069df5-928e-4ce3-b505-e0b2312823c8/",
+     "income": [
+      {
+       "source": "State of WV Charleston, WV",
+       "type": "Salary",
+       "amounts": [
+        7500
+       ],
+       "paidTo": "Self",
+       "text": "Self · Salary · State of WV Charleston, WV · $7,500.00 · Partial year"
+      },
+      {
+       "source": "Greenbrier County, WV Board of Education Lewwisburg, WV",
+       "type": "Salary",
+       "amounts": [
+        3500
+       ],
+       "paidTo": "Self",
+       "text": "Self · Salary · Greenbrier County, WV Board of Education Lewwisburg, WV · $3,500.00 · Coaching Salary-Girls High Basketball Team Head Coach"
+      },
+      {
+       "source": "Greenbrier Hotel Corporation White Sulphur Springs, WV",
+       "type": "Salary",
+       "amounts": [
+        1000
+       ],
+       "paidTo": "Spouse",
+       "text": "Spouse · Salary · Greenbrier Hotel Corporation White Sulphur Springs, WV · &gt; $1,000 · n/a"
+      }
+     ],
+     "positions": [
+      {
+       "position": "Other (Governor)",
+       "org": "State of WV Charleston, WV",
+       "text": "Jan 2017 to Jan 2025 · Other (Governor) · State of WV Charleston, WV · Other (State of WV) · n/a"
+      },
+      {
+       "position": "Officer",
+       "org": "Beckley Little League, Inc. Beckley, WV",
+       "text": "May 1992 to present · Officer · Beckley Little League, Inc. Beckley, WV · Nonprofit Organization · n/a"
+      },
+      {
+       "position": "Employee",
+       "org": "Greenbrier County, WV Board of Education Lewisburg, WV",
+       "text": "Sep 2000 to present · Employee · Greenbrier County, WV Board of Education Lewisburg, WV · Educational Organization · Head Coach-Greenbrier East High School Girls Basketball"
+      }
+     ],
+     "agreements": [
+      {
+       "date": "Jan 2017",
+       "terms": "State of WV Retirement Plan Charleston, WV · Other (Defined Contribution Retirement Plan) · Defined Contribution Retirement Plan with former employer-value less than $100,000. Will require Minimum Distributions annually. Employment ended January, 2025.",
+       "text": "Jan 2017 · State of WV Retirement Plan Charleston, WV · Other (Defined Contribution Retirement Plan) · Defined Contribution Retirement Plan with former employer-value less than $100,000. Will require Minimum Distributions annually. Employment ended January, 2025. · n/a"
+      }
+     ],
+     "gifts": [],
+     "travel": []
+    },
+    {
+     "year": 2024,
+     "filed": "2025-07-18",
+     "type": "annual",
+     "url": "https://efdsearch.senate.gov/search/view/annual/d1dbc013-fc0a-4ab4-b3fc-b6bfd4ce7a40/",
+     "income": [
+      {
+       "source": "State of WV Charleston, WV",
+       "type": "Salary",
+       "amounts": [
+        150000
+       ],
+       "paidTo": "Self",
+       "text": "Self · Salary · State of WV Charleston, WV · $150,000.00 · Gov Justice paid all taxes due on his salary, but his net pay was donated direct to WV Dept of Education as a payroll deduction."
+      },
+      {
+       "source": "Greenbrier County, WV Board of Education Lewwisburg, WV",
+       "type": "Salary",
+       "amounts": [
+        3500
+       ],
+       "paidTo": "Self",
+       "text": "Self · Salary · Greenbrier County, WV Board of Education Lewwisburg, WV · $3,500.00 · Coaching Salary-Girls High Basketball Team Head Coach"
+      },
+      {
+       "source": "Greenbrier Hotel Corporation White Sulphur Springs, WV",
+       "type": "Salary",
+       "amounts": [
+        1000
+       ],
+       "paidTo": "Spouse",
+       "text": "Spouse · Salary · Greenbrier Hotel Corporation White Sulphur Springs, WV · &gt; $1,000 · n/a"
+      }
+     ],
+     "positions": [
+      {
+       "position": "Other (Governor)",
+       "org": "State of WV Charleston, WV",
+       "text": "Jan 2017 to Jan 2025 · Other (Governor) · State of WV Charleston, WV · Other (State of WV) · n/a"
+      },
+      {
+       "position": "Officer",
+       "org": "Beckley Little League, Inc. Beckley, WV",
+       "text": "May 1992 to present · Officer · Beckley Little League, Inc. Beckley, WV · Nonprofit Organization · n/a"
+      },
+      {
+       "position": "Employee",
+       "org": "Greenbrier County, WV Board of Education Lewisburg, WV",
+       "text": "Sep 2000 to present · Employee · Greenbrier County, WV Board of Education Lewisburg, WV · Educational Organization · Head Coach-Greenbrier East High School Girls Basketball"
+      }
+     ],
+     "agreements": [
+      {
+       "date": "Jan 2017",
+       "terms": "State of WV Retirement Plan Charleston, WV · Other (Defined Contribution Retirement Plan) · Defined Contribution Retirement Plan with former employer-value less than $100,000. Will require Minimum Distributions annually. Employment ended January, 2025.",
+       "text": "Jan 2017 · State of WV Retirement Plan Charleston, WV · Other (Defined Contribution Retirement Plan) · Defined Contribution Retirement Plan with former employer-value less than $100,000. Will require Minimum Distributions annually. Employment ended January, 2025. · n/a"
+      }
+     ],
      "gifts": [],
      "travel": []
     }
