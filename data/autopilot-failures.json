@@ -1,14 +1,6 @@
 {
  "note": "Autopilot jobs failing on the computer that runs npm start, written by scripts/autopilot.mjs. Empty when every job is working.",
  "jobs": {
-  "members-elect": {
-   "what": "House members-elect and who won each seat",
-   "failures": 1,
-   "since": "2027-01-01T17:08:05.459Z",
-   "error": "terminated",
-   "step": "scripts/build-members-elect.mjs",
-   "log": "Downloading https://www.fec.gov/files/bulk-downloads/2026/weball26.zip…\nDownloading https://www.fec.gov/files/bulk-downloads/2026/ccl26.zip…\nDownloading https://www.fec.gov/files/bulk-downloads/2026/cm26.zip…\nDownloading https://www.fec.gov/files/bulk-downloads/2026/committee_summary_2026.csv…\nterminated"
-  },
   "campaign-sites-retry": {
    "what": "campaign websites: pages the Wayback Machine was too slow for",
    "failures": 5,
@@ -18,5 +10,5 @@
    "log": "  landsman       2022, 2024, 2026: 2022 2 pages; 2024 5 pages; 2026 4 pages\n  sbrown         2022, 2024, 2026: 2022 4 pages; 2024 5 pages; 2026 3 pages\n  balderson      2022, 2024, 2026: 2022 2 pages; 2024 2 pages; 2026 2 pages\n  sykes          2022, 2024, 2026: 2022 2 pages; 2024 2 pages; 2026 2 pages\n  tedford        2022, 2024, 2026: 2026 1 page\n  bentz          2022, 2024, 2026: 2022 2 pages; 2024 4 pages; 2026 2 pages\n  salinas        2022, 2024, 2026: 2022 3 pages; 2024 3 pages; 2026 3 pages\n  houlahan       2022, 2024, 2026: 2022 2 pages; 2024 1 page; 2026 2 pages + 11 posts\n  smucker        2022, 2024, 2026: no saved copy before an election day\n  jjoyce         2022, 2024, 2026: 2022 2 pages; 2024 3 pages; 2026 2 pages\n  gthompson      2022, 2024, 2026: 2022 1 page; 2024 1 page; 2026 1 page\n  hernandezrivera 2024, 2026: 2024 1 page; 2026 1 page\n  sbiggs         reading 2024, 2026…\n  sbiggs         2024, 2026: 2024 2 pages; 2026 2 pages\n  fry            2022, 2024, 2026: 2022 1 page; 2024 2 pages; 2026 2 pages\n  nmoran         2022, 2024, 2026: 2022 1 page; 2024 1 page; 2026 1 page\n  pfluger        2022, 2024, 2026: 2022 4 pages; 2024 4 pages; 2026 4 pages\n  rjackson       2022, 2024, 2026: no saved copy before an election day\n  weber          2022, 2024, 2026: 2022 2 pages; 2024 1 page; 2026 1 page\n  escobar        2022, 2024, 2026: 2022 5 pages; 2024 5 pages; 2026 3 pages\n  vanduyne       2022, 2024, 2026: 2022 2 pages; 2024 7 pages; 2026 7 pages\n  gill           reading 2024, 2026…\n  gill           2024, 2026: 2024 2 pages; 2026 3 pages\n  sgarcia        2022, 2024, 2026: 2022 2 pages; 2024 3 pages; 2026 3 pages\n  casar          2022, 2024, 2026: 2022 2 pages; 2024 2 pages; 2026 3 pages + 45 posts\n  … 150 of 452\n  bmoore         2022, 2024, 2026: 2022 4 pages; 2024 5 pages; 2026 3 pages\n  maloy          2022, 2024, 2026: 2024 1 page; 2026 2 pages\n  vindman        2024, 2026: 2024 7 pages; 2026 3 pages + 23 posts\n  plaskett       2022, 2024, 2026: 2022 3 pages; 2024 4 pages; 2026 2 pages\n  jayapal        2022, 2024, 2026: 2022 4 pages; 2024 4 pages; 2026 3 pages\n  wied           2024, 2026: 2024 5 pages; 2026 3 pages\n  cmiller        reading 2022, 2024, 2026…\n  cmiller        2022, 2024, 2026: 2022 0 pages; 2024 1 page; 2026 1 page\n  carl           2022, 2024, 2026: 2022 2 pages; 2024 1 page; 2026 2 pages\n  luria          reading 2022, 2026…\n    The Wayback Machine isn't answering; waiting 20 minutes, then trying elaineforcongress.com 2022 again (1 of 2)…\n    The Wayback Machine isn't answering; waiting 20 minutes, then trying elaineforcongress.com 2022 again (2 of 2)…\n    The Wayback Machine isn't answering; waiting 20 minutes, then trying elaineforcongress.com 2026 again (1 of 2)…\n    The Wayback Machine isn't answering; waiting 20 minutes, then trying elaineforcongress.com 2026 again (2 of 2)…"
   }
  },
- "updated": "2027-01-01T19:30:08.977Z"
+ "updated": "2027-01-01T19:32:12.822Z"
 }

@@ -1,45 +1,17 @@
 {
- "asOf": "2026-12-31",
+ "asOf": "2027-01-01",
  "peopleChecked": "2026-12-10",
  "minRaised": 50000,
- "filedTotal": 580,
+ "filedTotal": 0,
  "counts": {
-  "filed": 3,
+  "filed": 0,
   "considering": 19,
   "media": 12
  },
  "parties": {
   "D": {
    "filed": [],
-   "under": [
-    {
-     "fec": "P00013045",
-     "name": "Wayne Anthony Pope Sr.",
-     "party": "D",
-     "fecParty": "DEM",
-     "raised": 44060,
-     "through": "2026-10-15",
-     "role": null
-    },
-    {
-     "fec": "P80000268",
-     "name": "Willie Felix Carter",
-     "party": "D",
-     "fecParty": "DEM",
-     "raised": 7951,
-     "through": "2026-09-30",
-     "role": null
-    },
-    {
-     "fec": "P80008386",
-     "name": "James Trainor",
-     "party": "D",
-     "fecParty": "DEM",
-     "raised": 7646,
-     "through": "2026-09-30",
-     "role": null
-    }
-   ],
+   "under": [],
    "considering": [
     {
      "party": "D",
@@ -223,57 +195,8 @@
    ]
   },
   "R": {
-   "filed": [
-    {
-     "fec": "P80009285",
-     "name": "Phyllis Jager",
-     "party": "R",
-     "fecParty": "REP",
-     "raised": 314000,
-     "through": "2026-09-30",
-     "role": "Filed as a Republican",
-     "why": "raised"
-    },
-    {
-     "fec": "P80009384",
-     "name": "Dan Greaney",
-     "party": "R",
-     "fecParty": "REP",
-     "raised": 78023,
-     "through": "2026-09-30",
-     "role": "Television writer, California · announced May 26, 2026",
-     "why": "raised"
-    }
-   ],
-   "under": [
-    {
-     "fec": "P00010033",
-     "name": "Timothy Villari",
-     "party": "R",
-     "fecParty": "REP",
-     "raised": 8228,
-     "through": "2025-09-30",
-     "role": null
-    },
-    {
-     "fec": "P40021107",
-     "name": "Rachel Lydia Rand",
-     "party": "R",
-     "fecParty": "REP",
-     "raised": 5209,
-     "through": "2026-11-30",
-     "role": null
-    },
-    {
-     "fec": "P80007255",
-     "name": "Stephen Cortney Maxwell",
-     "party": "R",
-     "fecParty": "REP",
-     "raised": 4780,
-     "through": "2026-09-30",
-     "role": null
-    }
-   ],
+   "filed": [],
+   "under": [],
    "considering": [
     {
      "party": "R",
@@ -421,47 +344,8 @@
    ]
   },
   "O": {
-   "filed": [
-    {
-     "fec": "P80008345",
-     "name": "Diane Sare",
-     "party": "O",
-     "fecParty": "UN",
-     "raised": 148561,
-     "through": "2026-09-30",
-     "role": "Ran for U.S. Senate in New York in 2024",
-     "why": "raised"
-    }
-   ],
-   "under": [
-    {
-     "fec": "P40014755",
-     "name": "John Allen Prince",
-     "party": "O",
-     "fecParty": "IND",
-     "raised": 31150,
-     "through": "2026-12-20",
-     "role": null
-    },
-    {
-     "fec": "P40012015",
-     "name": "Shiva Ayyadurai",
-     "party": "O",
-     "fecParty": "IND",
-     "raised": 22487,
-     "through": "2026-09-30",
-     "role": null
-    },
-    {
-     "fec": "P00013524",
-     "name": "Jo Jorgensen",
-     "party": "O",
-     "fecParty": "LIB",
-     "raised": 11766,
-     "through": "2026-09-30",
-     "role": null
-    }
-   ],
+   "filed": [],
+   "under": [],
    "considering": [
     {
      "party": "O",

@@ -1,99 +1,99 @@
 {
  "about": "Who each job's output leaves out, and why (scripts/roster-check.mjs). A person with no reason is a gap to fix; anyone listed with a reason is left out on purpose.",
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "counts": {
   "public/attendance.json": {
    "covers": "sitting",
-   "expected": 417,
-   "held": 417,
+   "expected": 416,
+   "held": 416,
    "explained": 0,
    "open": 0,
    "unexplained": 0
   },
   "public/get-it-done.json": {
    "covers": "sitting",
-   "expected": 417,
-   "held": 417,
+   "expected": 416,
+   "held": 416,
    "explained": 0,
    "open": 0,
    "unexplained": 0
   },
   "public/across.json": {
    "covers": "sitting",
-   "expected": 417,
-   "held": 416,
+   "expected": 416,
+   "held": 415,
    "explained": 1,
    "open": 0,
    "unexplained": 0
   },
   "public/group-ratings.json": {
    "covers": "sitting",
-   "expected": 417,
-   "held": 416,
+   "expected": 416,
+   "held": 415,
    "explained": 1,
    "open": 0,
    "unexplained": 0
   },
   "public/committees.json": {
    "covers": "sitting",
-   "expected": 417,
-   "held": 410,
+   "expected": 416,
+   "held": 409,
    "explained": 7,
    "open": 0,
    "unexplained": 0
   },
   "data/bmi-scores.json": {
    "covers": "sitting",
-   "expected": 417,
-   "held": 417,
+   "expected": 416,
+   "held": 416,
    "explained": 0,
    "open": 0,
    "unexplained": 0
   },
   "public/business-donors.json": {
    "covers": "sitting",
-   "expected": 417,
-   "held": 417,
+   "expected": 416,
+   "held": 416,
    "explained": 0,
    "open": 0,
    "unexplained": 0
   },
   "public/basic-pac-lines.json": {
    "covers": "sitting-unprofiled",
-   "expected": 402,
-   "held": 401,
+   "expected": 401,
+   "held": 400,
    "explained": 1,
    "open": 0,
    "unexplained": 0
   },
   "public/employer-donors.json": {
    "covers": "sitting",
-   "expected": 417,
-   "held": 417,
+   "expected": 416,
+   "held": 416,
    "explained": 0,
    "open": 0,
    "unexplained": 0
   },
   "public/legal-checks.json": {
    "covers": "unprofiled",
-   "expected": 496,
-   "held": 495,
+   "expected": 495,
+   "held": 494,
    "explained": 1,
    "open": 0,
    "unexplained": 0
   },
   "data/disclosure-items.json": {
    "covers": "sitting",
-   "expected": 417,
-   "held": 389,
-   "explained": 28,
+   "expected": 416,
+   "held": 394,
+   "explained": 22,
    "open": 0,
    "unexplained": 0
   },
   "public/donor-periods.json": {
    "covers": "all",
-   "expected": 541,
-   "held": 538,
+   "expected": 540,
+   "held": 537,
    "explained": 3,
    "open": 0,
    "unexplained": 0
@@ -108,40 +108,40 @@
   },
   "public/top-issues.json": {
    "covers": "all",
-   "expected": 541,
-   "held": 513,
+   "expected": 540,
+   "held": 512,
    "explained": 28,
    "open": 0,
    "unexplained": 0
   },
   "public/tracker-history.json": {
    "covers": "all",
-   "expected": 541,
-   "held": 541,
+   "expected": 540,
+   "held": 540,
    "explained": 0,
    "open": 0,
    "unexplained": 0
   },
   "public/corporate-pacs.json": {
    "covers": "all",
-   "expected": 541,
-   "held": 541,
+   "expected": 540,
+   "held": 540,
    "explained": 0,
    "open": 0,
    "unexplained": 0
   },
   "data/score-coverage.json": {
    "covers": "all",
-   "expected": 541,
-   "held": 541,
+   "expected": 540,
+   "held": 540,
    "explained": 0,
    "open": 0,
    "unexplained": 0
   },
   "data/changes-snapshot.json": {
    "covers": "all",
-   "expected": 541,
-   "held": 541,
+   "expected": 540,
+   "held": 540,
    "explained": 0,
    "open": 0,
    "unexplained": 0
@@ -229,42 +229,6 @@
    {
     "id": "blumenthal",
     "name": "Richard Blumenthal",
-    "chamber": "S",
-    "why": "disclosure not read: senate"
-   },
-   {
-    "id": "bluntrochester",
-    "name": "Lisa Blunt Rochester",
-    "chamber": "S",
-    "why": "disclosure not read: senate"
-   },
-   {
-    "id": "vanhollen",
-    "name": "Chris Van Hollen",
-    "chamber": "S",
-    "why": "disclosure not read: senate"
-   },
-   {
-    "id": "king",
-    "name": "Angus S. King, Jr.",
-    "chamber": "S",
-    "why": "disclosure not read: senate"
-   },
-   {
-    "id": "cortezmasto",
-    "name": "Catherine Cortez Masto",
-    "chamber": "S",
-    "why": "disclosure not read: senate"
-   },
-   {
-    "id": "hagerty",
-    "name": "Bill Hagerty",
-    "chamber": "S",
-    "why": "disclosure not read: senate"
-   },
-   {
-    "id": "justice",
-    "name": "James C. Justice",
     "chamber": "S",
     "why": "disclosure not read: senate"
    },

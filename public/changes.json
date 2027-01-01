@@ -1,15 +1,213 @@
 {
  "about": "Numbers pages show that changed in the last 14 days because new outside data came in, for the red dots (public/changes.js). Written by scripts/build-changes.mjs.",
- "built": "2026-12-31T07:12:35.810Z",
+ "built": "2027-01-01T19:33:47.723Z",
  "entries": [
   {
-   "id": "*",
-   "key": "trackers",
-   "tab": null,
-   "from": "tracker numbers changed",
-   "to": "tracker numbers changed",
-   "at": "2026-12-31T07:12:35.810Z",
-   "date": "2026-12-31"
+   "id": "barr",
+   "key": "word",
+   "tab": "word",
+   "from": "90.0%",
+   "to": "88.9%",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "bean",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "100.0%",
+   "to": "90.4%",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "bean",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "83.4%",
+   "to": "79.1%",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "beyer",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "36.3%",
+   "to": "35.4%",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "beyer",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "67.1%",
+   "to": "66.6%",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "blackburn",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "62.0%",
+   "to": "61.1%",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "blackburn",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "69.6%",
+   "to": "69.2%",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "cmiller",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "46.2%",
+   "to": "38.5%",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "cmiller",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "71.7%",
+   "to": "68.3%",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "escobar",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "84.8%",
+   "to": "84.2%",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "escobar",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "88.3%",
+   "to": "88.0%",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "gonzalez",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "84.1%",
+   "to": "83.4%",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "harshbarger",
+   "key": "word",
+   "tab": "word",
+   "from": "87.5%",
+   "to": "85.7%",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "hickenlooper",
+   "key": "word",
+   "tab": "word",
+   "from": "90.0%",
+   "to": "88.9%",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "kustoff",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "77.9%",
+   "to": "70.8%",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "kustoff",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "82.8%",
+   "to": "79.6%",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "lepage",
+   "key": "cash",
+   "tab": "overview",
+   "from": "$101,053",
+   "to": "$91,817",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "lepage",
+   "key": "raised",
+   "tab": "overview",
+   "from": "$3.37M",
+   "to": "$3.30M",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "lepage",
+   "key": "spent",
+   "tab": "overview",
+   "from": "$3.27M",
+   "to": "$3.21M",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "pappas",
+   "key": "word",
+   "tab": "word",
+   "from": "93.3%",
+   "to": "92.9%",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "salazar",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "29.3%",
+   "to": "29.5%",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "vasquez",
+   "key": "lawmaking",
+   "tab": "showsup",
+   "from": "70.3%",
+   "to": "35.1%",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "vasquez",
+   "key": "showsup",
+   "tab": "showsup",
+   "from": "85.9%",
+   "to": "70.1%",
+   "at": "2027-01-01T19:33:47.723Z",
+   "date": "2027-01-01"
   },
   {
    "id": "mendoza",
@@ -2352,42 +2550,6 @@
    "date": "2026-12-24"
   },
   {
-   "id": "beyer",
-   "key": "lawmaking",
-   "tab": "showsup",
-   "from": "36.3%",
-   "to": "35.6%",
-   "at": "2026-12-24T09:03:10.760Z",
-   "date": "2026-12-24"
-  },
-  {
-   "id": "beyer",
-   "key": "showsup",
-   "tab": "showsup",
-   "from": "67.1%",
-   "to": "66.8%",
-   "at": "2026-12-24T09:03:10.760Z",
-   "date": "2026-12-24"
-  },
-  {
-   "id": "blackburn",
-   "key": "lawmaking",
-   "tab": "showsup",
-   "from": "62.0%",
-   "to": "58.8%",
-   "at": "2026-12-24T09:03:10.760Z",
-   "date": "2026-12-24"
-  },
-  {
-   "id": "blackburn",
-   "key": "showsup",
-   "tab": "showsup",
-   "from": "69.6%",
-   "to": "68.2%",
-   "at": "2026-12-24T09:03:10.760Z",
-   "date": "2026-12-24"
-  },
-  {
    "id": "bonamici",
    "key": "lawmaking",
    "tab": "showsup",
@@ -3140,24 +3302,6 @@
    "tab": "showsup",
    "from": "60.8%",
    "to": "60.4%",
-   "at": "2026-12-24T09:03:10.760Z",
-   "date": "2026-12-24"
-  },
-  {
-   "id": "welch",
-   "key": "lawmaking",
-   "tab": "showsup",
-   "from": "33.4%",
-   "to": "29.2%",
-   "at": "2026-12-24T09:03:10.760Z",
-   "date": "2026-12-24"
-  },
-  {
-   "id": "welch",
-   "key": "showsup",
-   "tab": "showsup",
-   "from": "62.0%",
-   "to": "60.1%",
    "at": "2026-12-24T09:03:10.760Z",
    "date": "2026-12-24"
   },
