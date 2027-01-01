@@ -6063,15 +6063,9 @@
    "coded": "2027-01-01"
   },
   "eo-14358": {
-   "questions": [
-    {
-     "question": "tariffs",
-     "side": 1,
-     "why": "Continues 'the suspension of the heightened reciprocal tariffs on imports of the PRC' until November 10, 2026 (Sec. 1, 2)"
-    }
-   ],
+   "questions": [],
    "wff": null,
-   "none": null,
+   "none": "Only continues a suspension of higher tariffs (Sec. 1, 2); a delay is not a tariff change (rule of Jan. 1, 2027)",
    "coded": "2027-01-01"
   },
   "proc-10973": {
@@ -6126,6 +6120,36 @@
    "questions": [],
    "wff": null,
    "none": "Creates the Gold Card immigrant-visa-for-a-gift program (Sec. 2(a)); about investor immigration, not the skilled-worker visa question",
+   "coded": "2027-01-01"
+  },
+  "proc-11000": {
+   "questions": [],
+   "wff": null,
+   "none": "Postpones a planned increase to 30 and 50 percent to Jan. 1, 2027 while keeping the existing duties; a delay is not a tariff change (rule of Jan. 1, 2027)",
+   "coded": "2027-01-01"
+  },
+  "eo-14369": {
+   "questions": [],
+   "wff": null,
+   "none": "Sets space goals and deadlines but funds nothing ('subject to the availability of appropriations')",
+   "coded": "2027-01-01"
+  },
+  "proc-10993": {
+   "questions": [],
+   "wff": null,
+   "none": "Two-year exemption from an EPA hazardous-air-pollutant rule for coke ovens; an air-toxics rule, not a climate rule",
+   "coded": "2027-01-01"
+  },
+  "proc-10987": {
+   "questions": [],
+   "wff": null,
+   "none": "Two-year exemption from an EPA hazardous-air-pollutant rule for copper smelters; an air-toxics rule, not a climate rule",
+   "coded": "2027-01-01"
+  },
+  "eo-14353": {
+   "questions": [],
+   "wff": null,
+   "none": "Security assurance to Qatar with contingency planning (Sec. 2); takes no side on a question",
    "coded": "2027-01-01"
   }
  }
