@@ -12,7 +12,7 @@
 //             headline in public/score-presentation-log.json, which had them before (since Nov. 25, 2026; in the README's
 //             "What's new" until Nov. 26); a line ending in <!-- not news --> is maintenance and is left out. Placed by
 //             its own date.
-//   conflict  someone's Conflicts of Interest score (public/conflicts.json) newly given or moved since the last run, with
+//   (conflict: not built since Jan. 1, 2027; Conflicts of Interest is a part of the Ethics Record, not a score. Was: someone's score (public/conflicts.json), with
 //             the interested organizations behind it
 //   superpac  a tracker's own super PAC's spending for or against a candidate, from the cycle's independent-expenditure
 //             file (each transaction at its latest amendment): one item per super PAC, candidate, side and day, at least
@@ -232,19 +232,19 @@ export async function writeNews({now=Date.now(),dir=process.env.FEC_BULK_DIR||pa
   fresh.push(...promiseNews(readIf('data/promise-reviews.json')?.people,readIf('public/promises.json')?.people));
   const plog=readIf('public/score-presentation-log.json'),after=((plog?.entries||plog||[]).map(e=>e.date).sort().at(-1))||'';
   try{fresh.push(...siteNews(fs.readFileSync(path.join(ROOT,SITE_UPDATES),'utf8'),{after}));}catch{}
-  const coi=conflictNews(readIf('public/conflicts.json'),prev?.conflicts,today);fresh.push(...coi.items);
   const checks=await trackerChecks(dir,cycle);if(checks)fresh.push(...lobbyNews(checks));
   const ie=path.join(dir,`independent_expenditure_${cycle}.csv`);if(fs.existsSync(ie))fresh.push(...superPacNews(await readIeRecords(ie)));
-  const merged=mergeNews(prev,fresh,{now}).filter(x=>x.kind!=='conflict'||coi.scores[x.id]===x.to||!(x.id in coi.scores));
+  // No Conflicts of Interest news since Jan. 1, 2027: it's one part of the Ethics Record, not a score (old ones are dropped).
+  const merged=mergeNews(prev,fresh,{now}).filter(x=>x.kind!=='conflict');
   const current=merged.filter(x=>onCurrentScoring(x,scoreLog?.entries)),items=newestPerGrade(current);
   const scoringOnly=merged.length-current.length,older=current.length-items.length;
-  const out={about:'The site\'s news for the ticker and the Latest updates page: grade changes, Conflicts of Interest scores, reviewed promise verdicts, site updates, the trackers\' PAC checks and their super PACs\' spending. See scripts/build-news.mjs.',
-    built:today,since:last?.date||null,bulk:{checks:!!checks,superPacs:fs.existsSync(ie)},conflicts:coi.scores,items};
+  const out={about:'The site\'s news for the ticker and the Latest updates page: grade changes, reviewed promise verdicts, site updates, the trackers\' PAC checks and their super PACs\' spending. See scripts/build-news.mjs.',
+    built:today,since:last?.date||null,bulk:{checks:!!checks,superPacs:fs.existsSync(ie)},items};
   const file=local?NEWS_FILES.local:NEWS_FILES.committed;
   fs.mkdirSync(path.dirname(path.join(ROOT,file)),{recursive:true});
   fs.writeFileSync(path.join(ROOT,file),JSON.stringify(out));
   const n=k=>items.filter(x=>x.kind===k).length;
-  log(`Wrote ${file.split(path.sep).join('/')}: ${n('grade')} grade changes, ${n('conflict')} Conflicts of Interest scores, ${n('site')} site updates, ${n('promise')} reviewed verdicts, ${n('lobby')} PAC check groups, ${n('superpac')} super PAC filings${checks?'':' (no bulk files on disk: the last file\'s PAC checks kept)'}.${scoringOnly?` Left out ${scoringOnly} grade changes that only reflect a change in scoring.`:''}${older?` Kept each person's newest change in a grade (${older} older ones left out).`:''}`);
+  log(`Wrote ${file.split(path.sep).join('/')}: ${n('grade')} grade changes, ${n('site')} site updates, ${n('promise')} reviewed verdicts, ${n('lobby')} PAC check groups, ${n('superpac')} super PAC filings${checks?'':' (no bulk files on disk: the last file\'s PAC checks kept)'}.${scoringOnly?` Left out ${scoringOnly} grade changes that only reflect a change in scoring.`:''}${older?` Kept each person's newest change in a grade (${older} older ones left out).`:''}`);
   return out;
 }
 
