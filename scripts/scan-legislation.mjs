@@ -21,6 +21,9 @@
 // Rule 3 (decides itself, since Dec. 24, 2026): a bill that became law goes on the tab by itself, and a listed bill that became
 //   law is marked as law (a law is a clear-cut fact, and the tab only shows it; its roll calls still don't count toward any
 //   score). Rule 1 still applies first. The decision is kept in data/legislation-reviews.json as "auto".
+// Rule 4 (decides itself, since Jan. 1, 2027): a bill that passed either chamber, by roll call or voice vote or unanimous consent,
+//   goes on the tab by itself as "passed", not only a bill that became law. Rule 1 still applies first. A bill that only failed
+//   a vote, or a listed bill's new roll call, still waits.
 // Nothing else goes on the site by itself. Anything else (a bill still moving, a new roll call) goes on the site only when approved. Items wait in data/legislation-queue.json; every decision is kept in
 // data/legislation-reviews.json, so a decided item never comes back (a rejected bill comes back once, if it becomes law).
 //   npm run bills:scan                                  scan since the last scan (10 days the first time, at most 21)
@@ -108,6 +111,7 @@ const RULE_ONE=[
   [/congressional gold medal/i,'a gold medal'],
   // resolutions only
   [/^(designating|recognizing|expressing support for the designation of|honoring|commemorating|congratulating|supporting the designation of)\b/i,'a day, week or honor of recognition','res'],
+  [/^providing for the concurrence|authoriz\w* the (production of|testimony|representation|use of)\b|^(a )?resolution (to )?authoriz\w* (the )?(production|testimony|representation)/i,'a procedural resolution','res'],
   [/relative to the death of|^(expressing|extending) (the )?(condolences|sympathy)/i,'condolences','res'],
 ];
 export function ruleOne(b){
@@ -158,7 +162,8 @@ export function scanBills(bills,{from,to,research,amendments=[]}){
   for(const b of bills){
     const steps=(b.steps||[]).filter(s=>inWindow(s.date,from,to)),rolls=(b.votes||[]).filter(v=>inWindow(v.date,from,to));
     const lawStep=(b.steps||[]).find(s=>s.what==='law');
-    if(!steps.length&&!rolls.length&&!(lawStep&&lawInWindow(lawStep.date,from,to)))continue;
+    const movedNow=inWindow(b.latest?.date,from,to)&&(b.steps||[]).some(x=>x.what==='passed'||x.what==='agreed');
+    if(!steps.length&&!rolls.length&&!movedNow&&!(lawStep&&lawInWindow(lawStep.date,from,to)))continue;
     const onSite=site.keys.get(b.id);
     if(onSite){
       // a bill the tab already has: new roll calls, and a law it doesn't show yet
@@ -173,7 +178,9 @@ export function scanBills(bills,{from,to,research,amendments=[]}){
     const why=ruleOne(b);
     if(why){if(rolls.length||lawStep)skipped.push({id:b.id,num:billNum(b),title:shortNames(b)[0]?.title||b.title,why});continue;}
     const law=lawStep&&lawInWindow(lawStep.date,from,to);
-    if(!law&&!rolls.length){if(steps.some(s=>s.what==='passed'||s.what==='agreed'))voiceOnly.push({id:b.id,num:billNum(b),title:shortNames(b)[0]?.title||b.title});continue;}
+    // Rule 4 (since Jan. 1, 2027, the owner's call): a bill that passed a chamber by voice vote or unanimous consent counts like one
+    // that had a roll call, so it's no longer held back (it still lists in voiceOnly, for the record).
+    if(!law&&!rolls.length){if((movedNow?(b.steps||[]):steps).some(s=>s.what==='passed'||s.what==='agreed'))voiceOnly.push({id:b.id,num:billNum(b),title:shortNames(b)[0]?.title||b.title});else continue;}
     const n=namesOf(b);
     const sameAs=[...new Set(shortNames(b).filter(x=>x.rank>=3).flatMap(x=>byShort.get(normTitle(x.title))||[]))].filter(id=>id!==b.id);
     const maybe=[...new Set(site.titles.filter(t=>t.key&&[n.headline,...n.aka].some(x=>normTitle(x)===t.key)).map(t=>t.id))];
@@ -226,7 +233,8 @@ const AREA={'Environmental Protection':'Energy & environment','Energy':'Energy &
   'Transportation and Public Works':'Infrastructure & transportation',
   'Public Lands and Natural Resources':'Energy & environment','Native Americans':'Native American affairs','Sports and Recreation':'Sports & recreation',
   'Commerce':'Consumer protection & commerce','Government Operations and Politics':'Government oversight & accountability','Law':'Government oversight & accountability',
-  'Social Welfare':'Social welfare','Water Resources Development':'Infrastructure & transportation','Arts, Culture, Religion':'Arts & culture','Agriculture and Food':'Agriculture & food','Congress':'Government oversight & accountability','Science, Technology, Communications':'Technology & industrial policy'};
+  'Social Welfare':'Social welfare','Water Resources Development':'Infrastructure & transportation','Arts, Culture, Religion':'Arts & culture','Agriculture and Food':'Agriculture & food','Congress':'Government oversight & accountability','Science, Technology, Communications':'Technology & industrial policy',
+  'Emergency Management':'Infrastructure & transportation','Families':'Social welfare','Education':'Social welfare','Animals':'Energy & environment'};
 const MON=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'];
 const longDay=d=>`${MON[Number(d.slice(5,7))-1]} ${Number(d.slice(8,10))}, ${d.slice(0,4)}`;
 const CH={H:'House',S:'Senate'};
@@ -275,7 +283,7 @@ export function applyApproved(items,research,{aka=[]}={}){
 // Rule 3: applies every law in the queue to research.json by itself. A listed bill's new roll calls stay waiting.
 // Returns {research, queue, reviews, done: [lines]}.
 export function autoApplyLaws(queue,reviews,research,at){
-  const laws=(queue.items||[]).filter(x=>x.kind==='new'?x.status==='law':!!(x.law||x.lawPending));
+  const laws=(queue.items||[]).filter(x=>x.kind==='new'?(x.status==='law'||x.status==='passed'):!!(x.law||x.lawPending));
   if(!laws.length)return {research,queue,reviews,done:[]};
   const applied=applyApproved(laws,research);
   const lawIds=new Set(laws.map(x=>x.id+'|'+x.kind));
@@ -285,7 +293,7 @@ export function autoApplyLaws(queue,reviews,research,at){
     return [];
   }).map((x,i)=>({...x,n:i+1}));
   return {research:applied.research,queue:{...queue,items:left},
-    reviews:{...reviews,decisions:[...(reviews.decisions||[]),...laws.map(x=>({key:itemKey(x),decision:'auto',rule:'Rule 3: became law',at,id:x.id,title:x.title,rolls:(x.rolls||[]).map(r=>`${r.ch}${r.roll}`)}))]},
+    reviews:{...reviews,decisions:[...(reviews.decisions||[]),...laws.map(x=>({key:itemKey(x),decision:'auto',rule:x.kind==='new'&&x.status==='passed'?'Rule 4: passed a chamber':'Rule 3: became law',at,id:x.id,title:x.title,rolls:(x.rolls||[]).map(r=>`${r.ch}${r.roll}`)}))]},
     done:applied.done.filter(l=>!/roll call/.test(l))};
 }
 export function decide(queue,reviews,nums,decision,at){
@@ -353,6 +361,6 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   write(QUEUE,{...saved,checked:until,ruleOne:r.ruleOne,voiceOnly:r.voiceOnly});
   const auto=autoApplyLaws(q.queue,reviews,read(RESEARCH),today);
   if(auto.done.length){write(RESEARCH,auto.research,2);write(QUEUE,{...saved,items:auto.queue.items,checked:until,ruleOne:r.ruleOne,voiceOnly:r.voiceOnly});write(REVIEWS,auto.reviews);
-    console.log(`\nRule 3 put ${auto.done.length} law${auto.done.length>1?'s':''} on the Legislation tab by itself:\n${auto.done.map(d=>'  '+d).join('\n')}`);}
+    console.log(`\nRules 3 and 4 put ${auto.done.length} bill${auto.done.length>1?'s':''} on the Legislation tab by itself:\n${auto.done.map(d=>'  '+d).join('\n')}`);}
   if(auto.queue.items.length&&q.added)console.log(`\nWaiting: npm run bills:scan -- --list, then --approve N or --reject N.`);
 }
