@@ -83,9 +83,10 @@ export const JOBS=[
   // New legislation (since Dec. 9, 2026; daily since Dec. 10): this Congress's bills read again, then the bills that
   // became law or had a roll call since the last scan and aren't on the Legislation tab, including ones renamed when their text was
   // replaced (like BAAJA). Since Dec. 24, 2026 (Rule 3) a law goes on the tab by itself; bills still moving and new roll calls wait in
-  // data/legislation-queue.json for review (npm run bills:scan -- --list). No key needed.
+  // data/legislation-queue.json for review (npm run bills:scan -- --list). No key needed. Since Jan. 1, 2027 the last step writes three key points
+  // for each bill with a summary and none yet (public/bill-points.json; needs ANTHROPIC_API_KEY in .dev.vars, otherwise it counts the bills waiting).
   {key:'new-legislation',when:'day',what:'Legislation: new laws added to the Legislation tab; moving bills and roll calls queued for review',hours:2,
-    steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/scan-legislation.mjs'],['scripts/white-house-signed.mjs']];}},
+    steps:now=>{const c=String(congressOn(now));return [['scripts/build-bill-index.mjs','--from',c,'--to',c],['scripts/scan-legislation.mjs'],['scripts/white-house-signed.mjs'],['scripts/bill-points.mjs']];}},
   // Roll calls on the bills the Legislation tab lists (since Dec. 24, 2026): who voted Yea or Nay, from the House Clerk and Voteview (no key),
   // and which bills passed by voice vote. Shown on the tab only (public/law-votes.json); never counted toward a score.
   {key:'law-votes',when:'day',what:'Legislation: roll calls and voice votes on the listed bills',hours:2,steps:[['scripts/build-law-votes.mjs']]},
