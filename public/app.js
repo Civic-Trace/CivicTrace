@@ -38,7 +38,7 @@ import {COMPANIES,EXECUTIVES,SUPER_PACS} from './industries.js';
 import {winShare,lossShare,trackerSeries,yearTip,yearTipLines,yearTipCard,versus,electionYears,prevElection,orderTrackers,SORTS,hadMoney,SUPER_PAC_NAMES,FUNDED_CUTOFF,MIN_CANDIDATES,trendColor,trendPoints} from './midterm-trackers.js';
 import {ISSUE_ICON,PLEDGE_CATEGORY,topicCategory} from './issue-icons.js';
 import {CLUB_KEYS,CLUB_LABEL,CLUB_RANGE,chamberCareer,routedStatus,careerAmount,periodHistory,splitCycles,PERIODS,PERIOD_WORDS} from './career.js';
-import {trackerAboutHTML,trackerPanel as aboutPanel,LOBBY_TIPS,LOBBY_TIP_FOOT} from './tracker-about.js';
+import {trackerAboutHTML,trackerPanel as aboutPanel,LOBBY_TIPS} from './tracker-about.js';
 import {TRACKERS,TRACKER,LOBBIES,CAUSES,CAUSE_COUNT,researchPacLines,mergePacLines,trackerMoney,lookouts,trackerSuperPacs,ownSuperPacSpending,helpToWin,fecName,ELECTION_LABEL,pacsOf,routedBy,donorAmounts,bulkUnread,LOBBY_COUNT,ofTracker} from './trackers.js';
 import {rangeText} from './net-worth.js';
 import {wealthTimeline,headerWealth} from './wealth-timeline.js';
@@ -2704,7 +2704,7 @@ const helpRivals=list=>{const m=new Map();for(const l of list){const k=`${l.pers
 // The hover card on a lobby's name (tracker-about.js LOBBY_TIPS): What it is, Why it matters, Counts, then a closing line.
 // Uses the same card as the money map (data-tip-card), so it opens on hover, focus and keyboard like the others.
 const lobbyTip=(k,name)=>{const t=LOBBY_TIPS[k];if(!t)return '';name=({union:'Pro-Union',environment:'Pro-Environment',peace:'Pro-Peace / Two-State + Palestine'})[k]||name;const rows=[['What it is',t.what],...(t.why?[['Why it matters',t.why]]:[]),['Counts',t.counts]];
-  return ` data-tip="${esc(`${name}: ${rows.map(r=>r.join(': ')).join(' ')} ${LOBBY_TIP_FOOT}`)}" data-tip-name="${esc(name)}" data-tip-card="${esc(JSON.stringify({name,sub:TRACKER[k]?.cause?'Cause group':'',rows,foot:LOBBY_TIP_FOOT}))}"`;};
+  return ` data-tip="${esc(`${name}: ${rows.map(r=>r.join(': ')).join(' ')}`)}" data-tip-name="${esc(name)}" data-tip-card="${esc(JSON.stringify({name,sub:TRACKER[k]?.cause?'Cause group':'',rows}))}"`;};
 function lookoutsBox(s,inp){
   const thisCycle=inp.cycles.length===1&&Number(inp.cycles[0])===Number(curCycle(s));
   const tierTag=x=>{const r=memberCareer(s,x.key);if(!r)return '';const chs=r.chamber==='S'?'senators':'House members',c=r.row;

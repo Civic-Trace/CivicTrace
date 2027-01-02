@@ -45,15 +45,13 @@ export const NOTES={
   environment:'A cause group (since November 28, 2026): shown in its own section, with a gray ● for "took some", and not part of the No lobby money bonus. Most of its money is outside spending: the LCV Victory Fund, EDF Action Votes and NRDC Action Votes.',
   peace:'A cause group (since November 28, 2026): shown in its own section, with a gray ● for "took some", and not part of the No lobby money bonus. J Street works mostly by collecting gifts from donors and passing them on to campaigns, which count here as AIPAC\'s do for the Pro-Israel Lobby; its passed-on gifts are read for this cycle.'};
 // The hover card on each name in "Tracking Lobby Money" (Jan. 2, 2027, the owner's wording): what the money is, why it could matter,
-// and what is counted. Shown only; nothing here is used in a grade. The "why" is a possibility, never a finding, and the card
-// ends with the line in LOBBY_TIP_FOOT. Cause groups have no "why" line. Sources for each "why" (read Jan. 2, 2027):
+// and what is counted. Shown only; nothing here is used in a grade. The "why" is a possibility, never a finding. Cause groups have no "why" line. Sources for each "why" (read Jan. 2, 2027):
 // Pro-Israel: AIPAC on weapons sales and the aid agreement (aipac.org memos); Pharma: PhRMA's 2023 lawsuit against Medicare
 // negotiation (Sen. Wyden's statement); Insurers: AHIP on the 2024 Medicare Advantage rate notice (Healthcare Dive);
 // Oil: API against the 2022 methane fee (DeSmog, api.org), Harvard study on Exxon (Science, 2023); Tech + AI: the Senate's
 // 99-1 vote on the state AI-law ban (Time) and the Data Center Coalition on the Ratepayer Protection Act (E&E News);
 // Crypto: the Blockchain Association on the GENIUS Act (Decrypt); Defense: CBO deficit report (cbo.gov/publication/61986),
 // Marketplace on defense lobbying; Wall Street: Warren and Sanders letters, Sept. 2025 (Banking Dive).
-export const LOBBY_TIP_FOOT="Taking this money isn't proof that it changed a vote.";
 export const LOBBY_TIPS={
   aipac:{what:'Money from AIPAC and PACs set up to support Israel.',why:'Could make it harder for Congress to limit U.S. support for Israel, and easier to approve it without conditions.',counts:"PAC checks from AIPAC, NORPAC, DMFI and others, donor gifts they passed on, and gifts from AIPAC's biggest super PAC donors."},
   pharma:{what:'Money from drugmakers and their trade groups.',why:"Could make it harder for Congress to pass policies that lower drug prices, and easier to pass bills that protect drugmakers' prices.",counts:'PAC checks from Pfizer, Merck, AbbVie, Lilly, PhRMA, BIO and others.'},
