@@ -69,5 +69,5 @@ test('one career total everywhere: the maps count checks, passed-on gifts and na
 test('every lobby and cause group has its hover card',async()=>{
   const {LOBBY_TIPS}=await import('../public/tracker-about.js');
   const keys=['aipac','pharma','insurers','oil','tech','crypto','defense','wallstreet','union','environment','peace'];
-  for(const k of keys){const t=LOBBY_TIPS[k];assert.ok(t&&t.what&&t.counts,k);assert.equal(!!t.why,!['union','environment','peace'].includes(k),`${k}: cause groups have no why-it-matters`);}
+  for(const k of keys){const t=LOBBY_TIPS[k];assert.ok(t&&t.what&&t.counts,k);assert.equal(Array.isArray(t.critics)&&t.critics.length===3,!['union','environment','peace'].includes(k),`${k}: lobbies have 3 critic bullets, cause groups none`);}
 });

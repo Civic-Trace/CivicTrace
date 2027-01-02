@@ -2703,7 +2703,7 @@ const spName=(id,name)=>{const n=String(name||'');return SUPER_PAC_NAMES[id]||SU
 const helpRivals=list=>{const m=new Map();for(const l of list){const k=`${l.person}|${l.ele}`,o=m.get(k)||{name:raceName(l),ele:l.ele,party:l.party,amount:0};o.amount+=l.amount;m.set(k,o);}return [...m.values()].sort((a,b)=>b.amount-a.amount);};
 // The hover card on a lobby's name (tracker-about.js LOBBY_TIPS): What it is, Why it matters, Counts, then a closing line.
 // Uses the same card as the money map (data-tip-card), so it opens on hover, focus and keyboard like the others.
-const lobbyTip=(k,name)=>{const t=LOBBY_TIPS[k];if(!t)return '';name=({union:'Pro-Union',environment:'Pro-Environment',peace:'Pro-Peace / Two-State + Palestine'})[k]||name;const rows=[['What it is',t.what],...(t.why?[['Why it matters',t.why]]:[]),['Counts',t.counts]];
+const lobbyTip=(k,name)=>{const t=LOBBY_TIPS[k];if(!t)return '';name=({union:'Pro-Union',environment:'Pro-Environment',peace:'Pro-Peace / Two-State + Palestine'})[k]||name;const rows=[['What it is',t.what],...(t.critics?[['What critics say about it',t.critics.map(c=>'• '+c).join('\n')]]:[]),['Counts',t.counts]];
   return ` data-tip="${esc(`${name}: ${rows.map(r=>r.join(': ')).join(' ')}`)}" data-tip-name="${esc(name)}" data-tip-card="${esc(JSON.stringify({name,sub:TRACKER[k]?.cause?'Cause group':'',rows}))}"`;};
 function lookoutsBox(s,inp){
   const thisCycle=inp.cycles.length===1&&Number(inp.cycles[0])===Number(curCycle(s));

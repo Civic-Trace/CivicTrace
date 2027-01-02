@@ -24,7 +24,7 @@ export function leanBar(line){
 // Sets the pop-up text. A card text (public/orgs.js) is drawn as a card: name, kind, a party bar, then titled rows.
 // Anything else is plain text, with the name in bold when it has data-tip-name.
 // A card row's heading color key: the same heading has the same color on every card.
-export const TC_KEY={'What it measures':'m','What it means':'m','What it rates':'m','What it is':'m','Why it matters':'w','This campaign':'e','Example':'e','Who':'who','Type':'type','Counts':'who'};
+export const TC_KEY={'What it measures':'m','What it means':'m','What it rates':'m','What it is':'m','Why it matters':'w','What critics say about it':'w','This campaign':'e','Example':'e','Who':'who','Type':'type','Counts':'who'};
 const keyRow=(row,k)=>{if(TC_KEY[k])row.dataset.k=TC_KEY[k];return row;};
 import {fillTipText,fillTipNamed} from './tip-text.js';
 export function fillTip(tip,el){
