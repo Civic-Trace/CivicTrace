@@ -2703,8 +2703,8 @@ const spName=(id,name)=>{const n=String(name||'');return SUPER_PAC_NAMES[id]||SU
 const helpRivals=list=>{const m=new Map();for(const l of list){const k=`${l.person}|${l.ele}`,o=m.get(k)||{name:raceName(l),ele:l.ele,party:l.party,amount:0};o.amount+=l.amount;m.set(k,o);}return [...m.values()].sort((a,b)=>b.amount-a.amount);};
 // The hover card on a lobby's name (tracker-about.js LOBBY_TIPS): What it is, Why it matters, Counts, then a closing line.
 // Uses the same card as the money map (data-tip-card), so it opens on hover, focus and keyboard like the others.
-const lobbyTip=(k,name)=>{const t=LOBBY_TIPS[k];if(!t)return '';name=({union:'Pro-Union',environment:'Pro-Environment',peace:'Pro-Peace / Two-State + Palestine'})[k]||name;const rows=[['What it is',t.what],...(t.critics?[['What critics say, or it says itself',t.critics.map(c=>'• '+c).join('\n')]]:[]),['Counts',t.counts]];
-  return ` data-tip="${esc(`${name}: ${rows.map(r=>r.join(': ')).join(' ')}`)}" data-tip-name="${esc(name)}" data-tip-card="${esc(JSON.stringify({name,sub:TRACKER[k]?.cause?'Cause group':'',rows}))}"`;};
+const lobbyTip=(k,name,phone)=>{const t=LOBBY_TIPS[k];if(!t)return '';name=({union:'Pro-Union',environment:'Pro-Environment',peace:'Pro-Peace / Two-State + Palestine'})[k]||name;const rows=[['What it is',t.what],...(t.critics?[['Critics say',t.critics.map(c=>'• '+c).join('\n')]]:[]),['Counts',t.counts]];
+  return phone?` data-lk-tip="${esc(`${name}: ${rows.map(r=>r.join(': ')).join(' ')}`)}" data-lk-name="${esc(name)}" data-lk-card="${esc(JSON.stringify({name,sub:TRACKER[k]?.cause?'Cause group':'',rows,wide:true}))}" aria-label="About ${esc(name)}"`:` data-tip="${esc(`${name}: ${rows.map(r=>r.join(': ')).join(' ')}`)}" data-tip-name="${esc(name)}" data-tip-card="${esc(JSON.stringify({name,sub:TRACKER[k]?.cause?'Cause group':'',rows,wide:true}))}"`;};
 function lookoutsBox(s,inp){
   const thisCycle=inp.cycles.length===1&&Number(inp.cycles[0])===Number(curCycle(s));
   const tierTag=x=>{const r=memberCareer(s,x.key);if(!r)return '';const chs=r.chamber==='S'?'senators':'House members',c=r.row;
@@ -2729,7 +2729,7 @@ function lookoutsBox(s,inp){
     return `<span class="lk-sp">${parts.join(' + ')}${riv.length>2?` + ${riv.length-2} more`:''}</span>`;};
   const row=x=>{const t=TRACKER[x.key],cause=!!t?.cause,st=shown(x),mark=st==='took'?(cause?'●':'✕'):st==='none'?(cause?'○':'✓'):'…',said=st==='took'?'took some':st==='none'?'none':'not read yet';
     const split=cause&&x.routed>0?`<span class="lk-sp">${x.pac>0?`<b class="num">${fmtFull(x.pac)}</b> in PAC checks · `:''}<b class="num">${fmtFull(x.routed)}</b> passed on by ${esc(routedBy(t))}</span>`:'';
-    return `<li class="lk-${st}${cause?' lk-cause':''}"><span class="lk-mark" aria-hidden="true">${mark}</span><button type="button" class="lk-name" data-tracker-open="${x.key}"${lobbyTip(x.key,SHORT[x.key]||x.name)}>${esc(x.name)}${TRACKER[x.key]?.icon?`&nbsp;<span class="lk-ic" aria-hidden="true">${TRACKER[x.key].icon}</span>`:''}<span class="sr-only">: ${said}</span></button>
+    return `<li class="lk-${st}${cause?' lk-cause':''}"><span class="lk-mark" aria-hidden="true">${mark}</span><button type="button" class="lk-name" data-tracker-open="${x.key}">${esc(x.name)}${TRACKER[x.key]?.icon?`&nbsp;<span class="lk-ic" aria-hidden="true">${TRACKER[x.key].icon}</span>`:''}<span class="sr-only">: ${said}</span></button><button type="button" class="lk-i"${lobbyTip(x.key,SHORT[x.key]||x.name,1)}>i</button>
       <span class="lk-per">${LK_PERIODS.map(([p,l])=>`<span><span class="lk-pl">${l}</span>${periodCell(x,p)}</span>`).join('')}</span>${split}${rivalsLine(x)}${tierTag(x)}</li>`;};
   const cols='';
   // On wide screens (since Nov. 28, 2026) a table: the lobbies across the top (icon, short name, mark), and down the side
@@ -6214,6 +6214,19 @@ function methodTree(root){
     else if(e.key==='Escape'&&on)hide();},true);
   window.addEventListener('scroll',()=>{if(on)hide();},{passive:true});
 })();
+// The small i beside a lobby's name on phones (Jan. 2, 2027): a tap opens its hover card under the button, a tap anywhere else or a scroll closes it.
+// The name itself still opens the tracker. A phone has no hover, so this is its only way to read the card.
+let lkiOn=null;
+const lkiHide=()=>{if(lkiOn){tip.classList.remove('show');lkiOn=null;}};
+document.addEventListener('click',e=>{const b=e.target.closest?.('.lk-i');
+  if(!b){lkiHide();return;}
+  e.preventDefault();e.stopPropagation();
+  fillTip(tip,{dataset:{tip:b.dataset.lkTip,tipName:b.dataset.lkName,tipCard:b.dataset.lkCard}});tip.classList.add('show');lkiOn=b;
+  const r=b.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;
+  tip.style.left=Math.max(10,Math.min(r.left,window.innerWidth-w-10))+'px';
+  tip.style.top=(r.bottom+8+h<=window.innerHeight?r.bottom+8:Math.max(8,r.top-8-h))+'px';},true);
+window.addEventListener('scroll',lkiHide,{passive:true});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lkiHide();});
 function bindTips(root){
   root.querySelectorAll('[data-tip]').forEach(el=>{
     if(el.closest('.pt'))return;

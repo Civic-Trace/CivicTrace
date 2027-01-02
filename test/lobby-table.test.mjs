@@ -71,3 +71,9 @@ test('every lobby and cause group has its hover card',async()=>{
   const keys=['aipac','pharma','insurers','oil','tech','crypto','defense','wallstreet','union','environment','peace'];
   for(const k of keys){const t=LOBBY_TIPS[k];assert.ok(t&&t.what&&t.counts,k);assert.equal(Array.isArray(t.critics)&&t.critics.length===3,!['union','environment','peace'].includes(k),`${k}: lobbies have 3 critic bullets, cause groups none`);}
 });
+
+test('phones get a small i button beside each name that opens the hover card, while the name still opens the tracker',()=>{
+  const app=fs.readFileSync(new URL('../public/app.js',import.meta.url),'utf8');
+  assert.ok(app.includes('<button type="button" class="lk-name" data-tracker-open="${x.key}">'),'the name has no hover card of its own');
+  assert.ok(app.includes('<button type="button" class="lk-i"${lobbyTip(x.key,SHORT[x.key]||x.name,1)}>i</button>'),'the i button carries the card');
+});

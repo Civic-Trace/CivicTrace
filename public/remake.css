@@ -1504,6 +1504,9 @@ input, select { accent-color: var(--accent); }
 .lk-key .list li b { color: var(--ink); }
 .lk-key > p.small.muted:last-child { margin: 4px 0 0; }
 .lk-name { background: none; border: 0; padding: 0; color: var(--ink); font: inherit; font-size: .88rem; text-align: left; cursor: pointer; }
+.lk-i { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; margin-left: 8px; padding: 0; vertical-align: middle; border: 1px solid var(--line-2); border-radius: 50%; background: none; color: var(--muted); font: italic 700 .72rem/1 Georgia, serif; cursor: pointer; }
+.lk-i::before { content: ""; position: absolute; inset: -12px; }
+.lk-i:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .lk-name:hover { text-decoration: underline; text-underline-offset: 3px; }
 .lk-name:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
 .lk-per { grid-column: 2 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; font-size: .88rem; }
