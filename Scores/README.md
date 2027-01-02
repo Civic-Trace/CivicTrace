@@ -1,6 +1,6 @@
 # How the six scores work
 
-Five are grades, shown as a percentage to one decimal and a letter with a plus or minus (A+ is 97.0% and up, A 93.0%, A− 90.0%, B+ 87.0%, B 83.0%, B− 80.0%, C+ 77.0%, C 73.0%, C− 70.0%, D+ 67.0%, D 63.0%, D− 60.0%, F below 60.0%); the letter comes from the one-decimal percentage. Ideology is a position, not a grade. Missing data never counts as zero: a score without enough evidence shows "Not graded".
+Five are grades, shown as a percentage to one decimal and a letter with a plus or minus (A+ is 97.0% and up, A 93.0%, A− 90.0%, B+ 87.0%, B 83.0%, B− 80.0%, C+ 77.0%, C 73.0%, C− 70.0%, D+ 67.0%, D 63.0%, D− 60.0%, F+ 57.0%, F 53.0%, F− below 53.0%); the letter comes from the one-decimal percentage. Ideology is a position, not a grade. Missing data never counts as zero: a score without enough evidence shows "Not graded".
 
 The parts inside two grades that aren't shares of anything are numbers from 0 to 100 with one decimal and no % sign: Ethics Record' Trade Conflicts, Stock Disclosure Dodger and Legal Trouble (the points its cases take off), and Working Families First's Corporation Compromised with its two parts. Every other part is a percentage.
 

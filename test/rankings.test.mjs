@@ -52,7 +52,7 @@ test('markup: tabs, the score\'s note, "only N" when fewer qualify, the no-wrong
   assert.match(html,/Only 1 scores under 70%\./);assert.match(html,/Only 1 scores 70% or higher\./);
   assert.match(html,/Lowest scores on this measure, not a finding of wrongdoing\./);
   assert.ok(html.includes('&lt;b&gt;X&lt;/b&gt;')&&!html.includes('<b>X</b>'));assert.match(html,/5 promises/);
-  assert.match(html,/<img class="rk-pic rk-d" src="\/portraits\/y.webp"/);assert.match(html,/<b>40.0%<\/b><span class="rk-chip gr-F">F<\/span>/);
+  assert.match(html,/<img class="rk-pic rk-d" src="\/portraits\/y.webp"/);assert.match(html,/<b>40.0%<\/b><span class="rk-chip gr-Fm">F−<\/span>/);
   assert.match(rankingsHTML([],{key:'unbought'},{loading:true}),/Reading their disclosures…/);
   assert.match(rankingsHTML([],{key:'unbought'}),/It fills in as the refresh reads their disclosures/);
   assert.ok(!rankingsHTML([row('i',{ideology:-50})],{key:'ideology'}).includes('not a finding of wrongdoing'),'Ideology is a position, not a grade');
