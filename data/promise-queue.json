@@ -1,14 +1,14 @@
 {
  "about": "Commitments found in collected statements, linked to the bill each is about and what the person did on it, waiting for review (npm run promises:review). Nothing here counts on the site until it is reviewed. From scripts/find-promises.mjs.",
- "built": "2027-01-01",
+ "built": "2027-01-02",
  "since": 2016,
  "counts": {
-  "statements": 119266,
-  "commitments": 8259,
-  "linked": 511,
-  "onFile": 28,
-  "decided": 353,
-  "queued": 130
+  "statements": 119282,
+  "commitments": 8268,
+  "linked": 525,
+  "onFile": 27,
+  "decided": 356,
+  "queued": 142
  },
  "items": [
   {
@@ -348,200 +348,6 @@
    "title": "Infrastructure Investment and Jobs Act"
   },
   {
-   "id": "cotton|115-s-722|support",
-   "person": "cotton",
-   "bill": "115-s-722",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "I am an original cosponsor of the bill, so it should come as no surprise that I support it.",
-    "context": "Mr. President, today, I speak in favor of the Iran sanctions bill. I am an original cosponsor of the bill, so it should come as no surprise that I support it. My only concern is that we did not pass it sooner.",
-    "date": "2017-06-13",
-    "source": "floor",
-    "src": {
-     "t": "Congressional Record, June 13, 2017: Countering Iran'S Destabilizing Activities Act of 2017",
-     "u": "https://www.govinfo.gov/app/details/CREC-2017-06-13/CREC-2017-06-13-pt1-PgS3440"
-    }
-   },
-   "link": {
-    "how": "named",
-    "via": "title"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "115-s-722",
-     "date": "2017-06-14",
-     "question": "On the Amendment",
-     "what": "To impose sanctions with respect to the Russian Federation and to combat terrorism and illicit financing.",
-     "measure": "S. 722",
-     "chamber": "S",
-     "congress": 115,
-     "session": 1,
-     "number": 144,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00144.htm",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "115-s-722",
-     "date": "2017-06-15",
-     "question": "On the Amendment",
-     "what": "To provide an exception for activities of the National Aeronautics and Space Administration.",
-     "measure": "S. 722",
-     "chamber": "S",
-     "congress": 115,
-     "session": 1,
-     "number": 145,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00145.htm",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "115-s-722",
-     "date": "2017-06-15",
-     "question": "On the Amendment",
-     "what": "To reaffirm the strategic importance of Article 5 of the North Atlantic Treaty to the member nations of the North Atlantic Treaty Organization and its contribution to maintaining stability throughout ",
-     "measure": "S. 722",
-     "chamber": "S",
-     "congress": 115,
-     "session": 1,
-     "number": 146,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00146.htm",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "115-s-722",
-     "date": "2017-06-15",
-     "question": "On Passage of the Bill",
-     "what": "An Act to Provide Congressional Review and to Counter Iranian and Russian Governments' Aggression.",
-     "measure": "S. 722",
-     "chamber": "S",
-     "congress": 115,
-     "session": 1,
-     "number": 147,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00147.htm",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (passage of the bill, Jun 15, 2017), as the statement said they would."
-   },
-   "flags": [],
-   "confidence": "high",
-   "also": [],
-   "name": "Tom Cotton",
-   "measure": "S. 722",
-   "title": "Countering Iran's Destabilizing Activities Act of 2017"
-  },
-  {
-   "id": "wyden|115-s-722|support",
-   "person": "wyden",
-   "bill": "115-s-722",
-   "side": "support",
-   "kind": "promise",
-   "said": {
-    "text": "We will be introducing this commonsense legislation very shortly.",
-    "context": "Again, we have the good fortune to be led by the majority leader, the distinguished Senator from Kentucky, Mr. McConnell. We will be introducing this commonsense legislation very shortly. I yield the floor.",
-    "date": "2017-06-07",
-    "source": "floor",
-    "src": {
-     "t": "Congressional Record, June 7, 2017: Countering Iran'S Destabilizing Activities Act of 2017--Motion to Proceed",
-     "u": "https://www.govinfo.gov/app/details/CREC-2017-06-07/CREC-2017-06-07-pt1-PgS3303-4"
-    }
-   },
-   "link": {
-    "how": "named",
-    "via": "title"
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "115-s-722",
-     "date": "2017-06-07",
-     "question": "On the Cloture Motion",
-     "what": "A bill to impose sanctions with respect to Iran in relation to Iran's ballistic missile program, support for acts of international terrorism, and violations of human rights, and for other purposes.",
-     "measure": "S. 722",
-     "chamber": "S",
-     "congress": 115,
-     "session": 1,
-     "number": 140,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00140.htm",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "115-s-722",
-     "date": "2017-06-14",
-     "question": "On the Amendment",
-     "what": "To impose sanctions with respect to the Russian Federation and to combat terrorism and illicit financing.",
-     "measure": "S. 722",
-     "chamber": "S",
-     "congress": 115,
-     "session": 1,
-     "number": 144,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00144.htm",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "115-s-722",
-     "date": "2017-06-15",
-     "question": "On the Amendment",
-     "what": "To provide an exception for activities of the National Aeronautics and Space Administration.",
-     "measure": "S. 722",
-     "chamber": "S",
-     "congress": 115,
-     "session": 1,
-     "number": 145,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00145.htm",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "115-s-722",
-     "date": "2017-06-15",
-     "question": "On the Amendment",
-     "what": "To reaffirm the strategic importance of Article 5 of the North Atlantic Treaty to the member nations of the North Atlantic Treaty Organization and its contribution to maintaining stability throughout ",
-     "measure": "S. 722",
-     "chamber": "S",
-     "congress": 115,
-     "session": 1,
-     "number": 146,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00146.htm",
-     "vote": "Yea"
-    },
-    {
-     "kind": "vote",
-     "key": "115-s-722",
-     "date": "2017-06-15",
-     "question": "On Passage of the Bill",
-     "what": "An Act to Provide Congressional Review and to Counter Iranian and Russian Governments' Aggression.",
-     "measure": "S. 722",
-     "chamber": "S",
-     "congress": 115,
-     "session": 1,
-     "number": 147,
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00147.htm",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (passage of the bill, Jun 15, 2017), as the statement said they would."
-   },
-   "flags": [],
-   "confidence": "high",
-   "also": [],
-   "name": "Ron Wyden",
-   "measure": "S. 722",
-   "title": "Countering Iran's Destabilizing Activities Act of 2017"
-  },
-  {
    "id": "schiff|115-hr-695|support",
    "person": "schiff",
    "bill": "115-hr-695",
@@ -603,6 +409,386 @@
    "title": "Child Protection Improvements Act of 2017"
   },
   {
+   "id": "boozman|119-hr-11270|support",
+   "person": "boozman",
+   "bill": "119-hr-11270",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Boozman Calls on the Senate to Finish the Job and Pass the Farm Bill",
+    "date": "2026-12-14",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: Boozman Calls on the Senate to Finish the Job and Pass the Farm Bill",
+     "u": "https://www.youtube.com/watch?v=QNrdjjK-Yrg"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 10,
+    "words": [
+     "call",
+     "farm"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "119-hr-11270",
+     "date": "2026-12-14",
+     "question": "On Cloture on the Motion to Proceed",
+     "what": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+     "measure": "H.R. 11270",
+     "chamber": "S",
+     "congress": 119,
+     "session": 2,
+     "number": 307,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00307.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "119-hr-11270",
+     "date": "2026-12-17",
+     "question": "On the Cloture Motion",
+     "what": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+     "measure": "H.R. 11270",
+     "chamber": "S",
+     "congress": 119,
+     "session": 2,
+     "number": 315,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00315.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "119-hr-11270",
+     "date": "2026-12-18",
+     "question": "On Passage of the Bill",
+     "what": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+     "measure": "H.R. 11270",
+     "chamber": "S",
+     "congress": 119,
+     "session": 2,
+     "number": 317,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (passage of the bill, Dec 18, 2026), as the statement said they would."
+   },
+   "flags": [
+    "subject"
+   ],
+   "confidence": "medium",
+   "also": [],
+   "name": "John Boozman",
+   "measure": "H.R. 11270",
+   "title": "Farm, Food, and National Security Act"
+  },
+  {
+   "id": "schatz|119-s-4668|support",
+   "person": "schatz",
+   "bill": "119-s-4668",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Schatz calls on Congress to pass funding bill, protect kids from AI",
+    "date": "2026-12-10",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: Schatz calls on Congress to pass funding bill, protect kids from AI",
+     "u": "https://www.youtube.com/watch?v=xbRYgLmrVuI"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 14.33,
+    "words": [
+     "call",
+     "funding",
+     "protect"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "119-s-4668",
+     "date": "2026-12-20",
+     "question": "On the Cloture Motion",
+     "what": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+     "measure": "S. 4668",
+     "chamber": "S",
+     "congress": 119,
+     "session": 2,
+     "number": 332,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00332.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "119-s-4668",
+     "date": "2026-12-20",
+     "question": "On the Motion",
+     "what": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+     "measure": "S. 4668",
+     "chamber": "S",
+     "congress": 119,
+     "session": 2,
+     "number": 333,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00333.htm",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "partial",
+    "label": "partly kept",
+    "why": "Only a procedural vote so far, and it matches: Yea (motion, Dec 20, 2026)."
+   },
+   "flags": [
+    "procedural",
+    "subject"
+   ],
+   "confidence": "medium",
+   "also": [],
+   "name": "Brian Schatz",
+   "measure": "S. 4668",
+   "title": "Protect College Sports Act"
+  },
+  {
+   "id": "carbajal|119-hr-8730|support",
+   "person": "carbajal",
+   "bill": "119-hr-8730",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "I urge the Senate work quickly to pass this funding bill and ensure Congress has the time to negotiate full-year funding in good faith.",
+    "context": "Today, I voted to keep the government funded. I urge the Senate work quickly to pass this funding bill and ensure Congress has the time to negotiate full-year funding in good faith.",
+    "date": "2026-12-10",
+    "source": "bluesky",
+    "src": {
+     "t": "Bluesky post (@carbajal.house.gov)",
+     "u": "https://bsky.app/profile/carbajal.house.gov/post/3n4bld2jbus2d"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 10,
+    "words": [
+     "urge",
+     "pass"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "119-hr-8730",
+     "date": "2026-12-17",
+     "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+     "what": "Connected Vehicle Security Act",
+     "measure": "H.R. 8730",
+     "chamber": "H",
+     "congress": 119,
+     "session": 2,
+     "number": 380,
+     "url": "https://clerk.house.gov/Votes/2026380",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (motion to suspend the rules and concur in the senate amendments, Dec 17, 2026), as the statement said they would."
+   },
+   "flags": [
+    "subject"
+   ],
+   "confidence": "medium",
+   "also": [],
+   "name": "Salud O. Carbajal",
+   "measure": "H.R. 8730",
+   "title": "Connected Vehicle Security Act"
+  },
+  {
+   "id": "delauro|119-hr-11270|support",
+   "person": "delauro",
+   "bill": "119-hr-11270",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "I strongly support the bipartisan Farm Bill agreement that would protect the SNAP benefits of millions of Americans.",
+    "context": "I strongly support the bipartisan Farm Bill agreement that would protect the SNAP benefits of millions of Americans. Republican leadership must bring this to the floor & Congress shouldn’t leave town until we get it done.",
+    "date": "2026-12-09",
+    "source": "bluesky",
+    "src": {
+     "t": "Bluesky post (@delauro.house.gov)",
+     "u": "https://bsky.app/profile/delauro.house.gov/post/3n4aunofyjc2p"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 15,
+    "words": [
+     "snap",
+     "farm"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "119-hr-11270",
+     "date": "2026-12-11",
+     "question": "On Passage",
+     "what": "Farm, Food, and National Security Act",
+     "measure": "H.R. 11270",
+     "chamber": "H",
+     "congress": 119,
+     "session": 2,
+     "number": 355,
+     "url": "https://clerk.house.gov/Votes/2026355",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (passage, Dec 11, 2026), as the statement said they would."
+   },
+   "flags": [
+    "subject"
+   ],
+   "confidence": "medium",
+   "also": [],
+   "name": "Rosa L. DeLauro",
+   "measure": "H.R. 11270",
+   "title": "Farm, Food, and National Security Act"
+  },
+  {
+   "id": "mccollum|119-s-4668|support",
+   "person": "mccollum",
+   "bill": "119-s-4668",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Rep. McCollum Statement on Short Term Bipartisan Continuing Resolution Mr. Speaker, I rise in support of the short-term bipartisan Continuing Resolution and full year funding bills for Military Construction, Veterans Affairs, and Related Agencies and the Legislative Branch that are pending on the H…",
+    "context": "Rep. McCollum Statement on Short Term Bipartisan Continuing Resolution. Rep. McCollum Statement on Short Term Bipartisan Continuing Resolution Mr. Speaker, I rise in support of the short-term bipartisan Continuing Resolution and full year funding bills for Military Construction, Veterans Affairs, and Related Agencies and the Legislative Branch that are pending on the H…",
+    "date": "2026-12-09",
+    "source": "press",
+    "src": {
+     "t": "Press release: Rep. McCollum Statement on Short Term Bipartisan Continuing Resolution",
+     "u": "https://mccollum.house.gov/media/statements-record/rep-mccollum-statement-short-term-bipartisan-continuing-resolution"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 9.73,
+    "words": [
+     "statement",
+     "funding"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "119-s-4668",
+     "date": "2026-12-15",
+     "question": "On Motion to Commit",
+     "what": "Protect College Sports Act",
+     "measure": "S. 4668",
+     "chamber": "H",
+     "congress": 119,
+     "session": 2,
+     "number": 363,
+     "url": "https://clerk.house.gov/Votes/2026363",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "119-s-4668",
+     "date": "2026-12-15",
+     "question": "On Passage",
+     "what": "Protect College Sports Act",
+     "measure": "S. 4668",
+     "chamber": "H",
+     "congress": 119,
+     "session": 2,
+     "number": 364,
+     "url": "https://clerk.house.gov/Votes/2026364",
+     "vote": "Nay"
+    }
+   ],
+   "draft": {
+    "assessment": "contradiction",
+    "label": "broken",
+    "why": "Voted Nay (passage, Dec 15, 2026), the opposite of the statement."
+   },
+   "flags": [
+    "subject"
+   ],
+   "confidence": "medium",
+   "also": [],
+   "name": "Betty McCollum",
+   "measure": "S. 4668",
+   "title": "Protect College Sports Act"
+  },
+  {
+   "id": "ntorres|119-hr-11270|support",
+   "person": "ntorres",
+   "bill": "119-hr-11270",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Congresswoman Torres Urges Immediate Action on Supplemental Nutrition Assistance Program (SNAP)",
+    "date": "2026-12-07",
+    "source": "press",
+    "src": {
+     "t": "Press release: Congresswoman Torres Urges Immediate Action on Supplemental Nutrition Assistance Program (SNAP)",
+     "u": "https://torres.house.gov/media-center/press-releases/congresswoman-torres-urges-immediate-action-on-supplemental-nutrition-assistance-program-snap"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 18.04,
+    "words": [
+     "snap",
+     "action",
+     "program"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "119-hr-11270",
+     "date": "2026-12-11",
+     "question": "On Passage",
+     "what": "Farm, Food, and National Security Act",
+     "measure": "H.R. 11270",
+     "chamber": "H",
+     "congress": 119,
+     "session": 2,
+     "number": 355,
+     "url": "https://clerk.house.gov/Votes/2026355",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (passage, Dec 11, 2026), as the statement said they would."
+   },
+   "flags": [
+    "subject"
+   ],
+   "confidence": "medium",
+   "also": [],
+   "name": "Norma J. Torres",
+   "measure": "H.R. 11270",
+   "title": "Farm, Food, and National Security Act"
+  },
+  {
    "id": "pressley|119-hr-185|support",
    "person": "pressley",
    "bill": "119-hr-185",
@@ -620,7 +806,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 14.46,
+    "score": 14.42,
     "words": [
      "epstein",
      "transparency"
@@ -674,7 +860,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 19.46,
+    "score": 19.42,
     "words": [
      "epstein",
      "file",
@@ -729,7 +915,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 19.46,
+    "score": 19.42,
     "words": [
      "epstein",
      "file",
@@ -784,7 +970,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 19.46,
+    "score": 19.42,
     "words": [
      "epstein",
      "file",
@@ -853,7 +1039,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 19.46,
+    "score": 19.42,
     "words": [
      "epstein",
      "file",
@@ -922,7 +1108,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 8.65,
+    "score": 8.77,
     "words": [
      "permitting",
      "energy"
@@ -976,7 +1162,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 12.86,
+    "score": 13.08,
     "words": [
      "permitting",
      "reform",
@@ -1039,7 +1225,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 8.65,
+    "score": 8.77,
     "words": [
      "permitting",
      "energy"
@@ -1194,6 +1380,60 @@
    "title": "Banning Congressional, Presidential and Judicial Stock Trading Act"
   },
   {
+   "id": "grassley|119-hr-11270|support",
+   "person": "grassley",
+   "bill": "119-hr-11270",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Grassley Calls for Budget Reform Following Stunning 2026 Federal Budget Deficit",
+    "date": "2026-11-16",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: Grassley Calls for Budget Reform Following Stunning 2026 Federal Budget Deficit",
+     "u": "https://www.youtube.com/watch?v=2hme1MRIe_s"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 9.32,
+    "words": [
+     "call",
+     "reform"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "119-hr-11270",
+     "date": "2026-12-14",
+     "question": "On Cloture on the Motion to Proceed",
+     "what": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+     "measure": "H.R. 11270",
+     "chamber": "S",
+     "congress": 119,
+     "session": 2,
+     "number": 307,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00307.htm",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "partial",
+    "label": "partly kept",
+    "why": "Only a procedural vote so far, and it matches: Yea (cloture on the motion to proceed, Dec 14, 2026)."
+   },
+   "flags": [
+    "procedural",
+    "subject"
+   ],
+   "confidence": "medium",
+   "also": [],
+   "name": "Chuck Grassley",
+   "measure": "H.R. 11270",
+   "title": "Farm, Food, and National Security Act"
+  },
+  {
    "id": "merkley|119-hr-2347|oppose",
    "person": "merkley",
    "bill": "119-hr-2347",
@@ -1210,7 +1450,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 9.21,
+    "score": 9.32,
     "words": [
      "permitting",
      "reform"
@@ -1308,169 +1548,6 @@
     }
    ],
    "name": "Jeff Merkley",
-   "measure": "H.R. 2347",
-   "title": "Bipartisan American Affordability and Jobs Act of 2026"
-  },
-  {
-   "id": "pallone|119-hr-2347|support",
-   "person": "pallone",
-   "bill": "119-hr-2347",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Mr. Speaker, I thank our Energy Subcommittee ranking member, Ms. Castor, for her leadership on this bill, and I urge my colleagues to support it.",
-    "context": "This is a commonsense bill that we should all support. Mr. Speaker, I thank our Energy Subcommittee ranking member, Ms. Castor, for her leadership on this bill, and I urge my colleagues to support it. Mr. Speaker, I reserve the balance of my time.",
-    "date": "2026-11-09",
-    "source": "floor",
-    "src": {
-     "t": "Congressional Record, November 9, 2026: Department of Energy Nuclear Transparency Act",
-     "u": "https://www.govinfo.gov/app/details/CREC-2026-11-09/CREC-2026-11-09-pt1-PgH6099"
-    }
-   },
-   "link": {
-    "how": "subject",
-    "score": 8.5,
-    "words": [
-     "nuclear",
-     "energy"
-    ]
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "119-hr-2347",
-     "date": "2026-12-01",
-     "vote": "Nay",
-     "question": "On motion to concur in the Senate amendment",
-     "what": "Bipartisan American Affordability and Jobs Act of 2026",
-     "measure": "H.R. 2347",
-     "chamber": "H",
-     "congress": 119,
-     "session": 2,
-     "number": 332,
-     "url": "https://clerk.house.gov/Votes/2026332"
-    }
-   ],
-   "draft": {
-    "assessment": "contradiction",
-    "label": "broken",
-    "why": "Voted Nay (motion to concur in the senate amendment, Dec 1, 2026), the opposite of the statement."
-   },
-   "flags": [
-    "subject"
-   ],
-   "confidence": "medium",
-   "also": [],
-   "name": "Frank Pallone, Jr.",
-   "measure": "H.R. 2347",
-   "title": "Bipartisan American Affordability and Jobs Act of 2026"
-  },
-  {
-   "id": "palmer|119-hr-2347|support",
-   "person": "palmer",
-   "bill": "119-hr-2347",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "Mr. Speaker, I rise in support of the bill from the gentlewoman from Florida (Ms. Castor).",
-    "context": "Mr. Speaker, I rise in support of the bill from the gentlewoman from Florida (Ms. Castor). The Department of Energy is increasingly authorizing test and demonstration reactors, and that is a good way to speed up innovation.",
-    "date": "2026-11-09",
-    "source": "floor",
-    "src": {
-     "t": "Congressional Record, November 9, 2026: Department of Energy Nuclear Transparency Act",
-     "u": "https://www.govinfo.gov/app/details/CREC-2026-11-09/CREC-2026-11-09-pt1-PgH6099"
-    }
-   },
-   "link": {
-    "how": "subject",
-    "score": 13.5,
-    "words": [
-     "speed",
-     "nuclear",
-     "energy"
-    ]
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "119-hr-2347",
-     "date": "2026-12-01",
-     "vote": "Yea",
-     "question": "On motion to concur in the Senate amendment",
-     "what": "Bipartisan American Affordability and Jobs Act of 2026",
-     "measure": "H.R. 2347",
-     "chamber": "H",
-     "congress": 119,
-     "session": 2,
-     "number": 332,
-     "url": "https://clerk.house.gov/Votes/2026332"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would."
-   },
-   "flags": [
-    "subject"
-   ],
-   "confidence": "medium",
-   "also": [],
-   "name": "Gary J. Palmer",
-   "measure": "H.R. 2347",
-   "title": "Bipartisan American Affordability and Jobs Act of 2026"
-  },
-  {
-   "id": "castor|119-hr-2347|support",
-   "person": "castor",
-   "bill": "119-hr-2347",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "I urge everyone, all of my colleagues, to support this bipartisan bill.",
-    "context": "I appreciate my Republican colleagues for working with me on this bill to advance it in a bipartisan manner. I urge everyone, all of my colleagues, to support this bipartisan bill.",
-    "date": "2026-11-09",
-    "source": "floor",
-    "src": {
-     "t": "Congressional Record, November 9, 2026: Department of Energy Nuclear Transparency Act",
-     "u": "https://www.govinfo.gov/app/details/CREC-2026-11-09/CREC-2026-11-09-pt1-PgH6099"
-    }
-   },
-   "link": {
-    "how": "subject",
-    "score": 8.5,
-    "words": [
-     "nuclear",
-     "energy"
-    ]
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "119-hr-2347",
-     "date": "2026-12-01",
-     "vote": "Yea",
-     "question": "On motion to concur in the Senate amendment",
-     "what": "Bipartisan American Affordability and Jobs Act of 2026",
-     "measure": "H.R. 2347",
-     "chamber": "H",
-     "congress": 119,
-     "session": 2,
-     "number": 332,
-     "url": "https://clerk.house.gov/Votes/2026332"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (motion to concur in the senate amendment, Dec 1, 2026), as the statement said they would."
-   },
-   "flags": [
-    "subject"
-   ],
-   "confidence": "medium",
-   "also": [],
-   "name": "Kathy Castor",
    "measure": "H.R. 2347",
    "title": "Bipartisan American Affordability and Jobs Act of 2026"
   },
@@ -1588,7 +1665,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 8.1,
+    "score": 8.29,
     "words": [
      "funding",
      "appropriation"
@@ -1683,7 +1760,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 9.59,
+    "score": 9.75,
     "words": [
      "war powers",
      "power"
@@ -1726,6 +1803,159 @@
    "name": "James R. Walkinshaw",
    "measure": "H.Con.Res. 40",
    "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran."
+  },
+  {
+   "id": "sanders|119-hr-7148|oppose",
+   "person": "sanders",
+   "bill": "119-hr-7148",
+   "side": "oppose",
+   "kind": "promise",
+   "said": {
+    "text": "I will vote NO on the upcoming spending bill to fund Trump's domestic army.",
+    "context": "At a time when ICE is rounding up 5-year-olds, terrorizing communities and killing American citizens, the last thing we should be doing is increasing its funding. I will vote NO on the upcoming spending bill to fund Trump's domestic army.",
+    "date": "2026-01-23",
+    "source": "bluesky",
+    "src": {
+     "t": "Bluesky post (@sanders.senate.gov)",
+     "u": "https://bsky.app/profile/sanders.senate.gov/post/3md4jygepcc2v"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 12.79,
+    "words": [
+     "funding",
+     "fund",
+     "community"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "119-hr-7148",
+     "date": "2026-01-29",
+     "question": "On Cloture on the Motion to Proceed",
+     "what": "A bill making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",
+     "measure": "H.R. 7148",
+     "chamber": "S",
+     "congress": 119,
+     "session": 2,
+     "number": 13,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00013.htm",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "119-hr-7148",
+     "date": "2026-01-30",
+     "question": "On the Amendment",
+     "what": "To eliminate funding for refugee and entrant assistance.",
+     "measure": "H.R. 7148",
+     "chamber": "S",
+     "congress": 119,
+     "session": 2,
+     "number": 14,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00014.htm",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "119-hr-7148",
+     "date": "2026-01-30",
+     "question": "On the Motion to Table",
+     "what": "To strike all earmarks.",
+     "measure": "H.R. 7148",
+     "chamber": "S",
+     "congress": 119,
+     "session": 2,
+     "number": 15,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00015.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "119-hr-7148",
+     "date": "2026-01-30",
+     "question": "On the Motion to Table",
+     "what": "To strike the earmark for the Community and Training Center by the New Immigrant Community Empowerment.",
+     "measure": "H.R. 7148",
+     "chamber": "S",
+     "congress": 119,
+     "session": 2,
+     "number": 16,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00016.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "119-hr-7148",
+     "date": "2026-01-30",
+     "question": "On the Motion to Table",
+     "what": "To eliminate funding for the United States African Development Foundation.",
+     "measure": "H.R. 7148",
+     "chamber": "S",
+     "congress": 119,
+     "session": 2,
+     "number": 17,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00017.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "119-hr-7148",
+     "date": "2026-01-30",
+     "question": "On the Amendment",
+     "what": "To rescind certain amounts appropriated for U.S. Immigration and Customs Enforcement and certain changes to Medicaid.",
+     "measure": "H.R. 7148",
+     "chamber": "S",
+     "congress": 119,
+     "session": 2,
+     "number": 18,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00018.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "119-hr-7148",
+     "date": "2026-01-30",
+     "question": "On the Motion",
+     "what": "To prevent the deferral or rescission of appropriations within 90 days of their expiration.",
+     "measure": "H.R. 7148",
+     "chamber": "S",
+     "congress": 119,
+     "session": 2,
+     "number": 19,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00019.htm",
+     "vote": "Yea"
+    },
+    {
+     "kind": "vote",
+     "key": "119-hr-7148",
+     "date": "2026-01-30",
+     "question": "On Passage of the Bill",
+     "what": "A bill making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",
+     "measure": "H.R. 7148",
+     "chamber": "S",
+     "congress": 119,
+     "session": 2,
+     "number": 20,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00020.htm",
+     "vote": "Nay"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Nay (passage of the bill, Jan 30, 2026), as the statement said they would."
+   },
+   "flags": [
+    "subject"
+   ],
+   "confidence": "medium",
+   "also": [],
+   "name": "Bernard Sanders",
+   "measure": "H.R. 7148",
+   "title": "Consolidated Appropriations Act, 2026"
   },
   {
    "id": "kennedy|119-pn-72611|support",
@@ -1811,9 +2041,10 @@
    },
    "link": {
     "how": "subject",
-    "score": 13.1,
+    "score": 18.29,
     "words": [
      "funding",
+     "package",
      "regular",
      "appropriation"
     ]
@@ -1907,7 +2138,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 24.29,
+    "score": 24.53,
     "words": [
      "health care",
      "petition",
@@ -2114,11 +2345,11 @@
    },
    "link": {
     "how": "subject",
-    "score": 15.91,
+    "score": 16.28,
     "words": [
      "funding",
-     "veteran",
-     "appropriation"
+     "appropriation",
+     "veteran"
     ]
    },
    "did": [
@@ -2322,14 +2553,14 @@
    },
    "link": {
     "how": "subject",
-    "score": 23.94,
+    "score": 24.56,
     "words": [
      "funding",
      "construction",
      "military",
      "affair",
-     "veteran",
-     "appropriation"
+     "appropriation",
+     "veteran"
     ]
    },
    "did": [
@@ -2407,7 +2638,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 7.3,
+    "score": 7.64,
     "words": [
      "interior",
      "secretary"
@@ -2474,7 +2705,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 9.17,
+    "score": 9.35,
     "words": [
      "proposal",
      "budget"
@@ -2625,12 +2856,12 @@
    },
    "link": {
     "how": "subject",
-    "score": 22.2,
+    "score": 22.65,
     "words": [
      "social security",
      "social",
-     "benefit",
      "funding",
+     "benefit",
      "security"
     ]
    },
@@ -2752,7 +2983,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 9.53,
+    "score": 9.64,
     "words": [
      "border"
     ]
@@ -2805,7 +3036,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 7.88,
+    "score": 8.18,
     "words": [
      "supplemental",
      "security"
@@ -2859,7 +3090,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 12.65,
+    "score": 12.88,
     "words": [
      "border",
      "security"
@@ -2954,7 +3185,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 9.07,
+    "score": 9.35,
     "words": [
      "employer",
      "standard"
@@ -3049,7 +3280,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 9.57,
+    "score": 9.73,
     "words": [
      "funding"
     ]
@@ -3166,10 +3397,10 @@
    },
    "link": {
     "how": "subject",
-    "score": 9.4,
+    "score": 9.66,
     "words": [
-     "center",
-     "medical"
+     "medical",
+     "center"
     ]
    },
    "did": [
@@ -3274,7 +3505,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 9.57,
+    "score": 9.73,
     "words": [
      "funding"
     ]
@@ -3417,7 +3648,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 12.34,
+    "score": 12.64,
     "words": [
      "funding",
      "assistance",
@@ -3641,6 +3872,73 @@
    "title": "For the People Act of 2021"
   },
   {
+   "id": "beatty|117-hr-1319|support",
+   "person": "beatty",
+   "bill": "117-hr-1319",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "We Must Help Our Fellow Americans | Beatty Supports Budget Reconciliation Bill",
+    "date": "2021-02-03",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: We Must Help Our Fellow Americans | Beatty Supports Budget Reconciliation Bill",
+     "u": "https://www.youtube.com/watch?v=Fm0ZR9Z5pz0"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 14.35,
+    "words": [
+     "reconciliation",
+     "budget"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "117-hr-1319",
+     "date": "2021-02-27",
+     "question": "On Motion to Recommit",
+     "what": "American Rescue Plan Act",
+     "measure": "H.R. 1319",
+     "chamber": "H",
+     "congress": 117,
+     "session": 1,
+     "number": 48,
+     "url": "https://clerk.house.gov/Votes/202148",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "117-hr-1319",
+     "date": "2021-02-27",
+     "question": "On Passage",
+     "what": "American Rescue Plan Act",
+     "measure": "H.R. 1319",
+     "chamber": "H",
+     "congress": 117,
+     "session": 1,
+     "number": 49,
+     "url": "https://clerk.house.gov/Votes/202149",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (passage, Feb 27, 2021), as the statement said they would."
+   },
+   "flags": [
+    "subject"
+   ],
+   "confidence": "medium",
+   "also": [],
+   "name": "Joyce Beatty",
+   "measure": "H.R. 1319",
+   "title": "American Rescue Plan Act of 2021"
+  },
+  {
    "id": "wicker|116-pn-2252|support",
    "person": "wicker",
    "bill": "116-pn-2252",
@@ -3808,7 +4106,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 11.76,
+    "score": 12.05,
     "words": [
      "funding",
      "energy",
@@ -4008,7 +4306,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 12.98,
+    "score": 13.33,
     "words": [
      "barr",
      "attorney",
@@ -4076,7 +4374,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 13.95,
+    "score": 14.11,
     "words": [
      "bowman",
      "governor",
@@ -4144,7 +4442,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 7.91,
+    "score": 8.02,
     "words": [
      "agriculture",
      "program"
@@ -4295,7 +4593,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 9.44,
+    "score": 9.61,
     "words": [
      "funding",
      "continuing"
@@ -4931,6 +5229,79 @@
    "title": "Epstein Files Transparency Act II"
   },
   {
+   "id": "blumenthal|119-sres-979|support",
+   "person": "blumenthal",
+   "bill": "119-sres-979",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "I urge my colleagues to vote yes on this resolution if we want to continue to remain a beacon of opportunity and hope for the world.",
+    "context": "It cannot impose these draconian, arbitrary, disingenuous regulations that discourage the best and the brightest from coming to our country. I urge my colleagues to vote yes on this resolution if we want to continue to remain a beacon of opportunity and hope for the world. I yield the floor. ____________________",
+    "date": "2026-12-01",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, December 1, 2026: Congressional Review Act (Executive Calendar)",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgS5871-3"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 10,
+    "words": [
+     "calendar",
+     "executive"
+    ],
+    "others": [
+     "119-hr-2913"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "119-sres-979",
+     "date": "2026-12-03",
+     "question": "On the Cloture Motion",
+     "what": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
+     "measure": "S.Res. 979",
+     "chamber": "S",
+     "congress": 119,
+     "session": 2,
+     "number": 293,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00293.htm",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "119-sres-979",
+     "date": "2026-12-07",
+     "question": "On the Resolution",
+     "what": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
+     "measure": "S.Res. 979",
+     "chamber": "S",
+     "congress": 119,
+     "session": 2,
+     "number": 294,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00294.htm",
+     "vote": "Nay"
+    }
+   ],
+   "draft": {
+    "assessment": "contradiction",
+    "label": "broken",
+    "why": "Voted Nay (resolution, Dec 7, 2026), the opposite of the statement."
+   },
+   "flags": [
+    "conditional",
+    "subject",
+    "others"
+   ],
+   "confidence": "low",
+   "also": [],
+   "name": "Richard Blumenthal",
+   "measure": "S.Res. 979",
+   "title": ""
+  },
+  {
    "id": "khanna|119-hr-4405|support",
    "person": "khanna",
    "bill": "119-hr-4405",
@@ -5080,8 +5451,9 @@
    },
    "link": {
     "how": "subject",
-    "score": 9.05,
+    "score": 14.39,
     "words": [
+     "call",
      "increase",
      "protect"
     ]
@@ -5149,7 +5521,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 19.43,
+    "score": 19.6,
     "words": [
      "athlete",
      "sport",
@@ -5207,58 +5579,62 @@
    "title": "Protect College Sports Act"
   },
   {
-   "id": "whitehouse|119-s-5848|support",
-   "person": "whitehouse",
-   "bill": "119-s-5848",
+   "id": "stansbury|119-hr-8730|support",
+   "person": "stansbury",
+   "bill": "119-hr-8730",
    "side": "support",
-   "kind": "promise",
+   "kind": "stance",
    "said": {
-    "text": "And with our new majorities, we will be in a very good position to make sure that if things go wrong, we will be able to put that back right again so that this bill is implemented in the way that we intended.",
-    "context": "One of the things that I take confidence in is that events will soon prove who was right. And with our new majorities, we will be in a very good position to make sure that if things go wrong, we will be able to put that back right again so that this bill is implemented in the way that we intended. But I will close by saying that we were an odd assembly of Senators to make this work, and one of the key elements in making it work was the commitment of the Senator from West Virginia to an extremely honorable process and an extremely honorable relationship, even across some pretty broad disagreements.",
-    "date": "2026-11-20",
+    "text": "Mr. Speaker, I thank my colleagues across the aisle for working with us on this critical investment in American science, and I urge our colleagues to support this bill.",
+    "context": "At a time when demand for critical minerals is growing and the need for energy resources is greater than ever, finding sustainable resources and using science is critical to preserving our resources. Mr. Speaker, I thank my colleagues across the aisle for working with us on this critical investment in American science, and I urge our colleagues to support this bill. Mr. Speaker, I reserve the balance of my time.",
+    "date": "2026-11-17",
     "source": "floor",
     "src": {
-     "t": "Congressional Record, November 20, 2026: Bipartisan American Affordability and Jobs Act of 2026 (Executive Calendar)",
-     "u": "https://www.govinfo.gov/app/details/CREC-2026-11-20/CREC-2026-11-20-pt1-PgS5832-4"
+     "t": "Congressional Record, November 17, 2026: Earth Mri Reauthorization Act of 2026",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-11-17/CREC-2026-11-17-pt1-PgH6244"
     }
    },
    "link": {
     "how": "subject",
     "score": 10,
     "words": [
-     "affordability",
-     "jobs"
+     "urge",
+     "critical"
     ],
     "others": [
-     "119-sres-979"
+     "119-hr-9640"
     ]
    },
    "did": [
     {
-     "kind": "cosponsored",
-     "key": "119-s-5848",
-     "date": "2026-12-03",
-     "what": "A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes.",
-     "measure": "S. 5848",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5848"
+     "kind": "vote",
+     "key": "119-hr-8730",
+     "date": "2026-12-17",
+     "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+     "what": "Connected Vehicle Security Act",
+     "measure": "H.R. 8730",
+     "chamber": "H",
+     "congress": 119,
+     "session": 2,
+     "number": 380,
+     "url": "https://clerk.house.gov/Votes/2026380",
+     "vote": "Yea"
     }
    ],
    "draft": {
-    "assessment": "pending",
-    "label": "no vote on it yet",
-    "why": "No vote on it yet; they cosponsored it on Dec 3, 2026."
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (motion to suspend the rules and concur in the senate amendments, Dec 17, 2026), as the statement said they would."
    },
    "flags": [
-    "conditional",
     "subject",
-    "others",
-    "sponsor-only"
+    "others"
    ],
    "confidence": "low",
    "also": [],
-   "name": "Sheldon Whitehouse",
-   "measure": "S. 5848",
-   "title": "A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes."
+   "name": "Melanie A. Stansbury",
+   "measure": "H.R. 8730",
+   "title": "Connected Vehicle Security Act"
   },
   {
    "id": "takano|119-hr-9237|oppose",
@@ -5328,7 +5704,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 17.65,
+    "score": 17.98,
     "words": [
      "received",
      "nuclear",
@@ -5684,7 +6060,7 @@
    "also": [],
    "name": "Juan Vargas",
    "measure": "S.Con.Res. 33",
-   "title": ""
+   "title": "A concurrent resolution setting forth the congressional budget for the United States Government for fiscal year 2026 and setting forth the appropriate budgetary levels for fiscal years 2027 through 2035."
   },
   {
    "id": "courtney|119-hconres-40|support",
@@ -5703,7 +6079,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 13.95,
+    "score": 14.27,
     "words": [
      "war powers",
      "power",
@@ -5762,7 +6138,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 13.9,
+    "score": 14.14,
     "words": [
      "israel",
      "sale",
@@ -5823,7 +6199,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 17.27,
+    "score": 17.54,
     "words": [
      "medicaid",
      "fund",
@@ -5920,7 +6296,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 9.12,
+    "score": 9.2,
     "words": [
      "terminate",
      "military"
@@ -5989,7 +6365,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 19.59,
+    "score": 19.75,
     "words": [
      "venezuela",
      "war powers",
@@ -7311,6 +7687,54 @@
    "title": "One Big Beautiful Bill Act"
   },
   {
+   "id": "sewell|119-hr-2550|support",
+   "person": "sewell",
+   "bill": "119-hr-2550",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Rep. Sewell Introduces Legislation to Protect Access to Ambulance Services in Rural Communities",
+    "date": "2025-03-28",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: Rep. Sewell Introduces Legislation to Protect Access to Ambulance Services in Rural Communities",
+     "u": "https://www.youtube.com/watch?v=hotaME5oxV0"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 7.63,
+    "words": [
+     "protect",
+     "service"
+    ]
+   },
+   "did": [
+    {
+     "kind": "cosponsored",
+     "key": "119-hr-2550",
+     "date": "2025-04-09",
+     "what": "Protect America's Workforce Act",
+     "measure": "H.R. 2550",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/2550"
+    }
+   ],
+   "draft": {
+    "assessment": "pending",
+    "label": "no vote on it yet",
+    "why": "No vote on it yet; they cosponsored it on Apr 9, 2025."
+   },
+   "flags": [
+    "subject",
+    "sponsor-only"
+   ],
+   "confidence": "low",
+   "also": [],
+   "name": "Terri A. Sewell",
+   "measure": "H.R. 2550",
+   "title": "Protect America's Workforce Act"
+  },
+  {
    "id": "taylor|119-hr-22|support",
    "person": "taylor",
    "bill": "119-hr-22",
@@ -7328,7 +7752,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 9.87,
+    "score": 10,
     "words": [
      "allow",
      "summary"
@@ -7376,7 +7800,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 9.53,
+    "score": 9.64,
     "words": [
      "border"
     ],
@@ -7433,7 +7857,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 12.97,
+    "score": 13.24,
     "words": [
      "israel",
      "security"
@@ -7595,7 +8019,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 9.98,
+    "score": 10,
     "words": [
      "loan",
      "student"
@@ -7749,77 +8173,6 @@
    "name": "Jeff Merkley",
    "measure": "S. 2747",
    "title": "Freedom to Vote Act"
-  },
-  {
-   "id": "beatty|117-hr-1319|support",
-   "person": "beatty",
-   "bill": "117-hr-1319",
-   "side": "support",
-   "kind": "stance",
-   "said": {
-    "text": "We Must Help Our Fellow Americans | Beatty Supports Budget Reconciliation Bill",
-    "date": "2021-02-03",
-    "source": "youtube",
-    "src": {
-     "t": "YouTube video: We Must Help Our Fellow Americans | Beatty Supports Budget Reconciliation Bill",
-     "u": "https://www.youtube.com/watch?v=Fm0ZR9Z5pz0"
-    }
-   },
-   "link": {
-    "how": "subject",
-    "score": 14.17,
-    "words": [
-     "reconciliation",
-     "budget"
-    ],
-    "others": [
-     "117-hres-166"
-    ]
-   },
-   "did": [
-    {
-     "kind": "vote",
-     "key": "117-hr-1319",
-     "date": "2021-02-27",
-     "question": "On Motion to Recommit",
-     "what": "American Rescue Plan Act",
-     "measure": "H.R. 1319",
-     "chamber": "H",
-     "congress": 117,
-     "session": 1,
-     "number": 48,
-     "url": "https://clerk.house.gov/Votes/202148",
-     "vote": "Nay"
-    },
-    {
-     "kind": "vote",
-     "key": "117-hr-1319",
-     "date": "2021-02-27",
-     "question": "On Passage",
-     "what": "American Rescue Plan Act",
-     "measure": "H.R. 1319",
-     "chamber": "H",
-     "congress": 117,
-     "session": 1,
-     "number": 49,
-     "url": "https://clerk.house.gov/Votes/202149",
-     "vote": "Yea"
-    }
-   ],
-   "draft": {
-    "assessment": "consistent",
-    "label": "kept",
-    "why": "Voted Yea (passage, Feb 27, 2021), as the statement said they would."
-   },
-   "flags": [
-    "subject",
-    "others"
-   ],
-   "confidence": "low",
-   "also": [],
-   "name": "Joyce Beatty",
-   "measure": "H.R. 1319",
-   "title": "American Rescue Plan Act of 2021"
   },
   {
    "id": "mcclintock|116-hr-7120|oppose",
@@ -8667,7 +9020,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 10.69,
+    "score": 11.19,
     "words": [
      "increase",
      "defense",
@@ -8820,6 +9173,106 @@
    "title": "Public Safety Officers' Benefits Improvement Act of 2016"
   },
   {
+   "id": "fry|119-hr-3100|support",
+   "person": "fry",
+   "bill": "119-hr-3100",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Mr. Speaker, much like the gentleman from Maryland, I also urge my colleagues to support H.R. 3100.",
+    "context": "Mr. Speaker, I urge all Members to support this bill, and I reserve the balance of my time. Mr. Speaker, much like the gentleman from Maryland, I also urge my colleagues to support H.R. 3100. This is a commonsense fix to something we should be doing, and most people think that it is being done right now.",
+    "date": "2026-11-30",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, November 30, 2026: Comprehensive Health and Integrity in Licensing and Documentation Act of 2026",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-11-30/CREC-2026-11-30-pt1-PgH6361"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "119-hr-3100",
+     "date": "2026-11-30",
+     "question": "On Motion to Suspend the Rules and Pass, as Amended",
+     "what": "CHILD Act",
+     "measure": "H.R. 3100",
+     "chamber": "H",
+     "congress": 119,
+     "session": 2,
+     "number": 329,
+     "url": "https://clerk.house.gov/Votes/2026329",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (motion to suspend the rules and pass, as amended, Nov 30, 2026), as the statement said they would."
+   },
+   "flags": [
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "high",
+   "also": [],
+   "name": "Russell Fry",
+   "measure": "H.R. 3100",
+   "title": "CHILD Act"
+  },
+  {
+   "id": "raskin|119-hr-3100|support",
+   "person": "raskin",
+   "bill": "119-hr-3100",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Mr. Speaker, I rise in support of the Comprehensive Health and Integrity in Licensing and Documentation Act, or the CHILD Act.",
+    "context": "Mr. Speaker, I yield myself such time as I may consume. Mr. Speaker, I rise in support of the Comprehensive Health and Integrity in Licensing and Documentation Act, or the CHILD Act. Right now, under the National Child Protection Act, qualified entities that provide services to children, the elderly, and disabled people can request background checks for their employees and their volunteers, but that same authority does not extend to private contractors or people these organizations license or certify to provide care.",
+    "date": "2026-11-30",
+    "source": "floor",
+    "src": {
+     "t": "Congressional Record, November 30, 2026: Comprehensive Health and Integrity in Licensing and Documentation Act of 2026",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-11-30/CREC-2026-11-30-pt1-PgH6361"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "119-hr-3100",
+     "date": "2026-11-30",
+     "question": "On Motion to Suspend the Rules and Pass, as Amended",
+     "what": "CHILD Act",
+     "measure": "H.R. 3100",
+     "chamber": "H",
+     "congress": 119,
+     "session": 2,
+     "number": 329,
+     "url": "https://clerk.house.gov/Votes/2026329",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (motion to suspend the rules and pass, as amended, Nov 30, 2026), as the statement said they would."
+   },
+   "flags": [
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "high",
+   "also": [],
+   "name": "Jamie Raskin",
+   "measure": "H.R. 3100",
+   "title": "CHILD Act"
+  },
+  {
    "id": "higgins|119-hr-2102|support",
    "person": "higgins",
    "bill": "119-hr-2102",
@@ -8868,6 +9321,69 @@
    "name": "Clay Higgins",
    "measure": "H.R. 2102",
    "title": "Major Richard Star Act"
+  },
+  {
+   "id": "allen|119-hr-4626|support",
+   "person": "allen",
+   "bill": "119-hr-4626",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Rep. Allen Urges Support for the Home Appliance Protection and Affordability Act",
+    "date": "2026-02-24",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: Rep. Allen Urges Support for the Home Appliance Protection and Affordability Act",
+     "u": "https://www.youtube.com/watch?v=a0wgGgN8V-4"
+    }
+   },
+   "link": {
+    "how": "named"
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "119-hr-4626",
+     "date": "2026-02-24",
+     "question": "On Motion to Recommit",
+     "what": "Don’t Mess With My Home Appliances Act",
+     "measure": "H.R. 4626",
+     "chamber": "H",
+     "congress": 119,
+     "session": 2,
+     "number": 75,
+     "url": "https://clerk.house.gov/Votes/202675",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "119-hr-4626",
+     "date": "2026-02-24",
+     "question": "On Passage",
+     "what": "Don’t Mess With My Home Appliances Act",
+     "measure": "H.R. 4626",
+     "chamber": "H",
+     "congress": 119,
+     "session": 2,
+     "number": 76,
+     "url": "https://clerk.house.gov/Votes/202676",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (passage, Feb 24, 2026), as the statement said they would."
+   },
+   "flags": [
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "high",
+   "also": [],
+   "name": "Rick W. Allen",
+   "measure": "H.R. 4626",
+   "title": "Don’t Mess With My Home Appliances Act"
   },
   {
    "id": "heinrich|115-hr-1628|oppose",
@@ -8991,6 +9507,118 @@
    "title": "American Health Care Act"
   },
   {
+   "id": "kim|119-hr-11270|support",
+   "person": "kim",
+   "bill": "119-hr-11270",
+   "side": "support",
+   "kind": "promise",
+   "said": {
+    "text": "I promise to keep fighting for food assistance and to end hunger in this country.",
+    "context": "We passed the Farm Bill today to make sure Trump's SNAP cuts can't hurt millions of Americans next year. I promise to keep fighting for food assistance and to end hunger in this country.",
+    "date": "2026-12-18",
+    "source": "bluesky",
+    "src": {
+     "t": "Bluesky post (@kim.senate.gov)",
+     "u": "https://bsky.app/profile/kim.senate.gov/post/3n4xrdc5ic222"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 19.89,
+    "words": [
+     "snap",
+     "farm",
+     "food"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "119-hr-11270",
+     "date": "2026-12-18",
+     "question": "On Passage of the Bill",
+     "what": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+     "measure": "H.R. 11270",
+     "chamber": "S",
+     "congress": 119,
+     "session": 2,
+     "number": 317,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (passage of the bill, Dec 18, 2026), as the statement said they would."
+   },
+   "flags": [
+    "subject",
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "medium",
+   "also": [],
+   "name": "Andy Kim",
+   "measure": "H.R. 11270",
+   "title": "Farm, Food, and National Security Act"
+  },
+  {
+   "id": "moran|119-hr-11270|support",
+   "person": "moran",
+   "bill": "119-hr-11270",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "INTERVIEW: Sen. Moran Calls on Senate to Pass Farm Bill on RFD-TV",
+    "date": "2026-12-18",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: INTERVIEW: Sen. Moran Calls on Senate to Pass Farm Bill on RFD-TV",
+     "u": "https://www.youtube.com/watch?v=JMTLnMb0oM8"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 10,
+    "words": [
+     "call",
+     "farm"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "119-hr-11270",
+     "date": "2026-12-18",
+     "question": "On Passage of the Bill",
+     "what": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+     "measure": "H.R. 11270",
+     "chamber": "S",
+     "congress": 119,
+     "session": 2,
+     "number": 317,
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (passage of the bill, Dec 18, 2026), as the statement said they would."
+   },
+   "flags": [
+    "subject",
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "medium",
+   "also": [],
+   "name": "Jerry Moran",
+   "measure": "H.R. 11270",
+   "title": "Farm, Food, and National Security Act"
+  },
+  {
    "id": "moskowitz|119-hr-2347|support",
    "person": "moskowitz",
    "bill": "119-hr-2347",
@@ -9008,7 +9636,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 9.21,
+    "score": 9.32,
     "words": [
      "permitting",
      "reform"
@@ -9047,6 +9675,61 @@
    "title": "Bipartisan American Affordability and Jobs Act of 2026"
   },
   {
+   "id": "womack|119-hr-7148|support",
+   "person": "womack",
+   "bill": "119-hr-7148",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Womack Urges Congress to Support Amended FY26 Full-Year Spending Package",
+    "date": "2026-02-03",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: Womack Urges Congress to Support Amended FY26 Full-Year Spending Package",
+     "u": "https://www.youtube.com/watch?v=9CIthbgX9rU"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 10,
+    "words": [
+     "package",
+     "full"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "119-hr-7148",
+     "date": "2026-02-03",
+     "vote": "Yea",
+     "question": "On Motion to Concur in the Senate Amendments",
+     "what": "Consolidated Appropriations Act, 2026",
+     "measure": "H.R. 7148",
+     "chamber": "H",
+     "congress": 119,
+     "session": 2,
+     "number": 53,
+     "url": "https://clerk.house.gov/Votes/202653"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (motion to concur in the senate amendments, Feb 3, 2026), as the statement said they would."
+   },
+   "flags": [
+    "subject",
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "medium",
+   "also": [],
+   "name": "Steve Womack",
+   "measure": "H.R. 7148",
+   "title": "Consolidated Appropriations Act, 2026"
+  },
+  {
    "id": "welch|118-hr-2670|support",
    "person": "welch",
    "bill": "118-hr-2670",
@@ -9063,7 +9746,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 8.1,
+    "score": 8.29,
     "words": [
      "funding",
      "appropriation"
@@ -9174,7 +9857,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 8.12,
+    "score": 8.24,
     "words": [
      "retirement",
      "security"
@@ -9243,7 +9926,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 14.49,
+    "score": 14.73,
     "words": [
      "lower",
      "drug",
@@ -9365,6 +10048,75 @@
    "name": "Tim Walberg",
    "measure": "H.R. 3",
    "title": "Elijah E. Cummings Lower Drug Costs Now Act"
+  },
+  {
+   "id": "kustoff|115-hr-1699|support",
+   "person": "kustoff",
+   "bill": "115-hr-1699",
+   "side": "support",
+   "kind": "stance",
+   "said": {
+    "text": "Rep. Kustoff Supports Bill to Protect Access to Affordable Housing",
+    "date": "2017-12-01",
+    "source": "youtube",
+    "src": {
+     "t": "YouTube video: Rep. Kustoff Supports Bill to Protect Access to Affordable Housing",
+     "u": "https://www.youtube.com/watch?v=84olqNJ_nt4"
+    }
+   },
+   "link": {
+    "how": "subject",
+    "score": 8.53,
+    "words": [
+     "housing",
+     "access"
+    ]
+   },
+   "did": [
+    {
+     "kind": "vote",
+     "key": "115-hr-1699",
+     "date": "2017-12-01",
+     "question": "On Motion to Recommit with Instructions",
+     "what": "Preserving Access to Manufactured Housing Act",
+     "measure": "H.R. 1699",
+     "chamber": "H",
+     "congress": 115,
+     "session": 1,
+     "number": 650,
+     "url": "https://clerk.house.gov/Votes/2017650",
+     "vote": "Nay"
+    },
+    {
+     "kind": "vote",
+     "key": "115-hr-1699",
+     "date": "2017-12-01",
+     "question": "On Passage",
+     "what": "Preserving Access to Manufactured Housing Act",
+     "measure": "H.R. 1699",
+     "chamber": "H",
+     "congress": 115,
+     "session": 1,
+     "number": 651,
+     "url": "https://clerk.house.gov/Votes/2017651",
+     "vote": "Yea"
+    }
+   ],
+   "draft": {
+    "assessment": "consistent",
+    "label": "kept",
+    "why": "Voted Yea (passage, Dec 1, 2017), as the statement said they would."
+   },
+   "flags": [
+    "subject",
+    "debate"
+   ],
+   "debate": true,
+   "confidence": "medium",
+   "also": [],
+   "name": "David Kustoff",
+   "measure": "H.R. 1699",
+   "title": "Preserving Access to Manufactured Housing Act"
   },
   {
    "id": "schatz|115-hr-1628|oppose",
@@ -9506,7 +10258,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 11.61,
+    "score": 11.95,
     "words": [
      "disapproving",
      "labor",
@@ -9568,7 +10320,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 17.97,
+    "score": 18.2,
     "words": [
      "israel",
      "objecting",
@@ -9644,7 +10396,7 @@
    },
    "link": {
     "how": "subject",
-    "score": 27.86,
+    "score": 28.08,
     "words": [
      "infrastructure",
      "permitting",

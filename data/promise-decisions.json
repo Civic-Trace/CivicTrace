@@ -249,6 +249,42 @@
    }
   }
  },
+ "allen|119-hr-4626|support": {
+  "decision": "consistent",
+  "at": "2027-01-02",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "allen",
+  "statement": {
+   "topic": "Don’t Mess With My Home Appliances Act (H.R. 4626)",
+   "said": {
+    "text": "\"Rep. Allen Urges Support for the Home Appliance Protection and Affordability Act\"",
+    "date": "2026-02-24",
+    "src": {
+     "t": "YouTube video: Rep. Allen Urges Support for the Home Appliance Protection and Affordability Act",
+     "u": "https://www.youtube.com/watch?v=a0wgGgN8V-4"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on passage of H.R. 4626, Don’t Mess With My Home Appliances Act (Feb 24, 2026). Also voted Nay on motion to recommit (Feb 24, 2026).",
+    "date": "2026-02-24",
+    "src": {
+     "t": "House roll call 76, 2026",
+     "u": "https://clerk.house.gov/Votes/202676"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (passage, Feb 24, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "youtube",
+    "link": "named",
+    "reviewed": "2027-01-02",
+    "auto": true
+   }
+  }
+ },
  "alsobrooks|119-hr-1|oppose": {
   "decision": "consistent",
   "at": "2026-12-20",
@@ -13279,6 +13315,42 @@
    }
   }
  },
+ "fry|119-hr-3100|support": {
+  "decision": "consistent",
+  "at": "2027-01-02",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "fry",
+  "statement": {
+   "topic": "CHILD Act (H.R. 3100)",
+   "said": {
+    "text": "\"Mr. Speaker, much like the gentleman from Maryland, I also urge my colleagues to support H.R. 3100.\"",
+    "date": "2026-11-30",
+    "src": {
+     "t": "Congressional Record, November 30, 2026: Comprehensive Health and Integrity in Licensing and Documentation Act of 2026",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-11-30/CREC-2026-11-30-pt1-PgH6361"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 3100, CHILD Act (Nov 30, 2026).",
+    "date": "2026-11-30",
+    "src": {
+     "t": "House roll call 329, 2026",
+     "u": "https://clerk.house.gov/Votes/2026329"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (motion to suspend the rules and pass, as amended, Nov 30, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "named",
+    "reviewed": "2027-01-02",
+    "auto": true
+   }
+  }
+ },
  "fry|119-hr-9612|support": {
   "decision": "consistent",
   "at": "2026-12-20",
@@ -17983,6 +18055,43 @@
    }
   }
  },
+ "kim|119-hr-11270|support": {
+  "decision": "consistent",
+  "at": "2027-01-02",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "kim",
+  "statement": {
+   "topic": "Farm, Food, and National Security Act (H.R. 11270)",
+   "said": {
+    "text": "\"I promise to keep fighting for food assistance and to end hunger in this country.\"",
+    "date": "2026-12-18",
+    "src": {
+     "t": "Bluesky post (@kim.senate.gov)",
+     "u": "https://bsky.app/profile/kim.senate.gov/post/3n4xrdc5ic222"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on passage of the bill of H.R. 11270, Farm, Food, and National Security Act (Dec 18, 2026).",
+    "date": "2026-12-18",
+    "src": {
+     "t": "Senate roll call 119-2-317",
+     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (passage of the bill, Dec 18, 2026), as the statement said they would.",
+   "promise": true,
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "bluesky",
+    "link": "subject",
+    "reviewed": "2027-01-02",
+    "auto": true
+   }
+  }
+ },
  "kim|119-sjres-90|support": {
   "decision": "partial",
   "at": "2026-12-20",
@@ -18483,6 +18592,42 @@
     "source": "youtube",
     "link": "named",
     "reviewed": "2026-12-22",
+    "auto": true
+   }
+  }
+ },
+ "kustoff|115-hr-1699|support": {
+  "decision": "consistent",
+  "at": "2027-01-02",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "kustoff",
+  "statement": {
+   "topic": "Preserving Access to Manufactured Housing Act (H.R. 1699)",
+   "said": {
+    "text": "\"Rep. Kustoff Supports Bill to Protect Access to Affordable Housing\"",
+    "date": "2017-12-01",
+    "src": {
+     "t": "YouTube video: Rep. Kustoff Supports Bill to Protect Access to Affordable Housing",
+     "u": "https://www.youtube.com/watch?v=84olqNJ_nt4"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on passage of H.R. 1699, Preserving Access to Manufactured Housing Act (Dec 1, 2017). Also voted Nay on motion to recommit with instructions (Dec 1, 2017).",
+    "date": "2017-12-01",
+    "src": {
+     "t": "House roll call 651, 2017",
+     "u": "https://clerk.house.gov/Votes/2017651"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (passage, Dec 1, 2017), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "youtube",
+    "link": "subject",
+    "reviewed": "2027-01-02",
     "auto": true
    }
   }
@@ -21882,6 +22027,42 @@
    }
   }
  },
+ "moran|119-hr-11270|support": {
+  "decision": "consistent",
+  "at": "2027-01-02",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "moran",
+  "statement": {
+   "topic": "Farm, Food, and National Security Act (H.R. 11270)",
+   "said": {
+    "text": "\"INTERVIEW: Sen. Moran Calls on Senate to Pass Farm Bill on RFD-TV\"",
+    "date": "2026-12-18",
+    "src": {
+     "t": "YouTube video: INTERVIEW: Sen. Moran Calls on Senate to Pass Farm Bill on RFD-TV",
+     "u": "https://www.youtube.com/watch?v=JMTLnMb0oM8"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on passage of the bill of H.R. 11270, Farm, Food, and National Security Act (Dec 18, 2026).",
+    "date": "2026-12-18",
+    "src": {
+     "t": "Senate roll call 119-2-317",
+     "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (passage of the bill, Dec 18, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "youtube",
+    "link": "subject",
+    "reviewed": "2027-01-02",
+    "auto": true
+   }
+  }
+ },
  "moran|119-hr-5334|support": {
   "decision": "consistent",
   "at": "2026-12-20",
@@ -24862,6 +25043,42 @@
     "source": "youtube",
     "link": "named",
     "reviewed": "2026-12-23",
+    "auto": true
+   }
+  }
+ },
+ "raskin|119-hr-3100|support": {
+  "decision": "consistent",
+  "at": "2027-01-02",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "raskin",
+  "statement": {
+   "topic": "CHILD Act (H.R. 3100)",
+   "said": {
+    "text": "\"Mr. Speaker, I rise in support of the Comprehensive Health and Integrity in Licensing and Documentation Act, or the CHILD Act.\"",
+    "date": "2026-11-30",
+    "src": {
+     "t": "Congressional Record, November 30, 2026: Comprehensive Health and Integrity in Licensing and Documentation Act of 2026",
+     "u": "https://www.govinfo.gov/app/details/CREC-2026-11-30/CREC-2026-11-30-pt1-PgH6361"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on motion to suspend the rules and pass, as amended of H.R. 3100, CHILD Act (Nov 30, 2026).",
+    "date": "2026-11-30",
+    "src": {
+     "t": "House roll call 329, 2026",
+     "u": "https://clerk.house.gov/Votes/2026329"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (motion to suspend the rules and pass, as amended, Nov 30, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "floor",
+    "link": "named",
+    "reviewed": "2027-01-02",
     "auto": true
    }
   }
@@ -35165,6 +35382,42 @@
     "source": "youtube",
     "link": "named",
     "reviewed": "2026-12-23",
+    "auto": true
+   }
+  }
+ },
+ "womack|119-hr-7148|support": {
+  "decision": "consistent",
+  "at": "2027-01-02",
+  "auto": true,
+  "waiting": "basic profile",
+  "person": "womack",
+  "statement": {
+   "topic": "Consolidated Appropriations Act, 2026 (H.R. 7148)",
+   "said": {
+    "text": "\"Womack Urges Congress to Support Amended FY26 Full-Year Spending Package\"",
+    "date": "2026-02-03",
+    "src": {
+     "t": "YouTube video: Womack Urges Congress to Support Amended FY26 Full-Year Spending Package",
+     "u": "https://www.youtube.com/watch?v=9CIthbgX9rU"
+    }
+   },
+   "did": {
+    "text": "Voted Yea on motion to concur in the senate amendments of H.R. 7148, Consolidated Appropriations Act, 2026 (Feb 3, 2026).",
+    "date": "2026-02-03",
+    "src": {
+     "t": "House roll call 53, 2026",
+     "u": "https://clerk.house.gov/Votes/202653"
+    }
+   },
+   "assessment": "consistent",
+   "note": "Voted Yea (motion to concur in the senate amendments, Feb 3, 2026), as the statement said they would.",
+   "debate": true,
+   "found": {
+    "by": "promise finder",
+    "source": "youtube",
+    "link": "subject",
+    "reviewed": "2027-01-02",
     "auto": true
    }
   }
