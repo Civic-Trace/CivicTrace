@@ -84,8 +84,10 @@ test('each row has its own graph: ideology gap, age pyramid, net worth bars, sto
 });
 test('the monthly trades graph has a dotted average of the completed months', ()=>{
   const d=JSON.parse(fs.readFileSync(new URL('../public/party-compare.json',import.meta.url)));
-  for(const g of ['D','R']){const t=d.parties[g].dist.trades,cur=Number(d.built.slice(5,7))-1,done=t.bins.slice(0,cur);assert.ok(Math.abs(t.avg-done.reduce((a,b)=>a+b,0)/cur)<.06);}
-  assert.equal((partiesHTML(d).match(/avg \d/g)||[]).length,2);
+  for(const g of ['D','R']){const t=d.parties[g].dist.trades,cur=Number(d.built.slice(5,7))-1,done=t.bins.slice(0,cur);
+    if(cur===0)assert.equal(t.avg,null,'in January no month is complete, so there is no average (not 0, not NaN)');
+    else assert.ok(Math.abs(t.avg-done.reduce((a,b)=>a+b,0)/cur)<.06);}
+  assert.equal((partiesHTML(d).match(/avg \d/g)||[]).length,Number(d.built.slice(5,7))>1?2:0);
 });
 
 test('Big Money Independence grades saved from the Mac are averaged; a null stays unknown, not zero', async()=>{
@@ -130,7 +132,7 @@ test('chamber filter: House and Senate add up to both chambers, and race stays u
   }
   const house=partiesHTML(d,'H'),senate=partiesHTML(d,'S'),both=partiesHTML(d);
   assert.match(house,/data-chamber="H" aria-checked="true"/);assert.match(both,/data-chamber="both" aria-checked="true"/);
-  assert.match(house,/216 House members/);assert.match(senate,/48 Senate members/);
+  assert.match(house,new RegExp(`${d.byChamber.H.parties.D.members} House members`));assert.match(senate,new RegExp(`${d.byChamber.S.parties.D.members} Senate members`));
   for(const g of ['D','R']){
     const w=(c)=>d.byChamber[c].race.parties[g].slices.map(x=>x.count);
     assert.deepEqual(w('H').map((v,i)=>v+w('S')[i]),d.race.parties[g].slices.map(x=>x.count),'House and Senate race counts add up to the whole Congress');
