@@ -1083,49 +1083,7 @@
  },
  "stratton": {
   "file": "data/portraits/stratton.jpg",
-  "credit": "Photo: University of Chicago Institute of Politics, CC BY 4.0, via Wikimedia Commons; background removed for this site",
-  "url": "https://commons.wikimedia.org/wiki/File:Juliana_Stratton_2026.jpg",
-  "article": "Juliana Stratton",
-  "state": "Illinois",
-  "nomatte": true,
-  "cutpoly": [
-   [
-    [
-     0,
-     230
-    ],
-    [
-     22,
-     230
-    ],
-    [
-     22,
-     247
-    ],
-    [
-     0,
-     256
-    ]
-   ],
-   [
-    [
-     245,
-     205
-    ],
-    [
-     264,
-     205
-    ],
-    [
-     264,
-     226
-    ],
-    [
-     245,
-     220
-    ]
-   ]
-  ]
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  },
  "alme": {
   "file": "data/portraits/alme.jpg",
@@ -3763,5 +3721,9 @@
  },
  "cmiller": {
   "keepholes": true
+ },
+ "kustoff": {
+  "file": "data/portraits/kustoff.jpg",
+  "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
  }
 }
