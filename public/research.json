@@ -448234,7 +448234,21 @@
       "versions": [
         "118-hr-8035"
       ],
-      "note": "The House passed the Ukraine aid as its own bill, H.R. 8035; its text was then sent to the Senate as part of H.R. 815, which became law."
+      "note": "The House passed the Ukraine aid as its own bill, H.R. 8035; its text was then sent to the Senate as part of H.R. 815, which became law.",
+      "groups": [
+        {
+          "group": "heritage",
+          "pos": "oppose",
+          "why": "Heritage Action announced opposition to the House-passed foreign aid package and made final passage a scorecard key vote.",
+          "quote": "Heritage Action opposes the House-passed supplemental foreign aid package and will include the vote on final passage as a Key Vote on our legislative scorecard.",
+          "kind": "key-vote-alert",
+          "src": {
+            "t": "KEY VOTE: “No” on the House Amendment to H.R. 815 - Emergency National Security Supplemental Appropriations Act, 2024",
+            "u": "https://heritageaction.com/key-vote/key-vote-no-on-the-house-amendment-to-h-r-815-emergency-national-security-supplemental-appropriations-act-2024"
+          },
+          "date": "2024-04-22"
+        }
+      ]
     },
     {
       "id": "119-s-5",
@@ -448675,13 +448689,53 @@
       "id": "119-hr-2550",
       "title": "Protect America's Workforce Act (restores federal workers' collective bargaining)",
       "status": "not",
-      "stage": "Passed the House 231–195 on Dec. 11, 2025, after a discharge petition forced the vote; no Senate vote found."
+      "stage": "Passed the House 231–195 on Dec. 11, 2025, after a discharge petition forced the vote; no Senate vote found.",
+      "groups": [
+        {
+          "group": "aflcio",
+          "pos": "support",
+          "why": "The AFL-CIO welcomed House passage of the bill and described it as restoring federal workers' bargaining rights.",
+          "quote": "A bipartisan majority in the House of Representatives voted to pass the Protect America’s Workforce Act (H.R. 2550) today, a bill that would restore collective bargaining rights to 1 million federal workers",
+          "kind": "press-release",
+          "src": {
+            "t": "Labor Movement Delivers Bipartisan Victory as House Passes Bill to Restore Federal Workers’ Union Rights",
+            "u": "https://aflcio.org/press/releases/labor-movement-delivers-bipartisan-victory-house-passes-bill-restore-federal-workers"
+          },
+          "date": "2025-12-11"
+        }
+      ]
     },
     {
       "id": "119-hr-6703",
       "title": "Lower Health Care Premiums for All Americans Act",
       "status": "not",
-      "stage": "Passed the House 216–211 on Dec. 17, 2025; no Senate vote found."
+      "stage": "Passed the House 216–211 on Dec. 17, 2025; no Senate vote found.",
+      "groups": [
+        {
+          "group": "aflcio",
+          "pos": "oppose",
+          "why": "The AFL-CIO wrote to House members asking them to vote against the bill and back a clean ACA tax credit extension instead.",
+          "quote": "I urge you to oppose the Lower Health Care Premiums for All Americans Act (H.R. 6703) when it is considered on the House floor.",
+          "kind": "letter",
+          "src": {
+            "t": "Letter Opposing the Lower Health Care Premiums for All Americans Act and Supporting a Clean 3-Year Extension of ACA Tax Credits",
+            "u": "https://aflcio.org/about/advocacy/legislative-alerts/letter-opposing-lower-health-care-premiums-all-americans-act-and"
+          },
+          "date": "2025-12-16"
+        },
+        {
+          "group": "nea",
+          "pos": "oppose",
+          "why": "The NEA told House members to vote no and said the vote may count in its report card.",
+          "quote": "we urge you to VOTE NO on the Lower Health Care Premiums for All Americans Act (H.R. 6703). Votes on this issue may be included in NEA’s report card for the 119th Congress.",
+          "kind": "letter",
+          "src": {
+            "t": "VOTE NO on the Lower Health Care Premiums for All Americans Act (H.R. 6703)",
+            "u": "https://www.nea.org/advocating-for-change/action-center/letters-testimony/vote-no-lower-health-care-premiums-all-americans-act-hr-6703"
+          },
+          "date": "2025-12-17"
+        }
+      ]
     },
     {
       "id": "119-hr-1834",
@@ -448695,7 +448749,21 @@
       "versions": [
         "119-s-3385"
       ],
-      "area": "Government oversight & accountability"
+      "area": "Government oversight & accountability",
+      "groups": [
+        {
+          "group": "aflcio",
+          "pos": "support",
+          "why": "The AFL-CIO wrote to House members asking them to vote yes on the three-year ACA credit extension.",
+          "quote": "I urge you to support the three-year clean extension of enhanced Affordable Care Act (ACA) tax credits that Democratic Leader Hakeem Jeffries has moved for floor votes this week (H.R. 1834 as amended).",
+          "kind": "letter",
+          "src": {
+            "t": "Letter Supporting A Clean Extension for ACA Tax Credits",
+            "u": "https://aflcio.org/about/advocacy/legislative-alerts/letter-supporting-clean-extension-aca-tax-credits"
+          },
+          "date": "2026-01-07"
+        }
+      ]
     },
     {
       "id": "119-hr-2913",
@@ -449465,7 +449533,33 @@
       "summarySrc": {
         "t": "CRS summary of S.J.Res. 18 (119th Congress), GovInfo bill status",
         "u": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres18.xml"
-      }
+      },
+      "groups": [
+        {
+          "group": "chamber",
+          "pos": "support",
+          "why": "The U.S. Chamber wrote to senators backing the resolution to overturn the CFPB overdraft rule.",
+          "quote": "The U.S. Chamber of Commerce supports S.J.Res.18, disapproving the rule submitted by the Bureau of Consumer Financial Protection relating to ‘‘Overdraft Lending: Very Large Financial Institutions.”",
+          "kind": "letter",
+          "src": {
+            "t": "U.S. Chamber Supports S.J. RES 18 to Nullify the CFPB Overdraft Final Rule",
+            "u": "https://www.uschamber.com/finance/u-s-chamber-supports-s-j-res-18-to-nullify-the-cfpb-overdraft-final-rule"
+          },
+          "date": "2025-03-26"
+        },
+        {
+          "group": "icba",
+          "pos": "support",
+          "why": "ICBA said it backs the resolutions to overturn the CFPB overdraft rule and is pressing Congress to pass them.",
+          "quote": "ICBA is pressing Congress to pass S.J.Res. 18 and H.J.Res. 59 to invalidate the CFPB’s rule set to cap overdraft fees at banks and credit unions with more than $10 billion in assets.",
+          "kind": "statement",
+          "src": {
+            "t": "ICBA supports resolutions to scrap CFPB overdraft rule",
+            "u": "https://www.icba.org/w/icba-supports-resolutions-to-scrap-cfpb-overdraft-rule"
+          },
+          "date": "2025-02-18"
+        }
+      ]
     },
     {
       "id": "119-hr-3633",
