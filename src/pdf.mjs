@@ -117,7 +117,10 @@ async function readObjects(bytes){
             data=await crypt.stream(Number(m[1]),Number(m[2]),Number.isFinite(L)&&L>0&&from+L<=to?bytes.subarray(from,from+L):trimEol(data));crypted=true;
             if(!data){objects.set(Number(m[1]),{dict:body.slice(0,s),stream:null});continue;}
           }
-          stream=/\/FlateDecode/.test(dict)?(left>0?await inflate(crypted?data:trimEol(data),Math.min(STREAM_CAP,left)):null):/\/Filter/.test(dict)?null:data.slice();
+          // (the stream's last byte can itself be 10 or 13, so cutting every line-ending byte can cut into the data: Lucy McBath's
+          // 3,013-trade report lost 2 pages, 18 trades, to that on Jan. 2, 2027. The written /Length is tried first, then one
+          // line ending cut off, then every one.)
+          stream=/\/FlateDecode/.test(dict)?(left>0?await inflateSome(streamCandidates(dict,data,crypted),Math.min(STREAM_CAP,left)):null):/\/Filter/.test(dict)?null:data.slice();
           if(stream)left-=stream.length;
         }
       }
@@ -137,6 +140,19 @@ async function readObjects(bytes){
   }
   return objects;
 }
+// The byte ranges a stream may be: its written /Length (a number in the dictionary), the data minus one line ending, the
+// data minus all of them. crypted data is already cut to its length.
+export function streamCandidates(dict,data,crypted=false){
+  if(crypted)return [data];
+  const out=[],L=Number(dict.match(/\/Length\s+(\d+)\b(?!\s+\d+\s+R)/)?.[1]);
+  if(Number.isFinite(L)&&L>0&&L<=data.length)out.push(data.subarray(0,L));
+  const n=data.length;
+  // (a wrong cut fails to inflate, and the next is tried)
+  for(const cut of [2,1,0])if(n-cut>0)out.push(data.subarray(0,n-cut));
+  out.push(trimEol(data));
+  return out;
+}
+async function inflateSome(list,cap){for(const d of list){const r=await inflate(d,cap);if(r)return r;}return null;}
 const trimEol=b=>{let n=b.length;while(n&&(b[n-1]===10||b[n-1]===13))n--;return b.subarray(0,n);};
 
 // A ToUnicode table: character code (as hex) -> text, and how many bytes a code takes.
