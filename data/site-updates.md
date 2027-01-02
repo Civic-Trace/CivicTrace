@@ -3,6 +3,7 @@
 Each dated line below becomes a "Site update" card on the home page and the Latest updates page, its bold title as the headline (`scripts/build-news.mjs`, through `public/news.json`, rebuilt daily while `npm start` runs). Write the title as a headline. A maintenance-only line ends with `<!-- not news -->` and is left out. Newest first, under a heading for its month (`## November 2026`).
 
 ## January 2027
+- **Jan. 2: Lucy McBath's 3,013-trade filing, 98% of it late, drops their Ethics Record to a D+.** A report signed Dec. 22, 2026 lists 3,013 stock trades back to 2019, in their own and their spouse's accounts. 2,956 were reported more than 45 days after the trade, and 2,074 more than a year after. Their Ethics Record, a B− before the report was read, now shows a D+, almost all of it from Stock Disclosure Dodger. [The filing](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf)
 - **Jan. 1: The weekly donor-employers download now carries on after a dropped connection.** The FEC's 2.7 GB gifts file used to fail with "terminated" if the connection dropped once; it now resumes from what it already saved. <!-- not news -->
 - **Jan. 1: 10 more of the president's orders coded.** An Israel farm-goods deal counts for the tariffs question, the $100,000 H-1B entry restriction counts for the skilled-worker visas question, and the rest touch no question (orders that only delay a tariff change count as none). <!-- not news -->
 
