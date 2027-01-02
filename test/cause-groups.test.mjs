@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {TRACKERS,TRACKER,LOBBIES,CAUSES,LOBBY_COUNT,CAUSE_COUNT,lookouts,trackerMoney,isTrackerPac} from '../public/trackers.js';
+import {TRACKERS,TRACKER,LOBBIES,CAUSES,LOBBY_COUNT,BONUS_LOBBIES,BONUS_COUNT,CAUSE_COUNT,lookouts,trackerMoney,isTrackerPac} from '../public/trackers.js';
 import {LABOR_PACS,NOT_UNIONS} from '../public/labor-pacs.js';
 import {lobbySummary} from '../public/six-scores.js';
 import {laborCommittee} from '../scripts/build-labor-pacs.mjs';
@@ -11,19 +11,23 @@ import {laborCommittee} from '../scripts/build-labor-pacs.mjs';
 const read=f=>fs.readFileSync(new URL(f,import.meta.url),'utf8');
 const app=read('../public/app.js');
 
-test('eight lobbies and three cause groups; the lobbies alone by default',()=>{
-  assert.deepEqual(LOBBIES.map(t=>t.key),['aipac','pharma','insurers','oil','tech','crypto','defense','wallstreet']);
+test('nine lobbies (Real Estate added Jan. 2, 2027) and three cause groups; the lobbies alone by default',()=>{
+  assert.deepEqual(LOBBIES.map(t=>t.key),['aipac','pharma','insurers','oil','tech','crypto','defense','wallstreet','realestate']);
   assert.deepEqual(CAUSES.map(t=>[t.key,t.name,t.icon]),[['union','Pro-Union','👷🎁'],['environment','Pro-Environment','🌳🎁'],['peace','Pro-Peace / Two-State + Palestine','🕊️🎁']]);
-  assert.equal(LOBBY_COUNT,'eight');assert.equal(CAUSE_COUNT,'three');
+  assert.equal(LOBBY_COUNT,'nine');assert.equal(BONUS_COUNT,'eight','the bonus still reads the original eight');assert.equal(CAUSE_COUNT,'three');
   const inp={pacLines:[{cid:'C00011114',name:'AFSCME P E O P L E',amount:10000}],routed:{},routedKnown:true};
-  assert.equal(lookouts(inp).length,8,'the lobbies');
+  assert.equal(lookouts(inp).length,9,'the lobbies');
   assert.deepEqual(lookouts(inp,CAUSES).map(x=>[x.key,x.status,x.total]),[['union','took',10000],['environment','none',0],['peace','none',0]]);
 });
 
-test('the No lobby money bonus follows the eight lobbies only: union money never costs it',()=>{
+test('the No lobby money bonus follows the original eight lobbies only: union money and Real Estate money never cost it',()=>{
+  assert.deepEqual(BONUS_LOBBIES.map(t=>t.key),['aipac','pharma','insurers','oil','tech','crypto','defense','wallstreet']);
   const inp={pacLines:[{cid:'C00011114',name:'AFSCME P E O P L E',amount:10000},{cid:'C00252940',name:'LEAGUE OF CONSERVATION VOTERS ACTION FUND',amount:1000}],routed:{jstreet:5000},routedKnown:true,donors:{}};
-  assert.equal(lobbySummary(lookouts(inp)).status,'none');
-  assert.ok(app.includes('if(d?.money||period!==\'this\')return lobbySummary(lookouts(lookoutInputs(s,d,period)));'),'the bonus reads lookouts() with its default list');
+  assert.equal(lobbySummary(lookouts(inp,BONUS_LOBBIES)).status,'none');
+  const re={pacLines:[{cid:'C00030718',name:'NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE',amount:5000}],routed:{},routedKnown:true,donors:{}};
+  assert.equal(lookouts(re).find(x=>x.key==='realestate').status,'took','Real Estate shows the money');
+  assert.equal(lobbySummary(lookouts(re,BONUS_LOBBIES)).status,'none','but the bonus doesn\'t see it (no score changes without a yes)');
+  assert.ok(app.includes('if(d?.money||period!==\'this\')return lobbySummary(lookouts(lookoutInputs(s,d,period),BONUS_LOBBIES));'),'the bonus reads the original lobbies');
   assert.ok(app.includes("trackers:LOBBIES.map(t=>"),'the report card: the lobbies');
   assert.ok(app.includes("const SEAT_BY=[['corporate','Corporate PACs'],...LOBBIES.map(t=>[t.key,t.name])];"),'the seating charts: the lobbies');
 });

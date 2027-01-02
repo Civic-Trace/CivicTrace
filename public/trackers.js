@@ -151,6 +151,24 @@ export const TRACKERS=[
     routed:[],superPacs:[],industries:[],
     companies:['JPMorgan Chase','Goldman Sachs','Morgan Stanley','Bank of America','Citigroup','Wells Fargo','U.S. Bancorp','PNC','Truist','Capital One','BNY','State Street','Northern Trust','Santander US','BlackRock','Vanguard','Fidelity','Invesco','Edward Jones','LPL Financial','Robinhood','Carlyle','Citadel Securities','Nasdaq','Intercontinental Exchange (NYSE)','CME Group','Cboe','Visa','Mastercard','American Express','Discover','Synchrony','Ally'],
     groups:['American Bankers Association (BankPAC)','Bank Policy Institute','Consumer Bankers Association','SIFMA','Investment Company Institute','American Investment Council (private equity)','Managed Funds Association (hedge funds)','Futures Industry Association']},
+  // Real Estate (Jan. 2, 2027; requested by Mak, with the Mortgage Bankers Association). Its PACs are by committee ID only, plus
+  // the few names below that begin with the group's own name: a looser name match catches namesakes (HEARTLAND, PORTLAND,
+  // MARYLAND and HOLLAND all contain "LAND"). Not counted yet, waiting on a yes (proposed in the thread): title insurers (ALTA),
+  // Anywhere Real Estate, the Appraisal Institute, NAIOP and the Commercial Real Estate Finance Council. The state Realtors
+  // PACs (California, Texas, Vermont) gave no federal checks in 2022-2026, so they change nothing. shownOnly: not part of the
+  // No lobby money bonus until a yes on the score (it stays eight lobbies for the bonus).
+  // Its outside spending (independent expenditures, 2022-2026: about $30.9M): the NAR Congressional Fund (an independent-expenditure-only
+  // committee, $20.3M), NAR's own PAC ($9.5M, which also gives checks: the checks count as checks, its 24E ads as outside spending,
+  // as with DMFI PAC), the NAHB's own filer ($0.8M) and the National Apartment Association's PAC ($0.3M). Not NAR's C70002563, which files communication costs to its members (24F), not independent expenditures.
+  {key:'realestate',shownOnly:true,icon:'🏠🎁',emoji:'🏠',name:'Real Estate',card:'Real Estate',long:'Real Estate (Realtors, home builders, apartment owners, REITs and mortgage bankers)',
+    about:'The Realtors, home builders, apartment and multifamily owners, real estate investment trusts, manufactured housing and the mortgage bankers, with their PACs and the NAR\'s outside spending. Not banks, which are in Wall Street.',
+    pacIds:['C00030718','C00000901','C00113241','C00130773','C00033779','C00303339','C00043463','C00004812'],
+    patterns:['^NATIONAL ASSOCIATION OF REALTORS','^NATIONAL ASSOCIATION OF HOME BUILDERS|\\(BUILDPAC\\)','^NATIONAL APARTMENT ASSOCIATION','^NATIONAL MULTIFAMILY HOUSING COUNCIL','^(THE )?REAL ESTATE ROUNDTABLE','^NATIONAL ASSOCIATION OF REAL ESTATE INVESTMENT TRUSTS|^NAREIT\\b','^MANUFACTURED HOUSING INSTITUTE','^MORTGAGE BANKERS ASSOCIATION'].map(P),
+    notIds:[],
+    routed:[],superPacs:['National Association of Realtors Congressional Fund','National Association of Home Builders','National Association of Realtors Political Action Committee','National Apartment Association Political Action Committee'],superPacIds:['C00488742','C90016437','C00030718','C00113241'],industries:[],
+    pacsLabel:'the real estate PACs',
+    companies:[],
+    groups:['National Association of Realtors (NAR PAC and its Congressional Fund)','National Association of Home Builders (BUILD-PAC)','National Apartment Association','National Multifamily Housing Council','The Real Estate Roundtable (REALPAC)','Nareit (real estate investment trusts)','Manufactured Housing Institute','Mortgage Bankers Association (MORPAC)']},
   // ---- Cause groups (approved 2026-11-28): followed the same way, shown in their own "Cause groups" section with a gray
   // ● for "took some" (not a mark against anyone), and not part of the No lobby money bonus, the report card or the ticker.
   // Committees checked by hand from the FEC's committee and independent-expenditure files, 2016–2026.
@@ -187,6 +205,9 @@ export const TRACKERS=[
     groups:['JStreetPAC and J Street Action Fund','Emgage','Arab American PAC','Palestine American League PAC','Muslims United PAC','Illinois Muslim PAC','MCARE','Muslim Civic Coalition']}];
 // The lobbies (the eight industry and foreign-policy lobbies) and the cause groups, each shown in its own section.
 export const LOBBIES=TRACKERS.filter(t=>!t.cause),CAUSES=TRACKERS.filter(t=>t.cause);
+// The lobbies the No lobby money bonus reads: every lobby but those marked shownOnly (added after the bonus was approved, and
+// shown on the profiles and the Trackers page until a yes on the score: Real Estate, Jan. 2, 2027).
+export const BONUS_LOBBIES=LOBBIES.filter(t=>!t.shownOnly);
 export const TRACKER=Object.fromEntries(TRACKERS.map(t=>[t.key,t]));
 // A bulk-file total (public/corporate-pacs.json, public/tracker-history.json, from npm run corporate:pacs) that can't be
 // used for this tracker: the file has no entry for it, or it was built before the insurers and PBMs were split off from
@@ -194,6 +215,7 @@ export const TRACKER=Object.fromEntries(TRACKERS.map(t=>[t.key,t]));
 export const bulkUnread=(file,key)=>!file?.trackers||!(key in file.trackers)||(key==='pharma'&&!('insurers' in file.trackers));
 // How many lobbies, in words, for the pages' text (the cause groups aren't lobbies).
 export const LOBBY_COUNT=['no','one','two','three','four','five','six','seven','eight','nine','ten'][LOBBIES.length]||String(LOBBIES.length);
+export const BONUS_COUNT=['no','one','two','three','four','five','six','seven','eight','nine','ten'][BONUS_LOBBIES.length]||String(BONUS_LOBBIES.length);
 export const CAUSE_COUNT=['no','one','two','three','four','five','six','seven','eight','nine','ten'][CAUSES.length]||String(CAUSES.length);
 
 const cents=n=>Math.round(n*100)/100;

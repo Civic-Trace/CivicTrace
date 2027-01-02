@@ -31,7 +31,7 @@ export const RECORD_GROUPS={union:[{g:'aflcio',n:'AFL-CIO'},{g:'cwa',n:'CWA'}],e
 export function averageRecord(lobby,scoreOf){const parts=[];for(const d of RECORD_GROUPS[lobby]||[]){const v=scoreOf(d.g);if(v==null||!Number.isFinite(Number(v)))continue;const x=d.flip?100-Number(v):Number(v);parts.push({org:d.n,score:Math.round(x),flip:!!d.flip});}
   return parts.length?{score:Math.round(parts.reduce((a,p)=>a+p.score,0)/parts.length),n:parts.length,parts}:null;}
 export const CHART_KEYS=Object.keys(CHART_LOBBIES);
-export const WAITING_LOBBIES=['Big Pharma','Insurers + PBMs','Big Oil','Big Tech + AI','Big Defense','Wall Street','Pro-Peace'];
+export const WAITING_LOBBIES=['Big Pharma','Insurers + PBMs','Big Oil','Big Tech + AI','Big Defense','Wall Street','Real Estate','Pro-Peace'];
 // The group card opens on a different group than the first card where a sensible one exists.
 export const DEFAULT_GROUP={union:'iaff',environment:'centeraction',aipac:'niac',crypto:'standwithcrypto'};
 // What to know about a group before reading its chart (only where the group needs one).

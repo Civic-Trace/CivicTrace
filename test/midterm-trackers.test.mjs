@@ -163,7 +163,9 @@ test('the file the page reads: every House and Senate election from 2018 to 2026
   assert.deepEqual(Object.keys(d.years).sort(),['2018','2020','2022','2024','2026']);
   // In 2018 and 2020 the only lobby with its own super PACs was the Pro-Israel Lobby (the RJC Victory Fund, and DMFI PAC
   // from 2020; counted since Dec. 3, 2026); the five others funded; the cause groups' own did (Nov. 28, 2026).
-  for(const y of ['2018','2020'])assert.ok(Object.entries(d.years[y].trackers).every(([k,t])=>t.kind===(['union','environment','peace','aipac'].includes(k)?'own':'funded')),`${y}: the lobbies funded, the cause groups and the Pro-Israel Lobby their own`);
+  for(const y of ['2018','2020'])assert.ok(Object.entries(d.years[y].trackers).every(([k,t])=>t.kind===(['union','environment','peace','aipac','realestate'].includes(k)?'own':'funded')),`${y}: the lobbies funded, the cause groups, the Pro-Israel Lobby and Real Estate (its NAR PACs' ads, since Jan. 2, 2027) their own`);
+  // Real Estate: the NAR Congressional Fund, NAR's own PAC, the NAHB's filer and the Apartment Association's PAC, from the FEC's independent expenditures.
+  const re=d.years['2024'].trackers.realestate;assert.ok(re.kind==='own'&&re.for>15e6&&re.for<20e6&&re.pacs.some(p=>p.id==='C00488742'&&p.for>11e6),'2024: the NAR Congressional Fund alone spent about $11.8M for candidates');
   assert.deepEqual(d.years['2020'].trackers.aipac.pacs.map(p=>p.id).sort(),['C00528554','C00710848'],'2020: DMFI PAC and the RJC Victory Fund');
   assert.deepEqual(d.years['2026'].trackers.aipac.pacs.map(p=>p.id).sort(),['C00528554','C00710848','C00799031','C00935049','C00936724'],'2026: all five of its super PACs spent');
   for(const k of ['union','environment','peace'])for(const y of ['2018','2020','2022','2024','2026'])assert.equal(d.years[y].trackers[k]?.kind,'own',`${y} ${k}`);

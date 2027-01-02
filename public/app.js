@@ -39,7 +39,7 @@ import {winShare,lossShare,trackerSeries,yearTip,yearTipLines,yearTipCard,versus
 import {ISSUE_ICON,PLEDGE_CATEGORY,topicCategory} from './issue-icons.js';
 import {CLUB_KEYS,CLUB_LABEL,CLUB_RANGE,chamberCareer,routedStatus,careerAmount,periodHistory,splitCycles,PERIODS,PERIOD_WORDS} from './career.js';
 import {trackerAboutHTML,trackerPanel as aboutPanel} from './tracker-about.js';
-import {TRACKERS,TRACKER,LOBBIES,CAUSES,CAUSE_COUNT,researchPacLines,mergePacLines,trackerMoney,lookouts,trackerSuperPacs,ownSuperPacSpending,helpToWin,fecName,ELECTION_LABEL,pacsOf,routedBy,donorAmounts,bulkUnread,LOBBY_COUNT,ofTracker} from './trackers.js';
+import {TRACKERS,TRACKER,LOBBIES,CAUSES,CAUSE_COUNT,researchPacLines,mergePacLines,trackerMoney,lookouts,trackerSuperPacs,ownSuperPacSpending,helpToWin,fecName,ELECTION_LABEL,pacsOf,routedBy,donorAmounts,bulkUnread,LOBBY_COUNT,BONUS_LOBBIES,BONUS_COUNT,ofTracker} from './trackers.js';
 import {rangeText} from './net-worth.js';
 import {wealthTimeline,headerWealth} from './wealth-timeline.js';
 import {pledgeCheck,moneyBroken,refundedPacMoney,normPacName} from './pledges.js';
@@ -2550,8 +2550,8 @@ const pacKindOf=cid=>{const c=(DATA.pacCommittees||{})[cid];return c?pacKind(c):
 // The tracked lobbies' money in a period, as Tracking Lobby Money shows it, for the No lobby money bonus. Without the
 // refresh's records (home cards, rankings), this cycle's is kept on the profile.
 function lobbyOf(s,d=null,period='this'){
-  if(d?.money||period!=='this')return lobbySummary(lookouts(lookoutInputs(s,d,period)));
-  if(s._lobby===undefined)s._lobby=lobbySummary(lookouts(lookoutInputs(s,null,'this')));
+  if(d?.money||period!=='this')return lobbySummary(lookouts(lookoutInputs(s,d,period),BONUS_LOBBIES));
+  if(s._lobby===undefined)s._lobby=lobbySummary(lookouts(lookoutInputs(s,null,'this'),BONUS_LOBBIES));
   return s._lobby;
 }
 function unboughtFor(s,inputs,d,period){
@@ -2642,7 +2642,7 @@ function jfcEvidence(j,cycle){
     <div class="st-check"><h4>Joint fundraising money by the size of each share</h4><div class="mm-bars st-kinds" role="list">${j.bands.map((b,i)=>`<div class="mm-bar" role="listitem" title="${labels[i]}: ${fmtFull(b)}"><span>${labels[i]}</span><span class="mm-track"><span style="width:${(b/max*100).toFixed(1)}%"></span></span><span class="num">${shortMoney(b)} · ${Math.round(b/(j.people||1)*100)}%</span></div>`).join('')}</div></div>
     <p class="small muted">${j.shares.toLocaleString('en-US')} people's shares are listed on the reports; ${fmtFull(j.unlisted)} isn't, which is people whose share was $200 or less, so it counts as small gifts. ${j.committees>0?`${fmtFull(j.committees)} came from PACs and other committees and stays committee money. `:''}${j.scaled?'The listed shares add up to more than was passed on (they are listed before the committee\'s costs), so each is scaled down to fit. ':''}The Donor part of the score uses these sizes.</p></section>`;
 }
-// ----- Trackers: the Pro-Israel Lobby, Big Pharma, Health Insurers + PBMs, Big Oil, Big Tech + AI, Crypto, Big Defense and Wall Street (public/trackers.js) -----
+// ----- Trackers: the Pro-Israel Lobby, Big Pharma, Health Insurers + PBMs, Big Oil, Big Tech + AI, Crypto, Big Defense, Wall Street and Real Estate (public/trackers.js) -----
 // The money behind a person's lookouts over a period (the Big Money Independence tab's period picker): the PAC lines (this cycle: the
 // reviewed reports merged with the refresh's whole-cycle list; other cycles: the refresh's), the gifts routed through
 // groups and those groups' own PAC checks this cycle, and the employee gifts the refresh read (crypto and AI so far). A
@@ -2732,7 +2732,7 @@ function lookoutsBox(s,inp){
   // what each gave the campaign, what its super PACs spent, and the career rank (a link to Top Recipients; "None"
   // when no cycle since 1979 shows any, "Not ranked yet" where that group's career totals aren't worked out). What went
   // against an opponent and what a group passed on show as notes under it. Phones keep the rows.
-  const SHORT={aipac:'Pro-Israel',pharma:'Pharma',insurers:'Insurers + PBMs',oil:'Oil',tech:'Tech + AI',crypto:'Crypto',defense:'Defense',wallstreet:'Wall Street',union:'Union',environment:'Environment',peace:'Peace / Two-State'};
+  const SHORT={aipac:'Pro-Israel',pharma:'Pharma',insurers:'Insurers + PBMs',oil:'Oil',tech:'Tech + AI',crypto:'Crypto',defense:'Defense',wallstreet:'Wall Street',realestate:'Real Estate',union:'Union',environment:'Environment',peace:'Peace / Two-State'};
   const careerCell=x=>{const r=memberCareer(s,x.key);if(!r)return `<span class="lkx-wait" title="${esc(`Career totals from ${x.name} aren't worked out yet`)}">Not ranked yet</span>`;const c=r.row;
     return c.club==='none'?`<a class="lkx-car none" href="#career-${x.key}" title="${esc(`No checks or passed-on gifts from ${x.name} in any cycle since 1979`)}">✓ None</a>`:`<a class="lkx-car" href="#career-${x.key}" title="${esc(`Career total ${fmtFull(c.total)}, ranked among ${r.of} ${r.chamber==='S'?'senators':'House members'}`)}">#${c.rank}<small>of ${r.of}</small></a>`;};
   // The three periods the Trackers page uses (Dec. 30, 2026, the owner's call): career total, the last 5 years, the 2026
@@ -2769,7 +2769,7 @@ function lookoutsBox(s,inp){
     <details class="lk-key" data-keep="key"><summary><h4>How to read this</h4></summary><p class="small muted">What each lobby gave the campaign in three periods. The mark under each name is for ${esc(inp.label)}.</p>
       <ul class="list small">
         <li><b>Career total · Last 5 years · 2026 Midterm election</b><br>Everything the lobby gave their campaigns in that period: PAC checks, gifts it collected and passed on, and its named donors' own checks (where read). The ads and mail its committees paid for or against someone never go to the campaign, so they aren't counted. Career total counts every cycle since 1979, the last 5 years is the three cycles since Jan. 1, 2021, and the 2026 Midterm election is the 2025–26 cycle. <b>not read yet</b> means that period hasn't been worked out for that lobby, which is not the same as $0. An amount in <span class="lk-hi">amber</span> is above the median, in <span class="lk-lo">green</span> at or below it, among the senators (or House members) who took something from that lobby in that period. It compares, it doesn't judge.</li>
-        <li><b>The mark under each name: <span class="lk-mark lk-took">✕</span> took some · <span class="lk-mark lk-none">✓</span> none · <span class="lk-mark lk-waiting">…</span> not read yet</b><br>✕ if any of the three rows shows money from the group. ✓ only when every period is read and $0. Only the period picked (${esc(inp.label)}) feeds the score's No lobby money bonus.</li>
+        <li><b>The mark under each name: <span class="lk-mark lk-took">✕</span> took some · <span class="lk-mark lk-none">✓</span> none · <span class="lk-mark lk-waiting">…</span> not read yet</b><br>✕ if any of the three rows shows money from the group. ✓ only when every period is read and $0. Only the period picked (${esc(inp.label)}) feeds the score's No lobby money bonus, and Real Estate isn't part of that bonus (shown only for now).</li>
         <li><b>Career rank</b><br>Where their career total from that lobby ranks among senators or House members (#1 took the most). <b>None</b>: no checks or passed-on gifts in any cycle since 1979. <b>Not ranked yet</b>: that group's career totals aren't worked out yet.</li>
         <li><b>+ from employees</b> and <b>super PACs</b><br>Gifts from people who work in an industry, and what a group's own super PACs spent on the race, show in the tracker's own panel below. They never change the mark.</li>
       </ul><p class="small muted">More in each tracker below.</p></details></div>`;
@@ -6106,7 +6106,7 @@ function methodTrackers(){
     <ul class="list">
       <li><b>What counts toward the mark</b> (<span class="lk-mark lk-took">✕</span> took some, <span class="lk-mark lk-none">✓</span> none, <span class="lk-mark lk-waiting">…</span> not read yet): checks from the tracker's PACs to the campaign, found by FEC committee ID or by name, refunds taken off; the gifts a group collected from donors and passed on (the Pro-Israel Lobby's AIPAC, NORPAC, JACPAC and the RJC); and, for the Pro-Israel Lobby, its named donors' own checks.</li>
       <li><b>Shown beside it, never counted:</b> gifts from people who work for the companies on the crypto and AI list (Big Tech + AI and Crypto), and super PAC spending, which no campaign takes.</li>
-      <li><b>Tracking Lobby Money:</b> on each profile's Big Money Independence tab, one line a tracker with its mark and amount for the period picked. A ✓ on all eight this cycle earns Big Money Independence's No lobby money bonus (+5, since Nov. 26, 2026). Under the Pro-Israel Lobby, Crypto and Big Tech + AI, "Spent to help them win" adds what their own super PACs spent for the person and against their opponents in a race they were in, and "Spent against them".</li>
+      <li><b>Tracking Lobby Money:</b> on each profile's Big Money Independence tab, one line a tracker with its mark and amount for the period picked. A ✓ on all ${BONUS_COUNT} of the original lobbies this cycle earns Big Money Independence's No lobby money bonus (+5, since Nov. 26, 2026); Real Estate, added Jan. 2, 2027, is shown only and doesn't change anyone's score. Under the Pro-Israel Lobby, Crypto, Big Tech + AI and Real Estate, "Spent to help them win" adds what their own super PACs spent for the person and against their opponents in a race they were in, and "Spent against them".</li>
       <li><b>Top Recipients:</b> every sitting member ranked by what their campaigns have taken from a tracker over their whole career (every FEC cycle since 1979–80), in seven bands, from the Million Dollar Club down to $5K to $25K, Under $5K and None, ever. Above the list, a box plot shows how Democrats and Republicans compare, one dot per member colored like their section.</li>
       <li><b>The Trackers view (on the Super PACs page) and the seating charts:</b> every reviewed profile ranked by this cycle's money from each tracker, and every seat in the House and Senate colored by whether its member took any.</li>
       <li><b>Sources:</b> the FEC's bulk files of PAC checks (pas2) and committees (cm) for every cycle and its independent-expenditure file, and, with the FEC key, the payments that show gifts passed on and the named donors' gifts. <span class="mono">npm run corporate:pacs</span> builds them.</li>
