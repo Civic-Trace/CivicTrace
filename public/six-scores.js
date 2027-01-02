@@ -642,8 +642,8 @@ export function aboveBoard(person,{trades=null,conflicts=null,asOfYear=null}={})
   const W=ABOVE_BOARD.weights,used=Object.keys(W).filter(k=>Number.isFinite(idx[k])),wsum=used.reduce((t,k)=>t+W[k],0);
   const deduction=used.length?used.reduce((t,k)=>t+W[k]*idx[k],0)/wsum:null;
   const parts=[
-    {key:'outside',label:'Outside Income & Conflicts',index:idx.outside,points:idx.outside==null?null:-round1(W.outside/wsum*idx.outside),note:coi.complete?null:coi.why},
-    {key:'gifts',label:'Gifts & Travel',index:idx.gifts,points:idx.gifts==null?null:-round1(W.gifts/wsum*idx.gifts),note:coi.complete?null:eg?`${eg.count} gifts worth $${Math.round(eg.total).toLocaleString('en-US')} on his OGE report, every one counted`:coi.why},
+    {key:'outside',label:'Outside Income & Conflicts',index:idx.outside,points:idx.outside==null?null:-round1(W.outside/wsum*idx.outside),note:coi.complete?(coi.outsideWhy||null):coi.why},
+    {key:'gifts',label:'Gifts & Travel',index:idx.gifts,points:idx.gifts==null?null:-round1(W.gifts/wsum*idx.gifts),note:coi.complete?(coi.giftsWhy||null):eg?`${eg.count} gifts worth $${Math.round(eg.total).toLocaleString('en-US')} on his OGE report, every one counted`:coi.why},
     {key:'tradeConflicts',label:'Trade Conflicts',index:tc.index,points:tc.index==null?null:-round1(W.tradeConflicts/wsum*tc.index),note:noTrades?noTradeNote:tc.why||(tc.none?'No trades in the reports read':`${tc.n} trades`),state:noTradeState},
     {key:'dodger',label:'Stock Disclosure Dodger',index:dodger.index,points:dodger.index==null?null:-round1(W.dodger/wsum*dodger.index),note:noTrades?noTradeNote:dodger.why||`${dodger.late||0} late or missing of ${pc?pc.n:checked.rows.length} trade reports (due within ${LATE_DAYS} days)`,state:noTradeState},
     {key:'legal',label:'Legal Trouble',index:reviewed?legal.index:null,points:reviewed?-round1(legal.index):null,note:reviewed?`${legal.finding} confirmed, ${legal.open} open, ${legal.allegation} unresolved allegation${legal.allegation===1?'':'s'}, ${legal.closed} closed without a finding`:'Not reviewed yet'},

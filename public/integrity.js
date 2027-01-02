@@ -268,14 +268,17 @@ export function conflictsComponent(person,data){
   if(!rec)return none('No reviewed annual or candidate report on file for Conflicts of Interest yet');
   if(!rec.report?.year||!rec.reviewed?.at)return none('The latest report and its organization matches have not been reviewed yet');
   if(rec.nothingChecked)return none('Every item on their report is one a rule sets aside (a pension, a public employer, their own account or trust), so nothing was checked for Conflicts of Interest');
-  const inc=rec.income||rec.positions||rec.agreements?incomeConflicts(rec):null;
+  // (Jan. 1, 2027, approved by Mak) A part whose every item a rule set aside has nothing checked in it: no number for that part, not 100.
+  const outsideSkipped=rec.outsideNothingChecked===true,giftsSkipped=rec.giftsNothingChecked===true;
+  const inc=!outsideSkipped&&(rec.income||rec.positions||rec.agreements)?incomeConflicts(rec):null;
   const parts={income:inc?.value??null,lobbyistOverlap:lobbyistOverlap(rec.lobbyistOverlap?.sharePct),contractsForDonors:contractsForDonors(rec.contractsForDonors?.companies),foreignAgent:foreignAgentFlag(rec.foreignAgent?.filings)};
   const outside=weightedOver(parts,CONFLICT_WEIGHTS,'income');
-  const gt=rec.gifts||rec.travel?giftsTravel(rec):null;
-  if(outside==null&&gt==null)return {...none('Nothing from the report read yet'),parts};
+  const gt=!giftsSkipped&&(rec.gifts||rec.travel)?giftsTravel(rec):null;
+  const skippedWhy='Every item in this part is one a rule sets aside (a pension, a public employer, their own account or trust), so nothing was checked';
+  if(outside==null&&gt==null)return {...none(outsideSkipped||giftsSkipped?skippedWhy:'Nothing from the report read yet'),parts};
   const value=outside!=null&&gt!=null?100-(CONFLICT_PARTS.outside*outside+CONFLICT_PARTS.giftsTravel*gt.value):100-(outside??gt.value);
   const sources=[rec.report?.url?{t:`${rec.report.year} report`,u:rec.report.url}:null,rec.reviewed?.src||null,...[...(rec.income||[]),...(rec.positions||[]),...(rec.agreements||[]),...(rec.gifts||[]),...(rec.travel||[])].map(x=>x?.src)].filter(x=>sourceUrl(x));
-  return {complete:true,value:clamp(value),outside,gifts:gt?.value??null,income:inc,giftsTravel:gt,parts,report:rec.report,reviewed:rec.reviewed,sources,why:null};
+  return {complete:true,value:clamp(value),outside,gifts:gt?.value??null,outsideWhy:outsideSkipped?skippedWhy:null,giftsWhy:giftsSkipped?skippedWhy:null,income:inc,giftsTravel:gt,parts,report:rec.report,reviewed:rec.reviewed,sources,why:null};
 }
 
 export function integrityPreview(person,{asOfYear=null,attendance=null,getItDone=null,conflicts=null,finance=null,sizes=null,pacRows=null,pacReceipts=null,pacCoverage=false,pacPeriodMatches=false,earmarks=null,pledgePoints=0,pledgeSources=[],pledgesReviewed=false,trust=null}={}){

@@ -220,6 +220,11 @@ export function buildRecord(m,decisions,reviewedAt,person,lookups={}){
   }
   // Every item set aside by a rule (and none decided by hand): nothing was checked, so no score (Jan. 1, 2027).
   if(m.items.length&&m.items.every(it=>itemSkip(it,person||m)&&!decisions?.[orgOf(it.x)]))rec.nothingChecked=true;
+  // The same, for each half of the score (Jan. 1, 2027, approved by Mak): Outside Income & Conflicts is income, positions and agreements;
+  // Gifts & Travel is gifts and trips. A half whose every item was set aside has nothing checked, so no number, not 100.
+  const allSkipped=kinds=>{const its=m.items.filter(it=>kinds.includes(it.kind));return its.length>0&&its.every(it=>itemSkip(it,person||m)&&!decisions?.[orgOf(it.x)]);};
+  if(allSkipped(['income','positions','agreements']))rec.outsideNothingChecked=true;
+  if(allSkipped(['gifts','travel']))rec.giftsNothingChecked=true;
   return missing.length?{missing:[...new Set(missing)]}:rec;
 }
 

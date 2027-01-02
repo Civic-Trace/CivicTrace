@@ -105,6 +105,14 @@ test('the step: each member-elect who served gets their service and its source; 
   assert.deepEqual(electConfig({people:[]},members),{added:['example'],dropped:[]});
 });
 
+test('a rebuild keeps a member-elect\'s hand-set campaign website (it dropped Hilda Solis\'s on Jan. 1, 2027)',()=>{
+  const m={id:'solis',name:'Hilda Solis',short:'Solis',state:'CA',stateName:'California',district:38,seat:'CA-38',stateLeg:['California Senate, 1995–2000'],stateLegYears:[1992,2000]};
+  const cfg={people:[{id:'solis',elect:true,campaignSite:'https://www.hildasolis.com/'}]};
+  electConfig(cfg,[m]);
+  assert.equal(cfg.people[0].campaignSite,'https://www.hildasolis.com/');
+  const bare={people:[{id:'solis',elect:true}]};electConfig(bare,[m]);assert.ok(!('campaignSite' in bare.people[0]));
+});
+
 test('an article that can\'t be read keeps the service the last run found (Richard Pan, Dec. 20, 2026)',async()=>{
   const rows=[{first:'Richard',last:'Pan',page:'Richard Pan'}];
   const service={stateLeg:['California Senate, 2014–2022','California Assembly, 2010–2014'],stateLegYears:[2010,2022],stateLegSrc:{t:'Wikipedia: Richard Pan',u:'https://en.wikipedia.org/wiki/Richard_Pan'}};
@@ -146,7 +154,11 @@ test('refresh: a member-elect gets the Open States and LegiScan checks, and noth
     assert.deepEqual(kinds,['state-legiscan','state-openstates'],id);
   }
   const a=FEEDS['state-legiscan'].jobs(config).find(j=>j.subject==='moss').args;
-  assert.deepEqual([a.state,a.name,a.last,a.years],['MI','Jeremy Moss','Moss',[2015,2026]]);
+  // "present" in a legislator's entry is the year it is read, so the last year rolls over every New Year's Day (it turned 2027 on Jan. 1, 2027):
+  // the job carries the person's own years from data/config.json, whichever year that is.
+  const mossYears=configFile.people.find(p=>p.id==='moss').stateLegYears;
+  assert.equal(mossYears[0],2015);assert.ok(mossYears[1]>=2026);
+  assert.deepEqual([a.state,a.name,a.last,a.years],['MI','Jeremy Moss','Moss',mossYears]);
   const o=FEEDS['state-openstates'].jobs(config).find(j=>j.subject==='ojeda').args;
   assert.equal(o.state,'wv','Ojeda is searched in West Virginia');
   // A member-elect without state service has no entry and no checks.
