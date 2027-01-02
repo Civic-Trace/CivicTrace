@@ -2494,6 +2494,1440 @@
       ],
       "rulesChanged": true,
       "note": "81 preview changes since 2026-11-02. Preview rules changed."
+    },
+    {
+      "date": "2027-01-01",
+      "reviewedAt": "November 19, 2026",
+      "rules": "a005fcbcb70b",
+      "scores": {
+        "ossoff": {
+          "integrity": {
+            "pct": 84,
+            "why": null,
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": 85.77929465301479,
+            "conflicts": 100,
+            "legalTrouble": 10
+          },
+          "workers": {
+            "pct": 94,
+            "legislative": 93.5,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": true,
+            "conflicts": true,
+            "legal": true
+          }
+        },
+        "booker": {
+          "integrity": {
+            "pct": 77,
+            "why": null,
+            "honesty": 80,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": 42.31916699780121,
+            "conflicts": 100,
+            "legalTrouble": 0
+          },
+          "workers": {
+            "pct": 94,
+            "legislative": 93.8,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": true,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": true,
+            "conflicts": true,
+            "legal": true
+          }
+        },
+        "hickenlooper": {
+          "integrity": {
+            "pct": 63,
+            "why": null,
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": 91.47404319818114,
+            "conflicts": 76,
+            "legalTrouble": 20
+          },
+          "workers": {
+            "pct": 85,
+            "legislative": 93.1,
+            "cci": 41
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": true,
+            "conflicts": true,
+            "legal": true
+          }
+        },
+        "kaptur": {
+          "integrity": {
+            "pct": 88,
+            "why": null,
+            "honesty": 100,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": 91.60827305605787,
+            "conflicts": 100,
+            "legalTrouble": 10
+          },
+          "workers": {
+            "pct": 100,
+            "legislative": 100,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": true,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": true,
+            "conflicts": true,
+            "legal": true
+          }
+        },
+        "mgp": {
+          "integrity": {
+            "pct": 97,
+            "why": null,
+            "honesty": 100,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": 89.22181726873399,
+            "conflicts": 100,
+            "legalTrouble": 0
+          },
+          "workers": {
+            "pct": 61,
+            "legislative": 81.4,
+            "cci": 100
+          },
+          "coverage": {
+            "honesty": true,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": true,
+            "conflicts": true,
+            "legal": true
+          }
+        },
+        "gonzalez": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": 79.88332965111866,
+            "conflicts": null,
+            "legalTrouble": 7.5
+          },
+          "workers": {
+            "pct": 86,
+            "legislative": 86.2,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": true,
+            "conflicts": false,
+            "legal": true
+          }
+        },
+        "castor": {
+          "integrity": {
+            "pct": 90,
+            "why": null,
+            "honesty": 100,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": 92.22021246088684,
+            "conflicts": 100,
+            "legalTrouble": 7.5
+          },
+          "workers": {
+            "pct": 100,
+            "legislative": 100,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": true,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": true,
+            "conflicts": true,
+            "legal": true
+          }
+        },
+        "talarico": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": 0
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": true
+          }
+        },
+        "elsayed": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": 0
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": true
+          }
+        },
+        "cooper": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": 7.5
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": true
+          }
+        },
+        "turek": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "pappas": {
+          "integrity": {
+            "pct": null,
+            "why": "Sourced Legal Trouble review is missing",
+            "honesty": 100,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": 98.3762098828324,
+            "conflicts": 88,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": 86,
+            "legislative": 85.5,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": true,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": true,
+            "conflicts": true,
+            "legal": false
+          }
+        },
+        "flanagan": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "stratton": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "barr": {
+          "integrity": {
+            "pct": 79,
+            "why": null,
+            "honesty": 100,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": 86.52237793851718,
+            "conflicts": 100,
+            "legalTrouble": 17.5
+          },
+          "workers": {
+            "pct": 18,
+            "legislative": 0,
+            "cci": 29
+          },
+          "coverage": {
+            "honesty": true,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": true,
+            "conflicts": true,
+            "legal": true
+          }
+        },
+        "moore": {
+          "integrity": {
+            "pct": 91,
+            "why": null,
+            "honesty": 100,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": 81.52555776606019,
+            "conflicts": 100,
+            "legalTrouble": 3.75
+          },
+          "workers": {
+            "pct": 6,
+            "legislative": 0,
+            "cci": 78
+          },
+          "coverage": {
+            "honesty": true,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": true,
+            "conflicts": true,
+            "legal": true
+          }
+        },
+        "alme": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": 100,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": true,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "hageman": {
+          "integrity": {
+            "pct": 94,
+            "why": null,
+            "honesty": 100,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": 95.07077856420626,
+            "conflicts": 100,
+            "legalTrouble": 5
+          },
+          "workers": {
+            "pct": 8,
+            "legislative": 0,
+            "cci": 69
+          },
+          "coverage": {
+            "honesty": true,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": true,
+            "conflicts": true,
+            "legal": true
+          }
+        },
+        "hern": {
+          "integrity": {
+            "pct": 83,
+            "why": null,
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": 94.67621419676215,
+            "conflicts": 100,
+            "legalTrouble": 15
+          },
+          "workers": {
+            "pct": 6,
+            "legislative": 0,
+            "cci": 75
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": true,
+            "conflicts": true,
+            "legal": true
+          }
+        },
+        "letlow": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": 88.92075078206466,
+            "conflicts": null,
+            "legalTrouble": 25
+          },
+          "workers": {
+            "pct": 23,
+            "legislative": 0,
+            "cci": 10
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": true,
+            "conflicts": false,
+            "legal": true
+          }
+        },
+        "brown": {
+          "integrity": {
+            "pct": 86,
+            "why": null,
+            "honesty": 100,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": 89.65887623930546,
+            "conflicts": null,
+            "legalTrouble": 10
+          },
+          "workers": {
+            "pct": 100,
+            "legislative": 100,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": true,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": true,
+            "conflicts": false,
+            "legal": true
+          }
+        },
+        "ricketts": {
+          "integrity": {
+            "pct": 91,
+            "why": null,
+            "honesty": 100,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": 86.4800380919228,
+            "conflicts": 100,
+            "legalTrouble": 5
+          },
+          "workers": {
+            "pct": 13,
+            "legislative": 0,
+            "cci": 47
+          },
+          "coverage": {
+            "honesty": true,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": true,
+            "conflicts": true,
+            "legal": true
+          }
+        },
+        "jackson": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": 5
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": true
+          }
+        },
+        "peltola": {
+          "integrity": {
+            "pct": 42,
+            "why": null,
+            "honesty": 100,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": 35.392228739002924,
+            "conflicts": null,
+            "legalTrouble": 30
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": true,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": true,
+            "conflicts": false,
+            "legal": true
+          }
+        },
+        "hamilton": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": 15
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": true
+          }
+        },
+        "stelson": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "conley": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "rutinel": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": 15
+          },
+          "workers": {
+            "pct": 100,
+            "legislative": 100,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": true
+          }
+        },
+        "bohannan": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "colom": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "andrews": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "mendoza": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "villegas": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "dandiya": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "tronegarriott": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "lawrence": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": 15
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": true
+          }
+        },
+        "hines": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "ager": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "poindexter": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "brooks": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "cognetti": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "pulido": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "luria": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": 97.17659137577002,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": true,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "cooke": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "ojeda": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": null,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": null,
+            "legislative": null,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": false,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        },
+        "trump": {
+          "integrity": {
+            "pct": null,
+            "why": "Needs two complete components",
+            "honesty": 41.732283464566926,
+            "personalFinances": null,
+            "fundraising": null,
+            "showingUp": null,
+            "conflicts": null,
+            "legalTrouble": null
+          },
+          "workers": {
+            "pct": 0,
+            "legislative": 0,
+            "cci": null
+          },
+          "coverage": {
+            "honesty": true,
+            "personalFinances": false,
+            "fundraising": false,
+            "showingUp": false,
+            "conflicts": false,
+            "legal": false
+          }
+        }
+      },
+      "changes": [
+        {
+          "id": "ossoff",
+          "grade": "Showing Up",
+          "from": 85.44254658385094,
+          "to": 85.77929465301479,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "ossoff",
+          "grade": "Working Families First comparison",
+          "from": 93,
+          "to": 94,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "booker",
+          "grade": "integrity",
+          "from": 72,
+          "to": 77,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "booker",
+          "grade": "Honesty",
+          "from": 66.66666666666666,
+          "to": 80,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "booker",
+          "grade": "Showing Up",
+          "from": 41.63509048143803,
+          "to": 42.31916699780121,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "booker",
+          "grade": "Working Families First comparison",
+          "from": 93,
+          "to": 94,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "hickenlooper",
+          "grade": "Showing Up",
+          "from": 91.2723041117145,
+          "to": 91.47404319818114,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "hickenlooper",
+          "grade": "Working Families First comparison",
+          "from": 82,
+          "to": 85,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "kaptur",
+          "grade": "Showing Up",
+          "from": 91.50068681318682,
+          "to": 91.60827305605787,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "mgp",
+          "grade": "Showing Up",
+          "from": 89.05407213571209,
+          "to": 89.22181726873399,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "mgp",
+          "grade": "Working Families First comparison",
+          "from": 81,
+          "to": 61,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "gonzalez",
+          "grade": "Showing Up",
+          "from": 74.49378479055392,
+          "to": 79.88332965111866,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "castor",
+          "grade": "Showing Up",
+          "from": 92.37196835737407,
+          "to": 92.22021246088684,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "talarico",
+          "grade": "Legal Trouble",
+          "from": 7.5,
+          "to": 0,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "elsayed",
+          "grade": "Legal Trouble",
+          "from": 5,
+          "to": 0,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "pappas",
+          "grade": "Showing Up",
+          "from": 98.35271317829458,
+          "to": 98.3762098828324,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "barr",
+          "grade": "Showing Up",
+          "from": 86.77884615384616,
+          "to": 86.52237793851718,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "barr",
+          "grade": "Working Families First comparison",
+          "from": 15,
+          "to": 18,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "moore",
+          "grade": "integrity",
+          "from": 88,
+          "to": 91,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "moore",
+          "grade": "Honesty",
+          "from": null,
+          "to": 100,
+          "why": "Coverage changed"
+        },
+        {
+          "id": "moore",
+          "grade": "Showing Up",
+          "from": 81.67852847450297,
+          "to": 81.52555776606019,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "moore",
+          "grade": "Working Families First comparison",
+          "from": 0,
+          "to": 6,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "hageman",
+          "grade": "Showing Up",
+          "from": 94.92715920915713,
+          "to": 95.07077856420626,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "hageman",
+          "grade": "Working Families First comparison",
+          "from": 9,
+          "to": 8,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "hern",
+          "grade": "Showing Up",
+          "from": 94.59408194233687,
+          "to": 94.67621419676215,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "hern",
+          "grade": "Working Families First comparison",
+          "from": 7,
+          "to": 6,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "letlow",
+          "grade": "integrity",
+          "from": 70,
+          "to": null,
+          "why": "Coverage changed"
+        },
+        {
+          "id": "letlow",
+          "grade": "Showing Up",
+          "from": 88.83374689826303,
+          "to": 88.92075078206466,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "letlow",
+          "grade": "Conflicts of Interest",
+          "from": 100,
+          "to": null,
+          "why": "Coverage changed"
+        },
+        {
+          "id": "letlow",
+          "grade": "Working Families First comparison",
+          "from": 0,
+          "to": 23,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "brown",
+          "grade": "integrity",
+          "from": 74,
+          "to": 86,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "brown",
+          "grade": "Honesty",
+          "from": 80,
+          "to": 100,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "brown",
+          "grade": "Showing Up",
+          "from": 89.59898196071443,
+          "to": 89.65887623930546,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "ricketts",
+          "grade": "integrity",
+          "from": 92,
+          "to": 91,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "ricketts",
+          "grade": "Showing Up",
+          "from": 88.04783757510118,
+          "to": 86.4800380919228,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "ricketts",
+          "grade": "Working Families First comparison",
+          "from": 14,
+          "to": 13,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "luria",
+          "grade": "Showing Up",
+          "from": null,
+          "to": 97.17659137577002,
+          "why": "Coverage changed"
+        },
+        {
+          "id": "trump",
+          "grade": "Honesty",
+          "from": 43.08943089430895,
+          "to": 41.732283464566926,
+          "why": "Preview calculation changed"
+        },
+        {
+          "id": "trump",
+          "grade": "Working Families First comparison",
+          "from": null,
+          "to": 0,
+          "why": "Coverage changed"
+        }
+      ],
+      "rulesChanged": true,
+      "note": "39 preview changes since 2026-12-01. Preview rules changed."
     }
   ]
 }

@@ -1,27 +1,18 @@
 {
  "about": "What each senator's and House member's Big Money Independence grade still waits on, from the records of the computer that runs npm start (npm run bmi:why -- --save, monthly on autopilot). who: their ids on this site. A member can wait on more than one thing.",
- "built": "2026-12-31",
- "members": 496,
- "senators": 95,
- "house": 401,
- "ready": 494,
- "waiting": 2,
+ "built": "2027-01-01",
+ "members": 416,
+ "senators": 83,
+ "house": 333,
+ "ready": 415,
+ "waiting": 1,
  "waits": [
   {
    "why": "trade reports never read",
    "senators": 1,
    "house": 0,
    "who": [
-    "hern"
-   ],
-   "count": 1
-  },
-  {
-   "why": "PAC money not sorted by type (FEC bulk files)",
-   "senators": 0,
-   "house": 1,
-   "who": [
-    "blair"
+    "morrison"
    ],
    "count": 1
   }
