@@ -15,6 +15,7 @@ export const ALLOWED=[
   'data/scanned-disclosures.json','data/disclosure-gaps.json',      // scanned House disclosure reads: nothing is scored from them
   'data/bill-stands-log.json','data/bill-stands-queue.json',        // bill stands: shown beside a bill, never a vote
   'data/promise-finder-state.json',                                 // promise finder: who was read (a log)
+  'data/research-log.json',                                         // news-leads scan: a log of leads, never evidence (owner's call Jan. 2, 2027)
 ];
 export const RESEARCH='public/research.json';
 
