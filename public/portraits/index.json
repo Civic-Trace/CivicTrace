@@ -1,6 +1,6 @@
 {
   "about": "Transparent portraits for the home cards. See scripts/build-portraits.py.",
-  "built": "2026-12-31",
+  "built": "2027-01-02",
   "people": {
     "ossoff": {
       "file": "portraits/ossoff.webp",
@@ -59,8 +59,7 @@
     },
     "stratton": {
       "file": "portraits/stratton.webp",
-      "credit": "Photo: University of Chicago Institute of Politics, CC BY 4.0, via Wikimedia Commons; background removed for this site",
-      "src": "https://commons.wikimedia.org/wiki/File:Juliana_Stratton_2026.jpg"
+      "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
     },
     "barr": {
       "file": "portraits/barr.webp",
@@ -218,12 +217,16 @@
       "file": "portraits/cotton.webp",
       "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
     },
+    "kelly": {
+      "file": "portraits/kelly.webp",
+      "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+    },
     "gallego": {
       "file": "portraits/gallego.webp",
       "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
     },
-    "kelly": {
-      "file": "portraits/kelly.webp",
+    "schiff": {
+      "file": "portraits/schiff.webp",
       "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
     },
     "padilla": {
@@ -231,30 +234,26 @@
       "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
       "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/P000145.jpg"
     },
-    "schiff": {
-      "file": "portraits/schiff.webp",
-      "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
-    },
     "bennet": {
       "file": "portraits/bennet.webp",
-      "credit": "Photo: supplied by the site's editor, used with permission"
-    },
-    "blumenthal": {
-      "file": "portraits/blumenthal.webp",
       "credit": "Photo: supplied by the site's editor, used with permission"
     },
     "cmurphy": {
       "file": "portraits/cmurphy.webp",
       "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
     },
-    "bluntrochester": {
-      "file": "portraits/bluntrochester.webp",
-      "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
-      "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/B001303.jpg"
+    "blumenthal": {
+      "file": "portraits/blumenthal.webp",
+      "credit": "Photo: supplied by the site's editor, used with permission"
     },
     "coons": {
       "file": "portraits/coons.webp",
       "credit": "Photo: supplied by the site's editor, used with permission"
+    },
+    "bluntrochester": {
+      "file": "portraits/bluntrochester.webp",
+      "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+      "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/B001303.jpg"
     },
     "moody": {
       "file": "portraits/moody.webp",
@@ -271,24 +270,24 @@
       "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
       "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/W000790.jpg"
     },
-    "hirono": {
-      "file": "portraits/hirono.webp",
-      "credit": "Photo: supplied by the site's editor, used with permission"
-    },
     "schatz": {
       "file": "portraits/schatz.webp",
+      "credit": "Photo: supplied by the site's editor, used with permission"
+    },
+    "hirono": {
+      "file": "portraits/hirono.webp",
       "credit": "Photo: supplied by the site's editor, used with permission"
     },
     "grassley": {
       "file": "portraits/grassley.webp",
       "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
     },
-    "crapo": {
-      "file": "portraits/crapo.webp",
-      "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
-    },
     "risch": {
       "file": "portraits/risch.webp",
+      "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+    },
+    "crapo": {
+      "file": "portraits/crapo.webp",
       "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
     },
     "duckworth": {
@@ -341,14 +340,18 @@
       "file": "portraits/slotkin.webp",
       "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
     },
-    "hawley": {
-      "file": "portraits/hawley.webp",
-      "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
-      "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/H001089.jpg"
+    "morrison": {
+      "file": "portraits/morrison.webp",
+      "credit": "Photo: supplied by the site's editor, used with permission"
     },
     "schmitt": {
       "file": "portraits/schmitt.webp",
       "credit": "Photo: supplied by the site's editor, used with permission"
+    },
+    "hawley": {
+      "file": "portraits/hawley.webp",
+      "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
+      "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/H001089.jpg"
     },
     "wicker": {
       "file": "portraits/wicker.webp",
@@ -362,12 +365,12 @@
       "file": "portraits/budd.webp",
       "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
     },
-    "cramer": {
-      "file": "portraits/cramer.webp",
-      "credit": "Photo: supplied by the site's editor, used with permission"
-    },
     "hoeven": {
       "file": "portraits/hoeven.webp",
+      "credit": "Photo: supplied by the site's editor, used with permission"
+    },
+    "cramer": {
+      "file": "portraits/cramer.webp",
       "credit": "Photo: supplied by the site's editor, used with permission"
     },
     "fischer": {
@@ -384,12 +387,12 @@
       "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
       "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/K000394.jpg"
     },
-    "heinrich": {
-      "file": "portraits/heinrich.webp",
-      "credit": "Photo: supplied by the site's editor, used with permission"
-    },
     "lujan": {
       "file": "portraits/lujan.webp",
+      "credit": "Photo: supplied by the site's editor, used with permission"
+    },
+    "heinrich": {
+      "file": "portraits/heinrich.webp",
       "credit": "Photo: supplied by the site's editor, used with permission"
     },
     "cortezmasto": {
@@ -401,12 +404,12 @@
       "file": "portraits/rosen.webp",
       "credit": "Photo: supplied by the site's editor, used with permission"
     },
-    "gillibrand": {
-      "file": "portraits/gillibrand.webp",
-      "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
-    },
     "schumer": {
       "file": "portraits/schumer.webp",
+      "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+    },
+    "gillibrand": {
+      "file": "portraits/gillibrand.webp",
       "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
     },
     "moreno": {
@@ -425,13 +428,13 @@
       "file": "portraits/wyden.webp",
       "credit": "Photo: supplied by the site's editor, used with permission"
     },
-    "fetterman": {
-      "file": "portraits/fetterman.webp",
-      "credit": "Photo: supplied by the site's editor, used with permission"
-    },
     "mccormick": {
       "file": "portraits/mccormick.webp",
       "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
+    },
+    "fetterman": {
+      "file": "portraits/fetterman.webp",
+      "credit": "Photo: supplied by the site's editor, used with permission"
     },
     "reed": {
       "file": "portraits/reed.webp",
@@ -445,23 +448,23 @@
       "file": "portraits/tscott.webp",
       "credit": "Photo: supplied by the site's editor, used with permission"
     },
+    "thune": {
+      "file": "portraits/thune.webp",
+      "credit": "Photo: supplied by the site's editor, used with permission"
+    },
     "rounds": {
       "file": "portraits/rounds.webp",
       "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
       "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/R000605.jpg"
     },
-    "thune": {
-      "file": "portraits/thune.webp",
-      "credit": "Photo: supplied by the site's editor, used with permission"
-    },
-    "blackburn": {
-      "file": "portraits/blackburn.webp",
-      "credit": "Photo: supplied by the site's editor, used with permission"
-    },
     "hagerty": {
       "file": "portraits/hagerty.webp",
       "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
       "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/H000601.jpg"
+    },
+    "blackburn": {
+      "file": "portraits/blackburn.webp",
+      "credit": "Photo: supplied by the site's editor, used with permission"
     },
     "cruz": {
       "file": "portraits/cruz.webp",
@@ -475,12 +478,12 @@
       "file": "portraits/lee.webp",
       "credit": "Photo: supplied by the site's editor, used with permission"
     },
-    "kaine": {
-      "file": "portraits/kaine.webp",
-      "credit": "Photo: supplied by the site's editor, used with permission"
-    },
     "warner": {
       "file": "portraits/warner.webp",
+      "credit": "Photo: supplied by the site's editor, used with permission"
+    },
+    "kaine": {
+      "file": "portraits/kaine.webp",
       "credit": "Photo: supplied by the site's editor, used with permission"
     },
     "sanders": {
@@ -499,21 +502,21 @@
       "file": "portraits/murray.webp",
       "credit": "Photo: supplied by the site's editor, used with permission"
     },
-    "baldwin": {
-      "file": "portraits/baldwin.webp",
-      "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
-    },
     "johnson": {
       "file": "portraits/johnson.webp",
       "credit": "Photo: supplied by the site's editor, used with permission"
     },
-    "capito": {
-      "file": "portraits/capito.webp",
+    "baldwin": {
+      "file": "portraits/baldwin.webp",
       "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
     },
     "justice": {
       "file": "portraits/justice.webp",
       "credit": "Photo: supplied by the site's editor, used with permission"
+    },
+    "capito": {
+      "file": "portraits/capito.webp",
+      "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
     },
     "barrasso": {
       "file": "portraits/barrasso.webp",
@@ -1221,10 +1224,6 @@
       "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
       "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/original/T000481.jpg"
     },
-    "morrison": {
-      "file": "portraits/morrison.webp",
-      "credit": "Photo: supplied by the site's editor, used with permission"
-    },
     "mccollum": {
       "file": "portraits/mccollum.webp",
       "credit": "Photo: supplied by the site's editor, used with permission"
@@ -1542,7 +1541,7 @@
     },
     "tedford": {
       "file": "portraits/tedford.webp",
-      "credit": "Photo: State of Oklahoma’s Legislative Service Bureau, Photo Division, public domain, via Wikimedia Commons",
+      "credit": "Photo: State of Oklahoma\u2019s Legislative Service Bureau, Photo Division, public domain, via Wikimedia Commons",
       "src": "https://commons.wikimedia.org/wiki/File:Tedford_Mark_OKHouse.jpg"
     },
     "brecheen": {
@@ -1697,8 +1696,7 @@
     },
     "kustoff": {
       "file": "portraits/kustoff.webp",
-      "credit": "Official congressional portrait (public domain), via the unitedstates/images project",
-      "src": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/K000392.jpg"
+      "credit": "Photo provided by CivicTrace's editor, who says it is free to use; source link not saved"
     },
     "nmoran": {
       "file": "portraits/nmoran.webp",
