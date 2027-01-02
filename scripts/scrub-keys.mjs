@@ -19,7 +19,11 @@ const RULES=[
 export function scrubKeys(text){
   let out=String(text);for(const [rx,fn] of RULES)out=out.replace(rx,fn);return out;
 }
-export const SAVED=['data/ratings-samples','data/ratings-probe.txt','data/ratings-browse.txt'];
+// data/ratings-samples/ holds the pages the tests read (readers are written and pinned against them). The probe and the
+// browser write what they find now into data/ratings-fresh/ instead, so a monthly run can never change a test's page; to
+// write or fix a reader from a fresh page, copy it into data/ratings-samples/ on purpose, with its test.
+export const FRESH_SAMPLES='data/ratings-fresh/';
+export const SAVED=['data/ratings-samples','data/ratings-fresh','data/ratings-probe.txt','data/ratings-browse.txt'];
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   let changed=0;

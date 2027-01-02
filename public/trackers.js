@@ -100,7 +100,7 @@ export const TRACKERS=[
     about:'Health insurers, the drug middlemen (PBMs) they own, and their trade groups. Split from Big Pharma because they often fight drugmakers on prices.',
     pacIds:['C00084061','C00085316','C00161141','C00194746','C00197228','C00199711','C00271007','C00274431','C00276311','C00384818','C00388819','C00397851','C00430256','C00450056','C00457242'],
     patterns:['UNITEDHEALTH|\\bOPTUM\\b','ELEVANCE HEALTH|\\bANTHEM\\b','\\bCIGNA\\b','EXPRESS SCRIPTS','\\bHUMANA\\b','\\bCENTENE\\b','CVS HEALTH|\\bAETNA\\b|CAREMARK','MOLINA HEALTHCARE','BLUE ?CROSS|BLUE ?SHIELD|\\bBLUEPAC\\b','HEALTH CARE SERVICE CORP',
-      '\\bHIGHMARK\\b','GUIDEWELL','PREMERA','HORIZON HEALTHCARE SERVICES','CAREFIRST','AMERICA\'?S HEALTH INSURANCE PLANS|\\bAHIP\\b','PHARMACEUTICAL CARE MANAGEMENT|\\bPCMA\\b','PRIME THERAPEUTICS'].map(P),
+      '\\bHIGHMARK\\b','GUIDEWELL','PREMERA','HORIZON HEALTHCARE SERVICES','CAREFIRST','AMERICA\'?S HEALTH INSURANCE PLANS|\\bAHIP\\b','PHARMACEUTICAL CARE MANAGEMENT|\\bPCMA\\b|PHARMACY BENEFITS ALLIANCE','PRIME THERAPEUTICS'].map(P),
     routed:[],superPacs:[],industries:[],
     pacsLabel:'the insurers\' and PBMs\' PACs',
     companies:['UnitedHealth Group (Optum Rx)','CVS Health (Aetna, Caremark)','Cigna (Express Scripts)','Elevance Health (Anthem)','Humana','Centene','Molina Healthcare','the Blue Cross Blue Shield plans','Prime Therapeutics'],

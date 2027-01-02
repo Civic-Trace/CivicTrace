@@ -6,7 +6,7 @@
 //   npm run ratings:browse -- --only chamber --url <address> another page of theirs (one the first run listed)
 // For each page: its title and text once its scripts have run, the profiled members named in it, the links and tables on
 // it, and every data answer its scripts got back (address, type, size, the shape of the first item, the members named).
-// Writes data/ratings-browse.txt, and copies into data/ratings-samples/ the drawn page (<key>-drawn-N.html, without
+// Writes data/ratings-browse.txt, and copies into data/ratings-fresh/ (never data/ratings-samples/, which the tests read) the drawn page (<key>-drawn-N.html, without
 // scripts and styles) and each data answer that names members (<key>-data-N.json), at most 400 KB each. Commit and push
 // them so the readers can be written.
 // The browser is Playwright's Chromium as it comes (it says it is a headless Chrome), one page at a time with a pause
@@ -14,7 +14,7 @@
 import fs from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
 import {tablesOf,namesOn} from './ratings-probe.mjs';
-import {scrubKeys} from './scrub-keys.mjs';
+import {scrubKeys,FRESH_SAMPLES} from './scrub-keys.mjs';
 
 const root=new URL('../',import.meta.url);
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
@@ -62,7 +62,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   catch{console.log('Playwright isn\'t installed here. Run once:\n  npm install\n  npx playwright install chromium\nthen run this again.');process.exit(1);}
   const research=JSON.parse(await fs.readFile(new URL('public/research.json',root),'utf8'));
   const surnames=[...new Set([...research.members,...research.cands].map(p=>String(p.name).replace(/\b(Jr|Sr|III|II)\b\.?/g,'').trim().split(/\s+/).pop()))];
-  const samples=new URL('data/ratings-samples/',root);await fs.mkdir(samples,{recursive:true});
+  const samples=new URL(FRESH_SAMPLES,root);await fs.mkdir(samples,{recursive:true});
   const file=new URL('data/ratings-browse.txt',root);
   // A run for one group keeps what earlier runs found for the others (and, for another page, for this one).
   const kept=only?(await fs.readFile(file,'utf8').catch(()=>'')).trim().split('\n\n').slice(1).filter(s=>extra||!groups.some(g=>s.startsWith(`${g.org} (${g.key})`))):[];
@@ -96,12 +96,12 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
         seen.add(a);part.push(`    link: ${t.slice(0,60)||'(no text)'} → ${redact(a)}`);if(seen.size>=25)break;}
       for(const t of tablesOf(html))part.push(`    table: ${t}`);
       drawn++;await fs.writeFile(new URL(`${g.key}-drawn-${drawn}.html`,samples),scrubKeys(clean(html)));
-      part.push(`    the drawn page: data/ratings-samples/${g.key}-drawn-${drawn}.html`);
+      part.push(`    the drawn page: ${FRESH_SAMPLES}${g.key}-drawn-${drawn}.html`);
       for(const a of answers){
         const n=namesOn(a.body,surnames);let shape;
         try{shape=shapeOf(JSON.parse(a.body));}catch{shape=`starts: ${a.body.slice(0,140).replace(/\s+/g,' ')}`;}
         part.push(`    data: ${redact(a.url).slice(0,220)} → HTTP ${a.status}, ${a.type||'no type'}, ${Math.round(a.body.length/1024)} KB · ${shape.slice(0,300)} · profiled members named: ${n.length}`);
-        if(n.length>=3&&saved<cap){saved++;const f=`${g.key}-data-${saved}.${/json/i.test(a.type)?'json':'txt'}`;await fs.writeFile(new URL(f,samples),scrubKeys(a.body.slice(0,MAX)));part.push(`      saved: data/ratings-samples/${f}`);}
+        if(n.length>=3&&saved<cap){saved++;const f=`${g.key}-data-${saved}.${/json/i.test(a.type)?'json':'txt'}`;await fs.writeFile(new URL(f,samples),scrubKeys(a.body.slice(0,MAX)));part.push(`      saved: ${FRESH_SAMPLES}${f}`);}
       }
       if(!answers.length)part.push('    no data answers: the ratings, if any, are in the drawn page');
       await page.close();await sleep(2000);
@@ -111,5 +111,5 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   await browser.close();
   for(const k of kept)out.push('',k);
   await fs.writeFile(file,scrubKeys(out.join('\n')+'\n'));
-  console.log('\nSaved data/ratings-browse.txt and the pages in data/ratings-samples/. Commit and push them so these groups\' readers can be written.');
+  console.log('\nSaved data/ratings-browse.txt and the pages in data/ratings-fresh/. Commit and push them so these groups\' readers can be written.');
 }
