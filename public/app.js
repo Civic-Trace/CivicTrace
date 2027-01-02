@@ -38,7 +38,7 @@ import {COMPANIES,EXECUTIVES,SUPER_PACS} from './industries.js';
 import {winShare,lossShare,trackerSeries,yearTip,yearTipLines,yearTipCard,versus,electionYears,prevElection,orderTrackers,SORTS,hadMoney,SUPER_PAC_NAMES,FUNDED_CUTOFF,MIN_CANDIDATES,trendColor,trendPoints} from './midterm-trackers.js';
 import {ISSUE_ICON,PLEDGE_CATEGORY,topicCategory} from './issue-icons.js';
 import {CLUB_KEYS,CLUB_LABEL,CLUB_RANGE,chamberCareer,routedStatus,careerAmount,periodHistory,splitCycles,PERIODS,PERIOD_WORDS} from './career.js';
-import {trackerAboutHTML,trackerPanel as aboutPanel} from './tracker-about.js';
+import {trackerAboutHTML,trackerPanel as aboutPanel,LOBBY_TIPS,LOBBY_TIP_FOOT} from './tracker-about.js';
 import {TRACKERS,TRACKER,LOBBIES,CAUSES,CAUSE_COUNT,researchPacLines,mergePacLines,trackerMoney,lookouts,trackerSuperPacs,ownSuperPacSpending,helpToWin,fecName,ELECTION_LABEL,pacsOf,routedBy,donorAmounts,bulkUnread,LOBBY_COUNT,ofTracker} from './trackers.js';
 import {rangeText} from './net-worth.js';
 import {wealthTimeline,headerWealth} from './wealth-timeline.js';
@@ -2701,6 +2701,10 @@ const raceName=l=>{const id=PROFILE_BY_FEC.get(l.cand),p=id&&(byId[id]||BASIC[id
 // One line per opponent and election, largest first.
 const spName=(id,name)=>{const n=String(name||'');return SUPER_PAC_NAMES[id]||SUPER_PACS.find(p=>p.id===id||p.name.toLowerCase()===n.toLowerCase())?.name||(/^UNITED DEMOCRACY PROJECT/i.test(n)?'United Democracy Project':titleCase(n));};
 const helpRivals=list=>{const m=new Map();for(const l of list){const k=`${l.person}|${l.ele}`,o=m.get(k)||{name:raceName(l),ele:l.ele,party:l.party,amount:0};o.amount+=l.amount;m.set(k,o);}return [...m.values()].sort((a,b)=>b.amount-a.amount);};
+// The hover card on a lobby's name (tracker-about.js LOBBY_TIPS): What it is, Why it matters, Counts, then a closing line.
+// Uses the same card as the money map (data-tip-card), so it opens on hover, focus and keyboard like the others.
+const lobbyTip=(k,name)=>{const t=LOBBY_TIPS[k];if(!t)return '';name=({union:'Pro-Union',environment:'Pro-Environment',peace:'Pro-Peace / Two-State + Palestine'})[k]||name;const rows=[['What it is',t.what],...(t.why?[['Why it matters',t.why]]:[]),['Counts',t.counts]];
+  return ` data-tip="${esc(`${name}: ${rows.map(r=>r.join(': ')).join(' ')} ${LOBBY_TIP_FOOT}`)}" data-tip-name="${esc(name)}" data-tip-card="${esc(JSON.stringify({name,sub:TRACKER[k]?.cause?'Cause group':'',rows,foot:LOBBY_TIP_FOOT}))}"`;};
 function lookoutsBox(s,inp){
   const thisCycle=inp.cycles.length===1&&Number(inp.cycles[0])===Number(curCycle(s));
   const tierTag=x=>{const r=memberCareer(s,x.key);if(!r)return '';const chs=r.chamber==='S'?'senators':'House members',c=r.row;
@@ -2725,7 +2729,7 @@ function lookoutsBox(s,inp){
     return `<span class="lk-sp">${parts.join(' + ')}${riv.length>2?` + ${riv.length-2} more`:''}</span>`;};
   const row=x=>{const t=TRACKER[x.key],cause=!!t?.cause,st=shown(x),mark=st==='took'?(cause?'●':'✕'):st==='none'?(cause?'○':'✓'):'…',said=st==='took'?'took some':st==='none'?'none':'not read yet';
     const split=cause&&x.routed>0?`<span class="lk-sp">${x.pac>0?`<b class="num">${fmtFull(x.pac)}</b> in PAC checks · `:''}<b class="num">${fmtFull(x.routed)}</b> passed on by ${esc(routedBy(t))}</span>`:'';
-    return `<li class="lk-${st}${cause?' lk-cause':''}"><span class="lk-mark" aria-hidden="true">${mark}</span><button type="button" class="lk-name" data-tracker-open="${x.key}">${esc(x.name)}${TRACKER[x.key]?.icon?`&nbsp;<span class="lk-ic" aria-hidden="true">${TRACKER[x.key].icon}</span>`:''}<span class="sr-only">: ${said}</span></button>
+    return `<li class="lk-${st}${cause?' lk-cause':''}"><span class="lk-mark" aria-hidden="true">${mark}</span><button type="button" class="lk-name" data-tracker-open="${x.key}"${lobbyTip(x.key,SHORT[x.key]||x.name)}>${esc(x.name)}${TRACKER[x.key]?.icon?`&nbsp;<span class="lk-ic" aria-hidden="true">${TRACKER[x.key].icon}</span>`:''}<span class="sr-only">: ${said}</span></button>
       <span class="lk-per">${LK_PERIODS.map(([p,l])=>`<span><span class="lk-pl">${l}</span>${periodCell(x,p)}</span>`).join('')}</span>${split}${rivalsLine(x)}${tierTag(x)}</li>`;};
   const cols='';
   // On wide screens (since Nov. 28, 2026) a table: the lobbies across the top (icon, short name, mark), and down the side
@@ -2756,7 +2760,7 @@ function lookoutsBox(s,inp){
   const grid=(list)=>{const notes=list.map(x=>{const t=TRACKER[x.key],r=rivalsLine(x),sp=t?.cause&&x.routed>0?`${x.pac>0?`${fmtFull(x.pac)} in PAC checks · `:''}${fmtFull(x.routed)} passed on by ${esc(routedBy(t))}`:'';
       return r||sp?`<li><b>${esc(SHORT[x.key]||x.name)}:</b> ${[sp,r.replace(/<[^>]+>/g,'')].filter(Boolean).join(' · ')}</li>`:'';}).join('');
     const head=x=>{const t=TRACKER[x.key],cause=!!t?.cause,st=shown(x),mark=st==='took'?(cause?'●':'✕'):st==='none'?(cause?'○':'✓'):'…';
-      return `<th scope="col" class="lk-${st}${cause?' lk-cause':''}"><button type="button" class="lkx-h" data-tracker-open="${x.key}"><span class="lkx-ic" aria-hidden="true">${t?.emoji||''}</span><span class="lkx-n">${esc(SHORT[x.key]||x.name)}</span><span class="lk-mark" aria-hidden="true">${mark}</span></button></th>`;};
+      return `<th scope="col" class="lk-${st}${cause?' lk-cause':''}"><button type="button" class="lkx-h" data-tracker-open="${x.key}"${lobbyTip(x.key,SHORT[x.key]||x.name)}><span class="lkx-ic" aria-hidden="true">${t?.emoji||''}</span><span class="lkx-n">${esc(SHORT[x.key]||x.name)}</span><span class="lk-mark" aria-hidden="true">${mark}</span></button></th>`;};
     return `<div class="lkx-wrap"><table class="lkx"><thead><tr><th scope="col"><span class="sr-only">Measure</span></th>${list.map(head).join('')}</tr></thead><tbody>
       ${LK_PERIODS.map(([p,l])=>`<tr><th scope="row">${l}</th>${list.map(x=>`<td>${periodCell(x,p)}</td>`).join('')}</tr>`).join('')}
       <tr><th scope="row">Career rank</th>${list.map(x=>`<td>${careerCell(x)}</td>`).join('')}</tr></tbody></table></div>${notes?`<ul class="lkx-notes small muted">${notes}</ul>`:''}`;};

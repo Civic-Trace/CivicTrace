@@ -24,7 +24,7 @@ export function leanBar(line){
 // Sets the pop-up text. A card text (public/orgs.js) is drawn as a card: name, kind, a party bar, then titled rows.
 // Anything else is plain text, with the name in bold when it has data-tip-name.
 // A card row's heading color key: the same heading has the same color on every card.
-export const TC_KEY={'What it measures':'m','What it means':'m','What it rates':'m','What it is':'m','Why it matters':'w','This campaign':'e','Example':'e','Who':'who','Type':'type'};
+export const TC_KEY={'What it measures':'m','What it means':'m','What it rates':'m','What it is':'m','Why it matters':'w','This campaign':'e','Example':'e','Who':'who','Type':'type','Counts':'who'};
 const keyRow=(row,k)=>{if(TC_KEY[k])row.dataset.k=TC_KEY[k];return row;};
 import {fillTipText,fillTipNamed} from './tip-text.js';
 export function fillTip(tip,el){
@@ -68,7 +68,7 @@ export function fillTip(tip,el){
     const d=JSON.parse(el.dataset.tipCard),mk=(tag,cls,x)=>{const e=document.createElement(tag);e.className=cls;e.textContent=x;return e;};
     const head=mk('div','tc-hd',''),rows=mk('div','tc-rows','');head.append(mk('div','tc-nm',d.name),mk('div','tc-kind',d.sub));
     for(const [k,v] of d.rows){const row=mk('div','tc-row','');row.append(mk('div','tc-k',k),mk('div','tc-v',v));keyRow(row,k);rows.append(row);}
-    tip.classList.add('tip-card');tip.replaceChildren(head,rows);return;
+    tip.classList.add('tip-card');tip.replaceChildren(head,rows);if(d.foot)tip.append(mk('div','tc-ft',d.foot));return;
   }
   if(el.dataset.tipFact!==undefined){
     // A plain definition (the profile's money boxes) in the same card: bold name, the note under it, then a labeled row.

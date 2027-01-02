@@ -166,7 +166,7 @@ test('where they show: the lookouts beside the score, the tracker tabs, the Trac
   assert.match(app,/from '\.\/trackers\.js'/);
   assert.match(app,/<h3>Tracking Lobby Money<\/h3>/);
   assert.ok(!/Summary of Major Lookouts<\/h3>/.test(app),'the old name is gone from the page');
-  assert.match(app,/data-tracker-open="\$\{x\.key\}">\$\{esc\(x\.name\)\}/,'each row named for its tracker, under the two column heads');
+  assert.match(app,/data-tracker-open="\$\{x\.key\}"\$\{lobbyTip\(x\.key,SHORT\[x\.key\]\|\|x\.name\)\}>\$\{esc\(x\.name\)\}/,'each row named for its tracker, under the two column heads');
   assert.match(app,/const sideFor=d=>s\.office\?'':bundledBox\(s,mm\);/,'"Bundled through groups" beside the score (Top 3 donors moved to the Overview\'s Summary)');
   assert.ok(app.includes("under:s.office?'':unboughtTrendHTML(s,live,trend,period)+lobbyFor(d)"),'Tracking Lobby Money in the main column, under the score over time');
   assert.match(app,/else if\(m\[1\]==='trackers'\)\{(?:if\(m\[2\]==='about'\)renderTrackerAbout\(\);else )?renderTrackers\(/);

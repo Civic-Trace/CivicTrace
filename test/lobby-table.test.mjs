@@ -17,7 +17,7 @@ test('the table: a column for each lobby, a row for each of the three periods, n
   assert.ok(app.includes("const LK_PERIODS=[['career','Career total'],['five','Last 5 years'],['cycle','2026 Midterm election']];"));
   assert.ok(app.includes('${LK_PERIODS.map(([p,l])=>`<tr><th scope="row">${l}</th>'));
   assert.ok(app.includes('<tr><th scope="row">Career rank</th>')&&!app.includes('<th scope="row">Super PACs spent</th>'),'career rank stays; the super PAC row is gone');
-  assert.ok(app.includes('<button type="button" class="lkx-h" data-tracker-open="${x.key}">'),'each lobby opens its tracker');
+  assert.ok(app.includes('<button type="button" class="lkx-h" data-tracker-open="${x.key}"${lobbyTip(x.key,SHORT[x.key]||x.name)}>'),'each lobby opens its tracker');
   assert.ok(app.includes('<ul class="lkx-notes small muted">'),'spending against an opponent and passed-on gifts as notes');
 });
 
@@ -64,4 +64,11 @@ test('one career total everywhere: the maps count checks, passed-on gifts and na
   assert.doesNotMatch(app,/ads for and against\), from the last/);
   assert.doesNotMatch(app,/and \(where read\) the ads and mail its committees paid for them/);
   assert.doesNotMatch(app,/the ads and mail its committees paid for in their favor/);
+});
+
+test('every lobby and cause group has its hover card, each ending with the not-proof line',async()=>{
+  const {LOBBY_TIPS,LOBBY_TIP_FOOT}=await import('../public/tracker-about.js');
+  const keys=['aipac','pharma','insurers','oil','tech','crypto','defense','wallstreet','union','environment','peace'];
+  for(const k of keys){const t=LOBBY_TIPS[k];assert.ok(t&&t.what&&t.counts,k);assert.equal(!!t.why,!['union','environment','peace'].includes(k),`${k}: cause groups have no why-it-matters`);}
+  assert.equal(LOBBY_TIP_FOOT,"Taking this money isn't proof that it changed a vote.");
 });
