@@ -59,6 +59,7 @@ export const FILES=[
   ['public/committees.json',(d,R)=>drop(d.people,R.ids)],
   ['public/consistency.json',(d,R)=>drop(d.people,R.ids)],
   ['public/corporate-pacs.json',(d,R)=>drop(d.people,R.ids)+Object.values(d.trackers||{}).reduce((t,x)=>t+drop(x,R.ids)+drop(x?.people,R.ids),0)+drop(d.kinds,R.ids)],
+  ['public/donor-kinds.json',(d,R)=>drop(d.kinds,R.ids)],
   ['public/funder-history.json',(d,R)=>drop(d.people,R.ids)],
   ['public/get-it-done.json',(d,R)=>drop(d.people,R.ids)],
   ['public/group-ratings.json',(d,R)=>drop(d.people,R.ids)],

@@ -338,6 +338,9 @@ export function pacKindsInner(m,s,opts={}){
 // sector. {unread:true} for a campaign not in the file (unknown, not none).
 function periodKindsOf(m,s,opts,period){
   const e=opts.periods?.kinds?.[s.id]?.[period];
+  // The kinds file is loaded when the switch is first opened (public/app.js): until then "loading", and if it can't be fetched "failed"; neither is "not read".
+  const st=opts.periods?.kindsStatus;
+  if(!e&&(st==='loading'||st==='failed'))return {...m,pacKinds:[],pacLead:0,pacTotal:0,pacWindow:'',unread:false,[st]:true};
   if(!e)return {...m,pacKinds:[],pacLead:0,pacTotal:0,pacWindow:'',unread:true};
   return kindsFromEntry(m,e,opts);
 }
@@ -354,6 +357,8 @@ function kindsFromEntry(m,e,opts){
 const kindsFrom=(period,p)=>period==='five'?'Jan. 1, 2021 (the 2022, 2024 and 2026 cycles)':String(p?.cycles?.career?.[0]||1980);
 function periodNotes(pm,period,opts,body){
   const name=period==='five'?'the last 5 years':'the career';
+  if(pm.loading)return `<p class="small muted" role="status">Loading PAC checks for ${name}…</p>`;
+  if(pm.failed)return `<div class="note" role="alert"><b>Couldn't load.</b> The PAC checks for ${name} didn't load. Check your connection and reload the page. This is not a sign there are none.</div>`;
   if(pm.unread)return `<div class="note"><b>Not read yet.</b> This campaign's PAC checks for ${name} haven't been read. This is a gap in what's been read, not a sign there are none.</div>`;
   const unc=pm.pacKinds.find(x=>x.k==='other'),share=unc&&pm.pacTotal>0?Math.round(unc.a/pm.pacTotal*100):0;
   const thru=opts.periods?.through;

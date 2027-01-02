@@ -13,6 +13,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {membersByCandidate,careerIds,lines,download} from './build-corporate-pacs.mjs';
 import {FIVE} from './build-donor-periods.mjs';
+import {profilesWithCampaign,readSeedCampaign,siteIds} from './profiles-with-campaign.mjs';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const FIRST=1982;
@@ -61,7 +62,7 @@ async function main(){
   const research=read('research.json'),elect=read('members-elect.json'),hist=read('tracker-history.json');
   const byCand=membersByCandidate(read('senate.json'),read('house.json'),[...(elect.members||[]),...(research.cands||[])]);
   const {both}=careerIds(byCand,hist.linked);
-  const withCamp=new Map([...(elect.members||[]),...(research.members||[]),...(research.cands||[])].filter(p=>Number(p.camp?.receipts)>0).map(p=>[p.id,p]));
+  const withCamp=profilesWithCampaign({research,elect,seed:readSeedCampaign(path.join(ROOT,'data','seed','campaign.jsonl')),ids:siteIds(read)});
   const cycle=Math.max(...(hist.cycles||[2026])),dir=path.join(ROOT,'.local','fec-bulk');fs.mkdirSync(dir,{recursive:true});
   const recent=cy=>cy>=cycle-2?86400000:Infinity;
   const by={};
