@@ -15,7 +15,8 @@ const read=(root,f)=>fs.readFileSync(path.join(root,f),'utf8');
 const json=o=>JSON.stringify(o,null,1)+'\n';
 const noWait=()=>Promise.resolve();
 const okRebuild=async(root,file)=>{const o=JSON.parse(read(root,file));o.rebuilt=true;put(root,file,json(o));return {ok:true};};
-const run=(root,o={})=>syncWithGitHub(root,{wait:noWait,rebuild:okRebuild,...o});
+const passing=async()=>({ok:true,failed:[]});
+const run=(root,o={})=>syncWithGitHub(root,{wait:noWait,rebuild:okRebuild,check:passing,...o});
 
 // A GitHub (bare) and two computers: the Mac (mac) and another clone that plays a session pushing to GitHub (other).
 function world(){
@@ -159,4 +160,24 @@ test('only files rebuilt from other files may be settled by taking GitHub\'s cop
   const pkg=JSON.parse(fs.readFileSync(new URL('../package.json',import.meta.url),'utf8'));
   for(const s of Object.values(REBUILDABLE))assert.ok(pkg.scripts[s],`npm run ${s} exists`);
   assert.match(pkg.scripts.update,/scripts\/update\.mjs$/);
+});
+
+test('tests run before anything goes to main: a failure sends the data to its own branch, leaves main alone, and keeps everything here',async()=>{
+  const {remote,mac}=world();
+  const mainBefore=g(remote,'rev-parse','main');
+  put(mac,'data/plain.json',json({v:77}));
+  const failing=async()=>({ok:false,failed:['some test','another test']});
+  let r=await run(mac,{check:failing});
+  assert.equal(r.status,'held',r.say.join('|'));
+  assert.match(r.say.join('\n'),/some test; another test/);
+  assert.equal(g(remote,'rev-parse','main'),mainBefore,'main is untouched');
+  assert.equal(g(remote,'show',`${r.branch}:data/plain.json`),json({v:77}).trim(),'the data is on its own branch');
+  assert.equal(g(mac,'status','--porcelain'),'','nothing left half done here');
+  assert.equal(JSON.parse(read(mac,'data/plain.json')).v,77);
+  // Next run, once the tests pass (a fix reached main): the same data goes to main.
+  r=await run(mac);
+  assert.equal(r.status,'ok',r.say.join('|'));
+  assert.ok(g(remote,'show','main:data/plain.json').includes('77'));
+  // The checks are not run when there is nothing to push
+  let called=0;r=await run(mac,{check:async()=>{called++;return {ok:true};}});assert.equal(called,0);
 });
