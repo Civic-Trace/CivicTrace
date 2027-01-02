@@ -134,10 +134,10 @@ test('on the Big Money Independence tab the map takes a card under its numbers, 
 test('PACs by kind: a tree map without leadership PACs and politicians\' committees, their total above it, and a tab of PACs under it',()=>{
   const s=people.find(p=>p.id==='lawler'),o={...opts(s),pacNames:research.pacNames,pacType:i=>pacTypeOf(research,i)};
   const pk=pacKindsFor(s,o),m=moneyMap(s,o);
-  // Lawler: $91,200 in the research's leadership kind, and $157,000 more from committees the FEC lists as leadership PACs
-  // or candidates' campaigns (most filed as Unclassified), so $478,000 of the $726,200 read is left in the tree map.
-  assert.equal(pk.total,726200);assert.equal(pk.lead,248200);
-  assert.equal(pk.kinds.reduce((t,x)=>t+x.a,0),478000);
+  // Lawler: $91,200 in the research's leadership kind, and $156,000 more from committees the FEC lists as leadership PACs
+  // or candidates' campaigns (most filed as Unclassified), so $479,000 of the $726,200 read is left in the tree map.
+  assert.equal(pk.total,726200);assert.equal(pk.lead,247200);
+  assert.equal(pk.kinds.reduce((t,x)=>t+x.a,0),479000);
   assert.ok(pk.kinds.every(x=>x.k!=='lead'));
   assert.ok(pk.leadPacs.every(p=>p.a>0));
   for(const k of pk.kinds){assert.ok(Math.abs(k.pacs.reduce((t,p)=>t+p.a,0)-k.a)<1,k.k);assert.ok(['people','profit','other'].includes(k.align));}
@@ -152,11 +152,11 @@ test('PACs by kind: a tree map without leadership PACs and politicians\' committ
   assert.ok(s.pac.rows.some(([i,,k])=>k!=='lead'&&isPol([i,,k])),'some filed under other kinds');
   assert.equal(s.pac.rows.filter(isPol).reduce((t,r)=>t+r[1],0),pk.lead);
   const html=moneyMapBlock(s,o);
-  assert.match(html,/<p class="pk-excl">\(Excluding Leadership PACs &amp; politician-affiliated committees: <b class="num">\$478,000<\/b>\)<\/p>/);
+  assert.match(html,/<p class="pk-excl">\(Excluding Leadership PACs &amp; politician-affiliated committees: <b class="num">\$479,000<\/b>\)<\/p>/);
   assert.equal((html.match(/class="pk-tile /g)||[]).length,pk.kinds.length);
   assert.doesNotMatch(html,/data-k="lead"/,'no box or list for them');
   assert.match(html,/<details class="pk-list"><summary><span><b class="pk-sum-label">Banking, finance &amp; investment<\/b>/,'the tab starts on the largest kind, closed');
-  assert.match(html,/Left out: \$248,200 from leadership PACs/);
+  assert.match(html,/Left out: \$247,200 from leadership PACs/);
   assert.match(html,/>Banking &amp; finance<\/span><b>\$145K<\/b>/,'short names in the boxes');
   assert.ok(Object.keys(SHORT_KIND).every(k=>research.categories[k]),'a short name for real kinds only');
   // A campaign whose PAC money all came from politicians: no tree map, said so.
