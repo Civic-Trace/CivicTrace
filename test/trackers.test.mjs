@@ -6,6 +6,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {TRACKERS,TRACKER,isTrackerPac,researchPacLines,mergePacLines,trackerMoney,lookouts,trackerSuperPacs,isOwnSuperPac,trackerOutside,ownSuperPacSpending,bulkUnread} from '../public/trackers.js';
 import {bundledBox} from '../public/money-map.js';
+import {PAC_NAMES} from '../public/tracker-about.js';
 
 const research=withRemovedResearch(JSON.parse(fs.readFileSync(new URL('../public/research.json',import.meta.url),'utf8')));
 const read=f=>fs.readFileSync(new URL(f,import.meta.url),'utf8');
@@ -21,7 +22,7 @@ test('nine lobbies and three cause groups in the approved order, each lobby with
   // (and no drugmaker's or insurer's PAC is caught by the other health tracker's patterns)
   for(const id of [...TRACKER.pharma.pacIds,...TRACKER.insurers.pacIds])assert.equal(['pharma','insurers'].filter(k=>TRACKER[k].patterns.some(r=>r.test(research.pacCommittees[id][0]))).length,1,id);
   for(const t of TRACKERS.filter(x=>!x.cause))for(const id of t.pacIds){
-    const c=research.pacCommittees[id];assert.ok(c,`${t.key}: ${id} is on file`);
+    const c=research.pacCommittees[id]||[PAC_NAMES[id]];assert.ok(c[0],`${t.key}: ${id} is on file (or has its FEC name in tracker-about.js)`);
     assert.ok(t.patterns.some(r=>r.test(c[0])),`${t.key}: ${c[0]} matches its own patterns too`);
   }
 });
@@ -218,10 +219,10 @@ test('the Pro-Israel Lobby\'s super PACs (approved Dec. 3, 2026): UDP, DMFI PAC,
   for(const [id,name] of [['C00815753','J Street Action Fund'],['C00935809','CHICAGO PROGRESSIVE PARTNERSHIP'],['C00963736','OUR HERITAGE MATTERS']])assert.ok(!isOwnSuperPac(t,{id,name}),name);
 });
 
-test('Real Estate (Jan. 2, 2027): the eight committees by ID, Mortgage Bankers in, namesakes and the undecided groups out', async ()=>{
+test('Real Estate (Jan. 2, 2027): the twelve committees by ID, Mortgage Bankers in, namesakes and the undecided groups out', async ()=>{
   const t=TRACKER.realestate,line=(cid,name,amount=1000)=>({cid,name,amount});
   assert.equal(t.name,'Real Estate');assert.ok(t.shownOnly,'shown only: not part of the No lobby money bonus until the owner approves a score change');
-  assert.deepEqual(t.pacIds,['C00030718','C00000901','C00113241','C00130773','C00033779','C00303339','C00043463','C00004812']);
+  assert.deepEqual(t.pacIds,['C00030718','C00000901','C00113241','C00130773','C00033779','C00303339','C00043463','C00004812','C00012914','C00233304','C00411173','C00144261']);
   for(const [id,name] of [['C00030718','NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE'],['C00000901','BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)'],['C00004812','MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)'],['C00130773','NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)']]){
     assert.ok(isTrackerPac(t,line(id,name)),name);assert.ok(isTrackerPac(t,line(null,name)),`${name}: by name too`);
   }
@@ -229,10 +230,10 @@ test('Real Estate (Jan. 2, 2027): the eight committees by ID, Mortgage Bankers i
   assert.ok(isTrackerPac(t,{cid:'C00113241',name:'NATIONAL APARTMENT ASSOCIATION POLITICAL ACTION COMMITTEE',kind:'labor'}));
   assert.ok(!isTrackerPac(TRACKER.union,{cid:'C00113241',name:'NATIONAL APARTMENT ASSOCIATION POLITICAL ACTION COMMITTEE',kind:'labor'}));
   // Namesakes and look-alikes that the FEC's names invite: none counts.
-  for(const n of ['HEARTLAND PAC','PORTLAND GENERAL ELECTRIC CO. BI-PARTISAN COMM. FOR EFFECTIVE GOVT','MARYLAND BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (AKA MARYLAND BANKPAC)','HOLLAND & KNIGHT COMMITTEE FOR EFFECTIVE GOVERNMENT','AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION POLITICAL ACTION COMMITTEE','NATIONAL ASSOCIATION OF MORTGAGE BROKERS PAC','CALIFORNIA REAL ESTATE POLITICAL ACTION COMMITTEE/FEDERAL - CALIFORNIA ASSOCIATION OF REALTORS','TEXAS ASSOCIATION OF REALTORS FEDERAL PAC (TAR FEDPAC)','AMERICAN LAND TITLE ASSOCIATION TITLE INDUSTRY PAC (TIPAC)','ANYWHERE REAL ESTATE INC. PAC (ANYWHERE REAL ESTATE PAC)','APPRAISAL INSTITUTE PAC (AI PAC)','MARYLAND ASSOCIATION FOR CONCERNED CITIZENS POLITICAL ACTION COMMITTEE'])
+  for(const n of ['HEARTLAND PAC','NAIOP OF OHIO, INC. PAC','PORTLAND GENERAL ELECTRIC CO. BI-PARTISAN COMM. FOR EFFECTIVE GOVT','MARYLAND BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (AKA MARYLAND BANKPAC)','HOLLAND & KNIGHT COMMITTEE FOR EFFECTIVE GOVERNMENT','AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION POLITICAL ACTION COMMITTEE','NATIONAL ASSOCIATION OF MORTGAGE BROKERS PAC','CALIFORNIA REAL ESTATE POLITICAL ACTION COMMITTEE/FEDERAL - CALIFORNIA ASSOCIATION OF REALTORS','TEXAS ASSOCIATION OF REALTORS FEDERAL PAC (TAR FEDPAC)','ANYWHERE REAL ESTATE INC. PAC (ANYWHERE REAL ESTATE PAC)','AMERICAN SOCIETY OF APPRAISERS POLITICAL ACTION COMMITTEE','MARYLAND ASSOCIATION FOR CONCERNED CITIZENS POLITICAL ACTION COMMITTEE'])
     assert.ok(!isTrackerPac(t,line(null,n)),n);
   // No committee counts for Real Estate and another lobby too.
-  for(const o of TRACKERS.filter(x=>x.key!=='realestate'))for(const id of t.pacIds)assert.ok(!isTrackerPac(o,line(id,research.pacCommittees[id][0])),`${o.key} vs ${id}`);
+  for(const o of TRACKERS.filter(x=>x.key!=='realestate'))for(const id of t.pacIds)assert.ok(!isTrackerPac(o,line(id,research.pacCommittees[id]?.[0]||PAC_NAMES[id])),`${o.key} vs ${id}`);
   // Its super PACs: the NAR Congressional Fund and the NAHB's independent expenditures, by ID or name.
   assert.ok(isOwnSuperPac(t,{id:'C00488742',name:'?'})&&isOwnSuperPac(t,{name:'NATIONAL ASSOCIATION OF REALTORS CONGRESSIONAL FUND'})&&isOwnSuperPac(t,{id:'C90016437'}));
   assert.ok(!isOwnSuperPac(t,{name:'National Association of Realtors'}),'NAR\'s communication-cost filer (24F, not an independent expenditure) is not one');

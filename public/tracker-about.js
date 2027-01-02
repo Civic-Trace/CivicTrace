@@ -29,7 +29,7 @@ export const LEFT_OUT={
   crypto:['Crypto companies not on the crypto and AI list'],
   defense:['Commercial-only aerospace','Space launch companies','The rest of GE and Honeywell (only their aerospace PACs count)','Defense trade groups (they have no PACs)'],
   wallstreet:['Community banks and the state bankers associations','Credit unions','Insurance companies'],
-  realestate:['Title insurers (ALTA), Anywhere Real Estate, the Appraisal Institute, NAIOP and the Commercial Real Estate Finance Council (proposed, waiting on a yes)','The state Realtors PACs (California, Texas and Vermont gave no federal checks in 2022–2026)','Banks and bank lobbies that lend mortgages (Wall Street)','Property-casualty and mortgage insurers','Homebuilding and real estate companies not named here'],
+  realestate:['Anywhere Real Estate (a brokerage company; undecided)','The state Realtors PACs (California, Texas and Vermont gave no federal checks in 2022–2026)','Banks and bank lobbies that lend mortgages (Wall Street)','Property-casualty and mortgage insurers','Homebuilding and real estate companies not named here'],
   union:['Committees the FEC lists as a union\'s that aren\'t one (checked by hand): the National Apartment Association\'s PAC, the Aerospace and Defense PAC, Fund for a Conservative Future, Vote to Elect Republicans Now PAC, a corn processors\' cooperative, MACPAC, Tidewater PAC and Blue Cross Blue Shield of South Carolina\'s federal programs committee','Firefighter-named PACs that aren\'t unions (several are known scam PACs); the firefighters\' union, the IAFF, is in','The Working Families Party (a party, not a union)','Union members\' own gifts'],
   environment:['Clean-energy companies and their trade groups (American Clean Power and others)','State-only groups (the state leagues of conservation voters), except where they spent on a federal race','"Defund Sierra Club PAC" (against the Sierra Club, despite its name)'],
   peace:['The Pro-Israel Lobby\'s PACs (their own tracker)','Groups without a federal PAC (IfNotNow, the Uncommitted movement, Track AIPAC)','Justice Democrats and other progressive groups whose focus is broader']};
@@ -60,7 +60,7 @@ export const PAC_NAMES={
   // Real Estate (Jan. 2, 2027)
   C00030718:"NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",C00000901:"BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
   C00113241:"NATIONAL APARTMENT ASSOCIATION POLITICAL ACTION COMMITTEE",C00130773:"NATIONAL MULTIFAMILY HOUSING COUNCIL POLITICAL ACTION COMMITTEE",C00033779:"THE REAL ESTATE ROUNDTABLE POLITICAL ACTION COMMITTEE (REALPAC)",
-  C00303339:"NATIONAL ASSOCIATION OF REAL ESTATE INVESTMENT TRUSTS, INC. POLITICAL ACTION COMMITTEE",C00043463:"MANUFACTURED HOUSING INSTITUTE PAC",C00004812:"MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+  C00303339:"NATIONAL ASSOCIATION OF REAL ESTATE INVESTMENT TRUSTS, INC. POLITICAL ACTION COMMITTEE",C00043463:"MANUFACTURED HOUSING INSTITUTE PAC",C00012914:"AMERICAN LAND TITLE ASSOCIATION TITLE INDUSTRY PAC (TIPAC)",C00233304:"NAIOP-PAC",C00411173:"COMMERCIAL REAL ESTATE FINANCE COUNCIL PAC",C00144261:"APPRAISAL INSTITUTE PAC (AI PAC)",C00004812:"MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
   C00797670:"AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
   C00247403:"NORPAC",
   C00139659:"JOINT ACTION COMMITTEE FOR POLITICAL AFFAIRS",

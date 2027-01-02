@@ -153,8 +153,8 @@ export const TRACKERS=[
     groups:['American Bankers Association (BankPAC)','Bank Policy Institute','Consumer Bankers Association','SIFMA','Investment Company Institute','American Investment Council (private equity)','Managed Funds Association (hedge funds)','Futures Industry Association']},
   // Real Estate (Jan. 2, 2027; requested by Mak, with the Mortgage Bankers Association). Its PACs are by committee ID only, plus
   // the few names below that begin with the group's own name: a looser name match catches namesakes (HEARTLAND, PORTLAND,
-  // MARYLAND and HOLLAND all contain "LAND"). Not counted yet, waiting on a yes (proposed in the thread): title insurers (ALTA),
-  // Anywhere Real Estate, the Appraisal Institute, NAIOP and the Commercial Real Estate Finance Council. The state Realtors
+  // MARYLAND and HOLLAND all contain "LAND"). Added the same day on the coordinator's call (Mak can drop any): title insurers (ALTA), NAIOP, the Commercial Real
+  // Estate Finance Council and the Appraisal Institute. Not counted, undecided: Anywhere Real Estate. The state Realtors
   // PACs (California, Texas, Vermont) gave no federal checks in 2022-2026, so they change nothing. shownOnly: not part of the
   // No lobby money bonus until a yes on the score (it stays eight lobbies for the bonus).
   // Its outside spending (independent expenditures, 2022-2026: about $30.9M): the NAR Congressional Fund (an independent-expenditure-only
@@ -162,13 +162,13 @@ export const TRACKERS=[
   // as with DMFI PAC), the NAHB's own filer ($0.8M) and the National Apartment Association's PAC ($0.3M). Not NAR's C70002563, which files communication costs to its members (24F), not independent expenditures.
   {key:'realestate',shownOnly:true,icon:'🏠🎁',emoji:'🏠',name:'Real Estate',card:'Real Estate',long:'Real Estate (Realtors, home builders, apartment owners, REITs and mortgage bankers)',
     about:'The Realtors, home builders, apartment and multifamily owners, real estate investment trusts, manufactured housing and the mortgage bankers, with their PACs and the NAR\'s outside spending. Not banks, which are in Wall Street.',
-    pacIds:['C00030718','C00000901','C00113241','C00130773','C00033779','C00303339','C00043463','C00004812'],
-    patterns:['^NATIONAL ASSOCIATION OF REALTORS','^NATIONAL ASSOCIATION OF HOME BUILDERS|\\(BUILDPAC\\)','^NATIONAL APARTMENT ASSOCIATION','^NATIONAL MULTIFAMILY HOUSING COUNCIL','^(THE )?REAL ESTATE ROUNDTABLE','^NATIONAL ASSOCIATION OF REAL ESTATE INVESTMENT TRUSTS|^NAREIT\\b','^MANUFACTURED HOUSING INSTITUTE','^MORTGAGE BANKERS ASSOCIATION'].map(P),
+    pacIds:['C00030718','C00000901','C00113241','C00130773','C00033779','C00303339','C00043463','C00004812','C00012914','C00233304','C00411173','C00144261'],
+    patterns:['^NATIONAL ASSOCIATION OF REALTORS','^NATIONAL ASSOCIATION OF HOME BUILDERS|\\(BUILDPAC\\)','^NATIONAL APARTMENT ASSOCIATION','^NATIONAL MULTIFAMILY HOUSING COUNCIL','^(THE )?REAL ESTATE ROUNDTABLE','^NATIONAL ASSOCIATION OF REAL ESTATE INVESTMENT TRUSTS|^NAREIT\\b','^MANUFACTURED HOUSING INSTITUTE','^MORTGAGE BANKERS ASSOCIATION','^AMERICAN LAND TITLE ASSOCIATION','^NAIOP-PAC|^COMMERCIAL REAL ESTATE DEVELOPMENT PAC','^COMMERCIAL REAL ESTATE FINANCE COUNCIL','^APPRAISAL INSTITUTE PAC'].map(P),
     notIds:[],
     routed:[],superPacs:['National Association of Realtors Congressional Fund','National Association of Home Builders','National Association of Realtors Political Action Committee','National Apartment Association Political Action Committee'],superPacIds:['C00488742','C90016437','C00030718','C00113241'],industries:[],
     pacsLabel:'the real estate PACs',
     companies:[],
-    groups:['National Association of Realtors (NAR PAC and its Congressional Fund)','National Association of Home Builders (BUILD-PAC)','National Apartment Association','National Multifamily Housing Council','The Real Estate Roundtable (REALPAC)','Nareit (real estate investment trusts)','Manufactured Housing Institute','Mortgage Bankers Association (MORPAC)']},
+    groups:['National Association of Realtors (NAR PAC and its Congressional Fund)','National Association of Home Builders (BUILD-PAC)','National Apartment Association','National Multifamily Housing Council','The Real Estate Roundtable (REALPAC)','Nareit (real estate investment trusts)','Manufactured Housing Institute','Mortgage Bankers Association (MORPAC)','American Land Title Association (title insurers, TIPAC)','NAIOP (commercial real estate developers)','Commercial Real Estate Finance Council','Appraisal Institute']},
   // ---- Cause groups (approved 2026-11-28): followed the same way, shown in their own "Cause groups" section with a gray
   // ● for "took some" (not a mark against anyone), and not part of the No lobby money bonus, the report card or the ticker.
   // Committees checked by hand from the FEC's committee and independent-expenditure files, 2016–2026.
