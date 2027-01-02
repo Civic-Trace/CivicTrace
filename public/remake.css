@@ -35,7 +35,9 @@
   --g-cm: #f7b749;      /* C− */
   --g-dp: #fba72c;      /* D+ */
   --g-dm: #ff7336;      /* D− */
+  --g-fp: #f96a4a;      /* F+ (Jan. 2, 2027) */
   --g-f: #f4545c;       /* F */
+  --g-fm: #e8436f;      /* F− (Jan. 2, 2027) */
   --warn: #f3c663;
   --warn-soft: #362e1c;
   --serious: #f7a77d;
@@ -538,7 +540,9 @@ footer b { color: var(--ink-2); }
 .gr-Dp { color: var(--g-dp); }
 .gr-D { color: var(--grade-d); }
 .gr-Dm { color: var(--g-dm); }
+.gr-Fp { color: var(--g-fp); }
 .gr-F { color: var(--g-f); }
+.gr-Fm { color: var(--g-fm); }
 .score-tone { color: var(--neutral); }
 @supports (color: color-mix(in srgb, var(--crit), var(--good))) {
   .score-tone { color: color-mix(in srgb, var(--crit) calc(100% - var(--score-goodness)), var(--good) var(--score-goodness)); }
@@ -2153,7 +2157,9 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .st2-meter i.gr-bg-Dp { background: var(--g-dp); }
 .st2-meter i.gr-bg-D { background: var(--grade-d); }
 .st2-meter i.gr-bg-Dm { background: var(--g-dm); }
+.st2-meter i.gr-bg-Fp { background: var(--g-fp); }
 .st2-meter i.gr-bg-F { background: var(--g-f); }
+.st2-meter i.gr-bg-Fm { background: var(--g-fm); }
 .st2-meter i.prov { background: var(--muted); }
 .st2-gc-pct.st2-prov b { color: var(--ink-2); }
 .st2-gc-label { color: var(--p-sub); font-size: .92rem; margin: -6px 0 12px; }
@@ -2360,7 +2366,7 @@ li.lk-cause .lk-mark, .lk-mark.lk-cause-mark { color: var(--ink-2); }
 .gs-cell { display: flex; align-items: baseline; gap: 10px; padding: 8px 12px; border: 1px solid var(--line-2); border-radius: 8px; background: var(--surface-2); }
 .gs-cell b { font: 800 1.05rem/1 var(--font-display); min-width: 2.2ch; }
 .gs-cell span { font: 500 .8rem/1 var(--font-mono); color: var(--ink-2); }
-.gs-F { grid-column: 1 / -1; max-width: 150px; }
+
 
 /* Trustworthy (Dec. 2, 2026): implied promises (the signal, the break and the reaction) and the truthful statements list. */
 .tw-imp, .tw-truth { margin: 0 0 26px; }

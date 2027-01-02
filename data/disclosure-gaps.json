@@ -1,9 +1,9 @@
 {
  "about": "Sitting members with no financial disclosure read yet, and why (scripts/disclosure-gaps.mjs). Nothing here changes a score.",
- "built": "2027-01-01",
+ "built": "2027-01-02",
  "counts": {
   "scanned": 21,
-  "senate": 7
+  "senate": 1
  },
  "people": [
   {
@@ -22,54 +22,6 @@
    "name": "Richard Blumenthal",
    "chamber": "S",
    "state": "CT",
-   "why": "senate",
-   "note": "Senate eFD is read in batches of 30 pages a day; this is the backlog"
-  },
-  {
-   "id": "bluntrochester",
-   "name": "Lisa Blunt Rochester",
-   "chamber": "S",
-   "state": "DE",
-   "why": "senate",
-   "note": "Senate eFD is read in batches of 30 pages a day; this is the backlog"
-  },
-  {
-   "id": "vanhollen",
-   "name": "Chris Van Hollen",
-   "chamber": "S",
-   "state": "MD",
-   "why": "senate",
-   "note": "Senate eFD is read in batches of 30 pages a day; this is the backlog"
-  },
-  {
-   "id": "king",
-   "name": "Angus S. King, Jr.",
-   "chamber": "S",
-   "state": "ME",
-   "why": "senate",
-   "note": "Senate eFD is read in batches of 30 pages a day; this is the backlog"
-  },
-  {
-   "id": "cortezmasto",
-   "name": "Catherine Cortez Masto",
-   "chamber": "S",
-   "state": "NV",
-   "why": "senate",
-   "note": "Senate eFD is read in batches of 30 pages a day; this is the backlog"
-  },
-  {
-   "id": "hagerty",
-   "name": "Bill Hagerty",
-   "chamber": "S",
-   "state": "TN",
-   "why": "senate",
-   "note": "Senate eFD is read in batches of 30 pages a day; this is the backlog"
-  },
-  {
-   "id": "justice",
-   "name": "James C. Justice",
-   "chamber": "S",
-   "state": "WV",
    "why": "senate",
    "note": "Senate eFD is read in batches of 30 pages a day; this is the backlog"
   },

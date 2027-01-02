@@ -21,14 +21,14 @@ export const ACTION_TYPES=new Set(['senate_vote','house_vote','vote','state_vote
 
 export function letter(pct){return pct>=90?'A':pct>=80?'B':pct>=70?'C':pct>=60?'D':'F';}
 // The grade as shown, with a plus or minus (since Nov. 29, 2026): A+ 97% and up, A 93, A− 90, B+ 87, B 83, B− 80, C+ 77,
-// C 73, C− 70, D+ 67, D 63, D− 60, F below 60. The colors (and everything else) still go by letter() alone.
-export const GRADE_SCALE=[[97,'A+'],[93,'A'],[90,'A−'],[87,'B+'],[83,'B'],[80,'B−'],[77,'C+'],[73,'C'],[70,'C−'],[67,'D+'],[63,'D'],[60,'D−'],[0,'F']];
-export function gradeMark(pct){const v=Math.min(100,Number(pct));for(const [min,m] of GRADE_SCALE)if(v>=min)return m;return 'F';}
+// C 73, C− 70, D+ 67, D 63, D− 60, F+ 57, F 53, F− below 53 (since Jan. 2, 2027). The colors (and everything else) still go by letter() alone.
+export const GRADE_SCALE=[[97,'A+'],[93,'A'],[90,'A−'],[87,'B+'],[83,'B'],[80,'B−'],[77,'C+'],[73,'C'],[70,'C−'],[67,'D+'],[63,'D'],[60,'D−'],[57,'F+'],[53,'F'],[0,'F−']];
+export function gradeMark(pct){const v=Math.min(100,Number(pct));for(const [min,m] of GRADE_SCALE)if(v>=min)return m;return 'F−';}
 // Each step's own color (Nov. 29, 2026): teal-green for A+ through yellow and orange to red for F. A step's key names its
 // classes (gr-Ap, gr-bg-Am …) and its entry here: + is p, − is m (A+ → Ap, A− → Am).
 export const markKey=m=>String(m||'').replace('+','p').replace(/[−-]/,'m');
 export const gradeKey=pct=>markKey(gradeMark(pct));
-export const GRADE_COLOR={Ap:'var(--g-ap)',A:'var(--good)',Am:'var(--g-am)',Bp:'var(--g-bp)',B:'var(--grade-b)',Bm:'var(--g-bm)',Cp:'var(--g-cp)',C:'var(--warn)',Cm:'var(--g-cm)',Dp:'var(--g-dp)',D:'var(--grade-d)',Dm:'var(--g-dm)',F:'var(--g-f)'};
+export const GRADE_COLOR={Ap:'var(--g-ap)',A:'var(--good)',Am:'var(--g-am)',Bp:'var(--g-bp)',B:'var(--grade-b)',Bm:'var(--g-bm)',Cp:'var(--g-cp)',C:'var(--warn)',Cm:'var(--g-cm)',Dp:'var(--g-dp)',D:'var(--grade-d)',Dm:'var(--g-dm)',Fp:'var(--g-fp)',F:'var(--g-f)',Fm:'var(--g-fm)'};
 // Every score and every part of one is a percentage to one decimal (84.3%): round1 keeps the value, pct1 shows it.
 export const round1=v=>Math.round(v*10)/10;
 export const num1=v=>round1(v).toFixed(1);
