@@ -28,7 +28,7 @@ test('the real files: a basic profile such as Schumer has PACs by kind and money
   const ids=siteIds(read),seedMap=readSeedCampaign(new URL('../data/seed/campaign.jsonl',import.meta.url)),
     research=read('research.json'),elect=read('members-elect.json'),
     who=profilesWithCampaign({research,elect,seed:seedMap,ids}),
-    dp=read('donor-periods.json'),mp=read('money-periods.json');
+    dp=read('donor-kinds.json'),mp=read('money-periods.json');
   assert.ok(who.size>=500,`only ${who.size} people with a campaign`);
   const missingKinds=[],missingMoney=[];
   for(const id of who.keys()){
@@ -42,4 +42,9 @@ test('the real files: a basic profile such as Schumer has PACs by kind and money
     assert.ok(dp.kinds[id]?.five?.cats&&Object.keys(dp.kinds[id].five.cats).length>5,`${id}: PACs by kind, last 5 years`);
     assert.ok(mp.people[id]?.five?.receipts>1e6,`${id}: money, last 5 years`);
   }
+});
+
+test('the PACs-by-kind lists are their own file, so donor-periods.json (loaded on every visit) stays small',()=>{
+  const dp=read('donor-periods.json'),dk=read('donor-kinds.json');
+  assert.equal(dp.kinds,undefined);assert.ok(Object.keys(dk.kinds).length>500);assert.ok(dp.people.schumer);
 });

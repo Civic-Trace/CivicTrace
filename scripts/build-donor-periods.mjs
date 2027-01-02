@@ -88,8 +88,10 @@ async function main(){
     }
   }
   const out={about:"Each member's top PAC donors for the last 5 years (2022, 2024 and 2026 cycles) and their career (every cycle since 1980), from the FEC's bulk files. See scripts/build-donor-periods.mjs. A member not listed hasn't been read.",
-    built:today,through,cycles:{five:FIVE,career:[cycles[0],cycle]},people,kinds};
+    built:today,through,cycles:{five:FIVE,career:[cycles[0],cycle]},people};
   fs.writeFileSync(path.join(ROOT,'public','donor-periods.json'),JSON.stringify(out)+'\n');
+  // The PACs-by-kind lists are big (every sector's top 25 PACs, two periods, every person), so they are their own file, loaded only when a visitor opens the time switch.
+  fs.writeFileSync(path.join(ROOT,'public','donor-kinds.json'),JSON.stringify({about:"Each member's PAC checks by kind for the last 5 years and the career. See scripts/build-donor-periods.mjs.",built:today,through,cycles:out.cycles,kinds})+'\n');
   console.log(`Wrote public/donor-periods.json: ${Object.keys(people).length} members, checks through ${through}.`);
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url))main().catch(e=>{console.error(e.message);process.exit(1);});
