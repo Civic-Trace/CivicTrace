@@ -23,6 +23,18 @@ import path from 'node:path';
 // file -> the npm script that writes it again from the merged inputs.
 export const REBUILDABLE={'public/news.json':'news:build','public/conflicts.json':'conflicts:build'};
 const SAVED=['data','public'];
+// The tests, before anything goes to main (added Jan. 2, 2027, after a data update broke four tests on main and stopped the
+// nightly merges). Returns {ok, failed:[names]}. Skipped (ok) when the folder has no npm test script.
+export const defaultCheck=root=>new Promise(done=>{
+  let has=false;try{has=!!JSON.parse(fs.readFileSync(path.join(root,'package.json'),'utf8')).scripts?.test;}catch{}
+  if(!has)return done({ok:true,skipped:true,failed:[]});
+  execFile(process.platform==='win32'?'npm.cmd':'npm',['test'],{cwd:root,timeout:20*60_000,maxBuffer:512*1024*1024},(error,stdout,stderr)=>{
+    const out=String(stdout||'');const failed=[...new Set([...out.matchAll(/^\s*not ok \d+ - (.+?)(?: # .*)?$/gm)].map(m=>m[1]))];
+    const n=/^# fail (\d+)/m.exec(out);
+    const ok=!error&&n&&Number(n[1])===0;
+    done({ok:!!ok,failed:failed.slice(0,8),why:ok?'':(failed.length?'':lastLine(stderr||out)||error?.message||'the tests did not finish')});
+  });
+});
 const sleepMs=ms=>new Promise(z=>setTimeout(z,ms));
 const lastLine=s=>String(s||'').trim().split('\n').filter(Boolean).at(-1)||'';
 export const offline=err=>/Could not resolve host|unable to access|Failed to connect|Connection (?:timed out|refused|reset)|Network is unreachable|Operation timed out|Temporary failure in name resolution|Could not read from remote|early EOF|RPC failed/i.test(String(err||''));
@@ -59,7 +71,7 @@ function takeLock(gitDir){
 const hasMarkers=text=>/^<<<<<<< /m.test(text)&&/^>>>>>>> /m.test(text);
 const plural=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
 
-export async function syncWithGitHub(root,{message,remote='origin',branch='main',rebuild=defaultRebuild,wait=sleepMs,env={},log=()=>{}}={}){
+export async function syncWithGitHub(root,{message,remote='origin',branch='main',rebuild=defaultRebuild,check=defaultCheck,wait=sleepMs,env={},log=()=>{}}={}){
   const git=makeGit(root,{wait,env});
   const today=new Date().toISOString().slice(0,10);message=message||`Data update ${today}`;
   const say=[];const stop=(text,extra={})=>({status:'stopped',say:[...say,text],action:'none',...extra});
@@ -181,6 +193,17 @@ export async function syncWithGitHub(root,{message,remote='origin',branch='main'
       }
       const ahead=Number((await git(['rev-list','--count',`${ref}..HEAD`])).out)||0;
       if(!ahead)break;
+      // Tests first. If they fail, main is left alone: the same commits go to a branch of their own, and stay here too, so
+      // nothing is lost and the next run tries again (after a fix reaches main, it merges and the tests pass).
+      const t=await check(root);
+      if(!t.ok){
+        let name=`data-update-${today}`;
+        let hp=await git(['push',remote,`HEAD:refs/heads/${name}`]);
+        if(!hp.ok&&/rejected|non-fast-forward/i.test(hp.err)){name+=`-${new Date().toISOString().slice(11,16).replace(':','')}`;hp=await git(['push',remote,`HEAD:refs/heads/${name}`]);}
+        const list=t.failed?.length?` Failing: ${t.failed.join('; ')}.`:t.why?` (${t.why})`:'';
+        const where=hp.ok?`Your data is saved here and on GitHub in the branch ${name}; main was not touched.`:offline(hp.err)?'Your data is saved here; GitHub could not be reached to copy it to a branch. Main was not touched.':`Your data is saved here; copying it to a branch failed (${why(hp)}). Main was not touched.`;
+        return {status:'held',say:[...say,`The tests failed after merging, so nothing was sent to main.${list}`,where,'The next npm run update tries again; if main itself is what is broken, it goes through once main is fixed.'],action:'none',branch:hp.ok?name:null,failed:t.failed||[]};
+      }
       const p=await git(['push',remote,branch]);
       if(p.ok){pushed+=ahead;break;}
       if(offline(p.err+p.out))return {status:'offline',say:[...say,`GitHub couldn't be reached for the push (no internet?). Everything is saved here and goes up the next time you run this.`],action:'none'};
