@@ -1,6 +1,6 @@
 {
  "about": "The House members-elect of the November 3, 2026 election with no profile on the site yet, each with a basic profile and the race they won, and the races of winners profiled after the election. From scripts/build-members-elect.mjs (npm run house:elect): who won from Wikipedia's list of new members of the 120th Congress and the news report of each win it cites, the count from Wikipedia's state pages, and the money from the FEC's bulk files. Unofficial until each state certifies.",
- "built": "2027-01-01",
+ "built": "2027-01-02",
  "source": {
   "list": "https://en.wikipedia.org/wiki/List_of_new_members_of_the_120th_United_States_Congress",
   "fec": "https://www.fec.gov/data/browse-data/?tab=bulk-data"
@@ -171,25 +171,25 @@
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 11344678.57,
+     "super_pac": 11346358.23,
      "other": 408774.87,
      "party": 0,
-     "total": 11753453.44
+     "total": 11755133.1
     },
     "against": {
-     "super_pac": 12591736.29,
+     "super_pac": 12860392.45,
      "other": 47614.87,
      "party": 5000,
-     "total": 12644351.16
+     "total": 12913007.32
     },
     "parts": {
      "S": {
-      "super_pac": 1349281.31,
+      "super_pac": 1350960.97,
       "other": 350605.11,
       "party": 0
      },
      "O": {
-      "super_pac": 8654842.17,
+      "super_pac": 8887097.33,
       "other": 2801.22,
       "party": 0
      },
@@ -199,7 +199,7 @@
       "party": 0
      },
      "SO": {
-      "super_pac": 3936894.12,
+      "super_pac": 3973295.12,
       "other": 44813.65,
       "party": 5000
      },
@@ -215,7 +215,7 @@
      "n": 3,
      "amount": 10722.85
     },
-    "n": 314,
+    "n": 333,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -544,10 +544,10 @@
      "total": 2748124.84
     },
     "against": {
-     "super_pac": 3625230.22,
-     "other": 63864,
+     "super_pac": 3671258.43,
+     "other": 338864,
      "party": 0,
-     "total": 3689094.22
+     "total": 4010122.43
     },
     "parts": {
      "S": {
@@ -566,8 +566,8 @@
       "party": 0
      },
      "SO": {
-      "super_pac": 1607230.22,
-      "other": 63864,
+      "super_pac": 1653258.43,
+      "other": 338864,
       "party": 0
      },
      "X": {
@@ -582,7 +582,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 69,
+    "n": 73,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -653,20 +653,20 @@
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 4065097.66,
+     "super_pac": 4095392.86,
      "other": 346517.65,
      "party": 0,
-     "total": 4411615.31
+     "total": 4441910.51
     },
     "against": {
      "super_pac": 2608291.05,
-     "other": 0,
+     "other": 68057,
      "party": 0,
-     "total": 2608291.05
+     "total": 2676348.05
     },
     "parts": {
      "S": {
-      "super_pac": 880592.69,
+      "super_pac": 910887.89,
       "other": 147406.04,
       "party": 0
      },
@@ -682,7 +682,7 @@
      },
      "SO": {
       "super_pac": 1989191.8,
-      "other": 0,
+      "other": 68057,
       "party": 0
      },
      "X": {
@@ -697,7 +697,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 103,
+    "n": 107,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -780,35 +780,35 @@
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 2218296.42,
-     "other": 0,
-     "party": 0,
-     "total": 2218296.42
+     "super_pac": 10496205.71,
+     "other": 67554.03,
+     "party": 36937.51,
+     "total": 10600697.25
     },
     "against": {
-     "super_pac": 625420.39,
+     "super_pac": 1868448.64,
      "other": 170000,
      "party": 0,
-     "total": 795420.39
+     "total": 2038448.64
     },
     "parts": {
      "S": {
-      "super_pac": 2218296.42,
-      "other": 0,
-      "party": 0
+      "super_pac": 6730874.89,
+      "other": 67554.03,
+      "party": 36937.51
      },
      "O": {
-      "super_pac": 43648.64,
+      "super_pac": 209186.83,
       "other": 145000,
       "party": 0
      },
      "OO": {
-      "super_pac": 0,
+      "super_pac": 3765330.82,
       "other": 0,
       "party": 0
      },
      "SO": {
-      "super_pac": 581771.75,
+      "super_pac": 1659261.81,
       "other": 25000,
       "party": 0
      },
@@ -824,7 +824,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 42,
+    "n": 246,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -1033,9 +1033,9 @@
     "incomplete": [],
     "for": {
      "super_pac": 1287630.83,
-     "other": 0,
+     "other": 1168.2,
      "party": 0,
-     "total": 1287630.83
+     "total": 1288799.03
     },
     "against": {
      "super_pac": 697796.72,
@@ -1046,7 +1046,7 @@
     "parts": {
      "S": {
       "super_pac": 438914.6,
-      "other": 0,
+      "other": 1168.2,
       "party": 0
      },
      "O": {
@@ -1076,7 +1076,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 38,
+    "n": 40,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -1274,16 +1274,16 @@
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 6235022.84,
+     "super_pac": 6523363.94,
      "other": 114180.56,
      "party": 0,
-     "total": 6349203.4
+     "total": 6637544.5
     },
     "against": {
-     "super_pac": 524672.57,
+     "super_pac": 534672.57,
      "other": 0,
      "party": 0,
-     "total": 524672.57
+     "total": 534672.57
     },
     "parts": {
      "S": {
@@ -1297,12 +1297,12 @@
       "party": 0
      },
      "OO": {
-      "super_pac": 5412819.95,
+      "super_pac": 5701161.05,
       "other": 114180.56,
       "party": 0
      },
      "SO": {
-      "super_pac": 244372.65,
+      "super_pac": 254372.65,
       "other": 0,
       "party": 0
      },
@@ -1318,7 +1318,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 147,
+    "n": 155,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -1625,10 +1625,10 @@
      "total": 2704285.41
     },
     "against": {
-     "super_pac": 5726295.17,
+     "super_pac": 5815440.77,
      "other": 11064.69,
      "party": 0,
-     "total": 5737359.86
+     "total": 5826505.46
     },
     "parts": {
      "S": {
@@ -1647,7 +1647,7 @@
       "party": 0
      },
      "SO": {
-      "super_pac": 1545121.63,
+      "super_pac": 1634267.23,
       "other": 11064.69,
       "party": 0
      },
@@ -1663,7 +1663,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 226,
+    "n": 227,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -1964,20 +1964,20 @@
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 1173245.09,
+     "super_pac": 1343745.09,
      "other": 0,
      "party": 0,
-     "total": 1173245.09
+     "total": 1343745.09
     },
     "against": {
      "super_pac": 2326011.44,
-     "other": 7896.27,
+     "other": 9359.71,
      "party": 0,
-     "total": 2333907.71
+     "total": 2335371.15
     },
     "parts": {
      "S": {
-      "super_pac": 783127.77,
+      "super_pac": 868377.77,
       "other": 0,
       "party": 0
      },
@@ -1987,13 +1987,13 @@
       "party": 0
      },
      "OO": {
-      "super_pac": 390117.32,
+      "super_pac": 475367.32,
       "other": 0,
       "party": 0
      },
      "SO": {
       "super_pac": 665542.36,
-      "other": 7896.27,
+      "other": 9359.71,
       "party": 0
      },
      "X": {
@@ -2008,7 +2008,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 71,
+    "n": 76,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -2194,10 +2194,10 @@
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 1770223.1,
+     "super_pac": 1940723.1,
      "other": 13874,
      "party": 0,
-     "total": 1784097.1
+     "total": 1954597.1
     },
     "against": {
      "super_pac": 204805,
@@ -2207,7 +2207,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 145983.82,
+      "super_pac": 231233.82,
       "other": 13874,
       "party": 0
      },
@@ -2217,7 +2217,7 @@
       "party": 0
      },
      "OO": {
-      "super_pac": 1624239.28,
+      "super_pac": 1709489.28,
       "other": 0,
       "party": 0
      },
@@ -2238,7 +2238,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 29,
+    "n": 33,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -3745,25 +3745,25 @@
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 10263863.26,
+     "super_pac": 15675601.59,
      "other": 751720.48,
      "party": 0,
-     "total": 11015583.74
+     "total": 16427322.07
     },
     "against": {
-     "super_pac": 5819272.96,
+     "super_pac": 8540195.91,
      "other": 41863.69,
      "party": 0,
-     "total": 5861136.65
+     "total": 8582059.6
     },
     "parts": {
      "S": {
-      "super_pac": 3429844.1,
+      "super_pac": 8841582.43,
       "other": 16798.39,
       "party": 0
      },
      "O": {
-      "super_pac": 5158556.5,
+      "super_pac": 7870829.85,
       "other": 0,
       "party": 0
      },
@@ -3773,7 +3773,7 @@
       "party": 0
      },
      "SO": {
-      "super_pac": 660716.46,
+      "super_pac": 669366.06,
       "other": 41863.69,
       "party": 0
      },
@@ -3789,7 +3789,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 346,
+    "n": 386,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -4107,10 +4107,10 @@
      "total": 6142440.89
     },
     "against": {
-     "super_pac": 6816751.21,
+     "super_pac": 7316957.47,
      "other": 406323.47,
      "party": 0,
-     "total": 7223074.68
+     "total": 7723280.94
     },
     "parts": {
      "S": {
@@ -4119,7 +4119,7 @@
       "party": 0
      },
      "O": {
-      "super_pac": 3352712.99,
+      "super_pac": 3852919.25,
       "other": 0,
       "party": 0
      },
@@ -4145,7 +4145,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 218,
+    "n": 223,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -4469,16 +4469,16 @@
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 6917913.44,
+     "super_pac": 13903662.79,
      "other": 75496.17,
      "party": 0,
-     "total": 6993409.61
+     "total": 13979158.96
     },
     "against": {
-     "super_pac": 10602200.35,
+     "super_pac": 10651585.59,
      "other": 26995,
      "party": 0,
-     "total": 10629195.35
+     "total": 10678580.59
     },
     "parts": {
      "S": {
@@ -4487,17 +4487,17 @@
       "party": 0
      },
      "O": {
-      "super_pac": 8984486.49,
+      "super_pac": 9005746.73,
       "other": 75,
       "party": 0
      },
      "OO": {
-      "super_pac": 6199096.95,
+      "super_pac": 13184846.3,
       "other": 3575.33,
       "party": 0
      },
      "SO": {
-      "super_pac": 1617713.86,
+      "super_pac": 1645838.86,
       "other": 26920,
       "party": 0
      },
@@ -4513,7 +4513,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 190,
+    "n": 216,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -4825,16 +4825,16 @@
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 11378360.65,
+     "super_pac": 11539805.02,
      "other": 594695.42,
      "party": 0,
-     "total": 11973056.07
+     "total": 12134500.44
     },
     "against": {
-     "super_pac": 9346807.46,
+     "super_pac": 13041868.13,
      "other": 66360,
      "party": 0,
-     "total": 9413167.46
+     "total": 13108228.13
     },
     "parts": {
      "S": {
@@ -4843,12 +4843,12 @@
       "party": 0
      },
      "O": {
-      "super_pac": 7593496.95,
+      "super_pac": 11288557.62,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 10386920.18,
+      "super_pac": 10548364.55,
       "other": 537266.21,
       "party": 0
      },
@@ -4869,7 +4869,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 458,
+    "n": 509,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -5144,7 +5144,7 @@
    },
    "race": "H-MI-13",
    "stateLeg": [
-    "Michigan House of Representatives, 2023–present"
+    "Michigan House of Representatives, 2023–2027"
    ],
    "stateLegYears": [
     2023,
@@ -5211,10 +5211,10 @@
      "total": 6062103.18
     },
     "against": {
-     "super_pac": 3288630.37,
+     "super_pac": 3540126.56,
      "other": 101461.96,
      "party": 0,
-     "total": 3390092.33
+     "total": 3641588.52
     },
     "parts": {
      "S": {
@@ -5223,7 +5223,7 @@
       "party": 0
      },
      "O": {
-      "super_pac": 3059188.3,
+      "super_pac": 3229688.3,
       "other": 0,
       "party": 0
      },
@@ -5233,7 +5233,7 @@
       "party": 0
      },
      "SO": {
-      "super_pac": 229442.07,
+      "super_pac": 310438.26,
       "other": 101461.96,
       "party": 0
      },
@@ -5249,7 +5249,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 226,
+    "n": 233,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -5452,10 +5452,10 @@
      "total": 384869.64
     },
     "against": {
-     "super_pac": 238119.03,
+     "super_pac": 979849.09,
      "other": 0,
      "party": 0,
-     "total": 238119.03
+     "total": 979849.09
     },
     "parts": {
      "S": {
@@ -5464,7 +5464,7 @@
       "party": 0
      },
      "O": {
-      "super_pac": 220070,
+      "super_pac": 961800.06,
       "other": 0,
       "party": 0
      },
@@ -5490,7 +5490,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 18,
+    "n": 22,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -5791,25 +5791,25 @@
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 2436004.95,
-     "other": 98575.44,
+     "super_pac": 2538631.65,
+     "other": 127328.58,
      "party": 0,
-     "total": 2534580.39
+     "total": 2665960.23
     },
     "against": {
-     "super_pac": 577180.07,
+     "super_pac": 2005247.61,
      "other": 2343.89,
      "party": 0,
-     "total": 579523.96
+     "total": 2007591.5
     },
     "parts": {
      "S": {
-      "super_pac": 732742.02,
-      "other": 94824.44,
+      "super_pac": 835368.72,
+      "other": 123577.58,
       "party": 0
      },
      "O": {
-      "super_pac": 211912.37,
+      "super_pac": 1639979.91,
       "other": 0,
       "party": 0
      },
@@ -5835,7 +5835,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 151,
+    "n": 227,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -5906,16 +5906,16 @@
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 2259863.3,
+     "super_pac": 2267783.23,
      "other": 199514.99,
      "party": 0,
-     "total": 2459378.29
+     "total": 2467298.22
     },
     "against": {
-     "super_pac": 3985700.01,
+     "super_pac": 4156200.01,
      "other": 0,
      "party": 0,
-     "total": 3985700.01
+     "total": 4156200.01
     },
     "parts": {
      "S": {
@@ -5929,12 +5929,12 @@
       "party": 0
      },
      "OO": {
-      "super_pac": 2156612.39,
+      "super_pac": 2164532.32,
       "other": 62275,
       "party": 0
      },
      "SO": {
-      "super_pac": 1703024.46,
+      "super_pac": 1873524.46,
       "other": 0,
       "party": 0
      },
@@ -5950,7 +5950,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 121,
+    "n": 124,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -6153,10 +6153,10 @@
      "total": 1923275.17
     },
     "against": {
-     "super_pac": 485000,
+     "super_pac": 600131.77,
      "other": 1059.61,
      "party": 0,
-     "total": 486059.61
+     "total": 601191.38
     },
     "parts": {
      "S": {
@@ -6175,7 +6175,7 @@
       "party": 0
      },
      "SO": {
-      "super_pac": 485000,
+      "super_pac": 600131.77,
       "other": 1059.61,
       "party": 0
      },
@@ -6191,7 +6191,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 29,
+    "n": 33,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -6263,24 +6263,24 @@
     "incomplete": [],
     "for": {
      "super_pac": 2896386.11,
-     "other": 163635.34,
+     "other": 179438.92,
      "party": 0,
-     "total": 3060021.45
+     "total": 3075825.03
     },
     "against": {
-     "super_pac": 4840205.68,
+     "super_pac": 6946072.15,
      "other": 82911.98,
      "party": 0,
-     "total": 4923117.66
+     "total": 7028984.13
     },
     "parts": {
      "S": {
       "super_pac": 1039980.67,
-      "other": 163542.34,
+      "other": 179345.92,
       "party": 0
      },
      "O": {
-      "super_pac": 4549422.38,
+      "super_pac": 6655288.85,
       "other": 12160.98,
       "party": 0
      },
@@ -6306,7 +6306,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 795,
+    "n": 959,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -6798,11 +6798,11 @@
    },
    "race": "H-NY-12",
    "stateLeg": [
-    "New York State Assembly, 2025–present"
+    "New York State Assembly, 2025–2026"
    ],
    "stateLegYears": [
     2025,
-    2027
+    2026
    ],
    "stateLegSrc": {
     "t": "Wikipedia: Micah Lasher",
@@ -7095,10 +7095,10 @@
      "total": 358209.34
     },
     "against": {
-     "super_pac": 919709.97,
-     "other": 0,
+     "super_pac": 951017.47,
+     "other": 48710,
      "party": 0,
-     "total": 919709.97
+     "total": 999727.47
     },
     "parts": {
      "S": {
@@ -7117,8 +7117,8 @@
       "party": 0
      },
      "SO": {
-      "super_pac": 919709.97,
-      "other": 0,
+      "super_pac": 951017.47,
+      "other": 48710,
       "party": 0
      },
      "X": {
@@ -7133,7 +7133,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 63,
+    "n": 66,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -7675,31 +7675,31 @@
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 7519211.86,
-     "other": 50193,
+     "super_pac": 7522151.86,
+     "other": 136887.1,
      "party": 0,
-     "total": 7569404.86
+     "total": 7659038.96
     },
     "against": {
-     "super_pac": 4307274.39,
+     "super_pac": 4392524.39,
      "other": 0,
      "party": 0,
-     "total": 4307274.39
+     "total": 4392524.39
     },
     "parts": {
      "S": {
       "super_pac": 1625596.16,
-      "other": 46245,
+      "other": 98794.55,
       "party": 0
      },
      "O": {
-      "super_pac": 3645211.07,
+      "super_pac": 3730461.07,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 5893615.7,
-      "other": 3948,
+      "super_pac": 5896555.7,
+      "other": 38092.55,
       "party": 0
      },
      "SO": {
@@ -7719,7 +7719,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 147,
+    "n": 156,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -7790,36 +7790,36 @@
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 6390402.86,
-     "other": 12962.29,
+     "super_pac": 6393342.86,
+     "other": 86877.82,
      "party": 0,
-     "total": 6403365.15
+     "total": 6480220.68
     },
     "against": {
-     "super_pac": 3949893.96,
-     "other": 112646,
+     "super_pac": 4938000.36,
+     "other": 113355.26,
      "party": 0,
-     "total": 4062539.96
+     "total": 5051355.62
     },
     "parts": {
      "S": {
       "super_pac": 2434946.88,
-      "other": 10562.29,
+      "other": 61098.44,
       "party": 0
      },
      "O": {
-      "super_pac": 2264694.32,
+      "super_pac": 2737181.92,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 3955455.98,
-      "other": 2400,
+      "super_pac": 3958395.98,
+      "other": 25779.38,
       "party": 0
      },
      "SO": {
-      "super_pac": 1685199.64,
-      "other": 112646,
+      "super_pac": 2200818.44,
+      "other": 113355.26,
       "party": 0
      },
      "X": {
@@ -7834,7 +7834,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 179,
+    "n": 202,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -7911,10 +7911,10 @@
      "total": 10289981.2
     },
     "against": {
-     "super_pac": 3858391.29,
-     "other": 40622.42,
+     "super_pac": 9583477.86,
+     "other": 251262.01,
      "party": 0,
-     "total": 3899013.71
+     "total": 9834739.87
     },
     "parts": {
      "S": {
@@ -7923,7 +7923,7 @@
       "party": 0
      },
      "O": {
-      "super_pac": 2433531.38,
+      "super_pac": 7651781.38,
       "other": 0,
       "party": 0
      },
@@ -7933,8 +7933,8 @@
       "party": 0
      },
      "SO": {
-      "super_pac": 1424859.91,
-      "other": 40622.42,
+      "super_pac": 1931696.48,
+      "other": 251262.01,
       "party": 0
      },
      "X": {
@@ -7949,7 +7949,7 @@
      "n": 1,
      "amount": 5500
     },
-    "n": 318,
+    "n": 366,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -8152,10 +8152,10 @@
      "total": 4095951.15
     },
     "against": {
-     "super_pac": 5494670.44,
+     "super_pac": 7544745.44,
      "other": 671.52,
      "party": 0,
-     "total": 5495341.96
+     "total": 7545416.96
     },
     "parts": {
      "S": {
@@ -8164,7 +8164,7 @@
       "party": 0
      },
      "O": {
-      "super_pac": 3336263.97,
+      "super_pac": 5011551.47,
       "other": 0,
       "party": 0
      },
@@ -8174,7 +8174,7 @@
       "party": 0
      },
      "SO": {
-      "super_pac": 2158406.47,
+      "super_pac": 2533193.97,
       "other": 671.52,
       "party": 0
      },
@@ -8190,7 +8190,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 130,
+    "n": 142,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -8617,10 +8617,10 @@
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 544082.14,
+     "super_pac": 664582.14,
      "other": 0,
      "party": 0,
-     "total": 544082.14
+     "total": 664582.14
     },
     "against": {
      "super_pac": 364750,
@@ -8630,7 +8630,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 393761.06,
+      "super_pac": 454011.06,
       "other": 0,
       "party": 0
      },
@@ -8640,7 +8640,7 @@
       "party": 0
      },
      "OO": {
-      "super_pac": 150321.08,
+      "super_pac": 210571.08,
       "other": 0,
       "party": 0
      },
@@ -8661,7 +8661,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 23,
+    "n": 27,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -8858,10 +8858,10 @@
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 1582629.08,
+     "super_pac": 1703129.08,
      "other": 0,
      "party": 0,
-     "total": 1582629.08
+     "total": 1703129.08
     },
     "against": {
      "super_pac": 3592852.24,
@@ -8881,7 +8881,7 @@
       "party": 0
      },
      "OO": {
-      "super_pac": 1085343.5,
+      "super_pac": 1205843.5,
       "other": 0,
       "party": 0
      },
@@ -8902,7 +8902,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 82,
+    "n": 84,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -9231,10 +9231,10 @@
      "total": 319835.13
     },
     "against": {
-     "super_pac": 2964871.88,
+     "super_pac": 3133371.88,
      "other": 0,
      "party": 0,
-     "total": 2964871.88
+     "total": 3133371.88
     },
     "parts": {
      "S": {
@@ -9243,7 +9243,7 @@
       "party": 0
      },
      "O": {
-      "super_pac": 1346034.03,
+      "super_pac": 1514534.03,
       "other": 0,
       "party": 0
      },
@@ -9269,7 +9269,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 125,
+    "n": 127,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -10030,10 +10030,10 @@
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 894853.97,
+     "super_pac": 1065353.97,
      "other": 0,
      "party": 0,
-     "total": 894853.97
+     "total": 1065353.97
     },
     "against": {
      "super_pac": 86.59,
@@ -10043,7 +10043,7 @@
     },
     "parts": {
      "S": {
-      "super_pac": 259505.56,
+      "super_pac": 430005.56,
       "other": 0,
       "party": 0
      },
@@ -10074,7 +10074,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 47,
+    "n": 49,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -10622,10 +10622,10 @@
      "total": 13193134.76
     },
     "against": {
-     "super_pac": 1746730.43,
+     "super_pac": 3326495.36,
      "other": 78437.83,
      "party": 0,
-     "total": 1825168.26
+     "total": 3404933.19
     },
     "parts": {
      "S": {
@@ -10634,7 +10634,7 @@
       "party": 0
      },
      "O": {
-      "super_pac": 635035.27,
+      "super_pac": 2214800.2,
       "other": 0,
       "party": 0
      },
@@ -10660,7 +10660,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 262,
+    "n": 271,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -10846,30 +10846,30 @@
     "multi": false,
     "incomplete": [],
     "for": {
-     "super_pac": 7453829.95,
-     "other": 145645.65,
+     "super_pac": 7581747.07,
+     "other": 157489.65,
      "party": 0,
-     "total": 7599475.6
+     "total": 7739236.72
     },
     "against": {
-     "super_pac": 6024592.16,
+     "super_pac": 10106471.22,
      "other": 100000,
      "party": 0,
-     "total": 6124592.16
+     "total": 10206471.22
     },
     "parts": {
      "S": {
-      "super_pac": 1541517.72,
-      "other": 45570.65,
+      "super_pac": 1615197.34,
+      "other": 57414.65,
       "party": 0
      },
      "O": {
-      "super_pac": 2089945.08,
+      "super_pac": 6171824.14,
       "other": 0,
       "party": 0
      },
      "OO": {
-      "super_pac": 5912312.23,
+      "super_pac": 5966549.73,
       "other": 100075,
       "party": 0
      },
@@ -10890,7 +10890,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 224,
+    "n": 259,
     "uncertain": 0,
     "cms": [],
     "same": null,
@@ -10962,9 +10962,9 @@
     "incomplete": [],
     "for": {
      "super_pac": 35000,
-     "other": 7602.67,
+     "other": 10630.02,
      "party": 0,
-     "total": 42602.67
+     "total": 45630.02
     },
     "against": {
      "super_pac": 0,
@@ -10975,7 +10975,7 @@
     "parts": {
      "S": {
       "super_pac": 35000,
-      "other": 7602.67,
+      "other": 10630.02,
       "party": 0
      },
      "O": {
@@ -11005,7 +11005,7 @@
      "n": 0,
      "amount": 0
     },
-    "n": 20,
+    "n": 31,
     "uncertain": 0,
     "cms": [],
     "same": null,

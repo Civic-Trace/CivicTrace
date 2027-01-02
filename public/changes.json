@@ -1,7 +1,3616 @@
 {
  "about": "Numbers pages show that changed in the last 14 days because new outside data came in, for the red dots (public/changes.js). Written by scripts/build-changes.mjs.",
- "built": "2027-01-01T19:33:47.723Z",
+ "built": "2027-01-02T08:27:51.941Z",
  "entries": [
+  {
+   "id": "*",
+   "key": "trackers",
+   "tab": null,
+   "from": "tracker numbers changed",
+   "to": "tracker numbers changed",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "adams",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "aderholt",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "aguilar",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 95",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "aharris",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 4",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "alford",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "allen",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "alsobrooks",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "amo",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 97",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "ansari",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "ascott",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1, Stand With Crypto 56",
+   "to": "ProgressivePunch none, Stand With Crypto 55",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "asmith",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "auchincloss",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 91",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "babin",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "baird",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "balderson",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "baldwin",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 95",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "balint",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "banks",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "barr",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "barragan",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "barrasso",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "baumgartner",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "bean",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "beatty",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "begich",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "bell",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "bennet",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 92",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "bentz",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "bera",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 92",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "bergman",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "beyer",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "bice",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "bilirakis",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "bishop",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 90",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "blackburn",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "blumenthal",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "bluntrochester",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "bmoore",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "bonamici",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "booker",
+   "key": "peoplefirst",
+   "tab": "peoplefirst",
+   "from": "95.4%",
+   "to": "93.8%",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "booker",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 95",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "boozman",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "bost",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "boyle",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 93",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "brecheen",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 4",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "brown",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "League of Conservation Voters none",
+   "to": "League of Conservation Voters 93",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "bthompson",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "budd",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "budzinski",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 91",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "burchett",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 6",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "burlison",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 4",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "bynum",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 92",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "calvert",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 4",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "cammack",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "cantwell",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 95",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "capito",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "carbajal",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 93, Stand With Crypto 98",
+   "to": "ProgressivePunch none, Stand With Crypto 99",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "carson",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "casar",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 93",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "case",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 92",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "casten",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "castor",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 92",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "castro",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "cgoldman",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "John Birch Society (Freedom Index) 70, ProgressivePunch 0",
+   "to": "John Birch Society (Freedom Index) 71, ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "chu",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "cisneros",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "clark",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "clarke",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "cleaver",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "cline",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "cloud",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 4",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "clyburn",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 95",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "clyde",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "cmiller",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "cmurphy",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "cole",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 4",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "comer",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "conaway",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 92",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "coons",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 90",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "cortezmasto",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 88, Stand With Crypto 51",
+   "to": "ProgressivePunch none, Stand With Crypto 52",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "costa",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 82",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "cotton",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "courtney",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 91",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "cramer",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "crane",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 5",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "crapo",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "crow",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "cruz",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "csmith",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 5",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "cuellar",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 62",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "curtis",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "davids",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 89",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "davidson",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 6",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "davisnc",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 67",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "dean",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "delauro",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 97",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "delbene",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 95",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "deluzio",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 97",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "desaulnier",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "dexter",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 100",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "diazbalart",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 4",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "dingell",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "djoyce",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 7",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "downing",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "duckworth",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 95",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "elfreth",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "ellzey",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "emmer",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "escobar",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "estes",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "ezell",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "fallon",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "fedorchak",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "fetterman",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 75",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "figures",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 91",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "fine",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "fischbach",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "fischer",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "fitzgerald",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "fleischmann",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "fletcher",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "flood",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "fong",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "foster",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 93",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "foushee",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "frankel",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94, Stand With Crypto 98",
+   "to": "ProgressivePunch none, Stand With Crypto 99",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "franklin",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "friedman",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "frost",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 100",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "fry",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "fulcher",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "fuller",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "gallego",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 87",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "garamendi",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 93",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "garbarino",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 7",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "gill",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "gillen",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 80",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "gillibrand",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 92",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "gimenez",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 5",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "gmoore",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "gonzalez",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 69",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "gooden",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "goodlander",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 88",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "gosar",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "gottheimer",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 80",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "grassley",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "gray",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 72",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "grijalva",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 100",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "grothman",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "gthompson",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "guest",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "guthrie",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "hageman",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "hagerty",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "hamadeh",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "harder",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 89",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "haridopolos",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "harrigan",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "harshbarger",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "hassan",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 85",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "hawley",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 4",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "hayes",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 97",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "heinrich",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 89",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "hern",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0, NETWORK Lobby for Catholic Social Justice 10, National Committee to Preserve Social Security and Medicare 0",
+   "to": "ProgressivePunch none, NETWORK Lobby for Catholic Social Justice none, National Committee to Preserve Social Security and Medicare none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "hickenlooper",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 91",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "higgins",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "himes",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 92",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "hirono",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 97",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "hjohnson",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "hoeven",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "horsford",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 88",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "houchin",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "houlahan",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 89",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "hoyle",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 95",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "hrogers",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "huffman",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "hurd",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 4",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "ivey",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "jack",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "jacobs",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "jayapal",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "jcarter",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "Republican Liberty Caucus (Liberty Index) 40, ProgressivePunch 2",
+   "to": "Republican Liberty Caucus (Liberty Index) none, ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "jeffries",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "jjackson",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "jjoyce",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "johnson",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "jordan",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "jsmith",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "justice",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "jwilson",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "kaine",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 88",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "kamlagerdove",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "kaptur",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 84",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "kelly",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 88",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "kennedy",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "khanna",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "kim",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "king",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 83",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "kustoff",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "lahood",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "lalota",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 7, Stand With Crypto 98",
+   "to": "ProgressivePunch none, Stand With Crypto 99",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "landsman",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 87",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "langworthy",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "lankford",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "larsen",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "latimer",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 93",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "lee",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "leepa",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 100",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "legerfernandez",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "letlow",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "levin",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 93",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "liccardo",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 95",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "lieu",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "llee",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "lofgren",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "lucas",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "lujan",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 95",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "luna",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 5",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "lynch",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 93",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "magaziner",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 93",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "malliotakis",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 6",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "maloy",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 4",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mann",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mannion",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 91",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "markey",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 100",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mast",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "matsui",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mcbath",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 90",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mcbride",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mcclain",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mcclellan",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 97",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mcclintock",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mccollum",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mccormick",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mcdonaldrivet",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 85",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mcgarvey",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mcgovern",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mcguire",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mciver",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "meeks",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 95",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mejia",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 97",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "menefee",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "menendez",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "meng",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 97",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "merkley",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "messmer",
+   "key": "newtrades",
+   "tab": "unbought",
+   "from": "1 trade",
+   "to": "2 trades",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "messmer",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "meuser",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mfume",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 97",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mgp",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 68",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mharris",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "min",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 93",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mjohnson",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "Republican Liberty Caucus (Liberty Index) 42, ProgressivePunch 0",
+   "to": "Republican Liberty Caucus (Liberty Index) none, ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mkelly",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mkennedy",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mmiller",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "moody",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "moolenaar",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "moore",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "moran",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "morelle",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "moreno",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "morrison",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "moskowitz",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 85",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mrogers",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mrvan",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 88",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "mullin",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 97",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "murkowski",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 13",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "murray",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 95",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "neal",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "neguse",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "nmoran",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "norcross",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "ntorres",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "nwilliams",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 97",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "obernolte",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 4",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "ocasiocortez",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "olszewski",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 95",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "omar",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "ossoff",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 92",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "padilla",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "pallone",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 97",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "palmer",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "panetta",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 87",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "pappas",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 86",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "patronis",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 4",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "paul",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 13",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "pettersen",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "pfluger",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "pingree",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 97",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "pocan",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "pou",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "pressley",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "quigley",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "ramirez",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "randall",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "raskin",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "reed",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 91",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "reschenthaler",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "rgarcia",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "ricketts",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "riley",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 86",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "risch",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "rivas",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "rjackson",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "rmccormick",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "rmoore",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "rosen",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 85",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "ross",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 97",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "rounds",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "rouzer",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "rscott",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "rtorres",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "ruiz",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 95, Stand With Crypto 98",
+   "to": "ProgressivePunch none, Stand With Crypto 99",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "rulli",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "rutherford",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "rwilliams",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "ryan",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 91",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "salazar",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 4",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "salinas",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 97",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "sanchez",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "sanders",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "sbiggs",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "Republican Liberty Caucus (Liberty Index) 69, ProgressivePunch 1",
+   "to": "Republican Liberty Caucus (Liberty Index) none, ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "sbrown",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "scalise",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "scanlon",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "schatz",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "schiff",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "schmidt",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "schmitt",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "schneider",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 91",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "scholten",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 88",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "schrier",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 88",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "schumer",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "self",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 6",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "sessions",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "sewell",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 92",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "sgarcia",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "sheehy",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "sherman",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "shreve",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "simon",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "simpson",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 5",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "slee",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 83",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "slotkin",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 88",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "smithwa",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "smucker",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "sorensen",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 89",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "soto",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 88",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "speters",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 91",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "stansbury",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 97",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "stanton",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 90",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "stauber",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "strickland",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 95",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "strong",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "stutzman",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "subramanyam",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "suozzi",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 81",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "sykes",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 92",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "takano",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "taylor",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "tcarter",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "tenney",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "thune",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "timmons",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "titus",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 91",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "tkelly",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "tkennedy",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 95",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "tlaib",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "tokuda",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "tonko",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "trahan",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "tran",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 88",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "tscott",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "underwood",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "vanduyne",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "vanepps",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "vanhollen",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 99",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "vargas",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 97",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "vasquez",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 86, Stand With Crypto 98",
+   "to": "ProgressivePunch none, Stand With Crypto 99",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "vindman",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 86",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "wahab",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 100",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "walberg",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 2",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "walkinshaw",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "warner",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 86",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "warnock",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 91",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "warren",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 100",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "wassermanschultz",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "waters",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 96",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "weber",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "welch",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 94",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "westerman",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 3",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "whitehouse",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 91",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "whitesides",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 88",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "wicker",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "wied",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "womack",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 4",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "wyden",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 98",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "yakym",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 0",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "young",
+   "key": "ratings",
+   "tab": "ideology",
+   "from": "ProgressivePunch 1",
+   "to": "ProgressivePunch none",
+   "at": "2027-01-02T08:27:51.941Z",
+   "date": "2027-01-02"
+  },
   {
    "id": "barr",
    "key": "word",

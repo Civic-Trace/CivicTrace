@@ -1,6 +1,6 @@
 {
  "about": "Who each job's output leaves out, and why (scripts/roster-check.mjs). A person with no reason is a gap to fix; anyone listed with a reason is left out on purpose.",
- "built": "2027-01-01",
+ "built": "2027-01-02",
  "counts": {
   "public/attendance.json": {
    "covers": "sitting",
@@ -29,8 +29,8 @@
   "public/group-ratings.json": {
    "covers": "sitting",
    "expected": 416,
-   "held": 415,
-   "explained": 1,
+   "held": 416,
+   "explained": 0,
    "open": 0,
    "unexplained": 0
   },
@@ -93,24 +93,24 @@
   "public/donor-periods.json": {
    "covers": "all",
    "expected": 540,
-   "held": 537,
-   "explained": 3,
+   "held": 538,
+   "explained": 2,
    "open": 0,
    "unexplained": 0
   },
   "public/money-periods.json": {
    "covers": "profiled-elect",
    "expected": 139,
-   "held": 130,
-   "explained": 9,
+   "held": 129,
+   "explained": 10,
    "open": 0,
    "unexplained": 0
   },
   "public/top-issues.json": {
    "covers": "all",
    "expected": 540,
-   "held": 512,
-   "explained": 28,
+   "held": 515,
+   "explained": 25,
    "open": 0,
    "unexplained": 0
   },
@@ -150,14 +150,6 @@
  "unexplained": [],
  "gaps": {
   "public/across.json": [
-   {
-    "id": "tedford",
-    "name": "Mark Tedford",
-    "chamber": "H",
-    "why": "took office 2026-11-30, under 90 days ago: records not built yet"
-   }
-  ],
-  "public/group-ratings.json": [
    {
     "id": "tedford",
     "name": "Mark Tedford",
@@ -367,12 +359,6 @@
     "why": "member-elect: no PAC checks on file yet"
    },
    {
-    "id": "barringer",
-    "name": "Paul Barringer",
-    "chamber": "E",
-    "why": "member-elect: no PAC checks on file yet"
-   },
-   {
     "id": "womacknc",
     "name": "LaKesha Womack",
     "chamber": "E",
@@ -417,6 +403,12 @@
     "why": "money-periods: the FEC's candidate summaries list only the cycles a person was on the ballot, and none is on file for 2023–2024, so their campaign committee's totals for that cycle weren't read"
    },
    {
+    "id": "lepage",
+    "name": "Paul LePage",
+    "chamber": "E",
+    "why": "money-periods: the FEC's candidate total for 2025–2026 ($3,422,503) differs from the committee's on the profile ($3,300,774)"
+   },
+   {
     "id": "toth",
     "name": "Steve Toth",
     "chamber": "E",
@@ -437,12 +429,6 @@
   ],
   "public/top-issues.json": [
    {
-    "id": "vanepps",
-    "name": "Matt Van Epps",
-    "chamber": "H",
-    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
-   },
-   {
     "id": "jones",
     "name": "Eric Jones",
     "chamber": "E",
@@ -451,12 +437,6 @@
    {
     "id": "wiener",
     "name": "Scott Wiener",
-    "chamber": "E",
-    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
-   },
-   {
-    "id": "solis",
-    "name": "Hilda Solis",
     "chamber": "E",
     "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
    },
@@ -487,12 +467,6 @@
    {
     "id": "ford",
     "name": "La Shawn Ford",
-    "chamber": "E",
-    "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
-   },
-   {
-    "id": "beanil",
-    "name": "Melissa Bean",
     "chamber": "E",
     "why": "no speeches, releases, posts or campaign pages collected for them yet (a statements file is what puts someone on this list)"
    },

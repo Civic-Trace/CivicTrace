@@ -1,6 +1,6 @@
 {
  "about": "Senators, House members and members-elect whose legal record was checked automatically (scripts/legal-check.mjs, since Dec. 3, 2026): the day, when no case was found, or {checked, cases} with their cases, FEC cases decided by their recorded outcome and records read and decided individually (data/legal-reviews.json); {checked, cases: [], cleared} when the records naming them were read and weren't about them. Searched: the House Ethics Committee's statements and reports, the Office of Congressional Conduct's referrals, the Senate Ethics Committee's letters and press releases, and the FEC's enforcement cases. Court records and news coverage aren't searched.",
- "built": "2027-01-01",
+ "built": "2027-01-02",
  "searched": "the House Ethics Committee's statements and reports, the Office of Congressional Conduct's referrals, the Senate Ethics Committee's letters and press releases, and the FEC's enforcement cases",
  "sources": [
   {
@@ -21,9 +21,9 @@
   }
  ],
  "people": {
-  "adams": "2027-01-01",
+  "adams": "2027-01-02",
   "aderholt": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Excess per diem on foreign travel",
@@ -45,7 +45,7 @@
    ]
   },
   "aguilar": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Pete Aguilar for Congress)",
@@ -67,7 +67,7 @@
    ]
   },
   "aharris": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 5963: ANDY HARRIS FOR CONGRESS & CLUB FOR GROWTH PAC",
@@ -88,12 +88,12 @@
     }
    ]
   },
-  "alfonso": "2027-01-01",
-  "alford": "2027-01-01",
-  "allen": "2027-01-01",
-  "allred": "2027-01-01",
+  "alfonso": "2027-01-02",
+  "alford": "2027-01-02",
+  "allen": "2027-01-02",
+  "allred": "2027-01-02",
   "alsobrooks": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8332: Angela Alsobrooks for Senate",
@@ -131,12 +131,12 @@
     }
    ]
   },
-  "amo": "2027-01-01",
-  "ansari": "2027-01-01",
+  "amo": "2027-01-02",
+  "ansari": "2027-01-02",
   "armstrong": "2026-12-22",
-  "ascott": "2027-01-01",
+  "ascott": "2027-01-02",
   "asmith": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6247: www.examiner.com, et al (Smith, David Adrian)",
@@ -157,10 +157,10 @@
     }
    ]
   },
-  "auchincloss": "2027-01-01",
-  "avilachevalier": "2027-01-01",
+  "auchincloss": "2027-01-02",
+  "avilachevalier": "2027-01-02",
   "babin": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 5294: CITIZENS FOR REFORM (Babin, Brian)",
@@ -213,7 +213,7 @@
    ]
   },
   "baird": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Fine under House Resolution 73 (security screening at the House chamber)",
@@ -255,7 +255,7 @@
    ]
   },
   "balderson": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7627: NRCC (Balderson for Congress)",
@@ -311,7 +311,7 @@
    ]
   },
   "baldwin": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 4965: TAMMY BALDWIN FOR CONGRESS",
@@ -365,9 +365,9 @@
     }
    ]
   },
-  "balint": "2027-01-01",
+  "balint": "2027-01-02",
   "banks": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8035: Jim Banks for Congress, Inc.",
@@ -405,9 +405,9 @@
     }
    ]
   },
-  "barragan": "2027-01-01",
+  "barragan": "2027-01-02",
   "barrasso": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (Friends of John Barrasso)",
@@ -428,11 +428,11 @@
     }
    ]
   },
-  "barringer": "2027-01-01",
-  "baumgartner": "2027-01-01",
-  "bean": "2027-01-01",
+  "barringer": "2027-01-02",
+  "baumgartner": "2027-01-02",
+  "bean": "2027-01-02",
   "beanil": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Alternative dispute resolution 289: Melissa Bean for Congress",
@@ -454,7 +454,7 @@
    ]
   },
   "beatty": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Arrest: a 2021 voting-rights protest",
@@ -509,14 +509,14 @@
     }
    ]
   },
-  "begich": "2027-01-01",
-  "bell": "2027-01-01",
-  "benitezthompson": "2027-01-01",
-  "bennet": "2027-01-01",
-  "bennett": "2027-01-01",
-  "bentz": "2027-01-01",
+  "begich": "2027-01-02",
+  "bell": "2027-01-02",
+  "benitezthompson": "2027-01-02",
+  "bennet": "2027-01-02",
+  "bennett": "2027-01-02",
+  "bentz": "2027-01-02",
   "bera": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7121: EGGMAN FOR CONGRESS (Ami Bera for Congress)",
@@ -622,10 +622,10 @@
     }
    ]
   },
-  "bergman": "2027-01-01",
-  "berman": "2027-01-01",
+  "bergman": "2027-01-02",
+  "berman": "2027-01-02",
   "beyer": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7691: FRIENDS OF DON BEYER",
@@ -663,9 +663,9 @@
     }
    ]
   },
-  "bice": "2027-01-01",
+  "bice": "2027-01-02",
   "bilirakis": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6672: BILIRAKIS FOR CONGRESS",
@@ -687,7 +687,7 @@
    ]
   },
   "bishop": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Office and campaign spending",
@@ -733,9 +733,9 @@
     }
    ]
   },
-  "biss": "2027-01-01",
+  "biss": "2027-01-02",
   "blackburn": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6025: MARSHA BLACKBURN FOR CONGRESS INC (Marsha Blackburn for Congress, Inc.)",
@@ -773,7 +773,7 @@
    ]
   },
   "blumenthal": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6412: BLUMENTHAL FOR SENATE",
@@ -811,11 +811,11 @@
     }
    ]
   },
-  "bluntrochester": "2027-01-01",
-  "bmoore": "2027-01-01",
-  "boafo": "2027-01-01",
+  "bluntrochester": "2027-01-02",
+  "bmoore": "2027-01-02",
+  "boafo": "2027-01-02",
   "bonamici": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Bonamici for Congress)",
@@ -836,11 +836,11 @@
     }
    ]
   },
-  "bonck": "2027-01-01",
-  "boozman": "2027-01-01",
-  "bost": "2027-01-01",
+  "bonck": "2027-01-02",
+  "boozman": "2027-01-02",
+  "bost": "2027-01-02",
   "boyle": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7192: CITIZENS FOR BOYLE",
@@ -912,12 +912,12 @@
     }
    ]
   },
-  "brecheen": "2027-01-01",
-  "britt": "2027-01-01",
-  "broderick": "2027-01-01",
-  "bronin": "2027-01-01",
+  "brecheen": "2027-01-02",
+  "britt": "2027-01-02",
+  "broderick": "2027-01-02",
+  "bronin": "2027-01-02",
   "bthompson": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Alternative dispute resolution 116: Friends of Bennie Thompson",
@@ -938,10 +938,10 @@
     }
    ]
   },
-  "budd": "2027-01-01",
-  "budzinski": "2027-01-01",
+  "budd": "2027-01-02",
+  "budzinski": "2027-01-02",
   "burchett": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7326: BURCHETT FOR CONGRESS",
@@ -962,10 +962,10 @@
     }
    ]
   },
-  "burlison": "2027-01-01",
-  "bynum": "2027-01-01",
+  "burlison": "2027-01-02",
+  "bynum": "2027-01-02",
   "calvert": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 4880: KHOURY FOR CONGRESS CAMPAIGN COMMITTEE (Ken Calvert For Congress)",
@@ -1020,9 +1020,9 @@
     }
    ]
   },
-  "cammack": "2027-01-01",
+  "cammack": "2027-01-02",
   "cantwell": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 5198: CANTWELL 2000 COMMITTEE (Cantwell 2006)",
@@ -1043,7 +1043,7 @@
    ]
   },
   "capito": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 5355: VIEW PAC & PRYCE PROJECT (Shelley Moore Capito for Congress)",
@@ -1064,10 +1064,10 @@
     }
    ]
   },
-  "carbajal": "2027-01-01",
-  "carl": "2027-01-01",
+  "carbajal": "2027-01-02",
+  "carl": "2027-01-02",
   "carson": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7404: ANDRE CARSON FOR CONGRESS",
@@ -1105,9 +1105,9 @@
     }
    ]
   },
-  "casar": "2027-01-01",
+  "casar": "2027-01-02",
   "case": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 5560: CASE FOR CONGRESS",
@@ -1178,7 +1178,7 @@
    ]
   },
   "casten": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7960: Casten for Congress",
@@ -1200,7 +1200,7 @@
    ]
   },
   "castro": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7635: JOAQUIN CASTRO (Castro, Joaquin)",
@@ -1238,9 +1238,9 @@
     }
    ]
   },
-  "cgoldman": "2027-01-01",
+  "cgoldman": "2027-01-02",
   "chu": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Interference with an ethics investigation; staff campaign work on official time",
@@ -1277,9 +1277,9 @@
     }
    ]
   },
-  "cisneros": "2027-01-01",
+  "cisneros": "2027-01-02",
   "clark": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Katherine Clark for Congress)",
@@ -1301,7 +1301,7 @@
    ]
   },
   "clarke": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "2013 trip to Azerbaijan paid for by prohibited sources",
@@ -1326,9 +1326,9 @@
     }
    ]
   },
-  "clarkga": "2027-01-01",
+  "clarkga": "2027-01-02",
   "cleaver": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 5492: CLEAVER FOR CONGRESS",
@@ -1349,11 +1349,11 @@
     }
    ]
   },
-  "climer": "2027-01-01",
-  "cline": "2027-01-01",
-  "cloud": "2027-01-01",
+  "climer": "2027-01-02",
+  "cline": "2027-01-02",
+  "cloud": "2027-01-02",
   "clyburn": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Fine under House Resolution 73 (security screening at the House chamber)",
@@ -1428,7 +1428,7 @@
    ]
   },
   "clyde": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "2 fines under House Resolution 73 (security screening at the House chamber)",
@@ -1476,9 +1476,9 @@
     }
    ]
   },
-  "cmiller": "2027-01-01",
+  "cmiller": "2027-01-02",
   "cmurphy": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (Friends of Chris Murphy)",
@@ -1499,12 +1499,12 @@
     }
    ]
   },
-  "cole": "2027-01-01",
-  "comer": "2027-01-01",
-  "conaway": "2027-01-01",
-  "constantino": "2027-01-01",
+  "cole": "2027-01-02",
+  "comer": "2027-01-02",
+  "conaway": "2027-01-02",
+  "constantino": "2027-01-02",
   "coons": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Chris Coons for Delaware)",
@@ -1525,9 +1525,9 @@
     }
    ]
   },
-  "correa": "2027-01-01",
+  "correa": "2027-01-02",
   "cortezmasto": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7863: Dream Big Nevada (Catherine Cortez Masto for Senate)",
@@ -1581,9 +1581,9 @@
     }
    ]
   },
-  "costa": "2027-01-01",
+  "costa": "2027-01-02",
   "cotton": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7975: Frank Fertitta, III (Cotton for Senate, Inc.)",
@@ -1705,10 +1705,10 @@
     }
    ]
   },
-  "courtney": "2027-01-01",
-  "cowan": "2027-01-01",
+  "courtney": "2027-01-02",
+  "cowan": "2027-01-02",
   "cramer": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7421: CRAMER FOR SENATE",
@@ -1729,9 +1729,9 @@
     }
    ]
   },
-  "crane": "2027-01-01",
+  "crane": "2027-01-02",
   "crapo": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7052: FREEDOM FUND (Mike Crapo for U.S. Senate)",
@@ -1786,9 +1786,9 @@
     }
    ]
   },
-  "crawford": "2027-01-01",
+  "crawford": "2027-01-02",
   "crow": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7391: JASON CROW FOR CONGRESS",
@@ -1810,7 +1810,7 @@
    ]
   },
   "cruz": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8238: Truth and Courage PAC (Cruz, Rafael Edward \"Ted\")",
@@ -1997,7 +1997,7 @@
    ]
   },
   "csmith": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 1588 (Chris Smith for Cong Cmte)",
@@ -2036,7 +2036,7 @@
    ]
   },
   "cuellar": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Foreign-gifts and bribery investigation (investigative subcommittee)",
@@ -2153,12 +2153,12 @@
     }
    ]
   },
-  "curtis": "2027-01-01",
-  "davids": "2027-01-01",
-  "davidson": "2027-01-01",
-  "davisnc": "2027-01-01",
+  "curtis": "2027-01-02",
+  "davids": "2027-01-02",
+  "davidson": "2027-01-02",
+  "davisnc": "2027-01-02",
   "dean": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7720: MAD 4 PA PAC",
@@ -2180,7 +2180,7 @@
    ]
   },
   "delauro": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Friends of Rosa Delauro)",
@@ -2202,7 +2202,7 @@
    ]
   },
   "delbene": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7079: AMI BERA FOR CONGRESS (Delbene for Congress)",
@@ -2240,10 +2240,10 @@
     }
    ]
   },
-  "deluzio": "2027-01-01",
-  "dembo": "2027-01-01",
+  "deluzio": "2027-01-02",
+  "dembo": "2027-01-02",
   "desaulnier": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6207: DESAULNIER FOR CONGRESS",
@@ -2264,9 +2264,9 @@
     }
    ]
   },
-  "dexter": "2027-01-01",
+  "dexter": "2027-01-02",
   "diazbalart": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6039: LINCOLN DIAZ-BALART FOR CONGRESS COMMITTEE, ET AL (Mario Diaz-Balart for Congress)",
@@ -2288,7 +2288,7 @@
    ]
   },
   "dingell": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Debbie Dingell for Congress)",
@@ -2310,7 +2310,7 @@
    ]
   },
   "djoyce": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Alternative dispute resolution 990: Friends of Dave Joyce",
@@ -2330,9 +2330,9 @@
     }
    ]
   },
-  "downing": "2027-01-01",
+  "downing": "2027-01-02",
   "duckworth": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Duckworth for Congress)",
@@ -2386,11 +2386,11 @@
     }
    ]
   },
-  "elfreth": "2027-01-01",
-  "elijah": "2027-01-01",
-  "ellzey": "2027-01-01",
+  "elfreth": "2027-01-02",
+  "elijah": "2027-01-02",
+  "ellzey": "2027-01-02",
   "emmer": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (Emmer for Congress)",
@@ -2428,11 +2428,11 @@
     }
    ]
   },
-  "escobar": "2027-01-01",
-  "estes": "2027-01-01",
-  "ezell": "2027-01-01",
+  "escobar": "2027-01-02",
+  "estes": "2027-01-02",
+  "ezell": "2027-01-02",
   "fallon": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Late periodic transaction reports",
@@ -2457,9 +2457,9 @@
     }
    ]
   },
-  "fedorchak": "2027-01-01",
+  "fedorchak": "2027-01-02",
   "fetterman": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8132: ActBlue (Fetterman for PA)",
@@ -2480,11 +2480,11 @@
     }
    ]
   },
-  "figures": "2027-01-01",
-  "fine": "2027-01-01",
-  "firment": "2027-01-01",
+  "figures": "2027-01-02",
+  "fine": "2027-01-02",
+  "firment": "2027-01-02",
   "fischbach": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7731: Fischbach for Congress",
@@ -2523,7 +2523,7 @@
    ]
   },
   "fischer": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (Deb Fischer for US Senate)",
@@ -2544,9 +2544,9 @@
     }
    ]
   },
-  "fitzgerald": "2027-01-01",
+  "fitzgerald": "2027-01-02",
   "fleischmann": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6909: CHUCK FLEISCHMANN FOR CONGRESS COMMITTEE, INC (Chuck Fleischmann for Congress, Inc.)",
@@ -2567,14 +2567,14 @@
     }
    ]
   },
-  "fletcher": "2027-01-01",
-  "flood": "2027-01-01",
-  "fong": "2027-01-01",
-  "ford": "2027-01-01",
-  "fordin": "2027-01-01",
-  "forstag": "2027-01-01",
+  "fletcher": "2027-01-02",
+  "flood": "2027-01-02",
+  "fong": "2027-01-02",
+  "ford": "2027-01-02",
+  "fordin": "2027-01-02",
+  "forstag": "2027-01-02",
   "foster": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Bill Foster For Congress Committee)",
@@ -2612,9 +2612,9 @@
     }
    ]
   },
-  "foushee": "2027-01-01",
+  "foushee": "2027-01-02",
   "frankel": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Lois Frankel for Congress)",
@@ -2669,10 +2669,10 @@
     }
    ]
   },
-  "franklin": "2027-01-01",
-  "friedman": "2027-01-01",
+  "franklin": "2027-01-02",
+  "friedman": "2027-01-02",
   "frost": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8326: Maxwell Alejandro Frost for Congress",
@@ -2694,7 +2694,7 @@
    ]
   },
   "fry": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8006: Fry for Congress",
@@ -2715,11 +2715,11 @@
     }
    ]
   },
-  "fulcher": "2027-01-01",
-  "fuller": "2027-01-01",
-  "gaines": "2027-01-01",
+  "fulcher": "2027-01-02",
+  "fuller": "2027-01-02",
+  "gaines": "2027-01-02",
   "gallego": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8172: Antonio Valdovinos (Gallego for Arizona)",
@@ -2773,9 +2773,9 @@
     }
    ]
   },
-  "gallrein": "2027-01-01",
+  "gallrein": "2027-01-02",
   "garamendi": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Garamendi For Congress)",
@@ -2814,7 +2814,7 @@
    ]
   },
   "garbarino": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8062: Garbarino for Congress, et al.",
@@ -2835,13 +2835,13 @@
     }
    ]
   },
-  "garcia": "2027-01-01",
-  "garciatx": "2027-01-01",
-  "garrett": "2027-01-01",
-  "gilbert": "2027-01-01",
-  "gill": "2027-01-01",
+  "garcia": "2027-01-02",
+  "garciatx": "2027-01-02",
+  "garrett": "2027-01-02",
+  "gilbert": "2027-01-02",
+  "gill": "2027-01-02",
   "gillen": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8230: Our American Future Foundation (Gillen for NY)",
@@ -2863,7 +2863,7 @@
    ]
   },
   "gillibrand": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7352: GILLIBRAND FOR SENATE",
@@ -2917,9 +2917,9 @@
     }
    ]
   },
-  "gimenez": "2027-01-01",
+  "gimenez": "2027-01-02",
   "gmoore": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Arrest: a 2014 protest in West Milwaukee, Wisconsin, for disorderly conduct",
@@ -2974,10 +2974,10 @@
     }
    ]
   },
-  "gober": "2027-01-01",
-  "gonzalestorres": "2027-01-01",
+  "gober": "2027-01-02",
+  "gonzalestorres": "2027-01-02",
   "gooden": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Travel reimbursements and campaign disbursements",
@@ -3023,9 +3023,9 @@
     }
    ]
   },
-  "goodlander": "2027-01-01",
+  "goodlander": "2027-01-02",
   "gosar": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Alternative dispute resolution 1103: Gosar for Congress",
@@ -3045,9 +3045,9 @@
     }
    ]
   },
-  "gottheimer": "2027-01-01",
+  "gottheimer": "2027-01-02",
   "grassley": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 253 (Grassley For Congress Committee)",
@@ -3068,9 +3068,9 @@
     }
    ]
   },
-  "gray": "2027-01-01",
+  "gray": "2027-01-02",
   "graywy": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8047: Charles Gray (Gray, Charles)",
@@ -3092,7 +3092,7 @@
    ]
   },
   "griffith": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6888: REPUBLICAN NATIONAL COMMITTEE, ETAL (Griffith, Morgan)",
@@ -3113,19 +3113,19 @@
     }
    ]
   },
-  "grijalva": "2027-01-01",
-  "grothman": "2027-01-01",
-  "gruters": "2027-01-01",
-  "gthompson": "2027-01-01",
-  "guest": "2027-01-01",
-  "guthrie": "2027-01-01",
-  "gutierrez": "2027-01-01",
-  "hagerty": "2027-01-01",
-  "hamadeh": "2027-01-01",
-  "hamawy": "2027-01-01",
-  "harder": "2027-01-01",
+  "grijalva": "2027-01-02",
+  "grothman": "2027-01-02",
+  "gruters": "2027-01-02",
+  "gthompson": "2027-01-02",
+  "guest": "2027-01-02",
+  "guthrie": "2027-01-02",
+  "gutierrez": "2027-01-02",
+  "hagerty": "2027-01-02",
+  "hamadeh": "2027-01-02",
+  "hamawy": "2027-01-02",
+  "harder": "2027-01-02",
   "haridopolos": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 5195: STATE REP. MIKE HARIDOPOLOS (Haridopolos, Mike)",
@@ -3146,13 +3146,13 @@
     }
    ]
   },
-  "harrigan": "2027-01-01",
-  "harshbarger": "2027-01-01",
-  "harvie": "2027-01-01",
-  "hassan": "2027-01-01",
-  "hatcher": "2027-01-01",
+  "harrigan": "2027-01-02",
+  "harshbarger": "2027-01-02",
+  "harvie": "2027-01-02",
+  "hassan": "2027-01-02",
+  "hatcher": "2027-01-02",
   "hawley": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7654: AMERICA FIRST ACTION, INC. (Josh Hawley for Senate)",
@@ -3241,13 +3241,13 @@
     }
    ]
   },
-  "hayes": "2027-01-01",
-  "haynesiii": "2027-01-01",
-  "heinrich": "2027-01-01",
-  "hernandezrivera": "2027-01-01",
-  "higgins": "2027-01-01",
+  "hayes": "2027-01-02",
+  "haynesiii": "2027-01-02",
+  "heinrich": "2027-01-02",
+  "hernandezrivera": "2027-01-02",
+  "higgins": "2027-01-02",
   "hill": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (French Hill for Arkansas)",
@@ -3269,7 +3269,7 @@
    ]
   },
   "himes": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Himes for Congress)",
@@ -3291,7 +3291,7 @@
    ]
   },
   "hirono": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6924: ANDREW WINER, ETAL (Friends of Mazie Hirono)",
@@ -3313,7 +3313,7 @@
    ]
   },
   "hjohnson": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Arrest: a 2021 voting-rights protest",
@@ -3351,9 +3351,9 @@
     }
    ]
   },
-  "hoeven": "2027-01-01",
+  "hoeven": "2027-01-02",
   "horsford": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Horsford for Congress)",
@@ -3391,10 +3391,10 @@
     }
    ]
   },
-  "houchin": "2027-01-01",
-  "houlahan": "2027-01-01",
+  "houchin": "2027-01-02",
+  "houlahan": "2027-01-02",
   "hoyle": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8159: Val Hoyle for Congress",
@@ -3433,7 +3433,7 @@
    ]
   },
   "hrogers": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Fine under House Resolution 73 (security screening at the House chamber)",
@@ -3476,7 +3476,7 @@
    ]
   },
   "hubbard": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 405 (Hubbard, Charles)",
@@ -3498,7 +3498,7 @@
    ]
   },
   "huffman": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Huffman for Congress 2014)",
@@ -3519,15 +3519,15 @@
     }
    ]
   },
-  "hurd": "2027-01-01",
-  "irwin": "2027-01-01",
-  "ivey": "2027-01-01",
-  "jack": "2027-01-01",
-  "jackley": "2027-01-01",
-  "jacobs": "2027-01-01",
-  "jamesia": "2027-01-01",
+  "hurd": "2027-01-02",
+  "irwin": "2027-01-02",
+  "ivey": "2027-01-02",
+  "jack": "2027-01-02",
+  "jackley": "2027-01-02",
+  "jacobs": "2027-01-02",
+  "jamesia": "2027-01-02",
   "jayapal": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Arrest: a 2018 immigration protest in a Senate office building",
@@ -3549,7 +3549,7 @@
    ]
   },
   "jcarter": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8275: Hamilton County Republican Party (John Carter for Congress)",
@@ -3570,9 +3570,9 @@
     }
    ]
   },
-  "jefferson": "2027-01-01",
+  "jefferson": "2027-01-02",
   "jeffries": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Jeffries for Congress)",
@@ -3593,9 +3593,9 @@
     }
    ]
   },
-  "jjackson": "2027-01-01",
+  "jjackson": "2027-01-02",
   "jjoyce": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7441: DEFENDING MAIN STREET SUPERPAC INC. (Dr. John Joyce for Congress)",
@@ -3634,7 +3634,7 @@
    ]
   },
   "johnson": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7524: NRA (Ron Johnson for Senate Inc)",
@@ -3723,10 +3723,10 @@
     }
    ]
   },
-  "johnsonmn": "2027-01-01",
-  "jones": "2027-01-01",
+  "johnsonmn": "2027-01-02",
+  "jones": "2027-01-02",
   "jordan": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8000: Jim Jordan for Congress",
@@ -3763,9 +3763,9 @@
     }
    ]
   },
-  "jsmith": "2027-01-01",
+  "jsmith": "2027-01-02",
   "justice": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Public Letter of Admonition: late annual financial disclosure",
@@ -3786,7 +3786,7 @@
    ]
   },
   "jwilson": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Excess per diem on foreign travel",
@@ -3827,10 +3827,10 @@
     }
    ]
   },
-  "kaine": "2027-01-01",
-  "kamlagerdove": "2027-01-01",
+  "kaine": "2027-01-02",
+  "kamlagerdove": "2027-01-02",
   "keating": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (The Bill Keating Committee)",
@@ -3869,7 +3869,7 @@
    ]
   },
   "kelly": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Alternative dispute resolution 1184: Mark Kelly for Senate",
@@ -3890,7 +3890,7 @@
    ]
   },
   "kennedy": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6084: JOHN KENNEDY FOR US SENATE INC",
@@ -3928,7 +3928,7 @@
    ]
   },
   "khanna": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7062: RO FOR CONGRESS, INC.",
@@ -3965,10 +3965,10 @@
     }
    ]
   },
-  "killin": "2027-01-01",
-  "kim": "2027-01-01",
+  "killin": "2027-01-02",
+  "kim": "2027-01-02",
   "king": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (Angus King for U.S. Senate Campaign)",
@@ -4006,16 +4006,16 @@
     }
    ]
   },
-  "kinghinds": "2027-01-01",
-  "kingston": "2027-01-01",
-  "kiros": "2027-01-01",
-  "knickerbocker": "2027-01-01",
-  "koh": "2027-01-01",
-  "kustoff": "2027-01-01",
-  "lacore": "2027-01-01",
-  "lahood": "2027-01-01",
+  "kinghinds": "2027-01-02",
+  "kingston": "2027-01-02",
+  "kiros": "2027-01-02",
+  "knickerbocker": "2027-01-02",
+  "koh": "2027-01-02",
+  "kustoff": "2027-01-02",
+  "lacore": "2027-01-02",
+  "lahood": "2027-01-02",
   "lalota": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8127: LaLota for Congress",
@@ -4036,13 +4036,13 @@
     }
    ]
   },
-  "lamb": "2027-01-01",
-  "lander": "2027-01-01",
-  "landsman": "2027-01-01",
-  "langworthy": "2027-01-01",
-  "lankford": "2027-01-01",
+  "lamb": "2027-01-02",
+  "lander": "2027-01-02",
+  "landsman": "2027-01-02",
+  "langworthy": "2027-01-02",
+  "lankford": "2027-01-02",
   "larsen": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (Citizens to Elect Rick Larsen)",
@@ -4096,12 +4096,12 @@
     }
    ]
   },
-  "lasher": "2027-01-01",
-  "latimer": "2027-01-01",
-  "latta": "2027-01-01",
-  "laubacher": "2027-01-01",
+  "lasher": "2027-01-02",
+  "latimer": "2027-01-02",
+  "latta": "2027-01-02",
+  "laubacher": "2027-01-02",
   "lee": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7025: FRIENDS OF MIKE LEE, ET AL. (Friends of Mike Lee Inc)",
@@ -4139,18 +4139,18 @@
     }
    ]
   },
-  "leepa": "2027-01-01",
-  "legerfernandez": "2027-01-01",
-  "leonard": "2027-01-01",
-  "lepage": "2027-01-01",
-  "levin": "2027-01-01",
-  "liccardo": "2027-01-01",
-  "lieu": "2027-01-01",
-  "little": "2027-01-01",
-  "llee": "2027-01-01",
-  "lofgren": "2027-01-01",
+  "leepa": "2027-01-02",
+  "legerfernandez": "2027-01-02",
+  "leonard": "2027-01-02",
+  "lepage": "2027-01-02",
+  "levin": "2027-01-02",
+  "liccardo": "2027-01-02",
+  "lieu": "2027-01-02",
+  "little": "2027-01-02",
+  "llee": "2027-01-02",
+  "lofgren": "2027-01-02",
   "lucas": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8255: Lucas for Congress",
@@ -4172,7 +4172,7 @@
    ]
   },
   "lujan": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Campaign solicitation from the House floor",
@@ -4215,7 +4215,7 @@
    ]
   },
   "luna": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Alternative dispute resolution 1011: Anna Paulina Luna for Congress",
@@ -4236,7 +4236,7 @@
    ]
   },
   "lynch": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Stephen Lynch for Congress)",
@@ -4274,9 +4274,9 @@
     }
    ]
   },
-  "magaziner": "2027-01-01",
+  "magaziner": "2027-01-02",
   "malliotakis": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7802: Nicole for New York",
@@ -4297,11 +4297,11 @@
     }
    ]
   },
-  "maloy": "2027-01-01",
-  "mann": "2027-01-01",
-  "mannion": "2027-01-01",
+  "maloy": "2027-01-02",
+  "mann": "2027-01-02",
+  "mannion": "2027-01-02",
   "markey": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (The Markey Committee)",
@@ -4339,7 +4339,7 @@
    ]
   },
   "mast": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Fine under House Resolution 38 (masks on the House floor)",
@@ -4377,7 +4377,7 @@
    ]
   },
   "matsui": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Matsui for Congress)",
@@ -4399,7 +4399,7 @@
    ]
   },
   "mcadams": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7492: FRIENDS OF BEN MCADAMS",
@@ -4421,7 +4421,7 @@
    ]
   },
   "mcbath": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8179: Friends of Lucy McBath",
@@ -4459,11 +4459,11 @@
     }
    ]
   },
-  "mcbride": "2027-01-01",
-  "mccann": "2027-01-01",
-  "mcclain": "2027-01-01",
+  "mcbride": "2027-01-02",
+  "mccann": "2027-01-02",
+  "mcclain": "2027-01-02",
   "mcclaindelaney": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (McClain-Delaney, April)",
@@ -4485,7 +4485,7 @@
    ]
   },
   "mcclellan": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Alternative dispute resolution 1143: McClellan for Congress",
@@ -4506,7 +4506,7 @@
    ]
   },
   "mcclintock": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7278: MCCLINTOCK FOR CONGRESS",
@@ -4562,7 +4562,7 @@
    ]
   },
   "mccollum": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (McCollum for Congress)",
@@ -4583,11 +4583,11 @@
     }
    ]
   },
-  "mccormick": "2027-01-01",
-  "mcdonaldrivet": "2027-01-01",
-  "mcgarvey": "2027-01-01",
+  "mccormick": "2027-01-02",
+  "mcdonaldrivet": "2027-01-02",
+  "mcgarvey": "2027-01-02",
   "mcgovern": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Re-Elect McGovern Committee)",
@@ -4608,9 +4608,9 @@
     }
    ]
   },
-  "mcgowan": "2027-01-01",
+  "mcgowan": "2027-01-02",
   "mcguire": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8257: McGuire for Virginia",
@@ -4631,9 +4631,9 @@
     }
    ]
   },
-  "mcguireca": "2027-01-01",
+  "mcguireca": "2027-01-02",
   "mciver": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Federal charges of assaulting or impeding immigration officers",
@@ -4657,10 +4657,10 @@
     }
    ]
   },
-  "mckinney": "2027-01-01",
-  "mckinneywa": "2027-01-01",
+  "mckinney": "2027-01-02",
+  "mckinneywa": "2027-01-02",
   "meeks": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Undisclosed loan and an alleged improper loan",
@@ -4785,10 +4785,10 @@
     }
    ]
   },
-  "mejia": "2027-01-01",
-  "menefee": "2027-01-01",
+  "mejia": "2027-01-02",
+  "menefee": "2027-01-02",
   "menendez": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8192: Menendez for Senate (Menendez, Robert)",
@@ -4809,9 +4809,9 @@
     }
    ]
   },
-  "meng": "2027-01-01",
+  "meng": "2027-01-02",
   "merkley": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Jeff Merkley for Oregon)",
@@ -4849,11 +4849,11 @@
     }
    ]
   },
-  "messmer": "2027-01-01",
-  "meuser": "2027-01-01",
-  "mfume": "2027-01-01",
+  "messmer": "2027-01-02",
+  "meuser": "2027-01-02",
+  "mfume": "2027-01-02",
   "mharris": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7259: MARK HARRIS (Harris, Mark E.)",
@@ -4874,10 +4874,10 @@
     }
    ]
   },
-  "miguez": "2027-01-01",
-  "miller": "2027-01-01",
+  "miguez": "2027-01-02",
+  "miller": "2027-01-02",
   "min": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8205: Dave Min for Congress",
@@ -4899,7 +4899,7 @@
    ]
   },
   "mjohnson": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7491: AMERICAN ETHANE CO., LLC (Mike Johnson for Louisiana)",
@@ -4938,7 +4938,7 @@
    ]
   },
   "mkelly": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Official action on a company in which his wife held stock",
@@ -4975,9 +4975,9 @@
     }
    ]
   },
-  "mkennedy": "2027-01-01",
+  "mkennedy": "2027-01-02",
   "mmiller": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Fine under House Resolution 38 (masks on the House floor)",
@@ -4997,9 +4997,9 @@
     }
    ]
   },
-  "moody": "2027-01-01",
+  "moody": "2027-01-02",
   "moolenaar": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6859: MOOLENAAR FOR CONGRESS, ET AL",
@@ -5021,7 +5021,7 @@
    ]
   },
   "moran": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6972: MORAN FOR KANSAS",
@@ -5058,9 +5058,9 @@
     }
    ]
   },
-  "morelle": "2027-01-01",
+  "morelle": "2027-01-02",
   "moreno": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8287: The Joshua Super PAC (Bernie Moreno for Senate)",
@@ -5081,14 +5081,14 @@
     }
    ]
   },
-  "morrison": "2027-01-01",
-  "moskowitz": "2027-01-01",
-  "moss": "2027-01-01",
-  "moylan": "2027-01-01",
-  "mrogers": "2027-01-01",
-  "mrvan": "2027-01-01",
+  "morrison": "2027-01-02",
+  "moskowitz": "2027-01-02",
+  "moss": "2027-01-02",
+  "moylan": "2027-01-02",
+  "mrogers": "2027-01-02",
+  "mrvan": "2027-01-02",
   "mullin": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7954: Kevin Mullin for Congress",
@@ -5109,9 +5109,9 @@
     }
    ]
   },
-  "mullock": "2027-01-01",
+  "mullock": "2027-01-02",
   "murkowski": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7208: ALASKA REPUBLICAN PARTY, ET AL. (Lisa Murkowski for US Senate)",
@@ -5201,7 +5201,7 @@
    ]
   },
   "murray": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8075: The Seattle Times (People for Patty Murray)",
@@ -5256,7 +5256,7 @@
    ]
   },
   "neal": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (Richard E. Neal for Congress Committee)",
@@ -5343,12 +5343,12 @@
     }
    ]
   },
-  "neguse": "2027-01-01",
-  "nehlstx": "2027-01-01",
-  "nmoran": "2027-01-01",
-  "norcross": "2027-01-01",
+  "neguse": "2027-01-02",
+  "nehlstx": "2027-01-02",
+  "nmoran": "2027-01-02",
+  "norcross": "2027-01-02",
   "norton": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 3378 (Citizens for Eleanor Holmes Norton)",
@@ -5368,11 +5368,11 @@
     }
    ]
   },
-  "ntorres": "2027-01-01",
-  "nwilliams": "2027-01-01",
-  "obernolte": "2027-01-01",
+  "ntorres": "2027-01-02",
+  "nwilliams": "2027-01-02",
+  "obernolte": "2027-01-02",
   "ocasiocortez": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Gifts connected to the 2021 Met Gala",
@@ -5481,12 +5481,12 @@
     }
    ]
   },
-  "olszewski": "2027-01-01",
-  "onder": "2027-01-01",
-  "padilla": "2027-01-01",
-  "padillastout": "2027-01-01",
+  "olszewski": "2027-01-02",
+  "onder": "2027-01-02",
+  "padilla": "2027-01-02",
+  "padillastout": "2027-01-02",
   "pallone": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (Pallone For Congress)",
@@ -5541,12 +5541,12 @@
     }
    ]
   },
-  "palmer": "2027-01-01",
-  "pan": "2027-01-01",
-  "panetta": "2027-01-01",
-  "patronis": "2027-01-01",
+  "palmer": "2027-01-02",
+  "pan": "2027-01-02",
+  "panetta": "2027-01-02",
+  "patronis": "2027-01-02",
   "paul": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7191: FREEDOM FOR ALL AMERICANS (F/K/A RAND PAUL FOR PRESIDENT, INC.)",
@@ -5616,10 +5616,10 @@
     }
    ]
   },
-  "pettersen": "2027-01-01",
-  "pfluger": "2027-01-01",
+  "pettersen": "2027-01-02",
+  "pfluger": "2027-01-02",
   "pingree": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Pingree for Congress)",
@@ -5673,9 +5673,9 @@
     }
    ]
   },
-  "plaskett": "2027-01-01",
+  "plaskett": "2027-01-02",
   "pocan": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Mark Pocan for Congress)",
@@ -5696,11 +5696,11 @@
     }
    ]
   },
-  "pou": "2027-01-01",
-  "powell": "2027-01-01",
-  "pressley": "2027-01-01",
+  "pou": "2027-01-02",
+  "powell": "2027-01-02",
+  "pressley": "2027-01-02",
   "quigley": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Quigley for Congress)",
@@ -5721,13 +5721,13 @@
     }
    ]
   },
-  "rabb": "2027-01-01",
-  "radewagen": "2027-01-01",
-  "ramirez": "2027-01-01",
-  "randall": "2027-01-01",
-  "raskin": "2027-01-01",
+  "rabb": "2027-01-02",
+  "radewagen": "2027-01-02",
+  "ramirez": "2027-01-02",
+  "randall": "2027-01-02",
+  "raskin": "2027-01-02",
   "reed": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 4490 (Reed, Jack)",
@@ -5748,10 +5748,10 @@
     }
    ]
   },
-  "reschenthaler": "2027-01-01",
-  "rgarcia": "2027-01-01",
+  "reschenthaler": "2027-01-02",
+  "rgarcia": "2027-01-02",
   "riley": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8230: Our American Future Foundation (Josh Riley for Congress)",
@@ -5773,7 +5773,7 @@
    ]
   },
   "risch": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7272: PARTY OF REGIONS (Jim Risch for U.S. Senate Committee)",
@@ -5861,9 +5861,9 @@
     }
    ]
   },
-  "rivas": "2027-01-01",
+  "rivas": "2027-01-02",
   "rjackson": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Campaign spending (2021 referral)",
@@ -5917,11 +5917,11 @@
     }
    ]
   },
-  "rmccormick": "2027-01-01",
-  "rmoore": "2027-01-01",
-  "rogersfl": "2027-01-01",
+  "rmccormick": "2027-01-02",
+  "rmoore": "2027-01-02",
+  "rogersfl": "2027-01-02",
   "rosen": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7358: ROSEN FOR NEVADA",
@@ -5942,11 +5942,11 @@
     }
    ]
   },
-  "ross": "2027-01-01",
-  "rounds": "2027-01-01",
-  "rouzer": "2027-01-01",
+  "ross": "2027-01-02",
+  "rounds": "2027-01-02",
+  "rouzer": "2027-01-02",
   "rscott": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8146: ECN Capital Corp. (Rick Scott for Florida)",
@@ -6035,9 +6035,9 @@
     }
    ]
   },
-  "rtorres": "2027-01-01",
+  "rtorres": "2027-01-02",
   "ruiz": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7079: AMI BERA FOR CONGRESS (Dr. Raul Ruiz for Congress)",
@@ -6092,9 +6092,9 @@
     }
    ]
   },
-  "rulli": "2027-01-01",
+  "rulli": "2027-01-02",
   "rutherford": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Late periodic transaction reports",
@@ -6120,7 +6120,7 @@
    ]
   },
   "rwilliams": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Amendment affecting his own business interests",
@@ -6163,7 +6163,7 @@
    ]
   },
   "ryan": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8020: Pat Ryan for Congress",
@@ -6185,7 +6185,7 @@
    ]
   },
   "salazar": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7814: Salazar for Congress",
@@ -6207,7 +6207,7 @@
    ]
   },
   "salinas": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8210: Andrea Salinas for Oregon",
@@ -6229,7 +6229,7 @@
    ]
   },
   "sanchez": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Committee to Re-Elect Linda Sanchez)",
@@ -6283,7 +6283,7 @@
    ]
   },
   "sanders": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8132: ActBlue (Sanders, Bernard)",
@@ -6557,10 +6557,10 @@
     }
    ]
   },
-  "sbiggs": "2027-01-01",
-  "sbrown": "2027-01-01",
+  "sbiggs": "2027-01-02",
+  "sbrown": "2027-01-02",
   "scalise": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7758: Donald J. Trump for President, Inc. (Scalise for Congress)",
@@ -6614,9 +6614,9 @@
     }
    ]
   },
-  "scanlon": "2027-01-01",
+  "scanlon": "2027-01-02",
   "schatz": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Schatz for Senate)",
@@ -6638,7 +6638,7 @@
    ]
   },
   "schiff": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8197: Schiff for Senate",
@@ -6693,9 +6693,9 @@
     }
    ]
   },
-  "schmidt": "2027-01-01",
+  "schmidt": "2027-01-02",
   "schmitt": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8027: Schmitt for Senate",
@@ -6716,9 +6716,9 @@
     }
    ]
   },
-  "schneider": "2027-01-01",
+  "schneider": "2027-01-02",
   "scholten": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Alternative dispute resolution 999: Scholten for Congress",
@@ -6740,7 +6740,7 @@
    ]
   },
   "schrier": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7417: INDIVISIBLE WASHINGTON'S 8TH DISTRICT (Dr. Kim Schrier for Congress)",
@@ -6762,7 +6762,7 @@
    ]
   },
   "schumer": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 5238: SCHUMER '98",
@@ -6833,9 +6833,9 @@
     }
    ]
   },
-  "schwartzel": "2027-01-01",
+  "schwartzel": "2027-01-02",
   "scottva": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 4158 (Senator Bobby Scott for Congress)",
@@ -6872,10 +6872,10 @@
     }
    ]
   },
-  "self": "2027-01-01",
-  "sell": "2027-01-01",
+  "self": "2027-01-02",
+  "sell": "2027-01-02",
   "sessions": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7654: AMERICA FIRST ACTION, INC. (Pete Sessions for Congress)",
@@ -6931,7 +6931,7 @@
    ]
   },
   "sewell": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8316: Terri Sewell for Congress",
@@ -6969,11 +6969,11 @@
     }
    ]
   },
-  "sgarcia": "2027-01-01",
-  "shah": "2027-01-01",
-  "shaheennh": "2027-01-01",
+  "sgarcia": "2027-01-02",
+  "shah": "2027-01-02",
+  "shaheennh": "2027-01-02",
   "sheehy": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8149: Tim Sheehy for Montana",
@@ -6995,7 +6995,7 @@
    ]
   },
   "sherman": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Sherman For Congress)",
@@ -7066,10 +7066,10 @@
     }
    ]
   },
-  "shreve": "2027-01-01",
-  "simon": "2027-01-01",
+  "shreve": "2027-01-02",
+  "simon": "2027-01-02",
   "simpson": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6752: SIMPSON FOR CONGRESS",
@@ -7090,11 +7090,11 @@
     }
    ]
   },
-  "slee": "2027-01-01",
-  "slotkin": "2027-01-01",
-  "smithjr": "2027-01-01",
+  "slee": "2027-01-02",
+  "slotkin": "2027-01-02",
+  "smithjr": "2027-01-02",
   "smithwa": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Adam Smith for Congress Committee)",
@@ -7133,7 +7133,7 @@
    ]
   },
   "smucker": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Fine under House Resolution 73 (security screening at the House chamber)",
@@ -7157,11 +7157,11 @@
     }
    ]
   },
-  "solis": "2027-01-01",
-  "sorensen": "2027-01-01",
-  "soto": "2027-01-01",
+  "solis": "2027-01-02",
+  "sorensen": "2027-01-02",
+  "soto": "2027-01-02",
   "speters": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7079: AMI BERA FOR CONGRESS (Peters, Scott)",
@@ -7199,10 +7199,10 @@
     }
    ]
   },
-  "stansbury": "2027-01-01",
-  "stanton": "2027-01-01",
+  "stansbury": "2027-01-02",
+  "stanton": "2027-01-02",
   "stauber": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7594: ENBRIDGE, INC. (Pete Stauber for Congress)",
@@ -7223,14 +7223,14 @@
     }
    ]
   },
-  "steinmann": "2027-01-01",
-  "steube": "2027-01-01",
-  "stigall": "2027-01-01",
-  "strada": "2027-01-01",
-  "strickland": "2027-01-01",
-  "strong": "2027-01-01",
+  "steinmann": "2027-01-02",
+  "steube": "2027-01-02",
+  "stigall": "2027-01-02",
+  "strada": "2027-01-02",
+  "strickland": "2027-01-02",
+  "strong": "2027-01-02",
   "stutzman": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Campaign funds for a family trip",
@@ -7288,9 +7288,9 @@
     }
    ]
   },
-  "subramanyam": "2027-01-01",
+  "subramanyam": "2027-01-02",
   "suozzi": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Late periodic transaction reports",
@@ -7331,9 +7331,9 @@
     }
    ]
   },
-  "sykes": "2027-01-01",
+  "sykes": "2027-01-02",
   "takano": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Mark Takano for Congress)",
@@ -7354,14 +7354,14 @@
     }
    ]
   },
-  "taylor": "2027-01-01",
-  "taylortn": "2027-01-01",
-  "taylorva": "2027-01-01",
-  "tcarter": "2027-01-01",
-  "tedford": "2027-01-01",
-  "teixeira": "2027-01-01",
+  "taylor": "2027-01-02",
+  "taylortn": "2027-01-02",
+  "taylorva": "2027-01-02",
+  "tcarter": "2027-01-02",
+  "tedford": "2027-01-02",
+  "teixeira": "2027-01-02",
   "tenney": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7627: NRCC (Claudia Tenney for Congress)",
@@ -7399,9 +7399,9 @@
     }
    ]
   },
-  "thune": "2027-01-01",
+  "thune": "2027-01-02",
   "timmons": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8241: William Timmons for Congress",
@@ -7423,7 +7423,7 @@
    ]
   },
   "titus": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7079: AMI BERA FOR CONGRESS (Titus for Congress)",
@@ -7462,7 +7462,7 @@
    ]
   },
   "tkelly": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Alternative dispute resolution 886: Kelly for Congress",
@@ -7482,9 +7482,9 @@
     }
    ]
   },
-  "tkennedy": "2027-01-01",
+  "tkennedy": "2027-01-02",
   "tlaib": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Campaign salary paid after she was no longer a candidate",
@@ -7525,9 +7525,9 @@
     }
    ]
   },
-  "tokuda": "2027-01-01",
+  "tokuda": "2027-01-02",
   "tonko": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Paul Tonko for Congess)",
@@ -7548,9 +7548,9 @@
     }
    ]
   },
-  "toth": "2027-01-01",
+  "toth": "2027-01-02",
   "trahan": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Personal loans to her campaign and disclosure omissions",
@@ -7609,9 +7609,9 @@
     }
    ]
   },
-  "tran": "2027-01-01",
+  "tran": "2027-01-02",
   "tscott": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8142: Timothy Scott (Scott, Timothy E.)",
@@ -7632,10 +7632,10 @@
     }
    ]
   },
-  "underwood": "2027-01-01",
-  "valdez": "2027-01-01",
+  "underwood": "2027-01-02",
+  "valdez": "2027-01-02",
   "vanduyne": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Fine under House Resolution 38 (masks on the House floor)",
@@ -7655,9 +7655,9 @@
     }
    ]
   },
-  "vanepps": "2027-01-01",
+  "vanepps": "2027-01-02",
   "vanhollen": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7024: VAN HOLLEN FOR SENATE",
@@ -7745,7 +7745,7 @@
    ]
   },
   "vargas": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6865: JOSE SUSUMO AZANO MATSURA (Vargas for Congress (Juan-CA))",
@@ -7816,12 +7816,12 @@
     }
    ]
   },
-  "vasquez": "2027-01-01",
-  "vindman": "2027-01-01",
-  "vonwilpert": "2027-01-01",
-  "wahab": "2027-01-01",
+  "vasquez": "2027-01-02",
+  "vindman": "2027-01-02",
+  "vonwilpert": "2027-01-02",
+  "wahab": "2027-01-02",
   "walberg": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 5881: WALBERG FOR CONGRESS",
@@ -7859,9 +7859,9 @@
     }
    ]
   },
-  "walkinshaw": "2027-01-01",
+  "walkinshaw": "2027-01-02",
   "warner": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 6916: DEMOCRATIC NATIONAL COMMITTEE, ETAL (Friends of Mark Warner)",
@@ -7951,7 +7951,7 @@
    ]
   },
   "warnock": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8132: ActBlue (Warnock for Georgia)",
@@ -8005,9 +8005,9 @@
     }
    ]
   },
-  "warren": "2027-01-01",
+  "warren": "2027-01-02",
   "wassermanschultz": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7125: DEBBIE WASSERMAN SCHULTZ FOR CONGRESS",
@@ -8063,7 +8063,7 @@
    ]
   },
   "waters": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "OneUnited Bank conflict of interest",
@@ -8139,7 +8139,7 @@
    ]
   },
   "weber": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Fine under House Resolution 38 (masks on the House floor)",
@@ -8193,7 +8193,7 @@
    ]
   },
   "welch": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8065: VTDigger (Welch for Vermont)",
@@ -8231,10 +8231,10 @@
     }
    ]
   },
-  "wellman": "2027-01-01",
-  "westerman": "2027-01-01",
+  "wellman": "2027-01-02",
+  "westerman": "2027-01-02",
   "whitehouse": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 7893: William B. Wachtel (Whitehouse for Senate)",
@@ -8255,9 +8255,9 @@
     }
    ]
   },
-  "whitesides": "2027-01-01",
+  "whitesides": "2027-01-02",
   "wicker": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Alternative dispute resolution 501: Wicker Mississippi Victory Committee",
@@ -8294,7 +8294,7 @@
    ]
   },
   "wied": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8324: Tony Wied for Congress",
@@ -8315,11 +8315,11 @@
     }
    ]
   },
-  "wiener": "2027-01-01",
-  "womack": "2027-01-01",
-  "womacknc": "2027-01-01",
+  "wiener": "2027-01-02",
+  "womack": "2027-01-02",
+  "womacknc": "2027-01-02",
   "wyden": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Matter Under Review 8145: Ronald Wyden (Wyden, Ron)",
@@ -8374,10 +8374,10 @@
     }
    ]
   },
-  "yakym": "2027-01-01",
-  "yarbrough": "2027-01-01",
+  "yakym": "2027-01-02",
+  "yarbrough": "2027-01-02",
   "young": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "cases": [
     {
      "title": "Alternative dispute resolution 622: Friends of Todd Young",

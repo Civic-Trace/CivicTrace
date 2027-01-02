@@ -2,7 +2,7 @@
  "about": "Published fact-checks of claims this person made, from the local refresh (Google's Fact Check Tools), for Trustworthy's Truthful Statements: npm run truth:build keeps those from fact-checkers cleared in data/fact-checkers.json, with a rating on the scale.",
  "person": "booker",
  "name": "Cory A. Booker",
- "built": "2027-01-01",
+ "built": "2027-01-02",
  "claims": [
   {
    "claim": "\"The consumer confidence in this country has gone way down.\"",
@@ -69,20 +69,12 @@
    "url": "https://politifact.com/article/2019/jun/27/fact-checking-democratic-debate-miami-night-1/"
   },
   {
-   "claim": "\"In states like Connecticut that [enacted a permit-to-purchase gun law], they saw 40 percent drops in gun violence and 15 percent drops in suicides.\"",
+   "claim": "“We don’t talk enough about how many children, about 30 percent of LGBTQ kids, who do not go to school because of fear.”",
    "claimant": "Sen. Cory Booker",
    "date": "2019-06-27",
    "publisher": "FactCheck.org",
    "rating": "Lacks Context",
    "url": "https://www.factcheck.org/2019/06/factchecking-the-first-2020-democratic-debate/"
-  },
-  {
-   "claim": "\"When Connecticut did licensing, their shootings dropped, their murders dropped 40%. Suicides dropped 15%.\"",
-   "claimant": "Cory Booker",
-   "date": "2019-05-20",
-   "publisher": "PolitiFact",
-   "rating": "Mostly True",
-   "url": "https://politifact.com/factchecks/2019/may/20/cory-booker/fact-checking-cory-bookers-statistic-about-connect/"
   },
   {
    "claim": "\"Nowadays, there is more regulation over toy guns than real ones.\"",

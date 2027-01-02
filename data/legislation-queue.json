@@ -1,6 +1,6 @@
 {
  "note": "Bills that moved in Congress and aren't on the Legislation tab, and new roll calls on the ones that are, waiting for review (npm run bills:scan -- --list). Nothing here is on the site.",
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "items": [
   {
    "kind": "new",
@@ -5961,25 +5961,6 @@
    "n": 141
   }
  ],
- "ruleOne": [
-  {
-   "id": "119-hres-1697",
-   "num": "H.Res. 1697",
-   "title": "Pandemic and All-Hazards Preparedness and Response Act of 2026",
-   "why": "a procedural resolution"
-  },
-  {
-   "id": "119-hres-1698",
-   "num": "H.Res. 1698",
-   "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
-   "why": "a rule for debate"
-  },
-  {
-   "id": "119-hres-1699",
-   "num": "H.Res. 1699",
-   "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
-   "why": "a rule for debate"
-  }
- ],
+ "ruleOne": [],
  "voiceOnly": []
 }
