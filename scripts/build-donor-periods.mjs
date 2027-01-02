@@ -18,6 +18,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {normName} from './build-funders.mjs';
 import {sectorOf} from './fill-pac-lines.mjs';
+import {profilesWithCampaign,readSeedCampaign,siteIds} from './profiles-with-campaign.mjs';
 import {committeeKind,committeeCheck,isEarmark,membersByCandidate,careerIds,careerCycles,lines,download} from './build-corporate-pacs.mjs';
 
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -48,7 +49,7 @@ async function main(){
   const keep=new Set(Object.values(research.bundled?.conduits||{}).flat().concat(Object.keys(research.bundled?.names||{}).filter(k=>k.startsWith('fec:')).map(k=>k.slice(4))));
   const cycle=Math.max(...(hist.cycles||[2026])),cycles=careerCycles(cycle),dir=path.join(ROOT,'.local','fec-bulk');fs.mkdirSync(dir,{recursive:true});
   const per={},names={},tuple={},kindOf={},all={},lead={},earm={};let through='';
-  const withCamp=new Set([...(research.members||[]),...(research.cands||[])].filter(p=>Number(p.camp?.receipts)>0).map(p=>p.id));const today=new Date().toISOString().slice(0,10);
+  const withCamp=new Set(profilesWithCampaign({research,elect,seed:readSeedCampaign(path.join(ROOT,'data','seed','campaign.jsonl')),ids:siteIds(read)}).keys());const today=new Date().toISOString().slice(0,10);
   for(const cy of cycles){
     const yy=String(cy).slice(2),age=cy>=cycle-2?7*86400000:Infinity;
     const cm=await download(`cm${yy}.zip`,cy,dir,false,age),pas2=await download(`pas2${yy}.zip`,cy,dir,false,age);
@@ -87,8 +88,10 @@ async function main(){
     }
   }
   const out={about:"Each member's top PAC donors for the last 5 years (2022, 2024 and 2026 cycles) and their career (every cycle since 1980), from the FEC's bulk files. See scripts/build-donor-periods.mjs. A member not listed hasn't been read.",
-    built:today,through,cycles:{five:FIVE,career:[cycles[0],cycle]},people,kinds};
+    built:today,through,cycles:{five:FIVE,career:[cycles[0],cycle]},people};
   fs.writeFileSync(path.join(ROOT,'public','donor-periods.json'),JSON.stringify(out)+'\n');
+  // The PACs-by-kind lists are big (every sector's top 25 PACs, two periods, every person), so they are their own file, loaded only when a visitor opens the time switch.
+  fs.writeFileSync(path.join(ROOT,'public','donor-kinds.json'),JSON.stringify({about:"Each member's PAC checks by kind for the last 5 years and the career. See scripts/build-donor-periods.mjs.",built:today,through,cycles:out.cycles,kinds})+'\n');
   console.log(`Wrote public/donor-periods.json: ${Object.keys(people).length} members, checks through ${through}.`);
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url))main().catch(e=>{console.error(e.message);process.exit(1);});

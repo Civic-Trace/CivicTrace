@@ -4018,7 +4018,22 @@ function ovOffice(s){
 }
 // PACs by kind's time switch (Dec. 18, 2026): one choice for every profile, like the Top 3 donors card's.
 let pkPeriod='cycle';
-const pkPeriodOpts=()=>{const idn=new Map((DATA.pacIds||[]).map((id,i)=>[id,DATA.pacNames?.[i]]));return {periods:window.DONOR_PERIODS?.kinds?window.DONOR_PERIODS:null,moneyPeriods:window.MONEY_PERIODS||null,period:pkPeriod,idName:id=>idn.get(id)||null};};
+// The PACs-by-kind lists for the last 5 years and the career are a big file (public/donor-kinds.json), fetched the first time a period other
+// than this cycle is shown, then the open money blocks are drawn again. kindsStatus: idle, loading, ready or failed.
+let kindsStatus='idle';
+function loadKinds(){
+  if(kindsStatus!=='idle')return;kindsStatus='loading';
+  fetch('/donor-kinds.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(d=>{window.DONOR_KINDS=d;kindsStatus='ready';},()=>{kindsStatus='failed';}).then(redrawMoney);
+}
+function redrawMoney(){
+  for(const block of document.querySelectorAll('#mm-block')){const s=byId[block.dataset.mmId]||BASIC[block.dataset.mmId];if(!s)continue;
+    const slot=block.querySelector('#u-states-slot'),tmp=document.createElement('div');
+    tmp.innerHTML=moneyMapBlock(s,{...mmFor(s),...pkPeriodOpts(),sharedSwitch:true,v2:true,withBundled:false,under:slot?slot.outerHTML:'<div id="u-states-slot"></div>'});
+    const nb=tmp.firstElementChild;block.replaceWith(nb);mountPacKinds(nb);hoverTips(nb);}
+  for(const host of document.querySelectorAll('[data-pk-id]')){if(host.closest('#mm-block'))continue;const s=byId[host.dataset.pkId]||BASIC[host.dataset.pkId];if(!s)continue;
+    const o={...mmFor(s),about:(n,k)=>ORGS.about(n,k,true),...pkPeriodOpts()},m=moneyMap(s,o);if(!m)continue;host.innerHTML=pacKindsInner(m,s,o);mountPacKinds(host);hoverTips(host);}
+}
+const pkPeriodOpts=()=>{if(pkPeriod!=='cycle')loadKinds();const idn=new Map((DATA.pacIds||[]).map((id,i)=>[id,DATA.pacNames?.[i]]));return {periods:window.DONOR_PERIODS?{...window.DONOR_PERIODS,kinds:window.DONOR_KINDS?.kinds||{},kindsStatus}:null,moneyPeriods:window.MONEY_PERIODS||null,period:pkPeriod,idName:id=>idn.get(id)||null};};
 document.addEventListener('click',e=>{const b=e.target.closest?.('[data-pk-period]');if(!b)return;const host=b.closest('[data-pk-id]'),s=host&&(byId[host.dataset.pkId]||BASIC[host.dataset.pkId]);if(!s)return;
   pkPeriod=b.dataset.pkPeriod;const o={...mmFor(s),about:(n,k)=>ORGS.about(n,k,true),...pkPeriodOpts()},m=moneyMap(s,o);if(!m)return;
   host.innerHTML=pacKindsInner(m,s,o);mountPacKinds(host);hoverTips(host);});
