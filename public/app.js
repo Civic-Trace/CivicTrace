@@ -717,7 +717,7 @@ document.addEventListener('error',e=>{
 },true);
 // The grade scale as a chart on the methodology page (Nov. 29, 2026): each letter's three steps in a row, in the letter's color.
 function gradeScaleHTML(){
-  const rows=GRADE_SCALE.map(([min,m],i)=>{const top=i?GRADE_SCALE[i-1][0]-0.1:100;return {m,range:min?`${min.toFixed(1)}–${top.toFixed(1)}%`:`below 60.0%`};});
+  const rows=GRADE_SCALE.map(([min,m],i)=>{const top=i?GRADE_SCALE[i-1][0]-0.1:100;return {m,range:min?`${min.toFixed(1)}–${top.toFixed(1)}%`:`below 53.0%`};});
   return `<div class="gs-scale" role="table" aria-label="Grade scale">${rows.map(r=>`<div class="gs-cell gs-${r.m[0]}" role="row"><b class="gr-${markKey(r.m)}" role="cell">${r.m}</b><span role="cell">${r.range}</span></div>`).join('')}</div>`;
 }
 function gradeTile(label,pct,detail,tip,extra='',href='',emptyLabel='Not graded'){
@@ -840,7 +840,7 @@ async function fillFeatured(){
 const gradeHow=()=>`<section class="hc-how" aria-labelledby="hc-how-h"><h2 id="hc-how-h" style="font-size:1.05rem">How the six scores work</h2>
   <div class="hc-howg">
     ${SIX.map(x=>`<div><h3>${esc(x.name)}</h3><p class="small"><b>${esc(x.q)}</b> ${esc(x.q2||'')}${x.grade?'':' A position from −100 (most liberal) to +100 (most conservative), not a grade.'}</p><p class="small"><a href="#method-${x.key}">How it\'s calculated</a></p></div>`).join('')}
-    <div><h3>Grade scale</h3>${points([['A','90.0% and up'],['B','80.0–89.9%'],['C','70.0–79.9%'],['D','60.0–69.9%'],['F','Below 60.0%'],['Not graded','Too little evidence yet. It never means zero.']],'small')}<p class="small">Every grade and every part of one is a percentage, worked out to one decimal. <a href="#method">Full rules</a></p></div>
+    <div><h3>Grade scale</h3>${points([['A','90.0% and up'],['B','80.0–89.9%'],['C','70.0–79.9%'],['D','60.0–69.9%'],['F+','57.0–59.9%'],['F','53.0–56.9%'],['F−','Below 53.0%'],['Not graded','Too little evidence yet. It never means zero.']],'small')}<p class="small">Every grade and every part of one is a percentage, worked out to one decimal. <a href="#method">Full rules</a></p></div>
   </div></section>`;
 let homeParty='', homeStatus='';
 // The home page's Political Position: the Senate and the House as they sit from Jan. 3, 2027 (since Nov. 19, 2026: the
@@ -5611,7 +5611,7 @@ function renderMethod(sub){
   <section class="hero" style="padding-bottom:10px"><div class="asof">How this works</div><h1 style="margin-top:8px">Methodology</h1><p class="lede">What is covered, where every number comes from, how figures are calculated, and what is missing.</p></section>
   <section class="section prose" id="method-six">
     <h2>The six scores (November 7, 2026)</h2>
-    <p>Each profile has an Overview and one tab per score. Ideology is a position from liberal to conservative, not a grade; the other five are letter grades with a plus or minus (A+ ≥ 97, A ≥ 93, A− ≥ 90, B+ ≥ 87 and so on down to D− ≥ 60, F below 60). Without its evidence a score says "Not graded yet" and why — never a zero. Integrity is retired: its parts are now separate grades. Its past values, and the older Ethics and Promises Delivered grades, stay in the score log.</p>
+    <p>Each profile has an Overview and one tab per score. Ideology is a position from liberal to conservative, not a grade; the other five are letter grades with a plus or minus (A+ ≥ 97, A ≥ 93, A− ≥ 90, B+ ≥ 87 and so on down to D− ≥ 60, F+ ≥ 57, F ≥ 53, F− below 53). Without its evidence a score says "Not graded yet" and why — never a zero. Integrity is retired: its parts are now separate grades. Its past values, and the older Ethics and Promises Delivered grades, stay in the score log.</p>
     ${methodSix()}
   </section>
   <section class="section prose">
@@ -5698,7 +5698,7 @@ function renderMethod(sub){
     </ul>
     <h2 id="m-grades">Grades on the home page</h2>
     <ul class="list">
-      <li><b>Scale:</b> A+ is 97.0% and up, A 93.0–96.9%, A− 90.0–92.9%, and so on down to D− 60.0–62.9%; F is below 60.0% (the chart below). Each step has its own color, from teal-green for A+ to red for F.${gradeScaleHTML()} Every grade and every part of one is a percentage worked out to one decimal, and the letter comes from that one-decimal percentage.</li>
+      <li><b>Scale:</b> A+ is 97.0% and up, A 93.0–96.9%, A− 90.0–92.9%, and so on down to D− 60.0–62.9%, F+ 57.0–59.9%, F 53.0–56.9% and F− below 53.0% (the chart below). Each step has its own color, from teal-green for A+ to red for F and crimson for F−.${gradeScaleHTML()} Every grade and every part of one is a percentage worked out to one decimal, and the letter comes from that one-decimal percentage.</li>
       <li><b>Not graded:</b> shown when there isn't enough evidence. It is never a zero.</li>
       <li><b>Where the rules live:</b> one file, <span class="mono">public/grades.js</span>. The inputs are the same records shown on each profile.</li>
       <li><b>How each score works:</b> one file a score in the <span class="mono">Scores</span> folder (<span class="mono">Scores/README.md</span> lists them).</li>

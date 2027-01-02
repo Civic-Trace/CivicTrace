@@ -8,7 +8,7 @@ const amount=value=>finite(value)?new Intl.NumberFormat('en-US',{style:'currency
 const letter=value=>value>=90?'A':value>=80?'B':value>=70?'C':value>=60?'D':'F';
 // The grade as shown, with a plus or minus (GRADE_SCALE in public/grades.js, copied so this file stands alone); the color
 // still goes by letter().
-const gradeMark=v=>[[97,'A+'],[93,'A'],[90,'A−'],[87,'B+'],[83,'B'],[80,'B−'],[77,'C+'],[73,'C'],[70,'C−'],[67,'D+'],[63,'D'],[60,'D−']].find(([m])=>Math.min(100,v)>=m)?.[1]||'F';
+const gradeMark=v=>[[97,'A+'],[93,'A'],[90,'A−'],[87,'B+'],[83,'B'],[80,'B−'],[77,'C+'],[73,'C'],[70,'C−'],[67,'D+'],[63,'D'],[60,'D−'],[57,'F+'],[53,'F']].find(([m])=>Math.min(100,v)>=m)?.[1]||'F−';
 const pct1=value=>`${(Math.round(value*10)/10).toFixed(1)}%`;
 // The card's two box colors (and the outline), the gray text on each, and the grade colors dark enough to read on paper.
 const INK='#121519',PAPER='#f3efe6',SUB='#4a525e',SUB_DARK='#b9b3a6';
