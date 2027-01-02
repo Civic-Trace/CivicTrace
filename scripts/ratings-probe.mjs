@@ -4,7 +4,7 @@
 //   npm run ratings:probe -- --only lcv,nra  some of them
 // Writes data/ratings-probe.txt (for each address: what it answered, its title, the links and tables on it, whether the
 // profiled members' names appear in it, and the data addresses its scripts ask for) and, for each page, a copy without
-// its scripts and styles (at most 150 KB) in data/ratings-samples/; for a PDF, its text. Commit and push both so the readers can be written.
+// its scripts and styles (at most 150 KB) in data/ratings-fresh/ (never data/ratings-samples/, which the tests read); for a PDF, its text. Commit and push both so the readers can be written.
 // It asks as CivicTrace, about one page every two seconds. A site that answers with a bot check is recorded as such
 // and left alone: the rule is to leave a group out rather than get around a block or type its ratings in by hand.
 import fs from 'node:fs/promises';
@@ -13,7 +13,7 @@ import {sampleOf,scriptAddresses,botCheck} from './page-tools.mjs';
 import {Worker} from 'node:worker_threads';
 import {xlsxText} from './xlsx.mjs';
 import {PROBED} from './collect-ratings.mjs';
-import {scrubKeys} from './scrub-keys.mjs';
+import {scrubKeys,FRESH_SAMPLES} from './scrub-keys.mjs';
 
 const root=new URL('../',import.meta.url);
 const UA='Mozilla/5.0 (compatible; PublicLedger/1.0; interest group scorecards)';
@@ -177,7 +177,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const surnames=[...new Set([...research.members,...research.cands].map(p=>String(p.name).replace(/\b(Jr|Sr|III|II)\b\.?/g,'').trim().split(/\s+/).pop()))];
   const groups=GROUPS.filter(g=>!only||only.has(g.key));
   if(!groups.length){console.log(`No group with that key. The keys: ${GROUPS.map(g=>g.key).join(', ')}`);process.exit(1);}
-  const samples=new URL('data/ratings-samples/',root);await fs.mkdir(samples,{recursive:true});
+  const samples=new URL(FRESH_SAMPLES,root);await fs.mkdir(samples,{recursive:true});
   const file=new URL('data/ratings-probe.txt',root);
   // A run for some groups keeps what earlier runs found for the others; the notes are saved after each group.
   const kept=only?(await fs.readFile(file,'utf8').catch(()=>'')).trim().split('\n\n').slice(1).filter(x=>!groups.some(g=>x.startsWith(`${g.org} (${g.key})`))):[];
@@ -190,5 +190,5 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
       if(r.sample){n++;await fs.writeFile(new URL(`${g.key}-${n}.${r.sample.ext}`,samples),scrubKeys(r.sample.text));}await sleep(2000);}
     await save();
   }
-  console.log(`\nSaved data/ratings-probe.txt and the pages in data/ratings-samples/. Commit and push them so each group's reader can be written from what its site serves.`);
+  console.log(`\nSaved data/ratings-probe.txt and the pages in data/ratings-fresh/. Commit and push them so each group's reader can be written from what its site serves.`);
 }
