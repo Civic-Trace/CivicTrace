@@ -1476,6 +1476,105 @@
     "status": "read-by-claude",
     "read": "2027-01-01"
    }
+  },
+  "tcarter": {
+   "9116155": {
+    "doc": "9116155",
+    "url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116155.pdf",
+    "pages": 10,
+    "notes": "Troy Anthony Carter, Louisiana 02, matches. Page 1 answers: A Yes, B No, C Yes, D No, E-I No. Earned income (page 1 C = Yes) shows N/A on page 5, and liabilities (page 1 D = No) list three loans on page 6, so both disagree with page 1: left null (unknown). Handwritten property names on page 2 are partly hard to read; the first and last are marked as uncertain.",
+    "assets": {
+     "items": [
+      {
+       "name": "Harris Place (handwritten, first word unclear; rental property)",
+       "value": "$50,001 - $100,000",
+       "owner": "member",
+       "page": 2,
+       "quote": "P. Harr Place - value column E marked; type of income Rent; amount $5,001 - $15,000"
+      },
+      {
+       "name": "Greenspoint Drive (rental property)",
+       "value": "$100,001 - $250,000",
+       "owner": "member",
+       "page": 2,
+       "quote": "Greenspoint Drive - value column F marked; type of income Rent; amount $15,001 - $50,000"
+      },
+      {
+       "name": "Teche Street (rental property)",
+       "value": "$100,001 - $250,000",
+       "owner": "member",
+       "page": 2,
+       "quote": "Teche Street - value column F marked; type of income Rent; amount $15,001 - $50,000"
+      },
+      {
+       "name": "Verret Street (rental property)",
+       "value": "$250,001 - $500,000",
+       "owner": "member",
+       "page": 2,
+       "quote": "Verret Street - value column G marked; type of income Rent; amount $15,001 - $50,000"
+      },
+      {
+       "name": "Segura/Seguin Street (handwritten, last word unclear; rental property)",
+       "value": "$100,001 - $250,000",
+       "owner": "member",
+       "page": 2,
+       "quote": "Begun Street - value column F marked; type of income Rent; amount $15,001 - $50,000"
+      },
+      {
+       "name": "Apple (stock)",
+       "value": "$15,001 - $50,000",
+       "owner": "member",
+       "page": 3,
+       "quote": "Apple - value column D marked; Stock; income amount None"
+      },
+      {
+       "name": "GE (stock)",
+       "value": "$1,001 - $15,000",
+       "owner": "member",
+       "page": 3,
+       "quote": "GE - value column C marked; Stock; income amount None"
+      },
+      {
+       "name": "INTC (stock)",
+       "value": "None (column N marked)",
+       "owner": "member",
+       "page": 3,
+       "quote": "INTC - value column N marked; Stock; income amount None"
+      },
+      {
+       "name": "WAG (stock)",
+       "value": "$1,001 - $15,000",
+       "owner": "member",
+       "page": 3,
+       "quote": "WAG - value column C marked; Stock; income amount None"
+      }
+     ]
+    },
+    "income": null,
+    "liabilities": null,
+    "transactions": {
+     "none": true,
+     "page": 4
+    },
+    "positions": {
+     "none": true,
+     "page": 6
+    },
+    "agreements": {
+     "none": true,
+     "page": 7
+    },
+    "gifts": {
+     "none": true,
+     "page": 7
+    },
+    "travel": {
+     "none": true,
+     "page": 8
+    },
+    "status": "read-by-claude",
+    "read": "2027-01-02"
+   }
   }
  }
 }
