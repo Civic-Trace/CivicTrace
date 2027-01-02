@@ -2,7 +2,7 @@
  "about": "What this person told voters in each campaign since 2016: their campaign website as saved by the Wayback Machine just before election day (the homepage and the pages about where they stand), as text, and their campaign-season Bluesky and Threads posts. From scripts/collect-campaign-text.mjs; the promises in it are found by step 2.",
  "person": "gallego",
  "name": "Ruben Gallego",
- "built": "2026-12-23",
+ "built": "2027-01-02",
  "sites": [
   "https://www.gallegoforarizona.com/"
  ],
@@ -182,7 +182,7 @@
     "https://gallegoforarizona.com/issues/veteranos"
    ],
    "cap": 30,
-   "tries": 1,
+   "tries": 2,
    "posts": []
   },
   {
@@ -246,10 +246,36 @@
     }
    ],
    "unread": [
-    "the list of gallegoforarizona.com's saved pages"
+    "https://gallegoforarizona.com/issue-sitemap.xml",
+    "https://gallegoforarizona.com/wp-sitemap-posts-issue-1.xml",
+    "https://gallegoforarizona.com/issue/economy",
+    "https://gallegoforarizona.com/issue/education",
+    "https://gallegoforarizona.com/issue/environment-climate-change",
+    "https://gallegoforarizona.com/issue/gun-safety",
+    "https://gallegoforarizona.com/issue/immigration",
+    "https://gallegoforarizona.com/issue/inflation",
+    "https://gallegoforarizona.com/issue/lgbtq",
+    "https://gallegoforarizona.com/issue/national-security",
+    "https://gallegoforarizona.com/issue/protecting-the-right-to-choose",
+    "https://gallegoforarizona.com/issue/voting-rights-and-democracy",
+    "https://gallegoforarizona.com/issues/embed",
+    "https://gallegoforarizona.com/issue/arizona-families/embed",
+    "https://gallegoforarizona.com/issue/economy/embed",
+    "https://gallegoforarizona.com/issue/education/embed",
+    "https://gallegoforarizona.com/issue/environment-climate-change/embed",
+    "https://gallegoforarizona.com/issue/health-care/embed",
+    "https://gallegoforarizona.com/issue/immigration/embed",
+    "https://gallegoforarizona.com/issue/inflation/embed",
+    "https://gallegoforarizona.com/issue/lgbtq/embed",
+    "https://gallegoforarizona.com/issue/national-security/embed",
+    "https://gallegoforarizona.com/issue/protecting-arizonas-water/embed",
+    "https://gallegoforarizona.com/issue/protecting-the-right-to-choose/embed",
+    "https://gallegoforarizona.com/issue/tribal-communities/embed",
+    "https://gallegoforarizona.com/issue/veterans/embed",
+    "https://gallegoforarizona.com/issue/voting-rights-and-democracy/embed"
    ],
    "cap": 30,
-   "tries": 1,
+   "tries": 2,
    "posts": []
   },
   {
@@ -313,10 +339,20 @@
     }
    ],
    "unread": [
-    "the list of gallegoforarizona.com's saved pages"
+    "https://gallegoforarizona.com/issue-sitemap.xml",
+    "https://gallegoforarizona.com/issue/economy",
+    "https://gallegoforarizona.com/issue/education",
+    "https://gallegoforarizona.com/issue/environment-climate-change",
+    "https://gallegoforarizona.com/issue/immigration",
+    "https://gallegoforarizona.com/issue/inflation",
+    "https://gallegoforarizona.com/issue/lgbtq",
+    "https://gallegoforarizona.com/issue/national-security",
+    "https://gallegoforarizona.com/issue/protecting-the-right-to-choose",
+    "https://gallegoforarizona.com/issue/voting-rights-and-democracy",
+    "https://act.gallegoforarizona.com/signup/issues_survey_2023"
    ],
    "cap": 30,
-   "tries": 1,
+   "tries": 2,
    "posts": [
     {
      "date": "2026-07-09",
